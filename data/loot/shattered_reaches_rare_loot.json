@@ -1,0 +1,264 @@
+{
+  "_notes": "The Shattered Reaches' open-world rares (6-11). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_shattered_reaches_content.py.",
+  "The Bridge-Breaker": [
+    {
+      "name": "Span-Splitter Maul",
+      "slot": "two_hand",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 14
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 48,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sri_span_splitter_maul"
+    },
+    {
+      "name": "Mortar-Caked Gauntlets",
+      "slot": "hands",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 59,
+      "stat_template": "str_physical",
+      "item_id": "sri_mortar_caked_gauntlets"
+    },
+    {
+      "name": "Keystone Pendant",
+      "slot": "neck",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "sri_keystone_pendant"
+    },
+    {
+      "name": "Lowmere Rubble Boots",
+      "slot": "feet",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "agility": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 24,
+      "stat_template": "agi_physical",
+      "item_id": "sri_lowmere_rubble_boots"
+    }
+  ],
+  "Mother Thunderbeak": [
+    {
+      "name": "Thunderbeak's Talon",
+      "slot": "main_hand",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 3,
+        "agility": 3
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "sri_thunderbeaks_talon"
+    },
+    {
+      "name": "Stormfeather Mantle",
+      "slot": "shoulder",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 16,
+      "stat_template": "spi_healer",
+      "item_id": "sri_stormfeather_mantle"
+    },
+    {
+      "name": "Charged Plume Wand",
+      "slot": "ranged",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 24,
+      "weapon_damage_max": 32,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sri_charged_plume_wand"
+    },
+    {
+      "name": "Shriek-Scarred Hauberk",
+      "slot": "chest",
+      "item_level": 12,
+      "rarity": "rare",
+      "required_level": 9,
+      "primary_stats": {
+        "agility": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 63,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sri_shriek_scarred_hauberk"
+    }
+  ],
+  "The Sundered Warden": [
+    {
+      "name": "Sundered Warden's Blade",
+      "slot": "main_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 40,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "sri_sundered_wardens_blade"
+    },
+    {
+      "name": "Failing-Core Bulwark",
+      "slot": "off_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "armor_value": 26,
+      "block_value": 33,
+      "stat_template": "str_physical",
+      "item_id": "sri_failing_core_bulwark"
+    },
+    {
+      "name": "Pylon-Light Circlet",
+      "slot": "head",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 57,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sri_pylon_light_circlet"
+    },
+    {
+      "name": "Rune-Etched Bracers",
+      "slot": "wrist",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 14,
+      "stat_template": "int_caster",
+      "item_id": "sri_rune_etched_bracers"
+    }
+  ],
+  "Chainsnapper": [
+    {
+      "name": "Chain-Link Cord",
+      "slot": "waist",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 31,
+      "stat_template": "agi_physical",
+      "item_id": "sri_chain_link_cord"
+    },
+    {
+      "name": "Snapped Link Ring",
+      "slot": "ring",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "sri_snapped_link_ring"
+    },
+    {
+      "name": "Gnawed-Haft Spear",
+      "slot": "two_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "sri_gnawed_haft_spear"
+    },
+    {
+      "name": "Undercloud Cloak",
+      "slot": "back",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "sri_undercloud_cloak"
+    }
+  ]
+}
