@@ -10,8 +10,8 @@ M, F = "male", "female"
 PEOPLE = [
     # ---- the Ring
     ("lw_tf_ring_lamplighter", "Lamplighter Edda Fern", "aetherian", F, "The Ring",
-     "I light the lanterns round the ring every dusk. There used to be forty of them, and now there are fifty-two, "
-     "because the ring's grown and nobody asked it to."),
+     "Forty lanterns round the ring, that's what I used to light every dusk. Now it's fifty-two, because the ring's "
+     "grown and nobody asked it to."),
     ("lw_tf_ring_carver", "Old Tamsin Reed", "aetherian", M, "The Ring",
      "My grandfather carved his name in the Sunmother's bark right here. Last year it was at my eye. This year I need "
      "a ladder to read it."),
@@ -26,17 +26,17 @@ PEOPLE = [
      "I took my vows as a Bloomwarden in the spring. The Elder-Keeper says we're the first keepers in a thousand years "
      "to see the forest grow like it did in the old songs."),
     ("lw_tf_hall_pruner_novice", "Novice Cal Brenner", "aetherian", M, "The Keepers' Hall",
-     "I took my vows as a Pruner, the same day Ilsa took hers. We were friends. Now we sit on opposite sides of the "
+     "Ilsa and I took our vows the same day, her as a Bloomwarden and me as a Pruner. We were friends. Now we sit on opposite sides of the "
      "hall and pretend we don't see each other."),
     ("lw_tf_hall_scribe", "Scribe Wenna Holt", "aetherian", F, "The Keepers' Hall",
-     "I copy the Archivist's numbers out for both sides. Each side reads the same pages and comes back certain it's "
+     "The Archivist's numbers go out to both sides in my hand. Each side reads the same pages and comes back certain it's "
      "won the argument."),
     # ---- the Treehouse Inn
     ("lw_tf_inn_regular", "Gaffer Moss", "aetherian", M, "The Treehouse Inn",
      "Best seat in the Canopy, this. You can watch the Pruners and the Bloomwardens drink at opposite ends of the room "
      "and never once look at each other."),
     ("lw_tf_inn_singer", "Rhosyn Tell", "aetherian", F, "The Treehouse Inn",
-     "I sing the old canopy songs on the inn's porch. Half the verses are about the trees growing tall enough to touch "
+     "The old canopy songs are mine to sing on the inn's porch. Half the verses are about the trees growing tall enough to touch "
      "the sun, and lately nobody's sure if that's a blessing or a warning."),
     ("lw_tf_inn_earth_trucker", "Dale Kowalski", "human", M, "The Treehouse Inn",
      "I drove trucks across Ohio for twenty years, and now I'm scared of a rope bridge. My wife's going to laugh "
@@ -63,11 +63,11 @@ PEOPLE = [
      "Everything comes up on the lift, the bread, the post, the patients and the visitors. The rope's been lengthened "
      "three times this year, because the ground's getting further away."),
     ("lw_tf_landing_earth_climber", "Tomasz Wierzbicki", "human", M, "The Lift Landing",
-     "I climbed in the Tatras before all this. Everybody here takes the lift, and I keep telling them the bark's got "
+     "Back home I climbed in the Tatras. Everybody here takes the lift, and I keep telling them the bark's got "
      "wonderful holds, and they keep looking at me like I'm mad."),
     # ---- the Pruners' Lodge
     ("lw_tf_lodge_sharpener", "Sharpener Dunn Cale", "aetherian", M, "The Pruners' Lodge",
-     "I sharpen the shears. Used to be a blade lasted a season. Now the wood's so hard and grows so fast I'm "
+     "Shears are my trade. A blade used to last a season. Now the wood's so hard and grows so fast I'm "
      "sharpening every one of them twice a week."),
     ("lw_tf_lodge_widow", "Merrow Ashby", "aetherian", F, "The Pruners' Lodge",
      "My husband was a Pruner. A bough grew through his hut while he slept, and that's not a figure of speech. Don't "
@@ -77,7 +77,7 @@ PEOPLE = [
      "I cut wood for the Felling Camp. The sap took the skin off both my hands, and the camp sent me up here and hired "
      "another man the same day."),
     ("lw_tf_infirm_orderly", "Orderly Juno Pace", "aetherian", F, "The Infirmary",
-     "I fetch and carry for the mender. She talks while she works, about a city called Cork with a river through it. "
+     "Fetching and carrying for the mender is my job. She talks while she works, about a city called Cork with a river through it. "
      "She says she'll take me there one day."),
     # ---- the Skiff Bough
     ("lw_tf_skiff_rigger", "Rigger Pim Hallow", "aetherian", M, "The Skiff Bough",
