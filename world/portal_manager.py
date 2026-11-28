@@ -650,7 +650,11 @@ class PortalManager:
             "The Gilded Canopy": {
                 (108, 2): ("The Shattered Reaches", 116, 177),  # back over the Long Bough: arrive (116,175)
                 (98, 58): ("Loftwood", 60, 103),                # up the lift into the Sunmother: arrive (60,101)
+                (22, 96): ("The Glimmerpools", 42, 77),         # down into the pool grotto under the Sanctuary
+                (60, 150): ("Rootmother's Hollow", 46, 89),     # down among the fastest tree's roots
             },
+            "The Glimmerpools": {(42, 77): ("The Gilded Canopy", 22, 101)},
+            "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
             "Loftwood": {(60, 104): ("The Gilded Canopy", 98, 63)},       # back down the lift: arrive (98,61)
             "Anchorhold": {(60, 89): ("The Shattered Reaches", 62, 57)},    # back down the ramp: arrive (62,55)
             "The Severed Vein": {(40, 81): ("The Shattered Reaches", 122, 115)},

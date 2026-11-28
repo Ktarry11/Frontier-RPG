@@ -6213,6 +6213,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_reaches_caves as carc   # the Shattered Reaches' cave and dungeon
     zones[carc.VEIN] = carc.generate_vein()
     zones[carc.DEEP] = carc.generate_deep()
+    from tools import handbuilt_caelora_canopy_caves as cacc   # the Gilded Canopy's two caves
+    zones[cacc.POOLS_NAME] = cacc.generate_pools()
+    zones[cacc.HOLLOW] = cacc.generate_hollow()
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone
     for _cave in dhcaves.CAVES:
         zones[_cave] = dhcaves.generate(_cave)
