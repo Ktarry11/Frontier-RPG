@@ -187,6 +187,12 @@ SIM_SPEC_FORM = {"druid_balance": "moonkin", "druid_feral": "cat", "druid_guardi
                  "druid_restoration": "tree_of_life"}
 
 
+def _teaches(node):
+    """A node that gives a new button: a spell unlock, or Cryobolt/Cryolance turning Frostbolt/Ice Lance into a heal."""
+    e = getattr(node, "effects", None) or {}
+    return "unlock_ability" in e or any(k.startswith("cryo_convert") for k in e)
+
+
 def precast_stances(char, engine):
     """Put one stance per exclusive group up before measuring, out of combat.
 
@@ -387,7 +393,7 @@ def build(spec, level, gen, dress, role=None):
         # unlocks abilities belonging to its own spec, so taking them is
         # always right; and because the climb phase SORTS by relevance rather
         # than excluding, this only stops them being deprioritised to never.
-        if "unlock_ability" in (node.effects or {}):
+        if "unlock_ability" in (node.effects or {}) or any(k.startswith("cryo_convert") for k in (node.effects or {})):
             return True
         keys = " ".join((node.effects or {})).lower() + " " + (node.name or "").lower()
         return any(w in keys for w in wanted)
@@ -419,7 +425,7 @@ def build(spec, level, gen, dress, role=None):
         # spell unlocks first, then role-relevant (28 Nov 2026: Stormstrike tied with Unleashed Rage on relevance
         # and lost on list order, so a 26-point Enhancement Shaman was measured without it)
         ordered = sorted(tree.get_nodes_in_tier(tier),
-                         key=lambda n: ("unlock_ability" not in (n.effects or {}), not relevant(n)))
+                         key=lambda n: (not _teaches(n), not relevant(n)))
         # enough to open the next tier, plus the capstone row itself
         for node in ordered:
             while spent < budget and (spent < needed or tier == max_tier):
