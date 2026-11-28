@@ -660,6 +660,42 @@
         }
       },
       "_source": "CoA: 'Increases the attack power of party and raid members by 5%. Does not stack with similar effects. In addition, you now gain attack power equal to 15% of the damage taken for 10 seconds. Can only occur once every 10 sec.' The party aura has no mechanism, so the 5% lands on the Bloodmage. The second half cannot size itself from the hit - apply_effect has no percentage-of-amount form, unlike shield_pct and leech_pct - so CoA's 15% becomes a flat damage buff on the same trigger. The right capstone for this spec: a tank that gets angrier the more it is hit, which is what the whole tree has been building."
+    },
+    {
+      "talent_id": "bloodmage_eternal_rotclaw_unlock",
+      "name": "Rotclaw",
+      "description": "Learn Rotclaw: deals Shadow damage to up to 4 targets over time for 3 turns. Generates 26 Rage.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "bloodmage_rotclaw"
+      },
+      "connected_to": [
+        "bloodmage_eternal_uncanny_speed"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_eternal_monstrous_hunger_unlock",
+      "name": "Monstrous Hunger",
+      "description": "Learn Monstrous Hunger: makes your next cast instant.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "bloodmage_monstrous_hunger"
+      },
+      "connected_to": [
+        "bloodmage_eternal_blood_mark"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

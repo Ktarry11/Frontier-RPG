@@ -598,6 +598,60 @@
         "stormbringer_wind_hurricanes"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+    },
+    {
+      "talent_id": "stormbringer_wind_freewind_unlock",
+      "name": "Freewind",
+      "description": "Learn Freewind: deals Nature damage to all nearby enemies. Generates 15 Static.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "stormbringer_freewind"
+      },
+      "connected_to": [
+        "stormbringer_wind_child_of_the_storm"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "stormbringer_wind_aeroblast_unlock",
+      "name": "Aeroblast",
+      "description": "Learn Aeroblast: crush an enemy with the weight of the winds, dealing Nature damage now and more next turn.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "stormbringer_aeroblast"
+      },
+      "connected_to": [
+        "stormbringer_wind_comforting_winds"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "stormbringer_wind_raging_zephyr_unlock",
+      "name": "Raging Zephyr",
+      "description": "Learn Raging Zephyr: a gust of wind that throws off an enemy's aim: it deals 15% less damage for 2 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "stormbringer_raging_zephyr"
+      },
+      "connected_to": [
+        "stormbringer_wind_comforting_winds"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

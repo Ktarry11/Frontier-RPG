@@ -91,7 +91,11 @@
       "_source": "CoA class tree: 'Unearthed Pools reduces the cast time of Unmake'; Infinite's rotation uses it as a filler and Artificer transforms it into Artificer's Wand. Mage's Frostbolt curve - the class's cheap, always-available nuke.",
       "target_type": "enemy",
       "damage_school": "arcane",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_wand_of_time",
@@ -487,7 +491,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "chronomancer_clasp_of_infinity",
@@ -513,7 +522,12 @@
       "target_type": "enemy_aoe",
       "max_targets": 3,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "chronomancer_babify",
@@ -647,7 +661,12 @@
       "_source": "CoA class tree, referenced by The Bieko Effect, Maker of Realities and Unmaker of Realities; Artificer calls it 'Hasten to hand one ally haste and movement speed'.",
       "target_type": "ally",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "chronomancer_gravity_bomb",
@@ -692,7 +711,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.75x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "chronomancer_chromatic_shard",
@@ -768,7 +792,11 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.08x); overall size kept. tools/fix_rank_lines.py",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_melt_reality",
@@ -830,7 +858,13 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.50x steeper than it, biggest single-rank jump 1.15x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer",
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "chronomancer_anomaly_spike",
@@ -890,7 +924,11 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
       ],
-      "cast_speed": "short"
+      "cast_speed": "short",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_destabilize_time",
@@ -938,7 +976,11 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_infinite_horizon",
@@ -990,7 +1032,11 @@
       "target_type": "self",
       "buff_scope": "combat",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_epoch",
@@ -1061,7 +1107,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
       "formula_identity": 0.85,
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "chronomancer_infinite",
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_correct_the_mistake",
@@ -1225,7 +1276,11 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_aeon_of_protection",
@@ -1253,7 +1308,11 @@
       "buff_scope": "raid",
       "exclusive_group": "chronomancer_aeon",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_aeon_of_renewal",
@@ -1281,7 +1340,11 @@
       "buff_scope": "raid",
       "exclusive_group": "chronomancer_aeon",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_aeon_of_oblivion",
@@ -1309,7 +1372,11 @@
       "buff_scope": "raid",
       "exclusive_group": "chronomancer_aeon",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_fabric_of_time",
@@ -1353,7 +1420,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.47x steeper than it, biggest single-rank jump 1.19x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_buy_time",
@@ -1446,7 +1517,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.43x steeper than it, biggest single-rank jump 1.11x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_crystal_cannon",
@@ -1499,7 +1574,11 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
       ],
-      "cast_speed": "short"
+      "cast_speed": "short",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_shatter_echo",
@@ -1556,7 +1635,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.48x steeper than it, biggest single-rank jump 1.15x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_singularity_core",
@@ -1584,7 +1667,11 @@
       "buff_scope": "combat",
       "exclusive_group": "chronomancer_continuum",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_flux_emitter",
@@ -1612,7 +1699,11 @@
       "buff_scope": "combat",
       "exclusive_group": "chronomancer_continuum",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_paradox_cannon",
@@ -1637,7 +1728,11 @@
       "target_type": "self",
       "restore_resource_type": "mana",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "chronomancer_aether_compression",

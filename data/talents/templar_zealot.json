@@ -553,6 +553,42 @@
       },
       "connected_to": [],
       "_source": "LOAD-BEARING UNLOCK: templar_norgannons_wrath carries requires_talent, so without this node it is unobtainable forever. Templar has exactly three gated abilities, one per tree - this one, Oathkeeper's Tome of Light and Crusader's Righteous Tempest - and main() asserts this one. The all_damage is added because a capstone granting only an ability is thin, and because all_damage is the one key that reaches Zealotry's proc payload (see Blade Sermon), so the capstone really does make the holy fire hit harder rather than just claiming to."
+    },
+    {
+      "talent_id": "templar_zealot_vindication_unlock",
+      "name": "Vindication",
+      "description": "Learn Vindication: deals damage to the target. Generates 20 Combo.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "templar_vindication"
+      },
+      "connected_to": [
+        "templar_zealot_radiance"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "templar_zealot_righteous_upheaval_unlock",
+      "name": "Righteous Upheaval",
+      "description": "Learn Righteous Upheaval: deals damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "templar_righteous_upheaval"
+      },
+      "connected_to": [
+        "templar_zealot_chakra_of_power"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

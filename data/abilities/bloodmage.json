@@ -220,7 +220,12 @@
       "_source": "CoA: Fleshweaver 'builds it in caster form by paying your own health to cast; Blood Tap and your other health-cost spells'. restore_resource reads mana_restore_pct as a percentage of the NAMED pool, so the rank table carries it; warlock_life_tap is the same shape in reverse.",
       "target_type": "self",
       "restore_resource_type": "rage",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "bloodmage_fleshcraft",
@@ -281,7 +286,12 @@
       "cast_speed": "medium",
       "requires_form": [
         "mortal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "bloodmage_blood_pact",
@@ -698,7 +708,13 @@
       "cast_speed": "medium",
       "requires_form": [
         "mortal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_sanguine_rupture",
@@ -912,7 +928,12 @@
       "cast_speed": "medium",
       "requires_form": [
         "mortal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "bloodmage_malediction",
@@ -940,7 +961,13 @@
       "cast_speed": "medium",
       "requires_form": [
         "mortal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_vampiric_fang",
@@ -1009,7 +1036,13 @@
       "cast_speed": "medium",
       "requires_form": [
         "mortal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_blood_craving",
@@ -1035,7 +1068,13 @@
       "_source": "CoA: 'for the duration you cannot be interrupted or silenced, and you regain 5% of your maximum health and 15% of your missing Rage every 2 sec'. The health restore lands as increased healing received, since a buff cannot also be a heal-over-time.",
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_transgression",
@@ -1255,7 +1294,12 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_accursed"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_ravenous_strike",
@@ -1388,7 +1432,12 @@
         "15 Nov 2026, class pass: every rank x2.32 - its total was 0.30x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.35x steeper than it, biggest single-rank jump 1.11x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "bloodmage_accursed"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_crimson_maw",
@@ -1570,7 +1619,11 @@
       "_source": "CoA: 'threat, item armor and Stamina go up, damage goes down, and the melee/tank half of the kit unlocks ... exactly Blood/Bear presence stance math'. armor_pct, stamina_pct and attack_power_pct are percent POINTS (divided by 100 in _recalculate_derived_stats); threat_generation_pct in an ability's stat_mods is also points, the convention Guardian's Challenging Cry and Cultist's Twilight Domain already use. The gear-only '+200% armor from items' cannot be expressed separately from total armour.",
       "target_type": "self",
       "cast_speed": "medium",
-      "shapeshift_form": "eternal"
+      "shapeshift_form": "eternal",
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_spec_source": "28 Nov 2026: the tank curse belongs to the tank spec (Eternal); the old client lists it under Blood and Packleader. Kyle: 'use logic'."
     },
     {
       "ability_id": "bloodmage_bloodfang_bite",
@@ -1765,7 +1818,12 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_blood_howl",
@@ -1795,7 +1853,11 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "bloodmage_night_hunters_howl",
@@ -1858,7 +1920,11 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "bloodmage_monstrous_hunger",
@@ -1885,7 +1951,12 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_sanguine_mend",
@@ -2408,7 +2479,13 @@
       "_source": "CoA: 'Instantly gain 10 stacks of Pooled Vitality every 5 sec for 15 seconds', and 'Pop Gorge before a hard pull to bank 10 stacks of Pooled Vitality for an empowered heal.' Pooled Vitality is Vitality here, so this is the pool's bulk builder.",
       "target_type": "self",
       "restore_resource_type": "vitality",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_vampyrs_kiss",
@@ -2542,7 +2619,13 @@
         "15 Nov 2026, rank-depth pass (Kyle: \"ensure there are appropriate ranks for spells, abilities, buffs etc ... in line with Classic\"): ranks every 12 levels. Only the ARMOUR grows (along the same level line monster armour uses) - the world curve already grows attack/spell power and primary stats, and the other mods are percentages or flags. Each rank carries its own stat_mods (Ability.stat_mods), so the rest stays as written.",
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "bloodmage_fleshweaver",
+        "bloodmage_sanguine"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "bloodmage_bloodbond",

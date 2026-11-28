@@ -592,6 +592,78 @@
       },
       "connected_to": [],
       "_source": "CoA verbatim: 'Emanate an aura around you for 15 seconds, causing allied players within 100 yds to deal 35% AP additional damage as Holy damage when they deal direct damage. Applies Exhaustion, preventing you from benefiting from similar effects for 1 minute.' The ally damage rider cannot be created by a talent. THE CAPSTONE IS THE PAYOFF OF THE PARTY CONVERSION: a turn on all four party auras at once, which on a support is four party-wide buffs held a third longer - attack power from Song of Steel, crit from Inspiring Presence, physical mitigation from Standard of Valiance and haste from Champion's Presence. That is a real support capstone rather than a self-buff, which it could not have been before those four abilities were converted. Exhaustion has no mechanism and is dropped. CoA's Voice of an Angel node (reset Liberation, Harrowing Melody and Hero's March) is not built - Frontier already has that as an ability, and a talent resetting three cooldowns at once needs an active, not a passive."
+    },
+    {
+      "talent_id": "guardian_inspiration_inspiring_presence_unlock",
+      "name": "Inspiring Presence",
+      "description": "Learn Inspiring Presence: attack Power +40, Physical crit chance +3 for 4 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "guardian_inspiring_presence"
+      },
+      "connected_to": [
+        "guardian_inspiration_minstrel"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_inspiration_voice_of_an_angel_unlock",
+      "name": "Voice of an Angel",
+      "description": "Learn Voice of an Angel: resets your ability cooldowns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "guardian_voice_of_an_angel"
+      },
+      "connected_to": [
+        "guardian_inspiration_echoes_of_war"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_inspiration_soldiers_decree_unlock",
+      "name": "Soldier's Decree",
+      "description": "Learn Soldier's Decree: attack Power +30, Stamina +8.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_soldiers_decree"
+      },
+      "connected_to": [
+        "guardian_inspiration_inspiring_presence_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_inspiration_spellcasters_decree_unlock",
+      "name": "Spellcaster's Decree",
+      "description": "Learn Spellcaster's Decree: spell Power +30, Mp5 +6.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_spellcasters_decree"
+      },
+      "connected_to": [
+        "guardian_inspiration_inspiring_presence_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

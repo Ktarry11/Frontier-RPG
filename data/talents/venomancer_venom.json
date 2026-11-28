@@ -663,6 +663,42 @@
       },
       "connected_to": [],
       "_source": "CoA's own description for the Rot Lich ability is the unresolved token '$b2', and its Suffocating Coils talent is '$b0', so there is no verbatim text for either and this capstone is NOT a faithful copy - it is named from CoA's own title and built as the payoff the tree points at. Flagged so a later pass can correct it if the real text surfaces, the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42') and Wind's Tempest Calling ('$4c'). CoA's Mycelial Ring is the other candidate for this slot and is not built: it places a damaging ring with twelve Mushrooms and then heals allies inside it, which needs ground placement, delayed detonation and an area heal, none of which exist."
+    },
+    {
+      "talent_id": "venomancer_venom_spore_unlock",
+      "name": "Spore",
+      "description": "Learn Spore: inject an enemy with parasitic spores, dealing Shadow damage over time, then dropping a delayed-detonation mushroom.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "venomancer_spore"
+      },
+      "connected_to": [
+        "venomancer_venom_necessary_preparations"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_venom_mycosis_unlock",
+      "name": "Mycosis",
+      "description": "Learn Mycosis: fungus grows throughout an enemy's body, dealing Nature damage and halving any healing it receives.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "venomancer_mycosis"
+      },
+      "connected_to": [
+        "venomancer_venom_necessary_preparations"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

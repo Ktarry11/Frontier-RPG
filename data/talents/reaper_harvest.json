@@ -502,6 +502,78 @@
         }
       },
       "_source": "CoA: 'Doubles the duration of Blood Frenzy, Harvest Time, and Harvesting Grounds.' The two buildable halves port as flat per-ability duration extensions - talented_duration reads ability_<id>_duration and POSITIVE EXTENDS, and it went unread for long enough that Tinker's Fuel Injection on Mechsuit Form did nothing at all. Harvesting Grounds is dropped (a persistent ground effect that pulls fleeing enemies back has no positioning to stand on). Folded in the tree's two running themes so the capstone is a payoff rather than a duration footnote: a third helping of execute damage, and a third soul grant on crit stacking with Red Wake and Blood Knight - a fully-talented Reaper crit generates 45 souls, which is three fragments in this economy's units and is what CoA's stacked-refund talents amount to. The duration values are SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node, which is correct."
+    },
+    {
+      "talent_id": "reaper_harvest_doomrend_unlock",
+      "name": "Doomrend",
+      "description": "Learn Doomrend: deals damage to the target. Generates 15 Souls.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "reaper_doomrend"
+      },
+      "connected_to": [
+        "reaper_harvest_hemorrhage"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_harvest_slaughter_unlock",
+      "name": "Slaughter",
+      "description": "Learn Slaughter: deals damage to the target. Usable only below 35% health. Generates 20 Souls.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "reaper_slaughter"
+      },
+      "connected_to": [
+        "reaper_harvest_hemorrhage"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_harvest_harvesting_grounds_unlock",
+      "name": "Harvesting Grounds",
+      "description": "Learn Harvesting Grounds: applies to up to 5 targets: Haste -15 for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "reaper_harvesting_grounds"
+      },
+      "connected_to": [
+        "reaper_harvest_doomrend_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_harvest_soulslam_unlock",
+      "name": "Soulslam",
+      "description": "Learn Soulslam: deals damage to up to 5 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "reaper_soulslam"
+      },
+      "connected_to": [
+        "reaper_harvest_slaughter_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

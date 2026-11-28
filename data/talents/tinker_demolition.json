@@ -617,6 +617,24 @@
         "tinker_demolition_rocket_pack"
       ],
       "_source": "Moved from tier 6 to tier 4 deliberately. Rocket Pack sits at tier 5 and its whole effect is resetting this ability's cooldown; with the unlock at tier 6 you could take the reset two tiers before you could take the thing being reset."
+    },
+    {
+      "talent_id": "tinker_demolition_rockadier_unlock",
+      "name": "Rockadier",
+      "description": "Learn Rockadier: overload your launchers: your damage is increased by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "tinker_rockadier"
+      },
+      "connected_to": [
+        "tinker_demolition_the_big_guns"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

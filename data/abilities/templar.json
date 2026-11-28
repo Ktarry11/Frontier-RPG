@@ -170,7 +170,12 @@
       "_source": "CoA: Chastise is the Oath Breaker all three specs share ('dump an Oath Breaker: Chastise, Blade of Faith, Divine Fury or Righteous Upheaval'). The cheap finisher, so it carries no cooldown - the Oath bank is its gate.",
       "target_type": "enemy",
       "damage_school": "holy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_condemn",
@@ -248,7 +253,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 60 added - its last rank came at 53, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_holy_cleave",
@@ -385,7 +395,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.27x steeper than it, biggest single-rank jump 1.08x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_oathkeeper"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_benediction",
@@ -570,7 +584,11 @@
       "_tuning": [
         "15 Nov 2026, deep dive: every rank x2.37 - a spender at 0.34x of what a spender of its level, cooldown and cast speed should hit for (tools/audit_ability_lines.py); now 0.8x"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_interdict",
@@ -620,7 +638,12 @@
       "target_type": "self",
       "buff_scope": "combat",
       "exclusive_group": "templar_libram",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_libram_of_zeal",
@@ -695,7 +718,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.47x steeper than it, biggest single-rank jump 1.16x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_testament_of_fortitude",
@@ -912,7 +940,12 @@
       },
       "_source": "CoA Zealot: 'Righteous Lunge and Vindication are your Oath builders, each granting an Oath, and Vindication triggers Zealotry'. Its own Oath gives 'your damaging abilities a 10% chance to trigger Zealotry'.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "templar_righteous_upheaval",
@@ -967,7 +1000,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.37x steeper than it, biggest single-rank jump 1.11x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "templar_force_of_golganneth",
@@ -1052,7 +1090,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.37x steeper than it, biggest single-rank jump 1.20x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_sacred_swing",
@@ -1173,7 +1215,12 @@
       "target_type": "enemy_aoe",
       "max_targets": 4,
       "damage_school": "holy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_oathkeeper",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_absolution",
@@ -1248,7 +1295,11 @@
       "target_type": "self",
       "buff_scope": "combat",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_oathkeeper"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_argent_blade",
@@ -1322,7 +1373,12 @@
         "15 Nov 2026, deep dive: damage_school holy - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it"
       ],
       "damage_school": "holy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "templar_titanstrike",
@@ -1388,7 +1444,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
       "damage_school": "holy",
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_righteous_tempest",
@@ -1440,7 +1501,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.39x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "templar_scarlet_hammer",
@@ -1514,7 +1579,12 @@
       "icon_id": null,
       "_source": "CoA Crusader: 'Crusader's Brand pins a runner so they cannot flee, mount, or speed away, and reveals them through stealth'. No movement, mount or stealth systems exist, so the pin is a haste slow, the shipped convention for a snare (Rogue's Crippling Poison, -30).",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "templar_divine_charge",
@@ -1568,7 +1638,12 @@
       "proc": {
         "bypass_execute_threshold": true
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "templar_crusader"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "templar_templars_oath",

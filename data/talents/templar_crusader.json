@@ -604,6 +604,60 @@
       },
       "connected_to": [],
       "_source": "Templar's three gated abilities are one per tree and this tree's sits at tier 4 (Righteous Tempest), so unlike Zealot and Oathkeeper this capstone grants no ability - it is a pure payoff node. Built on CoA's execute pair, Titanstrike and Scarlet Hammer, which Judgement at tier 3 also feeds, plus flat damage. The shipped tree had no tier-6 node at all for Crusader, so this is new rather than a rebuild, and it is NOT a port of a specific CoA talent - flagged as such."
+    },
+    {
+      "talent_id": "templar_crusader_argent_blade_unlock",
+      "name": "Argent Blade",
+      "description": "Learn Argent Blade: deals damage to the target and heals you for part of it. Generates 20 Combo.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "templar_argent_blade"
+      },
+      "connected_to": [
+        "templar_crusader_paladin_training"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "templar_crusader_crusaders_brand_unlock",
+      "name": "Crusader's Brand",
+      "description": "Learn Crusader's Brand: applies to the target: Haste -20 for 3 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "templar_crusaders_brand"
+      },
+      "connected_to": [
+        "templar_crusader_righteousness"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "templar_crusader_testament_of_strength_unlock",
+      "name": "Testament of Strength",
+      "description": "Learn Testament of Strength: swear the strength oath. For a few turns Titanstrike needs no wounded enemy, and everything you do hits harder.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "templar_testament_of_strength"
+      },
+      "connected_to": [
+        "templar_crusader_scarlet_training"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

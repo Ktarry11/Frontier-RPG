@@ -730,6 +730,42 @@
         }
       },
       "_source": "The capstone, and it closes the loop the whole spec runs on: melee feeds health, health pays for spells, spells hit harder. Named for the ability bloodmage_monstrous_hunger rather than taking a CoA talent name, because the two CoA capstone-depth nodes here are both unbuildable - Crimson Feast's time-in-form counter (used at tier 5 for the half that works) and Dark Frenzy's GCD reduction, in an engine with no GCD. Deliberately distinct from Sanguine's Crimson Terror, which is spell-side; this is the melee answer to it."
+    },
+    {
+      "talent_id": "bloodmage_accursed_reave_unlock",
+      "name": "Reave",
+      "description": "Learn Reave: deals damage to the target. Usable only below 35% health.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "bloodmage_reave"
+      },
+      "connected_to": [
+        "bloodmage_accursed_heightened_senses"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_accursed_aortic_assault_unlock",
+      "name": "Aortic Assault",
+      "description": "Learn Aortic Assault: deals damage to up to 4 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "bloodmage_aortic_assault"
+      },
+      "connected_to": [
+        "bloodmage_accursed_reave_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

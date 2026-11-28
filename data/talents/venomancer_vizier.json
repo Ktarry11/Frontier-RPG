@@ -664,6 +664,42 @@
         "venomancer_vizier_widows_watch"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "venomancer_vizier_spore_unlock",
+      "name": "Spore",
+      "description": "Learn Spore: inject an enemy with parasitic spores, dealing Shadow damage over time, then dropping a delayed-detonation mushroom.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "venomancer_spore"
+      },
+      "connected_to": [
+        "venomancer_vizier_ritualistic"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_vizier_mycosis_unlock",
+      "name": "Mycosis",
+      "description": "Learn Mycosis: fungus grows throughout an enemy's body, dealing Nature damage and halving any healing it receives.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "venomancer_mycosis"
+      },
+      "connected_to": [
+        "venomancer_vizier_ritualistic"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

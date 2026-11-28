@@ -641,6 +641,24 @@
         "stormbringer_maelstrom_kinetic_energy"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+    },
+    {
+      "talent_id": "stormbringer_maelstrom_drown_unlock",
+      "name": "Drown",
+      "description": "Learn Drown: attempt to drown an enemy, reducing their healing received, then unleash a creature from the depths.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "stormbringer_drown"
+      },
+      "connected_to": [
+        "stormbringer_maelstrom_conduit"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }
