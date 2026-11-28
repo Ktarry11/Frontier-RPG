@@ -4649,7 +4649,7 @@
     "lines": [
      [
       "gunnar_barbarian",
-      "My father's boat went down when I was twenty. I didn't cry at the funeral. I went home and started brewing."
+      "Somebody I loved went into the sea when I was twenty. I went home and started brewing, and I've never really stopped."
      ],
      [
       "sebastian_bloodmage",
@@ -6756,6 +6756,276 @@
      [
       "minh_chronomancer",
       "Copy that, my friend, kettle on, and I'll keep watch over the sky for both of us."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "pedro_witchdoctor",
+  "b": "bakyt_hunter",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "pedro_witchdoctor",
+      "Bakyt, my friend, you've been on your feet since dawn. Sit, here, chamomile, it won't bite."
+     ],
+     [
+      "bakyt_hunter",
+      "Thank you, Pedro. It's strange, friend. In my mountains, the guest gets tea first, before hello. You do the same thing."
+     ],
+     [
+      "pedro_witchdoctor",
+      "Oxe, then we're the same kind of people, from opposite ends of the world. A cup before a name, always."
+     ],
+     [
+      "bakyt_hunter",
+      "Yes, the same kind. Next time, I make the tea, and you are my guest."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "bakyt_hunter",
+      "Pedro, your tea has flowers in it. Mine has salt and butter and milk, very much. My wife says mine is soup."
+     ],
+     [
+      "pedro_witchdoctor",
+      "Look, I tried your soup tea last night, Bakyt, and I've been warm ever since. My grandmother would have sold it by the pot."
+     ],
+     [
+      "bakyt_hunter",
+      "Then we trade. Your flowers for the evenings, my butter for the mornings, when it's cold on the pass."
+     ],
+     [
+      "pedro_witchdoctor",
+      "A fair trade, my friend, and I've done a lot of trading. Shake on it, over a cup."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "pedro_witchdoctor",
+      "Your eagle watches me every time I brew, Bakyt. I think she wants a cup."
+     ],
+     [
+      "bakyt_hunter",
+      "Jeldyz watches everything that might be food. Also, she likes you, Pedro. She doesn't watch people she doesn't like."
+     ],
+     [
+      "pedro_witchdoctor",
+      "Then tell her she's welcome at my counter any time, as long as she doesn't eat the customers."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "pedro_witchdoctor",
+      "Bakyt, can I tell you something strange? When I brew, something warm sits on my shoulder, like a hand. It frightens me."
+     ],
+     [
+      "bakyt_hunter",
+      "In my mountains, the old ones say the ancestors sit close when you do the work they taught you. It's not frightening, Pedro, it's family."
+     ],
+     [
+      "pedro_witchdoctor",
+      "Family, you think? That's a better word than the ones I've been using, my friend, much better."
+     ],
+     [
+      "bakyt_hunter",
+      "Drink your tea, and let them sit. They came a long way to be with you."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "marcelo_barbarian",
+  "b": "dan_warrior",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 3,
+    "lines": [
+     [
+      "marcelo_barbarian",
+      "Oye, Dan, the big one, they said you worked steel. I knocked down houses, so we're both in the heavy business, ya?"
+     ],
+     [
+      "dan_warrior",
+      "Sheffield, twenty year on the rolling mill. You knock it down, lad, we made what held it up."
+     ],
+     [
+      "marcelo_barbarian",
+      "Ha, so we're enemies, then! Your steel, my hammer, I win every time, cachai?"
+     ],
+     [
+      "dan_warrior",
+      "You'd break the hammer first. Crack on, then, and we'll see."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "dan_warrior",
+      "Saw you hold that roof up yesterday so the scholars could get out. Didn't say owt about it after, neither."
+     ],
+     [
+      "marcelo_barbarian",
+      "Puta, don't, Dan, I hate it when people make a thing of it. I just did it, weon, it needed doing."
+     ],
+     [
+      "dan_warrior",
+      "Aye, that's why I'm not making a thing of it. Just telling you I saw. That's all, lad."
+     ],
+     [
+      "marcelo_barbarian",
+      "Okay, good, then we never talk about it again, deal?"
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "marcelo_barbarian",
+      "Dan, you ever just want to hit something until you're too tired to think?"
+     ],
+     [
+      "dan_warrior",
+      "Every shift for twenty year, lad. That's what the mill was for, half the time."
+     ],
+     [
+      "marcelo_barbarian",
+      "Ha, see, I knew it. Same job, different hill."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "marcelo_barbarian",
+      "My daughter used to draw on my arms with felt tips, Dan, little stick men all the way up. I miss it more than I can say."
+     ],
+     [
+      "dan_warrior",
+      "Mine did my hands, when she was small. Flowers on the knuckles. Went to work with them on, didn't care who saw."
+     ],
+     [
+      "marcelo_barbarian",
+      "Weon, you too? Big steel man with flowers on his hands. That's the best thing I've heard up here."
+     ],
+     [
+      "dan_warrior",
+      "Don't tell the others, lad. Bad for business."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "alonso_pyromancer",
+  "b": "haruto_runemaster",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 3,
+    "lines": [
+     [
+      "alonso_pyromancer",
+      "Haruto, mijo, I watched you grind your ink this morning for half an hour before one stroke. That's a potter's patience, que padre."
+     ],
+     [
+      "haruto_runemaster",
+      "The ink decides when it's ready, not me. You waited four hours by your fire yesterday for the same reason, I think."
+     ],
+     [
+      "alonso_pyromancer",
+      "Exactly, mijo, exactly that. The heat decides, and the man who rushes it gets cracks. We're the same trade, you and me, different mud."
+     ],
+     [
+      "haruto_runemaster",
+      "Different mud, yes. The same waiting."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "haruto_runemaster",
+      "Your grip on the clay last night was wrong, Alonso. Please forgive me, it's a habit. I correct everybody's hand."
+     ],
+     [
+      "alonso_pyromancer",
+      "Ay, no, you're right, mijo, my thumb's been bad since the jungle. My grandfather would have smacked it with a stick."
+     ],
+     [
+      "haruto_runemaster",
+      "My teacher used a stick also, for the same reason. It was very effective, and I hated it."
+     ],
+     [
+      "alonso_pyromancer",
+      "So did I, and now I miss it. Show me the grip, then, and I'll show you how to read a fire."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "alonso_pyromancer",
+      "Haruto, write my name on a plate for me, in your hand, and I'll fire it, and it'll last a thousand years."
+     ],
+     [
+      "haruto_runemaster",
+      "A thousand years is a great deal of pressure on one stroke, Alonso."
+     ],
+     [
+      "alonso_pyromancer",
+      "Ha, then make it a good one, mijo. I'll make sure the fire doesn't let you down."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "alonso_pyromancer",
+      "My sons never wanted the kiln, Haruto. I told them it was fine. It wasn't, and I never said so."
+     ],
+     [
+      "haruto_runemaster",
+      "My student left the studio for a bank in Tokyo. I told him I was proud of him. I was also very sad, and I said nothing about that."
+     ],
+     [
+      "alonso_pyromancer",
+      "Then we're two old masters with nobody to hand it to. Teach each other, then, mijo, so it doesn't die with us."
+     ],
+     [
+      "haruto_runemaster",
+      "Yes, I'd like that. Every morning, then, before the others wake. Ink first, and then fire."
      ]
     ]
    }

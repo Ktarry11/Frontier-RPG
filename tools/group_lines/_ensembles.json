@@ -1552,5 +1552,399 @@
     "This is going to be the best thing that's happened all week. Somebody fetch the others."
    ]
   ]
+ },
+ {
+  "id": "the_tea_off",
+  "cast": [
+   "pedro_witchdoctor",
+   "bakyt_hunter",
+   "ryan_warlock"
+  ],
+  "affinity": 0.2,
+  "lines": [
+   [
+    "pedro_witchdoctor",
+    "Bakyt, my friend, try this, chamomile and lemon balm, and a little honey for the nerves. It won't bite."
+   ],
+   [
+    "bakyt_hunter",
+    "Thank you, Pedro. Is very good. In my mountains, tea is salt and milk and butter, and very much of it, friends."
+   ],
+   [
+    "ryan_warlock",
+    "Salt and butter in tea. Jesus, lads, I've had better drinks out of a radiator in Southie."
+   ],
+   [
+    "bakyt_hunter",
+    "Ryan, you drink both, then you choose. This is fair way. In my yurt, nobody leaves before tea."
+   ],
+   [
+    "pedro_witchdoctor",
+    "Oxe, a competition, I love it. {player}, you're the judge, and you drink both cups, all of it."
+   ]
+  ],
+  "choice": {
+   "asker": "pedro_witchdoctor",
+   "options": [
+    {
+     "text": "Pedro's, sorry Bakyt.",
+     "impression": "truth",
+     "trust": {
+      "pedro_witchdoctor": 1
+     },
+     "reply": [
+      [
+       "bakyt_hunter",
+       "Is fine, friend. Next time I make it stronger, then you see."
+      ],
+      [
+       "pedro_witchdoctor",
+       "Ha, I'll take the win, gently, gently. Bakyt, teach me your butter one tomorrow."
+      ]
+     ]
+    },
+    {
+     "text": "Bakyt's. The butter grows on you.",
+     "impression": "truth",
+     "trust": {
+      "bakyt_hunter": 1
+     },
+     "reply": [
+      [
+       "bakyt_hunter",
+       "Jakshy, friend, jakshy. You have a herder's stomach."
+      ],
+      [
+       "ryan_warlock",
+       "You've a herder's stomach and no taste buds, more like. Fair play, though."
+      ]
+     ]
+    },
+    {
+     "text": "Ryan's radiator, obviously.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "ryan_warlock",
+       "Finally, a judge with sense. I'll make you a radiator tea tomorrow, so."
+      ],
+      [
+       "pedro_witchdoctor",
+       "Ave Maria, now we have three teas and no winner. More water on the fire, then."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "bakyt_hunter",
+     "The judge drinks and says nothing. In my mountains, this means both are good."
+    ],
+    [
+     "ryan_warlock",
+     "Or it means they're too polite to spit, lads."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "where_it_gives",
+  "cast": [
+   "marcelo_barbarian",
+   "henrik_mage",
+   "tomas_warrior"
+  ],
+  "affinity": -0.1,
+  "lines": [
+   [
+    "marcelo_barbarian",
+    "Okay, that wall's coming down, locos, it's soft on the left, I can hear it, so stand back."
+   ],
+   [
+    "henrik_mage",
+    "Marcelo, the roof of this ruin is resting on that wall. If you remove it, the roof comes down on whoever's under it, which is us."
+   ],
+   [
+    "tomas_warrior",
+    "Crew, crew, stop. Nobody swings, nobody calculates for ten minutes. We rig the roof first, then we take the wall, safe."
+   ],
+   [
+    "marcelo_barbarian",
+    "Ten whole minutes? Puta, the wall'll fall down on its own in ten minutes, I'm just helping it along."
+   ],
+   [
+    "henrik_mage",
+    "Outside tolerance, all three plans, I'd say. {player}, you're the one with the deciding vote here, and quickly, please."
+   ]
+  ],
+  "choice": {
+   "asker": "henrik_mage",
+   "options": [
+    {
+     "text": "Let Marcelo swing.",
+     "impression": "reckless",
+     "reply": [
+      [
+       "marcelo_barbarian",
+       "YES, finally, somebody gets it! Okay, that one's coming down, everybody out of the way!"
+      ],
+      [
+       "tomas_warrior",
+       "Sakra, everybody behind me, now. I'm not rigging anything after this."
+      ]
+     ]
+    },
+    {
+     "text": "Henrik, do the numbers first.",
+     "impression": "responsible",
+     "reply": [
+      [
+       "henrik_mage",
+       "Thank you, sensibly done. Ten minutes, and then you'll know exactly how much roof you're about to wear."
+      ],
+      [
+       "marcelo_barbarian",
+       "Ten minutes, he says. I'll be counting, weon, out loud."
+      ]
+     ]
+    },
+    {
+     "text": "Tomas rigs it, then Marcelo swings.",
+     "impression": "listens",
+     "reply": [
+      [
+       "tomas_warrior",
+       "Good, a crew plan, that's how it's done. Marcelo, you get to swing at the end, I promise."
+      ],
+      [
+       "marcelo_barbarian",
+       "Okay, okay, fine, rig it, but I'm swinging hard when you're done."
+      ],
+      [
+       "henrik_mage",
+       "Acceptable, with a margin I can live with."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "tomas_warrior",
+     "No answer, so we do it the crew way, rig first."
+    ],
+    [
+     "marcelo_barbarian",
+     "Always the crew way, puta. Fine, but I'm swinging last and loudest."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_hot_ruin",
+  "cast": [
+   "alonso_pyromancer",
+   "cristobal_knight",
+   "marcelo_barbarian"
+  ],
+  "affinity": 0.2,
+  "lines": [
+   [
+    "marcelo_barbarian",
+    "Burnt house, locos, I've cleared a hundred of these on the hill. I'll have it flat in an hour."
+   ],
+   [
+    "cristobal_knight",
+    "Chucha, Marcelo, wait, there's still heat in there, under the beams. You go in now and it lights up round your ankles."
+   ],
+   [
+    "alonso_pyromancer",
+    "He's right, mijo, feel that, give it room. The left side's still cooking, maybe four hundred degrees under the ash."
+   ],
+   [
+    "marcelo_barbarian",
+    "Four hundred degrees? How do you know that, did you lick it?"
+   ],
+   [
+    "alonso_pyromancer",
+    "Twenty two years at a kiln, I know heat like my own hand. {player}, keep this one back for an hour and I'll tell you when it's safe."
+   ],
+   [
+    "cristobal_knight",
+    "One hour, hermano, and then you can flatten it, and I'll even help you carry the beams."
+   ]
+  ]
+ },
+ {
+  "id": "the_song_nobody_wanted",
+  "cast": [
+   "gunnar_barbarian",
+   "ryan_warlock",
+   "matias_reaper"
+  ],
+  "affinity": 0.2,
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "Everybody, a song! Matias, elskan, you too, I've never heard you sing one note."
+   ],
+   [
+    "matias_reaper",
+    "No, Gunnar, no. I don't sing, ya. I listen, it's better."
+   ],
+   [
+    "ryan_warlock",
+    "Leave the lad alone, Gunnar. Some of us like a quiet fire without a Viking bellowing at it."
+   ],
+   [
+    "gunnar_barbarian",
+    "A quiet fire is a sad fire, Ryan! One verse, Matias, only one, and then I stop asking, I promise."
+   ],
+   [
+    "matias_reaper",
+    "One verse, then. A bus song from Santiago, cabros, and nobody laughs."
+   ],
+   [
+    "gunnar_barbarian",
+    "Nobody laughs, nobody! {player}, you'll join the chorus, won't you, so he's not alone up there?"
+   ]
+  ],
+  "choice": {
+   "asker": "gunnar_barbarian",
+   "options": [
+    {
+     "text": "I'll sing with him.",
+     "impression": "protective",
+     "trust": {
+      "matias_reaper": 1
+     },
+     "reply": [
+      [
+       "matias_reaper",
+       "Okay, together, then. Thank you for that, ya."
+      ],
+      [
+       "gunnar_barbarian",
+       "HA, beautiful, beautiful, I'm crying already!"
+      ]
+     ]
+    },
+    {
+     "text": "Ryan's right, let him be.",
+     "impression": "truth",
+     "reply": [
+      [
+       "ryan_warlock",
+       "There, a voice of reason at last. Sit down, Gunnar, and drink your stout."
+      ],
+      [
+       "matias_reaper",
+       "Thank you, really. Maybe one day I sing, not tonight."
+      ],
+      [
+       "gunnar_barbarian",
+       "One day, elskan, I'm holding on to that."
+      ]
+     ]
+    },
+    {
+     "text": "Only if Ryan sings too.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "ryan_warlock",
+       "Ah, Christ, you've stitched me up there. Fine, but it's a Cork song and it's filthy."
+      ],
+      [
+       "gunnar_barbarian",
+       "Even better, even better! Matias, you go first, Ryan second, and I'll do the harmonies!"
+      ],
+      [
+       "matias_reaper",
+       "This is a disaster, ya, but okay."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "gunnar_barbarian",
+     "Nobody answers, so everybody sings! Matias, start us off."
+    ],
+    [
+     "matias_reaper",
+     "Chucha, okay, one verse, only one."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_second_bowl",
+  "cast": [
+   "vuk_knight",
+   "sebastian_bloodmage",
+   "pedro_witchdoctor"
+  ],
+  "affinity": 0.1,
+  "lines": [
+   [
+    "sebastian_bloodmage",
+    "Vuk, che, there's an extra bowl on the table again. Every night, a full bowl nobody eats. Who's it for?"
+   ],
+   [
+    "vuk_knight",
+    "Not your business, bre. Eat your own bowl and leave mine alone."
+   ],
+   [
+    "pedro_witchdoctor",
+    "Look, Sebastian, I make an extra cup every night, and nobody asks me why. Some things a man sets out for his own reasons."
+   ],
+   [
+    "sebastian_bloodmage",
+    "Fair, fair, Pedro, I'll leave it. But the beans are too salty, Vuk, and I'm saying it."
+   ],
+   [
+    "vuk_knight",
+    "Too salty, says the man who puts salt on his meat like he's curing it for winter. {player}, taste it, tell this Argentine he's wrong."
+   ],
+   [
+    "pedro_witchdoctor",
+    "And after, everybody gets ginger tea, for the salt. Nobody argues with the ginger."
+   ]
+  ]
+ },
+ {
+  "id": "the_makers_table",
+  "cast": [
+   "gunnar_barbarian",
+   "vuk_knight",
+   "alonso_pyromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "Look at this table, everybody! Vuk's beans, my stout, and Alonso's plates to eat off. This is a feast!"
+   ],
+   [
+    "vuk_knight",
+    "The plates are good, Alonso. The stout is acceptable. The beans are perfect, as usual, and nobody's said so."
+   ],
+   [
+    "alonso_pyromancer",
+    "Ay, Vuk, the beans are perfect, there, I've said it. Gunnar, mijo, step back from my plate, you're swinging that cup like a hammer."
+   ],
+   [
+    "gunnar_barbarian",
+    "HA, sorry, sorry! A toast, then, to the three of us, who make things with our hands while everybody else breaks them!"
+   ],
+   [
+    "vuk_knight",
+    "Ziveli to that, and {player} eats twice, because {player} breaks the most."
+   ],
+   [
+    "alonso_pyromancer",
+    "Salud to you all, muchachos. If my grandfather could see this table, he'd want a plate and a seat."
+   ]
+  ]
  }
 ]
