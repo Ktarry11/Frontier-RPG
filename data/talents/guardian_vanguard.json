@@ -644,6 +644,78 @@
       },
       "connected_to": [],
       "_source": "CoA verbatim: 'You may now use two-handed Maces and can now equip two-handed Maces with a shield. Your Heavy Blow and Hammer of the Law now deal additional damage scaling with your Stamina and your Stamina is increased by 15%.' The weapon-rule half is not a talent effect - equip rules live on items, and a two-hander with a shield would need the slot system changed, which is well outside a talent. Stamina-scaling damage has no key (coefficients live on the ability), so it is paid as flat damage. CoA's 15% Stamina ports exactly, and stacks with Iron Guardian at tier 0 for 30% on a pure-Vanguard build. CoA's own Paragon node at this tier is the unresolved token '$32' and is not built."
+    },
+    {
+      "talent_id": "guardian_vanguard_bastion_unlock",
+      "name": "Bastion",
+      "description": "Learn Bastion: damage taken -15% for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_bastion"
+      },
+      "connected_to": [
+        "guardian_vanguard_battle_wary"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_vanguard_hammer_of_the_law_unlock",
+      "name": "Hammer of the Law",
+      "description": "Learn Hammer of the Law: deals damage to the target.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_hammer_of_the_law"
+      },
+      "connected_to": [
+        "guardian_vanguard_battle_wary"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_vanguard_lionheart_unlock",
+      "name": "Lionheart",
+      "description": "Learn Lionheart: heals you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_lionheart"
+      },
+      "connected_to": [
+        "guardian_vanguard_battle_wary"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_vanguard_final_verdict_unlock",
+      "name": "Final Verdict",
+      "description": "Learn Final Verdict: deals damage to the target and heals you for part of it. Usable only below 25% health.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 10,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_final_verdict"
+      },
+      "connected_to": [
+        "guardian_vanguard_battle_wary"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

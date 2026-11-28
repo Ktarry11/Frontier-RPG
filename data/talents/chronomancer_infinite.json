@@ -542,6 +542,78 @@
         "cast_ability": "chronomancer_anomaly_spike"
       },
       "_source": "CoA: 'Using Unmake on an enemy affected by your Timerend now causes the enemy to erupt in a vortex of sand, dealing Chromatic Damage every 1 sec to up to 8 enemies for 6 sec in an 8 yd radius.' The combo condition is unbuildable twice over - nothing reads a target's debuffs, and there is no per-ability proc trigger - and the 8-yard radius has no positioning to stand on. Rebuilt as the capstone the spec's own tree has been building toward. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, and it was removed on 6 Nov 2026 after fight length was measured: stacked with Distorted Time's 20% it took Melt Reality to 9 turns, and a 9-turn dot delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Distorted Time keeps it, this trades its share for damage, so a fully talented Melt Reality lands at 7 turns rather than 9. dot_damage reaches the same place without pushing the dot past the window it is played in. A FRACTION."
+    },
+    {
+      "talent_id": "chronomancer_infinite_time_out_unlock",
+      "name": "Time Out!",
+      "description": "Learn Time Out!: damage taken -30%, Mp5 +20 for 2 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "chronomancer_time_out"
+      },
+      "connected_to": [
+        "chronomancer_infinite_chromatic_shard_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "chronomancer_infinite_clasp_of_infinity_unlock",
+      "name": "Clasp of Infinity",
+      "description": "Learn Clasp of Infinity: applies to up to 3 targets: Haste -40 for 2 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "chronomancer_clasp_of_infinity"
+      },
+      "connected_to": [
+        "chronomancer_infinite_chromatic_shard_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "chronomancer_infinite_gravity_bomb_unlock",
+      "name": "Gravity Bomb",
+      "description": "Learn Gravity Bomb: deals Arcane damage to up to 5 targets over time for 2 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "chronomancer_gravity_bomb"
+      },
+      "connected_to": [
+        "chronomancer_infinite_infinity_crash"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "chronomancer_infinite_melt_reality_unlock",
+      "name": "Melt Reality",
+      "description": "Learn Melt Reality: deals Arcane damage to the target over time for 6 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "chronomancer_melt_reality"
+      },
+      "connected_to": [
+        "chronomancer_infinite_time_means_nothing"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

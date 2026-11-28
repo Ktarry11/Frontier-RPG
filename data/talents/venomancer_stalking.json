@@ -614,6 +614,42 @@
         }
       },
       "_source": "CoA verbatim: 'Enrage for 12 sec, increasing your chance to trigger Venoms by 50%, your Energy regeneration by 100%, and increasing your damage dealt by 20% for 12 sec.' Frontier has no Noxious Empowerment ability, so this capstone BUILDS the enrage as a proc off the finishers rather than unlocking an active. CoA's 20% damage is kept and the Energy regeneration half becomes haste - there is no resource regeneration key anywhere, the same wall that took A Hero's Tale on Guardian Inspiration and the Witch Doctor's Spirits. 'Chance to trigger Venoms' has no mechanism. 12 sec is 4 turns, with a 2-turn internal cooldown so it is a real cooldown rather than permanent. damage_dealt_pct inside a status effect is percentage POINTS."
+    },
+    {
+      "talent_id": "venomancer_stalking_nerubian_sting_unlock",
+      "name": "Nerubian Sting",
+      "description": "Learn Nerubian Sting: sting an enemy with a stacking Shadow poison, applying a Brood Mark.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "venomancer_nerubian_sting"
+      },
+      "connected_to": [
+        "venomancer_stalking_widows_kiss"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_stalking_rotfang_unlock",
+      "name": "Rotfang",
+      "description": "Learn Rotfang: inject venom that rots an enemy from the inside out. Plague damage resolves against whichever of the target's Nature or Shadow resistance is lower, so it is hard to resist. Requires Spider Form and consumes Brood Marks.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_rotfang"
+      },
+      "connected_to": [
+        "venomancer_stalking_virulent_opening"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

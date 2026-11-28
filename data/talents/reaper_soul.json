@@ -469,6 +469,42 @@
         }
       },
       "_source": "CoA: 'Become an Endbringer for 15 sec, increasing the damage of Dirge by 30%, the range by 20 yds, and causes it to generate 3 Reaped Souls. For the duration, Dirge will heal you for 75% of its damage dealt.' LOAD-BEARING UNLOCK - reaper_endbringer carries requires_talent and this is its only unlock node. The ability itself carries the damage and haste window. The 'while active' conditional on the rest cannot be built - nothing reads whether another effect is live - so the Dirge damage and the soul generation are unconditional here and priced as such. The range clause has no positioning; the self-heal clause is covered by Lamenting at tier 1. Endbringer was one of the eleven Reaper buffs whose duration was never read until buff_scope was fixed on 6 Nov 2026 - its stated 3 turns were actually 30 real minutes, which made it a permanent 20% damage buff on an 18-turn cooldown. The soul grant stacks with Soul Generator for 30 souls per crit, three fragments in this economy's units, which is what CoA's '3 Reaped Souls' amounts to."
+    },
+    {
+      "talent_id": "reaper_soul_deathchaser_unlock",
+      "name": "Deathchaser",
+      "description": "Learn Deathchaser: deals Shadow/Frost damage to the target over time for 3 turns. Generates 10 Souls.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "reaper_deathchaser"
+      },
+      "connected_to": [
+        "reaper_soul_spectres_call"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_soul_ghostly_weapon_unlock",
+      "name": "Ghostly Weapon",
+      "description": "Learn Ghostly Weapon: damage dealt +12% for 4 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "reaper_ghostly_weapon"
+      },
+      "connected_to": [
+        "reaper_soul_deathchaser_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

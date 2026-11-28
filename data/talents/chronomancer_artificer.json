@@ -550,6 +550,24 @@
       "_tuning": [
         "15 Nov 2026: mana refund rounded to a whole 2% of the bar (Kyle: no decimal percents)"
       ]
+    },
+    {
+      "talent_id": "chronomancer_artificer_melt_reality_unlock",
+      "name": "Melt Reality",
+      "description": "Learn Melt Reality: deals Arcane damage to the target over time for 6 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "chronomancer_melt_reality"
+      },
+      "connected_to": [
+        "chronomancer_artificer_borrowed_time"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

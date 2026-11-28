@@ -90,7 +90,11 @@
       "icon_id": null,
       "_source": "CoA: 'Heavy Blow (line hit, high threat, grants Vanguard's Might's party damage-reduction aura)'. The cheap high-threat filler - Warrior's heroic_strike curve.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "guardian_ram",
@@ -230,7 +234,11 @@
       "icon_id": null,
       "_source": "CoA: 'Pulverize as your Energy-dump filler ... cleaves on multi-mob pulls', Devastate analog.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_gladiator"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "guardian_advance",
@@ -373,7 +381,12 @@
       "_source": "CoA: 'Bastion is a group damage-reduction window'. The party-facing layer that makes CoA label Guardian support.",
       "target_type": "self",
       "buff_scope": "party",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_tower_formation",
@@ -500,7 +513,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_lionheart",
@@ -549,7 +567,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 2.08x steeper than it, biggest single-rank jump 1.36x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_final_verdict",
@@ -609,7 +632,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
       "damage_school": "physical",
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_knights_calling",
@@ -733,7 +761,12 @@
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "short"
+      "cast_speed": "short",
+      "specs": [
+        "guardian_gladiator"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_ballad_of_steel",
@@ -925,7 +958,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_standard_of_valiance",
@@ -1048,7 +1086,12 @@
       "icon_id": null,
       "_source": "CoA: 'Voice of an Angel instantly resets Liberation, Harrowing Melody, and Hero's March when you need them back'.",
       "target_type": "self",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_soldiers_decree",
@@ -1096,7 +1139,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_spellcasters_decree",
@@ -1144,7 +1192,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_sound_of_war",
@@ -1419,7 +1472,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.53x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "guardian_gladiator"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "guardian_heroism",

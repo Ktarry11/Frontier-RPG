@@ -651,7 +651,8 @@
       "specs": [
         "tinker_mechanics"
       ],
-      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py, tools/coa_spec_map.py): spec from the live client tabs, tooltips and patch notes (github.com/Bharph/coa-preservation-data). Demolition is the tab the old client calls Firearms (renamed March 2024)."
+      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py, tools/coa_spec_map.py): spec from the live client tabs, tooltips and patch notes (github.com/Bharph/coa-preservation-data). Demolition is the tab the old client calls Firearms (renamed March 2024).",
+      "requires_talent": true
     },
     {
       "ability_id": "tinker_mana_module",
@@ -1850,7 +1851,8 @@
       "specs": [
         "tinker_demolition"
       ],
-      "_source": "27 Nov 2026, Kyle: 'move to tinkerer next. Same idea'. A CoA Tinker spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: role, spec and cooldown kept, numbers on our rank line, movement and placement left out."
+      "_source": "27 Nov 2026, Kyle: 'move to tinkerer next. Same idea'. A CoA Tinker spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: role, spec and cooldown kept, numbers on our rank line, movement and placement left out.",
+      "requires_talent": true
     },
     {
       "ability_id": "tinker_battery_swap",
