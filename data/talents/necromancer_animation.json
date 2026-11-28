@@ -321,7 +321,7 @@
     {
       "talent_id": "necromancer_animation_flesh_symbiosis",
       "name": "Flesh Symbiosis",
-      "description": "Increases your armor by 10% and your maximum health by 9%.",
+      "description": "Increases your armor by 9% and your maximum health by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -329,7 +329,7 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "armor_pct": 3.3333,
+        "armor_pct": 3,
         "max_health_pct": 0.03
       },
       "connected_to": [
@@ -509,6 +509,120 @@
         "necromancer_animation_army_of_the_dead"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "necromancer_animation_unholy_frenzy_unlock",
+      "name": "Unholy Frenzy",
+      "description": "Learn Unholy Frenzy: haste +20, Damage dealt +15% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_unholy_frenzy"
+      },
+      "connected_to": [
+        "necromancer_animation_army_of_the_dead"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_unholy_frenzy"
+    },
+    {
+      "talent_id": "necromancer_animation_raise_abomination_unlock",
+      "name": "Raise: Abomination",
+      "description": "Learn Raise: Abomination: summons a pet to fight for you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "necromancer_raise_abomination"
+      },
+      "connected_to": [
+        "necromancer_animation_crypt_keeper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_raise_abomination"
+    },
+    {
+      "talent_id": "necromancer_animation_animate_bone_wraith_unlock",
+      "name": "Animate: Bone Wraith",
+      "description": "Learn Animate: Bone Wraith: deals damage to up to 5 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "necromancer_animate_bone_wraith"
+      },
+      "connected_to": [
+        "necromancer_animation_crypt_keeper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_animate_bone_wraith"
+    },
+    {
+      "talent_id": "necromancer_animation_animate_tomb_king_unlock",
+      "name": "Animate: Tomb King",
+      "description": "Learn Animate: Tomb King: damage dealt +12%, Attack Power +40 for 4 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 10,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "necromancer_animate_tomb_king"
+      },
+      "connected_to": [
+        "necromancer_animation_crypt_keeper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_animate_tomb_king"
+    },
+    {
+      "talent_id": "necromancer_animation_bone_tithe_unlock",
+      "name": "Bone Tithe",
+      "description": "Learn Bone Tithe: siphon life from your undead minions into a shield that absorbs damage for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 9,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_bone_tithe"
+      },
+      "connected_to": [
+        "necromancer_animation_animate_bone_wraith_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_bone_tithe"
+    },
+    {
+      "talent_id": "necromancer_animation_foul_invocation_unlock",
+      "name": "Foul Invocation",
+      "description": "Learn Foul Invocation: become an undead monstrosity: your damage is increased by 15% and your maximum health by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 11,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_foul_invocation"
+      },
+      "connected_to": [
+        "necromancer_animation_animate_tomb_king_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_foul_invocation"
     }
   ]
 }

@@ -56,7 +56,7 @@
     {
       "talent_id": "primalist_geomancy_stoneskin",
       "name": "Stoneskin",
-      "description": "Increases your Armor by up to 201% of your Intellect.",
+      "description": "Increases your Armor by up to 150% of your Intellect.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -371,7 +371,7 @@
     {
       "talent_id": "primalist_geomancy_stone_tosser",
       "name": "Stone Tosser",
-      "description": "Increases your spell power by up to 20% of your Intellect.",
+      "description": "Increases your spell power by up to 18% of your Intellect.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -379,7 +379,7 @@
       "hex_x": -1,
       "hex_y": 0,
       "effects": {
-        "spell_power_from_intellect_pct": 0.0667
+        "spell_power_from_intellect_pct": 0.06
       },
       "connected_to": [
         "primalist_geomancy_golem_form"

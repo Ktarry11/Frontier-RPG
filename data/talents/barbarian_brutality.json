@@ -74,7 +74,7 @@
     {
       "talent_id": "barbarian_brutality_efficient_killer",
       "name": "Efficient Killer",
-      "description": "Reduces the cost of all your abilities by 10%.",
+      "description": "Reduces the cost of all your abilities by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,7 +82,7 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "all_ability_cost_pct": 0.0333
+        "all_ability_cost_pct": 0.03
       },
       "connected_to": [
         "barbarian_brutality_thirst_for_battle"
@@ -298,7 +298,7 @@
     {
       "talent_id": "barbarian_brutality_overkill",
       "name": "Overkill",
-      "description": "Increases the critical strike chance of Decapitate and Headhunter's Spear by 18%, and your damage against enemies below 35% health by 20%.",
+      "description": "Increases the critical strike chance of Decapitate and Headhunter's Spear by 18%, and your damage against enemies below 35% health by 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -308,7 +308,7 @@
       "effects": {
         "ability_barbarian_decapitate_crit": 6.0,
         "ability_barbarian_headhunters_spear_crit": 6.0,
-        "low_health_damage_pct": 0.0667,
+        "low_health_damage_pct": 0.06,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
@@ -320,7 +320,7 @@
     {
       "talent_id": "barbarian_brutality_ogres_strength",
       "name": "Ogre's Strength",
-      "description": "Increases your Strength by 20%.",
+      "description": "Increases your Strength by 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -328,7 +328,7 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "strength_pct": 6.6667
+        "strength_pct": 6.0
       },
       "connected_to": [
         "barbarian_brutality_sustaining_swings"

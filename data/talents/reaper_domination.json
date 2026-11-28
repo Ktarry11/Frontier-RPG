@@ -44,7 +44,7 @@
     {
       "talent_id": "reaper_domination_dark_soldier",
       "name": "Dark Soldier",
-      "description": "Increases your hit chance by 5% and reduces magic damage taken by 5%.",
+      "description": "Increases your hit chance by 3% and reduces magic damage taken by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -52,7 +52,7 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "hit_rating": 1.6667,
+        "hit_rating": 1.0,
         "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
@@ -65,7 +65,7 @@
     {
       "talent_id": "reaper_domination_behemoth",
       "name": "Behemoth",
-      "description": "Increases your Stamina by 10% and your armor penetration by 80.",
+      "description": "Increases your Stamina by 9% and your armor penetration by 80.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -73,7 +73,7 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 3.3333,
+        "stamina_pct": 3,
         "armor_penetration": 27
       },
       "connected_to": [
@@ -104,7 +104,7 @@
     {
       "talent_id": "reaper_domination_dreadknight",
       "name": "Dreadknight",
-      "description": "Increases your armor by 10% and your maximum health by 9%.",
+      "description": "Increases your armor by 9% and your maximum health by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -112,7 +112,7 @@
       "hex_x": 4,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 3.3333,
+        "armor_pct": 3,
         "max_health_pct": 0.03
       },
       "connected_to": [
@@ -356,7 +356,7 @@
     {
       "talent_id": "reaper_domination_final_requiem",
       "name": "Final Requiem",
-      "description": "Increases your damage against enemies below 35% health by 20%.",
+      "description": "Increases your damage against enemies below 35% health by 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -364,7 +364,7 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.0667
+        "low_health_damage_pct": 0.06
       },
       "connected_to": [
         "reaper_domination_eater_of_souls"
@@ -426,7 +426,7 @@
     {
       "talent_id": "reaper_domination_dark_soul",
       "name": "Dark Soul",
-      "description": "Increases your Stamina by a further 10% and your armor penetration by 60.",
+      "description": "Increases your Stamina by a further 9% and your armor penetration by 60.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -434,7 +434,7 @@
       "hex_x": 4,
       "hex_y": -2,
       "effects": {
-        "stamina_pct": 3.3333,
+        "stamina_pct": 3,
         "armor_penetration": 20
       },
       "connected_to": [
@@ -533,7 +533,8 @@
       "connected_to": [
         "reaper_domination_lifestealer"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_requiem"
     },
     {
       "talent_id": "reaper_domination_bolstered_form_unlock",
@@ -551,7 +552,8 @@
       "connected_to": [
         "reaper_domination_lifestealer"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_bolstered_form"
     },
     {
       "talent_id": "reaper_domination_soulsight_unlock",
@@ -569,7 +571,8 @@
       "connected_to": [
         "reaper_domination_well_of_souls"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_soulsight"
     },
     {
       "talent_id": "reaper_domination_dominion_unlock",
@@ -587,7 +590,8 @@
       "connected_to": [
         "reaper_domination_dreadknight"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_dominion"
     },
     {
       "talent_id": "reaper_domination_soulshroud_unlock",
@@ -605,7 +609,8 @@
       "connected_to": [
         "reaper_domination_well_of_souls"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_soulshroud"
     },
     {
       "talent_id": "reaper_domination_jailers_bargain_unlock",
@@ -623,7 +628,8 @@
       "connected_to": [
         "reaper_domination_spirit_realm"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_jailers_bargain"
     },
     {
       "talent_id": "reaper_domination_mawdrinker",

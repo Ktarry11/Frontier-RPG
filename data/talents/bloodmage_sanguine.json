@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_sanguine_atheranns_wickedness",
       "name": "Atherann's Wickedness",
-      "description": "Increases your Shadow spell damage by up to 9% and your chance to hit by up to 4%.",
+      "description": "Increases your Shadow spell damage by up to 9% and your chance to hit by up to 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -25,8 +25,8 @@
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.03,
-        "spell_hit_rating": 1.3333,
-        "hit_rating": 1.6667
+        "spell_hit_rating": 1,
+        "hit_rating": 1.0
       },
       "connected_to": [
         "bloodmage_sanguine_swarm_of_flies"
@@ -741,7 +741,8 @@
       "connected_to": [
         "bloodmage_sanguine_night_feast"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "bloodmage_atheranns_anguish"
     },
     {
       "talent_id": "bloodmage_sanguine_vampiric_fang_unlock",
@@ -759,7 +760,8 @@
       "connected_to": [
         "bloodmage_sanguine_night_feast"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "bloodmage_vampiric_fang"
     },
     {
       "talent_id": "bloodmage_sanguine_gorge_unlock",
@@ -777,7 +779,8 @@
       "connected_to": [
         "bloodmage_sanguine_enthraller"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "bloodmage_gorge"
     },
     {
       "talent_id": "bloodmage_sanguine_bloodthorns_unlock",
@@ -795,7 +798,8 @@
       "connected_to": [
         "bloodmage_sanguine_atheranns_anguish_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "bloodmage_bloodthorns"
     }
   ]
 }

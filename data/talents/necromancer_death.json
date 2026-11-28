@@ -35,7 +35,7 @@
     {
       "talent_id": "necromancer_death_damnation",
       "name": "Damnation",
-      "description": "Increases your Shadow damage by 9%, and your damage against enemies below 20% health by a further 20%.",
+      "description": "Increases your Shadow damage by 9%, and your damage against enemies below 18% health by a further 18%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,7 +44,7 @@
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.03,
-        "low_health_damage_pct": 0.0667,
+        "low_health_damage_pct": 0.06,
         "low_health_threshold_pct": 0.2
       },
       "connected_to": [
@@ -75,7 +75,7 @@
     {
       "talent_id": "necromancer_death_dark_harvester",
       "name": "Dark Harvester",
-      "description": "Increases your critical strike chance by 4% and your hit chance by 4%.",
+      "description": "Increases your critical strike chance by 3% and your hit chance by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -84,7 +84,7 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 2,
-        "spell_hit_rating": 1.3333
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "necromancer_death_plague_science"
@@ -227,7 +227,7 @@
     {
       "talent_id": "necromancer_death_festering_decay",
       "name": "Festering Decay",
-      "description": "Reduces the cost of your spells by 10% and your critical strikes increase the target's spell damage taken by 10% for 4 turns.",
+      "description": "Reduces the cost of your spells by 9% and your critical strikes increase the target's spell damage taken by 9% for 4 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -235,7 +235,7 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "all_ability_cost_pct": 0.0333
+        "all_ability_cost_pct": 0.03
       },
       "connected_to": [
         "necromancer_death_waking_crypts"
@@ -384,7 +384,7 @@
     {
       "talent_id": "necromancer_death_lichplague",
       "name": "Lichplague",
-      "description": "Increases the damage of Lichplague and Virulency by 15%.",
+      "description": "Learn Lichplague. Increases the damage of Lichplague and Virulency by 15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -393,7 +393,8 @@
       "hex_y": -2,
       "effects": {
         "ability_necromancer_lichplague_damage": 0.05,
-        "ability_necromancer_virulency_damage": 0.05
+        "ability_necromancer_virulency_damage": 0.05,
+        "unlock_ability": "necromancer_lichplague"
       },
       "connected_to": [
         "necromancer_death_plague_science"
@@ -512,6 +513,100 @@
       "connected_to": [],
       "_source": "CoA: 'Increases the damage of Crypt Plague by 50% and Crypt Swarm now deals 4% more damage for each Necromancer disease you have on the target.' The per-disease scaling cannot be built - nothing counts how many effects are on a target, which is the same gap that killed Lichplague's and Fiend's conditionals - so the capstone instead doubles down on what this tree is for. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, removed on 6 Nov 2026 after fight length was measured: stacked with Necrosis's 25% and Foul Contagion's flat +2 it took Flesh to Worms to NINE turns, which delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Necrosis keeps it, because it is CoA verbatim, and this trades its share for damage. A fully talented Flesh to Worms lands at 6 turns. Crypt Plague's 50% arrives through shadow_spell_damage, since the proc-applied dot has no per-ability key to target. ALL FRACTIONS.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.45 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "necromancer_death_virulency_unlock",
+      "name": "Virulency",
+      "description": "Learn Virulency: deals Shadow damage to up to 4 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "necromancer_virulency"
+      },
+      "connected_to": [
+        "necromancer_death_lichplague"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_virulency"
+    },
+    {
+      "talent_id": "necromancer_death_noxious_corpserot_unlock",
+      "name": "Noxious Corpserot",
+      "description": "Learn Noxious Corpserot: disease an enemy, dealing Shadow damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_noxious_corpserot"
+      },
+      "connected_to": [
+        "necromancer_death_master_of_death"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_noxious_corpserot"
+    },
+    {
+      "talent_id": "necromancer_death_lich_bolt_unlock",
+      "name": "Lich Bolt",
+      "description": "Learn Lich Bolt: fire a lich bolt at an enemy, dealing heavy Shadow damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "necromancer_lich_bolt"
+      },
+      "connected_to": [
+        "necromancer_death_unholy_runes"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_lich_bolt"
+    },
+    {
+      "talent_id": "necromancer_death_plaguebomb_unlock",
+      "name": "Plaguebomb",
+      "description": "Learn Plaguebomb: throw a plague bomb, dealing Shadow damage to every enemy.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "necromancer_plaguebomb"
+      },
+      "connected_to": [
+        "necromancer_death_noxious_corpserot_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_plaguebomb"
+    },
+    {
+      "talent_id": "necromancer_death_sower_of_sickness",
+      "name": "Sower of Sickness",
+      "description": "Increases the damage of your periodic effects by 2% per point.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "dot_damage": 0.02
+      },
+      "connected_to": [
+        "necromancer_death_virulency_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

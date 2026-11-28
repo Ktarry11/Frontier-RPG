@@ -36,7 +36,7 @@
     {
       "talent_id": "felsworn_tyrant_infernal_constitution",
       "name": "Infernal Constitution",
-      "description": "Increases your maximum health by 10% and your armor by 10%.",
+      "description": "Increases your maximum health by 9% and your armor by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,8 +44,8 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "max_health_pct": 0.0333,
-        "armor_pct": 3.3333
+        "max_health_pct": 0.03,
+        "armor_pct": 3
       },
       "connected_to": [
         "felsworn_tyrant_hulking_demon",
@@ -264,7 +264,7 @@
     {
       "talent_id": "felsworn_tyrant_tyrants_gaze",
       "name": "Tyrant's Gaze",
-      "description": "Increases the damage of Tyrant's Gaze by 40%, its healing by 15%, and your damage against enemies below 35% health by 20%.",
+      "description": "Increases the damage of Tyrant's Gaze by 21%, its healing by 15%, and your damage against enemies below 35% health by 18%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -274,7 +274,7 @@
       "effects": {
         "ability_felsworn_tyrants_gaze_damage": 0.07,
         "ability_felsworn_tyrants_gaze_healing": 0.05,
-        "low_health_damage_pct": 0.0667,
+        "low_health_damage_pct": 0.06,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [

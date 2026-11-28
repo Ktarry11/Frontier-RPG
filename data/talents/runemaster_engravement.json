@@ -653,6 +653,25 @@
         ],
         "cast_ability": "runemaster_weapon_engraving_air"
       }
+    },
+    {
+      "talent_id": "runemaster_engravement_alteration_unlock",
+      "name": "Alteration",
+      "description": "Learn Alteration: mark an enemy with a rune of alteration that bursts for heavy Frost damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "runemaster_alteration"
+      },
+      "connected_to": [
+        "runemaster_engravement_runic_tempest"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_alteration"
     }
   ]
 }

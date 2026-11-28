@@ -53,7 +53,7 @@
     {
       "talent_id": "templar_zealot_martial_paladin",
       "name": "Martial Paladin",
-      "description": "Increases your Agility by 9% and your chance to hit by 4%.",
+      "description": "Increases your Agility by 9% and your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,8 +62,8 @@
       "hex_y": -6,
       "effects": {
         "agility_pct": 3,
-        "spell_hit_rating": 1.3333,
-        "hit_rating": 1.6667
+        "spell_hit_rating": 1,
+        "hit_rating": 1.0
       },
       "connected_to": [
         "templar_zealot_bursting_impact"
@@ -575,7 +575,8 @@
       "connected_to": [
         "templar_zealot_radiance"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "templar_vindication"
     },
     {
       "talent_id": "templar_zealot_righteous_upheaval_unlock",
@@ -593,7 +594,8 @@
       "connected_to": [
         "templar_zealot_chakra_of_power"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "templar_righteous_upheaval"
     }
   ]
 }

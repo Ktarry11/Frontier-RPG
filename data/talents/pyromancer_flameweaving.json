@@ -374,7 +374,7 @@
     {
       "talent_id": "pyromancer_flameweaving_lucifrons_rage",
       "name": "Lucifron's Rage",
-      "description": "Your heals leave allies burning hotter, raising your own fire damage by 10%.",
+      "description": "Your heals leave allies burning hotter, raising your own fire damage by 9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -382,7 +382,7 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "spell_damage": 0.0333
+        "spell_damage": 0.03
       },
       "connected_to": [
         "pyromancer_flameweaving_offering_of_executus"
@@ -550,6 +550,63 @@
         "pyromancer_flameweaving_offering_of_executus"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "pyromancer_flameweaving_cindergrip_unlock",
+      "name": "Cindergrip",
+      "description": "Learn Cindergrip: applies to the target: Haste -30, Dodge -10 for 2 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "pyromancer_cindergrip"
+      },
+      "connected_to": [
+        "pyromancer_flameweaving_from_the_ashes"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_cindergrip"
+    },
+    {
+      "talent_id": "pyromancer_flameweaving_cinderheart_unlock",
+      "name": "Cinderheart",
+      "description": "Learn Cinderheart: heals an ally.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "pyromancer_cinderheart"
+      },
+      "connected_to": [
+        "pyromancer_flameweaving_living_flame"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_cinderheart"
+    },
+    {
+      "talent_id": "pyromancer_flameweaving_essence_of_malygos_unlock",
+      "name": "Essence of Malygos",
+      "description": "Learn Essence of Malygos: imbue an ally with the essence of Malygos, restoring mana to them every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "pyromancer_essence_of_malygos"
+      },
+      "connected_to": [
+        "pyromancer_flameweaving_offering_of_executus"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_essence_of_malygos"
     }
   ]
 }

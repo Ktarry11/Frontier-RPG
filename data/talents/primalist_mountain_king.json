@@ -35,7 +35,7 @@
     {
       "talent_id": "primalist_mountain_king_granite_hide",
       "name": "Granite Hide",
-      "description": "Increases your armor by 2.5% per rank.",
+      "description": "Increases your armor by 2% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 4,
@@ -43,7 +43,7 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 2.5
+        "armor_pct": 2.0
       },
       "connected_to": [
         "primalist_mountain_king_king_of_the_mountain"
@@ -400,7 +400,7 @@
     {
       "talent_id": "primalist_mountain_king_earthenforged_barrier",
       "name": "Earthenforged Barrier",
-      "description": "Increases the armor Rock Barrier provides by 51% and reduces the cost of your abilities by 10% while it holds.",
+      "description": "Increases the armor Rock Barrier provides by 51% and reduces the cost of your abilities by 9% while it holds.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -409,7 +409,7 @@
       "hex_y": 0,
       "effects": {
         "ability_primalist_rock_barrier_potency": 0.17,
-        "all_ability_cost_pct": 0.0333
+        "all_ability_cost_pct": 0.03
       },
       "connected_to": [
         "primalist_mountain_king_primal_guardian"

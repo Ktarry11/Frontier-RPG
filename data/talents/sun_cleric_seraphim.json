@@ -35,7 +35,7 @@
     {
       "talent_id": "sun_cleric_seraphim_battle_priest",
       "name": "Battle Priest",
-      "description": "Grants Armor contribution from Spirit, increases block value, and reduces Magic damage taken by 1.2% per rank.",
+      "description": "Grants Armor contribution from Spirit, increases block value, and reduces Magic damage taken by 1% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -44,7 +44,7 @@
       "hex_y": -6,
       "effects": {
         "armor_from_spirit_pct": 0.02,
-        "magic_damage_taken_pct": -0.012
+        "magic_damage_taken_pct": -0.01
       },
       "connected_to": [
         "sun_cleric_seraphim_gavel_of_light"
@@ -606,6 +606,82 @@
         "sun_cleric_seraphim_holy_strength"
       ],
       "_source": "CoA handoff doc: 'Taunts a target.'"
+    },
+    {
+      "talent_id": "sun_cleric_seraphim_cleric_sunslam_unlock",
+      "name": "Sunslam",
+      "description": "Learn Sunslam: slam an enemy repeatedly with the might of the sun, dealing Holy damage and stunning them each hit. Only usable while Dawn is active.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "sun_cleric_sunslam"
+      },
+      "connected_to": [
+        "sun_cleric_seraphim_dawnbreak"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_sunslam"
+    },
+    {
+      "talent_id": "sun_cleric_seraphim_cleric_solar_prayer_unlock",
+      "name": "Solar Prayer",
+      "description": "Learn Solar Prayer: recite a solar prayer, healing yourself for a large amount.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "sun_cleric_solar_prayer"
+      },
+      "connected_to": [
+        "sun_cleric_seraphim_cleric_sunslam_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_solar_prayer"
+    },
+    {
+      "talent_id": "sun_cleric_seraphim_cleric_celestial_protection_unlock",
+      "name": "Celestial Protection",
+      "description": "Learn Celestial Protection: wrap yourself in celestial light that absorbs damage for 2 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "sun_cleric_celestial_protection"
+      },
+      "connected_to": [
+        "sun_cleric_seraphim_cleric_sunslam_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_celestial_protection"
+    },
+    {
+      "talent_id": "sun_cleric_seraphim_cleric_radiance_unlock",
+      "name": "Radiance",
+      "description": "Learn Radiance: burst with light every turn for 3 turns, dealing Holy damage to every enemy.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "sun_cleric_radiance"
+      },
+      "connected_to": [
+        "sun_cleric_seraphim_cleric_solar_prayer_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_radiance"
     }
   ]
 }

@@ -517,7 +517,12 @@
         "humanoid",
         "beast"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_allcure_elixir",
@@ -655,7 +660,12 @@
       "_source": "CoA: 'Drink a potent voodoo draught that slows your body to a deathlike stillness ... causing you to feign death which may trick enemies into ignoring you.' No feign-death mechanic exists, so one turn of heavy mitigation and a total threat drop stands in for it. Free to cast, like the real one.",
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_veil_of_darkness",
@@ -691,7 +701,12 @@
       "icon_id": null,
       "_source": "CoA: 'Envelop a target in a shadowy voodoo veil, increasing the damage you deal to them by 15% for 15 seconds.' damage_taken_pct on the target is read raw as a fraction in Character.take_damage. It amplifies everyone's damage, not only yours - the engine has no per-attacker-only amplification.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_shadowhunting",
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "witch_doctor_big_bad_voodoo",
@@ -777,7 +792,12 @@
       "target_type": "enemy",
       "damage_school": "shadow",
       "_level_note": "Rank 1 moved from level 10 to 8, 29 Oct 2026. Kyle's call on the early-game finding: the class was soft at levels 5-20 and fine from 30, and the cause was how FEW damage buttons it had early rather than how hard they hit. Values unchanged at every rank, so nothing moves at 60.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_shadowhunting",
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "witch_doctor_hexfire",
@@ -883,7 +903,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.84x steeper than it, biggest single-rank jump 1.29x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_malignant_jinx",
@@ -951,7 +976,12 @@
       "absorb_pct_max_health": 0.22,
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_puppeteers_grasp",
@@ -1015,7 +1045,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_voodoo"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_potion_toss",
@@ -1147,7 +1182,12 @@
         "15 Nov 2026, deep dive: damage_school shadow - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it"
       ],
       "damage_school": "shadow",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_splash_potion",
@@ -1260,7 +1300,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (long: 1.13x a medium one; tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_ingredient_jungle_shrooms",
@@ -1355,7 +1400,12 @@
       "target_type": "party",
       "exclusive_group": "witch_doctor_ingredient",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_ingredient_bloodthistle",
@@ -1405,7 +1455,12 @@
         "leech_pct": 0.05
       },
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_voodoo_cauldron",
@@ -1443,7 +1498,12 @@
       "_source": "CoA: 'Place down a Voodoo Cauldron for 15 seconds, increasing allies' healing received by 20% while near the cauldron'; 'drop Voodoo Cauldron ... on the tank's stack point'. The heals-received zone is a real key; the pulse is Jungle Shrooms' job and not duplicated here.",
       "target_type": "party",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_base_crystal_water",
@@ -1470,7 +1530,12 @@
       "target_type": "party",
       "exclusive_group": "witch_doctor_base",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_master_mixologist",
@@ -1496,7 +1561,12 @@
       "_source": "CoA: 'For 10 seconds, the effectiveness of all Cauldron effects and Ingredients is increased by 100% and you can cast Spirit in a Bottle while moving.' healing_power_pct takes percentage POINTS (one of the ten keys Character._recalculate_derived_stats divides by 100), so 40 is +40%, not +4000%.",
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_reclamation",
@@ -1622,7 +1692,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.38x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "witch_doctor_spirit_glaive",
@@ -1673,7 +1747,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.69x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_spirit_shock",
@@ -1791,7 +1870,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 2.13x steeper than it, biggest single-rank jump 1.47x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "witch_doctor_frenzied_spirits",
@@ -1876,6 +1960,266 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "witch_doctor_voodoo_ward",
+      "name": "Voodoo Ward",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Summon a voodoo ward that deals Fire damage to up to 4 enemies every turn for 3 turns.",
+      "target_type": "enemy_aoe",
+      "max_targets": 4,
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 55,
+          "effect_value": 78
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 71,
+          "effect_value": 91
+        },
+        {
+          "rank": 3,
+          "level_req": 38,
+          "cost": 87,
+          "effect_value": 103
+        },
+        {
+          "rank": 4,
+          "level_req": 46,
+          "cost": 103,
+          "effect_value": 116
+        },
+        {
+          "rank": 5,
+          "level_req": 54,
+          "cost": 119,
+          "effect_value": 129
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "witch_doctor_voodoo"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "witch_doctor_arcane_brew",
+      "name": "Arcane Brew",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "spell_power": 30,
+        "spirit": 30
+      },
+      "description": "Throw an arcane brew at an ally, increasing their spell power and Spirit by 30 for 3 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "witch_doctor_soothing_juju",
+      "name": "Soothing Juju",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "heal",
+      "description": "Soothe your party with juju, healing every ally.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 90,
+          "effect_value": 110
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 116,
+          "effect_value": 123
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 142,
+          "effect_value": 135
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "witch_doctor_revitalize",
+      "name": "Revitalize",
+      "resource_type": "mana",
+      "cooldown": 1,
+      "effect_type": "hot",
+      "duration": 4,
+      "description": "Revitalize an ally, healing them every turn for 4 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 33,
+          "cost": 45,
+          "effect_value": 95
+        },
+        {
+          "rank": 2,
+          "level_req": 41,
+          "cost": 58,
+          "effect_value": 108
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 71,
+          "effect_value": 121
+        },
+        {
+          "rank": 4,
+          "level_req": 57,
+          "cost": 84,
+          "effect_value": 134
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "witch_doctor_brewing"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "witch_doctor_rage_of_bethekk",
+      "name": "Rage of Bethekk",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "description": "Invoke Bethekk and slash an enemy, dealing Physical weapon damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 50,
+          "effect_value": 198
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 65,
+          "effect_value": 223
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 79,
+          "effect_value": 247
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "witch_doctor_hexing_strike",
+      "name": "Hexing Strike",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Invoke Hir'eek and strike an enemy with a hexed blow, dealing heavy Physical weapon damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 55,
+          "effect_value": 304
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 71,
+          "effect_value": 335
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "witch_doctor_strike_a_deal",
+      "name": "Strike a Deal",
+      "resource_type": "health",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "mp5": 25
+      },
+      "description": "Invoke Bwonsamdi and pay in blood: you regain mana every turn for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 15,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "witch_doctor_shadowhunting"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

@@ -35,7 +35,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_cinderblade",
       "name": "Cinderblade",
-      "description": "Increases your spell critical strike chance by 21% of your Intellect and your chance to hit by 5%.",
+      "description": "Increases your spell critical strike chance by 21% of your Intellect and your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,8 +44,8 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_intellect_pct": 0.07,
-        "hit_rating": 1.6667,
-        "spell_hit_rating": 1.3333
+        "hit_rating": 1.0,
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_combusting_blade"
@@ -503,7 +503,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_form",
       "name": "Hellfire Form",
-      "description": "Increases your spell damage by 10% and your spell critical strike chance by 6%.",
+      "description": "Increases your spell damage by 9% and your spell critical strike chance by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -511,7 +511,7 @@
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "spell_damage": 0.0333,
+        "spell_damage": 0.03,
         "crit_chance_spell": 2.0
       },
       "connected_to": [

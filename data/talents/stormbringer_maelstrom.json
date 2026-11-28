@@ -71,7 +71,7 @@
     {
       "talent_id": "stormbringer_maelstrom_disciple_of_thorim",
       "name": "Disciple of Thorim",
-      "description": "Increases your chance to hit by 4%.",
+      "description": "Increases your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -79,7 +79,7 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "spell_hit_rating": 1.3333
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "stormbringer_maelstrom_hydro_powered"
@@ -627,7 +627,8 @@
       "connected_to": [
         "stormbringer_maelstrom_amped_flow"
       ],
-      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
+      "icon_id": "stormbringer_megawatt_missile"
     },
     {
       "talent_id": "stormbringer_maelstrom_drown_unlock",
@@ -645,7 +646,8 @@
       "connected_to": [
         "stormbringer_maelstrom_conduit"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "stormbringer_drown"
     }
   ]
 }

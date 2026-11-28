@@ -358,7 +358,7 @@
     {
       "talent_id": "ranger_brigand_marked_for_death",
       "name": "Marked for Death",
-      "description": "Increases your damage against enemies below 20% health by 20%.",
+      "description": "Increases your damage against enemies below 18% health by 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -366,7 +366,7 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.0667
+        "low_health_damage_pct": 0.06
       },
       "connected_to": [
         "ranger_brigand_dastardly"
