@@ -372,6 +372,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 30,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 30,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
           "level_req": 32,
           "cost": 30,
           "effect_value": 0
@@ -386,7 +398,10 @@
         "guardian_vanguard"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 32; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "guardian_tower_formation",
@@ -478,30 +493,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 30,
+          "effect_value": 53
+        },
+        {
+          "rank": 2,
           "level_req": 28,
           "cost": 30,
           "effect_value": 64
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 35,
           "cost": 30,
           "effect_value": 72
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 30,
           "effect_value": 80
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 49,
           "cost": 30,
           "effect_value": 88
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 56,
           "cost": 30,
           "effect_value": 96
@@ -511,7 +532,8 @@
       "_source": "CoA: 'Hammer of the Law is a line hit that silences, not a Shockwave stun' - explicitly NOT a stun, so no is_stun here even though the AoE opener tempts it.",
       "target_type": "enemy",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 28; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -532,30 +554,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 224
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 25,
           "effect_value": 278
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 37,
           "cost": 25,
           "effect_value": 312
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 44,
           "cost": 25,
           "effect_value": 347
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 51,
           "cost": 25,
           "effect_value": 381
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 58,
           "cost": 25,
           "effect_value": 416
@@ -565,7 +593,8 @@
       "_source": "CoA: 'Lionheart's emergency heal when you're dropped low'. One of only three heals in the whole class.",
       "target_type": "self",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 2.08x steeper than it, biggest single-rank jump 1.36x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 2.08x steeper than it, biggest single-rank jump 1.36x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -586,36 +615,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 30,
+          "effect_value": 179
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 30,
           "effect_value": 206
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 30,
           "effect_value": 229
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 38,
           "cost": 30,
           "effect_value": 253
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 44,
           "cost": 30,
           "effect_value": 275
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 50,
           "cost": 30,
           "effect_value": 300
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 56,
           "cost": 30,
           "effect_value": 323
@@ -629,7 +664,8 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.54x steeper than it, biggest single-rank jump 1.15x); overall size kept. tools/fix_rank_lines.py",
         "15 Nov 2026, deep dive: damage_school physical - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it",
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "damage_school": "physical",
       "cast_speed": "long",
@@ -1108,25 +1144,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 83
+        },
+        {
+          "rank": 2,
           "level_req": 28,
           "cost": 25,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 2,
+          "rank": 3,
           "level_req": 38,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -1137,7 +1179,8 @@
       "buff_scope": "party",
       "exclusive_group": "guardian_decree",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 28; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1161,25 +1204,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 83
+        },
+        {
+          "rank": 2,
           "level_req": 28,
           "cost": 25,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 2,
+          "rank": 3,
           "level_req": 38,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -1190,7 +1239,8 @@
       "buff_scope": "party",
       "exclusive_group": "guardian_decree",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 28; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1437,30 +1487,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 35,
+          "effect_value": 61
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 35,
+          "effect_value": 72
+        },
+        {
+          "rank": 3,
           "level_req": 32,
           "cost": 35,
           "effect_value": 79
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 38,
           "cost": 35,
           "effect_value": 87
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 44,
           "cost": 35,
           "effect_value": 95
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 50,
           "cost": 35,
           "effect_value": 103
         },
         {
-          "rank": 5,
+          "rank": 7,
           "level_req": 56,
           "cost": 35,
           "effect_value": 111
@@ -1470,7 +1532,8 @@
       "_source": "CoA: 'Centurion Strike (bigger hit, weapon-dependent bonus, extends Raise Shield)'.",
       "target_type": "enemy",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.53x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.53x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 32; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1587,18 +1650,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 30,
+          "effect_value": 82
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 30,
+          "effect_value": 95
+        },
+        {
+          "rank": 3,
           "level_req": 39,
           "cost": 30,
           "effect_value": 106
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 47,
           "cost": 39,
           "effect_value": 119
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 55,
           "cost": 47,
           "effect_value": 132
@@ -1612,7 +1687,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "guardian_fortified_bulwark",
@@ -1629,6 +1707,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 72
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 0,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 0,
+          "effect_value": 92
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 0,
           "effect_value": 100
@@ -1641,7 +1737,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "guardian_motivating_strike",
@@ -1689,12 +1788,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 40,
+          "effect_value": 165
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 40,
+          "effect_value": 188
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 40,
           "effect_value": 221
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "cost": 52,
           "effect_value": 244
@@ -1708,7 +1819,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "guardian_ballad_of_the_dragonslayer",
@@ -1721,24 +1835,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 50,
+          "effect_value": 68
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 50,
+          "effect_value": 79
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 50,
           "effect_value": 84
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 65,
           "effect_value": 95
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 79,
           "effect_value": 106
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 94,
           "effect_value": 116
@@ -1753,7 +1879,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "guardian_banner_of_swiftness",

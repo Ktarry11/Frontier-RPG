@@ -370,25 +370,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 52
+        },
+        {
+          "rank": 2,
           "level_req": 32,
           "cost": 0,
           "effect_value": 60
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 3,
           "level_req": 42,
           "effect_value": 73
         },
         {
           "cost": 0,
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "effect_value": 87
         },
         {
           "cost": 0,
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -399,7 +405,8 @@
       "requires_talent": true,
       "_design_note": "Not learned from level alone - granted by the Adrenaline Rush talent in the Combat tree, matching real WOTLK where this is talent-exclusive, not baseline. Doubles your Energy regeneration for a short time.",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 32; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium"
     },
@@ -471,6 +478,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 0,
+          "effect_value": 87
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 0,
           "effect_value": 100
@@ -481,7 +494,10 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Cold Blood talent in the Assassination tree. Your next attack is guaranteed to critically strike."
+      "_design_note": "Not learned from level alone - granted by the Cold Blood talent in the Assassination tree. Your next attack is guaranteed to critically strike.",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "rogue_hemorrhage",
@@ -495,24 +511,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 31,
+          "effect_value": 53
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 31,
           "effect_value": 61
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 30,
           "cost": 31,
           "effect_value": 76
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 31,
           "effect_value": 92
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 56,
           "cost": 31,
           "effect_value": 112
@@ -535,7 +557,8 @@
         "15 Nov 2026, class pass: every rank x1.59 - its total was 0.50x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (short: 0.87x a medium one; tools/build_cast_speeds.py)"
+        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (short: 0.87x a medium one; tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "short"
     },
@@ -553,6 +576,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 0,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 0,
           "effect_value": 100
@@ -563,7 +598,10 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Shadow Dance talent in the Subtlety tree. PLACEHOLDER (no stealth-window mechanic exists): real WOTLK Shadow Dance lets you use stealth-only abilities without being stealthed for 6 sec - here it grants a temporary Physical Crit buff instead."
+      "_design_note": "Not learned from level alone - granted by the Shadow Dance talent in the Subtlety tree. PLACEHOLDER (no stealth-window mechanic exists): real WOTLK Shadow Dance lets you use stealth-only abilities without being stealthed for 6 sec - here it grants a temporary Physical Crit buff instead.",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "rogue_slice_and_dice",
@@ -1004,6 +1042,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 25,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 25,
+          "effect_value": 89
+        },
+        {
+          "rank": 3,
           "level_req": 28,
           "cost": 25,
           "effect_value": 100
@@ -1014,7 +1064,10 @@
       "is_instant": true,
       "buff_scope": "combat",
       "requires_talent": true,
-      "_source": "Gated 5 Nov 2026. rogue_combat has carried a blade_flurry unlock_ability node all along while this ability was NOT requires_talent, so the ability was trainable by level and the talent point bought nothing - the same half-finished change found on the Druid forms. Blade Flurry is a real 3.3.5a Combat talent (row 2), so the gate is faithful."
+      "_source": "Gated 5 Nov 2026. rogue_combat has carried a blade_flurry unlock_ability node all along while this ability was NOT requires_talent, so the ability was trainable by level and the talent point bought nothing - the same half-finished change found on the Druid forms. Blade Flurry is a real 3.3.5a Combat talent (row 2), so the gate is faithful.",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 28; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "rogue_kidney_shot",
@@ -1172,12 +1225,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 60,
+          "effect_value": 174
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 60,
+          "effect_value": 197
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 60,
           "effect_value": 220
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 60,
           "effect_value": 243
@@ -1190,7 +1255,8 @@
       "strikes_both_weapons": true,
       "_tuning": [
         "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic.",
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

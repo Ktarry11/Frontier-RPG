@@ -479,12 +479,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 47,
+          "effect_value": 62
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 54,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 60,
           "effect_value": 78
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 66,
           "effect_value": 86
@@ -495,7 +507,8 @@
       "icon_id": null,
       "_design_note": "Not learned from level alone - granted by the Chimera Shot talent in the Marksmanship tree. A powerful instant shot. Real WOTLK's effect changes based on which Sting is active on the target and refreshes it - simplified here to a strong flat-damage shot since sting-conditional branching isn't modeled.",
       "_tuning": [
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -510,12 +523,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 43,
+          "effect_value": 112
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 49,
+          "effect_value": 126
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 55,
           "effect_value": 141
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 61,
           "effect_value": 156
@@ -528,7 +553,8 @@
       "_over_time_lifted": 2.36,
       "_tuning": [
         "15 Nov 2026, class pass: every rank x2.36 - its total was 0.30x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium"
     },
@@ -544,18 +570,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 42,
+          "effect_value": 116
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 50,
           "effect_value": 139
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 52,
           "cost": 60,
           "effect_value": 166
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 65,
           "effect_value": 179
@@ -568,7 +600,8 @@
       "_over_time_lifted": 2.1,
       "_tuning": [
         "15 Nov 2026, class pass: every rank x2.10 - its total was 0.33x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium"
     },
@@ -584,6 +617,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 40,
+          "effect_value": 89
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 45,
           "effect_value": 100
@@ -598,6 +637,9 @@
         "undead",
         "mechanical",
         "elemental"
+      ],
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

@@ -2317,6 +2317,23 @@ class Character(StatusEffectMixin):
         while self.talent_points_available > 0 and guard > 0:
             guard -= 1
             placed = False
+            # SPELLS FIRST (Kyle, 28 Nov 2026: "Move stormstrike to a lvl 20 talent enhancement unlock"). Filling
+            # every passive lowest tier first soaked up the points below a spell's tier, so a level 30 Enhancement
+            # Shaman had 26 points in the tree and no Stormstrike, and a recruit joining at 46 arrived without the
+            # spells its spec is built on. A node that teaches a spell is taken as soon as its tier is open.
+            for tier in range(0, tree.get_max_tier() + 1):
+                if not tree.can_spend_in_tier(tier, tree.total_points_spent()):
+                    continue
+                for node in tree.get_nodes_in_tier(tier):
+                    if ((getattr(node, "effects", None) or {}).get("unlock_ability") and node.can_spend_point()
+                            and self.spend_talent_point(tree_id, node.talent_id)):
+                        spent += 1
+                        placed = True
+                        break
+                if placed:
+                    break
+            if placed:
+                continue
             for tier in range(0, tree.get_max_tier() + 1):
                 if not tree.can_spend_in_tier(tier, tree.total_points_spent()):
                     continue

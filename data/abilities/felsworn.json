@@ -398,6 +398,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 25,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 14,
           "cost": 25,
           "effect_value": 0
@@ -408,7 +414,10 @@
       "absorb_pct_max_health": 0.15,
       "target_type": "self",
       "buff_scope": "combat",
-      "_tuning": "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was a 25%-of-max-health shield.",
+      "_tuning": [
+        "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was a 25%-of-max-health shield.",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 14; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ],
       "cast_speed": "medium",
       "specs": [
         "felsworn_tyrant"
@@ -478,31 +487,37 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 30,
+          "effect_value": 84
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 30,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 4,
+          "rank": 5,
           "level_req": 52,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 5,
+          "rank": 6,
           "level_req": 58,
           "effect_value": 100
         }
@@ -513,7 +528,8 @@
       "max_targets": 5,
       "is_stun": true,
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -537,6 +553,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 25,
           "effect_value": 0
@@ -548,7 +570,8 @@
       "buff_scope": "combat",
       "cast_speed": "long",
       "_tuning": [
-        "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
+        "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "specs": [
         "felsworn_infernal"
@@ -571,6 +594,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 40,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 40,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
           "level_req": 34,
           "cost": 40,
           "effect_value": 0
@@ -585,7 +620,10 @@
         "felsworn_slayer"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 34; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "felsworn_azzinoths_assault",
@@ -663,36 +701,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 0,
+          "effect_value": 63
+        },
+        {
+          "rank": 2,
           "level_req": 14,
           "cost": 0,
           "effect_value": 72
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 0,
           "effect_value": 92
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 30,
           "cost": 0,
           "effect_value": 112
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 38,
           "cost": 0,
           "effect_value": 132
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 46,
           "cost": 0,
           "effect_value": 152
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 54,
           "cost": 0,
           "effect_value": 172
@@ -708,7 +752,8 @@
       },
       "strikes_both_weapons": true,
       "_tuning": [
-        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
+        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic.",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 14; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -960,24 +1005,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 40,
+          "effect_value": 115
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 40,
+          "effect_value": 133
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 40,
           "effect_value": 142
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 43,
           "cost": 40,
           "effect_value": 158
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 50,
           "cost": 40,
           "effect_value": 173
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 57,
           "cost": 40,
           "effect_value": 189
@@ -993,7 +1050,8 @@
       },
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.40x steeper than it, biggest single-rank jump 1.16x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
+        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic.",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "strikes_both_weapons": true,
       "cast_speed": "medium",
@@ -1543,6 +1601,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 0,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 0,
           "effect_value": 0
@@ -1561,7 +1625,10 @@
         "felsworn_tyrant"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "felsworn_tyrannical_resolve",
@@ -1579,6 +1646,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 0,
           "effect_value": 0
@@ -1588,7 +1661,10 @@
       "_source": "CoA: 'Taunt nearby enemies for 4 seconds and ignore -50% of all damage taken for 30 seconds', 'your emergency button against anything threatening to kill you'. stat_mods taunt is the engine's real taunt hook (Ability._apply_effect reads it directly); the Felfire burst on expiry has no hook. Note ability stat_mods threat_generation_pct is percent POINTS, unlike the talent key of the same name, which is a fraction. || buff_scope set to 'combat', 6 Nov 2026. It was never stated, so it inherited the engine's 'raid' default (abilities.py:644), which sets real_time_seconds to 30 real MINUTES and makes tick_status_effects skip the effect - so THE `duration` FIELD WAS NEVER READ and this short cooldown was live for every fight in the next half hour. On this class that is not cosmetic: Demonic Will is -30% physical damage taken on a 10-turn cooldown and was permanently on, and Illidan's Guile states 1 turn on an 18-turn cooldown. These are Icy Veins / Evasion-family cooldowns, which is what 'combat' scope is for. Scoped to Felsworn deliberately because its Tyrant tree is being rebuilt around these buffs; 45 across 11 other classes still have the shape (tools/qa_buff_scope.py) and Kyle has parked that sweep.",
       "target_type": "self",
       "buff_scope": "combat",
-      "_tuning": "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was -50%.",
+      "_tuning": [
+        "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was -50%.",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ],
       "cast_speed": "medium",
       "specs": [
         "felsworn_tyrant"
@@ -1702,6 +1778,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 30,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 30,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 30,
           "effect_value": 0
@@ -1716,7 +1804,10 @@
         "felsworn_tyrant"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "felsworn_fel_bargain",
@@ -1857,24 +1948,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 40,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 40,
+          "effect_value": 94
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 40,
           "effect_value": 100
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 40,
           "effect_value": 113
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 40,
           "effect_value": 126
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 40,
           "effect_value": 139
@@ -1888,7 +1991,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "felsworn_oblivion",
@@ -1900,18 +2006,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 50,
+          "effect_value": 164
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 50,
+          "effect_value": 188
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 50,
           "effect_value": 203
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 50,
           "effect_value": 227
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 50,
           "effect_value": 251
@@ -1925,7 +2043,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 42; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "felsworn_felglare",
@@ -1998,6 +2119,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 72
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 0,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 0,
+          "effect_value": 92
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 0,
           "effect_value": 100
@@ -2010,7 +2149,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }
