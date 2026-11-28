@@ -2009,17 +2009,17 @@
     },
     {
       "id": "form_ae_construct_hound",
-      "name": "Charm of the Construct Hound",
+      "name": "Charm of the Gearhound",
       "kind": "form",
-      "price": 1630000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Construct Hound.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Gearhound.",
       "effect": {
         "form_id": "form_ae_construct_hound",
-        "form_name": "Construct Hound",
+        "form_name": "Gearhound",
         "sprite": "assets/creatures/ae_construct_hound.png"
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_ae_construct_hound",
       "needs_art": false
     },
@@ -3593,14 +3593,14 @@
     },
     {
       "id": "form_crystal_shardling_1",
-      "name": "Charm of the Geode Tender",
+      "name": "Charm of the Grotto Shardling",
       "kind": "form",
-      "price": 1140000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Geode Tender.",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Grotto Shardling.",
       "effect": {
         "form_id": "form_crystal_shardling_1",
-        "form_name": "Geode Tender",
+        "form_name": "Grotto Shardling",
         "sprite": "assets/creatures/crystal_shardling_1.png"
       },
       "icon_id": "col_charm_wolf",
@@ -3609,18 +3609,354 @@
     },
     {
       "id": "form_crystal_shardling_2",
-      "name": "Charm of the Shardling",
+      "name": "Charm of the Grey-Cored Shard",
       "kind": "form",
-      "price": 920000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Shardling.",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Grey-Cored Shard.",
       "effect": {
         "form_id": "form_crystal_shardling_2",
-        "form_name": "Shardling",
+        "form_name": "Grey-Cored Shard",
         "sprite": "assets/creatures/crystal_shardling_2.png"
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_crystal_shardling_2",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_boss_crystal_queen",
+      "name": "Charm of The Crystal Queen",
+      "kind": "form",
+      "price": 1580000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Crystal Queen, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cs_boss_crystal_queen",
+        "form_name": "The Crystal Queen",
+        "sprite": "assets/creatures/cs_boss_crystal_queen.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cs_boss_crystal_queen",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_boss_wellstone_warden",
+      "name": "Charm of The Wellstone's Warden",
+      "kind": "form",
+      "price": 1610000,
+      "rarity": "rare",
+      "blurb": "Walk the map as The Wellstone's Warden, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cs_boss_wellstone_warden",
+        "form_name": "The Wellstone's Warden",
+        "sprite": "assets/creatures/cs_boss_wellstone_warden.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cs_boss_wellstone_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_chasm_skitter",
+      "name": "Charm of the Chasm Skitter",
+      "kind": "form",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Chasm Skitter.",
+      "effect": {
+        "form_id": "form_cs_chasm_skitter",
+        "form_name": "Chasm Skitter",
+        "sprite": "assets/creatures/cs_chasm_skitter.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_chasm_skitter",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_cloud_crawler",
+      "name": "Charm of the Cloud Crawler",
+      "kind": "form",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Cloud Crawler.",
+      "effect": {
+        "form_id": "form_cs_cloud_crawler",
+        "form_name": "Cloud Crawler",
+        "sprite": "assets/creatures/cs_cloud_crawler.png"
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_cs_cloud_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_cloud_ray_gold",
+      "name": "Charm of the Gold Cloud Ray",
+      "kind": "form",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Gold Cloud Ray.",
+      "effect": {
+        "form_id": "form_cs_cloud_ray_gold",
+        "form_name": "Gold Cloud Ray",
+        "sprite": "assets/creatures/cs_cloud_ray_gold.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_cloud_ray_gold",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_crystal_mite",
+      "name": "Charm of the Crystal-Mite",
+      "kind": "form",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Crystal-Mite.",
+      "effect": {
+        "form_id": "form_cs_crystal_mite",
+        "form_name": "Crystal-Mite",
+        "sprite": "assets/creatures/cs_crystal_mite.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cs_crystal_mite",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_crystal_tortoise",
+      "name": "Charm of the Crystalback Tortoise",
+      "kind": "form",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Crystalback Tortoise.",
+      "effect": {
+        "form_id": "form_cs_crystal_tortoise",
+        "form_name": "Crystalback Tortoise",
+        "sprite": "assets/creatures/cs_crystal_tortoise.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cs_crystal_tortoise",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_field_sentry",
+      "name": "Charm of the Stillworks Sentry",
+      "kind": "form",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Stillworks Sentry.",
+      "effect": {
+        "form_id": "form_cs_field_sentry",
+        "form_name": "Stillworks Sentry",
+        "sprite": "assets/creatures/cs_field_sentry.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cs_field_sentry",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_maintenance_orb",
+      "name": "Charm of the Tending Orb",
+      "kind": "form",
+      "price": 20000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Tending Orb.",
+      "effect": {
+        "form_id": "form_cs_maintenance_orb",
+        "form_name": "Tending Orb",
+        "sprite": "assets/creatures/cs_maintenance_orb.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_maintenance_orb",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_meadow_strider",
+      "name": "Charm of the Meadow Strider",
+      "kind": "form",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Meadow Strider.",
+      "effect": {
+        "form_id": "form_cs_meadow_strider",
+        "form_name": "Meadow Strider",
+        "sprite": "assets/creatures/cs_meadow_strider.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_cs_meadow_strider",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_mist_lurker",
+      "name": "Charm of the Mist Lurker",
+      "kind": "form",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Mist Lurker.",
+      "effect": {
+        "form_id": "form_cs_mist_lurker",
+        "form_name": "Mist Lurker",
+        "sprite": "assets/creatures/cs_mist_lurker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_mist_lurker",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_mite_mother",
+      "name": "Charm of the Mite Brooder",
+      "kind": "form",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Mite Brooder.",
+      "effect": {
+        "form_id": "form_cs_mite_mother",
+        "form_name": "Mite Brooder",
+        "sprite": "assets/creatures/cs_mite_mother.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_mite_mother",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_pump_guardian",
+      "name": "Charm of the Pump-Guardian",
+      "kind": "form",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Pump-Guardian.",
+      "effect": {
+        "form_id": "form_cs_pump_guardian",
+        "form_name": "Pump-Guardian",
+        "sprite": "assets/creatures/cs_pump_guardian.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_cs_pump_guardian",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_rare_gloomtail",
+      "name": "Charm of Gloomtail",
+      "kind": "form",
+      "price": 1590000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Gloomtail, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cs_rare_gloomtail",
+        "form_name": "Gloomtail",
+        "sprite": "assets/creatures/cs_rare_gloomtail.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_rare_gloomtail",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_rare_goldenhorn",
+      "name": "Charm of Old Goldenhorn",
+      "kind": "form",
+      "price": 1530000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Old Goldenhorn, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_cs_rare_goldenhorn",
+        "form_name": "Old Goldenhorn",
+        "sprite": "assets/creatures/cs_rare_goldenhorn.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_rare_goldenhorn",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_roc_chick",
+      "name": "Charm of the Storm Roc Chick",
+      "kind": "form",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Storm Roc Chick.",
+      "effect": {
+        "form_id": "form_cs_roc_chick",
+        "form_name": "Storm Roc Chick",
+        "sprite": "assets/creatures/cs_roc_chick.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_cs_roc_chick",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_shard_elemental_dim",
+      "name": "Charm of the Waking Shard",
+      "kind": "form",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Waking Shard.",
+      "effect": {
+        "form_id": "form_cs_shard_elemental_dim",
+        "form_name": "Waking Shard",
+        "sprite": "assets/creatures/cs_shard_elemental_dim.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_shard_elemental_dim",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_vapour_wraith",
+      "name": "Charm of the Vapour Wraith",
+      "kind": "form",
+      "price": 60000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Vapour Wraith.",
+      "effect": {
+        "form_id": "form_cs_vapour_wraith",
+        "form_name": "Vapour Wraith",
+        "sprite": "assets/creatures/cs_vapour_wraith.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_cs_vapour_wraith",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_water_wisp",
+      "name": "Charm of the Cistern Wisp",
+      "kind": "form",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Cistern Wisp.",
+      "effect": {
+        "form_id": "form_cs_water_wisp",
+        "form_name": "Cistern Wisp",
+        "sprite": "assets/creatures/cs_water_wisp.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_cs_water_wisp",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_wind_sprite",
+      "name": "Charm of the Gust Sprite",
+      "kind": "form",
+      "price": 50000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Gust Sprite.",
+      "effect": {
+        "form_id": "form_cs_wind_sprite",
+        "form_name": "Gust Sprite",
+        "sprite": "assets/creatures/cs_wind_sprite.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_cs_wind_sprite",
+      "needs_art": false
+    },
+    {
+      "id": "form_cs_worker_golem",
+      "name": "Charm of the Fieldwork Golem",
+      "kind": "form",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Fieldwork Golem.",
+      "effect": {
+        "form_id": "form_cs_worker_golem",
+        "form_name": "Fieldwork Golem",
+        "sprite": "assets/creatures/cs_worker_golem.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_cs_worker_golem",
       "needs_art": false
     },
     {
@@ -9449,17 +9785,17 @@
     },
     {
       "id": "form_sk_crystal_boar",
-      "name": "Charm of the Crystalback Boar",
+      "name": "Charm of the Glassback Boar",
       "kind": "form",
-      "price": 1550000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Crystalback Boar.",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Glassback Boar.",
       "effect": {
         "form_id": "form_sk_crystal_boar",
-        "form_name": "Crystalback Boar",
+        "form_name": "Glassback Boar",
         "sprite": "assets/creatures/sk_crystal_boar.png"
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_beast",
       "art": "col_form_sk_crystal_boar",
       "needs_art": false
     },
@@ -9561,14 +9897,14 @@
     },
     {
       "id": "form_sk_golden_stag",
-      "name": "Charm of the Sunlit Stag",
+      "name": "Charm of the Sunhorn Stag",
       "kind": "form",
-      "price": 1450000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Sunlit Stag.",
+      "price": 30000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Sunhorn Stag.",
       "effect": {
         "form_id": "form_sk_golden_stag",
-        "form_name": "Sunlit Stag",
+        "form_name": "Sunhorn Stag",
         "sprite": "assets/creatures/sk_golden_stag.png"
       },
       "icon_id": "col_charm_beast",
@@ -9641,17 +9977,17 @@
     },
     {
       "id": "form_sk_meadow_fowl",
-      "name": "Charm of the Orchard Fowl",
+      "name": "Charm of the Wild Goldcrest",
       "kind": "form",
-      "price": 2240000,
-      "rarity": "rare",
-      "blurb": "Walk the map as an Orchard Fowl.",
+      "price": 20000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Wild Goldcrest.",
       "effect": {
         "form_id": "form_sk_meadow_fowl",
-        "form_name": "Orchard Fowl",
+        "form_name": "Wild Goldcrest",
         "sprite": "assets/creatures/sk_meadow_fowl.png"
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_sk_meadow_fowl",
       "needs_art": false
     },
@@ -9737,33 +10073,33 @@
     },
     {
       "id": "form_sk_sky_goat",
-      "name": "Charm of the Crown Goat",
+      "name": "Charm of the Highland Goat",
       "kind": "form",
-      "price": 1490000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Crown Goat.",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Highland Goat.",
       "effect": {
         "form_id": "form_sk_sky_goat",
-        "form_name": "Crown Goat",
+        "form_name": "Highland Goat",
         "sprite": "assets/creatures/sk_sky_goat.png"
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_beast",
       "art": "col_form_sk_sky_goat",
       "needs_art": false
     },
     {
       "id": "form_sk_sky_hare",
-      "name": "Charm of the Shelfrunner Hare",
+      "name": "Charm of the Downy Skyhare",
       "kind": "form",
-      "price": 2630000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Shelfrunner Hare.",
+      "price": 40000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Downy Skyhare.",
       "effect": {
         "form_id": "form_sk_sky_hare",
-        "form_name": "Shelfrunner Hare",
+        "form_name": "Downy Skyhare",
         "sprite": "assets/creatures/sk_sky_hare.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_sk_sky_hare",
       "needs_art": false
     },
@@ -9785,14 +10121,14 @@
     },
     {
       "id": "form_sk_sky_moth",
-      "name": "Charm of the Gilded Moth",
+      "name": "Charm of the Glasswing Moth",
       "kind": "form",
-      "price": 2020000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Gilded Moth.",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Glasswing Moth.",
       "effect": {
         "form_id": "form_sk_sky_moth",
-        "form_name": "Gilded Moth",
+        "form_name": "Glasswing Moth",
         "sprite": "assets/creatures/sk_sky_moth.png"
       },
       "icon_id": "col_charm_bird",
@@ -9849,17 +10185,17 @@
     },
     {
       "id": "form_sk_thistle_beetle",
-      "name": "Charm of the Thistle Beetle",
+      "name": "Charm of the Shardlight Mite",
       "kind": "form",
-      "price": 1970000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Thistle Beetle.",
+      "price": 70000,
+      "rarity": "common",
+      "blurb": "Walk the map as a Shardlight Mite.",
       "effect": {
         "form_id": "form_sk_thistle_beetle",
-        "form_name": "Thistle Beetle",
+        "form_name": "Shardlight Mite",
         "sprite": "assets/creatures/sk_thistle_beetle.png"
       },
-      "icon_id": "col_charm_insect",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_sk_thistle_beetle",
       "needs_art": false
     },
@@ -16148,6 +16484,23 @@
       "needs_art": false
     },
     {
+      "id": "heirloom_bow_caster",
+      "name": "Dusty Archmage's Longbow",
+      "kind": "heirloom",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with intellect and spell power. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
+      "effect": {
+        "heirloom_slot": "ranged",
+        "weapon_type": "bow",
+        "family": "caster",
+        "xp_pct": 0
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_bow_caster",
+      "needs_art": false
+    },
+    {
       "id": "heirloom_bow_healer",
       "name": "Faded Lightwarden's Longbow",
       "kind": "heirloom",
@@ -21078,6 +21431,40 @@
       "needs_art": false,
       "found_only": true,
       "source": "sworn:isabela_mage"
+    },
+    {
+      "id": "keepsake_pedro_witchdoctor",
+      "name": "Pedro's Shutter Key",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "The brass key to his family's stall in the Sao Jose market, on a ring with a faded tag from his son's football club. Pedro says somebody ought to keep it safe for when he goes home.",
+      "effect": {
+        "recruit_id": "pedro_witchdoctor",
+        "from": "Pedro Alves"
+      },
+      "icon_id": "col_satchel_bank",
+      "art": "col_keepsake_pedro",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:pedro_witchdoctor"
+    },
+    {
+      "id": "keepsake_marcelo_barbarian",
+      "name": "Marcelo's Felt-Tip Pen",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A green felt-tip pen, nearly dry, with ISI written on the cap in a seven-year-old's capitals. Marcelo keeps uncapping it to check it still works, so he wants you to hold it.",
+      "effect": {
+        "recruit_id": "marcelo_barbarian",
+        "from": "Marcelo Ibanez"
+      },
+      "icon_id": "col_heirloom_chest",
+      "art": "col_keepsake_marcelo",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:marcelo_barbarian"
     },
     {
       "id": "keepsake_mural_shard",

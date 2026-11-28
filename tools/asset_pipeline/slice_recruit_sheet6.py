@@ -83,6 +83,13 @@ IDS7 = [
     "bjorn_witchhunter", "darius_suncleric", "tomas_stormbringer", "gus_bloodmage",
 ]
 
+#: Sheet 8, the Caelora start route (claude/recruit_art_prompts_sheet8.md, 28 Nov 2026): a 4x2 sprite sheet and a 4x2
+#: portrait sheet, read with --sheet8
+IDS8 = [
+    "pedro_witchdoctor", "marcelo_barbarian", "hugo_guardian", "matthias_necromancer",
+    "andres_felsworn", "nadim_pyromancer", "florian_runemaster", "valeria_cultist",
+]
+
 
 def aetherians(men, women, folder="aetherian"):
     """The two 6x4 Aetherian sheets, front only: aetherian_m1..m24 and aetherian_w1..w24, each a down.png on a canvas
@@ -108,16 +115,19 @@ def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
     global IDS
-    kind, sheets = sys.argv[1], [a for a in sys.argv[2:] if a != "--sheet7"]
+    kind, sheets = sys.argv[1], [a for a in sys.argv[2:] if a not in ("--sheet7", "--sheet8")]
+    rows = 4
     if "--sheet7" in sys.argv:
         IDS = IDS7
+    if "--sheet8" in sys.argv:
+        IDS, rows = IDS8, 2
     if kind == "aetherians":
         return aetherians(*sheets)
     if kind == "blood_elves":
         return aetherians(*sheets, folder="blood_elf")
     crops = [c for sheet in sheets for c in figures(sheet)]
     if len(crops) != len(IDS) and kind == "portraits" and len(sheets) == 1:
-        crops = grid_figures(sheets[0])
+        crops = grid_figures(sheets[0], rows=rows)
     if len(crops) != len(IDS):
         raise SystemExit(f"found {len(crops)} figures but need {len(IDS)} - refusing to write, because a miscount "
                          f"silently gives everyone after it somebody else's face")

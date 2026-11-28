@@ -3137,6 +3137,62 @@
         "now": "When the Conclave sent word round for somebody who knew wood, he got on the boat to Dawnhaven. Now he works in Duskfall Woods, in the Red Hollow, hauling deadwood out to the road for Dawnrest's roof, and only deadwood. The bears in the hollow mostly leave him alone. He always looks up before he steps under anything, and he'll tell you to do the same."
       },
       "look": "American man, 46, big and broad, a thick sandy-grey beard and long tied-back hair, weathered fair skin, blue eyes. Red and green plaid under worn leather and fur, a pair of axes, braces and heavy boots."
+    },
+    {
+      "recruit_id": "pedro_witchdoctor",
+      "name": "Pedro Alves",
+      "char_class": "Witch Doctor",
+      "spec": "witch_doctor_brewing",
+      "level": 3,
+      "zone": "Lumen Reach",
+      "x": 26,
+      "y": 68,
+      "row": "back",
+      "npc_color": "#6F8F3A",
+      "backstory": "Pedro ran his family's herbal remedy stall in the Sao Jose market in Recife, the third generation behind the same counter. He was pulling the shutter down on a Friday evening when the light came, and he woke on a hillside of pale gold grass with his two cloth bags over his shoulders and the shutter key in his hand. Now he keeps a little dispensary in Lumen Reach, where the new Earthborn are brought, and most of them have had a cup of his tea before anything else. Up here his grandmother's recipes answer him, and something he can't see sits on his shoulder while he brews.",
+      "greeting": "Sit down a minute, my friend, you look like you need it. Here, this one's lemon balm and a little ginger, and it's good for the nerves.",
+      "gear_theme": "healer",
+      "home_town": null,
+      "home_x": null,
+      "home_y": null,
+      "home_note": null,
+      "gender": "male",
+      "appearance_variant": 1,
+      "background_sections": {
+        "before": "He grew up behind the counter of the stall, sorting dried leaves into paper twists before he could read. His grandmother knew a remedy for everything and a story to go with each one, and his mother kept the books.\n\nHe tried an office job at an insurance company and lasted eighteen months. He came back the week his grandmother died and never left.",
+        "adjustment": "The scholars found him brewing tea over a little fire on his third morning, and they were so taken with what it did for a burned apprentice that they haven't stopped asking him questions since.\n\nHe lets them watch him work and write it all down, and he charges them in ingredients. What he hasn't got used to is the warm weight on his shoulder whenever the pot starts to boil.",
+        "forward": "He wants to find his family, or just to know they're all right.\n\nBefore that, he wants to understand whatever sits on his shoulder when he brews. His grandmother always said she had a spirit that helped her, and he used to think it was one of her stories.",
+        "now": "He sees everyone who comes through the Earthborn Lodge: the frightened, the hurt and the ones who just need someone to talk to.\n\nHe asks every new arrival the same question, whether they've seen a teacher from Recife with two boys. Then he makes them a cup of tea, and he always makes one more than there are people."
+      },
+      "look": "Brazilian man, 40, medium build with a slightly round warm face, short curly black hair going grey at the temples, a short neat beard, warm brown skin, kind dark eyes. Earthy green witch doctor robes with feathers, beads and bone charms, a gnarled staff hung with herb bundles and vials, two cloth shoulder bags."
+    },
+    {
+      "recruit_id": "marcelo_barbarian",
+      "name": "Marcelo Ibanez",
+      "char_class": "Barbarian",
+      "spec": "barbarian_brutality",
+      "level": 5,
+      "zone": "The White Expanse",
+      "x": 94,
+      "y": 103,
+      "row": "front",
+      "npc_color": "#8A6A4A",
+      "backstory": "Marcelo took condemned houses down by hand and by machine on the hills of Valparaiso, in Chile, from the day he left school at sixteen. He was on a Saturday shift, swinging a sledgehammer at the last wall of a burned-out house, when the light came. He woke on the White Expanse still holding the hammer, and the wall in front of him was a marble arch older than his whole country. Now he clears the rubble of the old monuments that have started cracking and falling, and he fights whatever climbs up out of the cloud with the same swing he used on walls.",
+      "greeting": "Careful there, that whole arch is coming down one of these days, and I'd rather it didn't take you with it. I'm Marcelo, and I knock things down for a living.",
+      "gear_theme": "melee_dps",
+      "home_town": null,
+      "home_x": null,
+      "home_y": null,
+      "home_note": null,
+      "gender": "male",
+      "appearance_variant": 2,
+      "background_sections": {
+        "before": "He grew up on Cerro Baron in a house that leaned so badly you had to hold your plate at dinner. His father worked the docks, and Marcelo went straight onto the demolition crews.\n\nHe had a daughter, Isidora, who lived with her mother in Vina del Mar. He saw her every other weekend, and he missed more of those weekends than he likes to admit.",
+        "adjustment": "He didn't hit the arch. He sat down in the grass for a long time instead, and he hasn't told anyone what he did there.\n\nThe Aetherian builders took him on the same week. They want every broken stone written down before it's moved, and he wants it moved before it falls on someone, so they argue every day and secretly like each other.",
+        "forward": "He wants to see his daughter again and to be there every single weekend.\n\nLately he's started wanting to build something, one thing that lasts, and that scares him more than the cloud does.",
+        "now": "He camps in a tent on the slope below the Fallen Arches, because he says a man who knocks things down shouldn't sleep under a roof he didn't build.\n\nHe knocks on every wall he passes to hear what's inside. Wherever he sits, he draws little stick figures in the dust without noticing he's doing it."
+      },
+      "look": "Chilean man, 34, compact and athletic, short black hair, stubble, light olive skin, dark eyes, a quick grin. Barbarian leathers and fur over a sleeveless tunic, a heavy two-handed war hammer, a green felt-tip pen clipped to his collar and stick-figure doodles on one forearm."
     }
   ],
   "notes": "Recruitable companions - diverse classes, specs (FIXED), locations, and backgrounds. Each has distinctive NPC color for visibility. Backgrounds shortened to fit screen. Spec-locked recruitment identity. Recruits with \"placed\": false are fully authored (class, spec, background, art slot) but not yet standing anywhere in the world; \"suggested_zone\" is only a hint for when they are placed (several will go to the Eastern Kingdoms). A recruit's level matches the zone they are found in (Kyle, 2026-10-22), so nobody is a level 2 in a level 14 town."

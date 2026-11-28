@@ -158,7 +158,8 @@ def problems(data=None, pairs=None, strict=False):
                 bad.append(f"{where}: {{name}} twice")
             if re.search(r"\{(?!name\}|[^{}|]+\|[^{}|]+\})", x):
                 bad.append(f"{where}: a stray brace")
-            hit = others & set(re.findall(r"[A-ZÀ-Ý][\w'À-ÿ-]+", x))
+            # a place that carries a recruit's first name isn't that recruit (San Pedro de Atacama, Pedro Alves)
+            hit = others & set(re.findall(r"[A-ZÀ-Ý][\w'À-ÿ-]+", re.sub(r"\bSan Pedro\b", "", x)))
             if hit:
                 bad.append(f"{where}: names another recruit {sorted(hit)}")
             if k.startswith(EITHER_WAY) and REPLY_START.search(x):

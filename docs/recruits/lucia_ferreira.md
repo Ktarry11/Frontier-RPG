@@ -46,7 +46,7 @@ noon, and Lúcia put the phone on speaker so the customers could join in.
 
 Her grandmother died when Lúcia was 25. Lúcia took over the candle list and kept lighting them every Sunday.
 
-She'd had a boyfriend for four years, Marcelo, who wanted to move to São Paulo. She didn't. They split up the year before
+She'd had a boyfriend for four years, Rodrigo, who wanted to move to São Paulo. She didn't. They split up the year before
 the Integration, kindly.
 
 ## The Integration and what it cost
@@ -127,7 +127,7 @@ candle wall. She says they're written somewhere safe now.
 
 ## What this changes in what's already written
 
-- **New:** Dona Zuleide by name, her mother's bakery, Marcelo, the candle list as her keepsake, Camp Taurajo and the dawn
+- **New:** Dona Zuleide by name, her mother's bakery, Rodrigo, the candle list as her keepsake, Camp Taurajo and the dawn
   song.
 - **Kept:** a two-chair salon in Goiânia, the one-station radio, the Saturday queue, her grandmother's rosaries and saints'
   days, praying out loud, a gossip who never repeats a word, the sun answering, the pink tiles, Dona Flor, her mother at

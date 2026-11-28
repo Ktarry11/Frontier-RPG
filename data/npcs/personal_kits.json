@@ -12902,5 +12902,286 @@
         }
       }
     ]
+  },
+  "pedro_witchdoctor": {
+    "name": "Pedro Alves",
+    "passives": {
+      "_name": "Third Generation Behind the Counter",
+      "_from": "'the third generation behind the same counter'",
+      "healing_done": 8,
+      "mp5": 6
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_pedro_one_more_cup",
+        "name": "One More Cup",
+        "from": "'always makes one more cup than there are people'",
+        "engine": "live: wounded_allies_bonus_pct",
+        "effect_type": "heal",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Heals the party, 20% more for each wounded ally.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 50
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 133
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 216
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 299
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 382
+          }
+        ],
+        "is_instant": true,
+        "wounded_allies_bonus_pct": 20
+      },
+      {
+        "ability_id": "personal_pedro_sit_down_when_you_re_hurt",
+        "name": "Sit Down When You're Hurt",
+        "from": "'people who won't sit down when they're hurt'",
+        "engine": "live: missing_health_bonus_pct 100 - the heal grows in a straight line to double on a target at no health",
+        "effect_type": "heal",
+        "target_type": "ally",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Heals an ally for more the lower their health is, up to double at critical.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 70
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 327
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 584
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 842
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 1099
+          }
+        ],
+        "is_instant": true,
+        "missing_health_bonus_pct": 100
+      },
+      {
+        "ability_id": "personal_pedro_rest_and_a_good_tea",
+        "name": "Rest and a Good Tea",
+        "from": "'most things get better with rest, a good tea and someone listening'",
+        "engine": "live: tick_growth_pct - each tick heals 40% more than the last",
+        "effect_type": "hot",
+        "target_type": "ally",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 5,
+        "stat_mods": {},
+        "description": "Heals an ally each turn for 5 turns, healing 40% more with each turn it continues.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 30
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 154
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 278
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 401
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 525
+          }
+        ],
+        "is_instant": true,
+        "tick_growth_pct": 40
+      }
+    ]
+  },
+  "marcelo_barbarian": {
+    "name": "Marcelo Ibanez",
+    "passives": {
+      "_name": "The Only Thing He Was Best At",
+      "_from": "'the only thing he's ever been the best at'",
+      "crit_chance_physical": 5,
+      "armor_penetration_pct": 5
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_marcelo_knocks_to_hear_what_s_inside",
+        "name": "Knocks to Hear What's Inside",
+        "from": "'knocks on walls to hear what's inside'",
+        "engine": "live: armor_ignore_pct",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "energy",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "He finds where it gives. An attack that ignores 50% of the target's armour.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 90
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 25,
+            "effect_value": 209
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 25,
+            "effect_value": 328
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 25,
+            "effect_value": 446
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 25,
+            "effect_value": 565
+          }
+        ],
+        "is_instant": true,
+        "armor_ignore_pct": 50
+      },
+      {
+        "ability_id": "personal_marcelo_that_one_s_coming_down",
+        "name": "That One's Coming Down",
+        "from": "'Okay, that one's coming down.'",
+        "engine": "existing (damage on an enemy row)",
+        "effect_type": "damage",
+        "target_type": "enemy_aoe",
+        "resource_type": "energy",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "One wide swing of the hammer through every enemy in one row.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 70
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 25,
+            "effect_value": 111
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 25,
+            "effect_value": 152
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 25,
+            "effect_value": 193
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 25,
+            "effect_value": 234
+          }
+        ],
+        "is_instant": true
+      },
+      {
+        "ability_id": "personal_marcelo_too_tired_to_think",
+        "name": "Too Tired to Think",
+        "from": "'he likes hard work because it leaves him too tired to think'",
+        "engine": "existing (self buff stat_mods)",
+        "effect_type": "buff",
+        "target_type": "self",
+        "resource_type": "energy",
+        "cooldown": 12,
+        "duration": 4,
+        "stat_mods": {
+          "damage_dealt_pct": 20,
+          "haste": 15
+        },
+        "description": "For 4 turns, Marcelo deals 20% more damage and acts 15% faster.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true
+      }
+    ]
   }
 }

@@ -173,7 +173,8 @@ def problems():
         others = {first for oid, first in names.items() if oid != rid and first != names[rid]}
         for where, t in _texts(rid, d):
             bad += [f"{rid} {where}: {x}" for x in voice_problems(t)]
-            hit = others & set(re.findall(r"[A-ZÀ-Ý][\w'À-ÿ-]+", t))
+            # a place that carries a recruit's first name isn't that recruit (San Pedro de Atacama, Pedro Alves)
+            hit = others & set(re.findall(r"[A-ZÀ-Ý][\w'À-ÿ-]+", re.sub(r"\bSan Pedro\b", "", t)))
             if hit:
                 bad.append(f"{rid} {where}: names another recruit {sorted(hit)}")
         for k, t in d.get("recruit_text", {}).items():
