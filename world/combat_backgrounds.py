@@ -33,7 +33,11 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "mossy_dungeon",
                 # Stonetalon (docs/stonetalon_background_prompts.md, Kyle's art 15 Nov 2026): one look per place
                 "st_redwoods", "st_sequoia_slopes", "st_blowdown", "st_salvage_yard", "st_windshear_crag",
-                "st_mulgore_rim", "st_ashvent", "st_heartwood", "st_crown")
+                "st_mulgore_rim", "st_ashvent", "st_heartwood", "st_crown",
+                # the Caelora route (docs/caelora_canopy_art_prompts.md, CB1 and CB2, Kyle's art 28 Nov 2026)
+                "cb_gilded_canopy", "cb_felling_camp", "cb_strangled_sanctuary", "cb_rootward", "cb_glimmerpools", "cb_rootmothers_hollow",
+                "cb_loftwood", "cb_severed_vein", "cb_white_expanse", "cb_cistern_grotto", "cb_shattered_reaches", "cb_anchorhold",
+                "cb_stormreach", "cb_pylon_fields", "cb_boneshelf", "cb_hanging_deep")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -481,6 +485,21 @@ ZONE_BACKGROUND.update({
     "Saltwheel": "salt_flat",                    # a town ON the salt pan; it had a green forest
     "Steamwheedle Port": "desert",
     "Fourth Peg": "desert",                      # the survey town on the Abyssal Sands               # the Tanaris town that won; it had a green forest
+})
+
+
+# THE CAELORA ROUTE (CB1 and CB2, 28 Nov 2026): every place on the route fought in borrowed sky, crystal or forest art
+# until these. Zones and caves first, then the subzones whose ground isn't their parent's.
+ZONE_BACKGROUND.update({
+    "The White Expanse": "cb_white_expanse", "Lumen Reach": "cb_white_expanse",
+    "The Wellstone Cistern": "cb_cistern_grotto", "The Shardlight Grotto": "cb_cistern_grotto",
+    "The Shattered Reaches": "cb_shattered_reaches", "Anchorhold": "cb_anchorhold",
+    "The Severed Vein": "cb_severed_vein", "The Hanging Deep": "cb_hanging_deep",
+    "The Gilded Canopy": "cb_gilded_canopy", "Loftwood": "cb_loftwood",
+    "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
+    "The Stormreach": "cb_stormreach", "The Pylon Fields": "cb_pylon_fields", "The Boneshelf": "cb_boneshelf",
+    "The Felling Camp": "cb_felling_camp", "The Strangled Sanctuary": "cb_strangled_sanctuary",
+    "The Rootward": "cb_rootward",
 })
 
 

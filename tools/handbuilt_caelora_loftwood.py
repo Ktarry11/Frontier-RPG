@@ -170,12 +170,12 @@ NPC_POSITIONS = {
     "pt_loft_cloth":     (104, 72),    # tailoring, leatherworking and skinning
     "ct_loftwood":       (96, 62),     # the class trainer
     # the Bloomwarden Gardens
-    "lw_petra":          (90, 92),     # Gardener Petrel Vane, of the Bloomwardens
+    "lw_petra":          (90, 92),     # Gardener Petrel Quill, of the Bloomwardens
     "pt_loft_herbs":     (96, 98),     # herbalism and alchemy
     # the Pruners' Lodge
     "lw_garrick":        (26, 88),     # Cutter Garrick Holm, of the Pruners
     # the Infirmary
-    "lw_mender":         (12, 52),     # Mender Saoirse Lark, an Earthborn who runs the infirmary
+    "lw_mender":         (12, 52),     # Mender Rosalind Lark, an Earthborn who runs the infirmary
     # the Skiff Bough
     "lw_skiffmaster":    (16, 18),     # the flight point
 }

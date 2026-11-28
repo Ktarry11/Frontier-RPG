@@ -22,8 +22,8 @@ Gnawers, chewing the anchors; the camp has a name for them and the scholars don'
       The Hanging Deep (dungeon, 10-12)    five bosses: Foreman Corvin Ash, Old Galewing, The Anchor-Warden,
                                            Brood-Mother Skarn, The Underjaw
 
-SPRITES. Kyle's CS10 and CS11 and the sky's stock. The Gnawers and the dungeon's five bosses have no art of their own
-yet: they stand in on the nearest drawn creature until the CS13 sheet lands (docs/caelora_start_art_prompts.md).
+SPRITES. Kyle's CS10, CS11, CS13 and CS18 (28 Nov 2026: the Gnawers, the dungeon's five bosses, the Root-Gnawer and the
+rest of the Reaches' own looks; docs/caelora_canopy_art_prompts.md), and the sky's stock.
 
 THE NUMBERS are the start route's (the White Expanse's): a creature's basic hit 14 + 4 x its level, a rare's or a
 boss's 30 + 7 x its level, rares at x1.8, the cave boss x2.3, the dungeon's bosses x2.5 and x2.8 for the last; ONE item
@@ -67,102 +67,102 @@ def B(level):
 #: name -> (template, lo, hi, rare/boss multiplier or None, sprite, kit shape, school, [ability names])
 ROSTER = {
     # ---- storm and sky beasts
-    "Spanfall Harpy":       ("beast_fast", 6, 7, None, "cs_cloud_harpy", "beast", "physical",
+    "Spanfall Harpy":       ("beast_fast", 6, 7, None, "cs_spanfall_harpy", "beast", "physical",
                              ["Raking Talons", "Diving Swoop", "Torn Feathers"]),
-    "Gale Sprite":          ("elemental_caster", 6, 7, None, "sk_gust_sprite", "caster", "nature",
+    "Gale Sprite":          ("elemental_caster", 6, 7, None, "cs_gale_sprite", "caster", "nature",
                              ["Gust", "Sudden Squall", "Windburnt"]),
     "Rift Jackal":          ("beast_fast", 6, 7, None, "cs_rift_jackal", "beast", "physical",
                              ["Snapping Bite", "Pack Lunge", "Gnawed"]),
     "Storm Roc":            ("beast_large", 8, 9, None, "cs_storm_roc", "bruiser", "nature",
                              ["Thunder Beak", "Gale Wings", "Deafened"]),
-    "Stormreach Harpy":     ("beast_fast", 8, 9, None, "st_windshear_harpy", "beast", "nature",
+    "Stormreach Harpy":     ("beast_fast", 8, 9, None, "cs_stormreach_harpy", "beast", "nature",
                              ["Charged Talons", "Storm Dive", "Static Scratches"]),
-    "Spark Imp":            ("elemental_caster", 8, 9, None, "cs_storm_imp", "caster", "nature",
+    "Spark Imp":            ("elemental_caster", 8, 9, None, "cs_spark_imp", "caster", "nature",
                              ["Spark", "Chain of Sparks", "Crackling"]),
     # ---- salvagers and looters
     "Looting Deserter":     ("humanoid_warrior", 6, 7, None, "cs_deserter", "warrior", "physical",
                              ["Garrison Blade", "Shoulder Barge", "Old Drill"]),
-    "Lowmere Looter":       ("humanoid_warrior", 7, 8, None, "cs_salvage_bandit", "beast", "physical",
+    "Lowmere Looter":       ("humanoid_warrior", 7, 8, None, "cs_lowmere_looter", "beast", "physical",
                              ["Crowbar", "Grab and Run", "Bleeding Gash"]),
     "Salvage Thug":         ("humanoid_warrior", 7, 8, None, "cs_salvage_brute", "bruiser", "physical",
                              ["Club", "Wild Swing", "Kneecapped"]),
     "Lowmere Rubblekin":    ("elemental_bruiser", 7, 8, None, "cs_rubble_elemental", "warrior", "physical",
                              ["Falling Stone", "Rubble Slide", "Stone Skin"]),
-    "Ruin Shade":           ("undead_caster", 8, 8, None, "cs_hollow_shade", "caster", "shadow",
+    "Ruin Shade":           ("undead_caster", 8, 8, None, "cs_ruin_shade", "caster", "shadow",
                              ["Cold Touch", "Wail of the Fallen", "Lingering Grief"]),
     # ---- broken constructs
-    "Pylon Sentinel":       ("humanoid_warrior", 8, 9, None, "ae_sentinel", "warrior", "physical",
+    "Pylon Sentinel":       ("humanoid_warrior", 8, 9, None, "cs_pylon_sentinel", "warrior", "physical",
                              ["Sentinel's Spear", "Standing Orders", "Locked Plate"]),
-    "Cracked Rune Golem":   ("elemental_bruiser", 9, 10, None, "cs_rune_golem", "bruiser", "arcane",
+    "Cracked Rune Golem":   ("elemental_bruiser", 9, 10, None, "cs_cracked_rune_golem", "bruiser", "arcane",
                              ["Rune Fist", "Cracking Slam", "Rune-Burnt"]),
-    "Arc Orb":              ("elemental_caster", 8, 9, None, "ae_repair_drone", "caster", "arcane",
+    "Arc Orb":              ("elemental_caster", 8, 9, None, "cs_arc_orb", "caster", "arcane",
                              ["Arc", "Overload", "Charged Air"]),
     "Shard Drone":          ("elemental_caster", 9, 10, None, "cs_crystal_drone", "caster", "arcane",
                              ["Shard Dart", "Burst of Glass", "Glass in the Wound"]),
     # ---- the Boneshelf's dead
     "Rift Jackal Packleader": ("beast_fast", 9, 10, None, "cs_rift_jackal_alpha", "beast", "physical",
                                ["Packleader's Bite", "Rallying Howl", "Hamstrung"]),
-    "Mourning Spectre":     ("undead_caster", 9, 10, None, "cs_ring_spectre", "caster", "shadow",
+    "Mourning Spectre":     ("undead_caster", 9, 10, None, "cs_mourning_spectre", "caster", "shadow",
                              ["Mourning Touch", "Keening", "Grieving Chill"]),
     "Grave Matron":         ("undead_caster", 10, 10, None, "cs_ring_matron", "caster", "frost",
                              ["Grave Cold", "Lament", "Frost of the Barrow"]),
-    "Vapour Haunt":         ("undead_caster", 9, 10, None, "wraith_pale", "caster", "frost",
+    "Vapour Haunt":         ("undead_caster", 9, 10, None, "cs_vapour_haunt", "caster", "frost",
                              ["Cold Breath", "Freezing Mist", "Hollow Chill"]),
     # ---- the things from below
-    "Gnawer Scout":         ("beast_fast", 9, 10, None, "cs_chasm_skitter", "beast", "physical",
+    "Gnawer Scout":         ("beast_fast", 9, 10, None, "cs_gnawer_scout", "beast", "physical",
                              ["Gnawing Bite", "Skitter Strike", "Chewed"]),
-    "Chain Crawler":        ("beast_fast", 10, 11, None, "cs_cloud_crawler", "beast", "frost",
+    "Chain Crawler":        ("beast_fast", 10, 11, None, "cs_chain_crawler", "beast", "frost",
                              ["Cold Claw", "Up the Chain", "Frostbitten"]),
-    "Mist Prowler":         ("beast_large", 10, 11, None, "cs_mist_lurker", "bruiser", "frost",
+    "Mist Prowler":         ("beast_large", 10, 11, None, "cs_mist_prowler", "bruiser", "frost",
                              ["Fog Maw", "Rolling Fog", "Chilled Through"]),
-    "Tether Gnawer":        ("beast_fast", 10, 11, None, "sk_rift_crawler", "beast", "physical",
+    "Tether Gnawer":        ("beast_fast", 10, 11, None, "cs_tether_gnawer", "beast", "physical",
                              ["Gnash", "Chewing Frenzy", "Gnawed to the Bone"]),
-    "Cloud Lurker":         ("beast_large", 10, 11, None, "crawler_shell_2", "warrior", "frost",
+    "Cloud Lurker":         ("beast_large", 10, 11, None, "cs_cloud_lurker", "warrior", "frost",
                              ["Shell Snap", "Undercloud Grab", "Hard Shell"]),
     # ---- the rares
     "The Bridge-Breaker":   ("elemental_bruiser", 8, 8, 1.8, "cs_rare_bridge_breaker", "rare", "physical",
                              ["Span-Splitter", "Crumbling Stomp", "Pinned Under Stone", "Breaking Fury"]),
-    "Mother Thunderbeak":   ("beast_large", 9, 9, 1.8, "harpy_matriarch", "rare", "nature",
+    "Mother Thunderbeak":   ("beast_large", 9, 9, 1.8, "cs_rare_mother_thunderbeak", "rare", "nature",
                              ["Thunderclap Talons", "Storm Shriek", "Struck Down", "Storm Fury"]),
-    "The Sundered Warden":  ("humanoid_warrior", 10, 10, 1.8, "ae_broken_construct", "rare", "arcane",
+    "The Sundered Warden":  ("humanoid_warrior", 10, 10, 1.8, "cs_rare_sundered_warden", "rare", "arcane",
                              ["Sundered Blade", "Failing Sweep", "Held in Place", "Last Orders"]),
-    "Chainsnapper":         ("beast_fast", 11, 11, 1.8, "wt_rot_crawler", "rare", "physical",
+    "Chainsnapper":         ("beast_fast", 11, 11, 1.8, "cs_rare_chainsnapper", "rare", "physical",
                              ["Snapping Jaws", "Through the Links", "Dragged Down", "Gnawing Frenzy"]),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
 
 #: the Severed Vein: trash rolls from its own table, the boss is pinned by tools/handbuilt_caelora_reaches_caves.py
 CAVE_ROSTER = {
-    "Vein Gnawer":          ("beast_fast", 8, 9, None, "cs_chasm_skitter", "beast", "physical",
+    "Vein Gnawer":          ("beast_fast", 8, 9, None, "cs_gnawer_drone", "beast", "physical",
                              ["Crystal Bite", "Chewing Swarm", "Splintered"]),
-    "Vein Burrower":        ("beast_large", 8, 9, None, "cs_root_crawler", "bruiser", "physical",
+    "Vein Burrower":        ("beast_large", 8, 9, None, "cs_vein_burrower", "bruiser", "physical",
                              ["Burrowing Claw", "Bore Through", "Undermined"]),
-    "Splinter Shard":       ("elemental_caster", 8, 9, None, "crystal_shardling_1", "caster", "arcane",
+    "Splinter Shard":       ("elemental_caster", 8, 9, None, "cs_splinter_shard", "caster", "arcane",
                              ["Splinter Bolt", "Shard Spray", "Glittering Wound"]),
-    "The Root-Gnawer":      ("beast_large", 9, 9, 2.3, "cs_mite_mother", "boss", "physical",
+    "The Root-Gnawer":      ("beast_large", 9, 9, 2.3, "cs_boss_root_gnawer", "boss", "physical",
                              ["Crushing Mandibles", "Gnaw the Root", "Rock Falls", "Crystal Splinters"]),
 }
 CAVE_BOSSES = {n for n, r in CAVE_ROSTER.items() if r[3]}
 
 #: the Hanging Deep: name -> (template, lo, hi, boss multiplier or None, sprite)
 DEEP_ROSTER = {
-    "Veyl Salvager":        ("humanoid_warrior", 10, 10, None, "cs_salvage_bandit"),
+    "Veyl Salvager":        ("humanoid_warrior", 10, 10, None, "cs_veyl_salvager"),
     "Salvage Bruiser":      ("humanoid_warrior", 10, 11, None, "cs_salvage_brute"),
-    "Salvage Lookout":      ("humanoid_rogue", 10, 10, None, "cs_deserter"),
+    "Salvage Lookout":      ("humanoid_rogue", 10, 10, None, "cs_salvage_lookout"),
     "Galewing Fledgling":   ("beast_large", 10, 11, None, "cs_roc_chick"),
-    "Storm Harpy":          ("beast_fast", 10, 11, None, "wt_tempest_harpy"),
+    "Storm Harpy":          ("beast_fast", 10, 11, None, "cs_storm_harpy"),
     "Squall Imp":           ("elemental_caster", 10, 11, None, "cs_storm_imp"),
-    "Anchor Golem":         ("elemental_bruiser", 11, 11, None, "ae_crystal_golem"),
-    "Anchor Tender":        ("elemental_caster", 11, 11, None, "cs_maintenance_orb"),
-    "Gnawer Drone":         ("beast_fast", 11, 12, None, "cs_chasm_skitter"),
-    "Gnawer Spitter":       ("beast_fast", 11, 12, None, "cs_cloud_crawler"),
-    "Gnawer Burrower":      ("beast_large", 12, 12, None, "cs_root_crawler"),
-    "Cloudborn Shade":      ("undead_caster", 12, 12, None, "cs_hollow_shade"),
-    "Foreman Corvin Ash":   ("humanoid_warrior", 10, 10, 2.5, "cs_salvage_brute"),
-    "Old Galewing":         ("beast_large", 11, 11, 2.5, "cs_storm_roc"),
-    "The Anchor-Warden":    ("elemental_bruiser", 11, 11, 2.5, "cs_vault_warden"),
-    "Brood-Mother Skarn":   ("beast_large", 12, 12, 2.5, "cs_mite_mother"),
-    "The Underjaw":         ("beast_large", 12, 12, 2.8, "cs_mist_lurker"),
+    "Anchor Golem":         ("elemental_bruiser", 11, 11, None, "cs_anchor_golem"),
+    "Anchor Tender":        ("elemental_caster", 11, 11, None, "cs_anchor_tender"),
+    "Gnawer Drone":         ("beast_fast", 11, 12, None, "cs_gnawer_drone"),
+    "Gnawer Spitter":       ("beast_fast", 11, 12, None, "cs_gnawer_spitter"),
+    "Gnawer Burrower":      ("beast_large", 12, 12, None, "cs_gnawer_burrower"),
+    "Cloudborn Shade":      ("undead_caster", 12, 12, None, "cs_cloudborn_shade"),
+    "Foreman Corvin Ash":   ("humanoid_warrior", 10, 10, 2.5, "cs_boss_corvin_ash"),
+    "Old Galewing":         ("beast_large", 11, 11, 2.5, "cs_boss_old_galewing"),
+    "The Anchor-Warden":    ("elemental_bruiser", 11, 11, 2.5, "cs_boss_anchor_warden"),
+    "Brood-Mother Skarn":   ("beast_large", 12, 12, 2.5, "cs_boss_brood_mother_skarn"),
+    "The Underjaw":         ("beast_large", 12, 12, 2.8, "cs_boss_underjaw"),
 }
 DEEP_BOSSES = [n for n, r in DEEP_ROSTER.items() if r[3]]
 DEEP_TRASH = [n for n, r in DEEP_ROSTER.items() if not r[3]]

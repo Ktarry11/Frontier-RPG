@@ -45,6 +45,7 @@ TOWNS = {
     "halcyon_rest": "Halcyon Rest",
     "lumen_reach": "Lumen Reach",
     "anchorhold": "Anchorhold",
+    "loftwood": "Loftwood",
     "keelstone": "Keelstone",
     "dawnspear_wreck": "Dawnspear Wreck",
     "lastlight": "Lastlight",
