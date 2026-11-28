@@ -668,6 +668,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 20,
+          "effect_value": 80
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 20,
           "effect_value": 100
@@ -682,7 +688,10 @@
         "knight_of_xoroth_war"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "knight_of_xoroth_pestilence_of_apocalypse",
@@ -916,30 +925,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 20,
+          "effect_value": 226
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 20,
+          "effect_value": 271
+        },
+        {
+          "rank": 3,
           "level_req": 28,
           "cost": 20,
           "effect_value": 304
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 36,
           "cost": 20,
           "effect_value": 348
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 43,
           "cost": 20,
           "effect_value": 388
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 50,
           "cost": 20,
           "effect_value": 427
         },
         {
-          "rank": 5,
+          "rank": 7,
           "level_req": 58,
           "cost": 20,
           "effect_value": 471
@@ -949,7 +970,8 @@
       "_source": "CoA: 'Sacrifice your Hellfire Imps within 15 yds, healing you 15% of your maximum health, plus an additional amount equal to 25% of each of your Hellfire Imp's maximum health.' The engine cannot consume your own pets as a cost, so it is a flat emergency heal on a long cooldown. The Soul Furnace absorb that CoA leaves behind is the Defiance node of that name.",
       "target_type": "self",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.31x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.31x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 28; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -970,24 +992,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 178
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 25,
           "effect_value": 221
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 39,
           "cost": 25,
           "effect_value": 256
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "cost": 25,
           "effect_value": 292
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 57,
           "cost": 25,
           "effect_value": 327
@@ -1003,7 +1031,8 @@
       "_over_time_lifted": 2.36,
       "_tuning": [
         "15 Nov 2026, class pass: every rank x2.36 - its total was 0.30x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.57x steeper than it, biggest single-rank jump 1.38x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.57x steeper than it, biggest single-rank jump 1.38x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1026,6 +1055,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 30,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 30,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 44,
           "cost": 30,
           "effect_value": 100
@@ -1040,7 +1081,10 @@
         "knight_of_xoroth_defiance"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 44; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "knight_of_xoroth_gore",
@@ -1174,24 +1218,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 30,
+          "effect_value": 135
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 30,
           "effect_value": 148
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 46,
           "cost": 30,
           "effect_value": 162
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "cost": 30,
           "effect_value": 175
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 30,
           "effect_value": 189
@@ -1203,7 +1253,8 @@
       "max_targets": 4,
       "requires_talent": true,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.48x steeper than it, biggest single-rank jump 1.18x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.48x steeper than it, biggest single-rank jump 1.18x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1391,36 +1442,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 1,
+          "effect_value": 171
+        },
+        {
+          "rank": 2,
           "level_req": 16,
           "cost": 1,
           "effect_value": 205
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 24,
           "cost": 1,
           "effect_value": 242
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 32,
           "cost": 1,
           "effect_value": 281
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 40,
           "cost": 1,
           "effect_value": 319
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 48,
           "cost": 1,
           "effect_value": 358
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 56,
           "cost": 1,
           "effect_value": 395
@@ -1436,7 +1493,8 @@
       "requires_talent": true,
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.57x steeper than it, biggest single-rank jump 1.30x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: every rank x1.76 - its total was 0.45x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.76 - its total was 0.45x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 16; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.76
@@ -1643,18 +1701,48 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 5,
+          "cost": 20,
+          "effect_value": 96
+        },
+        {
+          "rank": 2,
+          "level_req": 13,
+          "cost": 20,
+          "effect_value": 120
+        },
+        {
+          "rank": 3,
+          "level_req": 21,
+          "cost": 20,
+          "effect_value": 144
+        },
+        {
+          "rank": 4,
+          "level_req": 29,
+          "cost": 20,
+          "effect_value": 169
+        },
+        {
+          "rank": 5,
+          "level_req": 37,
+          "cost": 20,
+          "effect_value": 193
+        },
+        {
+          "rank": 6,
           "level_req": 42,
           "cost": 20,
           "effect_value": 208
         },
         {
-          "rank": 2,
+          "rank": 7,
           "level_req": 50,
           "cost": 20,
           "effect_value": 233
         },
         {
-          "rank": 3,
+          "rank": 8,
           "level_req": 58,
           "cost": 20,
           "effect_value": 257
@@ -1668,7 +1756,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 5 but rank 1 was 42; ranks added from 5 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "knight_of_xoroth_calamity",
@@ -1718,12 +1809,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 20,
+          "effect_value": 112
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 20,
+          "effect_value": 129
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 20,
+          "effect_value": 147
+        },
+        {
+          "rank": 4,
           "level_req": 45,
           "cost": 20,
           "effect_value": 158
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 53,
           "cost": 20,
           "effect_value": 176
@@ -1738,7 +1847,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 45; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "knight_of_xoroth_suffuse",
@@ -1752,18 +1864,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 20,
+          "effect_value": 112
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 20,
+          "effect_value": 130
+        },
+        {
+          "rank": 3,
           "level_req": 39,
           "cost": 20,
           "effect_value": 145
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 47,
           "cost": 20,
           "effect_value": 162
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 55,
           "cost": 20,
           "effect_value": 180
@@ -1776,7 +1900,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "knight_of_xoroth_chainwhip",
@@ -1788,12 +1915,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 10,
+          "effect_value": 138
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 10,
+          "effect_value": 158
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 10,
           "effect_value": 185
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "cost": 10,
           "effect_value": 205
@@ -1807,7 +1946,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }

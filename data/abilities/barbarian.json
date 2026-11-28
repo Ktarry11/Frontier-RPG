@@ -360,36 +360,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 220
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 25,
           "effect_value": 254
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 25,
           "effect_value": 283
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 39,
           "cost": 25,
           "effect_value": 316
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 45,
           "cost": 25,
           "effect_value": 345
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 52,
           "cost": 25,
           "effect_value": 379
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 58,
           "cost": 25,
           "effect_value": 408
@@ -399,7 +405,8 @@
       "_source": "CoA: 'Ancestral Roar - Requires Enraged. Roar with ancestral fervor, healing you for AP'. Enrage gate dropped (no enrage state); the AP scaling is covered by the engine's own healing_power contribution rather than a literal AP coefficient.",
       "target_type": "self",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.94x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.94x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -494,24 +501,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 30,
+          "effect_value": 49
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 30,
+          "effect_value": 57
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 30,
           "effect_value": 61
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 43,
           "cost": 30,
           "effect_value": 68
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 50,
           "cost": 30,
           "effect_value": 74
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 57,
           "cost": 30,
           "effect_value": 81
@@ -527,7 +546,8 @@
         "amount": 40
       },
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -677,36 +697,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 30,
+          "effect_value": 102
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 30,
           "effect_value": 127
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 30,
           "cost": 30,
           "effect_value": 142
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 36,
           "cost": 30,
           "effect_value": 157
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 42,
           "cost": 30,
           "effect_value": 173
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 48,
           "cost": 30,
           "effect_value": 188
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 54,
           "cost": 30,
           "effect_value": 203
@@ -717,7 +743,8 @@
       "target_type": "enemy",
       "execute_threshold_pct": 35,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.51x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.51x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -861,24 +888,48 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 35,
+          "effect_value": 113
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 35,
+          "effect_value": 135
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 35,
+          "effect_value": 157
+        },
+        {
+          "rank": 4,
+          "level_req": 38,
+          "cost": 35,
+          "effect_value": 179
+        },
+        {
+          "rank": 5,
           "level_req": 44,
           "cost": 35,
           "effect_value": 196
         },
         {
-          "rank": 2,
+          "rank": 6,
           "level_req": 48,
           "cost": 35,
           "effect_value": 207
         },
         {
-          "rank": 3,
+          "rank": 7,
           "level_req": 52,
           "cost": 35,
           "effect_value": 218
         },
         {
-          "rank": 4,
+          "rank": 8,
           "level_req": 56,
           "cost": 35,
           "effect_value": 230
@@ -889,7 +940,8 @@
       "target_type": "enemy",
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.57x steeper than it, biggest single-rank jump 1.21x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: every rank x1.53 - its total was 0.52x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.53 - its total was 0.52x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 44; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.53
@@ -990,30 +1042,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 25,
+          "effect_value": 73
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 25,
           "effect_value": 84
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 29,
           "cost": 25,
           "effect_value": 108
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 38,
           "cost": 25,
           "effect_value": 132
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 47,
           "cost": 25,
           "effect_value": 156
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 56,
           "cost": 25,
           "effect_value": 180
@@ -1027,7 +1085,10 @@
         "barbarian_headhunting"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_berserker_rush",
@@ -1416,30 +1477,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 25,
+          "effect_value": 40
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 25,
           "effect_value": 46
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 29,
           "cost": 25,
           "effect_value": 59
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 38,
           "cost": 25,
           "effect_value": 72
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 47,
           "cost": 25,
           "effect_value": 85
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 56,
           "cost": 25,
           "effect_value": 98
@@ -1455,7 +1522,10 @@
         "barbarian_ancestry"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_frozen_blades",
@@ -1495,24 +1565,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 20,
+          "effect_value": 52
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 20,
           "effect_value": 60
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 36,
           "cost": 20,
           "effect_value": 77
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 20,
           "effect_value": 94
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 56,
           "cost": 20,
           "effect_value": 111
@@ -1528,7 +1604,10 @@
         "barbarian_ancestry"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_ramhorn_rage",
@@ -1671,19 +1750,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 25,
+          "effect_value": 76
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 25,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
           "level_req": 40,
           "cost": 25,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "effect_value": 100
         },
         {
           "cost": 25,
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -1693,7 +1784,8 @@
       "target_type": "party",
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 40; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1742,6 +1834,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 30,
+          "effect_value": 77
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 30,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
           "level_req": 46,
           "cost": 30,
           "effect_value": 100
@@ -1756,7 +1860,10 @@
         "barbarian_ancestry"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_savage_strike",
@@ -1768,24 +1875,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 40,
+          "effect_value": 113
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 40,
+          "effect_value": 133
+        },
+        {
+          "rank": 3,
           "level_req": 33,
           "cost": 40,
           "effect_value": 148
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 41,
           "cost": 40,
           "effect_value": 168
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 49,
           "cost": 40,
           "effect_value": 188
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 57,
           "cost": 40,
           "effect_value": 208
@@ -1799,7 +1918,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 33; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_hullbreaker",
@@ -1811,12 +1933,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 45,
+          "effect_value": 174
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 45,
+          "effect_value": 199
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 45,
+          "effect_value": 224
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 45,
           "effect_value": 243
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 59,
           "cost": 45,
           "effect_value": 269
@@ -1830,7 +1970,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_outrage",
@@ -1849,6 +1992,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 0,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 0,
           "effect_value": 100
@@ -1861,7 +2016,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_ancestral_keg",
@@ -1875,12 +2033,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 30,
+          "effect_value": 73
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 30,
+          "effect_value": 84
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 30,
           "effect_value": 98
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "cost": 30,
           "effect_value": 108
@@ -1893,7 +2063,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "barbarian_drunken_frenzy",
@@ -1910,6 +2083,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 25,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 25,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 25,
           "effect_value": 100
@@ -1922,7 +2107,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }

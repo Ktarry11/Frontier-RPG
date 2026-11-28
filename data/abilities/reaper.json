@@ -845,36 +845,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 31,
+          "effect_value": 89
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 36,
           "effect_value": 102
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 27,
           "cost": 41,
           "effect_value": 118
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 34,
           "cost": 47,
           "effect_value": 133
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 41,
           "cost": 53,
           "effect_value": 148
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 48,
           "cost": 61,
           "effect_value": 164
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 55,
           "cost": 69,
           "effect_value": 179
@@ -890,7 +896,8 @@
       },
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.70 - it sat at 2.27x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.37x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.37x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -913,6 +920,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 28,
           "cost": 30,
           "effect_value": 0
@@ -927,7 +940,10 @@
         "reaper_harvest"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 28; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_harvest_time",
@@ -944,6 +960,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 21,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 25,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 29,
+          "effect_value": 0
+        },
+        {
+          "rank": 4,
           "level_req": 40,
           "cost": 34,
           "effect_value": 0
@@ -958,7 +992,10 @@
       "specs": [
         "reaper_harvest"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 40; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_blood_frenzy",
@@ -972,12 +1009,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 33,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 38,
+          "effect_value": 77
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 44,
           "effect_value": 90
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 50,
           "effect_value": 120
@@ -992,7 +1041,10 @@
       "specs": [
         "reaper_harvest"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_dirge",
@@ -1072,36 +1124,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 25,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
           "level_req": 14,
           "cost": 28,
           "effect_value": 67
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 32,
           "effect_value": 87
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 30,
           "cost": 36,
           "effect_value": 106
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 38,
           "cost": 41,
           "effect_value": 126
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 46,
           "cost": 47,
           "effect_value": 146
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 54,
           "cost": 54,
           "effect_value": 166
@@ -1122,7 +1180,8 @@
         1.97
       ],
       "_tuning": [
-        "15 Nov 2026, class pass: every rank x1.97 - its total was 0.41x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.97 - its total was 0.41x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 14; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1199,30 +1258,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 40,
+          "effect_value": 55
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 40,
           "effect_value": 64
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 40,
           "effect_value": 74
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 40,
           "effect_value": 84
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 50,
           "cost": 40,
           "effect_value": 94
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 58,
           "cost": 40,
           "effect_value": 104
@@ -1233,7 +1298,8 @@
       "target_type": "enemy_aoe",
       "max_targets": 5,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.36x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.36x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1317,6 +1383,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 34,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 44,
           "cost": 40,
           "effect_value": 0
@@ -1331,7 +1403,10 @@
       "specs": [
         "reaper_soul"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 44; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_sepulchral_renewal",
@@ -1596,6 +1671,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 26,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 32,
           "effect_value": 0
@@ -1610,7 +1691,10 @@
       "specs": [
         "reaper_domination"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_eater_of_souls",
@@ -1626,6 +1710,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 40,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 40,
           "effect_value": 0
@@ -1646,7 +1736,10 @@
       "specs": [
         "reaper_domination"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_soulsight",
@@ -1663,6 +1756,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 23,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 27,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
           "level_req": 38,
           "cost": 30,
           "effect_value": 0
@@ -1677,7 +1782,10 @@
         "reaper_domination"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 38; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_dominion",
@@ -1721,6 +1829,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 23,
+          "effect_value": 77
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 27,
+          "effect_value": 89
+        },
+        {
+          "rank": 3,
           "level_req": 39,
           "cost": 30,
           "effect_value": 100
@@ -1733,7 +1853,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_jailers_bargain",
@@ -1748,6 +1871,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 29,
+          "effect_value": 72
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 33,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 37,
+          "effect_value": 92
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 40,
           "effect_value": 100
@@ -1761,7 +1902,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_cull",
@@ -1774,12 +1918,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 25,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 29,
+          "effect_value": 78
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 33,
+          "effect_value": 88
+        },
+        {
+          "rank": 4,
           "level_req": 45,
           "cost": 35,
           "effect_value": 95
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 53,
           "cost": 45,
           "effect_value": 105
@@ -1793,7 +1955,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 45; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_masochistic_rage",
@@ -1810,6 +1975,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 22,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 26,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 30,
           "effect_value": 100
@@ -1822,7 +1999,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_corporeal_flay",
@@ -1835,18 +2015,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 23,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 27,
+          "effect_value": 78
+        },
+        {
+          "rank": 3,
           "level_req": 39,
           "cost": 30,
           "effect_value": 87
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 47,
           "cost": 39,
           "effect_value": 97
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 55,
           "cost": 47,
           "effect_value": 108
@@ -1860,7 +2052,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "reaper_soulspear",
@@ -1872,18 +2067,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 27,
+          "effect_value": 86
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 31,
+          "effect_value": 99
+        },
+        {
+          "rank": 3,
           "level_req": 39,
           "cost": 35,
           "effect_value": 111
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 47,
           "cost": 45,
           "effect_value": 125
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 55,
           "cost": 55,
           "effect_value": 139
@@ -1898,7 +2105,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }

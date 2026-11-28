@@ -949,6 +949,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 25,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 25,
           "effect_value": 0
@@ -967,7 +973,10 @@
         "bloodmage_sanguine"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "bloodmage_vampiric_fang",
@@ -1059,6 +1068,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 20,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 20,
+          "effect_value": 0
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 20,
           "effect_value": 0
@@ -1074,7 +1095,10 @@
         "bloodmage_sanguine"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "bloodmage_transgression",
@@ -1769,36 +1793,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 12,
+          "effect_value": 47
+        },
+        {
+          "rank": 2,
           "level_req": 14,
           "cost": 12,
           "effect_value": 54
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 14,
           "effect_value": 68
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 30,
           "cost": 16,
           "effect_value": 82
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 38,
           "cost": 18,
           "effect_value": 96
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 46,
           "cost": 20,
           "effect_value": 110
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 54,
           "cost": 22,
           "effect_value": 124
@@ -1823,7 +1853,10 @@
         "bloodmage_eternal"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 14; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "bloodmage_blood_howl",
@@ -2562,6 +2595,16 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 20,
+          "effect_value": 84,
+          "stat_mods": {
+            "armor": 80,
+            "physical_damage_taken_pct": -4.0
+          }
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 20,
           "effect_value": 100,
@@ -2576,7 +2619,7 @@
             "armor": 80,
             "physical_damage_taken_pct": -4.0
           },
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "effect_value": 100
         },
@@ -2586,7 +2629,7 @@
             "armor": 80,
             "physical_damage_taken_pct": -4.0
           },
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "effect_value": 100
         },
@@ -2596,7 +2639,7 @@
             "armor": 80,
             "physical_damage_taken_pct": -4.0
           },
-          "rank": 4,
+          "rank": 5,
           "level_req": 52,
           "effect_value": 100
         },
@@ -2606,7 +2649,7 @@
             "armor": 80,
             "physical_damage_taken_pct": -4.0
           },
-          "rank": 5,
+          "rank": 6,
           "level_req": 58,
           "effect_value": 100
         }
@@ -2617,7 +2660,8 @@
       "buff_scope": "raid",
       "_tuning": [
         "15 Nov 2026, rank-depth pass (Kyle: \"ensure there are appropriate ranks for spells, abilities, buffs etc ... in line with Classic\"): ranks every 12 levels. Only the ARMOUR grows (along the same level line monster armour uses) - the world curve already grows attack/spell power and primary stats, and the other mods are percentages or flags. Each rank carries its own stat_mods (Ability.stat_mods), so the rest stays as written.",
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -2688,24 +2732,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 30,
+          "effect_value": 154
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 30,
+          "effect_value": 179
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 30,
           "effect_value": 191
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 39,
           "effect_value": 215
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 47,
           "effect_value": 240
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 56,
           "effect_value": 264
@@ -2725,7 +2781,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "bloodmage_apotheosis",
@@ -2743,6 +2802,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 5,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 5,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 5,
           "effect_value": 100
@@ -2755,7 +2826,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "bloodmage_scarlet_delirium",

@@ -725,24 +725,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 41,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 51,
           "effect_value": 83
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 62,
           "effect_value": 99
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 75,
           "effect_value": 119
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 60,
           "cost": 90,
           "effect_value": 142
@@ -751,7 +757,8 @@
       "icon_id": null,
       "damage_school": "frost",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -773,18 +780,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 32,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 38,
+          "effect_value": 64
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 45,
+          "effect_value": 75
+        },
+        {
+          "rank": 4,
           "level_req": 34,
           "cost": 48,
           "effect_value": 80
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 46,
           "cost": 58,
           "effect_value": 96
         },
         {
-          "rank": 3,
+          "rank": 6,
           "level_req": 56,
           "cost": 68,
           "effect_value": 109
@@ -793,7 +818,8 @@
       "icon_id": null,
       "damage_school": "attunement",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 34; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -861,18 +887,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 1,
+          "effect_value": 90
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 1,
+          "effect_value": 106
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 1,
           "effect_value": 124
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 48,
           "cost": 1,
           "effect_value": 149
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 1,
           "effect_value": 175
@@ -884,7 +922,10 @@
       "specs": [
         "runemaster_glyphic"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 36; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_eye_of_the_beholder",
@@ -984,24 +1025,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 42,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 52,
           "effect_value": 84
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 63,
           "effect_value": 101
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 76,
           "effect_value": 121
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 60,
           "cost": 92,
           "effect_value": 144
@@ -1009,7 +1056,8 @@
       ],
       "icon_id": null,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1094,6 +1142,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 29,
+          "effect_value": 83
+        },
+        {
+          "rank": 2,
           "level_req": 34,
           "cost": 35,
           "effect_value": 100
@@ -1105,7 +1159,10 @@
       "specs": [
         "runemaster_engravement"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 34; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_guarding_rune",
@@ -1123,6 +1180,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 32,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 37,
+          "effect_value": 93
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 40,
           "effect_value": 100
@@ -1134,7 +1203,10 @@
       "specs": [
         "runemaster_engravement"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 42; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_zenith",
@@ -1154,13 +1226,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 32,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 36,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 40,
           "effect_value": 100
         },
         {
           "cost": 40,
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "effect_value": 100
         }
@@ -1168,7 +1252,8 @@
       "icon_id": null,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1192,6 +1277,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 0,
+          "effect_value": 88
+        },
+        {
+          "rank": 2,
           "level_req": 14,
           "cost": 0,
           "effect_value": 100
@@ -1203,7 +1294,10 @@
       "specs": [
         "runemaster_riftblade"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 14; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_frost_blade",
@@ -1218,42 +1312,48 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 19,
+          "effect_value": 31
+        },
+        {
+          "rank": 2,
           "level_req": 16,
           "cost": 23,
           "effect_value": 37
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 27,
           "effect_value": 41
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 28,
           "cost": 30,
           "effect_value": 47
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 36,
           "cost": 36,
           "effect_value": 52
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 44,
           "cost": 39,
           "effect_value": 60
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 52,
           "cost": 45,
           "effect_value": 66
         },
         {
-          "rank": 7,
+          "rank": 8,
           "level_req": 60,
           "cost": 50,
           "effect_value": 74
@@ -1264,7 +1364,8 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
+        "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 16; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "short",
       "specs": [
@@ -1285,42 +1386,48 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 19,
+          "effect_value": 31
+        },
+        {
+          "rank": 2,
           "level_req": 16,
           "cost": 23,
           "effect_value": 37
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 27,
           "effect_value": 41
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 28,
           "cost": 30,
           "effect_value": 47
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 36,
           "cost": 36,
           "effect_value": 52
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 44,
           "cost": 39,
           "effect_value": 60
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 52,
           "cost": 45,
           "effect_value": 66
         },
         {
-          "rank": 7,
+          "rank": 8,
           "level_req": 60,
           "cost": 50,
           "effect_value": 74
@@ -1331,7 +1438,8 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
+        "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 16; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "short",
       "specs": [
@@ -1412,24 +1520,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 42,
+          "effect_value": 68
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 48,
           "effect_value": 78
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 30,
           "cost": 59,
           "effect_value": 94
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 73,
           "effect_value": 114
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 56,
           "cost": 88,
           "effect_value": 138
@@ -1437,7 +1551,8 @@
       ],
       "icon_id": null,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1459,24 +1574,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 23,
+          "effect_value": 43
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 26,
           "effect_value": 48
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 32,
           "effect_value": 57
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 38,
           "effect_value": 69
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 60,
           "cost": 46,
           "effect_value": 82
@@ -1485,7 +1606,8 @@
       "icon_id": null,
       "damage_school": "frost",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.28x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.28x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 24; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1506,24 +1628,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 88,
+          "effect_value": 167
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 101,
           "effect_value": 193
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 36,
           "cost": 121,
           "effect_value": 231
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "cost": 146,
           "effect_value": 274
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 171,
           "effect_value": 311
@@ -1534,7 +1662,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.33x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "long",
       "specs": [
@@ -1555,18 +1684,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 26,
+          "effect_value": 141
+        },
+        {
+          "rank": 2,
           "level_req": 32,
           "cost": 30,
           "effect_value": 163
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 42,
           "cost": 35,
           "effect_value": 191
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 54,
           "cost": 42,
           "effect_value": 224
@@ -1576,7 +1711,8 @@
       "damage_school": "attunement",
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.27x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: every rank x1.39 - its total was 0.57x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.39 - its total was 0.57x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 32; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.39
@@ -1603,6 +1739,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 36,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 40,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 45,
           "effect_value": 100
@@ -1620,7 +1768,10 @@
       "specs": [
         "runemaster_riftblade"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_runic_obliteration",
@@ -1635,24 +1786,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 46,
+          "effect_value": 82
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 55,
           "effect_value": 98
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 67,
           "effect_value": 119
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 44,
           "cost": 81,
           "effect_value": 142
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 99,
           "effect_value": 172
@@ -1667,7 +1824,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "long",
       "specs": [
@@ -1720,6 +1878,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 31,
+          "effect_value": 78
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 36,
+          "effect_value": 89
+        },
+        {
+          "rank": 3,
           "level_req": 45,
           "cost": 40,
           "effect_value": 100
@@ -1730,7 +1900,10 @@
       "specs": [
         "runemaster_engravement"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 45; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_runic_power",
@@ -1748,6 +1921,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 28,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 33,
+          "effect_value": 94
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 35,
           "effect_value": 100
@@ -1759,7 +1944,10 @@
       "specs": [
         "runemaster_riftblade"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_glacial_rune",
@@ -1772,18 +1960,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 44,
+          "effect_value": 93
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 51,
+          "effect_value": 108
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 60,
           "effect_value": 126
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 77,
           "effect_value": 141
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 95,
           "effect_value": 155
@@ -1798,7 +1998,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_runed_cascade",
@@ -1812,12 +2015,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 47,
+          "effect_value": 112
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 53,
+          "effect_value": 128
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 60,
+          "effect_value": 144
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 65,
           "effect_value": 156
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 59,
           "cost": 84,
           "effect_value": 172
@@ -1832,7 +2053,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_alteration",
@@ -1844,18 +2068,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 44,
+          "effect_value": 169
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 51,
+          "effect_value": 196
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 60,
           "effect_value": 229
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 77,
           "effect_value": 256
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 95,
           "effect_value": 283
@@ -1870,7 +2106,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_ley_focus",
@@ -1912,24 +2151,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 42,
+          "effect_value": 167
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 49,
+          "effect_value": 197
+        },
+        {
+          "rank": 3,
           "level_req": 33,
           "cost": 55,
           "effect_value": 219
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 41,
           "cost": 71,
           "effect_value": 248
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 49,
           "cost": 87,
           "effect_value": 278
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 57,
           "cost": 103,
           "effect_value": 307
@@ -1943,7 +2194,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 33; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_prismatic_blade",
@@ -1955,18 +2209,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 33,
+          "effect_value": 135
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 38,
+          "effect_value": 156
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 45,
           "effect_value": 183
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 58,
           "effect_value": 205
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 71,
           "effect_value": 226
@@ -1980,7 +2246,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "runemaster_elder_magi_rune",
@@ -1997,6 +2266,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 36,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 42,
+          "effect_value": 94
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 45,
           "effect_value": 100
@@ -2009,7 +2290,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }

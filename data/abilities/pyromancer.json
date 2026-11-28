@@ -896,18 +896,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 106,
+          "effect_value": 189
+        },
+        {
+          "rank": 2,
           "level_req": 42,
           "cost": 120,
           "effect_value": 214
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 50,
           "cost": 150,
           "effect_value": 239
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 180,
           "effect_value": 264
@@ -919,7 +925,8 @@
       "damage_school": "fire",
       "requires_talent": true,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.25x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.25x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 42; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1218,24 +1225,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 78,
+          "effect_value": 47
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 91,
+          "effect_value": 54
+        },
+        {
+          "rank": 3,
           "level_req": 38,
           "cost": 100,
           "effect_value": 60
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 45,
           "cost": 117,
           "effect_value": 72
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 51,
           "cost": 133,
           "effect_value": 84
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 58,
           "cost": 150,
           "effect_value": 96
@@ -1249,7 +1268,10 @@
       "specs": [
         "pyromancer_flameweaving"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 38; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_roaring_pyre",
@@ -1263,18 +1285,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 106,
+          "effect_value": 121
+        },
+        {
+          "rank": 2,
           "level_req": 42,
           "cost": 120,
           "effect_value": 137
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 50,
           "cost": 150,
           "effect_value": 154
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 180,
           "effect_value": 169
@@ -1286,7 +1314,8 @@
       "requires_talent": true,
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.26x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: every rank x1.69 - its total was 0.47x what a hot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.69 - its total was 0.47x what a hot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 42; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.69
@@ -1364,13 +1393,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 77
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 0,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
           "level_req": 46,
           "cost": 0,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "effect_value": 100
         }
@@ -1382,7 +1423,8 @@
       "requires_talent": true,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "specs": [
         "pyromancer_flameweaving"
@@ -1463,36 +1505,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 60,
+          "effect_value": 63
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 72,
           "effect_value": 76
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 29,
           "cost": 90,
           "effect_value": 88
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 36,
           "cost": 108,
           "effect_value": 99
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 43,
           "cost": 126,
           "effect_value": 110
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 50,
           "cost": 144,
           "effect_value": 121
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 57,
           "cost": 162,
           "effect_value": 132
@@ -1504,7 +1552,8 @@
       "max_targets": 8,
       "damage_school": "fire",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1581,24 +1630,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 92,
+          "effect_value": 146
+        },
+        {
+          "rank": 2,
           "level_req": 34,
           "cost": 110,
           "effect_value": 175
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 42,
           "cost": 138,
           "effect_value": 198
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 50,
           "cost": 166,
           "effect_value": 221
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 194,
           "effect_value": 244
@@ -1613,7 +1668,8 @@
       ],
       "requires_talent": true,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 34; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1633,18 +1689,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 94,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
           "level_req": 44,
           "cost": 110,
           "effect_value": 116
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 51,
           "cost": 138,
           "effect_value": 126
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 166,
           "effect_value": 137
@@ -1657,7 +1719,8 @@
       "requires_talent": true,
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.30x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: every rank x1.56 - its total was 0.51x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.56 - its total was 0.51x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 44; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.56
@@ -1780,6 +1843,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 30,
+          "effect_value": 61
+        },
+        {
+          "rank": 2,
+          "level_req": 17,
+          "cost": 37,
+          "effect_value": 74
+        },
+        {
+          "rank": 3,
+          "level_req": 25,
+          "cost": 44,
+          "effect_value": 88
+        },
+        {
+          "rank": 4,
           "level_req": 32,
           "cost": 50,
           "effect_value": 100
@@ -1794,7 +1875,10 @@
         "pyromancer_draconic"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 32; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_draconic_aspect",
@@ -1922,19 +2006,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 24,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 28,
+          "effect_value": 94
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 30,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 2,
+          "rank": 4,
           "level_req": 46,
           "effect_value": 100
         },
         {
           "cost": 30,
-          "rank": 3,
+          "rank": 5,
           "level_req": 56,
           "effect_value": 100
         }
@@ -1948,7 +2044,8 @@
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
       "requires_talent": true,
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -1962,18 +2059,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 48,
+          "effect_value": 103
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 56,
+          "effect_value": 120
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 65,
           "effect_value": 140
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 84,
           "effect_value": 157
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 103,
           "effect_value": 173
@@ -1988,7 +2097,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_scalding_brand",
@@ -2001,12 +2113,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 36,
+          "effect_value": 123
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 41,
+          "effect_value": 141
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 46,
+          "effect_value": 159
+        },
+        {
+          "rank": 4,
           "level_req": 51,
           "cost": 50,
           "effect_value": 172
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 59,
           "cost": 65,
           "effect_value": 190
@@ -2020,7 +2150,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_flames_of_the_firelord",
@@ -2037,6 +2170,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 45,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 51,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 60,
           "effect_value": 100
@@ -2049,7 +2194,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_wildfire",
@@ -2062,24 +2210,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 42,
+          "effect_value": 70
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 49,
+          "effect_value": 83
+        },
+        {
+          "rank": 3,
           "level_req": 33,
           "cost": 55,
           "effect_value": 92
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 41,
           "cost": 71,
           "effect_value": 104
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 49,
           "cost": 87,
           "effect_value": 116
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 57,
           "cost": 103,
           "effect_value": 128
@@ -2095,7 +2255,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 33; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_dragonfire",
@@ -2107,24 +2270,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 36,
+          "effect_value": 121
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 42,
+          "effect_value": 140
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 45,
           "effect_value": 150
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 58,
           "effect_value": 169
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 71,
           "effect_value": 188
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 84,
           "effect_value": 207
@@ -2139,7 +2314,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "pyromancer_burning_brand",
@@ -2152,18 +2330,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 52,
+          "effect_value": 112
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 60,
+          "effect_value": 130
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 70,
           "effect_value": 152
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 50,
           "cost": 90,
           "effect_value": 170
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 111,
           "effect_value": 188
@@ -2178,7 +2368,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 42; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }
