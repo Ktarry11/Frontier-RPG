@@ -706,14 +706,16 @@
     {
       "talent_id": "witch_hunter_black_knight_gaze_of_the_black_knight",
       "name": "Gaze of the Black Knight",
-      "description": "Your ability damage wraps you in a shield absorbing 40% of it, and your critical strikes make you 15% harder to hurt for 2 turns.",
+      "description": "Learn Gaze of the Black Knight. Your ability damage wraps you in a shield absorbing 40% of it, and your critical strikes make you 15% harder to hurt for 2 turns.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 6,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "witch_hunter_gaze_of_the_black_knight"
+      },
       "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
@@ -746,6 +748,120 @@
         }
       },
       "_source": "CoA: '3 min cooldown. Apply a dark shield to yourself, absorbing damage and then gaze upon your party members, causing 25% of the damage they take to be transferred to you for 12 sec.' The TRANSFER is not buildable at all: nothing in this engine redirects damage from one character to another, and inventing it from a talent is not a thing a payload can do. So the capstone keeps the half that works - the absorb - and pairs it with Dark Oath, which CoA attaches to Knight's Seal ('reducing all damage taken by -20% for 8 seconds'), because a capstone that only absorbed would read as a weaker Noctis Protection. damage_taken_pct is read RAW in a status effect, so -0.15 is -15%; the physical_ and magic_ variants beside it would be -15.0, and getting that backwards is a 1500% reduction - which is exactly what Boltslinger's Evasive shipped as before the audit caught it."
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_noctis_blade_unlock",
+      "name": "Noctis Blade",
+      "description": "Learn Noctis Blade: deals damage to the target and heals you for part of it.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "witch_hunter_noctis_blade"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_dark_chivalry"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_noctis_blade"
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_purifiers_edge_unlock",
+      "name": "Purifier's Edge",
+      "description": "Learn Purifier's Edge: deals Fire damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_hunter_purifiers_edge"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_hunter_noctis_blade_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_purifiers_edge"
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_fiery_judgement_unlock",
+      "name": "Fiery Judgement",
+      "description": "Learn Fiery Judgement: deals Fire damage to up to 4 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_hunter_fiery_judgement"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_calm_under_pressure"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_fiery_judgement"
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_flourish_unlock",
+      "name": "Flourish",
+      "description": "Learn Flourish: deals Fire damage to up to 4 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_hunter_flourish"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_hunter_purifiers_edge_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_flourish"
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_impale_unlock",
+      "name": "Impale",
+      "description": "Learn Impale: strike through an enemy again and again, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_impale"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_foresight"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_impale"
+    },
+    {
+      "talent_id": "witch_hunter_black_knight_hunter_burrow_bolt_unlock",
+      "name": "Burrow Bolt",
+      "description": "Learn Burrow Bolt: shoot a barbed bolt into an enemy, dealing Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_burrow_bolt"
+      },
+      "connected_to": [
+        "witch_hunter_black_knight_foresight"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_burrow_bolt"
     }
   ]
 }

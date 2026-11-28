@@ -293,7 +293,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_sacrificial_circle",
       "name": "Sacrificial Circle",
-      "description": "Increases the healing of Sacrificial Circle by 27% and reduces its cooldown by 24%.",
+      "description": "Learn Sacrificial Circle. Increases the healing of Sacrificial Circle by 27% and reduces its cooldown by 24%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -302,7 +302,8 @@
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_sacrificial_circle_healing": 0.09,
-        "ability_knight_of_xoroth_sacrificial_circle_cooldown_pct": 0.08
+        "ability_knight_of_xoroth_sacrificial_circle_cooldown_pct": 0.08,
+        "unlock_ability": "knight_of_xoroth_sacrificial_circle"
       },
       "connected_to": [
         "knight_of_xoroth_defiance_soul_furnace"
@@ -554,7 +555,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_legions_presence",
       "name": "Legion's Presence",
-      "description": "Increases the threat you generate by 30% and reduces the physical damage you take by a further 6%.",
+      "description": "Learn Legion's Presence. Increases the threat you generate by 30% and reduces the physical damage you take by a further 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -563,7 +564,8 @@
       "hex_y": 4,
       "effects": {
         "threat_generation_pct": 0.1,
-        "physical_damage_taken_pct": -0.02
+        "physical_damage_taken_pct": -0.02,
+        "unlock_ability": "knight_of_xoroth_legions_presence"
       },
       "connected_to": [
         "knight_of_xoroth_defiance_call_hellfire_abyssal"
@@ -587,6 +589,63 @@
       },
       "connected_to": [],
       "_source": "LOAD-BEARING UNLOCK: knight_of_xoroth_call_hellfire_abyssal carries requires_talent, so without this node it is unobtainable forever. It completes Knight of Xoroth's five gated abilities - Gore and Brimstone Bludgeon in War, Hellmaw in Hellfire, Shieldgore and this in Defiance - and main() asserts both of this tree's. The pet damage is added because a capstone granting only an ability is thin, and it pays off the swarm the whole tree builds: with Imp Gang Boss and Hellfire Legion it reaches 80% pet damage on a full Defiance build. The key is live because this class really summons."
+    },
+    {
+      "talent_id": "knight_of_xoroth_defiance_of_xoroth_curse_of_xoroth_unlock",
+      "name": "Curse of Xoroth",
+      "description": "Learn Curse of Xoroth: deals Fire/Shadow damage to the target over time for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_curse_of_xoroth"
+      },
+      "connected_to": [
+        "knight_of_xoroth_defiance_sacrificial_circle"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "knight_of_xoroth_curse_of_xoroth"
+    },
+    {
+      "talent_id": "knight_of_xoroth_defiance_of_xoroth_suffuse_unlock",
+      "name": "Suffuse",
+      "description": "Learn Suffuse: embrace your mortal body, healing yourself every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_suffuse"
+      },
+      "connected_to": [
+        "knight_of_xoroth_defiance_of_xoroth_curse_of_xoroth_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "knight_of_xoroth_suffuse"
+    },
+    {
+      "talent_id": "knight_of_xoroth_defiance_of_xoroth_chainwhip_unlock",
+      "name": "Chainwhip",
+      "description": "Learn Chainwhip: swing a chain at an enemy, dealing Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_chainwhip"
+      },
+      "connected_to": [
+        "knight_of_xoroth_defiance_brimstone_knight"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "knight_of_xoroth_chainwhip"
     }
   ]
 }

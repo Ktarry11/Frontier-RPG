@@ -301,7 +301,12 @@
       "spends_all": true,
       "per_stack_damage": 0.2,
       "per_stack_norm": 4,
-      "_spend_all_source": "CoA: +20% damage per Demonfire (record 66622). Normalised so 4 stacks hits as the rank numbers say."
+      "_spend_all_source": "CoA: +20% damage per Demonfire (record 66622). Normalised so 4 stacks hits as the rank numbers say.",
+      "specs": [
+        "knight_of_xoroth_war"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_melt",
@@ -566,7 +571,12 @@
         "resource": "deathfire",
         "amount": 2
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_hellfire"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_juggernaut",
@@ -667,7 +677,12 @@
       "_source": "CoA: 'Emanate a pestilence, increasing your critical damage by 10%.' No buff-sourced crit-DAMAGE key exists (crit_damage_physical is read off talents only), so it grants crit CHANCE instead. One Pestilence at a time, so the two share an exclusive_group.",
       "target_type": "self",
       "exclusive_group": "knight_of_xoroth_pestilence",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_war"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_pestilence_of_apocalypse",
@@ -762,7 +777,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.46x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_call_hellfire_imp",
@@ -819,7 +838,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_implosion",
@@ -928,7 +951,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.31x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_curse_of_xoroth",
@@ -977,7 +1005,12 @@
         "15 Nov 2026, class pass: every rank x2.36 - its total was 0.30x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.57x steeper than it, biggest single-rank jump 1.38x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_legions_presence",
@@ -1002,7 +1035,12 @@
       "_source": "CoA: 'Emanate an aura to allies within 25 yds for 15 seconds, increasing their damage dealt by 10%.' target_type party is what makes a buff land on allies; buff_scope only chooses between a 30-minute raid buff and a turn-based combat one.",
       "target_type": "party",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "knight_of_xoroth_gore",
@@ -1068,7 +1106,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.51x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_war"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_warbringer",
@@ -1163,7 +1205,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.48x steeper than it, biggest single-rank jump 1.18x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_war"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_burning_blade",
@@ -1326,7 +1372,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.67x steeper than it, biggest single-rank jump 1.30x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "knight_of_xoroth_defiance",
+        "knight_of_xoroth_hellfire"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_hellmaw",
@@ -1394,7 +1445,11 @@
       "spends_all": true,
       "per_stack_damage": 0.2,
       "per_stack_norm": 4,
-      "_spend_all_source": "CoA: +20% direct and periodic damage per Demonfire. Normalised so 4 stacks hits as the rank numbers say."
+      "_spend_all_source": "CoA: +20% direct and periodic damage per Demonfire. Normalised so 4 stacks hits as the rank numbers say.",
+      "specs": [
+        "knight_of_xoroth_hellfire"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_hellfire_form",
@@ -1469,7 +1524,12 @@
       "spends_all": true,
       "per_stack_damage": 0.15,
       "per_stack_norm": 5,
-      "_spend_all_source": "CoA lengthens Embers per Demonfire; Frontier has no Embers, so +15% damage per stack instead. Normalised so 5 stacks hits as the rank numbers say."
+      "_spend_all_source": "CoA lengthens Embers per Demonfire; Frontier has no Embers, so +15% damage per stack instead. Normalised so 5 stacks hits as the rank numbers say.",
+      "specs": [
+        "knight_of_xoroth_defiance",
+        "knight_of_xoroth_hellfire"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "knight_of_xoroth_hellfire_ward",
@@ -1543,6 +1603,211 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "knight_of_xoroth_demonfury",
+      "name": "Demonfury",
+      "resource_type": "rage",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "attack_power_pct": 10.0,
+        "crit_chance_physical": 10.0
+      },
+      "description": "Enrage with demonfury: your attack power and critical strike chance are increased by 10% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "knight_of_xoroth_war"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "knight_of_xoroth_flamewrath",
+      "name": "Flamewrath",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Strike an enemy with your weapon wreathed in flame, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 20,
+          "effect_value": 208
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 20,
+          "effect_value": 233
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 20,
+          "effect_value": 257
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "knight_of_xoroth_hellfire"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "knight_of_xoroth_calamity",
+      "name": "Calamity",
+      "resource_type": "rage",
+      "cooldown": 6,
+      "effect_type": "spell_damage",
+      "description": "Obliterate an enemy with hellfire, dealing massive Fire damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 40,
+          "effect_value": 284
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 40,
+          "effect_value": 317
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 40,
+          "effect_value": 350
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "knight_of_xoroth_hellfire",
+        "knight_of_xoroth_defiance"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "knight_of_xoroth_unseal",
+      "name": "Unseal",
+      "resource_type": "rage",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Unseal a rift of shadow on an enemy, dealing Shadow damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 20,
+          "effect_value": 158
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 20,
+          "effect_value": 176
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "instant",
+      "specs": [
+        "knight_of_xoroth_hellfire"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "knight_of_xoroth_suffuse",
+      "name": "Suffuse",
+      "resource_type": "rage",
+      "cooldown": 8,
+      "effect_type": "hot",
+      "duration": 3,
+      "description": "Embrace your mortal body, healing yourself every turn for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 20,
+          "effect_value": 145
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 20,
+          "effect_value": 162
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 20,
+          "effect_value": 180
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "knight_of_xoroth_chainwhip",
+      "name": "Chainwhip",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Swing a chain at an enemy, dealing Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 10,
+          "effect_value": 185
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 10,
+          "effect_value": 205
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

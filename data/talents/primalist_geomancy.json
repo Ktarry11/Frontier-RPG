@@ -584,6 +584,44 @@
         }
       },
       "_source": "CoA: 'Your Terrasurge now consumes all stacks of Earthshaping to refresh the duration of Golem Form and grant you Heavy Earth. Each stack consumed grants 5% additional damage dealt with Stoneshard and Geode Barrage as Nature Damage while this is active. Lasts 8 sec. While active you cannot generate Earthshaping.' The consume-and-scale core is the thing this engine cannot do: consumes_stacks_of reads the caster's own stacks but only extends a DoT's duration, and Terrasurge is a direct damage ability. So the capstone pays out as a flat Terrasurge bonus plus a fixed window of extra damage, and the description says 'spends the shaped earth' rather than quoting a per-stack number it cannot honour. The 'cannot generate Earthshaping while active' lockout is also unbuildable - no payload suppresses another proc - and the description's 'unable to shape more' is kept as flavour that does not promise a number. Flagged rather than faked."
+    },
+    {
+      "talent_id": "primalist_geomancy_mountain_fury_unlock",
+      "name": "Mountain Fury",
+      "description": "Learn Mountain Fury: move the earth, dealing Physical damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "primalist_mountain_fury"
+      },
+      "connected_to": [
+        "primalist_geomancy_magmatism"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_mountain_fury"
+    },
+    {
+      "talent_id": "primalist_geomancy_rock_shower_unlock",
+      "name": "Rock Shower",
+      "description": "Learn Rock Shower: call a shower of rocks down, dealing Nature damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "primalist_rock_shower"
+      },
+      "connected_to": [
+        "primalist_geomancy_magmatism"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_rock_shower"
     }
   ]
 }

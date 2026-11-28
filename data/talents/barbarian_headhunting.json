@@ -457,6 +457,81 @@
       },
       "_source": "CoA: 'Casting Throw Weapon now has a 25% chance to transform your next cast of it within 8 sec into Rapid Throw.' NOTHING TRANSFORMS ONE ABILITY INTO ANOTHER - that killed Sen'jin's Guidance too, and Felsworn's Fel Torpedo - so the 25% chance is kept and cashed as a free extra Throw Weapon instead, which is what Rapid Throw amounts to. cast_ability takes a bare ability id and costs nothing when it fires; Throw Weapon is ungated, so cast_ability's known failure mode cannot bite. The dot_damage half ties the capstone to the bleed theme Puncture Wounds, Payback and No Survivors build, stacking with Payback to +35%.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.2 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "barbarian_headhunting_gutspiller_unlock",
+      "name": "Gutspiller",
+      "description": "Learn Gutspiller: deals damage to the target over time for 3 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "barbarian_gutspiller"
+      },
+      "connected_to": [
+        "barbarian_headhunting_axe_twirling"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_gutspiller"
+    },
+    {
+      "talent_id": "barbarian_headhunting_berserker_axe_unlock",
+      "name": "Berserker Axe",
+      "description": "Learn Berserker Axe: deals damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "barbarian_berserker_axe"
+      },
+      "connected_to": [
+        "barbarian_headhunting_axe_twirling"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_berserker_axe"
+    },
+    {
+      "talent_id": "barbarian_headhunting_ancestral_keg_unlock",
+      "name": "Ancestral Keg",
+      "description": "Learn Ancestral Keg: set down a keg your party drinks from, healing every ally each turn for 4 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "barbarian_ancestral_keg"
+      },
+      "connected_to": [
+        "barbarian_headhunting_berserker"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_ancestral_keg"
+    },
+    {
+      "talent_id": "barbarian_headhunting_drunken_brawler",
+      "name": "Drunken Brawler",
+      "description": "Increases your physical critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "crit_chance_physical": 1.0
+      },
+      "connected_to": [
+        "barbarian_headhunting_gutspiller_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

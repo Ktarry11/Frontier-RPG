@@ -376,7 +376,7 @@
     {
       "talent_id": "barbarian_brutality_storm_of_steel",
       "name": "Storm of Steel",
-      "description": "Increases the damage of Storm of Steel by 22% and its duration by 2 turns.",
+      "description": "Learn Storm of Steel. Increases the damage of Storm of Steel by 22% and its duration by 2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -385,7 +385,8 @@
       "hex_y": -2,
       "effects": {
         "ability_barbarian_storm_of_steel_damage": 0.22,
-        "ability_barbarian_storm_of_steel_duration": 2
+        "ability_barbarian_storm_of_steel_duration": 2,
+        "unlock_ability": "barbarian_storm_of_steel"
       },
       "connected_to": [
         "barbarian_brutality_reckless_movements"
@@ -451,6 +452,120 @@
         "extra_attack": true
       },
       "_source": "CoA: 'Melee attacks now have an 8% chance to heal you for 10% of the damage dealt and cause your next Ancestral Strike to deal 50% increased damage.' THE LEECH PORTS EXACTLY: leech_pct is one of only THREE proc payloads that READ the triggering hit's amount, so '% of the damage dealt' is literally what it computes - and on_weapon_swing is the right trigger for it, unlike the avoidance triggers where the amount is always zero and it would silently heal nothing. 'Your next Ancestral Strike deals 50% more' cannot be built: nothing marks a specific ability's next cast. Replaced with CoA's own Rancor ('your Brutal Swing now triggers an additional auto attack'), since `extra_attack` is a BOOLEAN giving exactly one extra attack, which is precisely what Rancor asks for. One proc can carry both payloads, which is why the capstone does both halves. 8% -> 25% because it is the capstone."
+    },
+    {
+      "talent_id": "barbarian_brutality_brutal_swing_unlock",
+      "name": "Brutal Swing",
+      "description": "Learn Brutal Swing: deals damage to up to 3 targets.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "barbarian_brutal_swing"
+      },
+      "connected_to": [
+        "barbarian_brutality_efficient_killer"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_brutal_swing"
+    },
+    {
+      "talent_id": "barbarian_brutality_decapitate_unlock",
+      "name": "Decapitate",
+      "description": "Learn Decapitate: deals damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "barbarian_decapitate"
+      },
+      "connected_to": [
+        "barbarian_brutality_brutal_swing_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_decapitate"
+    },
+    {
+      "talent_id": "barbarian_brutality_onslaught_unlock",
+      "name": "Onslaught",
+      "description": "Learn Onslaught: restores energy to you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "barbarian_onslaught"
+      },
+      "connected_to": [
+        "barbarian_brutality_decapitate_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_onslaught"
+    },
+    {
+      "talent_id": "barbarian_brutality_savage_strike_unlock",
+      "name": "Savage Strike",
+      "description": "Learn Savage Strike: smash an enemy with both weapons, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "barbarian_savage_strike"
+      },
+      "connected_to": [
+        "barbarian_brutality_decapitate_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_savage_strike"
+    },
+    {
+      "talent_id": "barbarian_brutality_hullbreaker_unlock",
+      "name": "Hullbreaker",
+      "description": "Learn Hullbreaker: smash an enemy for a crushing blow of Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "barbarian_hullbreaker"
+      },
+      "connected_to": [
+        "barbarian_brutality_skullseeker"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_hullbreaker"
+    },
+    {
+      "talent_id": "barbarian_brutality_outrage_unlock",
+      "name": "Outrage",
+      "description": "Learn Outrage: fly into an outrage: your haste and critical strike chance are increased by 20%, but you take 10% more damage, for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "barbarian_outrage"
+      },
+      "connected_to": [
+        "barbarian_brutality_skullseeker"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_outrage"
     }
   ]
 }

@@ -98,7 +98,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_flamewrath",
       "name": "Flamewrath",
-      "description": "Increases the critical strike chance of Seeking Flame by 12%.",
+      "description": "Learn Flamewrath. Increases the critical strike chance of Seeking Flame by 12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -106,7 +106,8 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "ability_knight_of_xoroth_seeking_flame_crit": 4.0
+        "ability_knight_of_xoroth_seeking_flame_crit": 4.0,
+        "unlock_ability": "knight_of_xoroth_flamewrath"
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_hellmaw"
@@ -568,6 +569,44 @@
       "connected_to": [],
       "_source": "Frontier HAS Hellstorm as an ability and it is not gated, so this capstone grants nothing - the tree's only gated ability is Hellmaw at tier 1. Built as a pure payoff node on the three fire strikes the tree is about plus Hellstorm itself, and the dot bonus reaches Hellmaw's burn and Rain of Chaos at tier 3. NOT a port of a specific CoA talent - the shipped tree's tier 6 was a dead unlock node for Hellfire Form, whose real numbers now sit at tier 5 - and flagged as such.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.25 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "knight_of_xoroth_hellfire_of_xoroth_demon_heart_unlock",
+      "name": "Demon Heart",
+      "description": "Learn Demon Heart: restores rage to you. Generates 2 Deathfire.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_demon_heart"
+      },
+      "connected_to": [
+        "knight_of_xoroth_hellfire_hellfire_embers"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "knight_of_xoroth_demon_heart"
+    },
+    {
+      "talent_id": "knight_of_xoroth_hellfire_of_xoroth_unseal_unlock",
+      "name": "Unseal",
+      "description": "Learn Unseal: unseal a rift of shadow on an enemy, dealing Shadow damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_unseal"
+      },
+      "connected_to": [
+        "knight_of_xoroth_hellfire_indiscriminate"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "knight_of_xoroth_unseal"
     }
   ]
 }
