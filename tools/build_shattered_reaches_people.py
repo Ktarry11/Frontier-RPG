@@ -95,11 +95,11 @@ AMBIENT = {
                   "Dere is only one bank, mon, and dere is only one me, even on a rock dat is fallin' to bits. Hand me "
                   "ya things before de floor goes.", {"is_banker": True, "sprite_scale": 2.0, "art_of": "org_banker"}),
     "pt_anchor_forge": (AH, "Smith Garrow Pell", "aetherian", M, 10, "down",
-                        "Copper and tin out of the broken islands, and plenty of both now the rock's split open. Bring "
+                        "Copper and rough iron out of the broken islands, and plenty of both now the rock's split open. Bring "
                         "me ore and I'll teach you the hammer, or the pick if you'd rather.",
                         {"trains_profession": ["blacksmithing", "mining"]}),
     "pt_anchor_herbs": (AH, "Herbwife Tamsa Reed", "aetherian", F, 15, "down",
-                        "Mageroyal grows in the cracks out there, and briarthorn round the fallen houses. Learn to find "
+                        "Mageroyal grows in the cracks out there, and dewgrass round the fallen houses. Learn to find "
                         "them, and I'll teach you to brew something worth drinking.",
                         {"trains_profession": ["herbalism", "alchemy"]}),
     "pt_anchor_cloth": (AH, "Sailmaker Odo Fenn", "aetherian", M, 7, "down",

@@ -78,13 +78,18 @@ def main():
         return best
 
     def reach(tm, start_set, goal):
+        # a link's pads join the islands they stand on (world/links.py: every "can you walk there" flood takes them)
+        from world.links import edges
+        hops = edges(tm) if getattr(tm, "links", None) else {}
         q, seen = deque(start_set), set(start_set)
         while q:
             p = q.popleft()
             if p == goal:
                 return True
-            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                n = (p[0] + dx, p[1] + dy)
+            steps = [(p[0] + dx, p[1] + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+            if p in hops:
+                steps.append(tuple(hops[p]))
+            for n in steps:
                 if n not in seen and 0 <= n[0] < tm.width and 0 <= n[1] < tm.height and tm.is_walkable(*n):
                     seen.add(n)
                     q.append(n)

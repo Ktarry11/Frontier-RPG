@@ -6585,6 +6585,341 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_lowfold_rows",
+      "title": "Harpies in the Rows",
+      "giver_npc_id": "hz_lowfold_maud",
+      "zone": "the_lowfold",
+      "level_min": 11,
+      "level_max": 13,
+      "elite": false,
+      "description": "The harpies roost along the slipped rows at the bottom of the fold. The jackals hunt the same ground.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lowfold Harpy",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Cloudfold Jackal",
+          "count": 6
+        }
+      ],
+      "reward_exp": 1201,
+      "reward_gold": 4598,
+      "accept_text": "I'm Maud. I kept bees in Shropshire, and I woke up three years ago in a field that's been sitting on a cloud for longer than anyone remembers.\n\nThe fold's people are dead, and they're polite about it, but the Lowfold Harpies and the Cloudfold Jackals aren't. They've taken the slipped rows for their own, and I can't get to the hives at the bottom of the fold. Clear them out of the rows for me.",
+      "turn_in_text": "I walked the whole row this morning and nobody bit me.\n\nThe hives are still there, under the hedge, and they're still humming. I don't know what the bees live on down here, and I've decided not to ask.",
+      "unique_item_defs": [
+        {
+          "name": "Hive-Keeper's Gloves",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "armor_type": "cloth",
+          "armor_value": 17,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Row-Walker Boots",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 4
+          },
+          "armor_type": "leather",
+          "armor_value": 34,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Hedge-Cutter's Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "rare",
+          "required_level": 11,
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 2
+          },
+          "armor_type": "plate",
+          "armor_value": 81,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_lowfold_fields"
+    },
+    {
+      "quest_id": "hz_lowfold_fields",
+      "title": "The Fields Still Worked",
+      "giver_npc_id": "hz_lowfold_maud",
+      "zone": "the_lowfold",
+      "level_min": 12,
+      "level_max": 14,
+      "elite": false,
+      "description": "The golems work the old lane up the east end and the tilted houses' gardens. The imps follow the weather.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sunken Fieldwork Golem",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Fold Storm Imp",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1311,
+      "reward_gold": 5016,
+      "accept_text": "The fold had golems to work its fields, the same as every farm up here. Nobody told them the farm fell. The Sunken Fieldwork Golems are still ploughing, and they plough straight through anything in the way, me included.\n\nThe Fold Storm Imps ride the weather down off the cloud and set the golems off whenever they go quiet. Put the golems to rest, and the imps with them, and the fold might get some peace.",
+      "turn_in_text": "It's quiet. I'd forgotten what quiet sounds like.\n\nThe dead say the golems were older than the reeve himself. The reeve's still here, you know. He's the one who keeps the rest of them from leaving.",
+      "unique_item_defs": [
+        {
+          "name": "Furrow-Turned Pendant",
+          "slot": "neck",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6,
+            "crit_chance_spell": 2
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Ploughshare Coif",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_type": "mail",
+          "armor_value": 71,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Fold-Oak Staff",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "weapon_damage_min": 19,
+          "weapon_damage_max": 25,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_lowfold_reeve"
+    },
+    {
+      "quest_id": "hz_lowfold_reeve",
+      "title": "The Reeve Who Stayed (Elite)",
+      "giver_npc_id": "hz_lowfold_maud",
+      "zone": "the_lowfold",
+      "level_min": 12,
+      "level_max": 14,
+      "elite": true,
+      "description": "The reeve keeps the biggest of the tilted houses in the middle of the fold.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reeve Ancel, Who Stayed",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Grieving Foldwife",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2280,
+      "reward_gold": 9120,
+      "accept_text": "When the fold slid off its island, the reeve told everyone to stay, because help would come. It didn't, and they stayed anyway. Reeve Ancel, Who Stayed, is still in the tilted houses, still telling them to wait.\n\nThe Grieving Foldwives keep his house for him, and they'll keep you from him if they can. Go up there and let him stop waiting. Take friends, because none of them want to be told it's over.",
+      "turn_in_text": "He's gone, and the fold's emptier than it's been in centuries.\n\nSome of them went with him, quietly. Some of them are still here, and I think they're staying for me now, which is very kind and very sad.",
+      "unique_item_defs": [
+        {
+          "name": "Reeve's Lantern Mace",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "weapon_type": "mace_1h",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 3
+          },
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 46,
+          "attack_speed": 2.6,
+          "label": "One-Handed Mace (Str/Crit)"
+        },
+        {
+          "name": "Long-Wait Hauberk",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_type": "mail",
+          "armor_value": 84,
+          "label": "Mail Chest (Agi/Int/AP)"
+        },
+        {
+          "name": "Tilted-House Pauldrons",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 4,
+            "dodge_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 106,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Ones Who Stayed",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_type": "cloth",
+          "armor_value": 22,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Fold-Path Leggings",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "agility": 6,
+            "spirit": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 52,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_lowfold_orchard"
+    },
+    {
+      "quest_id": "hz_lowfold_orchard",
+      "title": "The Orchard-Eater",
+      "giver_npc_id": "hz_lowfold_maud",
+      "zone": "the_lowfold",
+      "level_min": 12,
+      "level_max": 14,
+      "elite": false,
+      "description": "The dark orchard is at the top of the fold, up the west lane.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Orchard-Eater",
+          "count": 1
+        }
+      ],
+      "reward_exp": 1311,
+      "reward_gold": 5016,
+      "accept_text": "At the top of the fold there's an orchard round a wellstone that's gone black, and something lives in it that eats the fruit and the trees and anything else that falls there. The Orchard-Eater, the dead call it, and they won't go up the west lane any more.\n\nIt's the only thing down here that frightens them. I want my bees to have that orchard back, and I want the dead to stop being frightened. Please go up there and finish it.",
+      "turn_in_text": "The orchard's quiet, and the dead walked up to it this evening for the first time in years.\n\nI'll take the hives up there in the spring. The fold sits on a cloud and the sky is falling apart, but there'll be honey, and that's worth something.",
+      "unique_item_defs": [
+        {
+          "name": "Orchard-Keeper's Cloak",
+          "slot": "back",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Windfall Greaves",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 126,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Black-Wellstone Ring",
+          "slot": "ring",
+          "item_level": 16,
+          "rarity": "rare",
+          "required_level": 12,
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

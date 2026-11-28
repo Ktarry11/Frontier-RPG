@@ -32,7 +32,9 @@ WANT = {"Rootwater Isle": 2, "The Lower Boughs": 2, "The Middle Boughs": 2, "The
         # a cave under a sky map: no caches of its own wanted here, but a hidden way can be cut into its rock
         "The Storm-Well": 0,
         # Dawnhaven, the blood elves' isle (21 Nov 2026)
-        "Amberleaf Glade": 2, "Duskfall Woods": 2}
+        "Amberleaf Glade": 2, "Duskfall Woods": 2,
+        # the Shattered Reaches (28 Nov 2026): its caches are its own builder's; listed so the Lowfold's door is cut
+        "The Shattered Reaches": 0}
 
 
 #: maps that stand over a drop (a module with DROP): their collision is mostly the void, and a hidden place cut into
