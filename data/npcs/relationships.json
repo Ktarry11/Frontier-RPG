@@ -16610,6 +16610,96 @@
      ]
     }
    ]
+  },
+  {
+   "a": "kourosh_mage",
+   "b": "junseo_reaper",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 3,
+     "lines": [
+      [
+       "kourosh_mage",
+       "Junseo, I've seen you count the steps between the fire and the water every evening. Forty two, if I'm right, and I usually am."
+      ],
+      [
+       "junseo_reaper",
+       "Forty three, but it's close. On the line I counted welds, ten thousand a day. The habit stayed."
+      ],
+      [
+       "kourosh_mage",
+       "Ten thousand a day, every day, in the same order. I spent my days pricing who'd live to ninety, and I suspect your job was more honest."
+      ],
+      [
+       "junseo_reaper",
+       "My job was easier than yours, I think, but much louder. Everything was easier than the factory, except your job, maybe."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "junseo_reaper",
+       "Kourosh, the Giants lost every game the year I left Busan. What are the odds of that?"
+      ],
+      [
+       "kourosh_mage",
+       "For the Giants, as I understand it, quite high. I'd need the table, but I wouldn't bet against it."
+      ],
+      [
+       "junseo_reaper",
+       "Ha, that's what my friends said, every season, and I bought the ticket anyway."
+      ],
+      [
+       "kourosh_mage",
+       "Then you're an optimist, Junseo jan, which I find quietly admirable. I've never bought a ticket in my life."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "kourosh_mage",
+       "I made you tea with cardamom, the way it's made in Tehran, in a glass. Hold it by the rim, it's hot."
+      ],
+      [
+       "junseo_reaper",
+       "It's good, really good. I'll make you noodles tomorrow, the only thing I can cook, and you can tell me the odds I burn them."
+      ],
+      [
+       "kourosh_mage",
+       "Low, but not nil, and I'll eat them regardless. That's a fair trade, I think."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "junseo_reaper",
+       "Nobody ever asked me about the factory, Kourosh, not once in eleven years. You asked me the first week."
+      ],
+      [
+       "kourosh_mage",
+       "Nobody ever read my notebooks, Junseo, not one of them. You've read three, and you asked about the margins."
+      ],
+      [
+       "junseo_reaper",
+       "Then I'll keep reading, and you keep asking. That's easier than the factory, and it's better."
+      ],
+      [
+       "kourosh_mage",
+       "It is, considerably, and I'll write it down with the date. Khoda hafez for tonight, my friend, I'll see you at the water, forty three steps."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

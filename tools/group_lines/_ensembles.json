@@ -1946,5 +1946,346 @@
     "Salud to you all, muchachos. If my grandfather could see this table, he'd want a plate and a seat."
    ]
   ]
+ },
+ {
+  "id": "the_night_shift_table",
+  "cast": [
+   "ziad_felsworn",
+   "nicolas_bloodmage",
+   "minh_chronomancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "ziad_felsworn",
+    "Look at this, shabab, the night shift table. Me in the van, Nicolas on the bike, Minh in the radar room, and nobody in this camp sleeps properly."
+   ],
+   [
+    "nicolas_bloodmage",
+    "Ya, it's true. Four in the morning in Lima was always my busiest hour, and my quietest too."
+   ],
+   [
+    "minh_chronomancer",
+    "Four in the morning is the low point of traffic, then the first arrivals. I always made iced coffee at four, it was the sequence."
+   ],
+   [
+    "ziad_felsworn",
+    "Habibi, we should start a union, the three of us. And {player} too, I've seen when {player} goes to bed, it's criminal."
+   ]
+  ],
+  "choice": {
+   "asker": "ziad_felsworn",
+   "options": [
+    {
+     "text": "Guilty. Somebody has to keep watch.",
+     "impression": "responsible",
+     "trust": {
+      "ziad_felsworn": 1
+     },
+     "reply": [
+      [
+       "ziad_felsworn",
+       "Yalla, that's what I'm saying, welcome to the union, habibi."
+      ],
+      [
+       "minh_chronomancer",
+       "Copy, loud and clear. Somebody takes the next watch, though, and it isn't you."
+      ]
+     ]
+    },
+    {
+     "text": "I sleep fine. You three are the problem.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "nicolas_bloodmage",
+       "Ha, ya, fair, pata. Three bad sleepers judging the fourth one."
+      ],
+      [
+       "ziad_felsworn",
+       "Putain, the cheek of it. Okay, okay, we're the problem."
+      ]
+     ]
+    },
+    {
+     "text": "Maybe we should all try going to bed early.",
+     "impression": "protective",
+     "trust": {
+      "nicolas_bloodmage": 1
+     },
+     "reply": [
+      [
+       "nicolas_bloodmage",
+       "That's the right answer, I know it, I never follow it, but it's right."
+      ],
+      [
+       "minh_chronomancer",
+       "Stand by on that one. I'll try it tonight and report back."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ziad_felsworn",
+     "No answer, habibi, I see you yawning. That's a yes, you're in the union."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_dawn_cups",
+  "cast": [
+   "khalid_hunter",
+   "bakyt_hunter",
+   "pasang_primalist"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "khalid_hunter",
+    "Dawn, three pots on the coals, and nobody talking. People, this is the best hour of the day."
+   ],
+   [
+    "bakyt_hunter",
+    "Tea with milk, for anyone who wants it. In my yurt nobody speaks before the second cup."
+   ],
+   [
+    "pasang_primalist",
+    "Butter tea also, salty, very good for the mountain. Nobody ever wants it, but I offer anyway."
+   ],
+   [
+    "khalid_hunter",
+    "I'll try yours, Pasang, out of respect. And {player} can choose a cup, carefully, because whichever you pick, two of us will be very hurt."
+   ]
+  ],
+  "choice": {
+   "asker": "khalid_hunter",
+   "options": [
+    {
+     "text": "Khalid's coffee, please.",
+     "impression": "biased",
+     "trust": {
+      "khalid_hunter": 1
+     },
+     "reply": [
+      [
+       "khalid_hunter",
+       "Mashallah, a person of taste. I'll pour it slowly."
+      ],
+      [
+       "bakyt_hunter",
+       "Jakshy, it's good coffee. Next time, the tea."
+      ]
+     ]
+    },
+    {
+     "text": "A little of each, in that order.",
+     "impression": "listens",
+     "reply": [
+      [
+       "pasang_primalist",
+       "A diplomat, at this hour. Good, the butter tea goes last, so you'll remember it."
+      ],
+      [
+       "bakyt_hunter",
+       "Aga, a wise guest. My grandmother would like you."
+      ]
+     ]
+    },
+    {
+     "text": "Pasang's butter tea. Somebody should.",
+     "impression": "backs_me",
+     "trust": {
+      "pasang_primalist": 1
+     },
+     "reply": [
+      [
+       "pasang_primalist",
+       "Finally, after many years, a person. Drink it slowly, it's strong."
+      ],
+      [
+       "khalid_hunter",
+       "Brave, very brave. I'll make you coffee afterwards, for recovery."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "bakyt_hunter",
+     "No choice, so you have all three. Drink, balam, slowly."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "learning_to_fall",
+  "cast": [
+   "hector_witchdoctor",
+   "thiago_paladin",
+   "matias_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "hector_witchdoctor",
+    "Carnales, lesson one of lucha libre, and everybody's doing it, even {player}. Before you learn to fight, you learn to fall!"
+   ],
+   [
+    "thiago_paladin",
+    "Hey, hey, slowly, Hector. Tuck the chin, protect the neck, and nobody lands on a bad knee, I'm looking at you."
+   ],
+   [
+    "matias_reaper",
+    "On the bus, when it brakes hard, the old ladies fall better than anybody. They know how, cachai, they've had practice."
+   ],
+   [
+    "hector_witchdoctor",
+    "Orale, Matias, the old ladies are natural rudos! Now, who goes first, my public?"
+   ]
+  ],
+  "choice": {
+   "asker": "hector_witchdoctor",
+   "options": [
+    {
+     "text": "Me. Show me how.",
+     "impression": "reckless",
+     "trust": {
+      "hector_witchdoctor": 1
+     },
+     "reply": [
+      [
+       "hector_witchdoctor",
+       "A volunteer, a la verga! Chin down, arms out, and slap the ground as you land."
+      ],
+      [
+       "thiago_paladin",
+       "And I'm right here, so if anything clicks, you stop."
+      ]
+     ]
+    },
+    {
+     "text": "Thiago first, he knows the knees.",
+     "impression": "responsible",
+     "trust": {
+      "thiago_paladin": 1
+     },
+     "reply": [
+      [
+       "thiago_paladin",
+       "Ha, fine, fine, I'll go. Watch the chin, everybody, that's the part that matters."
+      ],
+      [
+       "matias_reaper",
+       "Not bad, weon, for a physio. The old ladies would approve."
+      ]
+     ]
+    },
+    {
+     "text": "I'll watch from somewhere soft.",
+     "impression": "stays_out",
+     "reply": [
+      [
+       "hector_witchdoctor",
+       "The public is allowed to watch, carnal, the public is important too!"
+      ],
+      [
+       "matias_reaper",
+       "Smart move, ya. I'm watching with you."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "hector_witchdoctor",
+     "Nobody at all? Then El Relampago de Plata shows you himself, from the top of that rock!"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_back_row",
+  "cast": [
+   "kourosh_mage",
+   "owen_cultist",
+   "pavlo_knight"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "kourosh_mage",
+    "My dear colleagues of the back row, I've noticed we always sit here, the three of us, a little apart. The odds of that being a coincidence are very low."
+   ],
+   [
+    "pavlo_knight",
+    "The back row is where the interesting students sit, class. They see the whole room, and the teacher never sees them coming."
+   ],
+   [
+    "owen_cultist",
+    "On the road it was the back of the services at Membury, the table by the window. You see who comes in, and nobody bothers you, over."
+   ],
+   [
+    "kourosh_mage",
+    "Then the back row it is, permanently. And {player} is welcome, of course, but only with a notebook."
+   ]
+  ],
+  "choice": {
+   "asker": "kourosh_mage",
+   "options": [
+    {
+     "text": "Pass me a notebook, then.",
+     "impression": "listens",
+     "trust": {
+      "kourosh_mage": 1
+     },
+     "reply": [
+      [
+       "kourosh_mage",
+       "Wonderful, here, the first page is already dated. I'll read it later, if you'll let me."
+      ],
+      [
+       "pavlo_knight",
+       "A new student in the back row. Good, I'll set homework."
+      ]
+     ]
+    },
+    {
+     "text": "Somebody should sit at the front.",
+     "impression": "truth",
+     "reply": [
+      [
+       "owen_cultist",
+       "Fair point, that, though I'd rather it wasn't me. I'll stay back here, if that's all right."
+      ],
+      [
+       "pavlo_knight",
+       "Every class needs one at the front, and they're usually the ones who leave first."
+      ]
+     ]
+    },
+    {
+     "text": "I'll just sit with you and say nothing.",
+     "impression": "stays_out",
+     "reply": [
+      [
+       "owen_cultist",
+       "That's the whole idea, mate. Welcome to the table."
+      ],
+      [
+       "kourosh_mage",
+       "Silent membership is permitted, and I'll note the date regardless."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "pavlo_knight",
+     "No answer, which in the back row means yes. Sit down, there's tea."
+    ]
+   ]
+  }
  }
 ]
