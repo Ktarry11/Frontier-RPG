@@ -88,7 +88,7 @@
     {
       "talent_id": "witch_hunter_inquisition_brooding_hatred",
       "name": "Brooding Hatred",
-      "description": "Increases your attack power by up to 9% and your chance to hit by up to 5%.",
+      "description": "Increases your attack power by up to 9% and your chance to hit by up to 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -97,8 +97,8 @@
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 3,
-        "hit_rating": 1.6667,
-        "spell_hit_rating": 1.3333
+        "hit_rating": 1.0,
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "witch_hunter_inquisition_malice"
@@ -705,7 +705,7 @@
     {
       "talent_id": "witch_hunter_inquisition_pyro_tonic",
       "name": "Pyro Tonic",
-      "description": "Increases your Fire spell damage by 10% and your critical strike damage by 9%.",
+      "description": "Increases your Fire spell damage by 9% and your critical strike damage by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -713,7 +713,7 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "fire_spell_damage": 0.0333,
+        "fire_spell_damage": 0.03,
         "crit_damage_physical": 0.03
       },
       "connected_to": [

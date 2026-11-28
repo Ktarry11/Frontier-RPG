@@ -499,6 +499,63 @@
         "starcaller_moon_priest_rapid_cycle"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "starcaller_moon_priest_tide_lash_unlock",
+      "name": "Tide Lash",
+      "description": "Learn Tide Lash: slash an enemy with a stream of water, dealing Frost damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "starcaller_tide_lash"
+      },
+      "connected_to": [
+        "starcaller_moon_priest_rapid_cycle"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_tide_lash"
+    },
+    {
+      "talent_id": "starcaller_moon_priest_aegis_of_neptulon_unlock",
+      "name": "Aegis of Neptulon",
+      "description": "Learn Aegis of Neptulon: place a bubble of water around an ally that absorbs damage for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "starcaller_aegis_of_neptulon"
+      },
+      "connected_to": [
+        "starcaller_moon_priest_lunar_fury"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_aegis_of_neptulon"
+    },
+    {
+      "talent_id": "starcaller_moon_priest_pond_unlock",
+      "name": "Pond",
+      "description": "Learn Pond: create a pool of healing water that heals your party every turn for 4 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "starcaller_pond"
+      },
+      "connected_to": [
+        "starcaller_moon_priest_tide_lash_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_pond"
     }
   ]
 }

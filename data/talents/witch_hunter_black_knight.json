@@ -93,7 +93,7 @@
     {
       "talent_id": "witch_hunter_black_knight_dark_power",
       "name": "Dark Power",
-      "description": "Increases your Stamina by 10%.",
+      "description": "Increases your Stamina by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -101,7 +101,7 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 3.3333
+        "stamina_pct": 3
       },
       "connected_to": [
         "witch_hunter_black_knight_no_regrets"
@@ -112,7 +112,7 @@
     {
       "talent_id": "witch_hunter_black_knight_dark_chivalry",
       "name": "Dark Chivalry",
-      "description": "Increases your armor by 10%.",
+      "description": "Increases your armor by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -120,7 +120,7 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "witch_hunter_black_knight_secret_society"

@@ -54,7 +54,7 @@
     {
       "talent_id": "reaper_harvest_sanguine_harvester",
       "name": "Sanguine Harvester",
-      "description": "Increases your haste by 20%.",
+      "description": "Increases your haste by 18%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,7 +62,7 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "haste": 6.6667
+        "haste": 6.0
       },
       "connected_to": [
         "reaper_harvest_red_wake"
@@ -404,7 +404,7 @@
     {
       "talent_id": "reaper_harvest_executioner",
       "name": "Executioner",
-      "description": "Increases your critical strike chance by 21% of your Strength, and your damage against enemies below 35% health by a further 20%.",
+      "description": "Increases your critical strike chance by 18% of your Strength, and your damage against enemies below 35% health by a further 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -413,7 +413,7 @@
       "hex_y": 4,
       "effects": {
         "crit_chance_from_strength_pct": 0.07,
-        "low_health_damage_pct": 0.0667,
+        "low_health_damage_pct": 0.06,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
@@ -522,7 +522,8 @@
       "connected_to": [
         "reaper_harvest_hemorrhage"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_doomrend"
     },
     {
       "talent_id": "reaper_harvest_slaughter_unlock",
@@ -540,7 +541,8 @@
       "connected_to": [
         "reaper_harvest_hemorrhage"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_slaughter"
     },
     {
       "talent_id": "reaper_harvest_harvesting_grounds_unlock",
@@ -558,7 +560,8 @@
       "connected_to": [
         "reaper_harvest_doomrend_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_harvesting_grounds"
     },
     {
       "talent_id": "reaper_harvest_soulslam_unlock",
@@ -576,7 +579,8 @@
       "connected_to": [
         "reaper_harvest_slaughter_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_soulslam"
     },
     {
       "talent_id": "reaper_harvest_cull_unlock",
@@ -594,7 +598,8 @@
       "connected_to": [
         "reaper_harvest_soulslam_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_cull"
     },
     {
       "talent_id": "reaper_harvest_masochistic_rage_unlock",
@@ -612,7 +617,8 @@
       "connected_to": [
         "reaper_harvest_blood_wraith"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_masochistic_rage"
     }
   ]
 }

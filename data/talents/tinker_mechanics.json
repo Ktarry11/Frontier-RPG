@@ -235,7 +235,7 @@
     {
       "talent_id": "tinker_mechanics_defensive_utility",
       "name": "Defensive Utility",
-      "description": "Your Mechsuit increases your armor by an additional 10%.",
+      "description": "Your Mechsuit increases your armor by an additional 9%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -243,7 +243,7 @@
       "hex_x": -5,
       "hex_y": -4,
       "effects": {
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "tinker_mechanics_augmechtation"
@@ -659,7 +659,8 @@
       "connected_to": [
         "tinker_mechanics_turbo_guns"
       ],
-      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
+      "icon_id": "tinker_curb_stomp"
     },
     {
       "talent_id": "tinker_mechanics_build_shield_beacon_unlock",
@@ -677,7 +678,8 @@
       "connected_to": [
         "tinker_mechanics_master_builder"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "tinker_build_shield_beacon"
     }
   ]
 }

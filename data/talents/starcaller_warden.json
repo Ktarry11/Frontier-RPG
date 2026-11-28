@@ -34,7 +34,7 @@
     {
       "talent_id": "starcaller_warden_deadly_precision",
       "name": "Deadly Precision",
-      "description": "Increases Attack Power by 2.4% per rank.",
+      "description": "Increases Attack Power by 2% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -42,7 +42,7 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "attack_power_pct": 2.4
+        "attack_power_pct": 2
       },
       "connected_to": [
         "starcaller_warden_vigil_of_the_watchers"
@@ -250,14 +250,16 @@
     {
       "talent_id": "starcaller_warden_shadowsongs_mandate",
       "name": "Shadowsong's Mandate",
-      "description": "Your critical strikes have a 25% chance to swing a free Warden's Blade at the target, no more than once per turn.",
+      "description": "Learn Shadowsong's Mandate. Your critical strikes have a 25% chance to swing a free Warden's Blade at the target, no more than once per turn.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "starcaller_shadowsongs_mandate"
+      },
       "connected_to": [
         "starcaller_warden_sentinel_glaive",
         "starcaller_warden_rally_the_sentinels"
@@ -514,6 +516,44 @@
         "starcaller_warden_shadowsongs_mandate",
         "starcaller_warden_rally_the_sentinels"
       ]
+    },
+    {
+      "talent_id": "starcaller_warden_starsweep_unlock",
+      "name": "Starsweep",
+      "description": "Learn Starsweep: sweep an enemy and all nearby enemies with your astral blade, consuming Scattered Stars to reduce this spell's cooldown.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "starcaller_starsweep"
+      },
+      "connected_to": [
+        "starcaller_warden_magic_mark"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_starsweep"
+    },
+    {
+      "talent_id": "starcaller_warden_moonblade_unlock",
+      "name": "Moonblade",
+      "description": "Learn Moonblade: devastate an enemy with your weapon, dealing Physical damage plus a burst of moonlight.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "starcaller_moonblade"
+      },
+      "connected_to": [
+        "starcaller_warden_rally_the_sentinels"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_moonblade"
     }
   ]
 }

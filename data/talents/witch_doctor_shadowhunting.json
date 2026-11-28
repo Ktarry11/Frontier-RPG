@@ -55,7 +55,7 @@
     {
       "talent_id": "witch_doctor_shadowhunting_village_wisdom",
       "name": "Village Wisdom",
-      "description": "Increases your chance to hit by 5% and the damage of Reclamation by 9%.",
+      "description": "Increases your chance to hit by 3% and the damage of Reclamation by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -63,9 +63,9 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "hit_rating": 1.6667,
+        "hit_rating": 1.0,
         "ability_witch_doctor_reclamation_damage": 0.03,
-        "spell_hit_rating": 1.3333
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "witch_doctor_shadowhunting_improved_malefic_arrow"
@@ -690,6 +690,101 @@
         }
       },
       "_source": "CoA verbatim: 'While Mimic Ward is active, you now gain 15% increased ranged haste and your Reclamation transforms into Spirit Volley. Each Spirit now increases the damage of Spirit Volley by 3%. In addition, direct ranged abilty damage dealt now reduces the cooldown of Mimic Ward by -0.5 sec.' Four things fail: the 'while active' gate, transforming one ability into another, the per-Spirit scaling, and CoA's own Spirit Volley node whose description is the unresolved token '$44'. Rebuilt as the three parts that do work - CoA's 15% haste, the Reclamation empowerment that Spirit Volley was meant to be, and the Mimic Ward cooldown feed at a turn rather than half a second. Five Spirits at 3% is the 15% folded into the 60%."
+    },
+    {
+      "talent_id": "witch_doctor_shadowhunting_doctor_spirit_glaive_unlock",
+      "name": "Spirit Glaive",
+      "description": "Learn Spirit Glaive: deals Shadow damage to up to 3 targets.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_doctor_spirit_glaive"
+      },
+      "connected_to": [
+        "witch_doctor_shadowhunting_hex_of_death"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_spirit_glaive"
+    },
+    {
+      "talent_id": "witch_doctor_shadowhunting_doctor_spirit_eclipse_unlock",
+      "name": "Spirit Eclipse",
+      "description": "Learn Spirit Eclipse: deals Shadow damage to up to 4 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_doctor_spirit_eclipse"
+      },
+      "connected_to": [
+        "witch_doctor_shadowhunting_doctor_spirit_glaive_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_spirit_eclipse"
+    },
+    {
+      "talent_id": "witch_doctor_shadowhunting_doctor_rage_of_bethekk_unlock",
+      "name": "Rage of Bethekk",
+      "description": "Learn Rage of Bethekk: invoke Bethekk and slash an enemy, dealing Physical weapon damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_doctor_rage_of_bethekk"
+      },
+      "connected_to": [
+        "witch_doctor_shadowhunting_doctor_spirit_eclipse_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_rage_of_bethekk"
+    },
+    {
+      "talent_id": "witch_doctor_shadowhunting_doctor_hexing_strike_unlock",
+      "name": "Hexing Strike",
+      "description": "Learn Hexing Strike: invoke Hir'eek and strike an enemy with a hexed blow, dealing heavy Physical weapon damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_doctor_hexing_strike"
+      },
+      "connected_to": [
+        "witch_doctor_shadowhunting_hexfire_mass"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_hexing_strike"
+    },
+    {
+      "talent_id": "witch_doctor_shadowhunting_doctor_strike_a_deal_unlock",
+      "name": "Strike a Deal",
+      "description": "Learn Strike a Deal: invoke Bwonsamdi and pay in blood: you regain mana every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_doctor_strike_a_deal"
+      },
+      "connected_to": [
+        "witch_doctor_shadowhunting_doctor_spirit_eclipse_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_strike_a_deal"
     }
   ]
 }

@@ -16,7 +16,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_hellfire_resolve",
       "name": "Hellfire Resolve",
-      "description": "Increases your chance to block by 15% of your Strength and your chance to hit by 5%.",
+      "description": "Increases your chance to block by 15% of your Strength and your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -25,7 +25,7 @@
       "hex_y": -6,
       "effects": {
         "block_from_strength_pct": 0.05,
-        "hit_rating": 1.6667
+        "hit_rating": 1.0
       },
       "connected_to": [
         "knight_of_xoroth_defiance_hellfire_forgemaster"
@@ -534,7 +534,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_demonic_fortitude",
       "name": "Demonic Fortitude",
-      "description": "Increases your Stamina by 10% and your armour by 10%.",
+      "description": "Increases your Stamina by 9% and your armour by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -542,8 +542,8 @@
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "stamina_pct": 3.3333,
-        "armor_pct": 3.3333
+        "stamina_pct": 3,
+        "armor_pct": 3
       },
       "connected_to": [
         "knight_of_xoroth_defiance_call_hellfire_abyssal"

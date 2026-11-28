@@ -16,7 +16,7 @@
     {
       "talent_id": "ranger_farstrider_cunning",
       "name": "Cunning",
-      "description": "Reduces the cost of all your abilities by 10%.",
+      "description": "Reduces the cost of all your abilities by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,7 +24,7 @@
       "hex_x": -4,
       "hex_y": -6,
       "effects": {
-        "all_ability_cost_pct": 0.0333
+        "all_ability_cost_pct": 0.03
       },
       "connected_to": [
         "ranger_farstrider_blow_the_horns"

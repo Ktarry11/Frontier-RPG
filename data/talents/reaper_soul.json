@@ -334,7 +334,7 @@
     {
       "talent_id": "reaper_soul_the_jailers_call",
       "name": "The Jailer's Call",
-      "description": "Increases your damage against enemies below 35% health by 20%.",
+      "description": "Increases your damage against enemies below 35% health by 18%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -342,7 +342,7 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.0667
+        "low_health_damage_pct": 0.06
       },
       "connected_to": [
         "reaper_soul_endbringer"
@@ -488,7 +488,8 @@
       "connected_to": [
         "reaper_soul_spectres_call"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_deathchaser"
     },
     {
       "talent_id": "reaper_soul_ghostly_weapon_unlock",
@@ -506,7 +507,8 @@
       "connected_to": [
         "reaper_soul_deathchaser_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_ghostly_weapon"
     },
     {
       "talent_id": "reaper_soul_corporeal_flay_unlock",
@@ -524,7 +526,8 @@
       "connected_to": [
         "reaper_soul_apparition"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_corporeal_flay"
     },
     {
       "talent_id": "reaper_soul_soulspear_unlock",
@@ -542,7 +545,8 @@
       "connected_to": [
         "reaper_soul_apparition"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "reaper_soulspear"
     },
     {
       "talent_id": "reaper_soul_shadow_wraith",

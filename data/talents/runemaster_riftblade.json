@@ -720,6 +720,63 @@
         "runemaster_riftblade_ice_rune_talent"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "runemaster_riftblade_spellblades_unlock",
+      "name": "Spellblades",
+      "description": "Learn Spellblades: deliver a flurry of swift strikes to an enemy, dealing heavy Physical weapon damage.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "runemaster_spellblades"
+      },
+      "connected_to": [
+        "runemaster_riftblade_pierce_resistances"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_spellblades"
+    },
+    {
+      "talent_id": "runemaster_riftblade_prismatic_blade_unlock",
+      "name": "Prismatic Blade",
+      "description": "Learn Prismatic Blade: strike an enemy with a prismatic blade, dealing Physical weapon damage plus a burst of arcane.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "runemaster_prismatic_blade"
+      },
+      "connected_to": [
+        "runemaster_riftblade_spellblades_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_prismatic_blade"
+    },
+    {
+      "talent_id": "runemaster_riftblade_elder_magi_rune_unlock",
+      "name": "Elder Magi Rune",
+      "description": "Learn Elder Magi Rune: blast nearby enemies with an elder rune, increasing the magic damage they take by 10% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "runemaster_elder_magi_rune"
+      },
+      "connected_to": [
+        "runemaster_riftblade_spellblades_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_elder_magi_rune"
     }
   ]
 }

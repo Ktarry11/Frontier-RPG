@@ -35,7 +35,7 @@
     {
       "talent_id": "witch_doctor_voodoo_staff_of_the_coven",
       "name": "Staff of the Coven",
-      "description": "Increases your Spirit by up to 15% and your chance to hit by up to 5%.",
+      "description": "Increases your Spirit by up to 15% and your chance to hit by up to 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,8 +44,8 @@
       "hex_y": -6,
       "effects": {
         "spirit_pct": 5.0,
-        "hit_rating": 1.6667,
-        "spell_hit_rating": 1.3333
+        "hit_rating": 1.0,
+        "spell_hit_rating": 1
       },
       "connected_to": [
         "witch_doctor_voodoo_puppeteers_threads"
@@ -558,14 +558,16 @@
     {
       "talent_id": "witch_doctor_voodoo_voice_of_bwonsamdi",
       "name": "Voice of Bwonsamdi",
-      "description": "Your damage-over-time spells unleash a trapped spirit, striking for shadow damage.",
+      "description": "Learn Voice of Bwonsamdi. Your damage-over-time spells unleash a trapped spirit, striking for shadow damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "witch_doctor_voice_of_bwonsamdi"
+      },
       "connected_to": [
         "witch_doctor_voodoo_dark_effigy"
       ],
@@ -725,6 +727,81 @@
         }
       },
       "_source": "CoA: '1 min cooldown. Root yourself for 8 sec and create 5 clones that channel on you, applying a stack of Soul Marionette. Increases your haste by 1% per stack. At 20 stacks, you transform into a powerful spirit, increasing the damage of Malefic Wrath and Bad Juju by 30% and guaranteeing it to critically strike for 15 sec.' Three things are unbuildable: rooting yourself is positional, the clones have no ability, and the 20-stack THRESHOLD cannot be read - nothing reads another effect's stack count, the same wall Geomancy's Earthshaping and Bloodmage's Thirst nodes hit. So the capstone grants both halves at once: the stacking haste builds off the nukes it is meant to empower, and the 30% damage is permanent. CoA's 10 stacks at 2% reaches the same ceiling as 20 at 1%."
+    },
+    {
+      "talent_id": "witch_doctor_voodoo_doctor_death_draught_unlock",
+      "name": "Death Draught",
+      "description": "Learn Death Draught: damage taken -50%, Threat generated -100% for 1 turn.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_doctor_death_draught"
+      },
+      "connected_to": [
+        "witch_doctor_voodoo_de_other_side"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_death_draught"
+    },
+    {
+      "talent_id": "witch_doctor_voodoo_doctor_shadow_puppets_unlock",
+      "name": "Shadow Puppets",
+      "description": "Learn Shadow Puppets: deals Shadow damage to the target over time for 3 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_doctor_shadow_puppets"
+      },
+      "connected_to": [
+        "witch_doctor_voodoo_hollow_spirit"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_shadow_puppets"
+    },
+    {
+      "talent_id": "witch_doctor_voodoo_doctor_war_golem_unlock",
+      "name": "War Golem",
+      "description": "Learn War Golem: magic damage taken -10% for 2 turns, absorbing damage.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_doctor_war_golem"
+      },
+      "connected_to": [
+        "witch_doctor_voodoo_beware_da_voodoo"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_doctor_war_golem"
+    },
+    {
+      "talent_id": "witch_doctor_voodoo_encroaching_night",
+      "name": "Encroaching Night",
+      "description": "Increases your spell critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "crit_chance_spell": 1.0
+      },
+      "connected_to": [
+        "witch_doctor_voodoo_doctor_war_golem_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

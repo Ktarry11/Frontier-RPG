@@ -611,6 +611,81 @@
           "on_target": false
         }
       }
+    },
+    {
+      "talent_id": "sun_cleric_valkyrie_cleric_sunslam_unlock",
+      "name": "Sunslam",
+      "description": "Learn Sunslam: slam an enemy repeatedly with the might of the sun, dealing Holy damage and stunning them each hit. Only usable while Dawn is active.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "sun_cleric_sunslam"
+      },
+      "connected_to": [
+        "sun_cleric_valkyrie_judgement_day"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_sunslam"
+    },
+    {
+      "talent_id": "sun_cleric_valkyrie_cleric_solar_prayer_unlock",
+      "name": "Solar Prayer",
+      "description": "Learn Solar Prayer: recite a solar prayer, healing yourself for a large amount.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "sun_cleric_solar_prayer"
+      },
+      "connected_to": [
+        "sun_cleric_valkyrie_cleric_sunslam_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_solar_prayer"
+    },
+    {
+      "talent_id": "sun_cleric_valkyrie_cleric_radiance_unlock",
+      "name": "Radiance",
+      "description": "Learn Radiance: burst with light every turn for 3 turns, dealing Holy damage to every enemy.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "sun_cleric_radiance"
+      },
+      "connected_to": [
+        "sun_cleric_valkyrie_solar_might_2"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_radiance"
+    },
+    {
+      "talent_id": "sun_cleric_valkyrie_blade_of_the_sun",
+      "name": "Blade of the Sun",
+      "description": "Increases all your damage by 2% per point.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 6,
+      "effects": {
+        "all_damage": 0.02
+      },
+      "connected_to": [
+        "sun_cleric_valkyrie_cleric_radiance_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

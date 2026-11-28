@@ -284,7 +284,12 @@
       "_source": "CoA: Draconic's 'Positioning matters because Dragon's Wrath adds bonus Fire damage'. Seven Draconic talents name it, so it has to be a real ability; the positional bonus itself has no hook in a turn engine, so it is instead a cheap instant with a short cooldown.",
       "target_type": "enemy",
       "damage_school": "fire",
-      "is_instant": true
+      "is_instant": true,
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_ember_touch",
@@ -354,7 +359,12 @@
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.35 (combat/heal_formula.rank_size). Flameweaving still sat a fifth under at 50 and 60 after the first lift (1.25)."
       ],
       "formula_identity": 1.35,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic",
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_meteor",
@@ -445,7 +455,12 @@
       "icon_id": null,
       "_source": "CoA: 'Cindergrip roots a runner'. There is no root, so a heavy haste and dodge debuff stands in - the same substitution mage_frost_nova already ships.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_gaze_of_ysera",
@@ -806,7 +821,12 @@
       "_source": "CoA Incineration: the Ember spender the rotation dumps into, scaled by its Combustion talent 'for each of your Pyromancer periodic effects on the target'. The per-DoT scaling has no hook, so Combustion raises its damage flatly instead.",
       "target_type": "enemy",
       "damage_school": "fire",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_pillar_of_flame",
@@ -858,7 +878,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_pyroclasm",
@@ -897,7 +921,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.25x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_fired_up",
@@ -920,7 +948,11 @@
       "_source": "CoA Incineration: 'Your Ember spenders are now instant and have a 30% chance to refund their cost and increases your chance to critically strike by 20% for 15 seconds.' enable_instant_cast is the engine's real next-spell-free mechanic (mage_presence_of_mind); the refund and crit halves are not modelled.",
       "target_type": "self",
       "is_instant": true,
-      "requires_talent": true
+      "requires_talent": true,
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_kindle",
@@ -1057,7 +1089,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
       "formula_identity": 1.35,
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_cleansing_flames",
@@ -1208,7 +1245,11 @@
       "_source": "CoA Flameweaving: 'Command your Phoenix to go dormant for 10 seconds. While dormant, it radiates healing to nearby allies every 2 sec.' A spec talent in CoA, so talent-gated here. Same pet-template gap as Phoenix Egg.",
       "target_type": "party",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_roaring_pyre",
@@ -1250,7 +1291,11 @@
       "_over_time_lifted": [
         1.69
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_phoenix_dive",
@@ -1338,7 +1383,11 @@
       "buff_scope": "combat",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
-      ]
+      ],
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_destroyers_maw",
@@ -1457,7 +1506,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_flames_of_neltharion",
@@ -1509,7 +1563,11 @@
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "instant"
+      "cast_speed": "instant",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_echo_of_nozdormu",
@@ -1557,7 +1615,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.13x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_death_from_above",
@@ -1600,7 +1662,11 @@
       "_over_time_lifted": [
         1.56
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_breath_of_neltharion",
@@ -1637,7 +1703,11 @@
       "icon_id": null,
       "_source": "CoA Draconic: 'Breath superheated flames in a cone in front of you that melts the weapons of affected enemies, disarming their melee and ranged weapons for 6 seconds.' There is no disarm, and a debuff ability deals no damage in this engine, so the cone keeps the disarm half as a heavy attack-power cut and loses its damage. CoA's strengths page calls out both ('cones for real damage and disarms'), so this is a real halving.",
       "target_type": "enemy_aoe",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_draconic_invocation",
@@ -1689,7 +1759,12 @@
       "_source": "CoA Draconic: 'Invoke all of the Dragon Aspects, instantly generating 5 Embers', and 'Use Draconic Invocation to instantly bank 5 Embers, then dump them into Echo of Nozdormu'. With no Ember pool, the honest translation of 'bank the fuel for your spenders on demand' is a mana return - which is also what the spec's own weakness list asks for ('Mana is a pressure, but the kit has returns').",
       "target_type": "self",
       "restore_resource_type": "mana",
-      "is_instant": true
+      "is_instant": true,
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_aspects_blessing",
@@ -1714,7 +1789,12 @@
       "_source": "CoA Draconic: 'Your next Echo of Nozdormu or Flames of Neltharion is guaranteed to critically strike.' A guaranteed crit on one specific spell has no hook, so it is a large crit-chance window - the same substitution mage_combustion already ships for its stacking version.",
       "target_type": "self",
       "is_instant": true,
-      "buff_scope": "combat"
+      "buff_scope": "combat",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "pyromancer_draconic_aspect",
@@ -1767,7 +1847,11 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "pyromancer_inner_flame",
@@ -1817,7 +1901,269 @@
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+    },
+    {
+      "ability_id": "pyromancer_essence_of_malygos",
+      "name": "Essence of Malygos",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "mp5": 12
+      },
+      "description": "Imbue an ally with the essence of Malygos, restoring mana to them every turn for 3 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "pyromancer_flameweaving"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_firebomb",
+      "name": "Firebomb",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_damage",
+      "description": "Launch an explosive sphere of flame, dealing Fire damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 65,
+          "effect_value": 140
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 84,
+          "effect_value": 157
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 103,
+          "effect_value": 173
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "short",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_scalding_brand",
+      "name": "Scalding Brand",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Brand an enemy, burning it for Fire damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 50,
+          "effect_value": 172
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 65,
+          "effect_value": 190
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_flames_of_the_firelord",
+      "name": "Flames of the Firelord",
+      "resource_type": "mana",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 20
+      },
+      "description": "Enter a supreme spellcasting state: your damage is increased by 20% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 60,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "pyromancer_incineration"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_wildfire",
+      "name": "Wildfire",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Deal Fire damage to an enemy and every enemy around it.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 33,
+          "cost": 55,
+          "effect_value": 92
+        },
+        {
+          "rank": 2,
+          "level_req": 41,
+          "cost": 71,
+          "effect_value": 104
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 87,
+          "effect_value": 116
+        },
+        {
+          "rank": 4,
+          "level_req": 57,
+          "cost": 103,
+          "effect_value": 128
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "pyromancer_incineration",
+        "pyromancer_draconic"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_dragonfire",
+      "name": "Dragonfire",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "description": "Breathe dragonfire on an enemy, dealing Fire damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 45,
+          "effect_value": 150
+        },
+        {
+          "rank": 2,
+          "level_req": 44,
+          "cost": 58,
+          "effect_value": 169
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 71,
+          "effect_value": 188
+        },
+        {
+          "rank": 4,
+          "level_req": 60,
+          "cost": 84,
+          "effect_value": 207
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "pyromancer_burning_brand",
+      "name": "Burning Brand",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_damage",
+      "description": "Brand an enemy so it explodes, dealing Fire damage to it and every enemy nearby.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 70,
+          "effect_value": 152
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 90,
+          "effect_value": 170
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 111,
+          "effect_value": 188
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "short",
+      "specs": [
+        "pyromancer_draconic"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

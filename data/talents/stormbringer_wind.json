@@ -405,7 +405,7 @@
     {
       "talent_id": "stormbringer_wind_enveloping_winds",
       "name": "Enveloping Winds",
-      "description": "Freewind splashes 45% of its damage onto up to 2 nearby enemies, and your armour rises by 10%.",
+      "description": "Freewind splashes 45% of its damage onto up to 2 nearby enemies, and your armour rises by 9%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -413,7 +413,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "stormbringer_wind_unbound_elementalist"
@@ -603,7 +603,8 @@
       "connected_to": [
         "stormbringer_wind_hurricanes"
       ],
-      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
+      "icon_id": "stormbringer_windsurf"
     },
     {
       "talent_id": "stormbringer_wind_freewind_unlock",
@@ -621,7 +622,8 @@
       "connected_to": [
         "stormbringer_wind_child_of_the_storm"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "stormbringer_freewind"
     },
     {
       "talent_id": "stormbringer_wind_aeroblast_unlock",
@@ -639,7 +641,8 @@
       "connected_to": [
         "stormbringer_wind_comforting_winds"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "stormbringer_aeroblast"
     }
   ]
 }

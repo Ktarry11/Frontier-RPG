@@ -209,7 +209,7 @@
     {
       "talent_id": "starcaller_moon_guard_blanket_of_stars",
       "name": "Blanket of Stars",
-      "description": "Increases Block chance by 1% and Block value by 3% per rank.",
+      "description": "Learn Blanket of Stars. Increases Block chance by 1% and Block value by 3% per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 5,
@@ -218,7 +218,8 @@
       "hex_y": -2,
       "effects": {
         "block": 1.0,
-        "block_value_pct": 0.03
+        "block_value_pct": 0.03,
+        "unlock_ability": "starcaller_blanket_of_stars"
       },
       "connected_to": [
         "starcaller_moon_guard_moonflares"
@@ -536,6 +537,44 @@
         "icd": 1,
         "heal_flat": 50
       }
+    },
+    {
+      "talent_id": "starcaller_moon_guard_starsweep_unlock",
+      "name": "Starsweep",
+      "description": "Learn Starsweep: sweep an enemy and all nearby enemies with your astral blade, consuming Scattered Stars to reduce this spell's cooldown.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "starcaller_starsweep"
+      },
+      "connected_to": [
+        "starcaller_moon_guard_nebula"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_starsweep"
+    },
+    {
+      "talent_id": "starcaller_moon_guard_moonblade_unlock",
+      "name": "Moonblade",
+      "description": "Learn Moonblade: devastate an enemy with your weapon, dealing Physical damage plus a burst of moonlight.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "starcaller_moonblade"
+      },
+      "connected_to": [
+        "starcaller_moon_guard_astral_reconstitution"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_moonblade"
     }
   ]
 }

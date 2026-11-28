@@ -275,7 +275,7 @@
     {
       "talent_id": "bloodmage_eternal_coated_in_blood",
       "name": "Coated In Blood",
-      "description": "Increases your armor by 10%.",
+      "description": "Increases your armor by 9%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -283,7 +283,7 @@
       "hex_x": -2,
       "hex_y": -2,
       "effects": {
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "bloodmage_eternal_grim_omen"
@@ -687,7 +687,8 @@
       "connected_to": [
         "bloodmage_eternal_monstrous_hunger"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "bloodmage_apotheosis"
     }
   ]
 }

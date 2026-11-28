@@ -164,7 +164,7 @@
     {
       "talent_id": "guardian_gladiator_double_duty",
       "name": "Double Duty",
-      "description": "Increases your chance to hit by 5% and your expertise by 4.",
+      "description": "Increases your chance to hit by 3% and your expertise by 4.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -172,7 +172,7 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "hit_rating": 1.6667,
+        "hit_rating": 1.0,
         "expertise": 1
       },
       "connected_to": [
@@ -632,7 +632,8 @@
       "connected_to": [
         "guardian_gladiator_mace_training"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_broad_sweep"
     },
     {
       "talent_id": "guardian_gladiator_centurion_strike_unlock",
@@ -650,7 +651,8 @@
       "connected_to": [
         "guardian_gladiator_one_handed_mastery"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_centurion_strike"
     },
     {
       "talent_id": "guardian_gladiator_press_the_attack_unlock",
@@ -668,7 +670,8 @@
       "connected_to": [
         "guardian_gladiator_heroic_effort"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_press_the_attack"
     }
   ]
 }

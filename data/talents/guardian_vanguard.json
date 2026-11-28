@@ -16,7 +16,7 @@
     {
       "talent_id": "guardian_vanguard_iron_guardian",
       "name": "Iron Guardian",
-      "description": "Increases your Stamina by 10%.",
+      "description": "Increases your Stamina by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,7 +24,7 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 3.3333
+        "stamina_pct": 3
       },
       "connected_to": [
         "guardian_vanguard_heavy_expert"
@@ -35,7 +35,7 @@
     {
       "talent_id": "guardian_vanguard_heavy_expert",
       "name": "Heavy Expert",
-      "description": "Increases your chance to parry and dodge by 3% and your armour by 10%.",
+      "description": "Increases your chance to parry and dodge by 3% and your armour by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -45,7 +45,7 @@
       "effects": {
         "parry": 1,
         "dodge": 1,
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "guardian_vanguard_knights_conviction"
@@ -114,7 +114,7 @@
     {
       "talent_id": "guardian_vanguard_bulwark",
       "name": "Bulwark",
-      "description": "Increases your block value by 24% and your chance to hit by 5%.",
+      "description": "Increases your block value by 24% and your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -123,7 +123,7 @@
       "hex_y": -4,
       "effects": {
         "block_value_pct": 0.08,
-        "hit_rating": 1.6667
+        "hit_rating": 1.0
       },
       "connected_to": [
         "guardian_vanguard_retaliation"
@@ -665,7 +665,8 @@
       "connected_to": [
         "guardian_vanguard_battle_wary"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_bastion"
     },
     {
       "talent_id": "guardian_vanguard_hammer_of_the_law_unlock",
@@ -683,7 +684,8 @@
       "connected_to": [
         "guardian_vanguard_battle_wary"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_hammer_of_the_law"
     },
     {
       "talent_id": "guardian_vanguard_lionheart_unlock",
@@ -701,7 +703,8 @@
       "connected_to": [
         "guardian_vanguard_battle_wary"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_lionheart"
     },
     {
       "talent_id": "guardian_vanguard_final_verdict_unlock",
@@ -719,7 +722,8 @@
       "connected_to": [
         "guardian_vanguard_battle_wary"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_final_verdict"
     },
     {
       "talent_id": "guardian_vanguard_bastion_slam_unlock",
@@ -737,7 +741,8 @@
       "connected_to": [
         "guardian_vanguard_bastion_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_bastion_slam"
     },
     {
       "talent_id": "guardian_vanguard_fortified_bulwark_unlock",
@@ -755,7 +760,8 @@
       "connected_to": [
         "guardian_vanguard_valiant_defender"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "guardian_fortified_bulwark"
     }
   ]
 }
