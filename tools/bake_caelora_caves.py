@@ -36,7 +36,7 @@ def spec_cistern():
         build="build_cistern_baked", seed=711, slug="wellstone_cistern",
         materials={"floor": M(SK + "ae_marble_cobbles"), "sluice_f": M(SK + "ae_engraved_stone"),
                    "heart_f": M(SK + "ae_rune_floor"), "gauge_f": M(SK + "sk_ancient_slabs"),
-                   "water_s": M(SK + "sk_river_shallows"), "water_d": M(dim(SK + "sk_lake_deep", 0.75)),
+                   "water_s": M(CS + "cs_wellstone_dim"), "water_d": M(dim(CS + "cs_wellstone_water", 0.7)),
                    "wall": M(dim(SK + "ae_pipe_wall", 0.8)), "heart_w": M(CS + "cs_wall_vault")},
         floor_keys=["floor", "sluice_f", "heart_f", "gauge_f"],
         wall_keys=["wall", "heart_w"],
