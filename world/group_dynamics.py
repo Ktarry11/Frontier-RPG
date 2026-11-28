@@ -98,6 +98,15 @@ ROAD_PULL = {
     "settle": {"comfort", "joke"}, "slide": {"comfort", "joke"}, "thaw": {"comfort", "listen"},
     "voice": {"listen", "honest"}, "won_over": {"listen", "joke"},
 }
+#: which way the company they keep tips each road: +1 grows among friends, -1 grows among rivals and grudges
+#: (Kyle, 28 Nov 2026: they change on their own, friends push one way and rivals the other, and we can talk
+#: and push them too). A pair of roads with the same sign isn't moved by company; the talk decides those.
+COMPANY_SIGN = {"thaw": 1, "settle": 1, "belonging": 1, "won_over": 1, "rise": 1, "redemption": 1, "voice": 1,
+                "faith": 1, "let_go": 1, "fray": -1, "slide": -1, "burnout": -1, "homesick": -1, "humbled": -1}
+#: lean per outing for each friend (or rival) beside them, until the turn locks the road
+COMPANY = 0.12
+#: the company they keep can lean them only so far: one talk that pushes the other way still wins
+COMPANY_CAP = 1.5
 #: how much a road's own events tip the lean, next to the talks
 LEAN_WEIGHT = 0.08
 #: events that pull an arc back (a slide caught in time, a thaw refreezing)
@@ -450,6 +459,7 @@ class GroupDynamics:
             self._count_together(ids, zone)
         for rid in ids:
             self.push(rid, "long_stint", 0.25)
+            self._company_lean(rid, ids)
         self._drift_from_company(ids)
         if len(ids) == 2 and random.random() < SMALL_SCENE_CHANCE and self._small_scene(ids, "outing"):
             return True
@@ -703,8 +713,9 @@ class GroupDynamics:
                     if st["fail"] >= 6.0 and self.can(rid, "arc_failed"):
                         st["failed"], st["due"] = True, "arc_failed"
                         return
-        if not locked and len(roads) == 2 and st["lean"]:
-            st["path"] = "primary" if st["lean"] > 0 else "alt"
+        total = st["lean"] + st.get("company", 0.0)
+        if not locked and len(roads) == 2 and total:
+            st["path"] = "primary" if total > 0 else "alt"
         while st["stage"] < 3 and st["progress"] >= ARC_STEPS[st["stage"]]:
             # one beat at a time, and the talk after the crack gets its say before the turn locks the road
             if st.get("due") or (st["stage"] == 1 and st.get("await_talk")):
@@ -714,6 +725,27 @@ class GroupDynamics:
             st["due"] = ("arc_cracks", "arc_turn", "arc_become")[st["stage"] - 1]
             if st["path"] == "alt":
                 st["due"] = {"arc_cracks": "arc_cracks", "arc_turn": "alt_turn", "arc_become": "alt_become"}[st["due"]]
+
+    def _company_lean(self, rid, ids):
+        """Friends beside them tip a two-road arc toward the road that grows among friends, rivals the other."""
+        arc = self.arcs.get(rid) or {}
+        st = self.arc_state.get(rid)
+        if not arc.get("alt") or arc.get("anchor") or (st and st.get("stage", 0) >= 2):
+            return
+        way = COMPANY_SIGN.get(arc.get("shape"), 0) - COMPANY_SIGN.get(arc.get("alt"), 0)
+        if not way:
+            return
+        net = sum(1 if self.state(rid, x) in GOOD else -1 if self.state(rid, x) in BAD else 0
+                  for x in ids if x != rid)
+        if not net:
+            return
+        st = self.arc_state.setdefault(rid, {"progress": 0.0, "stage": 0, "path": "primary", "failed": False,
+                                             "changed": [], "fail": 0.0})
+        c = st.get("company", 0.0) + COMPANY * net * (1 if way > 0 else -1)
+        st["company"] = max(-COMPANY_CAP, min(COMPANY_CAP, c))
+        total = st.get("lean", 0.0) + st["company"]
+        if total:
+            st["path"] = "primary" if total > 0 else "alt"
 
     def _drift_from_company(self, ids):
         for rid in ids:
