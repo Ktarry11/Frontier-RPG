@@ -684,7 +684,8 @@
       "connected_to": [
         "venomancer_venom_necessary_preparations"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_spore"
     },
     {
       "talent_id": "venomancer_venom_venoxis_fang_unlock",
@@ -702,7 +703,8 @@
       "connected_to": [
         "venomancer_venom_infestation"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_venoxis_fang"
     },
     {
       "talent_id": "venomancer_venom_web_wrap_unlock",
@@ -720,7 +722,8 @@
       "connected_to": [
         "venomancer_venom_infestation"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_web_wrap"
     },
     {
       "talent_id": "venomancer_venom_serpents_cunning",
@@ -743,7 +746,7 @@
     {
       "talent_id": "venomancer_venom_venomancy_expert",
       "name": "Venomancy Expert",
-      "description": "Reduces the cost of your spells and abilities by 2.5% per point.",
+      "description": "Reduces the cost of your spells and abilities by 3% per point.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 3,
@@ -751,7 +754,7 @@
       "hex_x": 2,
       "hex_y": 6,
       "effects": {
-        "all_ability_cost_pct": 0.025
+        "all_ability_cost_pct": 0.03
       },
       "connected_to": [
         "venomancer_venom_venoxis_rage"

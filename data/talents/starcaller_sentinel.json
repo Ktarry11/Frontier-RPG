@@ -16,7 +16,7 @@
     {
       "talent_id": "starcaller_sentinel_sentinel_15",
       "name": "Keen Sight",
-      "description": "Increases your ranged Attack Power by 19.8% of your Intellect per rank.",
+      "description": "Increases your ranged Attack Power by 19% of your Intellect per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -24,7 +24,7 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "ranged_ap_from_intellect_pct": 0.198
+        "ranged_ap_from_intellect_pct": 0.19
       },
       "connected_to": [
         "starcaller_sentinel_explosive_moonlight"
@@ -476,6 +476,44 @@
         "starcaller_sentinel_lo_sho_amplification"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
+    },
+    {
+      "talent_id": "starcaller_sentinel_moonflow_unlock",
+      "name": "Moonflow",
+      "description": "Learn Moonflow: send forth moonwell waters to heal your whole party.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "starcaller_moonflow"
+      },
+      "connected_to": [
+        "starcaller_sentinel_astral_quickness"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_moonflow"
+    },
+    {
+      "talent_id": "starcaller_sentinel_starcall_unlock",
+      "name": "Starcall",
+      "description": "Learn Starcall: deals Arcane damage to all nearby enemies.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "starcaller_starcall"
+      },
+      "connected_to": [
+        "starcaller_sentinel_moonflow_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "starcaller_starcall"
     }
   ]
 }

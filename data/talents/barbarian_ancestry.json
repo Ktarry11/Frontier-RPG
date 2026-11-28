@@ -35,7 +35,7 @@
     {
       "talent_id": "barbarian_ancestry_drinking_frenzy",
       "name": "Drinking Frenzy",
-      "description": "Increases your hit chance by 5% and your pets' damage by 20%.",
+      "description": "Increases your hit chance by 3% and your pets' damage by 20%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -43,7 +43,7 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "hit_rating": 1.6667,
+        "hit_rating": 1.0,
         "pet_damage": 0.03
       },
       "connected_to": [
@@ -326,7 +326,7 @@
     {
       "talent_id": "barbarian_ancestry_crystal_enhancements",
       "name": "Crystal Enhancements",
-      "description": "Increases your armor by 10% and reduces the cooldown of Clanlord's Totem and Frozen Blades by 30%.",
+      "description": "Increases your armor by 9% and reduces the cooldown of Clanlord's Totem and Frozen Blades by 30%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -334,7 +334,7 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "armor_pct": 3.3333,
+        "armor_pct": 3,
         "ability_barbarian_clanlords_totem_cooldown_pct": 0.1,
         "ability_barbarian_frozen_blades_potency": 0.1
       },

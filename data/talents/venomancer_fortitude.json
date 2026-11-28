@@ -36,7 +36,7 @@
     {
       "talent_id": "venomancer_fortitude_enchanted_chitin",
       "name": "Enchanted Chitin",
-      "description": "Increases your armour by 10%.",
+      "description": "Increases your armour by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,7 +44,7 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 3.3333
+        "armor_pct": 3
       },
       "connected_to": [
         "venomancer_fortitude_reinforced_exoskeleton"
@@ -74,7 +74,7 @@
     {
       "talent_id": "venomancer_fortitude_hardened_carapace",
       "name": "Hardened Carapace",
-      "description": "Increases your armour by a further 10%.",
+      "description": "Increases your armour by a further 8%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 4,
@@ -82,7 +82,7 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 2.5
+        "armor_pct": 2.0
       },
       "connected_to": [
         "venomancer_fortitude_agitation"
@@ -630,7 +630,8 @@
       "connected_to": [
         "venomancer_fortitude_agitation"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_carapace_crash"
     },
     {
       "talent_id": "venomancer_fortitude_harden_unlock",
@@ -648,7 +649,8 @@
       "connected_to": [
         "venomancer_fortitude_staggering_blow"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_harden"
     },
     {
       "talent_id": "venomancer_fortitude_corrosion_unlock",
@@ -666,7 +668,8 @@
       "connected_to": [
         "venomancer_fortitude_harden_unlock"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_corrosion"
     },
     {
       "talent_id": "venomancer_fortitude_toxic_sludge_unlock",
@@ -684,7 +687,8 @@
       "connected_to": [
         "venomancer_fortitude_chitinous_surge"
       ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "venomancer_toxic_sludge"
     },
     {
       "talent_id": "venomancer_fortitude_regenerative_properties",

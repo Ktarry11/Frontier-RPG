@@ -534,6 +534,43 @@
       ],
       "_source": "CoA handoff doc confirmed as Piety's real mobility/escape tool: 'Forward blink, removes root; leaves a gate allies can use once.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
+    },
+    {
+      "talent_id": "sun_cleric_piety_cleric_flash_unlock",
+      "name": "Flash",
+      "description": "Learn Flash: shine a beam of sunlight at an enemy, dealing Holy damage.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "sun_cleric_flash"
+      },
+      "connected_to": [
+        "sun_cleric_piety_radiant_flame"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "sun_cleric_flash"
+    },
+    {
+      "talent_id": "sun_cleric_piety_scalding_light",
+      "name": "Scalding Light",
+      "description": "Increases the critical strike damage of your spells by 5% per point.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 6,
+      "effects": {
+        "crit_damage_spell": 0.05
+      },
+      "connected_to": [
+        "sun_cleric_piety_horusath_blast"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

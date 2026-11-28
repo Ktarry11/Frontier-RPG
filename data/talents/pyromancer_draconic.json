@@ -135,7 +135,7 @@
     {
       "talent_id": "pyromancer_draconic_aspects_blessing",
       "name": "Aspect's Blessing",
-      "description": "Increases the critical strike chance of Echo of Nozdormu and Flames of Neltharion by 15%.",
+      "description": "Learn Aspect's Blessing. Increases the critical strike chance of Echo of Nozdormu and Flames of Neltharion by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -144,7 +144,8 @@
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_echo_of_nozdormu_crit": 5.0,
-        "ability_pyromancer_flames_of_neltharion_crit": 5.0
+        "ability_pyromancer_flames_of_neltharion_crit": 5.0,
+        "unlock_ability": "pyromancer_aspects_blessing"
       },
       "connected_to": [
         "pyromancer_draconic_cinderstorm"
@@ -447,7 +448,7 @@
     {
       "talent_id": "pyromancer_draconic_draconic_invocation",
       "name": "Draconic Invocation",
-      "description": "Increases all damage you deal by 3%.",
+      "description": "Learn Draconic Invocation. Increases all damage you deal by 3%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -455,7 +456,8 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "all_damage": 0.01
+        "all_damage": 0.01,
+        "unlock_ability": "pyromancer_draconic_invocation"
       },
       "connected_to": [
         "pyromancer_draconic_fire_and_brimstone"
@@ -561,7 +563,7 @@
     {
       "talent_id": "pyromancer_draconic_draconic_aspect",
       "name": "Draconic Aspect",
-      "description": "Increases your spell damage by 10%.",
+      "description": "Increases your spell damage by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -569,7 +571,7 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "spell_damage": 0.0333
+        "spell_damage": 0.03
       },
       "connected_to": [
         "pyromancer_draconic_death_from_above"
@@ -612,6 +614,82 @@
         "pyromancer_draconic_expediting_power"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "pyromancer_draconic_dragons_wrath_unlock",
+      "name": "Dragon's Wrath",
+      "description": "Learn Dragon's Wrath: deals Fire damage to the target.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "pyromancer_dragons_wrath"
+      },
+      "connected_to": [
+        "pyromancer_draconic_agonizing_burns"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_dragons_wrath"
+    },
+    {
+      "talent_id": "pyromancer_draconic_wildfire_unlock",
+      "name": "Wildfire",
+      "description": "Learn Wildfire: deal Fire damage to an enemy and every enemy around it.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "pyromancer_wildfire"
+      },
+      "connected_to": [
+        "pyromancer_draconic_draconic_tempest"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_wildfire"
+    },
+    {
+      "talent_id": "pyromancer_draconic_dragonfire_unlock",
+      "name": "Dragonfire",
+      "description": "Learn Dragonfire: breathe dragonfire on an enemy, dealing Fire damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "pyromancer_dragonfire"
+      },
+      "connected_to": [
+        "pyromancer_draconic_wildfire_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_dragonfire"
+    },
+    {
+      "talent_id": "pyromancer_draconic_burning_brand_unlock",
+      "name": "Burning Brand",
+      "description": "Learn Burning Brand: brand an enemy so it explodes, dealing Fire damage to it and every enemy nearby.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "pyromancer_burning_brand"
+      },
+      "connected_to": [
+        "pyromancer_draconic_wildfire_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_burning_brand"
     }
   ]
 }

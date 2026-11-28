@@ -991,6 +991,44 @@
           }
         }
       }
+    },
+    {
+      "talent_id": "runemaster_glyphic_glacial_rune_unlock",
+      "name": "Glacial Rune",
+      "description": "Learn Glacial Rune: place a rune under an enemy that explodes with frigid magic, dealing Frost damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "runemaster_glacial_rune"
+      },
+      "connected_to": [
+        "runemaster_glyphic_silencing_rune"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_glacial_rune"
+    },
+    {
+      "talent_id": "runemaster_glyphic_runed_cascade_unlock",
+      "name": "Runed Cascade",
+      "description": "Learn Runed Cascade: blast an enemy and those around it with spellfire, dealing Arcane damage to up to 3 enemies.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "runemaster_runed_cascade"
+      },
+      "connected_to": [
+        "runemaster_glyphic_primordial_salvos"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "runemaster_runed_cascade"
     }
   ]
 }

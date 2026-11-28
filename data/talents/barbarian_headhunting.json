@@ -16,7 +16,7 @@
     {
       "talent_id": "barbarian_headhunting_strong_arm",
       "name": "Strong Arm",
-      "description": "Increases the damage of your spears by 24% and your hit chance by 5%.",
+      "description": "Increases the damage of your spears by 24% and your hit chance by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -28,7 +28,7 @@
         "ability_barbarian_maiming_spear_potency": 0.08,
         "ability_barbarian_impaling_spear_damage": 0.05,
         "ability_barbarian_javelin_toss_damage": 0.05,
-        "hit_rating": 1.6667
+        "hit_rating": 1.0
       },
       "connected_to": [
         "barbarian_headhunting_gruesome"
@@ -305,7 +305,7 @@
     {
       "talent_id": "barbarian_headhunting_raging_spirit",
       "name": "Raging Spirit",
-      "description": "Reduces the cost of all your abilities by 10% and increases your ranged attack power by 21% of your Agility.",
+      "description": "Reduces the cost of all your abilities by 9% and increases your ranged attack power by 21% of your Agility.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -313,7 +313,7 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "all_ability_cost_pct": 0.0333,
+        "all_ability_cost_pct": 0.03,
         "ranged_ap_from_agility_pct": 0.07
       },
       "connected_to": [

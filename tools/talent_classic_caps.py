@@ -49,6 +49,16 @@ def _shown(v):
     return f"{x:.1f}".rstrip("0").rstrip(".")
 
 
+def clean_down(per):
+    """A per-rank value rounded DOWN to a whole unit (Kyle: "Talent percentages must be clean numbers", the rule
+    tools/clean_talent_numbers.py enforces): a whole percent for a fraction, a whole point otherwise, never less than
+    one unit. Rounding down keeps the total at or under the classic cap; rounding up put 28 talents back over it."""
+    import math
+    if per < 1:
+        return max(1, math.floor(per * 100 + 1e-9)) / 100
+    return float(max(1, math.floor(per + 1e-9)))
+
+
 def retext(desc, old, new, mp):
     """Swap the old numbers in a description for the capped ones: per point and total ("by 7%", "21%")."""
     import re
@@ -74,7 +84,7 @@ def main():
                 total = abs(v) * mp
                 if total > cap[k] * 1.001:
                     n_over += 1
-                    new = round((cap[k] / mp) * (1 if v > 0 else -1), 4)
+                    new = clean_down(cap[k] / mp) * (1 if v > 0 else -1)
                     print(f"  {t['tree_id']:<30} {n['name']:<28} {k:<28} {v} x{mp} = {total:g} > classic {cap[k]:g} -> {new}")
                     if a.write:
                         n["description"] = retext(n.get("description", ""), v, new, mp)

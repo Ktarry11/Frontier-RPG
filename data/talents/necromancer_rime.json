@@ -228,14 +228,16 @@
     {
       "talent_id": "necromancer_rime_soulfreeze",
       "name": "Soulfreeze",
-      "description": "Your critical strikes have a 35% chance to chain frost through the target, dealing damage over 3 turns.",
+      "description": "Learn Soulfreeze. Your critical strikes have a 35% chance to chain frost through the target, dealing damage over 3 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "necromancer_soulfreeze"
+      },
       "connected_to": [
         "necromancer_rime_master_lich"
       ],
@@ -259,7 +261,7 @@
     {
       "talent_id": "necromancer_rime_raising_the_kirin_tor",
       "name": "Raising the Kirin Tor",
-      "description": "Reduces the cost of your spells by 10% and the cooldown of Ice Barrage by 30%.",
+      "description": "Reduces the cost of your spells by 9% and the cooldown of Ice Barrage by 30%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -267,7 +269,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "all_ability_cost_pct": 0.0333,
+        "all_ability_cost_pct": 0.03,
         "ability_necromancer_ice_barrage_cooldown_pct": 0.1
       },
       "connected_to": [
@@ -477,6 +479,100 @@
         "15 Nov 2026, Kyle: 'For Rime drop it to 15%' (spell power from Intellect, was 30%)."
       ],
       "_classic_cap": "28 Nov 2026: frost_spell_damage 0.08 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "necromancer_rime_glacial_impact_unlock",
+      "name": "Glacial Impact",
+      "description": "Learn Glacial Impact: deals Frost damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "necromancer_glacial_impact"
+      },
+      "connected_to": [
+        "necromancer_rime_frigid_death"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_glacial_impact"
+    },
+    {
+      "talent_id": "necromancer_rime_lich_form_unlock",
+      "name": "Lich Form",
+      "description": "Learn Lich Form: frost Spell Power +50, Magic Resistance +30.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_lich_form"
+      },
+      "connected_to": [
+        "necromancer_rime_soulfreeze"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_lich_form"
+    },
+    {
+      "talent_id": "necromancer_rime_animate_frost_wyrm_unlock",
+      "name": "Animate: Frost Wyrm",
+      "description": "Learn Animate: Frost Wyrm: deals Frost damage to up to 5 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_animate_frost_wyrm"
+      },
+      "connected_to": [
+        "necromancer_rime_soulfreeze"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_animate_frost_wyrm"
+    },
+    {
+      "talent_id": "necromancer_rime_frigid_ward_unlock",
+      "name": "Frigid Ward",
+      "description": "Learn Frigid Ward: shield an ally with a glacial ward that absorbs damage for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 10,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "necromancer_frigid_ward"
+      },
+      "connected_to": [
+        "necromancer_rime_soulfreeze"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "necromancer_frigid_ward"
+    },
+    {
+      "talent_id": "necromancer_rime_shard_of_true_ice",
+      "name": "Shard of True Ice",
+      "description": "Increases your Frost spell damage by 2% per point.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 12,
+      "hex_y": 2,
+      "effects": {
+        "frost_spell_damage": 0.02
+      },
+      "connected_to": [
+        "necromancer_rime_soulfreeze"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

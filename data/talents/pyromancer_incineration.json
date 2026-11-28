@@ -555,6 +555,120 @@
       "connected_to": [],
       "_source": "LOAD-BEARING UNLOCK: pyromancer_pyroclasm carries requires_talent, so without this node it is unobtainable forever. Kept at tier 6 as the shipped tree had it, completing Pyromancer's 4/5/6 gated-ability pattern. The dot damage is added because a capstone that only grants an ability is thin - the ability carries its own tooltip, and this way the node also pays off every dot the tree has been stacking. A capstone granting an ability AND a real effect is the shape used on Lightning's Ride the Lightning too.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.3 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "pyromancer_incineration_explode_unlock",
+      "name": "Explode",
+      "description": "Learn Explode: deals Fire damage to the target.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "pyromancer_explode"
+      },
+      "connected_to": [
+        "pyromancer_incineration_arsonist"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_explode"
+    },
+    {
+      "talent_id": "pyromancer_incineration_firefall_unlock",
+      "name": "Firefall",
+      "description": "Learn Firefall: deals Fire damage to up to 8 targets.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "pyromancer_firefall"
+      },
+      "connected_to": [
+        "pyromancer_incineration_explosive"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_firefall"
+    },
+    {
+      "talent_id": "pyromancer_incineration_firebomb_unlock",
+      "name": "Firebomb",
+      "description": "Learn Firebomb: launch an explosive sphere of flame, dealing Fire damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "pyromancer_firebomb"
+      },
+      "connected_to": [
+        "pyromancer_incineration_sizzle"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_firebomb"
+    },
+    {
+      "talent_id": "pyromancer_incineration_scalding_brand_unlock",
+      "name": "Scalding Brand",
+      "description": "Learn Scalding Brand: brand an enemy, burning it for Fire damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "pyromancer_scalding_brand"
+      },
+      "connected_to": [
+        "pyromancer_incineration_flamespiller"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_scalding_brand"
+    },
+    {
+      "talent_id": "pyromancer_incineration_flames_of_the_firelord_unlock",
+      "name": "Flames of the Firelord",
+      "description": "Learn Flames of the Firelord: enter a supreme spellcasting state: your damage is increased by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "pyromancer_flames_of_the_firelord"
+      },
+      "connected_to": [
+        "pyromancer_incineration_firebomb_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_flames_of_the_firelord"
+    },
+    {
+      "talent_id": "pyromancer_incineration_wildfire_unlock",
+      "name": "Wildfire",
+      "description": "Learn Wildfire: deal Fire damage to an enemy and every enemy around it.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "pyromancer_wildfire"
+      },
+      "connected_to": [
+        "pyromancer_incineration_firefall_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "pyromancer_wildfire"
     }
   ]
 }
