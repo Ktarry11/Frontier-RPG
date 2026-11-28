@@ -164,27 +164,33 @@ FAST_EXIT = (128, 146)
 #: name -> ("rect", x0, y0, x1, y1, chamfer) or ("lobes", [(cx, cy, rx, ry)]): the floor, cut first
 ROOMS = {
     "Veyl's Tilted Square": ("rect", 60, 8, 120, 44, 5),
-    "The Bell Rookery":     ("lobes", [(150, 30, 16, 12), (140, 46, 8, 6)]),
-    "The Root Halls":       ("lobes", [(92, 88, 40, 20)]),
-    "The Gnawed Vein":      ("lobes", [(40, 120, 18, 11), (24, 134, 11, 8)]),
-    "The Anchor Heart":     ("lobes", [(112, 136, 26, 16)]),
+    #: the fallen bell tower, lying on its side: a long hall where its shaft came down, the belfry's round end
+    "The Bell Rookery":     ("lobes", [(150, 22, 9, 7), (156, 34, 8, 6), (146, 44, 7, 5), (162, 46, 5, 4)]),
+    #: the island's underside: an uneven hollow, wider where the roots spread and pinched where the rock holds
+    "The Root Halls":       ("lobes", [(68, 84, 20, 12), (100, 78, 18, 11), (122, 96, 14, 11), (88, 104, 22, 8),
+                                       (60, 100, 9, 7)]),
+    #: the anchor's root channel, bored hollow: a string of round bore-chambers down a curve, the brood at the end
+    "The Gnawed Vein":      ("lobes", [(50, 112, 6, 5), (42, 120, 7, 5), (32, 126, 6, 5), (22, 134, 9, 7),
+                                       (38, 136, 5, 4)]),
+    #: the heart: a broken ledge round the drop, wide on the west where the bore comes in, a thin lip on the east
+    "The Anchor Heart":     ("lobes", [(100, 134, 16, 11), (124, 132, 12, 9), (112, 148, 18, 7), (132, 144, 7, 6)]),
 }
 #: the open sky under Veyl, laid back over the floor (impassable): (cx, cy, rx, ry)
 SKY_HOLES = [
-    (92, 88, 41, 21),                               # the Root Halls: roots or nothing
-    (112, 137, 21, 12),                             # the Heart: a ring of ledge round the drop
+    (70, 86, 17, 9), (100, 80, 15, 8), (120, 97, 11, 8), (88, 102, 18, 5), (84, 92, 12, 6),   # under the roots
+    (106, 138, 13, 8), (122, 136, 8, 6), (114, 146, 11, 4),                                    # the heart's drop
 ]
 #: the root knots and the anchor's platform, standing in the sky: (cx, cy, rx, ry)
 KNOTS = [
     (90, 68, 6, 4),                                 # the landing, at the foot of the split
     (90, 82, 5, 4), (122, 90, 7, 5), (102, 104, 5, 4), (62, 96, 5, 4),
     (52, 74, 4, 3),                                 # a knot off to the west, a cache on it
-    (112, 136, 8, 6),                               # the anchor's platform
+    (112, 138, 7, 5),                               # the anchor's platform
 ]
 #: (points, width): passages, root bridges, the causeway and the Long Chain. Widths are _carve_path's (2w + 1 across)
 PASSAGES = [
     ([(90, 4), (90, 12)], 2),                                   # down the chains onto Veyl
-    ([(118, 30), (136, 30)], 2),                                # the square to the rookery
+    ([(118, 26), (142, 22)], 2),                                # the square to the rookery
     ([(90, 44), (88, 54), (90, 64)], 2),                        # the split, down into the underside
     # the root bridges
     ([(90, 68), (90, 82)], 1),
@@ -194,17 +200,17 @@ PASSAGES = [
     ([(90, 82), (76, 90), (62, 96)], 1),                       # the short way across, past the Warden
     ([(90, 70), (70, 72), (52, 74)], 1),
     ([(62, 96), (52, 106), (44, 114)], 2),                     # off the roots into the vein
-    ([(54, 124), (70, 130), (88, 134)], 2),                    # the vein's bore out to the Heart's ledge
-    ([(92, 136), (104, 136)], 1),                              # the causeway out to the anchor
+    ([(26, 136), (42, 137), (64, 140), (88, 134)], 2),                    # the vein's bore out to the Heart's ledge
+    ([(90, 136), (106, 138)], 1),                              # the causeway out to the anchor
     # the Long Chain: from the Heart's east ledge up the side to the rookery
-    ([(134, 130), (152, 112), (158, 84), (154, 58), (146, 48)], 1),
+    ([(134, 140), (150, 118), (158, 84), (160, 58), (160, 48)], 1),
 ]
 BOSS_LIST = [
     (90, 36, "Foreman Corvin Ash"),
-    (152, 28, "Old Galewing"),
+    (156, 34, "Old Galewing"),
     (122, 90, "The Anchor-Warden"),
-    (24, 134, "Brood-Mother Skarn"),
-    (112, 136, "The Underjaw"),
+    (22, 134, "Brood-Mother Skarn"),
+    (112, 138, "The Underjaw"),
 ]
 BOSSES = {}
 CHESTS = []
@@ -218,17 +224,17 @@ DRESSING = [
     ("cs_salvage_pile", 98, 40, 3, CSP, False), ("cs_camp_kettle", 90, 42, 2, CSP, False),
     ("cs_empty_basin", 80, 26, 3, CSP, "core"), ("cs_lamp_sign", 112, 30, 4, CSP, "core"),
     # the rookery: the fallen bell, the broken tower
-    ("sk_ancient_bell", 156, 34, 4, SKP, "core"), ("cs_toppled_tower", 144, 22, 6, CSP, "core"),
-    ("cs_scorched_tree", 160, 24, 5, CSP, "core"),
+    ("sk_ancient_bell", 150, 22, 4, SKP, "core"), ("cs_toppled_tower", 146, 44, 6, CSP, "core"),
+    ("cs_scorched_tree", 162, 46, 5, CSP, "core"),
     # the root halls: roots hanging on the knots, the anchor machinery on the Warden's knot
     ("sk_trailing_roots", 90, 80, 4, SKP, False), ("sk_trailing_roots", 62, 94, 4, SKP, False),
     ("sk_engine_pylon", 126, 88, 5, SKP, "core"), ("sk_giant_gear", 118, 94, 3, SKP, False),
     ("sk_root_chunk", 102, 102, 3, SKP, False),
     # the gnawed vein: the brood
     ("cs_mite_eggs", 30, 132, 3, CSP, False), ("cs_mite_eggs", 18, 136, 3, CSP, False),
-    ("cs_mite_eggs", 44, 118, 3, CSP, False), ("cs_crystal_dark", 34, 112, 4, CSP, "core"),
+    ("cs_mite_eggs", 52, 112, 3, CSP, False), ("cs_crystal_dark", 44, 118, 4, CSP, "core"),
     # the heart: the anchor itself, and its chains
-    ("cs_crystal_grey_core", 112, 132, 6, CSP, "core"), ("cs_chain_anchor", 92, 128, 4, CSP, "core"),
+    ("cs_crystal_grey_core", 112, 134, 6, CSP, "core"), ("cs_chain_anchor", 92, 128, 4, CSP, "core"),
     ("cs_chain_anchor", 132, 126, 4, CSP, "core"),
 ]
 
@@ -236,7 +242,7 @@ DRESSING = [
 def _dress(b):
     z = b.zone
     for (name, x, y, h, where, solid) in DRESSING:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
+        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-6, 7) for dx in range(-6, 7)
                     if z.is_walkable(x + dx, y + dy)), default=None)
         if spot is None:
             raise AssertionError(("prop with no floor within reach", name, x, y))
