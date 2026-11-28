@@ -55,6 +55,9 @@ REQUIRED = (
 )
 #: keys that need two or more lines, because they come up often
 TWICE = ("t_raise", "g_roast", "g_fire_back", "g_pile_on", "g_loved", "g_unguarded", "arg_ask")
+#: must match world.group_dynamics.SHAPES, or the arc never moves
+ARC_SHAPES = ("rise", "fray", "thaw", "voice", "settle", "let_go", "humbled", "redemption", "won_over", "slide",
+              "faith", "belonging", "homesick", "burnout")
 ARC_KEYS = ("arc_cracks", "arc_turn", "arc_become", "arc_failed")
 #: the lines an arc's Become replaces: each arc recruit writes "<key>_after" for these
 AFTER = ("g_roast", "g_after_wipe", "g_toast", "g_crew", "g_quiet_line", "g_loved")
@@ -213,6 +216,9 @@ def check(data, args, orient):
         if arc.get("anchor"):
             need.append("anchor_notice")
         elif arc:
+            for k in ("shape", "alt"):
+                if arc.get(k) and arc[k] not in ARC_SHAPES:
+                    bad.append(f"{rid}: arc {k} '{arc[k]}' isn't a shape the game knows ({', '.join(ARC_SHAPES)})")
             need += list(ARC_KEYS) + [f"{k}_after" for k in AFTER]
             if arc.get("alt"):
                 need += ["alt_turn", "alt_become"]
