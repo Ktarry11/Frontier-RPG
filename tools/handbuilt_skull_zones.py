@@ -1414,6 +1414,9 @@ PARKED_SPECS["The Lowfold"] = dict(
         ("sk_ruin_tree", SKP, 76, 28, 6, "core"), ("ae_gold_doorway", SKP, 44, 20, 5, "core"),
     ],
 )
+#: REVIVED for the Shattered Reaches (28 Nov 2026): its door is behind the toppled watchtower at the end of the
+#: Chainwalk (tools/handbuilt_caelora_shattered_reaches.LOWFOLD_DOOR), 11-12.
+SPECS["The Lowfold"] = dict(PARKED_SPECS.pop("The Lowfold"), region="The Shattered Reaches")
 
 def tile_kind(spec, gx, gy):
     """0 land, 1 shallow, 2 deep, 3 rock; on a sky map 5 the drop and 6 walkable cloud."""
@@ -1672,9 +1675,14 @@ PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 ISLAND_DOORS = {"The Saltgrave": ("Arathi East", (151, 10)),
                 "The Tanglewood Shoals": ("Echo Isles", (23, 9))}
 
+#: hidden zones whose door is placed by hand on an open map, behind a picture the map stands there for: zone ->
+#: (parent, door tile). The Lowfold's is behind the toppled watchtower at the Chainwalk's far end.
+EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167))}
+
+
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)
 def placed_doors():
-    out = {}
+    out = dict(EXTRA_DOORS)
     for name, spec in SPECS.items():
         if spec.get("great_tree") and spec.get("tree_leads_to"):
             pname, pdir, cx, by, h = spec["great_tree"]

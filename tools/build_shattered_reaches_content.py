@@ -53,7 +53,7 @@ FACTIONS = ROOT / "data/factions/factions.json"
 SR = "The Shattered Reaches"
 TOWN = "Anchorhold"
 VEIN, DEEP = "The Severed Vein", "The Hanging Deep"
-ZONE_LEVELS = {SR: [6, 11], TOWN: [6, 11], VEIN: [8, 9], DEEP: [10, 12]}
+ZONE_LEVELS = {SR: [6, 11], TOWN: [6, 11], VEIN: [8, 9], DEEP: [10, 12], "The Lowfold": [11, 12]}
 
 
 def T(level):
@@ -384,7 +384,7 @@ DEEP_POOLS = {
     "Old Galewing": [
         ("Galewing Pinion Bow", "ranged", "of Agility", ("w", "bow"), "agi_physical"),
         ("Bell-Tower Feather Cloak", "back", "of the Owl", None, "spi_healer"),
-        ("Stormcrest Coif", "head", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
+        ("Galewing Crest Coif", "head", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Thunderbeak Totem", "off_hand", "of the Prophet", ("w", "totem"), "spi_healer")],
     "The Anchor-Warden": [
         ("Anchor-Warden's Plate", "chest", "of the Bear", ("a", "plate"), "str_physical"),
@@ -403,11 +403,11 @@ DEEP_POOLS = {
         ("Grip-of-the-Below Gauntlets", "hands", "of the Hunt", ("a", "mail"), "agi_physical")],
 }
 
-#: gathering at 6-11: copper going to tin, the start herbs going to the next, the camp's firewood
+#: gathering at 6-11: copper and rough iron, the start herbs and the next (as tools/retable_gathering_nodes fits them)
 NODES = {
     "shattered_reaches": {"slots": 16, "active_percent": 0.5, "table": {
-        "herb_silverleaf": 2, "herb_earthroot": 2, "herb_mageroyal": 3, "herb_briarthorn": 3, "ore_copper": 3,
-        "ore_tin": 2, "wood_ashwood": 2, "wood_oakheart_stump": 1}},
+        "herb_silverleaf": 2, "herb_earthroot": 2, "herb_mageroyal": 3, "ore_copper": 3, "wood_ashwood": 2,
+        "wood_oakheart_stump": 1, "herb_dewgrass": 3, "ore_rough_iron": 2}},
 }
 
 

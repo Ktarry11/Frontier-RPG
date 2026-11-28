@@ -1895,7 +1895,7 @@ def write_people():
                     "x": x, "y": y, "greeting": n["greeting"], "facing": "down", "race": n["race"],
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    fresh = quests() + plaguelands_quests() + worldtree_quests() + caelora_quests()
+    fresh = quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests()
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -2747,17 +2747,17 @@ NODE_PARENT.update({"The Stormroost": "celestial_expanse", "The Orrery": "anchor
                     "The Cloudwreck": "ascendant_bastions", "The Lost Tepui": "ascendant_bastions"})
 
 
-# ============================================================================ THE LOWFOLD (28 Nov 2026), PARKED
+# ============================================================================ THE LOWFOLD (28 Nov 2026), REVIVED
 # Drawn for the White Expanse, then held back (Kyle, 28 Nov 2026: "Try not to have skull zone in 1-6 area bro. Keep the
 # shape and name and move it though", then "Keep lowfold for next zone"). It waits for the Shattered Reaches: when that
 # map is built, set _LF to the Reaches' skull levels and the parent to whatever the door is cut into, move the three
 # PARKED_* entries into ZONES, NPCS and NODE_PARENT, and move its spec in tools/handbuilt_skull_zones.py back into SPECS.
 # Not to be told where it goes.
 PARKED_ZONES, PARKED_NPCS, PARKED_NODE_PARENT = {}, {}, {}
-_LF = (58, 59)         # placeholder: retuned for the Reaches when it's built
+_LF = (11, 12)         # the Shattered Reaches' skull levels (28 Nov 2026)
 
 PARKED_ZONES["The Lowfold"] = dict(
-    kind="skull", parent=None, levels=_LF,
+    kind="skull", parent="The Shattered Reaches", levels=_LF,
     creatures={
         "Lowfold Harpy": _creature("beast_fast", _LF[1], False, "cs_cloud_harpy", DMG("Ragged Talons"),
                                    DMG("Dive From the Mist", 1.5, 3), DEB("Shrieked At", agility=-18)),
@@ -2786,14 +2786,14 @@ PARKED_ZONES["The Lowfold"] = dict(
     weights={},
     loot={
         "Reeve Ancel, Who Stayed": [
-            ("Reeve's Chain of Office", "neck", "of the Prophet", "The fold's chain of office. The links are cold, and they never warm.", None, None, "epic"),
+            ("Reeve's Chain of Office", "neck", "of the Prophet", "The fold's chain of office. The links are cold, and they never warm.", None, None),
             ("Lantern-Keeper's Robe", "chest", "of the Sorcerer", "", "cloth", None),
             ("Fold-Warden's Greaves", "legs", "of the Defender", "", "plate", None),
             ("Long-Fall Wristguards", "wrist", "of the Hunt", "", "mail", None),
             ("Bell-Rope Girdle", "waist", "of the Assassin", "", "leather", None),
         ],
         "The Orchard-Eater": [
-            ("Orchard-Eater's Talon", "main_hand", "of the Tiger", "Hooked like a pruning knife, and it's taken more than apples.", None, "fist_weapon", "epic"),
+            ("Orchard-Eater's Talon", "main_hand", "of the Tiger", "Hooked like a pruning knife, and it's taken more than apples.", None, "fist_weapon"),
             ("Barkfeather Mantle", "shoulder", "of the Wolf", "", "leather", None),
             ("Windfall Buckler", "off_hand", "of the Champion", "", None, "shield"),
             ("Seed-Heavy Staff", "two_hand", "of the Physician", "", None, "staff"),
@@ -2806,7 +2806,79 @@ PARKED_NPCS["hz_lowfold_maud"] = dict(name="Maud Ellery", zone="The Lowfold", ra
                                greeting="Everyone else I've met woke up on solid ground, and I woke up down here, with "
                                         "the dead. They're polite, mostly. I kept bees in Shropshire, and their "
                                         "orchard's the only thing up here that still makes any sense to me.")
-PARKED_NODE_PARENT["The Lowfold"] = None
+PARKED_NODE_PARENT["The Lowfold"] = "shattered_reaches"
+#: REVIVED (28 Nov 2026): the Shattered Reaches is built, so the Lowfold comes back in with its levels and its parent
+ZONES.update(PARKED_ZONES)
+NPCS.update(PARKED_NPCS)
+NODE_PARENT.update(PARKED_NODE_PARENT)
+
+
+def lowfold_quests():
+    """Maud Ellery's four, the third one elite (the same shape as the other hidden maps'). The giver speaks the story
+    and the log gets the one plain line of where in the place itself (never where the place is)."""
+    lf = "the_lowfold"
+    g = "hz_lowfold_maud"
+
+    def Qw(qid, title, lvl, objectives, speech, where, turn_in, rewards, **kw):
+        return Q(qid, title, g, lf, lvl, objectives, where, speech, turn_in, rewards, **kw)
+    return [
+        Qw("hz_lowfold_rows", "Harpies in the Rows", _LF[0],
+           [{"type": "kill", "target": "Lowfold Harpy", "count": 8}, {"type": "kill", "target": "Cloudfold Jackal", "count": 6}],
+           "I'm Maud. I kept bees in Shropshire, and I woke up three years ago in a field that's been sitting on a "
+           "cloud for longer than anyone remembers.\n\nThe fold's people are dead, and they're polite about it, but "
+           "the Lowfold Harpies and the Cloudfold Jackals aren't. They've taken the slipped rows for their own, and I "
+           "can't get to the hives at the bottom of the fold. Clear them out of the rows for me.",
+           "The harpies roost along the slipped rows at the bottom of the fold. The jackals hunt the same ground.",
+           "I walked the whole row this morning and nobody bit me.\n\nThe hives are still there, under the hedge, "
+           "and they're still humming. I don't know what the bees live on down here, and I've decided not to ask.",
+           R(_LF[0], ("Hive-Keeper's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Row-Walker Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Hedge-Cutter's Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_lowfold_fields"),
+        Qw("hz_lowfold_fields", "The Fields Still Worked", _LF[0] + 1,
+           [{"type": "kill", "target": "Sunken Fieldwork Golem", "count": 6}, {"type": "kill", "target": "Fold Storm Imp", "count": 5}],
+           "The fold had golems to work its fields, the same as every farm up here. Nobody told them the farm fell. The "
+           "Sunken Fieldwork Golems are still ploughing, and they plough straight through anything in the way, me "
+           "included.\n\nThe Fold Storm Imps ride the weather down off the cloud and set the golems off whenever they "
+           "go quiet. Put the golems to rest, and the imps with them, and the fold might get some peace.",
+           "The golems work the old lane up the east end and the tilted houses' gardens. The imps follow the weather.",
+           "It's quiet. I'd forgotten what quiet sounds like.\n\nThe dead say the golems were older than the reeve "
+           "himself. The reeve's still here, you know. He's the one who keeps the rest of them from leaving.",
+           R(_LF[0] + 1, ("Furrow-Turned Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Ploughshare Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Fold-Oak Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_lowfold_reeve"),
+        Qw("hz_lowfold_reeve", "The Reeve Who Stayed", _LF[1],
+           [{"type": "kill", "target": "Reeve Ancel, Who Stayed", "count": 1},
+            {"type": "kill", "target": "Grieving Foldwife", "count": 5}],
+           "When the fold slid off its island, the reeve told everyone to stay, because help would come. It didn't, and "
+           "they stayed anyway. Reeve Ancel, Who Stayed, is still in the tilted houses, still telling them to wait.\n\n"
+           "The Grieving Foldwives keep his house for him, and they'll keep you from him if they can. Go up there and "
+           "let him stop waiting. Take friends, because none of them want to be told it's over.",
+           "The reeve keeps the biggest of the tilted houses in the middle of the fold.",
+           "He's gone, and the fold's emptier than it's been in centuries.\n\nSome of them went with him, quietly. "
+           "Some of them are still here, and I think they're staying for me now, which is very kind and very sad.",
+           R(_LF[1], ("Reeve's Lantern Mace", "main_hand", "of the Vanquisher", None, "mace_1h", "One-Handed Mace (Str/Crit)"),
+             ("Long-Wait Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
+             ("Tilted-House Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Ones Who Stayed", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Fold-Path Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_lowfold_orchard"),
+        Qw("hz_lowfold_orchard", "The Orchard-Eater", _LF[1],
+           [{"type": "kill", "target": "The Orchard-Eater", "count": 1}],
+           "At the top of the fold there's an orchard round a wellstone that's gone black, and something lives in it "
+           "that eats the fruit and the trees and anything else that falls there. The Orchard-Eater, the dead call "
+           "it, and they won't go up the west lane any more.\n\nIt's the only thing down here that frightens them. I "
+           "want my bees to have that orchard back, and I want the dead to stop being frightened. Please go up there "
+           "and finish it.",
+           "The dark orchard is at the top of the fold, up the west lane.",
+           "The orchard's quiet, and the dead walked up to it this evening for the first time in years.\n\nI'll take "
+           "the hives up there in the spring. The fold sits on a cloud and the sky is falling apart, but there'll be "
+           "honey, and that's worth something.",
+           R(_LF[1], ("Orchard-Keeper's Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Windfall Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Black-Wellstone Ring", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+    ]
 
 
 def caelora_quests():

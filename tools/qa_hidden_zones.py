@@ -164,6 +164,11 @@ def main():
         low = difficulty.table().get("low_level") or {}
         if m.level < int(low.get("below_level", 0)):      # the first ten levels are gentler everywhere
             h, dmg = h * float(low.get("health", 1.0)), dmg * float(low.get("damage", 1.0))
+        # the 10-25 band (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage") sits on top of
+        # the kind's row; the Lowfold (11-12, 28 Nov 2026) is the first hidden map inside it
+        band = difficulty.table().get("level_band") or {}
+        if band and int(band.get("from_level", 10)) <= m.level <= int(band.get("to_level", 25)):
+            h, dmg = h * float(band.get("health", 1.0)), dmg * float(band.get("damage", 1.0))
         if abs(getattr(m, "_difficulty_health", 0) - h) > 1e-6 or abs(difficulty.factor(m, "damage") - dmg) > 1e-6:
             bad.append(f"a hidden creature is not at {h}x health / {dmg}x damage")
         lo, hi = lift[kind]

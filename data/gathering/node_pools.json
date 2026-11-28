@@ -2300,14 +2300,38 @@
         "herb_silverleaf": 2,
         "herb_earthroot": 2,
         "herb_mageroyal": 3,
-        "herb_briarthorn": 3,
         "ore_copper": 3,
-        "ore_tin": 2,
         "wood_ashwood": 2,
-        "wood_oakheart_stump": 1
+        "wood_oakheart_stump": 1,
+        "herb_dewgrass": 3,
+        "ore_rough_iron": 2
       },
       "fishing": {
         "slots": 5,
+        "active_percent": 0.6,
+        "table": {
+          "fish_brilliant_smallfish": 2,
+          "fish_slitherskin_mackerel": 3,
+          "fish_longjaw_mud_snapper": 3,
+          "fish_bristle_whisker_catfish": 3
+        }
+      }
+    },
+    "lowfold": {
+      "slots": 24,
+      "active_percent": 0.75,
+      "table": {
+        "herb_silverleaf": 2,
+        "herb_earthroot": 2,
+        "herb_mageroyal": 3,
+        "ore_copper": 3,
+        "wood_ashwood": 2,
+        "wood_oakheart_stump": 1,
+        "herb_dewgrass": 3,
+        "ore_rough_iron": 2
+      },
+      "fishing": {
+        "slots": 8,
         "active_percent": 0.6,
         "table": {
           "fish_brilliant_smallfish": 2,
