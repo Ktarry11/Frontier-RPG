@@ -898,17 +898,19 @@ GILDED_CANOPY_SHEET.update({
 #: ("plaza"), the inn's planks in the courts, moss and gold flowers in the Bloomwardens' gardens
 LOFTWOOD_SHEET = dict(GILDED_CANOPY_SHEET)
 LOFTWOOD_SHEET.update({
-    "av_forest_floor":   _cs("cs_treehouse_floor"),
-    "av_forest_grass":   _cs("cs_treehouse_floor"),
-    "av_fern_floor":     _cs("cs_emerald_moss"),
-    "av_root_earth":     _cs("cs_treehouse_floor"),
+    "av_forest_floor":   _cs("cs_platform_planks"),
+    "av_forest_grass":   _cs("cs_heartwood_boards"),
+    "av_fern_floor":     _cs("cs_mossy_boards"),
+    "av_root_earth":     _cs("cs_branch_lattice"),
     "av_needle_mulch":   _cs("cs_emerald_moss"),
     "av_bluebell":       _cs("cs_gold_moss_flowers"),
     "av_road_centre":    _cs("cs_rope_decking"),
     "av_road_edge":      _cs("cs_plank_walk"),
-    "av_beach":          _cs("cs_treehouse_floor"),     # the platforms' edges: their own boards to the lip
+    "av_mossy_cobble":   _cs("cs_heartwood_boards"),    # no stone in a tree: the "paved" courts are polished boards
+    "av_scorched":       _cs("cs_mossy_boards"),
+    "av_beach":          _cs("cs_platform_planks"),     # the platforms' edges: their own boards to the lip
     "av_wet_sand":       _cs("cs_inn_planks"),
-    "av_moon_rim":       _cs("cs_treehouse_floor"),
+    "av_moon_rim":       _cs("cs_platform_planks"),
     "av_elven_paving":   _cs("cs_inn_planks"),
     "av_plaza_stone":    _cs("cs_rope_decking"),
 })
