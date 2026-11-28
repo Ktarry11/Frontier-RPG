@@ -2287,5 +2287,349 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_lookouts",
+  "cast": [
+   "karim_felsworn",
+   "khalid_hunter",
+   "connor_shaman"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "connor_shaman",
+    "Look at us, lads, three eejits on the edge of camp staring at the horizon. Rain in an hour, by the way."
+   ],
+   [
+    "karim_felsworn",
+    "Fifty minutes, from the wind. And the ridge to the north is four hundred metres, so whatever comes, comes from there."
+   ],
+   [
+    "khalid_hunter",
+    "Two hawks went over that ridge and didn't come back. Something's in the trees, people, so it's coming from there for certain."
+   ],
+   [
+    "connor_shaman",
+    "Grand, that's the weather, the ground and the birds all agreed. {player}, you've the casting vote, what do we do?"
+   ]
+  ],
+  "choice": {
+   "asker": "connor_shaman",
+   "options": [
+    {
+     "text": "Move camp before the rain.",
+     "impression": "responsible",
+     "trust": {
+      "karim_felsworn": 1
+     },
+     "reply": [
+      [
+       "karim_felsworn",
+       "That's the right call. I'll mark the new site, it's two hundred paces south."
+      ],
+      [
+       "connor_shaman",
+       "Fair play, sensible, and we'll be dry for once."
+      ]
+     ]
+    },
+    {
+     "text": "Go and see what's in the trees.",
+     "impression": "reckless",
+     "trust": {
+      "connor_shaman": 1
+     },
+     "reply": [
+      [
+       "connor_shaman",
+       "Ha, now you're talking, a chara! I'll sing on the way."
+      ],
+      [
+       "khalid_hunter",
+       "Quietly, please, both of you. I'll go first, and you'll follow my hand."
+      ]
+     ]
+    },
+    {
+     "text": "Khalid, you know the birds. Your call.",
+     "impression": "listens",
+     "trust": {
+      "khalid_hunter": 1
+     },
+     "reply": [
+      [
+       "khalid_hunter",
+       "Then we wait an hour and watch. The birds will tell us before anything else does."
+      ],
+      [
+       "karim_felsworn",
+       "Reasonable, I'll time it."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "karim_felsworn",
+     "No decision, so we wait, and I'll measure what comes over the ridge."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_first_aid_tent",
+  "cast": [
+   "oliver_suncleric",
+   "ziad_felsworn",
+   "thiago_paladin"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "ziad_felsworn",
+    "Shabab, look at this tent, the best medical team on the whole frontier. A paramedic, an optician and a physio, it sounds like the start of a joke."
+   ],
+   [
+    "thiago_paladin",
+    "Hey, hey, it is a joke, and we're very good at it. Ziad stops the bleeding, Oliver checks everything, and I make them walk again."
+   ],
+   [
+    "oliver_suncleric",
+    "Sorry, but I should say, I've just looked at {player}, and that shoulder's not right. Could you sit down for a moment?"
+   ],
+   [
+    "ziad_felsworn",
+    "Yalla, the patient, the patient! Everybody stand back, {player} gets the full team."
+   ]
+  ],
+  "choice": {
+   "asker": "oliver_suncleric",
+   "options": [
+    {
+     "text": "It's fine, honestly.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "thiago_paladin",
+       "That's what every patient says, right before I find the problem. Sit down for me."
+      ],
+      [
+       "ziad_felsworn",
+       "It's always fine, habibi, until it isn't. I'm counting you."
+      ]
+     ]
+    },
+    {
+     "text": "It hurts. Have a look.",
+     "impression": "truth",
+     "trust": {
+      "oliver_suncleric": 1
+     },
+     "reply": [
+      [
+       "oliver_suncleric",
+       "Thank you for saying so. Look at me, follow my finger, good, now just the shoulder."
+      ],
+      [
+       "thiago_paladin",
+       "And after he's done, five gentle exercises, and you'll do every one."
+      ]
+     ]
+    },
+    {
+     "text": "Thiago, you do the shoulder.",
+     "impression": "backs_me",
+     "trust": {
+      "thiago_paladin": 1
+     },
+     "reply": [
+      [
+       "thiago_paladin",
+       "My favourite thing in the world, a shoulder. Hey, hey, relax, I've got you."
+      ],
+      [
+       "oliver_suncleric",
+       "I'll just watch, then, quietly, in case anything's missed."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ziad_felsworn",
+     "No answer means sit down, habibi, it's a medical rule. I just invented it."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_corner_show",
+  "cast": [
+   "emiliano_pyromancer",
+   "hector_witchdoctor",
+   "gunnar_barbarian"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "emiliano_pyromancer",
+    "Damas y caballeros, tonight only, the greatest show on the frontier! Fire breathing by the one and only Emiliano!"
+   ],
+   [
+    "hector_witchdoctor",
+    "Orale, carnal, the greatest show? El Relampago de Plata is also performing, from the top of that rock, and I'm the main event."
+   ],
+   [
+    "gunnar_barbarian",
+    "HA, and the bar is open, elskan, the stout's ready, so the real main event is me pouring it!"
+   ],
+   [
+    "emiliano_pyromancer",
+    "Okay, okay, a vote, then, the crowd decides! {player}, you're the crowd, who's the headliner?"
+   ]
+  ],
+  "choice": {
+   "asker": "emiliano_pyromancer",
+   "options": [
+    {
+     "text": "Emiliano, obviously.",
+     "impression": "biased",
+     "trust": {
+      "emiliano_pyromancer": 1
+     },
+     "reply": [
+      [
+       "emiliano_pyromancer",
+       "The crowd has spoken, a la orden! Stand back, everybody, it's going to be big."
+      ],
+      [
+       "hector_witchdoctor",
+       "Chingada madre, robbed in my own arena. Fine, carnal, I'll open for you."
+      ]
+     ]
+    },
+    {
+     "text": "All three, at once.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "gunnar_barbarian",
+       "HA, a festival! Fire, wrestling and stout, that's every good night in Iceland."
+      ],
+      [
+       "emiliano_pyromancer",
+       "No manches, it's chaos, I love it. Hector, you take the rock, I'll take the sky."
+      ]
+     ]
+    },
+    {
+     "text": "Hector, from the rock.",
+     "impression": "backs_me",
+     "trust": {
+      "hector_witchdoctor": 1
+     },
+     "reply": [
+      [
+       "hector_witchdoctor",
+       "A la verga, my public chooses wisely! Watch closely, carnales, nobody blink."
+      ],
+      [
+       "emiliano_pyromancer",
+       "Chale, okay, okay, I'll light the rock for him, at least. The show must have lights."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "gunnar_barbarian",
+     "No vote, so the stout wins, elskan. Everybody gets a cup and watches both."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "two_biscuits",
+  "cast": [
+   "tariq_bloodmage",
+   "pedro_witchdoctor",
+   "matias_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "tariq_bloodmage",
+    "Sit, everyone, there's time. Tea, and two biscuits each, that's the rule here."
+   ],
+   [
+    "pedro_witchdoctor",
+    "Look, my friends, two biscuits is a generous rule. At my stall it was one, and you had to buy the tea."
+   ],
+   [
+    "matias_reaper",
+    "On the bus the old ladies gave me sweets every morning, the same lady, the same sweet. Two biscuits is better, ya."
+   ],
+   [
+    "tariq_bloodmage",
+    "And {player} gets two, as well, no arguments. Habibi, sit, you look like you've been carrying something."
+   ]
+  ],
+  "choice": {
+   "asker": "tariq_bloodmage",
+   "options": [
+    {
+     "text": "Thank you, Tariq. Just tea, please.",
+     "impression": "listens",
+     "trust": {
+      "tariq_bloodmage": 1
+     },
+     "reply": [
+      [
+       "tariq_bloodmage",
+       "Tea it is, very sweet. The biscuits will wait for you in my pocket."
+      ],
+      [
+       "pedro_witchdoctor",
+       "And I'll add a little lemon balm to it, my friend, for the shoulders."
+      ]
+     ]
+    },
+    {
+     "text": "Two? I'll take four.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "matias_reaper",
+       "Puta, the cheek, cabros. I'd have taken three, and felt bad."
+      ],
+      [
+       "tariq_bloodmage",
+       "Four, then, habibi, for today only. Don't tell the others."
+      ]
+     ]
+    },
+    {
+     "text": "Give mine to whoever needs it more.",
+     "impression": "protective",
+     "reply": [
+      [
+       "tariq_bloodmage",
+       "That's the right answer, and the nurse at the blood bank would have liked you. Here, take them anyway."
+      ],
+      [
+       "pedro_witchdoctor",
+       "Ave Maria, a saint at the fire. Have the biscuits, my friend, saints need sugar too."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "matias_reaper",
+     "No answer, so the biscuits go on the plate, ya. Eat when you're ready."
+    ]
+   ]
+  }
  }
 ]

@@ -2854,5 +2854,245 @@
     "Fair, I can live with that. But you're coming to the next session to see it for yourself."
    ]
   ]
+ },
+ {
+  "id": "chosen_or_needed",
+  "between": [
+   "karim_felsworn",
+   "ziad_felsworn"
+  ],
+  "asker": "ziad_felsworn",
+  "stakes": "medium",
+  "sides": {
+   "ziad_felsworn": "the fel has to be paid for in lives saved, or it's just power",
+   "karim_felsworn": "he chose it because it works, and it needs no excuse beyond that"
+  },
+  "third": "They agree to keep each other's lists, Ziad of lives saved and Karim of what the green has taken.",
+  "lines": [
+   [
+    "ziad_felsworn",
+    "Karim, habibi, every time you use the green you should be able to say who it saved. Otherwise it's just power, and power's a terrible reason."
+   ],
+   [
+    "karim_felsworn",
+    "I chose it because it works, Ziad. It doesn't need a sum attached, and I don't need absolving."
+   ],
+   [
+    "ziad_felsworn",
+    "Yalla, fine, no sums for you. But I'm counting anyway, and I'll tell you the number whether you want it or not."
+   ],
+   [
+    "karim_felsworn",
+    "Then I'll keep a list too, of what it's taken from each of us, and we'll compare at the end of the month."
+   ]
+  ]
+ },
+ {
+  "id": "map_or_nose",
+  "between": [
+   "karim_felsworn",
+   "connor_shaman"
+  ],
+  "asker": "connor_shaman",
+  "stakes": "low",
+  "sides": {
+   "connor_shaman": "you read weather and ground by feel, with your nose, the way his father did",
+   "karim_felsworn": "you read ground with a measurement, and feelings are badly calibrated instruments"
+  },
+  "third": "Connor's nose gets the weather and Karim's map gets the ground, and they're both right by supper.",
+  "lines": [
+   [
+    "connor_shaman",
+    "Karim, a chara, put the plumb bob away for once and just sniff it. There's rain coming over that ridge, I'd bet the boat on it."
+   ],
+   [
+    "karim_felsworn",
+    "Noses are badly calibrated instruments, Connor. The ridge is four hundred metres off and the wind's from the west, so the rain reaches us in an hour."
+   ],
+   [
+    "connor_shaman",
+    "An hour, he says, with his sums! Sure that's what my nose said, only faster and with less fuss."
+   ]
+  ]
+ },
+ {
+  "id": "be_careful",
+  "between": [
+   "emiliano_pyromancer",
+   "alonso_pyromancer"
+  ],
+  "asker": "alonso_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "alonso_pyromancer": "fire needs respect, four hours of patience, and no showing off",
+   "emiliano_pyromancer": "eleven years at the lights and not a single burn, so he's earned some showing off"
+  },
+  "third": "Alonso admits the boy's hands are perfect, and Emiliano agrees to do the big trick away from the tents.",
+  "lines": [
+   [
+    "alonso_pyromancer",
+    "Mijo, por favor, not next to the tents. Fire is patience, it is respect, it is four hours of waiting, and you're juggling it like oranges."
+   ],
+   [
+    "emiliano_pyromancer",
+    "Don Alonso, look at these hands, eleven years at the lights and not one burn. I respect it, guey, I just respect it with style."
+   ],
+   [
+    "alonso_pyromancer",
+    "Ay, they are good hands, I'll give you that. Over by the rocks, then, and I'll watch, so nobody catches a cape."
+   ]
+  ]
+ },
+ {
+  "id": "the_odds_of_a_flame",
+  "between": [
+   "emiliano_pyromancer",
+   "kourosh_mage"
+  ],
+  "asker": "kourosh_mage",
+  "stakes": "low",
+  "sides": {
+   "kourosh_mage": "a stunt repeated often enough has a predictable probability of going wrong",
+   "emiliano_pyromancer": "talent doesn't follow a table, and he's never burned once"
+  },
+  "third": "Kourosh writes down every trick for a month, and Emiliano insists on a column for applause.",
+  "lines": [
+   [
+    "kourosh_mage",
+    "Emiliano, I've been counting your fire tricks. At this rate, the probability that one goes wrong before spring is uncomfortably high."
+   ],
+   [
+    "emiliano_pyromancer",
+    "No manches, Kourosh, talent doesn't live in your table. Eleven years, zero burns, put that in your notebook."
+   ],
+   [
+    "kourosh_mage",
+    "I have, actually, it's the only reason the number isn't higher. I'll keep recording, and you'll keep surprising me, I suspect."
+   ],
+   [
+    "emiliano_pyromancer",
+    "Add a column for applause, then, guey, so the numbers are fair."
+   ]
+  ]
+ },
+ {
+  "id": "flight_plan",
+  "between": [
+   "connor_shaman",
+   "minh_chronomancer"
+  ],
+  "asker": "minh_chronomancer",
+  "stakes": "low",
+  "sides": {
+   "minh_chronomancer": "you don't fly into weather without a clear report and a fallback",
+   "connor_shaman": "you go out in it and come home singing, because the weather's a friend"
+  },
+  "third": "Connor agrees to call his forecasts out loud in sequence, and Minh agrees they've been right every time.",
+  "lines": [
+   [
+    "minh_chronomancer",
+    "Connor, you went out into that storm without telling anyone. In my sector that's a pilot with no flight plan, and we ground him."
+   ],
+   [
+    "connor_shaman",
+    "Ah, Minh, sure it was only a fine breeze, and I was back for supper. I know that weather like my own mother."
+   ],
+   [
+    "minh_chronomancer",
+    "Then call it out loud before you go. Bearing, how long, when you'll be back, in that order, so somebody knows where to look."
+   ]
+  ]
+ },
+ {
+  "id": "indoor_voice",
+  "between": [
+   "oliver_suncleric",
+   "gunnar_barbarian"
+  ],
+  "asker": "oliver_suncleric",
+  "stakes": "low",
+  "sides": {
+   "oliver_suncleric": "loud voices in small rooms make wounded people worse",
+   "gunnar_barbarian": "a big laugh in a sickroom is the best medicine there is"
+  },
+  "third": "Gunnar whispers in the healing tent and booms outside it, and Oliver admits the patients liked the laughing.",
+  "lines": [
+   [
+    "oliver_suncleric",
+    "Gunnar, sorry, could you possibly, in the tent, be a little quieter? Some of them are trying to sleep, and you're very loud in small rooms."
+   ],
+   [
+    "gunnar_barbarian",
+    "HA, sorry, sorry, elskan! But a big laugh is good medicine, my grandmother swore by it, and stout."
+   ],
+   [
+    "oliver_suncleric",
+    "Outside the tent, then, laugh all you like, and I'll admit they did perk up. Inside, a whisper, please, for me."
+   ]
+  ]
+ },
+ {
+  "id": "check_twice_or_move",
+  "between": [
+   "oliver_suncleric",
+   "ziad_felsworn"
+  ],
+  "asker": "ziad_felsworn",
+  "stakes": "medium",
+  "sides": {
+   "ziad_felsworn": "in the golden hour you move first and check while you work",
+   "oliver_suncleric": "checking first is how you catch the thing that kills them later"
+  },
+  "third": "Ziad moves first on the bleeding and Oliver checks behind him, and between them they miss nothing.",
+  "lines": [
+   [
+    "ziad_felsworn",
+    "Oliver, habibi, you checked his eyes three times while he was bleeding. In my van we move first and check while we're moving."
+   ],
+   [
+    "oliver_suncleric",
+    "Sorry, but I check because the thing you miss in the first minute is the thing that kills them in the tenth."
+   ],
+   [
+    "ziad_felsworn",
+    "Yalla, okay, so I stop the bleeding and you check behind me, and nobody gets missed."
+   ],
+   [
+    "oliver_suncleric",
+    "That's lovely, actually, a two person system. I'll bring the torch, and you bring the speed."
+   ]
+  ]
+ },
+ {
+  "id": "lift_with_your_legs",
+  "between": [
+   "tariq_bloodmage",
+   "marcelo_barbarian"
+  ],
+  "asker": "tariq_bloodmage",
+  "stakes": "low",
+  "sides": {
+   "tariq_bloodmage": "you lift with your legs and your form, slowly, or your back goes",
+   "marcelo_barbarian": "you lift it, it comes up, and if your back goes you lift something else"
+  },
+  "third": "Marcelo lets Tariq fix his stance once, and admits the beam came up easier.",
+  "lines": [
+   [
+    "tariq_bloodmage",
+    "Marcelo, habibi, please, stop. You're lifting that beam with your back, and your back will leave you before you're forty five."
+   ],
+   [
+    "marcelo_barbarian",
+    "Hostia, it came up, didn't it? Fifteen years on the crews and it always comes up."
+   ],
+   [
+    "tariq_bloodmage",
+    "Feet here, knees bent, chest up, and now lift, shwaya shwaya. See, it's lighter, and you'll still have a back next year."
+   ],
+   [
+    "marcelo_barbarian",
+    "Okay, fine, puta madre, that was easier. Don't tell anybody, I've got a reputation."
+   ]
+  ]
  }
 ]
