@@ -2820,15 +2820,17 @@ def lowfold_quests():
     g = "hz_lowfold_maud"
 
     def Qw(qid, title, lvl, objectives, speech, where, turn_in, rewards, **kw):
-        return Q(qid, title, g, lf, lvl, objectives, where, speech, turn_in, rewards, **kw)
+        # the journal prints the description, so it's Maud talking; the accept beat is the plain line of where
+        return Q(qid, title, g, lf, lvl, objectives, speech, where, turn_in, rewards, **kw)
     return [
         Qw("hz_lowfold_rows", "Harpies in the Rows", _LF[0],
            [{"type": "kill", "target": "Lowfold Harpy", "count": 8}, {"type": "kill", "target": "Cloudfold Jackal", "count": 6}],
-           "I'm Maud. I kept bees in Shropshire, and I woke up three years ago in a field that's been sitting on a "
-           "cloud for longer than anyone remembers.\n\nThe fold's people are dead, and they're polite about it, but "
+           "My name's Maud Ellery. I kept bees in Shropshire, and I woke up three years ago in a field that's been "
+           "sitting on a cloud for longer than anyone remembers. The fold slid off its island centuries ago, and it's "
+           "been down here on the cloud ever since.\n\nThe fold's people are dead, and they're polite about it, but "
            "the Lowfold Harpies and the Cloudfold Jackals aren't. They've taken the slipped rows for their own, and I "
            "can't get to the hives at the bottom of the fold. Clear them out of the rows for me.",
-           "The harpies roost along the slipped rows at the bottom of the fold. The jackals hunt the same ground.",
+           "Mind the hedge by the hives when you're down there. The bees don't know you yet, and they won't thank you for trampling it.",
            "I walked the whole row this morning and nobody bit me.\n\nThe hives are still there, under the hedge, "
            "and they're still humming. I don't know what the bees live on down here, and I've decided not to ask.",
            R(_LF[0], ("Hive-Keeper's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
@@ -2841,8 +2843,8 @@ def lowfold_quests():
            "Sunken Fieldwork Golems are still ploughing, and they plough straight through anything in the way, me "
            "included.\n\nThe Fold Storm Imps ride the weather down off the cloud and set the golems off whenever they "
            "go quiet. Put the golems to rest, and the imps with them, and the fold might get some peace.",
-           "The golems work the old lane up the east end and the tilted houses' gardens. The imps follow the weather.",
-           "It's quiet. I'd forgotten what quiet sounds like.\n\nThe dead say the golems were older than the reeve "
+           "The golems work the old lane up the east end, and the imps are never far from wherever they're working.",
+           "It's quiet down here now. I'd forgotten what quiet sounds like.\n\nThe dead say the golems were older than the reeve "
            "himself. The reeve's still here, you know. He's the one who keeps the rest of them from leaving.",
            R(_LF[0] + 1, ("Furrow-Turned Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
              ("Ploughshare Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
@@ -2851,11 +2853,12 @@ def lowfold_quests():
         Qw("hz_lowfold_reeve", "The Reeve Who Stayed", _LF[1],
            [{"type": "kill", "target": "Reeve Ancel, Who Stayed", "count": 1},
             {"type": "kill", "target": "Grieving Foldwife", "count": 5}],
-           "When the fold slid off its island, the reeve told everyone to stay, because help would come. It didn't, and "
+           "I've heard the story from every one of the dead, and they all tell it the same way. When the fold slid off its "
+           "island, the reeve told everyone to stay, because help would come. It didn't, and "
            "they stayed anyway. Reeve Ancel, Who Stayed, is still in the tilted houses, still telling them to wait.\n\n"
            "The Grieving Foldwives keep his house for him, and they'll keep you from him if they can. Go up there and "
            "let him stop waiting. Take friends, because none of them want to be told it's over.",
-           "The reeve keeps the biggest of the tilted houses in the middle of the fold.",
+           "Don't let him talk you round. He's had centuries of practice at telling people to wait, and he's very good at it.",
            "He's gone, and the fold's emptier than it's been in centuries.\n\nSome of them went with him, quietly. "
            "Some of them are still here, and I think they're staying for me now, which is very kind and very sad.",
            R(_LF[1], ("Reeve's Lantern Mace", "main_hand", "of the Vanquisher", None, "mace_1h", "One-Handed Mace (Str/Crit)"),
@@ -2871,7 +2874,7 @@ def lowfold_quests():
            "it, and they won't go up the west lane any more.\n\nIt's the only thing down here that frightens them. I "
            "want my bees to have that orchard back, and I want the dead to stop being frightened. Please go up there "
            "and finish it.",
-           "The dark orchard is at the top of the fold, up the west lane.",
+           "Watch the branches over your head as well as the ground. It nests up there, and it drops on whatever's underneath.",
            "The orchard's quiet, and the dead walked up to it this evening for the first time in years.\n\nI'll take "
            "the hives up there in the spring. The fold sits on a cloud and the sky is falling apart, but there'll be "
            "honey, and that's worth something.",
