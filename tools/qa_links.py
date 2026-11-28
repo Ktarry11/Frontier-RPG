@@ -59,10 +59,14 @@ def main():
         zones = create_all_zones()
     starts = {"The Fading Firmament": ("tools.handbuilt_worldtree_fading_firmament", "START"),
               "The Anchorfields": ("tools.handbuilt_worldtree_anchorfields", "START"),
-              "Aurelion": ("tools.handbuilt_worldtree_aurelion", "START")}
+              "Aurelion": ("tools.handbuilt_worldtree_aurelion", "START"),
+              "The Shattered Reaches": ("tools.handbuilt_caelora_shattered_reaches", "START")}
     with_links = {n: z for n, z in zones.items() if getattr(z, "links", None)}
     check("The Fading Firmament" in with_links, "the Firmament has no links")
-    before = [n for n in with_links if n != "The Fading Firmament"]
+    # THE START ROUTE (Kyle, 28 Nov 2026, of the Shattered Reaches' island chain: "For island chain we have small
+    # teleporters"): the Caelora start route is the route's own, not one of the "one or two before the Firmament"
+    START_ROUTE = {"The Shattered Reaches"}
+    before = [n for n in with_links if n != "The Fading Firmament" and n not in START_ROUTE]
     check(1 <= len(before) <= 3, f"links before the Firmament: {before} (Kyle: one or two)")
     check(len(with_links.get("The Fading Firmament").links) >= 2 * max(
         len(with_links[n].links) for n in before) if before else True,
