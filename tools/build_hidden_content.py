@@ -2747,6 +2747,64 @@ NODE_PARENT.update({"The Stormroost": "celestial_expanse", "The Orrery": "anchor
                     "The Cloudwreck": "ascendant_bastions", "The Lost Tepui": "ascendant_bastions"})
 
 
+# ============================================================================ THE WHITE EXPANSE (28 Nov 2026)
+# Kyle: "5-6 caches + skull zone" for the Aetherian start zone. The Expanse's islands are all drop round their edges, so
+# the way in is cut into the rock of a cave under it, as the Stormroost's is. Not to be told where.
+_LF = (5, 6)           # The Lowfold
+
+ZONES["The Lowfold"] = dict(
+    kind="skull", parent="The Wellstone Cistern", levels=_LF,
+    creatures={
+        "Lowfold Harpy": _creature("beast_fast", _LF[1], False, "cs_cloud_harpy", DMG("Ragged Talons"),
+                                   DMG("Dive From the Mist", 1.5, 3), DEB("Shrieked At", agility=-8)),
+        "Fold Storm Imp": _creature("elemental_caster", _LF[0], False, "cs_storm_imp", DMG("Spark", sch="magic"),
+                                    DMG("Little Thunderclap", 1.4, 3, "magic"), DOT("Static Burn", 0.4)),
+        "Grieving Foldwife": _creature("undead_caster", _LF[1], False, "cs_ring_matron", DMG("Cold Lament", sch="magic"),
+                                       DOT("A Grief That Lingers", 0.4), DEB("Heavy Heart", intellect=-8)),
+        "Cloudfold Jackal": _creature("beast_fast", _LF[1], False, "cs_rift_jackal", DMG("Bite"),
+                                      DMG("Pack Lunge", 1.5, 3), DOT("Torn", 0.4, sch="physical")),
+        "Sunken Fieldwork Golem": _creature("elemental_bruiser", _LF[1], False, "cs_worker_golem", DMG("Rusted Fist", 1.05),
+                                            DMG("Furrow Slam", 1.4, 3), BUF("Packed Earth", armor=30)),
+        "Reeve Ancel, Who Stayed": _creature("undead_caster", _LF[1], True, "cs_ring_spectre",
+            DMG("The Reeve's Word", sch="magic"), DMG("Calling the Fold Home", 1.0, 5, "magic"),
+            DOT("Cold of the Long Fall", 0.55, d=5), DEB("Bound to the Lane", agility=-12, intellect=-12),
+            DMG("The Last Bell", 2.0, 4, "magic")),
+        "The Orchard-Eater": _creature("beast_large", _LF[1], True, "cs_storm_roc",
+            DMG("Hooked Beak"), DMG("Wings Over the Orchard", 1.0, 5), DOT("Torn Open", 0.5, sch="physical", d=4),
+            BUF("Feathers Like Bark", armor=40), DMG("Stoop From the Cloud", 1.9, 4)),
+    },
+    encounters=_skull_table("The Lowfold", {"Cloudfold Jackal": 2, "Lowfold Harpy": 2}, {
+        "The Slipped Rows": {"Sunken Fieldwork Golem": 3, "Cloudfold Jackal": 2},
+        "The Old Lane": {"Lowfold Harpy": 3, "Fold Storm Imp": 2},
+        "The Tilted Houses": {"Grieving Foldwife": 3, "Fold Storm Imp": 1, "Reeve Ancel, Who Stayed": 0},
+        "The West Lane": {"Cloudfold Jackal": 3, "Lowfold Harpy": 1},
+        "The Dark Orchard": {"Lowfold Harpy": 3, "Grieving Foldwife": 1, "The Orchard-Eater": 0}}),
+    weights={},
+    loot={
+        "Reeve Ancel, Who Stayed": [
+            ("Reeve's Chain of Office", "neck", "of the Owl", "", None, None),
+            ("Lantern-Keeper's Robe", "chest", "of Intellect", "", "cloth", None),
+            ("Fold-Warden's Greaves", "legs", "of the Bear", "", "plate", None),
+            ("Long-Fall Wristguards", "wrist", "of the Eagle", "", "mail", None),
+            ("Bell-Rope Girdle", "waist", "of the Monkey", "", "leather", None),
+        ],
+        "The Orchard-Eater": [
+            ("Orchard-Eater's Talon", "main_hand", "of the Tiger", "", None, "fist_weapon"),
+            ("Barkfeather Mantle", "shoulder", "of the Monkey", "", "leather", None),
+            ("Windfall Buckler", "off_hand", "of Stamina", "", None, "shield"),
+            ("Seed-Heavy Staff", "two_hand", "of Spirit", "", None, "staff"),
+            ("Stormcrest Coif", "head", "of Strength", "", "mail", None),
+        ],
+    },
+)
+
+NPCS["hz_lowfold_maud"] = dict(name="Maud Ellery", zone="The Lowfold", race="human", gender="female",
+                               greeting="Everyone else woke up on the terraces up top, and I woke up down here, with "
+                                        "the dead. They're polite, mostly. I kept bees in Shropshire, and their "
+                                        "orchard's the only thing up here that still makes any sense to me.")
+NODE_PARENT.update({"The Lowfold": "white_expanse"})
+
+
 def caelora_quests():
     """Four givers, four quests each, the third one elite. The giver speaks the story and the log gets the one plain
     line of where in the place itself (never where the place is)."""

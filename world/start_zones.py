@@ -105,19 +105,20 @@ START_ZONES = [
         start_id="white_expanse",
         label="The White Expanse",
         zone_name="The White Expanse",
-        x=0, y=0,                        # not built: the Aetherian start zone (docs/worldtree_brief.md) is parked
+        # the Finding Terraces, a step from Scholar Anselm (137,40), who gives wex_cold_stone at level 1
+        # (tools/handbuilt_caelora_white_expanse.py START; Kyle, 28 Nov 2026: "Found on a terrace")
+        x=138, y=38,
         blurb="Caelora, above the clouds. The sky-folk found you, and they haven't decided what you are yet.",
         suggested_for=["aetherian"],
-        available=False,
+        camp="the Finding Terraces",
         region="Caelora, above the World Tree",
-        levels="",
+        levels="Levels 1 to 6",
         lore=("Far above the World Tree, the Aetherians' cities float on a sea of cloud, and for a thousand years they "
-              "never once looked down. Then the tree grew tall enough to touch their sky, and the first people from "
-              "the ground came climbing up it. You wake on the White Expanse, a cold shelf of cloud and stone at "
-              "Caelora's edge, where the Aetherians keep the Earthborn they find. First contact is still happening, "
+              "never once looked down. Then the world changed, and people from somewhere else entirely started waking "
+              "up on their islands. You wake on the Finding Terraces at the White Expanse's edge, cold stone with the "
+              "sky underneath it, where two scholar houses take in the Earthborn they find. First contact is still happening, "
               "and nobody up here is sure yet whether it's going well."),
         art="assets/ui/start_zones/white_expanse.png",
-        locked_note="Opens with the Aetherian start zone",
     ),
 ]
 

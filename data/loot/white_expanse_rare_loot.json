@@ -1,0 +1,262 @@
+{
+  "_notes": "The White Expanse's open-world rares (1-6). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_white_expanse_content.py.",
+  "The Chaff-King": [
+    {
+      "name": "Chaff-King's Straw Crown",
+      "slot": "head",
+      "item_level": 6,
+      "rarity": "rare",
+      "required_level": 3,
+      "primary_stats": {
+        "strength": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 16,
+      "stat_template": "str_physical",
+      "item_id": "wei_chaff_kings_straw_crown"
+    },
+    {
+      "name": "Crooked Harvest Scythe",
+      "slot": "two_hand",
+      "item_level": 6,
+      "rarity": "rare",
+      "required_level": 3,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 20,
+      "weapon_damage_max": 27,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "wei_crooked_harvest_scythe"
+    },
+    {
+      "name": "Faded Field-Robe",
+      "slot": "chest",
+      "item_level": 6,
+      "rarity": "rare",
+      "required_level": 3,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 9,
+      "stat_template": "spi_healer",
+      "item_id": "wei_faded_field_robe"
+    },
+    {
+      "name": "Crystal-Eyed Wristguards",
+      "slot": "wrist",
+      "item_level": 6,
+      "rarity": "rare",
+      "required_level": 3,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 21,
+      "stat_template": "int_caster",
+      "item_id": "wei_crystal_eyed_wristguards"
+    }
+  ],
+  "Old Goldenhorn": [
+    {
+      "name": "Goldenhorn Antler Bow",
+      "slot": "ranged",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 3
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 17,
+      "weapon_damage_max": 23,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "wei_goldenhorn_antler_bow"
+    },
+    {
+      "name": "Sunhorn Hide Mantle",
+      "slot": "shoulder",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "primary_stats": {
+        "agility": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 19,
+      "stat_template": "agi_physical",
+      "item_id": "wei_sunhorn_hide_mantle"
+    },
+    {
+      "name": "Antler-Tip Pendant",
+      "slot": "neck",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "primary_stats": {
+        "intellect": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "wei_antler_tip_pendant"
+    },
+    {
+      "name": "Gilded Stag Greaves",
+      "slot": "legs",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 55,
+      "stat_template": "str_physical",
+      "item_id": "wei_gilded_stag_greaves"
+    }
+  ],
+  "The Rusted Steward": [
+    {
+      "name": "Steward's Brass Knuckles",
+      "slot": "main_hand",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 2,
+        "agility": 2
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 21,
+      "weapon_damage_max": 29,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "wei_stewards_brass_knuckles"
+    },
+    {
+      "name": "Rust-Bitten Shoulderplates",
+      "slot": "shoulder",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 53,
+      "stat_template": "str_physical",
+      "item_id": "wei_rust_bitten_shoulderplates"
+    },
+    {
+      "name": "Order-Etched Bulwark",
+      "slot": "off_hand",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 4
+      },
+      "armor_value": 16,
+      "block_value": 20,
+      "stat_template": "int_caster",
+      "item_id": "wei_order_etched_bulwark"
+    },
+    {
+      "name": "Gearwork Girdle",
+      "slot": "waist",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "primary_stats": {
+        "agility": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 29,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wei_gearwork_girdle"
+    }
+  ],
+  "Gloomtail": [
+    {
+      "name": "Gloomtail's Storm Wand",
+      "slot": "ranged",
+      "item_level": 9,
+      "rarity": "rare",
+      "required_level": 6,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 20,
+      "weapon_damage_max": 27,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wei_gloomtails_storm_wand"
+    },
+    {
+      "name": "Thunderwing Cloak",
+      "slot": "back",
+      "item_level": 9,
+      "rarity": "rare",
+      "required_level": 6,
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wei_thunderwing_cloak"
+    },
+    {
+      "name": "Stormskin Jerkin",
+      "slot": "chest",
+      "item_level": 9,
+      "rarity": "rare",
+      "required_level": 6,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 29,
+      "stat_template": "agi_physical",
+      "item_id": "wei_stormskin_jerkin"
+    },
+    {
+      "name": "Lightning-Scar Ring",
+      "slot": "ring",
+      "item_level": 9,
+      "rarity": "rare",
+      "required_level": 6,
+      "primary_stats": {
+        "strength": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "wei_lightning_scar_ring"
+    }
+  ]
+}

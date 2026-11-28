@@ -50,7 +50,8 @@ def main():
             fails.append(f"{sz.start_id}: zone '{sz.zone_name}' does not exist in the generated world")
             continue
         ok = z.is_walkable(sz.x, sz.y)
-        zkey = sz.zone_name.lower().replace(" ", "_").replace("'", "")
+        from world.zone_keys import zone_key
+        zkey = zone_key(sz.zone_name)       # the one canonical key (world/zone_keys.py): "The White Expanse" -> white_expanse
         here = [n for n in npcs if n.get("zone") == zkey]
         l1 = {q["giver_npc_id"] for q in quests
               if q.get("zone") == zkey and q.get("level_min", 99) <= 1}

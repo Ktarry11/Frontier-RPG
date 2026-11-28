@@ -63,6 +63,7 @@ ZONE_POOLS = {
     "upper_boughs": ("pool_fresh",),                       # rain caught in the forks (20 Nov 2026)
     "sunward_crown": ("pool_fresh",),                      # dew pools in the golden canopy (20 Nov 2026)
     "celestial_expanse": ("pool_fresh",),                  # the great sky river and its pools (20 Nov 2026)
+    "white_expanse": ("pool_fresh", "pool_reeds"),         # the Spillgate's stream and the farm pond (28 Nov 2026)
     "anchorfields": ("pool_fresh",),                       # the Estates' pool, the coolant pond, Tiltside's spring
     "ascendant_bastions": ("pool_fresh",),                 # the fort's cistern, the Proving Grounds' pool, the rain basin
     "fading_firmament": ("pool_fresh",),                   # the last wellstone pools: Lastlight, the Gardens, the Forge, the Breaking

@@ -1,0 +1,136 @@
+{
+  "_notes": "Boss loot for the White Expanse's two caves. ONE item per kill from the boss's four; item_level = boss level + 2. Hand-authored in tools/build_white_expanse_content.py.",
+  "The Crystal Queen": [
+    {
+      "name": "Queen's Shard Crown",
+      "slot": "head",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 9,
+      "stat_template": "int_caster",
+      "item_id": "wec_queens_shard_crown"
+    },
+    {
+      "name": "Brood-Chitin Hauberk",
+      "slot": "chest",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "primary_stats": {
+        "strength": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 36,
+      "stat_template": "str_physical",
+      "item_id": "wec_brood_chitin_hauberk"
+    },
+    {
+      "name": "Glass-Mandible Dirk",
+      "slot": "main_hand",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 20,
+      "weapon_damage_max": 27,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "wec_glass_mandible_dirk"
+    },
+    {
+      "name": "Shardlight Sceptre",
+      "slot": "main_hand",
+      "item_level": 7,
+      "rarity": "rare",
+      "required_level": 4,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 20,
+      "weapon_damage_max": 27,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "wec_shardlight_sceptre"
+    }
+  ],
+  "The Wellstone's Warden": [
+    {
+      "name": "Warden's Cracked Core",
+      "slot": "off_hand",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wec_wardens_cracked_core"
+    },
+    {
+      "name": "Wellstone-Ward Breastplate",
+      "slot": "chest",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 63,
+      "stat_template": "str_physical",
+      "item_id": "wec_wellstone_ward_breastplate"
+    },
+    {
+      "name": "Sluice-Gate Staff",
+      "slot": "two_hand",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 12,
+      "weapon_damage_max": 16,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "wec_sluice_gate_staff"
+    },
+    {
+      "name": "Cistern-Walker Boots",
+      "slot": "feet",
+      "item_level": 8,
+      "rarity": "rare",
+      "required_level": 5,
+      "primary_stats": {
+        "agility": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 18,
+      "stat_template": "agi_physical",
+      "item_id": "wec_cistern_walker_boots"
+    }
+  ]
+}
