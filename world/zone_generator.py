@@ -5758,6 +5758,8 @@ def _build_all_zones():
     from tools import handbuilt_caelora_lumen_reach as calr
     from tools import handbuilt_caelora_shattered_reaches as casr
     from tools import handbuilt_caelora_anchorhold as caah
+    from tools import handbuilt_caelora_gilded_canopy as cagc
+    from tools import handbuilt_caelora_loftwood as calw
     from tools import handbuilt_worldtree_keelstone as dwkl
     from tools import handbuilt_worldtree_dawnspear_wreck as dwdw
     from tools import handbuilt_worldtree_lastlight as dwll
@@ -5975,6 +5977,8 @@ def _build_all_zones():
         "Lumen Reach": calr.generate_lumen_reach(),                 # its town (inn, trainers, vendors)
         "The Shattered Reaches": casr.generate_shattered_reaches(),  # the Aetherian route's second map, 6-11
         "Anchorhold": caah.generate_anchorhold(),                   # its refugee camp (inn, trainers, flight)
+        "The Gilded Canopy": cagc.generate_gilded_canopy(),         # the route's third map, 10-16, over golden forest
+        "Loftwood": calw.generate_loftwood(),                       # its hanging village in the Sunmother's boughs
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
