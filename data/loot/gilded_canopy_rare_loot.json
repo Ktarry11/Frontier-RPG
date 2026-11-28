@@ -1,0 +1,265 @@
+{
+  "_notes": "The Gilded Canopy's open-world rares (10-16). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_gilded_canopy_content.py.",
+  "Old Barkjaw": [
+    {
+      "name": "Barkjaw's Grove-Shell",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 118,
+      "stat_template": "str_physical",
+      "item_id": "gci_barkjaws_grove_shell"
+    },
+    {
+      "name": "Mandible Cleaver",
+      "slot": "main_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 44,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "gci_mandible_cleaver"
+    },
+    {
+      "name": "Mossgrown Treads",
+      "slot": "feet",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "spi_healer",
+      "item_id": "gci_mossgrown_treads"
+    },
+    {
+      "name": "Old Bark Bracers",
+      "slot": "wrist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 34,
+      "stat_template": "agi_physical",
+      "item_id": "gci_old_bark_bracers"
+    }
+  ],
+  "Sapfang": [
+    {
+      "name": "Sapfang's Amber Claw",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "gci_sapfangs_amber_claw"
+    },
+    {
+      "name": "Amber-Crusted Mantle",
+      "slot": "shoulder",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 71,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "gci_amber_crusted_mantle"
+    },
+    {
+      "name": "Golden Fang Necklace",
+      "slot": "neck",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "gci_golden_fang_necklace"
+    },
+    {
+      "name": "Sap-Stiffened Gloves",
+      "slot": "hands",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "int_caster",
+      "item_id": "gci_sap_stiffened_gloves"
+    }
+  ],
+  "The Strangler Queen": [
+    {
+      "name": "Crown of Gold Blossoms",
+      "slot": "head",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 23,
+      "stat_template": "spi_healer",
+      "item_id": "gci_crown_of_gold_blossoms"
+    },
+    {
+      "name": "Queen's Thorned Lash",
+      "slot": "main_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "weapon_damage_min": 30,
+      "weapon_damage_max": 41,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "gci_queens_thorned_lash"
+    },
+    {
+      "name": "Vine-Wrapped Legguards",
+      "slot": "legs",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 89,
+      "stat_template": "str_int_hybrid",
+      "item_id": "gci_vine_wrapped_legguards"
+    },
+    {
+      "name": "Strangler's Girdle",
+      "slot": "waist",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 92,
+      "stat_template": "str_physical",
+      "item_id": "gci_stranglers_girdle"
+    }
+  ],
+  "Overseer Valen": [
+    {
+      "name": "Valen's Felling Greataxe",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "gci_valens_felling_greataxe"
+    },
+    {
+      "name": "Overseer's Ledger",
+      "slot": "off_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "gci_overseers_ledger"
+    },
+    {
+      "name": "Felling Crew Cloak",
+      "slot": "back",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "gci_felling_crew_cloak"
+    },
+    {
+      "name": "Imperial Quota Signet",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "gci_imperial_quota_signet"
+    }
+  ]
+}
