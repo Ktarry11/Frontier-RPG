@@ -330,9 +330,10 @@ def _trash():
     pack(10, (112, 26, "Veyl Salvager"), (114, 32, "Salvage Bruiser"))
     pack(10, (86, 28, "Veyl Salvager"), (94, 28, "Salvage Lookout"))
     # THE BELL ROOKERY
-    pack(11, (136, 30, "Galewing Fledgling"), (140, 26, "Storm Harpy"), (138, 34, "Galewing Fledgling"))
-    pack(11, (146, 40, "Storm Harpy"), (142, 46, "Squall Imp"), (148, 46, "Galewing Fledgling"))
-    pack(11, (160, 36, "Squall Imp"), (162, 30, "Storm Harpy"))
+    pack(11, (148, 20, "Galewing Fledgling"), (152, 22, "Storm Harpy"), (146, 24, "Galewing Fledgling"))
+    pack(11, (154, 36, "Storm Harpy"), (158, 32, "Squall Imp"), (152, 34, "Galewing Fledgling"))
+    pack(11, (146, 44, "Squall Imp"), (144, 42, "Storm Harpy"))
+    pack(11, (162, 46, "Galewing Fledgling"), (161, 44, "Squall Imp"))
     # THE ROOT HALLS: the anchor's keepers, and the first of what came up
     pack(11, (90, 66, "Anchor Golem"), (88, 70, "Anchor Tender"), (92, 70, "Anchor Tender"))
     pack(11, (90, 82, "Gnawer Drone"), (88, 84, "Gnawer Drone"), (92, 80, "Anchor Tender"))
@@ -342,7 +343,7 @@ def _trash():
     # THE GNAWED VEIN: the brood
     pack(12, (48, 112, "Gnawer Drone"), (44, 116, "Gnawer Spitter"), (50, 116, "Gnawer Burrower"))
     pack(12, (36, 122, "Gnawer Burrower"), (32, 118, "Gnawer Drone"), (38, 126, "Gnawer Spitter"))
-    pack(12, (60, 126, "Gnawer Burrower"), (64, 128, "Gnawer Drone"))
+    pack(12, (56, 139, "Gnawer Burrower"), (62, 140, "Gnawer Drone"))
     # THE ANCHOR HEART: round the ledge
     pack(12, (90, 132, "Gnawer Burrower"), (88, 140, "Cloudborn Shade"), (92, 128, "Gnawer Spitter"))
     pack(12, (112, 150, "Cloudborn Shade"), (106, 148, "Gnawer Burrower"), (118, 148, "Gnawer Drone"))

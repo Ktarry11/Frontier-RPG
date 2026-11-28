@@ -392,6 +392,8 @@ ZONE_BIOME = {
     "Halcyon Rest": "tropical",                   # the Expanse's town: painted ground (baked)
     "The White Expanse": "tropical",              # the Aetherian start zone: painted ground (baked)
     "Lumen Reach": "tropical",                    # its town: painted ground (baked)
+    "The Shattered Reaches": "tropical",          # the route's second map: painted ground (baked)
+    "Anchorhold": "tropical",                     # its camp: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)
     "Lastlight": "tropical",                      # the Firmament's town: painted ground (baked)

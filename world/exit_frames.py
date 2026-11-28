@@ -33,7 +33,7 @@ ART = "assets/tiles/cave_entrances/"
 OUT_OF = [
     # Caelora (docs/caelora_gate_art_prompts.md, sheet CG1)
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
-    (r"Ascendant Spire", ["ent_exit_ae_stair_up"]),
+    (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
     (r"Hollow Engine", ["ent_exit_engine_hatch"]),
     (r"Hearthdeep", ["ent_exit_forge_flue"]),
@@ -57,7 +57,7 @@ OUT_OF = [
     (r"Wailing|Serena", ["ent_exit_fern_cavern_b", "ent_exit_fern_cavern"]),
     (r"Blackfathom|Sunken Grotto", ["ent_exit_coral_arch_b", "ent_exit_coral_arch"]),
     (r"Weeping Ice|Frostward", ["ent_exit_ice_tunnel"]),
-    (r"Hollow Geode|Deep Bloom|Cistern|Shardlight", ["ent_exit_crystal"]),
+    (r"Hollow Geode|Deep Bloom|Cistern|Shardlight|Severed Vein", ["ent_exit_crystal"]),
     (r"Mine|Mother Vein|Lode", ["ent_exit_mine_adit"]),
     (r"Raider's Hold|Galleon's Hold|Captain's Cabin", ["ent_exit_ship_hatch"]),
     (r"Bloodsail Raider|Weather Deck", ["ent_exit_gangplank"]),
@@ -69,7 +69,7 @@ OUT_OF = [
 INTO = [
     # Caelora (sheet CG1)
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
-    (r"^The Keel$|Ascendant Spire", ["ent_door_ae_stair_down"]),
+    (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),
     (r"Hollow Engine", ["ent_door_engine_hatch"]),
     (r"Hearthdeep", ["ent_door_forge_flue"]),
@@ -84,7 +84,7 @@ INTO = [
     (r"Wrackline|Durnholde|Stromgarde", ["ent_castle_portcullis"]),
     (r"Frostward", ["ent_door_ice_steps"]),
     (r"Weeping Ice", ["ent_door_ice_steps_b"]),
-    (r"Hollow Geode|Shardlight", ["ent_door_crystal_rift"]),
+    (r"Hollow Geode|Shardlight|Severed Vein", ["ent_door_crystal_rift"]),
     (r"Deep Bloom", ["ent_door_crystal_rift_b"]),
     (r"Mother Vein", ["ent_door_bronze_pipe"]),
     (r"Cistern", ["ent_door_bronze_pipe_b"]),
@@ -101,6 +101,7 @@ TOWN = [
     # Caelora: one people's towns, each with its own touch (sheet CG1)
     (r"Halcyon Rest", ["ent_town_halcyon_gate"]),
     (r"Lumen Reach", ["ent_town_ae_ceremonial_gate"]),
+    (r"Anchorhold", ["ent_town_ae_ceremonial_gate"]),
     (r"Keelstone", ["ent_town_keelstone_gate"]),
     (r"Dawnspear", ["ent_town_dawnspear_gate"]),
     (r"Lastlight", ["ent_town_lastlight_gate"]),
@@ -134,7 +135,7 @@ REGION = [
     (r"Ascendant Bastions|Dawnspear", ["ent_gate_ascendancy", "ent_gate_ae_marble_arch_b"]),
     (r"Fading Firmament|Lastlight", ["ent_gate_firmament"]),
     (r"Celestial Expanse|Halcyon", ["ent_gate_ae_marble_arch", "ent_gate_kharad", "ent_gate_ae_crystal_pylons"]),
-    (r"White Expanse|Lumen Reach", ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons"]),
+    (r"White Expanse|Lumen Reach|Shattered Reaches|Anchorhold", ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons"]),
     (r"Sunward Crown|Lenswatch|Anchorfields|Keelstone|Aurelion",
      ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons", "ent_gate_ae_marble_arch_b"]),
     (r"Barrens|Durotar|Valley of Trials|Crossroads|Razor Hill|Taurajo",

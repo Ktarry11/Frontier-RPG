@@ -5756,6 +5756,8 @@ def _build_all_zones():
     from tools import handbuilt_worldtree_halcyon_rest as dwhr
     from tools import handbuilt_caelora_white_expanse as cawe
     from tools import handbuilt_caelora_lumen_reach as calr
+    from tools import handbuilt_caelora_shattered_reaches as casr
+    from tools import handbuilt_caelora_anchorhold as caah
     from tools import handbuilt_worldtree_keelstone as dwkl
     from tools import handbuilt_worldtree_dawnspear_wreck as dwdw
     from tools import handbuilt_worldtree_lastlight as dwll
@@ -5971,6 +5973,8 @@ def _build_all_zones():
         "Halcyon Rest": dwhr.generate_halcyon_rest(),               # the Expanse's town (inn, flight), 22 Nov 2026
         "The White Expanse": cawe.generate_white_expanse(),         # the Aetherian start zone, 1-6 (28 Nov 2026)
         "Lumen Reach": calr.generate_lumen_reach(),                 # its town (inn, trainers, vendors)
+        "The Shattered Reaches": casr.generate_shattered_reaches(),  # the Aetherian route's second map, 6-11
+        "Anchorhold": caah.generate_anchorhold(),                   # its refugee camp (inn, trainers, flight)
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
@@ -6202,6 +6206,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_caves as cacaves     # the White Expanse's two caves
     for _cave in cacaves.CAVES:
         zones[_cave] = cacaves.generate(_cave)
+    from tools import handbuilt_caelora_reaches_caves as carc   # the Shattered Reaches' cave and dungeon
+    zones[carc.VEIN] = carc.generate_vein()
+    zones[carc.DEEP] = carc.generate_deep()
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone
     for _cave in dhcaves.CAVES:
         zones[_cave] = dhcaves.generate(_cave)

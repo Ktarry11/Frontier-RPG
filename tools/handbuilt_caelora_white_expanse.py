@@ -32,7 +32,7 @@ paints the cloud sea below.
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  Lumen Reach (86,41); the Wellstone Cistern (104,44); the Shardlight Grotto (14,116)
-  later    the Shattered Reaches (90,148), down the Southspan, when that map is built
+           the Shattered Reaches (98,168), down the Southspan (built 28 Nov 2026)
 """
 import numpy as np
 
@@ -49,9 +49,9 @@ SKP = "assets/tiles/sky/props/"
 CSP = "assets/tiles/caelora/props/"         # Kyle's CS2 to CS7 (docs/caelora_start_art_prompts.md)
 BLD = "assets/buildings/"
 
-PORTALS = {(94, 49): TOWN, (112, 52): CISTERN, (22, 124): GROTTO}
-ARRIVALS = [(94, 52), (112, 55), (22, 127)]
-LATER_PORTALS = {(98, 168): "The Shattered Reaches"}
+PORTALS = {(94, 49): TOWN, (112, 52): CISTERN, (22, 124): GROTTO, (98, 168): "The Shattered Reaches"}
+ARRIVALS = [(94, 52), (112, 55), (22, 127), (98, 165)]
+LATER_PORTALS = {}
 START = (138, 38)       # the Finding Terraces: cold stone at the island's edge, where you wake
 
 # ---------------------------------------------------------------- the islands
