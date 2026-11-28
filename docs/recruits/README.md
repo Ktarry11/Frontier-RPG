@@ -301,3 +301,5 @@ fourth).
 | 112 | Renata Rojas | Rogue 51 | Halcyon Rest | `renata_rojas.md` | Happy | Draft 1, Waves 2 to 4 done (21 Nov 2026) |
 | 113 | Tariq Al-Jubouri | Bloodmage 52 | Aurelion | `tariq_al_jubouri.md` | Happy | Draft 1, Waves 2 to 4 done (21 Nov 2026) |
 | 114 | Isabela Moura | Mage 52 | Aurelion | `isabela_moura.md` | Happy | Draft 1, Waves 2 to 4 done (21 Nov 2026) |
+| 115 | Pedro Alves | Witch Doctor 3 | Lumen Reach (the White Expanse) | `pedro_alves.md` | Still unknown | Draft 1, Waves 2 to 4 done (28 Nov 2026) |
+| 116 | Marcelo Ibanez | Barbarian 5 | The White Expanse | `marcelo_ibanez.md` | Sad | Draft 1, Waves 2 to 4 done (28 Nov 2026) |

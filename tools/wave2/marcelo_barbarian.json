@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "the Fallen Arches",
+    "dials": {
+      "warmth": 1.2,
+      "nerve": 1.4,
+      "pride": 0.9,
+      "restless": 1.4
+    },
+    "likes": [
+      "boss",
+      "beast"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "Marcelo, Marcelo Ibanez. Back home I knocked houses down for a living, and up here I knock down whatever climbs out of the cloud. It's the same swing, more or less.",
+      "acquaintance": "Valparaiso, in Chile, the port city with all the hills. I grew up on Cerro Baron, in a house that leaned so badly you had to hold your plate at dinner. My old man worked the docks. I left school at sixteen and went straight onto the demolition crews, clearing the houses that burned or fell down in the earthquakes.",
+      "companion": "I've got an older brother back in Valparaiso. We fell out over our mother's house after she died, and neither of us picked up the phone for six years. It was a stupid fight about a stupid house that I'd have knocked down anyway. I used to think one of us would ring eventually.",
+      "friend": "That Saturday was meant to be my weekend with Isidora. She's seven, and she draws on my arms with felt pens. I swapped the weekend for the overtime, and then the light came, so the last thing she knows about me is that I didn't turn up. Look, I found a little carved skiff in the rubble of a shrine that came down last year. The family it belonged to were inside. I want to rebuild that shrine, cachai? The stone's on a quarry island that's breaking away. Will you help me bring it in?",
+      "sworn": "The shrine's finished, and it's beautiful, weon. I put the little skiff on the altar myself. I'll tell you the truth, since you stood there holding the slab with me. I built it for a family I'll never meet because I don't know how to get back to the one I left. Leave the hammer alone for a while. I don't want to break anything this week."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to help him bring stone in from the cracking quarry island.",
+        "options": [
+          {
+            "text": "I'll carry stone with you. Let's build the thing.",
+            "trust": 12,
+            "reply": "Now we're talking! Bring gloves, that stone's sharp and it doesn't care about your hands."
+          },
+          {
+            "text": "Isn't that the scholars' job?",
+            "trust": 0,
+            "reply": "If I wait for the scholars, they'll still be measuring it when the island falls into the cloud."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's pacing and rubbing his knuckles, angry with nobody in particular.",
+        "line": "Okay, that was bad, that was really bad. I went in too early, didn't I? Tell me straight, I can take it.",
+        "options": [
+          {
+            "text": "You did. Wait for the rest of us next time.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Okay, that's fair. I hate waiting, but I'll wait. Next time you say go and then I go."
+          },
+          {
+            "text": "It wasn't you, it was all of us.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "That's kind, but it's not true, and I'd rather you just told me."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "Nothing's happened for ages, and I'm not built for standing about. Find something that needs hitting, please.",
+      "leaving_good": "Good day's work, that, cachai? I'm going back to the arches before the scholars move my tent again.",
+      "leaving_bored": "We've done nothing in days, and there's rubble at the arches that won't move itself. I'm going back.",
+      "after_wipe": "Okay, okay, everybody breathe. Then we work out who went in too early, and it was probably me.",
+      "wipe_warning": "I don't mind getting knocked down, but I mind it this often. One more go and then I'm going for a walk to calm down.",
+      "wipe_leave": "That's enough, I'm done for now. I need to go and hit some stone that doesn't hit back. You know where the arches are.",
+      "zone_warning": "These things are way too big for us. I like a fight, but I'm not stupid.",
+      "zone_leave": "We're going to get flattened out here, and I'm not doing that for nothing. I'll be at the Fallen Arches.",
+      "gear_refuse": "No, that one stays with me. I've only just got it fitting right.",
+      "gear_taken": "Take it, go on, you need it more. I've worked in worse.",
+      "gear_short": "I could do with something heavier on my back, if anything good turns up.",
+      "gear_upgrade": "Now that's a proper bit of kit! Thank you, really.",
+      "back": "There you are! The scholars can count their own stones today, I'm all yours. What are we hitting?",
+      "send_word": "Marcelo has sent word from the Fallen Arches. The rubble's cleared for the day and he's ready to come out.",
+      "walkout_talk": "We need a proper talk about why I walked off. Sit down a minute, I'll try not to shout.",
+      "neglect": "So you're alive after all! I was about to come looking for you, and I'd have knocked on every door on the Expanse.",
+      "asked_to_stay": "Okay, one more, but after that I'm going back to my rubble.",
+      "on_break": "Marcelo is back at the Fallen Arches in the White Expanse. Come back and look for them in a little while.",
+      "mail_yes": "Great to hear from you! Give me a day and I'll meet you in {town}, and you'll hear me before you see me.",
+      "mail_later": "Can't right now, the scholars have half an arch propped up and I'm the only one who knows which bit holds it. Soon, I promise.",
+      "mail_see_me": "I'm no good at letters for things like this. Come out to the arches and we'll talk properly."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Look at those walls, somebody actually built those to last. I can respect that.",
+        "kind": "open"
+      },
+      {
+        "text": "I'm getting something to eat first. I'm starving, and I get angry when I'm starving.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everything's flat and we're all still walking. I'll take that, cachai?",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "Did you see that? It went down like a wall with no footings!",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Okay, that one nearly had us. Everybody back up and give me some room.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "This whole place is falling apart, you can hear it creak. Watch where you put your feet.",
+        "kind": "open"
+      }
+    ]
+  }
+}

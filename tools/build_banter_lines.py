@@ -372,7 +372,9 @@ def main():
                 for other_id, first in names.items():
                     if other_id == rid:
                         continue
-                    if first in e["text"].split() or other_id in e["text"]:
+                    # a place that carries a recruit's first name isn't that recruit (San Pedro de Atacama)
+                    text = e["text"].replace("San Pedro", "")
+                    if first in text.split() or other_id in text:
                         others.setdefault(rid, []).append((first, e["text"][:60]))
     if others:
         raise SystemExit("lines naming another companion:\n  " +

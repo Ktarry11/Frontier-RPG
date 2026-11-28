@@ -4435,5 +4435,109 @@
    ],
    "damage_school": "shadow"
   }
+ },
+ "pedro_witchdoctor": {
+  "from": "Wave 4: 'what he resolves is the spirit on his shoulder. ... the steam takes his grandmother's shape and moves through the party, healing every ally over the next few turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_pedro_dona_benedita",
+   "name": "Dona Benedita's Steam",
+   "engine": "live: party heal over time, 4 turns, 20% more per tick (tick_growth_pct)",
+   "effect_type": "hot",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "The steam takes his grandmother's shape and moves through the party. For 4 turns every ally heals each turn, 20% more with each turn it continues.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 40
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 63,
+     "effect_value": 202
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 81,
+     "effect_value": 364
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 99,
+     "effect_value": 526
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 117,
+     "effect_value": 688
+    }
+   ],
+   "tick_growth_pct": 20
+  }
+ },
+ "marcelo_barbarian": {
+  "from": "Wave 4: 'what he resolves is that he can build as well as break. ... he brings the ground down on an enemy row with one huge swing and raises the broken stone into a wall that shields his allies for two turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_marcelo_build_one_thing",
+   "name": "Build One Thing",
+   "engine": "live: melee hit on an enemy row, then party_rider: every ally takes 30% less damage for 2 turns",
+   "effect_type": "damage",
+   "target_type": "enemy_aoe",
+   "resource_type": "energy",
+   "cooldown": 12,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Marcelo brings the ground down on one enemy row with one huge swing and stands the broken stone up as a wall. For 2 turns every ally takes 30% less damage.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 110
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 30,
+     "effect_value": 188
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 30,
+     "effect_value": 266
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 30,
+     "effect_value": 345
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 30,
+     "effect_value": 423
+    }
+   ],
+   "party_rider": {
+    "turns": 2,
+    "mods": {
+     "physical_damage_taken_pct": -30,
+     "magic_damage_taken_pct": -30
+    }
+   }
+  }
  }
 }
