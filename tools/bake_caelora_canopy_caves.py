@@ -29,10 +29,10 @@ def spec_pools():
     R = CC.POOLS_ROOMS
     return dict(
         build="build_pools_baked", seed=751, slug="glimmerpools",
-        materials={"floor": M(dim(CS + "cs_fissure_earth", 0.7), dim(CS + "cs_fissured_rock", 0.7)),
-                   "moss": M(dim(CS + "cs_emerald_moss", 0.8), UD + "ud_spore_moss"),
+        materials={"floor": M(dim(CS + "cs_pool_stone", 0.75), dim(CS + "cs_glowspeck_earth", 0.8)),
+                   "moss": M(dim(CS + "cs_glow_moss", 0.8), dim(CS + "cs_travertine", 0.85)),
                    "water_s": M(UD + "ud_lumen_shallow"), "water_d": M(UD + "ud_lumen_deep"),
-                   "wall": M(dim(CS + "cs_lichen_stone", 0.6))},
+                   "wall": M(dim(CS + "cs_wall_lichen_drip", 0.7))},
         floor_keys=["floor", "moss"],
         wall_keys=["wall"],
         floors={"moss": [_room(R, "The Low Terrace", -2), _room(R, "The Middle Terrace", -2),
@@ -49,9 +49,9 @@ def spec_hollow():
     R = CC.HOLLOW_ROOMS
     return dict(
         build="build_hollow_baked", seed=753, slug="rootmothers_hollow",
-        materials={"floor": M(dim(CS + "cs_root_tangle", 0.75), dim(CS + "cs_fissure_earth", 0.7)),
-                   "heart_f": M(dim(CS + "cs_emerald_moss", 0.75), dim(CS + "cs_gold_moss_flowers", 0.75)),
-                   "wall": M(dim(CS + "cs_wall_gold_bark", 0.55))},
+        materials={"floor": M(dim(CS + "cs_woven_roots", 0.75), dim(CS + "cs_rootlet_loam", 0.75)),
+                   "heart_f": M(dim(CS + "cs_heartwood_rings", 0.8), dim(CS + "cs_sap_glaze", 0.75)),
+                   "wall": M(dim(CS + "cs_wall_deep_bark", 0.6))},
         floor_keys=["floor", "heart_f"],
         wall_keys=["wall"],
         floors={"heart_f": [_room(R, "The Heart of the Roots", -1), _room(R, "The Knot", -2)]},
