@@ -301,7 +301,11 @@
       "icon_id": null,
       "_source": "CoA class tree: 'Toss a snapseed at an enemy, dealing ranged AP Physical damage and knocking them back'. The knockback has no engine hook.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_archery"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "ranger_knockout",
@@ -326,7 +330,12 @@
       "_source": "CoA class tree: 'Knock an enemy out, incapacitating them for 4 seconds and removing bleed and poison effects from them'. is_stun carries the incapacitate. Stripping the target's own DoTs would need a hostile dispel, which effect_type 'dispel' does not do (it cleanses allies).",
       "is_stun": true,
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_brigand"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_briar_veil",
@@ -514,7 +523,12 @@
       "_source": "CoA: 'Casting Instinct now also restores 40 extra Focus' (Brigand) and 'Increases the effectiveness of Instinct'. The one ability that refills the bank directly, which matters because nothing in the engine regenerates archery_points. mana_restore_pct is the rank key Ability.mana_restore_pct actually reads - effect_value is ignored by the restore_resource branch.",
       "target_type": "self",
       "restore_resource_type": "archery_points",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_brigand"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_precision_shot",
@@ -572,7 +586,12 @@
       "icon_id": null,
       "_source": "CoA: 'Precision Shot (main nuke, scales per stack)'. The Aimed Shot of the spec and the thing every Archery talent is pointed at.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_archery"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_hunting_shot",
@@ -633,7 +652,12 @@
       "_tuning": [
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "ranger_archery"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_serrated_shot",
@@ -693,7 +717,12 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (long: 1.13x a medium one; tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "ranger_archery"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_deadshot",
@@ -1254,7 +1283,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_brigand"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_throatpunch",
@@ -1430,7 +1464,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "ranger_woodland_arrow",
@@ -1482,7 +1520,12 @@
       "icon_id": null,
       "_source": "CoA: 'chain Woodland Arrow during the pull to shave the Horn cooldown back down ... so a buff is active on nearly every pull'. The cooldown refund cannot live on the ability (nothing lets a cast reduce another ability's cooldown), so it moved onto Blow the Horns! in the tree, which is the other half of the same CoA mechanic.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_whipvine_arrow",
@@ -1532,7 +1575,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.36x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_falconstrike",
@@ -1587,7 +1635,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.41x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_summon_war_falcon",
@@ -1640,7 +1693,11 @@
         "resource": "archery_points",
         "amount": 8
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "ranger_horn_of_alacrity",
@@ -1717,7 +1774,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "ranger_frenzy",
@@ -1889,6 +1951,218 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "ranger_power_shot",
+      "name": "Power Shot",
+      "resource_type": "archery_points",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Draw back and fire a powerful shot, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 20,
+          "effect_value": 247
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 20,
+          "effect_value": 275
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 20,
+          "effect_value": 304
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "ranger_archery"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "ranger_skirmishers_quiver",
+      "name": "Skirmisher's Quiver",
+      "resource_type": "archery_points",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 10
+      },
+      "description": "Draw from your skirmisher's quiver: your damage is increased by 10% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "ranger_archery"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "ranger_venom_blade",
+      "name": "Venom Blade",
+      "resource_type": "archery_points",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "description": "Stab an enemy with a venom-dipped blade, dealing Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 30,
+          "effect_value": 164
+        },
+        {
+          "rank": 2,
+          "level_req": 44,
+          "cost": 30,
+          "effect_value": 185
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 30,
+          "effect_value": 206
+        },
+        {
+          "rank": 4,
+          "level_req": 60,
+          "cost": 30,
+          "effect_value": 226
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "ranger_brigand"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "ranger_cannon_blast",
+      "name": "Cannon Blast",
+      "resource_type": "archery_points",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Fire a cannonball at an enemy, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 40,
+          "effect_value": 292
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 40,
+          "effect_value": 322
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "ranger_brigand"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "ranger_javelin_toss",
+      "name": "Javelin Toss",
+      "resource_type": "archery_points",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "description": "Toss a javelin at an enemy, dealing Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 33,
+          "cost": 30,
+          "effect_value": 127
+        },
+        {
+          "rank": 2,
+          "level_req": 41,
+          "cost": 30,
+          "effect_value": 144
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 30,
+          "effect_value": 161
+        },
+        {
+          "rank": 4,
+          "level_req": 57,
+          "cost": 30,
+          "effect_value": 178
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "ranger_horn_of_perseverance",
+      "name": "Horn of Perseverance",
+      "resource_type": "archery_points",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.1
+      },
+      "description": "Sound the horn: your party takes 10% less damage for 3 turns.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "ranger_farstrider"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

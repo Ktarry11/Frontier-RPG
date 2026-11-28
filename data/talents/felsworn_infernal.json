@@ -326,7 +326,7 @@
     {
       "talent_id": "felsworn_infernal_sargeras_embrace",
       "name": "Sargeras Embrace",
-      "description": "Increases the damage of Sargeras Embrace by 24% and its duration by 2 turns.",
+      "description": "Learn Sargeras Embrace. Increases the damage of Sargeras Embrace by 24% and its duration by 2 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 1,
@@ -335,7 +335,8 @@
       "hex_y": 4,
       "effects": {
         "ability_felsworn_sargeras_embrace_damage": 0.24,
-        "ability_felsworn_sargeras_embrace_duration": 2
+        "ability_felsworn_sargeras_embrace_duration": 2,
+        "unlock_ability": "felsworn_sargeras_embrace"
       },
       "connected_to": [
         "felsworn_infernal_mannari_teachings"
@@ -469,6 +470,82 @@
       },
       "connected_to": [],
       "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 100%.' PORTS VERBATIM, which for a capstone of this size is worth noting - CoA really does double crit damage here. crit_damage_pct is read at abilities.py:1438 and is a FRACTION, so 1.00 is +100%; it stacks on top of CRIT_DAMAGE_MULTIPLIER rather than replacing it. Paired with the tree's school theme so the capstone pays off everything below it: with Wrath of Sargeras and Unphased that is +21% to every Shadowflame spell, and this spec crits six different ways to cash the crit damage in. All three keys are FRACTIONS. Was a pure scalar on our side."
+    },
+    {
+      "talent_id": "felsworn_infernal_annihilation_unlock",
+      "name": "Annihilation",
+      "description": "Learn Annihilation: physical crit chance +40, Spell crit chance +40 for 2 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "felsworn_annihilation"
+      },
+      "connected_to": [
+        "felsworn_infernal_illidari_magi"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_annihilation"
+    },
+    {
+      "talent_id": "felsworn_infernal_immolation_aura_unlock",
+      "name": "Immolation Aura",
+      "description": "Learn Immolation Aura: deals Fire damage to up to 4 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "felsworn_immolation_aura"
+      },
+      "connected_to": [
+        "felsworn_infernal_nether_spirit"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_immolation_aura"
+    },
+    {
+      "talent_id": "felsworn_infernal_bane_of_chaos_unlock",
+      "name": "Bane of Chaos",
+      "description": "Learn Bane of Chaos: a slow, patient ruin set working inside them.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "felsworn_bane_of_chaos"
+      },
+      "connected_to": [
+        "felsworn_infernal_black_magic"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_bane_of_chaos"
+    },
+    {
+      "talent_id": "felsworn_infernal_reckoning_unlock",
+      "name": "Reckoning",
+      "description": "Learn Reckoning: call your reckoning: your damage is increased by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "felsworn_reckoning"
+      },
+      "connected_to": [
+        "felsworn_infernal_withering"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_reckoning"
     }
   ]
 }

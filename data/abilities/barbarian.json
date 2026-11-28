@@ -228,7 +228,11 @@
       "_source": "CoA: 'Jawbreaker - interrupting them and preventing any spell from that school from being cast for 4 seconds'. This engine has ONE crowd-control category, is_stun - status_effects.py says so outright ('one mechanic, is_stun, with no separate silence/root category') and StatusEffectMixin.is_stunned is what actually withholds a turn. So the interrupt is is_stun for one turn, which this ability already carries. School lockout has no hook. DEAD FLAG REMOVED 2026-10-29: stat_mods carried {'silenced': 1}, described here as 'the shipped convention's tooltip label'. Nothing reads it, and a stat_mod shaped exactly like the mechanism it is not IS the is_aoe trap - which is why tools/validate_class.py now ERRORS on stunned/silenced/rooted/stealthed rather than warning. It was removed from the emitted JSON earlier the same day and not ported here, so re-running this script silently restored it.",
       "target_type": "enemy",
       "is_stun": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "barbarian_headhunters_spear",
@@ -338,7 +342,11 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_headhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "barbarian_ancestral_roar",
@@ -393,7 +401,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.94x steeper than it, biggest single-rank jump 1.28x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_warband",
@@ -516,7 +529,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.42x steeper than it, biggest single-rank jump 1.17x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_smash",
@@ -640,7 +658,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.28x steeper than it, biggest single-rank jump 1.08x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_decapitate",
@@ -696,7 +719,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.51x steeper than it, biggest single-rank jump 1.14x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_crush",
@@ -771,7 +799,12 @@
       "_source": "CoA: 'Onslaught is an Energy battery that floods the bar for execute phases'. 45% of the pool, carried on the rank key that effect_type='restore_resource' actually reads - see restore(). It is also an enrage in CoA; nothing here can carry that.",
       "target_type": "self",
       "restore_resource_type": "energy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_killing_spree",
@@ -861,7 +894,12 @@
       "_over_time_lifted": [
         1.53
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_throw_weapon",
@@ -984,7 +1022,12 @@
       "icon_id": null,
       "_source": "CoA: 'Launch a heavy axe at an enemy, causing them to bleed for 96 damage over 12 seconds. Every 6 sec the target has their Guts Spilled'. The nested Guts Spilled tick is folded into the one dot and Payback scales it.",
       "target_type": "enemy",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_headhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_berserker_rush",
@@ -1085,7 +1128,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.54x steeper than it, biggest single-rank jump 1.15x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_headhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_impaling_spear",
@@ -1349,7 +1397,12 @@
       "_source": "CoA: 'Ancestral Fury and Frozen Blades stay up passively. Position so the whole group sits in your haste and crit auras.' An always-on aura, so it keeps the default wall-clock buff_scope rather than expiring with the fight.",
       "target_type": "party",
       "buff_scope": "raid",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry",
+        "barbarian_headhunting"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "barbarian_breath_of_the_north",
@@ -1397,7 +1450,12 @@
       "target_type": "enemy_aoe",
       "max_targets": 4,
       "damage_school": "frost",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_frozen_blades",
@@ -1465,7 +1523,12 @@
       "target_type": "enemy",
       "damage_school": "frost",
       "is_stun": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_ramhorn_rage",
@@ -1514,7 +1577,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.54x steeper than it, biggest single-rank jump 1.18x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_ancestors_call",
@@ -1540,7 +1608,12 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_war_cry",
@@ -1622,7 +1695,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "barbarian_tavern_brawl",
@@ -1673,7 +1751,178 @@
       "_source": "CoA: \"Clanlord's Totem dropped at the fight to buff allies standing near it\", 'causing allied players ... to deal 35% AP additional damage as Frost'. There is no placed-object system and no 'your allies' damage becomes Frost' hook, so it is a party damage window. Not effect_type='totem_loadout' - that is the Shaman's totem-slot swap, a different mechanic entirely.",
       "target_type": "party",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "barbarian_savage_strike",
+      "name": "Savage Strike",
+      "resource_type": "energy",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "description": "Smash an enemy with both weapons, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 33,
+          "cost": 40,
+          "effect_value": 148
+        },
+        {
+          "rank": 2,
+          "level_req": 41,
+          "cost": 40,
+          "effect_value": 168
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 40,
+          "effect_value": 188
+        },
+        {
+          "rank": 4,
+          "level_req": 57,
+          "cost": 40,
+          "effect_value": 208
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "barbarian_hullbreaker",
+      "name": "Hullbreaker",
+      "resource_type": "energy",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Smash an enemy for a crushing blow of Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 45,
+          "effect_value": 243
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 45,
+          "effect_value": 269
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "barbarian_outrage",
+      "name": "Outrage",
+      "resource_type": "energy",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 20.0,
+        "crit_chance_physical": 20.0,
+        "damage_taken_pct": 0.1
+      },
+      "description": "Fly into an outrage: your haste and critical strike chance are increased by 20%, but you take 10% more damage, for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "barbarian_brutality"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "barbarian_ancestral_keg",
+      "name": "Ancestral Keg",
+      "resource_type": "energy",
+      "cooldown": 10,
+      "effect_type": "hot",
+      "duration": 4,
+      "description": "Set down a keg your party drinks from, healing every ally each turn for 4 turns.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 30,
+          "effect_value": 98
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 30,
+          "effect_value": 108
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "barbarian_headhunting"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "barbarian_drunken_frenzy",
+      "name": "Drunken Frenzy",
+      "resource_type": "energy",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 15
+      },
+      "description": "Work yourself into a drunken frenzy: your damage is increased by 15% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 25,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "barbarian_ancestry"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

@@ -497,6 +497,101 @@
       },
       "_source": "CoA: 'You now fire an arrow every 3 sec at enemies within 30 yds affected by your Hunting Shot, dealing 75% Ranged Weapon Damage. Scales with Hunting Shot modifiers.' A repeating timed arrow cannot be built - there is no periodic or tick trigger of any kind, Re-pointed to a live trigger - and nothing reads which targets carry an effect. Rebuilt as a cast_ability proc firing Quick Shot, which is the closest live thing to 'an extra arrow goes out': it costs nothing when it fires and Quick Shot also generates 12 Focus, so the capstone feeds the rotation twice over. Quick Shot is ungated, so cast_ability's known failure mode - it does not check the caster has learned the ability - cannot bite here. The dot_damage half ties the capstone to the bleed theme Serrations and Pierced build.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.2 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "ranger_archery_precision_shot_unlock",
+      "name": "Precision Shot",
+      "description": "Learn Precision Shot: deals damage to the target.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "ranger_precision_shot"
+      },
+      "connected_to": [
+        "ranger_archery_boots_of_elvenkind"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_precision_shot"
+    },
+    {
+      "talent_id": "ranger_archery_hunting_shot_unlock",
+      "name": "Hunting Shot",
+      "description": "Learn Hunting Shot: deals damage to up to 3 targets. Generates 15 Archery Points.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "ranger_hunting_shot"
+      },
+      "connected_to": [
+        "ranger_archery_boots_of_elvenkind"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_hunting_shot"
+    },
+    {
+      "talent_id": "ranger_archery_serrated_shot_unlock",
+      "name": "Serrated Shot",
+      "description": "Learn Serrated Shot: deals damage to the target over time for 3 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "ranger_serrated_shot"
+      },
+      "connected_to": [
+        "ranger_archery_boots_of_elvenkind"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_serrated_shot"
+    },
+    {
+      "talent_id": "ranger_archery_power_shot_unlock",
+      "name": "Power Shot",
+      "description": "Learn Power Shot: draw back and fire a powerful shot, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "ranger_power_shot"
+      },
+      "connected_to": [
+        "ranger_archery_strike_where_it_hurts"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_power_shot"
+    },
+    {
+      "talent_id": "ranger_archery_skirmishers_quiver_unlock",
+      "name": "Skirmisher's Quiver",
+      "description": "Learn Skirmisher's Quiver: draw from your skirmisher's quiver: your damage is increased by 10% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "ranger_skirmishers_quiver"
+      },
+      "connected_to": [
+        "ranger_archery_power_shot_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_skirmishers_quiver"
     }
   ]
 }

@@ -421,7 +421,12 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought",
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_entropic_slam",
@@ -588,7 +593,13 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought",
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "cultist_netherstrike",
@@ -632,7 +643,13 @@
         "amount": 20
       },
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought",
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "cultist_whispers_of_cthun",
@@ -793,7 +810,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.54 - it sat at 2.97x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought",
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_presence_of_nzoth",
@@ -1148,7 +1170,12 @@
           "real_time_seconds": null
         }
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "cultist_dark_infusion",
@@ -1178,7 +1205,13 @@
         "icd": 1,
         "heal_flat": 160
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought",
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "cultist_voidforged_edge",
@@ -1223,7 +1256,11 @@
           "real_time_seconds": null
         }
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_rift",
@@ -1248,7 +1285,11 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_empires_grasp",
@@ -1272,7 +1313,11 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_voidborne",
@@ -1303,7 +1348,11 @@
       },
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_dreadfall",
@@ -1361,7 +1410,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_entropic_strike",
@@ -1406,7 +1459,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x3.30 - its total was 0.21x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_tentacle_of_nzoth",
@@ -1428,7 +1485,11 @@
       ],
       "icon_id": null,
       "is_stun": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_darkwither",
@@ -1484,7 +1545,11 @@
       },
       "icon_id": null,
       "damage_school": "shadow",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_obliteration_beam",
@@ -1534,7 +1599,11 @@
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_eldritch_devastation",
@@ -1575,7 +1644,11 @@
       ],
       "icon_id": null,
       "damage_school": "shadow",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_visions",
@@ -1601,7 +1674,11 @@
       ],
       "icon_id": null,
       "buff_scope": "raid",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_ancient_curse",
@@ -1645,7 +1722,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x1.43 - its total was 0.56x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_psychic_suppression",
@@ -1668,7 +1749,11 @@
       "icon_id": null,
       "is_stun": true,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_dreadfall_tank",
@@ -1728,7 +1813,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_crushing_dissonance",
@@ -1752,7 +1841,11 @@
       "icon_id": null,
       "is_stun": true,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_void_strikes",
@@ -1803,7 +1896,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_bulwark_of_shadow",
@@ -1828,7 +1925,11 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_eldritch_bastion",
@@ -1852,7 +1953,11 @@
       "icon_id": null,
       "buff_scope": "combat",
       "absorb_pct_max_health": 0.35,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_armageddon",
@@ -1895,7 +2000,11 @@
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_devour_curse",
@@ -1960,7 +2069,11 @@
       ],
       "icon_id": null,
       "dispel_type": "curse",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_greater_void_blessing",
@@ -2019,7 +2132,11 @@
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
       ],
-      "cast_speed": "long"
+      "cast_speed": "long",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_malevolence",
@@ -2082,7 +2199,11 @@
       },
       "icon_id": null,
       "damage_school": "shadow",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_void_shield",
@@ -2106,7 +2227,11 @@
       "icon_id": null,
       "absorb_pct_max_health": 0.18,
       "buff_scope": "raid",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_forbidden_ritual",
@@ -2133,7 +2258,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_abyssal_covenant",
@@ -2158,7 +2287,11 @@
       ],
       "icon_id": null,
       "buff_scope": "raid",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_dark_veil",
@@ -2184,7 +2317,11 @@
       "icon_id": null,
       "buff_scope": "combat",
       "absorb_pct_max_health": 0.15,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_void_embrace",
@@ -2218,7 +2355,11 @@
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (long: 1.13x a medium one; tools/build_cast_speeds.py)",
         "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
-      ]
+      ],
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_entropic_host",
@@ -2270,7 +2411,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_isolate",
@@ -2295,7 +2440,11 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_test_of_pride",
@@ -2319,7 +2468,11 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_summon_faceless_destroyer",
@@ -2346,7 +2499,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_godblade"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_enslave",
@@ -2373,7 +2530,11 @@
         "humanoid",
         "beast"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_summon_faceless_servant",
@@ -2401,7 +2562,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_shatter_void_rune",
@@ -2439,7 +2604,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 50, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_doomcloak",
@@ -2465,7 +2634,11 @@
       "icon_id": null,
       "buff_scope": "combat",
       "absorb_pct_max_health": 0.12,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_eldritch_force",
@@ -2494,7 +2667,11 @@
       },
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_ritual_of_awakening",
@@ -2532,7 +2709,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_protection_from_light",
@@ -2558,7 +2739,11 @@
       ],
       "icon_id": null,
       "buff_scope": "raid",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_summon_mindbender",
@@ -2585,7 +2770,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "cultist_heretic"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "cultist_void_monstrosity_form",
@@ -2609,7 +2798,198 @@
       "icon_id": null,
       "shapeshift_form": "void_monstrosity",
       "requires_talent": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+    },
+    {
+      "ability_id": "cultist_seething_void",
+      "name": "Seething Void",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Curse an enemy with the seething void, dealing Shadow damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 60,
+          "effect_value": 158
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 77,
+          "effect_value": 175
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "instant",
+      "specs": [
+        "cultist_godblade"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "cultist_abyssal_ward",
+      "name": "Abyssal Ward",
+      "resource_type": "mana",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.4
+      },
+      "description": "Coalesce an abyssal ward, reducing the damage you take by 40% for 2 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "cultist_dreadnought"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "cultist_abyssal_decay",
+      "name": "Abyssal Decay",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_dot",
+      "duration": 4,
+      "description": "Curse an enemy with abyssal decay, dealing Shadow damage every turn for 4 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 55,
+          "effect_value": 123
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 71,
+          "effect_value": 138
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 87,
+          "effect_value": 152
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "instant",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "cultist_psychic_leech",
+      "name": "Psychic Leech",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_damage",
+      "description": "Leech an enemy's mind, dealing heavy Shadow damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 70,
+          "effect_value": 254
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 90,
+          "effect_value": 280
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "medium",
+      "specs": [
+        "cultist_corruption"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "cultist_abyssal_orb",
+      "name": "Abyssal Orb",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 3,
+      "absorb_pct_max_health": 0.25,
+      "description": "Set an abyssal orb orbiting an ally that absorbs damage for 3 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 90,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "short",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "cultist_instill_despair",
+      "name": "Instill Despair",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 5.0,
+        "damage_dealt_pct": 5
+      },
+      "description": "Defile an ally's weapon: their haste and damage are increased by 5% for 3 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 60,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "short",
+      "specs": [
+        "cultist_heretic"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

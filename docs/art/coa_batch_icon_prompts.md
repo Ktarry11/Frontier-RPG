@@ -53,3 +53,34 @@ Row 2: 7 a spider's stinger flashing with a crimson crit spark; 8 a coiled serpe
 ```
 
 Sliced by `PYTHONPATH=. python3 tools/asset_pipeline/slice_ability_icons.py SHEET.png --cols=6 --rows=6 --ids=necromancer_death_sower_of_sickness,necromancer_rime_shard_of_true_ice,sun_cleric_piety_scalding_light,sun_cleric_valkyrie_blade_of_the_sun,templar_oathkeeper_staffplay,venomancer_fortitude_regenerative_properties,venomancer_fortitude_empowered_sting,venomancer_venom_serpents_cunning,venomancer_venom_venomancy_expert,witch_doctor_voodoo_encroaching_night`.
+
+# Final CoA batch: 37 spell icons and 3 talent icons (two sheets)
+
+Same style reference as above. These cover Barbarian, Cultist, Felsworn, Knight of Xoroth, Primalist, Ranger and Witch Hunter.
+
+## SHEET D1: 36 spell icons (paste this whole block)
+
+```
+Generate ONE image, 1024x1024, a grid of 6 columns x 6 rows = 36 separate square game ability icons, each about 160x160, with a thin flat black gutter between them and round the edge. Each icon fills its own square edge to edge, like a World of Warcraft spell icon: painterly, rich colour, dramatic lighting, one clear subject readable at 40 pixels, a subtle dark bevelled frame. Match the attached icons exactly in style. No text, no letters or numbers anywhere, no logos, no UI, no recognisable character from any game or film, and no real person's face; people are shown from behind, in silhouette, or by their hands.
+
+Icons, row by row, left to right:
+Row 1: 1 two crude axes smashing down together, sparks and splinters; 2 a huge spiked maul cracking a ship's hull plank in two; 3 a roaring barbarian silhouette wreathed in red rage steam; 4 a foaming wooden ale keg on a rock, warm healing glow; 5 a sloshing tankard swung high, ale and red fury flying; 6 a black curse eye of seething void tendrils, violet glow.
+Row 2: 7 a dark abyssal barrier of swirling black water round a figure; 8 creeping abyssal rot spreading across stone, purple and teal; 9 a tentacle latched onto a glowing brain-like orb, draining it; 10 a dark orb orbiting a raised hand, absorbing shadow; 11 a blade dripping with violet despair, faint whispers of smoke; 12 a whirling storm of green fel blades spinning in a circle.
+Row 3: 13 two fel-green warglaives crossing in an obliterating strike; 14 a burning fel eye glaring through green flame; 15 a horned silhouette rising in fel fire, arms spread; 16 a horned knight roaring, red demonic aura and claws; 17 a two-handed sword wreathed in roaring hellfire; 18 a meteor of black and red hellfire crashing down.
+Row 4: 19 a cracked seal bursting open with shadow pouring out; 20 a primal axe with bone and feathers, a beast's claw marks; 21 a roaring beast head of green primal energy; 22 the earth splitting upward in a wave of stone shards; 23 a shield of rough stone slabs rising from the ground; 24 a shower of glowing rocks falling from green storm clouds.
+Row 5: 25 a pulse of green-gold elemental light spreading in rings; 26 gentle earthen hands cradling a glowing seedling; 27 a longbow fully drawn, the arrow glowing white-hot; 28 a leather quiver of arrows with sharp crimson fletching; 29 a dagger dripping bright green venom; 30 a small black cannon firing, smoke and a flash.
+Row 6: 31 a javelin in flight trailing a streak of wind; 32 a carved war horn blown with golden sound rings; 33 a crossbow bolt striking a wanted poster nailed to wood; 34 a huge dark arbalest firing a black bolt; 35 a hooded figure absorbing creeping darkness, red eyes glowing; 36 a flintlock blunderbuss firing a blast of silver shot.
+```
+
+Sliced by `PYTHONPATH=. python3 tools/asset_pipeline/slice_ability_icons.py SHEET.png --cols=6 --rows=6 --ids=barbarian_savage_strike,barbarian_hullbreaker,barbarian_outrage,barbarian_ancestral_keg,barbarian_drunken_frenzy,cultist_seething_void,cultist_abyssal_ward,cultist_abyssal_decay,cultist_psychic_leech,cultist_abyssal_orb,cultist_instill_despair,felsworn_chaos_storm,felsworn_oblivion,felsworn_felglare,felsworn_reckoning,knight_of_xoroth_demonfury,knight_of_xoroth_flamewrath,knight_of_xoroth_calamity,knight_of_xoroth_unseal,primalist_wildaxe,primalist_savage_frenzy,primalist_mountain_fury,primalist_stoneguard,primalist_rock_shower,primalist_primal_pulse,primalist_earthmothers_binding,ranger_power_shot,ranger_skirmishers_quiver,ranger_venom_blade,ranger_cannon_blast,ranger_javelin_toss,ranger_horn_of_perseverance,witch_hunter_collect_bounty,witch_hunter_grimshade_arbalest,witch_hunter_dark_regeneration,witch_hunter_witchblaster`.
+
+## SHEET D2: 1 spell icon and 3 talent icons (paste this whole block)
+
+```
+Generate ONE image, 1024x1024, a grid of 6 columns x 6 rows = 36 separate square game ability icons, each about 160x160, with a thin flat black gutter between them and round the edge. Each icon fills its own square edge to edge, like a World of Warcraft spell icon: painterly, rich colour, dramatic lighting, one clear subject readable at 40 pixels, a subtle dark bevelled frame. Match the attached icons exactly in style. No text, no letters or numbers anywhere, no logos, no UI, no recognisable character from any game or film, and no real person's face; people are shown from behind, in silhouette, or by their hands. Only 4 icons are listed; leave the other 32 squares plain black.
+
+Icons, row by row, left to right:
+Row 1: 1 a fiery blade thrusting through a target again and again, blurred strikes; 2 a brawler's fist cracking a tankard, ale and a crit spark flying; 3 a writhing mass of dark tentacles shielding a figure from spells; 4 a heavy chainmail coat glowing with silver witch-hunting runes.
+```
+
+Sliced by `PYTHONPATH=. python3 tools/asset_pipeline/slice_ability_icons.py SHEET.png --cols=6 --rows=6 --ids=witch_hunter_impale,barbarian_headhunting_drunken_brawler,cultist_dreadnought_writhing_mass,witch_hunter_inquisition_witchmail`.

@@ -680,6 +680,101 @@
         }
       },
       "_source": "CoA: 'Casting Darkslayer or Witchbane now applies a stack of Bounty Hunter to you for 8 sec, which can be consumed by casting Heartseeking Bolt to deal an additional Physical damage, stacking 2 times.' The build-and-spend shape is half buildable: the building is a stacking self buff, but CONSUMING it on a specific cast is not - consumes_stacks_of reads the caster's own stacks and only extends a DoT's duration, and Heartseeking Bolt is direct damage. So the stacks pay out continuously instead of in one burst, which keeps the rotation CoA is after (open with Darkslayer and Witchbane, then fire the big shot) without a tooltip promising a detonation that never comes. CoA's 2 stacks and 8 sec (3 turns) kept."
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_hunter_witching_shroud_unlock",
+      "name": "Witching Shroud",
+      "description": "Learn Witching Shroud: magic damage taken -50%, Immune to crowd control for 1 turn.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_hunter_witching_shroud"
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_enchanted_bolts"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_witching_shroud"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_hunter_heartseeking_bolt_unlock",
+      "name": "Heartseeking Bolt",
+      "description": "Learn Heartseeking Bolt: deals damage to the target. Requires a ranged weapon.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_hunter_heartseeking_bolt"
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_neverending_pursuit"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_heartseeking_bolt"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_hunter_rearmament_unlock",
+      "name": "Rearmament",
+      "description": "Learn Rearmament: resets your ability cooldowns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_rearmament"
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_witchbane_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_rearmament"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_hunter_collect_bounty_unlock",
+      "name": "Collect Bounty",
+      "description": "Learn Collect Bounty: fire a bolt to collect the bounty, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_hunter_collect_bounty"
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_slinging_bolts"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_collect_bounty"
+    },
+    {
+      "talent_id": "witch_hunter_boltslinger_hunter_grimshade_arbalest_unlock",
+      "name": "Grimshade Arbalest",
+      "description": "Learn Grimshade Arbalest: fire your grimshade arbalest, dealing massive Physical damage to an enemy.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_grimshade_arbalest"
+      },
+      "connected_to": [
+        "witch_hunter_boltslinger_hunter_collect_bounty_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_grimshade_arbalest"
     }
   ]
 }
