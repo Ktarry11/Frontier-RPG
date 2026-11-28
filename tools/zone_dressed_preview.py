@@ -31,6 +31,8 @@ TILE_PX = 32
 
 ZONES = {
     "white_expanse": "tools.handbuilt_caelora_white_expanse",
+    "shattered_reaches": "tools.handbuilt_caelora_shattered_reaches",
+    "anchorhold": "tools.handbuilt_caelora_anchorhold",
     "lumen_reach": "tools.handbuilt_caelora_lumen_reach",
     "mossroof": "tools.handbuilt_worldtree_mossroof",
     "heartwatch": "tools.handbuilt_worldtree_heartwatch",
