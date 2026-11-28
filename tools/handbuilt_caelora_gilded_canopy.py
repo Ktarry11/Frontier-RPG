@@ -387,6 +387,10 @@ def place_trees(L, seed=7301):
     import random
     from scipy import ndimage
     rnd = random.Random(seed)
+    # never on a lobe's neck: a grove there walls the lobe off and the sealer closes it, cache and all
+    yy, xx = np.mgrid[0:H, 0:W]
+    for pts, hw in NECKS:
+        L.free_mask[_seg_dist(xx + 0.5, yy + 0.5, pts) < hw + 3.5] = False
     ok = ndimage.binary_erosion(L.free_mask, np.ones((5, 5), bool))
     cands = list(zip(*np.nonzero(ok)))
     rnd.shuffle(cands)
