@@ -1361,13 +1361,16 @@ def fields(spec, gx, gy):
 SKY_DROP, SKY_CLOUD = 5, 6
 
 
-# THE LOWFOLD. Centuries ago a farming fold of the north slid off its island in a night and came to rest, tilted and
+# THE LOWFOLD. Long ago a farming fold slid off its island in a night and came to rest, tilted and
 # whole, on a shelf of cloud far below. Its people stayed with it. Three long terraces of what were its fields, its lane
 # and its orchard step down the shelf one under another, joined at alternate ends, so you climb it like a switchback:
 # the slipped rows at the bottom, the tilted houses in the middle, and the dark orchard at the top with the fold's
 # wellstone gone black in the middle of it.
-SPECS["The Lowfold"] = dict(
-    slug="lowfold", W=104, H=96, region="The White Expanse", seed=981, sky=True,
+#: PARKED for the Shattered Reaches (Kyle, 28 Nov 2026: "Keep lowfold for next zone"): not generated until it moves back
+#: into SPECS with its parent's region.
+PARKED_SPECS = {}
+PARKED_SPECS["The Lowfold"] = dict(
+    slug="lowfold", W=104, H=96, region=None, seed=981, sky=True,
     desc="A farming fold that slid off its island centuries ago and came to rest on a shelf of cloud, tilted and whole. "
          "Its fields, its houses and its orchard step down the cloud one under another, and its people never left.",
     mode="islands", shore_w=1.4,
