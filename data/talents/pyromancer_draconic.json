@@ -135,7 +135,7 @@
     {
       "talent_id": "pyromancer_draconic_aspects_blessing",
       "name": "Aspect's Blessing",
-      "description": "Learn Aspect's Blessing. Increases the critical strike chance of Echo of Nozdormu and Flames of Neltharion by 15%.",
+      "description": "Increases the critical strike chance of Echo of Nozdormu and Flames of Neltharion by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -144,8 +144,7 @@
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_echo_of_nozdormu_crit": 5.0,
-        "ability_pyromancer_flames_of_neltharion_crit": 5.0,
-        "unlock_ability": "pyromancer_aspects_blessing"
+        "ability_pyromancer_flames_of_neltharion_crit": 5.0
       },
       "connected_to": [
         "pyromancer_draconic_cinderstorm"
@@ -690,6 +689,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "pyromancer_burning_brand"
+    },
+    {
+      "talent_id": "pyromancer_draconic_aspects_blessing_unlock",
+      "name": "Aspect's Blessing",
+      "description": "Learn Aspect's Blessing: spell crit chance +25 for 2 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "pyromancer_aspects_blessing"
+      },
+      "connected_to": [
+        "pyromancer_draconic_draconic_tempest"
+      ],
+      "icon_id": "pyromancer_aspects_blessing",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

@@ -3127,36 +3127,24 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 19,
-          "cost": 37,
-          "effect_value": 96
+          "level_req": 29,
+          "cost": 45,
+          "effect_value": 118
         },
         {
           "rank": 2,
-          "level_req": 27,
-          "cost": 43,
-          "effect_value": 113
+          "level_req": 37,
+          "cost": 51,
+          "effect_value": 135
         },
         {
           "rank": 3,
-          "level_req": 35,
-          "cost": 50,
-          "effect_value": 130
-        },
-        {
-          "rank": 4,
-          "level_req": 43,
-          "cost": 56,
-          "effect_value": 147
-        },
-        {
-          "rank": 5,
           "level_req": 48,
           "cost": 60,
           "effect_value": 158
         },
         {
-          "rank": 6,
+          "rank": 4,
           "level_req": 56,
           "cost": 77,
           "effect_value": 175
@@ -3172,7 +3160,7 @@
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 19 but rank 1 was 48; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -3352,21 +3340,21 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 24,
-          "cost": 39,
-          "effect_value": 65
+          "level_req": 29,
+          "cost": 43,
+          "effect_value": 72
         },
         {
           "rank": 2,
-          "level_req": 32,
-          "cost": 45,
-          "effect_value": 75
+          "level_req": 37,
+          "cost": 49,
+          "effect_value": 82
         },
         {
           "rank": 3,
-          "level_req": 40,
-          "cost": 51,
-          "effect_value": 86
+          "level_req": 45,
+          "cost": 55,
+          "effect_value": 92
         },
         {
           "rank": 4,
@@ -3384,7 +3372,7 @@
       "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 24 but rank 1 was 51; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 51; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     }
   ]
