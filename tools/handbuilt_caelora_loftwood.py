@@ -294,6 +294,19 @@ def dress(L):
     B("cs_branch_observatory", 16, 14, 8)
     C("cs_chain_anchor", 26, 22, 3)
     C("cs_branch_lantern", 10, 24, 3)
+    # ---- Kyle's CS15 (28 Nov 2026): the lift's pulley, the keepers' totems, rope rails with lanterns, chimes and
+    # planters hung from the boughs, the gardens' drying racks, a swing, a shrine to the tree
+    C("cs_lift_pulley", 54, 102, 5)
+    C("cs_keepers_totem", 50, 10, 4)
+    C("cs_keepers_totem", 70, 10, 4)
+    C("cs_rope_rail_lantern", 56, 84, 3, solid=False)
+    C("cs_rope_rail_lantern", 64, 84, 3, solid=False)
+    C("cs_leaf_chimes", 112, 22, 3, solid=False)
+    C("cs_hanging_planter", 88, 18, 3, solid=False)
+    C("cs_herb_drying_rack", 104, 94, 4)
+    C("cs_bough_swing", 30, 92, 4, solid=False)
+    C("cs_branch_shrine", 64, 16, 4)
+    C("cs_leaf_chimes", 20, 10, 3, solid=False)
 
 
 def register_baked(zone):

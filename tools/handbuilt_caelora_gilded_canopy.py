@@ -503,6 +503,7 @@ def dress(L):
     # ---- the Gold Wilds: an observatory platform the growth has swallowed, a pool rim, beasts' ground
     B("cs_branch_observatory", 188, 64, 9)
     C("cs_pool_rim", 170, 60, 3, solid=False)
+    C("cs_hanging_planter", 192, 58, 3, solid=False)
     C("cs_crashed_walkway", 160, 46, 4)
     C("cs_pod_house", 196, 72, 5)
     C("cs_fallen_branch", 180, 92, 4)
@@ -515,19 +516,22 @@ def dress(L):
     C("cs_stone_ring", 26, 88, 3, solid=False)
     C("cs_tree_shrine", 46, 90, 4)
     C("cs_root_knot", 18, 94, 4)
-    # ---- the Felling Camp: the Ascendancy's harvest crew, the sawmill, stacked gold-wood, the cargo skiff, stumps
+    # ---- the Felling Camp: the Ascendancy's harvest crew (Kyle's CS15, 28 Nov 2026): the crystal saw rig, chained
+    # gold logs, sap barrels on carts, the felled giants' stumps with the cut showing, the sledges, the winch, the
+    # crew's banners, the cargo skiff that hauls it to the capital
     B("ek_sawmill_shed", 152, 124, 8)
-    B("tl_lumber_stack", 168, 124, 5)
-    B("tl_lumber_stack", 172, 138, 5)
-    B("ae_airship_cargo", 182, 130, 9)
-    B("ae_banner", 148, 132, 5)
-    B("ae_banner", 170, 116, 5)
-    B("ae_crystal_crates", 160, 140, 4)
-    B("ae_chain_hoist", 140, 140, 6)
-    X("ash_log_pile", ASH, 156, 146, 3)
-    X("ash_log_pile", ASH, 176, 150, 3)
-    for (x, y) in [(136, 120), (144, 112), (180, 112), (186, 142), (150, 152), (164, 154), (134, 146)]:
-        X("fe_shelf_stump", FER, x, y, 3)
+    C("cs_crystal_saw_rig", 162, 128, 6)
+    C("cs_gold_log_stack", 170, 122, 4)
+    C("cs_gold_log_stack", 174, 138, 4)
+    B("ae_airship_cargo", 184, 130, 9)
+    C("cs_felling_banner", 148, 132, 5)
+    C("cs_felling_banner", 168, 114, 5)
+    C("cs_sap_barrel_cart", 158, 140, 4)
+    C("cs_crystal_winch", 140, 140, 4)
+    C("cs_log_sledge", 152, 148, 3)
+    C("cs_tarp_crates", 178, 148, 4)
+    for (x, y) in [(136, 120), (144, 112), (180, 112), (188, 142), (164, 154), (130, 140)]:
+        C("cs_felled_stump", x, y, 4)
     # ---- the Rootward: roots breaking the surface, root crystal, the Hollow's mouth under the fastest tree
     C("cs_root_bridge", 46, 136, 4)
     C("cs_root_knot", 80, 150, 4)
@@ -535,6 +539,9 @@ def dress(L):
     C("cs_root_crystal", 40, 146, 4)
     C("cs_withered_ferns", 84, 132, 2, solid=False)
     C("cs_rot_stump", 32, 134, 3)
+    C("cs_gnawed_root", 60, 136, 4)              # where the chewing's come up through the roots
+    C("cs_gnawer_burrow", 74, 144, 3, solid=False)
+    C("cs_gnawer_burrow", 36, 154, 3, solid=False)
     # ---- the Long Branch: lanterns hung along the bough south
     C("cs_branch_lantern", 114, 120, 4, solid=False)
     C("cs_branch_lantern", 106, 150, 4, solid=False)
