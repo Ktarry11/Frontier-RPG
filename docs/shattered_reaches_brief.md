@@ -65,3 +65,21 @@ What the Gnawers are, and what sent them, stays open for the Gilded Canopy and b
   guarding them.
 - **Matthias Kruger** (Necromancer, 10) lives in the abandoned watchtower on the Boneshelf, the bones of the collapse
   laid out on every flat surface.
+
+## Built (28 Nov 2026), pushed with QA green
+
+- **The open map** (`tools/handbuilt_caelora_shattered_reaches.py`, 200x180): eight islands on a chain with bridges and
+  chain-bridges between them, three link pads (a storm current to the Stormreach, a failing skip-stone to the
+  Boneshelf, an overgrown skip-stone home from the Tether), five caches at the ends of the lobes, the Lowfold's door
+  behind the toppled watchtower at the Chainwalk's end. The White Expanse's Southspan now leads here.
+- **Anchorhold** (`tools/handbuilt_caelora_anchorhold.py`, 132x92): built square and straight, not like Lumen Reach
+  (Kyle: "Try to have variety. With town layout"). A long ledge, Fort Tamsin as remnants (Kyle: "Have them as remnants.
+  Not a full Bastion"), the camp in straight rows, the Salvage Shelf and the Skiff Perch on fragments over plank bridges.
+  Inn, class and profession trainers, vendors, bank, mail, and the route's first flight point. 25 townsfolk.
+- **The Severed Vein** (8-9, the Root-Gnawer) and **the Hanging Deep** (10-12, five bosses: Foreman Corvin Ash, Old
+  Galewing, the Anchor-Warden, Brood-Mother Skarn, the Underjaw), `tools/handbuilt_caelora_reaches_caves.py`. The Deep is
+  on the dungeon list, pays the Aetherians 75 a boss, 22 packs of 3-4, a fast exit past the Underjaw.
+- **Content** (`tools/build_shattered_reaches_content.py`): 28 open-world creatures with 4 rares, the Vein's 4, the
+  Deep's 17; loot, gathering, fishing. The Gnawers and the dungeon's bosses stand in on drawn creatures until CS13.
+- **Quests** (`tools/shattered_reaches_quests.py`): 24, 18 from Anchorhold, Aetherian rep; the Lowfold has Maud's four.
+- **Still to come:** Hugo and Matthias (after the route's zones, Kyle: "then wire in the recruits"), the CS13 art sheet.
