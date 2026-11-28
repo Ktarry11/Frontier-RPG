@@ -848,7 +848,8 @@ _worldtree_sets()
 # THE CAELORA START ROUTE (docs/caelora_start_art_prompts.md, Kyle's sheets CS1 to CS11, 28 Nov 2026). Names from the
 # doc's "Slices" lines, so the slice can't drift from what was asked for.
 def caelora_slice_names(key):
-    text = (ROOT / "docs/caelora_start_art_prompts.md").read_text(encoding="utf-8")
+    text = "".join((ROOT / f"docs/{d}.md").read_text(encoding="utf-8")
+                   for d in ("caelora_start_art_prompts", "caelora_canopy_art_prompts"))
     i = text.index(f"## SHEET {key}:")
     j = text.index("Slices", text.index("```", text.index("```", i) + 3))
     k = text.find("\n\n", j)
@@ -859,7 +860,10 @@ def caelora_slice_names(key):
 for _k, _c, _r, _o in [("CS3", 6, 5, "assets/tiles/caelora/props"), ("CS4", 6, 5, "assets/tiles/caelora/props"),
                        ("CS5", 6, 5, "assets/tiles/caelora/props"), ("CS6", 6, 5, "assets/tiles/caelora/props"),
                        ("CS7", 6, 5, "assets/tiles/caelora/props"), ("CS8", 4, 6, "assets/buildings"),
-                       ("CS9", 4, 6, "assets/buildings")]:
+                       ("CS9", 4, 6, "assets/buildings"),
+                       # part two (docs/caelora_canopy_art_prompts.md, 28 Nov 2026): the Canopy's props, and tree
+                       # crowns from above for the forest drop (tools/make_canopy_backdrop.py)
+                       ("CS15", 6, 5, "assets/tiles/caelora/props"), ("CS16", 6, 6, "assets/tiles/caelora/crowns")]:
     _set(f"caelora_{_k.lower()}", _c, _r, _o, " ".join(caelora_slice_names(_k)))
 
 if __name__ == "__main__":

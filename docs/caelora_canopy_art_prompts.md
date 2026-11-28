@@ -140,10 +140,13 @@ Row 5, IN BLOOM AND TURNING: two crowns covered in small white and gold blossoms
 Row 6, THE COLOSSAL AND THE CLUMPED: two huge colossal crowns that fill most of their cells, deep gold with darker hollows; two clumps of three crowns grown into each other; one clump of two, gold and green; one crown with a pale mist caught in its top.
 ```
 
-Slices (`caelora_cs16`): `cs_crown_gold_a` to `cs_crown_gold_f`; `cs_crown_small_a` to `cs_crown_small_f`;
-`cs_crown_mixed_a` to `cs_crown_mixed_f`; `cs_crown_weeping_a` to `cs_crown_weeping_f`; `cs_crown_bloom_a`,
-`cs_crown_bloom_b`, `cs_crown_autumn_a`, `cs_crown_autumn_b`, `cs_crown_fruit`, `cs_crown_young`; `cs_crown_colossal_a`,
-`cs_crown_colossal_b`, `cs_crown_clump3_a`, `cs_crown_clump3_b`, `cs_crown_clump2`, `cs_crown_misty`. Then
+Slices (`caelora_cs16`): `cs_crown_gold_a`, `cs_crown_gold_b`, `cs_crown_gold_c`, `cs_crown_gold_d`, `cs_crown_gold_e`,
+`cs_crown_gold_f`; `cs_crown_small_a`, `cs_crown_small_b`, `cs_crown_small_c`, `cs_crown_small_d`, `cs_crown_small_e`,
+`cs_crown_small_f`; `cs_crown_mixed_a`, `cs_crown_mixed_b`, `cs_crown_mixed_c`, `cs_crown_mixed_d`, `cs_crown_mixed_e`,
+`cs_crown_mixed_f`; `cs_crown_weeping_a`, `cs_crown_weeping_b`, `cs_crown_weeping_c`, `cs_crown_weeping_d`,
+`cs_crown_weeping_e`, `cs_crown_weeping_f`; `cs_crown_bloom_a`, `cs_crown_bloom_b`, `cs_crown_autumn_a`,
+`cs_crown_autumn_b`, `cs_crown_fruit`, `cs_crown_young`; `cs_crown_colossal_a`, `cs_crown_colossal_b`,
+`cs_crown_clump3_a`, `cs_crown_clump3_b`, `cs_crown_clump2`, `cs_crown_misty`. Then
 `tools/make_canopy_backdrop.py` builds the three layers from these instead of the side-view trees.
 
 ---------------------------------------------------------------------
