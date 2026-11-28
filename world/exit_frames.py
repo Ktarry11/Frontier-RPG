@@ -135,7 +135,7 @@ REGION = [
     (r"Ascendant Bastions|Dawnspear", ["ent_gate_ascendancy", "ent_gate_ae_marble_arch_b"]),
     (r"Fading Firmament|Lastlight", ["ent_gate_firmament"]),
     (r"Celestial Expanse|Halcyon", ["ent_gate_ae_marble_arch", "ent_gate_kharad", "ent_gate_ae_crystal_pylons"]),
-    (r"White Expanse|Lumen Reach|Shattered Reaches|Anchorhold", ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons"]),
+    (r"White Expanse|Lumen Reach|Shattered Reaches|Anchorhold|Gilded Canopy|Loftwood", ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons"]),
     (r"Sunward Crown|Lenswatch|Anchorfields|Keelstone|Aurelion",
      ["ent_gate_ae_marble_arch", "ent_gate_ae_crystal_pylons", "ent_gate_ae_marble_arch_b"]),
     (r"Barrens|Durotar|Valley of Trials|Crossroads|Razor Hill|Taurajo",

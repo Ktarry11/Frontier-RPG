@@ -1397,6 +1397,29 @@ class TilemapRenderer:
         size = int(self.tile_size * sky.get("far_tiles", 10))
         prev = screen.get_clip()
         screen.set_clip(viewport_rect)
+        # LAYERS OF TREES. Kyle, 28 Nov 2026, on the Gilded Canopy: "rather than having bridges over the clouds, we can
+        # have them appearing like they're over golden forests", "So it looks like layers of trees". sky["layers"] is a
+        # list drawn back to front in place of the single far layer: {"name", "tiles", "parallax", "drift", "mist"},
+        # each tiled at its own size and scrolled at its own speed, so the near crowns slide over the far ones as the
+        # camera moves. "mist" (0-1) adds a pass of the sky's wisps over that layer, the air between it and the next.
+        layers = sky.get("layers")
+        if layers:
+            for i, lay in enumerate(layers):
+                ls = int(self.tile_size * lay.get("tiles", 10))
+                surf = self._sky_layer(lay["name"], (ls, ls))
+                if surf is not None:
+                    par = lay.get("parallax", 0.35)
+                    self._tile_layer(screen, viewport_rect, surf, cam_left * par + t * lay.get("drift", 0.0),
+                                     cam_top * par)
+                mist = lay.get("mist", 0.0)
+                if mist:
+                    wl = self._sky_layer("sky_wisps", (int(ls * 1.6), int(ls * 1.6)), mist)
+                    if wl is not None:
+                        par = lay.get("parallax", 0.35) + 0.06
+                        self._tile_layer(screen, viewport_rect, wl, cam_left * par + t * (5.0 + 3.0 * i),
+                                         cam_top * par + t * 1.2 + i * 97, flags=pygame.BLEND_ADD)
+            screen.set_clip(prev)
+            return
         far = self._sky_layer(sky.get("far", "sky_far_gold"), (size, size))
         if far is not None:
             par = sky.get("parallax", 0.35)

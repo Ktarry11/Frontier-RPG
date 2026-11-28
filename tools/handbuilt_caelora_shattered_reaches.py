@@ -43,9 +43,9 @@ SKP = "assets/tiles/sky/props/"
 CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 
-PORTALS = {(100, 2): EXPANSE, (62, 52): TOWN, (122, 110): VEIN, (134, 162): DEEP}
-ARRIVALS = [(100, 5), (62, 55), (122, 113), (134, 159)]
-LATER_PORTALS = {(116, 178): "The Gilded Canopy"}
+PORTALS = {(100, 2): EXPANSE, (62, 52): TOWN, (122, 110): VEIN, (134, 162): DEEP, (116, 178): "The Gilded Canopy"}
+ARRIVALS = [(100, 5), (62, 55), (122, 113), (134, 159), (116, 175)]
+LATER_PORTALS = {}
 START = (100, 5)
 #: the Lowfold's way in: behind the toppled watchtower at the end of the Chainwalk, where the chains stop
 LOWFOLD_DOOR = (22, 167)

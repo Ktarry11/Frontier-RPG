@@ -187,8 +187,13 @@ def sea(gx, gy):
 
 
 #: a warm gold afternoon, the light coming down through the leaves, a little haze
-SKY = {"far": "sky_far_day", "parallax": 0.35, "drift": 3.5, "wisps": 0.4, "sun": 0.5, "far_tiles": 10,
-       "underside": 5.0}
+#: Kyle, 28 Nov 2026: over golden forests, not cloud, "So it looks like layers of trees" (tools/make_canopy_backdrop.py):
+#: the forest floor's canopy far below, two looser layers of crowns above it, mist between, each at its own speed
+SKY = {"layers": [
+    {"name": "canopy_far", "tiles": 9, "parallax": 0.22, "drift": 0.0, "mist": 0.30},
+    {"name": "canopy_mid", "tiles": 13, "parallax": 0.42, "drift": 0.0, "mist": 0.18},
+    {"name": "canopy_near", "tiles": 19, "parallax": 0.62, "drift": 0.0},
+], "sun": 0.5, "underside": 4.0}
 
 
 def plaza_field(P, wp):

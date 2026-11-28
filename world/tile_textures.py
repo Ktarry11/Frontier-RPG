@@ -394,6 +394,8 @@ ZONE_BIOME = {
     "Lumen Reach": "tropical",                    # its town: painted ground (baked)
     "The Shattered Reaches": "tropical",          # the route's second map: painted ground (baked)
     "Anchorhold": "tropical",                     # its camp: painted ground (baked)
+    "The Gilded Canopy": "tropical",              # the route's third map: painted ground (baked)
+    "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)
     "Lastlight": "tropical",                      # the Firmament's town: painted ground (baked)
