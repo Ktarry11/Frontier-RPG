@@ -422,7 +422,7 @@
     {
       "talent_id": "cultist_godblade_seething_void",
       "name": "Seething Void",
-      "description": "Learn Seething Void. Increases Entropic Strike's damage by 3% per rank. Your critical strikes have a 20% chance per rank to seed Seething Void, dealing 45 Shadow damage each turn for 3 turns.",
+      "description": "Increases Entropic Strike's damage by 3% per rank. Your critical strikes have a 20% chance per rank to seed Seething Void, dealing 45 Shadow damage each turn for 3 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -430,8 +430,7 @@
       "hex_x": -3,
       "hex_y": 0,
       "effects": {
-        "ability_cultist_entropic_strike_damage": 0.03,
-        "unlock_ability": "cultist_seething_void"
+        "ability_cultist_entropic_strike_damage": 0.03
       },
       "connected_to": [
         "cultist_godblade_entropic_strike"
@@ -760,6 +759,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "cultist_dark_infusion"
+    },
+    {
+      "talent_id": "cultist_godblade_seething_void_unlock",
+      "name": "Seething Void",
+      "description": "Learn Seething Void: curse an enemy with the seething void, dealing Shadow damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "cultist_seething_void"
+      },
+      "connected_to": [
+        "cultist_godblade_dark_infusion_unlock"
+      ],
+      "icon_id": "cultist_seething_void",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

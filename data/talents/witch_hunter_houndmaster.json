@@ -361,7 +361,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_decimate",
       "name": "Decimate",
-      "description": "Learn Decimate. Increases your hounds' damage by 6% and your armor penetration by 9%.",
+      "description": "Increases your hounds' damage by 6% and your armor penetration by 9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -370,8 +370,7 @@
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.02,
-        "armor_penetration_pct": 3,
-        "unlock_ability": "witch_hunter_decimate"
+        "armor_penetration_pct": 3
       },
       "connected_to": [
         "witch_hunter_houndmaster_daredevil"
@@ -777,6 +776,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_hunter_witchblaster"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_decimate_unlock",
+      "name": "Decimate",
+      "description": "Learn Decimate: attack Power Pct +15%, Haste +8 for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_hunter_decimate"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_hunter_darkfeast_unlock"
+      ],
+      "icon_id": "witch_hunter_decimate",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

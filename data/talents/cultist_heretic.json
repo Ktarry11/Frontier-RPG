@@ -488,7 +488,7 @@
     {
       "talent_id": "cultist_heretic_instill_despair",
       "name": "Instill Despair",
-      "description": "Learn Instill Despair. Increases your Haste by 1% per rank. Your damaging casts have a 10% chance per rank to steal life, healing you for 60.",
+      "description": "Increases your Haste by 1% per rank. Your damaging casts have a 10% chance per rank to steal life, healing you for 60.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 5,
@@ -496,8 +496,7 @@
       "hex_x": 0,
       "hex_y": 2,
       "effects": {
-        "haste": 1.0,
-        "unlock_ability": "cultist_instill_despair"
+        "haste": 1.0
       },
       "connected_to": [
         "cultist_heretic_abyssal_covenant"
@@ -618,6 +617,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "cultist_presence_of_yoggsaron"
+    },
+    {
+      "talent_id": "cultist_heretic_instill_despair_unlock",
+      "name": "Instill Despair",
+      "description": "Learn Instill Despair: defile an ally's weapon: their haste and damage are increased by 5% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "cultist_instill_despair"
+      },
+      "connected_to": [
+        "cultist_heretic_blasphemy"
+      ],
+      "icon_id": "cultist_instill_despair",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

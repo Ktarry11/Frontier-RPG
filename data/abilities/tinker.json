@@ -1970,15 +1970,15 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 34,
-          "cost": 49,
-          "effect_value": 81
+          "level_req": 29,
+          "cost": 45,
+          "effect_value": 74
         },
         {
           "rank": 2,
-          "level_req": 42,
-          "cost": 55,
-          "effect_value": 92
+          "level_req": 37,
+          "cost": 51,
+          "effect_value": 85
         },
         {
           "rank": 3,
@@ -1996,7 +1996,7 @@
       "_source": "27 Nov 2026, Kyle: 'move to tinkerer next. Same idea'. A CoA Tinker spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: role, spec and cooldown kept, numbers on our rank line, movement and placement left out.",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 34 but rank 1 was 48; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
