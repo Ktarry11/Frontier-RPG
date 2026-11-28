@@ -93,7 +93,7 @@
     {
       "talent_id": "witch_hunter_black_knight_dark_power",
       "name": "Dark Power",
-      "description": "Increases your Stamina by 12%.",
+      "description": "Increases your Stamina by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -101,17 +101,18 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 4
+        "stamina_pct": 3.3333
       },
       "connected_to": [
         "witch_hunter_black_knight_no_regrets"
       ],
-      "_source": "CoA: 'Level 30 Passive. You now gain 1 Stamina for every 2 Agility.' NOT buildable as the conversion it is. STAMINA IS NOT A CONVERSION TARGET - STAT_CONVERSION_TARGETS holds attack_power, ranged_ap, spell_power, healing_power, armor, block_value, parry, dodge, haste and the two crit chances, and nothing else - so stamina_from_agility_pct is skipped in silence by character.py, the Clarity of the Heavens failure recorded in that dict's own comment. Authored that way first and the audit caught it. Rebuilt as a flat Stamina percentage, which is what the conversion was for on a spec that stacks Agility anyway. stamina_pct takes percentage POINTS."
+      "_source": "CoA: 'Level 30 Passive. You now gain 1 Stamina for every 2 Agility.' NOT buildable as the conversion it is. STAMINA IS NOT A CONVERSION TARGET - STAT_CONVERSION_TARGETS holds attack_power, ranged_ap, spell_power, healing_power, armor, block_value, parry, dodge, haste and the two crit chances, and nothing else - so stamina_from_agility_pct is skipped in silence by character.py, the Clarity of the Heavens failure recorded in that dict's own comment. Authored that way first and the audit caught it. Rebuilt as a flat Stamina percentage, which is what the conversion was for on a spec that stacks Agility anyway. stamina_pct takes percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 4 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_black_knight_dark_chivalry",
       "name": "Dark Chivalry",
-      "description": "Increases your armor by 21%.",
+      "description": "Increases your armor by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -119,12 +120,13 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 7
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "witch_hunter_black_knight_secret_society"
       ],
-      "_source": "CoA: 'Increases your Armor contribution from mail items by 100%.' There is no per-armour-type scaling in this engine - armour is one number by the time a talent sees it - so the mail condition is dropped and 100% cut to 20%, since it now applies to every piece rather than to one armour class. armor_pct takes percentage POINTS."
+      "_source": "CoA: 'Increases your Armor contribution from mail items by 100%.' There is no per-armour-type scaling in this engine - armour is one number by the time a talent sees it - so the mail condition is dropped and 100% cut to 20%, since it now applies to every piece rather than to one armour class. armor_pct takes percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: armor_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_black_knight_grasp_of_the_undying",
@@ -233,7 +235,7 @@
     {
       "talent_id": "witch_hunter_black_knight_secret_society",
       "name": "Secret Society",
-      "description": "Increases your Shadow spell damage by up to 9% and your spell critical strike chance by up to 9%.",
+      "description": "Increases your Shadow spell damage by up to 6% and your spell critical strike chance by up to 6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -242,12 +244,13 @@
       "hex_y": -4,
       "effects": {
         "shadow_spell_damage": 0.03,
-        "crit_chance_spell": 3
+        "crit_chance_spell": 2.0
       },
       "connected_to": [
         "witch_hunter_black_knight_witch_knight"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Shadow critical strike chance and Shadow damage dealt by 4% and your expertise by 5.' 'expertise' is read by no engine code, so that half is dropped - third time in this rebuild. Crit chance is not school-specific here, so the Shadow restriction survives only on the damage half. shadow_spell_damage is a <school>_spell_damage key the engine builds by interpolation."
+      "_source": "CoA over 2 ranks: 'Increases your Shadow critical strike chance and Shadow damage dealt by 4% and your expertise by 5.' 'expertise' is read by no engine code, so that half is dropped - third time in this rebuild. Crit chance is not school-specific here, so the Shadow restriction survives only on the damage half. shadow_spell_damage is a <school>_spell_damage key the engine builds by interpolation.",
+      "_classic_cap": "28 Nov 2026: crit_chance_spell 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_black_knight_noctis_protection",

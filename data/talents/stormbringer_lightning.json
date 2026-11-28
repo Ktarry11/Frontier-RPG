@@ -148,7 +148,7 @@
     {
       "talent_id": "stormbringer_lightning_voltaic_bursts",
       "name": "Voltaic Bursts",
-      "description": "Increases the damage your damage-over-time spells deal by 51%.",
+      "description": "Increases the damage your damage-over-time spells deal by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -156,12 +156,13 @@
       "hex_x": 0,
       "hex_y": -4,
       "effects": {
-        "dot_damage": 0.17
+        "dot_damage": 0.05
       },
       "connected_to": [
         "stormbringer_lightning_jolt"
       ],
-      "_source": "CoA verbatim: 'Increases the periodic damage of Shock by 50%.' There is no key for one ability's periodic damage as distinct from its direct damage, so CoA's 50% is applied to the spec's dots generally via dot_damage - which also reaches Volt, the spec's real dot and Static engine. Broader than CoA's, stated rather than hidden."
+      "_source": "CoA verbatim: 'Increases the periodic damage of Shock by 50%.' There is no key for one ability's periodic damage as distinct from its direct damage, so CoA's 50% is applied to the spec's dots generally via dot_damage - which also reaches Volt, the spec's real dot and Static engine. Broader than CoA's, stated rather than hidden.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.17 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_lightning_jolt",
@@ -586,7 +587,7 @@
     {
       "talent_id": "stormbringer_lightning_storm_barrier",
       "name": "Storm Barrier",
-      "description": "Reduces the magic damage you take by 24%.",
+      "description": "Reduces the magic damage you take by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -594,12 +595,13 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "magic_damage_taken_pct": -0.08
+        "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
         "stormbringer_lightning_lord_of_lightning"
       ],
-      "_source": "CoA verbatim: 'While Lightning Cage is active your Magic Damage taken is now reduced by -25% and you are unable to be hit by ranged attacks.' Frontier has no Lightning Cage, so the gate has nothing to read, and ranged immunity has no key. The mitigation is granted permanently at CoA's own 25% - the spec's only defensive node, which a pure caster wants. AS A TALENT EFFECT magic_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive INCREASES damage taken."
+      "_source": "CoA verbatim: 'While Lightning Cage is active your Magic Damage taken is now reduced by -25% and you are unable to be hit by ranged attacks.' Frontier has no Lightning Cage, so the gate has nothing to read, and ranged immunity has no key. The mitigation is granted permanently at CoA's own 25% - the spec's only defensive node, which a pure caster wants. AS A TALENT EFFECT magic_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive INCREASES damage taken.",
+      "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.08 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_lightning_lord_of_lightning",

@@ -600,7 +600,7 @@
     {
       "talent_id": "venomancer_vizier_shadras_aid",
       "name": "Shadra's Aid",
-      "description": "Reduces all damage you take by 15%.",
+      "description": "Reduces all damage you take by 12%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -608,12 +608,13 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "damage_taken_pct": -0.05
+        "damage_taken_pct": -0.04
       },
       "connected_to": [
         "venomancer_vizier_serpent_lords_ritual"
       ],
-      "_source": "CoA verbatim: 'Envelop an ally in Shadra's grace, reducing all damage taken by -20% and causing direct damage taken to restore 3% maximum health for 15 seconds.' FRONTIER HAS NO SHADRA'S AID ABILITY - the only Vizier ability CoA names that does not exist - so this cannot be its unlock, and a talent cannot apply a buff to an ally. The mitigation lands on the Venomancer at a reduced 15%, which is the spec's only defensive node. BARE damage_taken_pct IS READ RAW, so 15% is -0.15 - authoring -15.0 would be a 1500% reduction, the immortality bug from Boltslinger's Evasive. CoA's Mycelial Synchronization ('casting Shadra's Aid on an ally also casts it on yourself') is moot once the ability does not exist."
+      "_source": "CoA verbatim: 'Envelop an ally in Shadra's grace, reducing all damage taken by -20% and causing direct damage taken to restore 3% maximum health for 15 seconds.' FRONTIER HAS NO SHADRA'S AID ABILITY - the only Vizier ability CoA names that does not exist - so this cannot be its unlock, and a talent cannot apply a buff to an ally. The mitigation lands on the Venomancer at a reduced 15%, which is the spec's only defensive node. BARE damage_taken_pct IS READ RAW, so 15% is -0.15 - authoring -15.0 would be a 1500% reduction, the immortality bug from Boltslinger's Evasive. CoA's Mycelial Synchronization ('casting Shadra's Aid on an ally also casts it on yourself') is moot once the ability does not exist.",
+      "_classic_cap": "28 Nov 2026: damage_taken_pct -0.05 per point capped to the classic maximum total 0.12 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_vizier_serpent_lords_ritual",
@@ -698,6 +699,60 @@
       },
       "connected_to": [
         "venomancer_vizier_ritualistic"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_vizier_venoxis_fang_unlock",
+      "name": "Venoxis Fang",
+      "description": "Learn Venoxis Fang: blast an enemy with a jet of toxic venom, dealing heavy Shadow damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_venoxis_fang"
+      },
+      "connected_to": [
+        "venomancer_vizier_widows_watch"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_vizier_web_wrap_unlock",
+      "name": "Web Wrap",
+      "description": "Learn Web Wrap: bind an enemy in webbing that deals Nature damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_web_wrap"
+      },
+      "connected_to": [
+        "venomancer_vizier_widows_watch"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_vizier_unity_unlock",
+      "name": "Unity",
+      "description": "Learn Unity: heal every ally in your party.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "venomancer_unity"
+      },
+      "connected_to": [
+        "venomancer_vizier_sublime_extraction"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

@@ -35,7 +35,7 @@
     {
       "talent_id": "primalist_mountain_king_granite_hide",
       "name": "Granite Hide",
-      "description": "Increases your armor by 3% per rank.",
+      "description": "Increases your armor by 2.5% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 4,
@@ -43,12 +43,13 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 3.0
+        "armor_pct": 2.5
       },
       "connected_to": [
         "primalist_mountain_king_king_of_the_mountain"
       ],
-      "_source": "Not a CoA node - kept from the previous tree. A tank tree needs a plain armour pick and this is it; armor_pct takes percentage POINTS."
+      "_source": "Not a CoA node - kept from the previous tree. A tank tree needs a plain armour pick and this is it; armor_pct takes percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: armor_pct 3.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_mountain_king_earthen_resolve",
@@ -399,7 +400,7 @@
     {
       "talent_id": "primalist_mountain_king_earthenforged_barrier",
       "name": "Earthenforged Barrier",
-      "description": "Increases the armor Rock Barrier provides by 51% and reduces the cost of your abilities by 15% while it holds.",
+      "description": "Increases the armor Rock Barrier provides by 51% and reduces the cost of your abilities by 10% while it holds.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -408,12 +409,13 @@
       "hex_y": 0,
       "effects": {
         "ability_primalist_rock_barrier_potency": 0.17,
-        "all_ability_cost_pct": 0.05
+        "all_ability_cost_pct": 0.0333
       },
       "connected_to": [
         "primalist_mountain_king_primal_guardian"
       ],
-      "_source": "CoA: 'Increases the Armor provided by Rock Barrier by 50% and it now reduces the cost of your spells and abilities by -25% for the duration.' The armour half ports exactly. The cost reduction cannot be conditioned on Rock Barrier being active - there is no 'while this buff is up' gate for an effect key - so it is unconditional and cut from 25% to 15% to pay for that. Positive is the reduction direction for _cost_pct. Also carries CoA's Rock Solid ('+5 charges of Rock Barrier'), which charges do not exist to support."
+      "_source": "CoA: 'Increases the Armor provided by Rock Barrier by 50% and it now reduces the cost of your spells and abilities by -25% for the duration.' The armour half ports exactly. The cost reduction cannot be conditioned on Rock Barrier being active - there is no 'while this buff is up' gate for an effect key - so it is unconditional and cut from 25% to 15% to pay for that. Positive is the reduction direction for _cost_pct. Also carries CoA's Rock Solid ('+5 charges of Rock Barrier'), which charges do not exist to support.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_mountain_king_raging_earth",

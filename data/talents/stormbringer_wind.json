@@ -349,7 +349,7 @@
     {
       "talent_id": "stormbringer_wind_everlasting_invigoration",
       "name": "Everlasting Invigoration",
-      "description": "Increases the health and armour of your Air Elemental by 30%.",
+      "description": "Increases the health and armour of your Air Elemental by 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -357,13 +357,14 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "pet_health": 0.1,
+        "pet_health": 0.05,
         "pet_armor": 0.1
       },
       "connected_to": [
         "stormbringer_wind_tailwind"
       ],
-      "_source": "CoA over 2 ranks: 'Increases the duration of Invigoration by 5 sec.' Invigoration is not a live effect here, so its duration cannot be extended. Re-pointed at the other two pet keys the engine reads, which is a longer-lived elemental rather than a longer buff - the same intent through the keys that exist. CoA's Aurat Scripts ('increases the damage gained per stack of Invigoration by 2%') fails for the same reason and is folded into Invigoration's flat 30%."
+      "_source": "CoA over 2 ranks: 'Increases the duration of Invigoration by 5 sec.' Invigoration is not a live effect here, so its duration cannot be extended. Re-pointed at the other two pet keys the engine reads, which is a longer-lived elemental rather than a longer buff - the same intent through the keys that exist. CoA's Aurat Scripts ('increases the damage gained per stack of Invigoration by 2%') fails for the same reason and is folded into Invigoration's flat 30%.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_wind_hurricanes",
@@ -404,7 +405,7 @@
     {
       "talent_id": "stormbringer_wind_enveloping_winds",
       "name": "Enveloping Winds",
-      "description": "Freewind splashes 45% of its damage onto up to 2 nearby enemies, and your armour rises by 15%.",
+      "description": "Freewind splashes 45% of its damage onto up to 2 nearby enemies, and your armour rises by 10%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -412,7 +413,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "armor_pct": 5
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "stormbringer_wind_unbound_elementalist"
@@ -430,7 +431,8 @@
           "school": "nature"
         }
       },
-      "_source": "CoA verbatim: 'Casting Gale now causes your Air Elemental to cast Gale. Additionally, you now emanate an aura around you, increasing the Armor of party and raid members by 390.' Three walls: Gale does not exist, nothing makes a pet cast an ability, and a talent cannot grant allies armour. Freewind stands in for Gale, the pet's echo becomes a splash (the same 'it hits twice' outcome through a live payload), and the armour lands on the Stormbringer. armor_pct takes percentage POINTS while splash_damage pct is a FRACTION."
+      "_source": "CoA verbatim: 'Casting Gale now causes your Air Elemental to cast Gale. Additionally, you now emanate an aura around you, increasing the Armor of party and raid members by 390.' Three walls: Gale does not exist, nothing makes a pet cast an ability, and a talent cannot grant allies armour. Freewind stands in for Gale, the pet's echo becomes a splash (the same 'it hits twice' outcome through a live payload), and the armour lands on the Stormbringer. armor_pct takes percentage POINTS while splash_damage pct is a FRACTION.",
+      "_classic_cap": "28 Nov 2026: armor_pct 5 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_wind_gift_of_air",
@@ -508,7 +510,7 @@
     {
       "talent_id": "stormbringer_wind_raging_zephyr",
       "name": "Raging Zephyr",
-      "description": "Increases the damage of Raging Zephyr by 51% and of your damage-over-time spells by 21%.",
+      "description": "Learn Raging Zephyr. Increases the damage of Raging Zephyr by 51% and of your damage-over-time spells by 15%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -517,12 +519,15 @@
       "hex_y": 4,
       "effects": {
         "ability_stormbringer_raging_zephyr_potency": 0.17,
-        "dot_damage": 0.07
+        "dot_damage": 0.05,
+        "unlock_ability": "stormbringer_raging_zephyr"
       },
       "connected_to": [
         "stormbringer_wind_surge_of_might"
       ],
-      "_source": "CoA verbatim: 'Transforms your Whirlpool into Raging Zephyr. Summon a Raging Zephyr at the targeted location for 12 seconds. Every 4 sec, it will pull all enemies within 10 yds inside of it.' Frontier HAS Raging Zephyr as an ability and it is NOT talent-gated, so the old tree's unlock node for it granted something the character already had and did nothing - this replaces it with real mechanics on the same ability. The pull is positional and the charges have no system."
+      "_source": "CoA verbatim: 'Transforms your Whirlpool into Raging Zephyr. Summon a Raging Zephyr at the targeted location for 12 seconds. Every 4 sec, it will pull all enemies within 10 yds inside of it.' Frontier HAS Raging Zephyr as an ability and it is NOT talent-gated, so the old tree's unlock node for it granted something the character already had and did nothing - this replaces it with real mechanics on the same ability. The pull is positional and the charges have no system.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "stormbringer_wind_aeromancy",
@@ -546,7 +551,7 @@
     {
       "talent_id": "stormbringer_wind_surge_of_might",
       "name": "Surge of Might",
-      "description": "Every one of your party buffs lasts a turn longer, and your spell damage rises by 20%.",
+      "description": "Every one of your party buffs lasts a turn longer, and your spell damage rises by 10%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -558,10 +563,11 @@
         "ability_stormbringer_tailwind_duration": 1,
         "ability_stormbringer_aerodynamics_duration": 1,
         "ability_stormbringer_kiss_of_the_clouds_duration": 1,
-        "spell_damage": 0.2
+        "spell_damage": 0.1
       },
       "connected_to": [],
-      "_source": "CoA verbatim: 'Emanate an aura around you for 15 seconds, causing allied players within 100 yds to deal 70% nature SP additional damage as Nature damage when they deal direct damage. Applies Exhaustion, preventing you from benefiting from similar effects for 1 minute.' A talent cannot make allies deal extra damage. But ALL FOUR of this spec's party auras are real target_type 'party' abilities, so a turn added to each is four party-wide buffs held a third longer - hit chance from Clear Skies, haste from Tailwind, attack and spell power from Aerodynamics, and the absorb from Kiss of the Clouds. That is a genuine support capstone, and the one this spec could already support without any ability conversion, unlike Guardian Inspiration's. Exhaustion has no mechanism and is dropped."
+      "_source": "CoA verbatim: 'Emanate an aura around you for 15 seconds, causing allied players within 100 yds to deal 70% nature SP additional damage as Nature damage when they deal direct damage. Applies Exhaustion, preventing you from benefiting from similar effects for 1 minute.' A talent cannot make allies deal extra damage. But ALL FOUR of this spec's party auras are real target_type 'party' abilities, so a turn added to each is four party-wide buffs held a third longer - hit chance from Clear Skies, haste from Tailwind, attack and spell power from Aerodynamics, and the absorb from Kiss of the Clouds. That is a genuine support capstone, and the one this spec could already support without any ability conversion, unlike Guardian Inspiration's. Exhaustion has no mechanism and is dropped.",
+      "_classic_cap": "28 Nov 2026: spell_damage 0.2 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_wind_gale_force",
@@ -629,24 +635,6 @@
       "hex_y": -2,
       "effects": {
         "unlock_ability": "stormbringer_aeroblast"
-      },
-      "connected_to": [
-        "stormbringer_wind_comforting_winds"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
-      "talent_id": "stormbringer_wind_raging_zephyr_unlock",
-      "name": "Raging Zephyr",
-      "description": "Learn Raging Zephyr: a gust of wind that throws off an enemy's aim: it deals 15% less damage for 2 turns.",
-      "node_type": "active",
-      "tier": 2,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -2,
-      "effects": {
-        "unlock_ability": "stormbringer_raging_zephyr"
       },
       "connected_to": [
         "stormbringer_wind_comforting_winds"

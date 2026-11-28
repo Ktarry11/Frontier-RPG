@@ -487,7 +487,7 @@
     {
       "talent_id": "chronomancer_infinite_end_of_time",
       "name": "End of Time",
-      "description": "Increases the damage of your periodic effects by 18% and your spell critical strike chance by 3%.",
+      "description": "Increases the damage of your periodic effects by 15% and your spell critical strike chance by 3%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -495,13 +495,14 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "dot_damage": 0.06,
+        "dot_damage": 0.05,
         "crit_chance_spell": 1
       },
       "connected_to": [
         "chronomancer_infinite_infinite_keeper"
       ],
-      "_source": "CoA has TWO talents called End of Time in this tree. The tier-5 one: 'Mind Melt now also increases the target's periodic damage taken from you by 6% per stack.' Per-stack scaling is unbuildable - nothing reads a stack count anywhere in the engine - and there is no periodic-specific damage-taken key either, so both halves fail. Repriced to the caster side as dot_damage plus crit, which keeps the node a dot payoff. (The other End of Time, 'at the end of Clasp of Infinity you launch an Anomaly Spike at affected enemies', needs an on-expiry trigger, which does not exist.) dot_damage is a FRACTION; crit_chance_spell is PERCENTAGE POINTS. The two sit in the same dict and read opposite ways."
+      "_source": "CoA has TWO talents called End of Time in this tree. The tier-5 one: 'Mind Melt now also increases the target's periodic damage taken from you by 6% per stack.' Per-stack scaling is unbuildable - nothing reads a stack count anywhere in the engine - and there is no periodic-specific damage-taken key either, so both halves fail. Repriced to the caster side as dot_damage plus crit, which keeps the node a dot payoff. (The other End of Time, 'at the end of Clasp of Infinity you launch an Anomaly Spike at affected enemies', needs an on-expiry trigger, which does not exist.) dot_damage is a FRACTION; crit_chance_spell is PERCENTAGE POINTS. The two sit in the same dict and read opposite ways.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "chronomancer_infinite_infinite_horizon",
@@ -524,7 +525,7 @@
     {
       "talent_id": "chronomancer_infinite_infinite_keeper",
       "name": "Infinite Keeper",
-      "description": "Increases the damage of your periodic effects by 45%. Your critical strikes have a 40% chance to launch an Anomaly Spike.",
+      "description": "Increases the damage of your periodic effects by 15%. Your critical strikes have a 40% chance to launch an Anomaly Spike.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -532,7 +533,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "dot_damage": 0.45
+        "dot_damage": 0.15
       },
       "connected_to": [],
       "proc": {
@@ -541,7 +542,8 @@
         "icd": 0,
         "cast_ability": "chronomancer_anomaly_spike"
       },
-      "_source": "CoA: 'Using Unmake on an enemy affected by your Timerend now causes the enemy to erupt in a vortex of sand, dealing Chromatic Damage every 1 sec to up to 8 enemies for 6 sec in an 8 yd radius.' The combo condition is unbuildable twice over - nothing reads a target's debuffs, and there is no per-ability proc trigger - and the 8-yard radius has no positioning to stand on. Rebuilt as the capstone the spec's own tree has been building toward. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, and it was removed on 6 Nov 2026 after fight length was measured: stacked with Distorted Time's 20% it took Melt Reality to 9 turns, and a 9-turn dot delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Distorted Time keeps it, this trades its share for damage, so a fully talented Melt Reality lands at 7 turns rather than 9. dot_damage reaches the same place without pushing the dot past the window it is played in. A FRACTION."
+      "_source": "CoA: 'Using Unmake on an enemy affected by your Timerend now causes the enemy to erupt in a vortex of sand, dealing Chromatic Damage every 1 sec to up to 8 enemies for 6 sec in an 8 yd radius.' The combo condition is unbuildable twice over - nothing reads a target's debuffs, and there is no per-ability proc trigger - and the 8-yard radius has no positioning to stand on. Rebuilt as the capstone the spec's own tree has been building toward. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, and it was removed on 6 Nov 2026 after fight length was measured: stacked with Distorted Time's 20% it took Melt Reality to 9 turns, and a 9-turn dot delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Distorted Time keeps it, this trades its share for damage, so a fully talented Melt Reality lands at 7 turns rather than 9. dot_damage reaches the same place without pushing the dot past the window it is played in. A FRACTION.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.45 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "chronomancer_infinite_time_out_unlock",
@@ -612,6 +614,24 @@
       },
       "connected_to": [
         "chronomancer_infinite_time_means_nothing"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "chronomancer_infinite_timerend_unlock",
+      "name": "Timerend",
+      "description": "Learn Timerend: rend the fabric of time around an enemy, dealing Arcane damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "chronomancer_timerend"
+      },
+      "connected_to": [
+        "chronomancer_infinite_infinity_crash"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

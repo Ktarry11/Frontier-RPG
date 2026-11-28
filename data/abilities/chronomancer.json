@@ -1880,6 +1880,134 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "chronomancer_timerend",
+      "name": "Timerend",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Rend the fabric of time around an enemy, dealing Arcane damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 45,
+          "effect_value": 153
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 58,
+          "effect_value": 170
+        }
+      ],
+      "damage_school": "arcane",
+      "cast_speed": "instant",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "chronomancer_discordant_blast",
+      "name": "Discordant Blast",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Hurl a mass of chaotic magic at an enemy, dealing heavy Arcane damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 70,
+          "effect_value": 228
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 90,
+          "effect_value": 252
+        }
+      ],
+      "damage_school": "arcane",
+      "cast_speed": "long",
+      "specs": [
+        "chronomancer_infinite"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "chronomancer_gift_of_the_timeways",
+      "name": "Gift of the Timeways",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "heal",
+      "description": "Heal an ally with a gift borrowed from another timeway.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 50,
+          "effect_value": 126
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 65,
+          "effect_value": 140
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 79,
+          "effect_value": 155
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "chronomancer_time"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "chronomancer_stormcloak",
+      "name": "Stormcloak",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.15
+      },
+      "description": "Cover yourself in volatile energy, reducing the damage you take by 15% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "chronomancer_artificer"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
     }
   ]
 }

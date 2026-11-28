@@ -74,7 +74,7 @@
     {
       "talent_id": "barbarian_brutality_efficient_killer",
       "name": "Efficient Killer",
-      "description": "Reduces the cost of all your abilities by 15%.",
+      "description": "Reduces the cost of all your abilities by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,12 +82,13 @@
       "hex_x": 2,
       "hex_y": -6,
       "effects": {
-        "all_ability_cost_pct": 0.05
+        "all_ability_cost_pct": 0.0333
       },
       "connected_to": [
         "barbarian_brutality_thirst_for_battle"
       ],
-      "_source": "CoA: 'Reduces the Energy cost of your spells and abilities by 10%.' PORTS VERBATIM (raised to 15%) - CoA's Energy IS our energy, since Barbarian is (ResourceType.ENERGY, None) with no second currency, which makes this one of the cleanest resource ports in the whole audit. all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION; it flips to percentage POINTS inside a status effect, which caught me on Ranger Farstrider tonight. Was a pure scalar on our side."
+      "_source": "CoA: 'Reduces the Energy cost of your spells and abilities by 10%.' PORTS VERBATIM (raised to 15%) - CoA's Energy IS our energy, since Barbarian is (ResourceType.ENERGY, None) with no second currency, which makes this one of the cleanest resource ports in the whole audit. all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION; it flips to percentage POINTS inside a status effect, which caught me on Ranger Farstrider tonight. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_brutality_relentless",
@@ -297,7 +298,7 @@
     {
       "talent_id": "barbarian_brutality_overkill",
       "name": "Overkill",
-      "description": "Increases the critical strike chance of Decapitate and Headhunter's Spear by 18%, and your damage against enemies below 35% health by 24%.",
+      "description": "Increases the critical strike chance of Decapitate and Headhunter's Spear by 18%, and your damage against enemies below 35% health by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -307,18 +308,19 @@
       "effects": {
         "ability_barbarian_decapitate_crit": 6.0,
         "ability_barbarian_headhunters_spear_crit": 6.0,
-        "low_health_damage_pct": 0.08,
+        "low_health_damage_pct": 0.0667,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
         "barbarian_brutality_sustaining_swings"
       ],
-      "_source": "CoA: 'Increases the critical strike chance of Decapitate and Headhunter's Spear by 30% against targets below 20% health.' The crit chance ports verbatim at CoA's 30% on both abilities, unconditional - there is no conditional CRIT key, only conditional damage - with the conditional half added as low_health_damage_pct, the key introduced 6 Nov 2026 for the 48 CoA talents across 18 of the 21 classes worded this way. THIS IS THE ONE NODE IN ALL OF BARBARIAN THAT SETS low_health_threshold_pct, at 0.35 to match the execute_threshold_pct added to barbarian_decapitate the same day (CoA: 'Only usable on enemies below 35% health'), so the class's execute window and its execute ability's own gate agree. That key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees - Headhunting and Ancestry inherit it, and a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases the critical strike chance of Decapitate and Headhunter's Spear by 30% against targets below 20% health.' The crit chance ports verbatim at CoA's 30% on both abilities, unconditional - there is no conditional CRIT key, only conditional damage - with the conditional half added as low_health_damage_pct, the key introduced 6 Nov 2026 for the 48 CoA talents across 18 of the 21 classes worded this way. THIS IS THE ONE NODE IN ALL OF BARBARIAN THAT SETS low_health_threshold_pct, at 0.35 to match the execute_threshold_pct added to barbarian_decapitate the same day (CoA: 'Only usable on enemies below 35% health'), so the class's execute window and its execute ability's own gate agree. That key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees - Headhunting and Ancestry inherit it, and a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_brutality_ogres_strength",
       "name": "Ogre's Strength",
-      "description": "Increases your Strength by 24%.",
+      "description": "Increases your Strength by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -326,12 +328,13 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "strength_pct": 8
+        "strength_pct": 6.6667
       },
       "connected_to": [
         "barbarian_brutality_sustaining_swings"
       ],
-      "_source": "CoA level 40 passive: 'Increases your Strength by 25%.' PORTS VERBATIM, which for a node this large is worth noting. strength_pct is PERCENTAGE POINTS (character.py:1262 divides by 100), so 25 is 25% - and it compounds with Ancestral Trauma one tier below, which converts that Strength into attack power, so the two nodes are deliberately adjacent. Was a pure scalar on our side."
+      "_source": "CoA level 40 passive: 'Increases your Strength by 25%.' PORTS VERBATIM, which for a node this large is worth noting. strength_pct is PERCENTAGE POINTS (character.py:1262 divides by 100), so 25 is 25% - and it compounds with Ancestral Trauma one tier below, which converts that Strength into attack power, so the two nodes are deliberately adjacent. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: strength_pct 8 per point capped to the classic maximum total 20 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_brutality_whirling_assault",
@@ -411,7 +414,7 @@
     {
       "talent_id": "barbarian_brutality_skullseeker",
       "name": "Skullseeker",
-      "description": "Increases your critical strike chance by 9% and your physical damage by 6%.",
+      "description": "Increases your critical strike chance by 6% and your physical damage by 6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -419,13 +422,14 @@
       "hex_x": 2,
       "hex_y": 2,
       "effects": {
-        "crit_chance_physical": 3,
+        "crit_chance_physical": 2.0,
         "physical_damage": 0.02
       },
       "connected_to": [
         "barbarian_brutality_anger_issues"
       ],
-      "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped, with the value kept unconditional and the gain flagged rather than pocketed quietly. CoA's 25% is cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. The physical damage is added so the node is not a bare crit scalar. crit_chance_physical is PERCENTAGE POINTS; physical_damage is a FRACTION - two conventions in one dict, which is this project's default state. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped, with the value kept unconditional and the gain flagged rather than pocketed quietly. CoA's 25% is cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. The physical damage is added so the node is not a bare crit scalar. crit_chance_physical is PERCENTAGE POINTS; physical_damage is a FRACTION - two conventions in one dict, which is this project's default state. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_brutality_sustaining_swings",

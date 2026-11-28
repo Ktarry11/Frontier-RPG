@@ -1574,6 +1574,214 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "guardian_bastion_slam",
+      "name": "Bastion Slam",
+      "resource_type": "energy",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Slam into the enemy with your shield, dealing Physical damage to up to 3 enemies.",
+      "target_type": "enemy_aoe",
+      "max_targets": 3,
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 30,
+          "effect_value": 106
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 39,
+          "effect_value": 119
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 47,
+          "effect_value": 132
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "guardian_fortified_bulwark",
+      "name": "Fortified Bulwark",
+      "resource_type": "energy",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.3
+      },
+      "description": "Fortify yourself, reducing the damage you take by 30% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "guardian_vanguard"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "guardian_motivating_strike",
+      "name": "Motivating Strike",
+      "resource_type": "energy",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "description": "A strike that deals heavy Physical weapon damage to an enemy.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 50,
+          "effect_value": 141
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 65,
+          "effect_value": 158
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 79,
+          "effect_value": 175
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "guardian_gladiator"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "guardian_press_the_attack",
+      "name": "Press the Attack",
+      "resource_type": "energy",
+      "cooldown": 8,
+      "effect_type": "damage",
+      "description": "Raise your shield and press the attack, dealing a crushing blow of Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 40,
+          "effect_value": 221
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 52,
+          "effect_value": 244
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "guardian_gladiator"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "guardian_ballad_of_the_dragonslayer",
+      "name": "Ballad of the Dragonslayer",
+      "resource_type": "energy",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Play the ballad, dealing Arcane damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 50,
+          "effect_value": 84
+        },
+        {
+          "rank": 2,
+          "level_req": 44,
+          "cost": 65,
+          "effect_value": 95
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 79,
+          "effect_value": 106
+        },
+        {
+          "rank": 4,
+          "level_req": 60,
+          "cost": 94,
+          "effect_value": 116
+        }
+      ],
+      "damage_school": "arcane",
+      "cast_speed": "instant",
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "guardian_banner_of_swiftness",
+      "name": "Banner of Swiftness",
+      "resource_type": "energy",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 10.0
+      },
+      "description": "Raise a banner that increases your party's haste by 10% for 3 turns.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 25,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "guardian_inspiration"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
     }
   ]
 }

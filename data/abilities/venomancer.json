@@ -1877,6 +1877,206 @@
         "venomancer_vizier"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+    },
+    {
+      "ability_id": "venomancer_corrosion",
+      "name": "Corrosion",
+      "resource_type": "rage",
+      "cooldown": 3,
+      "effect_type": "debuff",
+      "duration": 3,
+      "stat_mods": {
+        "magic_damage_taken_pct": 10.0
+      },
+      "description": "Unleash toxic corrosion on an enemy, increasing the magic damage it takes by 10% for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "instant",
+      "specs": [
+        "venomancer_fortitude"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "venomancer_toxic_sludge",
+      "name": "Toxic Sludge",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Pour a toxic pool under the enemy line, dealing Nature damage to every enemy for 3 turns.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 40,
+          "effect_value": 108
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 52,
+          "effect_value": 120
+        }
+      ],
+      "damage_school": "nature",
+      "cast_speed": "instant",
+      "specs": [
+        "venomancer_fortitude"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "venomancer_lifeblood",
+      "name": "Lifeblood",
+      "resource_type": "energy",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.2
+      },
+      "description": "Embrace Shadra's lifeblood, reducing the damage you take by 20% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "venomancer_stalking"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "venomancer_venoxis_fang",
+      "name": "Venoxis Fang",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Blast an enemy with a jet of toxic venom, dealing heavy Shadow damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 40,
+          "effect_value": 152
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 52,
+          "effect_value": 171
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 63,
+          "effect_value": 190
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "long",
+      "specs": [
+        "venomancer_venom",
+        "venomancer_vizier"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "venomancer_web_wrap",
+      "name": "Web Wrap",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Bind an enemy in webbing that deals Nature damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 35,
+          "effect_value": 130
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 45,
+          "effect_value": 145
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 55,
+          "effect_value": 160
+        }
+      ],
+      "damage_school": "nature",
+      "cast_speed": "short",
+      "specs": [
+        "venomancer_venom",
+        "venomancer_vizier"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "venomancer_unity",
+      "name": "Unity",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "heal",
+      "description": "Heal every ally in your party.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 90,
+          "effect_value": 113
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 116,
+          "effect_value": 124
+        }
+      ],
+      "cast_speed": "medium",
+      "specs": [
+        "venomancer_vizier"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

@@ -16,7 +16,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_hellfire_resolve",
       "name": "Hellfire Resolve",
-      "description": "Increases your chance to block by 15% of your Strength and your chance to hit by 6%.",
+      "description": "Increases your chance to block by 15% of your Strength and your chance to hit by 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -25,12 +25,13 @@
       "hex_y": -6,
       "effects": {
         "block_from_strength_pct": 0.05,
-        "hit_rating": 2
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "knight_of_xoroth_defiance_hellfire_forgemaster"
       ],
-      "_source": "CoA's level 30 passive: 'Increases your block rating by 15% of your Strength and increases your hit rating by 5% of your Strength.' THE BLOCK CONVERSION PORTS - `block` is in STAT_CONVERSION_TARGETS and strength is a source. THE HIT CONVERSION DOES NOT - hit_rating is not a target, the seventh time in this audit that pairing has cost a node half its text - so it is paid as a flat 5%. `block` is a PERCENT added to BASE_BLOCK_CHANCE and rolled against 0-100; block_chance is a DEAD key."
+      "_source": "CoA's level 30 passive: 'Increases your block rating by 15% of your Strength and increases your hit rating by 5% of your Strength.' THE BLOCK CONVERSION PORTS - `block` is in STAT_CONVERSION_TARGETS and strength is a source. THE HIT CONVERSION DOES NOT - hit_rating is not a target, the seventh time in this audit that pairing has cost a node half its text - so it is paid as a flat 5%. `block` is a PERCENT added to BASE_BLOCK_CHANCE and rolled against 0-100; block_chance is a DEAD key.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_defiance_hellfire_forgemaster",
@@ -236,12 +237,13 @@
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.05,
-        "pet_health": 0.13
+        "pet_health": 0.05
       },
       "connected_to": [
         "knight_of_xoroth_defiance_impcaller"
       ],
-      "_source": "CoA verbatim: 'Your Call: Hellfire Imp now summons 2 additional imps.' NO KEY CHANGES HOW MANY PETS AN ABILITY SUMMONS - the count lives on the ability - so two more imps cannot be bought. Re-pointed at pet_damage and pet_health, which is a stronger swarm rather than a bigger one. THE KEYS ARE LIVE HERE because this class genuinely summons three pets; the same node on the Witch Doctor or Venomancer would have been dead data (see tools/qa_pet_keys.py)."
+      "_source": "CoA verbatim: 'Your Call: Hellfire Imp now summons 2 additional imps.' NO KEY CHANGES HOW MANY PETS AN ABILITY SUMMONS - the count lives on the ability - so two more imps cannot be bought. Re-pointed at pet_damage and pet_health, which is a stronger swarm rather than a bigger one. THE KEYS ARE LIVE HERE because this class genuinely summons three pets; the same node on the Witch Doctor or Venomancer would have been dead data (see tools/qa_pet_keys.py).",
+      "_classic_cap": "28 Nov 2026: pet_health 0.13 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_defiance_impcaller",
@@ -271,7 +273,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_hellfire_imp_mastery",
       "name": "Hellfire Legion",
-      "description": "Increases the health and armour of your imps by a further 30%.",
+      "description": "Increases the health and armour of your imps by a further 15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -279,13 +281,14 @@
       "hex_x": 0,
       "hex_y": -2,
       "effects": {
-        "pet_health": 0.1,
+        "pet_health": 0.05,
         "pet_armor": 0.1
       },
       "connected_to": [
         "knight_of_xoroth_defiance_sacrificial_circle"
       ],
-      "_source": "CoA's Impcaller carries '+30% maximum health of your imps' as its third clause, which does not fit on the Impcaller node once that node is a proc - so it is split out here with armour alongside. CoA's 30% kept. NOT a separate CoA talent and flagged as such; it is the remainder of one."
+      "_source": "CoA's Impcaller carries '+30% maximum health of your imps' as its third clause, which does not fit on the Impcaller node once that node is a proc - so it is split out here with armour alongside. CoA's 30% kept. NOT a separate CoA talent and flagged as such; it is the remainder of one.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_defiance_sacrificial_circle",
@@ -531,7 +534,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_demonic_fortitude",
       "name": "Demonic Fortitude",
-      "description": "Increases your Stamina by 12% and your armour by 15%.",
+      "description": "Increases your Stamina by 10% and your armour by 10%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -539,18 +542,19 @@
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "stamina_pct": 4,
-        "armor_pct": 5
+        "stamina_pct": 3.3333,
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "knight_of_xoroth_defiance_call_hellfire_abyssal"
       ],
-      "_source": "Built from CoA's Hellsmelted Armor and Imp Guards themes - both of which lost their per-imp scaling - so tier 5 carries a real tank stat node. NOT a port of a specific CoA talent and flagged as such. Both keys take percentage POINTS."
+      "_source": "Built from CoA's Hellsmelted Armor and Imp Guards themes - both of which lost their per-imp scaling - so tier 5 carries a real tank stat node. NOT a port of a specific CoA talent and flagged as such. Both keys take percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 4 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_defiance_legions_presence",
       "name": "Legion's Presence",
-      "description": "Increases the threat you generate by 30% and reduces the physical damage you take by a further 9%.",
+      "description": "Increases the threat you generate by 30% and reduces the physical damage you take by a further 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -559,12 +563,13 @@
       "hex_y": 4,
       "effects": {
         "threat_generation_pct": 0.1,
-        "physical_damage_taken_pct": -0.03
+        "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
         "knight_of_xoroth_defiance_call_hellfire_abyssal"
       ],
-      "_source": "Frontier HAS Legion's Presence as a target_type 'party' ability - the class's only party-targeted one - and it is not gated, so this is not its unlock. Built as the threat and mitigation a tank capstone tier wants, stacking with Imp Guards at tier 0 for 14% physical reduction on a full Defiance build. threat_generation_pct is a FRACTION where POSITIVE increases, the opposite polarity to the _cost_pct family beside it."
+      "_source": "Frontier HAS Legion's Presence as a target_type 'party' ability - the class's only party-targeted one - and it is not gated, so this is not its unlock. Built as the threat and mitigation a tank capstone tier wants, stacking with Imp Guards at tier 0 for 14% physical reduction on a full Defiance build. threat_generation_pct is a FRACTION where POSITIVE increases, the opposite polarity to the _cost_pct family beside it.",
+      "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_defiance_call_hellfire_abyssal",

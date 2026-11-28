@@ -358,7 +358,7 @@
     {
       "talent_id": "ranger_brigand_marked_for_death",
       "name": "Marked for Death",
-      "description": "Increases your damage against enemies below 20% health by 24%.",
+      "description": "Increases your damage against enemies below 20% health by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -366,12 +366,13 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.08
+        "low_health_damage_pct": 0.0667
       },
       "connected_to": [
         "ranger_brigand_dastardly"
       ],
-      "_source": "CoA: 'While you have daggers equipped, direct critical strikes on enemies below 35% health now have a chance to allow the use of abilities as if you were in Elude for 5 seconds.' CoA gates this on a weapon type (polearm or daggers). NOTHING READS WEAPON TYPE anywhere in this engine, and there is no off-hand damage key either, so the condition is dropped and the node priced for the unconditional version. Eleven of Brigand's 39 CoA talents carry such a gate. 'As if you were in Elude' has no mechanism either - nothing grants a pseudo-state that other abilities test. What survives is the execute framing, built with low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded this way). THIS NODE DOES NOT SET low_health_threshold_pct: Archery's One Shot, One Kill owns it for the whole class at CoA's 20%, that key SUMS across talents, and a character can spend in several Ranger trees - a second setter would push the window to 40%. Asserted in main() and enforced class-wide by tools/qa_summing_thresholds.py. Was a pure scalar on our side."
+      "_source": "CoA: 'While you have daggers equipped, direct critical strikes on enemies below 35% health now have a chance to allow the use of abilities as if you were in Elude for 5 seconds.' CoA gates this on a weapon type (polearm or daggers). NOTHING READS WEAPON TYPE anywhere in this engine, and there is no off-hand damage key either, so the condition is dropped and the node priced for the unconditional version. Eleven of Brigand's 39 CoA talents carry such a gate. 'As if you were in Elude' has no mechanism either - nothing grants a pseudo-state that other abilities test. What survives is the execute framing, built with low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded this way). THIS NODE DOES NOT SET low_health_threshold_pct: Archery's One Shot, One Kill owns it for the whole class at CoA's 20%, that key SUMS across talents, and a character can spend in several Ranger trees - a second setter would push the window to 40%. Asserted in main() and enforced class-wide by tools/qa_summing_thresholds.py. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_brigand_barbed_quills",
@@ -448,7 +449,7 @@
     {
       "talent_id": "ranger_brigand_lacerations",
       "name": "Lacerations",
-      "description": "Increases the damage of your periodic effects by 18%.",
+      "description": "Increases the damage of your periodic effects by 15%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -456,12 +457,13 @@
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "dot_damage": 0.06
+        "dot_damage": 0.05
       },
       "connected_to": [
         "ranger_brigand_quick_witted"
       ],
-      "_source": "CoA level 40 passive: 'Allows the periodic damage dealt by Ravage to critically strike.' NOT BUILDABLE: dot and hot ticks NEVER roll crit in this engine, and there is no key to let them - status_effects.py applies a tick as a bare take_damage call with no crit roll anywhere in the path. CoA leans on this repeatedly (Archery's Bleeding Edge, Chronomancer's shared Impeccable Timing) and it fails every time. Repriced as dot_damage, which is what letting a bleed crit amounts to numerically and reaches every periodic effect this spec applies. A FRACTION. Was a pure scalar on our side."
+      "_source": "CoA level 40 passive: 'Allows the periodic damage dealt by Ravage to critically strike.' NOT BUILDABLE: dot and hot ticks NEVER roll crit in this engine, and there is no key to let them - status_effects.py applies a tick as a bare take_damage call with no crit roll anywhere in the path. CoA leans on this repeatedly (Archery's Bleeding Edge, Chronomancer's shared Impeccable Timing) and it fails every time. Repriced as dot_damage, which is what letting a bleed crit amounts to numerically and reaches every periodic effect this spec applies. A FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_brigand_underhanded",
@@ -484,7 +486,7 @@
     {
       "talent_id": "ranger_brigand_dastardly",
       "name": "Dastardly",
-      "description": "Increases your critical damage by 20%, your damage against enemies below 20% health by a further 25%, and your periodic damage by 15%.",
+      "description": "Increases your critical damage by 20%, your damage against enemies below 20% health by a further 20%, and your periodic damage by 15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -493,11 +495,12 @@
       "hex_y": 6,
       "effects": {
         "crit_damage_physical": 0.2,
-        "low_health_damage_pct": 0.25,
+        "low_health_damage_pct": 0.2,
         "dot_damage": 0.15
       },
       "connected_to": [],
-      "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 15% on enemies above 80% health or below 20% health.' The below-20% half builds with low_health_damage_pct; THE ABOVE-80% HALF CANNOT - high_health_damage_threshold_pct is dead data, authored and read by nothing, which also killed Archery's Opportunist. There is no conditional CRIT key either, only conditional damage, so CoA's 'critical damage' half becomes an unconditional crit_damage_physical plus conditional ordinary damage. The dot_damage ties the capstone to the bleed theme Jagged Cuts and Barbed Quills build. This node does NOT set low_health_threshold_pct - Archery owns it at 20%, so this stacks to 50% execute damage with Marked for Death on the same window. Was a pure scalar on our side."
+      "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 15% on enemies above 80% health or below 20% health.' The below-20% half builds with low_health_damage_pct; THE ABOVE-80% HALF CANNOT - high_health_damage_threshold_pct is dead data, authored and read by nothing, which also killed Archery's Opportunist. There is no conditional CRIT key either, only conditional damage, so CoA's 'critical damage' half becomes an unconditional crit_damage_physical plus conditional ordinary damage. The dot_damage ties the capstone to the bleed theme Jagged Cuts and Barbed Quills build. This node does NOT set low_health_threshold_pct - Archery owns it at 20%, so this stacks to 50% execute damage with Marked for Death on the same window. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.25 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     }
   ]
 }

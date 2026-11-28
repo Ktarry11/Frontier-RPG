@@ -16,7 +16,7 @@
     {
       "talent_id": "guardian_vanguard_iron_guardian",
       "name": "Iron Guardian",
-      "description": "Increases your Stamina by 15%.",
+      "description": "Increases your Stamina by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,17 +24,18 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 5
+        "stamina_pct": 3.3333
       },
       "connected_to": [
         "guardian_vanguard_heavy_expert"
       ],
-      "_source": "CoA over 3 ranks: 'Increases your Stamina by 5%.' Authored as the full-investment CEILING at one rank and left to the rank policy to spread - NOT hand-authored at ranks=3, which would have kept 15.0 per rank and delivered 45% at full investment, because get_effective_effects() multiplies every numeric effect by points spent. stamina_pct takes percentage POINTS. The worksheet tagged this 'needs: pet-summon', which is wrong - there is no Iron Guardian pet in CoA's text, and the Guardian summons nothing (see tools/qa_pet_keys.py)."
+      "_source": "CoA over 3 ranks: 'Increases your Stamina by 5%.' Authored as the full-investment CEILING at one rank and left to the rank policy to spread - NOT hand-authored at ranks=3, which would have kept 15.0 per rank and delivered 45% at full investment, because get_effective_effects() multiplies every numeric effect by points spent. stamina_pct takes percentage POINTS. The worksheet tagged this 'needs: pet-summon', which is wrong - there is no Iron Guardian pet in CoA's text, and the Guardian summons nothing (see tools/qa_pet_keys.py).",
+      "_classic_cap": "28 Nov 2026: stamina_pct 5 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_vanguard_heavy_expert",
       "name": "Heavy Expert",
-      "description": "Increases your chance to parry and dodge by 3% and your armour by 21%.",
+      "description": "Increases your chance to parry and dodge by 3% and your armour by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,12 +45,13 @@
       "effects": {
         "parry": 1,
         "dodge": 1,
-        "armor_pct": 7
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "guardian_vanguard_knights_conviction"
       ],
-      "_source": "CoA verbatim: 'Increases your chance to parry and dodge by 4% and increase your Armor contribution from mail and plate items by 20%.' No key reads armour by item class, so the 20% applies to all armour - the Guardian wears plate anyway. THE LIVE KEYS ARE `parry` AND `dodge`, both PERCENT; parry_chance and dodge_chance read plausibly and are read by nothing. Dodge passes through _diminish() (character.py:1332), so 4% dodge is worth slightly less than 4% parry."
+      "_source": "CoA verbatim: 'Increases your chance to parry and dodge by 4% and increase your Armor contribution from mail and plate items by 20%.' No key reads armour by item class, so the 20% applies to all armour - the Guardian wears plate anyway. THE LIVE KEYS ARE `parry` AND `dodge`, both PERCENT; parry_chance and dodge_chance read plausibly and are read by nothing. Dodge passes through _diminish() (character.py:1332), so 4% dodge is worth slightly less than 4% parry.",
+      "_classic_cap": "28 Nov 2026: armor_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_vanguard_knights_conviction",
@@ -112,7 +114,7 @@
     {
       "talent_id": "guardian_vanguard_bulwark",
       "name": "Bulwark",
-      "description": "Increases your block value by 24% and your chance to hit by 6%.",
+      "description": "Increases your block value by 24% and your chance to hit by 5%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -121,12 +123,13 @@
       "hex_y": -4,
       "effects": {
         "block_value_pct": 0.08,
-        "hit_rating": 2
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "guardian_vanguard_retaliation"
       ],
-      "_source": "CoA's level 20 passive: 'Increases your block value by 25% and your hit rating by 5% of your Stamina.' The block half ports exactly. The hit conversion does NOT - hit_rating is not in STAT_CONVERSION_TARGETS, the same wall that took the spell-hit half of the Witch Doctor's Voodoo Power - so it is paid as a flat 5% hit instead, which works as a direct stat even though it cannot be a conversion target."
+      "_source": "CoA's level 20 passive: 'Increases your block value by 25% and your hit rating by 5% of your Stamina.' The block half ports exactly. The hit conversion does NOT - hit_rating is not in STAT_CONVERSION_TARGETS, the same wall that took the spell-hit half of the Witch Doctor's Voodoo Power - so it is paid as a flat 5% hit instead, which works as a direct stat even though it cannot be a conversion target.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_vanguard_footmans_call",
@@ -630,7 +633,7 @@
     {
       "talent_id": "guardian_vanguard_shieldlords_strength",
       "name": "Shieldlord's Strength",
-      "description": "Increases your Stamina by 15% and the damage of Heavy Blow and Hammer of the Law by 22%.",
+      "description": "Increases your Stamina by 10% and the damage of Heavy Blow and Hammer of the Law by 22%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -638,12 +641,13 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "stamina_pct": 15.0,
+        "stamina_pct": 10.0,
         "ability_guardian_heavy_blow_damage": 0.22,
         "ability_guardian_hammer_of_the_law_damage": 0.22
       },
       "connected_to": [],
-      "_source": "CoA verbatim: 'You may now use two-handed Maces and can now equip two-handed Maces with a shield. Your Heavy Blow and Hammer of the Law now deal additional damage scaling with your Stamina and your Stamina is increased by 15%.' The weapon-rule half is not a talent effect - equip rules live on items, and a two-hander with a shield would need the slot system changed, which is well outside a talent. Stamina-scaling damage has no key (coefficients live on the ability), so it is paid as flat damage. CoA's 15% Stamina ports exactly, and stacks with Iron Guardian at tier 0 for 30% on a pure-Vanguard build. CoA's own Paragon node at this tier is the unresolved token '$32' and is not built."
+      "_source": "CoA verbatim: 'You may now use two-handed Maces and can now equip two-handed Maces with a shield. Your Heavy Blow and Hammer of the Law now deal additional damage scaling with your Stamina and your Stamina is increased by 15%.' The weapon-rule half is not a talent effect - equip rules live on items, and a two-hander with a shield would need the slot system changed, which is well outside a talent. Stamina-scaling damage has no key (coefficients live on the ability), so it is paid as flat damage. CoA's 15% Stamina ports exactly, and stacks with Iron Guardian at tier 0 for 30% on a pure-Vanguard build. CoA's own Paragon node at this tier is the unresolved token '$32' and is not built.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 15.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_vanguard_bastion_unlock",
@@ -714,6 +718,42 @@
       },
       "connected_to": [
         "guardian_vanguard_battle_wary"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_vanguard_bastion_slam_unlock",
+      "name": "Bastion Slam",
+      "description": "Learn Bastion Slam: slam into the enemy with your shield, dealing Physical damage to up to 3 enemies.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "guardian_bastion_slam"
+      },
+      "connected_to": [
+        "guardian_vanguard_bastion_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_vanguard_fortified_bulwark_unlock",
+      "name": "Fortified Bulwark",
+      "description": "Learn Fortified Bulwark: fortify yourself, reducing the damage you take by 30% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "guardian_fortified_bulwark"
+      },
+      "connected_to": [
+        "guardian_vanguard_valiant_defender"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

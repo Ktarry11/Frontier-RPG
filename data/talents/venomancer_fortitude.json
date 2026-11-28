@@ -16,7 +16,7 @@
     {
       "talent_id": "venomancer_fortitude_magic_shell",
       "name": "Magic Shell",
-      "description": "Increases all your primary attributes by 15% and your chance to hit by 3%.",
+      "description": "Increases all your primary attributes by 6% and your chance to hit by 3%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,18 +24,19 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "all_stats_pct": 5,
+        "all_stats_pct": 2.0,
         "hit_rating": 1
       },
       "connected_to": [
         "venomancer_fortitude_enchanted_chitin"
       ],
-      "_source": "CoA verbatim: 'Level 20 Passive. Increases all primary attributes by 15% while in Beetle Form. In addition, increases your hit rating by 3% of all primary attributes.' all_stats_pct is live and takes percentage POINTS, so CoA's 15% ports. THE BEETLE FORM GATE IS DROPPED: require_form works on a proc payload and on an ability, but not as a condition on a flat effects block - so a form-gated stat bonus cannot be expressed. The hit CONVERSION cannot be built either (hit_rating is not a conversion target, the fifth time in this audit), so it is a flat 3%."
+      "_source": "CoA verbatim: 'Level 20 Passive. Increases all primary attributes by 15% while in Beetle Form. In addition, increases your hit rating by 3% of all primary attributes.' all_stats_pct is live and takes percentage POINTS, so CoA's 15% ports. THE BEETLE FORM GATE IS DROPPED: require_form works on a proc payload and on an ability, but not as a condition on a flat effects block - so a form-gated stat bonus cannot be expressed. The hit CONVERSION cannot be built either (hit_rating is not a conversion target, the fifth time in this audit), so it is a flat 3%.",
+      "_classic_cap": "28 Nov 2026: all_stats_pct 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_fortitude_enchanted_chitin",
       "name": "Enchanted Chitin",
-      "description": "Increases your armour by 51%.",
+      "description": "Increases your armour by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -43,12 +44,13 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 17
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "venomancer_fortitude_reinforced_exoskeleton"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Armor contribution from mail by 25%.' Doubled for the two ranks. No key reads armour by item class, so it applies to all armour - the Venomancer wears mail anyway. This is the talent behind Kyle's canon that Beetle Form multiplies armour from mail to compensate for a shieldless tank; the multiplication lives here rather than on the form, since a form cannot gate a flat effect (see Magic Shell). armor_pct takes percentage POINTS."
+      "_source": "CoA over 2 ranks: 'Increases your Armor contribution from mail by 25%.' Doubled for the two ranks. No key reads armour by item class, so it applies to all armour - the Venomancer wears mail anyway. This is the talent behind Kyle's canon that Beetle Form multiplies armour from mail to compensate for a shieldless tank; the multiplication lives here rather than on the form, since a form cannot gate a flat effect (see Magic Shell). armor_pct takes percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: armor_pct 17 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_fortitude_reinforced_exoskeleton",
@@ -72,7 +74,7 @@
     {
       "talent_id": "venomancer_fortitude_hardened_carapace",
       "name": "Hardened Carapace",
-      "description": "Increases your armour by a further 12%.",
+      "description": "Increases your armour by a further 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 4,
@@ -80,12 +82,13 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 3.0
+        "armor_pct": 2.5
       },
       "connected_to": [
         "venomancer_fortitude_agitation"
       ],
-      "_source": "Kept from the shipped tree, which had this at 4 ranks of 3% armor_pct. Authored at the PER-RANK 3.0 with its own 4 ranks, so get_effective_effects() multiplies by points spent to reach 12% - the description states the ceiling. CoA's own near-duplicate exoskeleton passives (Empowered, Regrow, Reconstructive) were consolidated into this and Reinforced Exoskeleton by the Sept 2026 pass, per Kyle's bloat direction, and that consolidation is kept rather than re-expanded."
+      "_source": "Kept from the shipped tree, which had this at 4 ranks of 3% armor_pct. Authored at the PER-RANK 3.0 with its own 4 ranks, so get_effective_effects() multiplies by points spent to reach 12% - the description states the ceiling. CoA's own near-duplicate exoskeleton passives (Empowered, Regrow, Reconstructive) were consolidated into this and Reinforced Exoskeleton by the Sept 2026 pass, per Kyle's bloat direction, and that consolidation is kept rather than re-expanded.",
+      "_classic_cap": "28 Nov 2026: armor_pct 3.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_fortitude_agitation",
@@ -646,6 +649,78 @@
         "venomancer_fortitude_staggering_blow"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_fortitude_corrosion_unlock",
+      "name": "Corrosion",
+      "description": "Learn Corrosion: unleash toxic corrosion on an enemy, increasing the magic damage it takes by 10% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_corrosion"
+      },
+      "connected_to": [
+        "venomancer_fortitude_harden_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_fortitude_toxic_sludge_unlock",
+      "name": "Toxic Sludge",
+      "description": "Learn Toxic Sludge: pour a toxic pool under the enemy line, dealing Nature damage to every enemy for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "venomancer_toxic_sludge"
+      },
+      "connected_to": [
+        "venomancer_fortitude_chitinous_surge"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_fortitude_regenerative_properties",
+      "name": "Regenerative Properties",
+      "description": "Reduces the damage you take by 2% per point.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "damage_taken_pct": -0.02
+      },
+      "connected_to": [
+        "venomancer_fortitude_alacrity"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "venomancer_fortitude_empowered_sting",
+      "name": "Empowered Sting",
+      "description": "Increases your physical critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "crit_chance_physical": 1.0
+      },
+      "connected_to": [
+        "venomancer_fortitude_regenerative_properties"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

@@ -44,7 +44,7 @@
     {
       "talent_id": "reaper_domination_dark_soldier",
       "name": "Dark Soldier",
-      "description": "Increases your hit chance by 6% and reduces magic damage taken by 6%.",
+      "description": "Increases your hit chance by 5% and reduces magic damage taken by 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -52,19 +52,20 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "hit_rating": 2,
+        "hit_rating": 1.6667,
         "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
         "reaper_domination_behemoth",
         "reaper_domination_dominator"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your hit chance and reduces your Magic damage taken by -3%.' PORTS EXACTLY, doubled for the two ranks. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS (it is only invalid as a CONVERSION target). magic_damage_taken_pct as a TALENT effect is a FRACTION read raw (character.py:2748), where inside a STATUS EFFECT the same key is percentage points AND a positive value INCREASES damage taken - so this pair flips twice depending on where it is written. Negative here means mitigation. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your hit chance and reduces your Magic damage taken by -3%.' PORTS EXACTLY, doubled for the two ranks. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS (it is only invalid as a CONVERSION target). magic_damage_taken_pct as a TALENT effect is a FRACTION read raw (character.py:2748), where inside a STATUS EFFECT the same key is percentage points AND a positive value INCREASES damage taken - so this pair flips twice depending on where it is written. Negative here means mitigation. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_behemoth",
       "name": "Behemoth",
-      "description": "Increases your Stamina by 21% and your armor penetration by 80.",
+      "description": "Increases your Stamina by 10% and your armor penetration by 80.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -72,13 +73,14 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "stamina_pct": 7,
+        "stamina_pct": 3.3333,
         "armor_penetration": 27
       },
       "connected_to": [
         "reaper_domination_soul_slip"
       ],
-      "_source": "CoA level 20 passive: 'Increases your Stamina by 20% and your Armor penetration by 10% of your Strength.' The Stamina half ports. THE CONVERSION HALF CANNOT: armor_penetration is not in STAT_CONVERSION_TARGETS, so 'armor pen from Strength' has no legal pairing and would have written a phantom attribute that nothing reads. Built as a flat 80 rating instead - armor_penetration IS live (monster.py:659, via _pen_flat), just flat rather than convertible. stamina_pct is PERCENTAGE POINTS (character.py:1263 divides by 100); armor_penetration is a FLAT RATING, which is why it sits oddly beside the fractions in this file. Was a pure scalar on our side."
+      "_source": "CoA level 20 passive: 'Increases your Stamina by 20% and your Armor penetration by 10% of your Strength.' The Stamina half ports. THE CONVERSION HALF CANNOT: armor_penetration is not in STAT_CONVERSION_TARGETS, so 'armor pen from Strength' has no legal pairing and would have written a phantom attribute that nothing reads. Built as a flat 80 rating instead - armor_penetration IS live (monster.py:659, via _pen_flat), just flat rather than convertible. stamina_pct is PERCENTAGE POINTS (character.py:1263 divides by 100); armor_penetration is a FLAT RATING, which is why it sits oddly beside the fractions in this file. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_dominator",
@@ -102,7 +104,7 @@
     {
       "talent_id": "reaper_domination_dreadknight",
       "name": "Dreadknight",
-      "description": "Increases your armor by 15% and your maximum health by 9%.",
+      "description": "Increases your armor by 10% and your maximum health by 9%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -110,13 +112,14 @@
       "hex_x": 4,
       "hex_y": -6,
       "effects": {
-        "armor_pct": 5,
+        "armor_pct": 3.3333,
         "max_health_pct": 0.03
       },
       "connected_to": [
         "reaper_domination_soul_knight"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your armor contribution from mail and plate items by 20% and reduces the chance for spells to hit you by -2%.' Neither qualifier survives: armour is not tracked by item type, and there is no recipient-side 'chance to be hit' key anywhere (Chronomancer's Magic Erosion hit the same wall from the attacker's side). Rebuilt as flat armour plus health, the two things a tank wants from this node. KEPT WELL UNDER THE CAP ON PURPOSE: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. armor_pct is PERCENTAGE POINTS; max_health_pct as a talent effect is a FRACTION. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your armor contribution from mail and plate items by 20% and reduces the chance for spells to hit you by -2%.' Neither qualifier survives: armour is not tracked by item type, and there is no recipient-side 'chance to be hit' key anywhere (Chronomancer's Magic Erosion hit the same wall from the attacker's side). Rebuilt as flat armour plus health, the two things a tank wants from this node. KEPT WELL UNDER THE CAP ON PURPOSE: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. armor_pct is PERCENTAGE POINTS; max_health_pct as a talent effect is a FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: armor_pct 5 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_soul_slip",
@@ -333,7 +336,7 @@
     {
       "talent_id": "reaper_domination_spirit_army",
       "name": "Spirit Army",
-      "description": "Increases your pets' damage by 40% and their health by 30%.",
+      "description": "Increases your pets' damage by 40% and their health by 15%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -342,17 +345,18 @@
       "hex_y": 4,
       "effects": {
         "pet_damage": 0.05,
-        "pet_health": 0.1
+        "pet_health": 0.05
       },
       "connected_to": [
         "reaper_domination_eater_of_souls"
       ],
-      "_source": "CoA: 'Your Spectral Warden now causes you to summon 2 additional Spectral Wardens, but their duration is reduced by -8 sec. In addition, increases the amount absorbed by the shield granted by Spectral Warden by 100%.' Nothing changes how many pets an ability summons, and the shield is the party absorb that cannot exist, so the node is rebuilt as straight pet scaling - which is the same intent (your summons are stronger) through the only keys that reach them. THESE KEYS ARE LEGAL HERE and would have been silent dead data on most classes: Reaper genuinely summons, via spectral_scythe (35 souls) and spectral_warden. tools/qa_pet_keys.py exists because Witch Doctor Shadow Hunting shipped three pet keys on a class that summons nothing. Both FRACTIONS."
+      "_source": "CoA: 'Your Spectral Warden now causes you to summon 2 additional Spectral Wardens, but their duration is reduced by -8 sec. In addition, increases the amount absorbed by the shield granted by Spectral Warden by 100%.' Nothing changes how many pets an ability summons, and the shield is the party absorb that cannot exist, so the node is rebuilt as straight pet scaling - which is the same intent (your summons are stronger) through the only keys that reach them. THESE KEYS ARE LEGAL HERE and would have been silent dead data on most classes: Reaper genuinely summons, via spectral_scythe (35 souls) and spectral_warden. tools/qa_pet_keys.py exists because Witch Doctor Shadow Hunting shipped three pet keys on a class that summons nothing. Both FRACTIONS.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_final_requiem",
       "name": "Final Requiem",
-      "description": "Increases your damage against enemies below 35% health by 21%.",
+      "description": "Increases your damage against enemies below 35% health by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -360,12 +364,13 @@
       "hex_x": 1,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.07
+        "low_health_damage_pct": 0.0667
       },
       "connected_to": [
         "reaper_domination_eater_of_souls"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your critical strike chance with abilities that deal Shadow damage by 15% against enemies below 20% health.' There is no conditional CRIT key, only conditional damage, and no per-school crit filter, so both qualifiers collapse into low_health_damage_pct - the key added on 6 Nov 2026 because 48 talents across 18 of the 21 classes are worded this way. CoA'S 20% THRESHOLD IS DELIBERATELY NOT HONOURED and this node does NOT set low_health_threshold_pct: that key SUMS across talents, it is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. Harvest's Executioner sets 0.35 for all of Reaper; a second setter here would give a Reaper who spends in both a 55% window. Tinker once shipped two summing to 0.8. main() asserts no node here sets it, and tools/qa_summing_thresholds.py enforces the one-per-class rule everywhere."
+      "_source": "CoA over 2 ranks: 'Increases your critical strike chance with abilities that deal Shadow damage by 15% against enemies below 20% health.' There is no conditional CRIT key, only conditional damage, and no per-school crit filter, so both qualifiers collapse into low_health_damage_pct - the key added on 6 Nov 2026 because 48 talents across 18 of the 21 classes are worded this way. CoA'S 20% THRESHOLD IS DELIBERATELY NOT HONOURED and this node does NOT set low_health_threshold_pct: that key SUMS across talents, it is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. Harvest's Executioner sets 0.35 for all of Reaper; a second setter here would give a Reaper who spends in both a 55% window. Tinker once shipped two summing to 0.8. main() asserts no node here sets it, and tools/qa_summing_thresholds.py enforces the one-per-class rule everywhere.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.07 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_intimidating_presence",
@@ -421,7 +426,7 @@
     {
       "talent_id": "reaper_domination_dark_soul",
       "name": "Dark Soul",
-      "description": "Increases your Stamina by a further 12% and your armor penetration by 60.",
+      "description": "Increases your Stamina by a further 10% and your armor penetration by 60.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -429,13 +434,14 @@
       "hex_x": 4,
       "hex_y": -2,
       "effects": {
-        "stamina_pct": 4,
+        "stamina_pct": 3.3333,
         "armor_penetration": 20
       },
       "connected_to": [
         "reaper_domination_well_of_souls"
       ],
-      "_source": "CoA level 40 passive: 'Increases your Stamina equal to your Armor penetration rating.' NOT BUILDABLE AS A CONVERSION, in both directions: stamina is not in STAT_CONVERSION_TARGETS (nor is hit_rating - between them those two absences have cost eight nodes half their text across seven classes), and armor_penetration is not in STAT_CONVERSION_SOURCES either, so there is no legal pairing available. Built as both halves flat, stacking with Behemoth, which is the same net effect CoA is reaching for on a Stamina tank. stamina_pct is PERCENTAGE POINTS; armor_penetration is a FLAT RATING."
+      "_source": "CoA level 40 passive: 'Increases your Stamina equal to your Armor penetration rating.' NOT BUILDABLE AS A CONVERSION, in both directions: stamina is not in STAT_CONVERSION_TARGETS (nor is hit_rating - between them those two absences have cost eight nodes half their text across seven classes), and armor_penetration is not in STAT_CONVERSION_SOURCES either, so there is no legal pairing available. Built as both halves flat, stacking with Behemoth, which is the same net effect CoA is reaching for on a Stamina tank. stamina_pct is PERCENTAGE POINTS; armor_penetration is a FLAT RATING.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 4 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_domination_essence_binder",
@@ -582,6 +588,60 @@
         "reaper_domination_dreadknight"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_domination_soulshroud_unlock",
+      "name": "Soulshroud",
+      "description": "Learn Soulshroud: wrap yourself in souls, reducing the damage you take by 40% for 2 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "reaper_soulshroud"
+      },
+      "connected_to": [
+        "reaper_domination_well_of_souls"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_domination_jailers_bargain_unlock",
+      "name": "Jailer's Bargain",
+      "description": "Learn Jailer's Bargain: beckon the jailer for a shield that absorbs damage for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "reaper_jailers_bargain"
+      },
+      "connected_to": [
+        "reaper_domination_spirit_realm"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_domination_mawdrinker",
+      "name": "Mawdrinker",
+      "description": "Reduces the damage you take by 2% per point.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "damage_taken_pct": -0.02
+      },
+      "connected_to": [
+        "reaper_domination_requiem_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

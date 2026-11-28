@@ -305,7 +305,7 @@
     {
       "talent_id": "primalist_wildwalker_packmaster",
       "name": "Packmaster",
-      "description": "Increases your pet's damage by 6% and its health by 6% per rank.",
+      "description": "Increases your pet's damage by 5% and its health by 5% per rank.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -314,12 +314,13 @@
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.02,
-        "pet_health": 0.06
+        "pet_health": 0.05
       },
       "connected_to": [
         "primalist_wildwalker_savage_frenzy"
       ],
-      "_source": "Not a CoA node by this name, but it is the shape every one of CoA's pet-scaling talents has to take here: pet_damage, pet_health and pet_armor are the only three keys entities/pet.py reads off its owner. Carries CoA's Fury of the Wild ('when you cast a Boon, you cast it on your pet at 50% effectiveness'), which is not buildable as written - a talent cannot make an ability fire twice at different targets. Fractions, not points."
+      "_source": "Not a CoA node by this name, but it is the shape every one of CoA's pet-scaling talents has to take here: pet_damage, pet_health and pet_armor are the only three keys entities/pet.py reads off its owner. Carries CoA's Fury of the Wild ('when you cast a Boon, you cast it on your pet at 50% effectiveness'), which is not buildable as written - a talent cannot make an ability fire twice at different targets. Fractions, not points.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_wildwalker_primal_rush",
