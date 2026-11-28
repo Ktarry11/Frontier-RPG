@@ -851,7 +851,8 @@ def caelora_slice_names(key):
     text = (ROOT / "docs/caelora_start_art_prompts.md").read_text(encoding="utf-8")
     i = text.index(f"## SHEET {key}:")
     j = text.index("Slices", text.index("```", text.index("```", i) + 3))
-    k = text.index("\n\n", j)
+    k = text.find("\n\n", j)
+    k = len(text) if k < 0 else k
     return re.findall(r"`(cs_[a-z0-9_]+)`", text[j:k])
 
 
