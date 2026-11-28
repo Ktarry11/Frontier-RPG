@@ -26,6 +26,7 @@ ROWS DRIFT. Image generators do not divide 1024 by 6 evenly, and a sheet whose r
 will slice fine at the top and badly at the bottom. A set may therefore declare explicit row boundaries
 instead of even division - see ROWS_Y in the set definitions.
 """
+import re
 import sys
 from pathlib import Path
 
@@ -429,6 +430,23 @@ _set("dawnhaven", 6, 4, "tools/building_sheets/dawnhaven_dh1.png", "assets/tiles
      " ".join(__import__("re").findall(r"`(dh_[a-z_]+)`", (lambda t: t[t.index("Slices:", t.index("## SHEET DH1:")):
                                                                   t.index("\n\n", t.index("Slices:", t.index("## SHEET DH1:")))])(
          (ROOT / "docs/dawnhaven_art_prompts.md").read_text(encoding="utf-8")))))
+
+
+
+# THE CAELORA START ROUTE (docs/caelora_start_art_prompts.md, Kyle's sheets CS1 to CS11, 28 Nov 2026). Names from the
+# doc's "Slices" lines, so the slice can't drift from what was asked for.
+def caelora_slice_names(key):
+    text = (ROOT / "docs/caelora_start_art_prompts.md").read_text(encoding="utf-8")
+    i = text.index(f"## SHEET {key}:")
+    j = text.index("Slices", text.index("```", text.index("```", i) + 3))
+    k = text.index("\n\n", j)
+    return re.findall(r"`(cs_[a-z0-9_]+)`", text[j:k])
+
+
+_set("caelora_cs1", 6, 6, "tools/building_sheets/caelora_cs1_tiles.png", "assets/tiles/caelora/ground",
+     " ".join(caelora_slice_names("CS1")), rows_y=[0, 208, 417, 627, 835, 1042, 1254])
+_set("caelora_cs2", 6, 6, "tools/building_sheets/caelora_cs2_town_tiles.png", "assets/tiles/caelora/ground",
+     " ".join(caelora_slice_names("CS2")), rows_y=[0, 208, 417, 626, 834, 1041, 1254])
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None

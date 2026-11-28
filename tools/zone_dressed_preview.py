@@ -30,6 +30,8 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 TILE_PX = 32
 
 ZONES = {
+    "white_expanse": "tools.handbuilt_caelora_white_expanse",
+    "lumen_reach": "tools.handbuilt_caelora_lumen_reach",
     "mossroof": "tools.handbuilt_worldtree_mossroof",
     "heartwatch": "tools.handbuilt_worldtree_heartwatch",
     "highrest": "tools.handbuilt_worldtree_highrest",

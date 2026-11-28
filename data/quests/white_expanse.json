@@ -1,0 +1,1925 @@
+{
+  "quests": [
+    {
+      "quest_id": "wex_cold_stone",
+      "title": "Cold Stone",
+      "giver_npc_id": "we_anselm",
+      "zone": "white_expanse",
+      "level_min": 1,
+      "level_max": 2,
+      "description": "Easy now, you're all right, you're just waking up. You're on the Finding Terraces at the north edge of Caelora, and that cold under your back is stone older than anyone who's ever lived on it. I'm Anselm, of the House of Open Hands, and I walk these terraces every morning because people like you keep waking up on them. The Gust Sprites have found you first, and they'll pull the buttons off your coat and the breath out of your chest if you let them. Drive them off the terraces, and then we'll see about getting you warm.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gust Sprite",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Swing at the middle of the swirl. They've got eyes in there, and they don't like being looked at.",
+      "turn_in_text": "That's the last of them, and you're steadier on your feet than you were.\n\nYou're my twelfth this season. Three years ago there weren't any, and now I bring a spare cloak. Joryn's waiting by the lantern with your things, such as they are. He'll walk you in.",
+      "next_quest_id": null,
+      "reward_exp": 140,
+      "reward_gold": 100,
+      "unique_item_defs": [
+        {
+          "name": "Terrace-Found Breastplate",
+          "slot": "chest",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 18,
+          "required_level": 1,
+          "sell_price": 23,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate04"
+        },
+        {
+          "name": "Terrace-Found Slippers",
+          "slot": "feet",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 2,
+          "required_level": 1,
+          "sell_price": 15,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Terrace-Found Wristguards",
+          "slot": "wrist",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 8,
+          "required_level": 1,
+          "sell_price": 12,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_02"
+        }
+      ],
+      "gear_reward_gear_level": 3,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_the_way_in",
+      "title": "The Way In",
+      "giver_npc_id": "we_joryn",
+      "zone": "white_expanse",
+      "level_min": 1,
+      "level_max": 2,
+      "description": "Scholar Anselm says you're to go to Lumen Reach, and I'm to make sure you get there, so here's how it goes. The path runs down off the terraces to the Reach Gate, and it's the white wall with the lamps, you can't miss it. Elder Teodora Fallowe runs the House of Open Hands, and she'll want this note, because Anselm writes down everyone he finds. I've carried eleven of these before yours and I've never once read one. I'm going to read this one the moment you're out of sight, so you might as well take it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wex_q_anselm_note",
+          "count": 1,
+          "label": "Take Anselm's note to Elder Teodora in Lumen Reach"
+        }
+      ],
+      "accept_text": "Follow the path downhill. If you get to the stream, you've gone too far.",
+      "turn_in_text": "One of Anselm's, then. Welcome to Lumen Reach.\n\nHe's written that you woke up angry and stayed polite, which is high praise from Anselm. This house takes in everyone the terraces give us, and we teach them, and one day we let them go. There's room for you here.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wex_q_anselm_note",
+            "name": "Anselm's Note",
+            "description": "A folded note in a scholar's tidy hand: found on the Finding Terraces at first light, on their feet, asking sensible questions.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lr_teodora",
+      "requires_quests": [
+        "wex_cold_stone"
+      ],
+      "reward_exp": 140,
+      "reward_gold": 100,
+      "unique_item_defs": [
+        {
+          "name": "Gangway Longbow",
+          "slot": "ranged",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 1,
+          "sell_price": 18,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_03",
+          "weapon_damage_min": 9,
+          "weapon_damage_max": 12,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Gangway Coif",
+          "slot": "head",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 10,
+          "required_level": 1,
+          "sell_price": 18,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Gangway Leggings",
+          "slot": "legs",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 3,
+          "required_level": 1,
+          "sell_price": 23,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 3,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_two_houses",
+      "title": "Two Houses",
+      "giver_npc_id": "lr_teodora",
+      "zone": "lumen_reach",
+      "level_min": 1,
+      "level_max": 2,
+      "description": "There are two houses in Lumen Reach, and I'll be honest with you about the other one before anybody else isn't. The House of the Quiet Lens studies the Earthborn, politely and thoroughly, and they keep a register of every one of you, down to the shape of your hands. I don't love it, but they keep the wellstone that waters this town, and they've kept it for eight hundred years. Take this page to Lens-Keeper Severin Hale, across the green in the cold blue hall. Let him write you down, and then come back to us, and we'll start teaching you how to live up here.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wex_q_register_page",
+          "count": 1,
+          "label": "Take Teodora's page to Lens-Keeper Severin"
+        }
+      ],
+      "accept_text": "He'll be civil. Answer what he asks, and don't let him measure you for longer than you like.",
+      "turn_in_text": "Teodora's page, and in her own hand, which she does to annoy me.\n\nYou'll find the Quiet Lens is a patient house. We write things down so that nothing up here is ever forgotten, and that includes you now. Observer Pell will want a word, and so may I, from time to time.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wex_q_register_page",
+            "name": "Register Page",
+            "description": "A page for the Quiet Lens's register, filled in by the House of Open Hands: one name, one date, and a note that you're under their care.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lr_severin",
+      "requires_quests": [
+        "wex_the_way_in"
+      ],
+      "reward_exp": 140,
+      "reward_gold": 100,
+      "unique_item_defs": [
+        {
+          "name": "Register Knife",
+          "slot": "main_hand",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 1,
+          "sell_price": 22,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_04",
+          "weapon_damage_min": 10,
+          "weapon_damage_max": 14,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Register Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 1,
+          "sell_price": 18,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Register Sabatons",
+          "slot": "feet",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 12,
+          "required_level": 1,
+          "sell_price": 15,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 3,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_measured",
+      "title": "Where You Woke",
+      "giver_npc_id": "lr_pell",
+      "zone": "lumen_reach",
+      "level_min": 2,
+      "level_max": 3,
+      "description": "I'd like to note exactly where you woke, if you'll indulge me, and I can't do that from here. Every Earthborn in the register has a place beside their name, and yours is blank, which bothers me more than it ought to. The houses think the terraces are where you arrive because they're the oldest stone on the island. I think it's because they face the sun, and I'd like to be right before Severin is. Go back to the Finding Terraces and stand on the stone where Anselm found you, by the lantern pillar, for as long as it takes to look around. Then tell me what you saw.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "white_expanse",
+          "target_x": 136,
+          "target_y": 38,
+          "radius": 4,
+          "label": "Stand where you woke on the Finding Terraces"
+        }
+      ],
+      "accept_text": "Look at the sun when you get there, and remember which side of your face it's on.",
+      "turn_in_text": "East, and the sun on your left cheek. That's the eleventh in a row.\n\nYou'll forgive me if I don't tell you what I think it means yet. I've been wrong before, and the Lens-Keeper never lets me forget it. Thank you for standing still. Most of you won't.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_two_houses"
+      ],
+      "reward_exp": 200,
+      "reward_gold": 350,
+      "unique_item_defs": [
+        {
+          "name": "Observer's Tome",
+          "slot": "off_hand",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 2,
+          "sell_price": 25,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Observer's Handguards",
+          "slot": "hands",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 16,
+          "required_level": 2,
+          "sell_price": 27,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Observer's Girdle",
+          "slot": "waist",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 11,
+          "required_level": 2,
+          "sell_price": 23,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_26"
+        }
+      ],
+      "gear_reward_gear_level": 4,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_lodge_supper",
+      "title": "Supper at the Lodge",
+      "giver_npc_id": "lr_calla",
+      "zone": "lumen_reach",
+      "level_min": 1,
+      "level_max": 2,
+      "description": "Every Earthborn who comes up that gangway eats as though they haven't eaten in days, and most of them haven't. The lodge feeds about thirty now, and I promised Ruth Abernethy a proper stew tonight, which I'm starting to regret. I teach your people to read our script, and they teach me the words for things like stew, which you have far too many of. The Downy Skyhares on the terraces and round the Reach Gate are fat this time of year. Bring me some haunches, and the lodge eats well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_skyhare_haunch",
+          "count": 6
+        }
+      ],
+      "accept_text": "They bolt the moment they see you. Come at them from downhill and they won't hear you coming.",
+      "turn_in_text": "That's a pot's worth, and then some.\n\nRuth will pretend it's not enough and then serve seconds to everyone. Stay for supper, if you like. The Earthborn tell stories at the fire, and I'm learning more from them than I ever learned in a lecture hall.",
+      "next_quest_id": "wex_shiny_things",
+      "reward_exp": 140,
+      "reward_gold": 100,
+      "unique_item_defs": [
+        {
+          "name": "Lodge-Fed Mace",
+          "slot": "main_hand",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 1,
+          "sell_price": 22,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_01",
+          "weapon_damage_min": 10,
+          "weapon_damage_max": 14,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Lodge-Fed Jerkin",
+          "slot": "chest",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 7,
+          "required_level": 1,
+          "sell_price": 23,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Lodge-Fed Pendant",
+          "slot": "neck",
+          "item_level": 3,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 1,
+          "sell_price": 14,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_11"
+        }
+      ],
+      "gear_reward_gear_level": 3,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_shiny_things",
+      "title": "Shiny Things",
+      "giver_npc_id": "lr_calla",
+      "zone": "lumen_reach",
+      "level_min": 2,
+      "level_max": 3,
+      "description": "The Wild Goldcrests in the Brightfurrow have been stealing from the Earthborn, and I mean that quite literally. Anything small and shiny goes straight back to their nests: rings, buttons, a key on a little plastic tag that Mateo has been looking for since last spring. You'd think it was nothing, and it is, until you remember those are the only things your people brought with them from wherever home is. I've had three of them in tears at my desk this week. Go down the stream to the farms and take back what the goldcrests have taken.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_earthborn_keepsake",
+          "count": 6
+        }
+      ],
+      "accept_text": "Don't feel too sorry for the birds. They peck, and they know exactly what they're doing.",
+      "turn_in_text": "A wedding ring, two watches, and a little silver fish on a chain.\n\nI'll lay them out on the lodge table and let everyone find their own. There'll be some nobody claims, and I'll keep those safe, because one day somebody will walk up that gangway and know them.",
+      "next_quest_id": "wex_shrine_lamps",
+      "requires_quests": [
+        "wex_lodge_supper"
+      ],
+      "reward_exp": 200,
+      "reward_gold": 350,
+      "unique_item_defs": [
+        {
+          "name": "Keepsake Greatsword",
+          "slot": "main_hand",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 2,
+          "sell_price": 53,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_09",
+          "weapon_damage_min": 16,
+          "weapon_damage_max": 21,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Keepsake Bracers",
+          "slot": "wrist",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 2,
+          "sell_price": 21,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Keepsake Hood",
+          "slot": "head",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 4,
+          "required_level": 2,
+          "sell_price": 34,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 4,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_shrine_lamps",
+      "title": "Lamps at Sunfold",
+      "giver_npc_id": "lr_calla",
+      "zone": "lumen_reach",
+      "level_min": 3,
+      "level_max": 4,
+      "description": "On Sunfold Isle, over the bridge north-west of the farms, there's a shrine older than the Reach. The house takes the Earthborn there to light a lamp for the people they've lost or can't find, and I've lit a good many with them. It's quiet, and it helps, which is more than I can say for most of what we do. The Sunhorn Stags have taken the isle over this season and they've charged two of my students off the path. Thin the stags out, and then go and stand at the shrine and tell me it's safe to bring people again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sunhorn Stag",
+          "count": 6,
+          "zone": "white_expanse"
+        },
+        {
+          "type": "explore",
+          "target": "white_expanse",
+          "target_x": 36,
+          "target_y": 26,
+          "radius": 4,
+          "label": "Check the shrine on Sunfold Isle is safe"
+        }
+      ],
+      "accept_text": "Light one yourself while you're there, if you like. Nobody will ask who it's for.",
+      "turn_in_text": "Then I'll take the lodge out on the next fine morning.\n\nMateo wants to light one for his mother, and Ruth for a whole classroom. I didn't know, until I came here, that a lamp could be the most useful thing I own.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_shiny_things"
+      ],
+      "reward_exp": 260,
+      "reward_gold": 600,
+      "unique_item_defs": [
+        {
+          "name": "Lamplit Hauberk",
+          "slot": "chest",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 3,
+          "sell_price": 68,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Lamplit Sash",
+          "slot": "waist",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 4,
+          "required_level": 3,
+          "sell_price": 37,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_34"
+        },
+        {
+          "name": "Lamplit Sabatons",
+          "slot": "feet",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 3,
+          "sell_price": 44,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 5,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_goldcrests",
+      "title": "Goldcrests in the Wheat",
+      "giver_npc_id": "we_bede",
+      "zone": "white_expanse",
+      "level_min": 2,
+      "level_max": 3,
+      "description": "My family's worked these rows since before the Reach had a wall, and I've never seen the goldcrests this bold. They're in the wheat from first light, and they've taken half the seed I put down in the spring. My grandmother used to say a farm's only as good as its scarecrow, and she'd laugh to see mine with a goldcrest sitting on its head. The Wild Goldcrests nest along the stream and down by the pond. Clear them off my fields before there's nothing left to harvest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wild Goldcrest",
+          "count": 8,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Watch your fingers. A goldcrest goes for the shiniest thing it can see, and that's usually an eye.",
+      "turn_in_text": "That'll give the rows a chance, at least.\n\nThey're bold because they're hungry, and they're hungry because the wheat's thin. It's not the birds that started it. It's the water, and I don't know what to do about the water.",
+      "next_quest_id": "wex_fieldwork",
+      "reward_exp": 200,
+      "reward_gold": 350,
+      "unique_item_defs": [
+        {
+          "name": "Furrow Grips",
+          "slot": "hands",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 2,
+          "sell_price": 27,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Furrow Spaulders",
+          "slot": "shoulder",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 13,
+          "required_level": 2,
+          "sell_price": 34,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Furrow Pendant",
+          "slot": "neck",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 1
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 2,
+          "sell_price": 25,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 4,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_fieldwork",
+      "title": "The Fieldwork Golems",
+      "giver_npc_id": "we_bede",
+      "zone": "white_expanse",
+      "level_min": 3,
+      "level_max": 4,
+      "description": "The fieldwork golems have tilled these rows for three hundred years without ever needing a word from anyone. Last week one of them ploughed straight through my farmhand's leg, and it didn't stop when he screamed. Artificer Wenna says they run on the same crystal as everything else, and when the crystal's wrong, they go wrong. I named every one of them when I was a boy, which doesn't make this any easier. Put the Fieldwork Golems down, all through the Brightfurrow, before one of them kills somebody.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fieldwork Golem",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Hit them from behind. They only know how to go forward, and they're slow to turn.",
+      "turn_in_text": "There, they'll lie quiet now.\n\nTobias says the one that got him had a face like it was sorry about it. That's nonsense, they haven't got faces. I'll get Wenna to look at the pieces anyway.",
+      "next_quest_id": "wex_low_water",
+      "requires_quests": [
+        "wex_goldcrests"
+      ],
+      "reward_exp": 260,
+      "reward_gold": 600,
+      "unique_item_defs": [
+        {
+          "name": "Tiller's Cloak",
+          "slot": "back",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 3,
+          "required_level": 3,
+          "sell_price": 37,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Tiller's Cuffs",
+          "slot": "wrist",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 4,
+          "required_level": 3,
+          "sell_price": 34,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Tiller's Legplates",
+          "slot": "legs",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 3,
+          "sell_price": 68,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 5,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_low_water",
+      "title": "Low Water",
+      "giver_npc_id": "we_bede",
+      "zone": "white_expanse",
+      "level_min": 3,
+      "level_max": 4,
+      "description": "The stream that waters these rows comes out from under the town at the Spillgate, the old arch east of the Reach Gate, and it's lower every week. It's never been this low, not in my grandmother's time and not in hers either, and she kept a mark on the bank for it. The Lens says it's a dry season, and they say it the same way every time I ask. I'm a farmer, and I know a dry season, and this isn't one. Go up to the Spillgate and look at the water coming out from under the town, and tell me I'm wrong.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "white_expanse",
+          "target_x": 110,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Look at the water at the Spillgate"
+        }
+      ],
+      "accept_text": "Look at the stone either side of the channel, and the wet line'll tell you where the water used to be.",
+      "turn_in_text": "It's down by half, you saw it yourself, and the wet line's a hand's width above it.\n\nThe wellstone's under the town, and the Lens keeps it, and they'll tell you it's fine. Ask Ilsabet Coe, the girl who measures it every morning. Ask her when the Lens-Keeper isn't standing behind her.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_fieldwork"
+      ],
+      "reward_exp": 260,
+      "reward_gold": 600,
+      "unique_item_defs": [
+        {
+          "name": "Spillgate Cap",
+          "slot": "head",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 10,
+          "required_level": 3,
+          "sell_price": 54,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Spillgate Band",
+          "slot": "ring",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 3,
+          "sell_price": 41,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        },
+        {
+          "name": "Spillgate Gauntlets",
+          "slot": "hands",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 13,
+          "required_level": 3,
+          "sell_price": 44,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 5,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_moths_in_the_mortar",
+      "title": "Moths in the Mortar",
+      "giver_npc_id": "we_corin",
+      "zone": "white_expanse",
+      "level_min": 3,
+      "level_max": 4,
+      "description": "Every stone that falls off these arches gets a number in the Lens's catalogue before I'm allowed to move it, and they're falling faster than I can number them. The Glasswing Moths have got into the cracks and they're eating the old mortar, which has crystal in it, the way everything up here does. The Earthborn who works with me, Marcelo, wants to knock the worst of the arches down before they fall on anyone, and I'm starting to think he's right. Clear the Glasswing Moths out of the Fallen Arches. If the mortar stops crumbling, I can save some of the stone.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glasswing Moth",
+          "count": 8,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Their dust stings, so breathe through your sleeve and don't open your eyes too wide.",
+      "turn_in_text": "Good, the cracks have stopped weeping dust for the first time in a month.\n\nMarcelo says the arches are coming down whether the moths are there or not, and he says it in a word I've asked him not to use in front of the scholars. He's not wrong. I'll save what I can.",
+      "next_quest_id": null,
+      "reward_exp": 260,
+      "reward_gold": 600,
+      "unique_item_defs": [
+        {
+          "name": "Mortar Staff",
+          "slot": "main_hand",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 3,
+          "sell_price": 84,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 7,
+          "weapon_damage_max": 9,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Mortar Jerkin",
+          "slot": "chest",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 12,
+          "required_level": 3,
+          "sell_price": 68,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Mortar Waistguard",
+          "slot": "waist",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 3,
+          "sell_price": 37,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 5,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_waking_wrong",
+      "title": "Waking Wrong",
+      "giver_npc_id": "lr_wenna",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "The Stillworks, over the bridge on the east side of the main island, made half the constructs that ever worked this island, and I've kept them ticking for forty years. They went to sleep there long before I was born, and last month they woke up, all of them at once, on orders nobody gave them. I know every one of them by the sound it makes, and they're making sounds I've never heard. I can't get close enough to find out why. Put down every Stillworks Sentry and Tending Orb you find over there, and give me a way in.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stillworks Sentry",
+          "count": 6,
+          "zone": "white_expanse"
+        },
+        {
+          "type": "kill",
+          "target": "Tending Orb",
+          "count": 4,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "The orbs mend the sentries. Break the orbs first, or you'll be fighting the same sentry twice.",
+      "turn_in_text": "It's quiet again, and I could hear the difference from here.\n\nThey weren't attacking. That's what frightens me. They were guarding something, the way they were built to, only there's nothing out there left to guard.",
+      "next_quest_id": "wex_gearhound_cores",
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Stillworks Mantle",
+          "slot": "shoulder",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Stillworks Breeches",
+          "slot": "legs",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 15,
+          "required_level": 4,
+          "sell_price": 99,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Stillworks Vambraces",
+          "slot": "wrist",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 4,
+          "sell_price": 50,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_gearhound_cores",
+      "title": "Gearhound Cores",
+      "giver_npc_id": "lr_wenna",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "I need to see inside one of them, and the Gearhounds that run round the Stillworks' yard are the simplest things there. Every construct on this island has a crystal heart, and every heart takes its pulse from the wellstone, the way a clock takes its time from a bell. If the hearts are wrong, I want to know whether it's the hearts or the bell. My father taught me to listen to a core with a cup against my ear, and I still do it that way. Bring me Gearhound Cores, whole if you can manage it, and I'll listen.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_gearhound_core",
+          "count": 5
+        }
+      ],
+      "accept_text": "Go for the joints. The core's behind the chest plate, and the plate's the strongest thing on them.",
+      "turn_in_text": "Put your ear to it and listen, closer than that.\n\nThe core's fine. It's ticking exactly as it should. It's listening for the wellstone's pulse and it isn't hearing it, so it's gone back to the oldest orders it knows. The hearts aren't wrong. The bell is.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_waking_wrong"
+      ],
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Gearwright's Shield",
+          "slot": "off_hand",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 46,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 5
+        },
+        {
+          "name": "Gearwright's Greaves",
+          "slot": "feet",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 16,
+          "required_level": 4,
+          "sell_price": 64,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Gearwright's Robe",
+          "slot": "chest",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 7,
+          "required_level": 4,
+          "sell_price": 99,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_02"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_glasswater_readings",
+      "title": "Glasswater Readings",
+      "giver_npc_id": "lr_ilsabet",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "I measure the wellstone for the Lens every morning, and I'm not supposed to talk about the numbers, so I'm going to talk about the Glasswater Terraces instead. The crystal in the ground over there has started waking up, and some of it's got up and walked, and the Lens-Keeper says that's natural. I'd like to hear it for myself. The Waking Shards on the terraces, over the south-west bridge, carry splinters that ring like a bell when you hold them. I've got a tuning fork my teacher gave me when I was nine, and it's never lied to me. Bring me Resonant Splinters, and I'll see what note they're ringing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_resonant_splinter",
+          "count": 6
+        }
+      ],
+      "accept_text": "Hold one to your ear on the way back, and tell me if it's flat to you too.",
+      "turn_in_text": "They're flat, all of them, by the same amount, as if they'd been tuned to something that's gone quiet.\n\nI'm not going to write that down yet. I'm going to ask you to do one more thing first, and then I'll know whether I'm frightened for a reason.",
+      "next_quest_id": "wex_shardlight",
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Measurer's Shield",
+          "slot": "off_hand",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 46,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 5
+        },
+        {
+          "name": "Measurer's Breeches",
+          "slot": "legs",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 15,
+          "required_level": 4,
+          "sell_price": 99,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Measurer's Gloves",
+          "slot": "hands",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 5,
+          "required_level": 4,
+          "sell_price": 64,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_mites_are_the_cause",
+      "title": "The Cause, Clearly",
+      "giver_npc_id": "lr_severin",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "There's been some talk in the Reach about the crystal waking and the stream running low, and I'd like to settle it before the talk becomes worry. The Crystal-Mites on the Glasswater Terraces have bred far beyond their usual number this season, and they feed on the crystal in the ground, which unsettles it. That is the whole of the matter, and the Quiet Lens has recorded it carefully. My house has kept the wellstone for eight hundred years, and I'm not about to let a few insects spoil that. Clear the Crystal-Mites off the terraces, and the talk will stop on its own.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crystal-Mite",
+          "count": 10,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Be thorough about it, because a half-cleared nest is worse than none, I'm told.",
+      "turn_in_text": "Excellent, that should settle things.\n\nIf anyone asks, you may tell them the Lens has the matter in hand, because it does. Thank you for your help. You've been very useful, and the register will say so.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_two_houses"
+      ],
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Lens-Keeper's Spear",
+          "slot": "main_hand",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 4,
+          "sell_price": 124,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_10",
+          "weapon_damage_min": 19,
+          "weapon_damage_max": 26,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Lens-Keeper's Hood",
+          "slot": "head",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Lens-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 10,
+          "required_level": 4,
+          "sell_price": 64,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_shardlight",
+      "title": "The Shardlight Grotto",
+      "giver_npc_id": "lr_ilsabet",
+      "zone": "lumen_reach",
+      "level_min": 5,
+      "level_max": 5,
+      "description": "Under the Glasswater Terraces there's a grotto where the crystal grew in bubbles, the Shardlight Grotto, and the mites have a queen down there now. If the crystal everywhere is ringing flat, the queen's been sitting on the biggest piece of it on the island, and she'll have grown with it. I went down once, with my teacher, when I was a student, and it was the most beautiful place I've ever stood. I don't want to think about what it looks like now. Go down into the Shardlight Grotto, through the crack on the terraces' west side, and kill the Crystal Queen.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Crystal Queen",
+          "count": 1,
+          "zone": "shardlight_grotto"
+        }
+      ],
+      "accept_text": "The Crystal Queen's brood fills the low bubbles. Keep to the paths, and don't let them get behind you.",
+      "turn_in_text": "Then the grotto's quiet, and I've run out of reasons not to tell you.\n\nThe queen didn't make the crystal sick. The crystal was sick first, and she fed on it. Everything I've measured this year points the same way, and it isn't the mites.",
+      "next_quest_id": "wex_what_the_lens_writes",
+      "requires_quests": [
+        "wex_glasswater_readings"
+      ],
+      "reward_exp": 416,
+      "reward_gold": 1105,
+      "unique_item_defs": [
+        {
+          "name": "Shardlight Legguards",
+          "slot": "legs",
+          "item_level": 7,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 36,
+          "required_level": 5,
+          "sell_price": 205,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Shardlight Cloak",
+          "slot": "back",
+          "item_level": 7,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 7,
+          "required_level": 5,
+          "sell_price": 113,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Shardlight Pauldrons",
+          "slot": "shoulder",
+          "item_level": 7,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 46,
+          "required_level": 5,
+          "sell_price": 164,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_18"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "wex_what_the_lens_writes",
+      "title": "What the Lens Writes Down",
+      "giver_npc_id": "lr_ilsabet",
+      "zone": "lumen_reach",
+      "level_min": 5,
+      "level_max": 6,
+      "description": "The wellstone's failing, and it's been failing for a year. I've measured it every single morning and written the number down, and the Lens-Keeper takes the ledger and puts it somewhere I'm not allowed to go, because he says a number can frighten people. I'm frightened, and I'm the only one allowed to be. The ledger's in the gauge room of the Wellstone Cistern, under the town, down the Spillgate, with the Lens's instruments under a tarp. The Pump-Guardians down there have gone wrong too, and they've been keeping it the way they keep everything. Bring the ledger up, and give it to Elder Teodora, not to me.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_gauge_ledger",
+          "count": 1
+        }
+      ],
+      "accept_text": "If Severin sees you with it before Teodora does, it'll disappear, and so will I, from the Lens.",
+      "turn_in_text": "You found it. I can't take it from you, I'm sorry.\n\nTake it across the green to the House of Open Hands. Teodora will know what to do with it, and she'll do it in front of everyone, which is the only way anything changes in this town.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_shardlight",
+        "wex_low_water",
+        "wex_gearhound_cores"
+      ],
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Ledger-Bearer's Staff",
+          "slot": "main_hand",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 5,
+          "sell_price": 171,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 28,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Ledger-Bearer's Belt",
+          "slot": "waist",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 12,
+          "required_level": 5,
+          "sell_price": 75,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Ledger-Bearer's Band",
+          "slot": "ring",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 5,
+          "sell_price": 82,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_the_wellstones_warden",
+      "title": "The Wellstone's Warden",
+      "giver_npc_id": "lr_teodora",
+      "zone": "lumen_reach",
+      "level_min": 6,
+      "level_max": 6,
+      "description": "I read Ilsabet's ledger on the green this morning, out loud, every number, with Severin standing beside me. He didn't say a word, and he didn't need to, because the whole town could count. The wellstone's root comes down into a deep pool at the heart of the cistern, and an old construct has kept it since before either of our houses had a name. The Wellstone's Warden has gone wrong with the crystal it was made to guard, and nobody from either house can get near the heart while it stands. Go down into the Wellstone Cistern, climb the channels to the heart, and put the Warden down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Wellstone's Warden",
+          "count": 1,
+          "zone": "wellstone_cistern"
+        }
+      ],
+      "accept_text": "It isn't wicked. It's doing its job with a cracked heart, and that makes it dangerous, not cruel.",
+      "turn_in_text": "Then the heart's open, and Ilsabet and I went down to it together.\n\nThe root's cracked, right through, and nobody in the Reach can mend it. The stone it sits in isn't ours, either. The oldest valve marks down there are in three hands, and only one of them is Aetherian. Go and see Severin. He's been waiting for you since this morning.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_what_the_lens_writes"
+      ],
+      "reward_exp": 494,
+      "reward_gold": 1430,
+      "unique_item_defs": [
+        {
+          "name": "Warden's Bane Breastplate",
+          "slot": "chest",
+          "item_level": 8,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 63,
+          "required_level": 6,
+          "sell_price": 272,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Warden's Bane Slippers",
+          "slot": "feet",
+          "item_level": 8,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 9,
+          "required_level": 6,
+          "sell_price": 177,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Warden's Bane Wristguards",
+          "slot": "wrist",
+          "item_level": 8,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 6,
+          "sell_price": 136,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_15"
+        }
+      ],
+      "gear_reward_gear_level": 8,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "wex_word_to_the_south",
+      "title": "Word to the South",
+      "giver_npc_id": "lr_severin",
+      "zone": "lumen_reach",
+      "level_min": 6,
+      "level_max": 6,
+      "description": "I hid it because a failing wellstone is a failing town, and I thought if I could keep the numbers quiet long enough, I'd find the fault and nobody would ever have to be afraid. My house has kept the wellstone for eight hundred years, and I'd sooner it had been my own heart cracking. I've written to the houses in Aurelion myself, in my own hand, with Ilsabet's ledger copied out beside it. Teodora read it before I sealed it, which I deserve. Take it down the Southspan, the great bridge off the south of the island, and give it to Bridgewarden Aldous Penn at the gatehouse. He'll see it carried south.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wex_q_severins_letter",
+          "count": 1,
+          "label": "Take Severin's letter to Bridgewarden Aldous Penn on the Southspan"
+        }
+      ],
+      "accept_text": "Tell Penn it's from the Lens and Open Hands both. He won't believe it, and you'll enjoy his face.",
+      "turn_in_text": "From the Lens and Open Hands both? I've stood on this bridge forty years and never seen those two seals on one letter.\n\nIt'll go south with the next courier, over the Southspan and into the Shattered Reaches, and from there to Aurelion. The bridge is cracked, and so's the gatehouse, but they'll both hold a while yet. When the houses open the way south, it'll be people like you they send.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wex_q_severins_letter",
+            "name": "Severin's Letter",
+            "description": "A letter to the houses in Aurelion, sealed with both the round silver lens and the open gold hand, and heavier than paper ought to be.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "we_bridgewarden",
+      "requires_quests": [
+        "wex_the_wellstones_warden"
+      ],
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Southspan Longbow",
+          "slot": "ranged",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 110,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 17,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Southspan Coif",
+          "slot": "head",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 23,
+          "required_level": 6,
+          "sell_price": 110,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Southspan Leggings",
+          "slot": "legs",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 8,
+          "required_level": 6,
+          "sell_price": 137,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_edge_watch",
+      "title": "The Edge Watch",
+      "giver_npc_id": "lr_hesper",
+      "zone": "lumen_reach",
+      "level_min": 5,
+      "level_max": 6,
+      "description": "Things are climbing up out of the cloud on the Mistrim, the ragged island over the south-east bridge, and they never used to come this high. My cadets have stood the edge watch there for five hundred years and the worst they ever saw was weather. Last week the Cloud Crawlers came over the rim at dusk and one of my best lost two fingers. I'd send the cadets back out tomorrow, but they're children, and you're not. Go to the Mistrim and throw the Cloud Crawlers and the Mist Lurkers back over the edge they came from.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cloud Crawler",
+          "count": 8,
+          "zone": "white_expanse"
+        },
+        {
+          "type": "kill",
+          "target": "Mist Lurker",
+          "count": 4,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Fight with your back to the island and never to the drop, because they'll pull.",
+      "turn_in_text": "Good work, that'll give the watch a few quiet nights.\n\nThe old edge-markers on the Mistrim are three feet lower than the drawings in my yard, and the drawings are only a hundred years old. Either the drawings are wrong, or the island's going down. I know which one I'd rather.",
+      "next_quest_id": "wex_southspan_watch",
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Edge-Watch Knife",
+          "slot": "main_hand",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 5,
+          "sell_price": 130,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_24",
+          "weapon_damage_min": 15,
+          "weapon_damage_max": 21,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Edge-Watch Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 14,
+          "required_level": 5,
+          "sell_price": 110,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Edge-Watch Sabatons",
+          "slot": "feet",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 5,
+          "sell_price": 89,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_southspan_watch",
+      "title": "The Southspan Watch",
+      "giver_npc_id": "lr_hesper",
+      "zone": "lumen_reach",
+      "level_min": 5,
+      "level_max": 6,
+      "description": "The Southspan's the only way off this island that doesn't involve falling, and it runs south over the cloud to the Shattered Reaches. The Chasm Skitters have started nesting under its arches, and the Storm Roc Chicks have taken to the gatehouse roof, which Bridgewarden Penn takes as a personal insult. Nobody's had to fight for that bridge in my lifetime, and I'd rather not start now. I trained Penn, forty years ago, and he still salutes me, which is the only reason he asked. Clear the Chasm Skitters and the Storm Roc Chicks off the Southspan, so the courier can cross when the word goes south.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chasm Skitter",
+          "count": 6,
+          "zone": "white_expanse"
+        },
+        {
+          "type": "kill",
+          "target": "Storm Roc Chick",
+          "count": 4,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "The chicks look clumsy. They aren't, and their mother isn't far off.",
+      "turn_in_text": "Penn will be unbearable about it, and he'll be right to be.\n\nThat bridge has carried the north's word to Aurelion for nine hundred years. If anything ever needs to go south in a hurry, I'd like it to have a clear road.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_edge_watch"
+      ],
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Spanwatch Tome",
+          "slot": "off_hand",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 5,
+          "sell_price": 82,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_3",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Spanwatch Handguards",
+          "slot": "hands",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 5,
+          "sell_price": 89,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_05"
+        },
+        {
+          "name": "Spanwatch Girdle",
+          "slot": "waist",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 19,
+          "required_level": 5,
+          "sell_price": 75,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_cloud_vapour",
+      "title": "Cloud-Vapour",
+      "giver_npc_id": "lr_pell",
+      "zone": "lumen_reach",
+      "level_min": 6,
+      "level_max": 6,
+      "description": "I've a theory about the cloud, and I'd like a sample to test it on before I put it to the Lens-Keeper. The Vapour Wraiths on the Mistrim are made of the same cold mist that lies on the cloud sea below us, only they're climbing, and they never used to climb. If the cloud's rising, the wraiths will have more water in them than they ought to, and that I can measure. I grew up on the Mistrim, and I remember when the cloud was too far down to see from the edge. Bring me Phials of Cloud-Vapour from the Vapour Wraiths, and I'll weigh them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "wex_q_vapour_phial",
+          "count": 3
+        }
+      ],
+      "accept_text": "Stopper the phials quickly. The vapour wants to go home, and it's faster than it looks.",
+      "turn_in_text": "Heavier than the old records say, every one of them.\n\nThe cloud isn't rising. We're sinking, slowly, the way a stone settles into a pond. I'll put it to Severin, and he'll write it down, and this time I'll make sure somebody else reads it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "wex_measured"
+      ],
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Cloudwatcher's Mace",
+          "slot": "main_hand",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 130,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_14",
+          "weapon_damage_min": 15,
+          "weapon_damage_max": 21,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Cloudwatcher's Jerkin",
+          "slot": "chest",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 17,
+          "required_level": 6,
+          "sell_price": 137,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Cloudwatcher's Pendant",
+          "slot": "neck",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 82,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_03"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

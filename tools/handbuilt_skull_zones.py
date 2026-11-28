@@ -990,6 +990,7 @@ SPECS["The Kapok Crowns"] = dict(
 SKG = "sky/ground/"
 SKP = "assets/tiles/sky/props/"
 BLD = "assets/buildings/"
+CSP = "assets/tiles/caelora/props/"
 WTPS = "assets/tiles/worldtree/props/"
 
 
@@ -1359,6 +1360,57 @@ def fields(spec, gx, gy):
 #: only water is the pools on the islands themselves.
 SKY_DROP, SKY_CLOUD = 5, 6
 
+
+# THE LOWFOLD. Centuries ago a farming fold of the north slid off its island in a night and came to rest, tilted and
+# whole, on a shelf of cloud far below. Its people stayed with it. Three long terraces of what were its fields, its lane
+# and its orchard step down the shelf one under another, joined at alternate ends, so you climb it like a switchback:
+# the slipped rows at the bottom, the tilted houses in the middle, and the dark orchard at the top with the fold's
+# wellstone gone black in the middle of it.
+SPECS["The Lowfold"] = dict(
+    slug="lowfold", W=104, H=96, region="The White Expanse", seed=981, sky=True,
+    desc="A farming fold that slid off its island centuries ago and came to rest on a shelf of cloud, tilted and whole. "
+         "Its fields, its houses and its orchard step down the cloud one under another, and its people never left.",
+    mode="islands", shore_w=1.4,
+    # THE SWITCHBACK: three long terraces, one under another, joined at alternate ends
+    land=[(52, 80, 34, 6, 0.0),                 # the slipped rows, where you come in
+          (84, 66, 7, 10, 0.0),                 # the old lane up the east end
+          (52, 52, 34, 6, 0.0),                 # the tilted houses
+          (20, 38, 7, 10, 0.0),                 # the lane up the west end
+          (52, 24, 34, 7, 0.0)],                # the dark orchard
+    flats=[(30, 66, 10, 4), (70, 38, 10, 4), (52, 10, 16, 4)],
+    lakes=[], rivers=[], open=[], outline=[], passes=[],
+    rocks=[],
+    pools=[(52, 22, 2.6, 1.8, 0.0)],
+    roads=[],
+    portal=(24, 84),
+    giver=("hz_lowfold_maud", (30, 81)),
+    subzones=[("The Slipped Rows", 12, 72, 82, 18), ("The Old Lane", 74, 56, 22, 22), ("The Tilted Houses", 14, 44, 80, 16),
+              ("The West Lane", 8, 28, 22, 22), ("The Dark Orchard", 14, 12, 80, 20)],
+    materials={"land": (SKG + "sk_orchard_grass", SKG + "sk_wind_grass"),
+               "brass": (SKG + "sk_farm_earth", None),
+               "rubble": (SKG + "sk_ruin_rubble", None),
+               "pool_s": (SKG + "sk_sky_pool", None),
+               "pool_d": (SKG + "sk_lake_deep", None),
+               "water_s": (SKG + "sk_cloud_solid", None),
+               "water_d": (SKG + "sk_cloud_shadow", SKG + "sk_cloud_storm"),
+               "rock": (SKG + "sk_island_rock", None)},
+    regions={"brass": [(52, 80, 26, 4)], "rubble": [(52, 52, 20, 4)]},
+    tint=(0.92, 0.94, 1.0), dark=0.14,
+    scatter=[("sk_cloud_wisp", SKP, 3, False, 10, "cloud", 981, 9)],
+    props=[
+        # the slipped rows: the fold's fields, gone to seed, the scarecrow still at its post
+        ("cs_haystack", CSP, 40, 78, 3, "core"), ("cs_scarecrow", CSP, 60, 77, 4, "core"),
+        ("cs_hay_cart", CSP, 74, 82, 3, "core"), ("cs_farm_wall", CSP, 50, 84, 3, "core"),
+        # the tilted houses: the fold's lane, every house leaning the same way
+        ("cs_patched_cottage", BLD, 30, 50, 7, "core"), ("cs_cottage_ruin", CSP, 46, 54, 5, "core"),
+        ("ae_damaged_house", BLD, 64, 50, 6, "core"), ("sk_dry_fountain", SKP, 54, 56, 4, "core"),
+        ("cs_keepsake_memorial", CSP, 76, 54, 3, "core"),
+        # the dark orchard, and the fold's wellstone gone black in the middle of it
+        ("cs_empty_basin", CSP, 52, 26, 4, "core"), ("cs_scorched_tree", CSP, 36, 22, 5, "core"),
+        ("cs_scorched_tree", CSP, 68, 22, 5, "core"), ("sk_ruin_tree", SKP, 28, 28, 6, "core"),
+        ("sk_ruin_tree", SKP, 76, 28, 6, "core"), ("ae_gold_doorway", SKP, 44, 20, 5, "core"),
+    ],
+)
 
 def tile_kind(spec, gx, gy):
     """0 land, 1 shallow, 2 deep, 3 rock; on a sky map 5 the drop and 6 walkable cloud."""
