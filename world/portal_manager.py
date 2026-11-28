@@ -644,7 +644,14 @@ class PortalManager:
                 (62, 52): ("Anchorhold", 60, 88),               # up the ramp through the Breach: arrive (60,86)
                 (122, 110): ("The Severed Vein", 40, 81),       # down into the crack under the Pylon Fields
                 (134, 162): ("The Hanging Deep", 90, 7),        # down the Tether's chains onto Veyl: arrive (90,5)
+                (116, 178): ("The Gilded Canopy", 108, 7),      # across the Long Bough: arrive (108,5)
             },
+            # ===== THE GILDED CANOPY (docs/gilded_canopy_brief.md): the route's third map, 10-16 =====
+            "The Gilded Canopy": {
+                (108, 2): ("The Shattered Reaches", 116, 177),  # back over the Long Bough: arrive (116,175)
+                (98, 58): ("Loftwood", 60, 103),                # up the lift into the Sunmother: arrive (60,101)
+            },
+            "Loftwood": {(60, 104): ("The Gilded Canopy", 98, 63)},       # back down the lift: arrive (98,61)
             "Anchorhold": {(60, 89): ("The Shattered Reaches", 62, 57)},    # back down the ramp: arrive (62,55)
             "The Severed Vein": {(40, 81): ("The Shattered Reaches", 122, 115)},
             "The Hanging Deep": {

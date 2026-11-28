@@ -47,7 +47,7 @@ REGIONAL = {
     "the_upper_boughs": "bark_hollow", "highrest": "bark_hollow", "the_cloudbreak": "bark_hollow", "spearhold":
     "bark_hollow",
     "the_sunward_crown": "aetherian_coffer", "lenswatch": "aetherian_coffer", "the_celestial_expanse":
-    "aetherian_coffer", "halcyon_rest": "aetherian_coffer", "white_expanse": "aetherian_coffer", "lumen_reach": "aetherian_coffer", "shattered_reaches": "aetherian_coffer", "anchorhold": "aetherian_coffer", "severed_vein": "aetherian_coffer", "hanging_deep": "aetherian_coffer", "the_anchorfields": "aetherian_coffer", "keelstone":
+    "aetherian_coffer", "halcyon_rest": "aetherian_coffer", "white_expanse": "aetherian_coffer", "lumen_reach": "aetherian_coffer", "shattered_reaches": "aetherian_coffer", "anchorhold": "aetherian_coffer", "gilded_canopy": "aetherian_coffer", "loftwood": "aetherian_coffer", "severed_vein": "aetherian_coffer", "hanging_deep": "aetherian_coffer", "the_anchorfields": "aetherian_coffer", "keelstone":
     "aetherian_coffer", "the_ascendant_bastions": "aetherian_coffer", "dawnspear_wreck": "aetherian_coffer",
     "the_fading_firmament": "aetherian_coffer", "lastlight": "aetherian_coffer", "aurelion": "aetherian_coffer",
     "the_crystalline_underdark": "geode", "kaels_bastion": "geode", "the_deep_bloom": "geode",
