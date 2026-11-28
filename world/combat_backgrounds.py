@@ -245,6 +245,8 @@ ZONE_BACKGROUND = {
     "Loftwood": "mythical_forest",                # its hanging village (no fights)
     "The Severed Vein": "crystal",                # the crack down the anchor's root
     "The Hanging Deep": "sky",                    # Veyl, hanging by its chains over open sky
+    "The Glimmerpools": "crystal",                # the Canopy's glowing pool grotto
+    "Rootmother's Hollow": "mythical_forest",     # down among the fastest tree's roots
     "Keelstone": "sky",                           # the Anchorfields' town (no fights)
     "Dawnspear Wreck": "sky",                     # the Bastions' town (no fights)
     "Lastlight": "sky",                           # the Firmament's town (no fights)
