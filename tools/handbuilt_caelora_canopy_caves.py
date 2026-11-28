@@ -128,16 +128,26 @@ POOLS_POOLS = []
 
 
 def dress_pools(zone, L):
+    """Kyle's CS15 (28 Nov 2026): travertine lips where the terraces step down, sap-crystal and sap columns where the
+    roots drip, glowing lilies on the pools, lantern fungi and moss curtains on the walls."""
     P = _snapped(zone, L)
     P("cs_pool_rim", 42, 4, 3)                       # the Wellpool's lip, worn smooth
-    P("cs_glow_mushrooms", 30, 8, 3, solid=False)
-    P("cs_glow_mushrooms", 56, 10, 3, solid=False)
-    P("cs_root_crystal", 20, 66, 4)                  # the roots come down through the roof, crusted where the sap drips
-    P("cs_root_crystal", 66, 46, 4)
-    P("cs_root_knot", 18, 26, 4)
+    P("cs_travertine_lip", 26, 22, 4)                # the terraces stepping down into each other
+    P("cs_travertine_lip", 62, 22, 4)
+    P("cs_travertine_lip", 40, 52, 4)
+    P("cs_glow_lilies", 26, 61, 2, solid=False)      # on the pools
+    P("cs_glow_lilies", 52, 42, 2, solid=False)
+    P("cs_sap_column", 20, 66, 5)                    # the roots come down through the roof, dripping
+    P("cs_sap_crystal_cluster", 66, 46, 4)
+    P("cs_sap_crystal_cluster", 30, 30, 3)
+    P("cs_root_crystal", 18, 26, 4)
+    P("cs_lantern_fungus", 30, 8, 4)
+    P("cs_lantern_fungus", 56, 10, 4)
+    P("cs_lantern_fungus", 76, 40, 3)
+    P("cs_glow_moss_curtain", 10, 44, 4)
+    P("cs_glow_moss_curtain", 60, 58, 4)
     P("cs_glow_mushrooms", 36, 58, 2, solid=False)
     P("cs_glow_mushrooms", 64, 40, 2, solid=False)
-    P("sk_crystal_blue", 74, 62, 3, where=SKP)
     P("cs_crystal_lantern", 48, 70, 3)               # someone's been down here before you
     return zone, L
 
@@ -221,17 +231,26 @@ def build_hollow():
 
 
 def dress_hollow(zone, L):
+    """Kyle's CS15: the Root Heart behind the Rootmother, root walls and arches down the roots, the Gnawers' side gone
+    black with their burrows, cocoons in the Knot, a Pruner's gear left where he turned back."""
     P = _snapped(zone, L)
-    P("cs_root_knot", 40, 6, 5)                     # the heart's roots, grown round her
-    P("cs_root_knot", 54, 6, 5)
-    P("cs_glow_mushrooms", 34, 14, 3, solid=False)
+    P("cs_root_heart", 46, 4, 7)                    # what she's grown round
+    P("cs_root_wall", 36, 6, 5)
+    P("cs_root_wall", 56, 6, 5)
+    P("cs_amber_sap_pool", 54, 12, 3, solid=False)
+    P("cs_root_arch", 46, 22, 5, solid=False)       # the last root, up to the heart
     P("cs_root_crystal", 46, 36, 4)                 # the Knot's middle: the roots grown together round a crystal
-    P("cs_black_vine", 12, 18, 4)                   # the Gnawers' side: the roots gone black
-    P("cs_black_vine", 80, 18, 4)
+    P("cs_root_cocoon", 40, 30, 4)
+    P("cs_root_cocoon", 53, 30, 4)
+    P("cs_gnawed_root", 12, 18, 4)                  # the Gnawers' side: the roots gone black
+    P("cs_gnawer_burrow", 16, 20, 3, solid=False)
+    P("cs_gnawed_root", 80, 18, 4)
+    P("cs_gnawer_burrow", 76, 20, 3, solid=False)
     P("cs_root_knot", 20, 54, 4)
     P("cs_root_knot", 72, 54, 4)
+    P("cs_glow_mushrooms", 34, 14, 3, solid=False)
     P("cs_glow_mushrooms", 44, 74, 2, solid=False)
-    P("cs_branch_lantern", 50, 82, 3)               # the Pruners came this far
+    P("cs_pruner_gear", 50, 82, 3, solid=False)     # the Pruners came this far
     return zone, L
 
 
