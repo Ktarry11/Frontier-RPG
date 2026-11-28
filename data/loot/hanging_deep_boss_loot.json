@@ -1,0 +1,345 @@
+{
+  "_notes": "Boss loot for the Hanging Deep (10-12), the Shattered Reaches' dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_shattered_reaches_content.py.",
+  "Foreman Corvin Ash": [
+    {
+      "name": "Foreman's Wrecking Sledge",
+      "slot": "two_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 40,
+      "weapon_damage_max": 54,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hdl_foremans_wrecking_sledge"
+    },
+    {
+      "name": "Salvager's Hard Hat",
+      "slot": "head",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 86,
+      "stat_template": "str_physical",
+      "item_id": "hdl_salvagers_hard_hat"
+    },
+    {
+      "name": "Crew-Boss Jerkin",
+      "slot": "chest",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 42,
+      "stat_template": "agi_physical",
+      "item_id": "hdl_crew_boss_jerkin"
+    },
+    {
+      "name": "Ash's Ledger",
+      "slot": "off_hand",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "hdl_ashs_ledger"
+    }
+  ],
+  "Old Galewing": [
+    {
+      "name": "Galewing Pinion Bow",
+      "slot": "ranged",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 26,
+      "weapon_damage_max": 36,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hdl_galewing_pinion_bow"
+    },
+    {
+      "name": "Bell-Tower Feather Cloak",
+      "slot": "back",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "hdl_bell_tower_feather_cloak"
+    },
+    {
+      "name": "Stormcrest Coif",
+      "slot": "head",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "agility": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 62,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hdl_stormcrest_coif"
+    },
+    {
+      "name": "Thunderbeak Totem",
+      "slot": "off_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "totem",
+      "primary_stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hdl_thunderbeak_totem"
+    }
+  ],
+  "The Anchor-Warden": [
+    {
+      "name": "Anchor-Warden's Plate",
+      "slot": "chest",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 110,
+      "stat_template": "str_physical",
+      "item_id": "hdl_anchor_wardens_plate"
+    },
+    {
+      "name": "Chain-Lash Flail",
+      "slot": "main_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "hdl_chain_lash_flail"
+    },
+    {
+      "name": "Warding Crystal Orb",
+      "slot": "off_hand",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "hdl_warding_crystal_orb"
+    },
+    {
+      "name": "Keeper's Linked Belt",
+      "slot": "waist",
+      "item_level": 14,
+      "rarity": "rare",
+      "required_level": 11,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 50,
+      "stat_template": "str_int_hybrid",
+      "item_id": "hdl_keepers_linked_belt"
+    }
+  ],
+  "Brood-Mother Skarn": [
+    {
+      "name": "Brood-Chitin Shoulders",
+      "slot": "shoulder",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 41,
+      "stat_template": "agi_physical",
+      "item_id": "hdl_brood_chitin_shoulders"
+    },
+    {
+      "name": "Skarn's Gnawing Fang",
+      "slot": "main_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 4,
+        "agility": 4
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 44,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hdl_skarns_gnawing_fang"
+    },
+    {
+      "name": "Eggshell Wraps",
+      "slot": "wrist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "spi_healer",
+      "item_id": "hdl_eggshell_wraps"
+    },
+    {
+      "name": "Vein-Crystal Signet",
+      "slot": "ring",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "hdl_vein_crystal_signet"
+    }
+  ],
+  "The Underjaw": [
+    {
+      "name": "Underjaw Greatfang",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hdl_underjaw_greatfang"
+    },
+    {
+      "name": "Deep-Cloud Shroud",
+      "slot": "chest",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 24,
+      "stat_template": "int_caster",
+      "item_id": "hdl_deep_cloud_shroud"
+    },
+    {
+      "name": "Veyl's Last Anchor-Shard",
+      "slot": "neck",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "stamina": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hdl_veyls_last_anchor_shard"
+    },
+    {
+      "name": "Grip-of-the-Below Gauntlets",
+      "slot": "hands",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 54,
+      "stat_template": "agi_physical",
+      "item_id": "hdl_grip_of_the_below_gauntlets"
+    }
+  ]
+}

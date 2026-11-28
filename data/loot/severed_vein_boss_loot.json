@@ -1,0 +1,71 @@
+{
+  "_notes": "Boss loot for the Severed Vein (8-9). ONE item per kill from the boss's four; item_level = boss level + 2. Hand-authored in tools/build_shattered_reaches_content.py.",
+  "The Root-Gnawer": [
+    {
+      "name": "Root-Gnawer's Mandible",
+      "slot": "main_hand",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 26,
+      "weapon_damage_max": 36,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "svb_root_gnawers_mandible"
+    },
+    {
+      "name": "Vein-Crystal Staff",
+      "slot": "two_hand",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 14,
+      "weapon_damage_max": 19,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "svb_vein_crystal_staff"
+    },
+    {
+      "name": "Bore-Scraped Legplates",
+      "slot": "legs",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 86,
+      "stat_template": "str_physical",
+      "item_id": "svb_bore_scraped_legplates"
+    },
+    {
+      "name": "Splinterweave Robe",
+      "slot": "chest",
+      "item_level": 11,
+      "rarity": "rare",
+      "required_level": 8,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "spi_healer",
+      "item_id": "svb_splinterweave_robe"
+    }
+  ]
+}
