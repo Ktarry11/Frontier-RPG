@@ -403,14 +403,16 @@
     {
       "talent_id": "witch_hunter_inquisition_fiery_judgement_mastery",
       "name": "Fiery Judgement",
-      "description": "Fiery Judgement relights Flames of Sin and splashes 30% of its damage onto up to 5 enemies as fire.",
+      "description": "Learn Fiery Judgement. Fiery Judgement relights Flames of Sin and splashes 30% of its damage onto up to 5 enemies as fire.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "witch_hunter_fiery_judgement"
+      },
       "connected_to": [
         "witch_hunter_inquisition_burned_alive"
       ],
@@ -751,6 +753,138 @@
         }
       },
       "_source": "CoA: 'Main-hand auto attacks now apply a stack of Purity to the target, increasing the Fire and Holy damage you deal to them by 2% per stack, stacking 6 times. Off-hand auto attacks now apply a stack of Wickedness... increasing the Shadow and Physical damage you deal to them by 2% per stack.' The two-hand split is not buildable - nothing distinguishes main-hand from off-hand - so the two debuffs collapse into one, which is also why the node keeps both names. Per-school recipient keys exist (<school>_damage_taken_pct) but there is no 'Fire and Holy together' form, so it is damage_taken_pct: all schools, which is what holding both stacks would have meant anyway. NOTE the unit - damage_taken_pct is the ONE status stat_mod read RAW rather than divided by 100, so 2% is 0.02 here while the physical_/magic_ variants beside it would be 2.0. Torchlight's stack consumption is dropped: nothing reads another effect's stacks."
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_noctis_blade_unlock",
+      "name": "Noctis Blade",
+      "description": "Learn Noctis Blade: deals damage to the target and heals you for part of it.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "witch_hunter_noctis_blade"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_refined_combatant"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_noctis_blade"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_gaze_of_the_black_knight_unlock",
+      "name": "Gaze of the Black Knight",
+      "description": "Learn Gaze of the Black Knight: damage taken -15% for 3 turns, absorbing damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_gaze_of_the_black_knight"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_heartstopper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_gaze_of_the_black_knight"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_purifiers_edge_unlock",
+      "name": "Purifier's Edge",
+      "description": "Learn Purifier's Edge: deals Fire damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_hunter_purifiers_edge"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_hunter_noctis_blade_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_purifiers_edge"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_flourish_unlock",
+      "name": "Flourish",
+      "description": "Learn Flourish: deals Fire damage to up to 4 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_hunter_flourish"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_hunter_purifiers_edge_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_flourish"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_impale_unlock",
+      "name": "Impale",
+      "description": "Learn Impale: strike through an enemy again and again, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_impale"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_heartstopper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_impale"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_hunter_burrow_bolt_unlock",
+      "name": "Burrow Bolt",
+      "description": "Learn Burrow Bolt: shoot a barbed bolt into an enemy, dealing Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 9,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_burrow_bolt"
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_heartstopper"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_burrow_bolt"
+    },
+    {
+      "talent_id": "witch_hunter_inquisition_witchmail",
+      "name": "Witchmail",
+      "description": "Increases your armor by 2% per point.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -2,
+      "effects": {
+        "armor_pct": 2.0
+      },
+      "connected_to": [
+        "witch_hunter_inquisition_hunter_noctis_blade_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

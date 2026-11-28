@@ -505,6 +505,120 @@
         "smart_heal_pct": 40
       },
       "_source": "CoA's Command Aura: 'Emanate an aura for 15 seconds, causing allied players to deal 35% ranged AP additional damage as Stormstrike Damage when they deal direct damage. Applies Exhaustion.' That is an ally-side proc - a buff that makes OTHER players' hits do extra damage - and nothing can do that: a talent effect never reaches an ally, a party ABILITY can only carry stat_mods, and no proc can be installed on an ally. The ranger_command_aura ABILITY exists as a party attack_power_pct buff, which is the honest approximation, so the capstone makes it and the other four auras available far more often instead. That is the right shape for a SUPPORT capstone: five real party abilities on much shorter cooldowns, stacking with Blow the Horns! to 65% off the three Horns. Plus the tree's two other themes - pets and the smart heal - so it pays off whichever way the tree was spent."
+    },
+    {
+      "talent_id": "ranger_farstrider_woodland_arrow_unlock",
+      "name": "Woodland Arrow",
+      "description": "Learn Woodland Arrow: deals damage to the target.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "ranger_woodland_arrow"
+      },
+      "connected_to": [
+        "ranger_farstrider_falcon_charmer"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_woodland_arrow"
+    },
+    {
+      "talent_id": "ranger_farstrider_whipvine_arrow_unlock",
+      "name": "Whipvine Arrow",
+      "description": "Learn Whipvine Arrow: deals damage to up to 3 targets.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "ranger_whipvine_arrow"
+      },
+      "connected_to": [
+        "ranger_farstrider_gutpiercer"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_whipvine_arrow"
+    },
+    {
+      "talent_id": "ranger_farstrider_falconstrike_unlock",
+      "name": "Falconstrike",
+      "description": "Learn Falconstrike: deals damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "ranger_falconstrike"
+      },
+      "connected_to": [
+        "ranger_farstrider_woodland_arrow_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_falconstrike"
+    },
+    {
+      "talent_id": "ranger_farstrider_battle_screech_unlock",
+      "name": "Battle Screech",
+      "description": "Learn Battle Screech: grants your party: Attack Power +45, Spell Power +45 for 4 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "ranger_battle_screech"
+      },
+      "connected_to": [
+        "ranger_farstrider_falconstrike_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_battle_screech"
+    },
+    {
+      "talent_id": "ranger_farstrider_javelin_toss_unlock",
+      "name": "Javelin Toss",
+      "description": "Learn Javelin Toss: toss a javelin at an enemy, dealing Physical damage.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "ranger_javelin_toss"
+      },
+      "connected_to": [
+        "ranger_farstrider_falconstrike_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_javelin_toss"
+    },
+    {
+      "talent_id": "ranger_farstrider_horn_of_perseverance_unlock",
+      "name": "Horn of Perseverance",
+      "description": "Learn Horn of Perseverance: sound the horn: your party takes 10% less damage for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "ranger_horn_of_perseverance"
+      },
+      "connected_to": [
+        "ranger_farstrider_thread_the_needle"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_horn_of_perseverance"
     }
   ]
 }

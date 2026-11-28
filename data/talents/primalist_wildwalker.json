@@ -423,14 +423,16 @@
     {
       "talent_id": "primalist_wildwalker_savage_frenzy",
       "name": "Savage Frenzy",
-      "description": "Landing a critical strike enrages you, increasing your damage by 20% for 2 turns.",
+      "description": "Learn Savage Frenzy. Landing a critical strike enrages you, increasing your damage by 20% for 2 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": 2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "primalist_savage_frenzy"
+      },
       "connected_to": [
         "primalist_wildwalker_elemental_berserker"
       ],
@@ -588,6 +590,63 @@
       },
       "connected_to": [],
       "_source": "CoA verbatim: 'Increases the area damage dealt by Totemic Smash by 30%, but it now costs 5 additional Rage.' The Rage surcharge is dropped rather than authored as a negative _cost: the flat and percentage cost keys are both reduction-signed, so a surcharge has to be written negative, which is indistinguishable from the sign error eight talents in this project have already made and which the audit now flags. aoe_damage only applies to abilities whose target_type is enemy_aoe - Totemic Smash and Primal Shred both are, which is why the description names both instead of promising a Totemic-Smash-only bonus it cannot deliver."
+    },
+    {
+      "talent_id": "primalist_wildwalker_natures_call_unlock",
+      "name": "Nature's Call",
+      "description": "Learn Nature's Call: call upon the aggressive nature within, taunting up to 3 enemies to attack you.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "primalist_natures_call"
+      },
+      "connected_to": [
+        "primalist_wildwalker_primal_resurgence"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_natures_call"
+    },
+    {
+      "talent_id": "primalist_wildwalker_ursocs_bellow_unlock",
+      "name": "Ursoc's Bellow",
+      "description": "Learn Ursoc's Bellow: bellow with the might of Ursoc, reducing the Attack Power of nearby enemies.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "primalist_ursocs_bellow"
+      },
+      "connected_to": [
+        "primalist_wildwalker_primal_resurgence"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_ursocs_bellow"
+    },
+    {
+      "talent_id": "primalist_wildwalker_wildaxe_unlock",
+      "name": "Wildaxe",
+      "description": "Learn Wildaxe: strike an enemy with both weapons, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "primalist_wildaxe"
+      },
+      "connected_to": [
+        "primalist_wildwalker_wild_vigor"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_wildaxe"
     }
   ]
 }

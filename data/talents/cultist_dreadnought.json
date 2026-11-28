@@ -562,6 +562,81 @@
         "cultist_dreadnought_inner_darkness"
       ],
       "_source": "CoA tooltip confirmed: 'Generates 30 Insanity. Frontal wave: Shadow damage + slow.'"
+    },
+    {
+      "talent_id": "cultist_dreadnought_horrifying_presence_unlock",
+      "name": "Horrifying Presence",
+      "description": "Learn Horrifying Presence: taunt nearby enemies and significantly increase your threat generation.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "cultist_horrifying_presence"
+      },
+      "connected_to": [
+        "cultist_dreadnought_void_resilience"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_horrifying_presence"
+    },
+    {
+      "talent_id": "cultist_dreadnought_netherstrike_unlock",
+      "name": "Netherstrike",
+      "description": "Learn Netherstrike: strike an enemy quickly, purging a beneficial magic effect. Only usable on targets below 35% health.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "cultist_netherstrike"
+      },
+      "connected_to": [
+        "cultist_dreadnought_void_resilience"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_netherstrike"
+    },
+    {
+      "talent_id": "cultist_dreadnought_dark_infusion_unlock",
+      "name": "Dark Infusion",
+      "description": "Learn Dark Infusion: infuse an ally with dark energy, healing them the next time they take damage. Spreads to the two lowest-health nearby allies on trigger.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "cultist_dark_infusion"
+      },
+      "connected_to": [
+        "cultist_dreadnought_deep_secrets"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_dark_infusion"
+    },
+    {
+      "talent_id": "cultist_dreadnought_writhing_mass",
+      "name": "Writhing Mass",
+      "description": "Reduces the spell damage you take by 2% per point.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "spell_damage_taken_pct": -0.02
+      },
+      "connected_to": [
+        "cultist_dreadnought_shadowy_symbiosis"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'Same style with skills and talents and spec specific'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

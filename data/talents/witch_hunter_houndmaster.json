@@ -361,7 +361,7 @@
     {
       "talent_id": "witch_hunter_houndmaster_decimate",
       "name": "Decimate",
-      "description": "Increases your hounds' damage by 6% and your armor penetration by 9%.",
+      "description": "Learn Decimate. Increases your hounds' damage by 6% and your armor penetration by 9%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -370,7 +370,8 @@
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.02,
-        "armor_penetration_pct": 3
+        "armor_penetration_pct": 3,
+        "unlock_ability": "witch_hunter_decimate"
       },
       "connected_to": [
         "witch_hunter_houndmaster_daredevil"
@@ -662,6 +663,120 @@
         }
       },
       "_source": "CoA: 'Striking at least 5 enemies with Darkflock now causes you to unleash a flock of crows around each enemy struck, dealing Twilight Damage over 9 sec.' The 5-enemy THRESHOLD is not buildable - no payload counts how many targets the triggering cast hit - so the capstone fires on every Darkflock and spreads to 5, which is the same shape pointed the other way round. 9 sec is 3 turns. Twilight is not a damage school here (the six are arcane, fire, frost, nature, shadow, holy), so both halves are shadow - CoA's Twilight is shadow-and-holy blended, and shadow is the half this spec is built on."
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_unleash_the_hounds_unlock",
+      "name": "Unleash the Hounds",
+      "description": "Learn Unleash the Hounds: summons a pet to fight for you.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_hunter_unleash_the_hounds"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_pure_agony"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_unleash_the_hounds"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_quickdraw_unlock",
+      "name": "Quickdraw",
+      "description": "Learn Quickdraw: deals damage to the target. Generates 25 Focus.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "witch_hunter_quickdraw"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_hail_of_gunfire"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_quickdraw"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_houndmasters_call_unlock",
+      "name": "Houndmaster's Call",
+      "description": "Learn Houndmaster's Call: deals Shadow damage to the target.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "witch_hunter_houndmasters_call"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_hunter_quickdraw_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_houndmasters_call"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_darkfeast_unlock",
+      "name": "Darkfeast",
+      "description": "Learn Darkfeast: heals you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "witch_hunter_darkfeast"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_hunter_unleash_the_hounds_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_darkfeast"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_dark_regeneration_unlock",
+      "name": "Dark Regeneration",
+      "description": "Learn Dark Regeneration: embrace the darkness inside you, healing yourself for a large amount.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "witch_hunter_dark_regeneration"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_bringer_of_darkness"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_dark_regeneration"
+    },
+    {
+      "talent_id": "witch_hunter_houndmaster_hunter_witchblaster_unlock",
+      "name": "Witchblaster",
+      "description": "Learn Witchblaster: blast an enemy with your gun, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_hunter_witchblaster"
+      },
+      "connected_to": [
+        "witch_hunter_houndmaster_rearmament"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "witch_hunter_witchblaster"
     }
   ]
 }

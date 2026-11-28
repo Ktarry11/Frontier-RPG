@@ -581,6 +581,44 @@
       "connected_to": [
         "cultist_corruption_unrelenting_void"
       ]
+    },
+    {
+      "talent_id": "cultist_corruption_abyssal_decay_unlock",
+      "name": "Abyssal Decay",
+      "description": "Learn Abyssal Decay: curse an enemy with abyssal decay, dealing Shadow damage every turn for 4 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "cultist_abyssal_decay"
+      },
+      "connected_to": [
+        "cultist_corruption_glimpse_of_madness"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_abyssal_decay"
+    },
+    {
+      "talent_id": "cultist_corruption_psychic_leech_unlock",
+      "name": "Psychic Leech",
+      "description": "Learn Psychic Leech: leech an enemy's mind, dealing heavy Shadow damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "cultist_psychic_leech"
+      },
+      "connected_to": [
+        "cultist_corruption_summon_faceless_servant"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_psychic_leech"
     }
   ]
 }

@@ -285,7 +285,7 @@
     {
       "talent_id": "barbarian_ancestry_ramhorn_rage",
       "name": "Ramhorn Rage",
-      "description": "Reduces the cooldown of Ramhorn Rage and Warband by 39% and increases their healing by 25%.",
+      "description": "Learn Ramhorn Rage. Reduces the cooldown of Ramhorn Rage and Warband by 39% and increases their healing by 25%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -296,7 +296,8 @@
         "ability_barbarian_ramhorn_rage_cooldown_pct": 0.13,
         "ability_barbarian_warband_cooldown_pct": 0.13,
         "ability_barbarian_ramhorn_rage_healing": 0.04,
-        "ability_barbarian_warband_healing": 0.04
+        "ability_barbarian_warband_healing": 0.04,
+        "unlock_ability": "barbarian_ramhorn_rage"
       },
       "connected_to": [
         "barbarian_ancestry_ancestral_spirit"
@@ -453,6 +454,158 @@
       },
       "_source": "CoA over 2 ranks: 'Reduces the Energy cost of your Spirit spells and increases the duration of your Shouts by -50%.' 'Spirit spells' and 'Shouts' are CoA ability CATEGORIES and the engine has no such concept - there is no ability-group key, which is the same wall 'Spears' hit in Headhunting and 'Command spells' hit across Necromancer - so the cost reduction becomes global, which is what it amounts to on a spec whose whole kit is Spirit spells. The capstone then pays off the tree's two other themes: pet damage stacking with Drinking Frenzy and The Spins to +85%, and a second Energy grant stacking with Cold Brew to 27 per crit. LAST NODE OF THE CoA REBUILD - all 21 classes, 63 trees. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; pet_damage is a fraction that adds.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.2 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "barbarian_ancestry_ancestral_roar_unlock",
+      "name": "Ancestral Roar",
+      "description": "Learn Ancestral Roar: heals you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "barbarian_ancestral_roar"
+      },
+      "connected_to": [
+        "barbarian_ancestry_the_spins"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_ancestral_roar"
+    },
+    {
+      "talent_id": "barbarian_ancestry_hodirs_wrath_unlock",
+      "name": "Hodir's Wrath",
+      "description": "Learn Hodir's Wrath: deals Frost damage to up to 5 targets. Generates 40 Energy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "barbarian_hodirs_wrath"
+      },
+      "connected_to": [
+        "barbarian_ancestry_ancestral_combat"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_hodirs_wrath"
+    },
+    {
+      "talent_id": "barbarian_ancestry_breath_of_the_north_unlock",
+      "name": "Breath of the North",
+      "description": "Learn Breath of the North: deals Frost damage to up to 4 targets.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "barbarian_breath_of_the_north"
+      },
+      "connected_to": [
+        "barbarian_ancestry_icebound_ancestry"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_breath_of_the_north"
+    },
+    {
+      "talent_id": "barbarian_ancestry_frozen_tankard_unlock",
+      "name": "Frozen Tankard",
+      "description": "Learn Frozen Tankard: deals Frost damage to the target and stuns it.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "barbarian_frozen_tankard"
+      },
+      "connected_to": [
+        "barbarian_ancestry_breath_of_the_north_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_frozen_tankard"
+    },
+    {
+      "talent_id": "barbarian_ancestry_ancestors_call_unlock",
+      "name": "Ancestor's Call",
+      "description": "Learn Ancestor's Call: summons a pet to fight for you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 11,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "barbarian_ancestors_call"
+      },
+      "connected_to": [
+        "barbarian_ancestry_breath_of_the_north_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_ancestors_call"
+    },
+    {
+      "talent_id": "barbarian_ancestry_splash_zone_unlock",
+      "name": "Splash Zone",
+      "description": "Learn Splash Zone: grants your party: Attack Power +45, Spell Power +45 for 4 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "barbarian_splash_zone"
+      },
+      "connected_to": [
+        "barbarian_ancestry_ancestral_roar_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_splash_zone"
+    },
+    {
+      "talent_id": "barbarian_ancestry_clanlords_totem_unlock",
+      "name": "Clanlord's Totem",
+      "description": "Learn Clanlord's Totem: grants your party: Damage dealt +12%, Frost Resistance +25 for 4 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "barbarian_clanlords_totem"
+      },
+      "connected_to": [
+        "barbarian_ancestry_hodirs_wrath_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_clanlords_totem"
+    },
+    {
+      "talent_id": "barbarian_ancestry_drunken_frenzy_unlock",
+      "name": "Drunken Frenzy",
+      "description": "Learn Drunken Frenzy: work yourself into a drunken frenzy: your damage is increased by 15% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "barbarian_drunken_frenzy"
+      },
+      "connected_to": [
+        "barbarian_ancestry_splash_zone_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "barbarian_drunken_frenzy"
     }
   ]
 }

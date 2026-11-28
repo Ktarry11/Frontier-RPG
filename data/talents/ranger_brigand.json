@@ -501,6 +501,101 @@
       "connected_to": [],
       "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 15% on enemies above 80% health or below 20% health.' The below-20% half builds with low_health_damage_pct; THE ABOVE-80% HALF CANNOT - high_health_damage_threshold_pct is dead data, authored and read by nothing, which also killed Archery's Opportunist. There is no conditional CRIT key either, only conditional damage, so CoA's 'critical damage' half becomes an unconditional crit_damage_physical plus conditional ordinary damage. The dot_damage ties the capstone to the bleed theme Jagged Cuts and Barbed Quills build. This node does NOT set low_health_threshold_pct - Archery owns it at 20%, so this stacks to 50% execute damage with Marked for Death on the same window. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.25 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "ranger_brigand_knockout_unlock",
+      "name": "Knockout",
+      "description": "Learn Knockout: interrupts and stuns the target for 2 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "ranger_knockout"
+      },
+      "connected_to": [
+        "ranger_brigand_assassin"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_knockout"
+    },
+    {
+      "talent_id": "ranger_brigand_instinct_unlock",
+      "name": "Instinct",
+      "description": "Learn Instinct: restores archery points to you.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "ranger_instinct"
+      },
+      "connected_to": [
+        "ranger_brigand_dice_games"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_instinct"
+    },
+    {
+      "talent_id": "ranger_brigand_vipers_bite_unlock",
+      "name": "Viper's Bite",
+      "description": "Learn Viper's Bite: deals damage to the target. Generates 8 Archery Points.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "ranger_vipers_bite"
+      },
+      "connected_to": [
+        "ranger_brigand_knockout_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_vipers_bite"
+    },
+    {
+      "talent_id": "ranger_brigand_venom_blade_unlock",
+      "name": "Venom Blade",
+      "description": "Learn Venom Blade: stab an enemy with a venom-dipped blade, dealing Physical damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "ranger_venom_blade"
+      },
+      "connected_to": [
+        "ranger_brigand_focused_fighter"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_venom_blade"
+    },
+    {
+      "talent_id": "ranger_brigand_cannon_blast_unlock",
+      "name": "Cannon Blast",
+      "description": "Learn Cannon Blast: fire a cannonball at an enemy, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "ranger_cannon_blast"
+      },
+      "connected_to": [
+        "ranger_brigand_venom_blade_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "ranger_cannon_blast"
     }
   ]
 }

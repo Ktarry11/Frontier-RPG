@@ -409,7 +409,12 @@
       "target_type": "self",
       "buff_scope": "combat",
       "_tuning": "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was a 25%-of-max-health shield.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_cripple",
@@ -510,7 +515,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_annihilation",
@@ -539,7 +549,12 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "felsworn_infernal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_illidans_guile",
@@ -565,7 +580,12 @@
       "_source": "CoA class tree: 'becoming immune to all physical attacks and spells for 8 seconds, but during that time you cannot attack, move or cast spells'. There is no immunity flag, so -80% damage taken stands in, and the cannot-act cost is paid as a heavy haste penalty rather than a turn-skip the engine cannot express. || buff_scope set to 'combat', 6 Nov 2026. It was never stated, so it inherited the engine's 'raid' default (abilities.py:644), which sets real_time_seconds to 30 real MINUTES and makes tick_status_effects skip the effect - so THE `duration` FIELD WAS NEVER READ and this short cooldown was live for every fight in the next half hour. On this class that is not cosmetic: Demonic Will is -30% physical damage taken on a 10-turn cooldown and was permanently on, and Illidan's Guile states 1 turn on an 18-turn cooldown. These are Icy Veins / Evasion-family cooldowns, which is what 'combat' scope is for. Scoped to Felsworn deliberately because its Tyrant tree is being rebuilt around these buffs; 45 across 11 other classes still have the shape (tools/qa_buff_scope.py) and Kyle has parked that sweep.",
       "target_type": "self",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_azzinoths_assault",
@@ -624,7 +644,12 @@
       "_source": "CoA: 'Azzinoth's Assault on cooldown as your armor-shred spender (Azzinoth's Rage/Fel Blades; consumes 2 Felfury and seeds the loop)'.",
       "target_type": "enemy",
       "damage_school": "physical",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_slayer",
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "felsworn_annihilan_strike",
@@ -685,7 +710,12 @@
       "_tuning": [
         "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_glaiving",
@@ -801,7 +831,12 @@
         "resource": "felfury",
         "amount": 20
       },
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_immolation_aura",
@@ -853,7 +888,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x3.56 - its total was 0.20x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "requires_talent": true,
+      "specs": [
+        "felsworn_infernal"
+      ],
+      "_spec_source": "28 Nov 2026: follows the spec tree that teaches it (tools/coa_talent_unlocks.py)."
     },
     {
       "ability_id": "felsworn_fury_unleashed",
@@ -956,7 +996,12 @@
         "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
       ],
       "strikes_both_weapons": true,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_bane_of_frailty",
@@ -1211,7 +1256,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x1.80 - its total was 0.45x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_infernal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_sargeras_embrace",
@@ -1257,7 +1307,12 @@
         "15 Nov 2026, class pass: every rank x5.38 - its total was 0.13x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.28x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_infernal"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_infernal",
@@ -1437,7 +1492,12 @@
       "_tuning": [
         "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_infernal",
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "felsworn_demonic_will",
@@ -1496,7 +1556,12 @@
         "amount": 40
       },
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_tyrannical_resolve",
@@ -1524,7 +1589,12 @@
       "target_type": "self",
       "buff_scope": "combat",
       "_tuning": "15 Nov 2026: Felsworn Tyrant measured 108 turns alive at 60 against ~16-40 for every other tank - six defensives chaining into near-constant cover. Trimmed the always-on ones; the big rare buttons stay. Was -50%.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_tyrants_gaze",
@@ -1584,7 +1654,12 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_eye_of_the_tyrant",
@@ -1636,7 +1711,12 @@
       "_source": "CoA: 'Enrage up to 8 allies within 20 yds, reducing their damage taken by -15% and increasing their haste by 10% for 10 seconds', 'drop Infernal Whipcrack to enrage the group'. The external-cooldown layer CoA says Vengeance Demon Hunter does not have. || target_type 'self' -> 'party', 6 Nov 2026. CoA writes this as a party aura ('15% reduced damage taken and 10% haste to party and raid members. Does not stack with similar effects'). A TALENT EFFECT CAN NEVER REACH AN ALLY; a party-targeted ABILITY does, since abilities.py:2064 resolves 'party' to all living allies and degrades to the caster alone with no party context. Same call Kyle made for Guardian's four auras on 5 Nov 2026, applied to Reaper's two and Necromancer's three today. Felsworn's talents now shorten these auras' cooldowns instead of trying to be them.",
       "target_type": "party",
       "buff_scope": "party",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "felsworn_tyrant"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "felsworn_fel_bargain",
@@ -1765,6 +1845,172 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "felsworn_chaos_storm",
+      "name": "Chaos Storm",
+      "resource_type": "felfury",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "description": "Spin in a fury of chaos, dealing Physical weapon damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 36,
+          "cost": 40,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
+          "level_req": 44,
+          "cost": 40,
+          "effect_value": 113
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 40,
+          "effect_value": 126
+        },
+        {
+          "rank": 4,
+          "level_req": 60,
+          "cost": 40,
+          "effect_value": 139
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "felsworn_oblivion",
+      "name": "Oblivion",
+      "resource_type": "felfury",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "description": "Obliterate an enemy with both weapons, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 50,
+          "effect_value": 203
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 50,
+          "effect_value": 227
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 50,
+          "effect_value": 251
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "felsworn_slayer"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "felsworn_felglare",
+      "name": "Felglare",
+      "resource_type": "felfury",
+      "cooldown": 3,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Curse an enemy with felglare, dealing Fire damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 25,
+          "effect_value": 75
+        },
+        {
+          "rank": 2,
+          "level_req": 28,
+          "cost": 25,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
+          "level_req": 36,
+          "cost": 25,
+          "effect_value": 100
+        },
+        {
+          "rank": 4,
+          "level_req": 44,
+          "cost": 25,
+          "effect_value": 113
+        },
+        {
+          "rank": 5,
+          "level_req": 52,
+          "cost": 25,
+          "effect_value": 126
+        },
+        {
+          "rank": 6,
+          "level_req": 60,
+          "cost": 25,
+          "effect_value": 139
+        }
+      ],
+      "damage_school": "fire",
+      "cast_speed": "instant",
+      "specs": [
+        "felsworn_infernal",
+        "felsworn_tyrant"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "felsworn_reckoning",
+      "name": "Reckoning",
+      "resource_type": "felfury",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 20
+      },
+      "description": "Call your reckoning: your damage is increased by 20% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "felsworn_infernal"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }

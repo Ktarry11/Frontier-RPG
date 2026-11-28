@@ -674,6 +674,44 @@
         "primalist_grovekeeper_douse"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "primalist_grovekeeper_primal_pulse_unlock",
+      "name": "Primal Pulse",
+      "description": "Learn Primal Pulse: pulse with elemental power, healing up to 5 allies.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "primalist_primal_pulse"
+      },
+      "connected_to": [
+        "primalist_grovekeeper_douse"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_primal_pulse"
+    },
+    {
+      "talent_id": "primalist_grovekeeper_earthmothers_binding_unlock",
+      "name": "Earthmother's Binding",
+      "description": "Learn Earthmother's Binding: envelop an ally in the Earthmother's love, healing them every turn for 4 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "primalist_earthmothers_binding"
+      },
+      "connected_to": [
+        "primalist_grovekeeper_verdant_fury"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "primalist_earthmothers_binding"
     }
   ]
 }

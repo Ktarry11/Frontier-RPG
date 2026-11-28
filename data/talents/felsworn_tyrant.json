@@ -264,7 +264,7 @@
     {
       "talent_id": "felsworn_tyrant_tyrants_gaze",
       "name": "Tyrant's Gaze",
-      "description": "Increases the damage of Tyrant's Gaze by 21%, its healing by 15%, and your damage against enemies below 35% health by 18%.",
+      "description": "Learn Tyrant's Gaze. Increases the damage of Tyrant's Gaze by 21%, its healing by 15%, and your damage against enemies below 35% health by 18%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -275,7 +275,8 @@
         "ability_felsworn_tyrants_gaze_damage": 0.07,
         "ability_felsworn_tyrants_gaze_healing": 0.05,
         "low_health_damage_pct": 0.06,
-        "low_health_threshold_pct": 0.35
+        "low_health_threshold_pct": 0.35,
+        "unlock_ability": "felsworn_tyrants_gaze"
       },
       "connected_to": [
         "felsworn_tyrant_vengeance_is_mine"
@@ -469,7 +470,7 @@
     {
       "talent_id": "felsworn_tyrant_tyrannical_resolve",
       "name": "Tyrannical Resolve",
-      "description": "Reduces the cooldown of Tyrannical Resolve by 39% and increases your threat generation by a further 24%.",
+      "description": "Learn Tyrannical Resolve. Reduces the cooldown of Tyrannical Resolve by 39% and increases your threat generation by a further 24%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -478,7 +479,8 @@
       "hex_y": 4,
       "effects": {
         "ability_felsworn_tyrannical_resolve_cooldown_pct": 0.13,
-        "threat_generation_pct": 0.08
+        "threat_generation_pct": 0.08,
+        "unlock_ability": "felsworn_tyrannical_resolve"
       },
       "connected_to": [
         "felsworn_tyrant_tyrants_gaze"
@@ -508,6 +510,82 @@
       },
       "_source": "CoA level 50 passive: 'Increases your Stamina by 25% and size by 10%.' The Stamina ports verbatim (size is cosmetic and there is no model scaling). Folded in CoA's Bulwark of Azzinoth ('Inner Demon now also reduces your damage taken by 10%'), whose condition cannot be built - CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, priced unconditional. Four Tyrant talents carry this gate. - and CoA's Demonic Will self-heal clause, as the capstone's payoff on the trigger this entire tree is built on. A fully-talented Tyrant who dodges now gains felfury (Illidari Training), damage (Vengeance Is Mine), a counterattack (Betrayer) and a heal, all from one roll. heal_flat RATHER THAN leech_pct IS THE WHOLE POINT and is asserted in main(): an avoided attack deals ZERO damage, so an amount-reading payload would heal nothing while looking correct. stamina_pct is PERCENTAGE POINTS; damage_taken_pct as a talent effect is read RAW (character.py:2696), so -0.08 is -8%.",
       "_classic_cap": "28 Nov 2026: stamina_pct 25 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
+    },
+    {
+      "talent_id": "felsworn_tyrant_hateforged_barrier_unlock",
+      "name": "Hateforged Barrier",
+      "description": "Learn Hateforged Barrier: hatred holds together better than most armour: a shield for 15% of your maximum health.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "felsworn_hateforged_barrier"
+      },
+      "connected_to": [
+        "felsworn_tyrant_burning_legionnaire"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_hateforged_barrier"
+    },
+    {
+      "talent_id": "felsworn_tyrant_whispers_of_the_pit_unlock",
+      "name": "Whispers of the Pit",
+      "description": "Learn Whispers of the Pit: interrupts and stuns up to 5 targets for 2 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "felsworn_whispers_of_the_pit"
+      },
+      "connected_to": [
+        "felsworn_tyrant_hateforged_barrier_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_whispers_of_the_pit"
+    },
+    {
+      "talent_id": "felsworn_tyrant_burning_hatred_unlock",
+      "name": "Burning Hatred",
+      "description": "Learn Burning Hatred: attack Power Pct +10% for 3 turns. Generates 40 Felfury.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "felsworn_burning_hatred"
+      },
+      "connected_to": [
+        "felsworn_tyrant_hateforged_barrier_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_burning_hatred"
+    },
+    {
+      "talent_id": "felsworn_tyrant_infernal_whipcrack_unlock",
+      "name": "Infernal Whipcrack",
+      "description": "Learn Infernal Whipcrack: damage taken -12%, Haste +10 for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "felsworn_infernal_whipcrack"
+      },
+      "connected_to": [
+        "felsworn_tyrant_tyrants_gaze"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_infernal_whipcrack"
     }
   ]
 }

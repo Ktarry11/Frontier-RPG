@@ -422,7 +422,7 @@
     {
       "talent_id": "cultist_godblade_seething_void",
       "name": "Seething Void",
-      "description": "Increases Entropic Strike's damage by 3% per rank. Your critical strikes have a 20% chance per rank to seed Seething Void, dealing 45 Shadow damage each turn for 3 turns.",
+      "description": "Learn Seething Void. Increases Entropic Strike's damage by 3% per rank. Your critical strikes have a 20% chance per rank to seed Seething Void, dealing 45 Shadow damage each turn for 3 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 5,
@@ -430,7 +430,8 @@
       "hex_x": -3,
       "hex_y": 0,
       "effects": {
-        "ability_cultist_entropic_strike_damage": 0.03
+        "ability_cultist_entropic_strike_damage": 0.03,
+        "unlock_ability": "cultist_seething_void"
       },
       "connected_to": [
         "cultist_godblade_entropic_strike"
@@ -702,6 +703,63 @@
         "icd": 0,
         "bonus_pct": 0.3
       }
+    },
+    {
+      "talent_id": "cultist_godblade_horrifying_presence_unlock",
+      "name": "Horrifying Presence",
+      "description": "Learn Horrifying Presence: taunt nearby enemies and significantly increase your threat generation.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "cultist_horrifying_presence"
+      },
+      "connected_to": [
+        "cultist_godblade_hysterical_momentum"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_horrifying_presence"
+    },
+    {
+      "talent_id": "cultist_godblade_netherstrike_unlock",
+      "name": "Netherstrike",
+      "description": "Learn Netherstrike: strike an enemy quickly, purging a beneficial magic effect. Only usable on targets below 35% health.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "cultist_netherstrike"
+      },
+      "connected_to": [
+        "cultist_godblade_hysterical_momentum"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_netherstrike"
+    },
+    {
+      "talent_id": "cultist_godblade_dark_infusion_unlock",
+      "name": "Dark Infusion",
+      "description": "Learn Dark Infusion: infuse an ally with dark energy, healing them the next time they take damage. Spreads to the two lowest-health nearby allies on trigger.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "cultist_dark_infusion"
+      },
+      "connected_to": [
+        "cultist_godblade_summon_faceless_destroyer"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "cultist_dark_infusion"
     }
   ]
 }

@@ -305,14 +305,16 @@
     {
       "talent_id": "felsworn_slayer_oblivion",
       "name": "Oblivion",
-      "description": "Your critical strikes increase your damage by 2% for 3 turns, stacking up to 10 times.",
+      "description": "Learn Oblivion. Your critical strikes increase your damage by 2% for 3 turns, stacking up to 10 times.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "felsworn_oblivion"
+      },
       "connected_to": [
         "felsworn_slayer_pit_lords_rage"
       ],
@@ -493,6 +495,101 @@
         }
       },
       "_source": "CoA: 'Casting Chaos Rush now increases your Physical damage by 15% for 10 sec. Casting Felhoof Charge increases your critical strike chance by 6% for 15 sec.' Both values port verbatim; what cannot is their per-ability triggering, since there is no per-ability proc trigger, so two short windows become two passives. The felfury grant stacks with Twin Fury so a fully-talented Slayer banks 20 per crit - which is one full Twin Slice's worth, and the closest this single-pool engine gets to CoA's separate 0-5 Felfury bank filling up. Was a pure scalar on our side. physical_damage is a FRACTION; crit_chance_physical is percentage points."
+    },
+    {
+      "talent_id": "felsworn_slayer_illidans_guile_unlock",
+      "name": "Illidan's Guile",
+      "description": "Learn Illidan's Guile: damage taken -80%, Haste -40 for 1 turn.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "felsworn_illidans_guile"
+      },
+      "connected_to": [
+        "felsworn_slayer_fel_blades"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_illidans_guile"
+    },
+    {
+      "talent_id": "felsworn_slayer_annihilan_strike_unlock",
+      "name": "Annihilan Strike",
+      "description": "Learn Annihilan Strike: one strike with everything behind it, and it lands clean on anything still healthy enough to be confident.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "felsworn_annihilan_strike"
+      },
+      "connected_to": [
+        "felsworn_slayer_unbound"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_annihilan_strike"
+    },
+    {
+      "talent_id": "felsworn_slayer_felhoof_charge_unlock",
+      "name": "Felhoof Charge",
+      "description": "Learn Felhoof Charge: deals damage to the target and stuns it. Generates 20 Felfury.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "felsworn_felhoof_charge"
+      },
+      "connected_to": [
+        "felsworn_slayer_annihilan_strike_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_felhoof_charge"
+    },
+    {
+      "talent_id": "felsworn_slayer_fury_of_the_illidari_unlock",
+      "name": "Fury of the Illidari",
+      "description": "Learn Fury of the Illidari: deals damage to the target. Generates 20 Felfury.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "felsworn_fury_of_the_illidari"
+      },
+      "connected_to": [
+        "felsworn_slayer_illidans_guile_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_fury_of_the_illidari"
+    },
+    {
+      "talent_id": "felsworn_slayer_chaos_storm_unlock",
+      "name": "Chaos Storm",
+      "description": "Learn Chaos Storm: spin in a fury of chaos, dealing Physical weapon damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "felsworn_chaos_storm"
+      },
+      "connected_to": [
+        "felsworn_slayer_illidans_guile_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
+      "icon_id": "felsworn_chaos_storm"
     }
   ]
 }

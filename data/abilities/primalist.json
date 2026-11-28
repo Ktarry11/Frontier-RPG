@@ -565,7 +565,12 @@
       ],
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "requires_talent": true,
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026: follows the spec tree that teaches it (tools/coa_talent_unlocks.py)."
     },
     {
       "ability_id": "primalist_ursocs_bellow",
@@ -617,7 +622,12 @@
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "requires_talent": true
     },
     {
       "ability_id": "primalist_soothing_touch",
@@ -839,7 +849,11 @@
       "icon_id": null,
       "is_stun": true,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_mountain_king"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_quake",
@@ -892,7 +906,12 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.61x steeper than it, biggest single-rank jump 1.40x); overall size kept. tools/fix_rank_lines.py",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 50, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_geomancy",
+        "primalist_mountain_king"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_seismic_tremor",
@@ -1149,7 +1168,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_totemic_smash",
@@ -1189,7 +1212,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_primal_shred",
@@ -1234,7 +1261,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x3.55 - its total was 0.20x what a dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_raptor_talons",
@@ -1292,7 +1323,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_spirit_beast_master",
@@ -1320,7 +1355,11 @@
       "cast_speed": "long",
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py)"
-      ]
+      ],
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_bring_me_their_bones",
@@ -1358,7 +1397,11 @@
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_magma_fissure",
@@ -1404,7 +1447,11 @@
         "15 Nov 2026, class pass: every rank x0.50 - it sat at 3.19x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_geomancy"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_grove_tender",
@@ -1466,7 +1513,11 @@
       "_tuning": [
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.3 (combat/heal_formula.rank_size). Grovekeeper's HoTs, the same reason."
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_grovekeeper"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_blessing_of_neptulon",
@@ -1522,7 +1573,11 @@
       "_tuning": [
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.3 (combat/heal_formula.rank_size). Grovekeeper's HoTs, the same reason."
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_grovekeeper"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_sacred_grove",
@@ -1582,7 +1637,11 @@
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)"
       ],
       "formula_identity": 1.3,
-      "cast_speed": "instant"
+      "cast_speed": "instant",
+      "specs": [
+        "primalist_grovekeeper"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_judgement_of_the_three_hammers",
@@ -1620,7 +1679,11 @@
         }
       },
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_mountain_king"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_golem_form",
@@ -1645,7 +1708,11 @@
         }
       ],
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_geomancy"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_rock_barrier",
@@ -1672,7 +1739,11 @@
       "absorb_pct_max_health": 0.06,
       "_source": "Added 2026-10-28 on Kyle's direction to follow the CoA reference. CoA's Mountain King survives on these two and Frontier had neither - the audit found five Mountain King talents referencing Rock Barrier while no primalist_rock_barrier ability existed at all. Removing the spec's invented self-heal procs left it with no sustain and no cooldown, 5 turns alive against a field of 5-21; these are the real tools that gap was asking for. CONVENTION, CORRECTED 2026-10-29: this ability's own values were right and the reasoning written beside them was wrong, so it is restated here because it is the trap that broke the spec. There is no single rule for ability-buff stat_mods - it is per key. armor_pct and physical_damage_taken_pct, both used here, ARE percent points (character.py divides armor_pct by 100 folding bonuses into armour, and take_damage divides get_status_stat_mod('physical_damage_taken_pct') by 100). The school-agnostic damage_taken_pct is NOT - take_damage adds it to taken_mult undivided, so it is a fraction there. The old note generalised from primalist_boon_of_the_turtle's -10, which was itself the bug. CoA: a reactive charge-based armour shield, referenced by Earthmother's Protection, Fury of the Earthmother, Earthenforged Barrier, Rock Solid and Primal Guardian. Charges have no engine shape, so it is a short buff carrying armour, physical mitigation and a real absorb.",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_mountain_king"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_earthen_avatar",
@@ -1699,7 +1770,11 @@
       "icon_id": null,
       "_source": "Added 2026-10-28 on Kyle's direction to follow the CoA reference. CoA's Mountain King survives on these two and Frontier had neither - the audit found five Mountain King talents referencing Rock Barrier while no primalist_rock_barrier ability existed at all. Removing the spec's invented self-heal procs left it with no sustain and no cooldown, 5 turns alive against a field of 5-21; these are the real tools that gap was asking for. CoA: 'increasing your damage dealt and reducing your damage taken by 15%, and increasing your attack speed by 20% for 20 seconds. Immune to stuns, roots, and snares. Usable while stunned.' CoA calls it 'your big cooldown'. The immunity clause has no hook; Unmovable Object in the same tree already shortens stuns.\n\nUNIT FIX 2026-10-29: damage_taken_pct was -15 under a note claiming ability-buff stat_mods are percent points for this key. They are not - see primalist_boon_of_the_turtle's note and Character.take_damage, where get_status_stat_mod('damage_taken_pct') is added to taken_mult undivided while physical_damage_taken_pct IS divided by 100. -15 meant -1500%, flooring every hit at 1 damage for the buff's whole window. Now -0.15, the 15% CoA's own tooltip states. The sibling keys on this ability are unchanged and were already right: armor_pct and haste ARE points (character.py divides armor_pct by 100 when folding bonuses into armour).",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "specs": [
+        "primalist_mountain_king"
+      ],
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
     },
     {
       "ability_id": "primalist_stoneheart",
@@ -1722,6 +1797,237 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "primalist_wildaxe",
+      "name": "Wildaxe",
+      "resource_type": "rage",
+      "cooldown": 5,
+      "effect_type": "damage",
+      "description": "Strike an enemy with both weapons, dealing heavy Physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 30,
+          "effect_value": 307
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 30,
+          "effect_value": 343
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 379
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_savage_frenzy",
+      "name": "Savage Frenzy",
+      "resource_type": "rage",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 20
+      },
+      "description": "Enrage with savage frenzy: your damage is increased by 20% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "primalist_wildwalker"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_mountain_fury",
+      "name": "Mountain Fury",
+      "resource_type": "rage",
+      "cooldown": 5,
+      "effect_type": "damage",
+      "description": "Move the earth, dealing Physical damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 30,
+          "effect_value": 181
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 30,
+          "effect_value": 203
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 30,
+          "effect_value": 224
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "primalist_geomancy",
+        "primalist_mountain_king"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_stoneguard",
+      "name": "Stoneguard",
+      "resource_type": "rage",
+      "cooldown": 8,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "block": 25.0
+      },
+      "description": "Lift stone from the earth to shield you, increasing your block chance by 25% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 25,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "primalist_mountain_king"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_rock_shower",
+      "name": "Rock Shower",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "description": "Call a shower of rocks down, dealing Nature damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 70,
+          "effect_value": 131
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 90,
+          "effect_value": 146
+        }
+      ],
+      "damage_school": "nature",
+      "cast_speed": "short",
+      "specs": [
+        "primalist_geomancy"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_primal_pulse",
+      "name": "Primal Pulse",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "heal",
+      "description": "Pulse with elemental power, healing up to 5 allies.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 20,
+          "effect_value": 116
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 20,
+          "effect_value": 130
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "primalist_grovekeeper"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "primalist_earthmothers_binding",
+      "name": "Earthmother's Binding",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "hot",
+      "duration": 4,
+      "description": "Envelop an ally in the Earthmother's love, healing them every turn for 4 turns.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 60,
+          "effect_value": 152
+        },
+        {
+          "rank": 2,
+          "level_req": 56,
+          "cost": 77,
+          "effect_value": 168
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "primalist_grovekeeper"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: last CoA batch, 'same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }
