@@ -1,0 +1,144 @@
+{
+  "_notes": "Boss loot for the Gilded Canopy's caves: Lanternjaw (the Glimmerpools, 14, item level + 2) and the Rootmother (Rootmother's Hollow, 16, item level + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_gilded_canopy_content.py.",
+  "Lanternjaw": [
+    {
+      "name": "Lanternjaw's Lure",
+      "slot": "off_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "gcb_lanternjaws_lure"
+    },
+    {
+      "name": "Needle-Tooth Dirk",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "gcb_needle_tooth_dirk"
+    },
+    {
+      "name": "Glimmerhide Boots",
+      "slot": "feet",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 58,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "gcb_glimmerhide_boots"
+    },
+    {
+      "name": "Pool-Glow Circlet",
+      "slot": "head",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 22,
+      "stat_template": "int_caster",
+      "item_id": "gcb_pool_glow_circlet"
+    }
+  ],
+  "The Rootmother": [
+    {
+      "name": "Rootmother's Heartwood Staff",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 21,
+      "weapon_damage_max": 29,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "gcb_rootmothers_heartwood_staff"
+    },
+    {
+      "name": "Taproot Maul",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "gcb_taproot_maul"
+    },
+    {
+      "name": "Knot-Woven Jerkin",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 62,
+      "stat_template": "agi_physical",
+      "item_id": "gcb_knot_woven_jerkin"
+    },
+    {
+      "name": "Amber Heart Pendant",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "gcb_amber_heart_pendant"
+    }
+  ]
+}

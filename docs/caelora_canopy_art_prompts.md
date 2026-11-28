@@ -1,4 +1,4 @@
-# The Caelora route, part two: art prompts (CS13 to CS18, and CB1 to CB12)
+# The Caelora route, part two: art prompts (CS13 to CS18, CB1 and CB2)
 
 Kyle, 28 Nov 2026: "Need anything? Backgrounds? Additional particle effects? Props, monsters, etc?", then "Yeah, try to
 fill up the prompt sheets so its actually worth it though". Same sheet limits as `caelora_start_art_prompts.md`:
@@ -20,8 +20,8 @@ What it covers, and why:
   workings, and walls for the route's next dungeons.
 - **CS18, 24 more creatures** for the White Expanse and the Reaches' stand-ins that didn't fit CS13, and spares for the
   Lenswold.
-- **CB1 to CB12, combat backgrounds** for the whole route. Every Caelora fight borrows the generic `sky`, `crystal` or
-  `fantasy_forest` packs today.
+- **CB1 and CB2, 16 combat backgrounds** for the whole route, eight a sheet. Every Caelora fight borrows the generic
+  `sky`, `crystal` or `fantasy_forest` packs today.
 
 **What we don't draw again:** anything in `assets/creatures/cs_*` (CS10 and CS11 landed), the Rootmother (CS10, #33),
 the canopy lynx, sap stag, thornwing, silk-weaver, wither moth, grove and rotbark treants, root crawler and root spawn
@@ -45,7 +45,7 @@ props and crowns with `python3 tools/slice_building_sheet.py caelora_csN SHEET.p
 | CS16 | 36 tree crowns seen from directly above | 2048x2048 | 6 x 6 (341) | magenta |
 | CS17 | 36 tiles: forest from above, caves, Loftwood, Gnawers, walls | 2048x2048 | 6 x 6 (341) | none |
 | CS18 | 24 creatures: the Expanse and the Reaches, Lenswold spares | 2048x1365 | 6 x 4 (341) | magenta |
-| CB1-CB12 | combat backgrounds, one image each | any 16:9 | - | none |
+| CB1, CB2 | 8 combat backgrounds a sheet | 2816x768 | 4 x 2 (704x384) | none |
 
 ---------------------------------------------------------------------
 ## SHEET CS13: 36 CREATURES, THE GNAWERS, THE REACHES AND THE CANOPY'S CAVES (paste this whole block)
@@ -193,36 +193,46 @@ Slices (creature ids, `caelora_cs18`): `cs_spanfall_harpy`, `cs_gale_sprite`, `c
 `cs_escaped_homunculus`, `cs_starchart_spectre`, `cs_orrery_construct`.
 
 ---------------------------------------------------------------------
-## CB1 TO CB12: COMBAT BACKGROUNDS FOR THE CAELORA ROUTE
+## SHEETS CB1 AND CB2: 16 COMBAT BACKGROUNDS FOR THE CAELORA ROUTE (8 a sheet, 4 x 2)
 
-These are the pictures behind a fight (`assets/backgrounds/<folder>/`, picked by `world/combat_backgrounds.py` from the
-zone or subzone you're fighting in). Every Caelora fight borrows `sky`, `crystal` or `fantasy_forest` today. One image
-per prompt.
+Kyle, 28 Nov 2026: "For the background you can do 4x2 you know - so 8 per prompt". These are the pictures behind a
+fight (`assets/backgrounds/<folder>/`, picked by `world/combat_backgrounds.py` from the zone or subzone you're fighting
+in). Every Caelora fight borrows `sky`, `crystal` or `fantasy_forest` today. Two sheets, eight each, sliced 4 x 2 into
+`assets/backgrounds/caelora/` under the names listed (`tools/slice_background_sheets.py` gets a 4 x 2 mode when they
+land).
 
-**The shared part (put this at the start of every prompt):**
+**Priority:** CB1 first (the Canopy and its caves are on it, the zone being built now).
 
-> A wide 16:9 painted battle backdrop for a turn-based fantasy RPG, World of Warcraft Classic art style: painterly,
-> semi-realistic, rich colour, visible brushwork, no photorealism. A ground-level view of a place where a fight happens.
-> The lower third of the frame is open, fairly flat ground where the fighters will stand, kept clear of big objects. The
-> interest is in the middle distance and at the left and right edges. No people, no creatures, no characters, no text,
-> no logo, no UI, no frame, no border, no vignette.
+---------------------------------------------------------------------
+### SHEET CB1: THE GILDED CANOPY, ITS CAVES, AND THE REACHES' UNDERGROUND (paste this whole block)
 
-Then add the place's own line. Save as PNG; any 16:9 size (the game scales it).
+```
+Generate ONE image, 2816x768, a grid of 4 columns x 2 rows = 8 separate wide painted battle backdrops, each about 704x384 (16:9-ish), with a thin black gutter between them. Each is a backdrop for a turn-based fantasy RPG fight, World of Warcraft Classic art style: painterly, semi-realistic, rich colour, visible brushwork, no photorealism. Each is a ground-level view of a place where a fight happens: the lower third of each picture is open, fairly flat ground where the fighters will stand, kept clear of big objects; the interest is in the middle distance and at the left and right edges. No people, no creatures, no characters, no text, no captions, no labels, no logo, no UI, no frames, no borders, no vignette. Each picture fills its own cell edge to edge.
 
-| # | Folder / file | Used for | Add this to the prompt |
-|---|---|---|---|
-| CB1 | `caelora/cb_white_expanse.png` | the White Expanse | **Place: a golden meadow on a floating island above the clouds.** Pale gold grass and blue sky-flowers, white marble ruins and a crystal pylon, the island's edge falling away to a bright sea of cloud, other islands floating far off, sun high and warm. |
-| CB2 | `caelora/cb_shattered_reaches.png` | the Shattered Reaches | **Place: a broken island after a cataclysm.** Cracked grey rock and storm-flattened grass, a snapped crystal anchor-chain trailing off the edge, fragments of island drifting in the air, a dark storm sky with gold light breaking through, a half-fallen white tower. |
-| CB3 | `caelora/cb_anchorhold.png` | Anchorhold and the Lowmere's camps | **Place: a refugee camp on a ledge.** Patched canvas tents, crates and salvaged marble, the broken wall of an old white fort, rope bridges to small floating rocks, cloud below. |
-| CB4 | `caelora/cb_severed_vein.png` | the Severed Vein | **Place: a narrow crack in rock with a crystal vein running through it.** Blue crystal down the walls, round smooth tunnels bored across the crack, crystal dust on the floor, cold blue light. |
-| CB5 | `caelora/cb_hanging_deep.png` | the Hanging Deep | **Place: the underside of a floating island.** Huge hanging roots and broken rock overhead, a ledge of root and stone, open sky and cloud far below through the gaps, heavy chains running down into the dark, a glowing crystal anchor in the distance. |
-| CB6 | `caelora/cb_gilded_canopy.png` | the Gilded Canopy's open map | **Place: a forest of colossal golden trees.** Trunks wider than houses rising out of frame, gold leaves drifting down through shafts of sunlight, a floor of gold leaf litter and emerald moss, a mossy branch-bridge crossing behind, a hint of open sky and more treetops far below through a gap. |
-| CB7 | `caelora/cb_felling_camp.png` | the Felling Camp | **Place: an imperial logging camp in a golden forest.** A white-and-gold crystal-powered saw rig, stacks of cut gold logs, felled giant stumps, white banners with a gold sunburst, wood chips over the moss. |
-| CB8 | `caelora/cb_strangled_sanctuary.png` | the Strangled Sanctuary | **Place: a white marble sanctuary being swallowed by forest.** Broken columns wrapped in golden vines and roots, a cracked dome with a tree growing through it, moss over the steps, green-gold light. |
-| CB9 | `caelora/cb_glimmerpools.png` | the Glimmerpools | **Place: a grotto of glowing pools.** Stepped cream terraces of water glowing turquoise and blue-white, wet stone, glowing lily pads and lantern fungi, roots coming down through the roof, the light all coming from the water. |
-| CB10 | `caelora/cb_rootmothers_hollow.png` | Rootmother's Hollow | **Place: deep inside the roots of a giant tree.** Walls and ceiling of enormous golden roots, a floor of woven roots and loam, amber sap glowing in pools, some roots blackened and chewed, a faint pulsing amber glow ahead. |
-| CB11 | `caelora/cb_loftwood.png` | Loftwood and the canopy's platforms | **Place: a wooden platform high in a giant golden tree.** Plank decking with rope railings and lanterns, treehouses on other branches behind, a colossal trunk at one side, gold leaves, and between the boughs a long drop to treetops far below. |
-| CB12 | `caelora/cb_cistern_grotto.png` | the Wellstone Cistern and the Shardlight Grotto | **Place: old Aetherian waterworks under a meadow.** Marble channels of glowing pale-blue water, brass valve wheels, crystal growing out of the walls, arches into the dark. |
+Setting: CAELORA, the Aetherians' floating continent above the clouds: white marble and gold, blue crystal, a sacred forest of colossal golden trees growing far too fast.
 
-**Priority:** CB6, CB9 and CB10 first (the zone being built now), then CB2 and CB5. When they land, `caelora` goes into
-`world/combat_backgrounds.py` and each zone and cave points at its own image.
+Backdrops, row by row, left to right:
+Row 1: 1 A FOREST OF COLOSSAL GOLDEN TREES: trunks wider than houses rising out of frame, gold leaves drifting down through shafts of sunlight, a floor of gold leaf litter and emerald moss, a mossy branch-bridge crossing behind, a gap showing more treetops far below. 2 AN IMPERIAL LOGGING CAMP in the golden forest: a white-and-gold crystal-powered saw rig, stacks of cut gold logs, felled giant stumps, white banners with a gold sunburst, wood chips over the moss. 3 A WHITE MARBLE SANCTUARY BEING SWALLOWED BY FOREST: broken columns wrapped in golden vines and roots, a cracked dome with a tree growing through it, moss over the steps, green-gold light. 4 WHERE THE ROOTS BREAK THE SURFACE: huge golden roots heaving out of torn earth, some blackened and chewed with round bite marks glowing faint blue, crystal dust on the ground, a colossal trunk behind.
+Row 2: 5 A GROTTO OF GLOWING POOLS: stepped cream terraces of water glowing turquoise and blue-white, wet stone, glowing lily pads and lantern fungi, roots coming down through the roof, all the light coming from the water. 6 DEEP INSIDE THE ROOTS OF A GIANT TREE: walls and ceiling of enormous golden roots, a floor of woven roots and loam, amber sap glowing in pools, a faint pulsing amber glow ahead. 7 A WOODEN PLATFORM HIGH IN A GIANT GOLDEN TREE: plank decking with rope railings and lanterns, treehouses on other branches behind, a colossal trunk at one side, and between the boughs a long drop to treetops far below. 8 A NARROW CRACK IN ROCK WITH A CRYSTAL VEIN running through it: blue crystal down the walls, round smooth tunnels bored across the crack, crystal dust on the floor, cold blue light.
+```
+
+Slices (`assets/backgrounds/caelora/`): `cb_gilded_canopy`, `cb_felling_camp`, `cb_strangled_sanctuary`,
+`cb_rootward`; `cb_glimmerpools`, `cb_rootmothers_hollow`, `cb_loftwood`, `cb_severed_vein`.
+
+---------------------------------------------------------------------
+### SHEET CB2: THE WHITE EXPANSE AND THE SHATTERED REACHES (paste this whole block)
+
+```
+Generate ONE image, 2816x768, a grid of 4 columns x 2 rows = 8 separate wide painted battle backdrops, each about 704x384 (16:9-ish), with a thin black gutter between them. Each is a backdrop for a turn-based fantasy RPG fight, World of Warcraft Classic art style: painterly, semi-realistic, rich colour, visible brushwork, no photorealism. Each is a ground-level view of a place where a fight happens: the lower third of each picture is open, fairly flat ground where the fighters will stand, kept clear of big objects; the interest is in the middle distance and at the left and right edges. No people, no creatures, no characters, no text, no captions, no labels, no logo, no UI, no frames, no borders, no vignette. Each picture fills its own cell edge to edge.
+
+Setting: CAELORA, the Aetherians' floating continent above the clouds: golden meadows and white marble, blue crystal, a sea of cloud below, and the broken islands of a recent cataclysm.
+
+Backdrops, row by row, left to right:
+Row 1: 1 A GOLDEN MEADOW ON A FLOATING ISLAND: pale gold grass and blue sky-flowers, white marble ruins and a crystal pylon, the island's edge falling away to a bright sea of cloud, other islands floating far off, the sun high and warm. 2 OLD AETHERIAN WATERWORKS UNDER A MEADOW: marble channels of glowing pale-blue water, brass valve wheels, crystal growing out of the walls, arches into the dark. 3 A BROKEN ISLAND AFTER A CATACLYSM: cracked grey rock and storm-flattened grass, a snapped crystal anchor-chain trailing off the edge, fragments of island drifting in the air, a dark storm sky with gold light breaking through, a half-fallen white tower. 4 A REFUGEE CAMP ON A LEDGE: patched canvas tents, crates and salvaged marble, the broken wall of an old white fort, rope bridges to small floating rocks, cloud below.
+Row 2: 5 STORM-SWEPT ROCK STACKS in the sky: tall grey stacks with ragged nests, lightning in dark cloud, rain sheeting sideways, crackling blue light on wet stone. 6 A FIELD OF OLD CRYSTAL PYLONS: tall white-and-gold pylons, some cracked and sparking, some fallen, broken constructs half buried in the grass, arcs of blue light between them. 7 A SHELF OF GRAVES ON A BROKEN ISLAND: white stone markers leaning in pale grass, the bones of the fallen ring laid out by the living, mourning ribbons, cold mist rising off the edge. 8 THE UNDERSIDE OF A FLOATING ISLAND: huge hanging roots and broken rock overhead, a ledge of root and stone, open sky and cloud far below through the gaps, heavy chains running down, a glowing crystal anchor in the distance.
+```
+
+Slices (`assets/backgrounds/caelora/`): `cb_white_expanse`, `cb_cistern_grotto`, `cb_shattered_reaches`, `cb_anchorhold`;
+`cb_stormreach`, `cb_pylon_fields`, `cb_boneshelf`, `cb_hanging_deep`.
+
+When they land, `caelora` goes into `world/combat_backgrounds.py` and each zone, subzone and cave points at its own.
