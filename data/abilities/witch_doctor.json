@@ -2031,6 +2031,18 @@
           "level_req": 36,
           "cost": 40,
           "effect_value": 100
+        },
+        {
+          "cost": 40,
+          "rank": 2,
+          "level_req": 46,
+          "effect_value": 100
+        },
+        {
+          "cost": 40,
+          "rank": 3,
+          "level_req": 56,
+          "effect_value": 100
         }
       ],
       "buff_scope": "combat",
@@ -2040,7 +2052,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+      ]
     },
     {
       "ability_id": "witch_doctor_soothing_juju",
@@ -2210,6 +2225,18 @@
           "level_req": 42,
           "cost": 15,
           "effect_value": 100
+        },
+        {
+          "cost": 15,
+          "rank": 2,
+          "level_req": 52,
+          "effect_value": 100
+        },
+        {
+          "cost": 15,
+          "rank": 3,
+          "level_req": 58,
+          "effect_value": 100
         }
       ],
       "buff_scope": "combat",
@@ -2219,7 +2246,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+      ]
     }
   ]
 }

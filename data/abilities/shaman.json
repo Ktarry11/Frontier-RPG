@@ -658,6 +658,12 @@
           "level_req": 50,
           "cost": 0,
           "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 0,
+          "effect_value": 82
         }
       ],
       "target_type": "enemy_aoe",
@@ -665,7 +671,10 @@
       "icon_id": null,
       "damage_school": "nature",
       "_design_note": "Not learned from level alone - granted by the Thunderstorm talent in the Elemental tree. Calls down lightning, damaging all nearby enemies and restoring some of your Mana.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "shaman_feral_spirit",
