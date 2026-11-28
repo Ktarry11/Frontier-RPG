@@ -2631,5 +2631,435 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_scoreboard",
+  "cast": [
+   "raul_barbarian",
+   "iker_guardian",
+   "junseo_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "raul_barbarian",
+    "Alright, friends, the big question. Best sport in the world, go, and it's rodeo, but go."
+   ],
+   [
+    "iker_guardian",
+    "Pelota, champion, no contest! Bare hands, a stone wall, and the fastest ball on Earth, aupa!"
+   ],
+   [
+    "junseo_reaper",
+    "Baseball, I think. The Giants lose every year, and I listen every year. That's harder than any sport."
+   ],
+   [
+    "raul_barbarian",
+    "Ha, that's a good point, friend, loyalty's a sport too. {player}, you got the deciding vote, what's it gonna be?"
+   ]
+  ],
+  "choice": {
+   "asker": "raul_barbarian",
+   "options": [
+    {
+     "text": "Rodeo. Eight seconds is brutal.",
+     "impression": "backs_me",
+     "trust": {
+      "raul_barbarian": 1
+     },
+     "reply": [
+      [
+       "raul_barbarian",
+       "Hell yeah, the judge has scored it! Ninety points, {player}!"
+      ],
+      [
+       "iker_guardian",
+       "Ostia, robbed, completely robbed. Rematch tomorrow, laps."
+      ]
+     ]
+    },
+    {
+     "text": "Supporting the Giants. That's real courage.",
+     "impression": "jokes",
+     "trust": {
+      "junseo_reaper": 1
+     },
+     "reply": [
+      [
+       "junseo_reaper",
+       "Jinjja, thank you. Finally somebody understands."
+      ],
+      [
+       "raul_barbarian",
+       "Orale, can't argue with that, it's the toughest ride of all."
+      ]
+     ]
+    },
+    {
+     "text": "All three, as a triathlon.",
+     "impression": "reckless",
+     "reply": [
+      [
+       "iker_guardian",
+       "A triathlon, yes, venga! Pelota, then bulls, then the radio!"
+      ],
+      [
+       "junseo_reaper",
+       "Aigo, I'd lose the first two, but I'd win the radio."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "iker_guardian",
+     "No vote from anybody? Then we settle it with laps, champions, everybody up!"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_regulars",
+  "cast": [
+   "gianluca_guardian",
+   "owen_cultist",
+   "matias_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "gianluca_guardian",
+    "Ragazzi, the thing I miss most? The regulars, the six o'clock crowd. The same faces, every morning, and I knew all of them."
+   ],
+   [
+    "matias_reaper",
+    "On the bus it was the same forty faces, ya, every morning. I knew who got off where, and who was having a bad week."
+   ],
+   [
+    "owen_cultist",
+    "At Membury services it was the same drivers at three in the morning, now then. You'd nod, and that was the whole conversation, over."
+   ],
+   [
+    "gianluca_guardian",
+    "Allora, so we're all regulars of each other now. And {player}, bello, I know exactly what you drink. Shall I tell everyone?"
+   ]
+  ],
+  "choice": {
+   "asker": "gianluca_guardian",
+   "options": [
+    {
+     "text": "Go on, then. What do I drink?",
+     "impression": "jokes",
+     "trust": {
+      "gianluca_guardian": 1
+     },
+     "reply": [
+      [
+       "gianluca_guardian",
+       "Something strong, quickly, standing up, and then you pretend you didn't need it. An eight, bello."
+      ],
+      [
+       "owen_cultist",
+       "Duw, that's frighteningly accurate, that is."
+      ]
+     ]
+    },
+    {
+     "text": "Tell me what Matias drinks instead.",
+     "impression": "listens",
+     "trust": {
+      "matias_reaper": 1
+     },
+     "reply": [
+      [
+       "gianluca_guardian",
+       "Black tea, very sweet, and he never asks for the sugar, I just put it in."
+      ],
+      [
+       "matias_reaper",
+       "Puta, that's right, cachai. Nobody's ever noticed that."
+      ]
+     ]
+    },
+    {
+     "text": "Keep it a secret. Regulars deserve that.",
+     "impression": "protective",
+     "reply": [
+      [
+       "owen_cultist",
+       "Now that's the right answer, bach, that's how a good caff works."
+      ],
+      [
+       "gianluca_guardian",
+       "Va bene, a secret between the barman and the regular. A ten, the classiest answer."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "matias_reaper",
+     "No answer, ya, so it stays a secret. Good, it's better that way."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "three_in_the_morning",
+  "cast": [
+   "osvaldo_warlock",
+   "ziad_felsworn",
+   "khalid_hunter"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "ziad_felsworn",
+    "Three in the morning, shabab, and the three of us are awake again. A medic who can't stop counting, a musician who won't play, and a falconer waiting for dawn."
+   ],
+   [
+    "osvaldo_warlock",
+    "I'm not awake for any reason, asere. I sit up, that's all. Somebody always can't sleep."
+   ],
+   [
+    "khalid_hunter",
+    "Two hours until first light. I'll make coffee at five, people, and nobody has to talk until then."
+   ],
+   [
+    "ziad_felsworn",
+    "Yalla, and look, {player}'s here too, also awake, also pretending it's normal. Welcome to the night shift, habibi."
+   ]
+  ],
+  "choice": {
+   "asker": "osvaldo_warlock",
+   "options": [
+    {
+     "text": "I'll just sit here quietly with you.",
+     "impression": "stays_out",
+     "trust": {
+      "osvaldo_warlock": 1
+     },
+     "reply": [
+      [
+       "osvaldo_warlock",
+       "Good, that's the right way to do it. Sit by me."
+      ],
+      [
+       "khalid_hunter",
+       "The best kind of company, the silent kind."
+      ]
+     ]
+    },
+    {
+     "text": "Somebody tell a story, then.",
+     "impression": "listens",
+     "reply": [
+      [
+       "ziad_felsworn",
+       "Okay, I have one, about a goat in a Beirut traffic jam, and it's mostly true."
+      ],
+      [
+       "osvaldo_warlock",
+       "Cono, here we go. Fine, tell it, and keep it short."
+      ]
+     ]
+    },
+    {
+     "text": "Coffee now. Five is too far away.",
+     "impression": "jokes",
+     "trust": {
+      "khalid_hunter": 1
+     },
+     "reply": [
+      [
+       "khalid_hunter",
+       "Astaghfirullah, the impatience. Fine, coffee now, but it'll be a lesser coffee."
+      ],
+      [
+       "ziad_felsworn",
+       "Habibi, there's no lesser coffee at three in the morning, there's only coffee."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "khalid_hunter",
+     "No answer, so we sit, and I'll make coffee at five, as planned."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_sunday_table",
+  "cast": [
+   "elie_bloodmage",
+   "sebastian_bloodmage",
+   "yiannis_paladin"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "elie_bloodmage",
+    "Les amis, I want to cook a Sunday table, like my mother's. Twenty people, too much food, and nobody leaves hungry."
+   ],
+   [
+    "sebastian_bloodmage",
+    "Che, now you're talking. I'll do the asado, and you do the little dishes, and nobody sits until they've eaten twice."
+   ],
+   [
+    "yiannis_paladin",
+    "Ela, children, and I'll bring octopus, and we'll eat in the sun for four hours, the way a lunch should be, slow and long, and nobody's wrong."
+   ],
+   [
+    "elie_bloodmage",
+    "Voila, a feast. And {player}, you'll sit by me, the seat my mother kept for whoever needed feeding most."
+   ]
+  ],
+  "choice": {
+   "asker": "elie_bloodmage",
+   "options": [
+    {
+     "text": "I'll help cook.",
+     "impression": "responsible",
+     "trust": {
+      "elie_bloodmage": 1
+     },
+     "reply": [
+      [
+       "elie_bloodmage",
+       "Merci, that's lovely. You can chop the parsley, and I'll show you the tabbouleh."
+      ],
+      [
+       "sebastian_bloodmage",
+       "And after that, the grill, che, I'll teach you properly."
+      ]
+     ]
+    },
+    {
+     "text": "I'll just eat. A lot.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "sebastian_bloodmage",
+       "That's the best help there is, dale, sit and eat."
+      ],
+      [
+       "yiannis_paladin",
+       "Panagia mou, a guest who eats properly, my grandmother would weep with joy."
+      ]
+     ]
+    },
+    {
+     "text": "Save a seat for anyone who's alone.",
+     "impression": "protective",
+     "trust": {
+      "yiannis_paladin": 1
+     },
+     "reply": [
+      [
+       "yiannis_paladin",
+       "Ela, that's the right heart, child. There's always a seat for one more."
+      ],
+      [
+       "elie_bloodmage",
+       "That's exactly what my mother did, every Sunday, and I thank you for it."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "sebastian_bloodmage",
+     "No answer means you're hungry, che. Sit, eat, then talk."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "measure_twice",
+  "cast": [
+   "bashir_witchhunter",
+   "karim_felsworn",
+   "henrik_mage"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "henrik_mage",
+    "That bridge, everyone, I've examined it. The load on the centre span is outside tolerance by roughly twelve percent."
+   ],
+   [
+    "bashir_witchhunter",
+    "The mortar on the east pier is soft, and two stones have shifted. It was not built correctly."
+   ],
+   [
+    "karim_felsworn",
+    "And it's three metres off true across its length, so whoever surveyed it was guessing. All of you, we should go round."
+   ],
+   [
+    "henrik_mage",
+    "Three experts and one conclusion, which is efficient. {player}, what's the actual objective, crossing or arriving?"
+   ]
+  ],
+  "choice": {
+   "asker": "henrik_mage",
+   "options": [
+    {
+     "text": "Arriving. We go round.",
+     "impression": "responsible",
+     "trust": {
+      "henrik_mage": 1
+     },
+     "reply": [
+      [
+       "henrik_mage",
+       "Correct answer, and the detour is only forty minutes."
+      ],
+      [
+       "karim_felsworn",
+       "Thirty eight, by my reckoning, and I'll lead the way."
+      ]
+     ]
+    },
+    {
+     "text": "Can the three of you fix it?",
+     "impression": "listens",
+     "trust": {
+      "bashir_witchhunter": 1
+     },
+     "reply": [
+      [
+       "bashir_witchhunter",
+       "Yes, if it's done correctly. Two days, and it'll stand for a century."
+      ],
+      [
+       "henrik_mage",
+       "Ja, I'll calculate, Bashir builds, and Karim makes it straight."
+      ]
+     ]
+    },
+    {
+     "text": "We cross it, quickly, one at a time.",
+     "impression": "reckless",
+     "reply": [
+      [
+       "karim_felsworn",
+       "Then I go first, at the front, as usual. Watch where I step."
+      ],
+      [
+       "bashir_witchhunter",
+       "This is not how it's done, and I'll be checking every stone as you go."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "bashir_witchhunter",
+     "No decision, so we go round, correctly, and nobody falls."
+    ]
+   ]
+  }
  }
 ]
