@@ -439,7 +439,8 @@ def caelora_slice_names(key):
     text = (ROOT / "docs/caelora_start_art_prompts.md").read_text(encoding="utf-8")
     i = text.index(f"## SHEET {key}:")
     j = text.index("Slices", text.index("```", text.index("```", i) + 3))
-    k = text.index("\n\n", j)
+    k = text.find("\n\n", j)
+    k = len(text) if k < 0 else k
     return re.findall(r"`(cs_[a-z0-9_]+)`", text[j:k])
 
 
@@ -447,6 +448,9 @@ _set("caelora_cs1", 6, 6, "tools/building_sheets/caelora_cs1_tiles.png", "assets
      " ".join(caelora_slice_names("CS1")), rows_y=[0, 208, 417, 627, 835, 1042, 1254])
 _set("caelora_cs2", 6, 6, "tools/building_sheets/caelora_cs2_town_tiles.png", "assets/tiles/caelora/ground",
      " ".join(caelora_slice_names("CS2")), rows_y=[0, 208, 417, 626, 834, 1041, 1254])
+
+_set("caelora_cs12", 6, 6, "tools/building_sheets/caelora_cs12_tiles.png", "assets/tiles/caelora/ground",
+     " ".join(caelora_slice_names("CS12")), rows_y=[0, 208, 417, 627, 835, 1041, 1254])
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
