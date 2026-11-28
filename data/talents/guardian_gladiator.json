@@ -164,7 +164,7 @@
     {
       "talent_id": "guardian_gladiator_double_duty",
       "name": "Double Duty",
-      "description": "Increases your chance to hit by 6% and your expertise by 4.",
+      "description": "Increases your chance to hit by 5% and your expertise by 4.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -172,13 +172,14 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "hit_rating": 2,
+        "hit_rating": 1.6667,
         "expertise": 1
       },
       "connected_to": [
         "guardian_gladiator_tactical_combat"
       ],
-      "_source": "CoA verbatim: 'Increases your hit chance by 5% and expertise by 4.' BOTH HALVES NOW PORT. This was the second CoA tree in a row to want `expertise` - Vanguard's Stalwart wanted the same 4 - and flagging it as a pattern rather than a one-off is what prompted Kyle to have creature avoidance encoded (dodge on every creature template, parry on humanoids only, block as a hook for shield-carrying humanoids). 20 CoA talents across 11 classes want the stat, so it is now live for the 8 of those classes still to be rebuilt. The two halves are NOT duplicates: hit_rating beats the attacker-side hit roll, expertise reduces the target's dodge and parry, which are separate checks."
+      "_source": "CoA verbatim: 'Increases your hit chance by 5% and expertise by 4.' BOTH HALVES NOW PORT. This was the second CoA tree in a row to want `expertise` - Vanguard's Stalwart wanted the same 4 - and flagging it as a pattern rather than a one-off is what prompted Kyle to have creature avoidance encoded (dodge on every creature template, parry on humanoids only, block as a hook for shield-carrying humanoids). 20 CoA talents across 11 classes want the stat, so it is now live for the 8 of those classes still to be rebuilt. The two halves are NOT duplicates: hit_rating beats the attacker-side hit roll, expertise reduces the target's dodge and parry, which are separate checks.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_gladiator_upper_hand",
@@ -648,6 +649,24 @@
       },
       "connected_to": [
         "guardian_gladiator_one_handed_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_gladiator_press_the_attack_unlock",
+      "name": "Press the Attack",
+      "description": "Learn Press the Attack: raise your shield and press the attack, dealing a crushing blow of Physical damage.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "guardian_press_the_attack"
+      },
+      "connected_to": [
+        "guardian_gladiator_heroic_effort"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

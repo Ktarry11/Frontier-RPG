@@ -34,7 +34,7 @@
     {
       "talent_id": "pyromancer_flameweaving_scorching_spirit",
       "name": "Scorching Spirit",
-      "description": "Increases your Spirit by 21%.",
+      "description": "Increases your Spirit by 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -42,12 +42,13 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "spirit_pct": 7
+        "spirit_pct": 5.0
       },
       "connected_to": [
         "pyromancer_flameweaving_ember_charm"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Spirit by 10%.' Doubled for the two ranks. spirit_pct takes percentage POINTS. Deliberately adjacent to Fiery Faith, which converts Spirit into crit - the same builder/converter pairing the Witch Doctor's Staff of the Coven and Voodoo Power use."
+      "_source": "CoA over 2 ranks: 'Increases your Spirit by 10%.' Doubled for the two ranks. spirit_pct takes percentage POINTS. Deliberately adjacent to Fiery Faith, which converts Spirit into crit - the same builder/converter pairing the Witch Doctor's Staff of the Coven and Voodoo Power use.",
+      "_classic_cap": "28 Nov 2026: spirit_pct 7 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "pyromancer_flameweaving_ember_charm",
@@ -373,7 +374,7 @@
     {
       "talent_id": "pyromancer_flameweaving_lucifrons_rage",
       "name": "Lucifron's Rage",
-      "description": "Your heals leave allies burning hotter, raising your own fire damage by 15%.",
+      "description": "Your heals leave allies burning hotter, raising your own fire damage by 10%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -381,12 +382,13 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "spell_damage": 0.05
+        "spell_damage": 0.0333
       },
       "connected_to": [
         "pyromancer_flameweaving_offering_of_executus"
       ],
-      "_source": "CoA verbatim: 'Effective healing done by your Phoenix now causes allies to deal additional Fire damage with all attacks for 6 seconds.' A TALENT CANNOT GIVE ALLIES A DAMAGE BONUS, and a proc cannot apply an effect to allies either - apply_effect reaches the caster or the trigger's target only. So the damage lands on the Pyromancer and the description says 'your own'. There is no per-school damage key, so Fire becomes spell_damage; this spec casts almost nothing else."
+      "_source": "CoA verbatim: 'Effective healing done by your Phoenix now causes allies to deal additional Fire damage with all attacks for 6 seconds.' A TALENT CANNOT GIVE ALLIES A DAMAGE BONUS, and a proc cannot apply an effect to allies either - apply_effect reaches the caster or the trigger's target only. So the damage lands on the Pyromancer and the description says 'your own'. There is no per-school damage key, so Fire becomes spell_damage; this spec casts almost nothing else.",
+      "_classic_cap": "28 Nov 2026: spell_damage 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "pyromancer_flameweaving_offering_of_executus",

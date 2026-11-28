@@ -289,7 +289,7 @@
     {
       "talent_id": "reaper_soul_spiritual_reflexes",
       "name": "Spiritual Reflexes",
-      "description": "Increases your dodge by 15%. Dodging an attack blasts the attacker for Shadow damage and heals you for the same amount.",
+      "description": "Increases your dodge by 6%. Dodging an attack blasts the attacker for Shadow damage and heals you for the same amount.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -297,7 +297,7 @@
       "hex_x": 2,
       "hex_y": 2,
       "effects": {
-        "dodge": 5
+        "dodge": 2.0
       },
       "connected_to": [
         "reaper_soul_the_jailers_call"
@@ -310,7 +310,8 @@
         "school": "shadow",
         "heal_flat": 60
       },
-      "_source": "CoA: 'While below 35% maximum health, your chance to dodge attacks is increased by 25% and dodging an attack unleashes Soul Harvest on the target. Soul Harvest blasts your target for Shadow Damage, healing for 100% of the damage dealt.' THE PROC PORTS ALMOST EXACTLY - on_dodge is a live trigger and the damage_flat + heal_flat pair gives CoA's 'healing for 100% of the damage dealt' as two equal numbers. leech_pct would have been the natural choice and is WRONG here: it reads the TRIGGERING hit's amount, and a dodge is zero damage, so it would heal nothing while looking correct. The caster-health condition is dropped and the dodge bonus priced down from 25% to 15% in exchange: there is no conditional dodge key (only low_health_damage_reduction_pct keys off the caster's own health, and it is a mitigation key, not a dodge one). `school` types the damage_flat payload; it is not a trigger-side filter. Was a pure scalar on our side."
+      "_source": "CoA: 'While below 35% maximum health, your chance to dodge attacks is increased by 25% and dodging an attack unleashes Soul Harvest on the target. Soul Harvest blasts your target for Shadow Damage, healing for 100% of the damage dealt.' THE PROC PORTS ALMOST EXACTLY - on_dodge is a live trigger and the damage_flat + heal_flat pair gives CoA's 'healing for 100% of the damage dealt' as two equal numbers. leech_pct would have been the natural choice and is WRONG here: it reads the TRIGGERING hit's amount, and a dodge is zero damage, so it would heal nothing while looking correct. The caster-health condition is dropped and the dodge bonus priced down from 25% to 15% in exchange: there is no conditional dodge key (only low_health_damage_reduction_pct keys off the caster's own health, and it is a mitigation key, not a dodge one). `school` types the damage_flat payload; it is not a trigger-side filter. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dodge 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_soul_deaths_presence",
@@ -333,7 +334,7 @@
     {
       "talent_id": "reaper_soul_the_jailers_call",
       "name": "The Jailer's Call",
-      "description": "Increases your damage against enemies below 35% health by 24%.",
+      "description": "Increases your damage against enemies below 35% health by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -341,12 +342,13 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_pct": 0.08
+        "low_health_damage_pct": 0.0667
       },
       "connected_to": [
         "reaper_soul_endbringer"
       ],
-      "_source": "CoA: 'Attacks against enemies below 20% health deal an additional 140 + AP*0.18 Shadow damage.' Uses low_health_damage_pct, added to the engine on 6 Nov 2026 because 48 talents across 18 of the 21 classes are worded this way and there was no key for it. CoA'S 20% IS DELIBERATELY NOT HONOURED and this node does NOT set low_health_threshold_pct, for a reason that is easy to get wrong: that key SUMS across talents, it is UNSCALED (talent_node.py:16) so rank does not divide it, and a character can spend points in more than one tree of their class. Harvest's Executioner already sets 0.35 for the whole class; adding 0.20 here would give a Reaper who takes both a 55% execute window, which is most of a fight. Tinker once shipped two summing to 0.8. So this inherits Harvest's 35%, main() asserts no node here sets it, and tools/qa_summing_thresholds.py enforces the one-per-class rule everywhere. The flat-damage form (140 + AP*0.18) becomes a percentage because that is the shape the key takes."
+      "_source": "CoA: 'Attacks against enemies below 20% health deal an additional 140 + AP*0.18 Shadow damage.' Uses low_health_damage_pct, added to the engine on 6 Nov 2026 because 48 talents across 18 of the 21 classes are worded this way and there was no key for it. CoA'S 20% IS DELIBERATELY NOT HONOURED and this node does NOT set low_health_threshold_pct, for a reason that is easy to get wrong: that key SUMS across talents, it is UNSCALED (talent_node.py:16) so rank does not divide it, and a character can spend points in more than one tree of their class. Harvest's Executioner already sets 0.35 for the whole class; adding 0.20 here would give a Reaper who takes both a 55% execute window, which is most of a fight. Tinker once shipped two summing to 0.8. So this inherits Harvest's 35%, main() asserts no node here sets it, and tools/qa_summing_thresholds.py enforces the one-per-class rule everywhere. The flat-damage form (140 + AP*0.18) becomes a percentage because that is the shape the key takes.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_soul_soulforged_weaponry",
@@ -505,6 +507,60 @@
         "reaper_soul_deathchaser_unlock"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_soul_corporeal_flay_unlock",
+      "name": "Corporeal Flay",
+      "description": "Learn Corporeal Flay: flay an enemy's soul with dark magic, dealing Shadow damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "reaper_corporeal_flay"
+      },
+      "connected_to": [
+        "reaper_soul_apparition"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_soul_soulspear_unlock",
+      "name": "Soulspear",
+      "description": "Learn Soulspear: hurl a spear of souls, dealing heavy Shadow damage to an enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "reaper_soulspear"
+      },
+      "connected_to": [
+        "reaper_soul_apparition"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_soul_shadow_wraith",
+      "name": "Shadow Wraith",
+      "description": "Increases your physical critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -2,
+      "effects": {
+        "crit_chance_physical": 1.0
+      },
+      "connected_to": [
+        "reaper_soul_deathchaser_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

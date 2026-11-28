@@ -103,7 +103,7 @@
     {
       "talent_id": "tinker_demolition_tank_buster",
       "name": "Tank Buster",
-      "description": "Your Scrap Shot ignores 24% of the target's armor.",
+      "description": "Your Scrap Shot ignores 15% of the target's armor.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -111,12 +111,13 @@
       "hex_x": 4,
       "hex_y": -6,
       "effects": {
-        "armor_penetration_pct": 8
+        "armor_penetration_pct": 5.0
       },
       "connected_to": [
         "tinker_demolition_sparked_and_ready"
       ],
-      "_source": "CoA: 'Your Scrap Shot now ignores 25% of the target's Armor when damaging Burning targets.' The burning condition is not expressible - there is no per-ability conditional armor pen - so it applies flat, which is a real buff over CoA and is said so here rather than hidden."
+      "_source": "CoA: 'Your Scrap Shot now ignores 25% of the target's Armor when damaging Burning targets.' The burning condition is not expressible - there is no per-ability conditional armor pen - so it applies flat, which is a real buff over CoA and is said so here rather than hidden.",
+      "_classic_cap": "28 Nov 2026: armor_penetration_pct 8 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "tinker_demolition_war_crimes",
@@ -529,7 +530,7 @@
     {
       "talent_id": "tinker_demolition_rockadier",
       "name": "Rockadier",
-      "description": "Your Scrap Shot and Rocket Launcher deal 45% more damage.",
+      "description": "Learn Rockadier. Your Scrap Shot and Rocket Launcher deal 45% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -538,13 +539,15 @@
       "hex_y": 6,
       "effects": {
         "ability_tinker_scrap_shot_damage": 0.45,
-        "ability_tinker_rocket_launcher_damage": 0.45
+        "ability_tinker_rocket_launcher_damage": 0.45,
+        "unlock_ability": "tinker_rockadier"
       },
       "connected_to": [],
       "_source": "CoA: 'Empowers the next 6 Scrap Shots or Rocket Launchers within 30 sec to deal additional Fire damage equal to 100% of the damage dealt to up to 10 enemies around the target.' A 3-minute cooldown window is not a talent shape this tree supports, so the capstone grants the empowerment permanently at the cost of being the last pick. Replaces a pure-scalar node of the same name. The splash half is DROPPED, not approximated: aoe_damage was on this node and did nothing for it, because neither tinker_scrap_shot nor tinker_rocket_launcher is is_aoe - aoe_damage would have buffed other abilities entirely, while the prose promised a splash that never happened. 'Nearby enemies' is also positional language in an engine with no positions.",
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): 54% -> 45%: Scrap Shot took +69% from this tree, now +60%"
-      ]
+      ],
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "tinker_demolition_bomb_toss",
@@ -617,24 +620,6 @@
         "tinker_demolition_rocket_pack"
       ],
       "_source": "Moved from tier 6 to tier 4 deliberately. Rocket Pack sits at tier 5 and its whole effect is resetting this ability's cooldown; with the unlock at tier 6 you could take the reset two tiers before you could take the thing being reset."
-    },
-    {
-      "talent_id": "tinker_demolition_rockadier_unlock",
-      "name": "Rockadier",
-      "description": "Learn Rockadier: overload your launchers: your damage is increased by 20% for 3 turns.",
-      "node_type": "active",
-      "tier": 5,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 3,
-      "hex_y": 4,
-      "effects": {
-        "unlock_ability": "tinker_rockadier"
-      },
-      "connected_to": [
-        "tinker_demolition_the_big_guns"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

@@ -174,7 +174,7 @@
     {
       "talent_id": "ranger_archery_skirmish",
       "name": "Skirmish",
-      "description": "Increases your critical strike chance by 9% and reduces all your ability costs by 15%.",
+      "description": "Increases your critical strike chance by 6% and reduces all your ability costs by 10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -182,18 +182,19 @@
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "crit_chance_physical": 3,
-        "all_ability_cost_pct": 0.05
+        "crit_chance_physical": 2.0,
+        "all_ability_cost_pct": 0.0333
       },
       "connected_to": [
         "ranger_archery_mortal_shots"
       ],
-      "_source": "CoA: 'Increases your critical strike chance by 15% and reduces your Focus costs by 25%. Lasts 4 sec for each stack of Advantage.' CoA scales this off ADVANTAGE STACKS. The stacking effect itself is buildable (max_stacks is honoured) but NOTHING READS A STACK COUNT anywhere in this engine, so the per-stack scaling is dropped and the node lands on the flat value CoA's typical stack count comes to. Ten Archery talents take this loss. Since the duration was the part that scaled, and a self-buff with no readable stack count has no duration to compute, this becomes a flat passive at two-thirds the values - a permanent 10%/15% rather than a burst window. The ranger_skirmish ABILITY still exists separately as a 3-turn crit buff, so the burst form is in the game; this node is its passive floor. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; crit_chance_physical is percentage points."
+      "_source": "CoA: 'Increases your critical strike chance by 15% and reduces your Focus costs by 25%. Lasts 4 sec for each stack of Advantage.' CoA scales this off ADVANTAGE STACKS. The stacking effect itself is buildable (max_stacks is honoured) but NOTHING READS A STACK COUNT anywhere in this engine, so the per-stack scaling is dropped and the node lands on the flat value CoA's typical stack count comes to. Ten Archery talents take this loss. Since the duration was the part that scaled, and a self-buff with no readable stack count has no duration to compute, this becomes a flat passive at two-thirds the values - a permanent 10%/15% rather than a burst window. The ranger_skirmish ABILITY still exists separately as a 3-turn crit buff, so the burst form is in the game; this node is its passive floor. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; crit_chance_physical is percentage points.",
+      "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_archery_serrations",
       "name": "Serrations",
-      "description": "Increases the damage of your periodic effects by 21%.",
+      "description": "Increases the damage of your periodic effects by 15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -201,12 +202,13 @@
       "hex_x": 2,
       "hex_y": -2,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "ranger_archery_strike_where_it_hurts"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your damage against bleeding or Poisoned targets by 5%.' NOTHING READS A TARGET'S DEBUFFS, so the condition cannot be built and a condition that silently never fires is worse than none. Re-pointed to dot_damage, which keeps the node about the same thing - this spec's bleeds and poisons - from the causing side rather than the reading side. Folded in CoA's Lethal Wounds and Razorquills, both of which change 'tick rate': meaningless when a dot ticks exactly once per turn. A FRACTION."
+      "_source": "CoA over 2 ranks: 'Increases your damage against bleeding or Poisoned targets by 5%.' NOTHING READS A TARGET'S DEBUFFS, so the condition cannot be built and a condition that silently never fires is worse than none. Re-pointed to dot_damage, which keeps the node about the same thing - this spec's bleeds and poisons - from the causing side rather than the reading side. Folded in CoA's Lethal Wounds and Razorquills, both of which change 'tick rate': meaningless when a dot ticks exactly once per turn. A FRACTION.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_archery_mortal_shots",
@@ -383,7 +385,7 @@
     {
       "talent_id": "ranger_archery_one_shot_one_kill",
       "name": "One Shot, One Kill",
-      "description": "Increases the damage of Deadshot by 60% and your damage against enemies below 21% health by 21%.",
+      "description": "Increases the damage of Deadshot by 60% and your damage against enemies below 20% health by 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -392,13 +394,14 @@
       "hex_y": 4,
       "effects": {
         "ability_ranger_deadshot_damage": 0.14,
-        "low_health_damage_pct": 0.07,
+        "low_health_damage_pct": 0.0667,
         "low_health_threshold_pct": 0.2
       },
       "connected_to": [
         "ranger_archery_pierced_quiver"
       ],
-      "_source": "CoA: 'Increases the damage of Deadshot by 75%.' PORTS EXACTLY. The conditional half is added using low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded that way), and THIS IS THE ONE NODE IN ALL OF RANGER THAT SETS low_health_threshold_pct: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. 0.20 is CoA's own Deadshot threshold, so the whole class's execute window matches the ability's gate. Brigand's Marked for Death and Dastardly inherit it rather than setting their own - a second setter would push the window to 40%, and Tinker once shipped two summing to 0.8. main() asserts exactly one setter, and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases the damage of Deadshot by 75%.' PORTS EXACTLY. The conditional half is added using low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded that way), and THIS IS THE ONE NODE IN ALL OF RANGER THAT SETS low_health_threshold_pct: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. 0.20 is CoA's own Deadshot threshold, so the whole class's execute window matches the ability's gate. Brigand's Marked for Death and Dastardly inherit it rather than setting their own - a second setter would push the window to 40%, and Tinker once shipped two summing to 0.8. main() asserts exactly one setter, and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.07 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_archery_pierced_quiver",
@@ -475,7 +478,7 @@
     {
       "talent_id": "ranger_archery_hawkeye",
       "name": "Hawkeye",
-      "description": "Your ranged attacks have a 35% chance to fire a second Quick Shot, and your periodic damage is increased by 20%.",
+      "description": "Your ranged attacks have a 35% chance to fire a second Quick Shot, and your periodic damage is increased by 15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -483,7 +486,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "dot_damage": 0.2
+        "dot_damage": 0.15
       },
       "connected_to": [],
       "proc": {
@@ -492,7 +495,8 @@
         "icd": 1,
         "cast_ability": "ranger_quick_shot"
       },
-      "_source": "CoA: 'You now fire an arrow every 3 sec at enemies within 30 yds affected by your Hunting Shot, dealing 75% Ranged Weapon Damage. Scales with Hunting Shot modifiers.' A repeating timed arrow cannot be built - there is no periodic or tick trigger of any kind, Re-pointed to a live trigger - and nothing reads which targets carry an effect. Rebuilt as a cast_ability proc firing Quick Shot, which is the closest live thing to 'an extra arrow goes out': it costs nothing when it fires and Quick Shot also generates 12 Focus, so the capstone feeds the rotation twice over. Quick Shot is ungated, so cast_ability's known failure mode - it does not check the caster has learned the ability - cannot bite here. The dot_damage half ties the capstone to the bleed theme Serrations and Pierced build."
+      "_source": "CoA: 'You now fire an arrow every 3 sec at enemies within 30 yds affected by your Hunting Shot, dealing 75% Ranged Weapon Damage. Scales with Hunting Shot modifiers.' A repeating timed arrow cannot be built - there is no periodic or tick trigger of any kind, Re-pointed to a live trigger - and nothing reads which targets carry an effect. Rebuilt as a cast_ability proc firing Quick Shot, which is the closest live thing to 'an extra arrow goes out': it costs nothing when it fires and Quick Shot also generates 12 Focus, so the capstone feeds the rotation twice over. Quick Shot is ungated, so cast_ability's known failure mode - it does not check the caster has learned the ability - cannot bite here. The dot_damage half ties the capstone to the bleed theme Serrations and Pierced build.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.2 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     }
   ]
 }

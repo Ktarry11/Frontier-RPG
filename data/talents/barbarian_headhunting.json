@@ -16,7 +16,7 @@
     {
       "talent_id": "barbarian_headhunting_strong_arm",
       "name": "Strong Arm",
-      "description": "Increases the damage of your spears by 24% and your hit chance by 6%.",
+      "description": "Increases the damage of your spears by 24% and your hit chance by 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -28,12 +28,13 @@
         "ability_barbarian_maiming_spear_potency": 0.08,
         "ability_barbarian_impaling_spear_damage": 0.05,
         "ability_barbarian_javelin_toss_damage": 0.05,
-        "hit_rating": 2
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "barbarian_headhunting_gruesome"
       ],
-      "_source": "CoA: 'Increases the damage of Spears by 15% and your hit chance by 3%.' PORTS EXACTLY, doubled. 'SPEARS' IS A CoA ABILITY CATEGORY AND THE ENGINE HAS NO SUCH CONCEPT - there is no ability-group key - so all five spear abilities are written out individually. That matters: a single ability_barbarian_spears_* key would have been silent dead data, since the lookup is ability_<exact id>_damage. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS; it is only invalid as a CONVERSION target. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases the damage of Spears by 15% and your hit chance by 3%.' PORTS EXACTLY, doubled. 'SPEARS' IS A CoA ABILITY CATEGORY AND THE ENGINE HAS NO SUCH CONCEPT - there is no ability-group key - so all five spear abilities are written out individually. That matters: a single ability_barbarian_spears_* key would have been silent dead data, since the lookup is ability_<exact id>_damage. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS; it is only invalid as a CONVERSION target. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_headhunting_gruesome",
@@ -304,7 +305,7 @@
     {
       "talent_id": "barbarian_headhunting_raging_spirit",
       "name": "Raging Spirit",
-      "description": "Reduces the cost of all your abilities by 15% and increases your ranged attack power by 21% of your Agility.",
+      "description": "Reduces the cost of all your abilities by 10% and increases your ranged attack power by 21% of your Agility.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -312,13 +313,14 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "all_ability_cost_pct": 0.05,
+        "all_ability_cost_pct": 0.0333,
         "ranged_ap_from_agility_pct": 0.07
       },
       "connected_to": [
         "barbarian_headhunting_gurubashi_technique"
       ],
-      "_source": "CoA: 'Casting Unbridled Rage now grants you 30 Energy and it now also removes the Energy cost of your Spirit spells while active.' The grant needs a per-ability proc trigger and the cost waiver needs both an active-effect read and a 'Spirit spells' category, none of which exist - and nothing waives a cost outright. So it becomes a flat cost reduction, which is the reliable version of the same intent. Folded in CoA's Power Tosser ('damage dealt by Throw Weapon now scales with your Agility') as a real conversion: ranged_ap is in STAT_CONVERSION_TARGETS and agility in SOURCES, a legal pair that reaches every ranged ability rather than one. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; the conversion key is a fraction too."
+      "_source": "CoA: 'Casting Unbridled Rage now grants you 30 Energy and it now also removes the Energy cost of your Spirit spells while active.' The grant needs a per-ability proc trigger and the cost waiver needs both an active-effect read and a 'Spirit spells' category, none of which exist - and nothing waives a cost outright. So it becomes a flat cost reduction, which is the reliable version of the same intent. Folded in CoA's Power Tosser ('damage dealt by Throw Weapon now scales with your Agility') as a real conversion: ranged_ap is in STAT_CONVERSION_TARGETS and agility in SOURCES, a legal pair that reaches every ranged ability rather than one. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; the conversion key is a fraction too.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_headhunting_power_tosser",
@@ -342,7 +344,7 @@
     {
       "talent_id": "barbarian_headhunting_skullseeker",
       "name": "Skullseeker",
-      "description": "Increases your critical strike chance by 9%.",
+      "description": "Increases your critical strike chance by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -350,12 +352,13 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "crit_chance_physical": 3
+        "crit_chance_physical": 2.0
       },
       "connected_to": [
         "barbarian_headhunting_gurubashi_technique"
       ],
-      "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA and there is no above-health conditional of any kind - only the below-health low_health_damage_pct added 6 Nov 2026 - so the condition is dropped and 25% cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. Brutality carries a node of the same name and CoA's own data has it twice, which is why the values differ: each is priced for its own tree. crit_chance_physical is PERCENTAGE POINTS. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA and there is no above-health conditional of any kind - only the below-health low_health_damage_pct added 6 Nov 2026 - so the condition is dropped and 25% cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. Brutality carries a node of the same name and CoA's own data has it twice, which is why the values differ: each is priced for its own tree. crit_chance_physical is PERCENTAGE POINTS. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "barbarian_headhunting_axe_twirling",
@@ -435,7 +438,7 @@
     {
       "talent_id": "barbarian_headhunting_gurubashi_technique",
       "name": "Gurubashi Technique",
-      "description": "Your ranged attacks have a 25% chance to throw a second weapon, and your periodic damage is increased by 20%.",
+      "description": "Your ranged attacks have a 25% chance to throw a second weapon, and your periodic damage is increased by 15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -443,7 +446,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "dot_damage": 0.2
+        "dot_damage": 0.15
       },
       "connected_to": [],
       "proc": {
@@ -452,7 +455,8 @@
         "icd": 0,
         "cast_ability": "barbarian_throw_weapon"
       },
-      "_source": "CoA: 'Casting Throw Weapon now has a 25% chance to transform your next cast of it within 8 sec into Rapid Throw.' NOTHING TRANSFORMS ONE ABILITY INTO ANOTHER - that killed Sen'jin's Guidance too, and Felsworn's Fel Torpedo - so the 25% chance is kept and cashed as a free extra Throw Weapon instead, which is what Rapid Throw amounts to. cast_ability takes a bare ability id and costs nothing when it fires; Throw Weapon is ungated, so cast_ability's known failure mode cannot bite. The dot_damage half ties the capstone to the bleed theme Puncture Wounds, Payback and No Survivors build, stacking with Payback to +35%."
+      "_source": "CoA: 'Casting Throw Weapon now has a 25% chance to transform your next cast of it within 8 sec into Rapid Throw.' NOTHING TRANSFORMS ONE ABILITY INTO ANOTHER - that killed Sen'jin's Guidance too, and Felsworn's Fel Torpedo - so the 25% chance is kept and cashed as a free extra Throw Weapon instead, which is what Rapid Throw amounts to. cast_ability takes a bare ability id and costs nothing when it fires; Throw Weapon is ungated, so cast_ability's known failure mode cannot bite. The dot_damage half ties the capstone to the bleed theme Puncture Wounds, Payback and No Survivors build, stacking with Payback to +35%.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.2 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     }
   ]
 }

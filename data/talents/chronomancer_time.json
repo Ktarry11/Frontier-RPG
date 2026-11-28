@@ -563,6 +563,42 @@
         "chronomancer_time_a_ripple_in_time"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "chronomancer_time_rippling_power",
+      "name": "Rippling Power",
+      "description": "Increases your Spirit by 2% per point.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 4,
+      "effects": {
+        "spirit_pct": 2.0
+      },
+      "connected_to": [
+        "chronomancer_time_compounded_moment"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "chronomancer_time_empowered_restoration",
+      "name": "Empowered Restoration",
+      "description": "Increases your healing done by 2% per point.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 2,
+      "effects": {
+        "healing_done": 0.02
+      },
+      "connected_to": [
+        "chronomancer_time_hasten_unlock"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

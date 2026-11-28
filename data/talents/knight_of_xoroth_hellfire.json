@@ -35,7 +35,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_cinderblade",
       "name": "Cinderblade",
-      "description": "Increases your spell critical strike chance by 21% of your Intellect and your chance to hit by 6%.",
+      "description": "Increases your spell critical strike chance by 21% of your Intellect and your chance to hit by 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,8 +44,8 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_intellect_pct": 0.07,
-        "hit_rating": 2,
-        "spell_hit_rating": 2
+        "hit_rating": 1.6667,
+        "spell_hit_rating": 1.3333
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_combusting_blade"
@@ -53,7 +53,8 @@
       "_source": "CoA's level 30 passive: 'Increases your critical strike rating by 20% of your Intellect and your spell hit chance by 6%.' The conversion PORTS EXACTLY. The hit half is a flat 6% rather than a conversion, since hit_rating is NOT in STAT_CONVERSION_TARGETS - the sixth time in this audit that has cost a node. Together with Burning Power above, Intellect buys this spec attack power AND crit, which is why a plate melee class wants a caster stat.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_hellfire_combusting_blade",
@@ -300,7 +301,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_inferno_blast",
       "name": "Inferno Blast",
-      "description": "Increases your critical strike damage by 39%.",
+      "description": "Increases your critical strike damage by 30%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -308,12 +309,13 @@
       "hex_x": 2,
       "hex_y": -2,
       "effects": {
-        "crit_damage_physical": 0.13
+        "crit_damage_physical": 0.1
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_infernal_pummeling"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your critical damage against Burning targets by 20%.' Doubled for the two ranks. The Burning condition cannot be read, so CoA's figure applies always. crit_damage_physical is a FRACTION."
+      "_source": "CoA over 2 ranks: 'Increases your critical damage against Burning targets by 20%.' Doubled for the two ranks. The Burning condition cannot be read, so CoA's figure applies always. crit_damage_physical is a FRACTION.",
+      "_classic_cap": "28 Nov 2026: crit_damage_physical 0.13 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_hellfire_infernal_pummeling",
@@ -386,7 +388,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_rituals",
       "name": "Hellfire Rituals",
-      "description": "Increases the health and armour of your demons by 30%.",
+      "description": "Increases the health and armour of your demons by 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -394,13 +396,14 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "pet_health": 0.1,
+        "pet_health": 0.05,
         "pet_armor": 0.1
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_indiscriminate"
       ],
-      "_source": "CoA verbatim: 'Critical strikes with Skulltaker now increases the haste of your Greater Imp by 15% for 8 seconds.' TWO WALLS: PET_HASTE IS READ BY NOTHING, and no proc payload can apply an effect to a pet - apply_effect reaches the caster or the trigger's target only. Re-pointed at the two remaining live pet keys, which is a longer-lived demon rather than a faster one. The keys DO work here because this class really summons; the same node on the Witch Doctor would have been dead data."
+      "_source": "CoA verbatim: 'Critical strikes with Skulltaker now increases the haste of your Greater Imp by 15% for 8 seconds.' TWO WALLS: PET_HASTE IS READ BY NOTHING, and no proc payload can apply an effect to a pet - apply_effect reaches the caster or the trigger's target only. Re-pointed at the two remaining live pet keys, which is a longer-lived demon rather than a faster one. The keys DO work here because this class really summons; the same node on the Witch Doctor would have been dead data.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_hellfire_indiscriminate",
@@ -500,7 +503,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellfire_form",
       "name": "Hellfire Form",
-      "description": "Increases your spell damage by 21% and your spell critical strike chance by 15%.",
+      "description": "Increases your spell damage by 10% and your spell critical strike chance by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -508,13 +511,14 @@
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "spell_damage": 0.07,
-        "crit_chance_spell": 5
+        "spell_damage": 0.0333,
+        "crit_chance_spell": 2.0
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_molten_fury"
       ],
-      "_source": "CoA verbatim: 'Enter your Hellfire Form, increasing your Fire damage dealt by 20% and Fire critical strike chance by 15% for 15 sec.' Frontier HAS Hellfire Form as an ability and it is NOT talent-gated - the shipped tree carried an unlock node for it at tier 6, which therefore granted an ability the character already had and did nothing. This replaces that with the form's own numbers as a permanent passive: CoA's 20% and 15%, with the per-school scoping dropped (no per-school damage or crit key exists). Moved from tier 6 to 5 so tier 6 can carry a real capstone."
+      "_source": "CoA verbatim: 'Enter your Hellfire Form, increasing your Fire damage dealt by 20% and Fire critical strike chance by 15% for 15 sec.' Frontier HAS Hellfire Form as an ability and it is NOT talent-gated - the shipped tree carried an unlock node for it at tier 6, which therefore granted an ability the character already had and did nothing. This replaces that with the form's own numbers as a permanent passive: CoA's 20% and 15%, with the per-school scoping dropped (no per-school damage or crit key exists). Moved from tier 6 to 5 so tier 6 can carry a real capstone.",
+      "_classic_cap": "28 Nov 2026: spell_damage 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "knight_of_xoroth_hellfire_molten_fury",
@@ -547,7 +551,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_hellstorm",
       "name": "Hellstorm",
-      "description": "Increases the damage of Hellstorm and your fire strikes by 22%, and your damage-over-time spells by 25%.",
+      "description": "Increases the damage of Hellstorm and your fire strikes by 22%, and your damage-over-time spells by 15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -559,10 +563,11 @@
         "ability_knight_of_xoroth_hellmaw_damage": 0.22,
         "ability_knight_of_xoroth_seeking_flame_damage": 0.22,
         "ability_knight_of_xoroth_flames_of_xoroth_damage": 0.22,
-        "dot_damage": 0.25
+        "dot_damage": 0.15
       },
       "connected_to": [],
-      "_source": "Frontier HAS Hellstorm as an ability and it is not gated, so this capstone grants nothing - the tree's only gated ability is Hellmaw at tier 1. Built as a pure payoff node on the three fire strikes the tree is about plus Hellstorm itself, and the dot bonus reaches Hellmaw's burn and Rain of Chaos at tier 3. NOT a port of a specific CoA talent - the shipped tree's tier 6 was a dead unlock node for Hellfire Form, whose real numbers now sit at tier 5 - and flagged as such."
+      "_source": "Frontier HAS Hellstorm as an ability and it is not gated, so this capstone grants nothing - the tree's only gated ability is Hellmaw at tier 1. Built as a pure payoff node on the three fire strikes the tree is about plus Hellstorm itself, and the dot bonus reaches Hellmaw's burn and Rain of Chaos at tier 3. NOT a port of a specific CoA talent - the shipped tree's tier 6 was a dead unlock node for Hellfire Form, whose real numbers now sit at tier 5 - and flagged as such.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.25 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     }
   ]
 }

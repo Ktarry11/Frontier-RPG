@@ -1718,6 +1718,135 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "templar_divine_fury",
+      "name": "Divine Fury",
+      "resource_type": "combo",
+      "cooldown": 4,
+      "effect_type": "spell_damage",
+      "description": "Unleash divine fury, dealing Holy damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 0,
+          "effect_value": 165
+        },
+        {
+          "rank": 2,
+          "level_req": 59,
+          "cost": 0,
+          "effect_value": 182
+        }
+      ],
+      "damage_school": "holy",
+      "cast_speed": "instant",
+      "specs": [
+        "templar_zealot"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "templar_libram_of_fervor",
+      "name": "Libram of Fervor",
+      "resource_type": "combo",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 15
+      },
+      "description": "Read from your Libram of Fervor: your damage is increased by 15% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "templar_crusader",
+        "templar_zealot"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "templar_libram_of_tenacity",
+      "name": "Libram of Tenacity",
+      "resource_type": "combo",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.3
+      },
+      "description": "Read from your Libram of Tenacity: you take 30% less damage for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "templar_crusader",
+        "templar_oathkeeper"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "templar_mend_ward",
+      "name": "Mend Ward",
+      "resource_type": "combo",
+      "cooldown": 8,
+      "effect_type": "heal",
+      "description": "Heal an ally and steady them against harm.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 0,
+          "effect_value": 150
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 0,
+          "effect_value": 168
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 0,
+          "effect_value": 187
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "templar_crusader",
+        "templar_oathkeeper"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
     }
   ]
 }

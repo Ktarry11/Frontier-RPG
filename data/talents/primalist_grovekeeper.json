@@ -507,7 +507,7 @@
     {
       "talent_id": "primalist_grovekeeper_ring_of_life",
       "name": "Ring of Life",
-      "description": "Reduces the magic damage you take by 9% and increases your healing done by 3%.",
+      "description": "Reduces the magic damage you take by 6% and increases your healing done by 2%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -515,13 +515,14 @@
       "hex_x": 1,
       "hex_y": 2,
       "effects": {
-        "magic_damage_taken_pct": -0.03,
+        "magic_damage_taken_pct": -0.02,
         "healing_done": 0.01
       },
       "connected_to": [
         "primalist_grovekeeper_ancient_of_lore"
       ],
-      "_source": "CoA verbatim: 'Allies within 40 yds receive 6% increased healing. Does not stack with similar effects. In addition, your Magic damage taken is reduced by 10%.' The aura half has no mechanism, so the 6% applies to the Grovekeeper's own healing done and the description says 'your'. NEGATIVE reduces for magic_damage_taken_pct as a TALENT effect - the opposite sign to the same key inside a status effect, which Douse above uses positively to INCREASE damage taken. Both are correct; the key simply means different directions in the two places."
+      "_source": "CoA verbatim: 'Allies within 40 yds receive 6% increased healing. Does not stack with similar effects. In addition, your Magic damage taken is reduced by 10%.' The aura half has no mechanism, so the 6% applies to the Grovekeeper's own healing done and the description says 'your'. NEGATIVE reduces for magic_damage_taken_pct as a TALENT effect - the opposite sign to the same key inside a status effect, which Douse above uses positively to INCREASE damage taken. Both are correct; the key simply means different directions in the two places.",
+      "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_grovekeeper_vitality_surge",

@@ -88,7 +88,7 @@
     {
       "talent_id": "witch_hunter_inquisition_brooding_hatred",
       "name": "Brooding Hatred",
-      "description": "Increases your attack power by up to 9% and your chance to hit by up to 6%.",
+      "description": "Increases your attack power by up to 9% and your chance to hit by up to 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -97,8 +97,8 @@
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 3,
-        "hit_rating": 2,
-        "spell_hit_rating": 2
+        "hit_rating": 1.6667,
+        "spell_hit_rating": 1.3333
       },
       "connected_to": [
         "witch_hunter_inquisition_malice"
@@ -106,7 +106,8 @@
       "_source": "CoA over 2 ranks: 'Increases your off-hand Weapon Damage by 20% and increases your chance to hit by 3%.' Off-hand damage is not a separate source in this engine - there is no off-hand key at all - so that half becomes attack power, which is what a dual-wielder gets out of it. Hit is CoA's, doubled for the 2 ranks.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_inquisition_refined_combatant",
@@ -543,7 +544,7 @@
     {
       "talent_id": "witch_hunter_inquisition_burned_alive",
       "name": "Burned Alive",
-      "description": "Increases your physical critical strike chance by 9% and your critical strike damage by 15%.",
+      "description": "Increases your physical critical strike chance by 6% and your critical strike damage by 15%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -551,13 +552,14 @@
       "hex_x": -3,
       "hex_y": 2,
       "effects": {
-        "crit_chance_physical": 3,
+        "crit_chance_physical": 2.0,
         "crit_damage_physical": 0.05
       },
       "connected_to": [
         "witch_hunter_inquisition_purity_and_wickedness"
       ],
-      "_source": "CoA: 'Increases your critical strike chance by 25% on enemies below 20% health.' A recipient-health condition on CRIT, and the engine's only recipient-health key is low_health_healing_pct, which is heal-side. So 25%-when-nearly-dead becomes 8% always plus crit damage - a smaller number that applies through the whole fight rather than a large one in its last seconds. Also carries CoA's Evil Doers Beware ('Stake is guaranteed to critically strike enemies above 75% health'), unbuildable for the same reason."
+      "_source": "CoA: 'Increases your critical strike chance by 25% on enemies below 20% health.' A recipient-health condition on CRIT, and the engine's only recipient-health key is low_health_healing_pct, which is heal-side. So 25%-when-nearly-dead becomes 8% always plus crit damage - a smaller number that applies through the whole fight rather than a large one in its last seconds. Also carries CoA's Evil Doers Beware ('Stake is guaranteed to critically strike enemies above 75% health'), unbuildable for the same reason.",
+      "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_inquisition_torch_the_wicked",
@@ -703,7 +705,7 @@
     {
       "talent_id": "witch_hunter_inquisition_pyro_tonic",
       "name": "Pyro Tonic",
-      "description": "Increases your Fire spell damage by 21% and your critical strike damage by 9%.",
+      "description": "Increases your Fire spell damage by 10% and your critical strike damage by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -711,13 +713,14 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "fire_spell_damage": 0.07,
+        "fire_spell_damage": 0.0333,
         "crit_damage_physical": 0.03
       },
       "connected_to": [
         "witch_hunter_inquisition_purity_and_wickedness"
       ],
-      "_source": "CoA: '2 min cooldown. Drink a fiery tonic, increasing your Fire damage dealt by 20% and your critical damage by 10% for 15 sec.' Frontier HAS a witch_hunter_pyro_tonic ability, so this node is not its unlock - no Witch Hunter ability carries requires_talent, so the whole class is learned by level. Built as the passive version of the same two numbers, since a 2-minute cooldown is not a shape this tree has."
+      "_source": "CoA: '2 min cooldown. Drink a fiery tonic, increasing your Fire damage dealt by 20% and your critical damage by 10% for 15 sec.' Frontier HAS a witch_hunter_pyro_tonic ability, so this node is not its unlock - no Witch Hunter ability carries requires_talent, so the whole class is learned by level. Built as the passive version of the same two numbers, since a 2-minute cooldown is not a shape this tree has.",
+      "_classic_cap": "28 Nov 2026: fire_spell_damage 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_hunter_inquisition_purity_and_wickedness",

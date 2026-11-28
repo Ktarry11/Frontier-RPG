@@ -53,7 +53,7 @@
     {
       "talent_id": "templar_zealot_martial_paladin",
       "name": "Martial Paladin",
-      "description": "Increases your Agility by 9% and your chance to hit by 6%.",
+      "description": "Increases your Agility by 9% and your chance to hit by 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,8 +62,8 @@
       "hex_y": -6,
       "effects": {
         "agility_pct": 3,
-        "spell_hit_rating": 2,
-        "hit_rating": 2
+        "spell_hit_rating": 1.3333,
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "templar_zealot_bursting_impact"
@@ -71,12 +71,13 @@
       "_source": "CoA over 2 ranks: 'Increases your Agility by 5% and your chance to hit by 3%.' Doubled for the two ranks. agility_pct takes percentage POINTS and hit_rating is a PERCENT - the two happen to read the same way here. Note hit and expertise are NOT duplicates: hit beats the attacker-side roll, expertise strips the target's avoidance, and they are separate checks.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 2 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "templar_zealot_bursting_impact",
       "name": "Bursting Impact",
-      "description": "Increases your physical damage by 24%.",
+      "description": "Increases your physical damage by 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -84,12 +85,13 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "physical_damage": 0.08
+        "physical_damage": 0.05
       },
       "connected_to": [
         "templar_zealot_radiance"
       ],
-      "_source": "CoA verbatim: 'Increases your off-hand weapon damage by 25%.' THERE IS NO OFF-HAND DAMAGE KEY - the engine does not model main and off hand separately for talent purposes - so it lands on physical damage generally. Broader than CoA's, stated rather than hidden; CoA's version only pays a dual-wielding Templar, and this one pays any."
+      "_source": "CoA verbatim: 'Increases your off-hand weapon damage by 25%.' THERE IS NO OFF-HAND DAMAGE KEY - the engine does not model main and off hand separately for talent purposes - so it lands on physical damage generally. Broader than CoA's, stated rather than hidden; CoA's version only pays a dual-wielding Templar, and this one pays any.",
+      "_classic_cap": "28 Nov 2026: physical_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "templar_zealot_radiance",
@@ -521,7 +523,7 @@
     {
       "talent_id": "templar_zealot_divine_fury",
       "name": "Divine Fury",
-      "description": "Increases your critical strike chance by 9% and your critical strike damage by 21%.",
+      "description": "Learn Divine Fury. Increases your critical strike chance by 6% and your critical strike damage by 21%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -529,13 +531,16 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "crit_chance_physical": 3,
-        "crit_damage_physical": 0.07
+        "crit_chance_physical": 2.0,
+        "crit_damage_physical": 0.07,
+        "unlock_ability": "templar_divine_fury"
       },
       "connected_to": [
         "templar_zealot_norgannons_wrath"
       ],
-      "_source": "CoA's own description for this node is the unresolved token '$64' - the Builder payload never expands it - so there is no verbatim text and this is NOT a faithful copy. Frontier HAS Divine Fury as an ability and it is not gated, so this cannot be its unlock either. Named from CoA's own title and built as crit, which every node around it feeds. Flagged so a later pass can correct it. TWO UNITS IN ONE BLOCK: crit_chance_physical is a PERCENT, crit_damage_physical a FRACTION."
+      "_source": "CoA's own description for this node is the unresolved token '$64' - the Builder payload never expands it - so there is no verbatim text and this is NOT a faithful copy. Frontier HAS Divine Fury as an ability and it is not gated, so this cannot be its unlock either. Named from CoA's own title and built as crit, which every node around it feeds. Flagged so a later pass can correct it. TWO UNITS IN ONE BLOCK: crit_chance_physical is a PERCENT, crit_damage_physical a FRACTION.",
+      "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "templar_zealot_norgannons_wrath",

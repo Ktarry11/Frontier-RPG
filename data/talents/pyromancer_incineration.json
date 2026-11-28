@@ -207,7 +207,7 @@
     {
       "talent_id": "pyromancer_incineration_explosive",
       "name": "Explosive",
-      "description": "Increases the damage your damage-over-time spells deal by 21%.",
+      "description": "Increases the damage your damage-over-time spells deal by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -215,12 +215,13 @@
       "hex_x": 4,
       "hex_y": -4,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "pyromancer_incineration_wreath_of_flames"
       ],
-      "_source": "CoA over 2 ranks: 'Increases the tick rate of Blaze and Ignite by 10%.' A faster tick has no meaning when ticks are per-turn, so the doubled 20% becomes dot damage - what a faster tick delivers."
+      "_source": "CoA over 2 ranks: 'Increases the tick rate of Blaze and Ignite by 10%.' A faster tick has no meaning when ticks are per-turn, so the doubled 20% becomes dot damage - what a faster tick delivers.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "pyromancer_incineration_wreath_of_flames",
@@ -540,7 +541,7 @@
     {
       "talent_id": "pyromancer_incineration_pyroclasm",
       "name": "Pyroclasm",
-      "description": "Teaches Pyroclasm, and your damage-over-time spells deal 30% more.",
+      "description": "Teaches Pyroclasm, and your damage-over-time spells deal 15% more.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -549,10 +550,11 @@
       "hex_y": 6,
       "effects": {
         "unlock_ability": "pyromancer_pyroclasm",
-        "dot_damage": 0.3
+        "dot_damage": 0.15
       },
       "connected_to": [],
-      "_source": "LOAD-BEARING UNLOCK: pyromancer_pyroclasm carries requires_talent, so without this node it is unobtainable forever. Kept at tier 6 as the shipped tree had it, completing Pyromancer's 4/5/6 gated-ability pattern. The dot damage is added because a capstone that only grants an ability is thin - the ability carries its own tooltip, and this way the node also pays off every dot the tree has been stacking. A capstone granting an ability AND a real effect is the shape used on Lightning's Ride the Lightning too."
+      "_source": "LOAD-BEARING UNLOCK: pyromancer_pyroclasm carries requires_talent, so without this node it is unobtainable forever. Kept at tier 6 as the shipped tree had it, completing Pyromancer's 4/5/6 gated-ability pattern. The dot damage is added because a capstone that only grants an ability is thin - the ability carries its own tooltip, and this way the node also pays off every dot the tree has been stacking. A capstone granting an ability AND a real effect is the shape used on Lightning's Ride the Lightning too.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.3 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     }
   ]
 }

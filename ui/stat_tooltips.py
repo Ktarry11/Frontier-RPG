@@ -191,6 +191,49 @@ def stat_tooltip(member, stat_id):
     if stat_id == "spell_penetration":
         return [(f"Spell penetration {int(round(_pct(member, 'spell_penetration')))}", "title"),
                 ("Ignores that much of a target's resistance to your spells.", "body")]
+    if stat_id in ("hit_rating", "spell_hit_rating"):
+        spell = stat_id == "spell_hit_rating"
+        have = getattr(member, "spell_hit_rating_total" if spell else "hit_rating_total", 0.0) or 0.0
+        dual = bool(getattr(member, "is_dual_wielding", False))
+        cap = member.SPELL_HIT_CAP if spell else (member.HIT_RATING_CAP if dual else member.ABILITY_HIT_CAP)
+        lines = [(f"{'Spell hit' if spell else 'Hit'} {have:.1f}%", "title"),
+                 ("Lowers the chance your spells miss." if spell else
+                  "Lowers the chance your weapon swings, abilities and shots miss.", "body"),
+                 (f"Cap against a boss: {cap:.0f}%." + ("" if spell or dual else
+                  f" {member.HIT_RATING_CAP:.0f}% for a dual wielder's swings."), "dim")]
+        if have > cap + 1e-9:
+            lines.append((f"{have - cap:.1f}% over the cap does nothing.", "body"))
+        return lines
+    if stat_id.startswith("hit_"):
+        kind = {"hit_main_hand": "white", "hit_off_hand": "white", "hit_ability": "ability",
+                "hit_spell": "spell", "hit_ranged": "ranged"}.get(stat_id)
+        what = {"hit_main_hand": "main hand swing", "hit_off_hand": "off hand swing",
+                "hit_ability": "weapon ability", "hit_spell": "spell", "hit_ranged": "ranged shot"}.get(stat_id)
+        if not kind:
+            return []
+        lines = [(f"Chance to hit: {what}", "title")]
+        with contextlib.suppress(Exception):
+            lines.append((f"{member.hit_chance_vs(kind, gap=0):.1f}% against a target of your level, "
+                          f"{member.hit_chance_vs(kind, gap=member.BOSS_LEVEL_GAP):.1f}% against a boss "
+                          f"{member.BOSS_LEVEL_GAP} levels up.", "body"))
+        if stat_id == "hit_off_hand":
+            lines.append(("Only the off hand's own swing pays the dual wield penalty.", "dim"))
+        return lines
+    if stat_id == "armor_penetration":
+        return [(f"Armor penetration {(getattr(member, 'armor_penetration_pct', 0.0) or 0.0) * 100:.0f}%", "title"),
+                ("Ignores that share of a target's armor on your physical hits.", "body")]
+    if stat_id.startswith("buff_"):
+        buff = getattr(member, stat_id[5:], None)
+        if not buff:
+            return []
+        item, secs = buff
+        lines = [(getattr(item, "name", "Buff"), "title")]
+        for stat, amount in (getattr(item, "stat_bonuses", None) or {}).items():
+            lines.append((f"+{amount:g} {stat.replace('_', ' ')}", "good"))
+        desc = getattr(item, "description", "")
+        if desc:
+            lines.append((desc, "dim"))
+        return lines
     if stat_id.startswith("resist_"):
         school = stat_id[7:]
         lines = [(f"{school.title()} resistance", "title")]

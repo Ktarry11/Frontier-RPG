@@ -727,7 +727,10 @@ class PartyScreen(BaseScreen):
         every warrior would bury the two lines that matter for a caster.
         """
         x, y = panel.x + 16, top
-        col2 = panel.x + panel.width // 2 + 8
+        # THREE COLUMNS (Kyle, 28 Nov 2026: "for recruits they don't have a detailed stat sheet... we can't even
+        # see hit rating for them or their well fed buffs either"). The third holds hit and what they ate or drank.
+        col2 = panel.x + panel.width // 3 + 4
+        col3 = panel.x + (2 * panel.width) // 3
 
         self.renderer.draw_text(screen, f"{member.name} - full stats", (x, y),
                                 font_size=15, color=COLOR_GOLD)
@@ -812,7 +815,62 @@ class PartyScreen(BaseScreen):
         # school is weird.... lets do it wow style where you HOVER OVER the spell power and it breaks it down").
         self.renderer.draw_text(screen, "Hover any stat to see what it does for you.", (col2, y2),
                                 font_size=13, color=COLOR_MUTED)
+
+        y3 = block("HIT  (your level / boss)", self._hit_rows(member), col3, start)
+        y3 = block("FOOD & ELIXIRS", self._consumable_rows(member) or [("none", "")], col3, y3)
         self._draw_stat_tooltip(screen, member)
+
+    #: The consumable slots a member can have filled, in the order they're listed.
+    CONSUMABLE_SLOTS = (("food_buff", "Well fed"), ("drink_buff", "Drink"), ("battle_buff", "Battle elixir"),
+                        ("guardian_buff", "Guardian elixir"), ("oil_buff", "Weapon oil"),
+                        ("ammo_buff", "Ammo"), ("gadget_buff", "Gadget"))
+
+    @staticmethod
+    def _left(secs):
+        secs = max(0, int(secs or 0))
+        return f"{secs // 60}m" if secs >= 60 else f"{secs}s"
+
+    def _consumable_rows(self, member):
+        """('Well fed', 'Spiced Wolf Ribs  14m', 'buff_food_buff') for each filled slot."""
+        rows = []
+        for attr, label in self.CONSUMABLE_SLOTS:
+            buff = getattr(member, attr, None)
+            if not buff:
+                continue
+            item, secs = buff
+            rows.append((label, self._left(secs), f"buff_{attr}"))
+        return rows
+
+    def _hit_rows(self, member):
+        """The player's sheet's hit block, short enough for a column: chance at your level / against a boss."""
+        def pair(kind):
+            try:
+                return (f"{member.hit_chance_vs(kind, gap=0):.1f} / "
+                        f"{member.hit_chance_vs(kind, gap=member.BOSS_LEVEL_GAP):.1f}%")
+            except Exception:
+                return "-"
+
+        def cap(have, top):
+            out = f"{have:.1f}% / {top:.0f}%"
+            return out + (f" +{have - top:.1f}" if have > top + 1e-9 else "")
+
+        dual = bool(getattr(member, "is_dual_wielding", False))
+        ranged = getattr(getattr(member, "equipment", None), "get_ranged_weapon", lambda: None)()
+        rows = []
+        try:
+            rows.append(("Hit rating", cap(member.hit_rating_total,
+                                           member.HIT_RATING_CAP if dual else member.ABILITY_HIT_CAP), "hit_rating"))
+            rows.append(("Spell hit", cap(member.spell_hit_rating_total, member.SPELL_HIT_CAP), "spell_hit_rating"))
+        except Exception:
+            pass
+        rows += [("Main hand", pair("white"), "hit_main_hand"),
+                 ("Off hand", pair("white") if dual else "-", "hit_off_hand"),
+                 ("Abilities", pair("ability"), "hit_ability"),
+                 ("Spells", pair("spell"), "hit_spell"),
+                 ("Ranged", pair("ranged") if ranged else "-", "hit_ranged"),
+                 ("Armor pen.", f"{(getattr(member, 'armor_penetration_pct', 0.0) or 0.0) * 100:.0f}%",
+                  "armor_penetration")]
+        return rows
 
     def _draw_stat_tooltip(self, screen, member):
         """The hovered stat's card (ui/stat_tooltips.py), kept on the screen."""
@@ -1028,13 +1086,27 @@ class PartyScreen(BaseScreen):
             tag = " (you)" if member is getattr(party, "player", None) else ""
             self.renderer.draw_text(screen, f"{member.name}{tag}", (x, y),
                                     font_size=14, color=COLOR_WHITE)
-            count = f"{len(effects)}" if effects else "none"
+            eaten = [(getattr(member, attr)[0], attr) for attr, _l in self.CONSUMABLE_SLOTS if getattr(member, attr, None)]
+            count = f"{len(effects) + len(eaten)}" if (effects or eaten) else "none"
             cw = self.renderer._get_font(font_size=13).size(count)[0]
             self.renderer.draw_text(screen, count,
                                     (panel.right - 26 - cw, y + 1),
                                     font_size=13, color=COLOR_MUTED)
             y += 20
 
+            # FOOD, DRINK AND ELIXIRS are kept in their own slots, not in active_effects, so a well fed recruit
+            # read "no active buffs" here (Kyle, 28 Nov 2026).
+            for item, attr in eaten:
+                label = getattr(item, "name", attr)
+                self.renderer.draw_text(screen, label, (x + 36, y), font_size=13, color=self._BUFF_COLOR)
+                remaining = self._left(getattr(member, attr)[1])
+                rw = self.renderer._get_font(font_size=13).size(remaining)[0]
+                self.renderer.draw_text(screen, remaining, (panel.right - 26 - rw, y),
+                                        font_size=13, color=COLOR_MUTED)
+                y += 19
+            if not effects and eaten:
+                y += 8
+                continue
             if not effects:
                 self.renderer.draw_text(screen, "  no active buffs", (x + 10, y),
                                         font_size=13, color=(120, 120, 130))

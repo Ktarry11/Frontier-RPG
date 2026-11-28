@@ -25,12 +25,13 @@
       "hex_y": -6,
       "effects": {
         "armor_penetration": 40,
-        "expertise": 4
+        "expertise": 3.3333
       },
       "connected_to": [
         "felsworn_slayer_spite"
       ],
-      "_source": "CoA over 3 ranks: 'Increases your Armor penetration by 10% and your expertise by 4.' BOTH HALVES PORT, and the second would not have a day ago: `expertise` was read by NO engine code for most of this audit - it reduces a target's dodge and parry, and monsters had neither - which cost Guardian's Stalwart and Gladiator's Double Duty their text outright. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids) and expertise became a real stat. It is in PERCENTAGE POINTS and subtracts from dodge AND parry independently. armor_penetration is FLAT, not proportional, so CoA's '10%' has no expressible form - there is no armor_pen_pct key. Both tripled for the three ranks. Was a pure scalar on our side."
+      "_source": "CoA over 3 ranks: 'Increases your Armor penetration by 10% and your expertise by 4.' BOTH HALVES PORT, and the second would not have a day ago: `expertise` was read by NO engine code for most of this audit - it reduces a target's dodge and parry, and monsters had neither - which cost Guardian's Stalwart and Gladiator's Double Duty their text outright. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids) and expertise became a real stat. It is in PERCENTAGE POINTS and subtracts from dodge AND parry independently. armor_penetration is FLAT, not proportional, so CoA's '10%' has no expressible form - there is no armor_pen_pct key. Both tripled for the three ranks. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: expertise 4 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_slayer_spite",
@@ -337,7 +338,7 @@
     {
       "talent_id": "felsworn_slayer_you_cheat_guldan",
       "name": "You Cheat, Gul'dan!",
-      "description": "Increases your physical critical damage by 51%.",
+      "description": "Increases your physical critical damage by 30%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -345,12 +346,13 @@
       "hex_x": 2,
       "hex_y": 4,
       "effects": {
-        "crit_damage_physical": 0.17
+        "crit_damage_physical": 0.1
       },
       "connected_to": [
         "felsworn_slayer_pit_lords_rage"
       ],
-      "_source": "CoA: 'Increases your critical damage by 50% against enemies above 75% health.' CoA gates this on the target being ABOVE 75% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped. So CoA's 50% is kept unconditional, which is a straight buff relative to CoA and is flagged as such rather than quietly pocketed - the alternative was a node that silently never fired. Folded in Annihilan Strike's 'guaranteed to critically strike against enemies above 75% health', which fails for the same reason plus a second one: nothing grants a guaranteed crit on a specific ability. crit_damage_* keys are FRACTIONS, unlike the crit_chance_* family. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases your critical damage by 50% against enemies above 75% health.' CoA gates this on the target being ABOVE 75% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped. So CoA's 50% is kept unconditional, which is a straight buff relative to CoA and is flagged as such rather than quietly pocketed - the alternative was a node that silently never fired. Folded in Annihilan Strike's 'guaranteed to critically strike against enemies above 75% health', which fails for the same reason plus a second one: nothing grants a guaranteed crit on a specific ability. crit_damage_* keys are FRACTIONS, unlike the crit_chance_* family. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: crit_damage_physical 0.17 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_slayer_burning_rage",

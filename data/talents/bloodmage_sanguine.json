@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_sanguine_atheranns_wickedness",
       "name": "Atherann's Wickedness",
-      "description": "Increases your Shadow spell damage by up to 9% and your chance to hit by up to 6%.",
+      "description": "Increases your Shadow spell damage by up to 9% and your chance to hit by up to 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -25,8 +25,8 @@
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.03,
-        "spell_hit_rating": 2,
-        "hit_rating": 2
+        "spell_hit_rating": 1.3333,
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "bloodmage_sanguine_swarm_of_flies"
@@ -34,12 +34,13 @@
       "_source": "CoA over 2 ranks: 'Increases your Shadow damage dealt by 4% and increases your hit chance by 3%.' Authored as the full-investment ceiling at one rank and left to the rank policy.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 2 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_sanguine_cunning_of_atherann",
       "name": "Cunning of Atherann",
-      "description": "Increases your spell damage by 24% of your Stamina and 24% of your Spirit.",
+      "description": "Increases your spell damage by 12% of your Stamina and 12% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -47,13 +48,14 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {
-        "spell_power_from_stamina_pct": 0.08,
+        "spell_power_from_stamina_pct": 0.04,
         "spell_power_from_spirit_pct": 0.08
       },
       "connected_to": [
         "bloodmage_sanguine_swarm_of_flies"
       ],
-      "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell damage by 25% of your Stamina and Spirit.' Both pairings are live - spell_power is in STAT_CONVERSION_TARGETS, stamina and spirit are sources. This is what makes a Bloodmage want Stamina on a caster: the class pays for spells with health, so toughness IS damage."
+      "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell damage by 25% of your Stamina and Spirit.' Both pairings are live - spell_power is in STAT_CONVERSION_TARGETS, stamina and spirit are sources. This is what makes a Bloodmage want Stamina on a caster: the class pays for spells with health, so toughness IS damage.",
+      "_classic_cap": "28 Nov 2026: spell_power_from_stamina_pct 0.08 per point capped to the classic maximum total 0.12 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_sanguine_darkfallens_embrace",
@@ -374,14 +376,16 @@
     {
       "talent_id": "bloodmage_sanguine_malediction",
       "name": "Malediction",
-      "description": "Malediction leaves the target taking 20% more spell damage for 4 turns.",
+      "description": "Learn Malediction. Malediction leaves the target taking 20% more spell damage for 4 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -4,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "bloodmage_malediction"
+      },
       "connected_to": [
         "bloodmage_sanguine_cardiac_arrest"
       ],
@@ -404,7 +408,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA: 'Condemn an enemy, dealing Shadow damage over 12 sec and increasing the damage they take from your next 5 direct damage spells by 20%.' The 'next 5 spells' counter is not a shape effects have - they expire on turns, not on uses - so it is a 4-turn window instead, which is about how long five casts take. CoA's 20% kept."
+      "_source": "CoA: 'Condemn an enemy, dealing Shadow damage over 12 sec and increasing the damage they take from your next 5 direct damage spells by 20%.' The 'next 5 spells' counter is not a shape effects have - they expire on turns, not on uses - so it is a 4-turn window instead, which is about how long five casts take. CoA's 20% kept.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_sanguine_agonizing_pain",
@@ -506,14 +511,16 @@
     {
       "talent_id": "bloodmage_sanguine_blood_craving",
       "name": "Blood Craving",
-      "description": "Your damage-over-time spells return 10 Rage.",
+      "description": "Learn Blood Craving. Your damage-over-time spells return 10 Rage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": 2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "bloodmage_blood_craving"
+      },
       "connected_to": [
         "bloodmage_sanguine_fearmonger"
       ],
@@ -531,12 +538,13 @@
           "amount": 10
         }
       },
-      "_source": "CoA: '3 min cooldown. You crave blood for 12 sec, for the duration you cannot be interrupted or silenced, and you regain 5% of your maximum health and 15% of your missing Rage every 2 sec.' Frontier has a bloodmage_blood_craving ability already, so this node is not its unlock - no Bloodmage ability carries requires_talent. Built as the sustained version of the Rage half, which is what the spec actually needs: its spells cost health and its Rage abilities are the cheap ones. Interrupt immunity has no key."
+      "_source": "CoA: '3 min cooldown. You crave blood for 12 sec, for the duration you cannot be interrupted or silenced, and you regain 5% of your maximum health and 15% of your missing Rage every 2 sec.' Frontier has a bloodmage_blood_craving ability already, so this node is not its unlock - no Bloodmage ability carries requires_talent. Built as the sustained version of the Rage half, which is what the spec actually needs: its spells cost health and its Rage abilities are the cheap ones. Interrupt immunity has no key.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_sanguine_fearmonger",
       "name": "Fearmonger",
-      "description": "Increases the damage your damage-over-time spells deal by 21%.",
+      "description": "Increases the damage your damage-over-time spells deal by 15%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -544,12 +552,13 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "bloodmage_sanguine_cursed_ground"
       ],
-      "_source": "CoA: 'Increases the tick rate and cost of Taldaram's Torment by 30%.' Ticks are per-turn here, so there is no sub-turn rate to raise - a faster tick rate in real time is simply more damage, which is what this grants. The cost increase is dropped for the sign reason recorded on Night Feast."
+      "_source": "CoA: 'Increases the tick rate and cost of Taldaram's Torment by 30%.' Ticks are per-turn here, so there is no sub-turn rate to raise - a faster tick rate in real time is simply more damage, which is what this grants. The cost increase is dropped for the sign reason recorded on Night Feast.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_sanguine_dark_presence",
@@ -639,7 +648,7 @@
     {
       "talent_id": "bloodmage_sanguine_reckless_abandon",
       "name": "Reckless Abandon",
-      "description": "Increases your spell critical strike chance by 9%.",
+      "description": "Increases your spell critical strike chance by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -647,12 +656,13 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "crit_chance_spell": 3
+        "crit_chance_spell": 2.0
       },
       "connected_to": [
         "bloodmage_sanguine_crimson_terror"
       ],
-      "_source": "CoA: 'Level 40 Passive. Each stack of Thirst now increases your critical strike chance by 1%.' Thirst caps at 10 stacks, so a full bank is 10% - granted flat, because nothing reads a live resource amount into a stat. This is the clearest of the six: CoA's version rewards holding Thirst and this one does not care, which removes a real decision from the rotation. Noted rather than papered over."
+      "_source": "CoA: 'Level 40 Passive. Each stack of Thirst now increases your critical strike chance by 1%.' Thirst caps at 10 stacks, so a full bank is 10% - granted flat, because nothing reads a live resource amount into a stat. This is the clearest of the six: CoA's version rewards holding Thirst and this one does not care, which removes a real decision from the rotation. Noted rather than papered over.",
+      "_classic_cap": "28 Nov 2026: crit_chance_spell 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_sanguine_blood_lord",
@@ -701,7 +711,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "spell_power_from_spirit_pct": 0.5
+        "spell_power_from_spirit_pct": 0.3
       },
       "connected_to": [],
       "proc": {
@@ -712,7 +722,8 @@
           "pct": 0.2
         }
       },
-      "_source": "CoA: 'Your Transgression now grants spell damage equal to 50% of your Spirit for the duration.' Transgression's own CoA description in this export is a broken template reference ($6a), so there is no window to tie this to and the conversion is permanent. Paired with a crit leech so the capstone closes the loop the whole spec is built on - every spell here costs health, and this is the node that finally pays it all back. Spirit is a conversion source and spell_power a target, so the first half is live as written."
+      "_source": "CoA: 'Your Transgression now grants spell damage equal to 50% of your Spirit for the duration.' Transgression's own CoA description in this export is a broken template reference ($6a), so there is no window to tie this to and the conversion is permanent. Paired with a crit leech so the capstone closes the loop the whole spec is built on - every spell here costs health, and this is the node that finally pays it all back. Spirit is a conversion source and spell_power a target, so the first half is live as written.",
+      "_classic_cap": "28 Nov 2026: spell_power_from_spirit_pct 0.5 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_sanguine_atheranns_anguish_unlock",
@@ -733,24 +744,6 @@
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     },
     {
-      "talent_id": "bloodmage_sanguine_malediction_unlock",
-      "name": "Malediction",
-      "description": "Learn Malediction: applies to the target: Magic damage taken +5% for 3 turns.",
-      "node_type": "active",
-      "tier": 3,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 0,
-      "effects": {
-        "unlock_ability": "bloodmage_malediction"
-      },
-      "connected_to": [
-        "bloodmage_sanguine_enthraller"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
       "talent_id": "bloodmage_sanguine_vampiric_fang_unlock",
       "name": "Vampiric Fang",
       "description": "Learn Vampiric Fang: deals Shadow damage to the target and heals you for part of it.",
@@ -765,24 +758,6 @@
       },
       "connected_to": [
         "bloodmage_sanguine_night_feast"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
-      "talent_id": "bloodmage_sanguine_blood_craving_unlock",
-      "name": "Blood Craving",
-      "description": "Learn Blood Craving: immune to crowd control, Healing Taken Pct +30% for 3 turns.",
-      "node_type": "active",
-      "tier": 4,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 5,
-      "hex_y": 2,
-      "effects": {
-        "unlock_ability": "bloodmage_blood_craving"
-      },
-      "connected_to": [
-        "bloodmage_sanguine_malediction_unlock"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     },

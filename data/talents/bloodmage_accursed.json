@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_accursed_barely_human",
       "name": "Barely Human",
-      "description": "Increases your armor penetration by up to 30% and the damage of spells that cost health by up to 30%.",
+      "description": "Increases your armor penetration by up to 15% and the damage of spells that cost health by up to 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,7 +24,7 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "armor_penetration_pct": 10,
+        "armor_penetration_pct": 5.0,
         "ability_bloodmage_bloodbolt_damage": 0.05,
         "ability_bloodmage_bloodmoon_blast_damage": 0.05,
         "ability_bloodmage_veinburst_damage": 0.05
@@ -32,7 +32,8 @@
       "connected_to": [
         "bloodmage_accursed_puncturing_fangs"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your armor penetration and the damage of spells that cost health by 15%.' 'Spells that cost health' is not a group any key names, so the four are written out - Bloodbolt, Bloodmoon Blast, Veinburst and Hemoburst all carry resource_type health. Note armor_penetration_pct takes percentage POINTS while the ability_*_damage keys beside it are fractions, in the same effects block."
+      "_source": "CoA over 2 ranks: 'Increases your armor penetration and the damage of spells that cost health by 15%.' 'Spells that cost health' is not a group any key names, so the four are written out - Bloodbolt, Bloodmoon Blast, Veinburst and Hemoburst all carry resource_type health. Note armor_penetration_pct takes percentage POINTS while the ability_*_damage keys beside it are fractions, in the same effects block.",
+      "_classic_cap": "28 Nov 2026: armor_penetration_pct 10 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_accursed_rage_talent",
@@ -429,14 +430,16 @@
     {
       "talent_id": "bloodmage_accursed_aortic_assault",
       "name": "Aortic Assault",
-      "description": "Aortic Assault strikes everything around it, splashing 40% of its damage onto up to 5 enemies.",
+      "description": "Learn Aortic Assault. Aortic Assault strikes everything around it, splashing 40% of its damage onto up to 5 enemies.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "bloodmage_aortic_assault"
+      },
       "connected_to": [
         "bloodmage_accursed_dark_sigil"
       ],
@@ -453,7 +456,8 @@
           "school": "physical"
         }
       },
-      "_source": "CoA: 'Channeled. Extend the duration of your active Cursed Form by 3 sec and strike nearby enemies every 0.5 sec for 3 sec.' Channels do not exist and neither does extending another effect's duration from a talent, so this is the repeated-strike half as a splash. Also carries CoA's Clotting ('at the end of Aortic Assault's duration, all enemies in a frontal cone suffer damage'), which is the same idea again and would have been this node twice."
+      "_source": "CoA: 'Channeled. Extend the duration of your active Cursed Form by 3 sec and strike nearby enemies every 0.5 sec for 3 sec.' Channels do not exist and neither does extending another effect's duration from a talent, so this is the repeated-strike half as a splash. Also carries CoA's Clotting ('at the end of Aortic Assault's duration, all enemies in a frontal cone suffer damage'), which is the same idea again and would have been this node twice.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_accursed_gore_tome",
@@ -683,7 +687,7 @@
     {
       "talent_id": "bloodmage_accursed_reave_mastery",
       "name": "Reave",
-      "description": "Increases the damage of Reave by 33%.",
+      "description": "Learn Reave. Increases the damage of Reave by 33%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -691,12 +695,14 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "ability_bloodmage_reave_damage": 0.11
+        "ability_bloodmage_reave_damage": 0.11,
+        "unlock_ability": "bloodmage_reave"
       },
       "connected_to": [
         "bloodmage_accursed_crimson_terror_acc"
       ],
-      "_source": "CoA's Reave: 'Lacerate an enemy, dealing 125% Weapon Damage. If the enemy is bleeding, below 35% health, or if you are behind them, deal 100% additional Shadow damage FOR EACH CONDITION MET.' The worst of this tree's conditional nodes: CoA offers up to +300% from three stacked checks, and not one of the three is readable - no debuff state, no recipient health for damage, and no positioning at all. Priced at a flat +60%, roughly one condition's worth landing reliably rather than three landing sometimes. Flagged because this is the single biggest fidelity gap in the Bloodmage rebuild."
+      "_source": "CoA's Reave: 'Lacerate an enemy, dealing 125% Weapon Damage. If the enemy is bleeding, below 35% health, or if you are behind them, deal 100% additional Shadow damage FOR EACH CONDITION MET.' The worst of this tree's conditional nodes: CoA offers up to +300% from three stacked checks, and not one of the three is readable - no debuff state, no recipient health for damage, and no positioning at all. Priced at a flat +60%, roughly one condition's worth landing reliably rather than three landing sometimes. Flagged because this is the single biggest fidelity gap in the Bloodmage rebuild.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_accursed_crimson_terror_acc",
@@ -732,38 +738,20 @@
       "_source": "The capstone, and it closes the loop the whole spec runs on: melee feeds health, health pays for spells, spells hit harder. Named for the ability bloodmage_monstrous_hunger rather than taking a CoA talent name, because the two CoA capstone-depth nodes here are both unbuildable - Crimson Feast's time-in-form counter (used at tier 5 for the half that works) and Dark Frenzy's GCD reduction, in an engine with no GCD. Deliberately distinct from Sanguine's Crimson Terror, which is spell-side; this is the melee answer to it."
     },
     {
-      "talent_id": "bloodmage_accursed_reave_unlock",
-      "name": "Reave",
-      "description": "Learn Reave: deals damage to the target. Usable only below 35% health.",
+      "talent_id": "bloodmage_accursed_finger_of_death_unlock",
+      "name": "Finger of Death",
+      "description": "Learn Finger of Death: try to turn an enemy inside out, dealing heavy Shadow damage.",
       "node_type": "active",
-      "tier": 1,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": 2,
       "effects": {
-        "unlock_ability": "bloodmage_reave"
+        "unlock_ability": "bloodmage_finger_of_death"
       },
       "connected_to": [
-        "bloodmage_accursed_heightened_senses"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
-      "talent_id": "bloodmage_accursed_aortic_assault_unlock",
-      "name": "Aortic Assault",
-      "description": "Learn Aortic Assault: deals damage to up to 4 targets over time for 3 turns.",
-      "node_type": "active",
-      "tier": 2,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -2,
-      "effects": {
-        "unlock_ability": "bloodmage_aortic_assault"
-      },
-      "connected_to": [
-        "bloodmage_accursed_reave_unlock"
+        "bloodmage_accursed_gore_tome"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

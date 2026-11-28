@@ -16,7 +16,7 @@
     {
       "talent_id": "felsworn_tyrant_nether_disciple",
       "name": "Nether Disciple",
-      "description": "Increases your dodge and parry by 9%.",
+      "description": "Increases your dodge and parry by 6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,18 +24,19 @@
       "hex_x": -4,
       "hex_y": -6,
       "effects": {
-        "dodge": 3,
-        "parry": 3
+        "dodge": 2.0,
+        "parry": 2.0
       },
       "connected_to": [
         "felsworn_tyrant_infernal_constitution"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your dodge and parry chance by 4%.' PORTS EXACTLY, doubled - and it would have been nearly inert a day earlier. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids only), which is what makes both stats and this whole tree's avoidance triggers worth having. NOTE `dodge` AND `parry` ARE THE LIVE KEYS: dodge_chance, parry_chance and block_chance are all dead data that several talents in this project author. Both in PERCENTAGE POINTS. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your dodge and parry chance by 4%.' PORTS EXACTLY, doubled - and it would have been nearly inert a day earlier. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids only), which is what makes both stats and this whole tree's avoidance triggers worth having. NOTE `dodge` AND `parry` ARE THE LIVE KEYS: dodge_chance, parry_chance and block_chance are all dead data that several talents in this project author. Both in PERCENTAGE POINTS. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dodge 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_tyrant_infernal_constitution",
       "name": "Infernal Constitution",
-      "description": "Increases your maximum health by 12% and your armor by 15%.",
+      "description": "Increases your maximum health by 10% and your armor by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -43,14 +44,15 @@
       "hex_x": -2,
       "hex_y": -6,
       "effects": {
-        "max_health_pct": 0.04,
-        "armor_pct": 5
+        "max_health_pct": 0.0333,
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "felsworn_tyrant_hulking_demon",
         "felsworn_tyrant_burning_legionnaire"
       ],
-      "_source": "CoA: 'Increases your maximum health by 10% and increases your off-hand weapon damage by 30%.' The health ports. THE OFF-HAND HALF CANNOT: the engine's weapon damage roll does not separate hands, and there is no off-hand damage key - which also cost Slayer's Slice & Dice and Trueshot Lodge Training their text. Replaced with armour, which a tank wants more than off-hand damage anyway. KEPT UNDER THE CAP DELIBERATELY: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. max_health_pct as a talent effect is a FRACTION; armor_pct is PERCENTAGE POINTS. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases your maximum health by 10% and increases your off-hand weapon damage by 30%.' The health ports. THE OFF-HAND HALF CANNOT: the engine's weapon damage roll does not separate hands, and there is no off-hand damage key - which also cost Slayer's Slice & Dice and Trueshot Lodge Training their text. Replaced with armour, which a tank wants more than off-hand damage anyway. KEPT UNDER THE CAP DELIBERATELY: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. max_health_pct as a talent effect is a FRACTION; armor_pct is PERCENTAGE POINTS. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: max_health_pct 0.04 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_tyrant_hulking_demon",
@@ -262,7 +264,7 @@
     {
       "talent_id": "felsworn_tyrant_tyrants_gaze",
       "name": "Tyrant's Gaze",
-      "description": "Increases the damage of Tyrant's Gaze by 40%, its healing by 15%, and your damage against enemies below 35% health by 21%.",
+      "description": "Increases the damage of Tyrant's Gaze by 40%, its healing by 15%, and your damage against enemies below 35% health by 20%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -272,13 +274,14 @@
       "effects": {
         "ability_felsworn_tyrants_gaze_damage": 0.07,
         "ability_felsworn_tyrants_gaze_healing": 0.05,
-        "low_health_damage_pct": 0.07,
+        "low_health_damage_pct": 0.0667,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
         "felsworn_tyrant_vengeance_is_mine"
       ],
-      "_source": "CoA: 'Set your fiery gaze upon an enemy, dealing Shadowflame Damage. Damaging an enemy in this way heals you and generates 1 Felfury. Only usable on enemies below 35% health.' THE EXECUTE GATE IS ALREADY REAL: felsworn_tyrants_gaze carries execute_threshold_pct 35, matching CoA exactly, enforced at abilities.py:1691. It is effect_type damage_and_heal, so it needs BOTH ability_<id>_damage AND ability_<id>_healing - authoring only _damage would buff the hit and leave the self-heal untouched, which is the mistake that left 18 talents across four classes silently doing nothing before _healing was accepted. THIS IS THE ONE NODE IN ALL OF FELSWORN THAT SETS low_health_threshold_pct, deliberately at CoA's 35% so the class's execute window matches this ability's own gate: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. Slayer and Infernal inherit it; a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one, and tools/qa_summing_thresholds.py enforces it class-wide."
+      "_source": "CoA: 'Set your fiery gaze upon an enemy, dealing Shadowflame Damage. Damaging an enemy in this way heals you and generates 1 Felfury. Only usable on enemies below 35% health.' THE EXECUTE GATE IS ALREADY REAL: felsworn_tyrants_gaze carries execute_threshold_pct 35, matching CoA exactly, enforced at abilities.py:1691. It is effect_type damage_and_heal, so it needs BOTH ability_<id>_damage AND ability_<id>_healing - authoring only _damage would buff the hit and leave the self-heal untouched, which is the mistake that left 18 talents across four classes silently doing nothing before _healing was accepted. THIS IS THE ONE NODE IN ALL OF FELSWORN THAT SETS low_health_threshold_pct, deliberately at CoA's 35% so the class's execute window matches this ability's own gate: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. Slayer and Infernal inherit it; a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one, and tools/qa_summing_thresholds.py enforces it class-wide.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.07 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_tyrant_vengeance_is_mine",
@@ -360,7 +363,7 @@
     {
       "talent_id": "felsworn_tyrant_pure_hatred",
       "name": "Pure Hatred",
-      "description": "Increases your maximum health by a further 9% and reduces your magic damage taken by 9%.",
+      "description": "Increases your maximum health by a further 6% and reduces your magic damage taken by 6%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -369,12 +372,13 @@
       "hex_y": -4,
       "effects": {
         "max_health_pct": 0.03,
-        "magic_damage_taken_pct": -0.03
+        "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
         "felsworn_tyrant_nether_disciple"
       ],
-      "_source": "CoA: 'Your Hateforged Barrier now also scales with your maximum health.' Hateforged Barrier is a 3-turn self-buff in our data with no absorb amount to rescale - there is no key that changes what a buff's shield scales off, and shield_pct and absorb_pct_max_health are PROC PAYLOAD fields rather than ability modifiers. So the node delivers the health itself plus magic mitigation, which is what 'your barrier scales with health' amounts to for a tank. BOTH KEYS ARE FRACTIONS AS TALENT EFFECTS and both flip inside a status effect, where max_health_pct becomes percentage points and magic_damage_taken_pct becomes points AND positive increases damage taken. Was a pure scalar on our side."
+      "_source": "CoA: 'Your Hateforged Barrier now also scales with your maximum health.' Hateforged Barrier is a 3-turn self-buff in our data with no absorb amount to rescale - there is no key that changes what a buff's shield scales off, and shield_pct and absorb_pct_max_health are PROC PAYLOAD fields rather than ability modifiers. So the node delivers the health itself plus magic mitigation, which is what 'your barrier scales with health' amounts to for a tank. BOTH KEYS ARE FRACTIONS AS TALENT EFFECTS and both flip inside a status effect, where max_health_pct becomes percentage points and magic_damage_taken_pct becomes points AND positive increases damage taken. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "felsworn_tyrant_doomscarring",
@@ -484,7 +488,7 @@
     {
       "talent_id": "felsworn_tyrant_fel_monstrosity",
       "name": "Fel Monstrosity",
-      "description": "Increases your Stamina by 25%, reduces all damage you take by 8%, and avoiding an attack heals you.",
+      "description": "Increases your Stamina by 10%, reduces all damage you take by 8%, and avoiding an attack heals you.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -492,7 +496,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "stamina_pct": 25,
+        "stamina_pct": 10.0,
         "damage_taken_pct": -0.08
       },
       "connected_to": [],
@@ -502,7 +506,8 @@
         "icd": 0,
         "heal_flat": 95
       },
-      "_source": "CoA level 50 passive: 'Increases your Stamina by 25% and size by 10%.' The Stamina ports verbatim (size is cosmetic and there is no model scaling). Folded in CoA's Bulwark of Azzinoth ('Inner Demon now also reduces your damage taken by 10%'), whose condition cannot be built - CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, priced unconditional. Four Tyrant talents carry this gate. - and CoA's Demonic Will self-heal clause, as the capstone's payoff on the trigger this entire tree is built on. A fully-talented Tyrant who dodges now gains felfury (Illidari Training), damage (Vengeance Is Mine), a counterattack (Betrayer) and a heal, all from one roll. heal_flat RATHER THAN leech_pct IS THE WHOLE POINT and is asserted in main(): an avoided attack deals ZERO damage, so an amount-reading payload would heal nothing while looking correct. stamina_pct is PERCENTAGE POINTS; damage_taken_pct as a talent effect is read RAW (character.py:2696), so -0.08 is -8%."
+      "_source": "CoA level 50 passive: 'Increases your Stamina by 25% and size by 10%.' The Stamina ports verbatim (size is cosmetic and there is no model scaling). Folded in CoA's Bulwark of Azzinoth ('Inner Demon now also reduces your damage taken by 10%'), whose condition cannot be built - CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, priced unconditional. Four Tyrant talents carry this gate. - and CoA's Demonic Will self-heal clause, as the capstone's payoff on the trigger this entire tree is built on. A fully-talented Tyrant who dodges now gains felfury (Illidari Training), damage (Vengeance Is Mine), a counterattack (Betrayer) and a heal, all from one roll. heal_flat RATHER THAN leech_pct IS THE WHOLE POINT and is asserted in main(): an avoided attack deals ZERO damage, so an amount-reading payload would heal nothing while looking correct. stamina_pct is PERCENTAGE POINTS; damage_taken_pct as a talent effect is read RAW (character.py:2696), so -0.08 is -8%.",
+      "_classic_cap": "28 Nov 2026: stamina_pct 25 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     }
   ]
 }
