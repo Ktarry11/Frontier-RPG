@@ -597,6 +597,10 @@ HEARTWATCH_SHEET = dict(MIDDLE_BOUGHS_SHEET)
 #: struck ("burned"), the wind-stripped tips ("corrupt"), gold where the light first comes down from above ("bluebell"),
 #: lashed planks on the skiff's deck and the rope walk ("plaza"), the trunk as the column in the middle, and the drop as
 #: the tops of the clouds, close below.
+def _cs(name, off=0.5, rec=None, extra=None):
+    return (_WT.parent.parent / "caelora/ground" / f"{name}.png", off, rec, extra)
+
+
 def _sk(name, off=0.5, rec=None, extra=None):
     return (_WT.parent.parent / "sky/ground" / f"{name}.png", off, rec, extra)
 
@@ -777,6 +781,46 @@ EXPANSE_SHEET.update({
 #: Halcyon Rest (sheets SK): the Expanse's town. The Expanse's spring grass and sky-flowers in the garden beds, white
 #: stone where the Rest is paved (the road and "paved"), pale deck on the gangway, the planks and the light bridge
 #: ("plaza"), and the pools.
+#: The White Expanse (claude/white_expanse_brief.md, sheets SK and AE until the CS sheets land): pale gold meadows and
+#: white stone. Gold grass and spring grass on the islands, gold flowers and blossom grass on the meadows ("bluebell"),
+#: clover in the grass ("needle"), crystal grass on the Glasswater Terraces and round the Stillworks
+#: ("corrupt"), rubble at the Fallen Arches ("burned"), white stone on the paths and terraces, old slabs on the bridges
+#: ("plaza"), the shallow stream and its pools.
+WHITE_EXPANSE_SHEET = dict(EXPANSE_SHEET)
+WHITE_EXPANSE_SHEET.update({
+    "av_forest_floor":   _sk("sk_orchard_grass"),
+    "av_forest_grass":   _cs("cs_gold_grassland"),
+    "av_fern_floor":     _sk("sk_wind_grass"),
+    "av_root_earth":     _sk("sk_dew_grass"),
+    "av_needle_mulch":   _sk("sk_clover"),
+    "av_bluebell":       _cs("cs_flower_meadow"),
+    "av_road_centre":    _sk("sk_cobble_path"),
+    "av_road_edge":      _sk("sk_turf_stones"),
+    "av_elven_paving":   _cs("cs_paving_cracked"),
+    "av_plaza_stone":    _sk("sk_ancient_slabs"),
+    "av_mossy_cobble":   _cs("cs_mossy_courtyard"),
+    "av_corrupt_ground": _cs("cs_crystal_grass"),
+    "av_fel_earth":      _sk("sk_crystal_veins"),
+    "av_scorched":       _cs("cs_marble_rubble"),
+    "av_burned_forest":  _cs("cs_marble_rubble"),
+    "av_lake_mud":       _sk("sk_lake_sand"),
+    "av_lake_shallow":   _sk("sk_river_shallows"),
+    "av_lake_deep":      _sk("sk_lake_deep"),
+    "av_canopy":         _sk("sk_gold_grass", extra="canopy"),
+})
+#: Lumen Reach, the Expanse's town: white stone through the streets, pale deck on the bridges, gold grass between
+LUMEN_REACH_SHEET = dict(WHITE_EXPANSE_SHEET)
+LUMEN_REACH_SHEET.update({
+    "av_forest_floor":   _sk("sk_dew_grass"),
+    "av_forest_grass":   _sk("sk_spring_grass"),
+    "av_fern_floor":     _sk("sk_clover"),
+    "av_root_earth":     _sk("sk_orchard_grass"),
+    "av_bluebell":       _cs("cs_flowerbed"),
+    "av_road_centre":    _cs("cs_plaza_cobbles"),
+    "av_elven_paving":   _cs("cs_market_flags"),
+    "av_road_edge":      _cs("cs_stepping_stones"),
+    "av_plaza_stone":    _sk("sk_deck_pale"),
+})
 HALCYON_SHEET = dict(EXPANSE_SHEET)
 HALCYON_SHEET.update({
     "av_road_centre":    _sk("sk_white_stone"),
@@ -992,6 +1036,8 @@ ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_S
                "worldtree_highrest": HIGHREST_SHEET,
                "worldtree_celestial_expanse": EXPANSE_SHEET,
                "worldtree_halcyon_rest": HALCYON_SHEET,
+               "caelora_white_expanse": WHITE_EXPANSE_SHEET,
+               "caelora_lumen_reach": LUMEN_REACH_SHEET,
                "worldtree_anchorfields": ANCHOR_SHEET,
                "worldtree_keelstone": KEELSTONE_SHEET,
                "worldtree_aurelion": AURELION_SHEET,
@@ -1471,7 +1517,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("feralas_", "worldtree_")):
+    elif zone.startswith(("feralas_", "worldtree_", "caelora_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -1527,7 +1573,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

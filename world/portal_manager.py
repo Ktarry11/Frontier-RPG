@@ -628,6 +628,15 @@ class PortalManager:
                 (52, 90): ("Duskfall Woods", 80, 7),           # out of the gate, onto the Spire road
                 (98, 58): ("Durotar", 121, 86),                # the boat to Durotar's north-east pier
             },
+            # ===== THE WHITE EXPANSE (claude/white_expanse_brief.md): the Aetherian start zone, 1-6 =====
+            "The White Expanse": {
+                (94, 49): ("Lumen Reach", 62, 102),             # through the Reach Gate: arrive (62,100) off the gangway
+                (112, 52): ("The Wellstone Cistern", 42, 87),   # down the Spillgate into the waterworks
+                (22, 124): ("The Shardlight Grotto", 40, 81),   # into the crystal under the Glasswater Terraces
+            },
+            "Lumen Reach": {(62, 103): ("The White Expanse", 94, 54)},     # back out of the gate: arrive (94,52)
+            "The Wellstone Cistern": {(42, 89): ("The White Expanse", 112, 55)},
+            "The Shardlight Grotto": {(40, 83): ("The White Expanse", 22, 127)},
             "Brinecoil Grotto": {(40, 81): ("Amberleaf Glade", 126, 97)},
             "The Quiet Vault": {(40, 87): ("Amberleaf Glade", 34, 23)},
             "Saltspine Hollow": {(46, 93): ("Duskfall Woods", 20, 35)},

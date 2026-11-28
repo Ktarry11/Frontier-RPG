@@ -390,6 +390,8 @@ ZONE_BIOME = {
     "Spearhold": "tropical",                      # the trolls' war camp: painted ground (baked)
     "The Celestial Expanse": "tropical",          # the islands down the sky river: painted ground (baked)
     "Halcyon Rest": "tropical",                   # the Expanse's town: painted ground (baked)
+    "The White Expanse": "tropical",              # the Aetherian start zone: painted ground (baked)
+    "Lumen Reach": "tropical",                    # its town: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)
     "Lastlight": "tropical",                      # the Firmament's town: painted ground (baked)
