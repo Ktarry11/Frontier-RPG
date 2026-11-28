@@ -445,10 +445,6 @@ HIDDEN = {
                    "events": [{"layer": "sky_shooting_stars", "every": (15, 35), "dur": 1.8, "strength": 0.55},
                               {"layer": "sky_falling_star", "every": (40, 80), "dur": 2.2, "strength": 0.5}],
                    "glows": {"strength": 0.8}, "light": _lt("light_arcane_shimmer", 0.16)},
-    # a slipped farming fold on a shelf of cloud, grey and quiet, its dead still keeping it
-    "The Lowfold": {"shade": {"layer": "shade_cloud_shadows", "strength": 0.22, "tile": 16, "drift": (2.0, 0.8)},
-                    "weather": [_fog("atm_ground_fog", 0.20, 0.35)], "glows": {"strength": 0.7},
-                    "light": _lt("light_overcast", 0.18)},
     # a cloud shelf full of lost ships
     "The Cloudwreck": {"shade": {"layer": "shade_cloud_shadows", "strength": 0.18, "tile": 16, "drift": (3.0, 1.0)},
                        "weather": [_fog("atm_fog_bank", 0.16, 0.35)], "glows": {"strength": 0.75},

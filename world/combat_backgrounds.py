@@ -237,7 +237,6 @@ ZONE_BACKGROUND = {
     "Halcyon Rest": "sky",                        # the Expanse's town (no fights)
     "The White Expanse": "sky",                   # the Aetherian start zone (28 Nov 2026)
     "Lumen Reach": "sky",                         # its town (no fights)
-    "The Lowfold": "sky",
     "The Wellstone Cistern": "crystal",           # the waterworks under Lumen Reach
     "The Shardlight Grotto": "crystal",           # the crystal bubbles under the Glasswater Terraces
     "Keelstone": "sky",                           # the Anchorfields' town (no fights)

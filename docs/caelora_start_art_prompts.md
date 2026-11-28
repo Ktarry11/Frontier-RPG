@@ -303,3 +303,33 @@ Slices (creature ids, `caelora_cs11`): `cs_cloud_ray_gold`, `cs_wind_sprite`, `c
 The White Expanse is built first, on existing art, and the new pieces swap in as the sheets land (CS1, CS3, CS7, CS8
 and the first rows of CS10 and CS11 matter first). If a later zone's brief needs something these don't cover, it goes
 into whatever sheet is next, within the sheet limits.
+
+---------------------------------------------------------------------
+## SHEET CS12: 36 TILES, THE REDOS AND MORE GROUND (paste this whole block)
+
+Delivered 28 Nov 2026, all eleven sheets, sliced. Nine of the tiles came back drawn in perspective or as one framed
+picture instead of a flat repeating surface (CS1's wellstone water, dimming pool, fissured earth, old bridge deck,
+terrace paving, pebble stream, turquoise pool and white avenue, and CS2's gravel path), so they can't tile. They're
+redrawn here, flat from directly above, and the sheet is filled to 36 with ground the later zones will want.
+
+```
+Generate ONE image, 2048x2048, a 6 columns x 6 rows grid = 36 separate SQUARE GROUND TILES, each about 341x341, each one filling its whole cell edge to edge. Every tile must be SEAMLESSLY TILEABLE on all four sides: anything crossing an edge continues exactly on the opposite edge. STRICTLY TOP-DOWN, as seen from directly overhead like a map: no perspective, no vanishing point, no horizon, no lines converging, no framed pool or rim, no single centred object. Each tile is a flat repeating surface that could be laid a hundred times in a row with no seam. A thin dark gutter between tiles. No characters, no text, no labels. Painterly semi-realistic, World of Warcraft Classic art style, even lighting with no vignette or border.
+
+Setting: CAELORA, the AETHERIANS' floating continent above the clouds: white marble, ivory and gold, blue crystal in the earth, golden grass, a sea of cloud under a bright sun.
+
+Tiles, row by row, left to right:
+Row 1, THE REDOS: 1 glowing pale-blue wellstone water, an even ripple pattern all over, no centre. 2 cloudy grey-blue water with a faint patchy glow, an even surface, no rim. 3 golden-brown earth crazed with thin dark cracks, slivers of white cloud showing in a few of them, the cracks running off every edge. 4 large white marble slabs with thin gold inlay lines in a square grid, flat from above. 5 ivory terrace paving of rectangular slabs in a running bond, thin gold seams, flat from above. 6 clear shallow water over white pebbles, an even surface, no banks.
+Row 2, THE REDOS AND THE SHATTERED REACHES: 7 glowing turquoise water, an even surface, no rocks or rim. 8 a white-stone avenue of big square slabs with gold edging in a grid, flat from above. 9 fine raked white gravel in straight parallel lines. 10 grey island rock split by long fissures. 11 storm-dark wet grass flattened in one direction. 12 broken gold-inlaid marble chips mixed into grey grit.
+Row 3, THE SHATTERED REACHES: 13 pale ash-grey ground with blue crystal splinters. 14 trampled camp mud with straw. 15 weathered grey-white stone with yellow lichen. 16 shattered paving with grass and crystal growing through. 17 loose scree of white stone. 18 cracked mud drying in plates.
+Row 4, THE GILDED CANOPY: 19 golden moss carpet with tiny white flowers. 20 deep honey-amber leaf litter. 21 tangled thin golden roots over dark loam, running off every edge. 22 soft fern-green forest floor with gold petals. 23 woven plank decking with gold rope lashings, flat from above. 24 blighted grey leaf litter with black threads of rot.
+Row 5, THE LENSWOLD: 25 blue and silver star-patterned floor tiles in a repeating grid. 26 polished white marble with cyan rune circles in a repeating pattern. 27 clipped lawn with a fine diamond of white stone lines. 28 dusty dark blue slate. 29 old academy flagstones, worn and mossy. 30 silver-veined white marble.
+Row 6, THE CROWNLANDS: 31 lush golden grassland with a few poppies. 32 sky-blue glazed tiles with gold borders in a grid. 33 a sun-mosaic floor of gold and ivory tiles in a repeating pattern. 34 manicured turf, short and even. 35 honey-coloured sandstone paving. 36 white river sand with tiny gold flecks.
+```
+
+Slices (`caelora_cs12`): `cs_wellstone_water`, `cs_wellstone_dim`, `cs_fissure_earth`, `cs_old_bridge_deck`,
+`cs_terrace_paving`, `cs_pebble_stream`; `cs_turquoise_pool`, `cs_white_avenue`, `cs_raked_gravel`, `cs_fissured_rock`,
+`cs_storm_wet_grass`, `cs_inlay_grit`; `cs_ash_splinters`, `cs_camp_straw`, `cs_lichen_stone`, `cs_overgrown_paving`,
+`cs_white_scree`, `cs_cracked_mud`; `cs_gold_moss_flowers`, `cs_amber_litter`, `cs_root_tangle`, `cs_fern_floor`,
+`cs_rope_decking`, `cs_blight_litter`; `cs_star_tiles`, `cs_rune_circle_marble`, `cs_diamond_lawn`, `cs_blue_slate`,
+`cs_academy_flags`, `cs_silver_marble`; `cs_poppy_grassland`, `cs_glazed_tiles`, `cs_sun_mosaic`, `cs_manicured_turf`,
+`cs_sandstone_paving`, `cs_gold_sand`.
