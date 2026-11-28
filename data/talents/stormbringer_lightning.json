@@ -649,6 +649,60 @@
         "stormbringer_lightning_stormy_days"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+    },
+    {
+      "talent_id": "stormbringer_lightning_charge_unlock",
+      "name": "Charge",
+      "description": "Learn Charge: charge your body with electricity, generating a surge of Static and gaining brief haste.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "stormbringer_charge"
+      },
+      "connected_to": [
+        "stormbringer_lightning_thundershocker"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "stormbringer_lightning_forked_lightning_unlock",
+      "name": "Forked Lightning",
+      "description": "Learn Forked Lightning: deals Nature damage to up to 4 targets. Generates 5 Static.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "stormbringer_forked_lightning"
+      },
+      "connected_to": [
+        "stormbringer_lightning_titanic_thunderbolt"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "stormbringer_lightning_volt_unlock",
+      "name": "Volt",
+      "description": "Learn Volt: fuse lightning into an enemy, dealing Nature damage over time and slowing them.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "stormbringer_volt"
+      },
+      "connected_to": [
+        "stormbringer_lightning_never_strikes_twice"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

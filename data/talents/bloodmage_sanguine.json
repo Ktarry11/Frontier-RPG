@@ -713,6 +713,114 @@
         }
       },
       "_source": "CoA: 'Your Transgression now grants spell damage equal to 50% of your Spirit for the duration.' Transgression's own CoA description in this export is a broken template reference ($6a), so there is no window to tie this to and the conversion is permanent. Paired with a crit leech so the capstone closes the loop the whole spec is built on - every spell here costs health, and this is the node that finally pays it all back. Spirit is a conversion source and spell_power a target, so the first half is live as written."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_atheranns_anguish_unlock",
+      "name": "Atherann's Anguish",
+      "description": "Learn Atherann's Anguish: deals Shadow damage to up to 5 targets over time for 3 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "bloodmage_atheranns_anguish"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_night_feast"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_malediction_unlock",
+      "name": "Malediction",
+      "description": "Learn Malediction: applies to the target: Magic damage taken +5% for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "bloodmage_malediction"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_enthraller"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_vampiric_fang_unlock",
+      "name": "Vampiric Fang",
+      "description": "Learn Vampiric Fang: deals Shadow damage to the target and heals you for part of it.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "bloodmage_vampiric_fang"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_night_feast"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_blood_craving_unlock",
+      "name": "Blood Craving",
+      "description": "Learn Blood Craving: immune to crowd control, Healing Taken Pct +30% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "bloodmage_blood_craving"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_malediction_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_gorge_unlock",
+      "name": "Gorge",
+      "description": "Learn Gorge: restores vitality to you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "bloodmage_gorge"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_enthraller"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "bloodmage_sanguine_bloodthorns_unlock",
+      "name": "Bloodthorns",
+      "description": "Learn Bloodthorns: grants an ally: Armor +80, Physical damage taken -4% for 4 turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "bloodmage_bloodthorns"
+      },
+      "connected_to": [
+        "bloodmage_sanguine_atheranns_anguish_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

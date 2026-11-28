@@ -614,6 +614,42 @@
         ]
       },
       "_source": "CoA verbatim: 'Give the final verdict to your target, dealing Physical damage and healing you for 15% of your maximum health. Only usable on enemies below 20% health. Killing blows reset the cooldown of this ability.' Frontier HAS Final Verdict as an ability, so this is not its unlock and the execute threshold lives on the ability rather than here. BOTH HALVES OF THIS CAPSTONE ARE REAL: on_kill is a live trigger and reset_cooldown as a bare list is a full reset, so the chain-execute CoA describes - kill, reset, kill again - works exactly as written. That makes it one of the few capstones in this whole audit that needed no reinterpretation at all. The self-heal is on the ability, not the talent."
+    },
+    {
+      "talent_id": "guardian_gladiator_broad_sweep_unlock",
+      "name": "Broad Sweep",
+      "description": "Learn Broad Sweep: deals damage to up to 3 targets.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "guardian_broad_sweep"
+      },
+      "connected_to": [
+        "guardian_gladiator_mace_training"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_gladiator_centurion_strike_unlock",
+      "name": "Centurion Strike",
+      "description": "Learn Centurion Strike: a practised, heavy strike - the kind that buys you another turn behind the shield.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "guardian_centurion_strike"
+      },
+      "connected_to": [
+        "guardian_gladiator_one_handed_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

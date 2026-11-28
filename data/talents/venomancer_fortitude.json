@@ -610,6 +610,42 @@
         }
       },
       "_source": "PRESERVED and extended from the shipped tree. The proc uses require_form 'beetle', which IS LIVE - one of the few form gates that works, because require_form is a proc-payload condition rather than a flat-effect one (which is why Magic Shell's form gate had to be dropped at tier 0). So this capstone genuinely only pays out in Beetle Form, closing the Rage loop Exposed Flesh opens: you get hit for Rage, you spend Rage in form, and striking in form makes more Rage. The damage half is added here because the shipped capstone granted nothing but 2 Rage, which is thin for a tier-6 node."
+    },
+    {
+      "talent_id": "venomancer_fortitude_carapace_crash_unlock",
+      "name": "Carapace Crash",
+      "description": "Learn Carapace Crash: slam your body against the ground, damaging nearby enemies. Requires Beetle Form.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "venomancer_carapace_crash"
+      },
+      "connected_to": [
+        "venomancer_fortitude_agitation"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_fortitude_harden_unlock",
+      "name": "Harden",
+      "description": "Learn Harden: harden your carapace, reducing damage taken. Decays over time. Requires Beetle Form.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "venomancer_harden"
+      },
+      "connected_to": [
+        "venomancer_fortitude_staggering_blow"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }

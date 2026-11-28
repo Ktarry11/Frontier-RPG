@@ -659,6 +659,24 @@
         "tinker_mechanics_turbo_guns"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
+    },
+    {
+      "talent_id": "tinker_mechanics_build_shield_beacon_unlock",
+      "name": "Build: Shield Beacon",
+      "description": "Learn Build: Shield Beacon: grants your party: Armor +220 for 3 turns.",
+      "node_type": "active",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -4,
+      "effects": {
+        "unlock_ability": "tinker_build_shield_beacon"
+      },
+      "connected_to": [
+        "tinker_mechanics_master_builder"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }
   ]
 }
