@@ -5224,7 +5224,7 @@
       ],
       "stages": {
         "stranger": "I'm Lúcia, querido, and you've got half the Barrens in your hair. I'll heal you and I'll pray for you, and I'll fix that hair while we walk. Tell me everything about yourself.",
-        "acquaintance": "I'm from Goiânia, in the middle of Brazil. I had my own salon, pink tiles and two chairs, a radio that only got one station, and a cat called Dona Flor asleep in the window. Saturdays there was a queue down the street. I had a boyfriend, Marcelo, for four years, but he wanted São Paulo and I didn't. We split up kindly.",
+        "acquaintance": "I'm from Goiânia, in the middle of Brazil. I had my own salon, pink tiles and two chairs, a radio that only got one station, and a cat called Dona Flor asleep in the window. Saturdays there was a queue down the street. I had a boyfriend, Rodrigo, for four years, but he wanted São Paulo and I didn't. We split up kindly.",
         "companion": "My mother phoned me every day at noon, and I'd put her on speaker so the whole salon could join in. That's why I stop for a moment at noon, every day. I haven't found her. I had a customer half done, scissors in my hand and my grandmother's candle list in my purse, and then I was in the Barrens.",
         "friend": "My grandmother, Dona Zuleide, raised me while my mother worked. Every Sunday she lit a candle for everybody on our street, by name, and I kept the list. She died when I was twenty-five and I took over the candles. What I miss most here, meu Deus, is singing in church with other people. A tauren guard says they sing to the sun at Camp Taurajo every dawn. I want to hear it. Will you take me?",
         "sworn": "It wasn't my church and it wasn't my language, and it didn't matter at all. They sang to the sun and I sang with them in Portuguese, and the sun answered both of us. An old tauren woman told me to come back every dawn I can. I've got a little shelter at the Crossroads now with a real door and a real mirror, and a candle wall. Every Sunday I light one for everybody on my grandmother's list, and for the tauren they've told me about."
@@ -5373,6 +5373,93 @@
         "mail_yes": "Polako, I'm coming. I'll make the crossing to {town}, and the first drink's mine.",
         "mail_later": "The crews still need me reading the sky for them this week. Polako, once they can manage, I'll come.",
         "mail_see_me": "Something blew up in me, and you should hear it from me, not from ink. Come to the landing on the Tempest Shallows."
+      }
+    },
+    "marcelo_barbarian": {
+      "home": "the Fallen Arches",
+      "dials": {
+        "warmth": 1.2,
+        "nerve": 1.4,
+        "pride": 0.9,
+        "restless": 1.4
+      },
+      "likes": [
+        "boss",
+        "beast"
+      ],
+      "dislikes": [
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Marcelo, Marcelo Ibanez. Back home I knocked houses down for a living, and up here I knock down whatever climbs out of the cloud. It's the same swing, more or less.",
+        "acquaintance": "Valparaiso, in Chile, the port city with all the hills. I grew up on Cerro Baron, in a house that leaned so badly you had to hold your plate at dinner. My old man worked the docks. I left school at sixteen and went straight onto the demolition crews, clearing the houses that burned or fell down in the earthquakes.",
+        "companion": "I've got an older brother back in Valparaiso. We fell out over our mother's house after she died, and neither of us picked up the phone for six years. It was a stupid fight about a stupid house that I'd have knocked down anyway. I used to think one of us would ring eventually.",
+        "friend": "That Saturday was meant to be my weekend with Isidora. She's seven, and she draws on my arms with felt pens. I swapped the weekend for the overtime, and then the light came, so the last thing she knows about me is that I didn't turn up. Look, I found a little carved skiff in the rubble of a shrine that came down last year. The family it belonged to were inside. I want to rebuild that shrine, cachai? The stone's on a quarry island that's breaking away. Will you help me bring it in?",
+        "sworn": "The shrine's finished, and it's beautiful, weon. I put the little skiff on the altar myself. I'll tell you the truth, since you stood there holding the slab with me. I built it for a family I'll never meet because I don't know how to get back to the one I left. Leave the hammer alone for a while. I don't want to break anything this week."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to help him bring stone in from the cracking quarry island.",
+          "options": [
+            {
+              "text": "I'll carry stone with you. Let's build the thing.",
+              "trust": 12,
+              "reply": "Now we're talking! Bring gloves, that stone's sharp and it doesn't care about your hands."
+            },
+            {
+              "text": "Isn't that the scholars' job?",
+              "trust": 0,
+              "reply": "If I wait for the scholars, they'll still be measuring it when the island falls into the cloud."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's pacing and rubbing his knuckles, angry with nobody in particular.",
+          "line": "Okay, that was bad, that was really bad. I went in too early, didn't I? Tell me straight, I can take it.",
+          "options": [
+            {
+              "text": "You did. Wait for the rest of us next time.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Okay, that's fair. I hate waiting, but I'll wait. Next time you say go and then I go."
+            },
+            {
+              "text": "It wasn't you, it was all of us.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "That's kind, but it's not true, and I'd rather you just told me."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Nothing's happened for ages, and I'm not built for standing about. Find something that needs hitting, please.",
+        "leaving_good": "Good day's work, that, cachai? I'm going back to the arches before the scholars move my tent again.",
+        "leaving_bored": "We've done nothing in days, and there's rubble at the arches that won't move itself. I'm going back.",
+        "after_wipe": "Okay, okay, everybody breathe. Then we work out who went in too early, and it was probably me.",
+        "wipe_warning": "I don't mind getting knocked down, but I mind it this often. One more go and then I'm going for a walk to calm down.",
+        "wipe_leave": "That's enough, I'm done for now. I need to go and hit some stone that doesn't hit back. You know where the arches are.",
+        "zone_warning": "These things are way too big for us. I like a fight, but I'm not stupid.",
+        "zone_leave": "We're going to get flattened out here, and I'm not doing that for nothing. I'll be at the Fallen Arches.",
+        "gear_refuse": "No, that one stays with me. I've only just got it fitting right.",
+        "gear_taken": "Take it, go on, you need it more. I've worked in worse.",
+        "gear_short": "I could do with something heavier on my back, if anything good turns up.",
+        "gear_upgrade": "Now that's a proper bit of kit! Thank you, really.",
+        "back": "There you are! The scholars can count their own stones today, I'm all yours. What are we hitting?",
+        "send_word": "Marcelo has sent word from the Fallen Arches. The rubble's cleared for the day and he's ready to come out.",
+        "walkout_talk": "We need a proper talk about why I walked off. Sit down a minute, I'll try not to shout.",
+        "neglect": "So you're alive after all! I was about to come looking for you, and I'd have knocked on every door on the Expanse.",
+        "asked_to_stay": "Okay, one more, but after that I'm going back to my rubble.",
+        "on_break": "Marcelo is back at the Fallen Arches in the White Expanse. Come back and look for them in a little while.",
+        "mail_yes": "Great to hear from you! Give me a day and I'll meet you in {town}, and you'll hear me before you see me.",
+        "mail_later": "Can't right now, the scholars have half an arch propped up and I'm the only one who knows which bit holds it. Soon, I promise.",
+        "mail_see_me": "I'm no good at letters for things like this. Come out to the arches and we'll talk properly."
       }
     },
     "marco_paladin": {
@@ -7066,6 +7153,93 @@
         "mail_yes": "I've set the children some homework so they won't miss me. I'll be at {town}'s inn, waiting for you.",
         "mail_later": "Thank you for your letter. The children have an examination soon, and I've promised to see them through it. After that, gladly.",
         "mail_see_me": "I want to answer you in order, and sitting down. Will you come to the Sepulcher? I'll put the kettle on."
+      }
+    },
+    "pedro_witchdoctor": {
+      "home": "Lumen Reach",
+      "dials": {
+        "warmth": 1.5,
+        "nerve": 1.1,
+        "pride": 0.5,
+        "restless": 0.7
+      },
+      "likes": [
+        "full_party",
+        "quest"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Pedro, my friend, Pedro Alves. I keep the dispensary down by the Earthborn Lodge. Drink that while it's hot and tell me if anything hurts, because something always does.",
+        "acquaintance": "Recife, in Brazil, by the sea. My family had a remedy stall in the Sao Jose market for three generations. My grandmother knew a cure for everything and a story for every cure, and my mother kept the books. I was the one who talked to the customers. I still am, as you've probably noticed.",
+        "companion": "Look, I'll show you something if you promise not to laugh. There's a box under my bed with a letter in it for every week I've been here. I write one every Sunday night and I don't send them, because there's nowhere to send them. I just like them to know I kept writing.",
+        "friend": "My wife is called Luciana and she teaches the little ones at a school in Boa Viagem. Our boys are Davi and Caio, and they'll be arguing about football right now, wherever they are. And there's something else. The spirit that sits on my shoulder when I brew has started pushing my hand towards herbs I've never used, things that only grow at the cold edge where the islands drop into the cloud. I'm frightened of where it's taking me. Will you come with me?",
+        "sworn": "I saw her, my friend. An old woman made of steam and smoke with my grandmother's face, standing between me and whatever came up out of the cloud. Then it was gone and the steam settled before I could ask her anything. I don't know if it was really her or something wearing her face. So I'll keep brewing until I find out, and you'll keep drinking it."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to come with him to the cold edge of the Expanse.",
+          "options": [
+            {
+              "text": "I'll come, and whatever's on your shoulder can deal with both of us.",
+              "trust": 12,
+              "reply": "Thank you, my friend. Bring a coat, it's cold out there, and I'll bring the tea."
+            },
+            {
+              "text": "Maybe you should leave it alone.",
+              "trust": 0,
+              "reply": "Maybe, but it isn't leaving me alone, and that's the trouble."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already got a pot on and he won't let anyone stand up yet.",
+          "line": "Sit down, everybody, nobody's going anywhere until I've looked at you. Somebody didn't wait for my heal, and I saw who.",
+          "options": [
+            {
+              "text": "That was me. I should have waited.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Good, at least you know it. Drink this, and next time you wait for me."
+            },
+            {
+              "text": "We just got unlucky.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "Luck had nothing to do with it, my friend. I can't heal what runs off ahead of me."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been sitting about for a while now, and I've got a dispensary full of people who need me. Find us something to do, or I'll go back to them.",
+        "leaving_good": "That was good work, and nobody needed more than a plaster. I'm going back to Lumen Reach before my herbs dry out on the rack.",
+        "leaving_bored": "We've done nothing for days and there's a queue at my door by now, I'm sure of it. I'm going back to Lumen Reach.",
+        "after_wipe": "Nobody stands up yet. Let me look at everyone first, and then we can talk about what went wrong.",
+        "wipe_warning": "I can mend a lot of things, but I can't keep mending all of you. One more go, and then I'm putting the kettle on for good.",
+        "wipe_leave": "I've had my fill of this, my friend. I'm a healer, and I'm tired of picking you all up. You know where my dispensary is.",
+        "zone_warning": "The things out here are much stronger than we are, and my teas aren't that good. I'd rather we went back.",
+        "zone_leave": "This place is too much for us, and I won't watch anybody get hurt for nothing. I'll be in Lumen Reach.",
+        "gear_refuse": "Leave that with me, please. My grandmother would say a healer who gives away his last good thing is a fool.",
+        "gear_taken": "Take it, you'll use it better than I will. I've managed with less, believe me.",
+        "gear_short": "My robes have seen better days, if anything soft and well made turns up.",
+        "gear_upgrade": "Oh, this is lovely, thank you. My wife would say I finally look like somebody's doctor.",
+        "back": "There you are! I've left the dispensary with the scholars and they've promised not to touch anything. Where are we going?",
+        "send_word": "Pedro has sent word from Lumen Reach. The queue at his dispensary is short today and he's ready to come out.",
+        "walkout_talk": "You deserve an explanation for why I went. Sit down, I'll make us both a cup, and then I'll tell you.",
+        "neglect": "My friend, you're alive! I was starting to think you'd forgotten about me, and I'd made you a cup and everything.",
+        "asked_to_stay": "I can stay for one more, but after that I really have to see to my herbs.",
+        "on_break": "Pedro is back at his dispensary in Lumen Reach. Come back and look for them in a little while.",
+        "mail_yes": "How lovely to hear from you. Give me a day or two and I'll meet you in {town}, with a little something for everyone.",
+        "mail_later": "I can't just now, my friend, there are three new arrivals in the Lodge and they all need looking after. I'll be free soon, I promise.",
+        "mail_see_me": "That's not something to put in a letter. Come down to my dispensary in Lumen Reach and I'll make you a tea."
       }
     },
     "pieter_guardian": {

@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Lumen Reach",
+    "dials": {
+      "warmth": 1.5,
+      "nerve": 1.1,
+      "pride": 0.5,
+      "restless": 0.7
+    },
+    "likes": [
+      "full_party",
+      "quest"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Pedro, my friend, Pedro Alves. I keep the dispensary down by the Earthborn Lodge. Drink that while it's hot and tell me if anything hurts, because something always does.",
+      "acquaintance": "Recife, in Brazil, by the sea. My family had a remedy stall in the Sao Jose market for three generations. My grandmother knew a cure for everything and a story for every cure, and my mother kept the books. I was the one who talked to the customers. I still am, as you've probably noticed.",
+      "companion": "Look, I'll show you something if you promise not to laugh. There's a box under my bed with a letter in it for every week I've been here. I write one every Sunday night and I don't send them, because there's nowhere to send them. I just like them to know I kept writing.",
+      "friend": "My wife is called Luciana and she teaches the little ones at a school in Boa Viagem. Our boys are Davi and Caio, and they'll be arguing about football right now, wherever they are. And there's something else. The spirit that sits on my shoulder when I brew has started pushing my hand towards herbs I've never used, things that only grow at the cold edge where the islands drop into the cloud. I'm frightened of where it's taking me. Will you come with me?",
+      "sworn": "I saw her, my friend. An old woman made of steam and smoke with my grandmother's face, standing between me and whatever came up out of the cloud. Then it was gone and the steam settled before I could ask her anything. I don't know if it was really her or something wearing her face. So I'll keep brewing until I find out, and you'll keep drinking it."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to come with him to the cold edge of the Expanse.",
+        "options": [
+          {
+            "text": "I'll come, and whatever's on your shoulder can deal with both of us.",
+            "trust": 12,
+            "reply": "Thank you, my friend. Bring a coat, it's cold out there, and I'll bring the tea."
+          },
+          {
+            "text": "Maybe you should leave it alone.",
+            "trust": 0,
+            "reply": "Maybe, but it isn't leaving me alone, and that's the trouble."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's already got a pot on and he won't let anyone stand up yet.",
+        "line": "Sit down, everybody, nobody's going anywhere until I've looked at you. Somebody didn't wait for my heal, and I saw who.",
+        "options": [
+          {
+            "text": "That was me. I should have waited.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Good, at least you know it. Drink this, and next time you wait for me."
+          },
+          {
+            "text": "We just got unlucky.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "Luck had nothing to do with it, my friend. I can't heal what runs off ahead of me."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "We've been sitting about for a while now, and I've got a dispensary full of people who need me. Find us something to do, or I'll go back to them.",
+      "leaving_good": "That was good work, and nobody needed more than a plaster. I'm going back to Lumen Reach before my herbs dry out on the rack.",
+      "leaving_bored": "We've done nothing for days and there's a queue at my door by now, I'm sure of it. I'm going back to Lumen Reach.",
+      "after_wipe": "Nobody stands up yet. Let me look at everyone first, and then we can talk about what went wrong.",
+      "wipe_warning": "I can mend a lot of things, but I can't keep mending all of you. One more go, and then I'm putting the kettle on for good.",
+      "wipe_leave": "I've had my fill of this, my friend. I'm a healer, and I'm tired of picking you all up. You know where my dispensary is.",
+      "zone_warning": "The things out here are much stronger than we are, and my teas aren't that good. I'd rather we went back.",
+      "zone_leave": "This place is too much for us, and I won't watch anybody get hurt for nothing. I'll be in Lumen Reach.",
+      "gear_refuse": "Leave that with me, please. My grandmother would say a healer who gives away his last good thing is a fool.",
+      "gear_taken": "Take it, you'll use it better than I will. I've managed with less, believe me.",
+      "gear_short": "My robes have seen better days, if anything soft and well made turns up.",
+      "gear_upgrade": "Oh, this is lovely, thank you. My wife would say I finally look like somebody's doctor.",
+      "back": "There you are! I've left the dispensary with the scholars and they've promised not to touch anything. Where are we going?",
+      "send_word": "Pedro has sent word from Lumen Reach. The queue at his dispensary is short today and he's ready to come out.",
+      "walkout_talk": "You deserve an explanation for why I went. Sit down, I'll make us both a cup, and then I'll tell you.",
+      "neglect": "My friend, you're alive! I was starting to think you'd forgotten about me, and I'd made you a cup and everything.",
+      "asked_to_stay": "I can stay for one more, but after that I really have to see to my herbs.",
+      "on_break": "Pedro is back at his dispensary in Lumen Reach. Come back and look for them in a little while.",
+      "mail_yes": "How lovely to hear from you. Give me a day or two and I'll meet you in {town}, with a little something for everyone.",
+      "mail_later": "I can't just now, my friend, there are three new arrivals in the Lodge and they all need looking after. I'll be free soon, I promise.",
+      "mail_see_me": "That's not something to put in a letter. Come down to my dispensary in Lumen Reach and I'll make you a tea."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "There's good honey for sale somewhere round here, and I won't rest until I find it.",
+        "kind": "open"
+      },
+      {
+        "text": "The market first, if nobody minds. I want a look at what they keep dried and what they keep fresh.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everyone's still standing, and nobody needs more than a plaster. That's my favourite kind of day.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "Good, that's finished. Now everybody sit down so I can see to those cuts.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Stay close to me, please, I can't heal you from over there.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Smell that, it's wild thyme. Something good grows round here, I can tell.",
+        "kind": "open"
+      }
+    ]
+  }
+}
