@@ -555,24 +555,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 14,
+          "effect_value": 13
+        },
+        {
+          "rank": 2,
+          "level_req": 17,
+          "cost": 17,
+          "effect_value": 16
+        },
+        {
+          "rank": 3,
+          "level_req": 25,
+          "cost": 20,
+          "effect_value": 19
+        },
+        {
+          "rank": 4,
           "level_req": 32,
           "cost": 23,
           "effect_value": 22
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 40,
           "cost": 29,
           "effect_value": 27
         },
         {
-          "rank": 3,
+          "rank": 6,
           "level_req": 48,
           "cost": 35,
           "effect_value": 32
         },
         {
-          "rank": 4,
+          "rank": 7,
           "level_req": 58,
           "cost": 41,
           "effect_value": 38
@@ -585,7 +603,8 @@
       "cast_speed": "instant",
       "_tuning": [
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 32; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -631,13 +650,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 0,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 0,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "effect_value": 100
         }
@@ -649,7 +680,8 @@
       "buff_scope": "combat",
       "_design_note": "Not learned from level alone - granted by the Metamorphosis talent in the Demonology tree. REQUIRES_FORM (not yet enforced - no forms system): real WOTLK Metamorphosis transforms you into a demon with a new ability set - placeholder grants a temporary Attack Power + Armor buff instead until forms exist.",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -664,24 +696,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 34,
+          "effect_value": 32
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 38,
           "effect_value": 36
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 40,
           "cost": 45,
           "effect_value": 44
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "cost": 54,
           "effect_value": 51
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 58,
           "effect_value": 55
@@ -695,7 +733,8 @@
       "cast_speed": "instant",
       "_tuning": [
         "15 Nov 2026: a quick cast (Kyle: \"Speed sets next turn\"), sized 0.65x for 0.85x the cost (tools/apply_cast_speeds.py)",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -710,12 +749,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 85,
+          "effect_value": 84
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 96,
+          "effect_value": 95
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 107,
           "effect_value": 106
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 118,
           "effect_value": 117
@@ -729,7 +780,8 @@
       "_tuning": [
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -744,6 +796,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 33,
+          "effect_value": 83
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 40,
           "effect_value": 100
@@ -754,7 +812,10 @@
       "is_instant": true,
       "icon_id": null,
       "is_stun": true,
-      "buff_scope": "combat"
+      "buff_scope": "combat",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "warlock_fear",

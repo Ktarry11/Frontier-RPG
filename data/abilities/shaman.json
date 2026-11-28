@@ -592,18 +592,36 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 40,
-          "cost": 36,
-          "effect_value": 190
+          "level_req": 20,
+          "cost": 25,
+          "effect_value": 140
         },
         {
           "rank": 2,
-          "level_req": 52,
-          "cost": 42,
-          "effect_value": 230
+          "level_req": 28,
+          "cost": 30,
+          "effect_value": 164
         },
         {
           "rank": 3,
+          "level_req": 36,
+          "cost": 34,
+          "effect_value": 189
+        },
+        {
+          "rank": 4,
+          "level_req": 44,
+          "cost": 38,
+          "effect_value": 213
+        },
+        {
+          "rank": 5,
+          "level_req": 52,
+          "cost": 43,
+          "effect_value": 237
+        },
+        {
+          "rank": 6,
           "level_req": 58,
           "cost": 46,
           "effect_value": 255
@@ -617,7 +635,11 @@
       "_stormstrike_fix": "15 Nov 2026: was effect_type debuff, so 'Instantly attacks with both weapons' hit for nothing and Enhancement's signature button only lowered Nature resistance; Enhancement measured at ~0.5x the median damage spec. A weapon strike now (with the same debuff). Was ranks [(30, 30, 100), (40, 36, 119), (52, 42, 142)].",
       "strikes_both_weapons": true,
       "_tuning": [
-        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic."
+        "15 Nov 2026 (Kyle: 'abilities like stormstrike that hit for both weapons ... Wildclaw'): strikes_both_weapons - the off hand lands with it when dual-wielding. Every other special is main-hand only, as in Classic.",
+        "28 Nov 2026, Kyle: Stormstrike is a level 20 Enhancement talent unlock. Ranks from 20 every 8 levels to 58 on the authored line (was 40/52/58, same size at each level)."
+      ],
+      "specs": [
+        "shaman_enhancement"
       ]
     },
     {
@@ -655,12 +677,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 0,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 66
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 0,
           "effect_value": 74
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 0,
           "effect_value": 82
@@ -673,7 +707,8 @@
       "_design_note": "Not learned from level alone - granted by the Thunderstorm talent in the Elemental tree. Calls down lightning, damaging all nearby enemies and restoring some of your Mana.",
       "cast_speed": "medium",
       "_tuning": [
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -690,13 +725,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 0,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 0,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "effect_value": 100
         }
@@ -708,7 +755,8 @@
       "buff_scope": "combat",
       "_design_note": "Not learned from level alone - granted by the Feral Spirit talent in the Enhancement tree. PLACEHOLDER: real WOTLK Feral Spirit summons two wolves that fight alongside you and heal you - this engine has no pet/summon system yet, so this is a temporary Attack Power buff instead until that exists.",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -746,24 +794,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 82,
+          "effect_value": 312
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 90,
           "effect_value": 343
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 46,
           "cost": 98,
           "effect_value": 376
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "cost": 107,
           "effect_value": 408
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 115,
           "effect_value": 439
@@ -775,7 +829,8 @@
       "_design_note": "Not learned from level alone - granted by the Riptide talent in the Restoration tree. Heals the target immediately and again over time.",
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.71 - it sat at 2.24x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium"
     },
@@ -793,19 +848,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 94
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 0,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 4,
           "level_req": 46,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 3,
+          "rank": 5,
           "level_req": 56,
           "effect_value": 100
         }
@@ -819,7 +886,8 @@
       "exclusive_group": "shaman_totem_water",
       "_source": "Element slot 'water' added 6 Nov 2026 as exclusive_group 'shaman_totem_water', giving the real one-totem-per-element rule. Enforcement is per-target (status_effects.py:717), so it holds against same-element totems that land on the same side - see tools/fix_shaman_totems.py for the two documented leaks. was target_type 'self', which made a Restoration shaman's signature mana cooldown refill only its own bar. The real 3.3.5a spell restores mana 'to group members within 30 yards' - quoted from Spell.dbc via data/reference/wotlk/shaman.json.",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -1926,12 +1994,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 0,
+          "effect_value": 83
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 0,
           "effect_value": 100
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 52,
           "cost": 0,
           "effect_value": 100,
@@ -1959,7 +2033,10 @@
       },
       "buff_scope": "combat",
       "_design_note": "Not learned from level alone - granted by the Shamanistic Rage talent in the Enhancement tree. Reduces all damage taken by 30% and gives melee attacks a chance to restore mana, for a short time. Real stat reduction (uses the same damage_taken_pct key Earthen Guardian already uses) plus a real on-hit proc, matching Shamanistic Rage's actual WOTLK identity.",
-      "_source": "  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Reduces all damage taken by 30% and gives your melee attacks a chance to restore Mana, for a short time.\""
+      "_source": "  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Reduces all damage taken by 30% and gives your melee attacks a chance to restore Mana, for a short time.\"",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "resource_type": "mana",

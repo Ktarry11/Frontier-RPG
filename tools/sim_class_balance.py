@@ -265,8 +265,12 @@ def plan(char):
         # its duration made a 4-turn DoT look a quarter of what it is, so the DoT specs (Affliction, Shadow,
         # Assassination's poisons, the Necromancer and Cultist kits) never cast their DoTs and measured low. Counted
         # at 75% for the fights that end before it finishes; the fight loops never recast one that is still ticking.
-        per = ev * 0.75 if dur > 1 and getattr(a, "effect_type", "") in ("dot", "spell_dot") else (
-            ev / dur if dur > 1 else ev)
+        # A DIRECT HIT LANDS AT ONCE (28 Nov 2026): its duration is a rider (Stormstrike's 3-turn Nature debuff), not
+        # a spread, and dividing by it ranked Stormstrike's 789 as 263, under Lightning Bolt, so Enhancement fought
+        # as a caster. Only over-time effects are spread.
+        et = getattr(a, "effect_type", "")
+        per = ev * 0.75 if dur > 1 and et in ("dot", "spell_dot") else (
+            ev if et in ("damage", "spell_damage") or dur <= 1 else ev / dur)
         # TALENTS COUNT (15 Nov 2026, deep dive): a player reaches for the button their talents built up. Ranked on
         # the base number alone, Arcane Missiles (slow, 1.5x) tied Fireball per turn and lost on file order, so an
         # Arcane Mage with +15% Arcane Missiles from Arcane Stability kept casting Fireball. The ability's own

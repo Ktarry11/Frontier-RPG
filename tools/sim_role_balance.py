@@ -416,7 +416,10 @@ def build(spec, level, gen, dress, role=None):
     max_tier = tree.get_max_tier()
     for tier in range(0, max_tier + 1):
         needed = tree.tier_requirements.get(tier + 1, 0) if tier < max_tier else 0
-        ordered = sorted(tree.get_nodes_in_tier(tier), key=lambda n: not relevant(n))
+        # spell unlocks first, then role-relevant (28 Nov 2026: Stormstrike tied with Unleashed Rage on relevance
+        # and lost on list order, so a 26-point Enhancement Shaman was measured without it)
+        ordered = sorted(tree.get_nodes_in_tier(tier),
+                         key=lambda n: ("unlock_ability" not in (n.effects or {}), not relevant(n)))
         # enough to open the next tier, plus the capstone row itself
         for node in ordered:
             while spent < budget and (spent < needed or tier == max_tier):

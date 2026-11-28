@@ -548,24 +548,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 118,
+          "effect_value": 156
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 130,
           "effect_value": 171
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 46,
           "cost": 142,
           "effect_value": 188
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "cost": 155,
           "effect_value": 204
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 167,
           "effect_value": 220
@@ -578,7 +584,8 @@
       "_source": " || Duration 3 -> 2 turns, 6 Nov 2026. Kyle: 'we KNOW rejuv should not be the same duration as regrowth or wild growth etc.' He was right and ours were backwards - Rejuvenation ran 4 turns while Regrowth, the long-tail spell, was tied for SHORTEST at 3, and Wild Growth, the emergency AoE, matched the blanket. Bucket: burst - emergency AoE, front-loaded fat ticks. The window is measured, not guessed: tools/sim_class_balance.py plus a boss-multiplier run put trash fights at 2-3 turns (p90 4-5) and boss fights at 5-6 (p90 8-10), so realised damage for a dot applied on turn 1 is 2t 100%, 3t 91%, 4t 78%, 5t 66%, 6t 57% on trash. WoW's RELATIVE ordering is preserved (Wild Growth < Rejuvenation < Regrowth) rather than its absolute seconds, which belong to a game with far longer fights. PER-TICK IS HELD AT THE SHIPPED VALUE and the total scales with duration, because effect_value is the TOTAL across the duration (abilities.py:2695) - moving duration alone would thin a fixed total instead of changing the spell's strength.",
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.57 - it sat at 2.80x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium"
     },
@@ -594,30 +601,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 98,
+          "effect_value": 0
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 110,
           "effect_value": 0
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 36,
           "cost": 110,
           "effect_value": 0
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 43,
           "cost": 110,
           "effect_value": 0
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 50,
           "cost": 110,
           "effect_value": 0
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 56,
           "cost": 110,
           "effect_value": 0
@@ -632,7 +645,10 @@
         "druid_regrowth"
       ],
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Swiftmend talent in the Restoration tree. Consumes an active Rejuvenation or Regrowth on the target, instantly healing them for the remainder of that effect. Requires one of those to already be active on the target. 29 Oct 2026: consumable_hot_ids listed only druid_rejuvenation, but the ability's own failure message in combat/abilities.py says \"requires an active Rejuvenation or Regrowth\" and the consumable_hot_ids docstring gives [\"druid_rejuvenation\", \"druid_regrowth\"] as its worked example for Swiftmend. The data was the odd one out, so Regrowth was added. effect_value 0 is correct and deliberate - the heal is tick_potency * remaining duration of whatever it eats, so it scales with the Rejuvenation and Regrowth buffs automatically and needs no value of its own."
+      "_design_note": "Not learned from level alone - granted by the Swiftmend talent in the Restoration tree. Consumes an active Rejuvenation or Regrowth on the target, instantly healing them for the remainder of that effect. Requires one of those to already be active on the target. 29 Oct 2026: consumable_hot_ids listed only druid_rejuvenation, but the ability's own failure message in combat/abilities.py says \"requires an active Rejuvenation or Regrowth\" and the consumable_hot_ids docstring gives [\"druid_rejuvenation\", \"druid_regrowth\"] as its worked example for Swiftmend. The data was the odd one out, so Regrowth was added. effect_value 0 is correct and deliberate - the heal is tick_potency * remaining duration of whatever it eats, so it scales with the Rejuvenation and Regrowth buffs automatically and needs no value of its own.",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "druid_natures_swiftness",
@@ -669,24 +685,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 39,
+          "effect_value": 76
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 45,
           "effect_value": 87
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 30,
           "cost": 55,
           "effect_value": 108
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 68,
           "effect_value": 132
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 56,
           "cost": 83,
           "effect_value": 161
@@ -698,7 +720,8 @@
       "damage_school": "nature",
       "_tuning": [
         "15 Nov 2026, deep dive: damage_school nature - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it",
-        "15 Nov 2026, class pass: every rank x1.89 - its total was 0.42x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.89 - its total was 0.42x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.89
@@ -717,18 +740,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 136,
+          "effect_value": 71
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 150,
           "effect_value": 78
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 52,
           "cost": 179,
           "effect_value": 93
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 193,
           "effect_value": 100
@@ -740,7 +769,8 @@
       "_design_note": "Not learned from level alone - granted by the Starfall talent in the Balance tree. Calls down a rain of stars, dealing Arcane damage to all enemies over time.",
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
-        "15 Nov 2026, deep dive: damage_school arcane - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it"
+        "15 Nov 2026, deep dive: damage_school arcane - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "damage_school": "arcane",
       "cast_speed": "medium"
@@ -757,12 +787,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 93,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 107,
+          "effect_value": 62
+        },
+        {
+          "rank": 3,
           "level_req": 45,
           "cost": 120,
           "effect_value": 70
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 142,
           "effect_value": 83
@@ -775,7 +817,8 @@
       "_design_note": "Not learned from level alone - granted by the Typhoon talent in the Balance tree. A violent gust of wind blasts all enemies for Nature damage.",
       "cast_speed": "medium",
       "_tuning": [
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 45; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -792,19 +835,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 0,
+          "effect_value": 91
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 0,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 2,
+          "rank": 3,
           "level_req": 50,
           "effect_value": 100
         },
         {
           "cost": 0,
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "effect_value": 100
         }
@@ -816,7 +865,8 @@
       "buff_scope": "combat",
       "_design_note": "Not learned from level alone - granted by the Berserk talent in the Feral tree. PLACEHOLDER: real WOTLK Berserk makes Mangle hit 3 targets with no cooldown and halves Cat Form Energy costs for 15 sec - this engine has no forms/bleed-amplification system yet, so this is a temporary Attack Power buff instead until that exists.",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

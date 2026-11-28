@@ -356,18 +356,19 @@
       "name": "Stormstrike",
       "description": "Teaches Stormstrike, hammering the target with both weapons.",
       "node_type": "active",
-      "tier": 4,
+      "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
-      "hex_y": 2,
+      "hex_x": 3,
+      "hex_y": 0,
       "effects": {
         "unlock_ability": "shaman_stormstrike"
       },
       "_source": "WotLK row 4, kept - the ONLY unlock for shaman_stormstrike, which is requires_talent. It is Improved Stormstrike's prerequisite, preserved below.",
       "connected_to": [
-        "shaman_enhancement_weapon_mastery"
-      ]
+        "shaman_enhancement_mental_dexterity"
+      ],
+      "_moved": "28 Nov 2026, Kyle: 'Move stormstrike to a lvl 20 talent enhancement unlock.' Tier 3 (15 points) is reached at level 19-20; was tier 4 (about level 25+) with its first rank at 40."
     },
     {
       "talent_id": "shaman_enhancement_improved_stormstrike",

@@ -400,36 +400,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 35,
+          "effect_value": 72
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 40,
           "effect_value": 83
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 28,
           "cost": 54,
           "effect_value": 97
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 36,
           "cost": 67,
           "effect_value": 112
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 44,
           "cost": 83,
           "effect_value": 126
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 52,
           "cost": 99,
           "effect_value": 140
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 58,
           "cost": 107,
           "effect_value": 151
@@ -441,7 +447,8 @@
       "cooldown_per_stack": 0.6,
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.85x steeper than it, biggest single-rank jump 1.32x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -915,36 +922,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 94,
+          "effect_value": 90
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 112,
           "effect_value": 108
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 29,
           "cost": 143,
           "effect_value": 124
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 36,
           "cost": 173,
           "effect_value": 139
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 42,
           "cost": 204,
           "effect_value": 152
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 49,
           "cost": 234,
           "effect_value": 168
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 56,
           "cost": 265,
           "effect_value": 184
@@ -953,7 +966,8 @@
       "icon_id": null,
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.63 - it sat at 2.52x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.39x steeper than it, biggest single-rank jump 1.11x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.39x steeper than it, biggest single-rank jump 1.11x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1069,24 +1083,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 140,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 162,
           "effect_value": 93
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 36,
           "cost": 195,
           "effect_value": 110
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "cost": 235,
           "effect_value": 132
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 276,
           "effect_value": 149
@@ -1096,7 +1116,8 @@
       "damage_school": "arcane",
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.33 - it sat at 4.82x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1354,42 +1375,48 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 41,
+          "effect_value": 68
+        },
+        {
+          "rank": 2,
           "level_req": 16,
           "cost": 49,
           "effect_value": 82
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 57,
           "effect_value": 93
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 28,
           "cost": 64,
           "effect_value": 105
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 36,
           "cost": 74,
           "effect_value": 120
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 44,
           "cost": 84,
           "effect_value": 135
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 52,
           "cost": 94,
           "effect_value": 151
         },
         {
-          "rank": 7,
+          "rank": 8,
           "level_req": 60,
           "cost": 104,
           "effect_value": 166
@@ -1398,7 +1425,8 @@
       "icon_id": null,
       "damage_school": "arcane",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.31x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.31x steeper than it, biggest single-rank jump 1.25x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 16; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1423,6 +1451,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 22,
+          "effect_value": 84
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 26,
           "effect_value": 100
@@ -1434,7 +1468,10 @@
       "specs": [
         "starcaller_moon_guard"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_moonlit_bulwark",
@@ -1450,6 +1487,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 32,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 40,
           "effect_value": 100
@@ -1462,7 +1505,10 @@
       "specs": [
         "starcaller_moon_guard"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_vengeance_of_elune",
@@ -1478,18 +1524,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 65
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 75
+        },
+        {
+          "rank": 3,
           "level_req": 40,
           "cost": 0,
           "effect_value": 85
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 52,
           "cost": 0,
           "effect_value": 101
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "cost": 0,
           "effect_value": 109
@@ -1499,7 +1557,8 @@
       "damage_school": "arcane",
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.56 - it sat at 2.84x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 40; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1547,6 +1606,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 26,
+          "effect_value": 87
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 30,
           "effect_value": 100
@@ -1558,7 +1623,10 @@
       "specs": [
         "starcaller_moon_guard"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_aspect_of_the_cosmos",
@@ -1620,24 +1688,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 26,
+          "effect_value": 64
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 32,
           "effect_value": 79
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 40,
           "cost": 38,
           "effect_value": 93
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 52,
           "cost": 45,
           "effect_value": 109
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 48,
           "effect_value": 117
@@ -1648,7 +1722,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.28x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
-        "15 Nov 2026, class pass: every rank x1.35 - its total was 0.59x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py"
+        "15 Nov 2026, class pass: every rank x1.35 - its total was 0.59x what a spell_dot of its level, cooldown and cast speed should total (a CoA per-tick number entered as a total?). tools/fix_weak_over_time.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "_over_time_lifted": [
         1.35
@@ -1673,12 +1748,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 33,
+          "effect_value": 102
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 38,
+          "effect_value": 116
+        },
+        {
+          "rank": 3,
           "level_req": 46,
           "cost": 43,
           "effect_value": 133
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 50,
           "effect_value": 155
@@ -1694,7 +1781,8 @@
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (long: 1.13x a medium one; tools/build_cast_speeds.py)",
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "long",
       "specs": [
@@ -1745,30 +1833,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 99,
+          "effect_value": 124
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 118,
+          "effect_value": 149
+        },
+        {
+          "rank": 3,
           "level_req": 30,
           "cost": 138,
           "effect_value": 173
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 37,
           "cost": 157,
           "effect_value": 197
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 45,
           "cost": 176,
           "effect_value": 221
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 52,
           "cost": 195,
           "effect_value": 245
         },
         {
-          "rank": 5,
+          "rank": 7,
           "level_req": 58,
           "cost": 210,
           "effect_value": 264
@@ -1777,7 +1877,8 @@
       "icon_id": null,
       "dispel_type": "magic",
       "_tuning": [
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 30; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1827,6 +1928,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 31,
+          "effect_value": 92
+        },
+        {
+          "rank": 2,
           "level_req": 34,
           "cost": 34,
           "effect_value": 100
@@ -1844,7 +1951,10 @@
       "specs": [
         "starcaller_moon_priest"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 34; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_celestial_form",
@@ -1862,6 +1972,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 32,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 36,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 40,
           "effect_value": 100
@@ -1873,7 +1995,10 @@
       "specs": [
         "starcaller_moon_priest"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_celestial_awakening",
@@ -1933,30 +2058,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 80,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
           "level_req": 28,
           "cost": 96,
           "effect_value": 120
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 35,
           "cost": 110,
           "effect_value": 137
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 43,
           "cost": 123,
           "effect_value": 155
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 50,
           "cost": 137,
           "effect_value": 172
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 58,
           "cost": 151,
           "effect_value": 190
@@ -1964,7 +2095,8 @@
       ],
       "icon_id": null,
       "_tuning": [
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 50, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 50, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 28; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1988,6 +2120,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 31,
+          "effect_value": 77
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 35,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
           "level_req": 46,
           "cost": 40,
           "effect_value": 100
@@ -1999,7 +2143,10 @@
       "specs": [
         "starcaller_moon_priest"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_vigil_of_the_watchers",
@@ -2043,24 +2190,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 38,
+          "effect_value": 62
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 46,
           "effect_value": 74
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 56,
           "effect_value": 89
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 44,
           "cost": 68,
           "effect_value": 107
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 83,
           "effect_value": 129
@@ -2069,7 +2222,8 @@
       "icon_id": null,
       "damage_school": "arcane",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.27x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -2090,24 +2244,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 84,
+          "effect_value": 136
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 105,
           "effect_value": 170
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 127,
           "effect_value": 204
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 154,
           "effect_value": 245
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 60,
           "cost": 185,
           "effect_value": 292
@@ -2116,7 +2276,8 @@
       "icon_id": null,
       "damage_school": "arcane",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.29x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -2138,6 +2299,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 20,
+          "effect_value": 78
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 24,
+          "effect_value": 91
+        },
+        {
+          "rank": 3,
           "level_req": 38,
           "cost": 26,
           "effect_value": 100
@@ -2150,7 +2323,10 @@
       "specs": [
         "starcaller_warden"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 38; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_vigil_of_the_moon",
@@ -2168,19 +2344,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 15,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 17,
+          "effect_value": 93
+        },
+        {
+          "rank": 3,
           "level_req": 42,
           "cost": 18,
           "effect_value": 100
         },
         {
           "cost": 18,
-          "rank": 2,
+          "rank": 4,
           "level_req": 52,
           "effect_value": 100
         },
         {
           "cost": 18,
-          "rank": 3,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -2188,7 +2376,8 @@
       "icon_id": null,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 42; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -2212,13 +2401,25 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 36,
+          "effect_value": 79
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 40,
+          "effect_value": 90
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 45,
           "effect_value": 100
         },
         {
           "cost": 45,
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "effect_value": 100
         }
@@ -2226,7 +2427,8 @@
       "icon_id": null,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -2295,24 +2497,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 48,
+          "effect_value": 153
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 56,
+          "effect_value": 177
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 60,
           "effect_value": 189
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 77,
           "effect_value": 214
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 95,
           "effect_value": 238
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 112,
           "effect_value": 262
@@ -2327,7 +2541,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_blanket_of_stars",
@@ -2345,6 +2562,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 26,
+          "effect_value": 65
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 31,
+          "effect_value": 78
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 36,
+          "effect_value": 90
+        },
+        {
+          "rank": 4,
           "level_req": 36,
           "cost": 40,
           "effect_value": 100
@@ -2357,7 +2592,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 36; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_shadowsongs_mandate",
@@ -2375,6 +2613,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 31,
+          "effect_value": 61
+        },
+        {
+          "rank": 2,
+          "level_req": 27,
+          "cost": 36,
+          "effect_value": 72
+        },
+        {
+          "rank": 3,
+          "level_req": 35,
+          "cost": 41,
+          "effect_value": 83
+        },
+        {
+          "rank": 4,
+          "level_req": 43,
+          "cost": 47,
+          "effect_value": 93
+        },
+        {
+          "rank": 5,
           "level_req": 48,
           "cost": 50,
           "effect_value": 100
@@ -2387,7 +2649,10 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 48; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_astral_flare",
@@ -2443,24 +2708,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 36,
+          "effect_value": 108
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 42,
+          "effect_value": 125
+        },
+        {
+          "rank": 3,
           "level_req": 36,
           "cost": 45,
           "effect_value": 134
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 44,
           "cost": 58,
           "effect_value": 151
         },
         {
-          "rank": 3,
+          "rank": 5,
           "level_req": 52,
           "cost": 71,
           "effect_value": 168
         },
         {
-          "rank": 4,
+          "rank": 6,
           "level_req": 60,
           "cost": 84,
           "effect_value": 185
@@ -2474,7 +2751,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_aegis_of_neptulon",
@@ -2489,6 +2769,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 67,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 77,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 90,
           "effect_value": 100
@@ -2502,7 +2794,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "starcaller_pond",
@@ -2516,12 +2811,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 67,
+          "effect_value": 99
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 77,
+          "effect_value": 113
+        },
+        {
+          "rank": 3,
           "level_req": 48,
           "cost": 90,
           "effect_value": 133
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "cost": 116,
           "effect_value": 147
@@ -2534,7 +2841,10 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 48; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }

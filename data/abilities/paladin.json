@@ -510,18 +510,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 42,
+          "effect_value": 58
+        },
+        {
+          "rank": 2,
           "level_req": 40,
           "cost": 50,
           "effect_value": 70
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 52,
           "cost": 60,
           "effect_value": 84
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 58,
           "cost": 65,
           "effect_value": 90
@@ -532,7 +538,8 @@
       "icon_id": null,
       "_design_note": "Not learned from level alone - granted by the Avenger's Shield talent in the Protection tree. Hurls a holy shield at the target, dealing damage. Real WOTLK also jumps to nearby enemies - simplified to single-target since no chaining-attack mechanic exists.",
       "_tuning": [
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -547,12 +554,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 34,
+          "cost": 24,
+          "effect_value": 71
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 27,
+          "effect_value": 81
+        },
+        {
+          "rank": 3,
           "level_req": 50,
           "cost": 30,
           "effect_value": 90
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 58,
           "cost": 33,
           "effect_value": 99
@@ -564,7 +583,8 @@
       "icon_id": null,
       "_design_note": "Not learned from level alone - granted by the Divine Storm talent in the Retribution tree. An instant weapon attack against all nearby enemies. Real WOTLK also heals your party for a share of the damage dealt - not modeled here since damage+party-heal combos aren't supported yet.",
       "_tuning": [
-        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {
@@ -579,6 +599,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 31,
+          "effect_value": 89
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 35,
           "effect_value": 100
@@ -595,6 +621,9 @@
         "dragonkin",
         "giant",
         "undead"
+      ],
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

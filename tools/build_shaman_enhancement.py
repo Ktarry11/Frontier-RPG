@@ -317,9 +317,9 @@ T.node("static_shock", "Static Shock",
 
 T.node("stormstrike", "Stormstrike",
        "Teaches Stormstrike, hammering the target with both weapons.",
-       4, -1, 1, node_type="active",
+       3, 3, 1, node_type="active",
        effects={"unlock_ability": "shaman_stormstrike"},
-       connected_to=["weapon_mastery"],
+       connected_to=["mental_dexterity"],
        source="WotLK row 4, kept - the ONLY unlock for shaman_stormstrike, "
               "which is requires_talent. It is Improved Stormstrike's "
               "prerequisite, preserved below.")

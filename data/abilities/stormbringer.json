@@ -877,12 +877,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 54,
+          "effect_value": 88
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 61,
+          "effect_value": 101
+        },
+        {
+          "rank": 3,
           "level_req": 46,
           "cost": 70,
           "effect_value": 115
         },
         {
-          "rank": 2,
+          "rank": 4,
           "level_req": 56,
           "cost": 105,
           "effect_value": 131
@@ -896,7 +908,8 @@
       "damage_school": "nature",
       "_design_note": "A line of wind and lightning tears through all enemies. Assigned Nature school matching the Lightning tree's confirmed pattern (Forked Lightning, Aeroblast, Arm of Thorim all confirmed Nature per screenshot) - this ability's own school wasn't re-confirmed in the most recent screenshot batch, so this is the best-match assignment, not a directly confirmed one like its Lightning-tree siblings.",
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.32x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.32x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 46; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -921,6 +934,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 22,
+          "effect_value": 73
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 25,
+          "effect_value": 83
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 28,
+          "effect_value": 93
+        },
+        {
+          "rank": 4,
           "level_req": 50,
           "cost": 30,
           "effect_value": 100
@@ -937,7 +968,10 @@
         "stormbringer_lightning"
       ],
       "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 50; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_arm_of_thorim",
@@ -1016,30 +1050,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 9,
+          "cost": 21,
+          "effect_value": 15
+        },
+        {
+          "rank": 2,
           "level_req": 15,
           "cost": 24,
           "effect_value": 17
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 22,
           "cost": 42,
           "effect_value": 20
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 34,
           "cost": 57,
           "effect_value": 25
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 46,
           "cost": 73,
           "effect_value": 30
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 56,
           "cost": 85,
           "effect_value": 34
@@ -1055,7 +1095,8 @@
         "15 Nov 2026, class pass: every rank x0.40 - it sat at 4.03x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.82x steeper than it, biggest single-rank jump 1.50x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 15; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "instant",
       "specs": [
@@ -1079,24 +1120,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 25,
+          "effect_value": 72
+        },
+        {
+          "rank": 2,
           "level_req": 22,
           "cost": 30,
           "effect_value": 86
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 37,
           "effect_value": 105
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 44,
           "cost": 45,
           "effect_value": 128
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 54,
           "effect_value": 155
@@ -1113,7 +1160,10 @@
         "stormbringer_lightning"
       ],
       "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 22; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_aeroblast",
@@ -1128,24 +1178,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 50,
+          "effect_value": 180
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 50,
           "effect_value": 207
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 30,
           "cost": 50,
           "effect_value": 255
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 42,
           "cost": 50,
           "effect_value": 313
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 56,
           "cost": 50,
           "effect_value": 380
@@ -1158,7 +1214,10 @@
         "stormbringer_wind"
       ],
       "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 20; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_stormflow",
@@ -1223,24 +1282,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 25,
+          "effect_value": 236
+        },
+        {
+          "rank": 2,
           "level_req": 24,
           "cost": 31,
           "effect_value": 294
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 34,
           "cost": 38,
           "effect_value": 356
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 46,
           "cost": 46,
           "effect_value": 432
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 60,
           "cost": 55,
           "effect_value": 520
@@ -1253,7 +1318,10 @@
         "stormbringer_maelstrom"
       ],
       "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 24; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_summon_air_elemental",
@@ -1473,6 +1541,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 5,
+          "cost": 34,
+          "effect_value": 76
+        },
+        {
+          "rank": 2,
           "level_req": 15,
           "cost": 45,
           "effect_value": 100
@@ -1483,7 +1557,8 @@
       "is_instant": true,
       "buff_scope": "raid",
       "_tuning": [
-        "15 Nov 2026: + spell_hit_rating 1 - hit and spell hit are separate stats now, and this is 'all spells and attacks'"
+        "15 Nov 2026: + spell_hit_rating 1 - hit and spell hit are separate stats now, and this is 'all spells and attacks'",
+        "28 Nov 2026: its talent opens at level 5 but rank 1 was 15; ranks added from 5 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1507,6 +1582,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 20,
+          "effect_value": 89
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 20,
           "effect_value": 100
@@ -1519,7 +1600,10 @@
       "specs": [
         "stormbringer_wind"
       ],
-      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024)."
+      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_aerodynamics",
@@ -1538,25 +1622,31 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 19,
+          "cost": 40,
+          "effect_value": 81
+        },
+        {
+          "rank": 2,
           "level_req": 30,
           "cost": 40,
           "effect_value": 100
         },
         {
           "cost": 40,
-          "rank": 2,
+          "rank": 3,
           "level_req": 40,
           "effect_value": 100
         },
         {
           "cost": 40,
-          "rank": 3,
+          "rank": 4,
           "level_req": 50,
           "effect_value": 100
         },
         {
           "cost": 40,
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
@@ -1566,7 +1656,8 @@
       "is_instant": true,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 30; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ],
       "specs": [
         "stormbringer_wind"
@@ -1590,6 +1681,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 14,
+          "cost": 40,
+          "effect_value": 57
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 40,
+          "effect_value": 68
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 40,
+          "effect_value": 79
+        },
+        {
+          "rank": 4,
+          "level_req": 38,
+          "cost": 40,
+          "effect_value": 90
+        },
+        {
+          "rank": 5,
           "level_req": 45,
           "cost": 40,
           "effect_value": 100
@@ -1602,7 +1717,10 @@
       "specs": [
         "stormbringer_wind"
       ],
-      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024)."
+      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 14 but rank 1 was 45; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_ride_the_lightning",
@@ -1618,12 +1736,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 29,
+          "cost": 40,
+          "effect_value": 109
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 40,
+          "effect_value": 125
+        },
+        {
+          "rank": 3,
+          "level_req": 45,
+          "cost": 40,
+          "effect_value": 140
+        },
+        {
+          "rank": 4,
           "level_req": 50,
           "cost": 40,
           "effect_value": 150
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 58,
           "cost": 40,
           "effect_value": 195
@@ -1636,7 +1772,10 @@
       "specs": [
         "stormbringer_lightning"
       ],
-      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024)."
+      "_spec_source": "27 Nov 2026, the CoA spec split (combat/spec_kits.py): spec from the live client's CharacterAdvancementData tabs and tooltips (github.com/Bharph/coa-preservation-data). Maelstrom is the tab the old client calls Gifts (renamed from Thunder in 2024).",
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 29 but rank 1 was 50; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_call_lightning",
@@ -1840,6 +1979,12 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 38,
+          "effect_value": 85
+        },
+        {
+          "rank": 2,
           "level_req": 33,
           "cost": 45,
           "effect_value": 100
@@ -1852,7 +1997,10 @@
         "stormbringer_maelstrom"
       ],
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 33; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_megawatt_missile",
@@ -1866,18 +2014,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 49,
+          "effect_value": 202
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 57,
+          "effect_value": 234
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 65,
+          "effect_value": 266
+        },
+        {
+          "rank": 4,
           "level_req": 45,
           "cost": 70,
           "effect_value": 286
         },
         {
-          "rank": 2,
+          "rank": 5,
           "level_req": 52,
           "cost": 88,
           "effect_value": 314
         },
         {
-          "rank": 3,
+          "rank": 6,
           "level_req": 59,
           "cost": 106,
           "effect_value": 342
@@ -1895,7 +2061,10 @@
       ],
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
       "_resized": "27 Nov 2026: resized against the class's own spells on the authored rank line (Shock is 58 at level 1); first pass had Megawatt Missile at 5x Shock and the Maelstrom out-damaging Frost Mage two to one.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 45; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_lightning_cage",
@@ -1912,6 +2081,18 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 38,
+          "effect_value": 76
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 44,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
           "level_req": 40,
           "cost": 50,
           "effect_value": 100
@@ -1928,7 +2109,10 @@
         "stormbringer_lightning"
       ],
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 40; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     },
     {
       "ability_id": "stormbringer_windsurf",
@@ -1946,6 +2130,24 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 24,
+          "cost": 35,
+          "effect_value": 71
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 41,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 47,
+          "effect_value": 93
+        },
+        {
+          "rank": 4,
           "level_req": 45,
           "cost": 50,
           "effect_value": 100
@@ -1958,7 +2160,10 @@
         "stormbringer_wind"
       ],
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
-      "requires_talent": true
+      "requires_talent": true,
+      "_tuning": [
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 45; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+      ]
     }
   ]
 }
