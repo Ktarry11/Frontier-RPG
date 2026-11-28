@@ -478,13 +478,22 @@
           "level_req": 50,
           "cost": 25,
           "effect_value": 82
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 25,
+          "effect_value": 91
         }
       ],
       "target_type": "enemy_aoe",
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Bladestorm talent in the Arms tree. A whirling storm of steel, striking all nearby enemies."
+      "_design_note": "Not learned from level alone - granted by the Bladestorm talent in the Arms tree. A whirling storm of steel, striking all nearby enemies.",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "warrior_devastate",
@@ -586,13 +595,22 @@
           "level_req": 50,
           "cost": 25,
           "effect_value": 72
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 25,
+          "effect_value": 80
         }
       ],
       "target_type": "enemy_aoe",
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Shockwave talent in the Protection tree. Deals damage to all enemies in front of you. Real WOTLK Shockwave also stuns for 4 sec - no stun mechanic exists yet, so this is damage-only."
+      "_design_note": "Not learned from level alone - granted by the Shockwave talent in the Protection tree. Deals damage to all enemies in front of you. Real WOTLK Shockwave also stuns for 4 sec - no stun mechanic exists yet, so this is damage-only.",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "warrior_bloodthirst",

@@ -1072,11 +1072,18 @@
           "level_req": 50,
           "cost": 110,
           "effect_value": 190
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 122,
+          "effect_value": 210
         }
       ],
       "icon_id": null,
       "_tuning": [
-        "15 Nov 2026: 520 -> 190. A 3-turn party heal authored at 5.5x its line; with the world curve Invention healed 3x the median healer at 60. Now ~2x its line, the top of the strong party heals."
+        "15 Nov 2026: 520 -> 190. A 3-turn party heal authored at 5.5x its line; with the world curve Invention healed 3x the median healer at 60. Now ~2x its line, the top of the strong party heals.",
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
       ],
       "specs": [
         "tinker_invention"
@@ -1478,19 +1485,25 @@
         {
           "cost": 30,
           "rank": 2,
-          "level_req": 34,
+          "level_req": 28,
           "effect_value": 100
         },
         {
           "cost": 30,
           "rank": 3,
-          "level_req": 44,
+          "level_req": 38,
           "effect_value": 100
         },
         {
           "cost": 30,
           "rank": 4,
-          "level_req": 54,
+          "level_req": 48,
+          "effect_value": 100
+        },
+        {
+          "cost": 30,
+          "rank": 5,
+          "level_req": 58,
           "effect_value": 100
         }
       ],
