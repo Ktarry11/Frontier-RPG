@@ -381,7 +381,11 @@
       "staff",
       "wand",
       "shield",
-      "tome"
+      "tome",
+      "sword_2h",
+      "mace_2h",
+      "axe_2h",
+      "polearm"
     ],
     "Chronomancer": [
       "sword_1h",
@@ -417,7 +421,8 @@
       "thrown",
       "bow",
       "gun",
-      "crossbow"
+      "crossbow",
+      "shield"
     ],
     "Witch Doctor": [
       "mace_1h",
@@ -519,7 +524,8 @@
       "bow",
       "gun",
       "crossbow",
-      "tome"
+      "tome",
+      "wand"
     ],
     "Reaper": [
       "sword_1h",
@@ -596,7 +602,9 @@
       "wand",
       "shield",
       "thrown",
-      "tome"
+      "tome",
+      "bow",
+      "axe_2h"
     ],
     "Sun Cleric": [
       "sword_1h",
@@ -611,7 +619,8 @@
       "fist_weapon",
       "shield",
       "tome",
-      "libram"
+      "libram",
+      "wand"
     ]
   },
   "damage_tiers": {
@@ -700,5 +709,6 @@
       ],
       "min_level": 20
     }
-  }
+  },
+  "_notes": {}
 }

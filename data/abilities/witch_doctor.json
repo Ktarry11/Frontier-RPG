@@ -107,31 +107,31 @@
           "rank": 1,
           "level_req": 1,
           "cost": 30,
-          "effect_value": 39
+          "effect_value": 34
         },
         {
           "rank": 2,
           "level_req": 6,
           "cost": 38,
-          "effect_value": 49
+          "effect_value": 43
         },
         {
           "rank": 3,
           "level_req": 12,
           "cost": 46,
-          "effect_value": 59
+          "effect_value": 52
         },
         {
           "rank": 4,
           "level_req": 18,
           "cost": 55,
-          "effect_value": 68
+          "effect_value": 60
         },
         {
           "rank": 5,
           "level_req": 24,
           "cost": 63,
-          "effect_value": 79
+          "effect_value": 70
         },
         {
           "rank": 6,
@@ -164,7 +164,8 @@
       "cast_speed": "short",
       "_tuning": [
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026, healer pass: measured 1.14 against the healer median at 20; ranks learned up to 24 x0.88."
       ]
     },
     {
@@ -292,13 +293,13 @@
           "rank": 1,
           "level_req": 10,
           "cost": 40,
-          "effect_value": 53
+          "effect_value": 47
         },
         {
           "rank": 2,
           "level_req": 18,
           "cost": 55,
-          "effect_value": 65
+          "effect_value": 57
         },
         {
           "rank": 3,
@@ -338,7 +339,8 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.34x steeper than it, biggest single-rank jump 1.09x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)"
+        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)",
+        "28 Nov 2026, healer pass: measured 1.14 against the healer median at 20; ranks learned up to 24 x0.88."
       ],
       "cast_speed": "instant"
     },
@@ -1119,13 +1121,13 @@
           "rank": 1,
           "level_req": 10,
           "cost": 32,
-          "effect_value": 53
+          "effect_value": 47
         },
         {
           "rank": 2,
           "level_req": 18,
           "cost": 44,
-          "effect_value": 64
+          "effect_value": 56
         },
         {
           "rank": 3,
@@ -1163,7 +1165,8 @@
       "target_type": "ally",
       "is_instant": true,
       "_tuning": [
-        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.34x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py"
+        "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.34x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py",
+        "28 Nov 2026, healer pass: measured 1.14 against the healer median at 20; ranks learned up to 24 x0.88."
       ]
     },
     {
@@ -1311,7 +1314,7 @@
           "rank": 1,
           "level_req": 19,
           "cost": 51,
-          "effect_value": 143
+          "effect_value": 126
         },
         {
           "rank": 2,
@@ -1358,7 +1361,8 @@
         "21 Nov 2026: a slow cast for the turn timeline (tools/build_cast_speeds.py), sized 1.5x for 1.15x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (long: 1.13x a medium one; tools/build_cast_speeds.py)",
-        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 19 but rank 1 was 26; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "28 Nov 2026, healer pass: measured 1.14 against the healer median at 20; ranks learned up to 24 x0.88."
       ],
       "cast_speed": "long",
       "specs": [

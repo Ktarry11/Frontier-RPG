@@ -1548,8 +1548,8 @@
         {
           "rank": 1,
           "level_req": 5,
-          "cost": 71,
-          "effect_value": 89
+          "cost": 40,
+          "effect_value": 116
         },
         {
           "rank": 2,
@@ -1598,7 +1598,8 @@
       "formula_identity": 1.3,
       "_tuning": [
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.3 (combat/heal_formula.rank_size). Grovekeeper's HoTs, the same reason.",
-        "28 Nov 2026: its talent opens at level 5 but rank 1 was 16; ranks added from 5 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 5 but rank 1 was 16; ranks added from 5 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "28 Nov 2026, healer pass: a level 10 healer couldn't afford it on a level 10 mana pool (Vizier and Grovekeeper healed about half what a classic healer does at 10). First rank cheaper, value x1.3."
       ],
       "cast_speed": "medium",
       "specs": [
@@ -1621,7 +1622,7 @@
         {
           "rank": 1,
           "level_req": 9,
-          "cost": 122,
+          "cost": 70,
           "effect_value": 95
         },
         {
@@ -1665,7 +1666,8 @@
       "formula_identity": 1.3,
       "_tuning": [
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.3 (combat/heal_formula.rank_size). Grovekeeper's HoTs, the same reason.",
-        "28 Nov 2026: its talent opens at level 9 but rank 1 was 20; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 9 but rank 1 was 20; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "28 Nov 2026, healer pass: a level 10 healer couldn't afford it on a level 10 mana pool (Vizier and Grovekeeper healed about half what a classic healer does at 10). First rank cheaper."
       ],
       "cast_speed": "medium",
       "specs": [

@@ -522,7 +522,7 @@
           "rank": 9,
           "level_req": 56,
           "cost": 208,
-          "effect_value": 215
+          "effect_value": 194
         }
       ],
       "target_type": "ally",
@@ -532,7 +532,8 @@
         "15 Nov 2026, Kyle: \"long cast, lower cost, high heal vs lower heal, faster cast, higher cost... ensure that they have their places in combat. Like healing wave vs lesser healing wave\" - picked \"Speed sets next turn\" and \"Add the classic set\". Now a slow cast: 1.5x for 1.15x the cost.",
         "15 Nov 2026: a slow cast now (cast_speed), so its 2-turn cooldown went (it compensated for authored values ~1.3x the healer line) and its ranks sit on the slow-heal line, 1.5x a normal heal - like Healing Wave, Holy Light and Greater Heal. Resto measured 0.42 of the median healer keeping a tank up (tools/sim_heal_scenarios.py).",
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 1.15 (combat/heal_formula.rank_size). Restoration still sat a quarter under at 30-40.",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): long is now 1.0 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "28 Nov 2026, healer pass: measured 1.17 against the healer median at 60; ranks learned from 50 x0.9."
       ],
       "formula_identity": 1.15
     },
@@ -882,25 +883,25 @@
         {
           "rank": 1,
           "level_req": 20,
-          "cost": 40,
+          "cost": 25,
           "effect_value": 77
         },
         {
           "rank": 2,
           "level_req": 30,
-          "cost": 40,
+          "cost": 25,
           "effect_value": 91
         },
         {
           "rank": 3,
           "level_req": 42,
-          "cost": 40,
+          "cost": 25,
           "effect_value": 107
         },
         {
           "rank": 4,
           "level_req": 56,
-          "cost": 40,
+          "cost": 25,
           "effect_value": 125
         }
       ],
@@ -914,7 +915,10 @@
         "amount": 20
       },
       "_feral_rework": "15 Nov 2026: Cat Form had no combo points and hit ~40% as hard as a Rogue (Claw 73 vs Sinister Strike 125 at 56); the parity sim put Feral at 0.3x the median spec. Rebuilt on the Rogue's builder/finisher shape and numbers. Was ranks [(20, 40, 40), (30, 40, 49), (42, 40, 60), (56, 40, 73)], cooldown as before.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "28 Nov 2026: cat costs brought in line with the Rogue's (Sinister Strike 24 energy for about Claw's damage, Rupture 25 for nearly three times Rake's): cost 25. Feral measured too weak at the aura cap."
+      ]
     },
     {
       "ability_id": "druid_rake",
@@ -929,26 +933,26 @@
         {
           "rank": 1,
           "level_req": 22,
-          "cost": 40,
-          "effect_value": 95
+          "cost": 25,
+          "effect_value": 142
         },
         {
           "rank": 2,
           "level_req": 32,
-          "cost": 40,
-          "effect_value": 115
+          "cost": 25,
+          "effect_value": 172
         },
         {
           "rank": 3,
           "level_req": 44,
-          "cost": 40,
-          "effect_value": 135
+          "cost": 25,
+          "effect_value": 202
         },
         {
           "rank": 4,
           "level_req": 58,
-          "cost": 40,
-          "effect_value": 160
+          "cost": 25,
+          "effect_value": 240
         }
       ],
       "requires_form": [
@@ -962,7 +966,10 @@
         "amount": 20
       },
       "_feral_rework": "15 Nov 2026: Cat Form had no combo points and hit ~40% as hard as a Rogue (Claw 73 vs Sinister Strike 125 at 56); the parity sim put Feral at 0.3x the median spec. Rebuilt on the Rogue's builder/finisher shape and numbers. Was ranks [(22, 40, 44), (32, 40, 54), (44, 40, 66), (58, 40, 79)], cooldown as before.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "28 Nov 2026: cat costs brought in line with the Rogue's (Sinister Strike 24 energy for about Claw's damage, Rupture 25 for nearly three times Rake's): cost 25, value x1.5. Feral measured too weak at the aura cap."
+      ]
     },
     {
       "ability_id": "druid_shred",
@@ -977,25 +984,25 @@
         {
           "rank": 1,
           "level_req": 30,
-          "cost": 60,
+          "cost": 45,
           "effect_value": 111
         },
         {
           "rank": 2,
           "level_req": 40,
-          "cost": 60,
+          "cost": 45,
           "effect_value": 128
         },
         {
           "rank": 3,
           "level_req": 52,
-          "cost": 60,
+          "cost": 45,
           "effect_value": 149
         },
         {
           "rank": 4,
           "level_req": 58,
-          "cost": 60,
+          "cost": 45,
           "effect_value": 160
         }
       ],
@@ -1010,7 +1017,8 @@
       },
       "_feral_rework": "15 Nov 2026: Cat Form had no combo points and hit ~40% as hard as a Rogue (Claw 73 vs Sinister Strike 125 at 56); the parity sim put Feral at 0.3x the median spec. Rebuilt on the Rogue's builder/finisher shape and numbers. Was ranks [(30, 60, 44), (40, 60, 52), (52, 60, 62)], cooldown as before.",
       "_tuning": [
-        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
+        "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
+        "28 Nov 2026: cat costs brought in line with the Rogue's (Sinister Strike 24 energy for about Claw's damage, Rupture 25 for nearly three times Rake's): cost 45. Feral measured too weak at the aura cap."
       ]
     },
     {

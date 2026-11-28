@@ -2351,7 +2351,10 @@ class Ability:
     #: Cryobolt / Cryolance: the share of a converted Frostbolt's or Ice Lance's damage that heals the neediest ally
     #: 0.30 until the healing formula's every-healer pass (16 Nov 2026): it put the Cryotherapist at 1.5x the 75% of a
     #: dedicated healer it's held to (tools/sim_heal_parity.HYBRID_HEALERS), with the healers' heals sized down
-    CRYO_HEAL_SHARE = 0.12
+    CRYO_HEAL_SHARE = 0.18
+    # 28 Nov 2026, the healer pass: a Cryotherapist's Frostbolt is small at 10 and a healer's heals aren't, so the share
+    # starts at half and settles to about a fifth by 20; measured to Kyle's "around 75%" of a healer at 10, 20, 40 and 60.
+    CRYO_HEAL_SHARE_LOW = 0.50
 
     #: The ability types whose amount is rolled by _roll_variance. Physical "damage" rolls on
     #: the weapon's own min-max instead, and a DoT/HoT ticks for a fixed amount.
@@ -4828,7 +4831,9 @@ class Ability:
                 # Frostbolt never had - so a Cryotherapist's main spell healed for its healing-power share alone
                 # and the spec measured 4-13x short of Kyle's "around 75%" of a healer (15 Nov 2026).
                 if self.cryo_converted and any_hit:
-                    cryo_base = (self.heal_value or 0) + int((first_hit_amount or 0) * self.CRYO_HEAL_SHARE)
+                    _lv = getattr(caster, "level", 20) or 20
+                    _share = self.CRYO_HEAL_SHARE + (self.CRYO_HEAL_SHARE_LOW - self.CRYO_HEAL_SHARE) * max(0, min(10, 20 - _lv)) / 10
+                    cryo_base = (self.heal_value or 0) + int((first_hit_amount or 0) * _share)
                     heal_names, heal_amt, heal_count = self._apply_smart_heal(caster, party, cryo_base)
                     if heal_count > 1:
                         summary += f" Cryotherapist heals {heal_names} for {heal_amt} each!"

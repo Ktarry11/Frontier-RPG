@@ -600,7 +600,7 @@
     {
       "talent_id": "mage_cryotherapist_cryotherapy",
       "name": "Cryotherapy",
-      "description": "Increases your healing by 5% per rank. Your heals also have a 33% chance per rank to spill over, healing your neediest ally for a further 60.",
+      "description": "Increases your healing by 5% per rank. Your heals also have a 33% chance per rank to spill over, healing your neediest ally for a further 10.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -618,14 +618,14 @@
         "trigger": "on_heal_cast",
         "chance": 33,
         "icd": 0,
-        "smart_heal": 60
+        "smart_heal": 10
       },
       "icon_id": "mage_cryotherapist_cryotherapy"
     },
     {
       "talent_id": "mage_cryotherapist_keystone",
       "name": "Cryotherapist",
-      "description": "Increases your healing by 10%. Your damaging spells now mend as they wound, healing your neediest ally for 50.",
+      "description": "Increases your healing by 10%. Your damaging spells now mend as they wound, healing your neediest ally for 8.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 1,
@@ -644,7 +644,7 @@
         "trigger": "on_damage_cast",
         "chance": 100,
         "icd": 2,
-        "smart_heal": 50
+        "smart_heal": 8
       },
       "icon_id": "mage_cryotherapist_keystone"
     },
