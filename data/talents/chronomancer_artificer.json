@@ -16,7 +16,7 @@
     {
       "talent_id": "chronomancer_artificer_artificers_empowerment",
       "name": "Artificer's Empowerment",
-      "description": "Increases your Spirit by 24%.",
+      "description": "Increases your Spirit by 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,12 +24,13 @@
       "hex_x": -4,
       "hex_y": -6,
       "effects": {
-        "spirit_pct": 8
+        "spirit_pct": 5.0
       },
       "connected_to": [
         "chronomancer_artificer_wand_master"
       ],
-      "_source": "CoA over 3 ranks: 'Increases your Spirit by 8%.' Three ranks at 8% is 24%, authored as the ceiling at one rank so talent_ranks.spread() divides it back into three - the opposite of hand-authoring max_points=3, which leaves the ceiling as the PER-RANK value and triples it in play. That bug shipped on Guardian Vanguard's Iron Guardian (promised 15% Stamina, delivered 45%) and on all four Gladiator Training nodes, and only a live character reading the stat back caught it. Spirit is this spec's whole stat: CoA converts it into ranged attack power, spell damage and hit. spirit_pct is PERCENTAGE POINTS (character.py:1265 divides by 100)."
+      "_source": "CoA over 3 ranks: 'Increases your Spirit by 8%.' Three ranks at 8% is 24%, authored as the ceiling at one rank so talent_ranks.spread() divides it back into three - the opposite of hand-authoring max_points=3, which leaves the ceiling as the PER-RANK value and triples it in play. That bug shipped on Guardian Vanguard's Iron Guardian (promised 15% Stamina, delivered 45%) and on all four Gladiator Training nodes, and only a live character reading the stat back caught it. Spirit is this spec's whole stat: CoA converts it into ranged attack power, spell damage and hit. spirit_pct is PERCENTAGE POINTS (character.py:1265 divides by 100).",
+      "_classic_cap": "28 Nov 2026: spirit_pct 8 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "chronomancer_artificer_wand_master",

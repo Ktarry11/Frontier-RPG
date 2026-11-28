@@ -71,7 +71,7 @@
     {
       "talent_id": "stormbringer_maelstrom_disciple_of_thorim",
       "name": "Disciple of Thorim",
-      "description": "Increases your chance to hit by 6%.",
+      "description": "Increases your chance to hit by 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -79,7 +79,7 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "spell_hit_rating": 2.0
+        "spell_hit_rating": 1.3333
       },
       "connected_to": [
         "stormbringer_maelstrom_hydro_powered"
@@ -87,7 +87,8 @@
       "_source": "CoA over 3 ranks: 'Reduces the cast time of your Torrential Wrath by 0.2 sec and increases your hit chance by 2%.' There are no cast times, so only the hit half survives. Authored at CoA's own PER-RANK 2% with CoA's 3 ranks, which reaches 6% at full investment - get_effective_effects() multiplies by points spent, so the per-rank value is what goes in the file and the description states the ceiling. Authoring 6.0 here with ranks=3 would have delivered 18%, which is the bug that shipped on Guardian Vanguard's Iron Guardian earlier today.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 2.0 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_maelstrom_hydro_powered",
@@ -248,7 +249,7 @@
     {
       "talent_id": "stormbringer_maelstrom_flow_of_wrath",
       "name": "Flow of Wrath",
-      "description": "Increases your spell critical strike chance by 15%.",
+      "description": "Increases your spell critical strike chance by 6%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -256,12 +257,13 @@
       "hex_x": -2,
       "hex_y": -2,
       "effects": {
-        "crit_chance_spell": 5
+        "crit_chance_spell": 2.0
       },
       "connected_to": [
         "stormbringer_maelstrom_voltaic_mastery"
       ],
-      "_source": "CoA verbatim: 'Increases your critical strike chance by 15% against enemies affected by Drown.' No effect key reads whether a target carries a debuff, so the condition is dropped and CoA's 15% applies always. Drown is a 1-minute cooldown rather than a rotational debuff, so this IS a real buff over CoA's version rather than a formality - stated rather than hidden, and it sits at tier 2 accordingly."
+      "_source": "CoA verbatim: 'Increases your critical strike chance by 15% against enemies affected by Drown.' No effect key reads whether a target carries a debuff, so the condition is dropped and CoA's 15% applies always. Drown is a 1-minute cooldown rather than a rotational debuff, so this IS a real buff over CoA's version rather than a formality - stated rather than hidden, and it sits at tier 2 accordingly.",
+      "_classic_cap": "28 Nov 2026: crit_chance_spell 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "stormbringer_maelstrom_voltaic_mastery",
@@ -431,14 +433,16 @@
     {
       "talent_id": "stormbringer_maelstrom_stormcloud",
       "name": "Stormcloud",
-      "description": "Torrential Wrath gathers a cloud overhead, leaving the target taking 20% more spell damage for 5 turns.",
+      "description": "Learn Stormcloud. Torrential Wrath gathers a cloud overhead, leaving the target taking 20% more spell damage for 5 turns.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "stormbringer_stormcloud"
+      },
       "connected_to": [
         "stormbringer_maelstrom_hydromatic"
       ],
@@ -461,7 +465,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA verbatim: 'Summon a cloud above an enemy target's head for 15 sec, causing them to take 20% additional damage from your spells. Using Torrential Wrath on an enemy affected by Stormcloud causes a Geyser to erupt beneath them.' The first half ports exactly - CoA's 20%, and 15 sec is 5 turns. The Geyser needs a debuff-presence check, which no key provides, so the follow-up eruption is dropped. INSIDE A STATUS EFFECT spell_damage_taken_pct is divided by 100 and POSITIVE INCREASES damage taken, which is what a debuff wants."
+      "_source": "CoA verbatim: 'Summon a cloud above an enemy target's head for 15 sec, causing them to take 20% additional damage from your spells. Using Torrential Wrath on an enemy affected by Stormcloud causes a Geyser to erupt beneath them.' The first half ports exactly - CoA's 20%, and 15 sec is 5 turns. The Geyser needs a debuff-presence check, which no key provides, so the follow-up eruption is dropped. INSIDE A STATUS EFFECT spell_damage_taken_pct is divided by 100 and POSITIVE INCREASES damage taken, which is what a debuff wants.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "stormbringer_maelstrom_hydromatic",
@@ -621,24 +626,6 @@
       },
       "connected_to": [
         "stormbringer_maelstrom_amped_flow"
-      ],
-      "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
-    },
-    {
-      "talent_id": "stormbringer_maelstrom_stormcloud",
-      "name": "Stormcloud",
-      "description": "Learn Stormcloud: hang a storm cloud over an enemy, increasing the magic damage it takes by 15% for 3 turns.",
-      "node_type": "active",
-      "tier": 3,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 0,
-      "effects": {
-        "unlock_ability": "stormbringer_stormcloud"
-      },
-      "connected_to": [
-        "stormbringer_maelstrom_kinetic_energy"
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too."
     },

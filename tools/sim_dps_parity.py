@@ -123,10 +123,14 @@ def damage_per_turn(spec, level, turns, gen, cm, fight_seed=0, gear_seed=0, mana
     # only a form that swaps the resource (Cat, Bear, Spider, Beetle): a caster form (Moonkin, Shadowform,
     # Weaver) keeps casting its spells, and filtering those left Balance and Shadow with nothing but a swing
     if form and resource_for_form(form) not in (None, ResourceType.MANA):
+        form_res = resource_for_form(form)
+
         def in_form(a):
             rf = getattr(a, "requires_form", None)
             rf = rf if isinstance(rf, (list, tuple)) else ([rf] if rf else [])
-            return form in rf or a.ability_id.endswith("_attack")
+            # or no form needed and paid in the form's own resource (Withering Venom costs Energy, Spider's)
+            return (form in rf or a.ability_id.endswith("_attack")
+                    or (not rf and getattr(a, "resource_type", None) == form_res))
         attacks = [a for a in attacks if in_form(a)] or attacks
     start = sum(f.current_health for f in foes)
     spent = [0.0]

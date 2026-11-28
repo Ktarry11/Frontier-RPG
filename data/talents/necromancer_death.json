@@ -35,7 +35,7 @@
     {
       "talent_id": "necromancer_death_damnation",
       "name": "Damnation",
-      "description": "Increases your Shadow damage by 9%, and your damage against enemies below 21% health by a further 21%.",
+      "description": "Increases your Shadow damage by 9%, and your damage against enemies below 20% health by a further 20%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -44,14 +44,15 @@
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.03,
-        "low_health_damage_pct": 0.07,
+        "low_health_damage_pct": 0.0667,
         "low_health_threshold_pct": 0.2
       },
       "connected_to": [
         "necromancer_death_necrosis",
         "necromancer_death_dark_harvester"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Shadow damage by 5%, doubled against enemies below 35% health.' BOTH HALVES PORT, which needed two things that did not exist this morning: shadow_spell_damage is live (see Cycle of Death) and low_health_damage_pct was added 6 Nov 2026 for the 48 CoA talents across 18 of the 21 classes worded this way. CoA's 'doubled' becomes a second conditional bonus rather than a literal doubling, because the key adds rather than multiplies. THIS IS THE ONE NODE IN ALL OF NECROMANCER THAT SETS low_health_threshold_pct: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. 0.20 is CoA's own Plague Science threshold, so the class's execute window is consistent. Rime and Animation inherit it; a second setter would give 40%. main() asserts exactly one, and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your Shadow damage by 5%, doubled against enemies below 35% health.' BOTH HALVES PORT, which needed two things that did not exist this morning: shadow_spell_damage is live (see Cycle of Death) and low_health_damage_pct was added 6 Nov 2026 for the 48 CoA talents across 18 of the 21 classes worded this way. CoA's 'doubled' becomes a second conditional bonus rather than a literal doubling, because the key adds rather than multiplies. THIS IS THE ONE NODE IN ALL OF NECROMANCER THAT SETS low_health_threshold_pct: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. 0.20 is CoA's own Plague Science threshold, so the class's execute window is consistent. Rime and Animation inherit it; a second setter would give 40%. main() asserts exactly one, and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.07 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_death_necrosis",
@@ -74,7 +75,7 @@
     {
       "talent_id": "necromancer_death_dark_harvester",
       "name": "Dark Harvester",
-      "description": "Increases your critical strike chance by 6% and your hit chance by 6%.",
+      "description": "Increases your critical strike chance by 4% and your hit chance by 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -83,7 +84,7 @@
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 2,
-        "spell_hit_rating": 2
+        "spell_hit_rating": 1.3333
       },
       "connected_to": [
         "necromancer_death_plague_science"
@@ -91,7 +92,8 @@
       "_source": "CoA: 'Increases your critical strike and hit chance by 3%.' PORTS EXACTLY, doubled. Both keys are PERCENTAGE POINTS. crit_chance_spell rather than the physical variant because this is a caster. hit_rating is live as a flat bonus - it is only invalid as a CONVERSION TARGET, which has cost eight nodes half their text across seven classes. Was a pure scalar on our side.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 2 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_death_swarmer",
@@ -122,7 +124,7 @@
     {
       "talent_id": "necromancer_death_plague_science",
       "name": "Plague Science",
-      "description": "Increases the damage of your periodic effects by 24%.",
+      "description": "Increases the damage of your periodic effects by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -130,12 +132,13 @@
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "dot_damage": 0.08
+        "dot_damage": 0.05
       },
       "connected_to": [
         "necromancer_death_foul_contagion"
       ],
-      "_source": "CoA level 20 passive: 'Your diseases and Crypt Swarm now deal 100% increased damage to enemies below 20% health.' The conditional half is already covered by Damnation, which owns the class threshold at CoA's own 20% - stacking a second low_health_damage_pct here would be fine (the key adds) but setting the THRESHOLD again would push the window to 40%, so this node takes the unconditional form instead and the two divide the work. dot_damage is the global periodic key (abilities.py:1601) and a FRACTION. Was a pure scalar on our side."
+      "_source": "CoA level 20 passive: 'Your diseases and Crypt Swarm now deal 100% increased damage to enemies below 20% health.' The conditional half is already covered by Damnation, which owns the class threshold at CoA's own 20% - stacking a second low_health_damage_pct here would be fine (the key adds) but setting the THRESHOLD again would push the window to 40%, so this node takes the unconditional form instead and the two divide the work. dot_damage is the global periodic key (abilities.py:1601) and a FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_death_plague_revenant",
@@ -224,7 +227,7 @@
     {
       "talent_id": "necromancer_death_festering_decay",
       "name": "Festering Decay",
-      "description": "Reduces the cost of your spells by 15% and your critical strikes increase the target's spell damage taken by 10% for 4 turns.",
+      "description": "Reduces the cost of your spells by 10% and your critical strikes increase the target's spell damage taken by 10% for 4 turns.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -232,7 +235,7 @@
       "hex_x": 0,
       "hex_y": 0,
       "effects": {
-        "all_ability_cost_pct": 0.05
+        "all_ability_cost_pct": 0.0333
       },
       "connected_to": [
         "necromancer_death_waking_crypts"
@@ -253,7 +256,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA: 'Reduces the cost of Command spells by 15% and causes them to increase the target's spell damage taken by 10% for 15 sec.' BOTH HALVES BUILD, widened from 'Command spells' (not an engine category) to all spells and to on_crit respectively. 15 sec -> 4 turns. TWO CONVENTIONS, BOTH CORRECT: all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION (it flips to percentage POINTS inside a status effect, which caught me on Ranger Farstrider's Thread The Needle), and spell_damage_taken_pct is percentage POINTS inside a status effect where as a talent effect it is a fraction. Was a pure scalar on our side."
+      "_source": "CoA: 'Reduces the cost of Command spells by 15% and causes them to increase the target's spell damage taken by 10% for 15 sec.' BOTH HALVES BUILD, widened from 'Command spells' (not an engine category) to all spells and to on_crit respectively. 15 sec -> 4 turns. TWO CONVENTIONS, BOTH CORRECT: all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION (it flips to percentage POINTS inside a status effect, which caught me on Ranger Farstrider's Thread The Needle), and spell_damage_taken_pct is percentage POINTS inside a status effect where as a talent effect it is a fraction. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_death_unholy_runes",
@@ -456,7 +460,7 @@
     {
       "talent_id": "necromancer_death_mutation",
       "name": "Mutation",
-      "description": "Increases the damage of your periodic effects by a further 18%.",
+      "description": "Increases the damage of your periodic effects by a further 15%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -464,12 +468,13 @@
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "dot_damage": 0.06
+        "dot_damage": 0.05
       },
       "connected_to": [
         "necromancer_death_death_commander"
       ],
-      "_source": "CoA: 'For the next 15 sec your diseases mutate causing them to act with accelerated lethality, allowing your freshly applied diseases to tick 50% faster.' TICK RATE HAS NO MEANING IN A TURN-BASED ENGINE - a dot ticks exactly once per turn, full stop - so there is nothing for 'tick 50% faster' to act on. Repriced as dot_damage, which is what a faster tick rate amounts to, and made passive since the 15-second window would be a 5-turn self-buff a talent cannot grant on its own. CoA leans on tick-rate language repeatedly (Chronomancer's Crown of Power, Ranger's Lethal Wounds and Razorquills, Rotting Flesh) and it fails every time. A FRACTION. Was a pure scalar on our side."
+      "_source": "CoA: 'For the next 15 sec your diseases mutate causing them to act with accelerated lethality, allowing your freshly applied diseases to tick 50% faster.' TICK RATE HAS NO MEANING IN A TURN-BASED ENGINE - a dot ticks exactly once per turn, full stop - so there is nothing for 'tick 50% faster' to act on. Repriced as dot_damage, which is what a faster tick rate amounts to, and made passive since the 15-second window would be a 5-turn self-buff a talent cannot grant on its own. CoA leans on tick-rate language repeatedly (Chronomancer's Crown of Power, Ranger's Lethal Wounds and Razorquills, Rotting Flesh) and it fails every time. A FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_death_fleshcrafting",
@@ -493,7 +498,7 @@
     {
       "talent_id": "necromancer_death_waking_crypts",
       "name": "Waking Crypts",
-      "description": "Increases the damage of your periodic effects by a further 45% and your Shadow damage by 10%.",
+      "description": "Increases the damage of your periodic effects by a further 15% and your Shadow damage by 10%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -501,11 +506,12 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "dot_damage": 0.45,
+        "dot_damage": 0.15,
         "shadow_spell_damage": 0.1
       },
       "connected_to": [],
-      "_source": "CoA: 'Increases the damage of Crypt Plague by 50% and Crypt Swarm now deals 4% more damage for each Necromancer disease you have on the target.' The per-disease scaling cannot be built - nothing counts how many effects are on a target, which is the same gap that killed Lichplague's and Fiend's conditionals - so the capstone instead doubles down on what this tree is for. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, removed on 6 Nov 2026 after fight length was measured: stacked with Necrosis's 25% and Foul Contagion's flat +2 it took Flesh to Worms to NINE turns, which delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Necrosis keeps it, because it is CoA verbatim, and this trades its share for damage. A fully talented Flesh to Worms lands at 6 turns. Crypt Plague's 50% arrives through shadow_spell_damage, since the proc-applied dot has no per-ability key to target. ALL FRACTIONS."
+      "_source": "CoA: 'Increases the damage of Crypt Plague by 50% and Crypt Swarm now deals 4% more damage for each Necromancer disease you have on the target.' The per-disease scaling cannot be built - nothing counts how many effects are on a target, which is the same gap that killed Lichplague's and Fiend's conditionals - so the capstone instead doubles down on what this tree is for. ORIGINALLY THIS CARRIED +30% DOT DURATION TOO, removed on 6 Nov 2026 after fight length was measured: stacked with Necrosis's 25% and Foul Contagion's flat +2 it took Flesh to Worms to NINE turns, which delivers about a third of its damage on trash (2-3 turns) and two thirds on a boss (5-6). ONE duration node per tree is the rule now - Necrosis keeps it, because it is CoA verbatim, and this trades its share for damage. A fully talented Flesh to Worms lands at 6 turns. Crypt Plague's 50% arrives through shadow_spell_damage, since the proc-applied dot has no per-ability key to target. ALL FRACTIONS.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.45 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     }
   ]
 }

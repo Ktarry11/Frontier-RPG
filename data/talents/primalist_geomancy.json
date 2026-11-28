@@ -64,12 +64,13 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "armor_from_intellect_pct": 0.67
+        "armor_from_intellect_pct": 0.5
       },
       "connected_to": [
         "primalist_geomancy_one_with_the_earth"
       ],
-      "_source": "CoA verbatim: 'Increases your Armor by 200% of your Intellect.' Split across CoA's 2 ranks, so a full investment is the 200% CoA states. This conversion is live: 'armor' is in STAT_CONVERSION_TARGETS and 'intellect' in STAT_CONVERSION_SOURCES. Fraction, so 1.00 per rank. Was armor_pct 3.0."
+      "_source": "CoA verbatim: 'Increases your Armor by 200% of your Intellect.' Split across CoA's 2 ranks, so a full investment is the 200% CoA states. This conversion is live: 'armor' is in STAT_CONVERSION_TARGETS and 'intellect' in STAT_CONVERSION_SOURCES. Fraction, so 1.00 per rank. Was armor_pct 3.0.",
+      "_classic_cap": "28 Nov 2026: armor_from_intellect_pct 0.67 per point capped to the classic maximum total 1.5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_geomancy_trembling_rage",
@@ -370,7 +371,7 @@
     {
       "talent_id": "primalist_geomancy_stone_tosser",
       "name": "Stone Tosser",
-      "description": "Increases your spell power by up to 24% of your Intellect.",
+      "description": "Increases your spell power by up to 20% of your Intellect.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -378,12 +379,13 @@
       "hex_x": -1,
       "hex_y": 0,
       "effects": {
-        "spell_power_from_intellect_pct": 0.08
+        "spell_power_from_intellect_pct": 0.0667
       },
       "connected_to": [
         "primalist_geomancy_golem_form"
       ],
-      "_source": "CoA: 'Increases spell bonus damage scaling of Geode Barrage, Stoneshard, and Seismic Crash by 25%.' There is no key for 'how much an ability scales with spell power' - the scaling coefficients live on the abilities themselves - so this is built as the spell power those abilities consume, which raises them all by the same mechanism. Also carries CoA's Crushing the Earth ('spell power equal to 50% of your armor penetration rating'), which is not buildable: armor_penetration is not in STAT_CONVERSION_SOURCES, and an unknown pairing is skipped in silence."
+      "_source": "CoA: 'Increases spell bonus damage scaling of Geode Barrage, Stoneshard, and Seismic Crash by 25%.' There is no key for 'how much an ability scales with spell power' - the scaling coefficients live on the abilities themselves - so this is built as the spell power those abilities consume, which raises them all by the same mechanism. Also carries CoA's Crushing the Earth ('spell power equal to 50% of your armor penetration rating'), which is not buildable: armor_penetration is not in STAT_CONVERSION_SOURCES, and an unknown pairing is skipped in silence.",
+      "_classic_cap": "28 Nov 2026: spell_power_from_intellect_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "primalist_geomancy_geomolding",

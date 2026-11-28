@@ -35,7 +35,7 @@
     {
       "talent_id": "sun_cleric_seraphim_battle_priest",
       "name": "Battle Priest",
-      "description": "Grants Armor contribution from Spirit, increases block value, and reduces Magic damage taken by 2% per rank.",
+      "description": "Grants Armor contribution from Spirit, increases block value, and reduces Magic damage taken by 1.2% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -44,12 +44,13 @@
       "hex_y": -6,
       "effects": {
         "armor_from_spirit_pct": 0.02,
-        "magic_damage_taken_pct": -0.02
+        "magic_damage_taken_pct": -0.012
       },
       "connected_to": [
         "sun_cleric_seraphim_gavel_of_light"
       ],
-      "_source": "CoA handoff doc: 'Armor contribution from Spirit; boosts block value; reduces Magic damage taken.'"
+      "_source": "CoA handoff doc: 'Armor contribution from Spirit; boosts block value; reduces Magic damage taken.'",
+      "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.02 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "sun_cleric_seraphim_holy_strength",

@@ -34,7 +34,7 @@
     {
       "talent_id": "starcaller_warden_deadly_precision",
       "name": "Deadly Precision",
-      "description": "Increases Attack Power by 3% per rank.",
+      "description": "Increases Attack Power by 2.4% per rank.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 5,
@@ -42,11 +42,12 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {
-        "attack_power_pct": 3.0
+        "attack_power_pct": 2.4
       },
       "connected_to": [
         "starcaller_warden_vigil_of_the_watchers"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: attack_power_pct 3.0 per point capped to the classic maximum total 12 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "starcaller_warden_swift_glaives",

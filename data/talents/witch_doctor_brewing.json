@@ -489,7 +489,7 @@
     {
       "talent_id": "witch_doctor_brewing_base_beast_blood",
       "name": "Base: Beast Blood",
-      "description": "Reduces the physical damage you take by 15%.",
+      "description": "Reduces the physical damage you take by 6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -497,12 +497,13 @@
       "hex_x": 3,
       "hex_y": 2,
       "effects": {
-        "physical_damage_taken_pct": -0.05
+        "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
         "witch_doctor_brewing_loas_blessing"
       ],
-      "_source": "CoA verbatim: 'Infuse your Cauldron with Beast Blood for 10 sec, causing 15% of the direct Physical damage taken by party and raid members within 40 yds to instead be dealt over time.' Converting a hit into a dot on someone else is not a mechanic here - nothing redirects or defers incoming damage - and there is no party aura. Built as straight physical mitigation for the Witch Doctor at CoA's 15%, which is the survivability the talent buys. As a TALENT effect physical_damage_taken_pct is a fraction where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive increases."
+      "_source": "CoA verbatim: 'Infuse your Cauldron with Beast Blood for 10 sec, causing 15% of the direct Physical damage taken by party and raid members within 40 yds to instead be dealt over time.' Converting a hit into a dot on someone else is not a mechanic here - nothing redirects or defers incoming damage - and there is no party aura. Built as straight physical mitigation for the Witch Doctor at CoA's 15%, which is the survivability the talent buys. As a TALENT effect physical_damage_taken_pct is a fraction where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive increases.",
+      "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.05 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_doctor_brewing_voodoo_cauldron_mastery",
@@ -580,7 +581,7 @@
     {
       "talent_id": "witch_doctor_brewing_master_mixologist",
       "name": "Master Mixologist",
-      "description": "Your heals crit 10% more often and your Ingredients, Cauldron and potions all heal 21% more.",
+      "description": "Your heals crit 6% more often and your Ingredients, Cauldron and potions all heal 21% more.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -588,7 +589,7 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "crit_chance_spell": 10.0,
+        "crit_chance_spell": 6.0,
         "ability_witch_doctor_voodoo_cauldron_healing": 0.21,
         "ability_witch_doctor_potion_toss_healing": 0.21,
         "ability_witch_doctor_splash_potion_healing": 0.21,
@@ -597,7 +598,8 @@
         "ability_witch_doctor_ingredient_bloodthistle_healing": 0.21
       },
       "connected_to": [],
-      "_source": "CoA: 'For 10 sec, the effectiveness of all Cauldron effects and Ingredients is increased by 100% and you can cast Spirit in a Bottle while moving.' Frontier HAS Master Mixologist as a castable self ability, so this talent is its passive half. Casting while moving is positional. CoA's 100% in a 10-second window on a 2-minute cooldown is priced at a permanent 40% plus crit - roughly the same throughput averaged out, and reachable every turn rather than once a fight. The three Mojo talents that would also have lived at this tier (Mojo: Fish Bones, Frog Shrooms, Jungle Thistle) are NOT built: each resets a cooldown and then swaps the loaded Ingredient pair, and there is no loadout state to swap. Tiki Splash is dropped for the same reason - it transforms one ability into another while a Base is active, and there is no 'while active' gate."
+      "_source": "CoA: 'For 10 sec, the effectiveness of all Cauldron effects and Ingredients is increased by 100% and you can cast Spirit in a Bottle while moving.' Frontier HAS Master Mixologist as a castable self ability, so this talent is its passive half. Casting while moving is positional. CoA's 100% in a 10-second window on a 2-minute cooldown is priced at a permanent 40% plus crit - roughly the same throughput averaged out, and reachable every turn rather than once a fight. The three Mojo talents that would also have lived at this tier (Mojo: Fish Bones, Frog Shrooms, Jungle Thistle) are NOT built: each resets a cooldown and then swaps the loaded Ingredient pair, and there is no loadout state to swap. Tiki Splash is dropped for the same reason - it transforms one ability into another while a Base is active, and there is no 'while active' gate.",
+      "_classic_cap": "28 Nov 2026: crit_chance_spell 10.0 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "witch_doctor_brewing_potent_brew",

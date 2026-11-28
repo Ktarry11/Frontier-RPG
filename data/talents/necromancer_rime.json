@@ -82,7 +82,7 @@
     {
       "talent_id": "necromancer_rime_hoarfrost_hands",
       "name": "Hoarfrost Hands",
-      "description": "Increases your hit chance by 8% and the duration of Ice Barrage by 2 turns.",
+      "description": "Increases your hit chance by 4% and the duration of Ice Barrage by 2 turns.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
@@ -91,7 +91,7 @@
       "hex_y": -6,
       "effects": {
         "ability_necromancer_ice_barrage_duration": 2,
-        "spell_hit_rating": 8.0
+        "spell_hit_rating": 4.0
       },
       "connected_to": [
         "necromancer_rime_frigid_death"
@@ -99,7 +99,8 @@
       "_source": "CoA: 'Increases the duration of Lichfrost's movement speed slow by 4 sec and your hit chance by 4%.' The hit chance ports (doubled). Movement speed is not a mechanic here, so that half is re-pointed to Ice Barrage's duration - it is a spell_dot, so +2 TURNS IS +2 FULL-VALUE TICKS (abilities.py:2777 derives per-turn from the ability's OWN base duration), taking it 2 -> 4 and doubling its total damage. hit_rating is PERCENTAGE POINTS. SMALL INTEGER IN TURNS, so spread() refuses to rank this node. Was a pure scalar on our side.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 8.0 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_rime_freeze_dry",
@@ -258,7 +259,7 @@
     {
       "talent_id": "necromancer_rime_raising_the_kirin_tor",
       "name": "Raising the Kirin Tor",
-      "description": "Reduces the cost of your spells by 21% and the cooldown of Ice Barrage by 30%.",
+      "description": "Reduces the cost of your spells by 10% and the cooldown of Ice Barrage by 30%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -266,13 +267,14 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "all_ability_cost_pct": 0.07,
+        "all_ability_cost_pct": 0.0333,
         "ability_necromancer_ice_barrage_cooldown_pct": 0.1
       },
       "connected_to": [
         "necromancer_rime_chilling_presence"
       ],
-      "_source": "CoA: 'Your Command spells now have a 40% chance to refund a portion of their Runic Power cost.' A chance-based REFUND cannot be built - nothing intercepts a resource SPEND, only grants, which is the same gap that killed Harvest Time's non-consume clause and Brigand's Rub It In - so the expected value is taken as a flat cost reduction instead, which is strictly more reliable and honest in the tooltip. 'Command spells' is not a category the engine knows, so it applies to everything. Folded in CoA's Refreshing Chill, whose cooldown-reset-plus-instant-cast cannot be built either (no cast times). all_ability_cost_pct and *_cooldown_pct are both FRACTIONS where POSITIVE MEANS A REDUCTION."
+      "_source": "CoA: 'Your Command spells now have a 40% chance to refund a portion of their Runic Power cost.' A chance-based REFUND cannot be built - nothing intercepts a resource SPEND, only grants, which is the same gap that killed Harvest Time's non-consume clause and Brigand's Rub It In - so the expected value is taken as a flat cost reduction instead, which is strictly more reliable and honest in the tooltip. 'Command spells' is not a category the engine knows, so it applies to everything. Folded in CoA's Refreshing Chill, whose cooldown-reset-plus-instant-cast cannot be built either (no cast times). all_ability_cost_pct and *_cooldown_pct are both FRACTIONS where POSITIVE MEANS A REDUCTION.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_rime_master_lich",
@@ -417,7 +419,7 @@
     {
       "talent_id": "necromancer_rime_crowns_call",
       "name": "Crown's Call",
-      "description": "Increases your Intellect by 9% and your pets' health by 24%.",
+      "description": "Increases your Intellect by 9% and your pets' health by 15%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -426,12 +428,13 @@
       "hex_y": 2,
       "effects": {
         "intellect_pct": 3,
-        "pet_health": 0.08
+        "pet_health": 0.05
       },
       "connected_to": [
         "necromancer_rime_raising_the_kirin_tor"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Intellect by 5% and the Frost damage dealt by your Undead minions by 10%.' The Intellect ports (doubled) and feeds the capstone's Intellect-to-spell-power conversion. THE MINIONS' FROST DAMAGE CANNOT BE SCOPED: pets scale off pet_damage, pet_health and pet_armor and nothing else - there is no per-school pet key, and pet_haste is read by nothing at all - so it becomes pet_health here, since Champion of Kel'Thuzad already supplies pet damage. intellect_pct is PERCENTAGE POINTS (character.py:1264 divides by 100); pet_health is a FRACTION. Two conventions in one dict, as usual."
+      "_source": "CoA over 2 ranks: 'Increases your Intellect by 5% and the Frost damage dealt by your Undead minions by 10%.' The Intellect ports (doubled) and feeds the capstone's Intellect-to-spell-power conversion. THE MINIONS' FROST DAMAGE CANNOT BE SCOPED: pets scale off pet_damage, pet_health and pet_armor and nothing else - there is no per-school pet key, and pet_haste is read by nothing at all - so it becomes pet_health here, since Champion of Kel'Thuzad already supplies pet damage. intellect_pct is PERCENTAGE POINTS (character.py:1264 divides by 100); pet_health is a FRACTION. Two conventions in one dict, as usual.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_rime_permafrost",
@@ -455,7 +458,7 @@
     {
       "talent_id": "necromancer_rime_ice_mastery",
       "name": "Ice Mastery",
-      "description": "Increases your spell power by 15% of your Intellect, your Frost damage by a further 8%, and your Frost critical damage by 12%.",
+      "description": "Increases your spell power by 15% of your Intellect, your Frost damage by a further 6%, and your Frost critical damage by 12%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -464,7 +467,7 @@
       "hex_y": 6,
       "effects": {
         "spell_power_from_intellect_pct": 0.15,
-        "frost_spell_damage": 0.08,
+        "frost_spell_damage": 0.06,
         "frost_crit_damage_pct": 0.12
       },
       "connected_to": [],
@@ -472,7 +475,8 @@
       "_tuning": [
         "15 Nov 2026: damage talents x0.5 (tree far above the other specs in tools/sim_dps_parity.py)",
         "15 Nov 2026, Kyle: 'For Rime drop it to 15%' (spell power from Intellect, was 30%)."
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: frost_spell_damage 0.08 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     }
   ]
 }

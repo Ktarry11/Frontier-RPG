@@ -237,7 +237,7 @@
     {
       "talent_id": "venomancer_venom_mycosis",
       "name": "Mycosis",
-      "description": "Increases the damage of Mycosis by 27%.",
+      "description": "Learn Mycosis. Increases the damage of Mycosis by 27%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -245,12 +245,14 @@
       "hex_x": -4,
       "hex_y": -2,
       "effects": {
-        "ability_venomancer_mycosis_damage": 0.09
+        "ability_venomancer_mycosis_damage": 0.09,
+        "unlock_ability": "venomancer_mycosis"
       },
       "connected_to": [
         "venomancer_venom_captivation"
       ],
-      "_source": "CoA verbatim: 'Fungus grows throughout the body of an enemy, dealing Nature damage and applying a shield that absorbs the next healing done to them. Deals 20% increased damage for each stack of Fungal Growth on the target.' Frontier HAS Mycosis as an ability, so this is not its unlock. NOTHING READS ANOTHER EFFECT'S STACK COUNT, so the per-stack scaling off Fungal Growth cannot exist; a realistic stack count mid-fight is 2-3, giving 50% flat rather than CoA's uncapped 20% per stack (which at 10 stacks would be 200%)."
+      "_source": "CoA verbatim: 'Fungus grows throughout the body of an enemy, dealing Nature damage and applying a shield that absorbs the next healing done to them. Deals 20% increased damage for each stack of Fungal Growth on the target.' Frontier HAS Mycosis as an ability, so this is not its unlock. NOTHING READS ANOTHER EFFECT'S STACK COUNT, so the per-stack scaling off Fungal Growth cannot exist; a realistic stack count mid-fight is 2-3, giving 50% flat rather than CoA's uncapped 20% per stack (which at 10 stacks would be 200%).",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "venomancer_venom_captivation",
@@ -373,7 +375,7 @@
     {
       "talent_id": "venomancer_venom_venom_saturation",
       "name": "Venom Saturation",
-      "description": "Increases the damage your damage-over-time spells deal by 24%.",
+      "description": "Increases the damage your damage-over-time spells deal by 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -381,12 +383,13 @@
       "hex_x": -2,
       "hex_y": 0,
       "effects": {
-        "dot_damage": 0.08
+        "dot_damage": 0.05
       },
       "connected_to": [
         "venomancer_venom_septic_trauma"
       ],
-      "_source": "CoA verbatim: 'Increases the damage of your poison effects by 25% against enemies above 50% health.' No effect key reads a target's health percentage - high_health_damage_threshold_pct is a dead key, confirmed earlier in this audit - so the condition is dropped and CoA's 25% applies always. dot_damage is the live key for 'poison effects', since nothing names a poison group."
+      "_source": "CoA verbatim: 'Increases the damage of your poison effects by 25% against enemies above 50% health.' No effect key reads a target's health percentage - high_health_damage_threshold_pct is a dead key, confirmed earlier in this audit - so the condition is dropped and CoA's 25% applies always. dot_damage is the live key for 'poison effects', since nothing names a poison group.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_venom_septic_trauma",
@@ -649,7 +652,7 @@
     {
       "talent_id": "venomancer_venom_rot_lich",
       "name": "Rot Lich",
-      "description": "Everything rots: your damage-over-time spells deal 40% more, and Wilt and Spore hit 27% harder.",
+      "description": "Everything rots: your damage-over-time spells deal 15% more, and Wilt and Spore hit 27% harder.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -657,12 +660,13 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "dot_damage": 0.4,
+        "dot_damage": 0.15,
         "ability_venomancer_wilt_damage": 0.27,
         "ability_venomancer_spore_damage": 0.27
       },
       "connected_to": [],
-      "_source": "CoA's own description for the Rot Lich ability is the unresolved token '$b2', and its Suffocating Coils talent is '$b0', so there is no verbatim text for either and this capstone is NOT a faithful copy - it is named from CoA's own title and built as the payoff the tree points at. Flagged so a later pass can correct it if the real text surfaces, the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42') and Wind's Tempest Calling ('$4c'). CoA's Mycelial Ring is the other candidate for this slot and is not built: it places a damaging ring with twelve Mushrooms and then heals allies inside it, which needs ground placement, delayed detonation and an area heal, none of which exist."
+      "_source": "CoA's own description for the Rot Lich ability is the unresolved token '$b2', and its Suffocating Coils talent is '$b0', so there is no verbatim text for either and this capstone is NOT a faithful copy - it is named from CoA's own title and built as the payoff the tree points at. Flagged so a later pass can correct it if the real text surfaces, the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42') and Wind's Tempest Calling ('$4c'). CoA's Mycelial Ring is the other candidate for this slot and is not built: it places a damaging ring with twelve Mushrooms and then heals allies inside it, which needs ground placement, delayed detonation and an area heal, none of which exist.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.4 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_venom_spore_unlock",
@@ -683,22 +687,76 @@
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     },
     {
-      "talent_id": "venomancer_venom_mycosis_unlock",
-      "name": "Mycosis",
-      "description": "Learn Mycosis: fungus grows throughout an enemy's body, dealing Nature damage and halving any healing it receives.",
+      "talent_id": "venomancer_venom_venoxis_fang_unlock",
+      "name": "Venoxis Fang",
+      "description": "Learn Venoxis Fang: blast an enemy with a jet of toxic venom, dealing heavy Shadow damage.",
       "node_type": "active",
-      "tier": 2,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -2,
+      "hex_x": 5,
+      "hex_y": 2,
       "effects": {
-        "unlock_ability": "venomancer_mycosis"
+        "unlock_ability": "venomancer_venoxis_fang"
       },
       "connected_to": [
-        "venomancer_venom_necessary_preparations"
+        "venomancer_venom_infestation"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_venom_web_wrap_unlock",
+      "name": "Web Wrap",
+      "description": "Learn Web Wrap: bind an enemy in webbing that deals Nature damage every turn for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_web_wrap"
+      },
+      "connected_to": [
+        "venomancer_venom_infestation"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_venom_serpents_cunning",
+      "name": "Serpent's Cunning",
+      "description": "Increases your spell critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 9,
+      "hex_y": 2,
+      "effects": {
+        "crit_chance_spell": 1.0
+      },
+      "connected_to": [
+        "venomancer_venom_infestation"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "venomancer_venom_venomancy_expert",
+      "name": "Venomancy Expert",
+      "description": "Reduces the cost of your spells and abilities by 2.5% per point.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 2,
+      "hex_y": 6,
+      "effects": {
+        "all_ability_cost_pct": 0.025
+      },
+      "connected_to": [
+        "venomancer_venom_venoxis_rage"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

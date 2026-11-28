@@ -267,7 +267,7 @@
     {
       "talent_id": "guardian_inspiration_knights_song",
       "name": "Knight's Song",
-      "description": "Your Song of Steel rings a turn longer and raises your armour by 15%.",
+      "description": "Your Song of Steel rings a turn longer and raises your armour by 10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -276,12 +276,13 @@
       "hex_y": -2,
       "effects": {
         "ability_guardian_song_of_steel_duration": 1,
-        "armor_pct": 15.0
+        "armor_pct": 10.0
       },
       "connected_to": [
         "guardian_inspiration_banner_of_conquest"
       ],
-      "_source": "CoA verbatim: 'Casting a Ballad now grants allies Knight's Song. Emanate an aura for 10 seconds that increases the Armor of party and raid members by 400.' A proc cannot apply an effect to allies, so the armour aura cannot be created from a talent. But Song of Steel IS now a party ability, so extending its duration is a real party benefit - the longest lever a talent has on an ally. The armour itself lands on the Guardian. The small integer duration keeps this node out of the rank policy's reach."
+      "_source": "CoA verbatim: 'Casting a Ballad now grants allies Knight's Song. Emanate an aura for 10 seconds that increases the Armor of party and raid members by 400.' A proc cannot apply an effect to allies, so the armour aura cannot be created from a talent. But Song of Steel IS now a party ability, so extending its duration is a real party benefit - the longest lever a talent has on an ally. The armour itself lands on the Guardian. The small integer duration keeps this node out of the rank policy's reach.",
+      "_classic_cap": "28 Nov 2026: armor_pct 15.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_inspiration_dissonance",
@@ -420,7 +421,7 @@
     {
       "talent_id": "guardian_inspiration_stand_your_ground",
       "name": "Stand Your Ground!",
-      "description": "Your Standard of Valiance stands a turn longer, and you take 10% less physical damage.",
+      "description": "Your Standard of Valiance stands a turn longer, and you take 6% less physical damage.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 1,
@@ -429,12 +430,13 @@
       "hex_y": 2,
       "effects": {
         "ability_guardian_standard_of_valiance_duration": 1,
-        "physical_damage_taken_pct": -0.1
+        "physical_damage_taken_pct": -0.06
       },
       "connected_to": [
         "guardian_inspiration_legion_commander"
       ],
-      "_source": "CoA verbatim: 'While standing in your Standard of Valiance, your allies' Physical damage taken is reduced by 10%.' THIS IS THE NODE THAT MOST NEEDED THE PARTY CONVERSION: Standard of Valiance already carries physical_damage_taken_pct -12 in its own stat_mods, and now that it targets the party, that mitigation reaches allies - so extending its duration delivers exactly what CoA promises. The 10% on this node is the Guardian's own share. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect it is divided by 100 and positive increases."
+      "_source": "CoA verbatim: 'While standing in your Standard of Valiance, your allies' Physical damage taken is reduced by 10%.' THIS IS THE NODE THAT MOST NEEDED THE PARTY CONVERSION: Standard of Valiance already carries physical_damage_taken_pct -12 in its own stat_mods, and now that it targets the party, that mitigation reaches allies - so extending its duration delivers exactly what CoA promises. The 10% on this node is the Guardian's own share. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect it is divided by 100 and positive increases.",
+      "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.1 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "guardian_inspiration_warbringers_manuscript",
@@ -576,7 +578,7 @@
     {
       "talent_id": "guardian_inspiration_inspiring_presence_mastery",
       "name": "Inspiring Presence",
-      "description": "Your presences and standards all last a turn longer, and your attack power rises by 15%.",
+      "description": "Learn Inspiring Presence. Your presences and standards all last a turn longer, and your attack power rises by 12%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -588,28 +590,13 @@
         "ability_guardian_inspiring_presence_duration": 1,
         "ability_guardian_standard_of_valiance_duration": 1,
         "ability_guardian_champions_presence_duration": 1,
-        "attack_power_pct": 15.0
-      },
-      "connected_to": [],
-      "_source": "CoA verbatim: 'Emanate an aura around you for 15 seconds, causing allied players within 100 yds to deal 35% AP additional damage as Holy damage when they deal direct damage. Applies Exhaustion, preventing you from benefiting from similar effects for 1 minute.' The ally damage rider cannot be created by a talent. THE CAPSTONE IS THE PAYOFF OF THE PARTY CONVERSION: a turn on all four party auras at once, which on a support is four party-wide buffs held a third longer - attack power from Song of Steel, crit from Inspiring Presence, physical mitigation from Standard of Valiance and haste from Champion's Presence. That is a real support capstone rather than a self-buff, which it could not have been before those four abilities were converted. Exhaustion has no mechanism and is dropped. CoA's Voice of an Angel node (reset Liberation, Harrowing Melody and Hero's March) is not built - Frontier already has that as an ability, and a talent resetting three cooldowns at once needs an active, not a passive."
-    },
-    {
-      "talent_id": "guardian_inspiration_inspiring_presence_unlock",
-      "name": "Inspiring Presence",
-      "description": "Learn Inspiring Presence: attack Power +40, Physical crit chance +3 for 4 turns.",
-      "node_type": "active",
-      "tier": 2,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -2,
-      "effects": {
+        "attack_power_pct": 12.0,
         "unlock_ability": "guardian_inspiring_presence"
       },
-      "connected_to": [
-        "guardian_inspiration_minstrel"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+      "connected_to": [],
+      "_source": "CoA verbatim: 'Emanate an aura around you for 15 seconds, causing allied players within 100 yds to deal 35% AP additional damage as Holy damage when they deal direct damage. Applies Exhaustion, preventing you from benefiting from similar effects for 1 minute.' The ally damage rider cannot be created by a talent. THE CAPSTONE IS THE PAYOFF OF THE PARTY CONVERSION: a turn on all four party auras at once, which on a support is four party-wide buffs held a third longer - attack power from Song of Steel, crit from Inspiring Presence, physical mitigation from Standard of Valiance and haste from Champion's Presence. That is a real support capstone rather than a self-buff, which it could not have been before those four abilities were converted. Exhaustion has no mechanism and is dropped. CoA's Voice of an Angel node (reset Liberation, Harrowing Melody and Hero's March) is not built - Frontier already has that as an ability, and a talent resetting three cooldowns at once needs an active, not a passive.",
+      "_classic_cap": "28 Nov 2026: attack_power_pct 15.0 per point capped to the classic maximum total 12 (tools/talent_classic_caps.py)",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "guardian_inspiration_voice_of_an_angel_unlock",
@@ -643,7 +630,7 @@
         "unlock_ability": "guardian_soldiers_decree"
       },
       "connected_to": [
-        "guardian_inspiration_inspiring_presence_unlock"
+        "guardian_inspiration_inspiring_presence_mastery"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     },
@@ -661,7 +648,25 @@
         "unlock_ability": "guardian_spellcasters_decree"
       },
       "connected_to": [
-        "guardian_inspiration_inspiring_presence_unlock"
+        "guardian_inspiration_inspiring_presence_mastery"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "guardian_inspiration_ballad_of_the_dragonslayer_unlock",
+      "name": "Ballad of the Dragonslayer",
+      "description": "Learn Ballad of the Dragonslayer: play the ballad, dealing Arcane damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "guardian_ballad_of_the_dragonslayer"
+      },
+      "connected_to": [
+        "guardian_inspiration_soldiers_decree_unlock"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

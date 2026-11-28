@@ -182,6 +182,11 @@ ROLE_EFFECTS = {
 }
 
 
+#: The form a spec fights in, for a class whose spells carry no spec locks to say so.
+SIM_SPEC_FORM = {"druid_balance": "moonkin", "druid_feral": "cat", "druid_guardian": "bear",
+                 "druid_restoration": "tree_of_life"}
+
+
 def precast_stances(char, engine):
     """Put one stance per exclusive group up before measuring, out of combat.
 
@@ -210,11 +215,33 @@ def precast_stances(char, engine):
         rf = getattr(a, "requires_form", None)
         if rf:
             needed_forms.update(rf if isinstance(rf, (list, tuple)) else [rf])
+    # ONE FORM, THE ONE THE SPEC FIGHTS IN (28 Nov 2026). Every needed form went up in turn, so a Venomancer shifted to
+    # Spider and then Beetle (the last one wins), and casting the form it already wore toggled it off: Stalking was
+    # measured as a caster casting Venom Fang. The spec decides it, in this order: a form spell locked to the spec
+    # (Weaver for Venom), else the form the spec's own locked spells need (Rotfang, Spider), else SIM_SPEC_FORM for a
+    # class with no spec locks (a Druid), else none. Counting every learned spell picked Cat for a Balance Druid.
+    try:
+        from entities.proficiency import active_spec
+        spec = active_spec(char)
+    except Exception:
+        spec = None
+    mine_only = [a for a in learned if spec and spec in (getattr(a, "specs", None) or ())]
+    best_form = next((getattr(a, "shapeshift_form_id", None) for a in mine_only
+                      if getattr(a, "shapeshift_form_id", None)), None)
+    if not best_form:
+        counts = {}
+        for a in mine_only:
+            rf = getattr(a, "requires_form", None)
+            for f in (rf if isinstance(rf, (list, tuple)) else ([rf] if rf else [])):
+                counts[f] = counts.get(f, 0) + 1
+        best_form = max(counts, key=counts.get) if counts else SIM_SPEC_FORM.get(spec)
     setup = [a for a in learned
              if getattr(a, "effect_type", "") == "buff"
              and getattr(a, "target_type", None) in (None, "self")
-             and (getattr(a, "exclusive_group", None)
-                  or getattr(a, "shapeshift_form_id", None) in needed_forms)]
+             and getattr(a, "exclusive_group", None)
+             and not getattr(a, "shapeshift_form_id", None)]
+    if best_form and getattr(char, "current_form", None) != best_form:
+        setup += [a for a in learned if getattr(a, "shapeshift_form_id", None) == best_form][:1]
     for _pass in range(len(setup)):
         up = set()
         mine = {getattr(fx, "effect_id", None) for fx in getattr(char, "active_effects", [])}
@@ -236,9 +263,17 @@ def precast_stances(char, engine):
                 progressed = True
         if not progressed:
             break
+    # a caster buff (a Venomancer's poisons) drops the form it was cast in: shift back last
+    if best_form and getattr(char, "current_form", None) != best_form:
+        for a in learned:
+            if getattr(a, "shapeshift_form_id", None) == best_form:
+                engine.execute_ability(char, a.ability_id, char)
+                break
     char.current_health = char.health
     if getattr(char, "mana", 0):
         char.current_mana = char.mana
+    if hasattr(char, "current_energy"):
+        char.current_energy = 100
     return setup
 
 

@@ -54,7 +54,7 @@
     {
       "talent_id": "templar_oathkeeper_bells_of_light",
       "name": "Bells of Light",
-      "description": "Increases your Agility, Intellect and chance to hit by 6%.",
+      "description": "Increases your Agility, Intellect and chance to hit by 5%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -64,17 +64,18 @@
       "effects": {
         "agility_pct": 2,
         "intellect_pct": 2,
-        "hit_rating": 2
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "templar_oathkeeper_graceful_oath"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Agility, Intellect, and hit chance by 3%.' Doubled for the two ranks. All three port, and both stats feed Graceful Fighter - Agility into parry, Intellect into dodge - which is why a Templar tank wants a caster stat at all. agility_pct and intellect_pct take POINTS; hit_rating is a PERCENT."
+      "_source": "CoA over 2 ranks: 'Increases your Agility, Intellect, and hit chance by 3%.' Doubled for the two ranks. All three port, and both stats feed Graceful Fighter - Agility into parry, Intellect into dodge - which is why a Templar tank wants a caster stat at all. agility_pct and intellect_pct take POINTS; hit_rating is a PERCENT.",
+      "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "templar_oathkeeper_graceful_oath",
       "name": "Sacred Oath",
-      "description": "Reduces the physical damage you take by 9%.",
+      "description": "Reduces the physical damage you take by 6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -82,12 +83,13 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {
-        "physical_damage_taken_pct": -0.03
+        "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
         "templar_oathkeeper_grace_of_amanthul"
       ],
-      "_source": "CoA verbatim: 'Critical strikes now remove 1 sec from the duration of Oathkeeper when used. Oathkeeper: 40% of damage taken is now delayed and dealt to you over 8 seconds.' OATHKEEPER CANNOT BE BUILT: nothing defers incoming damage - take_damage applies it immediately and there is no accumulator to hold a deferred pool - so there is no duration to shorten either. This is the same wall that took the Witch Doctor's Puppeteer's Threads and Brewing's Base: Beast Blood, which is the identical 'damage taken becomes damage over time' idea. Re-pointed at straight physical mitigation, which is what delaying 40% of a hit buys a tank. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces."
+      "_source": "CoA verbatim: 'Critical strikes now remove 1 sec from the duration of Oathkeeper when used. Oathkeeper: 40% of damage taken is now delayed and dealt to you over 8 seconds.' OATHKEEPER CANNOT BE BUILT: nothing defers incoming damage - take_damage applies it immediately and there is no accumulator to hold a deferred pool - so there is no duration to shorten either. This is the same wall that took the Witch Doctor's Puppeteer's Threads and Brewing's Base: Beast Blood, which is the identical 'damage taken becomes damage over time' idea. Re-pointed at straight physical mitigation, which is what delaying 40% of a hit buys a tank. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces.",
+      "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "templar_oathkeeper_grace_of_amanthul",
@@ -580,6 +582,24 @@
       },
       "connected_to": [],
       "_source": "LOAD-BEARING UNLOCK: templar_tome_of_light carries requires_talent, so without this node it is unobtainable forever. Templar has exactly three gated abilities, one per tree - Zealot's Norgannon's Wrath, Crusader's Righteous Tempest and this - and main() asserts this one. The mitigation is added because a capstone granting only an ability is thin, and a tank capstone should be defensive. BARE damage_taken_pct IS READ RAW, so 8% is -0.08; it stacks with Holy Books at tier 4 for 15% on a full Oathkeeper build."
+    },
+    {
+      "talent_id": "templar_oathkeeper_staffplay",
+      "name": "Staffplay",
+      "description": "Increases your armor by 3% per point.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "armor_pct": 3.0
+      },
+      "connected_to": [
+        "templar_oathkeeper_duty_calls"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

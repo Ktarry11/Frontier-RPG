@@ -417,14 +417,16 @@
     {
       "talent_id": "templar_crusader_crusaders_brand",
       "name": "Crusader's Brand",
-      "description": "Your strikes brand the enemy, so their own attacks burn them for holy damage.",
+      "description": "Learn Crusader's Brand. Your strikes brand the enemy, so their own attacks burn them for holy damage.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 2,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "templar_crusaders_brand"
+      },
       "connected_to": [
         "templar_crusader_righteous_tempest"
       ],
@@ -450,7 +452,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA verbatim: 'Brand an enemy for 20 seconds, preventing them from mounting, fleeing, or increasing their movement speed above normal, and when they deal direct damage they take Holy Damage. While marked enemies can always be seen by the Crusader even while stealthed or invisible.' Frontier HAS Crusader's Brand as an ability and it is not gated. NOTHING TRIGGERS ON THE TARGET DEALING DAMAGE - there is no attacker-side retaliation hook on a debuff - so the brand becomes a dot, which burns them on the same schedule without needing them to swing. Movement and stealth are not modelled."
+      "_source": "CoA verbatim: 'Brand an enemy for 20 seconds, preventing them from mounting, fleeing, or increasing their movement speed above normal, and when they deal direct damage they take Holy Damage. While marked enemies can always be seen by the Crusader even while stealthed or invisible.' Frontier HAS Crusader's Brand as an ability and it is not gated. NOTHING TRIGGERS ON THE TARGET DEALING DAMAGE - there is no attacker-side retaliation hook on a debuff - so the brand becomes a dot, which burns them on the same schedule without needing them to swing. Movement and stealth are not modelled.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "templar_crusader_righteous_tempest",
@@ -624,24 +627,6 @@
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     },
     {
-      "talent_id": "templar_crusader_crusaders_brand_unlock",
-      "name": "Crusader's Brand",
-      "description": "Learn Crusader's Brand: applies to the target: Haste -20 for 3 turns.",
-      "node_type": "active",
-      "tier": 2,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": -2,
-      "effects": {
-        "unlock_ability": "templar_crusaders_brand"
-      },
-      "connected_to": [
-        "templar_crusader_righteousness"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
       "talent_id": "templar_crusader_testament_of_strength_unlock",
       "name": "Testament of Strength",
       "description": "Learn Testament of Strength: swear the strength oath. For a few turns Titanstrike needs no wounded enemy, and everything you do hits harder.",
@@ -658,6 +643,24 @@
         "templar_crusader_scarlet_training"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "templar_crusader_decisive_strikes",
+      "name": "Decisive Strikes",
+      "description": "Increases your physical critical strike chance by 1% per point.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": -4,
+      "effects": {
+        "crit_chance_physical": 1.0
+      },
+      "connected_to": [
+        "templar_crusader_paladin_training"
+      ],
+      "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
     }
   ]
 }

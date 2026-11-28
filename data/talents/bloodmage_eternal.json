@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_eternal_heightened_reflexes",
       "name": "Heightened Reflexes",
-      "description": "Increases your chance to dodge by up to 9%.",
+      "description": "Increases your chance to dodge by up to 6%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,12 +24,13 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "dodge": 3
+        "dodge": 2.0
       },
       "connected_to": [
         "bloodmage_eternal_thick_pelt"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your chance to dodge by 4% and your expertise by 5.' 'expertise' is read by no engine code - the fourth time in this rebuild - so the dodge half carries it."
+      "_source": "CoA over 2 ranks: 'Increases your chance to dodge by 4% and your expertise by 5.' 'expertise' is read by no engine code - the fourth time in this rebuild - so the dodge half carries it.",
+      "_classic_cap": "28 Nov 2026: dodge 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_eternal_eternal_hunt",
@@ -170,14 +171,16 @@
     {
       "talent_id": "bloodmage_eternal_rotclaw",
       "name": "Rotclaw",
-      "description": "Rotclaw infects the wound, bleeding the target for 3 turns.",
+      "description": "Learn Rotclaw. Rotclaw infects the wound, bleeding the target for 3 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": -4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "bloodmage_rotclaw"
+      },
       "connected_to": [
         "bloodmage_eternal_petrified_legions"
       ],
@@ -198,7 +201,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA: '2 Charges, 6 sec recharge. Ravage all nearby enemies, dealing Shadow damage, generating Rage and infecting their wounds, causing them to bleed over 4 seconds.' Frontier has the ability; this is the bleed rider. Charges are a cooldown here. Also carries CoA's Cursed Strikes ('increases the duration of Rotclaw and Hypovolemic Shock by 50%') in the 3-turn duration."
+      "_source": "CoA: '2 Charges, 6 sec recharge. Ravage all nearby enemies, dealing Shadow damage, generating Rage and infecting their wounds, causing them to bleed over 4 seconds.' Frontier has the ability; this is the bleed rider. Charges are a cooldown here. Also carries CoA's Cursed Strikes ('increases the duration of Rotclaw and Hypovolemic Shock by 50%') in the 3-turn duration.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_eternal_rabid",
@@ -271,7 +275,7 @@
     {
       "talent_id": "bloodmage_eternal_coated_in_blood",
       "name": "Coated In Blood",
-      "description": "Increases your armor by 21%.",
+      "description": "Increases your armor by 10%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -279,12 +283,13 @@
       "hex_x": -2,
       "hex_y": -2,
       "effects": {
-        "armor_pct": 7
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "bloodmage_eternal_grim_omen"
       ],
-      "_source": "CoA: 'Increases the effectiveness of Blood Pact by 50%.' There is no ability-effectiveness multiplier key, and Blood Pact is a self buff whose stat_mods a talent cannot edit. Rebuilt as armour, which is what Blood Pact grants. Also carries CoA's Bloodguard ('increases the duration of Blood Pact by 4 sec'), which ability_*_duration does not reach on an activated buff."
+      "_source": "CoA: 'Increases the effectiveness of Blood Pact by 50%.' There is no ability-effectiveness multiplier key, and Blood Pact is a self buff whose stat_mods a talent cannot edit. Rebuilt as armour, which is what Blood Pact grants. Also carries CoA's Bloodguard ('increases the duration of Blood Pact by 4 sec'), which ability_*_duration does not reach on an activated buff.",
+      "_classic_cap": "28 Nov 2026: armor_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_eternal_petrified_legions",
@@ -399,14 +404,16 @@
     {
       "talent_id": "bloodmage_eternal_monstrous_hunger",
       "name": "Monstrous Hunger",
-      "description": "Bloodfang Bite returns 12 Rage and drains 25% of its damage back as health.",
+      "description": "Learn Monstrous Hunger. Bloodfang Bite returns 12 Rage and drains 25% of its damage back as health.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
       "hex_x": -2,
       "hex_y": 0,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "bloodmage_monstrous_hunger"
+      },
       "connected_to": [
         "bloodmage_eternal_eternal_resolve"
       ],
@@ -425,7 +432,8 @@
           "pct": 0.25
         }
       },
-      "_source": "CoA: '45 sec cooldown. Enrage for 10 sec, causing the next 6 Bloodfang Bites to have a 50% reduced global cooldown and cost and to trigger Call of the Darkwing.' Frontier has the ability already. There is NO GLOBAL COOLDOWN here so that half is free value, and 'the next 6 casts' is a charge counter effects do not have - so the cost saving becomes a Rage refund and the Darkwing becomes leech, both permanent on the ability CoA names."
+      "_source": "CoA: '45 sec cooldown. Enrage for 10 sec, causing the next 6 Bloodfang Bites to have a 50% reduced global cooldown and cost and to trigger Call of the Darkwing.' Frontier has the ability already. There is NO GLOBAL COOLDOWN here so that half is free value, and 'the next 6 casts' is a charge counter effects do not have - so the cost saving becomes a Rage refund and the Darkwing becomes leech, both permanent on the ability CoA names.",
+      "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
     },
     {
       "talent_id": "bloodmage_eternal_appetite_for_blood",
@@ -449,7 +457,7 @@
     {
       "talent_id": "bloodmage_eternal_blood_plague_eternal",
       "name": "Blood Plague",
-      "description": "Increases the damage your damage-over-time effects deal by 21%.",
+      "description": "Increases the damage your damage-over-time effects deal by 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -457,12 +465,13 @@
       "hex_x": 2,
       "hex_y": 0,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "bloodmage_eternal_festering_maw"
       ],
-      "_source": "CoA: 'Increases the critical strike chance and critical damage of Ravenous Strike and Claw Sweep by 10% against Diseased targets.' The Diseased condition has no key, and Accursed's tier 5 already takes CoA's Blood Plague as crit on those two abilities - shipping it twice across two specs would be the same pick. Pointed at this spec's own periodic damage instead: Rotclaw's bleed, Hypovolemic Shock and Crimson Tide."
+      "_source": "CoA: 'Increases the critical strike chance and critical damage of Ravenous Strike and Claw Sweep by 10% against Diseased targets.' The Diseased condition has no key, and Accursed's tier 5 already takes CoA's Blood Plague as crit on those two abilities - shipping it twice across two specs would be the same pick. Pointed at this spec's own periodic damage instead: Rotclaw's bleed, Hypovolemic Shock and Crimson Tide.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_eternal_eternal_resolve",
@@ -549,7 +558,7 @@
     {
       "talent_id": "bloodmage_eternal_no_mercy",
       "name": "No Mercy",
-      "description": "Reduces the physical damage you take by a further 9%.",
+      "description": "Reduces the physical damage you take by a further 6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -557,12 +566,13 @@
       "hex_x": 3,
       "hex_y": 2,
       "effects": {
-        "physical_damage_taken_pct": -0.03
+        "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
         "bloodmage_eternal_blood_howl_mastery"
       ],
-      "_source": "CoA: 'Allows your Thick Pelt to affect an additional hit.' A charge counter on another node's buff is not reachable - nothing edits a sibling's payload and effects expire on turns rather than uses. Rebuilt as flat mitigation, which is what a second Thick Pelt hit is worth. Stacks with Shadows In The Night at tier 0 for a -13% physical floor before Thick Pelt's window."
+      "_source": "CoA: 'Allows your Thick Pelt to affect an additional hit.' A charge counter on another node's buff is not reachable - nothing edits a sibling's payload and effects expire on turns rather than uses. Rebuilt as flat mitigation, which is what a second Thick Pelt hit is worth. Stacks with Shadows In The Night at tier 0 for a -13% physical floor before Thick Pelt's window.",
+      "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_eternal_blood_howl_mastery",
@@ -662,38 +672,20 @@
       "_source": "CoA: 'Increases the attack power of party and raid members by 5%. Does not stack with similar effects. In addition, you now gain attack power equal to 15% of the damage taken for 10 seconds. Can only occur once every 10 sec.' The party aura has no mechanism, so the 5% lands on the Bloodmage. The second half cannot size itself from the hit - apply_effect has no percentage-of-amount form, unlike shield_pct and leech_pct - so CoA's 15% becomes a flat damage buff on the same trigger. The right capstone for this spec: a tank that gets angrier the more it is hit, which is what the whole tree has been building."
     },
     {
-      "talent_id": "bloodmage_eternal_rotclaw_unlock",
-      "name": "Rotclaw",
-      "description": "Learn Rotclaw: deals Shadow damage to up to 4 targets over time for 3 turns. Generates 26 Rage.",
+      "talent_id": "bloodmage_eternal_apotheosis_unlock",
+      "name": "Apotheosis",
+      "description": "Learn Apotheosis: enter a blood trance: you take 20% less damage and receive 20% more healing for 3 turns.",
       "node_type": "active",
-      "tier": 1,
+      "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
-      "hex_y": -4,
+      "hex_x": 5,
+      "hex_y": 2,
       "effects": {
-        "unlock_ability": "bloodmage_rotclaw"
+        "unlock_ability": "bloodmage_apotheosis"
       },
       "connected_to": [
-        "bloodmage_eternal_uncanny_speed"
-      ],
-      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
-    },
-    {
-      "talent_id": "bloodmage_eternal_monstrous_hunger_unlock",
-      "name": "Monstrous Hunger",
-      "description": "Learn Monstrous Hunger: makes your next cast instant.",
-      "node_type": "active",
-      "tier": 3,
-      "max_points": 1,
-      "cost_per_point": 1,
-      "hex_x": 4,
-      "hex_y": 0,
-      "effects": {
-        "unlock_ability": "bloodmage_monstrous_hunger"
-      },
-      "connected_to": [
-        "bloodmage_eternal_blood_mark"
+        "bloodmage_eternal_monstrous_hunger"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

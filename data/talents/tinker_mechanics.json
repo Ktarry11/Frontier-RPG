@@ -235,7 +235,7 @@
     {
       "talent_id": "tinker_mechanics_defensive_utility",
       "name": "Defensive Utility",
-      "description": "Your Mechsuit increases your armor by an additional 51%.",
+      "description": "Your Mechsuit increases your armor by an additional 10%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -243,12 +243,13 @@
       "hex_x": -5,
       "hex_y": -4,
       "effects": {
-        "armor_pct": 17
+        "armor_pct": 3.3333
       },
       "connected_to": [
         "tinker_mechanics_augmechtation"
       ],
-      "_source": "CoA: 'Your Mechsuit will now increase your armor by an additional 50%.' Ideally gated on the Mechsuit being up; armor_pct has no conditional form, so it is granted flat and the 50% is left as CoA states it rather than being quietly halved to compensate."
+      "_source": "CoA: 'Your Mechsuit will now increase your armor by an additional 50%.' Ideally gated on the Mechsuit being up; armor_pct has no conditional form, so it is granted flat and the 50% is left as CoA states it rather than being quietly halved to compensate.",
+      "_classic_cap": "28 Nov 2026: armor_pct 17 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "tinker_mechanics_turbo_guns",

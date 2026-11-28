@@ -16,7 +16,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_gift_of_lanathel",
       "name": "Gift of Lana'thel",
-      "description": "Increases your spell power by 51% of your Spirit.",
+      "description": "Increases your spell power by 30% of your Spirit.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,12 +24,13 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {
-        "spell_power_from_spirit_pct": 0.17
+        "spell_power_from_spirit_pct": 0.1
       },
       "connected_to": [
         "bloodmage_fleshweaver_dark_liturgy"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your spell power by 25% of your Spirit and your hit rating by 4% of your Spirit.' The hit conversion is NOT built: hit_rating is not in STAT_CONVERSION_TARGETS, so hit_rating_from_spirit_pct would be skipped in silence - the Clarity of the Heavens failure, and the third time this exact pairing has come up in the rebuild. Spirit is the spec's whole stat, so the spell power half doubled over CoA's two ranks is the node."
+      "_source": "CoA over 2 ranks: 'Increases your spell power by 25% of your Spirit and your hit rating by 4% of your Spirit.' The hit conversion is NOT built: hit_rating is not in STAT_CONVERSION_TARGETS, so hit_rating_from_spirit_pct would be skipped in silence - the Clarity of the Heavens failure, and the third time this exact pairing has come up in the rebuild. Spirit is the spec's whole stat, so the spell power half doubled over CoA's two ranks is the node.",
+      "_classic_cap": "28 Nov 2026: spell_power_from_spirit_pct 0.17 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_fleshweaver_consolidation",
@@ -378,7 +379,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_vampyrs_kiss",
       "name": "Vampyr's Kiss",
-      "description": "Vampyr's Kiss leaves the target bleeding for 5 turns and taking 24% more damage over time.",
+      "description": "Vampyr's Kiss leaves the target bleeding for 5 turns and taking 15% more damage over time.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -386,7 +387,7 @@
       "hex_x": -4,
       "hex_y": 0,
       "effects": {
-        "dot_damage": 0.08
+        "dot_damage": 0.05
       },
       "connected_to": [
         "bloodmage_fleshweaver_lingering_essence"
@@ -408,7 +409,8 @@
           "on_target": true
         }
       },
-      "_source": "CoA: 'Curse an enemy, causing them to bleed over 30 sec. All periodic damage dealt to an enemy affected by Vampyr's Kiss is replicated on them equal to 25% of the value.' Frontier has the ability. The REPLICATION cannot be built as written - no key reads whether a target carries a debuff, so 'periodic damage against a marked enemy is amplified' becomes a flat dot_damage bonus, which is the same arithmetic without the condition. 30 sec is 10 turns, cut to 5 so it has to be reapplied."
+      "_source": "CoA: 'Curse an enemy, causing them to bleed over 30 sec. All periodic damage dealt to an enemy affected by Vampyr's Kiss is replicated on them equal to 25% of the value.' Frontier has the ability. The REPLICATION cannot be built as written - no key reads whether a target carries a debuff, so 'periodic damage against a marked enemy is amplified' becomes a flat dot_damage bonus, which is the same arithmetic without the condition. 30 sec is 10 turns, cut to 5 so it has to be reapplied.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_fleshweaver_waves_of_blood",
@@ -697,7 +699,7 @@
     {
       "talent_id": "bloodmage_fleshweaver_infuse",
       "name": "Infuse",
-      "description": "Increases the damage your damage-over-time effects deal by 24% and your healing power by 6%.",
+      "description": "Increases the damage your damage-over-time effects deal by 15% and your healing power by 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -705,13 +707,14 @@
       "hex_x": 3,
       "hex_y": 4,
       "effects": {
-        "dot_damage": 0.08,
+        "dot_damage": 0.05,
         "healing_power_pct": 2
       },
       "connected_to": [
         "bloodmage_fleshweaver_blood_rituals"
       ],
-      "_source": "CoA: 'Accumulates 10% of all damage dealt to the target and unleashes it after 10 seconds, dealing Shadow damage and absorbing healing done to the target equal to the damage done.' A delayed accumulator is not a shape this engine has - nothing banks damage against a target and detonates it on a timer - and Frontier has no bloodmage_infuse ability either. Rebuilt as the two stats the talent is for: periodic damage, and the healing it turns into. healing_power_pct takes percentage POINTS."
+      "_source": "CoA: 'Accumulates 10% of all damage dealt to the target and unleashes it after 10 seconds, dealing Shadow damage and absorbing healing done to the target equal to the damage done.' A delayed accumulator is not a shape this engine has - nothing banks damage against a target and detonates it on a timer - and Frontier has no bloodmage_infuse ability either. Rebuilt as the two stats the talent is for: periodic damage, and the healing it turns into. healing_power_pct takes percentage POINTS.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "bloodmage_fleshweaver_blood_rituals",

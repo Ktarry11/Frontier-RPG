@@ -16,7 +16,7 @@
     {
       "talent_id": "ranger_farstrider_cunning",
       "name": "Cunning",
-      "description": "Reduces the cost of all your abilities by 12%.",
+      "description": "Reduces the cost of all your abilities by 10%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -24,12 +24,13 @@
       "hex_x": -4,
       "hex_y": -6,
       "effects": {
-        "all_ability_cost_pct": 0.04
+        "all_ability_cost_pct": 0.0333
       },
       "connected_to": [
         "ranger_farstrider_blow_the_horns"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Focus regeneration by 15%.' FOCUS REGENERATION HAS NO KEY - energy_regen, energy_regen_pct and resource_regen_pct are all authored by talents elsewhere in this project and read by nothing. Repriced as a cost reduction, which reaches the same place through a key that works. CoA's Focus is our archery_points, Ranger's primary pool. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your Focus regeneration by 15%.' FOCUS REGENERATION HAS NO KEY - energy_regen, energy_regen_pct and resource_regen_pct are all authored by talents elsewhere in this project and read by nothing. Repriced as a cost reduction, which reaches the same place through a key that works. CoA's Focus is our archery_points, Ranger's primary pool. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.04 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_farstrider_blow_the_horns",
@@ -75,7 +76,7 @@
     {
       "talent_id": "ranger_farstrider_falcon_charmer",
       "name": "Falcon Charmer",
-      "description": "Increases your pets' damage by 25% and their health by 21%.",
+      "description": "Increases your pets' damage by 25% and their health by 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -84,12 +85,13 @@
       "hex_y": -6,
       "effects": {
         "pet_damage": 0.03,
-        "pet_health": 0.07
+        "pet_health": 0.05
       },
       "connected_to": [
         "ranger_farstrider_survivalist"
       ],
-      "_source": "CoA: 'Increases the duration of War Falcons by 3 sec.' A summoned pet in this engine has no duration field to extend - ranger_summon_war_falcon is effect_type summon_pet with duration 0, and the pet persists until it dies - so CoA's clause has nothing to act on. Rebuilt as pet scaling, which is the same intent (your falcons matter more) through the only keys that reach them. THESE KEYS ARE LEGAL HERE because Ranger really does summon; tools/qa_pet_keys.py exists because Witch Doctor Shadow Hunting shipped three of them on a class that summons nothing. Both FRACTIONS. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases the duration of War Falcons by 3 sec.' A summoned pet in this engine has no duration field to extend - ranger_summon_war_falcon is effect_type summon_pet with duration 0, and the pet persists until it dies - so CoA's clause has nothing to act on. Rebuilt as pet scaling, which is the same intent (your falcons matter more) through the only keys that reach them. THESE KEYS ARE LEGAL HERE because Ranger really does summon; tools/qa_pet_keys.py exists because Witch Doctor Shadow Hunting shipped three of them on a class that summons nothing. Both FRACTIONS. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_farstrider_survivalist",
@@ -381,7 +383,7 @@
     {
       "talent_id": "ranger_farstrider_razorquills",
       "name": "Razorquills",
-      "description": "Increases the damage of your periodic effects by 21%.",
+      "description": "Increases the damage of your periodic effects by 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -389,12 +391,13 @@
       "hex_x": -2,
       "hex_y": 0,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "ranger_farstrider_venom_coated_seeds"
       ],
-      "_source": "CoA: 'Increases the tick rate of Toxic Dart and Emerald Arrows by -20%.' TICK RATE HAS NO MEANING IN A TURN-BASED ENGINE - a dot ticks exactly once per turn, full stop - so the clause has nothing to act on. Repriced as dot_damage, which is what a faster tick rate amounts to, and widened to every periodic effect because this tree applies three of them (Quel'dorei Poison, Toxic Dart, Thalassian Brand). Chronomancer's Crown of Power and Brigand's Lacerations needed the same treatment. A FRACTION. Was a pure scalar on our side."
+      "_source": "CoA: 'Increases the tick rate of Toxic Dart and Emerald Arrows by -20%.' TICK RATE HAS NO MEANING IN A TURN-BASED ENGINE - a dot ticks exactly once per turn, full stop - so the clause has nothing to act on. Repriced as dot_damage, which is what a faster tick rate amounts to, and widened to every periodic effect because this tree applies three of them (Quel'dorei Poison, Toxic Dart, Thalassian Brand). Chronomancer's Crown of Power and Brigand's Lacerations needed the same treatment. A FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "ranger_farstrider_thread_the_needle",

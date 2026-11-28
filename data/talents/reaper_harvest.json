@@ -54,7 +54,7 @@
     {
       "talent_id": "reaper_harvest_sanguine_harvester",
       "name": "Sanguine Harvester",
-      "description": "Increases your haste by 21%.",
+      "description": "Increases your haste by 20%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -62,12 +62,13 @@
       "hex_x": 0,
       "hex_y": -6,
       "effects": {
-        "haste": 7
+        "haste": 6.6667
       },
       "connected_to": [
         "reaper_harvest_red_wake"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your melee haste by 10%.' Doubled for the two ranks. The melee scoping is dropped - there is no separate melee-haste key, only `haste`, which in a turn-based engine means acting more often rather than swinging faster. Was a pure scalar on our side. PERCENTAGE POINTS."
+      "_source": "CoA over 2 ranks: 'Increases your melee haste by 10%.' Doubled for the two ranks. The melee scoping is dropped - there is no separate melee-haste key, only `haste`, which in a turn-based engine means acting more often rather than swinging faster. Was a pure scalar on our side. PERCENTAGE POINTS.",
+      "_classic_cap": "28 Nov 2026: haste 7 per point capped to the classic maximum total 20 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_harvest_dark_fate",
@@ -403,7 +404,7 @@
     {
       "talent_id": "reaper_harvest_executioner",
       "name": "Executioner",
-      "description": "Increases your critical strike chance by 21% of your Strength, and your damage against enemies below 35% health by a further 24%.",
+      "description": "Increases your critical strike chance by 21% of your Strength, and your damage against enemies below 35% health by a further 20%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -412,13 +413,14 @@
       "hex_y": 4,
       "effects": {
         "crit_chance_from_strength_pct": 0.07,
-        "low_health_damage_pct": 0.08,
+        "low_health_damage_pct": 0.0667,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
         "reaper_harvest_deathbringer"
       ],
-      "_source": "CoA level 40 passive: 'Increases your critical strike rating by 20% of your Strength. In addition, increases your Armor penetration by 30% against enemies below 35% health.' BOTH HALVES BUILD. The conversion is a LEGAL PAIR nobody had used before: 'crit_chance' is in STAT_CONVERSION_TARGETS (mapping to crit_chance_physical) and 'strength' is in STAT_CONVERSION_SOURCES. A conversion target must name a REAL attribute - 'block' wrote a phantom one for months and killed Sun Cleric Seraphim's Clarity of the Heavens outright - and crit_chance_physical is real. The armour-penetration half becomes conditional damage instead: armor_penetration is live (monster.py:659) but FLAT, so a '30%' of it has no meaning. Uses low_health_damage_pct, added to the engine on 6 Nov 2026 specifically because this tree needed it seven times and there was no key for 'damage against enemies below X% health' - the most common unbuildable conditional in the CoA data (48 talents, 18 of 21 classes). It is read in _damage_multiplier when a recipient is known, is a FRACTION, and shares low_health_threshold_pct (default 35%) with every other conditional in the engine. THAT THRESHOLD KEY SUMS ACROSS TALENTS - two nodes at 0.35 would give 'below 70%' - so this tree carries exactly one, on Executioner, and main() asserts it. THIS IS THE ONE NODE IN THE TREE THAT SETS low_health_threshold_pct, deliberately: that key SUMS across talents, so a second node setting it would push the window to 70% rather than 35%. 0.35 restates the engine default explicitly so CoA's own number is recorded rather than inherited by accident. Asserted in main()."
+      "_source": "CoA level 40 passive: 'Increases your critical strike rating by 20% of your Strength. In addition, increases your Armor penetration by 30% against enemies below 35% health.' BOTH HALVES BUILD. The conversion is a LEGAL PAIR nobody had used before: 'crit_chance' is in STAT_CONVERSION_TARGETS (mapping to crit_chance_physical) and 'strength' is in STAT_CONVERSION_SOURCES. A conversion target must name a REAL attribute - 'block' wrote a phantom one for months and killed Sun Cleric Seraphim's Clarity of the Heavens outright - and crit_chance_physical is real. The armour-penetration half becomes conditional damage instead: armor_penetration is live (monster.py:659) but FLAT, so a '30%' of it has no meaning. Uses low_health_damage_pct, added to the engine on 6 Nov 2026 specifically because this tree needed it seven times and there was no key for 'damage against enemies below X% health' - the most common unbuildable conditional in the CoA data (48 talents, 18 of 21 classes). It is read in _damage_multiplier when a recipient is known, is a FRACTION, and shares low_health_threshold_pct (default 35%) with every other conditional in the engine. THAT THRESHOLD KEY SUMS ACROSS TALENTS - two nodes at 0.35 would give 'below 70%' - so this tree carries exactly one, on Executioner, and main() asserts it. THIS IS THE ONE NODE IN THE TREE THAT SETS low_health_threshold_pct, deliberately: that key SUMS across talents, so a second node setting it would push the window to 70% rather than 35%. 0.35 restates the engine default explicitly so CoA's own number is recorded rather than inherited by accident. Asserted in main().",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_harvest_unbound",
@@ -479,7 +481,7 @@
     {
       "talent_id": "reaper_harvest_deathbringer",
       "name": "Deathbringer",
-      "description": "Doubles the duration of Blood Frenzy and Harvest Time, increases your damage against enemies below 35% health by a further 30%, and your critical strikes generate 20 additional souls.",
+      "description": "Doubles the duration of Blood Frenzy and Harvest Time, increases your damage against enemies below 35% health by a further 20%, and your critical strikes generate 20 additional souls.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -489,7 +491,7 @@
       "effects": {
         "ability_reaper_blood_frenzy_duration": 3,
         "ability_reaper_harvest_time_duration": 3,
-        "low_health_damage_pct": 0.3
+        "low_health_damage_pct": 0.2
       },
       "connected_to": [],
       "proc": {
@@ -501,7 +503,8 @@
           "amount": 20
         }
       },
-      "_source": "CoA: 'Doubles the duration of Blood Frenzy, Harvest Time, and Harvesting Grounds.' The two buildable halves port as flat per-ability duration extensions - talented_duration reads ability_<id>_duration and POSITIVE EXTENDS, and it went unread for long enough that Tinker's Fuel Injection on Mechsuit Form did nothing at all. Harvesting Grounds is dropped (a persistent ground effect that pulls fleeing enemies back has no positioning to stand on). Folded in the tree's two running themes so the capstone is a payoff rather than a duration footnote: a third helping of execute damage, and a third soul grant on crit stacking with Red Wake and Blood Knight - a fully-talented Reaper crit generates 45 souls, which is three fragments in this economy's units and is what CoA's stacked-refund talents amount to. The duration values are SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node, which is correct."
+      "_source": "CoA: 'Doubles the duration of Blood Frenzy, Harvest Time, and Harvesting Grounds.' The two buildable halves port as flat per-ability duration extensions - talented_duration reads ability_<id>_duration and POSITIVE EXTENDS, and it went unread for long enough that Tinker's Fuel Injection on Mechsuit Form did nothing at all. Harvesting Grounds is dropped (a persistent ground effect that pulls fleeing enemies back has no positioning to stand on). Folded in the tree's two running themes so the capstone is a payoff rather than a duration footnote: a third helping of execute damage, and a third soul grant on crit stacking with Red Wake and Blood Knight - a fully-talented Reaper crit generates 45 souls, which is three fragments in this economy's units and is what CoA's stacked-refund talents amount to. The duration values are SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node, which is correct.",
+      "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.3 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "reaper_harvest_doomrend_unlock",
@@ -572,6 +575,42 @@
       },
       "connected_to": [
         "reaper_harvest_slaughter_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_harvest_cull_unlock",
+      "name": "Cull",
+      "description": "Learn Cull: leap and unleash a spinning scythe attack that deals Physical damage to every enemy.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "reaper_cull"
+      },
+      "connected_to": [
+        "reaper_harvest_soulslam_unlock"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "reaper_harvest_masochistic_rage_unlock",
+      "name": "Masochistic Rage",
+      "description": "Learn Masochistic Rage: embrace the pain: your damage is increased by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 6,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "reaper_masochistic_rage"
+      },
+      "connected_to": [
+        "reaper_harvest_blood_wraith"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
     }

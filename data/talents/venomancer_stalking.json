@@ -72,7 +72,7 @@
     {
       "talent_id": "venomancer_stalking_virulent_resonance",
       "name": "Virulent Resonance",
-      "description": "Increases your chance to hit by 6% and the damage of your finishers by 6%.",
+      "description": "Increases your chance to hit by 4% and the damage of your finishers by 4%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -83,8 +83,8 @@
         "ability_venomancer_widowmaker_damage": 0.02,
         "ability_venomancer_rotfang_damage": 0.02,
         "ability_venomancer_facemelter_damage": 0.02,
-        "spell_hit_rating": 2,
-        "hit_rating": 2
+        "spell_hit_rating": 1.3333,
+        "hit_rating": 1.6667
       },
       "connected_to": [
         "venomancer_stalking_venomagus"
@@ -93,7 +93,8 @@
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): description said 10%; the data is 2% a rank (6% at 3)",
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
-      ]
+      ],
+      "_classic_cap": "28 Nov 2026: spell_hit_rating 2 per point capped to the classic maximum total 4 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_stalking_venomagus",
@@ -116,7 +117,7 @@
     {
       "talent_id": "venomancer_stalking_vile_fangs",
       "name": "Vile Fangs",
-      "description": "Increases the damage your damage-over-time spells deal by 21%.",
+      "description": "Increases the damage your damage-over-time spells deal by 15%.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -124,12 +125,13 @@
       "hex_x": -4,
       "hex_y": -4,
       "effects": {
-        "dot_damage": 0.07
+        "dot_damage": 0.05
       },
       "connected_to": [
         "venomancer_stalking_potency"
       ],
-      "_source": "CoA verbatim: 'Periodic damage dealt now has a 10% chance to generate a Brood Mark.' BROOD MARKS DO NOT EXIST - there is no combo-point system and no resource to grant (Venomancer's secondary is None), so a mark generator has nothing to generate. Rerouted to the periodic damage the talent keys on, which keeps it in the same part of the rotation."
+      "_source": "CoA verbatim: 'Periodic damage dealt now has a 10% chance to generate a Brood Mark.' BROOD MARKS DO NOT EXIST - there is no combo-point system and no resource to grant (Venomancer's secondary is None), so a mark generator has nothing to generate. Rerouted to the periodic damage the talent keys on, which keeps it in the same part of the rotation.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_stalking_potency",
@@ -397,7 +399,7 @@
     {
       "talent_id": "venomancer_stalking_virulent_opening",
       "name": "Virulent Opening",
-      "description": "Increases the damage your damage-over-time spells deal by a further 30%.",
+      "description": "Increases the damage your damage-over-time spells deal by a further 15%.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -405,12 +407,13 @@
       "hex_x": 2,
       "hex_y": 0,
       "effects": {
-        "dot_damage": 0.1
+        "dot_damage": 0.05
       },
       "connected_to": [
         "venomancer_stalking_vulnerability"
       ],
-      "_source": "CoA verbatim: 'Increases the periodic damage dealt by your Facemelter and Rotfang by 30% while the enemy is above 75% health.' No effect key reads a target's health percentage, so the condition is dropped. There is no key for one ability's periodic damage as distinct from its direct damage either, so CoA's 30% lands on dot_damage generally."
+      "_source": "CoA verbatim: 'Increases the periodic damage dealt by your Facemelter and Rotfang by 30% while the enemy is above 75% health.' No effect key reads a target's health percentage, so the condition is dropped. There is no key for one ability's periodic damage as distinct from its direct damage either, so CoA's 30% lands on dot_damage generally.",
+      "_classic_cap": "28 Nov 2026: dot_damage 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "venomancer_stalking_vulnerability",
@@ -645,6 +648,24 @@
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_rotfang"
+      },
+      "connected_to": [
+        "venomancer_stalking_virulent_opening"
+      ],
+      "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here."
+    },
+    {
+      "talent_id": "venomancer_stalking_lifeblood_unlock",
+      "name": "Lifeblood",
+      "description": "Learn Lifeblood: embrace Shadra's lifeblood, reducing the damage you take by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "venomancer_lifeblood"
       },
       "connected_to": [
         "venomancer_stalking_virulent_opening"

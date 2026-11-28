@@ -37,7 +37,7 @@
     {
       "talent_id": "necromancer_animation_sepulchral_might",
       "name": "Sepulchral Might",
-      "description": "Increases your Stamina by 9% and your pets' health by 30%.",
+      "description": "Increases your Stamina by 9% and your pets' health by 15%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -46,13 +46,14 @@
       "hex_y": -6,
       "effects": {
         "stamina_pct": 3,
-        "pet_health": 0.1
+        "pet_health": 0.05
       },
       "connected_to": [
         "necromancer_animation_scourge_disciple",
         "necromancer_animation_forbidden_technique"
       ],
-      "_source": "CoA over 2 ranks: 'Increases your Stamina by 5%. Increases your spell damage by an amount equal to 15% of the total of your Raised minion's Stamina.' The Stamina ports (doubled). THE CONVERSION CANNOT: STAT_CONVERSION_SOURCES holds strength, agility, intellect, spirit, stamina, ap, attack_power, spell_power, weapon and str_int - all read off the CASTER - and there is no mechanism to read a PET's stat at all, let alone sum it across minions. Re-pointed to pet_health, which keeps the node about minion durability. stamina_pct is PERCENTAGE POINTS (character.py:1263); pet_health is a FRACTION. Was a pure scalar on our side."
+      "_source": "CoA over 2 ranks: 'Increases your Stamina by 5%. Increases your spell damage by an amount equal to 15% of the total of your Raised minion's Stamina.' The Stamina ports (doubled). THE CONVERSION CANNOT: STAT_CONVERSION_SOURCES holds strength, agility, intellect, spirit, stamina, ap, attack_power, spell_power, weapon and str_int - all read off the CASTER - and there is no mechanism to read a PET's stat at all, let alone sum it across minions. Re-pointed to pet_health, which keeps the node about minion durability. stamina_pct is PERCENTAGE POINTS (character.py:1263); pet_health is a FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_animation_forbidden_technique",
@@ -267,7 +268,7 @@
     {
       "talent_id": "necromancer_animation_anti_magic_shell",
       "name": "Anti-Magic Shell",
-      "description": "Increases your pets' armor by 39% and reduces your magic damage taken by 9%.",
+      "description": "Increases your pets' armor by 39% and reduces your magic damage taken by 6%.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -276,12 +277,13 @@
       "hex_y": 2,
       "effects": {
         "pet_armor": 0.13,
-        "magic_damage_taken_pct": -0.03
+        "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
         "necromancer_animation_flesh_symbiosis"
       ],
-      "_source": "CoA: 'When you summon a Raised minion, it now raises with a shield absorbing Magic damage equal to 40% of their maximum health.' AN ABSORB ON A PET CANNOT BE BUILT: no proc can apply an effect to a pet, there is no on-summon trigger, and shield_pct and absorb_pct_max_health are PROC PAYLOAD fields that would need a pet recipient. Rebuilt as pet armour plus the caster's own magic mitigation - CoA's intent (the summoner's side survives magic) reaching both halves of the pair through keys that work. magic_damage_taken_pct as a TALENT effect is a FRACTION read raw (character.py:2748), so -0.08 is -8%; inside a STATUS EFFECT the same key is percentage points AND positive INCREASES damage taken. pet_armor is a FRACTION. Was a pure scalar on our side."
+      "_source": "CoA: 'When you summon a Raised minion, it now raises with a shield absorbing Magic damage equal to 40% of their maximum health.' AN ABSORB ON A PET CANNOT BE BUILT: no proc can apply an effect to a pet, there is no on-summon trigger, and shield_pct and absorb_pct_max_health are PROC PAYLOAD fields that would need a pet recipient. Rebuilt as pet armour plus the caster's own magic mitigation - CoA's intent (the summoner's side survives magic) reaching both halves of the pair through keys that work. magic_damage_taken_pct as a TALENT effect is a FRACTION read raw (character.py:2748), so -0.08 is -8%; inside a STATUS EFFECT the same key is percentage points AND positive INCREASES damage taken. pet_armor is a FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_animation_fetid_mark",
@@ -319,7 +321,7 @@
     {
       "talent_id": "necromancer_animation_flesh_symbiosis",
       "name": "Flesh Symbiosis",
-      "description": "Increases your armor by 21% and your maximum health by 9%.",
+      "description": "Increases your armor by 10% and your maximum health by 9%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -327,13 +329,14 @@
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "armor_pct": 7,
+        "armor_pct": 3.3333,
         "max_health_pct": 0.03
       },
       "connected_to": [
         "necromancer_animation_master_animator"
       ],
-      "_source": "CoA: 'Each Abomination or Decaying Colossus active now increases your total Armor and magic resistance by 30% and causes you to periodically regenerate 2% maximum health every 5 sec.' CoA scales this off HOW MANY MINIONS ARE ACTIVE. Nothing reads a live pet count anywhere in this engine, so the per-pet scaling cannot exist. Built as the flat value CoA's typical minion count comes to. The periodic self-heal is separately impossible - there is no periodic or tick trigger of any kind - so it becomes maximum health instead. KEPT UNDER THE CAP ON PURPOSE: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. armor_pct is PERCENTAGE POINTS; max_health_pct as a talent effect is a FRACTION. Was a pure scalar on our side."
+      "_source": "CoA: 'Each Abomination or Decaying Colossus active now increases your total Armor and magic resistance by 30% and causes you to periodically regenerate 2% maximum health every 5 sec.' CoA scales this off HOW MANY MINIONS ARE ACTIVE. Nothing reads a live pet count anywhere in this engine, so the per-pet scaling cannot exist. Built as the flat value CoA's typical minion count comes to. The periodic self-heal is separately impossible - there is no periodic or tick trigger of any kind - so it becomes maximum health instead. KEPT UNDER THE CAP ON PURPOSE: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. armor_pct is PERCENTAGE POINTS; max_health_pct as a talent effect is a FRACTION. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: armor_pct 7 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_animation_corpse_wagon",
@@ -382,7 +385,7 @@
     {
       "talent_id": "necromancer_animation_crypt_keeper",
       "name": "Crypt Keeper",
-      "description": "Increases the damage of Crypt Swarm by 15%, your area damage by 21%, and your pets' health by 21%.",
+      "description": "Increases the damage of Crypt Swarm by 15%, your area damage by 15%, and your pets' health by 15%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -392,12 +395,13 @@
       "effects": {
         "ability_necromancer_crypt_swarm_damage": 0.05,
         "aoe_damage": 0.07,
-        "pet_health": 0.07
+        "pet_health": 0.05
       },
       "connected_to": [
         "necromancer_animation_mindless_fury"
       ],
-      "_source": "CoA: 'Your Crypt Swarm now bounces to 2 additional nearby enemies, at 30% reduced value per enemy struck.' NOTHING ADDS TARGETS TO AN ABILITY, so both the upside and the stated drawback are dropped together and the node becomes flat damage plus aoe_damage. aoe_damage is read at abilities.py:1600 only when target_type is enemy_aoe, so it is genuinely scoped to area attacks - this spec has five. Crypt Swarm is the biggest Life Force generator at 20. Both FRACTIONS. Was a pure scalar on our side."
+      "_source": "CoA: 'Your Crypt Swarm now bounces to 2 additional nearby enemies, at 30% reduced value per enemy struck.' NOTHING ADDS TARGETS TO AN ABILITY, so both the upside and the stated drawback are dropped together and the node becomes flat damage plus aoe_damage. aoe_damage is read at abilities.py:1600 only when target_type is enemy_aoe, so it is genuinely scoped to area attacks - this spec has five. Crypt Swarm is the biggest Life Force generator at 20. Both FRACTIONS. Was a pure scalar on our side.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_animation_army_of_the_dead",
@@ -469,7 +473,7 @@
     {
       "talent_id": "necromancer_animation_master_animator",
       "name": "Master Animator",
-      "description": "Increases your pets' damage by a further 14% and their health by 30%, and reduces the cost of your Raise and Animate spells by a further 30%.",
+      "description": "Increases your pets' damage by a further 14% and their health by 15%, and reduces the cost of your Raise and Animate spells by a further 15%.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -478,14 +482,15 @@
       "hex_y": 6,
       "effects": {
         "pet_damage": 0.14,
-        "pet_health": 0.3,
+        "pet_health": 0.15,
         "ability_necromancer_raise_ghoul_cost_pct": 0.3,
         "ability_necromancer_raise_skeletal_mage_cost_pct": 0.3,
         "ability_necromancer_raise_banshee_cost_pct": 0.3,
         "ability_necromancer_raise_abomination_cost_pct": 0.3
       },
       "connected_to": [],
-      "_source": "CoA: 'Increases your maximum Life Force by 1.' CoA'S LIFE FORCE IS A RESERVATION POOL - its summons 'occupy' 1 to 3 of it, so raising the maximum means fielding one more minion - AND THAT MODEL DOES NOT EXIST HERE. Our summons cost their resource once and the pet then persists with nothing reserved, and there is no key that raises a secondary pool's ceiling anyway (max_energy_bonus and character max_energy are both authored somewhere in this project and read by nothing). So the capstone delivers the same outcome - more and stronger minions - through the keys that work: pet scaling stacking with Scourge Disciple, Ghoul Mastery and Sepulchral Might to +85% pet damage and +90% pet health, plus cost reductions stacking with Graverobber to 60% off every summon, which is as close to 'field another minion' as the engine gets. All FRACTIONS; the cost keys are reductions."
+      "_source": "CoA: 'Increases your maximum Life Force by 1.' CoA'S LIFE FORCE IS A RESERVATION POOL - its summons 'occupy' 1 to 3 of it, so raising the maximum means fielding one more minion - AND THAT MODEL DOES NOT EXIST HERE. Our summons cost their resource once and the pet then persists with nothing reserved, and there is no key that raises a secondary pool's ceiling anyway (max_energy_bonus and character max_energy are both authored somewhere in this project and read by nothing). So the capstone delivers the same outcome - more and stronger minions - through the keys that work: pet scaling stacking with Scourge Disciple, Ghoul Mastery and Sepulchral Might to +85% pet damage and +90% pet health, plus cost reductions stacking with Graverobber to 60% off every summon, which is as close to 'field another minion' as the engine gets. All FRACTIONS; the cost keys are reductions.",
+      "_classic_cap": "28 Nov 2026: pet_health 0.3 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
     {
       "talent_id": "necromancer_animation_grave_harvest",

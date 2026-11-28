@@ -1705,6 +1705,200 @@
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_soulshroud",
+      "name": "Soulshroud",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.4
+      },
+      "description": "Wrap yourself in souls, reducing the damage you take by 40% for 2 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "reaper_domination"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_jailers_bargain",
+      "name": "Jailer's Bargain",
+      "resource_type": "mana",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "absorb_pct_max_health": 0.3,
+      "description": "Beckon the jailer for a shield that absorbs damage for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 51,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "reaper_domination"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_cull",
+      "name": "Cull",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "damage",
+      "description": "Leap and unleash a spinning scythe attack that deals Physical damage to every enemy.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 45,
+          "cost": 35,
+          "effect_value": 95
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 45,
+          "effect_value": 105
+        }
+      ],
+      "cast_speed": "instant",
+      "specs": [
+        "reaper_harvest"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_masochistic_rage",
+      "name": "Masochistic Rage",
+      "resource_type": "mana",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_dealt_pct": 20
+      },
+      "description": "Embrace the pain: your damage is increased by 20% for 3 turns.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 48,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "is_instant": true,
+      "specs": [
+        "reaper_harvest"
+      ],
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_corporeal_flay",
+      "name": "Corporeal Flay",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "description": "Flay an enemy's soul with dark magic, dealing Shadow damage every turn for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 30,
+          "effect_value": 87
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 39,
+          "effect_value": 97
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 47,
+          "effect_value": 108
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "instant",
+      "specs": [
+        "reaper_soul"
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
+    },
+    {
+      "ability_id": "reaper_soulspear",
+      "name": "Soulspear",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_damage",
+      "description": "Hurl a spear of souls, dealing heavy Shadow damage to an enemy.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 39,
+          "cost": 35,
+          "effect_value": 111
+        },
+        {
+          "rank": 2,
+          "level_req": 47,
+          "cost": 45,
+          "effect_value": 125
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 55,
+          "effect_value": 139
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "medium",
+      "specs": [
+        "reaper_soul"
+      ],
+      "duration": 0,
+      "stat_mods": {},
+      "icon_id": null,
+      "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
+      "requires_talent": true
     }
   ]
 }
