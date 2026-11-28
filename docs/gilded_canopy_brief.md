@@ -64,3 +64,22 @@ Gnawers. It makes the question bigger for the Lenswold's scholars.
 - **Ines** (Sheet 6, healer, about 11), moved here from the White Expanse.
 - **Andres Villalobos** (Felsworn tank, 13).
 - **Nadim Saab** (Pyromancer healer, 15).
+
+## Built (28 Nov 2026), pushed with QA green
+
+- **The open map** (`tools/handbuilt_caelora_gilded_canopy.py`, 210x180): big islands joined by the colossal trees' own
+  boughs, groves of one kind each (Kyle: "You can have large clumps of trees"), one skip-stone, four caches at the ends
+  of the lobes. The drop is **layers of golden forest, not cloud** (Kyle: "So it looks like layers of trees"):
+  `tools/make_canopy_backdrop.py` builds three tileable layers from the CS16 top-down crowns, and the sky renderer
+  draws `sky["layers"]` back to front at their own parallax with mist between. Island faces and undersides are bark.
+- **Loftwood** (`tools/handbuilt_caelora_loftwood.py`, 120x110): a ring walk round the Sunmother's trunk with eight
+  platforms out on plank walks, hub and spokes, nothing like Lumen Reach (round) or Anchorhold (square). Inn, trainers,
+  vendors, bank, mail, the flight point, 23 people and 23 townsfolk.
+- **The caves** (`tools/handbuilt_caelora_canopy_caves.py`): the Glimmerpools (12-14, terraced glowing pools,
+  Lanternjaw) and Rootmother's Hollow (14-16, an upside-down root system, the Rootmother).
+- **Content** (`tools/build_gilded_canopy_content.py`): 38 open-world creatures with 4 rares (Old Barkjaw, Sapfang, the
+  Strangler Queen, Overseer Valen), 6 in each cave; loot, gathering, fishing. Every creature draws from CS13 and CS14.
+- **Quests** (`tools/gilded_canopy_quests.py`): 24, 17 from Loftwood, Aetherian rep; the finale is the Rootmother,
+  given by Halden once he and Sylvane finally agree on something.
+- **Art:** CS13 to CS18 and CB1, CB2 all landed; every Caelora place fights in its own background.
+- **Still to come:** Ines, Andres and Nadim (after the route's zones); the Lenswold's door at (110,178).
