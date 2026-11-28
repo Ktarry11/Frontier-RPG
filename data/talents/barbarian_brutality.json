@@ -376,7 +376,7 @@
     {
       "talent_id": "barbarian_brutality_storm_of_steel",
       "name": "Storm of Steel",
-      "description": "Learn Storm of Steel. Increases the damage of Storm of Steel by 22% and its duration by 2 turns.",
+      "description": "Increases the damage of Storm of Steel by 22% and its duration by 2 turns.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 1,
@@ -385,8 +385,7 @@
       "hex_y": -2,
       "effects": {
         "ability_barbarian_storm_of_steel_damage": 0.22,
-        "ability_barbarian_storm_of_steel_duration": 2,
-        "unlock_ability": "barbarian_storm_of_steel"
+        "ability_barbarian_storm_of_steel_duration": 2
       },
       "connected_to": [
         "barbarian_brutality_reckless_movements"
@@ -566,6 +565,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "barbarian_outrage"
+    },
+    {
+      "talent_id": "barbarian_brutality_storm_of_steel_unlock",
+      "name": "Storm of Steel",
+      "description": "Learn Storm of Steel: deals damage to the target over time for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 4,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "barbarian_storm_of_steel"
+      },
+      "connected_to": [
+        "barbarian_brutality_onslaught_unlock"
+      ],
+      "icon_id": "barbarian_storm_of_steel",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

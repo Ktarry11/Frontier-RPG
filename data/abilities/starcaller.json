@@ -2562,24 +2562,18 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 14,
-          "cost": 26,
-          "effect_value": 65
+          "level_req": 24,
+          "cost": 32,
+          "effect_value": 81
         },
         {
           "rank": 2,
-          "level_req": 22,
-          "cost": 31,
-          "effect_value": 78
+          "level_req": 32,
+          "cost": 37,
+          "effect_value": 94
         },
         {
           "rank": 3,
-          "level_req": 30,
-          "cost": 36,
-          "effect_value": 90
-        },
-        {
-          "rank": 4,
           "level_req": 36,
           "cost": 40,
           "effect_value": 100
@@ -2594,7 +2588,7 @@
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 14 but rank 1 was 36; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

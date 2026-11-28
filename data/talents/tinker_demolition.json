@@ -530,7 +530,7 @@
     {
       "talent_id": "tinker_demolition_rockadier",
       "name": "Rockadier",
-      "description": "Learn Rockadier. Your Scrap Shot and Rocket Launcher deal 45% more damage.",
+      "description": "Your Scrap Shot and Rocket Launcher deal 45% more damage.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -539,8 +539,7 @@
       "hex_y": 6,
       "effects": {
         "ability_tinker_scrap_shot_damage": 0.45,
-        "ability_tinker_rocket_launcher_damage": 0.45,
-        "unlock_ability": "tinker_rockadier"
+        "ability_tinker_rocket_launcher_damage": 0.45
       },
       "connected_to": [],
       "_source": "CoA: 'Empowers the next 6 Scrap Shots or Rocket Launchers within 30 sec to deal additional Fire damage equal to 100% of the damage dealt to up to 10 enemies around the target.' A 3-minute cooldown window is not a talent shape this tree supports, so the capstone grants the empowerment permanently at the cost of being the last pick. Replaces a pure-scalar node of the same name. The splash half is DROPPED, not approximated: aoe_damage was on this node and did nothing for it, because neither tinker_scrap_shot nor tinker_rocket_launcher is is_aoe - aoe_damage would have buffed other abilities entirely, while the prose promised a splash that never happened. 'Nearby enemies' is also positional language in an engine with no positions.",
@@ -620,6 +619,25 @@
         "tinker_demolition_rocket_pack"
       ],
       "_source": "Moved from tier 6 to tier 4 deliberately. Rocket Pack sits at tier 5 and its whole effect is resetting this ability's cooldown; with the unlock at tier 6 you could take the reset two tiers before you could take the thing being reset."
+    },
+    {
+      "talent_id": "tinker_demolition_rockadier_unlock",
+      "name": "Rockadier",
+      "description": "Learn Rockadier: overload your launchers: your damage is increased by 20% for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "tinker_rockadier"
+      },
+      "connected_to": [
+        "tinker_demolition_the_big_guns"
+      ],
+      "icon_id": "tinker_demolition_rockadier",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

@@ -584,7 +584,7 @@
     {
       "talent_id": "witch_doctor_brewing_master_mixologist",
       "name": "Master Mixologist",
-      "description": "Learn Master Mixologist. Your heals crit 6% more often and your Ingredients, Cauldron and potions all heal 21% more.",
+      "description": "Your heals crit 6% more often and your Ingredients, Cauldron and potions all heal 21% more.",
       "node_type": "passive",
       "tier": 6,
       "max_points": 1,
@@ -598,8 +598,7 @@
         "ability_witch_doctor_splash_potion_healing": 0.21,
         "ability_witch_doctor_ingredient_jungle_shrooms_healing": 0.21,
         "ability_witch_doctor_ingredient_frog_bones_healing": 0.21,
-        "ability_witch_doctor_ingredient_bloodthistle_healing": 0.21,
-        "unlock_ability": "witch_doctor_master_mixologist"
+        "ability_witch_doctor_ingredient_bloodthistle_healing": 0.21
       },
       "connected_to": [],
       "_source": "CoA: 'For 10 sec, the effectiveness of all Cauldron effects and Ingredients is increased by 100% and you can cast Spirit in a Bottle while moving.' Frontier HAS Master Mixologist as a castable self ability, so this talent is its passive half. Casting while moving is positional. CoA's 100% in a 10-second window on a 2-minute cooldown is priced at a permanent 40% plus crit - roughly the same throughput averaged out, and reachable every turn rather than once a fight. The three Mojo talents that would also have lived at this tier (Mojo: Fish Bones, Frog Shrooms, Jungle Thistle) are NOT built: each resets a cooldown and then swaps the loaded Ingredient pair, and there is no loadout state to swap. Tiki Splash is dropped for the same reason - it transforms one ability into another while a Base is active, and there is no 'while active' gate.",
@@ -774,6 +773,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "witch_doctor_revitalize"
+    },
+    {
+      "talent_id": "witch_doctor_brewing_master_mixologist_unlock",
+      "name": "Master Mixologist",
+      "description": "Learn Master Mixologist: healing Power Pct +40%, Haste +10 for 3 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "witch_doctor_master_mixologist"
+      },
+      "connected_to": [
+        "witch_doctor_brewing_base_beast_blood"
+      ],
+      "icon_id": "witch_doctor_master_mixologist",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

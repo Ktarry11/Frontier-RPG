@@ -1603,13 +1603,13 @@
       "ranks": [
         {
           "rank": 1,
-          "level_req": 19,
+          "level_req": 24,
           "cost": 25,
           "effect_value": 0
         },
         {
           "rank": 2,
-          "level_req": 27,
+          "level_req": 32,
           "cost": 25,
           "effect_value": 0
         },
@@ -1631,7 +1631,7 @@
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 19 but rank 1 was 38; ranks added from 19 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 38; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
     },
     {

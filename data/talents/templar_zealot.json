@@ -523,7 +523,7 @@
     {
       "talent_id": "templar_zealot_divine_fury",
       "name": "Divine Fury",
-      "description": "Learn Divine Fury. Increases your critical strike chance by 6% and your critical strike damage by 21%.",
+      "description": "Increases your critical strike chance by 6% and your critical strike damage by 21%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -532,8 +532,7 @@
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0,
-        "crit_damage_physical": 0.07,
-        "unlock_ability": "templar_divine_fury"
+        "crit_damage_physical": 0.07
       },
       "connected_to": [
         "templar_zealot_norgannons_wrath"
@@ -596,6 +595,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "templar_righteous_upheaval"
+    },
+    {
+      "talent_id": "templar_zealot_divine_fury_unlock",
+      "name": "Divine Fury",
+      "description": "Learn Divine Fury: unleash divine fury, dealing Holy damage to every enemy.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "templar_divine_fury"
+      },
+      "connected_to": [
+        "templar_zealot_lights_guidance"
+      ],
+      "icon_id": "templar_divine_fury",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

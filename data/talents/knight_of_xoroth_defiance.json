@@ -293,7 +293,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_sacrificial_circle",
       "name": "Sacrificial Circle",
-      "description": "Learn Sacrificial Circle. Increases the healing of Sacrificial Circle by 27% and reduces its cooldown by 24%.",
+      "description": "Increases the healing of Sacrificial Circle by 27% and reduces its cooldown by 24%.",
       "node_type": "passive",
       "tier": 2,
       "max_points": 3,
@@ -302,8 +302,7 @@
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_sacrificial_circle_healing": 0.09,
-        "ability_knight_of_xoroth_sacrificial_circle_cooldown_pct": 0.08,
-        "unlock_ability": "knight_of_xoroth_sacrificial_circle"
+        "ability_knight_of_xoroth_sacrificial_circle_cooldown_pct": 0.08
       },
       "connected_to": [
         "knight_of_xoroth_defiance_soul_furnace"
@@ -555,7 +554,7 @@
     {
       "talent_id": "knight_of_xoroth_defiance_legions_presence",
       "name": "Legion's Presence",
-      "description": "Learn Legion's Presence. Increases the threat you generate by 30% and reduces the physical damage you take by a further 6%.",
+      "description": "Increases the threat you generate by 30% and reduces the physical damage you take by a further 6%.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -564,8 +563,7 @@
       "hex_y": 4,
       "effects": {
         "threat_generation_pct": 0.1,
-        "physical_damage_taken_pct": -0.02,
-        "unlock_ability": "knight_of_xoroth_legions_presence"
+        "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
         "knight_of_xoroth_defiance_call_hellfire_abyssal"
@@ -646,6 +644,44 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "knight_of_xoroth_chainwhip"
+    },
+    {
+      "talent_id": "knight_of_xoroth_defiance_sacrificial_circle_unlock",
+      "name": "Sacrificial Circle",
+      "description": "Learn Sacrificial Circle: heals you.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 8,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_sacrificial_circle"
+      },
+      "connected_to": [
+        "knight_of_xoroth_defiance_sacrificial_circle"
+      ],
+      "icon_id": "knight_of_xoroth_sacrificial_circle",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
+    },
+    {
+      "talent_id": "knight_of_xoroth_defiance_legions_presence_unlock",
+      "name": "Legion's Presence",
+      "description": "Learn Legion's Presence: grants your party: Damage dealt +10% for 3 turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_legions_presence"
+      },
+      "connected_to": [
+        "knight_of_xoroth_defiance_of_xoroth_curse_of_xoroth_unlock"
+      ],
+      "icon_id": "knight_of_xoroth_legions_presence",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }

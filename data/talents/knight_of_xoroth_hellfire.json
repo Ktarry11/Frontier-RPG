@@ -98,7 +98,7 @@
     {
       "talent_id": "knight_of_xoroth_hellfire_flamewrath",
       "name": "Flamewrath",
-      "description": "Learn Flamewrath. Increases the critical strike chance of Seeking Flame by 12%.",
+      "description": "Increases the critical strike chance of Seeking Flame by 12%.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 3,
@@ -106,8 +106,7 @@
       "hex_x": 3,
       "hex_y": -6,
       "effects": {
-        "ability_knight_of_xoroth_seeking_flame_crit": 4.0,
-        "unlock_ability": "knight_of_xoroth_flamewrath"
+        "ability_knight_of_xoroth_seeking_flame_crit": 4.0
       },
       "connected_to": [
         "knight_of_xoroth_hellfire_hellmaw"
@@ -607,6 +606,25 @@
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "knight_of_xoroth_unseal"
+    },
+    {
+      "talent_id": "knight_of_xoroth_hellfire_flamewrath_unlock",
+      "name": "Flamewrath",
+      "description": "Learn Flamewrath: strike an enemy with your weapon wreathed in flame, dealing heavy Physical damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "knight_of_xoroth_flamewrath"
+      },
+      "connected_to": [
+        "knight_of_xoroth_hellfire_indiscriminate"
+      ],
+      "icon_id": "knight_of_xoroth_flamewrath",
+      "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
     }
   ]
 }
