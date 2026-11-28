@@ -9738,6 +9738,60 @@
         "worn_leather_satchel",
         "kit_field_repair"
       ]
+    },
+    {
+      "vendor_id": "ah_provisioner",
+      "name": "Provisioner Haldis Crow",
+      "zone": "anchorhold",
+      "x": 114,
+      "y": 60,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 8,
+      "sells_gear": false,
+      "race": "aetherian",
+      "gender": "female",
+      "appearance_variant": 17,
+      "facing": "down",
+      "greeting": "Rations for the camp come first, and what's over I sell. It's plain and it's filling, and that's the most anyone can promise out here.",
+      "sells": [
+        "bread_and_cheese",
+        "roasted_meat",
+        "meal_trailbread",
+        "drink_waterskin",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_fruit",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "ah_trader",
+      "name": "Trader Ned Maddox",
+      "zone": "anchorhold",
+      "x": 122,
+      "y": 60,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 9,
+      "sells_gear": true,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 6,
+      "facing": "down",
+      "greeting": "Bags, bandages and boots, and whatever the crews drag back that isn't somebody's. I'll buy what you find out there, if it's clean and nobody's looking for it.",
+      "sells": [
+        "healing_potion_minor",
+        "mana_potion_minor",
+        "vial_empty",
+        "parchment",
+        "small_burlap_sack",
+        "worn_leather_satchel",
+        "kit_field_repair"
+      ]
     }
   ]
 }

@@ -102,6 +102,9 @@ DUNGEONS = [
     "The Bloodsail Raider", "The Raider's Hold",
     "The Galleon's Weather Deck", "The Galleon's Hold", "The Captain's Cabin",
     "The Eldest Sequoia", "The Eldest's Crown",
+    # Added 2026-11-28: the Shattered Reaches' dungeon, under the fallen island Veyl (Kyle: "One cave + 5-player
+    # dungeon", "10-12 works bro... 5 bosses"; tools/handbuilt_caelora_reaches_caves.py)
+    "The Hanging Deep",
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.
