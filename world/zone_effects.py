@@ -343,7 +343,7 @@ CAVES = [
     (NEST, ("Night Web's Hollow", "Widow's Lair", "The Zukk'ash Hive")),
     (HIVE, ("The Royal Hive", "The Undercrust", "The Dry Deep")),
     (ICE, ("The Frostward Descent", "The Weeping Ice", "Howling Barrows")),
-    (CRYSTAL, ("The Mother Vein", "The Cistern")),
+    (CRYSTAL, ("The Mother Vein", "The Cistern", "The Severed Vein")),
     (GREEN, ("Wailing Caverns", "Rotvine Hollow", "Veilfall Cave", "The Knothollow", "The World-Root Hollow")),
     (MOONWELL, ("Moonwell Hollow",)),
     (SHIP, ("The Bloodsail Raider", "The Raider's Hold", "The Galleon's Hold", "The Captain's Cabin")),

@@ -601,6 +601,16 @@
         139
       ],
       "continent": "eastern_kingdoms"
+    },
+    "anchorhold": {
+      "name": "Anchorhold",
+      "zone": "Anchorhold",
+      "master": "ah_skiffmaster",
+      "pos": [
+        -26,
+        110
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -970,6 +980,12 @@
     ],
     "lr_innkeeper": [
       "inn"
+    ],
+    "ah_innkeeper": [
+      "inn"
+    ],
+    "ah_skiffmaster": [
+      "flight"
     ]
   }
 }

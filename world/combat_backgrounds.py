@@ -239,6 +239,10 @@ ZONE_BACKGROUND = {
     "Lumen Reach": "sky",                         # its town (no fights)
     "The Wellstone Cistern": "crystal",           # the waterworks under Lumen Reach
     "The Shardlight Grotto": "crystal",           # the crystal bubbles under the Glasswater Terraces
+    "The Shattered Reaches": "sky",               # the route's second map (28 Nov 2026)
+    "Anchorhold": "sky",                          # its refugee camp (no fights)
+    "The Severed Vein": "crystal",                # the crack down the anchor's root
+    "The Hanging Deep": "sky",                    # Veyl, hanging by its chains over open sky
     "Keelstone": "sky",                           # the Anchorfields' town (no fights)
     "Dawnspear Wreck": "sky",                     # the Bastions' town (no fights)
     "Lastlight": "sky",                           # the Firmament's town (no fights)

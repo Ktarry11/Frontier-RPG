@@ -633,10 +633,24 @@ class PortalManager:
                 (94, 49): ("Lumen Reach", 62, 102),             # through the Reach Gate: arrive (62,100) off the gangway
                 (112, 52): ("The Wellstone Cistern", 42, 87),   # down the Spillgate into the waterworks
                 (22, 124): ("The Shardlight Grotto", 40, 81),   # into the crystal under the Glasswater Terraces
+                (98, 168): ("The Shattered Reaches", 100, 7),   # down the Southspan: arrive (100,5) on its end
             },
             "Lumen Reach": {(62, 103): ("The White Expanse", 94, 54)},     # back out of the gate: arrive (94,52)
             "The Wellstone Cistern": {(42, 89): ("The White Expanse", 112, 55)},
             "The Shardlight Grotto": {(40, 83): ("The White Expanse", 22, 127)},
+            # ===== THE SHATTERED REACHES (docs/shattered_reaches_brief.md): the route's second map, 6-11 =====
+            "The Shattered Reaches": {
+                (100, 2): ("The White Expanse", 98, 167),       # back up the Southspan: arrive (98,165)
+                (62, 52): ("Anchorhold", 60, 88),               # up the ramp through the Breach: arrive (60,86)
+                (122, 110): ("The Severed Vein", 40, 81),       # down into the crack under the Pylon Fields
+                (134, 162): ("The Hanging Deep", 90, 7),        # down the Tether's chains onto Veyl: arrive (90,5)
+            },
+            "Anchorhold": {(60, 89): ("The Shattered Reaches", 62, 57)},    # back down the ramp: arrive (62,55)
+            "The Severed Vein": {(40, 81): ("The Shattered Reaches", 122, 115)},
+            "The Hanging Deep": {
+                (90, 3): ("The Shattered Reaches", 134, 161),   # back up the chains: arrive (134,159)
+                (128, 146): ("The Shattered Reaches", 126, 152),  # the fast exit past the Underjaw, one way
+            },
             "Brinecoil Grotto": {(40, 81): ("Amberleaf Glade", 126, 97)},
             "The Quiet Vault": {(40, 87): ("Amberleaf Glade", 34, 23)},
             "Saltspine Hollow": {(46, 93): ("Duskfall Woods", 20, 35)},
