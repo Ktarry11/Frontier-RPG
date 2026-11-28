@@ -821,6 +821,47 @@ LUMEN_REACH_SHEET.update({
     "av_road_edge":      _cs("cs_stepping_stones"),
     "av_plaza_stone":    _sk("sk_deck_pale"),
 })
+#: The Shattered Reaches (docs/shattered_reaches_brief.md, CS1 rows 3 and the CS12 redos): storm-flattened grass and
+#: rain-dark stone on the islands, lichen on the rocks ("needle"), the wet storm grass on the meadows ("bluebell"),
+#: crystal grit round the pylons ("corrupt"), scorched stone on the Stormreach and rubble in Lowmere ("burned"), cracked
+#: ivory paving on the paths and the old bridge deck on the spans ("plaza"), rain pools.
+SHATTERED_REACHES_SHEET = dict(WHITE_EXPANSE_SHEET)
+SHATTERED_REACHES_SHEET.update({
+    "av_forest_floor":   _cs("cs_storm_grass"),
+    "av_forest_grass":   _cs("cs_storm_wet_grass"),
+    "av_fern_floor":     _sk("sk_wind_grass"),
+    "av_root_earth":     _cs("cs_cracked_mud"),
+    "av_needle_mulch":   _cs("cs_lichen_stone"),
+    "av_bluebell":       _cs("cs_storm_wet_grass"),
+    "av_road_centre":    _cs("cs_paving_cracked"),
+    "av_road_edge":      _cs("cs_fissured_rock"),
+    "av_elven_paving":   _cs("cs_abandoned_marble"),
+    "av_plaza_stone":    _cs("cs_old_bridge_deck"),
+    "av_mossy_cobble":   _cs("cs_overgrown_paving"),
+    "av_corrupt_ground": _cs("cs_crystal_grass"),
+    "av_fel_earth":      _sk("sk_crystal_veins"),
+    "av_scorched":       _cs("cs_scorched_stone"),
+    "av_burned_forest":  _cs("cs_marble_rubble"),
+    "av_lake_mud":       _cs("cs_cracked_mud"),
+    "av_lake_shallow":   _cs("cs_pebble_stream"),
+    "av_canopy":         _cs("cs_storm_grass", extra="canopy"),
+})
+#: Anchorhold, the Reaches' refugee camp: trodden camp floor and straw between the longhouses, the fort's yard of packed
+#: sand and stone on the lanes, cracked ivory paving in the fort's courts, the ramp's old deck
+ANCHORHOLD_SHEET = dict(SHATTERED_REACHES_SHEET)
+ANCHORHOLD_SHEET.update({
+    "av_forest_floor":   _cs("cs_storm_grass"),
+    "av_forest_grass":   _cs("cs_camp_straw"),
+    "av_fern_floor":     _cs("cs_camp_floor"),
+    "av_root_earth":     _cs("cs_cracked_mud"),
+    "av_bluebell":       _cs("cs_storm_wet_grass"),
+    "av_road_centre":    _cs("cs_garrison_yard"),
+    "av_road_edge":      _cs("cs_camp_floor"),
+    "av_elven_paving":   _cs("cs_paving_cracked"),
+    "av_plaza_stone":    _cs("cs_old_bridge_deck"),
+    "av_scorched":       _cs("cs_marble_rubble"),
+    "av_burned_forest":  _cs("cs_marble_rubble"),
+})
 HALCYON_SHEET = dict(EXPANSE_SHEET)
 HALCYON_SHEET.update({
     "av_road_centre":    _sk("sk_white_stone"),
@@ -1038,6 +1079,8 @@ ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_S
                "worldtree_halcyon_rest": HALCYON_SHEET,
                "caelora_white_expanse": WHITE_EXPANSE_SHEET,
                "caelora_lumen_reach": LUMEN_REACH_SHEET,
+               "caelora_shattered_reaches": SHATTERED_REACHES_SHEET,
+               "caelora_anchorhold": ANCHORHOLD_SHEET,
                "worldtree_anchorfields": ANCHOR_SHEET,
                "worldtree_keelstone": KEELSTONE_SHEET,
                "worldtree_aurelion": AURELION_SHEET,
@@ -1573,7 +1616,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
