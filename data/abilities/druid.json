@@ -760,6 +760,12 @@
           "level_req": 45,
           "cost": 120,
           "effect_value": 70
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 142,
+          "effect_value": 83
         }
       ],
       "target_type": "enemy_aoe",
@@ -767,7 +773,10 @@
       "icon_id": null,
       "damage_school": "nature",
       "_design_note": "Not learned from level alone - granted by the Typhoon talent in the Balance tree. A violent gust of wind blasts all enemies for Nature damage.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "druid_berserk",

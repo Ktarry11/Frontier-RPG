@@ -550,13 +550,22 @@
           "level_req": 50,
           "cost": 30,
           "effect_value": 90
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 33,
+          "effect_value": 99
         }
       ],
       "target_type": "enemy_aoe",
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Divine Storm talent in the Retribution tree. An instant weapon attack against all nearby enemies. Real WOTLK also heals your party for a share of the damage dealt - not modeled here since damage+party-heal combos aren't supported yet."
+      "_design_note": "Not learned from level alone - granted by the Divine Storm talent in the Retribution tree. An instant weapon attack against all nearby enemies. Real WOTLK also heals your party for a share of the damage dealt - not modeled here since damage+party-heal combos aren't supported yet.",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "paladin_repentance",

@@ -1545,6 +1545,12 @@
           "level_req": 50,
           "cost": 105,
           "effect_value": 150
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 116,
+          "effect_value": 166
         }
       ],
       "icon_id": null,
@@ -1553,7 +1559,10 @@
       "specs": [
         "sun_cleric_valkyrie"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "_tuning": [
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
+      ]
     },
     {
       "ability_id": "sun_cleric_gavel_of_light",
@@ -1805,6 +1814,12 @@
           "level_req": 50,
           "cost": 29,
           "effect_value": 53
+        },
+        {
+          "rank": 2,
+          "level_req": 58,
+          "cost": 32,
+          "effect_value": 59
         }
       ],
       "icon_id": null,
@@ -1820,7 +1835,8 @@
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)",
-        "23 Nov 2026: stays instant with a 2-turn cooldown (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
+        "23 Nov 2026: stays instant with a 2-turn cooldown (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)",
+        "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line."
       ],
       "cast_speed": "instant",
       "specs": [
