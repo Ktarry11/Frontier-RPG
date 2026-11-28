@@ -30,6 +30,7 @@ def main(argv):
     ap.add_argument("--outings", type=int, default=160)
     ap.add_argument("--pace", action="store_true")
     ap.add_argument("--seed", type=int, default=3)
+    ap.add_argument("--steer", choices=("primary", "alt"), help="the player always encourages this road")
     args = ap.parse_args(argv)
 
     from world import bond_manager as BM
@@ -95,6 +96,12 @@ def main(argv):
                         continue
                     if w["kind"] in ("history", "milestone"):
                         cv.choose(rid, 0)
+                    elif args.steer and w["kind"] == "development":
+                        arc = g.arcs[rid]
+                        want = GD.ROAD_PULL[arc["shape" if args.steer == "primary" else "alt"]]
+                        avoid = GD.ROAD_PULL[arc["alt" if args.steer == "primary" else "shape"]]
+                        pick = sorted(want - avoid) or sorted(want)
+                        cv.choose(rid, pick[0])
                     else:
                         cv.choose(rid, random.choice(CV.APPROACHES))
                 rm.queue.clear()
