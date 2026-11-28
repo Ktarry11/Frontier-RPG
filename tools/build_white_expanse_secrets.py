@@ -72,7 +72,7 @@ def main():
         print(f"{ZONE}: {len(secrets)} caches, clean")
         return 0
     doc["secrets"] = others + secrets
-    PATH.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    PATH.write_text(json.dumps(doc, ensure_ascii=False) + "\n", encoding="utf-8")       # one line, as build_secrets.py writes it
     print(f"{ZONE}: {len(secrets)} caches written")
     return 0
 
