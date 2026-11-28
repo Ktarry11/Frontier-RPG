@@ -221,7 +221,12 @@ class GroupDynamics:
         else (for borrowed pair beats) their pair line."""
         st = self.arc_state.get(rid) or {}
         mine = self.lines.get(rid) or {}
-        if st.get("stage", 0) >= 3 and not st.get("failed") and mine.get(key + "_after"):
+        done = st.get("stage", 0) >= 3 and not st.get("failed")
+        alt = st.get("path") == "alt"
+        if done and alt and mine.get(key + "_alt_after"):
+            t = mine[key + "_alt_after"]
+        elif done and not alt and mine.get(key + "_after"):
+            # the "after" lines are written for the primary ending; someone who went the other way keeps their own
             t = mine[key + "_after"]
         elif st.get("failed") and mine.get(key + "_failed"):
             t = mine[key + "_failed"]
