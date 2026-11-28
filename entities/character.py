@@ -2325,7 +2325,10 @@ class Character(StatusEffectMixin):
                 if not tree.can_spend_in_tier(tier, tree.total_points_spent()):
                     continue
                 for node in tree.get_nodes_in_tier(tier):
-                    if ((getattr(node, "effects", None) or {}).get("unlock_ability") and node.can_spend_point()
+                    eff = getattr(node, "effects", None) or {}
+                    # Cryobolt/Cryolance give a Cryotherapist its heal the way an unlock gives a spell
+                    if ((eff.get("unlock_ability") or any(k.startswith("cryo_convert") for k in eff))
+                            and node.can_spend_point()
                             and self.spend_talent_point(tree_id, node.talent_id)):
                         spent += 1
                         placed = True

@@ -313,7 +313,7 @@
       "ability_id": "venomancer_emerald_veil",
       "name": "Emerald Veil",
       "resource_type": "mana",
-      "cooldown": 4,
+      "cooldown": 1,
       "effect_type": "heal",
       "duration": 0,
       "stat_mods": {},
@@ -324,8 +324,8 @@
         {
           "rank": 1,
           "level_req": 6,
-          "cost": 54,
-          "effect_value": 63
+          "cost": 30,
+          "effect_value": 88
         },
         {
           "rank": 2,
@@ -373,7 +373,10 @@
       "icon_id": null,
       "_implementation_note": "Real tooltip also grants a 20-sec damage-absorb shield alongside the heal - this engine doesn't have a generic 'shield' status effect yet (only heal/hot/buff/debuff/dot). Flagging rather than half-implementing; revisit once a shield mechanic exists.",
       "_rank_note": "15 Nov 2026: a Vizier healer had no direct heal until 14 (every other healer has one by 10); the heal parity sim read it at ~0 at level 10. A first rank at 6 now.",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_tuning": [
+        "28 Nov 2026, healer pass: a level 10 healer couldn't afford it on a level 10 mana pool (Vizier and Grovekeeper healed about half what a classic healer does at 10). First rank cheaper, value x1.4, cooldown 1."
+      ]
     },
     {
       "ability_id": "venomancer_antivenom",
@@ -772,8 +775,8 @@
         {
           "rank": 1,
           "level_req": 2,
-          "cost": 40,
-          "effect_value": 49,
+          "cost": 25,
+          "effect_value": 59,
           "heal_value": 54
         },
         {
@@ -841,7 +844,8 @@
         "16 Nov 2026, the healing formula's every-healer pass (tools/calibrate_spec_auras.py --kind healing, healers held within 10% by hand): formula_identity 0.8 (combat/heal_formula.rank_size). Vizier rolls three HoTs at once and healed a quarter more than the others.",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)"
+        "21 Nov 2026: an over-time spell refreshes rather than stacks, so it's sized by 0.4 of its speed's time saving, not all of it (instant: 0.73x a medium one; tools/build_cast_speeds.py)",
+        "28 Nov 2026, healer pass: a level 10 healer couldn't afford it on a level 10 mana pool (Vizier and Grovekeeper healed about half what a classic healer does at 10). First rank cheaper, value x1.2."
       ],
       "_over_time_lifted": [
         1.78
