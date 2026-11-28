@@ -261,6 +261,11 @@ class Conversations:
         for rid, w in list(self.wants.items()):
             if self.outings - w["since"] > EXPIRE and w["kind"] != "milestone":
                 del self.wants[rid]
+                if w["kind"] == "development":
+                    try:
+                        (self.rm().groups.arc_state.get(rid) or {}).pop("await_talk", None)
+                    except Exception:
+                        pass
                 if w["kind"] in EMOTIONAL:
                     self.ignored[rid] = self.ignored.get(rid, 0) + 1
                     self.trust(rid, -1)
@@ -414,16 +419,23 @@ class Conversations:
             self.seeds.append({"rid": rid, "said": approach, "about": sub, "until": self.outings + 12,
                                "kind": "first_down" if sub in ("wipe", "near_death") else sub})
         if kind == "development":
-            st = g.arc_state.get(rid) or {}
+            (g.arc_state.get(rid) or {}).pop("await_talk", None)
             arc = g.arcs.get(rid) or {}
-            shape = arc.get("alt") if st.get("path") == "alt" else arc.get("shape")
+            shapes = {arc.get("shape"), arc.get("alt")}
             if f == "lands":
                 g.push(rid, "listened")
-                if shape == "slide" and approach in ("tough", "honest"):
+            # the fork: what you encourage is the road they take (an approach both roads share cancels out)
+            from world.group_dynamics import ROAD_PULL
+            to_main = approach in ROAD_PULL.get(arc.get("shape"), ())
+            to_alt = approach in ROAD_PULL.get(arc.get("alt"), ())
+            if to_main != to_alt:
+                g.push(rid, "steer_primary" if to_main else "steer_alt")
+            if "slide" in shapes:
+                if approach in ("tough", "honest") and f == "lands":
                     g.push(rid, "pulled_back")
-            elif f == "stings" and shape == "slide" and approach == "comfort":
-                g.push(rid, "dark_power")
-            if shape == "burnout" and approach in ("comfort", "listen"):
+                elif approach in ROAD_PULL["slide"]:
+                    g.push(rid, "dark_power")
+            if "burnout" in shapes and approach in ("comfort", "listen"):
                 g.push(rid, "let_others")
         if kind == "relationship" and about:
             if approach in ("comfort", "honest") and f != "stings":

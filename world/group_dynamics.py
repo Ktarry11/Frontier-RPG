@@ -83,6 +83,23 @@ DRIVERS = {
     "homesick": {"long_stint": 0.5, "confided": 1.5, "quest_done": 2.0},
     "burnout": {"carried": 1.5, "wipe": 1.0, "fondness_to": 1.0},
 }
+#: how much each shape's events count, so both roads come up about as often in ordinary play (tools/sim_arcs.py)
+PACE = {"belonging": 0.6, "burnout": 0.75, "faith": 1.1, "fray": 0.75, "homesick": 0.7, "humbled": 2.0,
+        "let_go": 2.0, "redemption": 1.9, "rise": 1.1, "settle": 0.6, "slide": 1.05, "thaw": 0.9, "voice": 2.0,
+        "won_over": 1.0}
+#: a talk after a turning point that lands steers them onto their main road, one that stings onto the other
+STEER = 2.0
+#: in the talk after a turning point, the approaches that encourage each road (tools/sim_arcs.py checks every
+#: arc pair in use has at least one approach of its own on each side, so how you talk to them is the fork)
+ROAD_PULL = {
+    "belonging": {"comfort", "joke"}, "burnout": {"joke", "tough"}, "faith": {"comfort", "listen"},
+    "fray": {"honest", "tough"}, "homesick": {"listen", "honest"}, "humbled": {"listen", "tough"},
+    "let_go": {"listen", "honest"}, "redemption": {"honest", "tough"}, "rise": {"honest", "tough"},
+    "settle": {"comfort", "joke"}, "slide": {"comfort", "joke"}, "thaw": {"comfort", "listen"},
+    "voice": {"listen", "honest"}, "won_over": {"listen", "joke"},
+}
+#: how much a road's own events tip the lean, next to the talks
+LEAN_WEIGHT = 0.08
 #: events that pull an arc back (a slide caught in time, a thaw refreezing)
 UNDO = {"slide": {"pulled_back": 3.0}, "thaw": {"friend_left": 2.0, "crew_split": 2.0},
         "fray": {"crew_formed": 1.5}, "burnout": {"let_others": 2.5}}
@@ -637,37 +654,62 @@ class GroupDynamics:
             self.log_story(a, b, moment)
 
     def push(self, rid, event, amount=None):
-        """Something happened that can move rid's arc."""
+        """Something happened that can move rid's arc.
+
+        Two things move separately (Kyle, 28 Nov 2026: either outcome about a 50/50 chance). The clock,
+        "progress", is how far along the arc is: any of the events that drive either road wind it on, evened
+        out by PACE so every shape moves at about the same speed, and it sets off the cracks, the turn and
+        the change. The lean says which road: each road's own events tip it a little, and the player's talks
+        after a turning point tip it a lot ("steer_primary" when what they said landed, "steer_alt" when it
+        stung). The turn locks the road. A one-road recruit has no lean to speak of."""
         arc = self.arcs.get(rid) or {}
         if not arc or arc.get("anchor"):
             return
         st = self.arc_state.setdefault(rid, {"progress": 0.0, "stage": 0, "path": "primary", "failed": False,
                                              "changed": [], "fail": 0.0})
+        st.setdefault("lean", 0.0)
         if st.get("stage", 0) >= 3 or st.get("failed"):
             return
-        shape = arc.get("alt") if st["path"] == "alt" else arc.get("shape")
-        gain = DRIVERS.get(shape, {}).get(event)
-        if amount is not None and gain:
-            gain = amount
-        if gain:
-            st["progress"] += gain
-        back = UNDO.get(shape, {}).get(event)
-        if back:
-            st["progress"] = max(0.0, st["progress"] - back)
-        # a recruit who can go two ways tips onto the alternate path if the alternate's driver keeps coming
-        alt = arc.get("alt")
-        if alt and st["path"] == "primary" and st["stage"] == 0:
-            ag = DRIVERS.get(alt, {}).get(event, 0)
-            st["alt_pull"] = st.get("alt_pull", 0.0) + ag
-            if st["alt_pull"] >= ARC_STEPS[0] + 1 and st["alt_pull"] > st["progress"]:
-                st["path"], st["progress"] = "alt", st["alt_pull"]
-        # failing: the arc's fail condition (UNDO events) piling up after the turn
-        if back and st["stage"] >= 2:
-            st["fail"] = st.get("fail", 0.0) + back
-            if st["fail"] >= 6.0 and self.can(rid, "arc_failed"):
-                st["failed"], st["due"] = True, "arc_failed"
-                return
+        locked = st.get("stage", 0) >= 2
+        roads = [("primary", arc.get("shape"), 1.0)]
+        if arc.get("alt"):
+            roads.append(("alt", arc.get("alt"), -1.0))
+        if event in ("steer_primary", "steer_alt"):
+            if not locked and len(roads) == 2:
+                st["lean"] += (amount if amount is not None else STEER) * (1 if event == "steer_primary" else -1)
+        else:
+            tick, undone = 0.0, 0.0
+            for path, shape, sign in roads:
+                if not shape or (locked and path != st["path"]):
+                    continue
+                gain = DRIVERS.get(shape, {}).get(event)
+                if gain:
+                    gain = (amount if amount is not None else gain) * PACE.get(shape, 1.0)
+                    tick = max(tick, gain)
+                    if st["stage"] == 0:
+                        # only what happens before the cracks tips the road; after that it's the talk's to decide
+                        st["lean"] += sign * gain * LEAN_WEIGHT
+                back = UNDO.get(shape, {}).get(event)
+                if back:
+                    if locked:
+                        undone += back
+                    elif st["stage"] == 0:
+                        st["lean"] -= sign * back * LEAN_WEIGHT
+            st["progress"] += tick
+            if undone:
+                st["progress"] = max(0.0, st["progress"] - undone)
+                if st["stage"] >= 2:
+                    st["fail"] = st.get("fail", 0.0) + undone
+                    if st["fail"] >= 6.0 and self.can(rid, "arc_failed"):
+                        st["failed"], st["due"] = True, "arc_failed"
+                        return
+        if not locked and len(roads) == 2 and st["lean"]:
+            st["path"] = "primary" if st["lean"] > 0 else "alt"
         while st["stage"] < 3 and st["progress"] >= ARC_STEPS[st["stage"]]:
+            # one beat at a time, and the talk after the crack gets its say before the turn locks the road
+            if st.get("due") or (st["stage"] == 1 and st.get("await_talk")):
+                st["progress"] = min(st["progress"], ARC_STEPS[st["stage"]])
+                break
             st["stage"] += 1
             st["due"] = ("arc_cracks", "arc_turn", "arc_become")[st["stage"] - 1]
             if st["path"] == "alt":
@@ -742,7 +784,9 @@ class GroupDynamics:
                     st.setdefault("changed", []).append(due)
                     try:
                         from world.conversations import get_conversations
-                        get_conversations().want(rid, "development", reason=due)
+                        if get_conversations().want(rid, "development", reason=due, force=True) and \
+                                due == "arc_cracks":
+                            st["await_talk"] = True
                     except Exception:
                         pass
                     return True

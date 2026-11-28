@@ -281,6 +281,7 @@ def findings():
         bad.append("grey: rivals' respect made them friends (respect isn't friendship)")
 
     # 9 arcs
+    GD_DRIVERS = __import__("world.group_dynamics", fromlist=["x"]).DRIVERS
     arc_rid = next((x for x in ids if (g.arcs.get(x) or {}).get("shape")), None)
     anchor = next((x for x in ids if (g.arcs.get(x) or {}).get("anchor")), None)
     if arc_rid:
@@ -289,8 +290,33 @@ def findings():
         g.arc_state.pop(arc_rid, None)
         for _ in range(40):
             g.push(arc_rid, ev)
+            # each turning point waits for its beat to be heard and the crack's talk to be had
+            (g.arc_state.get(arc_rid) or {}).update(due=None, await_talk=None)
         if (g.arc_state.get(arc_rid) or {}).get("stage", 0) < 3:
             bad.append(f"arc: {arc_rid} ({shape}) never reached its Become")
+        # the fork: a two-road arc held at the crack goes the way the talk encourages
+        from world.group_dynamics import ROAD_PULL
+        two = next((x for x in ids if (g.arcs.get(x) or {}).get("alt")), None)
+        if two:
+            arc = g.arcs[two]
+            pick = next(iter(ROAD_PULL[arc["alt"]] - ROAD_PULL[arc["shape"]]), None)
+            if pick is None:
+                bad.append(f"arc: {two} has no approach that leads to its alternate road")
+            else:
+                ev2 = next(iter(GD_DRIVERS[arc["shape"]]))
+                g.arc_state.pop(two, None)
+                while (g.arc_state.get(two) or {}).get("stage", 0) < 1:
+                    g.push(two, ev2)
+                g.arc_state[two].update(due=None)
+                cv.wants[two] = {"kind": "development", "sub": None, "about": None, "since": cv.outings,
+                                 "reason": "arc_cracks"}
+                cv.choose(two, pick)
+                ev3 = next(iter(GD_DRIVERS[arc["alt"]]))
+                for _ in range(40):
+                    g.push(two, ev3)
+                    g.arc_state[two]["due"] = None
+                if g.arc_state[two].get("path") != "alt" or g.arc_state[two].get("stage", 0) < 3:
+                    bad.append(f"arc: {two} was steered to its alternate road and didn't take it")
     if anchor:
         for ev in ("wipe", "crew_formed", "fondness_to", "carried"):
             g.push(anchor, ev)
