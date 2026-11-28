@@ -258,10 +258,10 @@ SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHR
 #: the people out in the forest (tools/build_gilded_canopy_people.py writes their records); most live in Loftwood
 NPC_POSITIONS = {
     "gc_branch_pruner":  (114, 18),   # Pruner Wren Talley, cutting the Longspan's bough back
-    "gc_wilds_hunter":   (164, 62),   # Huntress Ilka Varr, of the keepers, in the Gold Wilds
+    "gc_wilds_hunter":   (164, 62),   # Huntress Kesta Varr, of the keepers, in the Gold Wilds
     "gc_bloomwarden":    (36, 70),    # Bloomwarden Aster Lune, tending the swallowed sanctuary
-    "gc_defector":       (148, 120),  # Tomas Reyne, a cutter who walked out of the Felling Camp
-    "gc_root_watcher":   (72, 140),   # Rootwatcher Bryn Ashe, watching the roots break the surface
+    "gc_defector":       (148, 120),  # Joren Reyne, a feller who walked out of the Felling Camp
+    "gc_root_watcher":   (72, 140),   # Rootwatcher Bryn Calloway, watching the roots break the surface
 }
 #: Ines in the Sanctuary and Andres at the Felling Camp's edge (Nadim is in Loftwood); placed after the route's zones
 RECRUIT_SPOTS = {"ines": (26, 66), "andres_villalobos": (140, 126)}

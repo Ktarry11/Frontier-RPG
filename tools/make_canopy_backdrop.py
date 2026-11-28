@@ -29,12 +29,16 @@ from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/tiles/sky/backdrop"
-SPRITES = [
+#: Kyle's CS16 (28 Nov 2026): tree crowns drawn from directly above, so the layers are treetops with no trunks showing.
+#: The side-view trees are the fallback if the crowns aren't there.
+CROWNS = sorted((ROOT / "assets/tiles/caelora/crowns").glob("cs_crown_*.png"))
+SPRITES = [str(p.relative_to(ROOT)) for p in CROWNS if "autumn" not in p.name and "misty" not in p.name] or [
     "assets/tiles/caelora/props/cs_great_tree.png",
     "assets/tiles/sky/props/sk_gold_tree.png",
     "assets/tiles/sky/props/sk_weeping_gold.png",
     "assets/tiles/caelora/props/cs_young_tree.png",
 ]
+TOP_DOWN = bool(CROWNS)
 SIZE = 512
 #: the canopy's air: the colour distance pulls everything toward
 HAZE = np.array([128, 140, 112], np.float32)
@@ -92,7 +96,10 @@ def make_layer(name):
                 t2 = t.resize((max(1, int(t.width * s)), max(1, int(t.height * s))), Image.LANCZOS)
                 if rng.random() < 0.5:
                     t2 = t2.transpose(Image.FLIP_LEFT_RIGHT)
-                ox, oy = int(jx - t2.width / 2), int(jy - t2.height * 0.55)
+                if TOP_DOWN:
+                    # from above a crown has no up: any turn, and flipped either way
+                    t2 = t2.rotate(rng.choice((0, 90, 180, 270)), expand=True)
+                ox, oy = int(jx - t2.width / 2), int(jy - t2.height * (0.5 if TOP_DOWN else 0.55))
                 for dx in (-SIZE, 0, SIZE):
                     for dy in (-SIZE, 0, SIZE):
                         canvas.alpha_composite(t2, (ox + dx, oy + dy)) if (
