@@ -8541,6 +8541,102 @@
           }
         }
       }
+    },
+    "The Coffer Ring": {
+      "name": "The Coffer Ring",
+      "open_zone": {
+        "name": "The Coffer Ring",
+        "creatures": {
+          "Stormcrest Gull": 3,
+          "Cloudskate": 2,
+          "Bridge-Wind Sprite": 2
+        }
+      },
+      "subzones": {
+        "The Lightbridge Landing": {
+          "name": "The Lightbridge Landing",
+          "creatures": {
+            "Stormcrest Gull": 5,
+            "Cloudskate": 4,
+            "Bridge-Wind Sprite": 4
+          }
+        },
+        "Farbeacon": {
+          "name": "Farbeacon",
+          "creatures": {}
+        },
+        "The Wrack Shore": {
+          "name": "The Wrack Shore",
+          "creatures": {
+            "Wrack Roc": 4,
+            "Wrack Harpy": 5,
+            "Squall Wraith": 3,
+            "Nesting Thunderbeak": 4,
+            "The Squallmother": 0
+          }
+        },
+        "The Gnawed Rim": {
+          "name": "The Gnawed Rim",
+          "creatures": {
+            "Gnawer Rimclimber": 5,
+            "Rim Gnawer Drone": 4,
+            "Rim Spitter": 3,
+            "Chewed Rock Elemental": 3,
+            "The Rim's Mouth": 0
+          }
+        },
+        "The Tithe Yards": {
+          "name": "The Tithe Yards",
+          "creatures": {
+            "Tithe Yard Legionary": 5,
+            "Tithe Yard Inquisitor": 3,
+            "Cargo Lifter Construct": 4,
+            "Yard Gravity Binder": 2,
+            "Tallymaster Benedek Penhallow": 0
+          }
+        },
+        "The Bonded Stores": {
+          "name": "The Bonded Stores",
+          "creatures": {
+            "Woken Instrument": 4,
+            "Wandering Orrery": 3,
+            "Crated Specimen": 4,
+            "Animated Ledger": 3,
+            "Item Four Hundred and Six": 0
+          }
+        },
+        "The Sunward Causeway": {
+          "name": "The Sunward Causeway",
+          "creatures": {
+            "Causeway Sentinel": 4,
+            "Squall Wraith": 2,
+            "Wrack Roc": 1
+          }
+        }
+      },
+      "caves": {
+        "The Underhang": {
+          "name": "The Underhang",
+          "creatures": {
+            "Underhang Gnawer": 4,
+            "Underhang Crawler": 4,
+            "Drop Spitter": 4,
+            "Drop Shade": 4,
+            "The Rim-Eater": 0
+          }
+        },
+        "The Bonded Vaults": {
+          "name": "The Bonded Vaults",
+          "creatures": {
+            "Vault Bondsman": 4,
+            "Strongroom Sentinel": 4,
+            "Tallied Specimen": 4,
+            "Woken Lens": 4,
+            "Bonded Clerk": 4,
+            "Depot-Marshal Hadria Vence": 0
+          }
+        }
+      }
     }
   }
 }

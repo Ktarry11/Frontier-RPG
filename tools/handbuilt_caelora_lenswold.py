@@ -24,8 +24,8 @@ going round.
 HARD CONTRACTS (world/portal_manager.py)
   portals  the Gilded Canopy (100,2), up the Long Branch; Lowstair (66,27), through its gatehouse; the Specimen
            Vaults (22,118); the Undercroft (58,188)
-  later    the Meridian Athenaeum (100,200),
-           the dungeon; the Crownlands (130,218)
+           the Meridian Athenaeum (100,200), the dungeon; the Coffer Ring (198,123), off Drift B
+  later    the Crownlands (130,218)
 """
 import os
 
@@ -44,8 +44,8 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair", (22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
-           (100, 200): "The Meridian Athenaeum"}
-ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 197)]
+           (100, 200): "The Meridian Athenaeum", (198, 123): "The Coffer Ring"}
+ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 197), (193, 122)]
 LATER_PORTALS = {(130, 218): "The Crownlands"}
 START = (100, 5)
 
@@ -81,6 +81,7 @@ BRIDGES = [
     ([(182, 89), (184, 102)], 2.0),             # Drift A to Drift B
     ([(181, 126), (179, 137)], 2.0),            # Drift B to Drift C
     ([(130, 206), (130, 220)], 2.8),            # the Crown Stair, south-east off the top
+    ([(189, 122), (199, 123)], 2.2),            # the long light bridge off Drift B to the Coffer Ring
 ]
 #: the terrace walls: white marble steps across the whole slope, the lowest at the Landing, the highest under the crown
 RIDGES = [
@@ -233,7 +234,7 @@ GRADE = None
 DROP = None
 
 GAPS = [("ell", 100, 9, 4, 3), ("ell", 66, 28, 4, 3), ("ell", 22, 118, 3, 2), ("ell", 58, 188, 3, 2),
-        ("ell", 100, 198, 5, 3), ("ell", 130, 212, 3, 3)]
+        ("ell", 100, 198, 5, 3), ("ell", 196, 123, 3, 2), ("ell", 130, 212, 3, 3)]
 
 ROADS = {
     "climb":     ([(100, 5), (100, 20), (104, 40), (100, 60), (96, 84), (100, 106), (104, 126), (102, 148),

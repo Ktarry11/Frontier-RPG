@@ -35,6 +35,7 @@ ZONES = {
     "anchorhold": "tools.handbuilt_caelora_anchorhold",
     "gilded_canopy": "tools.handbuilt_caelora_gilded_canopy",
     "lenswold": "tools.handbuilt_caelora_lenswold",
+    "coffer_ring": "tools.handbuilt_caelora_coffer_ring",
     "lowstair": "tools.handbuilt_caelora_lowstair",
     "loftwood": "tools.handbuilt_caelora_loftwood",
     "lumen_reach": "tools.handbuilt_caelora_lumen_reach",

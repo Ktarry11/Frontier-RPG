@@ -65,6 +65,7 @@ ZONE_POOLS = {
     "celestial_expanse": ("pool_fresh",),                  # the great sky river and its pools (20 Nov 2026)
     "white_expanse": ("pool_fresh", "pool_reeds"),         # the Spillgate's stream and the farm pond (28 Nov 2026)
     "shattered_reaches": ("pool_fresh",),                  # the rain pools on the broken islands (28 Nov 2026)
+    "coffer_ring": ("pool_fresh",),                        # the storm pools and the Yards' dock basin (28 Nov 2026)
     "lenswold": ("pool_fresh",),                           # the old reflecting pools on the terraces (28 Nov 2026)
     "gilded_canopy": ("pool_fresh",),                      # the forest floor's pools and the Sanctuary's (28 Nov 2026)
     "anchorfields": ("pool_fresh",),                       # the Estates' pool, the coolant pond, Tiltside's spring

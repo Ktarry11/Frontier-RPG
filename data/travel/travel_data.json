@@ -631,6 +631,16 @@
         134
       ],
       "continent": "eastern_kingdoms"
+    },
+    "farbeacon": {
+      "name": "Farbeacon",
+      "zone": "The Coffer Ring",
+      "master": "cr_skiffmaster",
+      "pos": [
+        -16,
+        140
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1011,6 +1021,12 @@
       "inn"
     ],
     "ls_skiffmaster": [
+      "flight"
+    ],
+    "cr_innkeeper": [
+      "inn"
+    ],
+    "cr_skiffmaster": [
       "flight"
     ]
   }

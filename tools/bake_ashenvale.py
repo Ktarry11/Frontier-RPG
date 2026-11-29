@@ -922,6 +922,25 @@ LENSWOLD_SHEET.update({
     "av_cliff_a":        _cs("cs_wall_white_marble"),
     "av_cliff_b":        _cs("cs_wall_ruined_marble"),
 })
+#: the Coffer Ring: storm grass and heather on the open rock, island rock on the rough, the Ascendancy's parade flags
+#: in the Yards and Farbeacon, cracked paving for the ring road, the old bridge deck on the bridges
+COFFER_RING_SHEET = dict(SHATTERED_REACHES_SHEET)
+COFFER_RING_SHEET.update({
+    "av_forest_floor":   _cs("cs_storm_grass"),
+    "av_forest_grass":   _sk("sk_heather"),
+    "av_fern_floor":     _sk("sk_wind_grass"),
+    "av_root_earth":     _sk("sk_island_rock"),
+    "av_needle_mulch":   _cs("cs_lichen_stone"),
+    "av_bluebell":       _sk("sk_heather"),
+    "av_road_centre":    _cs("cs_white_gravel"),
+    "av_road_edge":      _sk("sk_turf_stones"),
+    "av_elven_paving":   _cs("cs_garrison_yard"),
+    "av_mossy_cobble":   _cs("cs_market_flags"),
+    "av_corrupt_ground": _cs("cs_gnawer_slime"),
+    "av_fel_earth":      _cs("cs_chewed_crystal"),
+    "av_plaza_stone":    _cs("cs_old_bridge_deck"),
+    "av_canopy":         _cs("cs_storm_grass", extra="canopy"),
+})
 #: Lowstair, the Lenswold's college: white avenues and terrace paving through every court, silver marble in the halls'
 #: forecourts, clipped lawn in the Quad's squares, flower beds in the physic garden
 LOWSTAIR_SHEET = dict(LENSWOLD_SHEET)
@@ -1175,6 +1194,7 @@ ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_S
                "caelora_loftwood": LOFTWOOD_SHEET,
                "caelora_lenswold": LENSWOLD_SHEET,
                "caelora_lowstair": LOWSTAIR_SHEET,
+               "caelora_coffer_ring": COFFER_RING_SHEET,
                "worldtree_anchorfields": ANCHOR_SHEET,
                "worldtree_keelstone": KEELSTONE_SHEET,
                "worldtree_aurelion": AURELION_SHEET,
@@ -1710,7 +1730,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
