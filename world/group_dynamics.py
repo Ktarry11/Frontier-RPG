@@ -107,6 +107,10 @@ COMPANY_SIGN = {"thaw": 1, "settle": 1, "belonging": 1, "won_over": 1, "rise": 1
 COMPANY = 0.12
 #: the company they keep can lean them only so far: one talk that pushes the other way still wins
 COMPANY_CAP = 1.5
+#: the bond stage (0 stranger, 1 acquaintance, 2 companion, 3 friend) a recruit must reach with the player before each
+#: arc beat (cracks, turn, change) can happen. Kyle, 28 Nov 2026: a stranger shouldn't go through a whole arc in one
+#: bad dungeon run. The clock waits at the threshold; the lean keeps listening to company until the turn.
+ARC_BOND_GATE = (1, 2, 3)
 #: how much a road's own events tip the lean, next to the talks
 LEAN_WEIGHT = 0.08
 #: events that pull an arc back (a slide caught in time, a thaw refreezing)
@@ -718,13 +722,23 @@ class GroupDynamics:
             st["path"] = "primary" if total > 0 else "alt"
         while st["stage"] < 3 and st["progress"] >= ARC_STEPS[st["stage"]]:
             # one beat at a time, and the talk after the crack gets its say before the turn locks the road
-            if st.get("due") or (st["stage"] == 1 and st.get("await_talk")):
+            if st.get("due") or (st["stage"] == 1 and st.get("await_talk")) \
+                    or self._bond_stage(rid) < ARC_BOND_GATE[st["stage"]]:
                 st["progress"] = min(st["progress"], ARC_STEPS[st["stage"]])
                 break
             st["stage"] += 1
             st["due"] = ("arc_cracks", "arc_turn", "arc_become")[st["stage"] - 1]
             if st["path"] == "alt":
                 st["due"] = {"arc_cracks": "arc_cracks", "arc_turn": "alt_turn", "arc_become": "alt_become"}[st["due"]]
+
+    def _bond_stage(self, rid):
+        """How far the player and rid have come (bond_manager.STAGES index). Arcs wait on it (ARC_BOND_GATE)."""
+        try:
+            from world.bond_manager import get_bond_manager
+            b = get_bond_manager().bonds.get(rid)
+            return b.stage if b is not None else len(ARC_BOND_GATE) + 1
+        except Exception:
+            return len(ARC_BOND_GATE) + 1
 
     def _company_lean(self, rid, ids):
         """Friends beside them tip a two-road arc toward the road that grows among friends, rivals the other."""
