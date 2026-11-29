@@ -641,6 +641,16 @@
         140
       ],
       "continent": "eastern_kingdoms"
+    },
+    "low_hoist": {
+      "name": "Low Hoist",
+      "zone": "Low Hoist",
+      "master": "sc_skiffmaster",
+      "pos": [
+        -34,
+        128
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1027,6 +1037,12 @@
       "inn"
     ],
     "cr_skiffmaster": [
+      "flight"
+    ],
+    "sc_innkeeper": [
+      "inn"
+    ],
+    "sc_skiffmaster": [
       "flight"
     ]
   }

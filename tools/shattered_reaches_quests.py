@@ -402,4 +402,36 @@ def build():
         "the Gnawers are, and where they came from, and I'll have to write that I don't know. It's the first time in "
         "my life I've been glad to write that word.",
         zone=AH, requires_quests=["srx_bitten_through"], elite=True))
+
+    # ---- the two roads on (Kyle, 29 Nov 2026: "We would certainly need quests that send players to both the canopy
+    #      and to the town in shardcut"): one breadcrumb down the Long Bough to Loftwood, one west over the Cutters'
+    #      Span to Low Hoist
+    A(Q("srx_a_satchel_for_loftwood", "A Satchel for Loftwood", CORRA, 10, 11, "Couriered",
+        "There's a nurse from Cork running a ward in a treehouse in the Gilded Canopy, Rosalind Lark, and she's out of "
+        "nearly everything. She sent a skiff for help, and I've packed what I can spare in this satchel. Burn salve, "
+        "mostly, because the sap up there takes the skin off people's hands. Take the Longspan south off the Tether, "
+        "and when you're in the Canopy, ask for the lift up into the Sunmother. Loftwood's at the top, and she'll be "
+        "on the ward.",
+        [deliver("srq_loftwood_satchel", "Take Corra's satchel to Mender Rosalind Lark in Loftwood")],
+        "Keep it out of the rain if you can. Half of it's bandages, and they're no use to her wet.",
+        "Corra sent this? Bless her, that's burn salve, and I've got Pruners with no skin left on their palms.\n\n"
+        "You'll find plenty of work in Loftwood, and plenty of people who'll tell you the forest's either healing or "
+        "choking itself. Listen to both of them, and then come and see me when one of them gets you cut.",
+        grant_items=carry("srq_loftwood_satchel", "Corra's Satchel", "A canvas satchel stuffed with burn salve and "
+                          "rolled bandages, with a note for Rosalind pinned inside the flap."),
+        turn_in_npc_id="lw_mender"))
+    A(Q("srx_crystal_for_the_anchors", "Crystal for the Anchors", ODILE, 9, 10, "Quota-Bearer's",
+        "Every anchor holding these islands up was cut in the Shardcut, at a quarry camp called Low Hoist. Anchorhold "
+        "sent a warden there a month ago to bring back crystal for the Holdfast's anchor, and I haven't had a word "
+        "from him since. This is the camp's order with my seal on it, and I'd like it in the quarrymaster's hand "
+        "before another island comes loose. Go west off the Chainwalk over the Cutters' Span, and follow the haul road "
+        "down the gorge. Low Hoist's where the gorge turns.",
+        [deliver("srq_quota_order", "Take Odile's order to Quarrymaster Imogen Stirrat in Low Hoist")],
+        "If you find Osric Bellamy, tell him I'd like him to stop waiting politely.",
+        "Odile's seal, and another order I can't fill.\n\nYour warden's here, don't worry, and he's been about as "
+        "polite as a falling rock. I'd give him every block I've got if they were any good, but half of them ring dull "
+        "when the assayer strikes them. Stay a while and help me find out why.",
+        grant_items=carry("srq_quota_order", "Anchorhold's Quota Order", "A folded order for crystal, the Holdfast's "
+                          "anchor measured out in a careful hand and sealed with the warden's wax."),
+        turn_in_npc_id="sc_quarrymaster"))
     return out
