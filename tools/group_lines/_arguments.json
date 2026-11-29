@@ -6614,5 +6614,285 @@
     "A chase gives it a chance, though. {player}, the hawk or the bolt?"
    ]
   ]
+ },
+ {
+  "id": "pray_or_patch",
+  "between": [
+   "lucia_suncleric",
+   "liam_suncleric"
+  ],
+  "asker": "liam_suncleric",
+  "stakes": "medium",
+  "sides": {
+   "lucia_suncleric": "you call the light down first, because the light heals what a bandage can't reach",
+   "liam_suncleric": "you stop the bleeding first, because a prayer doesn't put pressure on an artery"
+  },
+  "third": "Liam holds the pressure while Lucia prays over his hands, and the bleeding stops before either of them can claim it.",
+  "lines": [
+   [
+    "liam_suncleric",
+    "Lucia, mate, you're praying over him while he's bleeding out. Pressure first, then pray. Breathe out loud for me, buddy."
+   ],
+   [
+    "lucia_suncleric",
+    "Querido, the light comes when I ask! It closes things your bandage can't even see. Let me finish, please!"
+   ],
+   [
+    "liam_suncleric",
+    "Thirty seconds to finish is thirty seconds he hasn't got. {player}, pray or patch?"
+   ]
+  ]
+ },
+ {
+  "id": "a_copper_and_a_blessing",
+  "between": [
+   "lucia_suncleric",
+   "pedro_witchdoctor"
+  ],
+  "asker": "pedro_witchdoctor",
+  "stakes": "low",
+  "sides": {
+   "lucia_suncleric": "a haircut costs a copper and a blessing, because nobody at the Crossroads has more than that and everybody deserves to look nice",
+   "pedro_witchdoctor": "a haircut costs what it's worth, because a shop that gives everything away closes inside a month"
+  },
+  "third": "Lucia keeps the copper price and Pedro writes her a sign that says tips welcome, and the tips are better than the price.",
+  "lines": [
+   [
+    "pedro_witchdoctor",
+    "Look, Lucia, my friend. A copper for a haircut? Oxe, you're giving it away. Charge five, they'll pay five, visse."
+   ],
+   [
+    "lucia_suncleric",
+    "Nao, Pedro, these are caravan guards, querido, they have nothing. A copper and a blessing. The saints keep the books."
+   ],
+   [
+    "pedro_witchdoctor",
+    "The saints don't pay rent. {player}, a copper or five?"
+   ]
+  ]
+ },
+ {
+  "id": "snake_or_scorpion",
+  "between": [
+   "camila_venomancer",
+   "callum_venomancer"
+  ],
+  "asker": "callum_venomancer",
+  "stakes": "low",
+  "sides": {
+   "camila_venomancer": "a scorpion is the more interesting animal, because it's patient, it's ancient, and it only stings when you've made a mistake",
+   "callum_venomancer": "a snake is the more interesting animal, because nothing alive is better designed for exactly what it does"
+  },
+  "third": "They swap animals for an afternoon, and both of them come back with a new favourite and refuse to admit it.",
+  "lines": [
+   [
+    "callum_venomancer",
+    "Camila, mate, love the scorpid, I do. But a taipan? That's engineering, nothing on earth does its job better."
+   ],
+   [
+    "camila_venomancer",
+    "Snakes are show-offs, Callum. Scorpions were here before the dinosaurs. They don't need to impress anybody."
+   ],
+   [
+    "callum_venomancer",
+    "Ha, fair dinkum. {player}, snakes or scorpions?"
+   ]
+  ]
+ },
+ {
+  "id": "dont_stomp",
+  "between": [
+   "camila_venomancer",
+   "hector_witchdoctor"
+  ],
+  "asker": "hector_witchdoctor",
+  "stakes": "low",
+  "sides": {
+   "camila_venomancer": "you never stamp on anything in the desert, because there's always a scorpid underfoot and they were there first",
+   "hector_witchdoctor": "a warrior makes an entrance, because the crowd and the enemy both need to know who's arrived"
+  },
+  "third": "Hector makes his entrance on a rock Camila has checked first, and it's still the loudest thing in Tanaris.",
+  "lines": [
+   [
+    "hector_witchdoctor",
+    "El Relampago de Plata does not tiptoe, Camila! He arrives, the sand shakes! The enemy trembles!"
+   ],
+   [
+    "camila_venomancer",
+    "The sand shakes and three scorpids get squashed, Hector. Stand still, or at least look where your boots go."
+   ],
+   [
+    "hector_witchdoctor",
+    "A wrestler cannot enter on tiptoe! {player}, tell her, the entrance or the scorpids?"
+   ]
+  ]
+ },
+ {
+  "id": "explain_first",
+  "between": [
+   "mariana_priest",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "mariana_priest": "you explain what you're about to do before you touch a patient, because a frightened patient fights the treatment",
+   "nadim_pyromancer": "you treat first and explain after, because a burns patient doesn't need a lecture, he needs fluids"
+  },
+  "third": "Nadim starts the fluids while Mariana talks the patient through it, and the patient later says it was the calmest he's ever been in agony.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Mariana, habibti, I love you, but stop explaining and get the line in. Explain later, he's burning."
+   ],
+   [
+    "mariana_priest",
+    "A ver, Nadim, if I don't tell him what's coming, he'll pull away and we'll lose the line. Thirty seconds, then I'm in."
+   ],
+   [
+    "nadim_pyromancer",
+    "He doesn't need a lecture, he needs fluids. {player}, explain or act?"
+   ]
+  ]
+ },
+ {
+  "id": "write_it_after",
+  "between": [
+   "mariana_priest",
+   "freja_priest"
+  ],
+  "asker": "freja_priest",
+  "stakes": "low",
+  "sides": {
+   "mariana_priest": "every case gets written up the same day, in full, because the next healer starts from your notes",
+   "freja_priest": "a case gets written up when there's time, because the next woman in labour can't wait for your paperwork"
+  },
+  "third": "Freja dictates and Mariana writes, and both of them agree it's the fastest charting either of them has ever done.",
+  "lines": [
+   [
+    "freja_priest",
+    "Mariana, you were writing notes while the next one was already crowning. Write later, babies don't wait."
+   ],
+   [
+    "mariana_priest",
+    "If I write later, Freja, I forget the detail that matters. The next healer starts from nothing. That's how people die."
+   ],
+   [
+    "freja_priest",
+    "Ha, okay, point to you, but still. {player}, write it now or write it later?"
+   ]
+  ]
+ },
+ {
+  "id": "count_it_or_cut_it",
+  "between": [
+   "clara_primalist",
+   "leif_primalist"
+  ],
+  "asker": "leif_primalist",
+  "stakes": "medium",
+  "sides": {
+   "clara_primalist": "an old tree gets cored and counted and left standing, because four hundred years of record shouldn't be firewood",
+   "leif_primalist": "a dead snag over the camp gets cut, because a widowmaker doesn't care how old it is"
+  },
+  "third": "Clara takes six cores in an hour, and Leif drops the snag the next morning exactly where she asks, rings up for counting.",
+  "lines": [
+   [
+    "leif_primalist",
+    "That snag over the camp's coming down, Clara. It's dead, it'll fall on somebody."
+   ],
+   [
+    "clara_primalist",
+    "Moment, Leif, please! That tree's at least three hundred years old. Let me core it first, sorry, just a few cores, it's a record!"
+   ],
+   [
+    "leif_primalist",
+    "It's a record that's gonna fall on a tent. {player}, count it or cut it?"
+   ]
+  ]
+ },
+ {
+  "id": "does_the_tree_like_her",
+  "between": [
+   "clara_primalist",
+   "diego_tinker"
+  ],
+  "asker": "diego_tinker",
+  "stakes": "low",
+  "sides": {
+   "clara_primalist": "the tree warming under her hand is a phenomenon to be measured, not a feeling to be believed",
+   "diego_tinker": "the tree warming under her hand is the tree being glad, because everything that lives has moods"
+  },
+  "third": "Clara measures the warmth three times a day and Diego says good morning to the tree each time, and the readings are warmest when he does.",
+  "lines": [
+   [
+    "diego_tinker",
+    "My friend, Clara, the tree likes you! It warms up when you touch it! She's happy, can't you feel it, she's saying hello!"
+   ],
+   [
+    "clara_primalist",
+    "Ach, Diego, it's a measurable phenomenon. Sorry, temperature change. I need data before I say a tree is happy."
+   ],
+   [
+    "diego_tinker",
+    "Sure, sure, data, but also she's happy! {player}, is the tree glad or is it data?"
+   ]
+  ]
+ },
+ {
+  "id": "sell_the_fish",
+  "between": [
+   "isabela_mage",
+   "emiliano_pyromancer"
+  ],
+  "asker": "emiliano_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "isabela_mage": "glass is made for the joy of making it, and a fish made to sell is a worse fish",
+   "emiliano_pyromancer": "glass is made to sell, because a craft nobody pays for is a hobby, and the street pays the rent"
+  },
+  "third": "Isabela makes ten fish for Emiliano to sell and one for herself, and hers is the one that sells first.",
+  "lines": [
+   [
+    "emiliano_pyromancer",
+    "Que onda, Isabela! Those little glass fish? I could sell fifty on a street corner by lunch. Make me fifty, we split it."
+   ],
+   [
+    "isabela_mage",
+    "Fifty the same? Nossa, Emiliano, no! Every fish is different. That's the whole point. Que lindo, but no."
+   ],
+   [
+    "emiliano_pyromancer",
+    "Different fish don't pay the rent, no manches. {player}, art or business?"
+   ]
+  ]
+ },
+ {
+  "id": "it_cant_be_done",
+  "between": [
+   "isabela_mage",
+   "henrik_mage"
+  ],
+  "asker": "henrik_mage",
+  "stakes": "medium",
+  "sides": {
+   "isabela_mage": "the crystal can be blown, because every material melts if you can get it hot enough and nobody's tried",
+   "henrik_mage": "the crystal cannot be blown, because the calculations say no fire here gets close, and calculations don't lie"
+  },
+  "third": "Henrik helps her design a hotter furnace, still certain it won't work, and checks his numbers twice when the crystal starts to glow.",
+  "lines": [
+   [
+    "henrik_mage",
+    "Isabela, I have done the calculation. There is no fire on this island hot enough to melt that crystal. It cannot be done."
+   ],
+   [
+    "isabela_mage",
+    "Everybody says that, Henrik! Everybody always says that! Your numbers are for fires that exist. I'll make a new one."
+   ],
+   [
+    "henrik_mage",
+    "That is not how numbers work. {player}, does she try, or do we trust the calculation?"
+   ]
+  ]
  }
 ]

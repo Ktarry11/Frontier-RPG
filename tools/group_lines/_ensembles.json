@@ -7936,5 +7936,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "three_brazilians_one_radio",
+  "cast": [
+   "lucia_suncleric",
+   "thiago_paladin",
+   "pedro_witchdoctor"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "lucia_suncleric",
+    "Ai, gente, I found a goblin radio that gets one station! One, like my salon! Now, what do we listen to?"
+   ],
+   [
+    "thiago_paladin",
+    "Hey, hey, look at me. Sertanejo, it's the only answer, and you know it, uai."
+   ],
+   [
+    "pedro_witchdoctor",
+    "Look, forro, from Recife. You can't sit still to forro, visse. That's the point."
+   ],
+   [
+    "lucia_suncleric",
+    "Three Brazilians, one radio, nobody agrees. {player}, you choose!"
+   ]
+  ],
+  "choice": {
+   "asker": "lucia_suncleric",
+   "options": [
+    {
+     "text": "Lucia's hymns.",
+     "impression": "backs_me",
+     "trust": {
+      "lucia_suncleric": 1
+     },
+     "reply": [
+      [
+       "lucia_suncleric",
+       "Graca a Deus, everybody sing!"
+      ],
+      [
+       "pedro_witchdoctor",
+       "Oxe, hymns, on a Saturday. Fine, I'll sing."
+      ]
+     ]
+    },
+    {
+     "text": "Thiago's sertanejo.",
+     "impression": "listens",
+     "trust": {
+      "thiago_paladin": 1
+     },
+     "reply": [
+      [
+       "thiago_paladin",
+       "That's it, that's it, everybody, sway."
+      ],
+      [
+       "lucia_suncleric",
+       "Ai, I love this one, don't tell Pedro."
+      ]
+     ]
+    },
+    {
+     "text": "Pedro's forro.",
+     "impression": "jokes",
+     "trust": {
+      "pedro_witchdoctor": 1
+     },
+     "reply": [
+      [
+       "pedro_witchdoctor",
+       "Look, now dance. Two steps, this way, that way, my friends."
+      ],
+      [
+       "thiago_paladin",
+       "I'm a big man, Pedro, I don't do two steps."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "thiago_paladin",
+     "Nobody, then we take turns, one song each, and everyone pretends to love the others."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_sting",
+  "cast": [
+   "camila_venomancer",
+   "mariana_priest",
+   "liam_suncleric"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "camila_venomancer",
+    "Stand still, everyone. A scout got stung. Desert scorpid, big one. I've got the antivenom, it works."
+   ],
+   [
+    "mariana_priest",
+    "Before anyone gives anything, let me explain to him what's happening. He's frightened, thirty seconds."
+   ],
+   [
+    "liam_suncleric",
+    "I'll keep him breathing and talk him down, mate. Breathe out loud for me, that's it."
+   ],
+   [
+    "camila_venomancer",
+    "Three of us, one sting. {player}, who goes first?"
+   ]
+  ],
+  "choice": {
+   "asker": "camila_venomancer",
+   "options": [
+    {
+     "text": "Camila gives the antivenom.",
+     "impression": "responsible",
+     "trust": {
+      "camila_venomancer": 1
+     },
+     "reply": [
+      [
+       "camila_venomancer",
+       "Good, hold his arm still, there."
+      ],
+      [
+       "mariana_priest",
+       "Dose looks right. I'll note it."
+      ]
+     ]
+    },
+    {
+     "text": "Mariana explains first.",
+     "impression": "listens",
+     "trust": {
+      "mariana_priest": 1
+     },
+     "reply": [
+      [
+       "mariana_priest",
+       "Mijo, here's what's going to happen. A small needle, then the burning stops."
+      ],
+      [
+       "camila_venomancer",
+       "Thirty seconds, I'm counting."
+      ]
+     ]
+    },
+    {
+     "text": "Liam calms him down.",
+     "impression": "truth",
+     "trust": {
+      "liam_suncleric": 1
+     },
+     "reply": [
+      [
+       "liam_suncleric",
+       "Look at me, buddy. You're doing great. Breathe out loud."
+      ],
+      [
+       "camila_venomancer",
+       "He's stopped shaking. Good, now I can work."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "liam_suncleric",
+     "Nobody, then we all do it together, mates, like a proper ambulance crew."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "how_old_is_it",
+  "cast": [
+   "clara_primalist",
+   "dale_reaper",
+   "leif_primalist"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "clara_primalist",
+    "Okay, sorry, everyone, before I core it, guess. How old is this tree? I'll tell you who's closest."
+   ],
+   [
+    "dale_reaper",
+    "Well, big as it is, I'd say a couple hundred years. My grandpa's cottonwood was about that size."
+   ],
+   [
+    "leif_primalist",
+    "Five hundred, maybe more. Look at the bark, tired bark."
+   ],
+   [
+    "clara_primalist",
+    "Two guesses, one tree. {player}, who's closer?"
+   ]
+  ],
+  "choice": {
+   "asker": "clara_primalist",
+   "options": [
+    {
+     "text": "Clara, core it and tell us.",
+     "impression": "truth",
+     "trust": {
+      "clara_primalist": 1
+     },
+     "reply": [
+      [
+       "clara_primalist",
+       "Genau, evidence, give me ten minutes."
+      ],
+      [
+       "leif_primalist",
+       "Ten minutes, then I was right."
+      ]
+     ]
+    },
+    {
+     "text": "Dale's guess.",
+     "impression": "listens",
+     "trust": {
+      "dale_reaper": 1
+     },
+     "reply": [
+      [
+       "dale_reaper",
+       "Two hundred, then. I'll stand by it."
+      ],
+      [
+       "clara_primalist",
+       "Ach, very sensible. Sorry, also wrong, probably."
+      ]
+     ]
+    },
+    {
+     "text": "Leif's guess.",
+     "impression": "backs_me",
+     "trust": {
+      "leif_primalist": 1
+     },
+     "reply": [
+      [
+       "leif_primalist",
+       "Yep, five hundred, tired tree."
+      ],
+      [
+       "clara_primalist",
+       "Moment, that's not, sorry, actually that might be close."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "dale_reaper",
+     "Nobody guesses, well, I guess we'll just have to let the girl count."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_furnace_bellows",
+  "cast": [
+   "isabela_mage",
+   "diego_tinker",
+   "rafael_tinker"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "isabela_mage",
+    "Gente, I need bellows. Big ones, the furnace has to be hotter than anything anyone's ever built here!"
+   ],
+   [
+    "diego_tinker",
+    "My friend, leave it with me! I'll build you a bellows that breathes, she'll be like a big lung, sure, sure!"
+   ],
+   [
+    "rafael_tinker",
+    "Nah, tche, forget bellows, I'll rig a fan off a drone motor. Ten thousand turns a minute, fwoosh!"
+   ],
+   [
+    "isabela_mage",
+    "Two inventors, one furnace. {player}, who builds it?"
+   ]
+  ],
+  "choice": {
+   "asker": "isabela_mage",
+   "options": [
+    {
+     "text": "Isabela designs it herself.",
+     "impression": "backs_me",
+     "trust": {
+      "isabela_mage": 1
+     },
+     "reply": [
+      [
+       "isabela_mage",
+       "Obrigada, I know exactly what heat I need, bora!"
+      ],
+      [
+       "diego_tinker",
+       "I'll hold the hammer, then, proud helper."
+      ]
+     ]
+    },
+    {
+     "text": "Diego builds the bellows.",
+     "impression": "listens",
+     "trust": {
+      "diego_tinker": 1
+     },
+     "reply": [
+      [
+       "diego_tinker",
+       "Yes, she's going to breathe so beautifully, you'll see!"
+      ],
+      [
+       "isabela_mage",
+       "Que lindo, talk to her nicely, Diego."
+      ]
+     ]
+    },
+    {
+     "text": "Rafael rigs the fan.",
+     "impression": "reckless",
+     "trust": {
+      "rafael_tinker": 1
+     },
+     "reply": [
+      [
+       "rafael_tinker",
+       "Beleza, stand back, everybody, maximum throttle!"
+      ],
+      [
+       "isabela_mage",
+       "Nossa, look at the colour! That's white heat!"
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "rafael_tinker",
+     "Nobody, then both! Bellows AND fan! What could go wrong, tche?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_dawn_run",
+  "cast": [
+   "mariana_priest",
+   "saoirse_starcaller",
+   "skye_pyromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "mariana_priest",
+    "I run at five every morning. Who's coming, I'll explain the route before we start."
+   ],
+   [
+    "saoirse_starcaller",
+    "Five, grand, I'll bring the young ones, they need the fitness. Sure they'll love it."
+   ],
+   [
+    "skye_pyromancer",
+    "Mate, five's when the fires are quiet. I'll come, but I'm bringing the kettle."
+   ],
+   [
+    "mariana_priest",
+    "Three runners, one road. {player}, who sets the pace?"
+   ]
+  ],
+  "choice": {
+   "asker": "mariana_priest",
+   "options": [
+    {
+     "text": "Mariana sets the pace.",
+     "impression": "responsible",
+     "trust": {
+      "mariana_priest": 1
+     },
+     "reply": [
+      [
+       "mariana_priest",
+       "Steady, ten kilometres, nobody sprints, andale."
+      ],
+      [
+       "saoirse_starcaller",
+       "Steady, grand, my knee thanks you."
+      ]
+     ]
+    },
+    {
+     "text": "Saoirse runs it like training.",
+     "impression": "backs_me",
+     "trust": {
+      "saoirse_starcaller": 1
+     },
+     "reply": [
+      [
+       "saoirse_starcaller",
+       "Right, lads, sprints between the trees, come on!"
+      ],
+      [
+       "skye_pyromancer",
+       "Strewth, I'm putting the kettle on at the halfway."
+      ]
+     ]
+    },
+    {
+     "text": "Skye's pace, with tea.",
+     "impression": "jokes",
+     "trust": {
+      "skye_pyromancer": 1
+     },
+     "reply": [
+      [
+       "skye_pyromancer",
+       "Beauty, jog, stop, cuppa, jog, perfect morning."
+      ],
+      [
+       "mariana_priest",
+       "That's not running. It's lovely, though."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "saoirse_starcaller",
+     "Nobody, then we race, and the last one makes breakfast."
+    ]
+   ]
+  }
  }
 ]
