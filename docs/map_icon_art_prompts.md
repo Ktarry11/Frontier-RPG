@@ -66,3 +66,21 @@ auction, ore, herb, wood, fish, portal, boat, chest, poi, player, bank, dungeon,
 `MapScreen._draw_service_icon` draws the painted medallion where it can, with the old procedural glyph kept as the
 fallback if a file is missing, the same way the Frontier Mark works today. The legend uses the same drawing code, so it
 updates with them. Bank, dungeon door and faction leader get wired onto the map at the same time.
+
+---------------------------------------------------------------------
+## SHEET MI2: THE TOWN MARK, 1 (paste this whole block)
+
+Kyle, 29 Nov 2026: "do we have a unique minimap icon showing towns on the map yet". The map screen now marks every
+portal into a town map and every settlement inside an open map (Farbeacon) with a town mark, drawn as a small gold
+house and pennant until this lands. It must not look like the innkeeper's house (MI1 #4).
+
+```
+Generate ONE icon image, 512x512, a single map icon centred with a wide margin. Flat pure #FF00FF magenta background everywhere. No text, no letters, no numbers, no labels.
+
+STYLE: a round medallion, a fantasy RPG map marker in the World of Warcraft Classic style, matching a set of medallions that already exists: a dark charcoal disc, a thick metal rim with a thin dark outline outside it, and one bold, simple symbol in the middle with a light highlight. Painted, slightly bevelled, lit from the top-left, crisp clean edges. The symbol must read clearly when the whole medallion is shrunk to 20 pixels: big shapes, few details, high contrast. No magenta or pink anywhere in the icon itself.
+
+TOWN: a little walled town seen from the front: a crenellated wall with an arched gate in its middle, three peaked rooftops of different heights rising behind it, and a small pennant flying from the tallest. Rim and symbol in bright warm gold with ivory highlights, a touch brighter and grander than an ordinary shop marker.
+```
+
+Sliced to `assets/icons/map/town.png` (trim the magenta and keep it square). `MapScreen._medallion` picks it up as soon
+as the file exists; nothing else changes.
