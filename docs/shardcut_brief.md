@@ -21,40 +21,53 @@ it's ever cut.
 
 | What | Name |
 |---|---|
-| The zone | **The Shardcut**, an island split end to end by the gorge the quarries cut, the crystal seam running down its walls |
+| The zone | **The Shardcut**, an island split end to end by the gorge the quarries cut; two maps, the North and the South Shardcut, the crystal seam running down its walls |
 | The hub | **Low Hoist**, the quarry camp on a broad ledge at the corner of the L, where the gorge turns |
 | The quarries | **The Brightvein**, the great crystal seam in the gorge's walls that the anchors are cut from |
 | The bandits | **The Splitstone crews**, quarry gangs who walked off the job and now strip the seam to sell |
 | The way in | from the Shattered Reaches (a new portal on the Reaches' south side, about level 9) |
 | The way out | **Hoistfall**, the bottom of the L, a bridge to the Lenswold's west side (a new Lenswold portal) |
 
-## The map (an L, about 150 wide x 260 tall)
+## The map: two halves split by the town (Kyle, 29 Nov 2026)
 
-Kyle, 29 Nov 2026: "a lot longer since it covers a wider range and kind of like an L shape", "you enter from the top
-and it leads to Lenswold from the bottom with the town in the middle".
+Kyle: "Would it make sense to cut this zone in half through a town hub? Similar to how Camp T splits central and
+southern Barrens? For a level range of this size will likely need closer to 55 to 60 quests? As long as we have lower
+level in the north and higher level in the south." Before that: "kind of like an L shape", "you enter from the top and
+it leads to Lenswold from the bottom with the town in the middle".
 
-The gorge runs down the long arm of the L from the top, turns at the corner where Low Hoist hangs on its ledge, and runs
-out along the short arm to the bottom, where Hoistfall crosses to the Lenswold. Levels climb top to bottom.
+So the L becomes three maps: the long arm, the town at the corner, the short arm.
 
-    The North Rim ........ the top: the way in from the Reaches, the lift heads, wind and scrub (9-11)
-    The Cutting Ledges ... down the long arm: the worked ledges on both walls, the active quarry faces, the crews and
-                           the stone elementals the cutting woke (10-12)
-    The Gorge Floor ...... the bottom of the long arm, rubble, spoil and the old haul road, the Splitstone crews (11-13)
-    Low Hoist ............ the middle, at the corner of the L: the camp on a broad ledge where the gorge turns (12)
-    The South Rim ........ the short arm's high side: abandoned workings, the bandits' lookouts (13-15)
-    The Brightvein ....... the short arm's walls, where the seam is richest and the Gnawers have broken in (14-16)
-    Hoistfall ............ the bottom: the gorge's mouth and the bridge on to the Lenswold (16-17)
+    THE NORTH SHARDCUT (9-13), the long arm, tall: in from the Reaches at the top, the gorge running down to Low Hoist
+      The North Rim ........ the bridgehead from the Reaches, the lift heads, a small cutters' post (9-10)
+      The Cutting Ledges ... the worked ledges down both walls, the quarry faces, the crews (10-11)
+      The Spoil Heaps ...... the long arm's west rim, waste rock and the elementals the cutting woke (11-12)
+      The Haul Road ........ the bottom of the long arm, the Splitstone crews preying on the carts (12-13)
+      cave: the Old Workings (12-13)
+    LOW HOIST (the town at the corner), its own map: the quarry camp on its broad ledge where the gorge turns; a way north
+      into the North Shardcut and a way south into the South Shardcut
+    THE SOUTH SHARDCUT (13-17), the short arm, wide and then down: out of Low Hoist east, and down to the Lenswold
+      The South Rim ........ the abandoned workings, the bandits' lookouts (13-14)
+      The Splitstone Camp .. the bandit crews' own camp in the old cutting sheds (14-15)
+      The Brightvein ....... the seam's richest walls, where the Gnawers broke in (15-16)
+      Hoistfall ............ the gorge's mouth and the bridge on to the Lenswold (16-17)
+      cave: the Seam Heart (16-17), the finale
 
-**Links:** lifts and switchback stairs down the walls, rope and plank bridges across the gorge at three heights, and
-one collapsed bridge that means going round.
+**The gorge** is a chasm down the middle of each half, open to the sky below, with ledges stepping down both walls to
+its edge and bridges across it.
+
+**Quests: 55 to 60**, most from Low Hoist, a few from the North Rim's cutters' post so the first levels don't all start
+with a walk to the town.
+
+**Links:** switchback stairs down the walls, bridges across the chasm, and in the North Shardcut one collapsed bridge
+that means going round.
 
 ## Caves (two, varied)
 
-- **The Old Workings (12-14):** an abandoned mine off the Gorge Floor, man-made galleries and a flooded lower level.
+- **The Old Workings (12-13):** an abandoned mine off the Haul Road, man-made galleries and a flooded lower level.
 - **The Seam Heart (16-17), the finale:** the deepest part of the Brightvein, natural crystal caverns where the
   Gnawers are eating the seam from below.
 
-## Story (about 24 quests, most from Low Hoist)
+## Story (55 to 60 quests, most from Low Hoist)
 
 Every anchor holding Caelora's islands up was cut from the Brightvein, and the quarry has been cutting for nine hundred
 years. Since the sky broke, every island wants new crystal at once, the crews are worked double, the cutting has woken
@@ -68,8 +81,10 @@ Kyle, 28 Nov: the whole 1-24 route needs them. Placed blind as each map is built
 
 ## To build, in order
 
-1. The open map (`tools/handbuilt_caelora_shardcut.py`), with Low Hoist on its ledge.
-2. The links: a portal off the Shattered Reaches, a second way into the Lenswold on its west side.
-3. The caves: the Old Workings and the Seam Heart.
-4. Content, people, quests (`tools/shardcut_quests.py`), caches.
-5. The art prompt sheets.
+1. The North Shardcut (`tools/handbuilt_caelora_shardcut_north.py`), with the cutters' post at the top.
+2. Low Hoist, the town at the corner (`tools/handbuilt_caelora_low_hoist.py`).
+3. The South Shardcut (`tools/handbuilt_caelora_shardcut_south.py`).
+4. The links: a portal off the Shattered Reaches, a second way into the Lenswold on its west side.
+5. The caves: the Old Workings and the Seam Heart.
+6. Content, people, quests (55 to 60), caches.
+7. The art prompt sheets.
