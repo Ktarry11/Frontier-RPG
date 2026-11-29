@@ -134,7 +134,7 @@ class CharacterCreationScreen(BaseScreen):
         # _sync_gender_buttons' math) rather than a guessed offset, so it
         # can't drift out of sync if a race gets a 3rd gender option later.
         gender_btn_w = 80
-        max_genders = max((len(r.genders) for r in self.available_races), default=0)
+        max_genders = max((len(self._genders(r)) for r in self.available_races), default=0)
         gender_block_w = max_genders * (gender_btn_w + 8)
         controls_after_gender_x = appearance_x + len(self.available_races) * (race_btn_w + 8) + 20 + gender_block_w + 20
         self.preview_rect = pygame.Rect(controls_after_gender_x, appearance_y - 10, 60, 90)
@@ -303,11 +303,18 @@ class CharacterCreationScreen(BaseScreen):
         return self.available_races[self.selected_race_index]
 
     def _current_gender_option(self):
-        race = self._current_race()
-        if not race.genders:
+        genders = self._genders(self._current_race())
+        if not genders:
             return None
-        idx = min(self.selected_gender_index, len(race.genders) - 1)
-        return race.genders[idx]
+        idx = min(self.selected_gender_index, len(genders) - 1)
+        return genders[idx]
+
+    @staticmethod
+    def _genders(race):
+        """The genders character creation offers: men only (Kyle, 28 Nov 2026: playable characters are male only;
+        29 Nov: "No women lol"). The race registry keeps its women's looks for NPCs, and the barber keeps every look
+        a save already holds."""
+        return [g for g in race.genders if g.gender_id == "male"] or list(race.genders)
 
     def _looks(self):
         """The places in this race and gender's list the creator offers (world/race_registry.pickable_looks)."""
@@ -339,11 +346,11 @@ class CharacterCreationScreen(BaseScreen):
         gender_btn_h = 36
         race_btn_w = 90
         base_x = self.appearance_x + len(self.available_races) * (race_btn_w + 8) + 20
-        for i, gender in enumerate(race.genders):
+        for i, gender in enumerate(self._genders(race)):
             self.gender_buttons.append(pygame.Rect(
                 base_x + i * (gender_btn_w + 8), self.appearance_y, gender_btn_w, gender_btn_h
             ))
-        self.selected_gender_index = min(self.selected_gender_index, max(0, len(race.genders) - 1))
+        self.selected_gender_index = min(self.selected_gender_index, max(0, len(self._genders(race)) - 1))
         self.selected_variant = self._first_look()  # reset variant when race/gender changes - stale index from a
         # different pool would silently pick the wrong appearance rather than erroring, so
         # resetting to a known-good 0 is safer than trying to carry it over.
@@ -540,7 +547,7 @@ class CharacterCreationScreen(BaseScreen):
             color = (150, 200, 150) if i == self.selected_race_index else COLOR_DARK_GRAY
             self.renderer.draw_button(screen, self.race_buttons[i], race.label, color=color)
 
-        for i, gender in enumerate(self._current_race().genders):
+        for i, gender in enumerate(self._genders(self._current_race())):
             color = (150, 200, 150) if i == self.selected_gender_index else COLOR_DARK_GRAY
             self.renderer.draw_button(screen, self.gender_buttons[i], gender.label, color=color)
 
