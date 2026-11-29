@@ -605,6 +605,10 @@ def _sk(name, off=0.5, rec=None, extra=None):
     return (_WT.parent.parent / "sky/ground" / f"{name}.png", off, rec, extra)
 
 
+def _ud(name, off=0.5, rec=None, extra=None):
+    return (_WT.parent.parent / "underdark/materials" / f"{name}.png", off, rec, extra)
+
+
 UPPER_BOUGHS_SHEET = {
     "av_forest_floor":   _wt("wt_wind_bark"),
     "av_forest_grass":   _wt("wt_lichen_bark"),
@@ -941,6 +945,52 @@ COFFER_RING_SHEET.update({
     "av_plaza_stone":    _cs("cs_old_bridge_deck"),
     "av_canopy":         _cs("cs_storm_grass", extra="canopy"),
 })
+#: the North Shardcut (Kyle, 29 Nov 2026: "gorgeous blues, purples, basically a gemstone sky map", "We have some tiles
+#: from the underdark that could be useful"): sapphire and aquamarine. Blue crystal stone and crystal dust on the rims,
+#: the Underdark's seam rock and shard gravel on the working ground, cyan crystal in the bright patches, blue flagstones
+#: for the haul roads, blue rune paving round the post, chewed crystal where the Gnawers have been, crystal cliffs
+SHARDCUT_SHEET = dict(SHATTERED_REACHES_SHEET)
+SHARDCUT_SHEET.update({
+    "av_forest_floor":   _sk("ae_crystal_stone"),
+    "av_forest_grass":   _cs("cs_crystal_dust"),
+    "av_fern_floor":     _ud("ud_shard_gravel"),
+    "av_root_earth":     _ud("ud_seam_floor"),
+    "av_needle_mulch":   _ud("ud_geode_rubble"),
+    "av_bluebell":       _ud("ud_crystal_floor_c"),
+    "av_road_centre":    _ud("ud_bastion_floor"),
+    "av_road_edge":      _ud("ud_shard_gravel"),
+    "av_elven_paving":   _cs("cs_blue_rune_paving"),
+    "av_mossy_cobble":   _cs("cs_blue_rune_paving"),
+    "av_corrupt_ground": _cs("cs_chewed_crystal"),
+    "av_fel_earth":      _cs("cs_chewed_crystal"),
+    "av_scorched":       _ud("ud_geode_rubble"),
+    "av_burned_forest":  _ud("ud_geode_rubble"),
+    "av_rocky_ground":   _ud("ud_geode_rubble"),
+    "av_stream_bed":     _ud("ud_geode_rubble"),
+    "av_plaza_stone":    _sk("sk_crystal_glass"),
+    "av_lake_mud":       _ud("ud_shard_gravel"),
+    "av_lake_shallow":   _ud("ud_lumen_shallow"),
+    "av_moon_rim":       _ud("ud_shard_gravel"),
+    "av_beach":          _ud("ud_shard_gravel"),
+    "av_wet_sand":       _ud("ud_seam_floor"),
+    "av_canopy":         _sk("ae_crystal_stone", extra="canopy"),
+    "av_cliff_a":        _ud("ud_crystal_wall_c"),
+    "av_cliff_b":        _ud("ud_vein_wall"),
+})
+#: the South Shardcut (Kyle, 29 Nov 2026: "there should be some difference between north an south, a hue shift, gemstone
+#: difference"): the north is sapphire and aquamarine, the south amethyst. Lavender heather on its rims, violet crystal in
+#: the bright patches, violet paving round the camps, geode walls on the cliffs
+SHARDCUT_SOUTH_SHEET = dict(SHARDCUT_SHEET)
+SHARDCUT_SOUTH_SHEET.update({
+    "av_forest_floor":   _sk("sk_heather"),
+    "av_forest_grass":   _ud("ud_seam_floor"),
+    "av_bluebell":       _ud("ud_crystal_floor_v"),
+    "av_elven_paving":   _ud("ud_dalaran_floor"),
+    "av_mossy_cobble":   _ud("ud_dalaran_floor"),
+    "av_canopy":         _sk("sk_heather", extra="canopy"),
+    "av_cliff_a":        _ud("ud_crystal_wall_v"),
+    "av_cliff_b":        _ud("ud_geode_wall"),
+})
 #: Lowstair, the Lenswold's college: white avenues and terrace paving through every court, silver marble in the halls'
 #: forecourts, clipped lawn in the Quad's squares, flower beds in the physic garden
 LOWSTAIR_SHEET = dict(LENSWOLD_SHEET)
@@ -1195,6 +1245,7 @@ ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_S
                "caelora_lenswold": LENSWOLD_SHEET,
                "caelora_lowstair": LOWSTAIR_SHEET,
                "caelora_coffer_ring": COFFER_RING_SHEET,
+               "caelora_shardcut_north": SHARDCUT_SHEET,
                "worldtree_anchorfields": ANCHOR_SHEET,
                "worldtree_keelstone": KEELSTONE_SHEET,
                "worldtree_aurelion": AURELION_SHEET,
@@ -1730,7 +1781,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_shardcut_north", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
