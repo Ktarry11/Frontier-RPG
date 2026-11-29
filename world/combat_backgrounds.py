@@ -249,7 +249,7 @@ ZONE_BACKGROUND = {
     "The Lenswold": "sky",                        # the route's fourth map (28 Nov 2026): marble terraces
     "The Meridian Athenaeum": "crystal",          # the Lenswold's dungeon, the sealed academy
     "The Coffer Ring": "sky",                     # the island off the Lenswold (28 Nov 2026): the storm atoll
-    "The Underhang": "crystal", "The Bonded Vaults": "crystal",
+    "The Underhang": "sky", "The Bonded Vaults": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
     "Loftwood": "mythical_forest",                # its hanging village (no fights)
     "The Severed Vein": "crystal",                # the crack down the anchor's root
@@ -502,8 +502,10 @@ ZONE_BACKGROUND.update({
     "The Severed Vein": "cb_severed_vein", "The Hanging Deep": "cb_hanging_deep",
     "The Gilded Canopy": "cb_gilded_canopy", "Loftwood": "cb_loftwood",
     "The Lenswold": "cb_white_expanse", "Lowstair": "cb_white_expanse",
-    "The Coffer Ring": "cb_shattered_reaches",    # until its own backdrop
-    "The Underhang": "cb_hanging_deep", "The Bonded Vaults": "cb_cistern_grotto",
+    "The Coffer Ring": "cb_coffer_ring",          # CB4, 29 Nov 2026: the ring, its subzones and its two caves
+    "The Underhang": "cb_underhang", "The Bonded Vaults": "cb_bonded_vaults",
+    "The Wrack Shore": "cb_wrack_shore", "The Gnawed Rim": "cb_gnawed_rim", "The Tithe Yards": "cb_tithe_yards",
+    "The Bonded Stores": "cb_bonded_stores", "The Sunward Causeway": "cb_sunward_causeway",
     "The Specimen Vaults": "cb_cistern_grotto", "The Undercroft": "cb_cistern_grotto",
     "The Meridian Athenaeum": "cb_cistern_grotto", "The Meridian Athenaeum: The Sealed Wing": "cb_cistern_grotto",   # until their own land   # until the Lenswold's own background lands (art sheet to come)
     "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
