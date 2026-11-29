@@ -1,0 +1,2450 @@
+{
+  "quests": [
+    {
+      "quest_id": "lzx_glass_underfoot",
+      "title": "Glass Underfoot",
+      "giver_npc_id": "lz_landing_porter",
+      "zone": "lenswold",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Athenaeum's old lenses came loose from their frames the night its lamps came on, and now they drift about the Landing Terrace on their own. A Stray Lens catches the sun and focuses it on whatever's underneath, and that's mostly my porters and the students' luggage. We've had three trunks catch fire this week. The students think it's funny until it's their trunk. Break the lenses on the Landing Terrace before somebody's hair goes up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stray Lens",
+          "count": 8,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "Come at them from the sun's side. They can't focus on you if the light's behind you.",
+      "turn_in_text": "No smoke on the terrace for a whole afternoon, and I've had nothing to put out.\n\nThe students are already asking for the broken glass to grind into spectacles. Take yourself through the gatehouse to Lowstair, they'll want to meet anyone who can do that.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Porter's Cap",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 36,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Porter's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 529,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_25"
+        },
+        {
+          "name": "Porter's Gauntlets",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_18"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_lamps_no_one_lit",
+      "title": "Lamps No One Lit",
+      "giver_npc_id": "ls_provost",
+      "zone": "lowstair",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "Four hundred years the Meridian Athenaeum stood dark at the top of the slope, and a month ago every lamp in it came on at once. Its lamplighters came out with them. The Lamplighter Drone still does its rounds, only now its rounds include our gardens and our students' sleeves. That academy taught half of what Caelora knows, and it's waking up, and the Ascendancy wants it locked before anyone can ask it a question. Clear the drones off the Landing Terrace, and then come and help me ask.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lamplighter Drone",
+          "count": 7,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They aren't cruel, they're thorough. Don't stand still near anything that'll burn.",
+      "turn_in_text": "That's one fewer thing the Warden-Captain can call a danger to the public.\n\nCastor Thole will tell you the Athenaeum's a hazard to be sealed. Dean Ashe will tell you it's a mystery to be feared. I'm telling you it's the greatest library in the world, and its doors are opening by themselves.",
+      "next_quest_id": "lzx_shut_from_the_inside",
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Provost's Mantle",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Provost's Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 42,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Provost's Vambraces",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 70,
+          "required_level": 15,
+          "sell_price": 441,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_02"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_shut_from_the_inside",
+      "title": "Shut From the Inside",
+      "giver_npc_id": "ls_dean",
+      "zone": "lowstair",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Provost will have told you the Athenaeum is a library. It's also the only building in Caelora that was shut from the inside, by its own scholars, in one winter. Its doors have a bar that drops on the inside, and you can see the bar through the great telescope if you know where to look. The telescope stands at the top of the Orrery Gardens, on the east side. Look up the slope through it and tell me whether the bar's still down.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lenswold",
+          "target_x": 132,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Look up the slope through the great telescope in the Orrery Gardens"
+        }
+      ],
+      "accept_text": "Mind the garden constructs on the way. They'll clip you as soon as look at you.",
+      "turn_in_text": "Still down, and the lamps lit behind it.\n\nSo nobody's opened that door from outside, whatever's walking about up there. It woke up on its own. Verrow takes that as an invitation, and I take it as a warning. You'll have to decide which of us you believe.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "lzx_lamps_no_one_lit"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Dean's Shield",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 132,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 15
+        },
+        {
+          "name": "Dean's Greaves",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 47,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Dean's Robe",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 21,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_17"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_swept_away",
+      "title": "Swept Away",
+      "giver_npc_id": "ls_librarian",
+      "zone": "lowstair",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Terrace Sweeper Orb was built to keep the Athenaeum's steps clean, and it's decided the whole Lenswold is the Athenaeum's steps. It sweeps up everything it finds and keeps it inside, and that includes my students' lecture notes. It also includes notes that are four hundred years old, which it must have been carrying since the day the doors shut. Those are the first pages out of that building in my lifetime. Break the sweepers on the Landing Terrace and bring me every page they're holding.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lzq_swept_notes",
+          "count": 6
+        }
+      ],
+      "accept_text": "Keep the pages flat and dry if you can. Whisper while you're carrying them, it's a library rule.",
+      "turn_in_text": "Some of these are this term's, and some of them are older than the college.\n\nLook at the hand on this one. It's a lecture on measuring something below the ground, and the lecturer underlined the date three times. I'll copy it out for the Reader. She's been asking for anything in that hand.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Archivist's Shield",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 132,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 15
+        },
+        {
+          "name": "Archivist's Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 42,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Archivist's Gloves",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 9
+          },
+          "armor_value": 19,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_18"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_hedges_and_whoever",
+      "title": "Hedges and Whoever's in Them",
+      "giver_npc_id": "lz_gardener",
+      "zone": "lenswold",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The garden constructs woke up and went straight back to work, as if it were the spring they'd stopped in. The Topiary Sentinel clips the hedges into shapes nobody's drawn in four hundred years. The Overgrown Topiary is what happens when a hedge has had four hundred years to grow and nobody clipped it, and now it walks. My students can't sketch the beds without losing a sleeve. Cut back the sentinels and the overgrown ones in the Orrery Gardens, so I can work.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Topiary Sentinel",
+          "count": 6,
+          "zone": "lenswold"
+        },
+        {
+          "type": "kill",
+          "target": "Overgrown Topiary",
+          "count": 4,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "The sentinels clip anything that sticks out of a straight line, so you'd better keep your elbows in.",
+      "turn_in_text": "The beds look like beds again, and nobody's lost a sleeve all day.\n\nYou know what's odd? The sentinels were clipping the hedges into arrows, every one of them, all pointing down the slope. I'll draw them for the astronomer. He collects things that point.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Spear",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1244,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_03",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 52,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Gardener's Hood",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 26,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_56"
+        },
+        {
+          "name": "Gardener's Grips",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 31,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_gears_out_of_true",
+      "title": "Gears Out of True",
+      "giver_npc_id": "ls_astronomer",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The great orrery in the gardens is the finest model of the heavens ever built, and for four hundred years it stood still. Now it's turning again, and it's wrong. The Orrery Arm Construct keeps the arms in true, and somebody's been pulling them down toward the ground so hard the gears have worn. Nothing in the sky moves like that. Bring me gears from the arm constructs in the Orrery Gardens, so I can see which way they've worn.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lzq_orrery_gear",
+          "count": 5
+        }
+      ],
+      "accept_text": "They'll swing their arms at you the way they swing the planets. Get under the swing and you'll be fine.",
+      "turn_in_text": "Every tooth's worn on the downward side, and on every gear.\n\nThe constructs aren't broken. They're keeping the orrery true to something below us, and it's pulling down. I've measured stars for forty years, and I don't like a model of the heavens that points at my feet.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Astronomer's Legguards",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "nature_spell_power": 10,
+            "haste": 8
+          },
+          "armor_value": 72,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Astronomer's Cloak",
+          "slot": "back",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 16,
+          "sell_price": 547,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Astronomer's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 91,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_04"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_talon_cuts",
+      "title": "Talon Cuts",
+      "giver_npc_id": "ls_physician",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "Six students this week with the same cut, a neat little slice across the back of the hand. It's from the Garden Clockwork Owl, which used to take notes in the lecture halls and has decided the gardens are a lecture hall. It swoops on anyone who writes in front of it and takes the pen, and the hand with it if the student holds on. Back in Lagos I stitched road rash. Here I stitch the result of a mechanical owl with opinions. Bring those owls down in the Orrery Gardens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Clockwork Owl",
+          "count": 8,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "Don't write anything down while they're watching. They'll come for the pen.",
+      "turn_in_text": "No more hands across my table, for one night.\n\nThe students say the owls only went for the ones writing down figures. Measurements, numbers off the instruments. Owls are meant to like a lecture, not hate one.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Physician's Staff",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1244,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 52,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Physician's Belt",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 31,
+          "required_level": 16,
+          "sell_price": 547,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Physician's Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_31"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_the_empty_cases",
+      "title": "The Empty Cases",
+      "giver_npc_id": "lz_specimen_keeper",
+      "zone": "lenswold",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The specimen cases on these steps opened from the inside, and the glass is broken outward. I've counted the empty ones three times and got three different numbers, because the specimens keep coming back to the cases to sleep in them. The Escaped Homunculus is the worst of them, small and quick and clever with its hands. They're picking the locks on the ones that are still shut. Drive the homunculi off the Specimen Steps before they open the rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Escaped Homunculus",
+          "count": 8,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They'll throw whatever's in reach. Most of what's in reach out here is glass.",
+      "turn_in_text": "The cases that are still shut are staying shut, and that's more than I could say this morning.\n\nThe homunculi weren't picking locks at random. They went case by case, down the steps, toward the Vaults. Something down there wants company, and the Dean should know about it.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Case-Keeper's Breastplate",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 108,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Case-Keeper's Slippers",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Case-Keeper's Wristguards",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 50,
+          "required_level": 16,
+          "sell_price": 497,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_glass_skin",
+      "title": "Glass Skin",
+      "giver_npc_id": "ls_physician",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "The keeper on the Specimen Steps brought me a burn I've never seen before. One of the escaped specimens has skin like glass, and wherever it touched him, his skin's started going clear. The Glass-Skinned Specimen is what did it. I can't treat what I can't study, and I'm not studying it from a description. Scrape what you can off the specimens on the Specimen Steps and bring it back in a stoppered vial.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lzq_glass_scraping",
+          "count": 4
+        }
+      ],
+      "accept_text": "You'll want gloves for this. If your fingers start going clear, come straight back and don't touch your face.",
+      "turn_in_text": "Under the lens, it's skin, only the colour's been taken out of it.\n\nSomebody in the Athenaeum was trying to make a body you could see through. You'd want that if you were studying what was inside it, and that's the worst thing I've thought all year.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Glass-Skin Longbow",
+          "slot": "ranged",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 892,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_06",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Glass-Skin Coif",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 64,
+          "required_level": 17,
+          "sell_price": 892,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_44"
+        },
+        {
+          "name": "Glass-Skin Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 32,
+          "required_level": 17,
+          "sell_price": 1115,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_case_twelve",
+      "title": "Case Twelve",
+      "giver_npc_id": "ls_dean",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "The Athenaeum's specimen register survives in the college library, and I've read it. Case Twelve was marked for destruction the winter the doors shut, and the entry's never closed. The keeper on the steps says Case Twelve is empty and the glass is broken outward. The Thing in Case Twelve is out on the Specimen Steps, and the register doesn't say what it is, only that it should've been burned. Find it and finish what the scholars meant to do.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Thing in Case Twelve",
+          "count": 1,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "It hides in the empty cases. Look in the ones nobody's counted.",
+      "turn_in_text": "Then the entry can be closed, four hundred years late.\n\nThe Provost will say we've destroyed a specimen that could've taught us something. I'll say the people who caught it knew it better than we do, and they wanted it burned. Somebody has to listen to the dead before we open their doors.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Case-Twelve Knife",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1059,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_01",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Case-Twelve Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 40,
+          "required_level": 17,
+          "sell_price": 892,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Case-Twelve Sabatons",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 93,
+          "required_level": 17,
+          "sell_price": 724,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_specimen_nine",
+      "title": "Specimen Nine (Elite)",
+      "giver_npc_id": "ls_physician",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "Every bite I've seen this month has the same thing in it, a sort of mould that grows in the wound. The keeper says it comes from the Specimen Vaults under the steps, where the oldest cases are. Specimen Nine was the biggest thing they kept, and it's been eating everything else down there. Every specimen that escapes is running away from it, and the mould's how you can tell. Go down into the Specimen Vaults and kill Specimen Nine before it runs out of things to eat.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Specimen Nine",
+          "count": 1,
+          "zone": "specimen_vaults"
+        }
+      ],
+      "accept_text": "It feeds on the cases when it's hurt. Break the cases first if you can, so there's nothing left to feed on.",
+      "turn_in_text": "It's dead, and the mould in my patients has stopped spreading.\n\nThe Vaults were built to keep things in, and they did, for four hundred years. Then the lamps came on in the Athenaeum and every lock in the Vaults opened the same night. Somebody up there needs to tell me why.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 1650,
+      "reward_gold": 6150,
+      "unique_item_defs": [
+        {
+          "name": "Vault-Breaker's Tome",
+          "slot": "off_hand",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1117,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Vault-Breaker's Handguards",
+          "slot": "hands",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 109,
+          "required_level": 17,
+          "sell_price": 1210,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_08"
+        },
+        {
+          "name": "Vault-Breaker's Girdle",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1024,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_pointing_down",
+      "title": "Pointing Down",
+      "giver_npc_id": "lz_platform_reader",
+      "zone": "lenswold",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "Every instrument on the Drift Platforms was built to look up, at the stars and the weather and the sky's currents. The night the Athenaeum's lamps came on, every needle on every platform swung round and pointed down, at once. I've written it up, and nobody at the college believes me. The instrument deck on the middle platform has the biggest needles. Go and stand on the deck and look at them, and then you can tell the astronomer it isn't me.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lenswold",
+          "target_x": 184,
+          "target_y": 112,
+          "radius": 4,
+          "label": "Stand on the middle platform's instrument deck"
+        }
+      ],
+      "accept_text": "The bridges are sound, whatever they look like. Don't look down unless you want to.",
+      "turn_in_text": "All of them, then, and you saw it yourself.\n\nThey're not broken. They're measuring something, and it's under the slope, and it's strong enough to turn a needle built to read the sky. I'd like very much to know what's down there before something comes up the platforms to tell me.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Platform-Reader's Mace",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1059,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Platform-Reader's Jerkin",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 47,
+          "required_level": 17,
+          "sell_price": 1115,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Platform-Reader's Pendant",
+          "slot": "neck",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 669,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_plumb_lines",
+      "title": "Plumb Lines",
+      "giver_npc_id": "ls_astronomer",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "The Drift Platforms are covered in little lights that hang straight down like a weight on a string. The students call them the Plumb-Line Wisp, and they've started drifting onto the bridges and burning anyone who walks through them. Each one hangs exactly over the same spot below, and no light should know where that is. I want the platforms clear so the Reader can work. Put out the wisps on the Drift Platforms.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Plumb-Line Wisp",
+          "count": 7,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They don't chase. Step out of the line they're hanging on and they lose you.",
+      "turn_in_text": "The bridges are clear, and the Reader can cross without singeing her hair.\n\nI had a student draw where each wisp was hanging over. She ran out of paper before she ran out of lines, and every line meets the same spot, under the top of the slope, right under the Athenaeum.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Plumb-Line Greatsword",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1393,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_07",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Plumb-Line Bracers",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 17,
+          "sell_price": 557,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Plumb-Line Hood",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 27,
+          "required_level": 17,
+          "sell_price": 892,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_22"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_under_the_platforms",
+      "title": "Under the Platforms",
+      "giver_npc_id": "ls_astronomer",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The crews from the Reaches told us about the things eating their anchors, and now they're climbing up the undersides of our platforms. The Gnawer Underclimber comes up over the edge, and the Gnawer Hollower comes up behind it and eats the platform out from beneath. They've hollowed the far end of the bottom platform already, and it's starting to tilt. Nobody at the college knows what they are. Stop them coming up over the Drift Platforms' edges.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Underclimber",
+          "count": 8,
+          "zone": "lenswold"
+        },
+        {
+          "type": "kill",
+          "target": "Gnawer Hollower",
+          "count": 4,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "Fight them in the middle of the platform. They're at their worst with an edge behind them.",
+      "turn_in_text": "The platforms are holding, and the bottom one's stopped tilting for now.\n\nThey climb up toward the same spot the wisps point at. Whatever's under the Athenaeum, it's drawing everything, and the Gnawers come with it. I don't know what they are. I'm beginning to think nobody does.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Underside Hauberk",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 80,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_11"
+        },
+        {
+          "name": "Underside Sash",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Underside Sabatons",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_the_mother_underneath",
+      "title": "The Mother Underneath",
+      "giver_npc_id": "lz_platform_reader",
+      "zone": "lenswold",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "There's something big under the bottom platform, and it's laying. The Underside Mother hangs from the platform's belly the way a wasp's nest hangs from a roof, and every Gnawer on the Drift Platforms came out of her. The crews in the Reaches never found one like this. If she's left there, the platform won't hold another season, and neither will the bridges. Go down the edge of the Drift Platforms and kill her.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Underside Mother",
+          "count": 1,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "She's not quick, but her brood is. Clear them before you go for her.",
+      "turn_in_text": "She's gone, and the platform's lighter by a ton of her.\n\nI looked over the edge after you came back. Where she hung, the stone's been chewed in rings, very neatly, like a core sample. They're not eating the platform. They're measuring it, the same way we are.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Underside Mother's Cloak",
+          "slot": "back",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 15,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_05"
+        },
+        {
+          "name": "Underside Mother's Cuffs",
+          "slot": "wrist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 621,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Underside Mother's Legplates",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 129,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_acid_burns",
+      "title": "Acid Burns",
+      "giver_npc_id": "ls_physician",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The Gnawers on the platforms spit, and what they spit eats through leather, wood, skin and then bone, in that order. The Gnawer Acid-Spitter is the one doing it. Salt water slows it and nothing I've got stops it, so I need a proper look at the stuff before I can make something that will. Bring me the sacs they keep it in, still sealed. Find them on the Drift Platforms.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lzq_acid_sac",
+          "count": 5
+        }
+      ],
+      "accept_text": "Carry them away from your body. If one leaks, drop it and don't go back for it.",
+      "turn_in_text": "Thank you, and keep your hands where I can see them while I check them.\n\nIt's not acid, not like any acid I know. It eats crystal fastest of all. Whatever these things are, they were made to chew through this world's crystal, and the islands are full of it.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Acid-Ward Cap",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 18,
+          "sell_price": 993,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_01"
+        },
+        {
+          "name": "Acid-Ward Band",
+          "slot": "ring",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 745,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        },
+        {
+          "name": "Acid-Ward Gauntlets",
+          "slot": "hands",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 55,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_27"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_what_theyre_carrying",
+      "title": "What They're Carrying Out",
+      "giver_npc_id": "lz_warden_deserter",
+      "zone": "lenswold",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "My orders say I'm here to keep people away from a dangerous building. Then why are the Crate-Hauler Construct carts going in empty and coming out full? They're carrying books, instruments and specimen cases down to the skiffs, and all of it's going to the capital. It's not safekeeping if nobody ever gets it back. Break the haulers on the Warden Line, and whatever's in the carts can stay on the slope.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crate-Hauler Construct",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They don't fight back much, but the legionaries guarding them will. Take the carts when the guard's turned.",
+      "turn_in_text": "There's a cart on its side up there with four hundred years of star charts spilling out of it.\n\nI'll be flogged if the Captain finds out I helped you. I don't much care. I joined to protect people, and I can't see who's being protected by emptying a library.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Deserter's Staff",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 1552,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_26",
+          "weapon_damage_min": 17,
+          "weapon_damage_max": 23,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Deserter's Jerkin",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 65,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Deserter's Waistguard",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_by_whose_authority",
+      "title": "By Whose Authority",
+      "giver_npc_id": "ls_dean",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The Warden-Captain says he has orders to seal the Athenaeum and remove anything dangerous, and he's very careful about what he calls dangerous. The Warden Line Inquisitor carries the requisition orders, and I want to read one. If it lists what's dangerous, I'll be satisfied. If it lists what's valuable, then the Provost and I finally agree on something. Take one of their orders and bring it to me.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lzq_requisition_order",
+          "count": 1
+        }
+      ],
+      "accept_text": "They keep the orders sealed on their belts. They won't hand them to you, so you'll have to take one.",
+      "turn_in_text": "There it is, room by room, with a tick against every room they've emptied.\n\nNot one entry says dangerous. They're taking the instruments that measured whatever's under us, and every note about what they measured. Somebody in the capital wants to know what the Athenaeum found, and doesn't want us to.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Authority Mantle",
+          "slot": "shoulder",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 21,
+          "required_level": 18,
+          "sell_price": 993,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Authority Breeches",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 50,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Authority Vambraces",
+          "slot": "wrist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 89,
+          "required_level": 18,
+          "sell_price": 621,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_through_the_line",
+      "title": "Through the Line",
+      "giver_npc_id": "ls_provost",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The Warden Line stands between my college and the Athenaeum's door, and Captain Thole won't let a single scholar through. The Warden Line Legionary holds the checkpoints, and the Warden Line Lancer rides down anyone who goes round them. I'm not asking you to start a war with the Ascendancy. I'm asking you to make enough of a hole that Reader Ambry can get up to the Athenaeum's terrace. Break through the Warden Line.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warden Line Legionary",
+          "count": 8,
+          "zone": "lenswold"
+        },
+        {
+          "type": "kill",
+          "target": "Warden Line Lancer",
+          "count": 4,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "The lancers charge in straight lines, so stand by a wall and make them turn. They're slow to come round.",
+      "turn_in_text": "There's a gap in the line wide enough for one reader with a satchel, and she's already through it.\n\nThole will complain to the capital, and the capital will complain to me, and I'll write back very politely. Go up and find the Reader. She's at the foot of the Athenaeum, reading.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Line-Breaker's Legguards",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 9,
+            "haste": 5
+          },
+          "armor_value": 80,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Line-Breaker's Cloak",
+          "slot": "back",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_05"
+        },
+        {
+          "name": "Line-Breaker's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 101,
+          "required_level": 18,
+          "sell_price": 993,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_daces_inventory",
+      "title": "Dace's Inventory",
+      "giver_npc_id": "ls_librarian",
+      "zone": "lowstair",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "Requisitioner Dace runs the carts on the Warden Line, and he's a careful man with a careful list. Every book he takes off the slope, he enters, and then it goes to the capital and nobody sees it again. He's taken eleven of the Athenaeum's own catalogues already. A library without its catalogue is a room full of paper. Find Requisitioner Dace on the Warden Line and stop him adding to his list.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Requisitioner Dace",
+          "count": 1,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "He keeps the legionaries close. Pull him away from them if you can, he's nothing on his own.",
+      "turn_in_text": "His list stops halfway down a page, and the last entry's a catalogue we haven't lost yet.\n\nThat's one catalogue I can shelve. Speak quietly in here, you're in a library. And thank you, more than I can say at this volume.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Inventory Breastplate",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 126,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Inventory Slippers",
+          "slot": "feet",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 25,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Inventory Wristguards",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 58,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_the_last_letters",
+      "title": "The Last Letters",
+      "giver_npc_id": "lz_isaura",
+      "zone": "lenswold",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Athenaeum's last letters were written the week the doors shut, and I've read every one. They say the scholars were measuring something under Caelora, and that it measured them back. The Starchart Spectre walks the terrace reading the same charts it read that winter, and the Waking Rune Golem keeps the terrace the way it was told to. Neither will let me near the door. Clear them off the Athenaeum's terrace so I can read what's carved round it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Starchart Spectre",
+          "count": 7,
+          "zone": "lenswold"
+        },
+        {
+          "type": "kill",
+          "target": "Waking Rune Golem",
+          "count": 4,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "The spectres won't notice you unless you stand in their light. The golems notice everything.",
+      "turn_in_text": "The terrace is quiet, and I can read the carving round the door.\n\nIt's not a dedication, it's a warning. It says the doors were shut to keep the measurement still, and that nobody should open them until the needle stops. The needle hasn't stopped. It's been turning since the night the lamps came on.",
+      "next_quest_id": "lzx_where_they_were_measuring",
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Greatsword",
+          "slot": "main_hand",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 1719,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_02",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 59,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Reader's Bracers",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 36,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Reader's Hood",
+          "slot": "head",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 30,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_54"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_where_they_were_measuring",
+      "title": "Where They Were Measuring",
+      "giver_npc_id": "lz_isaura",
+      "zone": "lenswold",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The letters name a stair under the Athenaeum's terrace, down to the Undercroft, where the scholars kept the instrument they built to take their measurement. The last letter says they shut it off and walked up the stair and barred the doors behind them. Somebody turned it back on, and I don't think it was a somebody. Go and find the stair head under the terrace and tell me whether it's open. I'll tell the Provost what you find.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lenswold",
+          "target_x": 62,
+          "target_y": 185,
+          "radius": 4,
+          "label": "Find the stair head under the Athenaeum's terrace"
+        }
+      ],
+      "accept_text": "It's on the west side of the terrace, under the scholar's statue. You'll hear it before you see it.",
+      "turn_in_text": "Open, then, and humming.\n\nWhatever woke the Athenaeum is down there, and it's still taking the measurement. Take this back to the Provost. She'll want to go down herself, and somebody has to go first.",
+      "next_quest_id": "lzx_the_undercroft",
+      "requires_quests": [
+        "lzx_the_last_letters"
+      ],
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Undercroft Hauberk",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 84,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_03"
+        },
+        {
+          "name": "Undercroft Sash",
+          "slot": "waist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 25,
+          "required_level": 19,
+          "sell_price": 756,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Undercroft Sabatons",
+          "slot": "feet",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 87,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_the_undercroft",
+      "title": "The Undercroft (Elite)",
+      "giver_npc_id": "ls_provost",
+      "zone": "lowstair",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Reader's told me what you found. The Athenaeum built an engine under its own foundations to measure something below Caelora, and it shut itself off for four hundred years. The Meridian Engine is running again, and every construct on this slope is working to its rhythm. I wanted the Athenaeum opened, and I still do, but I won't open it with that thing running underneath. Go down into the Undercroft and stop the Meridian Engine.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Meridian Engine",
+          "count": 1,
+          "zone": "undercroft"
+        }
+      ],
+      "accept_text": "It'll hold you still to take your measure. Keep moving between its readings.",
+      "turn_in_text": "It's stopped, and the lamps up the slope have dimmed, though they haven't gone out.\n\nThe scholars didn't shut the Athenaeum because of what was inside it. They shut it to stop what it was measuring, and the World Tree's touch started it again. What was it measuring? The Reader doesn't know and nor do I, and I'm writing to the capital, and this time I'm not asking permission.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "lzx_where_they_were_measuring"
+      ],
+      "elite": true,
+      "reward_exp": 1830,
+      "reward_gold": 6900,
+      "unique_item_defs": [
+        {
+          "name": "Meridian Grips",
+          "slot": "hands",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 53,
+          "required_level": 19,
+          "sell_price": 1478,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Meridian Spaulders",
+          "slot": "shoulder",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 97,
+          "required_level": 19,
+          "sell_price": 1820,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Meridian Pendant",
+          "slot": "neck",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 1365,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_04"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_the_last_astronomer",
+      "title": "The Last Astronomer (Elite)",
+      "giver_npc_id": "ls_astronomer",
+      "zone": "lowstair",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Athenaeum's last astronomer was a woman called Venn, and her star charts are the foundation of everything I've ever taught. Her last chart was drawn the week the doors shut, and it's a chart of the ground. Something of her is still in the Observatory Dome, reading a sky that's fallen. Astronomer Venn's Echo calls the stars down onto anyone who comes in. Go into the Meridian Athenaeum and let her rest, and bring me her last reading.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Astronomer Venn's Echo",
+          "count": 1,
+          "zone": "athenaeum_academy"
+        }
+      ],
+      "accept_text": "The stars she calls down don't leave the dome. Put them out before they gather.",
+      "turn_in_text": "Then she's at rest, and her last chart is in my hands.\n\nShe was mapping the ground the way she mapped the sky, by fixed points, and every point is under the slope. Four hundred years ago she found the same thing my needles found last month. She didn't write down what it was either.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 1830,
+      "reward_gold": 6900,
+      "unique_item_defs": [
+        {
+          "name": "Venn's Cloak",
+          "slot": "back",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9,
+            "hit_rating": 5
+          },
+          "armor_value": 22,
+          "required_level": 19,
+          "sell_price": 1251,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Venn's Cuffs",
+          "slot": "wrist",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 24,
+          "required_level": 19,
+          "sell_price": 1137,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Venn's Legplates",
+          "slot": "legs",
+          "item_level": 22,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 179,
+          "required_level": 19,
+          "sell_price": 2275,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_the_index",
+      "title": "The Index (Elite)",
+      "giver_npc_id": "ls_librarian",
+      "zone": "lowstair",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "The Athenaeum's catalogue isn't a book, it's a construct. The Keeper of the Index was built out of every catalogue card the library ever wrote, and it knows where every book is shelved. It's woken up, and it's decided the books belong on the floor. It throws them off the shelves at anyone who comes into the Great Library. Go into the Meridian Athenaeum and stop the Keeper before it empties every shelf in the building.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Keeper of the Index",
+          "count": 1,
+          "zone": "athenaeum_academy"
+        }
+      ],
+      "accept_text": "It'll file you away if it gets hold of you. Stand together so somebody can pull you out.",
+      "turn_in_text": "The shelves have stopped emptying, and the Keeper's cards are all over the floor.\n\nI'll be sorting them for a year, and I've never been happier. Every card has a shelf mark. With these, we'll know what the Athenaeum held, and what the Ascendancy's taken from it.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 1920,
+      "reward_gold": 7275,
+      "unique_item_defs": [
+        {
+          "name": "Index Cap",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 63,
+          "required_level": 20,
+          "sell_price": 1998,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Index Band",
+          "slot": "ring",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1498,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Index Gauntlets",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 83,
+          "required_level": 20,
+          "sell_price": 1623,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_my_predecessor",
+      "title": "My Predecessor (Elite)",
+      "giver_npc_id": "ls_dean",
+      "zone": "lowstair",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "The last Dean of the Athenaeum was Aurelian Vey, and he's the man who ordered the doors barred. The register says he stayed inside with the fellows who wouldn't leave. If anything's walking in the Dean's Court now, it's him, and he'll be defending the decision he made. Dean Aurelian Vey had the best reason anyone ever had for shutting a door, and I'd like to know it. Go into the Meridian Athenaeum and face him in the Dean's Court.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Dean Aurelian Vey",
+          "count": 1,
+          "zone": "athenaeum_academy"
+        }
+      ],
+      "accept_text": "He'll call the fellows who stayed with him. Deal with them, or he'll keep you busy while he talks.",
+      "turn_in_text": "Then he's at peace, and his court's quiet.\n\nYou say he spoke before the end? That he said the doors were never meant to keep us out, they were meant to keep the measurement still. I've been a dean for twenty years, and I've never made a decision that brave.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 1920,
+      "reward_gold": 7275,
+      "unique_item_defs": [
+        {
+          "name": "Dean's Court Mantle",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 37,
+          "required_level": 20,
+          "sell_price": 1998,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Dean's Court Breeches",
+          "slot": "legs",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 75,
+          "required_level": 20,
+          "sell_price": 2497,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Dean's Court Vambraces",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 125,
+          "required_level": 20,
+          "sell_price": 1249,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_the_founder",
+      "title": "The Founder (Elite)",
+      "giver_npc_id": "ls_provost",
+      "zone": "lowstair",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "Under the Dean's Court there's a stair to the Sealed Wing, the part of the Athenaeum its scholars closed first. The founder, Archmagister Solenne, went down there the winter the doors shut and sealed it behind her, with herself inside. The letters say she was holding something still. Whatever she was holding, she's been holding it for four hundred years, and the seal's slipping. Go down into the Sealed Wing and find Archmagister Solenne.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archmagister Solenne",
+          "count": 1,
+          "zone": "athenaeum_sealed_wing"
+        }
+      ],
+      "accept_text": "She'll call her wardens and hold you in her seal. When she lets go at the end, everything she's holding comes out with it.",
+      "turn_in_text": "She's gone, and the Sealed Wing is quiet.\n\nI wanted the Athenaeum opened, and now it is, all the way down. What she was holding is loose, or it's gone back where it came from, and I can't tell you which. I'm going to the capital myself, and I want you there when I ask them what they already know.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 2100,
+      "reward_gold": 8025,
+      "unique_item_defs": [
+        {
+          "name": "Founder's Shield",
+          "slot": "off_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9,
+            "haste": 5
+          },
+          "armor_value": 255,
+          "required_level": 22,
+          "sell_price": 2380,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 29
+        },
+        {
+          "name": "Founder's Greaves",
+          "slot": "feet",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 90,
+          "required_level": 22,
+          "sell_price": 1934,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Founder's Robe",
+          "slot": "chest",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 48,
+          "required_level": 22,
+          "sell_price": 2975,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_08"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}
