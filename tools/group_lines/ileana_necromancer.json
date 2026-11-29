@@ -1,0 +1,279 @@
+{
+ "voice": "ileana_necromancer.voice.md",
+ "arc": {
+  "shape": "thaw",
+  "alt": "fray"
+ },
+ "lines": {
+  "g_roast": [
+   "That was sloppy, all of you. Three entries late, two early, and nobody watching the conductor.",
+   "If that fight had been a rehearsal, the maestro would have stopped us in the second bar and sent us home."
+  ],
+  "g_fire_back": [
+   "Says the one who tuned his bow to the wrong key yesterday, metaphorically. I heard it. Everyone heard it.",
+   "Fine, that was good. Sharp, I'll allow it."
+  ],
+  "g_pile_on": [
+   "Twice, the same error. In the section, the second time you're moved to the back desk.",
+   "Watch the beat before you come in. A child at the conservatory knows that."
+  ],
+  "g_peacemake": "Stop, both of you. Sit, one plays, one listens, then the other plays. That's how a duet works.",
+  "g_take_side": "Heard both, {name} played what was written. The other improvised badly. I'm with {name}.",
+  "g_left_out": "Go, I'm fine. I'll practise the cold.",
+  "g_include": "Sit, if you must. Hold your back straighter. There, now you can stay.",
+  "g_bad_plan": "My plan: I glare at it until it apologises. It worked on the second oboe for eleven years.",
+  "g_plan_yes": "Good, everyone has their part, and the entries are clear. I'll be at the back.",
+  "g_plan_no": "No, everyone entering on the same beat. It'll be chaos.",
+  "g_hype": "Listen, watch the tempo, come in when I say, hold your line. And for once, all of you, together.",
+  "g_toast": "To all of you, then. Nobody missed an entry. I'm almost proud.",
+  "g_cheers": "Noroc, everyone, proper sarmale, here, and I'd play anyone anything.",
+  "g_quiet_line": "Everyone's standing, acceptable.",
+  "g_after_wipe": "Don't move, I'm coming to each of you. Lie still, breathe on the beat, and then slowly back, in time.",
+  "g_crew": "You're an ensemble, all of you. Barely, once, I'm saying it.",
+  "g_exasperated": "Ce naiba, all of you, I said wait for the entry! Nobody counted, nobody!",
+  "g_love_sharp": "That wrong note, {name}, you heard it first. Eleven years in the section, and you beat me, irritating, good.",
+  "g_love_kind": "You went to the fallen one before you'd checked yourself, {name}. I noticed, I won't mention it again.",
+  "g_love_funny": "That was funny, {name}. Very dark, I laughed. Don't tell anyone.",
+  "g_love_brave": "You held your line when it came at you, {name}. No flinching, correct.",
+  "g_love_steady": "Your tempo never wavers, {name}, even at the worst. I'd share a stand with you.",
+  "g_love_clever": "The pattern, {name}, before I'd explained it. Almost never happens, I'm impressed.",
+  "g_love_honest": "You told me I was being unbearable, {name}. I was, I knew it. Thank you for saying it.",
+  "g_love_quiet": "An evening beside you without talking, {name}, is the closest I get to the hall after the audience leaves.",
+  "g_love_fierce": "It went for the young one and you were there in one beat, {name}. Correct, and fast.",
+  "g_love_warm": "Like Christmas in Sibiu, {name}. Annoyingly warm, everyone stays.",
+  "g_loved": [
+   "Don't, I'll have to criticise your posture now, to recover.",
+   "Hm, thank you. Kept, somewhere cold, where it'll last."
+  ],
+  "g_hate_sharp": "Lower your voice, {name}. Shouting is not a dynamic. It's just noise.",
+  "g_hate_kind": "Graze, strings have done worse. Go, somebody's actually down.",
+  "g_hate_funny": "Not now, {name}, count.",
+  "g_hate_brave": "Charging in off the beat again, {name}, and me cleaning up the chaos.",
+  "g_hate_steady": "Come in, {name}. Waiting for the perfect moment means you never play.",
+  "g_hate_clever": "A tempo, {name}? Thirty-three years, yes.",
+  "g_hate_honest": "Heard, once, {name}. Repetition isn't emphasis.",
+  "g_hate_quiet": "Play something, {name}. Silence is only music if it's written.",
+  "g_hate_fierce": "Control, {name}, anger rushes the tempo.",
+  "g_hate_warm": "Later, {name}, cold hands, working.",
+  "g_respect": "We don't play well together, {name}, and I won't pretend. But you held your line today, exactly, and nothing earns my respect faster.",
+  "g_call_out": "That was yours, {name}. You came in early, and everyone followed you off the cliff.",
+  "g_stung": "Fair, I was listening to my own part, not the section.",
+  "g_concede": "Bar by bar I checked it, {name}. Correct, you were. I was wrong. Write that down, it won't happen again.",
+  "g_nod": "And you, still, now, I'll look.",
+  "g_callback_save": "When the plague had me on the floor, {name}, you pulled me up by the shoulder rest. It's still strapped on. So am I.",
+  "g_callback_clutch": "At the end, you and me on the line, {name}, everything coming, and we kept time, good ensemble.",
+  "g_callback_callout": "Cold so nobody notices the fear, you said of me, {name}. Furious, a day. Then frightened, out loud. You were right.",
+  "g_former_rivals": "I thought you were sloppy, {name}. You're not, you're untrained, different, better.",
+  "g_changed": "I told the party I was glad they were here tonight, everyone. Out loud, then I criticised someone's footwork immediately. But I said it first.",
+  "g_unguarded": [
+   "Between us, I was unbearable for two years here. I knew it while I was doing it. I've apologised to four people since. Each time I was surprised they accepted.",
+   "The only thing that came through with me was the shoulder rest. No violin, I carry it anyway. Nobody's asked twice."
+  ],
+  "g_clipped": "Fine, as you wish.",
+  "g_noticed_open": "That was a great deal of talking. Unusual, there won't be an encore.",
+  "arg_ask": [
+   "Two parts, {player}. Which is in tune?",
+   "Decide, {player}, quickly. We're losing the tempo."
+  ],
+  "arg_backed_me": "Thank you, {player}. I was right, but it's pleasant to hear it confirmed.",
+  "arg_backed_them": "Fine, I'll practise it again.",
+  "arg_stayed_out": "Wise, two string players and a bowing, keep well away.",
+  "arg_always_their_side": "Their part again, {player}. Back desk for me, apparently.",
+  "arg_wallflower": "No one will decide? Then I will, and you'll play it my way.",
+  "arg_reject": "No, that's sloppy, and somebody gets hurt.",
+  "arg_grumble": "Fine, left, still right.",
+  "arg_settled": "Good, settled, now, posture, everyone.",
+  "seen_listens": "Phrases get finished, with you, {player}. Good conductors allow that, most don't.",
+  "seen_truth": "Bad is bad, with you, {player}, said plainly. No sentiment, I respect that.",
+  "seen_jokes": "A joke from you at the threshold, {player}, without fail, and the section loosens. Clever, I can't. I just criticise.",
+  "seen_stays_out": "Small quarrels resolve near you, {player}, a dissonance waiting for its chord, wise.",
+  "seen_biased": "One name always first chair with you, {player}. The section notices.",
+  "seen_harsh": "Too harsh, {player}. Scared players rush, and rushing ruins everything.",
+  "seed_right": "Let someone else hold the line, you told me, {player}. I hated it. They held it. It's stayed with me.",
+  "seed_remember": "An ensemble isn't an audience, you said, {player}. I keep hearing it, like a motif.",
+  "seed_wrong": "The front rank setting the tempo, your idea, {player}. Chaos, back to counting.",
+  "talk_aftermath_near_death": "One moment, {player}. My hands went cold in the wrong way, and I couldn't feel them.",
+  "talk_aftermath_wipe": "Every one of us on the floor, {player}. Bar by bar I'm going through it, hunting the entry we missed.",
+  "talk_aftermath_blame_self": "My own part, that's all I heard, {player}. {name} took the cost.",
+  "talk_aftermath_first_clear": "Not one hurt, {player}, and everybody in time! I might cry. I won't, but I might.",
+  "talk_development": "A question, {player}. Lately they hold the line with me, and I let them. Trust, or carelessness?",
+  "talk_relationship_hard_on": "Cruel, I was, to {name} once the fight ended, {player}. Unnecessarily, an apology's coming, which I'm getting better at.",
+  "talk_relationship_likes_me": "Truthfully, {player}, is it me {name} values, or only my cold?",
+  "talk_relationship_acting_off": "Watch {name} for me, {player}. They're playing flat, all week.",
+  "talk_relationship_respect_hate": "Friends, {name} and I? Never, {player}, they hold their line, though. That earns respect.",
+  "talk_confrontation_favour": "{name} in first chair, every outing, {player}. Not for me. The section keeps score.",
+  "talk_confrontation_dislike": "{name} and I are two instruments that won't tune to each other, {player}. You should know.",
+  "talk_confrontation_risks": "No tempo, every fight, {player}. One day the whole thing falls apart.",
+  "talk_confrontation_wrong": "At supper my tongue was cruel about {name}, {player}. The apology will be just as public.",
+  "talk_confrontation_trust": "My count, {player}. Do you trust it? I say wait, you come in.",
+  "talk_confrontation_decided": "A staff for {name}, and the luthier mentioned it first, {player}. In a section, the principal hears first.",
+  "talk_lands_aftermath": "Thank you, {player}. It helps, bed, now.",
+  "talk_lands_development": "Perhaps, perhaps trust is allowed.",
+  "talk_lands_relationship": "Yes, in the morning I'll find them.",
+  "talk_lands_confrontation": "Fair, it's settled now.",
+  "talk_shrug_aftermath": "It'll sound different in the morning.",
+  "talk_shrug_development": "Perhaps, we'll hear.",
+  "talk_shrug_relationship": "Perhaps they'll come round, perhaps not.",
+  "talk_shrug_confrontation": "As you say, I'm listening.",
+  "talk_stings_aftermath": "That was cruel, {player}. And I'd know.",
+  "talk_stings_development": "Only the cold one. Yes, thank you.",
+  "talk_stings_relationship": "Beneath you, {player}.",
+  "talk_stings_confrontation": "Fine, rehearsal's over.",
+  "talk_door_closed": "Not now, I'm practising.",
+  "arc_cracks": "One of the party held the line beside me today, {player}, exactly in time, without being told. I didn't criticise it. I couldn't think of anything to say.",
+  "arc_turn": "For two years I was unbearable on purpose, {player}, so nobody could get close and leave. I want an ensemble. Three or four who hold a line while I hold mine. I'm going to let them.",
+  "arc_become": "I have an ensemble, everyone. This one, I tell them they're sloppy, and they tell me I'm unbearable, and we hold the line together. I've never been happier. Don't repeat that.",
+  "arc_failed": "I'll play alone, {player}. Alone is what I know.",
+  "alt_turn": "Somebody tried to sit with me tonight, {player}, and I drove them off with three sentences. I could feel myself doing it. Like the first two years. I can't seem to stop.",
+  "alt_become": "I still hold my line, everyone. Alone, mostly, I'm sharper than I was. People don't sit near me. The cold's in everything now.",
+  "g_roast_after": "Sloppy, all of you, and you're my ensemble, so I'm allowed to say it. Sit, we'll go through it.",
+  "g_after_wipe_after": "Don't move, I'm coming to each of you. Breathe on the beat. Then back together, in time. That's what an ensemble does.",
+  "g_toast_after": "To all of you, my ensemble. Spoken aloud, so that's done.",
+  "g_crew_after": "You're my ensemble, everyone, my section. I'd share a stand with any of you.",
+  "g_quiet_line_after": "Everyone's standing, and in time.",
+  "g_loved_after": [
+   "Don't, fine, thank you. I mean it.",
+   "Hm, thank you. Kept, somewhere warmer than before."
+  ],
+  "g_roast_alt_after": "Sloppy, as always. I'll fix it.",
+  "g_after_wipe_alt_after": "Lie still, I'll handle it, alone.",
+  "g_toast_alt_after": "To all of you, adequate.",
+  "g_crew_alt_after": "You're an ensemble. Without me, mostly.",
+  "g_quiet_line_alt_after": "Cold again tonight.",
+  "g_loved_alt_after": [
+   "Hm, noted, thank you.",
+   "Thank you, go away now."
+  ],
+  "lately_lean": "Has been seen letting someone hold the line beside her without a word of criticism.",
+  "lately_lean_alt": "Drives off anyone who sits too close at the fire.",
+  "lately_set": "Calls the party her ensemble, once, and then criticises someone's posture.",
+  "lately_set_alt": "Is sharper with people than she's been in a long time.",
+  "lately_done": "Holds the line with her ensemble, and says she's never been happier.",
+  "lately_done_alt": "Still exact and cutting, and colder than she was.",
+  "lately_failed": "Plays alone, and calls it what she knows."
+ },
+ "history": [
+  {
+   "id": "the_section",
+   "stage": 0,
+   "open": "Eleven years in the second violins of the Cluj philharmonic, {player}. A section, a stand partner, and four hundred people in the world better than me.",
+   "options": [
+    {
+     "text": "That sounds hard.",
+     "reply": "Being very good at something with four hundred people better? Yes, every day.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What did you love about it?",
+     "reply": "The moment the whole section breathes together before an entry. Nothing else is like it.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Were you good?",
+     "reply": "Very, not good enough. Both are true.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "sibiu",
+   "stage": 1,
+   "open": "I grew up in Sibiu, {player}. My father taught school, my mother played the church organ. A violin under my chin at four.",
+   "options": [
+    {
+     "text": "Every day?",
+     "reply": "Every day of my life after that. Even Christmas, my mother insisted.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What was Sibiu like?",
+     "reply": "Old, cold, beautiful, and the houses have eyes in the roofs, literally.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Did you ever skip practice?",
+     "reply": "Once, at nine. My mother knew within an hour, by ear.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "the_shoulder_rest",
+   "stage": 2,
+   "open": "The only thing that came with me was my shoulder rest, {player}. No violin, it was strapped to my back for the walk home. I still carry it.",
+   "options": [
+    {
+     "text": "Why carry it?",
+     "reply": "Because if I put it down, I've admitted I'll never play again. I'm not ready for that.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Do you miss playing?",
+     "reply": "Like a missing hand. I play in my head. It's not the same.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Does it help in fights?",
+     "reply": "It's very good padding. Leave it there.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "My husband Andrei teaches composition, {player}. He was at the conservatory that morning. We had a bad year before it. I won't talk about the year. But I want to finish the conversation with him, and I don't know if I'll get the chance.",
+   "options": [
+    {
+     "text": "You'll get the chance.",
+     "reply": "Perhaps, believing it is easier with you here.",
+     "trust": 3
+    },
+    {
+     "text": "Tell me about him.",
+     "reply": "Patient, clever, and he writes beautiful slow movements nobody plays. He laughs at my criticism. I married him for it.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, in a section, we share a stand for life, and you'll always hear from me when you're out of tune.",
+   "options": [
+    {
+     "text": "And I'll always hold my line.",
+     "reply": "Hm, nobody's said better to me since the philharmonic.",
+     "trust": 3
+    },
+    {
+     "text": "Always out of tune?",
+     "reply": "Only when you are. Which is often. I'll be gentle, mostly.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I went through it bar by bar, {player}, it's resolved.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Yes, a dissonance should resolve. That's what it's for.",
+     "trust": 2
+    },
+    {
+     "text": "Who was wrong?",
+     "reply": "Both, slightly sharp of each other.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}

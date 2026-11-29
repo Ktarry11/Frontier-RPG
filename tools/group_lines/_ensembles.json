@@ -7046,5 +7046,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "three_quiet_watchers",
+  "cast": [
+   "ratih_ranger",
+   "leif_primalist",
+   "rhys_ranger"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "ratih_ranger",
+    "Three of us awake. Quiet ones, good. Who walks the edge first?"
+   ],
+   [
+    "rhys_ranger",
+    "I'll go, if that's alright. Tegan sees further in the dark than any of us, and she's not tired yet."
+   ],
+   [
+    "leif_primalist",
+    "I'll sit up on the rise. Don't need to walk. You see more sitting still."
+   ],
+   [
+    "ratih_ranger",
+    "Hm, three plans. {player}, who takes the first watch?"
+   ]
+  ],
+  "choice": {
+   "asker": "ratih_ranger",
+   "options": [
+    {
+     "text": "Ratih walks the edge.",
+     "impression": "backs_me",
+     "trust": {
+      "ratih_ranger": 1
+     },
+     "reply": [
+      [
+       "ratih_ranger",
+       "Good, I will go slowly. Nobody wake me early."
+      ],
+      [
+       "rhys_ranger",
+       "We'll be quiet, I promise, tegan too."
+      ]
+     ]
+    },
+    {
+     "text": "Rhys and the hawk go first.",
+     "impression": "listens",
+     "trust": {
+      "rhys_ranger": 1
+     },
+     "reply": [
+      [
+       "rhys_ranger",
+       "Thank you, hush now, girl, we're on watch."
+      ],
+      [
+       "ratih_ranger",
+       "Hm, good bird. Better ears than me."
+      ]
+     ]
+    },
+    {
+     "text": "Leif sits up on the rise.",
+     "impression": "responsible",
+     "trust": {
+      "leif_primalist": 1
+     },
+     "reply": [
+      [
+       "leif_primalist",
+       "Yep, okay, I'll holler if anything moves."
+      ],
+      [
+       "ratih_ranger",
+       "Don't holler, throw a stone."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "leif_primalist",
+     "Nobody picks, then nobody sleeps, I guess. Pretty much the same as logging camp."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_farm_birth",
+  "cast": [
+   "freja_priest",
+   "dale_reaper",
+   "gunnar_barbarian"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "freja_priest",
+    "Right, the farmer's wife is due tonight, and the farmhouse lamp's broken. I need someone to hold a light and not faint."
+   ],
+   [
+    "dale_reaper",
+    "Well, I've pulled a few calves in my time. Never a person. I don't suppose it's too different, is it."
+   ],
+   [
+    "gunnar_barbarian",
+    "HA, I'll hold the lamp, elskan! I'm very steady! Mostly, also I brought stout for the father!"
+   ],
+   [
+    "freja_priest",
+    "One of you, and fast. {player}, who's holding my light?"
+   ]
+  ],
+  "choice": {
+   "asker": "freja_priest",
+   "options": [
+    {
+     "text": "Dale holds the lamp.",
+     "impression": "responsible",
+     "trust": {
+      "dale_reaper": 1
+     },
+     "reply": [
+      [
+       "dale_reaper",
+       "Alright, I'll stand right there and not say a word. Same as with the calves."
+      ],
+      [
+       "freja_priest",
+       "Good, slow and steady, exactly what I need."
+      ]
+     ]
+    },
+    {
+     "text": "Gunnar holds the lamp.",
+     "impression": "jokes",
+     "trust": {
+      "gunnar_barbarian": 1
+     },
+     "reply": [
+      [
+       "gunnar_barbarian",
+       "Takk, I am a lighthouse, nobody worry!"
+      ],
+      [
+       "freja_priest",
+       "Hold it still, and give the father the stout outside."
+      ]
+     ]
+    },
+    {
+     "text": "Freja, you hold it yourself.",
+     "impression": "truth",
+     "trust": {
+      "freja_priest": 1
+     },
+     "reply": [
+      [
+       "freja_priest",
+       "With which hand, exactly? Ha, fine, I'll strap it to the bedpost."
+      ],
+      [
+       "dale_reaper",
+       "I'll fix you a hook for it. Won't take a minute."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "gunnar_barbarian",
+     "Nobody decides, then we all hold lamps, and it's the brightest birth in the Valley, hA!"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "across_the_flood",
+  "cast": [
+   "camille_ranger",
+   "connor_shaman",
+   "callum_venomancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "camille_ranger",
+    "The bridge is gone, the river's up, and this message has to be across by dark. I'll find a way. I always find a way."
+   ],
+   [
+    "connor_shaman",
+    "Ah sure, it's only a bit of water, so it is. Give me a log and a rope and I'll paddle it over in a fine breeze."
+   ],
+   [
+    "callum_venomancer",
+    "Bit of a croc in that river, mates. Big one, just hungry, not mean. Still, I'd go round."
+   ],
+   [
+    "camille_ranger",
+    "Three routes, one message. {player}, how do we get it across?"
+   ]
+  ],
+  "choice": {
+   "asker": "camille_ranger",
+   "options": [
+    {
+     "text": "Camille finds a way.",
+     "impression": "backs_me",
+     "trust": {
+      "camille_ranger": 1
+     },
+     "reply": [
+      [
+       "camille_ranger",
+       "Merci, give me an hour and a map, allez."
+      ],
+      [
+       "callum_venomancer",
+       "I'll keep an eye on our friend in the water, then."
+      ]
+     ]
+    },
+    {
+     "text": "Connor paddles it over.",
+     "impression": "reckless",
+     "trust": {
+      "connor_shaman": 1
+     },
+     "reply": [
+      [
+       "connor_shaman",
+       "Grand so, sure it's only a fine breeze!"
+      ],
+      [
+       "camille_ranger",
+       "Putain, if he drowns, I'm delivering the message to his mother too."
+      ]
+     ]
+    },
+    {
+     "text": "Callum takes us the long way round.",
+     "impression": "responsible",
+     "trust": {
+      "callum_venomancer": 1
+     },
+     "reply": [
+      [
+       "callum_venomancer",
+       "No worries, three hours, nobody gets eaten."
+      ],
+      [
+       "camille_ranger",
+       "Three hours, I hate everything, fine."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "connor_shaman",
+     "Nobody minds, then I'll go and look at the river, so, just to say hello to it."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "half_time_talk",
+  "cast": [
+   "saoirse_starcaller",
+   "rhodri_knight",
+   "connor_shaman"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "saoirse_starcaller",
+    "Right, lads, team talk before we go in. Three of us have done this before. Who's giving it?"
+   ],
+   [
+    "rhodri_knight",
+    "Me, butt, obviously. Front row gives the talk. Short, loud, and somebody cries, is it."
+   ],
+   [
+    "connor_shaman",
+    "Ah, sure we'll just go in smiling, so, and see what the weather does. Never needed a talk on the boat."
+   ],
+   [
+    "saoirse_starcaller",
+    "Three captains, one team. {player}, who's giving the talk?"
+   ]
+  ],
+  "choice": {
+   "asker": "saoirse_starcaller",
+   "options": [
+    {
+     "text": "Saoirse gives it.",
+     "impression": "backs_me",
+     "trust": {
+      "saoirse_starcaller": 1
+     },
+     "reply": [
+      [
+       "saoirse_starcaller",
+       "Grand, everyone in. Heads up, mark yer man."
+      ],
+      [
+       "rhodri_knight",
+       "Lush, that was. I nearly cried, mun."
+      ]
+     ]
+    },
+    {
+     "text": "Rhodri gives it.",
+     "impression": "jokes",
+     "trust": {
+      "rhodri_knight": 1
+     },
+     "reply": [
+      [
+       "rhodri_knight",
+       "Tidy, right, boys, this lot are bigger than us, and that's never stopped us, has it!"
+      ],
+      [
+       "saoirse_starcaller",
+       "Jaysus, that was louder than the county final."
+      ]
+     ]
+    },
+    {
+     "text": "No talk, Connor's right.",
+     "impression": "listens",
+     "trust": {
+      "connor_shaman": 1
+     },
+     "reply": [
+      [
+       "connor_shaman",
+       "Ah sure, it's a fine day for it, so. In we go."
+      ],
+      [
+       "saoirse_starcaller",
+       "No talk, that's a first for me, we'll see."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "rhodri_knight",
+     "Nobody, then we all give it at once, isn't it, and they'll hear us from Kilkenny to Cardiff."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_rough_fiddle",
+  "cast": [
+   "ileana_necromancer",
+   "henrik_mage",
+   "freja_priest"
+  ],
+  "affinity": 0.35,
+  "lines": [
+   [
+    "freja_priest",
+    "The Forsaken luthier made a fiddle from salvage, and he wants Ileana to play it and say what she thinks. He's waiting outside."
+   ],
+   [
+    "henrik_mage",
+    "The neck is two millimetres out of true. I measured it while he was not looking. It will not hold tune."
+   ],
+   [
+    "ileana_necromancer",
+    "Then I tell him the truth. He asked me. If he wanted kindness he'd have asked someone else."
+   ],
+   [
+    "freja_priest",
+    "He's very old, and he's very proud of it. {player}, what does she tell him?"
+   ]
+  ],
+  "choice": {
+   "asker": "freja_priest",
+   "options": [
+    {
+     "text": "Tell him the truth, Ileana.",
+     "impression": "truth",
+     "trust": {
+      "ileana_necromancer": 1
+     },
+     "reply": [
+      [
+       "ileana_necromancer",
+       "Thank you, I'll be exact, and I'll be fair. That's the respect he deserves."
+      ],
+      [
+       "henrik_mage",
+       "I will give him the measurement to fix it with."
+      ]
+     ]
+    },
+    {
+     "text": "Be kind about it.",
+     "impression": "listens",
+     "trust": {
+      "freja_priest": 1
+     },
+     "reply": [
+      [
+       "freja_priest",
+       "Good, start with what's good. Then the neck."
+      ],
+      [
+       "ileana_necromancer",
+       "There's very little good. Fine, I'll find it."
+      ]
+     ]
+    },
+    {
+     "text": "Just play it for him.",
+     "impression": "jokes",
+     "trust": {
+      "henrik_mage": 1
+     },
+     "reply": [
+      [
+       "ileana_necromancer",
+       "Play it, out of tune. In front of people. Hm, fine, for him."
+      ],
+      [
+       "henrik_mage",
+       "I will stand near the door, in case of the high notes."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "henrik_mage",
+     "No decision, then I will give him the measurement, and he can decide what it means."
+    ]
+   ]
+  }
  }
 ]

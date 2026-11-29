@@ -6054,5 +6054,285 @@
     "It works, but it's terrifying. {player}, help me out, does healing have to look nice?"
    ]
   ]
+ },
+ {
+  "id": "still_or_hands_on",
+  "between": [
+   "ratih_ranger",
+   "callum_venomancer"
+  ],
+  "asker": "callum_venomancer",
+  "stakes": "low",
+  "sides": {
+   "ratih_ranger": "a frightened animal is left alone until it decides you're nothing, because touching it is how people get hurt",
+   "callum_venomancer": "a frightened animal is picked up gently and moved, because leaving it on the road is how it gets hurt"
+  },
+  "third": "Ratih watches it for five minutes and Callum lifts it off the road once she nods, and it bites neither of them.",
+  "lines": [
+   [
+    "callum_venomancer",
+    "Ratih, there's a lizard the size of a dog on the track, and it's just frightened, mate. I'll hook it off in two seconds."
+   ],
+   [
+    "ratih_ranger",
+    "No, sit, let it see we're nothing. Then it walks away by itself, and nobody bleeds."
+   ],
+   [
+    "callum_venomancer",
+    "Could be sat here an hour, though. {player}, do I move it or do we wait?"
+   ]
+  ]
+ },
+ {
+  "id": "noise_after_dark",
+  "between": [
+   "ratih_ranger",
+   "gunnar_barbarian"
+  ],
+  "asker": "gunnar_barbarian",
+  "stakes": "low",
+  "sides": {
+   "ratih_ranger": "a camp stays quiet after dark, because noise tells everything in the hills exactly where you are",
+   "gunnar_barbarian": "a camp sings after dark, because a party that never laughs falls apart long before anything finds it"
+  },
+  "third": "Gunnar sings one song, quietly, and Ratih admits that a quiet song is still better than a loud silence.",
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "HA, ratih, elskan, one song! One, the stout's good tonight, everyone's alive, we sing!"
+   ],
+   [
+    "ratih_ranger",
+    "Sing, and every scavenger on the Flats knows where we sleep. Hm, very nice song. Very short life."
+   ],
+   [
+    "gunnar_barbarian",
+    "Then we sing short! {player}, tell her, a song or not?"
+   ]
+  ]
+ },
+ {
+  "id": "numbers_or_colour",
+  "between": [
+   "freja_priest",
+   "henrik_mage"
+  ],
+  "asker": "henrik_mage",
+  "stakes": "medium",
+  "sides": {
+   "freja_priest": "you look at a person before you look at any number, because the face tells you first that something's wrong",
+   "henrik_mage": "you take the measurement before you trust your eyes, because the eyes see what they expect to see"
+  },
+  "third": "They agree to do both, eyes first and the number second, and Henrik writes it down as a procedure, which Freja hates.",
+  "lines": [
+   [
+    "henrik_mage",
+    "Freja, you told the healer the wound was fine because his colour was good. You did not count his pulse. That is outside tolerance."
+   ],
+   [
+    "freja_priest",
+    "His colour was good, Henrik. Six years of nights, I know good colour. Your number would have said the same thing ten seconds later."
+   ],
+   [
+    "henrik_mage",
+    "Or it would not. {player}, eyes or measurement first?"
+   ]
+  ]
+ },
+ {
+  "id": "hug_or_check",
+  "between": [
+   "freja_priest",
+   "rhodri_knight"
+  ],
+  "asker": "rhodri_knight",
+  "stakes": "low",
+  "sides": {
+   "freja_priest": "you check someone over before you comfort them, because a hug hides the broken rib",
+   "rhodri_knight": "you comfort someone first, because a frightened person won't tell you where it hurts until they feel safe"
+  },
+  "third": "Rhodri holds the lad's hand while Freja checks him, and they both claim the lad got better because of them.",
+  "lines": [
+   [
+    "rhodri_knight",
+    "Duw, Freja, the boy's shaking like a leaf, isn't he? Give him a cwtch first, mun, then poke him."
+   ],
+   [
+    "freja_priest",
+    "A cwtch on a cracked rib is how you puncture a lung, Rhodri. Wrist first, then ribs, then you can hug him till morning."
+   ],
+   [
+    "rhodri_knight",
+    "There's cold, that is. {player}, cwtch or check?"
+   ]
+  ]
+ },
+ {
+  "id": "the_fast_road",
+  "between": [
+   "camille_ranger",
+   "leif_primalist"
+  ],
+  "asker": "leif_primalist",
+  "stakes": "medium",
+  "sides": {
+   "camille_ranger": "you take the fastest road you can find, because the job is getting there and every hour on the road is an hour something goes wrong",
+   "leif_primalist": "you take the road you know, because the fast one has a reason nobody uses it"
+  },
+  "third": "Camille scouts the fast road alone and comes back to report it washed out, and Leif says nothing at all, very loudly.",
+  "lines": [
+   [
+    "leif_primalist",
+    "Camille, that cut through the gorge. Nobody uses it. There's a reason."
+   ],
+   [
+    "camille_ranger",
+    "The reason is that nobody's mapped it, Leif. I have, it saves half a day, yes? Half a day!"
+   ],
+   [
+    "leif_primalist",
+    "Half a day's nothing if you're under a rockfall. {player}, your call."
+   ]
+  ]
+ },
+ {
+  "id": "reading_the_mail",
+  "between": [
+   "camille_ranger",
+   "henrik_mage"
+  ],
+  "asker": "henrik_mage",
+  "stakes": "medium",
+  "sides": {
+   "camille_ranger": "a courier reads everything she carries, because she won't be the one who delivers a death sentence without knowing",
+   "henrik_mage": "a courier reads nothing she carries, because the whole system fails the moment the carrier decides what's fit to send"
+  },
+  "third": "Camille agrees to say out loud when she's read something, and Henrik agrees that this is at least within tolerance.",
+  "lines": [
+   [
+    "henrik_mage",
+    "Camille, you opened the captain's letter before you delivered it. That letter was not yours."
+   ],
+   [
+    "camille_ranger",
+    "Putain, Henrik, I read everything I carry. Everything, I'm not handing anyone a message I haven't seen, not ever."
+   ],
+   [
+    "henrik_mage",
+    "Then no one can trust the post. {player}, should a courier read the letters?"
+   ]
+  ]
+ },
+ {
+  "id": "seven_in_the_morning",
+  "between": [
+   "saoirse_starcaller",
+   "connor_shaman"
+  ],
+  "asker": "connor_shaman",
+  "stakes": "low",
+  "sides": {
+   "saoirse_starcaller": "the young ones train at seven every morning, rain or shine, because that's how you build a team that turns up",
+   "connor_shaman": "the young ones get a lie-in when it's lashing, because a team that hates the mornings stops turning up at all"
+  },
+  "third": "Saoirse moves training to eight on wet days, and Connor turns up at eight to watch with a flask, and calls it a fine morning.",
+  "lines": [
+   [
+    "connor_shaman",
+    "Ah, Saoirse, sure it's only a fine breeze and a bit of rain, but let the young ones sleep, so. Seven in that, go way."
+   ],
+   [
+    "saoirse_starcaller",
+    "Seven, Connor, every morning. Rain, wind, I don't care. The ones who turn up in the rain are the ones who win."
+   ],
+   [
+    "connor_shaman",
+    "Or the ones who catch their death. {player}, seven or a lie-in?"
+   ]
+  ]
+ },
+ {
+  "id": "the_harder_game",
+  "between": [
+   "saoirse_starcaller",
+   "rhodri_knight"
+  ],
+  "asker": "rhodri_knight",
+  "stakes": "low",
+  "sides": {
+   "saoirse_starcaller": "camogie is the harder game, because you're running at people with a stick and no pads and they're running back",
+   "rhodri_knight": "rugby is the harder game, because nothing on earth is harder than the front row in a wet scrum on a Saturday"
+  },
+  "third": "They agree to teach each other's games on the same afternoon, and both come back limping and delighted.",
+  "lines": [
+   [
+    "rhodri_knight",
+    "Now then, Saoirse, camogie's lush, I'm not saying it isn't. But a scrum, butt, a proper scrum? Nothing harder, is it."
+   ],
+   [
+    "saoirse_starcaller",
+    "Rhodri, ye stand in a huddle and push. We run at each other with sticks at full pelt. No pads, come on now."
+   ],
+   [
+    "rhodri_knight",
+    "We'll settle it like this, then. {player}, which one's harder?"
+   ]
+  ]
+ },
+ {
+  "id": "practise_or_play",
+  "between": [
+   "ileana_necromancer",
+   "gunnar_barbarian"
+  ],
+  "asker": "gunnar_barbarian",
+  "stakes": "low",
+  "sides": {
+   "ileana_necromancer": "you practise every day whether you enjoy it or not, because that's the only way anything becomes good",
+   "gunnar_barbarian": "you only practise what you enjoy, because a brewer who hates the mash makes bad beer"
+  },
+  "third": "Ileana practises scales for an hour and then lets Gunnar teach her a drinking song, which she criticises and memorises.",
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "Ileana, every morning, scales, scales, scales on a violin you don't even have! Does it make you happy, elskan? HA, look at your face!"
+   ],
+   [
+    "ileana_necromancer",
+    "Happiness is irrelevant, Gunnar. Practice is how anything becomes good. Your stout is good because you were miserable over it for years."
+   ],
+   [
+    "gunnar_barbarian",
+    "I was never miserable! Mostly drunk, {player}, practise or play?"
+   ]
+  ]
+ },
+ {
+  "id": "count_it_or_wait",
+  "between": [
+   "ileana_necromancer",
+   "dale_reaper"
+  ],
+  "asker": "dale_reaper",
+  "stakes": "low",
+  "sides": {
+   "ileana_necromancer": "you set the timing exactly and everyone keeps to it, because chaos starts the moment people go by feel",
+   "dale_reaper": "you wait until the ground is ready, because nobody can count a season and the field doesn't care what the clock says"
+  },
+  "third": "Ileana counts the march and Dale picks the day to start it, and both of them say it went to plan.",
+  "lines": [
+   [
+    "dale_reaper",
+    "Well, Ileana, you've got us leaving at dawn exactly. I'd wait till the frost lifts, myself. Ground's soft after."
+   ],
+   [
+    "ileana_necromancer",
+    "Dawn, Dale, exactly. If everyone leaves when they feel the ground is soft, nobody leaves at the same time."
+   ],
+   [
+    "dale_reaper",
+    "Could be, could be not. {player}, what do you think?"
+   ]
+  ]
  }
 ]
