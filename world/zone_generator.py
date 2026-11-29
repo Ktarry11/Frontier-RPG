@@ -5762,6 +5762,7 @@ def _build_all_zones():
     from tools import handbuilt_caelora_loftwood as calw
     from tools import handbuilt_caelora_lenswold as calz
     from tools import handbuilt_caelora_lowstair as cals
+    from tools import handbuilt_caelora_coffer_ring as cacr
     from tools import handbuilt_worldtree_keelstone as dwkl
     from tools import handbuilt_worldtree_dawnspear_wreck as dwdw
     from tools import handbuilt_worldtree_lastlight as dwll
@@ -5983,6 +5984,7 @@ def _build_all_zones():
         "Loftwood": calw.generate_loftwood(),                       # its hanging village in the Sunmother's boughs
         "Lowstair": cals.generate_lowstair(),                       # its college town on terraces (inn, flight)
         "The Lenswold": calz.generate_lenswold(),                   # the route's fourth map, 15-20, the terraced slope
+        "The Coffer Ring": cacr.generate_coffer_ring(),             # the island off the Lenswold, 18-22, the atoll
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
@@ -6223,6 +6225,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_lenswold_caves as calc   # the Lenswold's two caves
     zones[calc.VAULTS] = calc.generate_vaults()
     zones[calc.UNDERCROFT] = calc.generate_undercroft()
+    from tools import handbuilt_caelora_coffer_ring_caves as cacrc   # the Coffer Ring's two caves
+    zones[cacrc.UNDERHANG] = cacrc.generate_underhang()
+    zones[cacrc.VAULTS] = cacrc.generate_vaults()
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
