@@ -6894,5 +6894,201 @@
     "That is not how numbers work. {player}, does she try, or do we trust the calculation?"
    ]
   ]
+ },
+ {
+  "id": "one_take_or_two",
+  "between": [
+   "renata_rogue",
+   "rafael_tinker"
+  ],
+  "asker": "rafael_tinker",
+  "stakes": "low",
+  "sides": {
+   "renata_rogue": "you do it again if the first take wasn't clean, because a sloppy landing you got away with teaches you nothing",
+   "rafael_tinker": "you take the first run that works and move on, because a second run is just another chance to crash"
+  },
+  "third": "Renata does it twice and Rafael films both on his drone, and they argue for an hour about which take was cleaner.",
+  "lines": [
+   [
+    "rafael_tinker",
+    "Renata, tche, you landed it! You're alive, why are you climbing back up?"
+   ],
+   [
+    "renata_rogue",
+    "Because my left foot slipped, guey. Nobody saw, but I felt it. Again, clean this time, three, two..."
+   ],
+   [
+    "rafael_tinker",
+    "A crash is a crash, a landing is a landing! {player}, once or twice?"
+   ]
+  ]
+ },
+ {
+  "id": "measure_the_gap",
+  "between": [
+   "renata_rogue",
+   "clara_primalist"
+  ],
+  "asker": "clara_primalist",
+  "stakes": "low",
+  "sides": {
+   "renata_rogue": "you judge a jump by eye and by feel, because nine years of falls teach you more than a tape measure",
+   "clara_primalist": "you measure a jump before you make it, because a guess with confidence is still a guess"
+  },
+  "third": "Clara measures the gap, Renata jumps it, and the measurement turns out to be exactly what Renata guessed.",
+  "lines": [
+   [
+    "clara_primalist",
+    "Moment, Renata, sorry, please, before you jump! Let me measure the gap. It's two minutes. I've got string."
+   ],
+   [
+    "renata_rogue",
+    "Clara, guey, I can see the gap. It's three metres and a bit. I've jumped further off a moving truck."
+   ],
+   [
+    "clara_primalist",
+    "A bit isn't a number. {player}, measure it or trust her?"
+   ]
+  ]
+ },
+ {
+  "id": "narrate_or_explain",
+  "between": [
+   "marisol_priest",
+   "mariana_priest"
+  ],
+  "asker": "mariana_priest",
+  "stakes": "low",
+  "sides": {
+   "marisol_priest": "you talk the whole way through while your hands work, because a patient who's listening to you isn't watching the needle",
+   "mariana_priest": "you explain everything before you start, because a patient who knows what's coming doesn't flinch"
+  },
+  "third": "They split it, Mariana explaining first and Marisol narrating after, and the patient falls asleep halfway through.",
+  "lines": [
+   [
+    "mariana_priest",
+    "A ver, Marisol. You started cleaning the wound before you'd told him what you were doing. He didn't know what was coming."
+   ],
+   [
+    "marisol_priest",
+    "He knew, Mariana. I told him while I did it. If I explain first, he spends a minute frightened. This way he spends none."
+   ],
+   [
+    "mariana_priest",
+    "Or he spends the whole time surprised. {player}, before or during?"
+   ]
+  ]
+ },
+ {
+  "id": "tent_or_road",
+  "between": [
+   "marisol_priest",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "marisol_priest": "you go to the wounded on the road, because the minutes it takes to carry someone to a tent are the minutes they don't have",
+   "nadim_pyromancer": "you bring the wounded to one proper place, because a nurse alone in the woods can't run a trauma bay"
+  },
+  "third": "Nadim sets up the tent at the Sepulcher and Marisol works the road and sends them in, and the death count on the road halves.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Marisol, habibti, you can't keep running into the forest alone. Set up a tent. Bring them to you. Like a real ward."
+   ],
+   [
+    "marisol_priest",
+    "I'm going to say this calmly, Nadim. If I wait at a tent, half of them bleed out on the road. I go to them. That's the job."
+   ],
+   [
+    "nadim_pyromancer",
+    "And when the wolves get you? {player}, the road or the tent?"
+   ]
+  ]
+ },
+ {
+  "id": "light_or_shadow",
+  "between": [
+   "marisol_priest",
+   "lucia_suncleric"
+  ],
+  "asker": "lucia_suncleric",
+  "stakes": "medium",
+  "sides": {
+   "marisol_priest": "the Light and the shadow are both instruments on a tray, and she uses whichever one works for this patient",
+   "lucia_suncleric": "the shadow isn't something you put inside a hurt person, because it's not what the saints meant by healing"
+  },
+  "third": "Lucia prays over everyone Marisol treats with shadow, and Marisol lets her, and neither of them changes her mind.",
+  "lines": [
+   [
+    "lucia_suncleric",
+    "Marisol, querida, I saw what you did. The shadow, inside that poor man! Meu Deus, that's not healing, that's something else."
+   ],
+   [
+    "marisol_priest",
+    "He's alive, Lucia. The shadow closed the wound faster than the Light would have. They're both instruments. I use what works."
+   ],
+   [
+    "lucia_suncleric",
+    "The saints wouldn't use it! {player}, querido, tell her, is that right?"
+   ]
+  ]
+ },
+ {
+  "id": "names_or_numbers",
+  "between": [
+   "valentina_starcaller",
+   "astrid_starcaller"
+  ],
+  "asker": "astrid_starcaller",
+  "stakes": "low",
+  "sides": {
+   "valentina_starcaller": "every star gets a name, because a name is how people remember the sky and come back to it",
+   "astrid_starcaller": "every star gets a number and a position, because names are pretty and positions are true"
+  },
+  "third": "Astrid gives every star a number and Valentina gives it a name, and the chart they make together has both, in two colours of pencil.",
+  "lines": [
+   [
+    "astrid_starcaller",
+    "Valentina, you called that star the Dog's Ear. It's at four degrees east of the pole. Write that, the name won't help anybody find it."
+   ],
+   [
+    "valentina_starcaller",
+    "Ay, Astrid, nobody falls in love with four degrees east, po! They fall in love with the Dog's Ear. Then they find it every night!"
+   ],
+   [
+    "astrid_starcaller",
+    "Lagom, something in between, maybe. {player}, names or numbers?"
+   ]
+  ]
+ },
+ {
+  "id": "campfire_or_dark",
+  "between": [
+   "valentina_starcaller",
+   "skye_pyromancer"
+  ],
+  "asker": "skye_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "valentina_starcaller": "a camp under a clear sky keeps its fire low, because a big fire blinds you to everything worth seeing",
+   "skye_pyromancer": "a camp keeps a proper fire, because you need hot tea, warm hands and something to see the snakes by"
+  },
+  "third": "Skye boils the kettle on a small fire behind a rock, and Valentina admits that tea under the Milky Way is better than either alone.",
+  "lines": [
+   [
+    "skye_pyromancer",
+    "Mate, it's freezing. I'm building a proper fire. Kettle on, nobody's having a cold night on my watch."
+   ],
+   [
+    "valentina_starcaller",
+    "No, po, Skye! Look up, a big fire and we lose the whole Milky Way! A tiny one, behind a rock, cachai?"
+   ],
+   [
+    "skye_pyromancer",
+    "A tiny fire boils nothing. {player}, fire or stars?"
+   ]
+  ]
  }
 ]
