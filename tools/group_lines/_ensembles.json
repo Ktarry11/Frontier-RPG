@@ -4997,5 +4997,272 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_bass_section",
+  "cast": [
+   "tobias_paladin",
+   "kesten_the_catalogued",
+   "yiannis_paladin"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "yiannis_paladin",
+    "Children, listen, I've found out something wonderful. Tobias sings bass, and Kesten sang bass once in Tallinn. That's a whole bass section, and I can carry the tune."
+   ],
+   [
+    "kesten_the_catalogued",
+    "I haven't sung in a long time, Yiannis. I'm not certain the voice is still there."
+   ],
+   [
+    "tobias_paladin",
+    "It's there, Kesten. Bass doesn't leave. You just stand next to me and find the low note, and I'll hold it until you do."
+   ],
+   [
+    "yiannis_paladin",
+    "Ela, there, you see! {player}, should Kesten sing with us on Thursday?"
+   ]
+  ],
+  "choice": {
+   "asker": "yiannis_paladin",
+   "options": [
+    {
+     "text": "Yes, Kesten, come and sing.",
+     "impression": "backs_me",
+     "trust": {
+      "yiannis_paladin": 1
+     },
+     "reply": [
+      [
+       "yiannis_paladin",
+       "Panagia mou, yes! Thursday, and I'm bringing food."
+      ],
+      [
+       "kesten_the_catalogued",
+       "Very well, I'll come, and I'll stand at the back."
+      ]
+     ]
+    },
+    {
+     "text": "Only if Kesten wants to.",
+     "impression": "protective",
+     "trust": {
+      "kesten_the_catalogued": 1
+     },
+     "reply": [
+      [
+       "kesten_the_catalogued",
+       "Thank you, {player}. I think I might, actually. I'll let you know on Thursday."
+      ],
+      [
+       "tobias_paladin",
+       "Na ja, the door's open, either way."
+      ]
+     ]
+    },
+    {
+     "text": "Tobias knows best, it's his choir.",
+     "impression": "listens",
+     "trust": {
+      "tobias_paladin": 1
+     },
+     "reply": [
+      [
+       "tobias_paladin",
+       "Danke, then he comes and listens first, and sings when he's ready."
+      ],
+      [
+       "yiannis_paladin",
+       "Slowly, like a good lunch, and I approve."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "tobias_paladin",
+     "No need to decide tonight. The low note will still be there on Thursday."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_keepers_of_records",
+  "cast": [
+   "kesten_the_catalogued",
+   "neil_felsworn",
+   "stelios_necromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "stelios_necromancer",
+    "Everyone present, I notice we three are the only ones who've written today's date at the top of a page. An archivist, an engineer and an undertaker."
+   ],
+   [
+    "neil_felsworn",
+    "Aye, and every jar on my rack's got a date, a place and a reading. If it isn't written down, it didn't happen, or it'll happen again."
+   ],
+   [
+    "kesten_the_catalogued",
+    "And every name spelt correctly, which matters more than people think. The dead deserve the right spelling, Stelios would tell you."
+   ],
+   [
+    "stelios_necromancer",
+    "They do, and they rarely get it. {player}, which of us keeps the most important record?"
+   ]
+  ],
+  "choice": {
+   "asker": "stelios_necromancer",
+   "options": [
+    {
+     "text": "Kesten, the names matter most.",
+     "impression": "truth",
+     "trust": {
+      "kesten_the_catalogued": 1
+     },
+     "reply": [
+      [
+       "kesten_the_catalogued",
+       "Thank you, {player}. I'd like that written down, actually."
+      ],
+      [
+       "neil_felsworn",
+       "Aye, fair, you can't label a jar with nobody's name on it."
+      ]
+     ]
+    },
+    {
+     "text": "Neil, the readings keep people alive.",
+     "impression": "backs_me",
+     "trust": {
+      "neil_felsworn": 1
+     },
+     "reply": [
+      [
+       "neil_felsworn",
+       "Now then, ta. That's going on the sign."
+      ],
+      [
+       "stelios_necromancer",
+       "Mine are for afterwards, so I concede the point."
+      ]
+     ]
+    },
+    {
+     "text": "Stelios, somebody has to remember the dead.",
+     "impression": "listens",
+     "trust": {
+      "stelios_necromancer": 1
+     },
+     "reply": [
+      [
+       "stelios_necromancer",
+       "Kind of you. Somebody does, and so often nobody wants to."
+      ],
+      [
+       "kesten_the_catalogued",
+       "He's quite right, that's the record nobody else keeps."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "neil_felsworn",
+     "No answer, then, which is sensible. All three get filed under important."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_three_hosts",
+  "cast": [
+   "mohammed_chronomancer",
+   "sebastian_bloodmage",
+   "yusuf_venomancer"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "sebastian_bloodmage",
+    "Chicos, look at this, three men at one fire and every one of us is trying to feed everybody else. Sit, eat, then talk!"
+   ],
+   [
+    "mohammed_chronomancer",
+    "Habibi, tea first, then food, then talk. You can't eat properly without a glass in your hand."
+   ],
+   [
+    "yusuf_venomancer",
+    "Sit, sit, both of you, you're doing it wrong. Bread first, then everything else. Nobody listens to the old man."
+   ],
+   [
+    "sebastian_bloodmage",
+    "Fine, we settle it like hosts. {player}, who feeds you first tonight?"
+   ]
+  ],
+  "choice": {
+   "asker": "sebastian_bloodmage",
+   "options": [
+    {
+     "text": "Sebastian, the grill's already lit.",
+     "impression": "backs_me",
+     "trust": {
+      "sebastian_bloodmage": 1
+     },
+     "reply": [
+      [
+       "sebastian_bloodmage",
+       "Dale, chimichurri for everybody, the whole table!"
+      ],
+      [
+       "mohammed_chronomancer",
+       "I'll bring the tea after, then. Somebody has to."
+      ]
+     ]
+    },
+    {
+     "text": "Mohammed, I need tea after that fight.",
+     "impression": "truth",
+     "trust": {
+      "mohammed_chronomancer": 1
+     },
+     "reply": [
+      [
+       "mohammed_chronomancer",
+       "Ahlan wa sahlan, tfaddal, the good glass, with sage."
+      ],
+      [
+       "yusuf_venomancer",
+       "Tea before bread. Strange, but I'll allow it tonight."
+      ]
+     ]
+    },
+    {
+     "text": "Yusuf, bread first, like you said.",
+     "impression": "listens",
+     "trust": {
+      "yusuf_venomancer": 1
+     },
+     "reply": [
+      [
+       "yusuf_venomancer",
+       "Thank you, at last somebody in this family listens."
+      ],
+      [
+       "sebastian_bloodmage",
+       "Bread is fine, but then the meat, eh?"
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "mohammed_chronomancer",
+     "No answer, habibi? Then everyone eats at once, which is how it always ends anyway."
+    ]
+   ]
+  }
  }
 ]
