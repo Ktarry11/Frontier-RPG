@@ -1,0 +1,279 @@
+{
+ "voice": "hugo_guardian.voice.md",
+ "arc": {
+  "shape": "rise",
+  "alt": "burnout"
+ },
+ "lines": {
+  "g_roast": [
+   "Come on, everyone, that was the worst defending I've seen since my under nines let in eleven against a team of dentists.",
+   "Nobody called for anything in there! Three of you went for the same monster and left the back door wide open."
+  ],
+  "g_fire_back": [
+   "Says the one who ran into my shield twice, from behind. I've got the bruise to prove it.",
+   "Ha, fair, nice one! I'll take that on the chin, it's the biggest target I've got."
+  ],
+  "g_pile_on": [
+   "Same mistake again, lads! If this were a match the coach would have you running laps until dark.",
+   "Write it on the dressing room wall, everyone: we call for the ball, we don't just stare at it."
+  ],
+  "g_peacemake": "Hey, hey, both of you, hands down. We lose together and we win together, so sit, and tell me one at a time how the goal went in.",
+  "g_take_side": "I've heard you both. {name} called it early and loud, and that's what a back line needs, so I'm with them.",
+  "g_left_out": "Off you go, I'm fine here. Somebody has to watch the door anyway.",
+  "g_include": "Come and sit here, plenty of room on my side. Have a cinnamon bun, I've been saving three, and now it's two.",
+  "g_bad_plan": "My plan, everyone: I stand in the doorway, very tall, and shout. It works on strikers, so it might work on wolves.",
+  "g_plan_yes": "Yes, yes, yes, that's a proper plan! Everybody knows their position, I'll take the open side.",
+  "g_plan_no": "No, sorry, that leaves the near post wide open. Something gets through there and it's in the net.",
+  "g_hype": "Right, my back four, shoulders back! Call everything, cover each other, and nothing gets past this line tonight, come on!",
+  "g_toast": "To all of you, then, the best back line I've ever played behind, and the worst at calling for the ball.",
+  "g_cheers": "Skal, everyone, skal! Somebody find me a cinnamon bun and I'll name the next clean sheet after you.",
+  "g_quiet_line": "Clean sheet tonight, everyone.",
+  "g_after_wipe": "Everyone up slowly, and nobody blame anybody yet. We let one in, that's all. We watch it back, we fix it, and we go again.",
+  "g_crew": "You lot are my back four now, everyone. Eleven years at one club and I never felt this about a dressing room.",
+  "g_exasperated": "Everyone, please, for the love of God, call for it! Shout, wave, anything! I'm not a mind reader, I'm a goalkeeper!",
+  "g_love_sharp": "You see the shot coming before the striker does, {name}. Every good keeper has that, and you've got more of it than me.",
+  "g_love_kind": "You picked the youngest up off the floor before you checked yourself, {name}. That's captain stuff.",
+  "g_love_funny": "That joke was so bad I nearly dropped my shield, {name}. Please never stop telling them.",
+  "g_love_brave": "It came straight at you and you stood your ground, {name}. That's goalkeeping, and you did it without gloves.",
+  "g_love_steady": "Put you in a penalty shootout, {name}, and you'd be bored. Ice in your veins, you've got.",
+  "g_love_clever": "You had them sorted before I'd finished shouting, {name}. Next time you shout and I'll listen.",
+  "g_love_honest": "You told me straight that I'd dropped it, {name}, and you were right. I like that in a defender.",
+  "g_love_quiet": "Hardly a word out of you, {name}, and yet you're always exactly where I need you. Best kind of defender there is.",
+  "g_love_fierce": "Nothing gets past you when you're angry, {name}. I'd have you in my six-yard box any day.",
+  "g_love_warm": "You're like a fika on a cold Saturday, {name}. Everyone's better for having you at the table.",
+  "g_loved": [
+   "Ah, come on, stop it, I'll go red. Taller men than me have gone red, it's not pretty.",
+   "Yes, yes, thank you, nice one. I'm keeping that for the dressing room wall."
+  ],
+  "g_hate_sharp": "Easy there, {name}. You shout at a defender like that, and they stop coming back to help.",
+  "g_hate_kind": "It's a knock, nothing more. Go and see to somebody who's actually down.",
+  "g_hate_funny": "Not now, {name}, we're still defending. Jokes after the whistle.",
+  "g_hate_brave": "You keep going in with no cover, {name}, and I keep having to dive after you. My knees can't take much more.",
+  "g_hate_steady": "Come off your line once in a while, {name}. Waiting for it isn't the same as stopping it.",
+  "g_hate_clever": "I know where the near post is, {name}. I've been standing at it for fifteen years.",
+  "g_hate_honest": "Heard you the first time, {name}. Three times in front of the whole squad is a bit much.",
+  "g_hate_quiet": "Call for it, {name}! I can't help you if you don't make a sound.",
+  "g_hate_fierce": "Calm down, {name}. Angry defenders give away penalties.",
+  "g_hate_warm": "Not now with the hugs, {name}, there's a monster coming. After, I promise.",
+  "g_respect": "We grate, {name}, you and me, and not every dressing room has to be mates. But you defended like a lion today, and I'll tell anyone who asks.",
+  "g_call_out": "That one was yours, {name}. You went for the ball and left your man, and he scored.",
+  "g_stung": "Fair enough, that was on me. I came off my line too early.",
+  "g_concede": "I watched it back in my head, {name}, and you're right, that was my mistake. Nice one for saying it.",
+  "g_nod": "Same to you. Now come here, let me look at that arm.",
+  "g_callback_save": "Down on the floor in that cave, {name}, and you stood over me like a keeper over a loose ball. I owe you a whole season of cinnamon buns.",
+  "g_callback_clutch": "At the end it was you and me on the line, {name}, everything coming at us, and we held it. Best ninety minutes I've played up here.",
+  "g_callback_callout": "You told me I was shouting at everyone and listening to nobody, {name}. I was angry for a day. Then I listened, and you were right.",
+  "g_former_rivals": "I had you as a striker, {name}, the sort who never tracks back. You track back all the way to my box.",
+  "g_changed": "Saga called for the ball today, everyone. Loud, clear, the whole bridge heard her. I had to go and stand behind a wall for a minute.",
+  "g_unguarded": [
+   "Between us, what am I for up here, if it isn't standing in the way? On Earth there was always a final whistle, and then you got to go home.",
+   "My dad drove a crane on the docks for thirty years without one word about his back. I moan about mine every single morning, and I'm thirty-one."
+  ],
+  "g_clipped": "Yes, fine, okay, it's your call.",
+  "g_noticed_open": "Huh, that's a lot of talking for a keeper sitting down. Usually I only open my mouth when something's running at me.",
+  "arg_ask": [
+   "{player}, you're the captain here. Which of us has it right?",
+   "Settle it, {player}. Whatever you say, we both shake hands after, like a proper team."
+  ],
+  "arg_backed_me": "Thanks, {player}, nice one. I was sure, but it's good to hear the captain say it.",
+  "arg_backed_them": "Okay, okay, the referee's decision stands. You don't win every one.",
+  "arg_stayed_out": "Fair enough, staying out of it. A good captain knows which ones to leave alone.",
+  "arg_always_their_side": "Them again, {player}? Three in a row now. I'm feeling like the reserve keeper here.",
+  "arg_wallflower": "Nobody wants to referee? Fine, we'll toss for it. I've got a coin somewhere.",
+  "arg_reject": "No, sorry, I can't agree with that. It leaves the whole back line open.",
+  "arg_grumble": "Okay, okay, dropping it. I still reckon I was right, mind.",
+  "arg_settled": "Good, that's settled, hands shaken. Now who wants food?",
+  "seen_listens": "You let everybody have their say before you decide, {player}. The best coaches I had did that.",
+  "seen_truth": "When somebody's dropped it you tell them straight, {player}, but never in front of the crowd. That's proper captaincy.",
+  "seen_jokes": "Before the hard ones you always find something to make us laugh, {player}. Loosens the shoulders. I should try it instead of shouting.",
+  "seen_stays_out": "With the little rows, {player}, you're a decent referee. You let play go on.",
+  "seen_biased": "One name's always first on your team sheet, {player}. The rest of the squad sees it, believe me.",
+  "seen_harsh": "You came down very hard on that mistake, {player}. Do that to a young keeper and he stops coming off his line.",
+  "seed_right": "You told me to stop shouting for one fight and just point, {player}. I thought it was mad. It worked better than shouting.",
+  "seed_remember": "That thing you said, {player}, about not guarding everyone at once, it's stuck in my head like a terrace chant.",
+  "seed_wrong": "Your way, {player}, staying back on my line, I gave it a proper go. Two got in that I'd have stopped, so I'm coming out again.",
+  "talk_aftermath_near_death": "Give me a minute, {player}. I was down, and for a second there I couldn't find the ball.",
+  "talk_aftermath_wipe": "Every one of us on the floor, {player}. In my head I keep replaying it, and the gap was right in front of me.",
+  "talk_aftermath_blame_self": "That was my position, {player}. I came off my line too early and {name} paid for it.",
+  "talk_aftermath_first_clear": "Clean sheet, {player}, the whole place and nothing got through! Come here, I'm hugging you, you can't stop me.",
+  "talk_development": "Question for you, {player}. Lately I'm teaching more than I'm guarding. Is that me getting old, or is that what I'm for?",
+  "talk_relationship_hard_on": "I shouted at {name} on the bridge, {player}, the way I'd shout at a defender. It was too much, and I'll tell them.",
+  "talk_relationship_likes_me": "Straight answer, {player}. Is {name} my mate, or do they just love standing behind the big shield?",
+  "talk_relationship_acting_off": "Watch {name} for me, {player}. Quiet defenders are the ones who've stopped believing, and lately that's them.",
+  "talk_relationship_respect_hate": "{name} and me will never be mates, {player}. But they never leave their position, and I respect that.",
+  "talk_confrontation_favour": "It's always {name} first on the sheet, {player}. Not jealous, just saying, the squad's noticed.",
+  "talk_confrontation_dislike": "{name} and me rub each other up the wrong way, {player}. Better you know now than find out in the middle of a fight.",
+  "talk_confrontation_risks": "We've gone in with nobody covering the back again and again lately, {player}. A keeper can only make so many saves.",
+  "talk_confrontation_wrong": "I was out of order about {name} at the fire, {player}, with the whole squad listening. The sorry will be just as loud.",
+  "talk_confrontation_trust": "Do you trust me back there, {player}? Because I shout that it's coming, and you never turn round.",
+  "talk_confrontation_decided": "You gave the new shield to {name}, {player}, and I heard it from somebody else. In a team you tell the keeper first.",
+  "talk_lands_aftermath": "Thanks, {player}, really. I'll sleep on it and come out fresh tomorrow.",
+  "talk_lands_development": "Yeah, maybe you're right. Maybe this is what the coaching feels like.",
+  "talk_lands_relationship": "You're right, yeah. I'll go and find them now, before it gets cold.",
+  "talk_lands_confrontation": "Okay, fair, that's sorted then. Shake on it.",
+  "talk_shrug_aftermath": "Maybe breakfast will make it look different. Things usually do.",
+  "talk_shrug_development": "Maybe, maybe not. We'll see where it goes.",
+  "talk_shrug_relationship": "They'll come round. Defenders always do eventually.",
+  "talk_shrug_confrontation": "If you say so, captain. I'll keep watching.",
+  "talk_stings_aftermath": "Not tonight, {player}, please. I gave everything out there, every last bit.",
+  "talk_stings_development": "So I'm just the big lad who stands in the way. Lovely, thanks for that.",
+  "talk_stings_relationship": "That was out of order, {player}, and you know it was.",
+  "talk_stings_confrontation": "Right, that'll do for one night. I'm off to watch the bridge.",
+  "talk_door_closed": "Not now, sorry. The bridges need watching, and I'm better at that than talking.",
+  "arc_cracks": "Saga caught the ball today, {player}, a proper catch, two hands, chest. She didn't say a word, but she looked at me like I'd given her something, and now I can't sleep.",
+  "arc_turn": "I used to think I was only good for standing in the way, {player}. Then I watched Saga hold the bridge on her own while I shouted from behind her, and I didn't have to dive once. Maybe the job's teaching them to stand there themselves.",
+  "arc_become": "I've got a squad now, everyone, six kids from the shelters, and every one of them calls for the ball. Elin would laugh herself sick. I'm the coach. I was always going to be the coach.",
+  "arc_failed": "I'll keep the bridges, {player}. Somebody has to stand there, and it might as well be the tall one.",
+  "alt_turn": "There's no final whistle up here, {player}. On Earth you play ninety minutes and go home. Here it just keeps coming, every night, and I keep diving, and I've stopped feeling my hands.",
+  "alt_become": "I still guard the bridges, everyone, every single night. I don't shout so much now. I don't really feel anything when I make a save, it's just the next one.",
+  "g_roast_after": "Come on, everyone, nobody called for it again! Saga would be ashamed of you, and she's fourteen.",
+  "g_after_wipe_after": "Everyone up, slowly, and nobody blames anyone. We watch it back, we coach it, and we go again. That's what a squad does.",
+  "g_toast_after": "To all of you, my back four, and to the kids at Anchorhold who call for the ball better than any of you.",
+  "g_crew_after": "You lot are my first team, everyone. The kids at the shelters are the youth side, and I'm coaching both.",
+  "g_quiet_line_after": "Clean sheet, and nobody had to dive.",
+  "g_loved_after": [
+   "Ah, stop it! The kids are hearing about this, and they'll tease me for a month.",
+   "Yes, yes, thank you. That goes on the wall, next to Saga's first save."
+  ],
+  "g_roast_alt_after": "That was bad, everyone. Doesn't matter, I'll stop whatever gets through.",
+  "g_after_wipe_alt_after": "Up you get, all of you. Me at the front, same as always, same as every night.",
+  "g_toast_alt_after": "To all of you. Another night held.",
+  "g_crew_alt_after": "You're my back four, everyone, and I'd dive in front of any of you. That's all there is of me now.",
+  "g_quiet_line_alt_after": "Held again, I suppose.",
+  "g_loved_alt_after": [
+   "Thanks, that's nice of you.",
+   "Yeah, okay, thank you. I'll try to remember that one."
+  ],
+  "lately_lean": "Has started stopping to show the youngest how to stand.",
+  "lately_lean_alt": "Takes the night watch on the bridges every time, without being asked.",
+  "lately_set": "Talks about a squad of kids at Anchorhold, and lights up doing it.",
+  "lately_set_alt": "Doesn't clap or roll his shoulders before a fight any more.",
+  "lately_done": "Coaches the youngsters at Anchorhold, and says he was always going to.",
+  "lately_done_alt": "Still stands on the open side every time, and quieter about it.",
+  "lately_failed": "Keeps the bridges, and says somebody has to stand there."
+ },
+ "history": [
+  {
+   "id": "the_goal",
+   "stage": 0,
+   "open": "Fifteen years in goal, {player}, eleven of them at one little club in Gothenburg. Third division, a hundred people watching on a good day, and I loved every one of them.",
+   "options": [
+    {
+     "text": "Why goalkeeper?",
+     "reply": "I was the tallest at seven, and nobody else wanted to. Then I made one save and I never came out again.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Did you ever want more?",
+     "reply": "Two bigger clubs looked at me at nineteen, and both said no. It stung for a year, and then I made peace with it.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What do you love about it?",
+     "reply": "That moment when they shoot and you're already moving. Everyone else is watching, and you're the only one who can do anything.",
+     "trust": 2,
+     "impression": "listens"
+    }
+   ]
+  },
+  {
+   "id": "the_van",
+   "stage": 1,
+   "open": "Three days a week I drove a removals van, {player}, to pay the rent. Pianos, wardrobes, an aquarium once, with the fish still in it.",
+   "options": [
+    {
+     "text": "An aquarium?",
+     "reply": "A big one, with the fish in it, up three floors. We named them on the stairs, and every one of them survived.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Hard work.",
+     "reply": "It kept me fit, and carrying a family's whole life up the stairs makes you careful with people's things.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Did you like it?",
+     "reply": "I liked the people. Everybody moving house is a bit frightened, and I'm good at frightened people.",
+     "trust": 2,
+     "impression": "listens"
+    }
+   ]
+  },
+  {
+   "id": "elin",
+   "stage": 2,
+   "open": "My little sister Elin keeps goal for the women's side, {player}, and she's better than I ever was. I'm scared I'm forgetting what her face looks like.",
+   "options": [
+    {
+     "text": "You won't forget.",
+     "reply": "I hope not. I close my eyes and see her saving one, and then I'm not sure if it's her or me.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Tell me about her.",
+     "reply": "Faster than me, braver than me, and she never once let me win in the garden. I'd give anything to watch her play again.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Better than you?",
+     "reply": "Much better, and she knows it, and she tells everyone. I'm very proud, and I hate it.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "This is what I don't tell people, {player}. The last thing on Earth was a penalty, the last minute of my last season. He hit it, I dived, and the light came while it was in the air. I'll never know if I saved it.",
+   "options": [
+    {
+     "text": "I bet you did.",
+     "reply": "You think so? Then I'll believe you saved it. Thank you, that's actually helped.",
+     "trust": 3
+    },
+    {
+     "text": "Does it matter now?",
+     "reply": "Maybe it shouldn't. But I gave everything for fifteen years, and I want to know if the last one counted.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, you and me. In football terms, that means you're on my team sheet for life, and I'll put myself between you and whatever comes.",
+   "options": [
+    {
+     "text": "And I'll always call for the ball.",
+     "reply": "Ha, now that's the nicest thing anyone's ever said to a goalkeeper.",
+     "trust": 3
+    },
+    {
+     "text": "Whatever comes?",
+     "reply": "Whatever comes, yes. I'll dive for you every single time.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and me went over it, {player}, like two players after a bad match. We're fine now.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Yes, it's good. A dressing room with a grudge in it never wins anything.",
+     "trust": 2
+    },
+    {
+     "text": "Who was right?",
+     "reply": "A bit of both, in different halves of the match.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}

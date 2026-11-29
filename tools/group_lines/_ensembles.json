@@ -5264,5 +5264,451 @@
     ]
    ]
   }
+ },
+ {
+  "id": "who_takes_first_watch",
+  "cast": [
+   "hugo_guardian",
+   "andres_felsworn",
+   "nadim_pyromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "andres_felsworn",
+    "Tonight's watch, people. I'll take first, I always take first."
+   ],
+   [
+    "hugo_guardian",
+    "No, no, no, you took it last night and the night before! I'll take it, I'm not tired, look at me!"
+   ],
+   [
+    "nadim_pyromancer",
+    "Neither of you is taking it. Both of you have bags under your eyes, and as the nurse I'm benching you."
+   ],
+   [
+    "andres_felsworn",
+    "Then we let {player} choose, and the rest of us sleep without arguing."
+   ]
+  ],
+  "choice": {
+   "asker": "andres_felsworn",
+   "options": [
+    {
+     "text": "Andres has the first watch.",
+     "impression": "backs_me",
+     "trust": {
+      "andres_felsworn": 1
+     },
+     "reply": [
+      [
+       "andres_felsworn",
+       "Thank you, I'll wake Hugo at midnight, whether he likes it or not."
+      ],
+      [
+       "hugo_guardian",
+       "Fine, but I'm sleeping with my shield on."
+      ]
+     ]
+    },
+    {
+     "text": "Hugo, you're up first.",
+     "impression": "truth",
+     "trust": {
+      "hugo_guardian": 1
+     },
+     "reply": [
+      [
+       "hugo_guardian",
+       "Yes, yes, yes! Nothing gets past me tonight, I promise."
+      ],
+      [
+       "nadim_pyromancer",
+       "Drink your water while you stand there, please."
+      ]
+     ]
+    },
+    {
+     "text": "Nadim's right, I'll take it myself.",
+     "impression": "protective",
+     "trust": {
+      "nadim_pyromancer": 1
+     },
+     "reply": [
+      [
+       "nadim_pyromancer",
+       "Shukran, finally, somebody with sense. Both of you, bed, yalla."
+      ],
+      [
+       "andres_felsworn",
+       "Wake me if anything moves, please. Anything at all."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "nadim_pyromancer",
+     "Nobody decides, then I decide, and I'm taking it, and you two can complain to the stars."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_vault_door",
+  "cast": [
+   "florian_runemaster",
+   "matthias_necromancer",
+   "stelios_necromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "florian_runemaster",
+    "Ladies and gentlemen, behold, the most beautiful lock I've ever seen in my life, and I've seen locks in Vienna."
+   ],
+   [
+    "stelios_necromancer",
+    "It's a tomb door, Florian. The inscription says, roughly, here rests the steward and her children, disturb them at your peril."
+   ],
+   [
+    "matthias_necromancer",
+    "And there's a healed fracture carved in the lintel, look, someone who broke an arm and lived. They cared about her very much."
+   ],
+   [
+    "florian_runemaster",
+    "So we just walk away? {player}, help me, they're ganging up on me with poetry."
+   ]
+  ],
+  "choice": {
+   "asker": "florian_runemaster",
+   "options": [
+    {
+     "text": "Leave it shut, Florian.",
+     "impression": "listens",
+     "trust": {
+      "matthias_necromancer": 1,
+      "stelios_necromancer": 1
+     },
+     "reply": [
+      [
+       "matthias_necromancer",
+       "Thank you, I'll copy the names before we go."
+      ],
+      [
+       "florian_runemaster",
+       "Fine, I'm going to dream about that lock for a month."
+      ]
+     ]
+    },
+    {
+     "text": "Open it, carefully.",
+     "impression": "reckless",
+     "trust": {
+      "florian_runemaster": 1
+     },
+     "reply": [
+      [
+       "florian_runemaster",
+       "Yes, two minutes, everyone, stand back, and nobody breathe on the runes."
+      ],
+      [
+       "stelios_necromancer",
+       "I'll prepare the appropriate words, then. For us, most likely."
+      ]
+     ]
+    },
+    {
+     "text": "Read us the rest of the inscription first.",
+     "impression": "responsible",
+     "trust": {
+      "stelios_necromancer": 1
+     },
+     "reply": [
+      [
+       "stelios_necromancer",
+       "Gladly, it continues for some time, and none of it is cheerful."
+      ],
+      [
+       "matthias_necromancer",
+       "We could learn a great deal just from the carving. Nobody would need to open anything."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "stelios_necromancer",
+     "No verdict, then the door decides, and the door, I notice, is still closed."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "football_at_the_fire",
+  "cast": [
+   "hugo_guardian",
+   "florian_runemaster",
+   "iker_guardian"
+  ],
+  "affinity": 0.5,
+  "lines": [
+   [
+    "hugo_guardian",
+    "Okay, okay, settle it: best goalkeeper ever, and nobody says a striker, because strikers aren't goalkeepers."
+   ],
+   [
+    "iker_guardian",
+    "Aupa, champion, Iribar, Athletic Bilbao, El Chopo, no question! My grandfather cried when he retired!"
+   ],
+   [
+    "florian_runemaster",
+    "Na geh, you two, it's football, it's eleven people chasing a ball. Rapid Wien, by the way, but only because my dad would disown me."
+   ],
+   [
+    "hugo_guardian",
+    "Florian, that's not even an answer! {player}, come on, back me up here."
+   ]
+  ],
+  "choice": {
+   "asker": "hugo_guardian",
+   "options": [
+    {
+     "text": "It's a Swedish keeper, obviously.",
+     "impression": "backs_me",
+     "trust": {
+      "hugo_guardian": 1
+     },
+     "reply": [
+      [
+       "hugo_guardian",
+       "Thank you, somebody here understands the game!"
+      ],
+      [
+       "iker_guardian",
+       "Ostia, two against one, this is a scandal."
+      ]
+     ]
+    },
+    {
+     "text": "Iribar, Iker's right.",
+     "impression": "truth",
+     "trust": {
+      "iker_guardian": 1
+     },
+     "reply": [
+      [
+       "iker_guardian",
+       "Venga, a person of taste! Come here, champion!"
+      ],
+      [
+       "hugo_guardian",
+       "Fine, fine, he was good. Very good, I hate this."
+      ]
+     ]
+    },
+    {
+     "text": "I'm with Florian, it's just a ball.",
+     "impression": "jokes",
+     "trust": {
+      "florian_runemaster": 1
+     },
+     "reply": [
+      [
+       "florian_runemaster",
+       "Thank you, a fellow intellectual. Now, who'd like to talk about locks?"
+      ],
+      [
+       "iker_guardian",
+       "Nobody, Florian, nobody would like to talk about locks."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "iker_guardian",
+     "No answer, then it's a draw, and in Bilbao a draw means everyone buys a round."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_worst_patient",
+  "cast": [
+   "nadim_pyromancer",
+   "liam_suncleric",
+   "graham_warlock"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Okay, the three nurses at one fire, finally. Worst patient you ever had, go, yalla, and nobody be polite."
+   ],
+   [
+    "liam_suncleric",
+    "A bloke in Katoomba who bit me, mate, then apologised, then bit me again. Lovely fella otherwise."
+   ],
+   [
+    "graham_warlock",
+    "Mine was a retired headmaster, love, who marked my handwriting in the notes out of ten. I never got higher than a six."
+   ],
+   [
+    "nadim_pyromancer",
+    "That's nothing, I had a lawyer who sued the hospital from his bed while I was dressing his hand. {player}, who wins?"
+   ]
+  ],
+  "choice": {
+   "asker": "nadim_pyromancer",
+   "options": [
+    {
+     "text": "Nadim's lawyer, easily.",
+     "impression": "backs_me",
+     "trust": {
+      "nadim_pyromancer": 1
+     },
+     "reply": [
+      [
+       "nadim_pyromancer",
+       "Thank you, he lost, by the way, I testified."
+      ],
+      [
+       "graham_warlock",
+       "Course you did, love. Course you did."
+      ]
+     ]
+    },
+    {
+     "text": "Liam's biter.",
+     "impression": "jokes",
+     "trust": {
+      "liam_suncleric": 1
+     },
+     "reply": [
+      [
+       "liam_suncleric",
+       "Two bites, mate, two! I've still got the mark."
+      ],
+      [
+       "nadim_pyromancer",
+       "Show me later, I want to see if it healed properly."
+      ]
+     ]
+    },
+    {
+     "text": "Graham's headmaster, that's cruel.",
+     "impression": "listens",
+     "trust": {
+      "graham_warlock": 1
+     },
+     "reply": [
+      [
+       "graham_warlock",
+       "Thank you, pet. A six, thirty years of nursing, and a six."
+      ],
+      [
+       "liam_suncleric",
+       "Graham, mate, I'd give you a ten, easily."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "graham_warlock",
+     "No verdict, then we all lose, which sounds like a normal night shift to me."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_rules_for_it",
+  "cast": [
+   "andres_felsworn",
+   "matthias_necromancer",
+   "neil_felsworn"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "neil_felsworn",
+    "Now then, three of us carry something that's dangerous to use. I'd like to compare notes. Do you write yours down?"
+   ],
+   [
+    "matthias_necromancer",
+    "I have rules, Neil. I always ask, I never wake a child, and I put them back exactly as I found them."
+   ],
+   [
+    "andres_felsworn",
+    "One rule for me. It never comes out for anything I'd be ashamed to tell my mother. That's served me well so far."
+   ],
+   [
+    "neil_felsworn",
+    "Aye, that's good, but it's not a method. {player}, how would you keep it under control?"
+   ]
+  ],
+  "choice": {
+   "asker": "neil_felsworn",
+   "options": [
+    {
+     "text": "Write it down, Neil's right.",
+     "impression": "responsible",
+     "trust": {
+      "neil_felsworn": 1
+     },
+     "reply": [
+      [
+       "neil_felsworn",
+       "Thank you, I've got spare forms, anyone who wants one."
+      ],
+      [
+       "andres_felsworn",
+       "I.ll take one, then, and fill it in properly."
+      ]
+     ]
+    },
+    {
+     "text": "Andres's rule is the best one.",
+     "impression": "truth",
+     "trust": {
+      "andres_felsworn": 1
+     },
+     "reply": [
+      [
+       "andres_felsworn",
+       "Gracias, my mother would be very pleased with you."
+      ],
+      [
+       "matthias_necromancer",
+       "It's a good rule. I may borrow it."
+      ]
+     ]
+    },
+    {
+     "text": "Always ask, like Matthias does.",
+     "impression": "listens",
+     "trust": {
+      "matthias_necromancer": 1
+     },
+     "reply": [
+      [
+       "matthias_necromancer",
+       "Thank you, truly. It takes longer, but it's the only way I can live with it."
+      ],
+      [
+       "neil_felsworn",
+       "Aye, I'll put asking on the form."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "andres_felsworn",
+     "No answer, then. Every one of us keeps his own rules, the way we always have."
+    ]
+   ]
+  }
  }
 ]
