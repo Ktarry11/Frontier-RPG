@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Lowstair",
+    "dials": {
+      "warmth": 1.4,
+      "nerve": 1.3,
+      "pride": 1.2,
+      "restless": 1.5
+    },
+    "likes": [
+      "dungeon",
+      "new_ground"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "Bah, tchê, hello! Rafael, from the artificers' attic in Lowstair. Don't mind me, I'm just looking at how your armour fastens.",
+      "acquaintance": "Porto Alegre, in the south of Brazil. I fixed phones in a stall by the bus station for eight years, and at night I built racing drones in my mother's garage. I won a regional cup with one made out of scrap, and my grandmother told everyone in the street.",
+      "companion": "My grandmother raised me while my mother worked, Dona Zuleica. She used to leave a plate of feijoada covered on the stove for me when I came home late from racing. The night the light came I'd told her I'd be home for dinner. I think about that plate a lot.",
+      "friend": "I never finished university. My family needed the money, so I left, and I've regretted it every day since. Now I've found an ancient sky-courier in a sealed loft, a winged construct that carried messages between the islands, dead for centuries. The scholars say it can't be fixed. I want to prove them wrong, and I need your help to get the parts.",
+      "sworn": "It flew, did you see? Its old route over the Lenswold and straight back into my hands! The scholars gave me a workshop with my name over the door. And I'd like you to be the first person to write a message for it to carry."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to help him gather parts to bring an ancient sky-courier back to life.",
+        "options": [
+          {
+            "text": "Let's make it fly. Tell me what you need.",
+            "trust": 12,
+            "reply": "Beleza, I'll make you a list, and you'll hate it, because it's very long."
+          },
+          {
+            "text": "Maybe the scholars are right.",
+            "trust": 0,
+            "reply": "Maybe, but people have said that about every drone I ever built."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's sitting in the rubble, already taking apart the thing that knocked him down.",
+        "line": "That was a crash, everybody, a proper one. Every drone I ever built crashed, and every one taught me something. So what did this one teach us?",
+        "options": [
+          {
+            "text": "That we rush in without a plan.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Exactly, and next time we plan the route first, like a race."
+          },
+          {
+            "text": "That we need a better tinker.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "Ouch, tchê, I'll pretend I didn't hear that one."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "I've counted every bolt on my armour twice now. Find us a ruin with some machines in it, por favor.",
+      "leaving_good": "What a run, and I've got pockets full of parts! The artificers in Lowstair are going to love me.",
+      "leaving_bored": "Nothing to do for days, and three constructs in my attic waiting for me. I'll be in Lowstair.",
+      "after_wipe": "Okay, okay, everybody still running? Good, now we debrief like a race team.",
+      "wipe_warning": "That's two crashes in a row. One more and I'm putting myself back in the box for repairs.",
+      "wipe_leave": "No, I'm taking myself off the track for a while. I've crashed enough for one week. You know where my attic is in Lowstair.",
+      "zone_warning": "We're way out of our class here, tchê. It's like racing a toy against a jet.",
+      "zone_leave": "Nope, I'm pulling out of this race. It's beyond us. Find me in Lowstair when we've upgraded.",
+      "gear_refuse": "Sorry, I need that one. A tinker without his tools is just a man with oily hands.",
+      "gear_taken": "Have it, it's yours. I'll build something better anyway.",
+      "gear_short": "My gear's held together with wire and hope. Anything light with good pockets would be perfect.",
+      "gear_upgrade": "Beleza, look at the stitching on this! Whoever made it knew exactly what they were doing.",
+      "back": "Bah, I'm back! The constructs can wait. What are we breaking, I mean fixing, today?",
+      "send_word": "Rafael has sent word from Lowstair. He's finished a repair, and he's ready to come out.",
+      "walkout_talk": "I blew a fuse and stormed off, and that wasn't fair. Sit down, I'll explain.",
+      "neglect": "Hey, you remembered me! I thought I'd been put on a shelf with the spare parts.",
+      "asked_to_stay": "I'll come along for another, and then I really must get back to my workbench.",
+      "on_break": "Rafael is working in the artificers' attic in Lowstair. He'll be ready to come out again soon.",
+      "mail_yes": "A letter, beleza! I'll be in {town} in two days, with my tools.",
+      "mail_later": "Not yet, tchê. I've got a construct in a hundred pieces on my floor. Give me a few days.",
+      "mail_see_me": "That needs a proper chat. Come up to my attic in Lowstair, and mind the parts on the stairs."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Does anyone here sell gears, or springs, or anything with a moving part in it?",
+        "kind": "open"
+      },
+      {
+        "text": "Food first, then the scrap market, then more food.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Clean lap, everybody, and I picked up three new parts on the way. Couldn't ask for more.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "And it's over the finish line! Wait, can I keep the bit that was glowing?",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Whoa, brake, brake! That nearly took my head off!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Look at the stonework here, there's old machinery under it somewhere. I'd bet my goggles on it.",
+        "kind": "open"
+      }
+    ]
+  }
+}
