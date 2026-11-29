@@ -645,6 +645,7 @@ class PortalManager:
                 (122, 110): ("The Severed Vein", 40, 81),       # down into the crack under the Pylon Fields
                 (134, 162): ("The Hanging Deep", 90, 7),        # down the Tether's chains onto Veyl: arrive (90,5)
                 (116, 178): ("The Gilded Canopy", 108, 7),      # across the Long Bough: arrive (108,5)
+                (1, 144): ("The North Shardcut", 75, 5),        # west over the Cutters' Span: arrive (75,5)
             },
             # ===== THE GILDED CANOPY (docs/gilded_canopy_brief.md): the route's third map, 10-16 =====
             "The Gilded Canopy": {
@@ -662,6 +663,7 @@ class PortalManager:
                 (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
                 (100, 200): ("The Meridian Athenaeum", 85, 134),  # the Athenaeum's door: arrive (85,134)
                 (198, 123): ("The Coffer Ring", 5, 46),         # out along the light bridge off Drift B: arrive (5,46)
+                (1, 32): ("The South Shardcut", 152, 144),      # west over the Hoist Bridge: arrive (152,144)
             },
             # ===== THE COFFER RING (docs/coffer_ring_brief.md): the island off the Lenswold, 18-22 =====
             "The Coffer Ring": {
@@ -671,6 +673,23 @@ class PortalManager:
             },
             "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112)},
             "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
+            # ===== THE SHARDCUT (docs/shardcut_brief.md): the crystal quarries, 9-17, cut in half by Low Hoist =====
+            "The North Shardcut": {
+                (75, 1): ("The Shattered Reaches", 5, 144),     # back over the Cutters' Span: arrive (5,144)
+                (75, 198): ("Low Hoist", 35, 5),                # down the haul road into town: arrive (35,5)
+                (26, 160): ("The Old Workings", 6, 40),         # into the abandoned mine off the haul road
+            },
+            "Low Hoist": {
+                (35, 1): ("The North Shardcut", 75, 194),       # back up the haul road: arrive (75,194)
+                (118, 72): ("The South Shardcut", 5, 40),       # out the east gate: arrive (5,40)
+            },
+            "The South Shardcut": {
+                (1, 40): ("Low Hoist", 114, 72),                # back to town: arrive (114,72)
+                (152, 148): ("The Lenswold", 5, 32),            # over the Hoist Bridge: arrive (5,32)
+                (186, 96): ("The Seam Heart", 80, 11),          # down along the vein under the Brightvein
+            },
+            "The Old Workings": {(4, 40): ("The North Shardcut", 29, 160)},
+            "The Seam Heart": {(80, 8): ("The South Shardcut", 183, 96)},
             # The Meridian Athenaeum (tools/handbuilt_meridian_athenaeum.py): two floors, a stair between, a fast exit
             "The Meridian Athenaeum": {
                 (85, 139): ("The Lenswold", 100, 198),          # out of the door: arrive (100,197)

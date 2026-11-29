@@ -5763,6 +5763,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_lenswold as calz
     from tools import handbuilt_caelora_lowstair as cals
     from tools import handbuilt_caelora_coffer_ring as cacr
+    from tools import handbuilt_caelora_shardcut_north as casn
+    from tools import handbuilt_caelora_low_hoist as calh
+    from tools import handbuilt_caelora_shardcut_south as cass
     from tools import handbuilt_worldtree_keelstone as dwkl
     from tools import handbuilt_worldtree_dawnspear_wreck as dwdw
     from tools import handbuilt_worldtree_lastlight as dwll
@@ -5985,6 +5988,9 @@ def _build_all_zones():
         "Lowstair": cals.generate_lowstair(),                       # its college town on terraces (inn, flight)
         "The Lenswold": calz.generate_lenswold(),                   # the route's fourth map, 15-20, the terraced slope
         "The Coffer Ring": cacr.generate_coffer_ring(),             # the island off the Lenswold, 18-22, the atoll
+        "The North Shardcut": casn.generate_shardcut_north(),      # the crystal quarries' long arm, 9-13
+        "Low Hoist": calh.generate_low_hoist(),                    # the Shardcut's town, at the corner of the L
+        "The South Shardcut": cass.generate_shardcut_south(),      # the quarries' short arm, 13-17
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
@@ -6228,6 +6234,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_coffer_ring_caves as cacrc   # the Coffer Ring's two caves
     zones[cacrc.UNDERHANG] = cacrc.generate_underhang()
     zones[cacrc.VAULTS] = cacrc.generate_vaults()
+    from tools import handbuilt_caelora_shardcut_caves as cascc   # the Shardcut's two caves
+    zones[cascc.WORKINGS] = cascc.generate_workings()
+    zones[cascc.HEART] = cascc.generate_heart()
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)

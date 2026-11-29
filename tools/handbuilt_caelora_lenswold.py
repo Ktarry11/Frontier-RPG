@@ -44,8 +44,8 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair", (22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
-           (100, 200): "The Meridian Athenaeum", (198, 123): "The Coffer Ring"}
-ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 197), (193, 122)]
+           (100, 200): "The Meridian Athenaeum", (198, 123): "The Coffer Ring", (1, 32): "The South Shardcut"}
+ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188), (100, 197), (193, 122), (5, 32)]
 LATER_PORTALS = {(130, 218): "The Crownlands"}
 START = (100, 5)
 
@@ -82,6 +82,7 @@ BRIDGES = [
     ([(181, 126), (179, 137)], 2.0),            # Drift B to Drift C
     ([(130, 206), (130, 220)], 2.8),            # the Crown Stair, south-east off the top
     ([(189, 122), (199, 123)], 2.2),            # the long light bridge off Drift B to the Coffer Ring
+    ([(48, 32), (0, 32)], 2.4),                 # the Hoist Bridge, west off the Landing Terrace to the Shardcut
 ]
 #: the terrace walls: white marble steps across the whole slope, the lowest at the Landing, the highest under the crown
 RIDGES = [
