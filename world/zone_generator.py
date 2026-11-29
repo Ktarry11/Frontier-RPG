@@ -6223,6 +6223,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_lenswold_caves as calc   # the Lenswold's two caves
     zones[calc.VAULTS] = calc.generate_vaults()
     zones[calc.UNDERCROFT] = calc.generate_undercroft()
+    from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
+    for _floor in dmath.FLOORS:
+        zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone
     for _cave in dhcaves.CAVES:
         zones[_cave] = dhcaves.generate(_cave)

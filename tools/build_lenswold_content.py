@@ -341,8 +341,9 @@ def main():
         entry["name"] = zone
         entry["open_zone"] = {"name": zone, "creatures": dict(table["open_zone"])}
         entry["subzones"] = {s: {"name": s, "creatures": dict(c)} for s, c in table["subzones"].items()}
-        entry["caves"] = {cave: {"name": cave, "creatures": {n: (0 if r[3] else 4) for n, r in roster.items()}}
-                          for cave, roster in CAVE_ROSTERS.items()}
+        entry.setdefault("caves", {}).update(  # update, not replace: the Athenaeum's floors live here too
+            {cave: {"name": cave, "creatures": {n: (0 if r[3] else 4) for n, r in roster.items()}}
+             for cave, roster in CAVE_ROSTERS.items()})
     GCC._write(ENCOUNTERS, enc, raw)
 
     raw = LEVELS.read_text(encoding="utf-8")
