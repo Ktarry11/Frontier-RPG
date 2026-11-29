@@ -1003,25 +1003,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 242
+     "effect_value": 253
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 334
+     "effect_value": 356
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 426
+     "effect_value": 458
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 518
+     "effect_value": 561
     }
    ],
    "damage_school": "fire",
@@ -1160,25 +1160,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 202
+     "effect_value": 210
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 278
+     "effect_value": 296
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 354
+     "effect_value": 382
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 431
+     "effect_value": 467
     }
    ],
    "damage_school": "frost",
@@ -1751,25 +1751,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 226
+     "effect_value": 236
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 312
+     "effect_value": 332
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 397
+     "effect_value": 427
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 483
+     "effect_value": 523
     }
    ],
    "damage_school": "shadow",
@@ -1958,6 +1958,34 @@
    "heals_lowest_ally_pct": 100
   }
  },
+ "ines_druid": {
+  "from": "Wave 4: 'what she resolves is that care is worth the risk. ... a grove springs up round the party, and for four turns any ally about to fall is caught and healed.'",
+  "ability": {
+   "ability_id": "personal_sworn_ines_the_grove",
+   "name": "Care Is Worth the Risk",
+   "engine": "live: party on_low_health catch, 4 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "A grove springs up round the party. For 4 turns, any ally who drops below 35% health is caught and heals for 40%.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 100
+    }
+   ],
+   "on_low_health": {
+    "pct": 35,
+    "heal_pct": 40
+   }
+  }
+ },
  "isabela_mage": {
   "from": "Wave 4: 'what she resolves is her father's fire. ... the lamp sings through one enemy row, it never misses, and every enemy is left ringing.'",
   "ability": {
@@ -1983,25 +2011,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 194
+     "effect_value": 202
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 267
+     "effect_value": 284
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 340
+     "effect_value": 366
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 414
+     "effect_value": 448
     }
    ],
    "damage_school": "arcane",
@@ -2538,31 +2566,87 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 242
+     "effect_value": 253
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 334
+     "effect_value": 356
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 426
+     "effect_value": 458
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 518
+     "effect_value": 561
     }
    ],
    "damage_school": "nature",
    "enemy_mods": {
     "forced_front": 1
    }
+  }
+ },
+ "lukas_starcaller": {
+  "from": "Wave 4: 'what he resolves is that he can't bring everyone home, but he can stand in the way. ... every enemy has to attack him for three turns, and the moonlight shields him while they do.'",
+  "ability": {
+   "ability_id": "personal_sworn_lukas_stands_in_the_way",
+   "name": "Stands in the Way",
+   "engine": "live: taunts_all with a refreshing absorb",
+   "effect_type": "buff",
+   "target_type": "self",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Lukas plants himself in front of the party under the moon. For 3 turns every enemy must attack him, and a moonlight shield on him renews each turn.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 100,
+     "absorb": 90
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 63,
+     "effect_value": 100,
+     "absorb": 240
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 81,
+     "effect_value": 100,
+     "absorb": 391
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 99,
+     "effect_value": 100,
+     "absorb": 542
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 117,
+     "effect_value": 100,
+     "absorb": 692
+    }
+   ],
+   "taunts_all": true,
+   "absorb": 90,
+   "absorb_refreshes": true
   }
  },
  "marcelo_barbarian": {
@@ -2843,25 +2927,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 226
+     "effect_value": 236
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 312
+     "effect_value": 332
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 397
+     "effect_value": 427
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 483
+     "effect_value": 523
     }
    ],
    "damage_school": "arcane",
@@ -2971,25 +3055,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 210
+     "effect_value": 219
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 289
+     "effect_value": 308
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 368
+     "effect_value": 397
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 448
+     "effect_value": 486
     }
    ],
    "damage_school": "shadow",
@@ -3109,25 +3193,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 226
+     "effect_value": 236
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 312
+     "effect_value": 332
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 397
+     "effect_value": 427
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 483
+     "effect_value": 523
     }
    ],
    "damage_school": "fire",
@@ -3482,6 +3566,55 @@
    ]
   }
  },
+ "rafael_tinker": {
+  "from": "Wave 4: 'what he resolves is that he's good enough. ... his drone comes screaming back round at full throttle and strikes every enemy at once, and it never misses.'",
+  "ability": {
+   "ability_id": "personal_sworn_rafael_good_enough",
+   "name": "Good Enough",
+   "engine": "live: hit on every enemy that can't miss",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Rafael's drone comes screaming back round at full throttle and strikes every enemy at once. It can't miss.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 90
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 63,
+     "effect_value": 154
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 81,
+     "effect_value": 218
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 99,
+     "effect_value": 282
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 117,
+     "effect_value": 346
+    }
+   ],
+   "cannot_miss": true
+  }
+ },
  "ramiro_primalist": {
   "from": "Wave 4: 'what he resolves is the shift he left underneath. ... he raises stone walls around the party that absorb damage until they crumble.'",
   "ability": {
@@ -3642,25 +3775,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 40,
-     "effect_value": 210
+     "effect_value": 219
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 40,
-     "effect_value": 289
+     "effect_value": 308
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 40,
-     "effect_value": 368
+     "effect_value": 397
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 40,
-     "effect_value": 448
+     "effect_value": 486
     }
    ],
    "damage_school": "shadow",
@@ -3909,6 +4042,58 @@
    ]
   }
  },
+ "samir_stormbringer": {
+  "from": "Wave 4: 'what he resolves is that he can't keep everything apart, but he can still give the order. ... he calls the wind down on every enemy at once, battering them and slowing them for two turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_samir_the_order",
+   "name": "He Still Gives the Order",
+   "engine": "live: nature damage on every enemy with enemy_mods haste -30 for 2 turns",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 2,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Samir calls the wind down on every enemy at once, battering them and slowing them by 30% for 2 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 90
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 63,
+     "effect_value": 157
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 81,
+     "effect_value": 224
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 99,
+     "effect_value": 292
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 117,
+     "effect_value": 359
+    }
+   ],
+   "damage_school": "nature",
+   "enemy_mods": {
+    "haste": -30
+   }
+  }
+ },
  "santiago_runemaster": {
   "from": "Wave 4: 'what he resolves is the brother he can't reach. ... he flares every rune on his arms at once, burning everything around him.'",
   "ability": {
@@ -3934,25 +4119,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 242
+     "effect_value": 253
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 334
+     "effect_value": 356
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 426
+     "effect_value": 458
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 518
+     "effect_value": 561
     }
    ],
    "damage_school": "arcane",
@@ -4069,25 +4254,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 242
+     "effect_value": 253
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 334
+     "effect_value": 356
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 426
+     "effect_value": 458
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 518
+     "effect_value": 561
     }
    ],
    "damage_school": "fire",
@@ -4121,25 +4306,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 242
+     "effect_value": 253
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 334
+     "effect_value": 356
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 426
+     "effect_value": 458
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 518
+     "effect_value": 561
     }
    ]
   }
@@ -4460,25 +4645,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 226
+     "effect_value": 236
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 312
+     "effect_value": 332
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 397
+     "effect_value": 427
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 483
+     "effect_value": 523
     }
    ],
    "damage_school": "arcane",

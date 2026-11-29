@@ -4522,6 +4522,93 @@
         "mail_see_me": "We settle this face to face, like a fair fight. Come to Freewind Post."
       }
     },
+    "ines_druid": {
+      "home": "The Gilded Canopy",
+      "dials": {
+        "warmth": 1.6,
+        "nerve": 1.0,
+        "pride": 0.7,
+        "restless": 0.6
+      },
+      "likes": [
+        "new_ground",
+        "full_party"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Hola, cariño, I'm Ines. Mind where you step, those little green things by your boot were seeds yesterday.",
+        "acquaintance": "I'm from Seville, from Triana, across the river. For five years I looked after the orange trees in the cathedral courtyard, the oldest in the city. I knew every one of them by its bark, and the tourists always wanted photos with me as long as they didn't pick the fruit.",
+        "companion": "Mira, I'll tell you what keeps me awake. Everything I plant up here grows overnight, much bigger than it should, and the whole forest is growing faster than anyone's ever seen. The Pruners say the surge will strangle the Canopy. Some nights I lie in my garden and wonder if it started the day I arrived.",
+        "friend": "I've got one seed left from the oldest orange tree in the cathedral courtyard. I've been too frightened to plant it, in case it turns into something wild like everything else does. I want to plant it in the old keepers' glade, where the Gnawers have been digging up the roots, and the Pruners say they'll burn anything I put there. Will you guard it with me while it grows?",
+        "sworn": "It's an ordinary orange tree, cariño, ordinary size, and covered in blossom. It smells exactly like Seville in spring. Even the Pruners stopped to breathe it in, and the keepers say it can stay. I sat under it and cried like a fool, and I don't care who saw."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's asked you to help her plant and guard her last seed from home.",
+          "options": [
+            {
+              "text": "Plant it. Nothing touches that tree while I'm standing there.",
+              "trust": 12,
+              "reply": "Ay, thank you. Bring a blanket, it's going to be a long night, and I'll bring the water."
+            },
+            {
+              "text": "What if it grows wild like the others?",
+              "trust": 0,
+              "reply": "Then I'll cut it back with my own hands. I'm a gardener, that's part of the job."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she's kneeling in the dirt, pressing her hands to the ground, and something green is pushing up round everyone.",
+          "line": "Lie still, everyone, let the ground do some of the work. We went in too fast, like pulling a plant up to see if the roots have grown.",
+          "options": [
+            {
+              "text": "You're right. We'll go slower next time.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Good, slow is how anything worth having grows. Now drink some water."
+            },
+            {
+              "text": "We just needed more healing.",
+              "trust": 0,
+              "mood": -3,
+              "reply": "I can't heal faster than you can run into trouble, cariño, and nobody else can either."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "My garden's going to grow over my shelter if I'm away much longer for nothing. Find us something to do, por favor.",
+        "leaving_good": "Everyone's home in one piece, and that's my favourite harvest. I'll go and see how my garden's managed without me.",
+        "leaving_bored": "A whole week sitting about, and my garden on the west side's going wild without me. I'll see you soon, cariño.",
+        "after_wipe": "Stay down a moment, let me get some green under you. Then we can talk about what went wrong.",
+        "wipe_warning": "That's twice now. I can mend you, but I can't keep pulling you out of the same hole.",
+        "wipe_leave": "No, I need to stop for a while. I can't watch it happen again. You know where my garden is in the Canopy.",
+        "zone_warning": "This ground's far too hard for us, cariño. Even weeds know when not to grow somewhere.",
+        "zone_leave": "I won't stay here, it's beyond all of us. Come and find me in my garden when we're ready.",
+        "gear_refuse": "Ay, no, I need that one. A gardener can't work without her tools.",
+        "gear_taken": "Have it, it'll do more good on you. I've grown things from less.",
+        "gear_short": "My robes are more patches than robe by now. Something soft that doesn't snag on branches would be lovely.",
+        "gear_upgrade": "Que bonito, it's like being given new gloves in spring.",
+        "back": "Hola again, I've asked the keepers to water my garden. Where are we going today?",
+        "send_word": "Ines has sent word from her garden in the Gilded Canopy. It's growing well without her, and she's ready to come out.",
+        "walkout_talk": "You deserved better than me walking off with no word. Sit with me a moment, cariño, and I'll tell you what happened.",
+        "neglect": "Ay, you came back! I was starting to think you'd forgotten where I planted myself.",
+        "asked_to_stay": "I'll stay for another, but then my garden needs me.",
+        "on_break": "Ines is tending her garden in the Gilded Canopy. She'll be ready to come out again soon.",
+        "mail_yes": "Que bien, a letter! I'll be in {town} in two days, and I'll bring you something that's flowering.",
+        "mail_later": "Not yet, cariño. The Gnawers dug up half the keepers' glade and I'm replanting it. Soon, I promise.",
+        "mail_see_me": "That needs a proper conversation, not paper. Come to my garden in the Canopy and we'll talk under the leaves."
+      }
+    },
     "isabela_mage": {
       "home": "Aurelion",
       "dials": {
@@ -5634,6 +5721,93 @@
         "mail_yes": "Polako, I'm coming. I'll make the crossing to {town}, and the first drink's mine.",
         "mail_later": "The crews still need me reading the sky for them this week. Polako, once they can manage, I'll come.",
         "mail_see_me": "Something blew up in me, and you should hear it from me, not from ink. Come to the landing on the Tempest Shallows."
+      }
+    },
+    "lukas_starcaller": {
+      "home": "The North Shardcut",
+      "dials": {
+        "warmth": 1.0,
+        "nerve": 1.6,
+        "pride": 0.8,
+        "restless": 0.7
+      },
+      "likes": [
+        "new_ground",
+        "boss"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Servus, I'm Lukas. I watch the night crews on the ledges. If you hear rock moving above you, you move first and ask me later.",
+        "acquaintance": "I'm from Hall, outside Innsbruck, in the Tyrol. I was a night-shift ski patroller above the city for nine years, grooming the runs and fetching people off the mountain in the dark. Most nights it was quiet, just me, the snow and the moon. I liked it that way.",
+        "companion": "There was a man I worked beside for eight years, Toni. He talked enough for both of us, so I never had to. We were checking a slope a hundred metres apart when the light came. My beacon's been searching for his signal ever since, and it's never found it.",
+        "friend": "The crews told me something last week. A year ago, before a collapse, somebody saw an Earthborn man in a red jacket in the Old Workings. Patrol jackets are red. I've been standing on these ledges every night, a few hundred metres from those galleries. I need to go down and look, with the beacon, and I'd like you beside me.",
+        "sworn": "It was his beacon, still working, on a little cairn the crews built after the collapse. He died a year ago, a few hundred metres from where I've been every night. I switched it off and sat with him. It's a terrible thing to say, but I'm glad I know where he is now."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to go down into the Old Workings with him, following his avalanche beacon.",
+          "options": [
+            {
+              "text": "We'll find him, wherever he is.",
+              "trust": 12,
+              "reply": "Thank you. Dress warm, it's cold down there, and stay where I can see your lamp."
+            },
+            {
+              "text": "Are you sure you want to know?",
+              "trust": 0,
+              "reply": "No, I'm not sure. But not knowing is worse, I've tried it for long enough."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already on his feet, counting heads under the moonlight.",
+          "line": "Everyone answer me, one at a time. We went onto that slope without checking it, and it came down on us.",
+          "options": [
+            {
+              "text": "You warned us. We should have listened.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Next time you will. I've buried enough people who didn't."
+            },
+            {
+              "text": "Nobody could have seen that coming.",
+              "trust": 0,
+              "mood": -3,
+              "reply": "Somebody always can, if they look. That's the whole job."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "There's a night crew on the ledges without anyone watching the rock above them. If we're not doing anything, I should be there.",
+        "leaving_good": "Clean run, nobody hurt, and the weather held. I'll head back to the Shardcut before the night shift starts.",
+        "leaving_bored": "Nothing's happened for days, and the ledges need watching. I'm back to the Shardcut.",
+        "after_wipe": "Lie still and let me count you. Then we'll talk about the slope we shouldn't have crossed.",
+        "wipe_warning": "Twice now it's come down on us. Once more and I'm calling it, the way I'd close a run.",
+        "wipe_leave": "No, I'm closing this one. I won't bring people off the mountain who didn't have to be up there. You'll find me on the ledges in the Shardcut.",
+        "zone_warning": "Bad conditions, all of them. On the mountain I'd have closed this slope hours ago.",
+        "zone_leave": "I'm going back down, and you should too. This is beyond us. Look for my lamp in the Shardcut.",
+        "gear_refuse": "Sorry, I'll hang on to that. On the mountain you don't hand over the gear that keeps you alive.",
+        "gear_taken": "Take it, passt schon. I'll manage with what I've got.",
+        "gear_short": "My armour's dented where the rock caught it. Anything heavy would be welcome.",
+        "gear_upgrade": "That's solid, thank you. It's like getting a new jacket at the start of the season.",
+        "back": "Servus again, the crews have a lamp burning for me, so I can come out for a while. Which way are we heading?",
+        "send_word": "Lukas has sent word from the North Shardcut. The nights are quiet on the ledges, and he's ready to come out.",
+        "walkout_talk": "I closed the run on you without much warning, and I should explain. Sit down a minute.",
+        "neglect": "So the lamp worked after all. I'd started checking the ledges for your tracks.",
+        "asked_to_stay": "Another run's fine, but after that the night crews need me back.",
+        "on_break": "Lukas is watching the night crews on the ledges of the North Shardcut. He'll be ready to come out again soon.",
+        "mail_yes": "Good to hear from you. I'll see you in {town} the day after tomorrow, weather permitting.",
+        "mail_later": "Not this week, I'm afraid. There's loose rock above the cutting ledges and I'm watching it every night, so I'll write soon.",
+        "mail_see_me": "That's better said face to face. Come up to the ledges in the Shardcut, I'll keep the lamp lit."
       }
     },
     "marcelo_barbarian": {
@@ -7764,6 +7938,93 @@
         "mail_see_me": "Step by step, and face to face. Come out to the dig sites in Tanaris."
       }
     },
+    "rafael_tinker": {
+      "home": "Lowstair",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 1.3,
+        "pride": 1.2,
+        "restless": 1.5
+      },
+      "likes": [
+        "dungeon",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Bah, tchê, hello! Rafael, from the artificers' attic in Lowstair. Don't mind me, I'm just looking at how your armour fastens.",
+        "acquaintance": "Porto Alegre, in the south of Brazil. I fixed phones in a stall by the bus station for eight years, and at night I built racing drones in my mother's garage. I won a regional cup with one made out of scrap, and my grandmother told everyone in the street.",
+        "companion": "My grandmother raised me while my mother worked, Dona Zuleica. She used to leave a plate of feijoada covered on the stove for me when I came home late from racing. The night the light came I'd told her I'd be home for dinner. I think about that plate a lot.",
+        "friend": "I never finished university. My family needed the money, so I left, and I've regretted it every day since. Now I've found an ancient sky-courier in a sealed loft, a winged construct that carried messages between the islands, dead for centuries. The scholars say it can't be fixed. I want to prove them wrong, and I need your help to get the parts.",
+        "sworn": "It flew, did you see? Its old route over the Lenswold and straight back into my hands! The scholars gave me a workshop with my name over the door. And I'd like you to be the first person to write a message for it to carry."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to help him gather parts to bring an ancient sky-courier back to life.",
+          "options": [
+            {
+              "text": "Let's make it fly. Tell me what you need.",
+              "trust": 12,
+              "reply": "Beleza, I'll make you a list, and you'll hate it, because it's very long."
+            },
+            {
+              "text": "Maybe the scholars are right.",
+              "trust": 0,
+              "reply": "Maybe, but people have said that about every drone I ever built."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting in the rubble, already taking apart the thing that knocked him down.",
+          "line": "That was a crash, everybody, a proper one. Every drone I ever built crashed, and every one taught me something. So what did this one teach us?",
+          "options": [
+            {
+              "text": "That we rush in without a plan.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Exactly, and next time we plan the route first, like a race."
+            },
+            {
+              "text": "That we need a better tinker.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "Ouch, tchê, I'll pretend I didn't hear that one."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "I've counted every bolt on my armour twice now. Find us a ruin with some machines in it, por favor.",
+        "leaving_good": "What a run, and I've got pockets full of parts! The artificers in Lowstair are going to love me.",
+        "leaving_bored": "Nothing to do for days, and three constructs in my attic waiting for me. I'll be in Lowstair.",
+        "after_wipe": "Okay, okay, everybody still running? Good, now we debrief like a race team.",
+        "wipe_warning": "That's two crashes in a row. One more and I'm putting myself back in the box for repairs.",
+        "wipe_leave": "No, I'm taking myself off the track for a while. I've crashed enough for one week. You know where my attic is in Lowstair.",
+        "zone_warning": "We're way out of our class here, tchê. It's like racing a toy against a jet.",
+        "zone_leave": "Nope, I'm pulling out of this race. It's beyond us. Find me in Lowstair when we've upgraded.",
+        "gear_refuse": "Sorry, I need that one. A tinker without his tools is just a man with oily hands.",
+        "gear_taken": "Have it, it's yours. I'll build something better anyway.",
+        "gear_short": "My gear's held together with wire and hope. Anything light with good pockets would be perfect.",
+        "gear_upgrade": "Beleza, look at the stitching on this! Whoever made it knew exactly what they were doing.",
+        "back": "Bah, I'm back! The constructs can wait. What are we breaking, I mean fixing, today?",
+        "send_word": "Rafael has sent word from Lowstair. He's finished a repair, and he's ready to come out.",
+        "walkout_talk": "I blew a fuse and stormed off, and that wasn't fair. Sit down, I'll explain.",
+        "neglect": "Hey, you remembered me! I thought I'd been put on a shelf with the spare parts.",
+        "asked_to_stay": "I'll come along for another, and then I really must get back to my workbench.",
+        "on_break": "Rafael is working in the artificers' attic in Lowstair. He'll be ready to come out again soon.",
+        "mail_yes": "A letter, beleza! I'll be in {town} in two days, with my tools.",
+        "mail_later": "Not yet, tchê. I've got a construct in a hundred pieces on my floor. Give me a few days.",
+        "mail_see_me": "That needs a proper chat. Come up to my attic in Lowstair, and mind the parts on the stairs."
+      }
+    },
     "ramiro_primalist": {
       "home": "Onyxhollow",
       "dials": {
@@ -8625,6 +8886,93 @@
         "mail_yes": "Your offer's accepted at the usual rate. I'll be waiting in {town}, and the first round's on your account.",
         "mail_later": "I've a contract that doesn't close for a while yet, and I don't walk out on a signature. Write again once it's closed.",
         "mail_see_me": "This needs negotiating in person, not by post. Come to the Isles, and we'll settle terms across a table."
+      }
+    },
+    "samir_stormbringer": {
+      "home": "The Coffer Ring",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.4,
+        "pride": 0.9,
+        "restless": 0.6
+      },
+      "likes": [
+        "full_party",
+        "quest"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Good to meet you, I'm Samir. I help Farbeacon's signallers talk the skiffs in through the storm. Stay where I can see you and we'll get along.",
+        "acquaintance": "Amman, in Jordan. For twelve years I was an air-traffic controller in the tower at the main airport, keeping planes apart in the sky. It's a job where nothing exciting happening is the whole point, and I was very, very good at nothing exciting happening.",
+        "companion": "I've got two boys, Yazan and Omar, eight and five. Football mad, both of them, and I coach the little one's team on Fridays, badly. My wife Dana is a pharmacist, and she's the clever one. What frightens me most is that the boys will grow up and not remember my face.",
+        "friend": "I was talking a flight down onto the runway when the light came, a hundred and eighty people on board. The screen went white mid-sentence and the frequency went silent. Last night, in the storm, I heard a voice on the wind reading out that flight's callsign. It came from the Gnawed Rim. I need to go and listen, and I'd like you there.",
+        "sworn": "There was nothing there but the wind, playing my own last words back to me. Then the storm calmed and the voice stopped. I don't know if it was them, or the storm, or something that listens up here. I've decided to believe they landed safely, inshallah. It's the only belief that lets me keep working."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to follow a voice on the wind to the Gnawed Rim with him.",
+          "options": [
+            {
+              "text": "Let's hear the end of the transmission.",
+              "trust": 12,
+              "reply": "Copy that, and thank you. Bring something warm, it'll be cold and loud out there."
+            },
+            {
+              "text": "It might just be the storm.",
+              "trust": 0,
+              "reply": "It might well be. I've heard storms on the radio for twelve years, and this didn't sound like one."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting up slowly, calmly going over what happened, step by step.",
+          "line": "Let's go over it from the start, calmly. Two of us were in the same airspace at the same time, and that's how collisions happen.",
+          "options": [
+            {
+              "text": "Then we space ourselves out next time.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Exactly, keep your separation. Simple rules keep people alive."
+            },
+            {
+              "text": "It wasn't anyone's fault.",
+              "trust": 2,
+              "mood": -2,
+              "reply": "It rarely is one person's fault. That doesn't mean we can't do better."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been holding for a long time with nowhere to land. If there's nothing for us, the skiffs at Farbeacon need me.",
+        "leaving_good": "Everyone home safely, which is exactly how I like it. I'll head back to Farbeacon before the next storm.",
+        "leaving_bored": "Days in a holding pattern, and there are skiffs coming in at Farbeacon. I should go back to them.",
+        "after_wipe": "Everyone check in, one at a time, please. Then we'll go over it calmly from the beginning.",
+        "wipe_warning": "Two collisions now. One more and I'm grounding myself, for everyone's sake.",
+        "wipe_leave": "I'm grounding myself for a while. I won't keep watching people fall out of the sky. You'll find me at Farbeacon on the Coffer Ring.",
+        "zone_warning": "Conditions here are well beyond our limits. I'd divert, and I'd divert now.",
+        "zone_leave": "I'm diverting, and I'd advise you to do the same. You'll find me at Farbeacon.",
+        "gear_refuse": "A controller needs his equipment, so I'll keep that one, if you don't mind.",
+        "gear_taken": "Please, take it. I can manage with what's left.",
+        "gear_short": "My robes are thin for this wind. Something warm and well made would be very welcome.",
+        "gear_upgrade": "That's very fine work, thank you. Dana would say I finally look the part.",
+        "back": "Back on frequency, everybody. The signallers can manage without me for a while. Where are we headed?",
+        "send_word": "Samir has sent word from Farbeacon on the Coffer Ring. The storms are quiet, and he's ready to come out.",
+        "walkout_talk": "I left abruptly, and you deserve an explanation. Please sit, and I'll take you through it.",
+        "neglect": "Ah, you're back on my screen at last. I'd started to worry you'd gone off the radar.",
+        "asked_to_stay": "I can manage another, then Farbeacon needs me back on the lamps.",
+        "on_break": "Samir is helping the signallers at Farbeacon on the Coffer Ring. He'll be ready to come out again soon.",
+        "mail_yes": "Message received, and thank you. I'll be in {town} in two days, inshallah.",
+        "mail_later": "Not yet, I'm afraid. The storms round the ring are bad this week, and the skiffs need talking in, so it'll be a little while.",
+        "mail_see_me": "That's not for a letter. Please come out to Farbeacon, and we'll talk properly."
       }
     },
     "santiago_runemaster": {

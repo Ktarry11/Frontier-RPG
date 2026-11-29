@@ -43,6 +43,13 @@ ROSTER = {
                            "front"),
     "valeria_cultist": ("Valeria Sanz", "cultist_corruption", "Cultist", 22, "The Crownlands", "female", "#6A3A8A",
                         "back"),
+    # Sheet 6's four for the start route (29 Nov 2026), placed now the route is built
+    "ines_druid": ("Ines Calderon", "druid_restoration", "Druid", 11, "The Gilded Canopy", "female", "#5A9A4A", "back"),
+    "lukas_starcaller": ("Lukas Brenner", "starcaller_moon_guard", "Starcaller", 11, "The North Shardcut", "male",
+                         "#A8B8D8", "front"),
+    "rafael_tinker": ("Rafael Mendes", "tinker_mechanics", "Tinker", 17, "Lowstair", "male", "#C88A3A", "front"),
+    "samir_stormbringer": ("Samir Haddadin", "stormbringer_wind", "Stormbringer", 22, "The Coffer Ring", "male",
+                           "#8AB8D8", "back"),
 }
 PINNED = {"pedro_witchdoctor": (26, 68),     # at his dispensary in the Earthborn Lodge
           "marcelo_barbarian": (94, 103),    # by his tent below the Fallen Arches
@@ -51,6 +58,7 @@ PINNED = {"pedro_witchdoctor": (26, 68),     # at his dispensary in the Earthbor
           "nadim_pyromancer": (18, 60),      # the Infirmary in Loftwood
           "florian_runemaster": (30, 76),    # by the reading room in Lowstair, among the sealed doors
           "valeria_cultist": (96, 244),      # by the estates' gatehouses near Aurelion's north gate
+          "ines_druid": (26, 66),            # her garden on the Canopy's west side
           }
 
 KITS = {
@@ -161,6 +169,62 @@ KITS = {
           "live: heals_lowest_ally_pct", "spell_damage", "enemy", 10, 0, 80,
           "A cutting word in the dark that also heals the most hurt ally for 70% of the damage dealt.",
           damage_school="shadow", heals_lowest_ally_pct=70),
+    ]),
+    "ines_druid": (P("Five Years in the Cathedral Courtyard", "'For five years she looked after the orange trees in the courtyard of the cathedral'",
+                     healing_done=6, nature_resistance=10), [
+        A("ines_druid", "Something Grows Out of Every One", "'something grew out of every one of them'",
+          "live: tick_growth_pct", "hot", "ally", 10, 5, 28,
+          "Heals an ally each turn for 5 turns, healing 40% more with each turn it continues.", tick_growth_pct=40),
+        A("ines_druid", "Cutting Back", "'Gardening is cutting back as much as it is growing'",
+          "existing (party dispel)", "dispel", "party", 10, 0, 0,
+          "She prunes away what's hurting them. Removes one harmful effect from every ally.",
+          dispel_type=["magic", "curse", "poison", "disease"], dispel_count=1),
+        A("ines_druid", "Orange Blossom in April", "'the smell of orange blossom in Seville in spring'",
+          "live: wounded_allies_bonus_pct", "heal", "party", 12, 0, 45,
+          "Heals the party, 25% more for each wounded ally.", wounded_allies_bonus_pct=25),
+    ]),
+    "lukas_starcaller": (P("Nine Years of Night Shifts", "'a night-shift ski patroller above Innsbruck for nine years'",
+                           armor_pct=8, arcane_resistance=10), [
+        A("lukas_starcaller", "Closed Slope", "'He's used to standing between people and something coming down a mountain.'",
+          "existing (debuff enemy: taunt)", "debuff", "enemy", 10, 3, 0,
+          "He plants himself in its path. For 3 turns the target must attack Lukas, and it deals 15% less damage.",
+          stat_mods={"taunt": 1, "damage_dealt_pct": -15}),
+        A("lukas_starcaller", "Moonlight on the Snow", "'the moon lit the snow for him on a thousand night shifts'",
+          "live: party dodge and reveals_intent", "buff", "party", 12, 3, 0,
+          "Moonlight shows every danger coming. For 3 turns the party dodges 10% more and sees what each enemy will do.",
+          stat_mods={"dodge": 10}, reveals_intent="all"),
+        A("lukas_starcaller", "Fetching People Off the Mountain", "'fetching people off the mountain in the dark'",
+          "live: on_low_health", "buff", "ally", 12, 4, 100,
+          "For 4 turns, if the ally drops below 35% health, Lukas pulls them clear and they heal for 30%.",
+          on_low_health={"pct": 35, "heal_pct": 30}),
+    ]),
+    "rafael_tinker": (P("Built in His Mother's Garage", "'built racing drones in his mother's garage at night'",
+                        haste=8, crit_chance_physical=4), [
+        A("rafael_tinker", "Made of Scrap", "'a regional cup with one made out of scrap'",
+          "live: summon_pet", "summon_pet", "self", 15, 5, 60,
+          "Launches a racing drone he built from salvage, which fights beside him for 5 turns.",
+          summon_pet_template="clockwork_assistant"),
+        A("rafael_tinker", "Lap After Lap", "'Every drone he ever built crashed, and he rebuilt every one of them'",
+          "live: consecutive_target_bonus", "damage", "enemy", 10, 0, 70,
+          "A fast strike that hits 25% harder each time he hits the same target, up to double.",
+          consecutive_target_bonus={"pct": 25, "cap": 100}),
+        A("rafael_tinker", "Full Throttle", "'the whine of a drone at full throttle'",
+          "live: immediate repeat_last", "buff", "self", 12, 0, 100,
+          "He opens it right up and does the last thing he did all over again.", immediate={"action": "repeat_last"}),
+    ]),
+    "samir_stormbringer": (P("Twelve Years in the Tower", "'twelve years as an air-traffic controller in the tower'",
+                             nature_damage_pct=8, crit_chance_spell=4), [
+        A("samir_stormbringer", "Holding Pattern", "'keeping planes apart in the sky'",
+          "existing (debuff enemy row: damage_dealt_pct)", "debuff", "enemy_aoe", 12, 3, 0,
+          "He stacks one enemy row up in the wind. For 3 turns they deal 30% less damage.",
+          stat_mods={"damage_dealt_pct": -30}),
+        A("samir_stormbringer", "Crosswind", "'the wind does what he tells it'",
+          "existing (spell damage on an enemy row)", "spell_damage", "enemy_aoe", 12, 0, 70,
+          "A hard crosswind slams into one enemy row.", damage_school="nature"),
+        A("samir_stormbringer", "Cleared for Approach", "'talking the supply skiffs in through the storms'",
+          "live: party haste and turn_meter_boost", "buff", "party", 15, 3, 100,
+          "He clears the way. Every ally acts sooner, and 15% faster for 3 turns.",
+          stat_mods={"haste": 15}, turn_meter_boost=1.0),
     ]),
 }
 

@@ -21,6 +21,10 @@ TRAITS = {
     'nadim_pyromancer': "Fast, sociable and sharp-tongued, a natural nurse who's practical, unshockable and bossy. He teases constantly and comforts seriously, and he knows exactly when to switch.",
     'florian_runemaster': 'Quick, cheeky and charming, bored in seconds and hopeless near anything locked. Sharper than people expect and lonelier than he lets on.',
     'valeria_cultist': "Clever, dry and warm underneath, a born listener who's bad at talking about herself. She doesn't scare easily, and she'll tell anyone to their face when they're being an idiot.",
+    'ines_druid': "Gentle, stubborn and quietly funny, a gardener who treats frightened people like seedlings. She's not soft: she knows exactly when something has to be cut back.",
+    'lukas_starcaller': "Steady, dry and practical, very hard to rattle, and at his best at three in the morning when everything's gone wrong. He says little about himself and a lot about the weather.",
+    'rafael_tinker': "Cheerful, fast-talking and generous, hopelessly curious about every machine he sees, and patient with machines in a way he's never managed with people.",
+    'samir_stormbringer': "Methodical, patient and warm, with a dry humour he uses to calm people down. A family man through and through, and very good at sounding like he's never panicked.",
 }
 
 BATCH = {
@@ -145,5 +149,41 @@ BATCH = {
     now="She rents a room above a noble estate's gatehouse in the Crownlands, near Aurelion's north gate, with every surface covered in her notes.\n\nSome of what the whispers tell her lines up with records the houses have kept secret for centuries. She fights by turning them outward, and she hates how easily it comes.",
     forward="She wants to find out what's whispering to her, and what it wants.\n\nShe wants to see her mother and her abuela again, and to find the woman from her last call.",
     look='Spanish woman, 33, long dark hair worn loose, sharp dark eyes, light olive skin, a dry knowing look. A long dark coat over cultist robes with faint purple sigils, and battered studio headphones round her neck.',
+),
+'ines_druid': dict(
+    greeting="Mind where you step, cariño, those were seeds yesterday. I'm Ines, and this is my garden.",
+    backstory="Ines was a gardener for the city of Seville, keeping the orange trees in the cathedral courtyard, the oldest in the city. She was watering them at dawn when the light came, and she woke on bare rock in the sky with her apron pocket full of seeds from the oldest tree. She planted one to keep her hands busy, and by the next morning it was waist high. Now she tends a garden she grew on the Gilded Canopy's west side and works with the Bloomwardens, though part of her fears the Canopy's surge has something to do with her.",
+    before="She grew up in Triana, across the river, in a house with a courtyard full of pots that she took over from her grandmother at twelve. She studied horticulture and went straight to work for the city.\n\nFor five years she knew every orange tree in the cathedral courtyard by its bark. She let the tourists take photos with her as long as they didn't pick the fruit.",
+    adjustment="Within a week she had a garden on the bare rock, and the keepers had come to see who'd made it bloom.\n\nThe Bloomwardens think she's part of the sky healing. The Pruners think she's making the surge worse, and she isn't sure they're wrong.",
+    now="She tends the injured trees and the injured people of the Gilded Canopy the same way, and she's good at both.\n\nShe talks to plants out loud and touches the bark of every tree she passes.",
+    forward='She wants to see her family again, and to stand in the cathedral courtyard in spring.\n\nBefore that, she wants to grow one thing from home without it turning wild.',
+    look='Spanish woman, 27, slim and graceful, long wavy dark-brown hair with a white orange blossom behind one ear, light olive skin, warm brown eyes. Green and bark-brown druid robes with leaves stitched along the hem, a living wooden staff with white blossoms, and pruning shears in a pouch on her belt.',
+),
+'lukas_starcaller': dict(
+    greeting="If you hear rock moving above you, move first and ask me later. I'm Lukas, and I watch these ledges at night.",
+    backstory="Lukas was a night-shift ski patroller above Innsbruck for nine years, grooming the runs and fetching people off the mountain in the dark. He and his partner Toni were checking a slope at two in the morning when the light came, and he woke on a crystal ledge in the Shardcut with his avalanche beacon still searching for Toni's signal. It's never found it. Now he watches over the night crews on the cutting ledges, where rockfalls and the things in the quarries come in the dark, and the moon stands between him and whatever's coming.",
+    before='He grew up in Hall, outside Innsbruck, and was on skis before he could walk properly. He trained in mountain rescue and took the night shift because he liked the quiet.\n\nHe worked eight years beside Toni, who talked enough for both of them. He met Marlene, a ski instructor, when she skied into his snowcat on her first day.',
+    adjustment="The Splitstone crews found him walking the ledges with his beacon in his hand.\n\nThe moon answers him up here, the way it lit the snow on a thousand night shifts. He finds that fitting, and doesn't think about it more than that.",
+    now="He keeps a hut on the North Shardcut's cutting ledges with a lamp in the window he never puts out. The crews call him the Moon.\n\nHe looks at the slope above you before he looks at you.",
+    forward="He wants to find Toni, and to see Marlene again and finally ask her to marry him.\n\nMost nights he'd settle for a quiet shift under a full moon.",
+    look='Austrian man, 33, tall and athletic, short light-brown hair, clean-shaven, blue eyes, a weathered handsome face. Moon-silver plate with crescent moons on the pauldrons, a round silver shield, a short spear, and a red ski-patrol armband on his arm.',
+),
+'rafael_tinker': dict(
+    greeting="Bah, hello there, don't mind me, I'm just looking at how your armour fastens. My name's Rafael Mendes.",
+    backstory="Rafael fixed phones in a stall by the bus station in Porto Alegre and built racing drones in his mother's garage at night, good enough to win a regional cup with one made of scrap. He was flying at dusk over an empty football pitch when the light came, and when he pulled off his goggles he was standing on a marble terrace in the Lenswold. The artificers of Lowstair found him two days later inside a broken construct, trying to work out what made it move. Now he mends the college's old constructs, and he's taken three of them apart without asking.",
+    before="He grew up with his mother, his grandmother and his sister, and spent his childhood taking apart the radio. He left university because his family needed the money, and he's regretted it ever since.\n\nHis grandmother raised him while his mother worked, and left feijoada on the stove for him when he came home late from racing.",
+    adjustment="The scholars find him exhausting and brilliant in equal measure.\n\nEvery drone he ever built crashed, and he rebuilt every one of them. He's patient with the Aetherians' machines in a way he's never managed with people.",
+    now="He lives in the attic over the artificers' hall in Lowstair, which he's filled with the parts of three constructs. He studies the ones that have started waking and wandering on their own.\n\nHe always has a screwdriver behind his ear.",
+    forward="He wants to see his mother, his grandmother and his sister Bia again.\n\nHe wants to fix something the Aetherians themselves think can't be fixed, and to have his own workshop with his name over the door.",
+    look='Brazilian man, 29, lean and quick, black curly hair, a short beard, warm brown skin, a big grin. Brass-trimmed tinker leathers covered in tools, a mechanical gauntlet on one arm, and racing goggles pushed up on his forehead.',
+),
+'samir_stormbringer': dict(
+    greeting="Good to meet you. I'm Samir, and I help the signallers talk the skiffs in through the storm.",
+    backstory="Samir spent twelve years as an air-traffic controller in the tower at Amman's main airport, keeping planes apart in the sky. He was talking a flight down onto the runway when the light came, and the frequency went silent mid-sentence. He woke on a storm-swept atoll in the sky with his headset on and the wind in his ears like static. Now he works with the lampkeepers and signallers of Farbeacon on the Coffer Ring, talking the supply skiffs in through the storms, and the wind does what he tells it.",
+    before="He grew up in Jabal Amman, the son of a schoolteacher and a taxi driver, and spent his childhood on the roof watching the planes come in.\n\nHe met his wife Dana, a pharmacist, in a pharmacy queue. Their two boys are football mad, and he coached the younger one's team on Fridays, badly.",
+    adjustment="He doesn't know what happened to his family, or to that flight, and he still hears its callsign in his sleep.\n\nThe sky up here feels oddly like just another sector to manage, and he finds that comforting.",
+    now="Without him, the keepers of Farbeacon say, they'd lose a skiff a month. He hasn't lost one yet.\n\nHe counts the skiffs in and out, and he checks the wind every morning.",
+    forward='He wants to see Dana and the boys again.\n\nHe wants to know whether that flight landed, and to hear the end of the transmission.',
+    look='Jordanian man, 34, neat and calm, dark wavy hair, a close black beard, olive-brown skin. Pale blue and white stormbringer robes with the wind tugging at them, and an aviation headset round his neck.',
 ),
 }
