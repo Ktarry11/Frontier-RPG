@@ -1651,6 +1651,22 @@ def sky_cut(rgb, X, Y, P):
         lip = smoothstep(-1.4, -0.2, s) * (1 - smoothstep(-0.2, 0.3, s)) * cl_here
         rgb = rgb * (1 - 0.22 * lip)[..., None]
     alpha = np.maximum(land, under_a)
+    side = float(sky.get("side_drop", 0.0))
+    if side:
+        # EVERY EDGE A DROP, NOT JUST THE SOUTH ONE (Kyle, 29 Nov 2026, at the Shardcut's gorge: "I want an obvious
+        # distance from the walkable ground to the gorge"). The underside above only hangs off southern edges, so a
+        # gorge running north to south had nothing at its sides: the paving just met the crystals. Now the land's lip
+        # catches a hard pale line, and the void beside it falls into shadow for `side` tiles, the depths in its lee.
+        lip = smoothstep(-1.1, -0.55, s) * (1 - smoothstep(-0.55, -0.1, s)) * land
+        rgb = rgb + (np.float32(sky.get("lip_light", 34.0)) * lip)[..., None]
+        shadow = (1 - smoothstep(0.0, side, s)) ** 1.4 * (1 - land) * (1 - under_a)
+        k = np.clip(float(sky.get("side_dark", 0.72)) * shadow, 0, 1)
+        dark = np.array(sky.get("side_col", (6, 8, 20)), np.float32)
+        a_new = alpha + k * (1 - alpha)
+        rgb = np.where(a_new[..., None] > 0,
+                       (rgb * alpha[..., None] + dark * (k * (1 - alpha))[..., None]) / np.maximum(a_new, 1e-4)[..., None],
+                       rgb)
+        alpha = a_new
     return rgb, alpha
 
 
