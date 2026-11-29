@@ -46,6 +46,7 @@ TOWNS = {
     "lumen_reach": "Lumen Reach",
     "anchorhold": "Anchorhold",
     "loftwood": "Loftwood",
+    "lowstair": "Lowstair",
     "keelstone": "Keelstone",
     "dawnspear_wreck": "Dawnspear Wreck",
     "lastlight": "Lastlight",

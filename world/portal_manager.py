@@ -657,7 +657,9 @@ class PortalManager:
             # ===== THE LENSWOLD (docs/lenswold_brief.md): the route's fourth map, 15-20 =====
             "The Lenswold": {
                 (100, 2): ("The Gilded Canopy", 110, 177),      # back up the Long Branch: arrive (110,175)
+                (66, 27): ("Lowstair", 126, 45),                # through the gatehouse: arrive (124,45)
             },
+            "Lowstair": {(127, 45): ("The Lenswold", 72, 28)},  # back out of the gate: arrive (70,28)
             "The Glimmerpools": {(42, 77): ("The Gilded Canopy", 22, 101)},
             "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
             "Loftwood": {(60, 104): ("The Gilded Canopy", 98, 63)},       # back down the lift: arrive (98,61)

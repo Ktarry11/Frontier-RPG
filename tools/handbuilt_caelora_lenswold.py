@@ -22,8 +22,8 @@ The terraces are long marble walls across the slope (RIDGES); every road climbs 
 going round.
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  the Gilded Canopy (100,2), up the Long Branch
-  later    Lowstair (66,27); the Specimen Vaults (22,118); the Undercroft (58,188); the Meridian Athenaeum (100,200),
+  portals  the Gilded Canopy (100,2), up the Long Branch; Lowstair (66,27), through its gatehouse
+  later    the Specimen Vaults (22,118); the Undercroft (58,188); the Meridian Athenaeum (100,200),
            the dungeon; the Crownlands (130,218)
 """
 import os
@@ -42,9 +42,9 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(100, 2): CANOPY}
-ARRIVALS = [(100, 5)]
-LATER_PORTALS = {(66, 27): "Lowstair", (22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
+PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair"}
+ARRIVALS = [(100, 5), (70, 28)]
+LATER_PORTALS = {(22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
                  (100, 200): "The Meridian Athenaeum", (130, 218): "The Crownlands"}
 START = (100, 5)
 
@@ -262,12 +262,12 @@ SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHR
 
 #: the people out on the slope (a later people builder writes their records); most live in Lowstair
 NPC_POSITIONS = {
-    "lw_landing_porter":  (106, 14),   # a Lowstair porter meeting arrivals off the Long Branch
-    "lw_gardener":        (92, 70),    # the Gardens' last human gardener, working round the constructs
-    "lw_specimen_keeper": (40, 112),   # a lab keeper on the Steps, counting what got out
-    "lw_platform_reader": (182, 108),  # a reader on Drift B, watching the undersides
-    "lw_warden_deserter": (138, 136),  # a warden who's had doubts
-    "lw_tamsin":          (90, 180),   # Reader Tamsin Hale, at the foot of the Athenaeum
+    "lz_landing_porter":  (106, 14),   # a Lowstair porter meeting arrivals off the Long Branch
+    "lz_gardener":        (92, 70),    # the Gardens' last human gardener, working round the constructs
+    "lz_specimen_keeper": (40, 112),   # a lab keeper on the Steps, counting what got out
+    "lz_platform_reader": (182, 108),  # a reader on Drift B, watching the undersides
+    "lz_warden_deserter": (138, 136),  # a warden who's had doubts
+    "lz_tamsin":          (90, 180),   # Reader Tamsin Hale, at the foot of the Athenaeum
 }
 RECRUIT_SPOTS = {}
 
