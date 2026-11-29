@@ -3405,5 +3405,263 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_night_nurses",
+  "cast": [
+   "graham_warlock",
+   "liam_suncleric",
+   "nicolas_bloodmage"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "graham_warlock",
+    "Three of us still up, loves, at three in the morning, with the kettle on. Old habits, I suppose."
+   ],
+   [
+    "liam_suncleric",
+    "Night shift on the truck, mate, ten years of it. My body thinks three in the morning is lunchtime."
+   ],
+   [
+    "nicolas_bloodmage",
+    "Ya, on the moto it was the same. Lima never sleeps, and neither did I."
+   ],
+   [
+    "graham_warlock",
+    "And {player}'s here too, I see, pet, looking like a patient. Do you want a brew, or do you want to be sent to bed?"
+   ]
+  ],
+  "choice": {
+   "asker": "graham_warlock",
+   "options": [
+    {
+     "text": "A brew, please, and some company.",
+     "impression": "listens",
+     "trust": {
+      "graham_warlock": 1
+     },
+     "reply": [
+      [
+       "graham_warlock",
+       "Good answer, love, sit yourself down. Milk, two sugars, I've guessed."
+      ],
+      [
+       "liam_suncleric",
+       "He always guesses right, mate, it's spooky."
+      ]
+     ]
+    },
+    {
+     "text": "Bed. You lot should go too.",
+     "impression": "protective",
+     "trust": {
+      "nicolas_bloodmage": 1
+     },
+     "reply": [
+      [
+       "nicolas_bloodmage",
+       "Ya, ya, you're right, I know. Five more minutes, pata."
+      ],
+      [
+       "graham_warlock",
+       "Listen to that, the patient's nursing the nurses. Go on, then, we'll go."
+      ]
+     ]
+    },
+    {
+     "text": "Tell me about the worst night you've had.",
+     "impression": "truth",
+     "reply": [
+      [
+       "liam_suncleric",
+       "Mate, we'd be here till dawn. Pick a smaller question."
+      ],
+      [
+       "graham_warlock",
+       "Another time, love, with a bigger pot. Tonight we keep it gentle."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "liam_suncleric",
+     "Not talking, eh? That's a brew, then. Graham, pour one, mate."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_keepers",
+  "cast": [
+   "stelios_necromancer",
+   "mauricio_reaper",
+   "karim_felsworn"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "karim_felsworn",
+    "All of you keep records, I notice. I keep the map, Stelios keeps the register, and Mauricio keeps the altar."
+   ],
+   [
+    "stelios_necromancer",
+    "Three archivists of a sort, then. Karim records where things are, I record who they were, and Mauricio records who loved them."
+   ],
+   [
+    "mauricio_reaper",
+    "Ay, how beautifully put, mi amigo. Between us, nobody on this world is lost without somebody writing it down."
+   ],
+   [
+    "karim_felsworn",
+    "And {player} keeps all of us, apparently. What would you want written down, if it came to it?"
+   ]
+  ],
+  "choice": {
+   "asker": "karim_felsworn",
+   "options": [
+    {
+     "text": "Where I went, and who I went with.",
+     "impression": "truth",
+     "trust": {
+      "karim_felsworn": 1
+     },
+     "reply": [
+      [
+       "karim_felsworn",
+       "A survey, then. I'll keep it accurate."
+      ],
+      [
+       "stelios_necromancer",
+       "And I'll keep the names of the company, properly spelled."
+      ]
+     ]
+    },
+    {
+     "text": "Nothing yet. I'm not done.",
+     "impression": "jokes",
+     "trust": {
+      "stelios_necromancer": 1
+     },
+     "reply": [
+      [
+       "stelios_necromancer",
+       "An excellent answer, and I'll keep your page blank with pleasure."
+      ],
+      [
+       "mauricio_reaper",
+       "Ay, the best answer, mi amigo, the only one I like to hear."
+      ]
+     ]
+    },
+    {
+     "text": "That somebody loved me.",
+     "impression": "listens",
+     "trust": {
+      "mauricio_reaper": 1
+     },
+     "reply": [
+      [
+       "mauricio_reaper",
+       "Then that goes on the altar first, with marigolds all around it."
+      ],
+      [
+       "karim_felsworn",
+       "I'll mark it on the map, then, as a fixed point."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "stelios_necromancer",
+     "No answer, which I'll record as still writing, and quite right too."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_back_door",
+  "cast": [
+   "kiet_rogue",
+   "silas_rogue",
+   "ryan_warlock"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "silas_rogue",
+    "Ladies and gents, the three people in camp who always know where the back door is. Kiet, sixty percent sure you found it first."
+   ],
+   [
+    "kiet_rogue",
+    "I found it on day one, quietly. Also the window, and the gap in the fence behind the cook tent."
+   ],
+   [
+    "ryan_warlock",
+    "And I've already negotiated what we'd pay the guard to look the other way, lads. A professional's habit, sure look."
+   ],
+   [
+    "silas_rogue",
+    "So, {player}, the important question, which of us do you trust with the exit?"
+   ]
+  ],
+  "choice": {
+   "asker": "silas_rogue",
+   "options": [
+    {
+     "text": "Kiet. Nobody sees him coming.",
+     "impression": "backs_me",
+     "trust": {
+      "kiet_rogue": 1
+     },
+     "reply": [
+      [
+       "kiet_rogue",
+       "Khop khun, I'll go first, quietly, and leave the door open for you."
+      ],
+      [
+       "silas_rogue",
+       "Amai, a fair pick. He's faster than me, I'll admit it."
+      ]
+     ]
+    },
+    {
+     "text": "All three of you, and I'll watch.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "ryan_warlock",
+       "Ha, a man who reads the terms, fair play to you."
+      ],
+      [
+       "silas_rogue",
+       "Seventy percent sure that's flattery, and I'll take it."
+      ]
+     ]
+    },
+    {
+     "text": "None of you. I use the front door.",
+     "impression": "truth",
+     "reply": [
+      [
+       "ryan_warlock",
+       "Jesus, an honest one. Lads, we're doomed."
+      ],
+      [
+       "kiet_rogue",
+       "Mai pen rai, I'll still know where the back door is, in case."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "kiet_rogue",
+     "No answer means you'll follow whoever moves first. That's me, quietly."
+    ]
+   ]
+  }
  }
 ]
