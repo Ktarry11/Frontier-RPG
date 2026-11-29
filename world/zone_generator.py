@@ -6220,6 +6220,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_canopy_caves as cacc   # the Gilded Canopy's two caves
     zones[cacc.POOLS_NAME] = cacc.generate_pools()
     zones[cacc.HOLLOW] = cacc.generate_hollow()
+    from tools import handbuilt_caelora_lenswold_caves as calc   # the Lenswold's two caves
+    zones[calc.VAULTS] = calc.generate_vaults()
+    zones[calc.UNDERCROFT] = calc.generate_undercroft()
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone
     for _cave in dhcaves.CAVES:
         zones[_cave] = dhcaves.generate(_cave)
