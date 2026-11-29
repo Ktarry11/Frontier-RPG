@@ -38,7 +38,12 @@ MENDER, GARDENER, HOUSEKEEPER, MASTER = "ad_mender", "ad_gardener", "ad_innkeepe
 FOOTMAN, PRIEST, EDWIN, KEEPER, LINNET, CLERK = "cl_stair_footman", "cl_temple_priest", "cl_gardener", \
     "cl_monument_keeper", "cl_valcrest_maid", "cl_gate_clerk"
 
-HUB_GIVERS = {MATRIARCH, STEWARD, ARCHIVIST, CAPTAIN, ELDER, MENDER, GARDENER, HOUSEKEEPER, MASTER}
+#: Ardenhall's skiffmaster and even the assessor give plain jobs too (29 Nov 2026)
+WREN_S, PELL_W = "ad_skiffmaster", "ad_assessor"
+#: the Horde envoy, who pays his own people's rep (29 Nov 2026)
+ENVOY = "ad_envoy"
+ENVOY_FACTIONS = {ENVOY: "sunreach_conclave"}
+HUB_GIVERS = {ENVOY, MATRIARCH, STEWARD, ARCHIVIST, CAPTAIN, ELDER, MENDER, GARDENER, HOUSEKEEPER, MASTER, WREN_S, PELL_W}
 #: every Aetherian giver pays the Aetherians; the mender is Earthborn and pays nobody
 AETHERIAN_GIVERS = (HUB_GIVERS - {MENDER}) | {FOOTMAN, PRIEST, EDWIN, KEEPER, LINNET, CLERK}
 
@@ -64,8 +69,10 @@ FETCH_DROPS = {
     "Bastide Inquisitor": [("cwq_seal_registry", "The Seal Registry", "A bound register of every house seal the "
                             "Lord-Warden holds, the date he took it, and which strongroom it sits in.", 0.4)],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Valcrest Household Guard": [("cwq_servants_note", "A Folded Servant's Note", "A note folded small and tucked into a guard's glove, in a careful maid's hand. It's addressed to Linnet.", 0.15)],
+}
+STARTER_IDS = {"cwq_servants_note": "cwx_a_note_for_linnet"}
 
 
 def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None, nxt=None, zone=CL, **engine):
@@ -479,4 +486,57 @@ def build():
         grant_items=carry("cwq_turned_away_list", "Barnaby's List", "A long ledger page of names in a neat, old clerk's "
                           "hand, each with the date and the words turned away."),
         turn_in_npc_id=ARCHIVIST, zone=CL))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("cwx_lynx_on_the_landing", "Lynx on the Landing", WREN_S, 18, 19, "Skiffmaster's",
+        "The house's skiffs fly from the terrace's edge, and the Estate Hunting Lynx has started stalking my "
+        "passengers on the Crown Stair Foot before they ever reach the gate. Hunt a few of them down for me. I'd like "
+        "my passengers to arrive with all their fingers.",
+        [k("Estate Hunting Lynx", 6)],
+        "Listen for the collar bells. They'll give themselves away every time.",
+        "My passengers came through the gate this morning with every finger they set out with.\n\nI'll fly you "
+        "anywhere the wind allows, whenever you like. Hold on to the straps.",
+        zone=TOWN))
+    A(Q("cwx_apes_on_the_levy_road", "Apes on the Levy Road", PELL_W, 20, 21, "Assessor's",
+        "Don't look at me like that, I'm only doing my job. The Menagerie Ape keeps overturning the levy carts in the "
+        "Hanging Gardens, and the Lord-Warden counts every spilled sack against this house. Thin the apes out, and "
+        "I'll write down that the house paid in full. It'll be the first true thing in my book all week.",
+        [k("Menagerie Ape", 5)],
+        "I won't tell the Matriarch you helped me. You won't tell the Lord-Warden I asked.",
+        "The carts came through upright, and I've written the house down as paid in full.\n\nI didn't ask for this "
+        "post, you know. I write down what I'm told. Some days I write down what's true instead, and nobody's noticed "
+        "yet.",
+        zone=TOWN))
+    A(Q("cwx_lancers_for_practice", "Lancers for Practice", MASTER, 21, 22, "Master-at-Arms'",
+        "My students have learned the sword against apes and hounds, and now they want to learn it against soldiers. "
+        "The Road Sky Lancer patrols the Sun Road, and you've seen how they fight. Bring a few down while my students "
+        "watch from the plaza. They learn more from watching you than from listening to me.",
+        [k("Road Sky Lancer", 5)],
+        "Show them the dive, and show them what's coming after it.",
+        "My students watched every pass, and one of them's started practising the sidestep in the meadow.\n\nShe's "
+        "terrible at it. She'll be good in a year. That's how it goes.",
+        zone=TOWN))
+    A(Q("cwx_a_note_for_linnet", "A Note for Linnet", "item:cwq_servants_note", 22, 23, "Note",
+        "Linnet, they took Bess and Ada for questioning and they haven't come back. If you're still slipping out at "
+        "the bridge, tell somebody, anybody at all. Whoever wrote it didn't sign it. Linnet Marrick, the Valcrest maid, "
+        "waits near the Bastide's bridge on the Sun Road.",
+        [deliver("cwq_servants_note", "Take the note to Linnet Marrick at the Bastide's bridge")],
+        "Somebody in that household trusted a guard's glove to carry this. That's how frightened they are.",
+        "That's Maud's hand, from the kitchen. Bess and Ada are the girls I told you about.\n\nThey're home now, "
+        "the inquisitors let them go when they left the Lady's rooms. But Maud didn't know. I'll tell her tonight, "
+        "and I'll tell her who brought this out.",
+        zone=CL, turn_in_npc_id=LINNET))
+    A(Q("cwx_wisps_on_the_plinths", "Wisps on the Plinths", ENVOY, 21, 22, "Magister's",
+        "The founders' plinths are leaking magic like cracked jars, and the Plinth Wisp gathers round the Founders' Isles to drink what spills out. Disperse them for me. I'll take my readings while the plinths are quiet.",
+        [k("Plinth Wisp", 6)],
+        "They're made of loose mana. Hit them, and they'll come apart in your hands.",
+        "The plinths are quiet, and my readings are clean for once.\n\nThat stone was carved before my people ever crossed the sea. I'd rather the Ascendancy didn't drain it before we've learned what it knows.",
+        zone=TOWN))
+    A(Q("cwx_the_gravity_binders", "The Gravity Binders", ENVOY, 22, 23, "Magister's",
+        "The Ascendancy's Bastide Gravity Binder holds the Valcrest Bastide's walls up by force, and it's cracking the stone it's holding. A magister knows misused power when he sees it. Bring a few of them down at the Valcrest Bastide, and I'll study the spells they leave behind.",
+        [k("Bastide Gravity Binder", 5)],
+        "They'll try to pull you off your feet. Keep low, and don't let go of your weapon.",
+        "Their spells unwound the moment they fell, and I caught every thread.\n\nThe Aetherians are the Horde's allies now, but the Ascendancy isn't. I'd like the Conclave to understand the difference before somebody gets it wrong.",
+        zone=TOWN))
     return out

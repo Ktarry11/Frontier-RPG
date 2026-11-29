@@ -113,6 +113,7 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: Lowstair's people (tools/build_lenswold_people.py writes their records)
 NPC_POSITIONS = {
+    "ls_envoy": (87, 43),  # the Horde envoy (29 Nov 2026)
     # the Gate Court
     "ls_porter":          (118, 40),   # Head Porter, the gate's lodge
     "mailbox_ls_porter":  (106, 52),

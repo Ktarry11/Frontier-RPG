@@ -2291,6 +2291,667 @@
       ],
       "gear_reward_gear_level": 11,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_looters_on_the_ramp_road",
+      "title": "Looters on the Ramp Road",
+      "giver_npc_id": "ah_tf_breach_rampwatch",
+      "zone": "anchorhold",
+      "level_min": 7,
+      "level_max": 8,
+      "description": "Every family that comes up this ramp gets a number and a blanket, and lately half of them come up robbed. The Lowmere Looter waits in the ruins on the way in and takes whatever they managed to carry. Clear them out of Lowmere, and give these people one less thing to lose.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lowmere Looter",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "They're cowards, mostly. Hit the first one hard and the rest won't stay.",
+      "turn_in_text": "Three families came up this morning with everything they set out with.\n\nI gave them their numbers and no blankets, because we're still out. But they had their own, and that's something.",
+      "next_quest_id": null,
+      "reward_exp": 500,
+      "reward_gold": 1600,
+      "unique_item_defs": [
+        {
+          "name": "Rampwatch Cloak",
+          "slot": "back",
+          "item_level": 9,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 7,
+          "sell_price": 128,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_11"
+        },
+        {
+          "name": "Rampwatch Cuffs",
+          "slot": "wrist",
+          "item_level": 9,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 7,
+          "required_level": 7,
+          "sell_price": 116,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Rampwatch Legplates",
+          "slot": "legs",
+          "item_level": 9,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 54,
+          "required_level": 7,
+          "sell_price": 232,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 9,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_imps_in_the_hives",
+      "title": "Imps in the Hives",
+      "giver_npc_id": "ah_tf_rows_old_farmer",
+      "zone": "anchorhold",
+      "level_min": 8,
+      "level_max": 9,
+      "description": "I kept bees for sixty years, and I've started again with a hive the camp found me. The Spark Imp has found it too. They come off the Pylon Fields and set the comb smoking for the fun of it. Put a stop to them, would you, before my bees pack up and leave like everything else.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spark Imp",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "They burn out if they're hit hard enough. Don't let them get close to anything that'll catch.",
+      "turn_in_text": "The hive's quiet and the bees are working.\n\nThey're not my old bees. Those went with the island. But they hum the same, and I sleep better hearing it.",
+      "next_quest_id": null,
+      "reward_exp": 560,
+      "reward_gold": 1850,
+      "unique_item_defs": [
+        {
+          "name": "Beekeeper's Cap",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 232,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_16"
+        },
+        {
+          "name": "Beekeeper's Band",
+          "slot": "ring",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 8,
+          "sell_price": 174,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Beekeeper's Gauntlets",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 8,
+          "sell_price": 188,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 10,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_the_packleader",
+      "title": "The Packleader",
+      "giver_npc_id": "ah_tf_yard_recruit",
+      "zone": "anchorhold",
+      "level_min": 8,
+      "level_max": 9,
+      "description": "The sergeant says I'm not ready for a real fight, so I'm asking you instead of him. The Rift Jackal Packleader runs the jackals on the Holdfast, and it's the reason they won't leave the water pools alone. Bring a few of them down. If you see the sergeant, it was your idea.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rift Jackal Packleader",
+          "count": 4,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "They're bigger than the rest and they lead from the front. Kill the leader, and the pack falls apart.",
+      "turn_in_text": "The pack's broken up, and the sergeant's furious nobody told him.\n\nHe also said whoever did it holds a spear better than I do. I'm going to take that as encouragement.",
+      "next_quest_id": null,
+      "reward_exp": 560,
+      "reward_gold": 1850,
+      "unique_item_defs": [
+        {
+          "name": "Recruit's Staff",
+          "slot": "main_hand",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 8,
+          "sell_price": 362,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_04",
+          "weapon_damage_min": 10,
+          "weapon_damage_max": 14,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Recruit's Jerkin",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 290,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Recruit's Waistguard",
+          "slot": "waist",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 159,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_26"
+        }
+      ],
+      "gear_reward_gear_level": 10,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_mist_on_the_chainwalk",
+      "title": "Mist on the Chainwalk",
+      "giver_npc_id": "ah_innkeeper",
+      "zone": "anchorhold",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "The supply crews cross the Chainwalk to bring timber into the camp, and the Mist Prowler takes one of them every week or so. They come out of the cloud at the chains' far end. Clear them off the Chainwalk, and I'll stand you a meal in the Lamplit Hall.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mist Prowler",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "You'll hear them before you see them. Turn toward the sound, not away.",
+      "turn_in_text": "The crews brought the timber in today, every one of them.\n\nThe hall's arguing about whether to build a second floor. That's the best sign of hope I've heard in a month.",
+      "next_quest_id": null,
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Hallkeeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 11,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Hallkeeper's Breeches",
+          "slot": "legs",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 9,
+          "sell_price": 354,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_13"
+        },
+        {
+          "name": "Hallkeeper's Vambraces",
+          "slot": "wrist",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 45,
+          "required_level": 9,
+          "sell_price": 177,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_cracked_crystal_drones",
+      "title": "Cracked Crystal",
+      "giver_npc_id": "ah_tf_shelf_tinker",
+      "zone": "anchorhold",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "Half the crystal that comes off the fallen islands is cracked straight through, and the Shard Drone is picking up the good half before we can get to it. They float round the Pylon Fields gathering shards. Knock them down, and I'll get first pick of what they were carrying.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shard Drone",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "They're brittle, so don't waste your strength. Just hit the cracks.",
+      "turn_in_text": "Good crystal, and plenty of it.\n\nSome of this is bitten too, like the rest. Dex says not to talk about it, so I'm talking about it to you instead.",
+      "next_quest_id": null,
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Tinker's Shield",
+          "slot": "off_hand",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 85,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 10
+        },
+        {
+          "name": "Tinker's Greaves",
+          "slot": "feet",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 9,
+          "sell_price": 230,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Tinker's Robe",
+          "slot": "chest",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 13,
+          "required_level": 9,
+          "sell_price": 354,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_32"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_a_faded_portrait",
+      "title": "A Faded Portrait",
+      "giver_npc_id": "item:srq_family_portrait",
+      "zone": "shattered_reaches",
+      "level_min": 8,
+      "level_max": 9,
+      "description": "A family on a doorstep in Lowmere, a mother, a father and three small children, painted years ago. On the back someone's written the family name and \"come home\". Elder Mabryn Hollis speaks for what's left of Lowmere in Anchorhold, and she'll know if any of them made it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "srq_family_portrait",
+          "count": 1,
+          "label": "Take the portrait to Elder Mabryn Hollis in Anchorhold"
+        }
+      ],
+      "accept_text": "Keep it dry. The paint's already lifting at the corners.",
+      "turn_in_text": "That's the Pellows, the house by the old well. The eldest girl came up the ramp last month.\n\nShe's working in the camp kitchen. I'll give it to her myself, if you don't mind. Some things should come from someone who knew them.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ah_mabryn",
+      "reward_exp": 560,
+      "reward_gold": 1850,
+      "unique_item_defs": [
+        {
+          "name": "Keepsake Shield",
+          "slot": "off_hand",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 78,
+          "required_level": 8,
+          "sell_price": 232,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 9
+        },
+        {
+          "name": "Keepsake Breeches",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 290,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_13"
+        },
+        {
+          "name": "Keepsake Gloves",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 8,
+          "required_level": 8,
+          "sell_price": 188,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_25"
+        }
+      ],
+      "gear_reward_gear_level": 10,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_harpies_on_the_spanfall",
+      "title": "Harpies on the Spanfall",
+      "giver_npc_id": "ah_envoy",
+      "zone": "anchorhold",
+      "level_min": 6,
+      "level_max": 7,
+      "description": "I came up to see what kind of people live on islands that fall out of the sky, mon. It turns out they're the kind that get robbed by harpies. The Spanfall Harpy nests out on the Spanfall and dives on anybody crossing it. Clear them off, and I'll write home that the sky folk have friends.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spanfall Harpy",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "They dive from above. Keep your back to a rock, and they'll have to come at you head on.",
+      "turn_in_text": "The crossing's clear, and nobody lost their bags today.\n\nI've written to Elder Kang'ari that the sky folk are stubborn and they're good with tools. Those are the two best things you can say about anybody.",
+      "next_quest_id": null,
+      "reward_exp": 440,
+      "reward_gold": 1350,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Spear",
+          "slot": "main_hand",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 6,
+          "sell_price": 227,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_04",
+          "weapon_damage_min": 22,
+          "weapon_damage_max": 30,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Envoy's Hood",
+          "slot": "head",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 8,
+          "required_level": 6,
+          "sell_price": 145,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Envoy's Grips",
+          "slot": "hands",
+          "item_level": 8,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 13,
+          "required_level": 6,
+          "sell_price": 118,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 8,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_spirits_on_the_boneshelf",
+      "title": "Spirits on the Boneshelf",
+      "giver_npc_id": "ah_envoy",
+      "zone": "anchorhold",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "The dead don't rest easy on the Boneshelf, and I can feel them from here. The Vapour Haunt drifts over the old bones out there and won't let go of this world. My people know a thing or two about spirits, and those ones are hurting. Put them to rest for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vapour Haunt",
+          "count": 6,
+          "zone": "shattered_reaches"
+        }
+      ],
+      "accept_text": "Hit them hard and quick. A spirit that's been lost this long won't fight you for long.",
+      "turn_in_text": "They're quiet now, and the Boneshelf feels lighter.\n\nThe elder asked me what I did. I told her a friend of the Horde did the work, and I just said the words afterwards.",
+      "next_quest_id": null,
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Legguards",
+          "slot": "legs",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {},
+          "armor_value": 44,
+          "required_level": 9,
+          "sell_price": 354,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Envoy's Cloak",
+          "slot": "back",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 8,
+          "required_level": 9,
+          "sell_price": 195,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Envoy's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 56,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_03"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

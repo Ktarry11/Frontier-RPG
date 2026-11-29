@@ -309,7 +309,8 @@ class BankScreen(BaseScreen):
         try:
             surf = self.icon_ui_helper.get_item_icon_surface(
                 {"name": item.name, "icon_id": item.icon_id,
-                 "rarity": getattr(item, "rarity", "common")}, size=size)
+                 "rarity": getattr(item, "rarity", "common"),
+                 "starts_quest_id": getattr(item, "starts_quest_id", None)}, size=size)
             if surf:
                 screen.blit(surf, (rect.x + (rect.width - size) // 2,
                                    rect.y + (rect.height - size) // 2))

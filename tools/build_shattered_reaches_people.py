@@ -38,6 +38,9 @@ GOODS = ["healing_potion_minor", "mana_potion_minor", "vial_empty", "parchment",
 
 #: npc_id -> (zone module, name, race, gender, variant, facing, greeting, extra fields)
 AMBIENT = {
+    # the Horde envoy (Kyle, 29 Nov 2026: "a sprinkle" of other races)
+    "ah_envoy": (AH, "Envoy Zen'tari", "troll", M, 8, "down",
+        "The Darkspear sent me up from the Echo Isles to see who the Horde's new friends are, mon. So far they're cold, stubborn and good with tools, and I like them already.", {}),
     # ---- out on the Reaches
     "sr_rescue_post": (SR, "Rescuer Brann Holloway", "aetherian", M, 13, "down",
                        "You came over the Southspan? Then you've seen what's left of it. Mind the second span, half of "

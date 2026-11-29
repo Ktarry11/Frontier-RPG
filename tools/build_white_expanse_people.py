@@ -40,6 +40,9 @@ GOODS = ["healing_potion_minor", "mana_potion_minor", "vial_empty", "parchment",
 
 #: npc_id -> (zone module, name, race, gender, variant, facing, greeting, extra fields)
 AMBIENT = {
+    # the Horde envoy (Kyle, 29 Nov 2026: "a sprinkle" of other races)
+    "lr_envoy": (LR, "Envoy Rokhar Steelbrow", "orc", M, 6, "down",
+        "Orgrimmar sent me up here when the houses joined the Horde, to shake hands and learn names. I've shaken a lot of hands. The names are taking longer.", {}),
     # ---- the Finding Terraces
     "we_anselm": (WE, "Scholar Anselm Brightwater", "aetherian", M, 5, "down",
                   "Easy now, you're safe. You're on the White Expanse, at the north edge of Caelora, and you're not the "

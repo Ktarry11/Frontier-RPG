@@ -43,9 +43,16 @@ ANSELM, JORYN, BEDE, CORIN, BRIDGEWARDEN = "we_anselm", "we_joryn", "we_bede", "
 TEODORA, CALLA, SEVERIN, PELL, ILSABET = "lr_teodora", "lr_calla", "lr_severin", "lr_pell", "lr_ilsabet"
 HESPER, WENNA = "lr_hesper", "lr_wenna"
 
-HUB_GIVERS = {TEODORA, CALLA, SEVERIN, PELL, ILSABET, HESPER, WENNA}
+#: Lumen Reach's townsfolk give a few plain jobs too (29 Nov 2026)
+EDDA, WREN_C, BRYN_O, MIRABEL = "lr_tf_gate_lamplighter", "lr_tf_green_mother", "lr_tf_open_hands_gardener", \
+    "lr_innkeeper"
+#: the Horde envoy, who pays his own people's rep (29 Nov 2026)
+ENVOY = "lr_envoy"
+ENVOY_FACTIONS = {ENVOY: "orgrimmar"}
+HUB_GIVERS = {ENVOY, TEODORA, CALLA, SEVERIN, PELL, ILSABET, HESPER, WENNA, EDDA, WREN_C, BRYN_O, MIRABEL}
 #: every Aetherian giver pays the Aetherians (Kyle: "Aetherian rep from level 1")
-AETHERIAN_GIVERS = {ANSELM, JORYN, BEDE, CORIN, TEODORA, CALLA, SEVERIN, PELL, ILSABET, HESPER, WENNA}
+AETHERIAN_GIVERS = {ANSELM, JORYN, BEDE, CORIN, TEODORA, CALLA, SEVERIN, PELL, ILSABET, HESPER, WENNA, EDDA, WREN_C,
+                    BRYN_O, MIRABEL}
 
 
 def k(target, n, zone=WE):
@@ -83,8 +90,10 @@ FETCH_DROPS = {
     "Pump-Guardian": [("wex_q_gauge_ledger", "The Lens's Gauge Ledger", "A long ledger in a neat, careful hand: a "
                        "year of mornings, one number a day, every number lower than the last.", 0.6)],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Gearhound": [("weq_maker_plate", "A Worn Maker's Plate", "A brass plate pried off a gearhound's flank, stamped with a maker's mark and a date four hundred years old.", 0.15)],
+}
+STARTER_IDS = {"weq_maker_plate": "wex_a_makers_plate"}
 
 _cyc = [11]
 
@@ -408,4 +417,65 @@ def build():
         "way a stone settles into a pond. I'll put it to Severin, and he'll write it down, and this time I'll make "
         "sure somebody else reads it.",
         zone=LR, requires_quests=["wex_measured"]))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("wex_moths_at_the_lamps", "Moths at the Lamps", EDDA, 2, 3, "Lamplighter's",
+        "I light the twelve lamps down the gangway every dusk, and the Glasswing Moth puts half of them out again by "
+        "midnight. They come up off the meadows of the White Expanse in clouds. Clear a few of them out for me, and "
+        "my lamps might last the night.",
+        [k("Glasswing Moth", 6)],
+        "They're drawn to anything bright. Stand by a lamp and they'll come to you.",
+        "Every lamp burned till dawn last night.\n\nThe children who follow me down the line were very impressed. "
+        "So was I, to be honest.",
+        zone=LR))
+    A(Q("wex_goldcrests_in_the_beans", "Goldcrests in the Beans", WREN_C, 2, 3, "Gardener's",
+        "The Wild Goldcrest has found my bean rows, and there won't be a bean left by the end of the week. They nest "
+        "out on the meadows of the White Expanse and fly in at dawn. Drive them off, and I'll send you a bowl of beans "
+        "when they're up.",
+        [k("Wild Goldcrest", 6)],
+        "They're quick, but they're greedy. Wait till they've landed to feed.",
+        "Not a goldcrest in the beans this morning.\n\nMy girl's decided she wants to be a beast-hunter now, "
+        "instead of an Earthborn. I'm not sure that's better.",
+        zone=LR))
+    A(Q("wex_mites_in_the_seed_beds", "Mites in the Seed Beds", BRYN_O, 4, 5, "Gardener's",
+        "The Earthborn plant whatever's in their pockets, and I keep the beds for them. The Crystal-Mite chews the "
+        "seedlings off at the root, and it's coming in from the crystal fields out on the White Expanse. Thin them "
+        "out for me, and I'll show you what came up this week. Nobody knows what it is.",
+        [k("Crystal-Mite", 7)],
+        "They're tiny and hard as glass. Hit them square, or you'll just chip them.",
+        "The seedlings are safe, and one of them's flowering.\n\nA woman from somewhere called Lima says it's a "
+        "potato. It doesn't look like anything I'd eat, but she cried when she saw it.",
+        zone=LR))
+    A(Q("wex_boar_for_the_kitchen", "Boar for the Kitchen", MIRABEL, 4, 5, "Innkeeper's",
+        "The Lantern Inn feeds anyone the terraces send us, and this week that's more than the larder can stand. The "
+        "Glassback Boar roots in the crystal scrub out on the White Expanse, and there's good meat under that glassy "
+        "hide. Bring a few down, and supper's on the house.",
+        [k("Glassback Boar", 6)],
+        "Mind the back. The crystal on it's sharp enough to cut your hand open.",
+        "That'll feed the inn for a week.\n\nThere's a bed made up for you whenever you want it, and the lamp in "
+        "the window never goes out.",
+        zone=LR))
+    A(Q("wex_a_makers_plate", "A Maker's Plate", "item:weq_maker_plate", 5, 6, "Maker's",
+        "Made at the Stillworks, by order of the Measurers, for the keeping of the fields. Return to the Artificers' "
+        "Hall if found. The plate's stamped with a maker's mark four hundred years old, and Artificer Wenna Quill in "
+        "Lumen Reach would know whose it is.",
+        [deliver("weq_maker_plate", "Take the maker's plate to Artificer Wenna Quill in Lumen Reach")],
+        "Somebody made these things to last, and they've lasted.",
+        "That's a Stillworks mark, and I know the maker. She trained my teacher's teacher.\n\nShe built them to "
+        "tend the fields, and they still think they're tending them. I'll hang this on the workshop wall, and I'll "
+        "think about her every time I fix one.",
+        zone=WE, turn_in_npc_id=WENNA))
+    A(Q("wex_meat_for_the_envoy", "Meat for the Envoy's Fire", ENVOY, 3, 4, "Envoy's",
+        "The houses have fed me boiled leaves for a month, and I've had enough of it. The Sunhorn Stag runs on Sunfold Isle out on the White Expanse, and an orc can live a week on one of them. Bring a few down, and we'll eat like the Horde tonight.",
+        [k("Sunhorn Stag", 6)],
+        "Go for the legs. They're quick, but they don't turn well.",
+        "Now that's a proper supper.\n\nThe scholars came over to watch me cook it, and one of them asked for the recipe. I told her it's fire and meat, and she wrote that down.",
+        zone=LR))
+    A(Q("wex_testing_the_sentries", "Testing the Sentries", ENVOY, 4, 5, "Envoy's",
+        "The Warchief wants to know what the sky folk can build, and the houses won't let me near their workshops. The Stillworks Sentry still guards the old Stillworks out on the White Expanse, and nobody'll miss a few of them. Break some for me, and tell me how they fight.",
+        [k("Stillworks Sentry", 6)],
+        "Watch how they move before you hit them. That's what I'll be writing home about.",
+        "Slow to start and hard to stop, you say? That's useful to know.\n\nThe houses are on our side now, and I'm glad of it. I'd still like Orgrimmar to know how hard their old guards hit.",
+        zone=LR))
     return out

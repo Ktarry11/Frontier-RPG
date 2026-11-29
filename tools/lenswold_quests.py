@@ -47,10 +47,14 @@ PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN = "ls_provost", "ls_dean", "ls_a
 
 #: the refectory, the kitchen and the porters' lodge give a few too (29 Nov 2026: the Lenswold's 15-17 end was thin)
 HEDDA, BERTIL, ALDOUS = "ls_innkeeper", "pt_low_hearth", "ls_porter"
-HUB_GIVERS = {PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN, HEDDA, BERTIL, ALDOUS}
+DELLA, WILM, LUCIA = "ls_skiffmaster", "ls_tf_quad_groundsman", "ls_tf_refect_earth_cook"
+#: the Horde envoy, who pays his own people's rep (29 Nov 2026)
+ENVOY = "ls_envoy"
+ENVOY_FACTIONS = {ENVOY: "the_forsaken"}
+HUB_GIVERS = {ENVOY, PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN, HEDDA, BERTIL, ALDOUS, DELLA, WILM, LUCIA}
 #: every Aetherian giver pays the Aetherians; the physician is Earthborn and pays nobody
 AETHERIAN_GIVERS = {PORTER, GARDENER, KEEPER, READER, DESERTER, ISAURA, PROVOST, DEAN, ASTRONOMER, LIBRARIAN, HEDDA,
-                    BERTIL, ALDOUS}
+                    BERTIL, ALDOUS, DELLA, WILM}
 
 
 def k(target, n, zone=LZ):
@@ -75,8 +79,10 @@ FETCH_DROPS = {
                                 "the Ascendancy's sunburst. It lists what the Athenaeum holds by room, and the rooms "
                                 "are ticked off as they're emptied.", 0.6)],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Warden Line Inquisitor": [("lzq_student_notebook", "A Confiscated Notebook", "A student's notebook taken at the cordon, full of sketches of the Athenaeum and an inquisitor's notes in the margins.", 0.15)],
+}
+STARTER_IDS = {"lzq_student_notebook": "lzx_a_confiscated_notebook"}
 
 
 def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None, nxt=None, zone=LZ, **engine):
@@ -480,5 +486,57 @@ def build():
         "My porters carried six trunks through the gardens this afternoon and didn't drop one.\n\nThe astronomer "
         "says the constructs are trying to keep the orrery turning, the way they were built to. I've told him they "
         "can turn it without knocking my porters into the fountain.",
+        zone=LS))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("lzx_specimens_on_the_lawn", "Specimens on the Lawn", WILM, 17, 18, "Groundsman's",
+        "Keep off the lawns, I tell the students, and they do. The Glass-Skinned Specimen doesn't. They crawl down "
+        "off the Specimen Steps at night and leave glass scratches all over my grass. Clear them off the Specimen "
+        "Steps, and let my lawns grow back.",
+        [k("Glass-Skinned Specimen", 5)],
+        "Their skin cuts like a broken window. Don't grab them, whatever you do.",
+        "Not a scratch on the lawns this morning.\n\nFour hundred years of students walked round that grass. I'm "
+        "not having anything walk across it now, glass or not.",
+        zone=LS))
+    A(Q("lzx_a_proper_sauce", "A Proper Sauce", LUCIA, 16, 17, "Cook's",
+        "I cooked in Bologna, and I'm teaching four hundred scholars what a sauce is. The Botched Experiment keeps "
+        "getting into the kitchen gardens off the Specimen Steps and eating my tomatoes, or whatever these are. Get "
+        "rid of a few for me, and you'll eat the first proper ragu this college has ever seen.",
+        [k("Botched Experiment", 5)],
+        "They're made wrong, so they move wrong. Watch them for a moment before you swing.",
+        "My tomatoes are safe, and the ragu's on tonight.\n\nBertil says it needs more salt. Bertil says that "
+        "about everything, and he's wrong about everything.",
+        zone=LS))
+    A(Q("lzx_spitters_under_the_dock", "Spitters under the Dock", DELLA, 18, 19, "Skiffmaster's",
+        "The skiffs leave from the observatory's dock, and the Gnawer Acid-Spitter has started coming up the Drift "
+        "Platforms' undersides and spitting at them as they pass. Two of my hulls are pitted through. Clear the "
+        "spitters off the Drift Platforms, and keep my skiffs flying.",
+        [k("Gnawer Acid-Spitter", 6)],
+        "They spit from below. Stay away from the edges, and they'll have to come up to reach you.",
+        "Not a pit on the hulls all week.\n\nThe astronomer says the Gnawers are climbing higher every month. I "
+        "fly them over it every day, and I'd rather they stayed down there.",
+        zone=LS))
+    A(Q("lzx_a_confiscated_notebook", "A Confiscated Notebook", "item:lzq_student_notebook", 18, 19, "Notebook",
+        "Property of Arlo Penhale, first year. Sketches of the Athenaeum's doors, the lamps, the windows lit at night. "
+        "In the margins, in a different hand: subject seen at the cordon three times, recommend detention. Librarian "
+        "Ottoline Grey in Lowstair would want to know the cordon's watching students.",
+        [deliver("lzq_student_notebook", "Take the notebook to Librarian Ottoline Grey in Lowstair")],
+        "Read the margins. Somebody's keeping a list.",
+        "That's Arlo's notebook. He's been drawing the Athenaeum since the day he arrived.\n\nAnd the inquisitors have "
+        "been drawing him. I'll give this back to him quietly, and I'll have a word with the Provost about who the "
+        "cordon thinks it's guarding.",
+        zone=LZ, turn_in_npc_id=LIBRARIAN))
+    A(Q("lzx_a_specimen_of_my_own", "A Specimen of My Own", ENVOY, 16, 17, "Apothecary's",
+        "The scholars here make homunculi, and the Escaped Homunculus is running wild on the Specimen Steps. I'd like a few of them put down before they hurt somebody. The Royal Apothecary Society would also like to know how they were made, and I won't pretend it doesn't.",
+        [k("Escaped Homunculus", 6)],
+        "Try not to damage the heads. I'd like to see how they're put together.",
+        "It was made of clay, glass and something that was alive once. That's not so different from me, when you think about it.\n\nOne of the scholars asked whether I found that upsetting. I told him I find very little upsetting these days, and he wrote that down too.",
+        zone=LS))
+    A(Q("lzx_dead_who_read_the_stars", "Dead Who Read the Stars", ENVOY, 19, 20, "Apothecary's",
+        "The Starchart Spectre haunts the Meridian Athenaeum, and the scholars call them ghosts. I'd call them colleagues. They're the dead astronomers who never stopped working, and the cordon's got them trapped in there with it. Free a few of them for me, because I know what it's like to be held by people who think they own you.",
+        [k("Starchart Spectre", 6)],
+        "They'll be busy with their charts. Get close while they're looking up.",
+        "They've gone, and I hope they've gone somewhere with a clear sky.\n\nThe Banshee Queen would say I'm getting soft. I'd tell her I'm getting curious, and she'd like that even less.",
         zone=LS))
     return out

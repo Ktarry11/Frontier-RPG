@@ -79,8 +79,10 @@ FETCH_DROPS = {
     "Fallen Anchor-Stone": [("scq_anchor_chip", "Anchor-Stone Chip", "A chip off a fallen anchor-stone, still faintly "
                              "warm, with a cutter's mark from centuries ago on one face.")],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Splitstone Lookout": [("scq_signal_mirror", "A Lookout's Signal Mirror", "A polished crystal mirror on a cord, the kind the Splitstone lookouts flash to each other. Scratched into the back is a list of signals.", 0.15)],
+}
+STARTER_IDS = {"scq_signal_mirror": "scx_a_lookouts_mirror"}
 
 
 def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None, nxt=None, zone=NORTH, **engine):
@@ -722,4 +724,16 @@ def build():
         grant_items=carry("scq_quarry_letter", "Imogen's Letter", "A thick letter sealed with the quarry's pick-and-"
                           "hoist, addressed to whoever at Lowstair reads about crystal."),
         turn_in_npc_id="ls_librarian", zone=SOUTH, requires_quests=["scx_wind_off_the_mouth"]))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("scx_a_lookouts_mirror", "A Lookout's Mirror", "item:scq_signal_mirror", 13, 14, "Signal",
+        "Two flashes, carts on the road. Three, crew coming. One long, run. The signals are scratched into the back "
+        "of a Splitstone lookout's mirror. Scout Kasia Ostrow keeps the list of the crews' lookouts on the South Rim, "
+        "and she'd want to read the other side of their talk.",
+        [deliver("scq_signal_mirror", "Take the mirror to Scout Kasia Ostrow on the South Rim")],
+        "Don't flash it at anyone on the way. You don't know what you'd be saying.",
+        "Their whole code, scratched on the back. I've been guessing at it for a year.\n\nI'll flash one long at "
+        "the next lookout I see, and watch him run. It's a small thing, but I've earned a small thing.",
+        zone=NORTH, turn_in_npc_id=KASIA))
     return out

@@ -828,7 +828,8 @@ class InventoryScreen(BaseScreen):
         size = size or min(rect.width, rect.height) - 4
         try:
             item_data = {"name": item.name, "icon_id": item.icon_id,
-                        "rarity": getattr(item, "rarity", "common")}
+                        "rarity": getattr(item, "rarity", "common"),
+                        "starts_quest_id": getattr(item, "starts_quest_id", None)}
             surface = self.icon_ui_helper.get_item_icon_surface(item_data, size=size)
             if surface:
                 screen.blit(surface, (rect.x + (rect.width - size) // 2,
@@ -1088,6 +1089,9 @@ class InventoryScreen(BaseScreen):
                     display_name = self.renderer.truncate(item.name, rect.width - 8)
                     self.renderer.draw_text(screen, display_name, (rect.x + 4, rect.y + 4), color=color)
                     self.renderer.draw_text(screen, corner_text, (rect.x + 4, rect.y + rect.height - 20), color=(180, 180, 180))
+                    if getattr(item, "starts_quest_id", None):
+                        from ui.quest_mark import stamp
+                        stamp(screen, rect)
                 else:
                     # Icon art shown - ilvl (or quantity) still worth a
                     # small corner readout so browsing doesn't require
@@ -1097,6 +1101,7 @@ class InventoryScreen(BaseScreen):
                     self.renderer.draw_text(screen, corner_short,
                                             (rect.x + 3, rect.bottom - 16),
                                             size="small", color=(220, 220, 220))
+
 
         # ---- Stat comparison / detail panel (hover-based, simple version) ----
         mouse_pos = pygame.mouse.get_pos()

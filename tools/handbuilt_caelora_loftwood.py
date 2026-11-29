@@ -152,6 +152,7 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: Loftwood's people (tools/build_gilded_canopy_people.py writes their records)
 NPC_POSITIONS = {
+    "lw_envoy": (48, 55),  # the Horde envoy (29 Nov 2026)
     # the Lift Landing
     "lw_lift_keeper":    (54, 96),     # townsfolk: the lift-keeper
     # the Keepers' Hall

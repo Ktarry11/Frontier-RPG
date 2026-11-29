@@ -1920,6 +1920,575 @@
       ],
       "gear_reward_gear_level": 7,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_moths_at_the_lamps",
+      "title": "Moths at the Lamps",
+      "giver_npc_id": "lr_tf_gate_lamplighter",
+      "zone": "lumen_reach",
+      "level_min": 2,
+      "level_max": 3,
+      "description": "I light the twelve lamps down the gangway every dusk, and the Glasswing Moth puts half of them out again by midnight. They come up off the meadows of the White Expanse in clouds. Clear a few of them out for me, and my lamps might last the night.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glasswing Moth",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "They're drawn to anything bright. Stand by a lamp and they'll come to you.",
+      "turn_in_text": "Every lamp burned till dawn last night.\n\nThe children who follow me down the line were very impressed. So was I, to be honest.",
+      "next_quest_id": null,
+      "reward_exp": 200,
+      "reward_gold": 350,
+      "unique_item_defs": [
+        {
+          "name": "Lamplighter's Greatsword",
+          "slot": "main_hand",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 2,
+          "sell_price": 53,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_20",
+          "weapon_damage_min": 16,
+          "weapon_damage_max": 21,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Lamplighter's Bracers",
+          "slot": "wrist",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 2,
+          "sell_price": 21,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Lamplighter's Hood",
+          "slot": "head",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 4,
+          "required_level": 2,
+          "sell_price": 34,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_39"
+        }
+      ],
+      "gear_reward_gear_level": 4,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_goldcrests_in_the_beans",
+      "title": "Goldcrests in the Beans",
+      "giver_npc_id": "lr_tf_green_mother",
+      "zone": "lumen_reach",
+      "level_min": 2,
+      "level_max": 3,
+      "description": "The Wild Goldcrest has found my bean rows, and there won't be a bean left by the end of the week. They nest out on the meadows of the White Expanse and fly in at dawn. Drive them off, and I'll send you a bowl of beans when they're up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wild Goldcrest",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "They're quick, but they're greedy. Wait till they've landed to feed.",
+      "turn_in_text": "Not a goldcrest in the beans this morning.\n\nMy girl's decided she wants to be a beast-hunter now, instead of an Earthborn. I'm not sure that's better.",
+      "next_quest_id": null,
+      "reward_exp": 200,
+      "reward_gold": 350,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Hauberk",
+          "slot": "chest",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 16,
+          "required_level": 2,
+          "sell_price": 42,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Gardener's Sash",
+          "slot": "waist",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 3,
+          "required_level": 2,
+          "sell_price": 23,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Gardener's Sabatons",
+          "slot": "feet",
+          "item_level": 4,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 16,
+          "required_level": 2,
+          "sell_price": 27,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 4,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_mites_in_the_seed_beds",
+      "title": "Mites in the Seed Beds",
+      "giver_npc_id": "lr_tf_open_hands_gardener",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "The Earthborn plant whatever's in their pockets, and I keep the beds for them. The Crystal-Mite chews the seedlings off at the root, and it's coming in from the crystal fields out on the White Expanse. Thin them out for me, and I'll show you what came up this week. Nobody knows what it is.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crystal-Mite",
+          "count": 7,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "They're tiny and hard as glass. Hit them square, or you'll just chip them.",
+      "turn_in_text": "The seedlings are safe, and one of them's flowering.\n\nA woman from somewhere called Lima says it's a potato. It doesn't look like anything I'd eat, but she cried when she saw it.",
+      "next_quest_id": null,
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Grips",
+          "slot": "hands",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 10,
+          "required_level": 4,
+          "sell_price": 64,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Gardener's Spaulders",
+          "slot": "shoulder",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Gardener's Pendant",
+          "slot": "neck",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 4,
+          "sell_price": 59,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_boar_for_the_kitchen",
+      "title": "Boar for the Kitchen",
+      "giver_npc_id": "lr_innkeeper",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "The Lantern Inn feeds anyone the terraces send us, and this week that's more than the larder can stand. The Glassback Boar roots in the crystal scrub out on the White Expanse, and there's good meat under that glassy hide. Bring a few down, and supper's on the house.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glassback Boar",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Mind the back. The crystal on it's sharp enough to cut your hand open.",
+      "turn_in_text": "That'll feed the inn for a week.\n\nThere's a bed made up for you whenever you want it, and the lamp in the window never goes out.",
+      "next_quest_id": null,
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Cloak",
+          "slot": "back",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 4,
+          "required_level": 4,
+          "sell_price": 54,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_11"
+        },
+        {
+          "name": "Innkeeper's Cuffs",
+          "slot": "wrist",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 5,
+          "required_level": 4,
+          "sell_price": 50,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_07"
+        },
+        {
+          "name": "Innkeeper's Legplates",
+          "slot": "legs",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 36,
+          "required_level": 4,
+          "sell_price": 99,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_a_makers_plate",
+      "title": "A Maker's Plate",
+      "giver_npc_id": "item:weq_maker_plate",
+      "zone": "white_expanse",
+      "level_min": 5,
+      "level_max": 6,
+      "description": "Made at the Stillworks, by order of the Measurers, for the keeping of the fields. Return to the Artificers' Hall if found. The plate's stamped with a maker's mark four hundred years old, and Artificer Wenna Quill in Lumen Reach would know whose it is.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "weq_maker_plate",
+          "count": 1,
+          "label": "Take the maker's plate to Artificer Wenna Quill in Lumen Reach"
+        }
+      ],
+      "accept_text": "Somebody made these things to last, and they've lasted.",
+      "turn_in_text": "That's a Stillworks mark, and I know the maker. She trained my teacher's teacher.\n\nShe built them to tend the fields, and they still think they're tending them. I'll hang this on the workshop wall, and I'll think about her every time I fix one.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "lr_wenna",
+      "reward_exp": 380,
+      "reward_gold": 1100,
+      "unique_item_defs": [
+        {
+          "name": "Maker's Cap",
+          "slot": "head",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 14,
+          "required_level": 5,
+          "sell_price": 110,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_44"
+        },
+        {
+          "name": "Maker's Band",
+          "slot": "ring",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 5,
+          "sell_price": 82,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_18"
+        },
+        {
+          "name": "Maker's Gauntlets",
+          "slot": "hands",
+          "item_level": 7,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 19,
+          "required_level": 5,
+          "sell_price": 89,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 7,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_meat_for_the_envoy",
+      "title": "Meat for the Envoy's Fire",
+      "giver_npc_id": "lr_envoy",
+      "zone": "lumen_reach",
+      "level_min": 3,
+      "level_max": 4,
+      "description": "The houses have fed me boiled leaves for a month, and I've had enough of it. The Sunhorn Stag runs on Sunfold Isle out on the White Expanse, and an orc can live a week on one of them. Bring a few down, and we'll eat like the Horde tonight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sunhorn Stag",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Go for the legs. They're quick, but they don't turn well.",
+      "turn_in_text": "Now that's a proper supper.\n\nThe scholars came over to watch me cook it, and one of them asked for the recipe. I told her it's fire and meat, and she wrote that down.",
+      "next_quest_id": null,
+      "reward_exp": 260,
+      "reward_gold": 600,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Staff",
+          "slot": "main_hand",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 3,
+          "sell_price": 84,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 7,
+          "weapon_damage_max": 9,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Envoy's Jerkin",
+          "slot": "chest",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 12,
+          "required_level": 3,
+          "sell_price": 68,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Envoy's Waistguard",
+          "slot": "waist",
+          "item_level": 5,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 20,
+          "required_level": 3,
+          "sell_price": 37,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_08"
+        }
+      ],
+      "gear_reward_gear_level": 5,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "wex_testing_the_sentries",
+      "title": "Testing the Sentries",
+      "giver_npc_id": "lr_envoy",
+      "zone": "lumen_reach",
+      "level_min": 4,
+      "level_max": 5,
+      "description": "The Warchief wants to know what the sky folk can build, and the houses won't let me near their workshops. The Stillworks Sentry still guards the old Stillworks out on the White Expanse, and nobody'll miss a few of them. Break some for me, and tell me how they fight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stillworks Sentry",
+          "count": 6,
+          "zone": "white_expanse"
+        }
+      ],
+      "accept_text": "Watch how they move before you hit them. That's what I'll be writing home about.",
+      "turn_in_text": "Slow to start and hard to stop, you say? That's useful to know.\n\nThe houses are on our side now, and I'm glad of it. I'd still like Orgrimmar to know how hard their old guards hit.",
+      "next_quest_id": null,
+      "reward_exp": 320,
+      "reward_gold": 850,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Mantle",
+          "slot": "shoulder",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 6,
+          "required_level": 4,
+          "sell_price": 79,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Envoy's Breeches",
+          "slot": "legs",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 15,
+          "required_level": 4,
+          "sell_price": 99,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Envoy's Vambraces",
+          "slot": "wrist",
+          "item_level": 6,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 4,
+          "sell_price": 50,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ],
+      "gear_reward_gear_level": 6,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
