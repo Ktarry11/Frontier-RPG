@@ -4934,5 +4934,285 @@
     "A great deal more, I'm afraid, rigorously speaking. {player}, would you adjudicate?"
    ]
   ]
+ },
+ {
+  "id": "who_calls_the_line",
+  "between": [
+   "hugo_guardian",
+   "andres_felsworn"
+  ],
+  "asker": "andres_felsworn",
+  "stakes": "low",
+  "sides": {
+   "hugo_guardian": "a back line needs one loud voice calling everything, all the time",
+   "andres_felsworn": "a calm, quiet order carries further than shouting, and frightened people follow it better"
+  },
+  "third": "They agree Hugo shouts the warnings and Andres gives the orders, and both of them pretend that was their idea.",
+  "lines": [
+   [
+    "hugo_guardian",
+    "Andres, with respect, you can't whisper at a wolf pack! Somebody has to shout, and loud, so the whole bridge hears it!"
+   ],
+   [
+    "andres_felsworn",
+    "Hugo, on my wing a man who shouted was a man who'd lost control. Quiet orders get followed. Shouting gets people running the wrong way."
+   ],
+   [
+    "andres_felsworn",
+    "{player}, you've stood behind both of us. Which voice do you want at the front?"
+   ]
+  ]
+ },
+ {
+  "id": "playing_through_it",
+  "between": [
+   "hugo_guardian",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "hugo_guardian": "a keeper plays on with a cracked finger, because the team needs him in goal",
+   "nadim_pyromancer": "a cracked finger untreated becomes a ruined hand, and a ruined hand never keeps goal again"
+  },
+  "third": "Nadim splints the finger, and Hugo is allowed to stand at the front as long as he doesn't catch anything with that hand.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Show me the hand, Hugo. No, the other one, the one you're hiding behind your back like a little boy."
+   ],
+   [
+    "hugo_guardian",
+    "It's fine, it's a finger! I played half a season on a broken one in Gothenburg, and we only let in two."
+   ],
+   [
+    "nadim_pyromancer",
+    "Yalla, {player}, tell this giant he's benched until I've splinted it."
+   ]
+  ]
+ },
+ {
+  "id": "ask_or_tell",
+  "between": [
+   "matthias_necromancer",
+   "stelios_necromancer"
+  ],
+  "asker": "stelios_necromancer",
+  "stakes": "medium",
+  "sides": {
+   "matthias_necromancer": "the dead must always be asked, never told, however long it takes",
+   "stelios_necromancer": "the dead have kept to their rites, and a proper order given with respect is no insult to them"
+  },
+  "third": "Stelios agrees to read the names aloud before Matthias asks, so the dead are both honoured and asked.",
+  "lines": [
+   [
+    "stelios_necromancer",
+    "Matthias, my dear fellow, you spent four minutes asking a femur for permission while the beast was eating the door."
+   ],
+   [
+    "matthias_necromancer",
+    "And the femur agreed, Stelios, in the end. If I start giving orders to the dead, what stops me giving them to the living?"
+   ],
+   [
+    "stelios_necromancer",
+    "Good manners, I'd hope. {player}, you've watched us both at work. Should he ask, or simply arrange?"
+   ]
+  ]
+ },
+ {
+  "id": "fire_near_the_bones",
+  "between": [
+   "matthias_necromancer",
+   "nadim_pyromancer"
+  ],
+  "asker": "matthias_necromancer",
+  "stakes": "low",
+  "sides": {
+   "matthias_necromancer": "fire near the old graves destroys what can't be replaced, so keep it away from them",
+   "nadim_pyromancer": "fire is what heals people now, and the living come before the bones"
+  },
+  "third": "Nadim agrees to keep his fire to the living side of the terrace, and Matthias agrees to drag the wounded there first.",
+  "lines": [
+   [
+    "matthias_necromancer",
+    "Nadim, please, you singed a burial plaque. That plaque was eight hundred years old, and now it's a little crispy."
+   ],
+   [
+    "nadim_pyromancer",
+    "Habibi, there was a man bleeding on top of it! I'll heal the man, and you can apologise to the plaque."
+   ],
+   [
+    "matthias_necromancer",
+    "I already have. {player}, would you decide, gently, which of us should give way?"
+   ]
+  ]
+ },
+ {
+  "id": "the_sealed_tomb",
+  "between": [
+   "florian_runemaster",
+   "matthias_necromancer"
+  ],
+  "asker": "florian_runemaster",
+  "stakes": "medium",
+  "sides": {
+   "florian_runemaster": "a sealed door is a question, and the only way to answer it is to open it carefully",
+   "matthias_necromancer": "a sealed tomb was closed by people who loved whoever is inside, and their wish should stand"
+  },
+  "third": "Florian reads the seal aloud first, and if it names a family, they leave it closed and Matthias copies the names.",
+  "lines": [
+   [
+    "florian_runemaster",
+    "Look at this seal, Matthias, three tumblers in runes, gorgeous! Two minutes and I'm in, and we'll know who it is."
+   ],
+   [
+    "matthias_necromancer",
+    "We'll know who it is from the carving, Florian. Somebody closed this door with great care, and I don't think they meant for us."
+   ],
+   [
+    "florian_runemaster",
+    "Na, come on. {player}, you're the tie breaker, do I pick it or not?"
+   ]
+  ]
+ },
+ {
+  "id": "locks_are_for_keeping",
+  "between": [
+   "florian_runemaster",
+   "andres_felsworn"
+  ],
+  "asker": "andres_felsworn",
+  "stakes": "low",
+  "sides": {
+   "florian_runemaster": "picking a lock for fun hurts nobody, and every lock should be tested",
+   "andres_felsworn": "a lock is a promise to somebody that their things are safe, and you don't break a promise for a game"
+  },
+  "third": "Andres lets Florian pick the locks at the guard post as long as Florian fixes every weakness he finds.",
+  "lines": [
+   [
+    "andres_felsworn",
+    "Florian, that's the third lock at the guard post you've opened this week. They're there to keep the stores safe."
+   ],
+   [
+    "florian_runemaster",
+    "And they don't, oida, that's my point! If I can open it in four seconds, so can anybody. I'm doing you a favour!"
+   ],
+   [
+    "andres_felsworn",
+    "Perhaps, {player}, is he testing the locks, or breaking them?"
+   ]
+  ]
+ },
+ {
+  "id": "triage_by_ear",
+  "between": [
+   "nadim_pyromancer",
+   "liam_suncleric"
+  ],
+  "asker": "liam_suncleric",
+  "stakes": "low",
+  "sides": {
+   "nadim_pyromancer": "you see the burns first, because burns kill slowly and quietly",
+   "liam_suncleric": "you go to whoever's gone quiet first, because the screaming ones are still breathing"
+  },
+  "third": "They agree Liam takes the quiet ones and Nadim takes the burns, and they meet in the middle with the bandages.",
+  "lines": [
+   [
+    "liam_suncleric",
+    "Mate, you walked straight past the bloke who'd stopped making noise to get to the one with the sore arm."
+   ],
+   [
+    "nadim_pyromancer",
+    "The sore arm was a deep burn, habibi, deeper than it looked! In an hour it would have been his life."
+   ],
+   [
+    "liam_suncleric",
+    "Fair enough, maybe. {player}, who would you want reaching you first?"
+   ]
+  ]
+ },
+ {
+  "id": "who_stands_at_the_front",
+  "between": [
+   "hugo_guardian",
+   "iker_guardian"
+  ],
+  "asker": "iker_guardian",
+  "stakes": "low",
+  "sides": {
+   "hugo_guardian": "the front belongs to whoever can see the whole play coming, so the keeper's place is there",
+   "iker_guardian": "the front belongs to whoever's fittest and fastest that day, and today that's him"
+  },
+  "third": "They take the front in turns, and keep a running score of who stopped more, which neither will ever admit to losing.",
+  "lines": [
+   [
+    "iker_guardian",
+    "Aupa, Hugo, champion, you've been at the front every fight this week! Give somebody else a go, eh?"
+   ],
+   [
+    "hugo_guardian",
+    "Iker, I'm a goalkeeper! Fifteen years at the front of everything that comes at me, it's the only place I know how to stand!"
+   ],
+   [
+    "iker_guardian",
+    "Venga, then, we settle it. {player}, who takes the front tomorrow?"
+   ]
+  ]
+ },
+ {
+  "id": "the_leash",
+  "between": [
+   "andres_felsworn",
+   "neil_felsworn"
+  ],
+  "asker": "neil_felsworn",
+  "stakes": "high",
+  "sides": {
+   "andres_felsworn": "you hold the thing inside you by will and by conduct, every hour, and nobody else can do it for you",
+   "neil_felsworn": "you hold it with a written plan, read every morning, because will alone always runs out in the end"
+  },
+  "third": "Andres agrees to write his rules down, and Neil agrees that writing them isn't the same as keeping them.",
+  "lines": [
+   [
+    "neil_felsworn",
+    "Now then, Andres, how do you keep it in? There's no plan written anywhere, I've looked."
+   ],
+   [
+    "andres_felsworn",
+    "There's no plan, Neil. There's me, every hour, deciding not to let it out. Paper doesn't hold anything back."
+   ],
+   [
+    "neil_felsworn",
+    "Paper's held back worse than that at Sellafield. {player}, which of us is going to last longer?"
+   ]
+  ]
+ },
+ {
+  "id": "the_boy_who_wont_rest",
+  "between": [
+   "nadim_pyromancer",
+   "graham_warlock"
+  ],
+  "asker": "graham_warlock",
+  "stakes": "medium",
+  "sides": {
+   "nadim_pyromancer": "you keep working while there's anyone left to heal, because you can sleep later",
+   "graham_warlock": "a nurse who doesn't sleep makes mistakes, and the patients pay for them"
+  },
+  "third": "Graham takes the second half of Nadim's night shift, and Nadim pretends to be offended about it.",
+  "lines": [
+   [
+    "graham_warlock",
+    "Love, you've been on your feet since yesterday. Sit down and have a brew before you fall in the fire."
+   ],
+   [
+    "nadim_pyromancer",
+    "Graham, there are four more in the infirmary! I'll sleep when the beds are empty, inshallah, sometime next year."
+   ],
+   [
+    "graham_warlock",
+    "That's how you end up on the bed yourself. {player}, tell him, he won't listen to an old night nurse."
+   ]
+  ]
  }
 ]
