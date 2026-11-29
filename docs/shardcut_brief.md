@@ -22,22 +22,28 @@ it's ever cut.
 | What | Name |
 |---|---|
 | The zone | **The Shardcut**, an island split end to end by the gorge the quarries cut, the crystal seam running down its walls |
-| The hub | **Low Hoist**, the quarry camp on a broad ledge halfway down the north wall, reached by lifts from the rim |
+| The hub | **Low Hoist**, the quarry camp on a broad ledge at the corner of the L, where the gorge turns |
 | The quarries | **The Brightvein**, the great crystal seam in the gorge's walls that the anchors are cut from |
 | The bandits | **The Splitstone crews**, quarry gangs who walked off the job and now strip the seam to sell |
 | The way in | from the Shattered Reaches (a new portal on the Reaches' south side, about level 9) |
-| The way out | **Hoistfall**, the south-east end of the gorge, a bridge to the Lenswold's west side (a new Lenswold portal) |
+| The way out | **Hoistfall**, the bottom of the L, a bridge to the Lenswold's west side (a new Lenswold portal) |
 
-## The map (about 200 x 160, wide, the gorge running west to east)
+## The map (an L, about 150 wide x 260 tall)
 
-    The North Rim ........ the top of the north wall: the way in from the Reaches, the lift heads, wind and scrub (9-11)
-    Low Hoist ............ the camp on a broad ledge down the north wall: the hub (10)
-    The Cutting Ledges ... the worked ledges down both walls, the active quarry faces, the crews and the stone elementals
-                           the cutting woke (11-13)
-    The Gorge Floor ...... the bottom of the cut, rubble and spoil and the old haul road, the Splitstone crews' camps (12-14)
-    The South Rim ........ the far rim, abandoned workings, the bandits' lookouts (13-15)
-    The Brightvein ....... the east end where the seam is richest and the Gnawers have broken in from below (14-17)
-    Hoistfall ............ the gorge's south-east mouth and the bridge on to the Lenswold (16-17)
+Kyle, 29 Nov 2026: "a lot longer since it covers a wider range and kind of like an L shape", "you enter from the top
+and it leads to Lenswold from the bottom with the town in the middle".
+
+The gorge runs down the long arm of the L from the top, turns at the corner where Low Hoist hangs on its ledge, and runs
+out along the short arm to the bottom, where Hoistfall crosses to the Lenswold. Levels climb top to bottom.
+
+    The North Rim ........ the top: the way in from the Reaches, the lift heads, wind and scrub (9-11)
+    The Cutting Ledges ... down the long arm: the worked ledges on both walls, the active quarry faces, the crews and
+                           the stone elementals the cutting woke (10-12)
+    The Gorge Floor ...... the bottom of the long arm, rubble, spoil and the old haul road, the Splitstone crews (11-13)
+    Low Hoist ............ the middle, at the corner of the L: the camp on a broad ledge where the gorge turns (12)
+    The South Rim ........ the short arm's high side: abandoned workings, the bandits' lookouts (13-15)
+    The Brightvein ....... the short arm's walls, where the seam is richest and the Gnawers have broken in (14-16)
+    Hoistfall ............ the bottom: the gorge's mouth and the bridge on to the Lenswold (16-17)
 
 **Links:** lifts and switchback stairs down the walls, rope and plank bridges across the gorge at three heights, and
 one collapsed bridge that means going round.
