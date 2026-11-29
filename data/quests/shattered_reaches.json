@@ -2104,6 +2104,193 @@
       ],
       "gear_reward_gear_level": 14,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "srx_a_satchel_for_loftwood",
+      "title": "A Satchel for Loftwood",
+      "giver_npc_id": "ah_corra",
+      "zone": "shattered_reaches",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "There's a nurse from Cork running a ward in a treehouse in the Gilded Canopy, Rosalind Lark, and she's out of nearly everything. She sent a skiff for help, and I've packed what I can spare in this satchel. Burn salve, mostly, because the sap up there takes the skin off people's hands. Take the Longspan south off the Tether, and when you're in the Canopy, ask for the lift up into the Sunmother. Loftwood's at the top, and she'll be on the ward.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "srq_loftwood_satchel",
+          "count": 1,
+          "label": "Take Corra's satchel to Mender Rosalind Lark in Loftwood"
+        }
+      ],
+      "accept_text": "Keep it out of the rain if you can. Half of it's bandages, and they're no use to her wet.",
+      "turn_in_text": "Corra sent this? Bless her, that's burn salve, and I've got Pruners with no skin left on their palms.\n\nYou'll find plenty of work in Loftwood, and plenty of people who'll tell you the forest's either healing or choking itself. Listen to both of them, and then come and see me when one of them gets you cut.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "srq_loftwood_satchel",
+            "name": "Corra's Satchel",
+            "description": "A canvas satchel stuffed with burn salve and rolled bandages, with a note for Rosalind pinned inside the flap.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lw_mender",
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Couriered Hauberk",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 48,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_15"
+        },
+        {
+          "name": "Couriered Sash",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Couriered Sabatons",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "srx_crystal_for_the_anchors",
+      "title": "Crystal for the Anchors",
+      "giver_npc_id": "ah_odile",
+      "zone": "shattered_reaches",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "Every anchor holding these islands up was cut in the Shardcut, at a quarry camp called Low Hoist. Anchorhold sent a warden there a month ago to bring back crystal for the Holdfast's anchor, and I haven't had a word from him since. This is the camp's order with my seal on it, and I'd like it in the quarrymaster's hand before another island comes loose. Go west off the Chainwalk over the Cutters' Span, and follow the haul road down the gorge. Low Hoist's where the gorge turns.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "srq_quota_order",
+          "count": 1,
+          "label": "Take Odile's order to Quarrymaster Imogen Stirrat in Low Hoist"
+        }
+      ],
+      "accept_text": "If you find Osric Bellamy, tell him I'd like him to stop waiting politely.",
+      "turn_in_text": "Odile's seal, and another order I can't fill.\n\nYour warden's here, don't worry, and he's been about as polite as a falling rock. I'd give him every block I've got if they were any good, but half of them ring dull when the assayer strikes them. Stay a while and help me find out why.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "srq_quota_order",
+            "name": "Anchorhold's Quota Order",
+            "description": "A folded order for crystal, the Holdfast's anchor measured out in a careful hand and sealed with the warden's wax.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sc_quarrymaster",
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Quota-Bearer's Grips",
+          "slot": "hands",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 19,
+          "required_level": 9,
+          "sell_price": 230,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Quota-Bearer's Spaulders",
+          "slot": "shoulder",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 37,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Quota-Bearer's Pendant",
+          "slot": "neck",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_04"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

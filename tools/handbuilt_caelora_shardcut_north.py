@@ -219,7 +219,10 @@ def _offset(pts, d):
 
 
 #: the ledge steps: a cliff 19 out from the gorge's middle on each side, from the rim's edge down to the haul road
-RIDGES = [(_offset(SPINE[1:], 19.0), 2.2), (_offset(SPINE[1:], -19.0), 2.2)]
+#: no ledge cliffs (Kyle, 29 Nov 2026): the stepped walls read as ghost strips across the ground, not cliffs. The
+#: gorge and its bridges carry the map; the old ledge lines keep a scatter of spoil and cut stone instead
+RIDGES = []
+LEDGE_PROPS = [('cs_spoil_pile', 56, 46, 3), ('cs_cut_block_stack', 57, 72, 3), ('cs_gnawed_crystal_boulder', 56, 150, 4), ('cs_spoil_pile', 94, 70, 3), ('cs_cut_block_stack', 95, 126, 3), ('cs_gnawed_crystal_boulder', 92, 156, 4)]
 
 #: the paths: round both rims from the bridgehead, down each wall by switchbacks that cut the ledge cliffs, over the two
 #: bridges, and down the haul road to Low Hoist
@@ -376,6 +379,9 @@ def place_trees(L, seed=7911):
     from scipy import ndimage
     rnd = random.Random(seed)
     yy, xx = np.mgrid[0:H, 0:W]
+    for d in L.zone.landmarks:                  # props don't overlap: no crown over a prop already placed
+        ax, ay, w, h = d["anchor_x"], d["anchor_y"], d["width_tiles"], d["height_tiles"]
+        L.free_mask[max(0, ay - 2):ay + h + 6, max(0, ax - 4):ax + w + 4] = False
     for pts, hw in NECKS:
         L.free_mask[_seg_dist(xx + 0.5, yy + 0.5, pts) < hw + 3.5] = False
     ok = ndimage.binary_erosion(L.free_mask, np.ones((5, 5), bool))
@@ -405,6 +411,9 @@ def place_trees(L, seed=7911):
             placed += len(trunks)
             yy, xx = np.ogrid[0:H, 0:W]
             L.free_mask[(xx - cx) ** 2 + ((yy - cy) / 0.8) ** 2 <= 7.0 ** 2] = False
+    for d in L.zone.landmarks:                  # and nothing sprinkled later under a crown
+        ax, ay, w, h = d["anchor_x"], d["anchor_y"], d["width_tiles"], d["height_tiles"]
+        L.free_mask[max(0, ay - 1):ay + h + 1, max(0, ax - 1):ax + w + 1] = False
     L.trees_placed = placed
     L.groves = len(centres)
 
@@ -452,6 +461,8 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=_dir(n), **kw)
+    for (n, x, y, h) in LEDGE_PROPS:                    # what's left on the old ledge lines
+        P(n, x, y, h)
 
     for (n, x, y, h) in COVERS:
         P(n, x, y, h, nudge=0)

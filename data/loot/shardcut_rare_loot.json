@@ -1,0 +1,416 @@
+{
+  "_notes": "The Shardcut's open-world rares (9-17). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_shardcut_content.py.",
+  "Old Glint": [
+    {
+      "name": "Glint-Shell Bracers",
+      "slot": "wrist",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "agility": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 29,
+      "stat_template": "agi_physical",
+      "item_id": "sci_glint_shell_bracers"
+    },
+    {
+      "name": "Brood-Mother's Facet",
+      "slot": "trinket",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "sci_brood_mothers_facet"
+    },
+    {
+      "name": "Mite-Chewed Sabatons",
+      "slot": "feet",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 70,
+      "stat_template": "str_physical",
+      "item_id": "sci_mite_chewed_sabatons"
+    },
+    {
+      "name": "Seamlight Wand",
+      "slot": "ranged",
+      "item_level": 13,
+      "rarity": "rare",
+      "required_level": 10,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 2,
+        "stamina": 2
+      },
+      "secondary_stats": {
+        "spell_power": 3
+      },
+      "weapon_damage_min": 25,
+      "weapon_damage_max": 34,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sci_seamlight_wand"
+    }
+  ],
+  "The Spoil King": [
+    {
+      "name": "Crown of Tailings",
+      "slot": "head",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 66,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sci_crown_of_tailings"
+    },
+    {
+      "name": "Heap-Grit Wraps",
+      "slot": "hands",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 17,
+      "stat_template": "int_caster",
+      "item_id": "sci_heap_grit_wraps"
+    },
+    {
+      "name": "Spoil-Bank Girdle",
+      "slot": "waist",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "agility": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 34,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sci_spoil_bank_girdle"
+    },
+    {
+      "name": "Waste-Rock Maul",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sci_waste_rock_maul"
+    }
+  ],
+  "Haulbreaker Sefton Marrow": [
+    {
+      "name": "Haulbreaker's Bar",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "sci_haulbreakers_bar"
+    },
+    {
+      "name": "Toll-Taker's Coat",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "agility": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 84,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sci_toll_takers_coat"
+    },
+    {
+      "name": "Cart-Rope Belt",
+      "slot": "waist",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "stamina": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 18,
+      "stat_template": "spi_healer",
+      "item_id": "sci_cart_rope_belt"
+    },
+    {
+      "name": "Road-Agent's Signet",
+      "slot": "ring",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "sci_road_agents_signet"
+    }
+  ],
+  "Two-Ton Brisca": [
+    {
+      "name": "Two-Ton Hammer",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sci_two_ton_hammer"
+    },
+    {
+      "name": "Camp-Boss Pauldrons",
+      "slot": "shoulder",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 119,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sci_camp_boss_pauldrons"
+    },
+    {
+      "name": "Fence's Crystal Staff",
+      "slot": "two_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "weapon_damage_min": 20,
+      "weapon_damage_max": 28,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sci_fences_crystal_staff"
+    },
+    {
+      "name": "Splitstone Jerkin",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "sci_splitstone_jerkin"
+    }
+  ],
+  "The Dullmaw": [
+    {
+      "name": "Dullmaw Fang",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sci_dullmaw_fang"
+    },
+    {
+      "name": "Greyed Crystal Choker",
+      "slot": "neck",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sci_greyed_crystal_choker"
+    },
+    {
+      "name": "Light-Swallowed Robe",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "int_caster",
+      "item_id": "sci_light_swallowed_robe"
+    },
+    {
+      "name": "Gnaw-Scarred Greaves",
+      "slot": "legs",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 149,
+      "stat_template": "str_physical",
+      "item_id": "sci_gnaw_scarred_greaves"
+    }
+  ],
+  "The Falling Stone": [
+    {
+      "name": "Anchor-Shard Bulwark",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 40,
+      "block_value": 51,
+      "stat_template": "str_physical",
+      "item_id": "sci_anchor_shard_bulwark"
+    },
+    {
+      "name": "Hoistfall Windcloak",
+      "slot": "back",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 6
+      },
+      "stat_template": "agi_physical",
+      "item_id": "sci_hoistfall_windcloak"
+    },
+    {
+      "name": "Plummet Gauntlets",
+      "slot": "hands",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 72,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sci_plummet_gauntlets"
+    },
+    {
+      "name": "Still-Falling Orb",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "sci_still_falling_orb"
+    }
+  ]
+}
