@@ -250,6 +250,8 @@ ZONE_BACKGROUND = {
     "The Meridian Athenaeum": "crystal",          # the Lenswold's dungeon, the sealed academy
     "The Coffer Ring": "sky",                     # the island off the Lenswold (28 Nov 2026): the storm atoll
     "The Underhang": "sky", "The Bonded Vaults": "crystal",
+    "The North Shardcut": "crystal", "Low Hoist": "crystal", "The South Shardcut": "crystal",   # the gem quarries
+    "The Old Workings": "crystal", "The Seam Heart": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
     "Loftwood": "mythical_forest",                # its hanging village (no fights)
     "The Severed Vein": "crystal",                # the crack down the anchor's root

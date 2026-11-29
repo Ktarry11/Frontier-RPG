@@ -40,8 +40,10 @@ GEM_SPRITES = [str(p.relative_to(ROOT)) for p in GEMS] or [
 #: Shardcut's gorge is sapphire, its air deep blue; the South's is amethyst, its air violet. hue: degrees to turn the
 #: crystal sprites (they're drawn blue, so the north turns them a little toward cyan and the south well into violet)
 SETS = {
-    "north": dict(prefix="gem_n", haze=(40, 62, 120), ground=(22, 32, 66), hue=-12),
-    "south": dict(prefix="gem_s", haze=(86, 48, 124), ground=(44, 24, 66), hue=48),
+    "north": dict(prefix="gem_n", haze=(40, 62, 120), ground=(22, 32, 66), hue=-12,
+                  gems=("sapphire", "aquamarine", "cyan", "blue")),
+    "south": dict(prefix="gem_s", haze=(86, 48, 124), ground=(44, 24, 66), hue=48,
+                  gems=("amethyst", "lilac", "rose", "violet")),
 }
 #: layer: (sprite px, row step, density 0-1, clusters?, darken, haze, blur, seed)
 GEM_LAYERS = {
@@ -76,7 +78,10 @@ def main(preview=None):
     for key, cfg in SETS.items():
         tmp = Path(tempfile.mkdtemp(dir=ROOT / "assets/tiles/sky", prefix=".gem_tmp_"))
         try:
-            C.SPRITES = _hue_shifted(GEM_SPRITES, cfg["hue"], tmp) if cfg["hue"] else GEM_SPRITES
+            # Kyle's CS22 gems come in both palettes: each half takes its own, as drawn; the hue turn is only for the
+            # old blue crystal props, before the gems landed
+            own = [p for p in GEM_SPRITES if any(g in Path(p).name for g in cfg["gems"])]
+            C.SPRITES = own if GEMS else (_hue_shifted(GEM_SPRITES, cfg["hue"], tmp) if cfg["hue"] else GEM_SPRITES)
             C.HAZE = np.array(cfg["haze"], np.float32)
             C.LAYERS = {f'{cfg["prefix"]}_{k}': v + ((cfg["ground"],) if k == "far" else (None,))
                         for k, v in GEM_LAYERS.items()}
