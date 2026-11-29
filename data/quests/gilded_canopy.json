@@ -2138,6 +2138,996 @@
       ],
       "gear_reward_gear_level": 18,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "gcx_toads_in_the_fishponds",
+      "title": "Toads in the Fishponds",
+      "giver_npc_id": "lw_petra",
+      "zone": "loftwood",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "Loftwood's fishponds are on the lowest bough, and they've kept the village in carp for longer than anyone can remember. This spring the Surge-Bloated Toad came up out of the Gold Wilds and moved in, and they've eaten every fish smaller than my hand. They're swollen with sap the way everything out there is, and they spit it when they're cornered. Clear them out of the Gold Wilds before they find the rest of my ponds.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Surge-Bloated Toad",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They'll puff up before they spit, so when one swells, step to the side.",
+      "turn_in_text": "That's the end of the toads, and my carp can come out from under the lily pads.\n\nI've grown gardens on this tree all my life, and it's never grown anything like what it grows now. I tell the roses where not to go, and they listen. The toads didn't.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Pond-Keeper's Hauberk",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 56,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Pond-Keeper's Sash",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 12,
+          "required_level": 12,
+          "sell_price": 323,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Pond-Keeper's Sabatons",
+          "slot": "feet",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 58,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_the_charging_stags",
+      "title": "The Charging Stags",
+      "giver_npc_id": "lw_garrick",
+      "zone": "loftwood",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The Sap-Mad Stag eats the bark off the surge-wood in the Gold Wilds, and the sap gets into its blood and drives it out of its mind. I watched one charge a tree yesterday until it broke its own antlers, and then it came for me. My crews won't go out to cut while the stags are running. Bring them down in the Gold Wilds, and I'll get my saws back in the wood.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sap-Mad Stag",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They'll charge anything that moves. Stand still beside a trunk, and let them hit the tree.",
+      "turn_in_text": "My crew went out this afternoon and came back with all their arms and legs.\n\nHalden says the sap's in everything now, the beasts and the wood and the water. Sylvane says that's what healing looks like. I say it looks like a stag running into a tree.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Pruner's Cape",
+          "slot": "back",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 14,
+          "required_level": 12,
+          "sell_price": 323,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Pruner's Wristwraps",
+          "slot": "wrist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 12,
+          "required_level": 12,
+          "sell_price": 293,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Pruner's Greaves",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 84,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_lurkers_in_the_ivy",
+      "title": "Lurkers in the Ivy",
+      "giver_npc_id": "lw_sylvane",
+      "zone": "loftwood",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The Bloomwardens tend the old sanctuary's gardens, because the forest is healing and someone should help it. Something's been taking them from the ivy walls. The Ivy Lurker hides in the vines of the Strangled Sanctuary and pulls down whoever comes close, and two of my wardens have come back with ivy marks round their throats. I'll defend the forest's growth to anyone, but not this. Drive the lurkers out of the sanctuary's walls.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ivy Lurker",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Watch the vines, not the ground. If the ivy moves and there's no wind, that's one.",
+      "turn_in_text": "My wardens went back to the gardens today and nobody was taken.\n\nHalden came to tell me he was sorry about my wardens. He didn't say he was right. I think that's the kindest thing he's said to me in a year.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Bloomwarden's Cap",
+          "slot": "head",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 29,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Bloomwarden's Band",
+          "slot": "ring",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 352,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_14"
+        },
+        {
+          "name": "Bloomwarden's Gauntlets",
+          "slot": "hands",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 38,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_owls_on_the_roof",
+      "title": "Owls on the Roof",
+      "giver_npc_id": "lw_innkeeper",
+      "zone": "loftwood",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The Treehouse Inn sways when the wind's up, and now it sways when the owls land on it too. The Great Canopy Owl has grown to the size of a skiff out in the Gold Wilds, and three of them have started roosting on my roof at night, tearing up the shingles looking for squirrels. My guests haven't slept in a week. Drive the owls back out of the Gold Wilds, and I'll put a bed aside for you for as long as you like.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Great Canopy Owl",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They hunt by sound. Keep still until they're close, then go for the wings.",
+      "turn_in_text": "Not an owl on the roof last night, and the guests came down to breakfast smiling.\n\nI've patched the shingles, and I've put an owl feather over the bar for luck. It's longer than my arm, which I'm trying not to think about.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Staff",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 848,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_17",
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 18,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Innkeeper's Jerkin",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 44,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Innkeeper's Waistguard",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 62,
+          "required_level": 13,
+          "sell_price": 373,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_lynx_at_the_larder",
+      "title": "Lynx at the Larder",
+      "giver_npc_id": "lw_innkeeper",
+      "zone": "loftwood",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The inn's larder hangs on a rope under the lowest platform, because nothing could climb up to it. Something can now. The Canopy Lynx has learned to climb the Sunmother's bark, and it's been in my larder three nights running and left nothing but bones. They're coming up from the Gold Wilds. Hunt them down out there, please, before they work out that guests are easier than hams.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Canopy Lynx",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They'll drop from above, so if the leaves go quiet over your head, look up.",
+      "turn_in_text": "Three nights without a lynx in the larder, and I've finally got a ham to my name.\n\nThe lift-keeper says they've been seen on the Long Branch too, going south. Everything in this forest's going somewhere this year, and nobody knows where.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "gcx_owls_on_the_roof"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 15,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Innkeeper's Breeches",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 37,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Innkeeper's Vambraces",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 62,
+          "required_level": 13,
+          "sell_price": 339,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_leeches_in_the_pools",
+      "title": "Leeches in the Pools",
+      "giver_npc_id": "lw_mender",
+      "zone": "loftwood",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "I was a nurse in Cork, and I've seen what a leech does to a wound. The Sap Leech in the Glimmerpools does worse. It carries the sap's burn in its bite, and the keepers who bathe in those pools come up to my ward with welts the size of saucers. The grotto's under the Strangled Sanctuary, west of the Sunmother. Go down into the Glimmerpools and clear the leeches out of the water.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sap Leech",
+          "count": 6,
+          "zone": "glimmerpools"
+        }
+      ],
+      "accept_text": "Stay out of the deep water. They're thickest where you can't see your feet.",
+      "turn_in_text": "No new welts on the ward today, and the keepers can bathe again.\n\nAt home I'd have reported a thing like that to the council, and they'd have put a sign up. Here I report it to you, and you go down and kill it. I'm still not sure which I prefer.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Mender's Buckler",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 117,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 13
+        },
+        {
+          "name": "Mender's Greaves",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 46,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Mender's Robe",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 25,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_06"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_moss_on_the_cuttings",
+      "title": "Moss on the Cuttings",
+      "giver_npc_id": "lw_petra",
+      "zone": "loftwood",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "I take cuttings from the old sanctuary's gardens every year, because the oldest roses in Loftwood came from there. This year the Moss Golem rose up out of the sanctuary's lawns and buried my cuttings beds under a foot of moss. They're slow, and they're very heavy, and they don't like anyone disturbing their lawn. Break them up in the Strangled Sanctuary, and let me get my cuttings back.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Moss Golem",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Pull the moss off as you go. There's stone underneath, and stone breaks.",
+      "turn_in_text": "My cuttings beds are clear, and the oldest rose in the sanctuary has a bud on it.\n\nI'll graft it onto every rose in Loftwood by the autumn. If the forest wants to grow, it can grow roses, and I'll show it how.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "gcx_toads_in_the_fishponds"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Shield",
+          "slot": "off_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 124,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 14
+        },
+        {
+          "name": "Gardener's Breeches",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 40,
+          "required_level": 14,
+          "sell_price": 777,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Gardener's Gloves",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 8
+          },
+          "armor_value": 46,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_grubs_in_the_ward",
+      "title": "Grubs in the Ward",
+      "giver_npc_id": "lw_mender",
+      "zone": "loftwood",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "The Blight Grub comes up through the roots in the Rootward, and when it bites, it leaves its eggs in the wound. I've cut grubs out of three patients this week, and one of them nearly lost his hand. The crews at the south edge are working on the roots every day, and they keep coming to me. Clear the grubs out of the Rootward, and give me a quieter ward.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blight Grub",
+          "count": 7,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Don't let them bite you. If one does, come straight to me, don't wait to see.",
+      "turn_in_text": "No grub bites on the ward today, the first day in a fortnight.\n\nThe crews say the grubs come up behind the Gnawers, as if they follow them. I don't know what that means. I only know I'd rather cut wood than cut grubs out of people.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "gcx_leeches_in_the_pools"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Mender's Spear",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 971,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Mender's Hood",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_02"
+        },
+        {
+          "name": "Mender's Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 27,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_moths_on_the_rope",
+      "title": "Moths on the Rope",
+      "giver_npc_id": "lw_lift_keeper",
+      "zone": "loftwood",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "Loftwood's lift has been lengthened every year for nine hundred years, because the Sunmother grows. This year I lengthened it twice. Now the Wither Moth has come up the Long Branch from the south, and it lays its eggs in the lift's rope, and the caterpillars eat through the strands. I can't splice rope as fast as they eat it. Clear the moths off the Long Branch before they get my rope.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wither Moth",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Their dust'll make you sleepy, so breathe through your sleeve and keep moving.",
+      "turn_in_text": "The rope's whole, and I spliced the last bad strand this morning.\n\nThe moths came up from the south, the same way the Gnawers come. Whatever's down past the Rootward, everything's either running from it or running after it.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Liftkeeper's Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16
+          },
+          "armor_value": 68,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Liftkeeper's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Liftkeeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 92,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_14"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_climbers_on_the_long_branch",
+      "title": "Climbers on the Long Branch",
+      "giver_npc_id": "lw_lift_keeper",
+      "zone": "loftwood",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Long Branch runs south from the Canopy down to the Lenswold, and it's the only way most people travel between them. The Gnawer Climber has started coming up its underside and over the top, and travellers come into Loftwood with stories that frighten my lift passengers half to death. A branch that size can't be allowed to go. Clear the climbers off the Long Branch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Climber",
+          "count": 7,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They'll come up over the edge, so keep away from the sides and let them come to the middle.",
+      "turn_in_text": "The Long Branch is clear, and the travellers are coming up my lift with nothing worse to tell me than the weather.\n\nThe Lenswold's scholars will want to know about the climbers. Everyone in the Canopy has a story about the Gnawers now, and nobody has an answer.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "gcx_moths_on_the_rope"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Liftkeeper's Staff",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 1103,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Liftkeeper's Belt",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 29,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_26"
+        },
+        {
+          "name": "Liftkeeper's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_01"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_hulks_in_the_rootward",
+      "title": "Hulks in the Rootward",
+      "giver_npc_id": "lw_garrick",
+      "zone": "loftwood",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "My crews cut back the roots breaking the surface along the Rootward, and they've hit something that cuts back. The Bark Hulk tears itself up out of the root-mass and the Rootward Spawn comes up after it, and between them my crews can't hold a single clearing. Halden wants the roots cut back before they reach the Sunmother. Go down to the Rootward and clear the way for my saws.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bark Hulk",
+          "count": 4,
+          "zone": "gilded_canopy"
+        },
+        {
+          "type": "kill",
+          "target": "Rootward Spawn",
+          "count": 4,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "The hulks are slow and the spawn are quick, so kill the spawn first. You've got time for the hulks.",
+      "turn_in_text": "My crews cleared two full lengths of root this afternoon without losing a saw.\n\nHalden came down to see it himself. He stood looking at the roots for a long time, and then he said they're growing toward something underneath. He didn't say what. I don't think he knows.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "gcx_the_charging_stags"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Pruner's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 102,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Pruner's Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 19,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Pruner's Wristguards",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 15,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
