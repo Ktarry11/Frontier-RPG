@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Lowstair",
+    "dials": {
+      "warmth": 1.2,
+      "nerve": 1.3,
+      "pride": 1.1,
+      "restless": 1.6
+    },
+    "likes": [
+      "dungeon",
+      "new_ground"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "Servus, I'm Florian. I open the doors the scholars in Lowstair are too scared to touch. If it's locked, I'm interested.",
+      "acquaintance": "Vienna, Ottakring, the son of a tram driver. I took apart every lock in our flat before I was ten and put most of them back. I bought the old locksmith's shop on Thaliastrasse when I was twenty-four, and I spent my nights letting people back into their own lives at two in the morning.",
+      "companion": "There's somebody I haven't told you about. Jonas, he's a pastry chef, and he makes an apricot cake that would make you cry. We'd been together three years, and we were talking about getting a dog. I don't know if he's still in Vienna or somewhere up here like me. I try not to think about it, and I'm terrible at it.",
+      "friend": "I was on a call in a stairwell in Favoriten at two in the morning. The door opened under my picks, and I walked through it onto a terrace up here. I've never shaken the feeling I opened something I shouldn't have. Now there's a door deep in the sealed vaults with a lock that reads exactly like the one on our flat. I think it goes home. Come with me while I open it?",
+      "sworn": "It didn't go home. It went somewhere much worse, and I shut it with my own hands, knowing it might have been my only door. I'm all right, mostly. I'll keep looking, because that's what I do. But thank you for standing there while I closed it. I couldn't have done that alone."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to come with him to open a sealed vault door he thinks leads home.",
+        "options": [
+          {
+            "text": "Let's go and see what's behind it.",
+            "trust": 12,
+            "reply": "Na geh, I knew you'd say yes! Bring a light, and maybe a bigger sword."
+          },
+          {
+            "text": "Some doors are shut for a reason.",
+            "trust": 0,
+            "reply": "I know that, believe me, I know. I still have to look."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's sitting on the floor, flipping a lock pick across his knuckles, unusually quiet.",
+        "line": "That was me. I went in first like I always do, and I didn't check what was waiting.",
+        "options": [
+          {
+            "text": "You'll check next time. We'll go in together.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "I can do together. I'll even wait at the door for once."
+          },
+          {
+            "text": "You always rush in. Stop it.",
+            "trust": 2,
+            "mood": -3,
+            "reply": "I know, I know. You're the third person this month to tell me that."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "I'm going to start picking the locks on your packs out of boredom. Find us a vault, a ruin, anything with a door.",
+      "leaving_good": "That was brilliant, every door opened and nothing ate me. The scholars in Lowstair will want to hear all of it.",
+      "leaving_bored": "Days of nothing, and there are sealed vaults in Lowstair I haven't touched yet. Servus, I'm off.",
+      "after_wipe": "Okay, is anyone hurt? Next time I check the room before we all walk into it.",
+      "wipe_warning": "That's the second time now. Some doors you shouldn't keep walking through, and I'd know.",
+      "wipe_leave": "Na, I'm done for now. I'd rather open a hundred locked vaults than go down like that again. I'll be in Lowstair.",
+      "zone_warning": "We're way out of our depth here. Even I know when to leave a door shut.",
+      "zone_leave": "No, I'm not staying here, it's beyond all of us. Find me in Lowstair when we're stronger.",
+      "gear_refuse": "Sorry, I can't give that up. A man has to keep his tools.",
+      "gear_taken": "Have it, then. I'll pick something better out of the next vault anyway.",
+      "gear_short": "My leathers are held together by stubbornness. Anything light that doesn't squeak would be wonderful.",
+      "gear_upgrade": "Look at this! It's so light. I'll be in and out of every vault before they hear me coming.",
+      "back": "Servus again, the vaults can wait a few days. What's locked, and where is it?",
+      "send_word": "Florian has sent word from Lowstair. He's run out of doors to open, and he's ready to come out.",
+      "walkout_talk": "I stormed off like a teenager, and that wasn't fair. Sit down, and let me explain it properly.",
+      "neglect": "Where have you been? I'd started to think you'd locked me out on purpose.",
+      "asked_to_stay": "One more door, then. After that the vaults get me back.",
+      "on_break": "Florian is working the sealed vaults in Lowstair. He'll be ready to come out again soon.",
+      "mail_yes": "At last, a letter! I'll be in {town} in a day or two, and I'm bringing my picks.",
+      "mail_later": "I can't come yet, I'm halfway into a vault the scholars have feared for three hundred years. I'll write soon, I promise.",
+      "mail_see_me": "That's too much for a letter. Come to Lowstair and find me in the reading room."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Right, which door in this town have they never opened? There's always one.",
+        "kind": "open"
+      },
+      {
+        "text": "Cake first, please, and then show me the oldest building here.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Every door opened and every room cleared. I couldn't have asked for more.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "Did you hear that? That's the sound of the last pin setting, and it's beautiful.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Whoa, back up, back up! That one wasn't on the map.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Old stonework here, see the joints? Somebody built doors into this place.",
+        "kind": "open"
+      }
+    ]
+  }
+}

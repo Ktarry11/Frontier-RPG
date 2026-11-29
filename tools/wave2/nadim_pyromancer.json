@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Loftwood",
+    "dials": {
+      "warmth": 1.6,
+      "nerve": 1.3,
+      "pride": 1.1,
+      "restless": 1.0
+    },
+    "likes": [
+      "full_party",
+      "boss"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Nadim, from the Infirmary in Loftwood. You're favouring your left leg, habibi, sit down and let me see it before you tell me it's nothing.",
+      "acquaintance": "Beirut, Achrafieh, above my father's pharmacy. I was counting pills into bags at nine. Then six years as a nurse on the burns unit, the ward nobody else wanted, and now fire comes when I call it. God has a sense of humour, and it isn't a kind one.",
+      "companion": "I'll tell you the thing I can't put down. When the light came I was changing a dressing on a little boy's arm. I woke up here with the gauze still in my hands and no boy. I don't know if I finished it. Six years of dressings, and that's the only one I think about.",
+      "friend": "I was on shift the night of the port explosion, in 2020, for thirty hours straight. This scar on my hand is from a dressing trolley that caught fire, and I'm proud of the scar and nothing else about that night. The oldest tree in the Canopy is dying from a burn deep in its heart that nobody can reach. Fire did that, and I think fire can mend it. Will you help me get in there?",
+      "sworn": "The heart closed, you saw the leaves this morning, gold, the first new ones in years. The keepers gave me a name in their language that means the one who mends with fire. I'm going to make my mother say it at my wedding, whenever that is, so yalla, don't look at me like that."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to help him reach the burned heart of the Canopy's oldest tree.",
+        "options": [
+          {
+            "text": "Lead the way, I'll keep the roots off you.",
+            "trust": 12,
+            "reply": "That's perfect, habibi. Bring water, bring bandages, and bring that face, it's very reassuring."
+          },
+          {
+            "text": "What if your fire makes it worse?",
+            "trust": 0,
+            "reply": "Then I'll have learned something terrible. I'd still rather try than watch it die."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's already moving between everyone, checking hands for burns.",
+        "line": "Nobody move, I'm triaging. Who went first? Because someone stood in the fire, and it wasn't me.",
+        "options": [
+          {
+            "text": "That was me. I didn't move fast enough.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Good, honest, I like that. Now hold still while I fix your arm."
+          },
+          {
+            "text": "Just heal us faster next time.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "I'll heal you as fast as you stop doing stupid things, habibi. That's the deal."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "We've stood here so long my patients in Loftwood have probably healed without me. Find us something, or I'm off back to them.",
+      "leaving_good": "That went beautifully, and nobody burned. I've got a ward in Loftwood that's missed me, so I'll head home.",
+      "leaving_bored": "Days of nothing, and there's an infirmary in Loftwood full of people who actually need me. Yalla, I'm off.",
+      "after_wipe": "Everyone stay on the ground until I've seen you. Hands first, then heads, then we argue about whose fault it was.",
+      "wipe_warning": "That's twice now. I can patch you up all day, but I can't patch up bad decisions. Once more and I'm done.",
+      "wipe_leave": "No, that's enough for me. I did thirty hours once, and I'm not doing it again for people who won't listen. You know where the Infirmary is.",
+      "zone_warning": "These things are far too strong for us, and I don't have enough hands for what's coming. We should leave.",
+      "zone_leave": "I'm not running a field hospital in here, absolutely not. I'll be in Loftwood when you're ready to be sensible.",
+      "gear_refuse": "No, sorry, I need that. A nurse with bad kit is a danger to everyone.",
+      "gear_taken": "Go on, have it. I'll find something, I always do.",
+      "gear_short": "My robes are scorched at the cuffs. Something that doesn't catch fire would be a nice change.",
+      "gear_upgrade": "Oh, beautiful, c'est parfait! My mother would cry if she saw me in this.",
+      "back": "I'm back, and the keepers can hold the Infirmary for a few days. Point me at whoever needs patching up first.",
+      "send_word": "Nadim has sent word from the Infirmary in Loftwood. The ward is quiet, and he's ready to come out.",
+      "walkout_talk": "I stormed out, and you deserve better than that. Sit, let me check you over while I explain.",
+      "neglect": "Look who it is, habibi! I thought you'd forgotten I existed, and I'm very hard to forget.",
+      "asked_to_stay": "One more, but if anybody stands in the fire again I'm leaving you there.",
+      "on_break": "Nadim is working the Infirmary in Loftwood. He'll be free to come out again soon.",
+      "mail_yes": "Yalla, at last a letter! I'll see you in {town} in two days. Bring your injuries, I've missed them.",
+      "mail_later": "Not yet, habibi. A branch came down on a hanging house and I've got the whole family on my ward. I'll come soon.",
+      "mail_see_me": "No, no, not in a letter. Come to the Infirmary in Loftwood and tell me properly."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Does anyone here bake manakish? Then honestly, what's the point of this town.",
+        "kind": "open"
+      },
+      {
+        "text": "Water, bandages and something with za'atar on it, in that order of importance.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everybody's alive and nobody's even singed. I'll take that, c'est bon.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "It's down at last! Now everyone hold out your hands, I'm checking for burns.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Stay close to me, I can't mend you from across the room!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Where's the nearest water? There's always somewhere, and I want it found now.",
+        "kind": "open"
+      }
+    ]
+  }
+}

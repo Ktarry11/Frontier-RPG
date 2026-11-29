@@ -615,6 +615,93 @@
         "mail_see_me": "I'd rather we didn't do this by letter. Come out to the Barrens and we'll talk, slowly, the way it deserves."
       }
     },
+    "andres_felsworn": {
+      "home": "The Gilded Canopy",
+      "dials": {
+        "warmth": 0.8,
+        "nerve": 1.6,
+        "pride": 1.2,
+        "restless": 0.6
+      },
+      "likes": [
+        "demon",
+        "dungeon"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Andres Villalobos, sir. I keep the walkways above Loftwood. Stay where I can see you, and we'll get along fine.",
+        "acquaintance": "Bogota, the south side, a neighbourhood called Bosa. I did my military service, then twelve years as a prison officer at La Picota, on the wing for the men nobody else would take. You learn a lot about people when you've got the keys and they don't.",
+        "companion": "You've seen the way I go still sometimes, in the middle of a fight. There's something in me that came through with me, and it talks. It tells me how easy it would be, and how good it would feel. I've never answered it once, but I hear every word, and some days that's worse.",
+        "friend": "In my ninth year there was a riot on my wing. A young officer named Julian was killed, and I held a stairwell for forty minutes until help came, and they gave me a medal for it I never earned. Now the thing inside me has started talking louder near an old Kharad shrine in the roots. It says if I let it out once, it'll leave me forever. I want to go and hear it out, and I need you to stop me if I say yes.",
+        "sworn": "I could have taken the deal, parce. It would have walked out of me and through those villages on its way. So I'm keeping it, for the rest of my life, so nobody else has to meet it. You don't have to agree with me. I only wanted you to know I chose it."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to come to the Kharad shrine and stop him if he takes the demon's bargain.",
+          "options": [
+            {
+              "text": "I'll stop you. That's a promise.",
+              "trust": 12,
+              "reply": "Good, because I don't make promises lightly, so I'll hold you to that one."
+            },
+            {
+              "text": "Maybe you should take the deal.",
+              "trust": 0,
+              "reply": "Maybe so, but that's exactly what it would want me to hear, sir."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's on one knee, very still, his hand on the keys at his belt.",
+          "line": "Give me a moment, please. I let go of it for a second down there, and I need to put it back.",
+          "options": [
+            {
+              "text": "Take your time. We'll wait for you.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Thank you. It's back where it belongs now, so let's get moving."
+            },
+            {
+              "text": "Let it loose next time. It might have saved us.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "I won't do that. You don't know what you're asking for, and I hope you never do."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "With respect, sir, I didn't leave my post to stand around. If there's nothing for us here, I'll be needed on the walkways.",
+        "leaving_good": "Well done, all of you, and nobody hurt who didn't have to be. I'll report back to my post above Loftwood.",
+        "leaving_bored": "Nothing's happened in days, and the villages are without a guard. I'm going to my post in the Canopy.",
+        "after_wipe": "Everybody up, slowly, and check the person next to you. Then we work out what went wrong.",
+        "wipe_warning": "That's twice now. Once more and I'm calling it, because I've stood over enough bodies for one life.",
+        "wipe_leave": "No more today. I won't watch good people fall for nothing, not again. I'll be at my post in the Gilded Canopy.",
+        "zone_warning": "We're outmatched here, sir. I've learned to tell when a fight's already lost, and this is one.",
+        "zone_leave": "I'm pulling out, and I'd advise you to do the same. You'll find me on the walkways above Loftwood.",
+        "gear_refuse": "I'd prefer to hang on to that, sir. A man on the line needs his kit.",
+        "gear_taken": "If it's needed elsewhere, take it, and use it well.",
+        "gear_short": "My armour's seen better days. If you find something heavy and well made, I'll put it to use.",
+        "gear_upgrade": "Thank you, sir. That's solid work, and I'll take care of it.",
+        "back": "I'm back on duty. The walkways are covered for a while, so put me wherever you need me.",
+        "send_word": "Andres has sent word from the Gilded Canopy. Another guard has his post for now, and he's free to come out.",
+        "walkout_talk": "I owe you an explanation for how I left. Sit down, please, and I'll give it to you straight.",
+        "neglect": "I'd started to wonder if you'd been posted somewhere else, sir.",
+        "asked_to_stay": "I can stay for another, and after that I go back to the walkways. They're my responsibility.",
+        "on_break": "Andres is on his post above Loftwood in the Gilded Canopy. He'll be free to come out again soon.",
+        "mail_yes": "Your letter came through. I'll be with you in {town} within two days.",
+        "mail_later": "Not yet, sir. The keepers have asked me to hold the walkways a while longer. I'll write when I'm relieved.",
+        "mail_see_me": "That's not for a letter. Come up to my post above Loftwood and we'll talk properly."
+      }
+    },
     "anjali_druid": {
       "home": "Ashenvale West",
       "dials": {
@@ -3212,6 +3299,93 @@
         "mail_see_me": "I've written down why I left, but I'll read it to you myself. Come to Booty Bay."
       }
     },
+    "florian_runemaster": {
+      "home": "Lowstair",
+      "dials": {
+        "warmth": 1.2,
+        "nerve": 1.3,
+        "pride": 1.1,
+        "restless": 1.6
+      },
+      "likes": [
+        "dungeon",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Servus, I'm Florian. I open the doors the scholars in Lowstair are too scared to touch. If it's locked, I'm interested.",
+        "acquaintance": "Vienna, Ottakring, the son of a tram driver. I took apart every lock in our flat before I was ten and put most of them back. I bought the old locksmith's shop on Thaliastrasse when I was twenty-four, and I spent my nights letting people back into their own lives at two in the morning.",
+        "companion": "There's somebody I haven't told you about. Jonas, he's a pastry chef, and he makes an apricot cake that would make you cry. We'd been together three years, and we were talking about getting a dog. I don't know if he's still in Vienna or somewhere up here like me. I try not to think about it, and I'm terrible at it.",
+        "friend": "I was on a call in a stairwell in Favoriten at two in the morning. The door opened under my picks, and I walked through it onto a terrace up here. I've never shaken the feeling I opened something I shouldn't have. Now there's a door deep in the sealed vaults with a lock that reads exactly like the one on our flat. I think it goes home. Come with me while I open it?",
+        "sworn": "It didn't go home. It went somewhere much worse, and I shut it with my own hands, knowing it might have been my only door. I'm all right, mostly. I'll keep looking, because that's what I do. But thank you for standing there while I closed it. I couldn't have done that alone."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to come with him to open a sealed vault door he thinks leads home.",
+          "options": [
+            {
+              "text": "Let's go and see what's behind it.",
+              "trust": 12,
+              "reply": "Na geh, I knew you'd say yes! Bring a light, and maybe a bigger sword."
+            },
+            {
+              "text": "Some doors are shut for a reason.",
+              "trust": 0,
+              "reply": "I know that, believe me, I know. I still have to look."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting on the floor, flipping a lock pick across his knuckles, unusually quiet.",
+          "line": "That was me. I went in first like I always do, and I didn't check what was waiting.",
+          "options": [
+            {
+              "text": "You'll check next time. We'll go in together.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "I can do together. I'll even wait at the door for once."
+            },
+            {
+              "text": "You always rush in. Stop it.",
+              "trust": 2,
+              "mood": -3,
+              "reply": "I know, I know. You're the third person this month to tell me that."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "I'm going to start picking the locks on your packs out of boredom. Find us a vault, a ruin, anything with a door.",
+        "leaving_good": "That was brilliant, every door opened and nothing ate me. The scholars in Lowstair will want to hear all of it.",
+        "leaving_bored": "Days of nothing, and there are sealed vaults in Lowstair I haven't touched yet. Servus, I'm off.",
+        "after_wipe": "Okay, is anyone hurt? Next time I check the room before we all walk into it.",
+        "wipe_warning": "That's the second time now. Some doors you shouldn't keep walking through, and I'd know.",
+        "wipe_leave": "Na, I'm done for now. I'd rather open a hundred locked vaults than go down like that again. I'll be in Lowstair.",
+        "zone_warning": "We're way out of our depth here. Even I know when to leave a door shut.",
+        "zone_leave": "No, I'm not staying here, it's beyond all of us. Find me in Lowstair when we're stronger.",
+        "gear_refuse": "Sorry, I can't give that up. A man has to keep his tools.",
+        "gear_taken": "Have it, then. I'll pick something better out of the next vault anyway.",
+        "gear_short": "My leathers are held together by stubbornness. Anything light that doesn't squeak would be wonderful.",
+        "gear_upgrade": "Look at this! It's so light. I'll be in and out of every vault before they hear me coming.",
+        "back": "Servus again, the vaults can wait a few days. What's locked, and where is it?",
+        "send_word": "Florian has sent word from Lowstair. He's run out of doors to open, and he's ready to come out.",
+        "walkout_talk": "I stormed off like a teenager, and that wasn't fair. Sit down, and let me explain it properly.",
+        "neglect": "Where have you been? I'd started to think you'd locked me out on purpose.",
+        "asked_to_stay": "One more door, then. After that the vaults get me back.",
+        "on_break": "Florian is working the sealed vaults in Lowstair. He'll be ready to come out again soon.",
+        "mail_yes": "At last, a letter! I'll be in {town} in a day or two, and I'm bringing my picks.",
+        "mail_later": "I can't come yet, I'm halfway into a vault the scholars have feared for three hundred years. I'll write soon, I promise.",
+        "mail_see_me": "That's too much for a letter. Come to Lowstair and find me in the reading room."
+      }
+    },
     "freja_priest": {
       "home": "Valley of Trials",
       "dials": {
@@ -3998,6 +4172,93 @@
         "mail_yes": "Your request is accepted. Expect me at the inn in {town}.",
         "mail_later": "There's a calculation open on my desk, and an interruption now would cost me a week. Write again when you've completed a few more tasks.",
         "mail_see_me": "My account should be given precisely, and that's best done in person. Come to the Frostward Descent."
+      }
+    },
+    "hugo_guardian": {
+      "home": "Anchorhold",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.5,
+        "pride": 1.0,
+        "restless": 1.2
+      },
+      "likes": [
+        "boss",
+        "full_party"
+      ],
+      "dislikes": [
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Hugo, I keep the bridges round the settlement. If anything comes up out of the cloud, you get behind me and you stay there, yes?",
+        "acquaintance": "Gothenburg, the Hisingen side, across the river from the city. I kept goal for eleven years in the third division, which is a long way from the top, believe me. On my days off I carried sofas up stairwells for a removals firm, and that's why my back sounds like a door when I bend over.",
+        "companion": "Can I tell you something stupid? My little sister Elin keeps goal too, for the women's side, and she's better than I ever was. Some nights I can't get her face right in my head. I remember her kit and the way she shouts at her defenders, but the face is going, and that scares me more than anything on the bridges.",
+        "friend": "I've never told this properly. It was a penalty in the eighty-ninth minute, and I'd guessed the right way. I was in the air with the ball on my fingertips when the light came, and I never found out if I saved it. There's a girl in the settlement now, Saga, from Malmo, who won't talk to anyone and won't put down the stick she carries like a bat. The scholars want to write her down in a book. I want to teach her to stand her ground, and I'd like you to help me.",
+        "sworn": "She held, you saw her. Fifteen years old with my spare shield, and she didn't give an inch. This morning she spoke for the first time, mostly to tell me my footwork's terrible. Is this what coaching feels like? I think I like it more than playing ever was."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to help him train Saga, the girl from Malmo who won't talk.",
+          "options": [
+            {
+              "text": "Put her in front of us. We'll teach her together.",
+              "trust": 12,
+              "reply": "Yes, yes, yes! Tomorrow, early, before she can change her mind about us."
+            },
+            {
+              "text": "Maybe she needs time more than a shield.",
+              "trust": 0,
+              "reply": "Maybe she does, but out here time's the thing nobody gets enough of."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "He's flat on his back after the wipe, staring up at the sky.",
+          "line": "That's on me. I'm meant to be the last one standing, and I went down first. Somebody tell me what I missed.",
+          "options": [
+            {
+              "text": "Nobody called it. We all missed it.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Then next time we all call it, loud. I'll shout first, I'm good at shouting."
+            },
+            {
+              "text": "You came too far forward.",
+              "trust": 4,
+              "mood": -2,
+              "reply": "Hm, you're right, and I hate that you're right. I came off my line again."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "My legs are falling asleep. I'm built for something coming at me, not for standing about, so find us a fight or I'll find my own.",
+        "leaving_good": "Good run, really good, and nothing got past me. The bridges at Anchorhold will want me back, so I'll head off and sleep for a week first.",
+        "leaving_bored": "Days of nothing and I'm getting soft. The bridges at Anchorhold need me more than this does, so that's where I'll be.",
+        "after_wipe": "Up you get, everyone, slowly. Shake it off and we go again, and this time somebody shouts before it's too late.",
+        "wipe_warning": "That's twice they've got past me. One more like that and I'll start thinking the problem's in goal.",
+        "wipe_leave": "I can't keep picking myself up for this, sorry. A keeper who lets everything in should stop pretending he's a keeper. I'll be on the bridges at Anchorhold.",
+        "zone_warning": "These things hit like a lorry, and I'm not a lorry. We should go somewhere we've actually got a chance.",
+        "zone_leave": "No, this is beyond us, and I won't stand here and watch you all get flattened. Find me at Anchorhold when we're ready for it.",
+        "gear_refuse": "Sorry, but no. A keeper doesn't hand over his gloves, and this is the same thing.",
+        "gear_taken": "Take it, it'll do more good on you than on me. I'll manage with what's left.",
+        "gear_short": "This shield's held together with rope by now. If you see anything thick and heavy, think of me.",
+        "gear_upgrade": "Look at this, it's beautiful! I feel like I've signed for a bigger club.",
+        "back": "Here I am, loosened up and ready to go! Point me at whatever needs stopping.",
+        "send_word": "Hugo has sent word from Anchorhold. The bridges are quiet for once, and he's ready to come out.",
+        "walkout_talk": "Leaving like that was wrong of me. Sit with me a minute, because I owe you the reason.",
+        "neglect": "Hey, where have you been? I thought I'd been dropped from the squad.",
+        "asked_to_stay": "I'll give you one more, but after that the bridges get me back.",
+        "on_break": "Hugo is guarding the bridges round Anchorhold for now. He'll be ready to come out again soon.",
+        "mail_yes": "Brilliant, count me in! I'll be in {town}, and I'll bring cinnamon buns if anyone up here knows how to make them.",
+        "mail_later": "Not yet, sorry. Something keeps climbing the bridges at night, and I'm the only one who'll stand there. Soon, I promise.",
+        "mail_see_me": "That's too long for a letter. Come to Anchorhold and tell me on the bridge."
       }
     },
     "iker_guardian": {
@@ -6063,6 +6324,93 @@
         "mail_see_me": "My words are better when I say them, not write them. Please come to Durotar, and I'll explain slowly."
       }
     },
+    "matthias_necromancer": {
+      "home": "The Shattered Reaches",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 0.9,
+        "pride": 0.6,
+        "restless": 0.5
+      },
+      "likes": [
+        "undead",
+        "new_ground"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Matthias Kruger, how do you do. I'm recording the dead out on the broken islands. Please don't step on that, it's a wing bone.",
+        "acquaintance": "I'm from Leipzig. I spent fifteen years at the natural history museum putting skeletons back together for display, a mammoth, a cave bear, a medieval woman with a badly healed leg. I gave Sunday talks to school groups, and I was always surprised when the children liked me.",
+        "companion": "May I tell you something personal? There's a woman in Leipzig, Katrin, a radiographer. We met over an X-ray of a fossil and we were together eleven years, and we never married because neither of us saw the point. I think about asking her every single day now. It seems a very foolish thing to have waited for.",
+        "friend": "My father died when I was twelve, quite suddenly, and at the funeral I stood looking at the coffin and wondered what a person is underneath. That's how all of this started. There's a burial terrace on an island that's sinking, older than any record the houses keep, and it'll be in the cloud within days. Scavengers want it first. I'd like to copy every name before it goes, and I'd like you to come with me.",
+        "sworn": "I asked them, and they came. I didn't command a single one of them. And one of the names was the founder of the house that found me, which the scholars can hardly believe. They've given me a place in their archive. I wrote Katrin's name on the first page, for when she gets here."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to help him save the names on a sinking burial terrace.",
+          "options": [
+            {
+              "text": "Every name. We'll get every one of them.",
+              "trust": 12,
+              "reply": "Thank you. I'll bring the paper and the charcoal, and you bring something sharp, please."
+            },
+            {
+              "text": "The dead won't mind if we leave them.",
+              "trust": 0,
+              "reply": "They might not. I mind, though, and that has to count for something."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting in the dust, cleaning his glasses over and over.",
+          "line": "I'm sorry, I hesitated. The bones were there and I didn't ask them in time. That's my fault.",
+          "options": [
+            {
+              "text": "You were right to hesitate. Ask them properly next time.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Yes, I'll ask them properly. Thank you for understanding why it matters to me."
+            },
+            {
+              "text": "Just make them fight next time.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "I won't do that. If that's what you need, you need somebody else."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Forgive me, but there's a terrace full of unnamed dead waiting for me in the Reaches. If we're only standing here, I'd rather be with them.",
+        "leaving_good": "That went well, and nobody's bones were broken, which I always notice. My records are waiting in the Reaches, so I'll go and see to them.",
+        "leaving_bored": "We've done very little lately, and the islands keep sinking without me. I'll be back at my watchtower in the Reaches.",
+        "after_wipe": "Is everyone breathing? Please don't get up too quickly, I'd like to check for fractures.",
+        "wipe_warning": "I can't keep watching this happen. If it goes wrong once more, I think I'll have to step away.",
+        "wipe_leave": "I'm sorry, but I've seen enough of people dying for one week. I'll be at my watchtower in the Reaches, with the ones who already have.",
+        "zone_warning": "Excuse me, but I don't think we'll survive this place. I'd prefer not to add us to my records.",
+        "zone_leave": "No, I won't stay here. It's far too strong for us, and I'm not willing to watch. I'll be in the Reaches.",
+        "gear_refuse": "Please don't take it. I know it isn't much, but I'd rather keep it, if you don't mind.",
+        "gear_taken": "Of course, have it. I never needed much more than a brush and a magnifying glass.",
+        "gear_short": "My robe has a hole in the elbow from leaning on stone tables. Something warmer would be lovely.",
+        "gear_upgrade": "How kind of you, thank you. Katrin would say I finally look like I've dressed myself.",
+        "back": "Hello again, it's good to see you. I've left everything labelled so the scholars won't muddle it. Where are we going?",
+        "send_word": "Matthias has sent word from the Shattered Reaches. His records are in order, and he's free to come out.",
+        "walkout_talk": "I left rather abruptly, and you deserve to know why. Would you sit with me while I explain?",
+        "neglect": "Hello, it's been a while. I was beginning to think you'd been misfiled.",
+        "asked_to_stay": "Just the one, then. After that I really must get back to my terrace.",
+        "on_break": "Matthias is at his watchtower in the Shattered Reaches, cataloguing. He'll be ready to come out again soon.",
+        "mail_yes": "Thank you for writing. I'll be in {town} in a day or two, and I'll try very hard not to bring any bones.",
+        "mail_later": "I can't just now, I'm afraid. An island's sinking and I'm halfway through its graves. I'll write when I'm done.",
+        "mail_see_me": "That deserves more than a letter. Please come out to my watchtower in the Reaches, and I'll make coffee."
+      }
+    },
     "mauricio_reaper": {
       "home": "the Annex",
       "dials": {
@@ -6326,6 +6674,93 @@
         "mail_yes": "How lovely to get your letter! Layla says I can go, so I'll set off for {town} this morning, and I'll remember how you take your tea.",
         "mail_later": "I'd love to, but the inn here is full this week and Layla can't do it alone. When it quietens down, I'll come.",
         "mail_see_me": "Ayb, a host doesn't apologise by letter. Please come to Talrendis Landing, have some tea, and I'll explain."
+      }
+    },
+    "nadim_pyromancer": {
+      "home": "Loftwood",
+      "dials": {
+        "warmth": 1.6,
+        "nerve": 1.3,
+        "pride": 1.1,
+        "restless": 1.0
+      },
+      "likes": [
+        "full_party",
+        "boss"
+      ],
+      "dislikes": [
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Nadim, from the Infirmary in Loftwood. You're favouring your left leg, habibi, sit down and let me see it before you tell me it's nothing.",
+        "acquaintance": "Beirut, Achrafieh, above my father's pharmacy. I was counting pills into bags at nine. Then six years as a nurse on the burns unit, the ward nobody else wanted, and now fire comes when I call it. God has a sense of humour, and it isn't a kind one.",
+        "companion": "I'll tell you the thing I can't put down. When the light came I was changing a dressing on a little boy's arm. I woke up here with the gauze still in my hands and no boy. I don't know if I finished it. Six years of dressings, and that's the only one I think about.",
+        "friend": "I was on shift the night of the port explosion, in 2020, for thirty hours straight. This scar on my hand is from a dressing trolley that caught fire, and I'm proud of the scar and nothing else about that night. The oldest tree in the Canopy is dying from a burn deep in its heart that nobody can reach. Fire did that, and I think fire can mend it. Will you help me get in there?",
+        "sworn": "The heart closed, you saw the leaves this morning, gold, the first new ones in years. The keepers gave me a name in their language that means the one who mends with fire. I'm going to make my mother say it at my wedding, whenever that is, so yalla, don't look at me like that."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's asked you to help him reach the burned heart of the Canopy's oldest tree.",
+          "options": [
+            {
+              "text": "Lead the way, I'll keep the roots off you.",
+              "trust": 12,
+              "reply": "That's perfect, habibi. Bring water, bring bandages, and bring that face, it's very reassuring."
+            },
+            {
+              "text": "What if your fire makes it worse?",
+              "trust": 0,
+              "reply": "Then I'll have learned something terrible. I'd still rather try than watch it die."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already moving between everyone, checking hands for burns.",
+          "line": "Nobody move, I'm triaging. Who went first? Because someone stood in the fire, and it wasn't me.",
+          "options": [
+            {
+              "text": "That was me. I didn't move fast enough.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Good, honest, I like that. Now hold still while I fix your arm."
+            },
+            {
+              "text": "Just heal us faster next time.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "I'll heal you as fast as you stop doing stupid things, habibi. That's the deal."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've stood here so long my patients in Loftwood have probably healed without me. Find us something, or I'm off back to them.",
+        "leaving_good": "That went beautifully, and nobody burned. I've got a ward in Loftwood that's missed me, so I'll head home.",
+        "leaving_bored": "Days of nothing, and there's an infirmary in Loftwood full of people who actually need me. Yalla, I'm off.",
+        "after_wipe": "Everyone stay on the ground until I've seen you. Hands first, then heads, then we argue about whose fault it was.",
+        "wipe_warning": "That's twice now. I can patch you up all day, but I can't patch up bad decisions. Once more and I'm done.",
+        "wipe_leave": "No, that's enough for me. I did thirty hours once, and I'm not doing it again for people who won't listen. You know where the Infirmary is.",
+        "zone_warning": "These things are far too strong for us, and I don't have enough hands for what's coming. We should leave.",
+        "zone_leave": "I'm not running a field hospital in here, absolutely not. I'll be in Loftwood when you're ready to be sensible.",
+        "gear_refuse": "No, sorry, I need that. A nurse with bad kit is a danger to everyone.",
+        "gear_taken": "Go on, have it. I'll find something, I always do.",
+        "gear_short": "My robes are scorched at the cuffs. Something that doesn't catch fire would be a nice change.",
+        "gear_upgrade": "Oh, beautiful, c'est parfait! My mother would cry if she saw me in this.",
+        "back": "I'm back, and the keepers can hold the Infirmary for a few days. Point me at whoever needs patching up first.",
+        "send_word": "Nadim has sent word from the Infirmary in Loftwood. The ward is quiet, and he's ready to come out.",
+        "walkout_talk": "I stormed out, and you deserve better than that. Sit, let me check you over while I explain.",
+        "neglect": "Look who it is, habibi! I thought you'd forgotten I existed, and I'm very hard to forget.",
+        "asked_to_stay": "One more, but if anybody stands in the fire again I'm leaving you there.",
+        "on_break": "Nadim is working the Infirmary in Loftwood. He'll be free to come out again soon.",
+        "mail_yes": "Yalla, at last a letter! I'll see you in {town} in two days. Bring your injuries, I've missed them.",
+        "mail_later": "Not yet, habibi. A branch came down on a hanging house and I've got the whole family on my ward. I'll come soon.",
+        "mail_see_me": "No, no, not in a letter. Come to the Infirmary in Loftwood and tell me properly."
       }
     },
     "neil_felsworn": {
@@ -9410,6 +9845,93 @@
         "mail_yes": "Sí, sí, I'm coming! I'll be in {town}, and if it's a clear night I'll show you the three dogs I named.",
         "mail_later": "I'm still adding stars to my chart, and the nights by the lake are so clear right now. Give me a little longer, cachai?",
         "mail_see_me": "I'm embarrassed, and I want to explain by the lake, not on paper. Come to Moonglade, cachai?"
+      }
+    },
+    "valeria_cultist": {
+      "home": "The Crownlands",
+      "dials": {
+        "warmth": 1.2,
+        "nerve": 1.5,
+        "pride": 1.0,
+        "restless": 0.8
+      },
+      "likes": [
+        "new_ground",
+        "undead"
+      ],
+      "dislikes": [
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "My name's Valeria, and I rent a room above a gatehouse near Aurelion's north gate. You look like you've got a story, and I've got all night.",
+        "acquaintance": "Madrid, Lavapies, above my mother's hair salon. For eight years I hosted La Hora Bruja, a paranormal call-in show from midnight to three. Insomniacs, taxi drivers, night nurses, all telling me about ghosts. I didn't believe a word of it, and I was kind to every one of them.",
+        "companion": "Mira, I'll be honest with you, since you've been honest with me. The whispers I hear make promises. They say they'll tell me everything, every secret this sky has, if I just answer them once. I never have. But it's three in the morning in my head all the time now, and that's a long night.",
+        "friend": "My last call was a woman who said she could hear the sky humming. I was being kind about it on air when the light came, and the line went dead, and I woke up here with the humming in my own ears. Now I can hear a woman's voice under the whispers, humming the same tune, from an old sealed sun temple in the Crownlands. I think it's her. Come with me?",
+        "sworn": "Her name's Ana, and she's alive. I talked her out of it the way I used to talk callers through the night, and we walked into Aurelion at dawn. It was the best show I ever did, and nobody heard it but you. I think that's the right audience."
+      },
+      "moments": [
+        {
+          "id": "asking",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's asked you to follow a human voice under the whispers to a sealed sun temple.",
+          "options": [
+            {
+              "text": "Let's find her. You've kept her company long enough.",
+              "trust": 12,
+              "reply": "Venga, then, let's go. Bring a light, and don't answer anything that talks to you in there."
+            },
+            {
+              "text": "It could be the whispers tricking you.",
+              "trust": 0,
+              "reply": "It could be. I've been tricked before, by better liars than a voice in my head."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she's sitting very still, head tilted, as if she's listening to something.",
+          "line": "Quiet a moment, please. They got louder while I was down there, and I want to know what they said.",
+          "options": [
+            {
+              "text": "Don't listen to them. Listen to us.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "You're right about that. You're much better company, and you don't lie as much."
+            },
+            {
+              "text": "What did they say?",
+              "trust": 0,
+              "mood": -2,
+              "reply": "Nothing I'd repeat to anyone I liked. Come on, we should go."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "This is like a dead slot at four in the morning, hombre. Give me something to work with, or I'll go back to my notes.",
+        "leaving_good": "Good night's work, everyone. I'll head back to my room above the gatehouse and write it all down before I forget it.",
+        "leaving_bored": "Nothing's happened in days, and I've got notes piling up near the north gate. I'll see you around, hasta luego.",
+        "after_wipe": "Is everybody breathing? Sit down, talk to me, and let's work out what just went wrong.",
+        "wipe_warning": "That's the second time. I've talked people down from worse, but I'm starting to think you won't come down.",
+        "wipe_leave": "No, I'm done for now. Too many voices in my head already without adding the screaming. I'll be in the Crownlands.",
+        "zone_warning": "Mira, this place is too much for us. Even the whispers are telling me to leave, and they never agree with me.",
+        "zone_leave": "I'm not staying here, it's far beyond us. You'll find me in my room above the gatehouse near the north gate.",
+        "gear_refuse": "That one stays with me, thanks. A woman needs a few things that are hers.",
+        "gear_taken": "Go ahead and take it. I've worked with worse equipment, believe me, and my first studio had a broken chair.",
+        "gear_short": "This coat's falling apart at the seams. Something dark and warm would suit me, if you see it.",
+        "gear_upgrade": "Now that's gorgeous. My abuela would say I finally look like somebody's witch.",
+        "back": "Hola, I'm back on the air. I've left my notes in order and the whispers on hold. What's tonight's topic?",
+        "send_word": "Valeria has sent word from the Crownlands. She's caught up on her notes, and she's ready to come out.",
+        "walkout_talk": "I hung up on you, more or less, and that was rude. Sit down, I'll tell you why.",
+        "neglect": "Well, look who finally called back. I was about to take the next caller.",
+        "asked_to_stay": "I'll do one more for you. After that I've got a long night of notes waiting.",
+        "on_break": "Valeria is in her room above a gatehouse in the Crownlands, writing. She'll be ready to come out again soon.",
+        "mail_yes": "Venga, I'll be there. Look for me in {town}, and bring something strange to tell me.",
+        "mail_later": "I can't tonight. The whispers are loud, and I'm writing down everything they say. Soon, I promise.",
+        "mail_see_me": "That would take a whole show to answer. Come to the Crownlands and tell me in person."
       }
     },
     "vuk_knight": {

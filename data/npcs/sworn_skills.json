@@ -103,6 +103,35 @@
    "hot_tick_growth_pct": 15
   }
  },
+ "andres_felsworn": {
+  "from": "Wave 4: 'what he resolves is that he's the one holding the leash. ... he lets the demon out for three turns, taunting every enemy onto himself while it burns them.'",
+  "ability": {
+   "ability_id": "personal_sworn_andres_the_leash",
+   "name": "He Holds the Leash",
+   "engine": "live: taunts_all, and fire reflect on hits taken (reflect)",
+   "effect_type": "buff",
+   "target_type": "self",
+   "resource_type": "felfury",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Andres lets the demon out and keeps hold of it. For 3 turns every enemy must attack him, and half of every hit he takes burns back at the attacker.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "taunts_all": true,
+   "reflect": {
+    "pct": 50,
+    "school": "fire"
+   }
+  }
+ },
  "anjali_druid": {
   "from": "Wave 4: 'what she resolves is the fear of her work being lost. ... a passive where her heals leave a slow, lasting growth on the target that keeps healing.'",
   "passives": {
@@ -191,25 +220,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 303
+     "effect_value": 336
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 446
+     "effect_value": 513
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 588
+     "effect_value": 690
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "trap": {
@@ -276,25 +305,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 72
+     "effect_value": 77
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 84
+     "effect_value": 94
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 95
+     "effect_value": 110
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 107
+     "effect_value": 127
     }
    ],
    "damage_school": "holy",
@@ -422,25 +451,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 168
+     "effect_value": 202
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 296
+     "effect_value": 364
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 424
+     "effect_value": 526
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 552
+     "effect_value": 688
     }
    ]
   }
@@ -470,25 +499,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 250
+     "effect_value": 267
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 386
+     "effect_value": 420
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 521
+     "effect_value": 572
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "heals_party_pct_max": 12
@@ -519,25 +548,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 153
+     "effect_value": 162
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 212
+     "effect_value": 230
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 270
+     "effect_value": 298
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 328
+     "effect_value": 365
     }
    ],
    "damage_school": "nature",
@@ -626,25 +655,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 210
+     "effect_value": 220
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 289
+     "effect_value": 310
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 368
+     "effect_value": 400
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 448
+     "effect_value": 490
     }
    ],
    "heals_party_pct_of_damage": 10
@@ -707,25 +736,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 172
+     "effect_value": 206
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 298
+     "effect_value": 366
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 425
+     "effect_value": 527
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 552
+     "effect_value": 688
     }
    ],
    "heals_party_pct_max": 15
@@ -839,25 +868,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 295
+     "effect_value": 329
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 440
+     "effect_value": 508
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 586
+     "effect_value": 687
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "auto_enemy": "largest",
@@ -894,28 +923,28 @@
      "level_req": 15,
      "cost": 63,
      "effect_value": 100,
-     "absorb": 244
+     "absorb": 258
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
      "effect_value": 100,
-     "absorb": 337
+     "absorb": 365
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
      "effect_value": 100,
-     "absorb": 430
+     "absorb": 472
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
      "effect_value": 100,
-     "absorb": 524
+     "absorb": 580
     }
    ],
    "absorb": 150
@@ -1183,25 +1212,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 70,
-     "effect_value": 246
+     "effect_value": 264
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 90,
-     "effect_value": 383
+     "effect_value": 417
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 110,
-     "effect_value": 520
+     "effect_value": 570
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 130,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "heals_party_pct_max": 15,
@@ -1241,25 +1270,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 172
+     "effect_value": 206
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 298
+     "effect_value": 366
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 425
+     "effect_value": 527
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 552
+     "effect_value": 688
     }
    ],
    "cleanses": {
@@ -1334,6 +1363,56 @@
     ],
     "count": 9
    }
+  }
+ },
+ "florian_runemaster": {
+  "from": "Wave 4: 'what he resolves is knowing which doors to leave shut. ... he cuts a rift through space, steps behind an enemy row and strikes, and seals the rift behind him.'",
+  "ability": {
+   "ability_id": "personal_sworn_florian_doors_left_shut",
+   "name": "Knows Which Doors to Leave Shut",
+   "engine": "live: melee hit on an enemy row that can't miss and ignores armour",
+   "effect_type": "damage",
+   "target_type": "enemy_aoe",
+   "resource_type": "mana",
+   "cooldown": 13,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Florian cuts a rift, steps out behind one enemy row and strikes it, then seals the rift. The blow can't miss and ignores 40% of armour.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 110
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 56,
+     "effect_value": 188
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 72,
+     "effect_value": 266
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 88,
+     "effect_value": 345
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 104,
+     "effect_value": 423
+    }
+   ],
+   "cannot_miss": true,
+   "armor_ignore_pct": 40
   }
  },
  "freja_priest": {
@@ -1472,25 +1551,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 180
+     "effect_value": 185
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 311
+     "effect_value": 320
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 442
+     "effect_value": 455
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 572
+     "effect_value": 590
     }
    ],
    "damage_school": "shadow",
@@ -1524,25 +1603,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 35,
-     "effect_value": 168
+     "effect_value": 202
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 35,
-     "effect_value": 296
+     "effect_value": 364
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 35,
-     "effect_value": 424
+     "effect_value": 526
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 35,
-     "effect_value": 552
+     "effect_value": 688
     }
    ]
   }
@@ -1624,25 +1703,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 333
+     "effect_value": 366
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 466
+     "effect_value": 533
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 598
+     "effect_value": 700
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 731
+     "effect_value": 866
     }
    ]
   }
@@ -1724,6 +1803,36 @@
    ]
   }
  },
+ "hugo_guardian": {
+  "from": "Wave 4: 'what he resolves is the penalty he never saw land. ... he throws himself in front of the next big hit aimed at an ally and takes it on his shield.'",
+  "ability": {
+   "ability_id": "personal_sworn_hugo_the_save",
+   "name": "The Save He Never Saw",
+   "engine": "live: damage_share on the most hurt ally (auto_lowest_ally), one hit, 60% less",
+   "effect_type": "buff",
+   "target_type": "ally",
+   "resource_type": "energy",
+   "cooldown": 13,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Hugo dives for the most hurt ally. For 3 turns the next hit on them lands on his shield instead, 60% smaller.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "auto_lowest_ally": true,
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 60,
+    "uses": 1
+   }
+  }
+ },
  "iker_guardian": {
   "from": "Wave 4: 'what he resolves is the ninety kids he couldn't find. ... he shouts the party back up, and every ally regains health and resource.'",
   "ability": {
@@ -1749,25 +1858,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 40,
-     "effect_value": 246
+     "effect_value": 264
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 40,
-     "effect_value": 383
+     "effect_value": 417
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 40,
-     "effect_value": 520
+     "effect_value": 570
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 40,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "heals_party_pct_max": 10,
@@ -1824,25 +1933,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 295
+     "effect_value": 329
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 440
+     "effect_value": 508
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 586
+     "effect_value": 687
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "cannot_miss": true,
@@ -1979,25 +2088,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 303
+     "effect_value": 336
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 446
+     "effect_value": 513
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 588
+     "effect_value": 690
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ]
   }
@@ -2168,25 +2277,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 42,
-     "effect_value": 273
+     "effect_value": 306
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 54,
-     "effect_value": 426
+     "effect_value": 493
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 66,
-     "effect_value": 578
+     "effect_value": 680
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 78,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "auto_enemy": "dangerous",
@@ -2221,25 +2330,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 295
+     "effect_value": 329
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 440
+     "effect_value": 508
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 586
+     "effect_value": 687
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "auto_enemy": "dangerous",
@@ -2304,25 +2413,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 145
+     "effect_value": 154
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 200
+     "effect_value": 218
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 255
+     "effect_value": 282
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 310
+     "effect_value": 346
     }
    ],
    "cannot_miss": true,
@@ -2354,25 +2463,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 254
+     "effect_value": 271
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 388
+     "effect_value": 422
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 522
+     "effect_value": 573
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "heals_party_pct_max": 10
@@ -2453,6 +2562,61 @@
    "damage_school": "nature",
    "enemy_mods": {
     "forced_front": 1
+   }
+  }
+ },
+ "marcelo_barbarian": {
+  "from": "Wave 4: 'what he resolves is that he can build as well as break. ... he brings the ground down on an enemy row with one huge swing and raises the broken stone into a wall that shields his allies for two turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_marcelo_build_one_thing",
+   "name": "Build One Thing",
+   "engine": "live: melee hit on an enemy row, then party_rider: every ally takes 30% less damage for 2 turns",
+   "effect_type": "damage",
+   "target_type": "enemy_aoe",
+   "resource_type": "energy",
+   "cooldown": 12,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Marcelo brings the ground down on one enemy row with one huge swing and stands the broken stone up as a wall. For 2 turns every ally takes 30% less damage.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 110
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 30,
+     "effect_value": 188
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 30,
+     "effect_value": 266
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 30,
+     "effect_value": 345
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 30,
+     "effect_value": 423
+    }
+   ],
+   "party_rider": {
+    "turns": 2,
+    "mods": {
+     "physical_damage_taken_pct": -30,
+     "magic_damage_taken_pct": -30
+    }
    }
   }
  },
@@ -2630,25 +2794,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 295
+     "effect_value": 329
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 440
+     "effect_value": 508
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 586
+     "effect_value": 687
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "cannot_miss": true
@@ -2731,6 +2895,55 @@
     "pct": 100,
     "reduction_pct": 30
    }
+  }
+ },
+ "matthias_necromancer": {
+  "from": "Wave 4: 'what he resolves is asking rather than commanding. ... he asks the dead under the battlefield to rise, and a host of old bones attacks every enemy for three turns of their own accord.'",
+  "ability": {
+   "ability_id": "personal_sworn_matthias_asked",
+   "name": "Asked, Not Told",
+   "engine": "live: shadow damage over time on every enemy, 3 turns",
+   "effect_type": "spell_dot",
+   "target_type": "all_enemies",
+   "resource_type": "life_force",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Matthias asks the dead under the ground, and they come of their own accord. Old bones claw at every enemy for 3 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 45
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 30,
+     "effect_value": 166
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 30,
+     "effect_value": 288
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 30,
+     "effect_value": 410
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 30,
+     "effect_value": 531
+    }
+   ],
+   "damage_school": "shadow"
   }
  },
  "mauricio_reaper": {
@@ -2837,6 +3050,38 @@
    ],
    "auto_enemy": "next",
    "reveals_intent": "all"
+  }
+ },
+ "nadim_pyromancer": {
+  "from": "Wave 4: 'what he resolves is that his fire heals. ... he sweeps healing flame over the whole party, mending every ally and burning away one harmful effect from each.'",
+  "ability": {
+   "ability_id": "personal_sworn_nadim_mends_with_fire",
+   "name": "The One Who Mends With Fire",
+   "engine": "live: party dispel, one of each kind per ally, with a party heal (heals_party_pct_max)",
+   "effect_type": "dispel",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 13,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Nadim sweeps healing flame over the party. Every ally loses one harmful effect and heals for 25% of their health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 0
+    }
+   ],
+   "dispel_type": [
+    "magic",
+    "curse",
+    "poison",
+    "disease"
+   ],
+   "dispel_count": 1,
+   "heals_party_pct_max": 25
   }
  },
  "neil_felsworn": {
@@ -3000,25 +3245,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 180
+     "effect_value": 185
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 311
+     "effect_value": 320
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 442
+     "effect_value": 455
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 572
+     "effect_value": 590
     }
    ],
    "damage_school": "nature",
@@ -3162,6 +3407,55 @@
    ]
   }
  },
+ "pedro_witchdoctor": {
+  "from": "Wave 4: 'what he resolves is the spirit on his shoulder. ... the steam takes his grandmother's shape and moves through the party, healing every ally over the next few turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_pedro_dona_benedita",
+   "name": "Dona Benedita's Steam",
+   "engine": "live: party heal over time, 4 turns, 20% more per tick (tick_growth_pct)",
+   "effect_type": "hot",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "The steam takes his grandmother's shape and moves through the party. For 4 turns every ally heals each turn, 20% more with each turn it continues.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 40
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 63,
+     "effect_value": 202
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 81,
+     "effect_value": 364
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 99,
+     "effect_value": 526
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 117,
+     "effect_value": 688
+    }
+   ],
+   "tick_growth_pct": 20
+  }
+ },
  "pieter_guardian": {
   "from": "Wave 4: 'what he resolves is the tenth man. ... he puts up a barrier, and for a few turns no ally can take more than a set amount of damage from one hit.'",
   "ability": {
@@ -3217,28 +3511,28 @@
      "level_req": 15,
      "cost": 63,
      "effect_value": 100,
-     "absorb": 200
+     "absorb": 213
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
      "effect_value": 100,
-     "absorb": 300
+     "absorb": 326
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
      "effect_value": 100,
-     "absorb": 399
+     "absorb": 439
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
      "effect_value": 100,
-     "absorb": 499
+     "absorb": 552
     }
    ],
    "absorb": 100
@@ -3297,25 +3591,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 295
+     "effect_value": 329
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 440
+     "effect_value": 508
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 586
+     "effect_value": 687
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "auto_enemy": "largest",
@@ -3400,25 +3694,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 299
+     "effect_value": 333
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 443
+     "effect_value": 510
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 587
+     "effect_value": 688
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 731
+     "effect_value": 866
     }
    ],
    "auto_enemy": "next",
@@ -3482,25 +3776,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 250
+     "effect_value": 281
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 390
+     "effect_value": 452
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 530
+     "effect_value": 623
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 670
+     "effect_value": 794
     }
    ],
    "auto_enemy": "next",
@@ -3561,25 +3855,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 284
+     "effect_value": 301
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 408
+     "effect_value": 442
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 532
+     "effect_value": 583
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 656
+     "effect_value": 724
     }
    ]
   }
@@ -3965,28 +4259,28 @@
      "level_req": 15,
      "cost": 30,
      "effect_value": 100,
-     "absorb": 180
+     "absorb": 192
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
      "effect_value": 100,
-     "absorb": 270
+     "absorb": 294
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
      "effect_value": 100,
-     "absorb": 359
+     "absorb": 395
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
      "effect_value": 100,
-     "absorb": 449
+     "absorb": 497
     }
    ],
    "absorb": 90
@@ -4017,25 +4311,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 254
+     "effect_value": 271
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 388
+     "effect_value": 422
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 522
+     "effect_value": 573
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "health_cost_pct": 10,
@@ -4194,6 +4488,33 @@
    }
   }
  },
+ "valeria_cultist": {
+  "from": "Wave 4: 'what she resolves is that she decides who she listens to. ... she turns the whispers on every enemy at once, confusing them.'",
+  "ability": {
+   "ability_id": "personal_sworn_valeria_who_she_listens_to",
+   "name": "She Decides Who She Listens To",
+   "engine": "live: every enemy misses more (miss_chance_pct), and the party sees what each will do (reveals_intent)",
+   "effect_type": "debuff",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "miss_chance_pct": 35
+   },
+   "description": "Valeria turns the whispers on every enemy at once. For 3 turns they miss 35% more often, and the party sees what each one means to do.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 0
+    }
+   ],
+   "reveals_intent": "all"
+  }
+ },
  "vuk_knight": {
   "from": "Wave 4: 'what he resolves is the week that wasn't his. ... he stands over the most wounded ally and takes every hit aimed at them.'",
   "ability": {
@@ -4282,25 +4603,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 246
+     "effect_value": 264
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 383
+     "effect_value": 417
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 520
+     "effect_value": 570
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "wounded_allies_bonus_pct": 25,
@@ -4357,25 +4678,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 246
+     "effect_value": 264
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 383
+     "effect_value": 417
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 520
+     "effect_value": 570
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 656
+     "effect_value": 724
     }
    ],
    "health_cost_pct": 15,
@@ -4412,132 +4733,28 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 246
+     "effect_value": 252
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 422
+     "effect_value": 434
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 597
+     "effect_value": 615
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 773
+     "effect_value": 797
     }
    ],
    "damage_school": "shadow"
-  }
- },
- "pedro_witchdoctor": {
-  "from": "Wave 4: 'what he resolves is the spirit on his shoulder. ... the steam takes his grandmother's shape and moves through the party, healing every ally over the next few turns.'",
-  "ability": {
-   "ability_id": "personal_sworn_pedro_dona_benedita",
-   "name": "Dona Benedita's Steam",
-   "engine": "live: party heal over time, 4 turns, 20% more per tick (tick_growth_pct)",
-   "effect_type": "hot",
-   "target_type": "party",
-   "resource_type": "mana",
-   "cooldown": 14,
-   "duration": 4,
-   "is_instant": true,
-   "stat_mods": {},
-   "description": "The steam takes his grandmother's shape and moves through the party. For 4 turns every ally heals each turn, 20% more with each turn it continues.",
-   "ranks": [
-    {
-     "rank": 1,
-     "level_req": 1,
-     "cost": 45,
-     "effect_value": 40
-    },
-    {
-     "rank": 2,
-     "level_req": 15,
-     "cost": 63,
-     "effect_value": 202
-    },
-    {
-     "rank": 3,
-     "level_req": 30,
-     "cost": 81,
-     "effect_value": 364
-    },
-    {
-     "rank": 4,
-     "level_req": 45,
-     "cost": 99,
-     "effect_value": 526
-    },
-    {
-     "rank": 5,
-     "level_req": 60,
-     "cost": 117,
-     "effect_value": 688
-    }
-   ],
-   "tick_growth_pct": 20
-  }
- },
- "marcelo_barbarian": {
-  "from": "Wave 4: 'what he resolves is that he can build as well as break. ... he brings the ground down on an enemy row with one huge swing and raises the broken stone into a wall that shields his allies for two turns.'",
-  "ability": {
-   "ability_id": "personal_sworn_marcelo_build_one_thing",
-   "name": "Build One Thing",
-   "engine": "live: melee hit on an enemy row, then party_rider: every ally takes 30% less damage for 2 turns",
-   "effect_type": "damage",
-   "target_type": "enemy_aoe",
-   "resource_type": "energy",
-   "cooldown": 12,
-   "duration": 0,
-   "is_instant": true,
-   "stat_mods": {},
-   "description": "Marcelo brings the ground down on one enemy row with one huge swing and stands the broken stone up as a wall. For 2 turns every ally takes 30% less damage.",
-   "ranks": [
-    {
-     "rank": 1,
-     "level_req": 1,
-     "cost": 30,
-     "effect_value": 110
-    },
-    {
-     "rank": 2,
-     "level_req": 15,
-     "cost": 30,
-     "effect_value": 188
-    },
-    {
-     "rank": 3,
-     "level_req": 30,
-     "cost": 30,
-     "effect_value": 266
-    },
-    {
-     "rank": 4,
-     "level_req": 45,
-     "cost": 30,
-     "effect_value": 345
-    },
-    {
-     "rank": 5,
-     "level_req": 60,
-     "cost": 30,
-     "effect_value": 423
-    }
-   ],
-   "party_rider": {
-    "turns": 2,
-    "mods": {
-     "physical_damage_taken_pct": -30,
-     "magic_damage_taken_pct": -30
-    }
-   }
   }
  }
 }

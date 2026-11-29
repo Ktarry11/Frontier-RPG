@@ -8,7 +8,7 @@ data/npcs/personal_kits.json. Idempotent. Runs on tools/build_sheet6_recruits.py
 WHO is tools/writing/sheet8_recruits.py, from the profiles in docs/recruits/. WHERE: the posts the maps already keep for
 them (RECRUIT_SPOTS in tools/handbuilt_caelora_lumen_reach.py and tools/handbuilt_caelora_white_expanse.py): Pedro
 Alves (healer, 3) at his dispensary in Lumen Reach's Earthborn Lodge, Marcelo Ibanez (melee, 5) at his tent below the
-White Expanse's Fallen Arches. The other six wait for their zones. Their bonds, banter, relationships, Sworn skills and
+White Expanse's Fallen Arches. The other six were placed when their zones were built (29 Nov 2026). Their bonds, banter, relationships, Sworn skills and
 keepsakes are in the usual places (tools/wave2/, tools/wave3/, tools/wave4/, data/npcs/keepsakes.json). Kits: one named
 passive and three abilities, every one quoting his story and built only from mechanics other kits use, 10 to 15 turn
 cooldowns.
@@ -32,9 +32,26 @@ ROSTER = {
                           "#6F8F3A", "back"),
     "marcelo_barbarian": ("Marcelo Ibanez", "barbarian_brutality", "Barbarian", 5, "The White Expanse", "male",
                           "#8A6A4A", "front"),
+    # the rest of the route (29 Nov 2026), each where his or her story is
+    "hugo_guardian": ("Hugo Lindqvist", "guardian_vanguard", "Guardian", 8, "Anchorhold", "male", "#C8A24A", "front"),
+    "matthias_necromancer": ("Matthias Kruger", "necromancer_death", "Necromancer", 10, "The Shattered Reaches", "male",
+                             "#7A8A6E", "back"),
+    "andres_felsworn": ("Andres Villalobos", "felsworn_tyrant", "Felsworn", 13, "The Gilded Canopy", "male", "#3E7A3A",
+                        "front"),
+    "nadim_pyromancer": ("Nadim Saab", "pyromancer_flameweaving", "Pyromancer", 15, "Loftwood", "male", "#D8642A", "back"),
+    "florian_runemaster": ("Florian Weber", "runemaster_riftblade", "Runemaster", 18, "Lowstair", "male", "#4A8AD8",
+                           "front"),
+    "valeria_cultist": ("Valeria Sanz", "cultist_corruption", "Cultist", 22, "The Crownlands", "female", "#6A3A8A",
+                        "back"),
 }
 PINNED = {"pedro_witchdoctor": (26, 68),     # at his dispensary in the Earthborn Lodge
-          "marcelo_barbarian": (94, 103)}    # by his tent below the Fallen Arches
+          "marcelo_barbarian": (94, 103),    # by his tent below the Fallen Arches
+          "hugo_guardian": (37, 50),        # on the bridges round Anchorhold
+          "andres_felsworn": (140, 126),     # his post on the walkways above Loftwood
+          "nadim_pyromancer": (18, 60),      # the Infirmary in Loftwood
+          "florian_runemaster": (30, 76),    # by the reading room in Lowstair, among the sealed doors
+          "valeria_cultist": (96, 244),      # by the estates' gatehouses near Aurelion's north gate
+          }
 
 KITS = {
     "pedro_witchdoctor": (P("Third Generation Behind the Counter", "'the third generation behind the same counter'",
@@ -63,6 +80,87 @@ KITS = {
           "existing (self buff stat_mods)", "buff", "self", 12, 4, 100,
           "For 4 turns, Marcelo deals 20% more damage and acts 15% faster.",
           stat_mods={"damage_dealt_pct": 20, "haste": 15}),
+    ]),
+    "hugo_guardian": (P("Eleven Years in Goal", "'He kept goal for a third-division club for eleven years'",
+                        armor_pct=8, dodge=4), [
+        A("hugo_guardian", "Mine!", "'Calls instructions in a fight like he's organising a back line: \"Mine!\"'",
+          "existing (debuff enemy: taunt)", "debuff", "enemy", 10, 3, 0,
+          "He calls the ball. For 3 turns the target must attack Hugo, and it deals 20% less damage.",
+          stat_mods={"taunt": 1, "damage_dealt_pct": -20}),
+        A("hugo_guardian", "Organising the Back Four", "'He shouts instructions at people because that's what a keeper does'",
+          "existing (party buff: damage_taken_pct)", "buff", "party", 12, 3, 100,
+          "He shouts the party into shape. For 3 turns every ally takes 15% less damage.",
+          stat_mods={"damage_taken_pct": -0.15}),
+        A("hugo_guardian", "Rolls His Shoulders", "'rolls his shoulders before a fight, claps his hands twice'",
+          "existing (self buff stat_mods)", "buff", "self", 12, 3, 100,
+          "For 3 turns Hugo's armour is 30% higher.", stat_mods={"armor_pct": 30}),
+    ]),
+    "matthias_necromancer": (P("Fifteen Years With the Collection", "'fifteen years at the museum in Leipzig rebuilding the skeletons'",
+                               crit_chance_spell=4, shadow_resistance=10), [
+        A("matthias_necromancer", "Asks First", "'He has very firm rules about when he asks.'",
+          "live: summon_pet", "summon_pet", "self", 15, 5, 60,
+          "He asks the bones under the ground, politely, and something long dead gets up to fight beside him.",
+          summon_pet_template="ghoul"),
+        A("matthias_necromancer", "A Skeleton Is a Story", "'To him a skeleton is a story: how someone walked, what they ate'",
+          "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
+          "He reads how it moves. For 3 turns, shows what the target will do next, and the party's attacks on it cannot miss.",
+          reveals_intent="all", sure_target=True),
+        A("matthias_necromancer", "Speaks Up for the Living", "'He's started to speak up for the living, too'",
+          "live: heals_lowest_ally_pct", "spell_damage", "enemy", 10, 0, 80,
+          "A bolt of grave-cold that also heals the most hurt ally for 60% of the damage dealt.",
+          damage_school="shadow", heals_lowest_ally_pct=60),
+    ]),
+    "andres_felsworn": (P("Twelve Years on the Wing", "'twelve years, on the wing for the men nobody else wanted to deal with'",
+                          armor_pct=8, max_health_pct=6), [
+        A("andres_felsworn", "Not Up for Debate", "'short, calm and not up for debate'",
+          "existing (debuff enemy: taunt)", "debuff", "enemy", 10, 3, 0,
+          "For 3 turns the target must attack Andres, and it deals 15% less damage.",
+          stat_mods={"taunt": 1, "damage_dealt_pct": -15}),
+        A("andres_felsworn", "Held the Stairwell", "'Andres held the stairwell for forty minutes until help came.'",
+          "live: death_prevent", "buff", "self", 14, 3, 100,
+          "For 3 turns Andres can't be brought below 20% health.", death_prevent={"pct": 20, "lethal_only": False}),
+        A("andres_felsworn", "Off the Leash, Just Enough", "'he lets it off just enough'",
+          "existing (spell_dot on an enemy row)", "spell_dot", "enemy_aoe", 12, 4, 40,
+          "He lets the demon out a little. Fel fire burns one enemy row for 4 turns.", damage_school="fire"),
+    ]),
+    "nadim_pyromancer": (P("Six Years on the Burns Unit", "'Nadim spent six years treating the worst injuries fire can do'",
+                           healing_done=7, fire_resistance=10), [
+        A("nadim_pyromancer", "Triage", "'He gives medical instructions in a fight like he's running a crash team.'",
+          "live: low_health_bonus", "heal", "ally", 10, 0, 60,
+          "A fast heal on one ally, 40% stronger if they're below half health.", low_health_bonus={"below": 50, "bonus": 40}),
+        A("nadim_pyromancer", "Mends Instead of Burns", "'a fire that mends instead of burns'",
+          "live: damage_to_heal (fire)", "buff", "party", 12, 4, 100,
+          "For 4 turns, 30% of the fire damage each ally takes heals them instead.",
+          damage_to_heal={"pct": 30, "school": "fire"}),
+        A("nadim_pyromancer", "Finishing the Dressing", "'whether the dressing was finished'",
+          "live: final_burst_mult", "hot", "ally", 12, 4, 30,
+          "Heals an ally each turn for 4 turns, and a much bigger heal lands as it finishes.", final_burst_mult=3),
+    ]),
+    "florian_runemaster": (P("The Click When the Last Pin Sets", "'the click when the last pin sets'",
+                             crit_chance_physical=5, haste=6), [
+        A("florian_runemaster", "Finds the Weak Pin", "'Show him something closed and he has to open it.'",
+          "live: armor_ignore_pct", "damage", "enemy", 10, 0, 80,
+          "He finds where it gives. An attack that ignores 60% of the target's armour.", armor_ignore_pct=60),
+        A("florian_runemaster", "Half a Second Through Space", "'cut through space itself for half a second at a time'",
+          "live: turn_meter_boost", "buff", "self", 12, 0, 100,
+          "He steps through the gap between here and there, and his next turn comes at once.", turn_meter_boost=1.0),
+        A("florian_runemaster", "Narrating the Lock", "'He narrates locks out loud like a sports commentator.'",
+          "live: stacking debuff (physical and magic damage taken)", "debuff", "enemy", 10, 4, 0,
+          "Talks it open, pin by pin. For 4 turns the target takes 15% more damage, stacking up to 3 times.",
+          stat_mods={"physical_damage_taken_pct": 15, "magic_damage_taken_pct": 15}, max_stacks=3, stack_on="repeat"),
+    ]),
+    "valeria_cultist": (P("Midnight to Three", "'a paranormal call-in show on a small Madrid radio station, midnight to three'",
+                          crit_chance_spell=4, shadow_resistance=12), [
+        A("valeria_cultist", "Keeping Them Company", "'She thought her job was to keep lonely people company until the sun came up.'",
+          "existing (debuff all enemies: miss_chance_pct)", "debuff", "all_enemies", 12, 3, 0,
+          "She talks low and steady. For 3 turns every enemy misses 25% more often.", stat_mods={"miss_chance_pct": 25}),
+        A("valeria_cultist", "The Whispers, Turned Outward", "'She fights by turning the whispers outward into the minds of her enemies'",
+          "existing (spell_dot on an enemy row)", "spell_dot", "enemy_aoe", 12, 4, 40,
+          "The whispers burrow into one enemy row, dealing shadow damage for 4 turns.", damage_school="shadow"),
+        A("valeria_cultist", "Until the Caller Laughs", "'the moment a scared caller laughs for the first time'",
+          "live: heals_lowest_ally_pct", "spell_damage", "enemy", 10, 0, 80,
+          "A cutting word in the dark that also heals the most hurt ally for 70% of the damage dealt.",
+          damage_school="shadow", heals_lowest_ally_pct=70),
     ]),
 }
 

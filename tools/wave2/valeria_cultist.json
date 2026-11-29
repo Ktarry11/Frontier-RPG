@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The Crownlands",
+    "dials": {
+      "warmth": 1.2,
+      "nerve": 1.5,
+      "pride": 1.0,
+      "restless": 0.8
+    },
+    "likes": [
+      "new_ground",
+      "undead"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "My name's Valeria, and I rent a room above a gatehouse near Aurelion's north gate. You look like you've got a story, and I've got all night.",
+      "acquaintance": "Madrid, Lavapies, above my mother's hair salon. For eight years I hosted La Hora Bruja, a paranormal call-in show from midnight to three. Insomniacs, taxi drivers, night nurses, all telling me about ghosts. I didn't believe a word of it, and I was kind to every one of them.",
+      "companion": "Mira, I'll be honest with you, since you've been honest with me. The whispers I hear make promises. They say they'll tell me everything, every secret this sky has, if I just answer them once. I never have. But it's three in the morning in my head all the time now, and that's a long night.",
+      "friend": "My last call was a woman who said she could hear the sky humming. I was being kind about it on air when the light came, and the line went dead, and I woke up here with the humming in my own ears. Now I can hear a woman's voice under the whispers, humming the same tune, from an old sealed sun temple in the Crownlands. I think it's her. Come with me?",
+      "sworn": "Her name's Ana, and she's alive. I talked her out of it the way I used to talk callers through the night, and we walked into Aurelion at dawn. It was the best show I ever did, and nobody heard it but you. I think that's the right audience."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "She's asked you to follow a human voice under the whispers to a sealed sun temple.",
+        "options": [
+          {
+            "text": "Let's find her. You've kept her company long enough.",
+            "trust": 12,
+            "reply": "Venga, then, let's go. Bring a light, and don't answer anything that talks to you in there."
+          },
+          {
+            "text": "It could be the whispers tricking you.",
+            "trust": 0,
+            "reply": "It could be. I've been tricked before, by better liars than a voice in my head."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe she's sitting very still, head tilted, as if she's listening to something.",
+        "line": "Quiet a moment, please. They got louder while I was down there, and I want to know what they said.",
+        "options": [
+          {
+            "text": "Don't listen to them. Listen to us.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "You're right about that. You're much better company, and you don't lie as much."
+          },
+          {
+            "text": "What did they say?",
+            "trust": 0,
+            "mood": -2,
+            "reply": "Nothing I'd repeat to anyone I liked. Come on, we should go."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "This is like a dead slot at four in the morning, hombre. Give me something to work with, or I'll go back to my notes.",
+      "leaving_good": "Good night's work, everyone. I'll head back to my room above the gatehouse and write it all down before I forget it.",
+      "leaving_bored": "Nothing's happened in days, and I've got notes piling up near the north gate. I'll see you around, hasta luego.",
+      "after_wipe": "Is everybody breathing? Sit down, talk to me, and let's work out what just went wrong.",
+      "wipe_warning": "That's the second time. I've talked people down from worse, but I'm starting to think you won't come down.",
+      "wipe_leave": "No, I'm done for now. Too many voices in my head already without adding the screaming. I'll be in the Crownlands.",
+      "zone_warning": "Mira, this place is too much for us. Even the whispers are telling me to leave, and they never agree with me.",
+      "zone_leave": "I'm not staying here, it's far beyond us. You'll find me in my room above the gatehouse near the north gate.",
+      "gear_refuse": "That one stays with me, thanks. A woman needs a few things that are hers.",
+      "gear_taken": "Go ahead and take it. I've worked with worse equipment, believe me, and my first studio had a broken chair.",
+      "gear_short": "This coat's falling apart at the seams. Something dark and warm would suit me, if you see it.",
+      "gear_upgrade": "Now that's gorgeous. My abuela would say I finally look like somebody's witch.",
+      "back": "Hola, I'm back on the air. I've left my notes in order and the whispers on hold. What's tonight's topic?",
+      "send_word": "Valeria has sent word from the Crownlands. She's caught up on her notes, and she's ready to come out.",
+      "walkout_talk": "I hung up on you, more or less, and that was rude. Sit down, I'll tell you why.",
+      "neglect": "Well, look who finally called back. I was about to take the next caller.",
+      "asked_to_stay": "I'll do one more for you. After that I've got a long night of notes waiting.",
+      "on_break": "Valeria is in her room above a gatehouse in the Crownlands, writing. She'll be ready to come out again soon.",
+      "mail_yes": "Venga, I'll be there. Look for me in {town}, and bring something strange to tell me.",
+      "mail_later": "I can't tonight. The whispers are loud, and I'm writing down everything they say. Soon, I promise.",
+      "mail_see_me": "That would take a whole show to answer. Come to the Crownlands and tell me in person."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Is there anywhere in this town that stays open past midnight? I'm asking for me.",
+        "kind": "open"
+      },
+      {
+        "text": "Chocolate first, if anybody sells it, and then I'll be civil.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "And that's a wrap for tonight. Thank you all for listening, and for staying alive.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "That's the big one gone. The whispers went very quiet just then, did you notice?",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Easy, easy, keep your head! Don't listen to it, listen to me.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "It's quiet here. That's not the same thing as empty, so watch yourselves.",
+        "kind": "open"
+      }
+    ]
+  }
+}
