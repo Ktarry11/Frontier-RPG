@@ -509,6 +509,11 @@ ZONE_BACKGROUND.update({
     "The Underhang": "cb_underhang", "The Bonded Vaults": "cb_bonded_vaults",
     "The Wrack Shore": "cb_wrack_shore", "The Gnawed Rim": "cb_gnawed_rim", "The Tithe Yards": "cb_tithe_yards",
     "The Bonded Stores": "cb_bonded_stores", "The Sunward Causeway": "cb_sunward_causeway",
+    "The North Shardcut": "cb_north_shardcut",    # CB5, 29 Nov 2026: both halves, four subzones, both caves
+    "The South Shardcut": "cb_south_shardcut", "Low Hoist": "cb_north_shardcut",
+    "The Cutting Ledges": "cb_cutting_ledges", "The Haul Road": "cb_haul_road",
+    "The Splitstone Camp": "cb_splitstone_camp", "The Brightvein": "cb_brightvein",
+    "The Old Workings": "cb_old_workings", "The Seam Heart": "cb_seam_heart",
     "The Specimen Vaults": "cb_cistern_grotto", "The Undercroft": "cb_cistern_grotto",
     "The Meridian Athenaeum": "cb_cistern_grotto", "The Meridian Athenaeum: The Sealed Wing": "cb_cistern_grotto",   # until their own land   # until the Lenswold's own background lands (art sheet to come)
     "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
