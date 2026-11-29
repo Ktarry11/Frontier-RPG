@@ -661,7 +661,16 @@ class PortalManager:
                 (22, 118): ("The Specimen Vaults", 40, 73),     # down into the old labs under the Specimen Steps
                 (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
                 (100, 200): ("The Meridian Athenaeum", 85, 134),  # the Athenaeum's door: arrive (85,134)
+                (198, 123): ("The Coffer Ring", 5, 46),         # out along the light bridge off Drift B: arrive (5,46)
             },
+            # ===== THE COFFER RING (docs/coffer_ring_brief.md): the island off the Lenswold, 18-22 =====
+            "The Coffer Ring": {
+                (1, 46): ("The Lenswold", 193, 122),            # back along the light bridge to Drift B
+                (16, 112): ("The Underhang", 40, 74),           # down under the Gnawed Rim
+                (48, 160): ("The Bonded Vaults", 9, 40),        # down the loading stair under the Tithe Yards
+            },
+            "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112)},
+            "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
             # The Meridian Athenaeum (tools/handbuilt_meridian_athenaeum.py): two floors, a stair between, a fast exit
             "The Meridian Athenaeum": {
                 (85, 139): ("The Lenswold", 100, 198),          # out of the door: arrive (100,197)

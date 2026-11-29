@@ -397,6 +397,7 @@ ZONE_BIOME = {
     "The Gilded Canopy": "tropical",              # the route's third map: painted ground (baked)
     "Lowstair": "tropical",                       # the Lenswold's town: painted ground (baked)
     "The Lenswold": "tropical",                   # the route's fourth map: painted ground (baked)
+    "The Coffer Ring": "tropical",                # the island off the Lenswold: painted ground (baked)
     "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)

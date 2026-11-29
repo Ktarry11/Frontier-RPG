@@ -1,0 +1,144 @@
+{
+  "_notes": "Boss loot for the Coffer Ring's caves: the Rim-Eater (the Underhang, 20, item level + 2) and Depot-Marshal Hadria Vence (the Bonded Vaults, 22, item level + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_coffer_ring_content.py.",
+  "The Rim-Eater": [
+    {
+      "name": "Rim-Eater's Crystal Maw",
+      "slot": "off_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "crb_rim_eaters_crystal_maw"
+    },
+    {
+      "name": "Underhang Spaulders",
+      "slot": "shoulder",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 146,
+      "stat_template": "str_physical",
+      "item_id": "crb_underhang_spaulders"
+    },
+    {
+      "name": "Drop-Walker's Boots",
+      "slot": "feet",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 49,
+      "stat_template": "agi_physical",
+      "item_id": "crb_drop_walkers_boots"
+    },
+    {
+      "name": "Ledge-Hold Gauntlets",
+      "slot": "hands",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 79,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "crb_ledge_hold_gauntlets"
+    }
+  ],
+  "Depot-Marshal Hadria Vence": [
+    {
+      "name": "Marshal's Sunburst Blade",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "crb_marshals_sunburst_blade"
+    },
+    {
+      "name": "Bonded Strongroom Key",
+      "slot": "neck",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "crb_bonded_strongroom_key"
+    },
+    {
+      "name": "Depot Seal Breastplate",
+      "slot": "chest",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_int_hybrid",
+      "item_id": "crb_depot_seal_breastplate"
+    },
+    {
+      "name": "Vence's Requisition Robes",
+      "slot": "chest",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 41,
+      "stat_template": "int_caster",
+      "item_id": "crb_vences_requisition_robes"
+    }
+  ]
+}
