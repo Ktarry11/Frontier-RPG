@@ -4547,5 +4547,455 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_choir_of_three",
+  "cast": [
+   "tobias_paladin",
+   "gunnar_barbarian",
+   "ramiro_primalist"
+  ],
+  "affinity": 0.35,
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "Everybody, listen to this! Tobias has a choir with three people in it, and tonight it will have five, because Ramiro and I are joining him, HA!"
+   ],
+   [
+    "ramiro_primalist",
+    "I don't sing, Gunnar, I listen. Underground, a miner who sings doesn't hear the roof."
+   ],
+   [
+    "tobias_paladin",
+    "There's no roof here, Ramiro, only sky. Bass is mostly listening anyway. You hum the low note and let the others stand on it."
+   ],
+   [
+    "gunnar_barbarian",
+    "There, you see, it's like timbering! {player}, who sings tonight?"
+   ]
+  ],
+  "choice": {
+   "asker": "gunnar_barbarian",
+   "options": [
+    {
+     "text": "Everyone sings, Ramiro included.",
+     "impression": "backs_me",
+     "trust": {
+      "gunnar_barbarian": 1
+     },
+     "reply": [
+      [
+       "gunnar_barbarian",
+       "HA, yes, my lovely thirsty people, the low note, all together!"
+      ],
+      [
+       "ramiro_primalist",
+       "Ya, fine, pues, one song. Just the low note."
+      ]
+     ]
+    },
+    {
+     "text": "Let Ramiro listen if he wants.",
+     "impression": "protective",
+     "trust": {
+      "ramiro_primalist": 1
+     },
+     "reply": [
+      [
+       "ramiro_primalist",
+       "Sulpayki, I'd rather listen. It sounds like good stone from here."
+      ],
+      [
+       "tobias_paladin",
+       "Na ja, a listener is half a choir, Ramiro."
+      ]
+     ]
+    },
+    {
+     "text": "Tobias decides, it's his choir.",
+     "impression": "listens",
+     "trust": {
+      "tobias_paladin": 1
+     },
+     "reply": [
+      [
+       "tobias_paladin",
+       "Danke, then we start slowly, and anyone who wants to join, joins."
+      ],
+      [
+       "gunnar_barbarian",
+       "Slowly, he says! I can sing slowly, watch me."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "tobias_paladin",
+     "Nobody has to decide. We'll just start humming, and see who follows."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_old_methods",
+  "cast": [
+   "nizar_chronomancer",
+   "ramiro_primalist",
+   "tobias_paladin"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "nizar_chronomancer",
+    "My friends, a curiosity. Each of us was taught a method by an older man, and each of us is now teaching it to strangers on another world."
+   ],
+   [
+    "ramiro_primalist",
+    "My father's timbering, pues. The Dark Iron laughed at it the first week, and they don't laugh now."
+   ],
+   [
+    "tobias_paladin",
+    "Mine was a master mason in Cologne who never said a kind word in sixteen years. Every apprentice at Light's Hope does it his way now."
+   ],
+   [
+    "nizar_chronomancer",
+    "Then the methods survived, even if the men who gave them to us are far away. I find that consoling, rigorously speaking."
+   ],
+   [
+    "ramiro_primalist",
+    "{player}, what about you? Who taught you the way you do things?"
+   ]
+  ],
+  "choice": {
+   "asker": "ramiro_primalist",
+   "options": [
+    {
+     "text": "Nobody. I'm making it up as I go.",
+     "impression": "jokes",
+     "trust": {
+      "ramiro_primalist": 1
+     },
+     "reply": [
+      [
+       "ramiro_primalist",
+       "Ha, that's what my father said, every Friday. He was lying too."
+      ],
+      [
+       "nizar_chronomancer",
+       "Then you are the first generation of a method, which is a great responsibility."
+      ]
+     ]
+    },
+    {
+     "text": "Watching people like you three.",
+     "impression": "truth",
+     "trust": {
+      "nizar_chronomancer": 1,
+      "tobias_paladin": 1
+     },
+     "reply": [
+      [
+       "nizar_chronomancer",
+       "That's very kind, and also, I suspect, true. Merci for it, {player}."
+      ],
+      [
+       "tobias_paladin",
+       "Then teach it properly when it's your turn."
+      ]
+     ]
+    },
+    {
+     "text": "I'd rather hear more about yours.",
+     "impression": "listens",
+     "trust": {
+      "tobias_paladin": 1
+     },
+     "reply": [
+      [
+       "tobias_paladin",
+       "Another time, at the wall. I'll show you instead of talking."
+      ],
+      [
+       "ramiro_primalist",
+       "Ya, that's the best way. Hands first, words later."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "nizar_chronomancer",
+     "No answer is also a method, my friends. Usually the most cautious one."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_cleanup_crew",
+  "cast": [
+   "wes_warrior",
+   "omar_venomancer",
+   "pieter_guardian"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "pieter_guardian",
+    "Manne, three men here who spent their working lives making other people's places safe. A tank farm, a block of flats, and a building site."
+   ],
+   [
+    "omar_venomancer",
+    "Ya basha, and every one of us was called the wrong name for it, exterminator, nuclear guy, fun police."
+   ],
+   [
+    "wes_warrior",
+    "Nobody thanks you when nothing happens. Twenty years, zero incidents, and nobody ever noticed. That's the job done right."
+   ],
+   [
+    "pieter_guardian",
+    "That's the rule, Wes. If they notice you, something already went wrong. {player}, which of us had the worst job?"
+   ]
+  ],
+  "choice": {
+   "asker": "pieter_guardian",
+   "options": [
+    {
+     "text": "Wes, nuclear waste wins.",
+     "impression": "truth",
+     "trust": {
+      "wes_warrior": 1
+     },
+     "reply": [
+      [
+       "wes_warrior",
+       "Copy that, it'll still be there in ten thousand years, and so will the paperwork."
+      ],
+      [
+       "omar_venomancer",
+       "Maalesh, I'll take second place. My rats only lasted a week."
+      ]
+     ]
+    },
+    {
+     "text": "Sherif, I'd never walk into a hive.",
+     "impression": "backs_me",
+     "trust": {
+      "omar_venomancer": 1
+     },
+     "reply": [
+      [
+       "omar_venomancer",
+       "Ha, el hamdulillah, finally someone who understands the job!"
+      ],
+      [
+       "pieter_guardian",
+       "A hive's a site with a bad safety record, Sherif, that's all."
+      ]
+     ]
+    },
+    {
+     "text": "Pieter, building sites are chaos.",
+     "impression": "listens",
+     "trust": {
+      "pieter_guardian": 1
+     },
+     "reply": [
+      [
+       "pieter_guardian",
+       "Ja, thank you. Two hundred men, one rulebook, and nobody reading it."
+      ],
+      [
+       "wes_warrior",
+       "That's the one I'd be afraid of, Pieter."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "wes_warrior",
+     "No answer, fair enough. Every one of those jobs was bad, and every one was worth doing."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "who_follows_you_home",
+  "cast": [
+   "taras_witchhunter",
+   "wes_warrior",
+   "faris_shaman"
+  ],
+  "affinity": 0.35,
+  "lines": [
+   [
+    "taras_witchhunter",
+    "My tourists, look. A dog, a mule, and a heron, all at the same fire. Kashtan, Wes's mule, and whatever that bird is that won't leave Faris."
+   ],
+   [
+    "faris_shaman",
+    "He isn't mine, Taras. He simply prefers to stand near quiet people. You two qualify, mostly."
+   ],
+   [
+    "wes_warrior",
+    "The mule shows up at the same time every morning. I give him an apple. He likes things he can count on, I figure."
+   ],
+   [
+    "taras_witchhunter",
+    "Kashtan met my minibus every morning for six years. I think we all just fed the right animal at the right time. {player}, which one is best?"
+   ]
+  ],
+  "choice": {
+   "asker": "taras_witchhunter",
+   "options": [
+    {
+     "text": "Kashtan, obviously.",
+     "impression": "backs_me",
+     "trust": {
+      "taras_witchhunter": 1
+     },
+     "reply": [
+      [
+       "taras_witchhunter",
+       "Dobre, khoroshyi, good boy! He heard that, look at his ears."
+      ],
+      [
+       "wes_warrior",
+       "Mule's not offended. Mule doesn't get offended."
+      ]
+     ]
+    },
+    {
+     "text": "The mule. Loyal and steady.",
+     "impression": "truth",
+     "trust": {
+      "wes_warrior": 1
+     },
+     "reply": [
+      [
+       "wes_warrior",
+       "Copy that, I'll tell him. He won't react, but I'll tell him."
+      ],
+      [
+       "faris_shaman",
+       "A good answer. Steady creatures are rare."
+      ]
+     ]
+    },
+    {
+     "text": "The heron. It chose Faris.",
+     "impression": "listens",
+     "trust": {
+      "faris_shaman": 1
+     },
+     "reply": [
+      [
+       "faris_shaman",
+       "He chose the quiet, habibi, not me. But thank you."
+      ],
+      [
+       "taras_witchhunter",
+       "Nu, the bird wins, Kashtan, I'm sorry."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "faris_shaman",
+     "No need to choose, everyone. They all came back tonight, and that's enough."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "laughing_at_danger",
+  "cast": [
+   "omar_venomancer",
+   "taras_witchhunter",
+   "callum_venomancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "callum_venomancer",
+    "Mates, I reckon we three are the calmest blokes on this whole world. A bug man, a radiation tour guide, and a snake keeper, and none of us has screamed once."
+   ],
+   [
+    "omar_venomancer",
+    "Ya gamaa, the trick is simple. The bigger the danger, the smaller the voice. Panic is what bites you, not the bug."
+   ],
+   [
+    "taras_witchhunter",
+    "I disagree a little. I'm calm because I'm terrified, all the time, quietly. It just comes out as jokes."
+   ],
+   [
+    "callum_venomancer",
+    "Yeah, nah, that's fair, Taras, that's every snake show I ever did. {player}, who's actually the calmest?"
+   ]
+  ],
+  "choice": {
+   "asker": "callum_venomancer",
+   "options": [
+    {
+     "text": "Sherif, he walks into a hive smiling.",
+     "impression": "backs_me",
+     "trust": {
+      "omar_venomancer": 1
+     },
+     "reply": [
+      [
+       "omar_venomancer",
+       "Ha, shukran, ya basha. Smiling is half the job."
+      ],
+      [
+       "taras_witchhunter",
+       "He's not wrong. It's very disturbing to watch."
+      ]
+     ]
+    },
+    {
+     "text": "Taras, being honest about the fear is brave.",
+     "impression": "truth",
+     "trust": {
+      "taras_witchhunter": 1
+     },
+     "reply": [
+      [
+       "taras_witchhunter",
+       "Dyakuyu, Kashtan knew already. He's the only one who's seen me sweat."
+      ],
+      [
+       "callum_venomancer",
+       "Fair dinkum, that's a better answer than mine."
+      ]
+     ]
+    },
+    {
+     "text": "Callum, nobody else holds a taipan.",
+     "impression": "jokes",
+     "trust": {
+      "callum_venomancer": 1
+     },
+     "reply": [
+      [
+       "callum_venomancer",
+       "Ha, she was a sweetheart, mate, just misunderstood."
+      ],
+      [
+       "omar_venomancer",
+       "Wallahi, he says that about every animal that could kill him."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "omar_venomancer",
+     "No answer, ya basha, very clever. Never choose between three crazy men."
+    ]
+   ]
+  }
  }
 ]
