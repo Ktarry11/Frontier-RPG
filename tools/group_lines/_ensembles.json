@@ -3838,5 +3838,269 @@
     ]
    ]
   }
+ },
+ {
+  "id": "nearest_the_fire",
+  "cast": [
+   "rui_cultist",
+   "owen_cultist",
+   "graham_warlock"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "graham_warlock",
+    "Budge up, loves, there's room for one more by the fire. Rui, you're practically sitting in it."
+   ],
+   [
+    "rui_cultist",
+    "Sorry, Graham, I like the warm. I'll move back a little, if you want."
+   ],
+   [
+    "owen_cultist",
+    "Leave him be, Graham, bach. Some of us sleep better near the light, and that's all anybody needs to know about it."
+   ],
+   [
+    "graham_warlock",
+    "Fair enough, pet. Then, {player}, you settle it, who gets the warmest spot tonight?"
+   ]
+  ],
+  "choice": {
+   "asker": "graham_warlock",
+   "options": [
+    {
+     "text": "Rui keeps it. He needs it most.",
+     "impression": "protective",
+     "trust": {
+      "rui_cultist": 1
+     },
+     "reply": [
+      [
+       "rui_cultist",
+       "Oh, obrigado, really. I'll make the tea, to pay for it."
+      ],
+      [
+       "graham_warlock",
+       "No, love, I make the tea, that's the rule. You just get warm."
+      ]
+     ]
+    },
+    {
+     "text": "Graham. Nurses never get the good chair.",
+     "impression": "jokes",
+     "trust": {
+      "graham_warlock": 1
+     },
+     "reply": [
+      [
+       "graham_warlock",
+       "Oh, give over, nobody's ever said that. I'll take it, and Rui can lean on me."
+      ],
+      [
+       "owen_cultist",
+       "Now then, that's a nice way to sort it."
+      ]
+     ]
+    },
+    {
+     "text": "Squeeze all three of you in.",
+     "impression": "truth",
+     "reply": [
+      [
+       "owen_cultist",
+       "Cosy, that is. Like the cab of the lorry in January."
+      ],
+      [
+       "rui_cultist",
+       "Sorry, Owen, is that your elbow? No, it's fine, really."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "owen_cultist",
+     "No answer, so we'll just budge up, the three of us, and nobody minds."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_keepers_of_names",
+  "cast": [
+   "federico_templar",
+   "stelios_necromancer",
+   "mauricio_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "mauricio_reaper",
+    "My honoured guests, look at us, a notary, a registrar of the dead and an undertaker, sharing one candle."
+   ],
+   [
+    "stelios_necromancer",
+    "Three men who keep lists of names, everyone present. Mine is simply the most permanent."
+   ],
+   [
+    "federico_templar",
+    "Mine is the hopeful one, I should say. I cross names off when people come home."
+   ],
+   [
+    "mauricio_reaper",
+    "Then let our host decide, {player}, which of our three books is the hardest to keep?"
+   ]
+  ],
+  "choice": {
+   "asker": "mauricio_reaper",
+   "options": [
+    {
+     "text": "Federico's. Hope is heavier.",
+     "impression": "truth",
+     "trust": {
+      "federico_templar": 1
+     },
+     "reply": [
+      [
+       "federico_templar",
+       "That is very kind, and I fear it is true. I thank you for it."
+      ],
+      [
+       "stelios_necromancer",
+       "An unusual ruling, and a fair one. I'll enter it."
+      ]
+     ]
+    },
+    {
+     "text": "Stelios's. Nobody comes off his.",
+     "impression": "listens",
+     "trust": {
+      "stelios_necromancer": 1
+     },
+     "reply": [
+      [
+       "stelios_necromancer",
+       "Correct, sadly, it only grows."
+      ],
+      [
+       "mauricio_reaper",
+       "And yet he keeps it beautifully, my honoured guests."
+      ]
+     ]
+    },
+    {
+     "text": "Mauricio's. He has to comfort everyone in it.",
+     "impression": "protective",
+     "trust": {
+      "mauricio_reaper": 1
+     },
+     "reply": [
+      [
+       "mauricio_reaper",
+       "Ay, mi amigo, you see it. Thank you, truly."
+      ],
+      [
+       "federico_templar",
+       "A fair ruling. Seconded, and so recorded."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "stelios_necromancer",
+     "No answer, which is the most diplomatic entry of all."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cold_hands",
+  "cast": [
+   "etienne_mage",
+   "sondre_stormbringer",
+   "gunnar_barbarian"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "HA, look at this, my lovely thirsty people, the three of us who actually like winter!"
+   ],
+   [
+    "etienne_mage",
+    "Real winter, mon ami, the kind where your eyelashes freeze. Montreal in January, minus thirty, and we still played outside."
+   ],
+   [
+    "sondre_stormbringer",
+    "In Bergen it does not get so cold, but it rains sideways for six months. I think that counts, a little."
+   ],
+   [
+    "gunnar_barbarian",
+    "It counts, it counts! So, {player}, whose winter is the toughest?"
+   ]
+  ],
+  "choice": {
+   "asker": "gunnar_barbarian",
+   "options": [
+    {
+     "text": "Etienne's. Minus thirty is a crime.",
+     "impression": "backs_me",
+     "trust": {
+      "etienne_mage": 1
+     },
+     "reply": [
+      [
+       "etienne_mage",
+       "C'est beau, merci! And we still went to school, eh."
+      ],
+      [
+       "gunnar_barbarian",
+       "HA, fine, fine, I'll pour him the first one."
+      ]
+     ]
+    },
+    {
+     "text": "Sondre's. Six months of sideways rain.",
+     "impression": "truth",
+     "trust": {
+      "sondre_stormbringer": 1
+     },
+     "reply": [
+      [
+       "sondre_stormbringer",
+       "Thank you, nobody ever chooses the rain. It is very tiring rain."
+      ],
+      [
+       "etienne_mage",
+       "Okay, okay, the rain is pretty bad, I'll give him that."
+      ]
+     ]
+    },
+    {
+     "text": "Gunnar's. He'd make a party of any of them.",
+     "impression": "jokes",
+     "trust": {
+      "gunnar_barbarian": 1
+     },
+     "reply": [
+      [
+       "gunnar_barbarian",
+       "HA, correct answer! Everybody drink, the winter is mine!"
+      ],
+      [
+       "sondre_stormbringer",
+       "That is not how winter works, but I will drink anyway."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "gunnar_barbarian",
+     "No answer, then the keg decides, and the keg says everybody wins!"
+    ]
+   ]
+  }
  }
 ]
