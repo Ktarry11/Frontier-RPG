@@ -112,7 +112,7 @@ RARES = {n for n, r in ROSTER.items() if r[3]}
 HANG_ROSTER = {
     "Underhang Gnawer":      ("beast_fast", 19, 20, None, "cs_gnawer_burrower", "cs_gnawer_burrower", "beast",
                               "physical", ["Underside Jaws", "Up Through the Rock", "Gnawed"]),
-    "Underhang Crawler":     ("beast_large", 19, 20, None, "cs_chain_crawler", "cs_chain_crawler", "bruiser",
+    "Underhang Crawler":     ("beast_large", 19, 20, None, "cs_underhang_crawler", "cs_chain_crawler", "bruiser",
                               "physical", ["Clinging Legs", "Drop on You", "Knocked Loose"]),
     "Drop Spitter":          ("beast_fast", 19, 20, None, "cs_gnawer_spitter", "cs_gnawer_spitter", "caster",
                               "nature", ["Spit Upward", "Acid Rain", "Eaten Through"]),
