@@ -37,9 +37,11 @@ LAMPKEEPER, SIGNALLER, MENDER, SKIFFMASTER, HOSTESS = "cr_lampkeeper", "cr_signa
 # ---- out round the ring
 BRIDGE, HUNTER, WATCHER, DOCKER = "cr_bridge_warden", "cr_wrack_hunter", "cr_rim_watcher", "cr_docker"
 
-HUB_GIVERS = {LAMPKEEPER, SIGNALLER, MENDER, SKIFFMASTER, HOSTESS}
+#: Farbeacon's keeper-at-arms gives a few plain jobs too (29 Nov 2026)
+PIET = "cr_trainer"
+HUB_GIVERS = {LAMPKEEPER, SIGNALLER, MENDER, SKIFFMASTER, HOSTESS, PIET}
 #: every Aetherian giver pays the Aetherians; the mender is Earthborn and pays nobody
-AETHERIAN_GIVERS = {LAMPKEEPER, SIGNALLER, SKIFFMASTER, HOSTESS, BRIDGE, HUNTER, WATCHER, DOCKER}
+AETHERIAN_GIVERS = {LAMPKEEPER, SIGNALLER, SKIFFMASTER, HOSTESS, BRIDGE, HUNTER, WATCHER, DOCKER, PIET}
 
 
 def k(target, n, zone=CR):
@@ -62,8 +64,10 @@ FETCH_DROPS = {
     "Animated Ledger": [("crq_ledger_page", "Bonded Ledger Page", "A page torn out of a walking ledger. The entries "
                          "on it keep rewriting themselves in a hand that isn't anyone's.")],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Crated Specimen": [("crq_shipping_tag", "A Torn Shipping Tag", "A paper tag on a wire, torn off a crate. It gives a number, a weight, and a destination that's been scratched out.", 0.15)],
+}
+STARTER_IDS = {"crq_shipping_tag": "crx_a_torn_tag"}
 
 
 def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None, nxt=None, zone=CR, **engine):
@@ -378,4 +382,43 @@ def build():
         grant_items=carry("crq_spice_box", "Bette's Spice Box", "A small lacquered box of spices, pepper and dried "
                           "herbs in twists of paper, a note on top that says don't give it all away."),
         turn_in_npc_id="ad_innkeeper", requires_quests=["crx_the_sunward_causeway"]))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("crx_harpies_on_the_shore", "Harpies on the Shore", PIET, 18, 19, "Keeper-at-Arms'",
+        "A post at the edge of the sky gets visitors with teeth, and this week it's the Wrack Harpy. They come in off "
+        "the Wrack Shore and shriek at the keepers on the wall until nobody can hear the signals. Thin them out on "
+        "the Wrack Shore for me.",
+        [k("Wrack Harpy", 6)],
+        "Cover your ears when they open their mouths. It's the shriek that does the damage.",
+        "The wall's quiet, and the signaller can hear himself think.\n\nHe says that's a mixed blessing. I've "
+        "told him to keep it to himself.",
+        zone=CR))
+    A(Q("crx_rock_on_the_rim", "Rock on the Rim", PIET, 19, 20, "Keeper-at-Arms'",
+        "The Chewed Rock Elemental climbs up out of the Gnawed Rim and walks toward the post like it's got somewhere "
+        "to be. I'd rather it didn't get there. Break them up on the Gnawed Rim, and I'll keep the wall for the "
+        "things with teeth.",
+        [k("Chewed Rock Elemental", 5)],
+        "They're full of holes. Hit them where they're thinnest, and they'll fold.",
+        "Broken, every one, and the rim's a little quieter.\n\nThe watcher says the holes in them match the holes "
+        "in the rock. I don't want to know what that means.",
+        zone=CR))
+    A(Q("crx_sentinels_on_the_causeway", "Sentinels on the Causeway", PIET, 21, 22, "Keeper-at-Arms'",
+        "The Causeway Sentinel holds the road off the ring for the Ascendancy, and they've started turning back our "
+        "own skiffs' crews when they walk out to fish. A keeper should be able to walk to the end of her own island. "
+        "Clear the sentinels off the Sunward Causeway.",
+        [k("Causeway Sentinel", 5)],
+        "They hold the road in pairs. Break one, and the other's got to choose.",
+        "The crews walked out to the end of the Causeway this morning and caught their supper.\n\nThe depot will "
+        "send more sentinels, and it can. We'll be out fishing.",
+        zone=CR))
+    A(Q("crx_a_torn_tag", "A Torn Tag", "item:crq_shipping_tag", 20, 21, "Shipping-Tag",
+        "Item four hundred and twelve weighs two stone, and the contents are marked living. The destination's been "
+        "scratched out, and under it someone's pencilled the capital, don't open. Dockhand Tobin Ashgrove loads the depot's skiffs, and he'd know where "
+        "this one went.",
+        [deliver("crq_shipping_tag", "Take the shipping tag to Dockhand Tobin Ashgrove in the Tithe Yards")],
+        "It says living. Somebody's packed something alive in a crate.",
+        "Four hundred and twelve. I loaded that one, and it was breathing through the slats.\n\nIt went on the "
+        "capital skiff with the instruments. I didn't ask what it was. I'm starting to wish I had.",
+        zone=CR, turn_in_npc_id=DOCKER))
     return out

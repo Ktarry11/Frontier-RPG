@@ -28,6 +28,9 @@ from tools import handbuilt_caelora_crownlands as CL  # noqa: E402
 
 #: npc_id -> (zone module, name, race, gender, variant, facing, greeting, extra fields)
 AMBIENT = {
+    # the Horde envoy (Kyle, 29 Nov 2026: "a sprinkle" of other races)
+    "ad_envoy": (AD, "Magister Saevin Sunmere", "blood_elf", M, 3, "down",
+        "The Sunreach Conclave sent me to study how the Aetherians bind magic into stone. Their magic's older than Quel'Thalas, and I'd like to learn from it before the Ascendancy burns through it all.", {}),
     # ---- Ardenhall: the Forecourt
     "ad_gate_captain": (AD, "Captain Hollis Varne", "aetherian", M, 10, "right",
                         "House Ardenne's guard keeps this gate, whatever the assessor beside me thinks. Come in, keep "

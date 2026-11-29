@@ -6869,6 +6869,14 @@
         "category": "quest",
         "description": "A crystal heart in a brass cage, still ticking faintly, as if it's listening for something.",
         "chance": 0.75
+      },
+      {
+        "item_id": "weq_maker_plate",
+        "name": "A Worn Maker's Plate",
+        "category": "quest",
+        "description": "A brass plate pried off a gearhound's flank, stamped with a maker's mark and a date four hundred years old.",
+        "chance": 0.15,
+        "starts_quest_id": "wex_a_makers_plate"
       }
     ],
     "Waking Shard": [
@@ -7013,6 +7021,14 @@
         "category": "quest",
         "description": "A sealed order on heavy paper under the Ascendancy's sunburst. It lists what the Athenaeum holds by room, and the rooms are ticked off as they're emptied.",
         "chance": 0.6
+      },
+      {
+        "item_id": "lzq_student_notebook",
+        "name": "A Confiscated Notebook",
+        "category": "quest",
+        "description": "A student's notebook taken at the cordon, full of sketches of the Athenaeum and an inquisitor's notes in the margins.",
+        "chance": 0.15,
+        "starts_quest_id": "lzx_a_confiscated_notebook"
       }
     ],
     "Cloudskate": [
@@ -7175,6 +7191,56 @@
         "category": "quest",
         "description": "A bound register of every house seal the Lord-Warden holds, the date he took it, and which strongroom it sits in.",
         "chance": 0.4
+      }
+    ],
+    "Splitstone Lookout": [
+      {
+        "item_id": "scq_signal_mirror",
+        "name": "A Lookout's Signal Mirror",
+        "category": "quest",
+        "description": "A polished crystal mirror on a cord, the kind the Splitstone lookouts flash to each other. Scratched into the back is a list of signals.",
+        "chance": 0.15,
+        "starts_quest_id": "scx_a_lookouts_mirror"
+      }
+    ],
+    "Ruin Shade": [
+      {
+        "item_id": "srq_family_portrait",
+        "name": "A Faded Family Portrait",
+        "category": "quest",
+        "description": "A small painted portrait of a family on a Lowmere doorstep, the paint gone soft with damp. A name is written on the back.",
+        "chance": 0.15,
+        "starts_quest_id": "srx_a_faded_portrait"
+      }
+    ],
+    "Sanctuary Shade": [
+      {
+        "item_id": "gcq_grave_token",
+        "name": "A Keeper's Grave-Token",
+        "category": "quest",
+        "description": "A small bronze token of the kind the keepers bury with their dead, a name and a tree stamped into it.",
+        "chance": 0.15,
+        "starts_quest_id": "gcx_a_keepers_token"
+      }
+    ],
+    "Crated Specimen": [
+      {
+        "item_id": "crq_shipping_tag",
+        "name": "A Torn Shipping Tag",
+        "category": "quest",
+        "description": "A paper tag on a wire, torn off a crate. It gives a number, a weight, and a destination that's been scratched out.",
+        "chance": 0.15,
+        "starts_quest_id": "crx_a_torn_tag"
+      }
+    ],
+    "Valcrest Household Guard": [
+      {
+        "item_id": "cwq_servants_note",
+        "name": "A Folded Servant's Note",
+        "category": "quest",
+        "description": "A note folded small and tucked into a guard's glove, in a careful maid's hand. It's addressed to Linnet.",
+        "chance": 0.15,
+        "starts_quest_id": "cwx_a_note_for_linnet"
       }
     ]
   }

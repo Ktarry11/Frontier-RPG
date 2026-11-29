@@ -287,7 +287,12 @@ class IconUIHelper:
         """
         icon_id = item_data.get("icon_id")
         if icon_id:
-            return self.renderer.get_icon_surface(icon_id, size)
+            surf = self.renderer.get_icon_surface(icon_id, size)
+            if surf is not None and item_data.get("starts_quest_id"):
+                # an item that starts a quest wears a golden ! (ui/quest_mark.py)
+                from ui.quest_mark import on_icon
+                surf = on_icon(surf)
+            return surf
         # NO rarity_* FALLBACK. This used to map rarity -> "rarity_common",
         # "rarity_epic" and so on, which reads like a deliberate tier of
         # placeholder art. None of those five files has ever existed in any

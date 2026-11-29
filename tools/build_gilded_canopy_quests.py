@@ -22,6 +22,7 @@ from tools import gilded_canopy_quests as GQ  # noqa: E402
 B.SQ = GQ
 B.OUT = ROOT / "data/quests/gilded_canopy.json"
 B.FACTION_BY_GIVER = {g: "aetherians" for g in GQ.AETHERIAN_GIVERS}
+B.FACTION_BY_GIVER.update(getattr(GQ, "ENVOY_FACTIONS", {}))
 B.ID_PREFIX = "gcx_"
 B.ITEM_PREFIX = "gcg_"
 B.MAPS = {

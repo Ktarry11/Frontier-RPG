@@ -22,6 +22,7 @@ from tools import lenswold_quests as LQ  # noqa: E402
 B.SQ = LQ
 B.OUT = ROOT / "data/quests/lenswold.json"
 B.FACTION_BY_GIVER = {g: "aetherians" for g in LQ.AETHERIAN_GIVERS}
+B.FACTION_BY_GIVER.update(getattr(LQ, "ENVOY_FACTIONS", {}))
 B.ID_PREFIX = "lzx_"
 B.ITEM_PREFIX = "lzg_"
 B.MAPS = {

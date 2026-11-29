@@ -3231,6 +3231,537 @@
       ],
       "gear_reward_gear_level": 25,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_lynx_on_the_landing",
+      "title": "Lynx on the Landing",
+      "giver_npc_id": "ad_skiffmaster",
+      "zone": "ardenhall",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The house's skiffs fly from the terrace's edge, and the Estate Hunting Lynx has started stalking my passengers on the Crown Stair Foot before they ever reach the gate. Hunt a few of them down for me. I'd like my passengers to arrive with all their fingers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Estate Hunting Lynx",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "Listen for the collar bells. They'll give themselves away every time.",
+      "turn_in_text": "My passengers came through the gate this morning with every finger they set out with.\n\nI'll fly you anywhere the wind allows, whenever you like. Hold on to the straps.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Skiffmaster's Breastplate",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 120,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Skiffmaster's Slippers",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Skiffmaster's Wristguards",
+          "slot": "wrist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 55,
+          "required_level": 18,
+          "sell_price": 621,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_apes_on_the_levy_road",
+      "title": "Apes on the Levy Road",
+      "giver_npc_id": "ad_assessor",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "Don't look at me like that, I'm only doing my job. The Menagerie Ape keeps overturning the levy carts in the Hanging Gardens, and the Lord-Warden counts every spilled sack against this house. Thin the apes out, and I'll write down that the house paid in full. It'll be the first true thing in my book all week.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Menagerie Ape",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "I won't tell the Matriarch you helped me. You won't tell the Lord-Warden I asked.",
+      "turn_in_text": "The carts came through upright, and I've written the house down as paid in full.\n\nI didn't ask for this post, you know. I write down what I'm told. Some days I write down what's true instead, and nobody's noticed yet.",
+      "next_quest_id": null,
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Assessor's Knife",
+          "slot": "main_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1441,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_11",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Assessor's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 46,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Assessor's Sabatons",
+          "slot": "feet",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 98,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_lancers_for_practice",
+      "title": "Lancers for Practice",
+      "giver_npc_id": "ad_trainer",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "My students have learned the sword against apes and hounds, and now they want to learn it against soldiers. The Road Sky Lancer patrols the Sun Road, and you've seen how they fight. Bring a few down while my students watch from the plaza. They learn more from watching you than from listening to me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Road Sky Lancer",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "Show them the dive, and show them what's coming after it.",
+      "turn_in_text": "My students watched every pass, and one of them's started practising the sidestep in the meadow.\n\nShe's terrible at it. She'll be good in a year. That's how it goes.",
+      "next_quest_id": null,
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Master-at-Arms' Greatsword",
+          "slot": "main_hand",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 2081,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_43",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Master-at-Arms' Armwraps",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 39,
+          "required_level": 21,
+          "sell_price": 832,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Master-at-Arms' Hood",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 33,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_59"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_a_note_for_linnet",
+      "title": "A Note for Linnet",
+      "giver_npc_id": "item:cwq_servants_note",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "Linnet, they took Bess and Ada for questioning and they haven't come back. If you're still slipping out at the bridge, tell somebody, anybody at all. Whoever wrote it didn't sign it. Linnet Marrick, the Valcrest maid, waits near the Bastide's bridge on the Sun Road.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_servants_note",
+          "count": 1,
+          "label": "Take the note to Linnet Marrick at the Bastide's bridge"
+        }
+      ],
+      "accept_text": "Somebody in that household trusted a guard's glove to carry this. That's how frightened they are.",
+      "turn_in_text": "That's Maud's hand, from the kitchen. Bess and Ada are the girls I told you about.\n\nThey're home now, the inquisitors let them go when they left the Lady's rooms. But Maud didn't know. I'll tell her tonight, and I'll tell her who brought this out.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "cl_valcrest_maid",
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Note Hauberk",
+          "slot": "chest",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 96,
+          "required_level": 22,
+          "sell_price": 1820,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Note Sash",
+          "slot": "waist",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 20,
+          "required_level": 22,
+          "sell_price": 1001,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Note Sabatons",
+          "slot": "feet",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 100,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_wisps_on_the_plinths",
+      "title": "Wisps on the Plinths",
+      "giver_npc_id": "ad_envoy",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "The founders' plinths are leaking magic like cracked jars, and the Plinth Wisp gathers round the Founders' Isles to drink what spills out. Disperse them for me. I'll take my readings while the plinths are quiet.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Plinth Wisp",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're made of loose mana. Hit them, and they'll come apart in your hands.",
+      "turn_in_text": "The plinths are quiet, and my readings are clean for once.\n\nThat stone was carved before my people ever crossed the sea. I'd rather the Ascendancy didn't drain it before we've learned what it knows.",
+      "next_quest_id": null,
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Magister's Grips",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 39,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Magister's Spaulders",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 78,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Magister's Pendant",
+          "slot": "neck",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 999,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_07"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_gravity_binders",
+      "title": "The Gravity Binders",
+      "giver_npc_id": "ad_envoy",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "The Ascendancy's Bastide Gravity Binder holds the Valcrest Bastide's walls up by force, and it's cracking the stone it's holding. A magister knows misused power when he sees it. Bring a few of them down at the Valcrest Bastide, and I'll study the spells they leave behind.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastide Gravity Binder",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll try to pull you off your feet. Keep low, and don't let go of your weapon.",
+      "turn_in_text": "Their spells unwound the moment they fell, and I caught every thread.\n\nThe Aetherians are the Horde's allies now, but the Ascendancy isn't. I'd like the Conclave to understand the difference before somebody gets it wrong.",
+      "next_quest_id": null,
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Magister's Cap",
+          "slot": "head",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 50,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_03"
+        },
+        {
+          "name": "Magister's Band",
+          "slot": "ring",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 1092,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_09"
+        },
+        {
+          "name": "Magister's Gauntlets",
+          "slot": "hands",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 66,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_27"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

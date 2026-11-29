@@ -22,6 +22,7 @@ from tools import crownlands_quests as LQ  # noqa: E402
 B.SQ = LQ
 B.OUT = ROOT / "data/quests/crownlands.json"
 B.FACTION_BY_GIVER = {g: "aetherians" for g in LQ.AETHERIAN_GIVERS}
+B.FACTION_BY_GIVER.update(getattr(LQ, "ENVOY_FACTIONS", {}))
 B.ID_PREFIX = "cwx_"
 B.ITEM_PREFIX = "cwg_"
 B.MAPS = {

@@ -32,6 +32,9 @@ from tools import handbuilt_caelora_loftwood as LW  # noqa: E402
 
 #: npc_id -> (zone module, name, race, gender, variant, facing, greeting, extra fields)
 AMBIENT = {
+    # the Horde envoy (Kyle, 29 Nov 2026: "a sprinkle" of other races)
+    "lw_envoy": (LW, "Envoy Tahko Skyhoof", "tauren", M, 5, "down",
+        "Elder Longtread sent me from Camp Taurajo to learn about the great tree. My people lost a city when the world changed, so we listen carefully when someone tells us their home is dying.", {}),
     # ---- out in the Canopy
     "gc_branch_pruner": (GC, "Pruner Wren Talley", "aetherian", F, 8, "left",
                          "This bough wasn't here last spring. It grew right across the gap and the Longspan's anchor "
@@ -74,7 +77,7 @@ AMBIENT = {
     "ct_loftwood": (LW, "Trainer Faelan Rook", "aetherian", M, 9, "down",
                     "I trained the keepers' wardens before the order split, and I train whoever climbs the lift now. "
                     "Tell me your discipline and we'll begin.", {"trains_class": "*"}),
-    "lw_innkeeper": (LW, "Innkeeper Mirabel Thorne", "aetherian", F, 16, "down",
+    "lw_innkeeper": (LW, "Keeper Aurel Quan", "aetherian", F, 16, "down",
                      "The Treehouse Inn sways when the wind's up, so hold the rail on the stairs. There's a bed if you "
                      "want one, and I'll mark you as one of mine.", {}),
     "mailbox_lw_innkeeper": (LW, "Mailbox", "aetherian", M, 0, "down",

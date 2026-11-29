@@ -143,6 +143,27 @@ TANARIS = {
 for _icon, _ids in TANARIS.items():
     GROUPS[_icon] = (GROUPS.get(_icon, "") + " " + _ids).strip()
 
+#: the sky's hand picks (29 Nov 2026), for the items the name rules got wrong (blankets drawn as a totem, a waybill as an
+#: idol) and the items that start quests when they drop
+SKY = {
+    "qi_tablet": "weq_maker_plate",
+    "vt_locket": "srq_family_portrait",
+    "qi_signet": "gcq_grave_token",
+    "qi_journal": "lzq_student_notebook",
+    "qi_ticket": "crq_shipping_tag",
+    "qi_crystal": "scq_signal_mirror scq_stolen_offcut scq_gnawed_crystal",
+    "qi_letter": "cwq_servants_note",
+    "qi_gold_thread": "cwq_blankets",
+    "qi_seed_sack": "srq_loftwood_satchel",
+    "qi_clay_jar": "scq_warden_supper",
+    "qi_papers": "scq_waybill",
+    "qi_heart_stone": "scq_grey_heart",
+    "qi_chalice": "cwq_altar_plate",
+    "qi_ore": "scq_spoil_core",
+}
+for _icon, _ids in SKY.items():
+    GROUPS[_icon] = (GROUPS.get(_icon, "") + " " + _ids).strip()
+
 ICON_DIRS = ["quest_items", "vendor_trash"]
 
 

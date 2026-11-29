@@ -44,6 +44,7 @@ HUB_SHARE = 0.7        # Kyle's ~70%: Anchorhold gives most of them
 
 #: who pays for a quest: every Aetherian giver pays the Aetherians
 FACTION_BY_GIVER = {g: "aetherians" for g in SQ.AETHERIAN_GIVERS}
+FACTION_BY_GIVER.update(getattr(SQ, "ENVOY_FACTIONS", {}))
 DEFAULT_FACTION = None
 FACTION_BY_STARTER = {}
 ID_PREFIX = "srx_"
