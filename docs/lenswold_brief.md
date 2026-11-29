@@ -80,6 +80,24 @@ when they closed the doors. The finale is the Undercroft. It shows the player th
 whatever it was measuring, and that the World Tree's touch has started it again. It still answers nothing about the
 Gnawers, and it sends the question on to the capital.
 
+## The route becomes seven maps (Kyle, 28 Nov 2026)
+
+Kyle asked whether 1-24 was too linear: one way in and one way out of every map. His fix: "we need 3", a parallel
+zone, plus "a side zone from Lenswold into a separate island that can be 18-22 but won't lead anywhere else. So this
+gives options... so that's 7 maps before lvl 24 and the capital."
+
+    the White Expanse (1-6) -> the Shattered Reaches (6-11) -> the Gilded Canopy (10-16) ---\
+                                                         \-> a new zone (9-17) ----------> the Lenswold (15-20)
+                                                                                              |-> a dead-end island (18-22)
+                                                                                              \-> the Crownlands (18-24)
+
+- **The 9-17 zone** branches off the Shattered Reaches and comes out at the Lenswold, so players take the Canopy or
+  the new zone and both roads meet at 15-20. The Lenswold needs a second way in for it (a later portal on its west
+  side, placed when that zone is built). Its brief comes after the Lenswold.
+- **The 18-22 island** hangs off the Drift Platforms: every platform instrument points at it, and a long light bridge
+  runs from Drift B out to it. It leads nowhere else. Its brief comes after the Lenswold.
+- **Order** (Kyle): finish the Lenswold first, then the island, then the 9-17 zone, then the Crownlands.
+
 ## Recruits (placed after the route's zones)
 
 None planned for the Lenswold yet. Ines, Andres and Nadim still wait for the Canopy.
