@@ -6601,5 +6601,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_broken_pump",
+  "cast": [
+   "marta_tinker",
+   "rafael_tinker",
+   "diego_tinker"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "marta_tinker",
+    "Listen, hear that? The pump's singing wrong. Bearing, third from the left, I'd bet my oil can."
+   ],
+   [
+    "diego_tinker",
+    "My friends, she's not broken, she's tired! She's been pumping for a hundred years, let's talk to her first!"
+   ],
+   [
+    "rafael_tinker",
+    "Bah, let's just strip it, tche! Ten minutes, all the parts on the floor, and we'll know everything!"
+   ],
+   [
+    "marta_tinker",
+    "Three mechanics and one pump. {player}, how do we fix it?"
+   ]
+  ],
+  "choice": {
+   "asker": "marta_tinker",
+   "options": [
+    {
+     "text": "Marta listens, then fixes it.",
+     "impression": "responsible",
+     "trust": {
+      "marta_tinker": 1
+     },
+     "reply": [
+      [
+       "marta_tinker",
+       "Dobra, ten seconds of quiet, everybody."
+      ],
+      [
+       "rafael_tinker",
+       "Ten seconds, okay. Tche, this is torture."
+      ]
+     ]
+    },
+    {
+     "text": "Rafael strips it down.",
+     "impression": "reckless",
+     "trust": {
+      "rafael_tinker": 1
+     },
+     "reply": [
+      [
+       "rafael_tinker",
+       "Beleza, everybody stand back, parts incoming!"
+      ],
+      [
+       "marta_tinker",
+       "Kurwa, I'll be putting it back together, then."
+      ]
+     ]
+    },
+    {
+     "text": "Let Diego talk to it first.",
+     "impression": "jokes",
+     "trust": {
+      "diego_tinker": 1
+     },
+     "reply": [
+      [
+       "diego_tinker",
+       "Thank you, hello, my beautiful, we're here to help you."
+      ],
+      [
+       "marta_tinker",
+       "He's talking to a pump. I talk to pumps, but quietly."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "diego_tinker",
+     "Nobody decides, then we do all three at once, like a real workshop, and the pump decides who was right."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "who_swims_first",
+  "cast": [
+   "hana_shaman",
+   "carolina_shaman",
+   "sondre_stormbringer"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "hana_shaman",
+    "Right, water people, there's a ship on the reef and somebody's got to swim the line out, I'm going."
+   ],
+   [
+    "carolina_shaman",
+    "Calma, Hana, meu bem, the current's pulling left. Let me feel it first, then we go."
+   ],
+   [
+    "sondre_stormbringer",
+    "I think perhaps the boat should go out with the line, and nobody swims at all. That is the sensible way."
+   ],
+   [
+    "hana_shaman",
+    "Sensible's slow, mate. {player}, who goes first?"
+   ]
+  ],
+  "choice": {
+   "asker": "hana_shaman",
+   "options": [
+    {
+     "text": "Hana, you swim it.",
+     "impression": "backs_me",
+     "trust": {
+      "hana_shaman": 1
+     },
+     "reply": [
+      [
+       "hana_shaman",
+       "Chur, watch me, team!"
+      ],
+      [
+       "carolina_shaman",
+       "I'll be in the shallows, meu bem, just in case."
+      ]
+     ]
+    },
+    {
+     "text": "Carolina reads the current first.",
+     "impression": "listens",
+     "trust": {
+      "carolina_shaman": 1
+     },
+     "reply": [
+      [
+       "carolina_shaman",
+       "Obrigada, give me one minute with my hand in the water."
+      ],
+      [
+       "hana_shaman",
+       "One minute, then I'm going, mate."
+      ]
+     ]
+    },
+    {
+     "text": "Sondre takes the boat out.",
+     "impression": "responsible",
+     "trust": {
+      "sondre_stormbringer": 1
+     },
+     "reply": [
+      [
+       "sondre_stormbringer",
+       "Thank you, I will tie a good knot, and nobody gets wet."
+      ],
+      [
+       "hana_shaman",
+       "Boring, safe, fine."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "sondre_stormbringer",
+     "No answer, then. Uff, we will all go, carefully, which is what usually happens."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "what_goes_in_the_record",
+  "cast": [
+   "fiona_witchhunter",
+   "sophia_mage",
+   "kesten_the_catalogued"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "kesten_the_catalogued",
+    "The village elder's statement, everyone. I'd like to file it exactly as spoken. Forty-one words."
+   ],
+   [
+    "sophia_mage",
+    "Kesten, half of those forty-one words mean something else in orcish. A literal record would be a false one."
+   ],
+   [
+    "fiona_witchhunter",
+    "And I'd like to know which half's true before anybody files anything. Aye, I'm a lot. I'll need it in writing."
+   ],
+   [
+    "kesten_the_catalogued",
+    "Three record-keepers, one statement. {player}, how does it go in?"
+   ]
+  ],
+  "choice": {
+   "asker": "kesten_the_catalogued",
+   "options": [
+    {
+     "text": "Word for word, Kesten's way.",
+     "impression": "responsible",
+     "trust": {
+      "kesten_the_catalogued": 1
+     },
+     "reply": [
+      [
+       "kesten_the_catalogued",
+       "Thank you, forty-one words, dated, and shelved."
+      ],
+      [
+       "sophia_mage",
+       "I'll write the meaning in the margin, if I may."
+      ]
+     ]
+    },
+    {
+     "text": "Sophia translates the meaning.",
+     "impression": "listens",
+     "trust": {
+      "sophia_mage": 1
+     },
+     "reply": [
+      [
+       "sophia_mage",
+       "Thank you, it will be longer, and it will be right."
+      ],
+      [
+       "fiona_witchhunter",
+       "And I'll check it against what we saw."
+      ]
+     ]
+    },
+    {
+     "text": "Fiona checks it first.",
+     "impression": "truth",
+     "trust": {
+      "fiona_witchhunter": 1
+     },
+     "reply": [
+      [
+       "fiona_witchhunter",
+       "Aye, give me a day. Then we'll know what we're filing."
+      ],
+      [
+       "kesten_the_catalogued",
+       "A day is acceptable. Twenty-four hours exactly."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "fiona_witchhunter",
+     "No ruling, then it goes in all three ways, and the next reader can sort it out."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "best_sport",
+  "cast": [
+   "imelda_primalist",
+   "hugo_guardian",
+   "iker_guardian"
+  ],
+  "affinity": 0.5,
+  "lines": [
+   [
+    "iker_guardian",
+    "Aupa, champions, three athletes at one fire! Settle it, best sport in the world, and I'm saying pelota!"
+   ],
+   [
+    "hugo_guardian",
+    "Football, Iker, obviously, yes, yes, yes! Eleven people, one ball, and me between the posts."
+   ],
+   [
+    "imelda_primalist",
+    "Boxing, two people, rules, a count. Nobody to blame but yourself."
+   ],
+   [
+    "iker_guardian",
+    "Three sports, three athletes. {player}, you decide, and the loser buys dinner!"
+   ]
+  ],
+  "choice": {
+   "asker": "iker_guardian",
+   "options": [
+    {
+     "text": "Boxing, Imelda's right.",
+     "impression": "truth",
+     "trust": {
+      "imelda_primalist": 1
+     },
+     "reply": [
+      [
+       "imelda_primalist",
+       "Salamat, dinner's on Iker."
+      ],
+      [
+       "hugo_guardian",
+       "Fine, fine, but I want a rematch."
+      ]
+     ]
+    },
+    {
+     "text": "Football, obviously.",
+     "impression": "backs_me",
+     "trust": {
+      "hugo_guardian": 1
+     },
+     "reply": [
+      [
+       "hugo_guardian",
+       "Yes, thank you, somebody understands!"
+      ],
+      [
+       "iker_guardian",
+       "Ostia, I'm buying, aren't I."
+      ]
+     ]
+    },
+    {
+     "text": "Pelota, Iker wins.",
+     "impression": "jokes",
+     "trust": {
+      "iker_guardian": 1
+     },
+     "reply": [
+      [
+       "iker_guardian",
+       "Venga, a person of taste! Dinner's on the keeper!"
+      ],
+      [
+       "imelda_primalist",
+       "Never seen it. I'll take your word."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "imelda_primalist",
+     "No decision, then it's a draw, and everyone buys their own."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "passing_it_on",
+  "cast": [
+   "anjali_druid",
+   "ama_priest",
+   "hugo_guardian"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "anjali_druid",
+    "I have a question for the three of us. Each of us is training someone young to do what we do. How do you know when they're ready?"
+   ],
+   [
+    "ama_priest",
+    "When they do it your way without you there, love. That's how I'll know."
+   ],
+   [
+    "hugo_guardian",
+    "When they call for the ball without being told! That's the moment, every time."
+   ],
+   [
+    "anjali_druid",
+    "And I suspect we're all frightened of that moment. {player}, how do you know someone's ready?"
+   ]
+  ],
+  "choice": {
+   "asker": "anjali_druid",
+   "options": [
+    {
+     "text": "When they correct you.",
+     "impression": "jokes",
+     "trust": {
+      "anjali_druid": 1
+     },
+     "reply": [
+      [
+       "anjali_druid",
+       "Oh, that is exactly right, and I shall treasure the day."
+      ],
+      [
+       "ama_priest",
+       "God help us all, then."
+      ]
+     ]
+    },
+    {
+     "text": "When you can sleep while they work.",
+     "impression": "truth",
+     "trust": {
+      "ama_priest": 1
+     },
+     "reply": [
+      [
+       "ama_priest",
+       "Yes, that's it. That's the whole of it, love."
+      ],
+      [
+       "hugo_guardian",
+       "Sleep, I haven't slept since I got here."
+      ]
+     ]
+    },
+    {
+     "text": "When they stop needing you to shout.",
+     "impression": "listens",
+     "trust": {
+      "hugo_guardian": 1
+     },
+     "reply": [
+      [
+       "hugo_guardian",
+       "Yes, yes, yes! And then I don't know what I'm for. That's the frightening bit."
+      ],
+      [
+       "anjali_druid",
+       "You'll find out, my dear. We all will."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ama_priest",
+     "No answer, probably the right one. You never know until they've done it."
+    ]
+   ]
+  }
  }
 ]

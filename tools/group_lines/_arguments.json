@@ -5774,5 +5774,285 @@
     "Copy that, but I'd still like a lamp lit. {player}, feel, or instruments?"
    ]
   ]
+ },
+ {
+  "id": "listen_before_you_switch",
+  "between": [
+   "marta_tinker",
+   "rafael_tinker"
+  ],
+  "asker": "rafael_tinker",
+  "stakes": "low",
+  "sides": {
+   "marta_tinker": "you listen to a machine before you touch it, every time, or you break what's left",
+   "rafael_tinker": "you switch it on and see what happens, because the crash tells you more than the silence"
+  },
+  "third": "Marta listens for ten seconds and Rafael switches it on, and the pump starts first time for both of them.",
+  "lines": [
+   [
+    "rafael_tinker",
+    "Marta, tche, it's a pump! Switch it on and we'll hear what's wrong, that's the fastest way!"
+   ],
+   [
+    "marta_tinker",
+    "Kurwa, Rafael, you switch it on and the bearing goes and then it's two broken things. Listen first, ten seconds."
+   ],
+   [
+    "rafael_tinker",
+    "Ten seconds is forever! {player}, switch it on or listen?"
+   ]
+  ]
+ },
+ {
+  "id": "waiting_at_the_door",
+  "between": [
+   "marta_tinker",
+   "ivan_warrior"
+  ],
+  "asker": "ivan_warrior",
+  "stakes": "medium",
+  "sides": {
+   "marta_tinker": "you wait for your family as long as it takes, because if you stop, they'll come and find you didn't",
+   "ivan_warrior": "you set up a life where they can find you, because nobody finds a person standing in a doorway"
+  },
+  "third": "They agree to leave notes at every hub with an address on them, and Marta admits an address is a kind of waiting too.",
+  "lines": [
+   [
+    "ivan_warrior",
+    "Marta, every week you go to the hub and read the list. Every week, nothing. Is like waiting for a tram that's been cancelled."
+   ],
+   [
+    "marta_tinker",
+    "And if I stop going, Ivan, and the week I stop is the week they're on it? I'm not risking that."
+   ],
+   [
+    "ivan_warrior",
+    "Nobody finds a person standing at a door. {player}, tell her, wait or build?"
+   ]
+  ]
+ },
+ {
+  "id": "write_it_or_grow_it",
+  "between": [
+   "anjali_druid",
+   "amber_druid"
+  ],
+  "asker": "amber_druid",
+  "stakes": "low",
+  "sides": {
+   "anjali_druid": "a forest nobody has written down is a forest nobody can save, so the record comes first",
+   "amber_druid": "a forest you've written down is still dying, so the planting comes first"
+  },
+  "third": "Anjali records while Amber plants, and they swap for an afternoon, and both of them do the other's job worse.",
+  "lines": [
+   [
+    "amber_druid",
+    "Anjali, you've spent three days labelling the sick grove. In three days I could've had sedge in the ground."
+   ],
+   [
+    "anjali_druid",
+    "And in three hundred years, my dear, nobody would know what the grove was before it was sick. The record matters."
+   ],
+   [
+    "amber_druid",
+    "So does the grove. {player}, write it or plant it?"
+   ]
+  ]
+ },
+ {
+  "id": "the_label_and_the_brush",
+  "between": [
+   "anjali_druid",
+   "haruto_runemaster"
+  ],
+  "asker": "haruto_runemaster",
+  "stakes": "low",
+  "sides": {
+   "anjali_druid": "a label is for reading, and a clear plain hand is all it needs",
+   "haruto_runemaster": "a label is a stroke like any other, and a careless stroke is careless whatever it's for"
+  },
+  "third": "Haruto writes her one label in his best hand, and Anjali frames it and goes back to her own.",
+  "lines": [
+   [
+    "haruto_runemaster",
+    "Professor, forgive me. Your labels are correct, and the strokes are careless. The hand should honour the plant."
+   ],
+   [
+    "anjali_druid",
+    "Haruto, my dear, I have written forty thousand labels. If I honoured every one I would have finished four."
+   ],
+   [
+    "haruto_runemaster",
+    "That would be four good labels. {player}, which matters more?"
+   ]
+  ]
+ },
+ {
+  "id": "who_runs_the_beach",
+  "between": [
+   "hana_shaman",
+   "liam_suncleric"
+  ],
+  "asker": "liam_suncleric",
+  "stakes": "low",
+  "sides": {
+   "hana_shaman": "on a beach the lifeguard runs things, because she sees the water and the rescue before anyone",
+   "liam_suncleric": "once somebody's out of the water, the paramedic runs things, because that's where they die"
+  },
+  "third": "Hana runs the water and Liam runs the sand, and they meet at the tideline and argue about the towel.",
+  "lines": [
+   [
+    "liam_suncleric",
+    "Hana, mate, you pulled him out beautifully, and then you started compressions before I'd checked his airway."
+   ],
+   [
+    "hana_shaman",
+    "He wasn't breathing, Liam! On my beach the lifeguard starts it. You get there when you get there."
+   ],
+   [
+    "liam_suncleric",
+    "Fair enough, but it's my job too. {player}, who's in charge once he's on the sand?"
+   ]
+  ]
+ },
+ {
+  "id": "who_shouts_the_calls",
+  "between": [
+   "hana_shaman",
+   "hugo_guardian"
+  ],
+  "asker": "hugo_guardian",
+  "stakes": "low",
+  "sides": {
+   "hana_shaman": "the one watching the water calls it, because she sees the set coming",
+   "hugo_guardian": "the one at the back calls it, because the keeper sees the whole pitch"
+  },
+  "third": "They take turns shouting, and the party learns to ignore whichever one is quieter, which is never.",
+  "lines": [
+   [
+    "hugo_guardian",
+    "Hana, yes, yes, you're loud, I love it, but you called left and I called right, and the wolf went straight down the middle!"
+   ],
+   [
+    "hana_shaman",
+    "Because you called it late, Hugo! I called it when I saw it. That's the whole point of calling it!"
+   ],
+   [
+    "hugo_guardian",
+    "Come on, then, we let the captain decide. {player}, who calls it?"
+   ]
+  ]
+ },
+ {
+  "id": "the_benefit_of_the_doubt",
+  "between": [
+   "fiona_witchhunter",
+   "andres_felsworn"
+  ],
+  "asker": "andres_felsworn",
+  "stakes": "medium",
+  "sides": {
+   "fiona_witchhunter": "nobody gets the benefit of the doubt until the evidence is in",
+   "andres_felsworn": "everybody gets the benefit of the doubt until they've used it up, because that's what fairness is"
+  },
+  "third": "Fiona agrees to write unconfirmed in red and Andres agrees to read the file before he decides, and they both think the other one won.",
+  "lines": [
+   [
+    "andres_felsworn",
+    "Fiona, with respect, you've filed the fisherman as a suspect. He's done nothing. On my wing, a man was innocent until he wasn't."
+   ],
+   [
+    "fiona_witchhunter",
+    "Andres, on my rigs, every man said he'd done nothing. One in nine was lying. I'd like to know which one before he's behind me."
+   ],
+   [
+    "andres_felsworn",
+    "That's the difference between us. {player}, guilty or innocent, until the evidence?"
+   ]
+  ]
+ },
+ {
+  "id": "believe_the_caller",
+  "between": [
+   "fiona_witchhunter",
+   "valeria_cultist"
+  ],
+  "asker": "valeria_cultist",
+  "stakes": "medium",
+  "sides": {
+   "fiona_witchhunter": "you believe a story when it's been checked, not when it's been told well",
+   "valeria_cultist": "you take a frightened person's story seriously first, and check it after, because most of them are true"
+  },
+  "third": "Valeria takes the stories and Fiona checks them, and they find out Valeria's callers were right more often than Fiona expected.",
+  "lines": [
+   [
+    "valeria_cultist",
+    "Mira, Fiona, the woman said she heard voices in the well. You wrote unconfirmed. She was terrified, carino."
+   ],
+   [
+    "fiona_witchhunter",
+    "Aye, and I'm sure she was. Frightened isn't evidence. I'll go and look at the well, then I'll believe her."
+   ],
+   [
+    "valeria_cultist",
+    "Eight years I took calls like hers. {player}, believe first, or check first?"
+   ]
+  ]
+ },
+ {
+  "id": "ring_or_gym",
+  "between": [
+   "imelda_primalist",
+   "iker_guardian"
+  ],
+  "asker": "iker_guardian",
+  "stakes": "low",
+  "sides": {
+   "imelda_primalist": "a fight is the only real test, with rules and a count, and the gym is just practice",
+   "iker_guardian": "the gym is the real thing, every rep, every day, and a fight is just one afternoon"
+  },
+  "third": "Iker comes to watch her spar and counts out loud the whole round, and Imelda lets him, which surprises everyone.",
+  "lines": [
+   [
+    "iker_guardian",
+    "Aupa, Imelda, champion, you do one fight and think that's training! Training is every day, reps, laps, no excuses!"
+   ],
+   [
+    "imelda_primalist",
+    "Reps don't hit back, Iker. You find out what you are in round six, when you're tired and someone's still swinging."
+   ],
+   [
+    "iker_guardian",
+    "Ostia, that's beautiful, and wrong. {player}, the gym or the ring?"
+   ]
+  ]
+ },
+ {
+  "id": "hitting_or_bandages",
+  "between": [
+   "imelda_primalist",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "imelda_primalist": "her healing works by hitting, and it works, so nobody needs to understand it",
+   "nadim_pyromancer": "healing should look like healing, because frightened patients need to see it coming"
+  },
+  "third": "Nadim explains to the patients what Imelda's about to do, and Imelda does it, and everyone heals, slightly alarmed.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Imelda, habibi, you punched the wall next to that keeper and he fainted. He thought you were going to hit him!"
+   ],
+   [
+    "imelda_primalist",
+    "And then he healed, Nadim. I can't help how it looks, it works."
+   ],
+   [
+    "nadim_pyromancer",
+    "It works, but it's terrifying. {player}, help me out, does healing have to look nice?"
+   ]
+  ]
  }
 ]
