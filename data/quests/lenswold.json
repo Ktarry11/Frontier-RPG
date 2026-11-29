@@ -2913,6 +2913,541 @@
       ],
       "gear_reward_gear_level": 18,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_specimens_on_the_lawn",
+      "title": "Specimens on the Lawn",
+      "giver_npc_id": "ls_tf_quad_groundsman",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "Keep off the lawns, I tell the students, and they do. The Glass-Skinned Specimen doesn't. They crawl down off the Specimen Steps at night and leave glass scratches all over my grass. Clear them off the Specimen Steps, and let my lawns grow back.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glass-Skinned Specimen",
+          "count": 5,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "Their skin cuts like a broken window. Don't grab them, whatever you do.",
+      "turn_in_text": "Not a scratch on the lawns this morning.\n\nFour hundred years of students walked round that grass. I'm not having anything walk across it now, glass or not.",
+      "next_quest_id": null,
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Groundsman's Knife",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1059,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_21",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Groundsman's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 40,
+          "required_level": 17,
+          "sell_price": 892,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_19"
+        },
+        {
+          "name": "Groundsman's Sabatons",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 85,
+          "required_level": 17,
+          "sell_price": 724,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_a_proper_sauce",
+      "title": "A Proper Sauce",
+      "giver_npc_id": "ls_tf_refect_earth_cook",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "I cooked in Bologna, and I'm teaching four hundred scholars what a sauce is. The Botched Experiment keeps getting into the kitchen gardens off the Specimen Steps and eating my tomatoes, or whatever these are. Get rid of a few for me, and you'll eat the first proper ragu this college has ever seen.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Botched Experiment",
+          "count": 5,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They're made wrong, so they move wrong. Watch them for a moment before you swing.",
+      "turn_in_text": "My tomatoes are safe, and the ragu's on tonight.\n\nBertil says it needs more salt. Bertil says that about everything, and he's wrong about everything.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Cook's Tome",
+          "slot": "off_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Cook's Handguards",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 3,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 81,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_25"
+        },
+        {
+          "name": "Cook's Girdle",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 50,
+          "required_level": 16,
+          "sell_price": 547,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_spitters_under_the_dock",
+      "title": "Spitters under the Dock",
+      "giver_npc_id": "ls_skiffmaster",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The skiffs leave from the observatory's dock, and the Gnawer Acid-Spitter has started coming up the Drift Platforms' undersides and spitting at them as they pass. Two of my hulls are pitted through. Clear the spitters off the Drift Platforms, and keep my skiffs flying.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Acid-Spitter",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They spit from below. Stay away from the edges, and they'll have to come up to reach you.",
+      "turn_in_text": "Not a pit on the hulls all week.\n\nThe astronomer says the Gnawers are climbing higher every month. I fly them over it every day, and I'd rather they stayed down there.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Skiffmaster's Hauberk",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 80,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Skiffmaster's Sash",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_31"
+        },
+        {
+          "name": "Skiffmaster's Sabatons",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_a_confiscated_notebook",
+      "title": "A Confiscated Notebook",
+      "giver_npc_id": "item:lzq_student_notebook",
+      "zone": "lenswold",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "Property of Arlo Penhale, first year. Sketches of the Athenaeum's doors, the lamps, the windows lit at night. In the margins, in a different hand: subject seen at the cordon three times, recommend detention. Librarian Ottoline Grey in Lowstair would want to know the cordon's watching students.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "lzq_student_notebook",
+          "count": 1,
+          "label": "Take the notebook to Librarian Ottoline Grey in Lowstair"
+        }
+      ],
+      "accept_text": "Read the margins. Somebody's keeping a list.",
+      "turn_in_text": "That's Arlo's notebook. He's been drawing the Athenaeum since the day he arrived.\n\nAnd the inquisitors have been drawing him. I'll give this back to him quietly, and I'll have a word with the Provost about who the cordon thinks it's guarding.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ls_librarian",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Notebook Cloak",
+          "slot": "back",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 52,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Notebook Cuffs",
+          "slot": "wrist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 59,
+          "required_level": 18,
+          "sell_price": 621,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Notebook Legplates",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 120,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_04"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_a_specimen_of_my_own",
+      "title": "A Specimen of My Own",
+      "giver_npc_id": "ls_envoy",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The scholars here make homunculi, and the Escaped Homunculus is running wild on the Specimen Steps. I'd like a few of them put down before they hurt somebody. The Royal Apothecary Society would also like to know how they were made, and I won't pretend it doesn't.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Escaped Homunculus",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "Try not to damage the heads. I'd like to see how they're put together.",
+      "turn_in_text": "It was made of clay, glass and something that was alive once. That's not so different from me, when you think about it.\n\nOne of the scholars asked whether I found that upsetting. I told him I find very little upsetting these days, and he wrote that down too.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Apothecary's Cap",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 38,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_42"
+        },
+        {
+          "name": "Apothecary's Band",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Apothecary's Gauntlets",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 50,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_dead_who_read_the_stars",
+      "title": "Dead Who Read the Stars",
+      "giver_npc_id": "ls_envoy",
+      "zone": "lowstair",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Starchart Spectre haunts the Meridian Athenaeum, and the scholars call them ghosts. I'd call them colleagues. They're the dead astronomers who never stopped working, and the cordon's got them trapped in there with it. Free a few of them for me, because I know what it's like to be held by people who think they own you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Starchart Spectre",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They'll be busy with their charts. Get close while they're looking up.",
+      "turn_in_text": "They've gone, and I hope they've gone somewhere with a clear sky.\n\nThe Banshee Queen would say I'm getting soft. I'd tell her I'm getting curious, and she'd like that even less.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Apothecary's Staff",
+          "slot": "main_hand",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 1719,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 17,
+          "weapon_damage_max": 24,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Apothecary's Jerkin",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 52,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Apothecary's Waistguard",
+          "slot": "waist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 87,
+          "required_level": 19,
+          "sell_price": 756,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

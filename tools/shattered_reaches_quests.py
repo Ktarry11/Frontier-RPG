@@ -40,9 +40,16 @@ BRANN, PETRA, EAMON, INEZ, RHOSWEN = "sr_rescue_post", "sr_quarter_crew", "sr_py
 # ---- Anchorhold
 ODILE, LYSANDER, MABRYN, FENWICK, CORRA, DEX = "ah_odile", "ah_lysander", "ah_mabryn", "ah_fenwick", "ah_corra", "ah_dex"
 
-HUB_GIVERS = {ODILE, LYSANDER, MABRYN, FENWICK, CORRA, DEX}
+#: Anchorhold's townsfolk give a few plain jobs too (29 Nov 2026)
+ELSIN, HESK, DANNEL, BRANNAGH, ABEL = "ah_tf_breach_rampwatch", "ah_tf_rows_old_farmer", "ah_tf_yard_recruit", \
+    "ah_innkeeper", "ah_tf_shelf_tinker"
+#: the Horde envoy, who pays his own people's rep (29 Nov 2026)
+ENVOY = "ah_envoy"
+ENVOY_FACTIONS = {ENVOY: "darkspear_tribe"}
+HUB_GIVERS = {ENVOY, ODILE, LYSANDER, MABRYN, FENWICK, CORRA, DEX, ELSIN, HESK, DANNEL, BRANNAGH, ABEL}
 #: every Aetherian giver pays the Aetherians; Corra and Dex are Earthborn and pay nobody
-AETHERIAN_GIVERS = {BRANN, PETRA, EAMON, INEZ, RHOSWEN, ODILE, LYSANDER, MABRYN, FENWICK}
+AETHERIAN_GIVERS = {BRANN, PETRA, EAMON, INEZ, RHOSWEN, ODILE, LYSANDER, MABRYN, FENWICK, ELSIN, HESK, DANNEL, BRANNAGH,
+                    ABEL}
 
 
 def k(target, n, zone=SR):
@@ -82,8 +89,10 @@ FETCH_DROPS = {
     "Shard Drone": [("srq_bitten_shard", "Bitten Anchor-Shard", "A sliver of anchor crystal with a curved edge that no "
                      "chisel made. If you hold it up to the light, you can see the marks of teeth.", 0.6)],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Ruin Shade": [("srq_family_portrait", "A Faded Family Portrait", "A small painted portrait of a family on a Lowmere doorstep, the paint gone soft with damp. A name is written on the back.", 0.15)],
+}
+STARTER_IDS = {"srq_family_portrait": "srx_a_faded_portrait"}
 
 _cyc = [3]
 
@@ -434,4 +443,74 @@ def build():
         grant_items=carry("srq_quota_order", "Anchorhold's Quota Order", "A folded order for crystal, the Holdfast's "
                           "anchor measured out in a careful hand and sealed with the warden's wax."),
         turn_in_npc_id="sc_quarrymaster"))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("srx_looters_on_the_ramp_road", "Looters on the Ramp Road", ELSIN, 7, 8, "Rampwatch",
+        "Every family that comes up this ramp gets a number and a blanket, and lately half of them come up robbed. "
+        "The Lowmere Looter waits in the ruins on the way in and takes whatever they managed to carry. Clear them out "
+        "of Lowmere, and give these people one less thing to lose.",
+        [k("Lowmere Looter", 6)],
+        "They're cowards, mostly. Hit the first one hard and the rest won't stay.",
+        "Three families came up this morning with everything they set out with.\n\nI gave them their numbers and "
+        "no blankets, because we're still out. But they had their own, and that's something.",
+        zone=AH))
+    A(Q("srx_imps_in_the_hives", "Imps in the Hives", HESK, 8, 9, "Beekeeper's",
+        "I kept bees for sixty years, and I've started again with a hive the camp found me. The Spark Imp has found "
+        "it too. They come off the Pylon Fields and set the comb smoking for the fun of it. Put a stop to them, would "
+        "you, before my bees pack up and leave like everything else.",
+        [k("Spark Imp", 6)],
+        "They burn out if they're hit hard enough. Don't let them get close to anything that'll catch.",
+        "The hive's quiet and the bees are working.\n\nThey're not my old bees. Those went with the island. But "
+        "they hum the same, and I sleep better hearing it.",
+        zone=AH))
+    A(Q("srx_the_packleader", "The Packleader", DANNEL, 8, 9, "Recruit's",
+        "The sergeant says I'm not ready for a real fight, so I'm asking you instead of him. The Rift Jackal "
+        "Packleader runs the jackals on the Holdfast, and it's the reason they won't leave the water pools alone. "
+        "Bring a few of them down. If you see the sergeant, it was your idea.",
+        [k("Rift Jackal Packleader", 4)],
+        "They're bigger than the rest and they lead from the front. Kill the leader, and the pack falls apart.",
+        "The pack's broken up, and the sergeant's furious nobody told him.\n\nHe also said whoever did it holds a "
+        "spear better than I do. I'm going to take that as encouragement.",
+        zone=AH))
+    A(Q("srx_mist_on_the_chainwalk", "Mist on the Chainwalk", BRANNAGH, 9, 10, "Hallkeeper's",
+        "The supply crews cross the Chainwalk to bring timber into the camp, and the Mist Prowler takes one of them "
+        "every week or so. They come out of the cloud at the chains' far end. Clear them off the Chainwalk, and I'll "
+        "stand you a meal in the Lamplit Hall.",
+        [k("Mist Prowler", 6)],
+        "You'll hear them before you see them. Turn toward the sound, not away.",
+        "The crews brought the timber in today, every one of them.\n\nThe hall's arguing about whether to build "
+        "a second floor. That's the best sign of hope I've heard in a month.",
+        zone=AH))
+    A(Q("srx_cracked_crystal_drones", "Cracked Crystal", ABEL, 9, 10, "Tinker's",
+        "Half the crystal that comes off the fallen islands is cracked straight through, and the Shard Drone is "
+        "picking up the good half before we can get to it. They float round the Pylon Fields gathering shards. Knock "
+        "them down, and I'll get first pick of what they were carrying.",
+        [k("Shard Drone", 6)],
+        "They're brittle, so don't waste your strength. Just hit the cracks.",
+        "Good crystal, and plenty of it.\n\nSome of this is bitten too, like the rest. Dex says not to talk about "
+        "it, so I'm talking about it to you instead.",
+        zone=AH))
+    A(Q("srx_a_faded_portrait", "A Faded Portrait", "item:srq_family_portrait", 8, 9, "Keepsake",
+        "A family on a doorstep in Lowmere, a mother, a father and three small children, painted years ago. On the "
+        "back someone's written the family name and \"come home\". Elder Mabryn Hollis speaks for what's left of "
+        "Lowmere in Anchorhold, and she'll know if any of them made it.",
+        [deliver("srq_family_portrait", "Take the portrait to Elder Mabryn Hollis in Anchorhold")],
+        "Keep it dry. The paint's already lifting at the corners.",
+        "That's the Pellows, the house by the old well. The eldest girl came up the ramp last month.\n\nShe's "
+        "working in the camp kitchen. I'll give it to her myself, if you don't mind. Some things should come from "
+        "someone who knew them.",
+        zone=SR, turn_in_npc_id=MABRYN))
+    A(Q("srx_harpies_on_the_spanfall", "Harpies on the Spanfall", ENVOY, 6, 7, "Envoy's",
+        "I came up to see what kind of people live on islands that fall out of the sky, mon. It turns out they're the kind that get robbed by harpies. The Spanfall Harpy nests out on the Spanfall and dives on anybody crossing it. Clear them off, and I'll write home that the sky folk have friends.",
+        [k("Spanfall Harpy", 6)],
+        "They dive from above. Keep your back to a rock, and they'll have to come at you head on.",
+        "The crossing's clear, and nobody lost their bags today.\n\nI've written to Elder Kang'ari that the sky folk are stubborn and they're good with tools. Those are the two best things you can say about anybody.",
+        zone=AH))
+    A(Q("srx_spirits_on_the_boneshelf", "Spirits on the Boneshelf", ENVOY, 9, 10, "Envoy's",
+        "The dead don't rest easy on the Boneshelf, and I can feel them from here. The Vapour Haunt drifts over the old bones out there and won't let go of this world. My people know a thing or two about spirits, and those ones are hurting. Put them to rest for me.",
+        [k("Vapour Haunt", 6)],
+        "Hit them hard and quick. A spirit that's been lost this long won't fight you for long.",
+        "They're quiet now, and the Boneshelf feels lighter.\n\nThe elder asked me what I did. I told her a friend of the Horde did the work, and I just said the words afterwards.",
+        zone=AH))
     return out

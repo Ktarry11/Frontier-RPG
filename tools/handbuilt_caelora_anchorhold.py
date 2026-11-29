@@ -136,6 +136,7 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: Anchorhold's people (tools/build_shattered_reaches_people.py writes their records)
 NPC_POSITIONS = {
+    "ah_envoy": (97, 51),  # the Horde envoy (29 Nov 2026)
     # the Breach
     "ah_gate_crew":      (57, 76),     # townsfolk: a rescue crewman on the ramp
     # Fort Tamsin

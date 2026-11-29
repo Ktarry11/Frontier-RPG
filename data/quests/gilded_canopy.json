@@ -3128,6 +3128,628 @@
       ],
       "gear_reward_gear_level": 17,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_wasps_at_the_stall",
+      "title": "Wasps at the Stall",
+      "giver_npc_id": "lw_tf_market_fruiterer",
+      "zone": "loftwood",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "Golden pears the size of your head, and the Honeywing Wasp wants every one of them. They come up off the Branchfall and land on my stall by the dozen. Swat a few out there for me, and I'll give you the pick of the pears.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Honeywing Wasp",
+          "count": 7,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They're slow when they're full. Catch them after they've eaten.",
+      "turn_in_text": "No wasps on the stall all morning.\n\nTake a pear. Take two, they're all coming ripe at once and I'll never sell them all.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Fruiterer's Hauberk",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 57,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Fruiterer's Sash",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Fruiterer's Sabatons",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_wisps_in_the_hives",
+      "title": "Wisps in the Hives",
+      "giver_npc_id": "lw_tf_garden_beekeeper",
+      "zone": "loftwood",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "My bees have never been happier, but the Pollen Wisp drifts into the hives off the Sunmother's blossoms and clogs the comb with gold dust. It's beautiful, and it ruins the honey. Clear a few wisps off the Sunmother, and I'll keep you in honey for a month.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pollen Wisp",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They burst into dust when they're hit. Hold your breath when they go.",
+      "turn_in_text": "The comb's clean again, and the honey's coming in gold.\n\nThe ordinary gold, I mean. The kind you can eat.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Beekeeper's Cloak",
+          "slot": "back",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 11,
+          "sell_price": 276,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Beekeeper's Cuffs",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 11,
+          "required_level": 11,
+          "sell_price": 251,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Beekeeper's Legplates",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 78,
+          "required_level": 11,
+          "sell_price": 502,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_04"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_golems_on_the_lift_road",
+      "title": "Golems on the Lift Road",
+      "giver_npc_id": "lw_tf_landing_hauler",
+      "zone": "loftwood",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "Everything comes up on the lift, and I haul it the rest of the way. The Hauling Golem from the Felling Camp has started wandering off its road and onto mine, and it doesn't stop for anyone. Bring them down at the Felling Camp, and give my cart some room.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hauling Golem",
+          "count": 5,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They don't turn quickly. Get round the side of them and keep moving.",
+      "turn_in_text": "My cart came up the lift road without a golem in sight.\n\nThe rope's been lengthened again, mind. Everything here's growing except my wages.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Hauler's Staff",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 848,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_28",
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 18,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Hauler's Jerkin",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 37,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Hauler's Waistguard",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 62,
+          "required_level": 13,
+          "sell_price": 373,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_20"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_tappers_in_the_gold_wood",
+      "title": "Tappers in the Gold-Wood",
+      "giver_npc_id": "lw_tf_lodge_sharpener",
+      "zone": "loftwood",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "The Sap Tapper drains the gold-wood for the Ascendancy, and the sap that's left in the trees goes hard as iron. I sharpen the Pruners' shears twice a week now because of it. Run the tappers out of the Felling Camp, and maybe a blade will last a fortnight again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sap Tapper",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Watch for the sap buckets. Kick one over and it'll burn whoever's standing in it.",
+      "turn_in_text": "A Pruner brought me her shears this morning, and they only needed a touch.\n\nThat's the first time in a year. I nearly didn't know what to do with my afternoon.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Sharpener's Mantle",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Sharpener's Breeches",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 40,
+          "required_level": 14,
+          "sell_price": 777,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Sharpener's Vambraces",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 71,
+          "required_level": 14,
+          "sell_price": 388,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_a_keepers_token",
+      "title": "A Keeper's Token",
+      "giver_npc_id": "item:gcq_grave_token",
+      "zone": "gilded_canopy",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "Ilsa Marrow, keeper of the third bough, laid down under the oak she tended. The keepers bury one of these with every keeper, and a shade wouldn't give it up easily. Archivist Oriel Fane in Loftwood keeps the record of every keeper and every grave.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "gcq_grave_token",
+          "count": 1,
+          "label": "Take the grave-token to Archivist Oriel Fane in Loftwood"
+        }
+      ],
+      "accept_text": "Shades don't let go of their tokens. Whoever this was, she's restless.",
+      "turn_in_text": "That's Ilsa Marrow. She died two hundred years ago, and the oak she tended is the one the sanctuary's swallowed.\n\nI'll see the token goes back in the ground with a proper word said over it. If the shades are waking because their trees are being swallowed, that's one more thing in the numbers I don't like.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "lw_oriel",
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Grave-Token Shield",
+          "slot": "off_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 109,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 12
+        },
+        {
+          "name": "Grave-Token Greaves",
+          "slot": "feet",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 38,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Grave-Token Robe",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 17,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_black_01"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_the_maddened_stags",
+      "title": "The Maddened Stags",
+      "giver_npc_id": "lw_envoy",
+      "zone": "loftwood",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "I came to learn about the great tree, and I've learned it's sick. The Sap-Mad Stag drinks the poisoned sap in the Gold Wilds and runs mad until its heart gives out. It's a cruel way to die. Give them a quick end, and the Earth Mother will know it was mercy.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sap-Mad Stag",
+          "count": 6,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "Don't hate them for charging you. They don't know what they're doing anymore.",
+      "turn_in_text": "It's done, and it was kind of you.\n\nMy people lost Thunder Bluff when the world changed. I didn't think I'd find a forest up here to grieve for as well, but here I am.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Shield",
+          "slot": "off_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 109,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 12
+        },
+        {
+          "name": "Envoy's Breeches",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 35,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Envoy's Gloves",
+          "slot": "hands",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 7
+          },
+          "armor_value": 16,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_28"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "gcx_the_rotting_wood",
+      "title": "The Rotting Wood",
+      "giver_npc_id": "lw_envoy",
+      "zone": "loftwood",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "Something's eating this tree's roots from below, and the Gnawed Rotbark is what's left of the wood it's eaten. They walk the Rootward like they've forgotten they're dead. Break them for me, and let what's left of them go back to the soil.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawed Rotbark",
+          "count": 5,
+          "zone": "gilded_canopy"
+        }
+      ],
+      "accept_text": "They're hollow inside. Find the soft rot and strike there.",
+      "turn_in_text": "The Rootward's quieter, and the wood's going back to the soil where it belongs.\n\nI'll tell the Elder the sky folk's tree is fighting for its life. He'll understand that better than anyone.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Spear",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 971,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_04",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Envoy's Hood",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Envoy's Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 27,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

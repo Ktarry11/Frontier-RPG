@@ -5059,6 +5059,97 @@
       ],
       "gear_reward_gear_level": 18,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_a_lookouts_mirror",
+      "title": "A Lookout's Mirror",
+      "giver_npc_id": "item:scq_signal_mirror",
+      "zone": "north_shardcut",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "Two flashes, carts on the road. Three, crew coming. One long, run. The signals are scratched into the back of a Splitstone lookout's mirror. Scout Kasia Ostrow keeps the list of the crews' lookouts on the South Rim, and she'd want to read the other side of their talk.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "scq_signal_mirror",
+          "count": 1,
+          "label": "Take the mirror to Scout Kasia Ostrow on the South Rim"
+        }
+      ],
+      "accept_text": "Don't flash it at anyone on the way. You don't know what you'd be saying.",
+      "turn_in_text": "Their whole code, scratched on the back. I've been guessing at it for a year.\n\nI'll flash one long at the next lookout I see, and watch him run. It's a small thing, but I've earned a small thing.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ss_rim_scout",
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Signal Tome",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 407,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Signal Handguards",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 67,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Signal Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 46,
+          "required_level": 13,
+          "sell_price": 373,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_35"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

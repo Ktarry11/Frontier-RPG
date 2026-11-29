@@ -42,10 +42,16 @@ SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND = "lw_sylvane", "lw_halden", "
     "lw_mender"
 #: the inn and the lift give a few too (29 Nov 2026: the Canopy was short of quests for 12-16)
 AUREL, ODRAN = "lw_innkeeper", "lw_lift_keeper"
+BEL, HOBB, NESSA, DUNN = "lw_tf_market_fruiterer", "lw_tf_garden_beekeeper", "lw_tf_landing_hauler", \
+    "lw_tf_lodge_sharpener"
 
-HUB_GIVERS = {SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND, AUREL, ODRAN}
+#: the Horde envoy, who pays his own people's rep (29 Nov 2026)
+ENVOY = "lw_envoy"
+ENVOY_FACTIONS = {ENVOY: "thunder_bluff"}
+HUB_GIVERS = {ENVOY, SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND, AUREL, ODRAN, BEL, HOBB, NESSA, DUNN}
 #: every Aetherian giver pays the Aetherians; Rosalind is Earthborn and pays nobody
-AETHERIAN_GIVERS = {WREN, KESTA, ASTER, JOREN, BRYN, SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, AUREL, ODRAN}
+AETHERIAN_GIVERS = {WREN, KESTA, ASTER, JOREN, BRYN, SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, AUREL, ODRAN, BEL, HOBB,
+                    NESSA, DUNN}
 
 
 def k(target, n, zone=GC):
@@ -65,8 +71,10 @@ FETCH_DROPS = {
     "Felling Overseer": [("gcq_felling_writ", "Felling Writ", "A sealed order on heavy paper, stamped with the Ascendancy's "
                           "sunburst. It lists the Canopy's trees by girth, and the biggest are marked first.", 0.6)],
 }
-STARTER_DROPS = {}
-STARTER_IDS = {}
+STARTER_DROPS = {
+    "Sanctuary Shade": [("gcq_grave_token", "A Keeper's Grave-Token", "A small bronze token of the kind the keepers bury with their dead, a name and a tree stamped into it.", 0.15)],
+}
+STARTER_IDS = {"gcq_grave_token": "gcx_a_keepers_token"}
 
 
 def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None, nxt=None, zone=GC, **engine):
@@ -483,4 +491,65 @@ def build():
         "it himself. He stood looking at the roots for a long time, and then he said they're growing toward something "
         "underneath. He didn't say what. I don't think he knows.",
         requires_quests=["gcx_the_charging_stags"], zone=LW))
+    # ---- plain jobs and found items (Kyle, 29 Nov 2026: "Not everything is a story driven quest", "don't forget
+    #      items that drop and start quests"): short asks from the townsfolk, and things you pick up that start
+    #      something
+    A(Q("gcx_wasps_at_the_stall", "Wasps at the Stall", BEL, 10, 11, "Fruiterer's",
+        "Golden pears the size of your head, and the Honeywing Wasp wants every one of them. They come up off the "
+        "Branchfall and land on my stall by the dozen. Swat a few out there for me, and I'll give you the pick of "
+        "the pears.",
+        [k("Honeywing Wasp", 7)],
+        "They're slow when they're full. Catch them after they've eaten.",
+        "No wasps on the stall all morning.\n\nTake a pear. Take two, they're all coming ripe at once and I'll "
+        "never sell them all.",
+        zone=LW))
+    A(Q("gcx_wisps_in_the_hives", "Wisps in the Hives", HOBB, 11, 12, "Beekeeper's",
+        "My bees have never been happier, but the Pollen Wisp drifts into the hives off the Sunmother's blossoms and "
+        "clogs the comb with gold dust. It's beautiful, and it ruins the honey. Clear a few wisps off the Sunmother, "
+        "and I'll keep you in honey for a month.",
+        [k("Pollen Wisp", 6)],
+        "They burst into dust when they're hit. Hold your breath when they go.",
+        "The comb's clean again, and the honey's coming in gold.\n\nThe ordinary gold, I mean. The kind you can "
+        "eat.",
+        zone=LW))
+    A(Q("gcx_golems_on_the_lift_road", "Golems on the Lift Road", NESSA, 13, 14, "Hauler's",
+        "Everything comes up on the lift, and I haul it the rest of the way. The Hauling Golem from the Felling Camp "
+        "has started wandering off its road and onto mine, and it doesn't stop for anyone. Bring them down at the "
+        "Felling Camp, and give my cart some room.",
+        [k("Hauling Golem", 5)],
+        "They don't turn quickly. Get round the side of them and keep moving.",
+        "My cart came up the lift road without a golem in sight.\n\nThe rope's been lengthened again, mind. "
+        "Everything here's growing except my wages.",
+        zone=LW))
+    A(Q("gcx_tappers_in_the_gold_wood", "Tappers in the Gold-Wood", DUNN, 14, 15, "Sharpener's",
+        "The Sap Tapper drains the gold-wood for the Ascendancy, and the sap that's left in the trees goes hard as "
+        "iron. I sharpen the Pruners' shears twice a week now because of it. Run the tappers out of the Felling "
+        "Camp, and maybe a blade will last a fortnight again.",
+        [k("Sap Tapper", 6)],
+        "Watch for the sap buckets. Kick one over and it'll burn whoever's standing in it.",
+        "A Pruner brought me her shears this morning, and they only needed a touch.\n\nThat's the first time in a "
+        "year. I nearly didn't know what to do with my afternoon.",
+        zone=LW))
+    A(Q("gcx_a_keepers_token", "A Keeper's Token", "item:gcq_grave_token", 12, 13, "Grave-Token",
+        "Ilsa Marrow, keeper of the third bough, laid down under the oak she tended. The keepers bury one of these "
+        "with every keeper, and a shade wouldn't give it up easily. Archivist Oriel Fane in Loftwood keeps the "
+        "record of every keeper and every grave.",
+        [deliver("gcq_grave_token", "Take the grave-token to Archivist Oriel Fane in Loftwood")],
+        "Shades don't let go of their tokens. Whoever this was, she's restless.",
+        "That's Ilsa Marrow. She died two hundred years ago, and the oak she tended is the one the sanctuary's swallowed.\n\n"
+        "I'll see the token goes back in the ground with a proper word said over it. If the shades are waking because "
+        "their trees are being swallowed, that's one more thing in the numbers I don't like.",
+        zone=GC, turn_in_npc_id=ORIEL))
+    A(Q("gcx_the_maddened_stags", "The Maddened Stags", ENVOY, 12, 13, "Envoy's",
+        "I came to learn about the great tree, and I've learned it's sick. The Sap-Mad Stag drinks the poisoned sap in the Gold Wilds and runs mad until its heart gives out. It's a cruel way to die. Give them a quick end, and the Earth Mother will know it was mercy.",
+        [k("Sap-Mad Stag", 6)],
+        "Don't hate them for charging you. They don't know what they're doing anymore.",
+        "It's done, and it was kind of you.\n\nMy people lost Thunder Bluff when the world changed. I didn't think I'd find a forest up here to grieve for as well, but here I am.",
+        zone=LW))
+    A(Q("gcx_the_rotting_wood", "The Rotting Wood", ENVOY, 14, 15, "Envoy's",
+        "Something's eating this tree's roots from below, and the Gnawed Rotbark is what's left of the wood it's eaten. They walk the Rootward like they've forgotten they're dead. Break them for me, and let what's left of them go back to the soil.",
+        [k("Gnawed Rotbark", 5)],
+        "They're hollow inside. Find the soft rot and strike there.",
+        "The Rootward's quieter, and the wood's going back to the soil where it belongs.\n\nI'll tell the Elder the sky folk's tree is fighting for its life. He'll understand that better than anyone.",
+        zone=LW))
     return out

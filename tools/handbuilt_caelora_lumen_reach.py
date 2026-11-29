@@ -129,6 +129,7 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: Lumen Reach's people (tools/build_white_expanse_people.py writes their records)
 NPC_POSITIONS = {
+    "lr_envoy": (66, 38),  # the Horde envoy (29 Nov 2026)
     # the Reach Gate
     "lr_gate_cadet":     (58, 88),     # townsfolk: the cadet on the gate
     # the Wellhouse Green

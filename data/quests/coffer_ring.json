@@ -2258,6 +2258,353 @@
       ],
       "gear_reward_gear_level": 23,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "crx_harpies_on_the_shore",
+      "title": "Harpies on the Shore",
+      "giver_npc_id": "cr_trainer",
+      "zone": "coffer_ring",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "A post at the edge of the sky gets visitors with teeth, and this week it's the Wrack Harpy. They come in off the Wrack Shore and shriek at the keepers on the wall until nobody can hear the signals. Thin them out on the Wrack Shore for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wrack Harpy",
+          "count": 6,
+          "zone": "coffer_ring"
+        }
+      ],
+      "accept_text": "Cover your ears when they open their mouths. It's the shriek that does the damage.",
+      "turn_in_text": "The wall's quiet, and the signaller can hear himself think.\n\nHe says that's a mixed blessing. I've told him to keep it to himself.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Keeper-at-Arms' Hauberk",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 80,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Keeper-at-Arms' Sash",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_34"
+        },
+        {
+          "name": "Keeper-at-Arms' Sabatons",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "crx_rock_on_the_rim",
+      "title": "Rock on the Rim",
+      "giver_npc_id": "cr_trainer",
+      "zone": "coffer_ring",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Chewed Rock Elemental climbs up out of the Gnawed Rim and walks toward the post like it's got somewhere to be. I'd rather it didn't get there. Break them up on the Gnawed Rim, and I'll keep the wall for the things with teeth.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chewed Rock Elemental",
+          "count": 5,
+          "zone": "coffer_ring"
+        }
+      ],
+      "accept_text": "They're full of holes. Hit them where they're thinnest, and they'll fold.",
+      "turn_in_text": "Broken, every one, and the rim's a little quieter.\n\nThe watcher says the holes in them match the holes in the rock. I don't want to know what that means.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Keeper-at-Arms' Grips",
+          "slot": "hands",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 36,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_13"
+        },
+        {
+          "name": "Keeper-at-Arms' Spaulders",
+          "slot": "shoulder",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 71,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Keeper-at-Arms' Pendant",
+          "slot": "neck",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 825,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "crx_sentinels_on_the_causeway",
+      "title": "Sentinels on the Causeway",
+      "giver_npc_id": "cr_trainer",
+      "zone": "coffer_ring",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "The Causeway Sentinel holds the road off the ring for the Ascendancy, and they've started turning back our own skiffs' crews when they walk out to fish. A keeper should be able to walk to the end of her own island. Clear the sentinels off the Sunward Causeway.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Causeway Sentinel",
+          "count": 5,
+          "zone": "coffer_ring"
+        }
+      ],
+      "accept_text": "They hold the road in pairs. Break one, and the other's got to choose.",
+      "turn_in_text": "The crews walked out to the end of the Causeway this morning and caught their supper.\n\nThe depot will send more sentinels, and it can. We'll be out fishing.",
+      "next_quest_id": null,
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Keeper-at-Arms' Cap",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 48,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_31"
+        },
+        {
+          "name": "Keeper-at-Arms' Band",
+          "slot": "ring",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 999,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_03"
+        },
+        {
+          "name": "Keeper-at-Arms' Gauntlets",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 70,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "crx_a_torn_tag",
+      "title": "A Torn Tag",
+      "giver_npc_id": "item:crq_shipping_tag",
+      "zone": "coffer_ring",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "Item four hundred and twelve weighs two stone, and the contents are marked living. The destination's been scratched out, and under it someone's pencilled the capital, don't open. Dockhand Tobin Ashgrove loads the depot's skiffs, and he'd know where this one went.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "crq_shipping_tag",
+          "count": 1,
+          "label": "Take the shipping tag to Dockhand Tobin Ashgrove in the Tithe Yards"
+        }
+      ],
+      "accept_text": "It says living. Somebody's packed something alive in a crate.",
+      "turn_in_text": "Four hundred and twelve. I loaded that one, and it was breathing through the slats.\n\nIt went on the capital skiff with the instruments. I didn't ask what it was. I'm starting to wish I had.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "cr_docker",
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Shipping-Tag Mantle",
+          "slot": "shoulder",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 23,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Shipping-Tag Breeches",
+          "slot": "legs",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 55,
+          "required_level": 20,
+          "sell_price": 1516,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Shipping-Tag Vambraces",
+          "slot": "wrist",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 91,
+          "required_level": 20,
+          "sell_price": 758,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

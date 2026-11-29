@@ -104,6 +104,7 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: Ardenhall's people (tools/build_crownlands_people.py writes their records)
 NPC_POSITIONS = {
+    "ad_envoy": (72, 46),  # the Horde envoy (29 Nov 2026)
     # the Forecourt
     "ad_gate_captain":   (12, 44),    # the house guard's captain, at the gate
     "ad_assessor":       (12, 58),    # the Ascendancy's assessor, stationed at the gate to count what comes in
