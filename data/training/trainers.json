@@ -30,7 +30,8 @@
     "ct_anchorhold": "*",
     "ct_loftwood": "*",
     "ct_lowstair": "*",
-    "cr_trainer": "*"
+    "cr_trainer": "*",
+    "sc_trainer": "*"
   },
   "profession_trainers": {
     "pt_vot_forge": [
@@ -629,6 +630,10 @@
     "pt_low_hearth": [
       "cooking",
       "fishing"
+    ],
+    "pt_hoist_forge": [
+      "blacksmithing",
+      "mining"
     ]
   }
 }

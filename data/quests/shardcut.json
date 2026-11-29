@@ -1,0 +1,5064 @@
+{
+  "quests": [
+    {
+      "quest_id": "scx_off_the_span",
+      "title": "Off the Span",
+      "giver_npc_id": "sn_post_foreman",
+      "zone": "north_shardcut",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "Welcome to the Shardcut, and mind the edge, because the gorge goes all the way down. You came over the Cutters' Span, so you'll have seen the Rim Gnawer Scout nosing round the bridgehead. They've never come this far up the gorge before, and they've started chewing the span's anchor posts. I've cut stone at this post since I was fifteen, and I'm not losing the only bridge home to a pack of crystal-eaters. Drive them off the North Rim.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rim Gnawer Scout",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They're testing the rock, not you. Hit them before they've had a taste.",
+      "turn_in_text": "That's the first quiet hour on the span all week.\n\nThose scouts were never this far north. Something down the gorge is drawing them, and I've a feeling it's the same thing that's got the stone getting up and walking. Stay a bit, and I'll show you.",
+      "next_quest_id": "scx_ringing_in_the_night",
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Post-Hand's Cap",
+          "slot": "head",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 23,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_14"
+        },
+        {
+          "name": "Post-Hand's Band",
+          "slot": "ring",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        },
+        {
+          "name": "Post-Hand's Gauntlets",
+          "slot": "hands",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 9,
+          "sell_price": 230,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_ringing_in_the_night",
+      "title": "Ringing in the Night",
+      "giver_npc_id": "sn_post_foreman",
+      "zone": "north_shardcut",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "When a face is cut, the shards that fly off are supposed to stay where they land. This year they don't. The Loose Shardling gathers itself out of the splinters round the rim and drifts about ringing all night, and none of my cutters have slept properly in a month. Break them up along the North Rim, between the post and the lift heads. If they're as hard to kill as they are to ignore, you'll earn your supper.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Loose Shardling",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Hit them where the light's brightest. That's where they hold together.",
+      "turn_in_text": "Silence at last, and I can hear the winch again.\n\nIt isn't just here, you know. The camp at Low Hoist has the same trouble and worse, and the quarrymaster wants word of everything we see up here. I've a report for her, if you'll carry it.",
+      "next_quest_id": "scx_down_to_low_hoist",
+      "requires_quests": [
+        "scx_off_the_span"
+      ],
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Post-Hand's Staff",
+          "slot": "main_hand",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 442,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 11,
+          "weapon_damage_max": 15,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Post-Hand's Jerkin",
+          "slot": "chest",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 9,
+          "sell_price": 354,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Post-Hand's Waistguard",
+          "slot": "waist",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 45,
+          "required_level": 9,
+          "sell_price": 195,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_15"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_down_to_low_hoist",
+      "title": "Down to Low Hoist",
+      "giver_npc_id": "sn_post_foreman",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "The real camp's Low Hoist, down where the gorge turns, and everything you'll want is there: beds, a mender, the skiffs and Quarrymaster Imogen Stirrat. This report says what we've seen up here, the scouts and the shards and the rest, and I'd like it in her hand today. Follow the Haul Road south down the west rim, past the Spoil Heaps, all the way to the bottom of the long arm. Low Hoist's through the lantern posts at the end. Watch for the Splitstone crews on the road, and don't stop for anyone waving.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "scq_post_report",
+          "count": 1,
+          "label": "Take Hilde's report to Quarrymaster Imogen Stirrat in Low Hoist"
+        }
+      ],
+      "accept_text": "If a crew waves you down on the road, keep walking. The honest carters don't wave.",
+      "turn_in_text": "Hilde's hand, and Hilde's worries, same as last month's.\n\nI'm Imogen Stirrat, and I run this quarry on half the crews I had a year ago. The other half walked off to strip the seam and sell it. Every island in the sky wants a new anchor, and the crystal I've got left is going dull. If you're staying, I'll keep you busy.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "scq_post_report",
+            "name": "Hilde's Report",
+            "description": "A page of the post foreman's square, careful hand: Gnawer scouts at the span, shardlings on the rim, and a note underlined twice that the ledges have started cracking.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sc_quarrymaster",
+      "requires_quests": [
+        "scx_ringing_in_the_night"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Post-Hand's Mantle",
+          "slot": "shoulder",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 12,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Post-Hand's Breeches",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 30,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Post-Hand's Vambraces",
+          "slot": "wrist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 10,
+          "sell_price": 212,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_shard_stew",
+      "title": "Shard Stew",
+      "giver_npc_id": "sn_post_cook",
+      "zone": "north_shardcut",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "The post eats what the haul road brings up from Low Hoist, and the haul road's been slow since the robberies started. My stew's mostly water and good intentions this week. There's earthroot growing in the cracks all over the North Rim, where the old cutting left the ground broken, and it thickens a pot like nothing else. Dig me some, and the cutters will eat something with a bit of body to it tonight.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_earthroot",
+          "count": 5
+        }
+      ],
+      "accept_text": "Pull it from the crack, not the top. The root's the part that's any good.",
+      "turn_in_text": "Now that's a stew. They'll stop complaining for one night, anyway.\n\nI put a bowl by for you. Eat it while it's hot, because the wind off the gorge gets into everything up here, the food included.",
+      "next_quest_id": null,
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Cook's Shield",
+          "slot": "off_hand",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 85,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 10
+        },
+        {
+          "name": "Cook's Greaves",
+          "slot": "feet",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 9,
+          "sell_price": 230,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Cook's Robe",
+          "slot": "chest",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 18,
+          "required_level": 9,
+          "sell_price": 354,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_27"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_a_bowl_down_the_ledge",
+      "title": "A Bowl down the Ledge",
+      "giver_npc_id": "sn_post_cook",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "There's one cutter who won't come up for his supper, Ansel Wick, and he's been working the east ledge for eleven years. He says the face will walk off if he turns his back on it. He's probably right, these days. Take him this pot, and make him eat it while it's warm. The ledge path goes down from the lift heads on the east side of the gorge.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "scq_stew_pot",
+          "count": 1,
+          "label": "Take Mabli's pot down to Cutter Ansel Wick on the east ledge"
+        }
+      ],
+      "accept_text": "Don't let him tell you he's eaten. He hasn't, and he'll say it every time.",
+      "turn_in_text": "Mabli's sent her stew down again, has she? She knows I'll not come up for it.\n\nSit a minute, if you like. Watch the face. You'll see it move, if you look long enough, and once you've seen it, you'll not sleep easy up here again.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "scq_stew_pot",
+            "name": "Mabli's Stew Pot",
+            "description": "A lidded tin pot of earthroot stew, wrapped in a cloth and still hot enough to warm your hands.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sn_ledge_cutter",
+      "requires_quests": [
+        "scx_shard_stew"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Cook's Buckler",
+          "slot": "off_hand",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 93,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 10
+        },
+        {
+          "name": "Cook's Breeches",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 35,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_04"
+        },
+        {
+          "name": "Cook's Gloves",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_cutting_for_the_cook",
+      "title": "Cutting for the Cook",
+      "giver_npc_id": "sn_post_cook",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "My sister cuts on the ledges below the post, and she's been coming up at night with her hands cut to ribbons. It isn't the work. The Woken Cutting lifts itself off the faces where the blocks came out, and it slices at anyone who goes near, like it's angry about being cut in the first place. Clear them off the Cutting Ledges on the east wall. I'll keep a plate warm for her, and for you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Woken Cutting",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They're sharp all over. Keep your hands up, and don't grab them.",
+      "turn_in_text": "She came up with both hands whole tonight, and she's eating with them.\n\nShe says the faces are quieter. She also says they look greyer than they used to, and she's never said anything like that before. Tell the assayer at Low Hoist, if you go down.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Cook's Hauberk",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 48,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_03"
+        },
+        {
+          "name": "Cook's Sash",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 14,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_13"
+        },
+        {
+          "name": "Cook's Sabatons",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 59,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_mites_in_the_winch",
+      "title": "Mites in the Winch",
+      "giver_npc_id": "sn_lift_keeper",
+      "zone": "north_shardcut",
+      "level_min": 9,
+      "level_max": 10,
+      "description": "This winch drops cutters down to the ledges and pulls the blocks back up, and the Seam Mite has got into its gears. They eat the crystal dust that settles in the works, and when they've had enough, they start on the brass. Twice this week the cage has stuck halfway down with a crew in it. Clear the mites off the North Rim round the lift heads, and I'll have the gears greased again before dark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seam Mite",
+          "count": 8,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Step on the little ones. They pop, and they'd rather you didn't know that.",
+      "turn_in_text": "The cage ran top to bottom three times without a shudder.\n\nThe mites were never this thick before. My father ran this winch, and he said you'd see a dozen in a season. I've swept up more than that this morning, and they all came up from below.",
+      "next_quest_id": null,
+      "reward_exp": 620,
+      "reward_gold": 2100,
+      "unique_item_defs": [
+        {
+          "name": "Winch-Hand's Grips",
+          "slot": "hands",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 19,
+          "required_level": 9,
+          "sell_price": 230,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Winch-Hand's Spaulders",
+          "slot": "shoulder",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 37,
+          "required_level": 9,
+          "sell_price": 283,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Winch-Hand's Pendant",
+          "slot": "neck",
+          "item_level": 11,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 0,
+          "required_level": 9,
+          "sell_price": 212,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 11,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_cages_over_the_ledges",
+      "title": "Cages over the Ledges",
+      "giver_npc_id": "sn_lift_keeper",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "The Ledge Shard Elemental climbs up the cable when the cage goes down, and it rides the cage like a passenger who doesn't want to pay. Last week one rode all the way to the top and knocked my second hand off the platform. He'll walk again, the mender says, but not soon. Go down to the Cutting Ledges on the east wall and smash them before they find the cable.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ledge Shard Elemental",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Go for the cracks. They'll come apart along the lines the cutters left in them.",
+      "turn_in_text": "Not one climbed the cable today, and the cage came up empty for once.\n\nThey break along the old cutting lines, did you notice? Like the stone remembers being cut. I don't know what to make of that, but the reader at Low Hoist might.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Winch-Hand's Cloak",
+          "slot": "back",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 12,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Winch-Hand's Cuffs",
+          "slot": "wrist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 14,
+          "required_level": 10,
+          "sell_price": 212,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_03"
+        },
+        {
+          "name": "Winch-Hand's Legplates",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 72,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_snapped_bridge",
+      "title": "The Snapped Bridge",
+      "giver_npc_id": "sn_lift_keeper",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "The middle bridge across the gorge came down three nights ago, all at once, with a sound like a bell. There were carters on it, I think, but nobody's been down to see. I can't leave the winch, and the post can't spare a cutter. Go and look at the snapped bridge, halfway down the long arm on the west side of the gorge, and tell me what you find there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_shardcut",
+          "target_x": 66,
+          "target_y": 99,
+          "radius": 4,
+          "label": "Find the snapped bridge halfway down the gorge's west side"
+        }
+      ],
+      "accept_text": "If there's anyone still clinging on, shout first. Don't climb down to them.",
+      "turn_in_text": "Nobody on it, thank the stone, and nobody under it either.\n\nBut it didn't snap, did it? You said the anchor stone just crumbled where it held the cable. Crystal doesn't crumble. Something's wrong with it, all the way through.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Winch-Hand's Cap",
+          "slot": "head",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_02"
+        },
+        {
+          "name": "Winch-Hand's Band",
+          "slot": "ring",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 10,
+          "sell_price": 255,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Winch-Hand's Gauntlets",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 4
+          },
+          "armor_value": 33,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_scouts_on_the_ledges",
+      "title": "Scouts on the Ledges",
+      "giver_npc_id": "sn_post_foreman",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "The Splitstone crews walked off the job last spring, half of them men I trained, and now they come back to strip the faces we spent years opening. The Splitstone Scab works the ledges at night with a pick and a sack, taking the best of the seam and leaving the rest cracked. They're worse than thieves. A thief doesn't ruin the face for the next cutter. Run them off the Cutting Ledges on the east wall.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Scab",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They'll run if they're losing. Let them, as long as they drop the sack.",
+      "turn_in_text": "Run off, and the ledges are ours again for a night.\n\nSome of those faces I knew, and they knew me. One of them called me by name before he ran. I'd sooner not think about that too long.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_off_the_span"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Post-Hand's Amice",
+          "slot": "shoulder",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 12,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Post-Hand's Leggings",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 30,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Post-Hand's Bracers",
+          "slot": "wrist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 10,
+          "sell_price": 212,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_stripped_faces",
+      "title": "Stripped Faces",
+      "giver_npc_id": "sn_ledge_cutter",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "I've cut this face for eleven years, and the Splitstone crews strip it in a night. The Splitstone Scab saws the best offcuts out and leaves the face cracked so badly nobody can cut it again. If I can show the quarrymaster what they're taking, she might send a crew up to guard the ledges. Bring me the offcuts they've stolen, from the scabs on the Cutting Ledges.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_stolen_offcut",
+          "count": 5
+        }
+      ],
+      "accept_text": "They wrap the offcuts in rags so they don't ring. Listen for the ones that don't.",
+      "turn_in_text": "That's my cutting, every piece, and that's my mark on that one there.\n\nLook at the colour, though. These came off the face a week ago, and they're already greying at the edges. The old crystal never did that, not in eleven years.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_a_bowl_down_the_ledge"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Ledge-Cutter's Shield",
+          "slot": "off_hand",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 93,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_05",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 10
+        },
+        {
+          "name": "Ledge-Cutter's Breeches",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Ledge-Cutter's Gloves",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_face_walks",
+      "title": "The Face Walks",
+      "giver_npc_id": "sn_ledge_cutter",
+      "zone": "north_shardcut",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "You've seen it now, so you'll believe me. The Woken Cutting tears itself loose from the face where I've been working and stands up, sharp all over, and it doesn't like me. I've a family in Low Hoist, and a quota I'll never make if I spend the day ducking. Smash every one you find on the Cutting Ledges, and give me a quiet afternoon at the face.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Woken Cutting",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They're slow to turn. Get round the side of them and they're half as dangerous.",
+      "turn_in_text": "I cut a whole block this afternoon without anything getting up.\n\nIt's the cutting that wakes them, I'm sure of it now. The deeper we go, the more of them stand up. And the deeper we go, the greyer the stone. Those two things are the same thing, I'd bet my pick on it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_a_bowl_down_the_ledge"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Ledge-Cutter's Hauberk",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 53,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Ledge-Cutter's Sash",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 35,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Ledge-Cutter's Sabatons",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 54,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_heaps_get_up",
+      "title": "The Heaps Get Up",
+      "giver_npc_id": "sn_spoil_warden",
+      "zone": "north_shardcut",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "Nine hundred years of waste rock is piled on the west rim, and the cutting's woken it. The Spoil Elemental pulls itself together out of the heaps and lumbers toward the Haul Road, and if it reaches the road, the carts don't get past. My grandmother watched these heaps, and her mother before her, and nothing ever moved but the dust. Knock them back down into the Spoil Heaps before they reach the road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spoil Elemental",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They're heavy and slow. Make them chase you, and they'll fall apart trying.",
+      "turn_in_text": "They're heaps again, and they're staying heaps for now.\n\nWhen they came apart, did you see what was inside? Old crystal, cut centuries ago and thrown away as waste. It's brighter than anything coming off the faces today. That's not how it's supposed to be.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Heap-Warden's Cloak",
+          "slot": "back",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 11,
+          "sell_price": 276,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Heap-Warden's Cuffs",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 11,
+          "required_level": 11,
+          "sell_price": 251,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_18"
+        },
+        {
+          "name": "Heap-Warden's Legplates",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 88,
+          "required_level": 11,
+          "sell_price": 502,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_heaved_slab",
+      "title": "The Heaved Slab",
+      "giver_npc_id": "sn_spoil_warden",
+      "zone": "north_shardcut",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "Something heaved a slab up out of the ground on the west rim last night, a slab bigger than a bunkhouse. I heard it from my hut, a groan like a ship's timbers, and then a crack. I'm not going near it alone. Go and look at the heaved slab in the Spoil Heaps, on the west side of the gorge, and tell me whether anything came up out of the hole.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_shardcut",
+          "target_x": 52,
+          "target_y": 90,
+          "radius": 4,
+          "label": "Find the heaved slab on the west rim in the Spoil Heaps"
+        }
+      ],
+      "accept_text": "If the ground's humming when you get there, back away. It hummed before it heaved.",
+      "turn_in_text": "Nothing came out? Then it was the heap itself, standing up all at once.\n\nI've written to Low Hoist about it. They'll say the cutting's to blame. They always say that, and I've started to think they're right.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_the_heaps_get_up"
+      ],
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Heap-Warden's Cap",
+          "slot": "head",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 39,
+          "required_level": 11,
+          "sell_price": 402,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_44"
+        },
+        {
+          "name": "Heap-Warden's Band",
+          "slot": "ring",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 11,
+          "sell_price": 301,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Heap-Warden's Gauntlets",
+          "slot": "hands",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 40,
+          "required_level": 11,
+          "sell_price": 327,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_robbed_on_the_road",
+      "title": "Robbed on the Road",
+      "giver_npc_id": "sn_haul_driver",
+      "zone": "north_shardcut",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "I drive the cut blocks down to Low Hoist, or I did, till the Splitstone crews started taking the carts. The Splitstone Cart-Robber waits where the Haul Road narrows above the lantern posts and cuts the traces before you've seen him. I've lost two loads and a good mule this month. Clear them off the Haul Road, and I'll take a full cart down tomorrow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Cart-Robber",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They'll go for the traces first. If you hear a knife on leather, turn round.",
+      "turn_in_text": "I drove a load all the way down to the posts and back without a knife in sight.\n\nThe robbers aren't selling to anyone in Low Hoist, you know. The blocks go somewhere else, on skiffs nobody signs for. Ask the tally clerk who's buying.",
+      "next_quest_id": "scx_the_overturned_cart",
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Carter's Staff",
+          "slot": "main_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 734,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_17",
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 17,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Carter's Jerkin",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 35,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Carter's Waistguard",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 58,
+          "required_level": 12,
+          "sell_price": 323,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_overturned_cart",
+      "title": "The Overturned Cart",
+      "giver_npc_id": "sn_haul_driver",
+      "zone": "north_shardcut",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "My cousin's cart went over on the Haul Road two days ago, and he hasn't come home. The crews tipped it to get the load off, I'd guess, and he'd have run for it. Or he'd have tried. Go and find the overturned cart, low on the Haul Road's west side, and see if he left any sign of where he went.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_shardcut",
+          "target_x": 53,
+          "target_y": 174,
+          "radius": 4,
+          "label": "Find the overturned cart low on the Haul Road's west side"
+        }
+      ],
+      "accept_text": "He'd have left his hat. He always leaves his hat, my cousin.",
+      "turn_in_text": "His hat, under the wheel. He'll have gone up the gully toward the Old Workings, the fool.\n\nIf the crews have him, they've got him in there. The foreman at Low Hoist has been wanting someone to go in after them, and now so do I.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_robbed_on_the_road"
+      ],
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Carter's Mantle",
+          "slot": "shoulder",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 19,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Carter's Breeches",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 35,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Carter's Vambraces",
+          "slot": "wrist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 293,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_half_the_crews",
+      "title": "Half the Crews",
+      "giver_npc_id": "sc_quarrymaster",
+      "zone": "low_hoist",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "I had sixty cutters a year ago, and I've thirty now. The rest walked off to strip the seam and sell what they take, and they call themselves the Splitstone crews. The Splitstone Scab still works my Cutting Ledges at night, up the long arm, ruining faces I'll need in ten years' time. I can't spare a crew to guard every ledge. Go up there and teach them the ledges aren't free any more.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Scab",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Some of them were good cutters once. That doesn't mean you have to be gentle.",
+      "turn_in_text": "That'll keep them off for a week, maybe two.\n\nYou'll hear people in this camp call them traitors. Some of them are. Some of them walked off because I worked them double and paid them the same, and I'd be lying if I said I didn't know it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_down_to_low_hoist"
+      ],
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Quarrymaster's Shield",
+          "slot": "off_hand",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 93,
+          "required_level": 10,
+          "sell_price": 340,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 10
+        },
+        {
+          "name": "Quarrymaster's Breeches",
+          "slot": "legs",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 30,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Quarrymaster's Gloves",
+          "slot": "hands",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_samples_from_the_rim",
+      "title": "Samples from the Rim",
+      "giver_npc_id": "sc_assayer",
+      "zone": "low_hoist",
+      "level_min": 10,
+      "level_max": 11,
+      "description": "I test every block before it goes up the lift, and a year ago I passed nine in ten. This month I'm passing four. The rest ring dull when I strike them, and I can't tell you why. I'd like to know whether it's only the faces, or the loose crystal as well. The Loose Shardling on the North Rim is made of fresh splinters, so bring me the ringing shards out of them, and I'll test them against the old ones.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_ringing_shard",
+          "count": 5
+        }
+      ],
+      "accept_text": "Wrap them separately. If they touch, they ring each other and I can't hear a thing.",
+      "turn_in_text": "Fresh shards, and they still ring, but they ring flat, a half-note under where they should.\n\nIt's everywhere, then. Not one bad face, or one bad seam. The whole Brightvein's going off-key, and I've never heard of such a thing.",
+      "next_quest_id": null,
+      "reward_exp": 680,
+      "reward_gold": 2350,
+      "unique_item_defs": [
+        {
+          "name": "Assayer's Hauberk",
+          "slot": "chest",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 48,
+          "required_level": 10,
+          "sell_price": 425,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_15"
+        },
+        {
+          "name": "Assayer's Sash",
+          "slot": "waist",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "armor_value": 10,
+          "required_level": 10,
+          "sell_price": 234,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_10"
+        },
+        {
+          "name": "Assayer's Sabatons",
+          "slot": "feet",
+          "item_level": 12,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 10,
+          "sell_price": 276,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 12,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_grey_from_inside",
+      "title": "Grey from Inside",
+      "giver_npc_id": "sc_seam_reader",
+      "zone": "low_hoist",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "The Lenswold sent me to read the pit's walls, and I can't make the readings agree. The new crystal is greying from the inside out, but I've nothing old enough to compare it to. The Spoil Elemental on the west rim is built from waste rock thrown out centuries ago, and the cores inside them should be the old crystal, cut before any of this began. Bring me their spoil cores from the Spoil Heaps.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_spoil_core",
+          "count": 5
+        }
+      ],
+      "accept_text": "Mind the dust when they come apart. It's bad for the lungs, the mender says.",
+      "turn_in_text": "Look at that. Thrown away as waste, and brighter than the best block in the yard.\n\nThe crystal used to be like this, all the way through. Something's taking the light out of it, slowly, and it's been happening for longer than anyone noticed. I'll write to the Lenswold tonight.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Cloak",
+          "slot": "back",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 10,
+          "required_level": 11,
+          "sell_price": 276,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_05"
+        },
+        {
+          "name": "Reader's Cuffs",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 11,
+          "required_level": 11,
+          "sell_price": 251,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Reader's Legplates",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 78,
+          "required_level": 11,
+          "sell_price": 502,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_slag_on_the_heaps",
+      "title": "Slag on the Heaps",
+      "giver_npc_id": "sc_assayer",
+      "zone": "low_hoist",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "When a block fails the assay, we throw it on the heaps, and it used to lie there and stay thrown. Now the failed blocks are fusing together into the Slagged Crystal Golem, and they come down off the Spoil Heaps looking for the yard. I failed most of those blocks myself, which makes it feel personal. Break them up on the west rim before they find their way down the haul road to me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slagged Crystal Golem",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They're full of flaws, the same ones I failed them for. Hit the flaws.",
+      "turn_in_text": "Broken, and they won't fuse again in a hurry.\n\nThey came looking for the yard, the warden said, as if they knew where they'd been thrown out from. Stone shouldn't know anything. I keep saying that, and it keeps being less true.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_samples_from_the_rim"
+      ],
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Assayer's Cap",
+          "slot": "head",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "agility": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 11,
+          "sell_price": 402,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_21"
+        },
+        {
+          "name": "Assayer's Band",
+          "slot": "ring",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 11,
+          "sell_price": 301,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        },
+        {
+          "name": "Assayer's Gauntlets",
+          "slot": "hands",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 36,
+          "required_level": 11,
+          "sell_price": 327,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_dust_in_the_lungs",
+      "title": "Dust in the Lungs",
+      "giver_npc_id": "sc_mender",
+      "zone": "low_hoist",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "Twenty years I worked the copper at Chuquicamata, and the dust nearly killed me there too. The crews here cough the same cough, deep and dry, and it's getting worse since the crystal started going grey. Mageroyal grows along the rims of the North Shardcut, and boiled down it opens the chest. Bring me enough for a few pots of it, and I'll keep these people breathing a while longer.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_mageroyal",
+          "count": 6
+        }
+      ],
+      "accept_text": "Pick the flowers with the stems. They're what does the work in the pot.",
+      "turn_in_text": "That's good, a week of breathing for the worst of them.\n\nAt home we'd have had masks, and a doctor, and a union. Here we've got me and a pot. It's not nothing, but it's not much either, and the dust keeps coming.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Mender's Staff",
+          "slot": "main_hand",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 11,
+          "sell_price": 628,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_21",
+          "weapon_damage_min": 12,
+          "weapon_damage_max": 17,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Mender's Jerkin",
+          "slot": "chest",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 32,
+          "required_level": 11,
+          "sell_price": 502,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Mender's Waistguard",
+          "slot": "waist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 58,
+          "required_level": 11,
+          "sell_price": 276,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_05"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_dust_devils",
+      "title": "Dust Devils",
+      "giver_npc_id": "sc_tally_clerk",
+      "zone": "low_hoist",
+      "level_min": 11,
+      "level_max": 12,
+      "description": "Every block that leaves for an anchor goes in my book, with the island it's for and the day it went. The blocks are counted at the top of the haul road with tally sticks, and the Heap Dust Devil keeps spinning up off the Spoil Heaps and scattering them all over the west rim. I've three days of blocks I can't account for. Break up the dust devils, and let the counting carry on.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Heap Dust Devil",
+          "count": 7,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They spin faster when they're angry. Wait for them to slow, then hit.",
+      "turn_in_text": "The sticks are where they should be, and the count's begun again.\n\nIt doesn't add up, though. It never adds up any more. More blocks leave the Cutters' Post than arrive at Low Hoist, every week, and the difference isn't dust.",
+      "next_quest_id": null,
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [
+        {
+          "name": "Tally-Clerk's Mantle",
+          "slot": "shoulder",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 11,
+          "sell_price": 402,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Tally-Clerk's Breeches",
+          "slot": "legs",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 32,
+          "required_level": 11,
+          "sell_price": 502,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Tally-Clerk's Vambraces",
+          "slot": "wrist",
+          "item_level": 13,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {},
+          "armor_value": 54,
+          "required_level": 11,
+          "sell_price": 251,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 13,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_missing_from_the_book",
+      "title": "Missing from the Book",
+      "giver_npc_id": "sc_tally_clerk",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "Every cart gets a waybill at the Cutters' Post and gets it signed again here, and the ones the Splitstone crews take never get the second signature. The Splitstone Cart-Robber keeps the waybills, as far as I can tell, because they're worth something to whoever's buying. Bring me the stolen waybills off the robbers on the Haul Road. If I can see the loads, I can see who's paying for them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_waybill",
+          "count": 5
+        }
+      ],
+      "accept_text": "They'll have scribbled prices on them. Don't rub anything out, I want every mark.",
+      "turn_in_text": "Prices in pencil, and good ones too. Better than I'd pay.\n\nThat's a buyer with deep pockets, and a buyer in a hurry. An island that can't wait for its quota, I'd say, buying stolen crystal off the crews rather than wait its turn. I'll find out which.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_dust_devils"
+      ],
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Tally-Clerk's Shield",
+          "slot": "off_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 109,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_05",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 12
+        },
+        {
+          "name": "Tally-Clerk's Greaves",
+          "slot": "feet",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 38,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Tally-Clerk's Robe",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 17,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_43"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_carts_up_the_haul_road",
+      "title": "Carts up the Haul Road",
+      "giver_npc_id": "sc_foreman",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "I've lost two crews to the Splitstone gangs and one to the Old Workings, and I'm not losing my carts as well. The Splitstone Bruiser rides the carts up the Haul Road and the Splitstone Lookout whistles them in from the rocks, and between them, nothing gets through. Clear the road from the lantern posts up the long arm. I'll send the next load up behind you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Bruiser",
+          "count": 5,
+          "zone": "north_shardcut"
+        },
+        {
+          "type": "kill",
+          "target": "Splitstone Lookout",
+          "count": 5,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Get the lookouts first. A bruiser on his own doesn't know where you are.",
+      "turn_in_text": "The cart got through, top to bottom, and the carter's buying the mess a round.\n\nThe gang that's left on the road answers to one man, Dunn, and they call him the Crowbar. He's holed up in the Old Workings with the rest of them, and sooner or later somebody's going in after him.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Foreman's Shield",
+          "slot": "off_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 109,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 12
+        },
+        {
+          "name": "Foreman's Breeches",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 35,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Foreman's Gloves",
+          "slot": "hands",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 7
+          },
+          "armor_value": 12,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_runaway_golems",
+      "title": "Runaway Golems",
+      "giver_npc_id": "sc_liftmaster",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The hauling golems pull the carts up the steep stretches of the Haul Road, and they've always done as they're told. This month the Runaway Hauling Golem walks off with a full cart behind it, and it doesn't stop at the edge. I've lost three carts and a golem over the side already. Bring them down on the Haul Road before any more of my carts go into the gorge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway Hauling Golem",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "Cut them off from the edge first. They'll walk straight off if you let them.",
+      "turn_in_text": "Down, every one, and the carts are still on the road.\n\nThose golems are cut from the same crystal as everything else, and they're going wrong the same way. My lifts are crystal too, at the joints. I've started checking them twice a day.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Liftmaster's Spear",
+          "slot": "main_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 734,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 32,
+          "weapon_damage_max": 43,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Liftmaster's Hood",
+          "slot": "head",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 19,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_32"
+        },
+        {
+          "name": "Liftmaster's Grips",
+          "slot": "hands",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 24,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_where_the_crews_sleep",
+      "title": "Where the Crews Sleep",
+      "giver_npc_id": "sc_turncoat",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "I walked off with the Splitstone crews, and I walked back three months later. Nobody here's forgiven me, and I don't blame them, but I know where the crews sleep. They keep a tarp on the Haul Road, east of the road near the bottom of the long arm, where they rest between robberies. Go and look at it for me. If it's still there, I know what they're planning next.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_shardcut",
+          "target_x": 104,
+          "target_y": 166,
+          "radius": 4,
+          "label": "Find the Splitstone crews' tarp on the Haul Road"
+        }
+      ],
+      "accept_text": "If anyone's under it, don't fight them there. Just come back and tell me.",
+      "turn_in_text": "Still there, and still full of offcuts. Then they haven't moved yet.\n\nThey're waiting on Dunn. He sends word out of the Old Workings when there's a load worth taking, and they go. If he stopped sending word, half of them would wander home.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Turncoat's Legguards",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "nature_spell_power": 14
+          },
+          "armor_value": 56,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Turncoat's Cloak",
+          "slot": "back",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 14,
+          "required_level": 12,
+          "sell_price": 323,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Turncoat's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 107,
+          "required_level": 12,
+          "sell_price": 470,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_22"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_tunnellers",
+      "title": "Tunnellers",
+      "giver_npc_id": "sc_foreman",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The Old Workings were the first workings in the Brightvein, abandoned when the seam ran out up there, and the Splitstone crews have dug them out again. The Splitstone Tunneler cuts new stalls off the old drifts, looking for any crystal we missed, and every stall weakens the rock under the Haul Road. I lost a crew in there when it flooded. Go in off the Haul Road and stop the tunnelling.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Tunneler",
+          "count": 6,
+          "zone": "old_workings"
+        }
+      ],
+      "accept_text": "The drifts loop round. If you're cornered, keep going and you'll come out behind them.",
+      "turn_in_text": "They'll not be cutting any more stalls for a while.\n\nYou saw the flooded level, then, down the winze at the far end. That's where my crew drowned, when the pumps stopped. Dunn's down there now, I'd guess, with his feet dry and his crowbar handy.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_carts_up_the_haul_road"
+      ],
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Foreman's Staff",
+          "slot": "main_hand",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 12,
+          "sell_price": 734,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 32,
+          "weapon_damage_max": 43,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Foreman's Jerkin",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 35,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Foreman's Legguards",
+          "slot": "legs",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 56,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_crowbar",
+      "title": "The Crowbar (Elite)",
+      "giver_npc_id": "sc_quarrymaster",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The Splitstone crews answer to one man, and he's sitting in the Old Workings. \"Crowbar\" Dunn was my best foreman once, and the first to walk off, and he took half my crews with him. He's down in the flooded level past the winze, where the pumps stopped, and everything the crews steal goes through his hands. Take him out of the Workings, and the crews on the road will fall apart on their own.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "\"Crowbar\" Dunn",
+          "count": 1,
+          "zone": "old_workings"
+        }
+      ],
+      "accept_text": "He'll try to lever you off your feet. Stand somewhere with something solid behind you.",
+      "turn_in_text": "Dunn's gone, then. I keep waiting to feel glad about it.\n\nHe was a good foreman, and I worked him into the ground, and he walked. I'm not saying he was right. I'm saying I'll pay the crews that are left a fairer wage, starting this week, and I don't want to have to do this again.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_tunnellers"
+      ],
+      "elite": true,
+      "reward_exp": 1200,
+      "reward_gold": 4275,
+      "unique_item_defs": [
+        {
+          "name": "Workings Breastplate",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 118,
+          "required_level": 12,
+          "sell_price": 1018,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate16"
+        },
+        {
+          "name": "Workings Slippers",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 17,
+          "required_level": 12,
+          "sell_price": 661,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Workings Wristguards",
+          "slot": "wrist",
+          "item_level": 15,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 54,
+          "required_level": 12,
+          "sell_price": 509,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "scx_lookouts_on_the_south_rim",
+      "title": "Lookouts on the South Rim",
+      "giver_npc_id": "sc_foreman",
+      "zone": "low_hoist",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "With Dunn gone, what's left of the crews has pulled back south to the old cutting sheds, and they've put lookouts all along the South Rim. The Splitstone Sentry stands on the rim paths and turns back anyone coming east out of Low Hoist, my cutters included. I've faces on that side I haven't seen in two months. Go out the east gate and clear the South Rim.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Sentry",
+          "count": 7,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They signal each other with mirrors. If you see a flash, there's another one close.",
+      "turn_in_text": "The rim path's open, and my cutters walked out to the old faces this morning.\n\nThe crews' camp is further on, in the sheds east along the rim. That's their last ground. When they lose that, they'll have nowhere left to go but home, or over the edge.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_the_crowbar"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Foreman's Longbow",
+          "slot": "ranged",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Foreman's Coif",
+          "slot": "head",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 50,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_02"
+        },
+        {
+          "name": "Foreman's Leggings",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_cages_over_the_gorge",
+      "title": "Saws on the Loose",
+      "giver_npc_id": "sc_liftmaster",
+      "zone": "low_hoist",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The old cutting saws on the South Rim were left where they stood when the crews walked off, and something's woken them. The Abandoned Saw Construct runs its blade at anything that moves, and it's cut through two of my lift cables on that side already. I can't run a cage across the gorge with saws on the loose. Shut them down along the South Rim.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Abandoned Saw Construct",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "The blade kicks back when it bites, so step aside when it's caught.",
+      "turn_in_text": "Shut down, and my cables are whole again.\n\nOld Hamish out at the sheds will want to know. Those were his saws, and his father's before him, and he hasn't forgiven anyone for leaving them out there.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Liftmaster's Knife",
+          "slot": "main_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 645,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_18",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Liftmaster's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 31,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Liftmaster's Sabatons",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 62,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_01"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_gnawers_on_the_rim",
+      "title": "Gnawers on the Rim",
+      "giver_npc_id": "sc_anchor_warden",
+      "zone": "low_hoist",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "Anchorhold sent me for crystal, and I'm not leaving without it. I've seen the Gnawers before, on the Tether in the Reaches, chewing at the anchor chains, and now the Rim Gnawer Climber is coming up the walls of the South Rim. If they're at the source, they'll be at every anchor in the sky soon enough. Drive them back down off the South Rim.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rim Gnawer Climber",
+          "count": 7,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They come up the wall with hooks. Hit them at the lip, before they're over.",
+      "turn_in_text": "Off the rim, and back down where they came from.\n\nThey're not here for the cutting, you know, or for us. They're here for the crystal, the same as on the Tether. I'd like very much to know what they do with it.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Anchor-Warden's Tome",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 13,
+          "sell_price": 407,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Anchor-Warden's Handguards",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 62,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Anchor-Warden's Girdle",
+          "slot": "waist",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 41,
+          "required_level": 13,
+          "sell_price": 373,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_whats_left_at_the_sheds",
+      "title": "What's Left at the Sheds",
+      "giver_npc_id": "sc_quarrymaster",
+      "zone": "low_hoist",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "The crews' last ground is the old cutting sheds on the South Rim, east of here, and that's where the stolen crystal is. The Splitstone Cutter works the sheds' saws on stolen blocks day and night, cutting them small enough to sell. Every block they cut is one that never reaches an anchor. Go into the Splitstone Camp and stop the cutting.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Cutter",
+          "count": 7,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They're cutters first, and fighters second. Get in close, where the saws can't reach.",
+      "turn_in_text": "The saws are quiet, and the blocks are coming back to the yard.\n\nI'm told some of the cutters you fought asked after their families in the camp. I've told the mess to feed anyone who walks back in without a weapon. We'll see how many do.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_lookouts_on_the_south_rim"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Quarrymaster's Greatsword",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 971,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_42",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Quarrymaster's Bracers",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 27,
+          "required_level": 14,
+          "sell_price": 388,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_15"
+        },
+        {
+          "name": "Quarrymaster's Hood",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_chained_golems",
+      "title": "The Chained Golems",
+      "giver_npc_id": "sc_turncoat",
+      "zone": "low_hoist",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "When I was with the crews, they caught the crystal golems that woke on the rim and chained them to the sheds to haul for them. The Bound Crystal Golem pulls against its chains day and night, and when it breaks loose, it kills whoever's nearest. I've seen it happen. Break the golems in the Splitstone Camp, and let them stop hauling for anyone.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bound Crystal Golem",
+          "count": 5,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "Don't break the chain first. The chain's the only thing keeping it from you.",
+      "turn_in_text": "They're still, at last. It's kinder than what the crews did to them.\n\nI hauled beside one of those for a week. It looked at me, I swear it did, every time the whip came down. I couldn't stand it, and that's why I came back.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Turncoat's Hauberk",
+          "slot": "chest",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 64,
+          "required_level": 14,
+          "sell_price": 777,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_16"
+        },
+        {
+          "name": "Turncoat's Sash",
+          "slot": "waist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 18,
+          "required_level": 14,
+          "sell_price": 427,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Turncoat's Sabatons",
+          "slot": "feet",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 66,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_enforcers",
+      "title": "The Enforcers",
+      "giver_npc_id": "sc_turncoat",
+      "zone": "low_hoist",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "The Splitstone Enforcer keeps the crews in line, and the crews in line keep cutting. Half the cutters out at the sheds would walk home tomorrow if they weren't more scared of the enforcers than of the quarrymaster. I was, for three months, and I only got out because one of them was drunk. Go into the Splitstone Camp and deal with the enforcers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Enforcer",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They make an example of someone in every fight. Don't let it be you.",
+      "turn_in_text": "A handful of cutters walked in through the east gate this afternoon with their hands open.\n\nNobody's spat at them yet. The quarrymaster said to feed them, and the messkeeper did, and Arno doesn't do anything he doesn't mean. Maybe there's room for me here too.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_where_the_crews_sleep"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Turncoat's Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 27,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Turncoat's Spaulders",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 54,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Turncoat's Pendant",
+          "slot": "neck",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 466,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_fences_book",
+      "title": "The Fence's Book",
+      "giver_npc_id": "sc_turncoat",
+      "zone": "low_hoist",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "The crews don't sell the crystal themselves. The Splitstone Fence does, and he keeps a book of every buyer and every price. The tally clerk's been trying to work out who's buying, and that book would tell him in an afternoon. The fences sit in the sheds at the Splitstone Camp with the stolen blocks round them. Bring me the book.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_buyers_book",
+          "count": 1
+        }
+      ],
+      "accept_text": "There's only ever one book. If you find it, don't stop to read it there.",
+      "turn_in_text": "That's the book, and look at the seals on the buyers. Island stewards, every one, from all over the sky.\n\nThey couldn't wait for the quota, so they bought from the crews. They're not villains, any of them. They're just frightened of falling. Give it to Oswin, he'll know what to do with it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_the_enforcers"
+      ],
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Turncoat's Mantle",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Turncoat's Breeches",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 40,
+          "required_level": 14,
+          "sell_price": 777,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Turncoat's Vambraces",
+          "slot": "wrist",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 2,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 66,
+          "required_level": 14,
+          "sell_price": 388,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_02"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_turned_cutters",
+      "title": "Turned Cutters",
+      "giver_npc_id": "sc_tally_clerk",
+      "zone": "low_hoist",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The Turned Cutter worked my ledgers for years, coming in at dusk with his count, and now he lurks on the South Rim cutting blocks to sell. I know his face, and he knows how I count, which is exactly why he's so good at stealing from me. I've never asked anyone to fight on my behalf before. Run the turned cutters off the South Rim for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Turned Cutter",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They know the rim paths better than anyone. Don't follow them round a blind corner.",
+      "turn_in_text": "Gone, and my count's a little closer to true tonight.\n\nI've been doing this thirty years, and I've never seen the book go wrong like this. Every week we send fewer blocks, and every week the islands need more. Something has to give, and I've a feeling it'll be an anchor.",
+      "next_quest_id": null,
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Tally-Clerk's Buckler",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 117,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 13
+        },
+        {
+          "name": "Tally-Clerk's Treads",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 41,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Tally-Clerk's Vestments",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 63,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_13"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_down_the_brightvein",
+      "title": "Down the Brightvein",
+      "giver_npc_id": "sc_seam_reader",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Brightvein's richest walls are east along the South Rim, and that's where the greying's worst. The Dulled Crystal Elemental walks the seam there, grey right through, and the cores inside them are as dark as the crystal I've been finding in the yard. I'd like to see what's at the bottom of it. Bring me their grey hearts from the Brightvein.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_grey_heart",
+          "count": 4
+        }
+      ],
+      "accept_text": "They hit harder than they look. Something's left in them, even grey.",
+      "turn_in_text": "Grey right to the centre, and cold. A heart like this should hum in your hand.\n\nIt isn't that the crystal's being worn away. Something's drinking the light out of it, as if the light itself were food. I've never read of anything that eats light. I'm not sure I want to.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_grey_from_inside"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Shield",
+          "slot": "off_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 132,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 15
+        },
+        {
+          "name": "Reader's Breeches",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 42,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Reader's Gloves",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 9
+          },
+          "armor_value": 14,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_gnawed_not_cut",
+      "title": "Gnawed, Not Cut",
+      "giver_npc_id": "sc_seam_reader",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "If something's eating the light, I want to see the teeth marks. The Brightvein Gnawer has broken into the seam's richest walls from below, and the warden there says they swarm the faces at night. The crystal they chew should show me how they eat it. Bring me gnawed crystal out of the Brightvein, east along the South Rim.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_gnawed_crystal",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll go for the crystal before they go for you, and you can use that.",
+      "turn_in_text": "There it is. The shine's gone wherever the teeth went in, and nowhere else.\n\nThey aren't eating the stone. They're eating the light in it, and leaving the stone behind. Whatever they are, that's what they're for. And they're getting more of it every year.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_down_the_brightvein"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Spear",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 1103,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Reader's Hood",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 18,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_54"
+        },
+        {
+          "name": "Reader's Grips",
+          "slot": "hands",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 34,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_listen_at_the_wall",
+      "title": "Listen at the Wall",
+      "giver_npc_id": "sc_seam_reader",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The seam-warden says you can hear something in the Brightvein's wall at night if you put your ear to it. I want to know whether it's the Gnawers or something bigger. Their burrows open low in the wall, east along the Brightvein past the amethyst pillars. Go and listen at the burrows, and tell me exactly what you hear. Don't go in, whatever it sounds like.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "south_shardcut",
+          "target_x": 176,
+          "target_y": 88,
+          "radius": 4,
+          "label": "Listen at the Gnawers' burrows in the Brightvein's wall"
+        }
+      ],
+      "accept_text": "Keep your ear to the stone, not the hole. You'll hear more, and nothing will bite it.",
+      "turn_in_text": "Grinding, slow and huge, deep below. And something breathing in time with it.\n\nThat's not a swarm. That's one thing, very big, at the heart of the seam. The quarrymaster needs to hear this, today.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_gnawed_not_cut"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Reader's Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16
+          },
+          "armor_value": 76,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Reader's Cape",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Reader's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_05"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_burrowers_in_the_wall",
+      "title": "Burrowers in the Wall",
+      "giver_npc_id": "sc_anchor_warden",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Brightvein Burrower is undermining the seam's best walls, tunnelling through them from below until whole faces fall into the gorge. Every face that falls is an anchor that'll never be cut, and Anchorhold can't wait another season. The seam-warden's holding the Brightvein almost alone. Go east along the South Rim and kill the burrowers before they bring the whole wall down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brightvein Burrower",
+          "count": 5,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They come out of the wall without warning, so don't stand right against it.",
+      "turn_in_text": "Dead, and the wall's holding.\n\nI'll take what blocks the quarrymaster can spare back to Anchorhold, even if they ring a little flat. A flat anchor's better than none, and the Holdfast doesn't have long. I'll tell Odile you did your part, and more.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_gnawers_on_the_rim"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Anchor-Warden's Staff",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 1103,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Anchor-Warden's Belt",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 34,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Anchor-Warden's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_spitters",
+      "title": "The Spitters",
+      "giver_npc_id": "sc_anchor_warden",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The Vein Spitter clings to the Brightvein's walls and spits acid at anyone cutting, and the acid eats through a cutter's leathers in a breath. The seam-warden's lost her last pair of cutters to it. I've watched these things on the Tether eat through anchor chain. Go into the Brightvein and put an end to the spitters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vein Spitter",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They spit from above. Watch the wall, it's where they'll be.",
+      "turn_in_text": "That's the spitters dealt with, and the warden's got her cutters back at the face.\n\nThe Gnawers here are the same as the ones in the Reaches, every kind. They came from somewhere together, and they're everywhere the crystal is. I'll put that in my report, for all the good it'll do.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Anchor-Warden's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 102,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Anchor-Warden's Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 14,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_01"
+        },
+        {
+          "name": "Anchor-Warden's Wristguards",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 15,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_bad_air_in_the_brightvein",
+      "title": "Bad Air in the Brightvein",
+      "giver_npc_id": "sc_mender",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The cutters coming back from the Brightvein have a new cough, worse than the dust. They say the air down there tastes like old coins since the Gnawers broke in. At home we'd call that a gas, and we'd clear the mine. Here there's no clearing anything. Bruiseweed grows on the South Shardcut's rims, and it eases the chest. Bring me some, and I'll make a draught for anyone going down.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_bruiseweed",
+          "count": 6
+        }
+      ],
+      "accept_text": "Breathe through your sleeve when you're near the burrows. That much I'm sure of.",
+      "turn_in_text": "That'll do for a draught or two.\n\nI asked the reader what the air was, and she didn't know. Nobody here knows what anything is any more. At least at home, when the mine was killing us, we knew why.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_dust_in_the_lungs"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Mender's Longbow",
+          "slot": "ranged",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_09",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 31,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Mender's Coif",
+          "slot": "head",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 57,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Mender's Leggings",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 21,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_supper_for_the_last_warden",
+      "title": "Supper for the Last Warden",
+      "giver_npc_id": "sc_innkeeper",
+      "zone": "low_hoist",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "Seam-Warden Liesl Faro hasn't left the Brightvein in a month, and she's living on whatever the cutters carry out to her. She sat at my table every night for twenty years before that. I've packed her a proper supper, bread and cheese and a flask of something warming. Take it out east along the South Rim to the Brightvein, and tell her there's a seat kept for her.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "scq_warden_supper",
+          "count": 1,
+          "label": "Take Arno's supper to Seam-Warden Liesl Faro in the Brightvein"
+        }
+      ],
+      "accept_text": "Tell her the flask is from the mess, not from me. She'll drink it then.",
+      "turn_in_text": "Arno's bread, still soft. He'll have baked it this morning.\n\nTell him I'll come back when the wall stops talking. You've heard it, haven't you, the grinding at night? Something's eating the heart of this seam, and I'm not leaving it alone with it.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "scq_warden_supper",
+            "name": "Arno's Supper",
+            "description": "A cloth bundle of fresh bread and hard cheese, and a stoppered flask that smells of honey and something stronger.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ss_seam_warden",
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Messkeeper's Knife",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 838,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_21",
+          "weapon_damage_min": 27,
+          "weapon_damage_max": 37,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Messkeeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 36,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_03"
+        },
+        {
+          "name": "Messkeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 70,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_mess_runs_short",
+      "title": "The Mess Runs Short",
+      "giver_npc_id": "sc_innkeeper",
+      "zone": "low_hoist",
+      "level_min": 12,
+      "level_max": 13,
+      "description": "The mess feeds the crews at dawn and dusk, and the bread comes down the Haul Road on the same carts as the crystal goes up. The Splitstone Lookout sits on the rocks above the road and whistles the robbers in whenever a cart passes, bread and all. I had a mess full of hungry cutters and no supper last night. Clear the lookouts off the Haul Road for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Lookout",
+          "count": 6,
+          "zone": "north_shardcut"
+        }
+      ],
+      "accept_text": "They'll whistle before they throw, so duck when you hear it.",
+      "turn_in_text": "The bread came in this morning, all of it, and warm.\n\nThe cutters ate like they hadn't in a week, because they hadn't. You'll find a bowl waiting at the end of the bench whenever you come in, for as long as I run this mess.",
+      "next_quest_id": null,
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": [
+        {
+          "name": "Messkeeper's Hauberk",
+          "slot": "chest",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 62,
+          "required_level": 12,
+          "sell_price": 587,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Messkeeper's Sash",
+          "slot": "waist",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 16,
+          "required_level": 12,
+          "sell_price": 323,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Messkeeper's Stompers",
+          "slot": "feet",
+          "item_level": 14,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 58,
+          "required_level": 12,
+          "sell_price": 382,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 14,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_dead_weight",
+      "title": "Dead Weight",
+      "giver_npc_id": "sc_liftmaster",
+      "zone": "low_hoist",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "At Hoistfall, where the gorge opens out, the old anchor-stones are coming loose from the mouth and falling. The Fallen Anchor-Stone doesn't stay fallen, though. It gets up and walks, and it's heavy enough to crush a cage flat. The bridge to the Lenswold runs right past them. Go down to Hoistfall, at the bottom of the South Shardcut, and break them up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fallen Anchor-Stone",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They're slow to start and hard to stop. Don't stand in the way when they get going.",
+      "turn_in_text": "Broken, and the bridge keeper sent word that the path's clear.\n\nThose stones held the mouth of the gorge open for nine hundred years. If they're failing now, the whole Shardcut's failing, slowly, from the bottom up. I'd rather not be standing on it when it goes.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Liftmaster's Gloves",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 37,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Liftmaster's Spaulders",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 61,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Liftmaster's Pendant",
+          "slot": "neck",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_04"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_anchor_stone",
+      "title": "Anchor-Stone",
+      "giver_npc_id": "sc_assayer",
+      "zone": "low_hoist",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The oldest crystal in the Shardcut is in the anchor-stones at Hoistfall, cut when the quarry first opened. If anything's kept its ring, it'll be them. The Fallen Anchor-Stone is coming loose off the gorge's mouth, and I'd like chips off them before they fall all the way. Bring me anchor-stone chips from Hoistfall, and I'll know how far the greying's gone.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_anchor_chip",
+          "count": 4
+        }
+      ],
+      "accept_text": "Strike a chip before you pocket it. If it still rings true, it's a good one.",
+      "turn_in_text": "Flat, every one, even the oldest stone in the quarry.\n\nNine hundred years they rang true, and now they don't. It isn't the cutting, and it isn't the age. Something's reached all the way down to the bottom of the Brightvein, and it's eating its way back up.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_slag_on_the_heaps"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Assayer's Hood",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 38,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_08"
+        },
+        {
+          "name": "Assayer's Ring",
+          "slot": "ring",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 597,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_17"
+        },
+        {
+          "name": "Assayer's Mitts",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": 50,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_wreckers_at_the_mouth",
+      "title": "Wreckers at the Mouth",
+      "giver_npc_id": "sc_foreman",
+      "zone": "low_hoist",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The last of the Splitstone crews have gone down to Hoistfall, and they've stopped stealing and started wrecking. The Splitstone Wrecker cuts the bridge ropes and topples the cranes, as if they've decided that if they can't have the Shardcut, nobody can. One of them was my brother-in-law. Go down to Hoistfall and stop them before they bring the Lenswold bridge down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Wrecker",
+          "count": 7,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They'll go for the ropes before they go for you. Keep them off the bridge.",
+      "turn_in_text": "Stopped, and the bridge is still standing.\n\nMy brother-in-law wasn't among them, I made sure to ask. He walked back in through the east gate last week with his hands open, and I'll be eating supper with him tonight. I'm not sure yet what I'll say.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_lookouts_on_the_south_rim"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Foreman's Walking Staff",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 1244,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 15,
+          "weapon_damage_max": 21,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Foreman's Tunic",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 45,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Foreman's Waistguard",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 75,
+          "required_level": 16,
+          "sell_price": 547,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_11"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_the_seam_heart",
+      "title": "The Seam Heart (Elite)",
+      "giver_npc_id": "sc_quarrymaster",
+      "zone": "low_hoist",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The reader's told me what you heard in the wall, and the warden says it's louder every night. The Seam-Eater, the warden calls it, sits at the heart of the Brightvein, and it's been eating the light out of my crystal from below for longer than any of us knew. Every grey block, every flat anchor, every face that walked off, it all comes back to that. The way down is through the burrows at the Brightvein, along the vein itself. Go down into the Seam Heart and kill it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Seam-Eater",
+          "count": 1,
+          "zone": "seam_heart"
+        }
+      ],
+      "accept_text": "It feeds on the seam's light to heal. Fight it where the walls are already grey.",
+      "turn_in_text": "The Seam-Eater's dead, and the warden says the wall's gone quiet for the first time in a year.\n\nThe crystal won't come back, the reader says, not what's already grey. But what's left will stay bright now, and we can cut again. As for what that thing was, and what the Gnawers are, nobody here can tell you. The scholars in the Lenswold might, if anybody can.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_listen_at_the_wall"
+      ],
+      "elite": true,
+      "reward_exp": 1560,
+      "reward_gold": 5775,
+      "unique_item_defs": [
+        {
+          "name": "Seam-Heart Mantle",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 31,
+          "required_level": 16,
+          "sell_price": 1337,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Seam-Heart Breeches",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 68,
+          "required_level": 16,
+          "sell_price": 1672,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Seam-Heart Vambraces",
+          "slot": "wrist",
+          "item_level": 19,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 103,
+          "required_level": 16,
+          "sell_price": 836,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "scx_the_lookout_tower",
+      "title": "The Lookout Tower",
+      "giver_npc_id": "ss_rim_scout",
+      "zone": "south_shardcut",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The Splitstone crews keep a lookout tower on the South Rim, and from the top of it you can see every path out of Low Hoist. I keep a list of their lookouts, and I can't add to it without knowing who's in that tower. It's south along the rim, on the high ground over the gorge. Go up to it and look, and come back and tell me how many they've got.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "south_shardcut",
+          "target_x": 42,
+          "target_y": 104,
+          "radius": 4,
+          "label": "Find the crews' lookout tower on the South Rim"
+        }
+      ],
+      "accept_text": "Stay low on the approach. The mirrors'll catch anything moving on the skyline.",
+      "turn_in_text": "Empty, and the mirrors gone. They've pulled back to the sheds.\n\nThat's the first time in months they've given up ground without being pushed. Something's frightened them, and I don't think it's us.",
+      "next_quest_id": "scx_a_shorter_list",
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Scout's Shield",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 117,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 13
+        },
+        {
+          "name": "Scout's Greaves",
+          "slot": "feet",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 41,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Scout's Robe",
+          "slot": "chest",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 8
+          },
+          "armor_value": 18,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_31"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_a_shorter_list",
+      "title": "A Shorter List",
+      "giver_npc_id": "ss_rim_scout",
+      "zone": "south_shardcut",
+      "level_min": 13,
+      "level_max": 14,
+      "description": "The tower's empty, but the Splitstone Sentry still holds the paths below it, and they've doubled up since the crews pulled back. My list's longer than it was a week ago. I'd be glad of anyone who'd like to shorten it. Clear the sentries off the South Rim, from the tower down to the bend.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Sentry",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They're nervous now. A nervous sentry shouts before he fights, so listen.",
+      "turn_in_text": "That's a shorter list, and a quieter rim.\n\nI've been scouting these crews a year, and I knew most of them before that. It's an odd thing, crossing names off a list of people you used to drink with. I'll be glad when it's done.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_the_lookout_tower"
+      ],
+      "reward_exp": 860,
+      "reward_gold": 3100,
+      "unique_item_defs": [
+        {
+          "name": "Scout's Buckler",
+          "slot": "off_hand",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {},
+          "armor_value": 117,
+          "required_level": 13,
+          "sell_price": 543,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 13
+        },
+        {
+          "name": "Scout's Breeches",
+          "slot": "legs",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 3
+          },
+          "secondary_stats": {},
+          "armor_value": 37,
+          "required_level": 13,
+          "sell_price": 678,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Scout's Gloves",
+          "slot": "hands",
+          "item_level": 15,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 8
+          },
+          "armor_value": 13,
+          "required_level": 13,
+          "sell_price": 441,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_29"
+        }
+      ],
+      "gear_reward_gear_level": 15,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_my_fathers_saws",
+      "title": "My Father's Saws",
+      "giver_npc_id": "ss_shed_keeper",
+      "zone": "south_shardcut",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "Those sheds were mine, and my father's before me, and the saws in them were his. The crews left them out on the rim when they took the sheds, and something's woken them. The Abandoned Saw Construct runs his blades at anyone who goes near. I'd like his saw teeth back, at least, the crystal teeth with his mark on the bar. Bring them to me from the South Rim.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "scq_saw_teeth",
+          "count": 5
+        }
+      ],
+      "accept_text": "Mind the blade when it stops. It's not done until the teeth are off it.",
+      "turn_in_text": "His mark, worn nearly smooth. Fifty years of cutting on that bar.\n\nI'll fit them to a new saw when the sheds are mine again. He'd like that, I think. He never liked anything going to waste, least of all good crystal.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Shed-Keeper's Spear",
+          "slot": "main_hand",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 14,
+          "sell_price": 971,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Shed-Keeper's Hood",
+          "slot": "head",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 16,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Shed-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 27,
+          "required_level": 14,
+          "sell_price": 505,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_selling_my_seam",
+      "title": "Selling My Seam",
+      "giver_npc_id": "ss_shed_keeper",
+      "zone": "south_shardcut",
+      "level_min": 14,
+      "level_max": 15,
+      "description": "They're cutting my seam with my saws and selling it to anyone with coin. The Splitstone Fence sits in my own sheds counting money that should be mine, and the camp's. I'm too old to throw anyone out of anywhere, but you aren't. Go into the Splitstone Camp and put the fences out of business.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Fence",
+          "count": 5,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They throw charged shards when they're cornered. Get close fast.",
+      "turn_in_text": "Out of business, and my sheds a little quieter for it.\n\nThe quarrymaster says I'll have them back when the crews are gone. I'll believe it when I'm standing in them. But I'll believe it a little more today than I did yesterday.",
+      "next_quest_id": null,
+      "reward_exp": 920,
+      "reward_gold": 3350,
+      "unique_item_defs": [
+        {
+          "name": "Shed-Keeper's Legguards",
+          "slot": "legs",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 15
+          },
+          "armor_value": 71,
+          "required_level": 14,
+          "sell_price": 777,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Shed-Keeper's Cloak",
+          "slot": "back",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "armor_value": 42,
+          "required_level": 14,
+          "sell_price": 427,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Shed-Keeper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 16,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 81,
+          "required_level": 14,
+          "sell_price": 622,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_04"
+        }
+      ],
+      "gear_reward_gear_level": 16,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_eating_the_light",
+      "title": "Eating the Light",
+      "giver_npc_id": "ss_seam_warden",
+      "zone": "south_shardcut",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "I'm the last warden still on the Brightvein, and every night the Gnawers swarm the faces and eat the shine out of them. The Brightvein Gnawer comes up out of the burrows by the dozen and leaves the walls grey behind it. My cutters won't work the face after dark any more, and I can't blame them. Clear the Gnawers off the Brightvein's walls.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brightvein Gnawer",
+          "count": 8,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They swarm what's brightest. Stand by something dull and let them come to you.",
+      "turn_in_text": "Cleared, for tonight at least.\n\nThey'll be back. They always come back, more every week. Whatever's below is calling them up, or sending them, and until it stops, I'll keep standing here.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Warden's Staff",
+          "slot": "main_hand",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 1103,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_28",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Warden's Belt",
+          "slot": "waist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 64,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Warden's Band",
+          "slot": "ring",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 15,
+          "sell_price": 529,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_grey_walls",
+      "title": "Grey Walls",
+      "giver_npc_id": "ss_seam_warden",
+      "zone": "south_shardcut",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The walls the Gnawers have eaten go grey and stand up. The Dulled Crystal Elemental walks out of the faces where the shine used to be and drains the light from anything bright, lanterns and cutters' tools alike. My last lantern went out this week. Break them up along the Brightvein, and let me have some light to work by.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dulled Crystal Elemental",
+          "count": 6,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "Douse your own light before you fight them. It's what they're after.",
+      "turn_in_text": "Broken, and my lantern's lit again.\n\nI've watched the walls go grey for a year. I used to think it was age. Now I know it's hunger, and hunger doesn't stop on its own.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "scx_eating_the_light"
+      ],
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Warden's Breastplate",
+          "slot": "chest",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 102,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Warden's Slippers",
+          "slot": "feet",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 14,
+          "required_level": 15,
+          "sell_price": 574,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Warden's Wristguards",
+          "slot": "wrist",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 47,
+          "required_level": 15,
+          "sell_price": 441,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_15"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_wind_off_the_mouth",
+      "title": "Wind off the Mouth",
+      "giver_npc_id": "ss_bridge_keeper",
+      "zone": "south_shardcut",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "This is Hoistfall, where the gorge opens out, and the wind comes up off the mouth cold enough to freeze the bridge ropes stiff. The Hoistfall Shard Wraith rides that wind, all ice and facets, and it chills anyone crossing to the bone. I lost a traveller over the side last week when his hands froze on the rope. Clear the wraiths off Hoistfall.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hoistfall Shard Wraith",
+          "count": 7,
+          "zone": "south_shardcut"
+        }
+      ],
+      "accept_text": "They're colder close up. Get your blows in fast, and step back to warm your hands.",
+      "turn_in_text": "Cleared, and the ropes are only cold now, not frozen.\n\nThe bridge goes over to the Lenswold, and the scholars there send word every week asking what's happening to the crystal. Somebody ought to go and tell them in person.",
+      "next_quest_id": "scx_word_to_the_lenswold",
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Bridge-Keeper's Longbow",
+          "slot": "ranged",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 24,
+          "weapon_damage_max": 33,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Bridge-Keeper's Coif",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 61,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_32"
+        },
+        {
+          "name": "Bridge-Keeper's Leggings",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 22,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "scx_word_to_the_lenswold",
+      "title": "Word to the Lenswold",
+      "giver_npc_id": "ss_bridge_keeper",
+      "zone": "south_shardcut",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "The scholars at Lowstair have been asking about the greying crystal for months, and all they've had back is my scrawl on the bottom of a supply list. The quarrymaster's written them a proper letter, and it's been sitting on my table a week waiting for someone going over. Take it across the Hoist Bridge onto the Lenswold's Landing Terrace, and up the gatehouse to Lowstair. The Librarian there will know who should read it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "scq_quarry_letter",
+          "count": 1,
+          "label": "Take Imogen's letter to the Librarian at Lowstair"
+        }
+      ],
+      "accept_text": "The bridge sways in the middle, so walk with it, don't fight it.",
+      "turn_in_text": "A letter from the Shardcut, about the crystal? We've been begging for one.\n\nGreying from inside, and something eating the light. There are books here that might say what that means, though nobody's opened them in a long time. Leave it with me, and I'll find out who should read this first.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "scq_quarry_letter",
+            "name": "Imogen's Letter",
+            "description": "A thick letter sealed with the quarry's pick-and-hoist, addressed to whoever at Lowstair reads about crystal.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ls_librarian",
+      "requires_quests": [
+        "scx_wind_off_the_mouth"
+      ],
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Bridge-Keeper's Knife",
+          "slot": "main_hand",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 945,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_07",
+          "weapon_damage_min": 28,
+          "weapon_damage_max": 39,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Bridge-Keeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 38,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Bridge-Keeper's Sabatons",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 75,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

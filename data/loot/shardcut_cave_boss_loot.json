@@ -1,0 +1,149 @@
+{
+  "_notes": "Boss loot for the Shardcut's caves: \"Crowbar\" Dunn (the Old Workings, 13, item level + 2) and the Seam-Eater (the Seam Heart, 17, item level + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_shardcut_content.py.",
+  "\"Crowbar\" Dunn": [
+    {
+      "name": "Dunn's Crowbar",
+      "slot": "two_hand",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "scb_dunns_crowbar"
+    },
+    {
+      "name": "Flooded-Level Waders",
+      "slot": "legs",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 78,
+      "stat_template": "str_physical",
+      "item_id": "scb_flooded_level_waders"
+    },
+    {
+      "name": "Lamp-Man's Hood",
+      "slot": "head",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "intellect": 3,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 20,
+      "stat_template": "int_caster",
+      "item_id": "scb_lamp_mans_hood"
+    },
+    {
+      "name": "Pump-Ring of the Workings",
+      "slot": "ring",
+      "item_level": 15,
+      "rarity": "rare",
+      "required_level": 12,
+      "primary_stats": {
+        "stamina": 3,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "scb_pump_ring_of_the_workings"
+    }
+  ],
+  "The Seam-Eater": [
+    {
+      "name": "Heart-of-the-Seam Staff",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "weapon_damage_min": 22,
+      "weapon_damage_max": 30,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "scb_heart_of_the_seam_staff"
+    },
+    {
+      "name": "Seam-Eater's Tooth",
+      "slot": "main_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 55,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "scb_seam_eaters_tooth"
+    },
+    {
+      "name": "Geode-Lined Jerkin",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 65,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "scb_geode_lined_jerkin"
+    },
+    {
+      "name": "Brightvein Diadem",
+      "slot": "head",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "int_caster",
+      "item_id": "scb_brightvein_diadem"
+    }
+  ]
+}

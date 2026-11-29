@@ -8638,6 +8638,135 @@
           }
         }
       }
+    },
+    "The North Shardcut": {
+      "name": "The North Shardcut",
+      "open_zone": {
+        "name": "The North Shardcut",
+        "creatures": {
+          "Seam Mite": 3,
+          "Rim Gnawer Scout": 2,
+          "Loose Shardling": 2
+        }
+      },
+      "subzones": {
+        "The North Rim": {
+          "name": "The North Rim",
+          "creatures": {
+            "Seam Mite": 5,
+            "Rim Gnawer Scout": 4,
+            "Loose Shardling": 4,
+            "Old Glint": 0
+          }
+        },
+        "The Cutters' Post": {
+          "name": "The Cutters' Post",
+          "creatures": {},
+          "safe": true
+        },
+        "The Cutting Ledges": {
+          "name": "The Cutting Ledges",
+          "creatures": {
+            "Ledge Shard Elemental": 4,
+            "Woken Cutting": 4,
+            "Splitstone Scab": 4
+          }
+        },
+        "The Spoil Heaps": {
+          "name": "The Spoil Heaps",
+          "creatures": {
+            "Spoil Elemental": 5,
+            "Heap Dust Devil": 4,
+            "Slagged Crystal Golem": 3,
+            "The Spoil King": 0
+          }
+        },
+        "The Haul Road": {
+          "name": "The Haul Road",
+          "creatures": {
+            "Splitstone Cart-Robber": 5,
+            "Splitstone Bruiser": 3,
+            "Splitstone Lookout": 3,
+            "Runaway Hauling Golem": 3,
+            "Haulbreaker Sefton Marrow": 0
+          }
+        }
+      },
+      "caves": {
+        "The Old Workings": {
+          "name": "The Old Workings",
+          "creatures": {
+            "Splitstone Tunneler": 4,
+            "Splitstone Lamp-Man": 4,
+            "Flooded Shardling": 4,
+            "Workings Mite": 4,
+            "\"Crowbar\" Dunn": 0
+          }
+        }
+      }
+    },
+    "The South Shardcut": {
+      "name": "The South Shardcut",
+      "open_zone": {
+        "name": "The South Shardcut",
+        "creatures": {
+          "Splitstone Sentry": 3,
+          "Turned Cutter": 2,
+          "Rim Gnawer Climber": 2
+        }
+      },
+      "subzones": {
+        "The South Rim": {
+          "name": "The South Rim",
+          "creatures": {
+            "Splitstone Sentry": 4,
+            "Turned Cutter": 4,
+            "Abandoned Saw Construct": 3,
+            "Rim Gnawer Climber": 4
+          }
+        },
+        "The Splitstone Camp": {
+          "name": "The Splitstone Camp",
+          "creatures": {
+            "Splitstone Cutter": 5,
+            "Splitstone Fence": 3,
+            "Splitstone Enforcer": 3,
+            "Bound Crystal Golem": 3,
+            "Two-Ton Brisca": 0
+          }
+        },
+        "The Brightvein": {
+          "name": "The Brightvein",
+          "creatures": {
+            "Brightvein Gnawer": 5,
+            "Vein Spitter": 3,
+            "Brightvein Burrower": 3,
+            "Dulled Crystal Elemental": 4,
+            "The Dullmaw": 0
+          }
+        },
+        "Hoistfall": {
+          "name": "Hoistfall",
+          "creatures": {
+            "Fallen Anchor-Stone": 4,
+            "Hoistfall Shard Wraith": 4,
+            "Splitstone Wrecker": 4,
+            "The Falling Stone": 0
+          }
+        }
+      },
+      "caves": {
+        "The Seam Heart": {
+          "name": "The Seam Heart",
+          "creatures": {
+            "Seam Gnawer": 4,
+            "Heart Borer": 4,
+            "Geode Guardian": 4,
+            "Greying Shardling": 4,
+            "The Seam-Eater": 0
+          }
+        }
+      }
     }
   }
 }
