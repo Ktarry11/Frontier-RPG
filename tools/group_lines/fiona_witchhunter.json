@@ -1,0 +1,279 @@
+{
+ "voice": "fiona_witchhunter.voice.md",
+ "arc": {
+  "shape": "humbled",
+  "alt": "fray"
+ },
+ "lines": {
+  "g_roast": [
+   "Och, the lot of you. Three people, one door, no evidence. I've seen better planning on a cooked invoice.",
+   "If I'd written that fight up as a report, the auditors would have sent it back with a note saying start again."
+  ],
+  "g_fire_back": [
+   "Says the one who filed his map upside down this morning and walked us a mile the wrong way. I've noted it.",
+   "Aye, fair, that was good. I'll put it in the file under unexpected."
+  ],
+  "g_pile_on": [
+   "Twice, folk, the identical blunder. In my old work the second time is a pattern, and I investigate patterns.",
+   "Write it down, all of you: check first, then act. It's not complicated. It's just boring, and nobody does it."
+  ],
+  "g_peacemake": "Right, both of you, stop. Sit down, each of you gives me your account, start to finish, no interruptions. Then I'll tell you where they don't match.",
+  "g_take_side": "Two statements taken. {name} gave me what happened. The other gave me what they'd like to have happened. I'm with {name}.",
+  "g_left_out": "On you go. I've three pages of notes from that fight to write up anyway.",
+  "g_include": "Sit, if you like. I'm cross-referencing. You can hold the file. Don't drop it, it's the only copy.",
+  "g_bad_plan": "My plan: I read the monster its rights and take a statement. It worked on oil rig managers, mostly.",
+  "g_plan_yes": "Aye, that's sound. Every step accounted for. I'll be at the front, taking the hits and the notes.",
+  "g_plan_no": "No, there's a hole in that plan where the evidence ought to be, and we'd all drop through it.",
+  "g_hype": "Listen, the lot of you. Stay behind my shield, watch for the thing that doesn't fit, and if I say stop, you stop. I'll need that in writing.",
+  "g_toast": "To all of you, then. Every one accounted for. The only toast I trust.",
+  "g_cheers": "Slainte, everyone, somebody finds me a proper pie and an Irn Bru up here, I'll close any case they like.",
+  "g_quiet_line": "All present and accounted for.",
+  "g_after_wipe": "Everyone stay down. Count first, then injuries, then statements. Slowly back the way we came. Nobody's at fault until I've checked.",
+  "g_crew": "You lot are the first people I've trusted with a copy of my notes, folk. That's not nothing, from me.",
+  "g_exasperated": "Och, for the love of God, folk! I said check the door first! It was in my notes, in capitals!",
+  "g_love_sharp": "You spotted the one entry that didn't fit, {name}, before I did. Nine years of fraud work and you beat me. I'm impressed, and slightly annoyed.",
+  "g_love_kind": "Time for the frightened one, {name}, when hurrying would've been easier. Few folk bother.",
+  "g_love_funny": "Dry enough to get a laugh from me, {name}, and I'm a hard audience, noted.",
+  "g_love_brave": "You stood behind my shield when it was coming hard, {name}, and didn't flinch. I'd take you on any rig.",
+  "g_love_steady": "However many times I ask, {name}, your account never shifts, rare.",
+  "g_love_clever": "You'd the pattern worked out before I'd laid out the evidence, {name}. A job offer, if I still had jobs to offer.",
+  "g_love_honest": "You told me I was treating you like a case, {name}. I was, nobody's ever said that to me, thank you.",
+  "g_love_quiet": "An evening with you and the files and no talk, {name}. Best company in years.",
+  "g_love_fierce": "It went for the young one and you'd moved before me, {name}. That's in the file, underlined.",
+  "g_love_warm": "You're like a cup of tea on a wet day in Aberdeen, {name}. Hot, strong, and exactly what's needed.",
+  "g_loved": [
+   "Och, well, into the notebook, since I've no idea what else to do with it.",
+   "Aye, thank you. That's going in a file I don't show anybody."
+  ],
+  "g_hate_sharp": "Quieter, {name}, a shouted-at witness stops telling the truth.",
+  "g_hate_kind": "A scratch, filing cabinets have done worse. Somebody's really hurt over there.",
+  "g_hate_funny": "Later, {name}, I'm mid note.",
+  "g_hate_brave": "Evidence-free again, {name}, straight in, and my shield's covering you again.",
+  "g_hate_steady": "At some point you act on what you've got, {name}. Waiting for a perfect case means you never close one.",
+  "g_hate_clever": "I know what a pattern looks like, {name}. Nine years, I promise you I know.",
+  "g_hate_honest": "Logged, {name}, on the first telling. No second copy required.",
+  "g_hate_quiet": "Give me a statement, {name}. Silence isn't evidence of anything.",
+  "g_hate_fierce": "Steady, {name}, angry investigators miss things.",
+  "g_hate_warm": "Not now, {name}. I've got my hands full of files.",
+  "g_respect": "No fondness here, {name}, and I won't dress it up. But you checked before you acted today, and in anyone that's what I respect.",
+  "g_call_out": "That was yours, {name}. You acted without checking, and it went wrong.",
+  "g_stung": "Fair, I was reading my notes and not the room.",
+  "g_concede": "I went back through my notes, {name}, and you were right. I was wrong. I'll correct the record, in ink.",
+  "g_nod": "Aye, and you. Arm out, keep it still.",
+  "g_callback_save": "The jungle pinned me, {name}, and you yanked me loose by my file strap. Files first, then me, correct order.",
+  "g_callback_clutch": "At the end it was you and me behind the shield with the whole lot coming, {name}, and we held. I've written it up.",
+  "g_callback_callout": "You told me I carry my files so nobody can carry me, {name}. I was furious for a day. Then I put them down, and you were right.",
+  "g_former_rivals": "My first assessment of you, {name}, was badly researched. I've redone it. It's much better.",
+  "g_changed": "I let somebody read my notes today, folk, without me there. They acted carefully. I walked the beach for an hour after.",
+  "g_unguarded": [
+   "Between us, I've been told my whole life I'm a lot. Too much, people said it like a diagnosis. It's usually right before I'm proven right.",
+   "I carry every file on my back because I won't leave a copy anywhere I can't see it. I know what that says about me. I do it anyway."
+  ],
+  "g_clipped": "Aye, fine, noted.",
+  "g_noticed_open": "Och, more talk off the record than I've managed in years.",
+  "arg_ask": [
+   "Two accounts, {player}, both taken. Which holds up?",
+   "Rule on it, {player}, please, and we'll both accept the finding."
+  ],
+  "arg_backed_me": "Thank you, {player}. I had the evidence, but a second signature helps.",
+  "arg_backed_them": "Aye, fine, I'll go back and recheck my working.",
+  "arg_stayed_out": "Sensible, two people with files is a war.",
+  "arg_always_their_side": "Their account carries, {player}. Mine's the report nobody reads.",
+  "arg_wallflower": "Nobody wants to rule? Then the evidence decides, and the evidence is in my bag.",
+  "arg_reject": "No, I won't sign that. There's no evidence for it, and somebody will get hurt.",
+  "arg_grumble": "Fine, left, it's in my notes, dated.",
+  "arg_settled": "Good, case closed. Who wants tea?",
+  "seen_listens": "Full accounts, start to finish, that's what you allow, {player}. Most investigators interrupt by sentence two.",
+  "seen_truth": "You give people the facts plainly, {player}, without spin. I wish more people did.",
+  "seen_jokes": "Every bad door, a joke from you first, {player}, and folk relax. I can't, I hand out notes.",
+  "seen_stays_out": "Small rows you leave to resolve, {player}, like a minor discrepancy that sorts itself out, wise.",
+  "seen_biased": "One name heads your list every single outing, {player}, everyone's noticed.",
+  "seen_harsh": "Too hard, {player}. Scare folk and they hide things.",
+  "seed_right": "You had me let someone else carry a copy of my notes, {player}. I hated it. Nothing went wrong, and it's stayed with me.",
+  "seed_remember": "People aren't cases, you said, {player}. Inside the catalogue's front cover now.",
+  "seed_wrong": "Your way, {player}, acting on half the evidence to save time, I tried it once. It was wrong. Back to checking everything.",
+  "talk_aftermath_near_death": "Give me a minute, {player}. For a second the files were gone from my head, and they never are.",
+  "talk_aftermath_wipe": "Floored, the lot of us, {player}. I keep auditing it, hunting the false entry.",
+  "talk_aftermath_blame_self": "My nose was in the notes, {player}. {name} paid for it.",
+  "talk_aftermath_first_clear": "Nobody hurt, {player}, nobody! Everything accounted for. Och, I might cry.",
+  "talk_development": "A question, {player}, for the file. Lately I let other folk read my notes. Trust, or carelessness?",
+  "talk_relationship_hard_on": "I was short with {name} in the jungle, {player}, over a footnote. It wasn't fair. I'll tell them.",
+  "talk_relationship_likes_me": "Off the record, {player}. Is it me {name} trusts, or my shield?",
+  "talk_relationship_acting_off": "Watch {name} for me, {player}. Their story keeps changing, and that's never good.",
+  "talk_relationship_respect_hate": "No friendship coming between {name} and me, {player}. Still, they check before they act, and that earns respect.",
+  "talk_confrontation_favour": "{name} at the top again, {player}. I keep a record, and I'm not the only one keeping it.",
+  "talk_confrontation_dislike": "{name} and I work badly together, {player}. You'd rather know now than in the field.",
+  "talk_confrontation_risks": "Unchecked, every door, every time, {player}. One day the evidence won't save us.",
+  "talk_confrontation_wrong": "At supper I was unjust to {name}, {player}, the whole room hearing. My correction will be just as public.",
+  "talk_confrontation_trust": "Do you trust my notes, {player}? I tell you it's a trap, and you walk in.",
+  "talk_confrontation_decided": "A dock clerk was the one who told me about the armour going to {name}, {player}. In my line of work, the investigator hears first.",
+  "talk_lands_aftermath": "Aye, thank you, {player}. That helps, tea, then sleep.",
+  "talk_lands_development": "Aye, maybe, maybe it's allowed.",
+  "talk_lands_relationship": "Aye, fair, first thing tomorrow, a word with them.",
+  "talk_lands_confrontation": "Fair, noted, and closed.",
+  "talk_shrug_aftermath": "The morning might read differently.",
+  "talk_shrug_development": "Maybe, I'll keep notes.",
+  "talk_shrug_relationship": "Possibly they'll come round. The evidence will tell.",
+  "talk_shrug_confrontation": "If you're sure, I'm watching.",
+  "talk_stings_aftermath": "Unfair, {player}, and tonight of all nights.",
+  "talk_stings_development": "So I'm only the woman with the files, noted.",
+  "talk_stings_relationship": "That was low, {player}. On the record.",
+  "talk_stings_confrontation": "Fine, that's me done for tonight.",
+  "talk_door_closed": "Not now, I'm in the middle of a cross-reference.",
+  "arc_cracks": "A fisherman thanked me today, {player}, for asking his name before I asked his whereabouts. I've never thought about the order before. I wrote it down.",
+  "arc_turn": "I've been treating this whole coast like a casework backlog, {player}. Names, dates, patterns. Every one of them is a person. I'm learning to start with the person. It's slower, it's right.",
+  "arc_become": "I go to the villages myself now, folk, before anyone acts on my notes. I learn their names first. The catalogue's slower and better. Being right was never the point.",
+  "arc_failed": "I'll keep the catalogue, {player}. It's the one thing folk ever listened to.",
+  "alt_turn": "Five times I've taken it to them, {player}, with evidence, and five times they've ignored it. I'm right, I'm always right. They don't listen, and politeness has run out.",
+  "alt_become": "I still keep the catalogue, folk. I don't take it to anyone now. They'll ask when it's too late, and I'll hand it over and say I told you so. I've stopped caring how that sounds.",
+  "g_roast_after": "Och, the lot of you, no evidence again, and I'm fond of every one of you. Sit, and I'll explain the error, gently.",
+  "g_after_wipe_after": "Everyone stay down. Count, injuries, names. Then slowly home, and nobody's at fault. I mean that now.",
+  "g_toast_after": "To all of you, accounted for, and to the people behind every file, which I've decided matter more than the files.",
+  "g_crew_after": "You lot have copies of my notes now, folk, and I trust you with them. I'd trust you with more.",
+  "g_quiet_line_after": "All accounted for, and I know everyone's name.",
+  "g_loved_after": [
+   "Och, stop, that's getting written down and kept.",
+   "Aye, thank you. That goes in the good file, the one I show people now."
+  ],
+  "g_roast_alt_after": "Shambles, folk, I told you. I always tell you.",
+  "g_after_wipe_alt_after": "Stay down, I'll sort it. Nobody else ever does.",
+  "g_toast_alt_after": "To all of you. I said this would happen, and it did.",
+  "g_crew_alt_after": "You lot can read my notes, folk. You're about the only ones who bother.",
+  "g_quiet_line_alt_after": "As predicted, again.",
+  "g_loved_alt_after": [
+   "Aye, thanks, noted.",
+   "Noted, thank you."
+  ],
+  "lately_lean": "Has been seen asking a villager's name before anything else.",
+  "lately_lean_alt": "Has stopped taking her notes to the Booty Bay authorities.",
+  "lately_set": "Goes to the villages herself before anyone acts on her notes.",
+  "lately_set_alt": "Says I told you so more often, and means it.",
+  "lately_done": "Starts every file with a name now, and says being right was never the point.",
+  "lately_done_alt": "Still blunt and dry, and has stopped being polite to anyone who won't listen.",
+  "lately_failed": "Keeps the catalogue, and says it's all anyone listens to."
+ },
+ "history": [
+  {
+   "id": "the_rigs",
+   "stage": 0,
+   "open": "Nine years investigating fraud for an energy company, {player}. Padded invoices, ghost contractors, cooked safety records. I flew out to rigs in an orange survival suit and interviewed men who didn't want to talk to me.",
+   "options": [
+    {
+     "text": "Were you popular?",
+     "reply": "Not even slightly. I was quite often right, which is worse.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Why that job?",
+     "reply": "Because somebody has to notice the one entry that doesn't fit, and then be unbearable until it's checked.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What did you love about it?",
+     "reply": "The moment someone finally checks, and I was right, nothing better.",
+     "trust": 2,
+     "impression": "listens"
+    }
+   ]
+  },
+  {
+   "id": "aberdeen",
+   "stage": 1,
+   "open": "I grew up in Aberdeen, {player}, the oil city. My father worked the rigs, my mother was a school secretary. Granite, rain, and the sea.",
+   "options": [
+    {
+     "text": "Do you miss it?",
+     "reply": "The beach in the wind. Nothing else, probably. Maybe the pies.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What was your mother like?",
+     "reply": "Sharp, kind, and she could spot a lie at forty paces. I get it from her.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Did you always investigate?",
+     "reply": "I audited my own pocket money at seven. My mother was alarmed.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "graeme",
+   "stage": 2,
+   "open": "My brother Graeme went offshore like our father, {player}. We weren't close. He thought I was a lot. I thought he was careless. We were both right.",
+   "options": [
+    {
+     "text": "Do you think he's safe?",
+     "reply": "I don't know. I hope so. He was always better at landing on his feet than me.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Tell me about him.",
+     "reply": "Loud, cheerful, terrible with paperwork. Everyone liked him. That always annoyed me.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Did you ever get on?",
+     "reply": "Once, at Christmas, for about an hour. Then he cheated at cards.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "I'll tell you this once, {player}. I found a cooked safety record on a rig where Graeme worked. I reported it. They shut the rig for a month, and the crew lost their wages. Graeme didn't speak to me for a year. I'd do it again, and I've never stopped feeling it.",
+   "options": [
+    {
+     "text": "You did the right thing.",
+     "reply": "Aye, I know. Knowing doesn't help as much as you'd think.",
+     "trust": 3
+    },
+    {
+     "text": "Did he forgive you?",
+     "reply": "Eventually, over a pint. He said I was a lot. Then he said thanks.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, for an investigator, that means the truth, always, and I'll never act on anything about you without checking first.",
+   "options": [
+    {
+     "text": "And I'll always check before I act.",
+     "reply": "Och, no investigator's ever heard better.",
+     "trust": 3
+    },
+    {
+     "text": "Never without checking?",
+     "reply": "Never, you're the one case I'll always get right.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I went through it point by point, {player}, over tea, resolved.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Aye, an open case is a weight.",
+     "trust": 2
+    },
+    {
+     "text": "Who was wrong?",
+     "reply": "Both of us, in different sections. Most reports end that way.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}

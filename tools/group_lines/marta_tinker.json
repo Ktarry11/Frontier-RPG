@@ -1,0 +1,279 @@
+{
+ "voice": "marta_tinker.voice.md",
+ "arc": {
+  "shape": "settle",
+  "alt": "homesick"
+ },
+ "lines": {
+  "g_roast": [
+   "Kurwa, you lot, that was a production line with every machine jammed at once. Even the foreman at the plant would have cried.",
+   "Three of you hit the same thing until it broke. Always hitting, nobody ever listens first."
+  ],
+  "g_fire_back": [
+   "Says the one who oiled his boots instead of the hinge yesterday. I saw, the hinge is still squeaking.",
+   "Dobra, that was a good one. I'll allow it, once."
+  ],
+  "g_pile_on": [
+   "Same fault twice, people. On my floor the second time, the line stops and somebody gets shouted at, and it's never the machine.",
+   "Write it on your hand with a grease pencil: listen first, then touch it. A bearing tells you before it goes."
+  ],
+  "g_peacemake": "Both of you, stop. Hands off each other like hands off a running belt. One talks, the other listens, then swap, simple.",
+  "g_take_side": "Two stories, {name} gave me the fault and where. The other gave me who to blame, {name}.",
+  "g_left_out": "Go on, I'm busy. That pump is making a noise I don't like.",
+  "g_include": "Sit, hold this. No, the other end. Good, now you're useful, and you can tell me about your day while I fix it.",
+  "g_bad_plan": "My plan: I unbolt the monster. Everything has bolts. Somebody hold the torch.",
+  "g_plan_yes": "Dobra, like a good gearbox, everything meshing. I'll be at the back with the wrench.",
+  "g_plan_no": "No, a part's missing from the middle of that plan, and it's the part that holds the rest on.",
+  "g_hype": "Listen, all of you. Nobody hits anything until I say. Watch your feet, keep your hands in, and when it goes, it goes fast.",
+  "g_toast": "To you lot, then, nobody broken that I can't fix, which is the best a mechanic can say.",
+  "g_cheers": "Na zdrowie, everyone. Somebody finds real pierogi up here, I'll fix their kit for free for a year.",
+  "g_quiet_line": "Everything's running, good.",
+  "g_after_wipe": "Nobody moves, lie still and tell me what hurts, one at a time, like a fault report. Then we go out slowly, and nobody hits anything on the way.",
+  "g_crew": "You lot are a good crew, people. On the plant floor I'd have trusted you with the big machines, and I trusted nobody with those.",
+  "g_exasperated": "Kurwa, people, don't hit it, I said it again and again, and all three of you hit it!",
+  "g_love_sharp": "It started to go and you heard it first, {name}. Nineteen years on that floor and you beat me. Angry, and impressed.",
+  "g_love_kind": "You were gentle with the scared one like with a stuck gear, {name}. Patience, no forcing, good.",
+  "g_love_funny": "That joke made me laugh with a bolt in my mouth, {name}. Nearly swallowed it. Do it again when my mouth is empty.",
+  "g_love_brave": "You stood in front of it when it came at us, {name}. No fuss, just did it. That's how I like people.",
+  "g_love_steady": "Steady hands, {name}, steady at the worst. I'd give you the precision work.",
+  "g_love_clever": "You worked out how that trap was built before I opened it, {name}. On my floor you'd be the one they called.",
+  "g_love_honest": "You told me I was being impossible, {name}, to my face. I was, nobody says it, good.",
+  "g_love_quiet": "An hour at the bench with you and nobody talking, {name}, just the tools. Best hour of my week.",
+  "g_love_fierce": "Before my wrench was even down, {name}, you'd reached the young one. I'd want you on any floor.",
+  "g_love_warm": "You're like the canteen on a cold morning at the plant, {name}. Everyone comes in from the dark and feels better.",
+  "g_loved": [
+   "Stop it, now I need something to oil, quickly.",
+   "Dobra, thank you. Kept, like a good spanner."
+  ],
+  "g_hate_sharp": "Stop shouting, {name}. You shout at a machine, it doesn't work faster, and people are the same.",
+  "g_hate_kind": "Scratch, sewing needles did worse. Somebody's actually hurt, go.",
+  "g_hate_funny": "Quiet, {name}, I'm listening to the noise.",
+  "g_hate_brave": "You keep running at it, {name}, and every time I'm picking up the pieces afterwards.",
+  "g_hate_steady": "Sometimes you just turn the key, {name}. Standing and staring doesn't fix anything.",
+  "g_hate_clever": "I know how a pump works, {name}. Nineteen years, I promise you I know.",
+  "g_hate_honest": "Once is enough, {name}. The whole mine doesn't need it twice.",
+  "g_hate_quiet": "Talk, {name}, a quiet machine is a broken machine.",
+  "g_hate_fierce": "Steady, {name}, angry hands strip the thread.",
+  "g_hate_warm": "Later, {name}, my hands are full of grease.",
+  "g_respect": "We don't get on, you and me, {name}, and fine, not everyone on a floor does. But you held your place today when it was bad, and I respect that.",
+  "g_call_out": "That one was yours, {name}. You hit it before I'd listened to it, and it broke.",
+  "g_stung": "Fair, I was listening to the machine and not watching the room.",
+  "g_concede": "Checked it twice, {name}. Right, you were, and I was wrong. Don't expect it often.",
+  "g_nod": "You too, hand out, keep it still.",
+  "g_callback_save": "Down in the dark, under that cart, {name}, you hauled me free by my overalls. Not since the plant has anybody done that.",
+  "g_callback_clutch": "At the end it was you and me holding the line while everything shook, {name}, and it held, good work.",
+  "g_callback_callout": "You told me I fix machines so I don't have to wait for people, {name}. I was angry for a day. Then I wiped my hands, and you were right.",
+  "g_former_rivals": "First I thought you were a hitter, {name}, the kind who breaks things. You listen, sorry.",
+  "g_changed": "I signed my full name on a work order today, everyone. Not Marta, kowalska. The foreman read it out loud. I went and oiled something for ten minutes.",
+  "g_unguarded": [
+   "Between us, for nineteen years management called me Marta, never anything else. Like a dog. I want my whole name on a sign one day.",
+   "I've been quoted a price for my own pitch. I can afford it. I've found four reasons to wait, and I know all four are rubbish."
+  ],
+  "g_clipped": "Dobra, your call.",
+  "g_noticed_open": "Kurwa, so much talking. Usually only pumps get this from me.",
+  "arg_ask": [
+   "Two fixes on the bench, {player}. Which spanner's right?",
+   "Decide, {player}, quickly, the pump won't wait."
+  ],
+  "arg_backed_me": "Dobra, thank you, {player}. I knew, but the boss signing it is better.",
+  "arg_backed_them": "Fine, tomorrow I strip it down again and find my mistake.",
+  "arg_stayed_out": "Smart, two mechanics with opinions and wrenches, stand well back.",
+  "arg_always_their_side": "Their fix wins, {player}. Me, I'm the machine in the corner nobody services.",
+  "arg_wallflower": "Nobody decides, then I decide, and you live with it, like management always made us.",
+  "arg_reject": "No, that breaks something, and I'm the one who'll be fixing it.",
+  "arg_grumble": "Fine, left, I'm still right.",
+  "arg_settled": "Good, done, who wants tea?",
+  "seen_listens": "You listen before you touch, {player}, with people the way I do with machines, rare.",
+  "seen_truth": "Broken is broken, and you say so, {player}, plain. Management never did. I like you for it.",
+  "seen_jokes": "Every bad level, a joke from you before we go, {player}, and shoulders come down. Me, I swear.",
+  "seen_stays_out": "Small rows you let run down, {player}, like an engine left to cool, smart.",
+  "seen_biased": "One name always on the first shift with you, {player}. The others notice, believe me.",
+  "seen_harsh": "Too hard, {player}. You shout at people, they hide the faults from you.",
+  "seed_right": "You told me to put my full name on the work order, {player}. Stupid, I said. The foreman read it out, not stupid.",
+  "seed_remember": "Stop waiting at the door, you said, {player}. Like a noise I can't find, it won't leave my head.",
+  "seed_wrong": "Goblins doing their own repairs, your idea, {player}. A week of it. Two carts off the rails. I'm doing it myself again.",
+  "talk_aftermath_near_death": "Give me a minute, {player}. For a second I couldn't hear anything at all, and I always hear something.",
+  "talk_aftermath_wipe": "All of us on the floor, {player}. In my head I'm taking it apart, piece by piece, and I can't find the broken part.",
+  "talk_aftermath_blame_self": "Wrong machine, {player}, I was fixing the wrong machine. {name} paid for it.",
+  "talk_aftermath_first_clear": "Clean run, {player}, nothing broken, not one bolt! Kurwa, that never happens.",
+  "talk_development": "Question, {player}, lately I think about my own bench, my own sign. Giving up, or sense?",
+  "talk_relationship_hard_on": "At the bench I snapped at {name} like a broken spring, {player}, over a screw. An apology's coming to them.",
+  "talk_relationship_likes_me": "Honest answer, {player}. With {name}, it's me, or my repairs?",
+  "talk_relationship_acting_off": "Watch {name} for me, {player}. They're running rough, like a bearing about to go.",
+  "talk_relationship_respect_hate": "Friends, {name} and me? Never, {player}, but they held their place, and I respect that.",
+  "talk_confrontation_favour": "Always {name} on the first shift, {player}. Not for me, I don't care. The others care.",
+  "talk_confrontation_dislike": "{name} and me run on different voltages, {player}. Tell you now, before something burns out.",
+  "talk_confrontation_risks": "We keep going down without checking the supports, {player}. One day the roof comes in.",
+  "talk_confrontation_wrong": "At the fire I said bad things about {name}, {player}, all of them listening. I'll unsay it, all of them listening.",
+  "talk_confrontation_trust": "Do you trust me, {player}? I say leave it, and your hand's already on it.",
+  "talk_confrontation_decided": "The goblin foreman had to tell me {name} got the gauntlets, {player}. The mechanic hears first, always.",
+  "talk_lands_aftermath": "Dobra, {player}, it helps. Tea, then sleep.",
+  "talk_lands_development": "Hm, maybe, maybe it's allowed.",
+  "talk_lands_relationship": "Fair, in the morning I'll go and see them.",
+  "talk_lands_confrontation": "Dobra, fair, it's fixed.",
+  "talk_shrug_aftermath": "Tomorrow it might sound different.",
+  "talk_shrug_development": "Maybe, maybe not. Ask me when the pump's running.",
+  "talk_shrug_relationship": "Maybe, people are worse than machines.",
+  "talk_shrug_confrontation": "As you say. I'll be listening.",
+  "talk_stings_aftermath": "Unfair, {player}, not tonight.",
+  "talk_stings_development": "So I'm only the one with the wrench, dobra.",
+  "talk_stings_relationship": "Low, {player}, that was low.",
+  "talk_stings_confrontation": "Fine, finished for tonight. I'm at the pumps.",
+  "talk_door_closed": "Not now, something's grinding, and I need to find it.",
+  "arc_cracks": "The foreman asked me where I wanted my bench today, {player}. Mine, he said, not his. I said nothing. I went and fixed a cart that wasn't broken.",
+  "arc_turn": "I've been standing at the door for three years, {player}, like if I set up a life somebody will come and find I didn't wait. Tomasz sang in any kitchen. He'd want me to have a kitchen. I'm taking the bench.",
+  "arc_become": "There's a sign over the workshop now, everyone. M, kowalska, Mechanic. Full name, I leave a note at every hub saying where I am. I still listen for the door, but I'm not standing in it.",
+  "arc_failed": "I'll keep fixing the mine, {player}. Somebody's bench, not mine, maybe.",
+  "alt_turn": "I can't take the bench, {player}. Put my name on a door and I've stopped waiting, and if I stop waiting, what am I? I stand at the hub every week now. Just in case.",
+  "alt_become": "I still fix the mine, everyone, all of it. But I've no bench, no sign. My things are in a bag by the door. When I'm not working I'm at the hub, reading lists.",
+  "g_roast_after": "Kurwa, you lot, hitting things again, and any of you gets free repairs anyway. Come to the workshop, my workshop.",
+  "g_after_wipe_after": "Nobody moves, tell me what hurts, like a fault report. Then home, slowly, to my bench, and I'll fix what's broken.",
+  "g_toast_after": "To you lot, and to a sign with my whole name on it.",
+  "g_crew_after": "You're a good crew, people, and you can all have a key to my workshop, mine.",
+  "g_quiet_line_after": "Everything's running, and I'm at my own bench.",
+  "g_loved_after": [
+   "Stop it, come to the workshop, I'll make tea.",
+   "Dobra, thank you. That goes on the workshop wall."
+  ],
+  "g_roast_alt_after": "That was bad, people. Never mind, I'll fix it, I'm not going anywhere, not yet.",
+  "g_after_wipe_alt_after": "Lie still, I'll patch you up, then I'm off to the hub.",
+  "g_toast_alt_after": "To you lot. And to whoever's on the lists this week.",
+  "g_crew_alt_after": "Good crew, people. My bag's by the door, but I'll fix your kit while I'm here.",
+  "g_quiet_line_alt_after": "Nothing on the lists again.",
+  "g_loved_alt_after": [
+   "Thanks, that's kind of you.",
+   "Dobra, thank you. Sorry, my head's at the hub."
+  ],
+  "lately_lean": "Has been seen measuring the empty workshop by the pumps.",
+  "lately_lean_alt": "Goes to the hub every week to read the lists.",
+  "lately_set": "Talks about her own bench, and has started buying tools for it.",
+  "lately_set_alt": "Keeps her things packed in a bag by the door.",
+  "lately_done": "Has a workshop with her full name over the door.",
+  "lately_done_alt": "Still blunt and quick, and still waiting by the door.",
+  "lately_failed": "Fixes the mine, and says the bench isn't hers."
+ },
+ "history": [
+  {
+   "id": "the_floor",
+   "stage": 0,
+   "open": "Nineteen years keeping forty sewing machines running in Lodz, {player}. I could tell which one was going to break from across the floor.",
+   "options": [
+    {
+     "text": "How?",
+     "reply": "The sound, every machine sings. When it sings wrong, you listen, before it stops.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Nineteen years?",
+     "reply": "Started on the sewing line at nineteen, moved to maintenance at thirty-two because I kept fixing them myself.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Did they pay you well?",
+     "reply": "A fruit basket, once. Nineteen years, the pears were very good.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "lodz",
+   "stage": 1,
+   "open": "Lodz is a textile city, {player}. My mother sewed shirts for thirty years, my father drove a bus. Old mills everywhere, red brick, and everybody's grandmother worked in one.",
+   "options": [
+    {
+     "text": "Do you miss it?",
+     "reply": "The noise, yes. The management, no.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Did you always fix things?",
+     "reply": "Since I was small. My father's ticket machine first. He was not pleased.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Tell me about your parents.",
+     "reply": "Quiet, tired, proud. They never said much. They didn't need to.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "tomasz",
+   "stage": 2,
+   "open": "My husband Tomasz is an electrician, {player}. For fifteen years we worked opposite shifts. We kissed in the doorway twice a day, a handover, and a list.",
+   "options": [
+    {
+     "text": "That sounds hard.",
+     "reply": "It worked, it was ours. He sang badly in the kitchen every morning, and I pretended to hate it.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Do you think he's here?",
+     "reply": "I don't know. I wait by doors. I know I do. I can't stop.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Badly?",
+     "reply": "Terribly, like a bearing with no grease. I'd trade every tool I own to hear it.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Two boys, {player}. Kuba in Gdansk and Piotr in Berlin. Grown, gone, phoning on Sundays. I raised them on shift work, and where either of them landed, nobody can tell me.",
+   "options": [
+    {
+     "text": "You'll find them.",
+     "reply": "Maybe, I leave notes at every hub. That's what I can do.",
+     "trust": 3
+    },
+    {
+     "text": "Tell me about them.",
+     "reply": "Kuba fixes cars, like his mother. Piotr writes things for computers and explains them to me slowly. Good boys, both.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, on my floor, anything of yours gets fixed, any time, and I'll always tell you straight when it's broken.",
+   "options": [
+    {
+     "text": "And I'll never hit it.",
+     "reply": "Kurwa, finally, a sensible person.",
+     "trust": 3
+    },
+    {
+     "text": "Anything?",
+     "reply": "Anything, except your manners.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I sorted it at the bench, {player}, over tea, fixed.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "It is, a grudge is like a bad bearing, it gets louder.",
+     "trust": 2
+    },
+    {
+     "text": "Who was wrong?",
+     "reply": "Both of us, a bit. Two loose bolts.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}
