@@ -1,0 +1,143 @@
+{
+  "_notes": "Boss loot for the Lenswold's caves: Specimen Nine (the Specimen Vaults, 18, item level + 2) and the Meridian Engine (the Undercroft, 20, item level + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_lenswold_content.py.",
+  "Specimen Nine": [
+    {
+      "name": "Ninth Specimen's Spore Sac",
+      "slot": "off_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "lzb_ninth_specimens_spore_sac"
+    },
+    {
+      "name": "Containment Breaker",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "lzb_containment_breaker"
+    },
+    {
+      "name": "Vault-Keeper's Gloves",
+      "slot": "hands",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 45,
+      "stat_template": "agi_physical",
+      "item_id": "lzb_vault_keepers_gloves"
+    },
+    {
+      "name": "Glass-Lined Cowl",
+      "slot": "head",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "int_caster",
+      "item_id": "lzb_glass_lined_cowl"
+    }
+  ],
+  "The Meridian Engine": [
+    {
+      "name": "Meridian Needle",
+      "slot": "main_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "weapon_damage_min": 38,
+      "weapon_damage_max": 52,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "lzb_meridian_needle"
+    },
+    {
+      "name": "Engine-Plate Hauberk",
+      "slot": "chest",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 120,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lzb_engine_plate_hauberk"
+    },
+    {
+      "name": "Calibrated Bracers",
+      "slot": "wrist",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "agility": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 83,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lzb_calibrated_bracers"
+    },
+    {
+      "name": "Plumb-Line Pendant",
+      "slot": "neck",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lzb_plumb_line_pendant"
+    }
+  ]
+}
