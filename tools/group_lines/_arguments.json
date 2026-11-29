@@ -3954,5 +3954,173 @@
     "He'd smile if he could, though! I knew a few who were very cheerful blokes. Back me up here."
    ]
   ]
+ },
+ {
+  "id": "no_need_to_show_it",
+  "between": [
+   "rui_cultist",
+   "rhodri_knight"
+  ],
+  "asker": "rhodri_knight",
+  "stakes": "medium",
+  "sides": {
+   "rhodri_knight": "if you've got power in a fight you let it roar, and there's no shame in enjoying it",
+   "rui_cultist": "power you carry should be used quietly and never shown off, because you don't know what it's costing"
+  },
+  "third": "Rhodri keeps the fire lower when Rui's near, and Rui admits, very quietly, that it did look a bit like singing.",
+  "lines": [
+   [
+    "rhodri_knight",
+    "Rui, butt, you saw that, didn't you? Whole wall of it, roaring up! Tell me that wasn't lush."
+   ],
+   [
+    "rui_cultist",
+    "Sorry, Rhodri, it was very bright. I just think, if something lives in you, you shouldn't make a show of it. You don't know what it's keeping count of."
+   ],
+   [
+    "rhodri_knight",
+    "Keeping count of what, Rui? Duw, it's fire, not a bookie. Somebody tell him it's alright to enjoy it."
+   ]
+  ]
+ },
+ {
+  "id": "eat_first",
+  "between": [
+   "rui_cultist",
+   "sebastian_bloodmage"
+  ],
+  "asker": "sebastian_bloodmage",
+  "stakes": "low",
+  "sides": {
+   "sebastian_bloodmage": "the healer eats first, because the healer keeps everyone else alive",
+   "rui_cultist": "he'll eat last, after everyone, because he'd rather go without than take a plate from anyone"
+  },
+  "third": "Sebastian puts a plate in Rui's hands and sits on the bench beside him until it's empty.",
+  "lines": [
+   [
+    "sebastian_bloodmage",
+    "Rui, che, three nights now you've eaten last, and tonight there was nothing left but bread. Not at my table, never."
+   ],
+   [
+    "rui_cultist",
+    "Sorry, Sebastian, really, I don't mind. On the boat the youngest ate last, and I suppose I never stopped being the youngest."
+   ],
+   [
+    "sebastian_bloodmage",
+    "You heal all of us and you eat the crust? No, no, no. Somebody back me up here, the man is starving politely."
+   ]
+  ]
+ },
+ {
+  "id": "read_the_small_print",
+  "between": [
+   "federico_templar",
+   "ryan_warlock"
+  ],
+  "asker": "ryan_warlock",
+  "stakes": "low",
+  "sides": {
+   "ryan_warlock": "a good contract is one where the clever party wins, and the other side should have read it",
+   "federico_templar": "a good contract is one both parties understand completely, read aloud, with nothing hidden"
+  },
+  "third": "They draft the goblin's contract together, Ryan finding every loophole and Federico closing each one aloud, and the goblin signs a very fair deal he didn't want.",
+  "lines": [
+   [
+    "ryan_warlock",
+    "Federico, a professional question. The goblin signed without reading clause nine. That's on him, surely? That's the game."
+   ],
+   [
+    "federico_templar",
+    "It is not a game, senor Murphy. A contract that relies on the other party not reading it is a trap with a signature at the bottom."
+   ],
+   [
+    "ryan_warlock",
+    "A trap he walked into with his own pen, though. Lads, help me out, who's right here?"
+   ]
+  ]
+ },
+ {
+  "id": "heads_or_terms",
+  "between": [
+   "federico_templar",
+   "silas_rogue"
+  ],
+  "asker": "federico_templar",
+  "stakes": "low",
+  "sides": {
+   "federico_templar": "a decision about where the party sleeps should be discussed and agreed",
+   "silas_rogue": "a coin decides it in two seconds and nobody can argue with a coin"
+  },
+  "third": "Silas flips the coin, Federico writes the result down formally, and both of them pretend that's what they wanted.",
+  "lines": [
+   [
+    "federico_templar",
+    "Senor Vance, you have just decided where eight people will sleep by flipping a coin, without discussion and without terms."
+   ],
+   [
+    "silas_rogue",
+    "Ninety percent sure that's the fairest method ever invented, Federico. The coin doesn't take sides, and it's quick."
+   ],
+   [
+    "federico_templar",
+    "Quick is not the same as fair. {player}, would you be so kind as to adjudicate?"
+   ]
+  ]
+ },
+ {
+  "id": "shout_or_show",
+  "between": [
+   "etienne_mage",
+   "iker_guardian"
+  ],
+  "asker": "iker_guardian",
+  "stakes": "low",
+  "sides": {
+   "iker_guardian": "you teach a beginner by pushing them hard and loud until they get it",
+   "etienne_mage": "you teach a beginner slowly, one thing at a time, and let them fall without anyone shouting"
+  },
+  "third": "They teach the young climber together, Iker counting the laps and Etienne picking him up each time he falls.",
+  "lines": [
+   [
+    "iker_guardian",
+    "Etienne, champion, the kid's been falling for an hour! You've got to push him, come on, louder, faster, again!"
+   ],
+   [
+    "etienne_mage",
+    "Iker, mon ami, if you shout at a nine year old on skates, he stops skating. You show him one thing, he falls, you pick him up, lache pas."
+   ],
+   [
+    "iker_guardian",
+    "Shouting made me a champion! Okay, a regional champion. Somebody decide, the kid's getting cold."
+   ]
+  ]
+ },
+ {
+  "id": "not_on_my_ice",
+  "between": [
+   "etienne_mage",
+   "cristobal_knight"
+  ],
+  "asker": "etienne_mage",
+  "stakes": "low",
+  "sides": {
+   "etienne_mage": "nobody builds a fire within ten metres of his rink",
+   "cristobal_knight": "it's freezing up here and a fire is how people survive cold nights"
+  },
+  "third": "Cristobal moves the fire twelve metres back, and Etienne floods a little patch beside it so everyone can skate and stay warm.",
+  "lines": [
+   [
+    "etienne_mage",
+    "Cristobal, hermano, I love you, but that fire is three metres from my ice. It's sweating, look at it, tabarnouche."
+   ],
+   [
+    "cristobal_knight",
+    "Hermano, it's a cloud, it's freezing, people need warm hands! Twelve years on the brigade, I know how far a fire reaches."
+   ],
+   [
+    "etienne_mage",
+    "Then you know it reaches my rink. Okay, la gang, help me out, ice or fire?"
+   ]
+  ]
  }
 ]
