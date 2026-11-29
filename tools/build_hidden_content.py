@@ -3046,13 +3046,12 @@ ZONES["The Coil"] = dict(
 ZONES["The Salar"] = dict(
     kind="frontier", frontier_type="open", parent="The Coil", region="The Lenswold", levels=_SA,
     creatures={
-        # SPRITES: the flamingo, the salt walker and both bosses are waiting on their own art (CS26); until it lands
-        # they wear the nearest look there is
-        "Salt Flamingo": _creature("beast_fast", _SA[0], False, "cs_stormcrest_gull", DMG("Hooked Bill"),
+        # SPRITES: the flamingo, the salt walker and both bosses on their own art (CS25 + CS26, 29 Nov 2026)
+        "Salt Flamingo": _creature("beast_fast", _SA[0], False, "sa_flamingo", DMG("Hooked Bill"),
                                    DMG("Wing Beat", 1.4, 3), DEB("Stood On", agility=-14)),
         "Altiplano Puma": _creature("beast_fast", _SA[1], False, "st_cougar", DMG("Claws"),
                                     DMG("From Behind the Rock", 1.7, 3), DOT("Held by the Neck", 0.45, sch="physical")),
-        "Salt Crust Walker": _creature("elemental_bruiser", _SA[0], False, "st_basalt_elemental", DMG("Salt Fist", 1.05),
+        "Salt Crust Walker": _creature("elemental_bruiser", _SA[0], False, "sa_salt_walker", DMG("Salt Fist", 1.05),
                                        DMG("The Plates Shift", 1.5, 3), BUF("Hexagon Plating", armor=90)),
         "Mirror-Walker": _creature("elemental_caster", _SA[1], False, "cs_mirror_shade", DMG("Your Own Fist"),
                                    DMG("Upside Down", 1.5, 3, "magic"), DEB("Which One's You", agility=-18, intellect=-18)),
@@ -3060,10 +3059,10 @@ ZONES["The Salar"] = dict(
                                   DOT("Steam Burn", 0.45, sch="fire"), DEB("Fogged", agility=-16)),
         "Altiplano Condor": _creature("beast_fast", _SA[0], False, "vulture_3", DMG("Hooked Beak"),
                                       DMG("Stoop From the Thin Air", 1.6, 3), DEB("Circling", agility=-14)),
-        "Mallku": _creature("beast_fast", _SA[1], True, "pl_carrion_vulture",
+        "Mallku": _creature("beast_fast", _SA[1], True, "sa_boss_mallku",
             DMG("Talons"), DMG("Wings Ten Feet Across", 1.0, 5), DOT("Torn on the Salt", 0.6, sch="physical", d=4),
             DEB("Thin Air", agility=-26), DMG("Out of the Sun", 1.9, 3)),
-        "The Salt That Remembers": _creature("elemental_bruiser", _SA[1], True, "sk_crystal_elemental",
+        "The Salt That Remembers": _creature("elemental_bruiser", _SA[1], True, "sa_boss_salt_memory",
             DMG("Fist of the Old Lake"), DMG("The Lake Comes Back", 1.0, 5, "nature"), DOT("Salt in the Wounds", 0.6, sch="nature", d=5),
             DEB("Drying Out", agility=-24, intellect=-24), DMG("A Mountain's Tears", 2.1, 4)),
     },
