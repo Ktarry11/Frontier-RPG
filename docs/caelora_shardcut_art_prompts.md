@@ -122,3 +122,30 @@ Row 6, RARES AND BOSSES: 31 HAULBREAKER SEFTON MARROW, a broad Aetherian road-ga
 ```
 
 Slices (creature ids, `caelora_cs24`): `sc_loose_shardling`, `sc_ledge_elemental`, `sc_woken_cutting`, `sc_spoil_elemental`, `sc_heap_dust_devil`, `sc_slagged_golem`, `sc_splitstone_scab`, `sc_cart_robber`, `sc_splitstone_bruiser`, `sc_splitstone_lookout`, `sc_runaway_golem`, `sc_splitstone_tunneler`, `sc_lamp_man`, `sc_flooded_shardling`, `sc_splitstone_sentry`, `sc_turned_cutter`, `sc_saw_construct`, `sc_splitstone_cutter`, `sc_splitstone_fence`, `sc_splitstone_enforcer`, `sc_bound_golem`, `sc_brightvein_burrower`, `sc_dulled_elemental`, `sc_fallen_anchor_stone`, `sc_shard_wraith`, `sc_splitstone_wrecker`, `sc_geode_guardian`, `sc_greying_shardling`, `sc_rare_old_glint`, `sc_rare_spoil_king`, `sc_rare_sefton_marrow`, `sc_rare_two_ton_brisca`, `sc_rare_dullmaw`, `sc_rare_falling_stone`, `sc_boss_crowbar_dunn`, `sc_boss_seam_eater`.
+
+---------------------------------------------------------------------
+## SHEET CB5: 8 COMBAT BACKGROUNDS, THE SHARDCUT (paste this whole block)
+
+Today every Shardcut fight borrows the crystal set. These are its own: both halves, the two most-fought subzones on
+each, and both caves. The Spoil Heaps fight on the North's backdrop and Hoistfall on the South's.
+
+| Sheet | What | Image | Grid (cell) | Key |
+|---|---|---|---|---|
+| CB5 | 8 combat backgrounds: the Shardcut | 2816x768 | 4 x 2 (704x384) | none |
+
+```
+Generate ONE image, 2816x768, a grid of 4 columns x 2 rows = 8 separate wide painted battle backdrops, each about 704x384 (16:9-ish), with a thin black gutter between them. Each is a backdrop for a turn-based fantasy RPG fight, World of Warcraft Classic art style: painterly, semi-realistic, rich colour, visible brushwork, no photorealism. Each is a ground-level view of a place where a fight happens: the lower third of each picture is open, fairly flat ground where the fighters will stand, kept clear of big objects; the interest is in the middle distance and at the left and right edges. No people, no creatures, no characters, no text, no captions, no labels, no logo, no UI, no frames, no borders, no vignette. Each picture fills its own cell edge to edge.
+
+Setting: THE SHARDCUT, on CAELORA, the Aetherians' floating continent above the clouds: a long island split end to end by a deep gorge, its walls a great seam of crystal that every anchor in the sky was cut from. Quarry country of lifts, cranes, saws and spoil heaps. The NORTH half is SAPPHIRE and AQUAMARINE (deep blue, ice blue, cyan, silver-white); the SOUTH half is AMETHYST and VIOLET (purple, lilac, soft rose, gold). Far below the gorge's edge, layers of crystal spires fade down into blue or violet haze.
+
+Backdrops, row by row, left to right:
+Row 1, THE NORTH (blue): 1 A RIM OVER A CRYSTAL GORGE: blue-grey grass with cyan crystal buds, the edge of a vast gorge dropping away to one side into layers of sapphire spires far below, a wooden lift tower with a pulley at its lip, a rope bridge across to the far wall. 2 WORKED QUARRY LEDGES: a broad ledge cut into a sapphire cliff face, square-sawn blocks and saw marks in the wall, a crystal-cutting saw rig, stacked cut blocks, the gorge falling away past the edge. 3 A ROBBED HAUL ROAD: a rutted stone road along the gorge's rim, an overturned cart with spilled blue crystal blocks, a ragged bandit tarp in the rocks, lantern posts in the distance. 4 AN ABANDONED MINE LEVEL: a square-cut mine gallery with old timber props and rusted rails, a broken haul cart, a dark flooded section at one side with still cyan water, a single hanging lamp.
+Row 2, THE SOUTH (violet): 5 A VIOLET RIM: lavender heather and amethyst gravel, the gorge's edge dropping away into layers of violet spires, an empty wooden lookout tower with a signal mirror, a torn banner on a pole. 6 A BANDIT CAMP IN OLD CUTTING SHEDS: plank-and-canvas sheds on stilts, stolen crates of violet crystal, a camp kettle over a fire, crude tarps and a split-stone mark daubed on a wall, a chained crystal golem's empty shackles. 7 A RICH CRYSTAL SEAM UNDER ATTACK: a towering wall of glowing amethyst seam, half of it gone dull and grey, round burrow holes bored into its base, chewed grey crystal on the ground. 8 THE HEART OF A CRYSTAL SEAM: a vast natural cavern lined with violet and blue crystal points, a geode chamber, the crystal going grey in a great ring round a dark, chewed pit at the centre.
+```
+
+Slices: `cb_north_shardcut`, `cb_cutting_ledges`, `cb_haul_road`, `cb_old_workings`; `cb_south_shardcut`,
+`cb_splitstone_camp`, `cb_brightvein`, `cb_seam_heart`.
+
+Wiring after slicing (`world/combat_backgrounds.py`): the North Shardcut (and the Spoil Heaps), the South Shardcut (and
+Hoistfall) and the two caves swap from the crystal set to these; the Cutting Ledges, the Haul Road, the Splitstone Camp
+and the Brightvein go in as subzone backdrops. Low Hoist is a town and has no fights.
