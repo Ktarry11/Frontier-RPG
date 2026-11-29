@@ -4122,5 +4122,341 @@
     "Then you know it reaches my rink. Okay, la gang, help me out, ice or fire?"
    ]
   ]
+ },
+ {
+  "id": "not_near_the_hives",
+  "between": [
+   "alvaro_venomancer",
+   "gunnar_barbarian"
+  ],
+  "asker": "gunnar_barbarian",
+  "stakes": "low",
+  "sides": {
+   "alvaro_venomancer": "no keg parties within shouting distance of the reeds, because the swarms hear everything",
+   "gunnar_barbarian": "a party needs noise, and the wasps can come if they like"
+  },
+  "third": "Gunnar moves the keg to the far side of camp, and Alvaro brings a comb of sap-bee honey to the party as a peace offering.",
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "Alvaro, my quiet friend, HA, tonight we drink by the reeds! Big fire, big songs, everybody!"
+   ],
+   [
+    "alvaro_venomancer",
+    "Tranquilo, Gunnar, por favor. Sing by the reeds and the whole swarm comes to see who's shouting. They don't like songs, mijo, not even good ones."
+   ],
+   [
+    "gunnar_barbarian",
+    "Then they can learn the chorus! Somebody tell him a party without noise is a funeral."
+   ]
+  ]
+ },
+ {
+  "id": "leave_the_wasp",
+  "between": [
+   "alvaro_venomancer",
+   "callum_venomancer"
+  ],
+  "asker": "callum_venomancer",
+  "stakes": "low",
+  "sides": {
+   "alvaro_venomancer": "a hand-sized wasp is worth catching and studying up close",
+   "callum_venomancer": "you leave a wasp alone unless it's bothering you, and this one isn't"
+  },
+  "third": "Callum watches it for an hour from a metre away, standing very still the way Alvaro showed him, and says it's the best hour he's had on this world.",
+  "lines": [
+   [
+    "callum_venomancer",
+    "Alvaro, mate, look at the size of her! I just want to get her in a jar for a day, have a proper look at the venom sac."
+   ],
+   [
+    "alvaro_venomancer",
+    "Ave Maria, Callum. She's not bothering anybody. Put her in a jar and she'll tell her sisters, and then we have a whole afternoon."
+   ],
+   [
+    "callum_venomancer",
+    "She won't tell anyone, she'll be in a jar! Back me up, somebody, this is science."
+   ]
+  ]
+ },
+ {
+  "id": "leave_the_weather_be",
+  "between": [
+   "dale_reaper",
+   "luka_stormbringer"
+  ],
+  "asker": "dale_reaper",
+  "stakes": "low",
+  "sides": {
+   "dale_reaper": "you don't push weather around, because somewhere a field is waiting on that rain",
+   "luka_stormbringer": "a storm's a tool like any other, and the boat needs it"
+  },
+  "third": "Luka lets the next storm go where it wants, and Dale admits, slowly, that it did look like a fine bit of weather.",
+  "lines": [
+   [
+    "dale_reaper",
+    "Luka, I watched you shove that storm off to the east this morning. There's ground out that way could've used the rain."
+   ],
+   [
+    "luka_stormbringer",
+    "Everyone aboard needed it gone, Dale. A storm's like a current, you steer it or it steers you."
+   ],
+   [
+    "dale_reaper",
+    "Forty years I waited on weather and never once told it where to go. Somebody tell me which of us is crazy."
+   ]
+  ]
+ },
+ {
+  "id": "timetable_or_season",
+  "between": [
+   "dale_reaper",
+   "ivan_warrior"
+  ],
+  "asker": "ivan_warrior",
+  "stakes": "low",
+  "sides": {
+   "dale_reaper": "the party should leave at six exactly, on a schedule, like a route",
+   "ivan_warrior": "you leave when the ground's ready and the weather says so, not when a clock does"
+  },
+  "third": "They leave at six, and Dale is ready at six, and Ivan says it's the first time anybody here has ever been on time.",
+  "lines": [
+   [
+    "ivan_warrior",
+    "Dale, passengers, we leave at six. Six, not six and a bit, not when the dew dries, six."
+   ],
+   [
+    "dale_reaper",
+    "Well, Ivan, the dew's what tells you if the ground'll take your boots. Six is just a number somebody picked."
+   ],
+   [
+    "ivan_warrior",
+    "Blin, a number somebody picked, he says. Eleven years on Route 13, I picked it, somebody decide."
+   ]
+  ]
+ },
+ {
+  "id": "plate_or_cup",
+  "between": [
+   "delroy_witchdoctor",
+   "sebastian_bloodmage"
+  ],
+  "asker": "sebastian_bloodmage",
+  "stakes": "low",
+  "sides": {
+   "delroy_witchdoctor": "after a wipe, everybody gets a full plate first",
+   "sebastian_bloodmage": "after a wipe, everybody gets the brew first, and no questions"
+  },
+  "third": "Everybody gets both, Delroy's cup in one hand and Sebastian's plate in the other, and nobody asks what's in either.",
+  "lines": [
+   [
+    "sebastian_bloodmage",
+    "Delroy, che, they're all flat on the ground, and you're handing out cups. A plate first, always, meat first, then talk."
+   ],
+   [
+    "delroy_witchdoctor",
+    "Cho, Sebastian, a plate on a broken rib is just a heavy plate. The brew first, then they can eat, an' don't ask what's in it."
+   ],
+   [
+    "sebastian_bloodmage",
+    "I always ask what's in things! That's how you cook. Somebody settle this before they all get cold."
+   ]
+  ]
+ },
+ {
+  "id": "whats_in_it",
+  "between": [
+   "delroy_witchdoctor",
+   "ryan_warlock"
+  ],
+  "asker": "ryan_warlock",
+  "stakes": "low",
+  "sides": {
+   "delroy_witchdoctor": "he'll drink anything once he's read the terms, so tell him what's in it",
+   "ryan_warlock": "nobody reads the terms on a brew, they drink it and get better"
+  },
+  "third": "Ryan drinks it unread, and gets better, and is furious about it all evening.",
+  "lines": [
+   [
+    "ryan_warlock",
+    "Delroy, I'll drink it, I will, but I want the ingredients first. I've never signed anything without reading it."
+   ],
+   [
+    "delroy_witchdoctor",
+    "Yuh not signing, Ryan, yuh drinking. Thirty-one years mi feed a city an' nobody ever ask what in the bread."
+   ],
+   [
+    "ryan_warlock",
+    "And look what happened to them! Lads, back me up, I want full disclosure."
+   ]
+  ]
+ },
+ {
+  "id": "rebuild_or_replace",
+  "between": [
+   "elias_suncleric",
+   "diego_tinker"
+  ],
+  "asker": "diego_tinker",
+  "stakes": "low",
+  "sides": {
+   "elias_suncleric": "a cracked part should be rebuilt by hand, properly, however long it takes",
+   "diego_tinker": "a cracked part gets swapped for a good one so the party can move"
+  },
+  "third": "Elias swaps it so they can move, and Diego rebuilds the old one at night, humming, and gives it back as a spare.",
+  "lines": [
+   [
+    "diego_tinker",
+    "Elias, my friend, you can't just throw it away! A spring, a little solder, two evenings, she's good as new, better."
+   ],
+   [
+    "elias_suncleric",
+    "Two evenings, mi pana, and the whole party's waiting. I've got a spare in my pack. Swap and ride, tranquilo."
+   ],
+   [
+    "diego_tinker",
+    "Swap and ride, he says, like a monster. Somebody tell him every part deserves a second life."
+   ]
+  ]
+ },
+ {
+  "id": "whose_spot_is_the_front",
+  "between": [
+   "elias_suncleric",
+   "pieter_guardian"
+  ],
+  "asker": "pieter_guardian",
+  "stakes": "medium",
+  "sides": {
+   "elias_suncleric": "the man in the heaviest armour takes the front, that's arithmetic",
+   "pieter_guardian": "the front is his spot, he's the one who heals himself while he's there"
+  },
+  "third": "They take the front together, shoulder to shoulder, and argue about whose shield covers whom for the whole fight.",
+  "lines": [
+   [
+    "pieter_guardian",
+    "Elias, boet, you keep stepping in front of me. I'm the one wearing the armour. That's not courage, that's arithmetic."
+   ],
+   [
+    "elias_suncleric",
+    "Sorry, Pieter, sorry, I know. But the Light patches me while I'm there, hermano. You it doesn't patch."
+   ],
+   [
+    "pieter_guardian",
+    "Jislaaik, he apologises while he takes my spot. Somebody rule on this, properly."
+   ]
+  ]
+ },
+ {
+  "id": "river_or_city",
+  "between": [
+   "faris_shaman",
+   "yusuf_venomancer"
+  ],
+  "asker": "yusuf_venomancer",
+  "stakes": "low",
+  "sides": {
+   "faris_shaman": "the best masgouf in Basra was from a city restaurant on the corniche",
+   "yusuf_venomancer": "the best masgouf was grilled on the riverbank by the palms, by a family, with no menu"
+  },
+  "third": "They agree to cook it together, Yusuf's spices and Faris's fire, and argue about the timing until it's perfect.",
+  "lines": [
+   [
+    "yusuf_venomancer",
+    "Ya jamaa, listen. The best masgouf in Basra was on the corniche, the place with the blue chairs. Everybody knows this."
+   ],
+   [
+    "faris_shaman",
+    "Peace be with you, Yusuf, but no. The best masgouf was on the riverbank, under the palms, cooked by somebody's uncle who never wrote anything down."
+   ],
+   [
+    "yusuf_venomancer",
+    "Somebody's uncle, he says, with no menu! Habibi, decide for us, before he starts on the birds."
+   ]
+  ]
+ },
+ {
+  "id": "the_birds_were_here_first",
+  "between": [
+   "faris_shaman",
+   "iker_guardian"
+  ],
+  "asker": "faris_shaman",
+  "stakes": "low",
+  "sides": {
+   "faris_shaman": "dawn by the lake belongs to the birds, so no shouting drills before sunrise",
+   "iker_guardian": "morning drills keep everyone sharp and the birds can cope"
+  },
+  "third": "Iker moves the drills to the meadow, and on the second morning he stops halfway through to listen to a heron.",
+  "lines": [
+   [
+    "faris_shaman",
+    "Iker, habibi, the herons were nesting this morning, and you started shouting laps at five. They left, all of them."
+   ],
+   [
+    "iker_guardian",
+    "Champions train at dawn, Faris! Come on, the herons can join in, it's good for them!"
+   ],
+   [
+    "faris_shaman",
+    "They cannot join in, Iker, they are herons. Please, someone, explain to him what a heron is."
+   ]
+  ]
+ },
+ {
+  "id": "does_history_teach",
+  "between": [
+   "joaquin_suncleric",
+   "pavlo_knight"
+  ],
+  "asker": "pavlo_knight",
+  "stakes": "medium",
+  "sides": {
+   "joaquin_suncleric": "teaching history makes people better, and the one time it works is worth every time it doesn't",
+   "pavlo_knight": "history teaches people how terrible things happen, and they do them anyway, and he's proof"
+  },
+  "third": "They agree to teach the children together, one lesson each, and Joaquin teaches the lesson about how ordinary people walk away.",
+  "lines": [
+   [
+    "pavlo_knight",
+    "Joaquin, class, a question between colleagues. We taught the same lessons for years. You think it mattered?"
+   ],
+   [
+    "joaquin_suncleric",
+    "I taught fifteen year olds how ordinary people do terrible things, Pavlo. Then I did one. I'm not sure the lesson took."
+   ],
+   [
+    "pavlo_knight",
+    "But you walked away. That's the lesson taking, late. Somebody tell him that counts."
+   ]
+  ]
+ },
+ {
+  "id": "everybody_has_a_price",
+  "between": [
+   "joaquin_suncleric",
+   "ryan_warlock"
+  ],
+  "asker": "ryan_warlock",
+  "stakes": "medium",
+  "sides": {
+   "joaquin_suncleric": "everyone has a price, and pretending otherwise is just bad negotiating",
+   "ryan_warlock": "people choose, and the ones who say everyone has a price have usually named theirs"
+  },
+  "third": "Ryan admits he's never once named a price for this party, and Joaquin lets him have the last word.",
+  "lines": [
+   [
+    "ryan_warlock",
+    "Joaquin, lads, a professional opinion. Everyone has a price. The trick's finding it before the other fella does."
+   ],
+   [
+    "joaquin_suncleric",
+    "I've met people with no price, Ryan. They were mostly in places where they'd been offered a great deal to have one."
+   ],
+   [
+    "ryan_warlock",
+    "Then they hadn't been offered enough. Somebody back me, I can't have a teacher winning this."
+   ]
+  ]
  }
 ]

@@ -4102,5 +4102,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_slow_men",
+  "cast": [
+   "alvaro_venomancer",
+   "dale_reaper",
+   "pasang_primalist"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "dale_reaper",
+    "Well, look at this. The three slowest fellas in camp, all sitting on one log."
+   ],
+   [
+    "alvaro_venomancer",
+    "Slow is how you don't get stung, Dale. Tranquilo, the log isn't going anywhere."
+   ],
+   [
+    "pasang_primalist",
+    "Slow is how you get to the top and back, my climbers. The fast ones I carried down."
+   ],
+   [
+    "dale_reaper",
+    "So, {player}, which one of us is the slowest? Take your time, we've got all day."
+   ]
+  ],
+  "choice": {
+   "asker": "dale_reaper",
+   "options": [
+    {
+     "text": "Dale, nobody waits on weather like Dale.",
+     "impression": "backs_me",
+     "trust": {
+      "dale_reaper": 1
+     },
+     "reply": [
+      [
+       "dale_reaper",
+       "Well, you bet. Took me forty years to get this slow."
+      ],
+      [
+       "alvaro_venomancer",
+       "Aja, he earned it, mijo."
+      ]
+     ]
+    },
+    {
+     "text": "Alvaro, he tells a story for an hour.",
+     "impression": "jokes",
+     "trust": {
+      "alvaro_venomancer": 1
+     },
+     "reply": [
+      [
+       "alvaro_venomancer",
+       "Ave Maria, fair enough. It always comes back to the point, though."
+      ],
+      [
+       "pasang_primalist",
+       "Eventually, yes, very eventually."
+      ]
+     ]
+    },
+    {
+     "text": "Pasang, he waits for everyone on the mountain.",
+     "impression": "truth",
+     "trust": {
+      "pasang_primalist": 1
+     },
+     "reply": [
+      [
+       "pasang_primalist",
+       "On the mountain, waiting is the job, thank you."
+      ],
+      [
+       "dale_reaper",
+       "That's a fair call. Uff da, I lost."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "alvaro_venomancer",
+     "No answer, mijo. That's the slowest answer of all, so you win."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_night_shift",
+  "cast": [
+   "delroy_witchdoctor",
+   "owen_cultist",
+   "minh_chronomancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "delroy_witchdoctor",
+    "Unnu see this? Four in the morning, an' three of us wide awake, same as always."
+   ],
+   [
+    "owen_cultist",
+    "Now then, three in the morning was always my time on the M4. The radio and the lonely ones calling in."
+   ],
+   [
+    "minh_chronomancer",
+    "Night shift at the radar, twenty years. The sky is clearest when nobody else is watching it."
+   ],
+   [
+    "delroy_witchdoctor",
+    "So, {player}, which of us had the hardest nights?"
+   ]
+  ],
+  "choice": {
+   "asker": "delroy_witchdoctor",
+   "options": [
+    {
+     "text": "Delroy, a whole city's breakfast.",
+     "impression": "backs_me",
+     "trust": {
+      "delroy_witchdoctor": 1
+     },
+     "reply": [
+      [
+       "delroy_witchdoctor",
+       "Thank yuh, an' not one of them ever ask what in the bread."
+      ],
+      [
+       "owen_cultist",
+       "Fair play, that's a lot of bread, bach."
+      ]
+     ]
+    },
+    {
+     "text": "Minh, planes don't wait.",
+     "impression": "truth",
+     "trust": {
+      "minh_chronomancer": 1
+     },
+     "reply": [
+      [
+       "minh_chronomancer",
+       "Copy that, they do not wait, and they do not forgive."
+      ],
+      [
+       "delroy_witchdoctor",
+       "Rahtid, that's true. Mi bread at least sit still."
+      ]
+     ]
+    },
+    {
+     "text": "Owen, nights alone on the motorway.",
+     "impression": "listens",
+     "trust": {
+      "owen_cultist": 1
+     },
+     "reply": [
+      [
+       "owen_cultist",
+       "Ta, that's kind. Lonely, it was, some nights. Not now, though."
+      ],
+      [
+       "minh_chronomancer",
+       "Not now, we are all awake together. That is better."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "minh_chronomancer",
+     "No reply, standing by. We have until dawn."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_repair_bench",
+  "cast": [
+   "elias_suncleric",
+   "diego_tinker",
+   "tomas_warrior"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "diego_tinker",
+    "Look at us, my friends, a mechanic, a tinker and a rigger, all around one broken cart."
+   ],
+   [
+    "tomas_warrior",
+    "I'd re-rig the axle first, crew. Check the load, then the knots, then we lift."
+   ],
+   [
+    "elias_suncleric",
+    "Tranquilo, both of you. It's a cracked hub. I'll have it done before you finish arguing."
+   ],
+   [
+    "diego_tinker",
+    "Then who gets the honour, {player}? Who fixes her?"
+   ]
+  ],
+  "choice": {
+   "asker": "diego_tinker",
+   "options": [
+    {
+     "text": "Elias, he's already got the tools out.",
+     "impression": "backs_me",
+     "trust": {
+      "elias_suncleric": 1
+     },
+     "reply": [
+      [
+       "elias_suncleric",
+       "Gracias, mi pana. Sorry, Diego, sorry, Tomas."
+      ],
+      [
+       "tomas_warrior",
+       "Fine, but I'm checking his knots after."
+      ]
+     ]
+    },
+    {
+     "text": "Diego, he'll make it better than new.",
+     "impression": "jokes",
+     "trust": {
+      "diego_tinker": 1
+     },
+     "reply": [
+      [
+       "diego_tinker",
+       "Yes, and she'll hum when she rolls, you watch."
+      ],
+      [
+       "elias_suncleric",
+       "She'll hum, he says. Okay, mi pana, it's yours."
+      ]
+     ]
+    },
+    {
+     "text": "Tomas, safety first.",
+     "impression": "truth",
+     "trust": {
+      "tomas_warrior": 1
+     },
+     "reply": [
+      [
+       "tomas_warrior",
+       "Sakra, finally, somebody who understands rigging."
+      ],
+      [
+       "diego_tinker",
+       "Okay, okay, the axle first, then my turn."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "elias_suncleric",
+     "No answer, so we all fix it together. That's usually how it goes anyway."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_water_men",
+  "cast": [
+   "faris_shaman",
+   "yusuf_venomancer",
+   "tarek_templar"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "tarek_templar",
+    "Have you eaten, both of you? Good, three men who care about water, at one table, that's a rare thing."
+   ],
+   [
+    "yusuf_venomancer",
+    "Ya jamaa, Tarek, Cairo pipes and Basra pharmacies, that's two kinds of water. Faris here is the third."
+   ],
+   [
+    "faris_shaman",
+    "The river, yes. Look after the water first, and everything else looks after itself."
+   ],
+   [
+    "tarek_templar",
+    "So, {player}, which of us knows water best?"
+   ]
+  ],
+  "choice": {
+   "asker": "tarek_templar",
+   "options": [
+    {
+     "text": "Faris, he talks to it.",
+     "impression": "backs_me",
+     "trust": {
+      "faris_shaman": 1
+     },
+     "reply": [
+      [
+       "faris_shaman",
+       "Shukran, habibi, and it talks back, which helps."
+      ],
+      [
+       "yusuf_venomancer",
+       "Wallah, he's not joking, it does."
+      ]
+     ]
+    },
+    {
+     "text": "Tarek, he kept a whole city drinking.",
+     "impression": "truth",
+     "trust": {
+      "tarek_templar": 1
+     },
+     "reply": [
+      [
+       "tarek_templar",
+       "Habibi, that's kind. Now everybody eat, I insist."
+      ],
+      [
+       "faris_shaman",
+       "A city is a lot of thirsty people, that's fair."
+      ]
+     ]
+    },
+    {
+     "text": "Yusuf, medicine starts with clean water.",
+     "impression": "listens",
+     "trust": {
+      "yusuf_venomancer": 1
+     },
+     "reply": [
+      [
+       "yusuf_venomancer",
+       "Wallah, exactly what I tell everyone! Thank you, habibi."
+      ],
+      [
+       "tarek_templar",
+       "Fine, fine, but he still doesn't eat enough."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "faris_shaman",
+     "No answer, the water would approve. It rarely says anything either."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_staff_room",
+  "cast": [
+   "joaquin_suncleric",
+   "pavlo_knight",
+   "haruto_runemaster"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "pavlo_knight",
+    "Class, look, three teachers at one fire. A history teacher, another history teacher, and a calligrapher."
+   ],
+   [
+    "haruto_runemaster",
+    "I taught students to hold a brush correctly. It is the same thing. Most of them did not listen either."
+   ],
+   [
+    "joaquin_suncleric",
+    "Fifteen year olds, Haruto. Nobody listens at fifteen. That's what makes it worth doing."
+   ],
+   [
+    "pavlo_knight",
+    "So, {player}, which of us had the hardest students?"
+   ]
+  ],
+  "choice": {
+   "asker": "pavlo_knight",
+   "options": [
+    {
+     "text": "Joaquin, fifteen year olds are terrifying.",
+     "impression": "backs_me",
+     "trust": {
+      "joaquin_suncleric": 1
+     },
+     "reply": [
+      [
+       "joaquin_suncleric",
+       "Gracias, che, they were. I loved every one of them."
+      ],
+      [
+       "pavlo_knight",
+       "Fourteen year olds are worse, but fine, I'll allow it."
+      ]
+     ]
+    },
+    {
+     "text": "Pavlo, he taught history in a war.",
+     "impression": "truth",
+     "trust": {
+      "pavlo_knight": 1
+     },
+     "reply": [
+      [
+       "pavlo_knight",
+       "Thank you, it was a hard classroom, and the best one."
+      ],
+      [
+       "haruto_runemaster",
+       "That is a fair answer, I concede."
+      ]
+     ]
+    },
+    {
+     "text": "Haruto, teaching patience is the hardest lesson.",
+     "impression": "listens",
+     "trust": {
+      "haruto_runemaster": 1
+     },
+     "reply": [
+      [
+       "haruto_runemaster",
+       "Thank you, it took me thirty years to learn it myself."
+      ],
+      [
+       "joaquin_suncleric",
+       "He's right, che. Patience can't be graded."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "haruto_runemaster",
+     "No answer, a wise student does not grade the teachers."
+    ]
+   ]
+  }
  }
 ]
