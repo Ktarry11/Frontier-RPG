@@ -317,6 +317,10 @@ def findings():
                     g.arc_state[two]["due"] = None
                 if g.arc_state[two].get("path") != "alt" or g.arc_state[two].get("stage", 0) < 3:
                     bad.append(f"arc: {two} was steered to its alternate road and didn't take it")
+                elif g.lines[two].get("g_toast_alt_after") and \
+                        g.line_opts(two, "g_toast") != [g.lines[two]["g_toast_alt_after"]] and \
+                        g.line_opts(two, "g_toast") != g.lines[two]["g_toast_alt_after"]:
+                    bad.append(f"arc: {two} ended on the alternate road but doesn't use its alt_after voice")
     if anchor:
         for ev in ("wipe", "crew_formed", "fondness_to", "carried"):
             g.push(anchor, ev)

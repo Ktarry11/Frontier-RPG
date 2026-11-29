@@ -1,6 +1,9 @@
 {
  "voice": "pasang_primalist.voice.md",
- "arc": {"shape": "won_over", "alt": "slide"},
+ "arc": {
+  "shape": "won_over",
+  "alt": "slide"
+ },
  "lines": {
   "g_roast": [
    "Nineteen seasons above eight thousand metres, my climbers, and I never saw a team walk this fast toward a cliff on purpose.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Thank you, and this time I believe it on the first telling, which is new.",
    "Ramro, very kind, and I'll keep it. Now drink your tea."
+  ],
+  "g_roast_alt_after": "My climbers, that was a bad day on the mountain. I'll go up alone tomorrow, and look for a better line.",
+  "g_after_wipe_alt_after": "Everyone is down, so rest, drink something, and then we go. I'll go ahead alone to see the way.",
+  "g_toast_alt_after": "A small toast, with butter tea. To my climbers, and to the ridge, which calls me more than it should.",
+  "g_crew_alt_after": "You're my team, my climbers, and I'll always say which way I went. But I go alone more now, and you should know it.",
+  "g_quiet_line_alt_after": "Well, the ridge is clear tonight.",
+  "g_loved_alt_after": [
+   "Kind words, and I'll carry them up the mountain with me.",
+   "Ah, I like hearing that. Maybe I stay down one more day."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Your pace is wrong, {player}, too fast, everyone's is. Nineteen seasons as a guide above eight thousand metres taught me one thing. You don't know a person until day four.",
    "options": [
-    {"text": "What happens on day four?", "reply": "The altitude gets in their heads and their manners leave. Very famous people, very rude, very tired. I've seen it all, and I don't tell names.", "trust": 2, "impression": "listens"},
-    {"text": "And what am I like on day four?", "reply": "Ha, I'll tell you on day four. So far you're too fast, but polite, and that's a good start.", "trust": 2, "impression": "jokes"},
-    {"text": "I'll slow down.", "reply": "Ramro, good, you listen. Most people say that and keep going, so we'll see.", "trust": 2, "impression": "truth"}
+    {
+     "text": "What happens on day four?",
+     "reply": "The altitude gets in their heads and their manners leave. Very famous people, very rude, very tired. I've seen it all, and I don't tell names.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "And what am I like on day four?",
+     "reply": "Ha, I'll tell you on day four. So far you're too fast, but polite, and that's a good start.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "I'll slow down.",
+     "reply": "Ramro, good, you listen. Most people say that and keep going, so we'll see.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "The spirits of stone and cold here, {player}, I talk with them the way you'd talk with a porter. We have an arrangement. They carry, I'm respectful, nobody gets hurt.",
    "options": [
-    {"text": "That simple?", "reply": "Mostly it is, yes. The mountains at home had the same arrangement, only nobody wrote it down. You ask before you climb, and you say thank you after.", "trust": 2, "impression": "listens"},
-    {"text": "Do they ever say no?", "reply": "It happens sometimes, yes. Then you turn around, and you come back another season. The ones who don't turn around are the ones I carried down.", "trust": 2, "impression": "truth"}
+    {
+     "text": "That simple?",
+     "reply": "Mostly it is, yes. The mountains at home had the same arrangement, only nobody wrote it down. You ask before you climb, and you say thank you after.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Do they ever say no?",
+     "reply": "It happens sometimes, yes. Then you turn around, and you come back another season. The ones who don't turn around are the ones I carried down.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My wife Dolma is in Kathmandu, {player}, with our son Tenzing. She moved there so he could go to a good school. I wanted him to be anything except a guide. I was away every season he was growing.",
    "options": [
-    {"text": "What's he like?", "reply": "Clever, and stubborn like his mother, and he wanted to climb, of course. Sons always want the thing you warn them about. I hope he's in school still.", "trust": 3, "impression": "listens"},
-    {"text": "You did it for him.", "reply": "Yes, I did, and I'd do it again. But you can do the right thing and still miss a lot of birthdays.", "trust": 2, "impression": "protective"}
+    {
+     "text": "What's he like?",
+     "reply": "Clever, and stubborn like his mother, and he wanted to climb, of course. Sons always want the thing you warn them about. I hope he's in school still.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "You did it for him.",
+     "reply": "Yes, I did, and I'd do it again. But you can do the right thing and still miss a lot of birthdays.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "Two of my cousins died doing this work, {player}. Nima on the icefall, and Lhakpa on Makalu. I keep their names to myself, mostly. I want to climb that high peak alone, and I think it's because of them.",
    "options": [
-    {"text": "You don't have to climb it alone.", "reply": "No, I don't, do I? I told clients that for nineteen years. Hearing it back is strange.", "trust": 3},
-    {"text": "Thank you for telling me their names.", "reply": "Now you have them too. That's what you do with names, you give them to somebody you trust.", "trust": 3}
+    {
+     "text": "You don't have to climb it alone.",
+     "reply": "No, I don't, do I? I told clients that for nineteen years. Hearing it back is strange.",
+     "trust": 3
+    },
+    {
+     "text": "Thank you for telling me their names.",
+     "reply": "Now you have them too. That's what you do with names, you give them to somebody you trust.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "On a mountain, {player}, you rope yourself to the person you'd trust with your life. I'd rope myself to you on any slope, in any weather. That's the biggest thing a guide can say.",
    "options": [
-    {"text": "Then we climb together, Pasang.", "reply": "Ramro, together, slowly. And you'll drink the tea at the top, every drop.", "trust": 3},
-    {"text": "Even at my terrible pace?", "reply": "Even at your terrible pace, yes. I'll fix the pace, you just don't let go.", "trust": 3}
+    {
+     "text": "Then we climb together, Pasang.",
+     "reply": "Ramro, together, slowly. And you'll drink the tea at the top, every drop.",
+     "trust": 3
+    },
+    {
+     "text": "Even at my terrible pace?",
+     "reply": "Even at your terrible pace, yes. I'll fix the pace, you just don't let go.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sat down with tea and sorted it out, slowly. All good now, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Pasang.", "reply": "It's easier to climb without a knot in the rope, {player}, thank you.", "trust": 2},
-    {"text": "Did they drink the butter tea?", "reply": "They did, all of it, which tells you how sorry they were.", "trust": 2}
+    {
+     "text": "Good, Pasang.",
+     "reply": "It's easier to climb without a knot in the rope, {player}, thank you.",
+     "trust": 2
+    },
+    {
+     "text": "Did they drink the butter tea?",
+     "reply": "They did, all of it, which tells you how sorry they were.",
+     "trust": 2
+    }
    ]
   }
  }

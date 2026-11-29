@@ -1,6 +1,9 @@
 {
  "voice": "owen_cultist.voice.md",
- "arc": {"shape": "let_go", "alt": "slide"},
+ "arc": {
+  "shape": "let_go",
+  "alt": "slide"
+ },
  "lines": {
   "g_roast": [
    "Eight years driving nights on the M4, everybody, and I never saw a convoy this lost. We'd have been in Swansea by now, by accident.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Thank you, bach, and I believe you. That's new for me, believing it.",
    "That's kind, and I'll keep it. Not in the notebook, mind, just in my head."
+  ],
+  "g_roast_alt_after": "Now then, that was a bad one, everybody. I'd say more, but there's a voice I'm listening to.",
+  "g_after_wipe_alt_after": "Everybody down, mind. Stay still, I'll get you up. It helps me, the dark does, more than I'd like.",
+  "g_toast_alt_after": "Iechyd da, everybody, from the far end of the table. You're still the best voices I hear, mostly.",
+  "g_crew_alt_after": "You're my lovely lot, still, I promise. The dark's company too now, though, and I'm saying the worst first, as I promised.",
+  "g_quiet_line_alt_after": "Well, it's very quiet out here, over.",
+  "g_loved_alt_after": [
+   "Duw, that's kind, bach. Say it louder than the other voice, would you.",
+   "Thank you, really. I'll hold on to that one, tight."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Best I tell you now, {player}, so you don't hear it from somebody else. Something in the dark talks to me. It has since my first week, down in the Azurelode Mine.",
    "options": [
-    {"text": "Thank you for telling me.", "reply": "I always say the worst thing first. That way nobody can say I hid it. It's a rule I keep.", "trust": 2, "impression": "listens"},
-    {"text": "Should I be worried?", "reply": "Probably, a bit, yes, and so am I. But I'm still the one driving, and I write everything down in case I'm not.", "trust": 2, "impression": "truth"},
-    {"text": "Does it tell good jokes?", "reply": "Ha, no, bach, terrible sense of humour. Worse than mine, and that's going some.", "trust": 2, "impression": "jokes"}
+    {
+     "text": "Thank you for telling me.",
+     "reply": "I always say the worst thing first. That way nobody can say I hid it. It's a rule I keep.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Should I be worried?",
+     "reply": "Probably, a bit, yes, and so am I. But I'm still the one driving, and I write everything down in case I'm not.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Does it tell good jokes?",
+     "reply": "Ha, no, bach, terrible sense of humour. Worse than mine, and that's going some.",
+     "trust": 2,
+     "impression": "jokes"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "This was in my fist when I landed, {player}. The handset off my CB, cord snapped clean. Eight years of night runs out of Cardiff, and that was most of my conversation.",
    "options": [
-    {"text": "Who did you talk to?", "reply": "Other drivers, mostly, at three in the morning. Handles, never names. Some of them I'd have called friends, and never once saw their faces.", "trust": 2, "impression": "listens"},
-    {"text": "You were lonely.", "reply": "I was, yes, and I was used to it. That's the trouble with lonely, you stop noticing. Eight years of it is good practice for talking to something.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Who did you talk to?",
+     "reply": "Other drivers, mostly, at three in the morning. Handles, never names. Some of them I'd have called friends, and never once saw their faces.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You were lonely.",
+     "reply": "I was, yes, and I was used to it. That's the trouble with lonely, you stop noticing. Eight years of it is good practice for talking to something.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My mam worked in a bakery in Barry, {player}, and sang in the chapel choir. She sang to me every night. She went into a home when I was forty one, and by the end she didn't know who I was. People say that makes this easier.",
    "options": [
-    {"text": "It doesn't, though.", "reply": "No, it doesn't, you're right. Thank you for saying it. Most people nod and change the subject.", "trust": 3, "impression": "listens"},
-    {"text": "Is that what you hum?", "reply": "It is, yes, her hymns. Calon Lan mostly. I didn't realise I did it until somebody told me.", "trust": 2, "impression": "protective"}
+    {
+     "text": "It doesn't, though.",
+     "reply": "No, it doesn't, you're right. Thank you for saying it. Most people nod and change the subject.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Is that what you hum?",
+     "reply": "It is, yes, her hymns. Calon Lan mostly. I didn't realise I did it until somebody told me.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "You asked once what it says, {player}. Mostly it asks me to come deeper. And sometimes, at night, it hums my mam's hymns back to me. Nearly right, but not quite. Not a soul has heard that from me before you.",
    "options": [
-    {"text": "That's cruel of it.", "reply": "It is, isn't it? And I still listen. That's the bit I'm ashamed of, and now you know it.", "trust": 3},
-    {"text": "You don't have to go deeper.", "reply": "No, I don't, do I? It helps, hearing it from another mouth. Somebody who isn't in the dark.", "trust": 3}
+    {
+     "text": "That's cruel of it.",
+     "reply": "It is, isn't it? And I still listen. That's the bit I'm ashamed of, and now you know it.",
+     "trust": 3
+    },
+    {
+     "text": "You don't have to go deeper.",
+     "reply": "No, I don't, do I? It helps, hearing it from another mouth. Somebody who isn't in the dark.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "For eight years I talked into a handset, {player}, and then into the dark. I'd rather talk to you now, from here on. That's as much as I've got, and it's all true.",
    "options": [
-    {"text": "I'm listening, Owen.", "reply": "I know you are, bach. That's the difference, see. You actually answer.", "trust": 3},
-    {"text": "Over and out, then?", "reply": "Ha, never out, not with you. Over, and I'll wait for your reply.", "trust": 3}
+    {
+     "text": "I'm listening, Owen.",
+     "reply": "I know you are, bach. That's the difference, see. You actually answer.",
+     "trust": 3
+    },
+    {
+     "text": "Over and out, then?",
+     "reply": "Ha, never out, not with you. Over, and I'll wait for your reply.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I had a proper sit down and sorted it out. All square now, and I wanted you to know.",
    "options": [
-    {"text": "Good on you, Owen.", "reply": "Ta, I feel better for it. I always do, after, and I always forget I will.", "trust": 2},
-    {"text": "Did you put the kettle on?", "reply": "I did, twice. It helped, it always helps.", "trust": 2}
+    {
+     "text": "Good on you, Owen.",
+     "reply": "Ta, I feel better for it. I always do, after, and I always forget I will.",
+     "trust": 2
+    },
+    {
+     "text": "Did you put the kettle on?",
+     "reply": "I did, twice. It helped, it always helps.",
+     "trust": 2
+    }
    ]
   }
  }

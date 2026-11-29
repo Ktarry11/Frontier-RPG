@@ -1,6 +1,9 @@
 {
  "voice": "nicolas_bloodmage.voice.md",
- "arc": {"shape": "settle", "alt": "fray"},
+ "arc": {
+  "shape": "settle",
+  "alt": "fray"
+ },
  "lines": {
   "g_roast": [
    "Nine years weaving a moto through Lima at rush hour, causas, and this party still moves worse than the Panamericana on a Friday.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Gracias, pata, really. And I believe you, which is new.",
    "Oe, now I'm red, look at me. Thank you, causa."
+  ],
+  "g_roast_alt_after": "That was bad, causas, carajo. I'll hold the front, I always do, but I'm tired of it.",
+  "g_after_wipe_alt_after": "Everyone down, so I'll walk you up, one at a time. There's less of me for it than there was.",
+  "g_toast_alt_after": "A short one, causas. To my people, still here, and to the places left to look, few as they are.",
+  "g_crew_alt_after": "You're my people, causas, still. I'm just thin, pata, worn through, and I don't want to hide it.",
+  "g_quiet_line_alt_after": "Well, one more fight at the front.",
+  "g_loved_alt_after": [
+   "Gracias, pata, really. I needed that more than I'll say.",
+   "That's kind, causa. I'll carry it to the front with me."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "One promise before we go anywhere, {player}. If I go down, don't drag me. Get everybody else out first. Nine years on a motorbike ambulance in Lima, and that's the one rule I keep.",
    "options": [
-    {"text": "A motorbike ambulance?", "reply": "Lima's traffic kills more people than it should, pata. An ambulance can't get through, a bike can. Me, the bag, and a lot of shouting.", "trust": 2, "impression": "listens"},
-    {"text": "I'm not promising that.", "reply": "Ya, nobody does. I ask anyway. One day somebody's going to say yes, and I'll be very surprised.", "trust": 2, "impression": "protective"},
-    {"text": "Fine, but I'm dragging you.", "reply": "Ha, chevere, now we understand each other. You'll be the one with the sore back, not me.", "trust": 2, "impression": "jokes"}
+    {
+     "text": "A motorbike ambulance?",
+     "reply": "Lima's traffic kills more people than it should, pata. An ambulance can't get through, a bike can. Me, the bag, and a lot of shouting.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "I'm not promising that.",
+     "reply": "Ya, nobody does. I ask anyway. One day somebody's going to say yes, and I'll be very surprised.",
+     "trust": 2,
+     "impression": "protective"
+    },
+    {
+     "text": "Fine, but I'm dragging you.",
+     "reply": "Ha, chevere, now we understand each other. You'll be the one with the sore back, not me.",
+     "trust": 2,
+     "impression": "jokes"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "I keep a list, {player}. Every hub I haven't checked yet for people I knew. It used to be long. The second year was worse than the first, because by then I'd checked everywhere close.",
    "options": [
-    {"text": "Who are you looking for?", "reply": "My mum, my sisters, and my old partner on the bike. I'll tell you about her one day. She'd hate me talking about her without swearing first.", "trust": 2, "impression": "listens"},
-    {"text": "How did you get through it?", "reply": "I worked, pata. That's the whole answer, in those words. You stand in front of people and the days go by.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Who are you looking for?",
+     "reply": "My mum, my sisters, and my old partner on the bike. I'll tell you about her one day. She'd hate me talking about her without swearing first.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "How did you get through it?",
+     "reply": "I worked, pata. That's the whole answer, in those words. You stand in front of people and the days go by.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My partner on the bike was Gladys Huaman, {player}. Ten years older than me, an old nurse with the filthiest mouth in Lima and the fastest hands I've ever seen. She trained me from nothing and swore at me every day for six years. I loved her like a sister.",
    "options": [
-    {"text": "She sounds wonderful.", "reply": "She'd say she sounds like a pain in the neck, and she'd be right. But yes, she was. Wonderful, and a pain in the neck.", "trust": 3, "impression": "listens"},
-    {"text": "You'll find her.", "reply": "I hope so, pata. I don't make anybody else carry it, but thank you for saying it like you believe it.", "trust": 2, "impression": "protective"}
+    {
+     "text": "She sounds wonderful.",
+     "reply": "She'd say she sounds like a pain in the neck, and she'd be right. But yes, she was. Wonderful, and a pain in the neck.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "You'll find her.",
+     "reply": "I hope so, pata. I don't make anybody else carry it, but thank you for saying it like you believe it.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "The morning it happened, {player}, Gladys and I were racing to the same call. Only two streets apart, that close. Then I was in Ashenvale with the windlass on my jacket and she wasn't anywhere. I think about those two streets every day.",
    "options": [
-    {"text": "You couldn't have known.", "reply": "No, I know. My head knows. The rest of me keeps riding those two streets, faster every time, and never getting there.", "trust": 3},
-    {"text": "She was looking for you too.", "reply": "Maybe she was, pata. That's the thought I hold on to when the list gets short, and you just gave it back to me.", "trust": 3}
+    {
+     "text": "You couldn't have known.",
+     "reply": "No, I know. My head knows. The rest of me keeps riding those two streets, faster every time, and never getting there.",
+     "trust": 3
+    },
+    {
+     "text": "She was looking for you too.",
+     "reply": "Maybe she was, pata. That's the thought I hold on to when the list gets short, and you just gave it back to me.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "I always wanted a crew of two again, {player}. Two people on a fast thing, going toward what everyone else runs from. I think I've found the other one, and it's you.",
    "options": [
-    {"text": "I'll ride with you, Nicolas.", "reply": "Chevere, causa, that's settled. Then hold on tight, and don't you dare drag me.", "trust": 3},
-    {"text": "Can I drive the bike?", "reply": "Ha, never, pata, nobody drives but me. You can hold the bag, it's an honour.", "trust": 3}
+    {
+     "text": "I'll ride with you, Nicolas.",
+     "reply": "Chevere, causa, that's settled. Then hold on tight, and don't you dare drag me.",
+     "trust": 3
+    },
+    {
+     "text": "Can I drive the bike?",
+     "reply": "Ha, never, pata, nobody drives but me. You can hold the bag, it's an honour.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I had it out, calm, over a plate of food, no shouting. All good now, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Nicolas.", "reply": "Gracias, pata, feels better already. Lighter, you know?", "trust": 2},
-    {"text": "Did you check their colour?", "reply": "Ha, of course I did, it was very good. Mine too, finally.", "trust": 2}
+    {
+     "text": "Good, Nicolas.",
+     "reply": "Gracias, pata, feels better already. Lighter, you know?",
+     "trust": 2
+    },
+    {
+     "text": "Did you check their colour?",
+     "reply": "Ha, of course I did, it was very good. Mine too, finally.",
+     "trust": 2
+    }
    ]
   }
  }

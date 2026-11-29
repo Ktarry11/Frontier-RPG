@@ -1,6 +1,9 @@
 {
  "voice": "enzo_cultist.voice.md",
- "arc": {"shape": "humbled", "alt": "slide"},
+ "arc": {
+  "shape": "humbled",
+  "alt": "slide"
+ },
  "lines": {
   "g_roast": [
    "Twenty six years with a sabre, ragazzi, and footwork this bad belongs at a wedding in Secondigliano.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Grazie, and I believe it, first time, which is new for a man like me.",
    "Bello, I'll keep that, quietly, for once."
+  ],
+  "g_roast_alt_after": "Ragazzi, I'd mock that fight, but the blade did all the work and I barely watched. It's very good now, the blade.",
+  "g_after_wipe_alt_after": "All of you down, and me standing, again. It held me up, ragazzi. I don't ask how any more.",
+  "g_toast_alt_after": "Salute, ragazzi, to the best sword on the frontier. I'm not sure it's mine, but salute.",
+  "g_crew_alt_after": "You're my team, ragazzi, still. The sword's my team too now, and it doesn't lose, ever.",
+  "g_quiet_line_alt_after": "Well, the sword's pleased.",
+  "g_loved_alt_after": [
+   "Grazie, bello, that's kind. Say it to me, not the sword, please.",
+   "Mamma mia, a compliment, and I still feel it. Good, that's good."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "You're watching my feet, {player}, good, that's where the fight is. Sabre for Naples since I was eight. Fourth at the Olympic trials, twice. Fourth is the worst place there is.",
    "options": [
-    {"text": "Why is fourth worse than fifth?", "reply": "Because fifth can tell himself he was never close. Fourth was one touch from a medal, twice. You live in that touch, uaglio.", "trust": 2, "impression": "listens"},
-    {"text": "Fourth in the country is still amazing.", "reply": "Bello, kind of you, and also completely wrong. But I like you for saying it.", "trust": 2, "impression": "protective"},
-    {"text": "Teach me the footwork?", "reply": "Jamme, now, right here. Feet apart, knees bent, and stop watching my blade. Good, you're already better than most.", "trust": 2, "impression": "jokes"}
+    {
+     "text": "Why is fourth worse than fifth?",
+     "reply": "Because fifth can tell himself he was never close. Fourth was one touch from a medal, twice. You live in that touch, uaglio.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Fourth in the country is still amazing.",
+     "reply": "Bello, kind of you, and also completely wrong. But I like you for saying it.",
+     "trust": 2,
+     "impression": "protective"
+    },
+    {
+     "text": "Teach me the footwork?",
+     "reply": "Jamme, now, right here. Feet apart, knees bent, and stop watching my blade. Good, you're already better than most.",
+     "trust": 2,
+     "impression": "jokes"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "The Scarlets asked me to join them, {player}, twice. They wanted my blade for their crusade. I've seen what they do in those villages, and I told them where to put their crusade.",
    "options": [
-    {"text": "Good for you.", "reply": "Grazie, uaglio, I agree. A sword should have principles, even if the man holding it is vain. I'm both, apparently.", "trust": 2, "impression": "truth"},
-    {"text": "Why do you live by their grounds, then?", "reply": "To watch them drill, every morning. Know your enemy's footwork, uaglio. One day it'll matter.", "trust": 2, "impression": "listens"}
+    {
+     "text": "Good for you.",
+     "reply": "Grazie, uaglio, I agree. A sword should have principles, even if the man holding it is vain. I'm both, apparently.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Why do you live by their grounds, then?",
+     "reply": "To watch them drill, every morning. Know your enemy's footwork, uaglio. One day it'll matter.",
+     "trust": 2,
+     "impression": "listens"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My father died when I was twelve, {player}. He took me to my first salle, and he never saw me fence a real bout. My mother came to every one after, and shouted at every referee in Campania.",
    "options": [
-    {"text": "He'd be proud of you.", "reply": "Maybe, maybe not. He'd say watch your feet. He always said that, it's where I got it.", "trust": 3, "impression": "protective"},
-    {"text": "Tell me about your mother.", "reply": "Rosaria, the loudest woman in Naples, and the best ragu. She'd have shouted the Olympic referee into giving me bronze.", "trust": 2, "impression": "listens"}
+    {
+     "text": "He'd be proud of you.",
+     "reply": "Maybe, maybe not. He'd say watch your feet. He always said that, it's where I got it.",
+     "trust": 3,
+     "impression": "protective"
+    },
+    {
+     "text": "Tell me about your mother.",
+     "reply": "Rosaria, the loudest woman in Naples, and the best ragu. She'd have shouted the Olympic referee into giving me bronze.",
+     "trust": 2,
+     "impression": "listens"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "A voice in the dark offered me more, {player}, and I took it. Now I'm the best I've ever been. The price is that I'll never know if it's really me holding the sword. That's the worst part, worse than fourth.",
    "options": [
-    {"text": "You could find out.", "reply": "Without it, you mean. Fence alone and see. Yes, maybe, one day. I'm frightened of the answer.", "trust": 3},
-    {"text": "It's still you choosing.", "reply": "Is it really me? I hope so. Thank you for saying it like you mean it.", "trust": 3}
+    {
+     "text": "You could find out.",
+     "reply": "Without it, you mean. Fence alone and see. Yes, maybe, one day. I'm frightened of the answer.",
+     "trust": 3
+    },
+    {
+     "text": "It's still you choosing.",
+     "reply": "Is it really me? I hope so. Thank you for saying it like you mean it.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "In fencing you salute your opponent and the referee, {player}, before every bout. I salute you, every day, for the rest of it. That's the highest honour I know.",
    "options": [
-    {"text": "And I salute you, Enzo.", "reply": "Bello, then we're bound, en garde, together. No more fourth place for either of us.", "trust": 3},
-    {"text": "Does this mean free lessons?", "reply": "Ha, forever, uaglio, every morning at dawn. You'll regret it by Tuesday.", "trust": 3}
+    {
+     "text": "And I salute you, Enzo.",
+     "reply": "Bello, then we're bound, en garde, together. No more fourth place for either of us.",
+     "trust": 3
+    },
+    {
+     "text": "Does this mean free lessons?",
+     "reply": "Ha, forever, uaglio, every morning at dawn. You'll regret it by Tuesday.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I crossed blades and settled it, a clean salute at the end. Peace in the salle, and I wanted you to know.",
    "options": [
-    {"text": "Good, Enzo.", "reply": "Grazie, it's like the end of a good bout, everything lighter.", "trust": 2},
-    {"text": "Who won?", "reply": "A double touch, both lights. The fairest ending there is.", "trust": 2}
+    {
+     "text": "Good, Enzo.",
+     "reply": "Grazie, it's like the end of a good bout, everything lighter.",
+     "trust": 2
+    },
+    {
+     "text": "Who won?",
+     "reply": "A double touch, both lights. The fairest ending there is.",
+     "trust": 2
+    }
    ]
   }
  }

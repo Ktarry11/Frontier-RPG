@@ -1,6 +1,9 @@
 {
  "voice": "iker_guardian.voice.md",
- "arc": {"shape": "let_go", "alt": "burnout"},
+ "arc": {
+  "shape": "let_go",
+  "alt": "burnout"
+ },
  "lines": {
   "g_roast": [
    "Twelve years coaching teenagers, champions, and not one of them ever ran in the wrong direction as fast as you lot just did!",
@@ -138,6 +141,15 @@
   "g_loved_after": [
    "Thank you, champion, and I believe you. No push ups needed.",
    "Aupa, that's lovely, and I'll keep it, quietly even."
+  ],
+  "g_roast_alt_after": "Champions, that was terrible, and I'd shout about it, I would, if I had the breath tonight.",
+  "g_after_wipe_alt_after": "Everybody down, okay, okay, up again, come on, one more. I'll blow the whistle, even if there's not much behind it.",
+  "g_toast_alt_after": "A toast, champions, a quiet one, which I know is strange from me. To the team, still running, and to rest, someday.",
+  "g_crew_alt_after": "You coach me back, champions, and I need it more than ever. Keep doing it, please, I'm running on empty.",
+  "g_quiet_line_alt_after": "Well, one more lap, I suppose.",
+  "g_loved_alt_after": [
+   "Aupa, thank you, champion, I'll run on that all week.",
+   "Ostia, that's kind, I'll run on that for a few days."
   ]
  },
  "history": [
@@ -146,9 +158,24 @@
    "stage": 0,
    "open": "Kaixo, {player}, and come on, one more lap, you can do it! Twelve years as a PE teacher and pelota coach in Lekeitio, and I've never met anybody who couldn't do one more lap.",
    "options": [
-    {"text": "I can't, actually.", "reply": "There's no such word as can't, champion, only not yet! Venga, one more, and then I'll let you sit, maybe.", "trust": 2, "impression": "jokes"},
-    {"text": "What's pelota?", "reply": "The best sport in the world, champion! You hit a ball against a wall with your hand, very hard, very fast. I'll build a wall here one day and teach you.", "trust": 2, "impression": "listens"},
-    {"text": "Are you ever tired?", "reply": "Never, not once in my life! Well, at night sometimes, but that's not tired, that's just quiet.", "trust": 2, "impression": "truth"}
+    {
+     "text": "I can't, actually.",
+     "reply": "There's no such word as can't, champion, only not yet! Venga, one more, and then I'll let you sit, maybe.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "What's pelota?",
+     "reply": "The best sport in the world, champion! You hit a ball against a wall with your hand, very hard, very fast. I'll build a wall here one day and teach you.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Are you ever tired?",
+     "reply": "Never, not once in my life! Well, at night sometimes, but that's not tired, that's just quiet.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -156,8 +183,18 @@
    "stage": 1,
    "open": "The farmhands at Arathi complain about me all day, {player}, every day. And they've never been fitter in their lives. That's what coaching is, they hate you for a year and thank you forever.",
    "options": [
-    {"text": "Do they thank you?", "reply": "Not yet, champion, but one of them ran a whole field last week without stopping, and he smiled. That's the start of a thank you.", "trust": 2, "impression": "listens"},
-    {"text": "Maybe ease off a bit?", "reply": "Ease off, you say? Ha, that's beyond me. Maybe you could teach me, that would be a funny lesson.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Do they thank you?",
+     "reply": "Not yet, champion, but one of them ran a whole field last week without stopping, and he smiled. That's the start of a thank you.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Maybe ease off a bit?",
+     "reply": "Ease off, you say? Ha, that's beyond me. Maybe you could teach me, that would be a funny lesson.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -165,8 +202,18 @@
    "stage": 2,
    "open": "My partner is Unai, {player}, six years now. He's a fisherman, out before dawn every day, the quietest man in Lekeitio. I shout enough for both of us, he says, and he's right.",
    "options": [
-    {"text": "Tell me about him.", "reply": "He's calm, champion, like the harbour at low tide. He laughs at me without saying a word. I miss that badly.", "trust": 3, "impression": "listens"},
-    {"text": "He sounds good for you.", "reply": "He is, he's the only one who ever made me sit still. I'm hoping he's sitting still somewhere, waiting.", "trust": 2, "impression": "protective"}
+    {
+     "text": "Tell me about him.",
+     "reply": "He's calm, champion, like the harbour at low tide. He laughs at me without saying a word. I miss that badly.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "He sounds good for you.",
+     "reply": "He is, he's the only one who ever made me sit still. I'm hoping he's sitting still somewhere, waiting.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -174,22 +221,46 @@
   "friend": {
    "open": "The whole school was in session that day, {player}. Ninety kids, and I don't know where one of them landed. If I start talking about it I'll stop shouting, and I don't know who I'd be if I stopped.",
    "options": [
-    {"text": "You can stop with me.", "reply": "Can I really? Okay, then, for a minute, just a minute. Not a word to anyone about the quiet.", "trust": 3},
-    {"text": "We'll look for them.", "reply": "Thank you, champion, really. Ninety names, I know every one. I'll write them down for you.", "trust": 3}
+    {
+     "text": "You can stop with me.",
+     "reply": "Can I really? Okay, then, for a minute, just a minute. Not a word to anyone about the quiet.",
+     "trust": 3
+    },
+    {
+     "text": "We'll look for them.",
+     "reply": "Thank you, champion, really. Ninety names, I know every one. I'll write them down for you.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "Every team I ever had, {player}, I was the coach. With you I'm just on the team, and I've never had that. I'd play any match with you, anywhere.",
    "options": [
-    {"text": "Same team, Iker, always.", "reply": "Aupa, then it's settled, and I'm putting it on the table in big letters.", "trust": 3},
-    {"text": "Does this mean fewer laps?", "reply": "Ha, no, champion, it means more, because now I care even more, so venga, champion.", "trust": 3}
+    {
+     "text": "Same team, Iker, always.",
+     "reply": "Aupa, then it's settled, and I'm putting it on the table in big letters.",
+     "trust": 3
+    },
+    {
+     "text": "Does this mean fewer laps?",
+     "reply": "Ha, no, champion, it means more, because now I care even more, so venga, champion.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I had it out like teammates after a bad game. All square, and I wanted you to know.",
    "options": [
-    {"text": "Good, Iker.", "reply": "Thanks, champion, it feels better already, a clean slate.", "trust": 2},
-    {"text": "Did you make them do laps first?", "reply": "Only five, and they did them, which is how I knew they meant it.", "trust": 2}
+    {
+     "text": "Good, Iker.",
+     "reply": "Thanks, champion, it feels better already, a clean slate.",
+     "trust": 2
+    },
+    {
+     "text": "Did you make them do laps first?",
+     "reply": "Only five, and they did them, which is how I knew they meant it.",
+     "trust": 2
+    }
    ]
   }
  }

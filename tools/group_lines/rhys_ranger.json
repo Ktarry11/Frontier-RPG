@@ -1,6 +1,9 @@
 {
  "voice": "rhys_ranger.voice.md",
- "arc": {"shape": "settle", "alt": "homesick"},
+ "arc": {
+  "shape": "settle",
+  "alt": "homesick"
+ },
  "lines": {
   "g_roast": [
    "Ladies and gentlemen, boys and girls, Tegan has flown in front of two hundred wedding guests in hats, and she's never once looked as nervous as she does watching you lot fight.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Ta, cariad, and I believe it, which is new for me.",
    "That's lovely, that is, and I'll keep it. Tegan's keeping it too."
+  ],
+  "g_roast_alt_after": "Boys and girls, that was dreadful, and Tegan's hiding her face. In the Beacons we'd have laughed it off by now.",
+  "g_after_wipe_alt_after": "Everyone down, shh, quiet now. We'll get up when we're ready. I keep thinking of the valley at times like this.",
+  "g_toast_alt_after": "Iechyd da, everyone, and to the Beacons, which I'll never stop missing, sorry.",
+  "g_crew_alt_after": "You lot feel like a valley, you do, and I'm grateful. But my heart's still in the real one, and it won't come out.",
+  "g_quiet_line_alt_after": "Well, the hills at home are green tonight.",
+  "g_loved_alt_after": [
+   "Oh, thanks, cariad, that's kind. Sounds like home, a bit.",
+   "That's lovely, ta. I'll tell Tegan, she'll be pleased."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Mind your hands near her, {player}, she's deciding about you. This is Tegan, a Harris's hawk. She was on my glove at the falconry centre outside Brecon the evening everything changed, and she came through with me.",
    "options": [
-    {"text": "Does she like me?", "reply": "She hasn't decided yet, cariad. That's her watching you, very carefully. I trust her opinion more than mine, and she's never wrong.", "trust": 2, "impression": "listens"},
-    {"text": "She's beautiful.", "reply": "She knows, mind, don't tell her too often. But yes, she is, and she's the best hunter I've ever flown.", "trust": 2, "impression": "protective"},
-    {"text": "Is she a pet?", "reply": "Duw, no, please don't say that near her. She's a partner, she chooses to come back to the glove. That's the whole of falconry.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Does she like me?",
+     "reply": "She hasn't decided yet, cariad. That's her watching you, very carefully. I trust her opinion more than mine, and she's never wrong.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "She's beautiful.",
+     "reply": "She knows, mind, don't tell her too often. But yes, she is, and she's the best hunter I've ever flown.",
+     "trust": 2,
+     "impression": "protective"
+    },
+    {
+     "text": "Is she a pet?",
+     "reply": "Duw, no, please don't say that near her. She's a partner, she chooses to come back to the glove. That's the whole of falconry.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "I'm teaching a tauren boy from Sun Rock to hold a glove, {player}. He's better at it than I was at his age, and he's twice my size, and he talks to the birds in his own language.",
    "options": [
-    {"text": "Does he have a bird?", "reply": "Not yet, he's learning patience first. That's most of it, the waiting. He's getting good at it, slowly.", "trust": 2, "impression": "listens"},
-    {"text": "You're a good teacher.", "reply": "Ah, I don't know, I just do what the birds taught me. Be quiet, be patient, and let them choose you.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Does he have a bird?",
+     "reply": "Not yet, he's learning patience first. That's most of it, the waiting. He's getting good at it, slowly.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You're a good teacher.",
+     "reply": "Ah, I don't know, I just do what the birds taught me. Be quiet, be patient, and let them choose you.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My dad died when I was eleven, {player}. He was a shepherd up on the Beacons, and he used to take me out to watch the buzzards. That's where the birds started, really, with him.",
    "options": [
-    {"text": "He'd be proud of you.", "reply": "I hope so, cariad. I think he'd love Tegan. He'd have said she was showing off, and he'd be right.", "trust": 3, "impression": "protective"},
-    {"text": "What was he like?", "reply": "Quiet, like me, and funny when you didn't expect it. He could whistle a buzzard down. I never learned that one.", "trust": 2, "impression": "listens"}
+    {
+     "text": "He'd be proud of you.",
+     "reply": "I hope so, cariad. I think he'd love Tegan. He'd have said she was showing off, and he'd be right.",
+     "trust": 3,
+     "impression": "protective"
+    },
+    {
+     "text": "What was he like?",
+     "reply": "Quiet, like me, and funny when you didn't expect it. He could whistle a buzzard down. I never learned that one.",
+     "trust": 2,
+     "impression": "listens"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "My mam, Gwen, ran the cafe at the falconry centre, {player}. She took the job after Dad died so we'd manage, and that's how I ended up with the birds. Everything good I've got came out of her doing that. I don't know if Brecon came through.",
    "options": [
-    {"text": "We'll find out together.", "reply": "Would you really? I've been too frightened to go and look on my own. With you, maybe I could.", "trust": 3},
-    {"text": "She sounds wonderful.", "reply": "She is, cariad, she's the best. Her Welsh cakes were the best thing in the whole of Powys.", "trust": 3}
+    {
+     "text": "We'll find out together.",
+     "reply": "Would you really? I've been too frightened to go and look on my own. With you, maybe I could.",
+     "trust": 3
+    },
+    {
+     "text": "She sounds wonderful.",
+     "reply": "She is, cariad, she's the best. Her Welsh cakes were the best thing in the whole of Powys.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "Tegan's decided about you, {player}. She leans in when you walk up, and she's only ever done that for me. So I've decided too. You're family, mind, mine and hers.",
    "options": [
-    {"text": "Family, then, Rhys.", "reply": "Tidy, that's settled, then. She'll let you hold the glove now, properly.", "trust": 3},
-    {"text": "I'm honoured, Tegan.", "reply": "Ha, she heard you, look at her. You've said the right thing to the right one.", "trust": 3}
+    {
+     "text": "Family, then, Rhys.",
+     "reply": "Tidy, that's settled, then. She'll let you hold the glove now, properly.",
+     "trust": 3
+    },
+    {
+     "text": "I'm honoured, Tegan.",
+     "reply": "Ha, she heard you, look at her. You've said the right thing to the right one.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I had a quiet word and sorted it out, {player}. All good now, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Rhys.", "reply": "Ta, it feels lighter. Tegan's happier too, she always knows.", "trust": 2},
-    {"text": "Did Tegan approve?", "reply": "She did, she let them stroke her, which is the highest honour she gives.", "trust": 2}
+    {
+     "text": "Good, Rhys.",
+     "reply": "Ta, it feels lighter. Tegan's happier too, she always knows.",
+     "trust": 2
+    },
+    {
+     "text": "Did Tegan approve?",
+     "reply": "She did, she let them stroke her, which is the highest honour she gives.",
+     "trust": 2
+    }
    ]
   }
  }
