@@ -46,10 +46,14 @@ SETS = {
                   gems=("amethyst", "lilac", "rose", "violet")),
 }
 #: layer: (sprite px, row step, density 0-1, clusters?, darken, haze, blur, seed)
+#: darker and hazier than the ground at every depth, the near layer included (Kyle, 29 Nov 2026: "I want an obvious
+#: distance from the walkable ground to the gorge. You do it perfectly in gilded Canopy"): the first pass lit the near
+#: gems brighter than the paving, so the drop read as more floor. These sit at the Canopy's levels, a touch darker,
+#: because crystal throws its own light where leaves don't
 GEM_LAYERS = {
-    "far":  (46, 12, 1.00, False, 0.55, 0.52, 1.2, 41),
-    "mid":  (84, 24, 0.55, True, 0.68, 0.38, 0.7, 42),
-    "near": (140, 42, 0.30, True, 0.82, 0.24, 0.4, 43),
+    "far":  (46, 12, 1.00, False, 0.38, 0.58, 1.5, 41),
+    "mid":  (84, 24, 0.55, True, 0.47, 0.44, 0.9, 42),
+    "near": (140, 42, 0.30, True, 0.56, 0.32, 0.6, 43),
 }
 
 

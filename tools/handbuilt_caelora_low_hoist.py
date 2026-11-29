@@ -49,11 +49,11 @@ LAND = [(14, 2), (58, 2), (62, 10), (62, 46), (72, 50), (112, 50), (119, 56), (1
 PIT = [(26, 62), (40, 58), (52, 62), (56, 72), (50, 82), (36, 86), (24, 80), (20, 70)]
 
 #: the seam turns here: both of the gorge's colours in the pit, the north's floor and the south's spires
-SKY = {"layers": [
-    {"name": "gem_n_far", "tiles": 9, "parallax": 0.22, "drift": 0.0, "mist": 0.26},
-    {"name": "gem_s_mid", "tiles": 13, "parallax": 0.42, "drift": 0.0, "mist": 0.16},
+SKY = {"side_drop": 4.0, "side_dark": 0.86, "side_col": (12, 8, 28), "lip_light": 30.0, "layers": [
+    {"name": "gem_n_far", "tiles": 9, "parallax": 0.22, "drift": 0.0, "mist": 0.18},
+    {"name": "gem_s_mid", "tiles": 13, "parallax": 0.42, "drift": 0.0, "mist": 0.08},
     {"name": "gem_n_near", "tiles": 19, "parallax": 0.62, "drift": 0.0},
-], "sun": 0.35, "underside": 4.0}
+], "sun": 0.14, "underside": 4.0}
 
 
 def _wob(gx, gy):
