@@ -137,14 +137,14 @@
     "Thank you, and this time I'll just say thank you and leave it there. I'm learning how.",
     "That's kind, and I believe you. The packs can stay unchecked tonight."
    ],
-   "g_roast_alt_after": "Everyone, that was poor, and I haven't the energy to referee it properly. Very tired I am, of whistles.",
+   "g_roast_alt_after": "Everyone, that was poor, and I haven't the energy to referee it properly tonight. I'm tired of blowing the whistle.",
    "g_after_wipe_alt_after": "Squad, up, slowly. I'll call the plan again, the same plan, and I'll hold the line, because I always do.",
    "g_toast_alt_after": "A short toast, shorter than usual. To this squad, still standing, and some nights I barely am.",
    "g_crew_alt_after": "You still pass me the bread, everyone, and I still notice. I just haven't much left to pass back.",
    "g_quiet_line_alt_after": "Well, I'll hold it, as ever.",
    "g_loved_alt_after": [
-    "Kind it is, and I'm too worn to argue with kindness, so I accept.",
-    "Your words help me, tonight especially. Keep saying them, please."
+    "That's kind, and I've no strength left to argue with kindness, so thank you.",
+    "Your words help, tonight especially. Keep saying them, please."
    ],
    "t_raise": [
     "Everyone, a question, and I'd like everybody to answer properly: {topic}",
@@ -517,7 +517,7 @@
    "g_respect": "No warmth here, {name}, nor will there be. You held the line while I worked, though, and that was correctly done.",
    "g_call_out": "That one was yours, {name}, exactly and plainly. You went through before I'd checked the doorway.",
    "g_stung": "Very well, I heard you. I'll be at the edge with the lantern.",
-   "g_concede": "About your point at the shrine, {name}. I examined it again, slowly, and you were correct.",
+   "g_concede": "I examined your point again, {name}, slowly, and you were correct. I say so plainly.",
    "g_nod": "Thank you, and likewise. Nothing more needs saying.",
    "g_callback_save": "You pulled me from that collapse, {name}, when the roof came in. I had checked it, and I was wrong, and you were fast.",
    "g_callback_clutch": "Just you and I upright at the end, {name}, and we worked in silence until it was finished. A good day's work.",
@@ -768,7 +768,7 @@
    "g_crew_alt_after": "You're family, all of you, the real kind. The kind who take your fear for once instead of the other way round.",
    "g_quiet_line_alt_after": "Well, somebody hold on to me for a second.",
    "g_loved_alt_after": [
-    "Oh, canim, now I'm crying, and I'm letting myself now, so watch out.",
+    "Oh, canim, now I'm crying, and I let myself cry these days, so watch out.",
     "That's beautiful, thank you. I'm keeping that one for the bad nights."
    ],
    "t_raise": [
@@ -789,6 +789,165 @@
    "topic_here_better": "People here let me help them, family, without an appointment and without a bill. Do you know how good that feels?",
    "topic_kid_trouble": "I pulled my cousin's loose tooth with a door and a string at seven, and the door came off, and the tooth stayed in.",
    "topic_settle_down": "A big house with too many rooms, family in every one, and a little clinic on the ground floor with a very good chair."
+  },
+  "bruno_templar": {
+   "g_roast": [
+    "Meu povo, I've seen twelve year olds in the gym keep their guard up better than that.",
+    "Nossa, that fight was like a heavyweight with his eyes shut, swinging at the referee, and I've been that heavyweight."
+   ],
+   "g_fire_back": [
+    "Says the guy who walked into his own shield. Valeu, I saw it, I'll never forget it, meu irmao.",
+    "Ha, a good jab, I'll take it, my nose has taken worse. Look at it, it's been broken four times."
+   ],
+   "g_pile_on": [
+    "Twice, champs, the same mistake twice, which in boxing we call a hobby.",
+    "Bora, everybody, that one's going in the story at dinner, with actions."
+   ],
+   "g_peacemake": "Hey, hey, break, both of you, back to your corners. Breathe, drink some water, and we go again when the bell says.",
+   "g_take_side": "Sorry, meu irmao, I score that round to {name}. Clean punches, no doubt about it.",
+   "g_left_out": "Ta bom, go on, I'll shadowbox over here. My shadow always lets me win.",
+   "g_include": "Come here, champ, stand in my corner. There's water, a towel, and a big guy who thinks you're doing great.",
+   "g_bad_plan": "Easy plan, meu povo. I walk in smiling, they get confused, I hit the biggest one, and then we see what happens.",
+   "g_plan_yes": "Bora, let's go, gloves on, bell's ringing!",
+   "g_plan_no": "No, champ, that's walking into a knockout. You don't lead with your chin, not ever.",
+   "g_hype": "Hands up, chins down, meu povo! Light in your hearts and punches on the jaw, bora, the bell's going!",
+   "g_toast": "To my corner, meu povo, every one of you, the best corner a big ugly guy ever had, saude!",
+   "g_cheers": "Saude, champs, and somebody find me a guarana, I'm a sad Brazilian without one.",
+   "g_quiet_line": "Well, we lost that round.",
+   "g_after_wipe": "Okay, okay, we got knocked down, it happens to everybody. Take the count, get up on eight, and we finish the fight.",
+   "g_crew": "You're my corner now, meu povo, the people at the ropes. A fighter's only as good as the people shouting from his corner.",
+   "g_exasperated": "Caramba, champs, I said hands up, I showed you hands up, and everybody dropped their hands!",
+   "g_love_sharp": "You land the truth like a clean jab, {name}, fast and in and out. Seu Valdir would have loved you.",
+   "g_love_kind": "You pick people up off the canvas and never make a fuss about it, {name}. That's a corner man's heart.",
+   "g_love_funny": "You make me laugh so hard my ribs hurt, {name}, and I've had my ribs broken, so I know.",
+   "g_love_brave": "You walk into the ring first, {name}, every single time, chin down, eyes up. I'd fight beside you anywhere.",
+   "g_love_steady": "You never drop your guard, {name}, not in the twelfth round, not ever. That's a champion.",
+   "g_love_clever": "You see the punch before it's thrown, {name}. My coach spent ten years trying to teach me that.",
+   "g_love_honest": "You told me my footwork was terrible, {name}, to my face. Nobody since Seu Valdir, valeu.",
+   "g_love_quiet": "You sit in the corner with me in silence, {name}, and it calms me down before the bell.",
+   "g_love_fierce": "You fight like a hungry kid in his first bout, {name}, all heart, no quitting. Beautiful to watch.",
+   "g_love_warm": "You're like Saturday at my mother's, {name}, feijoada on the stove and samba on the radio.",
+   "g_loved": [
+    "Ah, meu irmao, stop, you'll make the big guy cry, and it's not pretty.",
+    "Valeu, champ, valeu, that's a knockout of a compliment."
+   ],
+   "g_hate_sharp": "Every word from you's a cheap shot, {name}. Box clean, or don't box.",
+   "g_hate_kind": "I'm okay, {name}, really, I'm enormous, I've been hit by trucks. Go help someone smaller.",
+   "g_hate_funny": "Not now with the jokes, {name}, someone's on the canvas. Laugh after the bell.",
+   "g_hate_brave": "You charge in with your chin up, {name}, over and over, and I'm the one dragging you back to the corner.",
+   "g_hate_steady": "You dance around so long, {name}, the round's over and you never threw a punch. Throw something, anything.",
+   "g_hate_clever": "You explain fighting to me, {name}? Twenty three fights, champ, eighteen wins, so maybe listen.",
+   "g_hate_honest": "Yes, my nose is crooked, {name}, thank you, I've seen it. It's crooked from winning.",
+   "g_hate_quiet": "Shout something, {name}, anything, a corner that doesn't shout is a corner that's given up.",
+   "g_hate_fierce": "It's not a title fight, {name}, it's sparring. Ease off before somebody gets hurt for nothing.",
+   "g_hate_warm": "You hug people mid-fight, {name}, and that's called a clinch, and the referee hates it.",
+   "g_respect": "You and me aren't friends, {name}, I know that, but you held the ropes while I was down. That's a corner man, and I respect it.",
+   "g_call_out": "That one was yours, {name}, meu irmao. You dropped your guard to look at me, and they hit you.",
+   "g_stung": "Ouch, okay, that one landed clean. I'll go hit the bag for a while.",
+   "g_concede": "You scored that round right, {name}, the one last week. I watched it again in my head, and you won it.",
+   "g_nod": "Valeu, champ, same to you. Now let's go and eat something.",
+   "g_callback_save": "That day you pulled me up off the canvas, {name}, I was seeing stars. You got me up on eight, and I'll never forget it.",
+   "g_callback_clutch": "Last two standing, {name}, you and me, back to back like a tag team. We won that on points.",
+   "g_callback_callout": "After you gave me that earful, {name}, I skipped rope till midnight. My calves still hate you.",
+   "g_former_rivals": "When I met you, {name}, I had you as a cheap shot type, all elbows. Turns out you're the cleanest fighter here.",
+   "g_changed": "I told the truth about something today, meu povo, something I don't talk about. The smile came back after, a real one.",
+   "g_unguarded": [
+    "Just us three, so here it is. Somebody in the Order has to smile, and sometimes I'm smiling over something I don't want to look at.",
+    "Between us, the thing that scares me most is meeting someone I trained, on the wrong side. More than any punch."
+   ],
+   "g_clipped": "Ta bom, fine, I'll hit the bag.",
+   "g_noticed_open": "Nossa, a proper story, all twelve rounds, beginning to the bell! Another, bora, I'm listening.",
+   "arg_ask": [
+    "{player}, you're the judge, meu irmao, score it fair. I think I won on points.",
+    "Bora, {player} scores it, and whoever loses does the dishes with me."
+   ],
+   "arg_backed_me": "Valeu, {player}, a clean decision!",
+   "arg_backed_them": "Ta bom, {player}, the judges have spoken. I'll shake hands and go to my corner.",
+   "arg_stayed_out": "Smart, {player}, never step between two heavyweights.",
+   "arg_always_their_side": "Them again, {player}, meu irmao, you're scoring like their cousin's the judge.",
+   "arg_wallflower": "Nobody wants to judge? Okay, I'll judge, it's a draw, and we all go eat.",
+   "arg_reject": "No, champ, sorry, {player}, not that one. That's leading with your chin, and I've been knocked out that way.",
+   "arg_grumble": "Ta bom, I'll drop it, but I'm bringing it up at the rematch.",
+   "arg_settled": "Draw, everybody shakes hands, nobody's hurt. Beautiful fight, meu povo.",
+   "seen_listens": "People get their whole round with you, {player}, every word. A good corner man does that.",
+   "seen_truth": "You give it to people straight, {player}, the way a good coach does between rounds. No lies in the corner, ever.",
+   "seen_jokes": "When it's going bad you crack one, {player}, and the whole corner breathes again. That wins fights.",
+   "seen_stays_out": "You stay out of the ring when it's not your fight, {player}. Smart, very smart.",
+   "seen_biased": "Same fighter gets the good gloves every time, {player}. In my gym that's how the others quit.",
+   "seen_harsh": "You're hard on your fighters, {player}, harder than Seu Valdir, and he was a monster. Some of them are going to quit.",
+   "seed_right": "That thing you told me when we all got knocked down, {player}, I fought it. The next fight went the same way, and you'd called it.",
+   "seed_remember": "Your words keep coming up while I wrap my hands, {player}. I haven't figured them out yet.",
+   "seed_wrong": "I tried it your way, {player}, a whole week, and got knocked down more. So it's my way again.",
+   "talk_aftermath_near_death": "Meu irmao, {player}, sit with me a second. That one nearly put me down for the full count.",
+   "talk_aftermath_wipe": "Everybody on the canvas, {player}, the whole corner. I keep watching it back, looking for the punch I didn't see.",
+   "talk_aftermath_blame_self": "{name} took the hit that was meant for me, {player}. I dropped my guard, and they paid for it.",
+   "talk_aftermath_first_clear": "We won, {player}, every one of us standing at the bell! Nossa, I want to lift somebody over my head!",
+   "talk_development": "Hey, {player}, a real question. I told the truth about something today, something old. Does that make it better, or worse?",
+   "talk_relationship_hard_on": "I've been pushing {name} too hard, {player}. In coach mode I forget not everybody wants coaching.",
+   "talk_relationship_likes_me": "Is {name} happy I'm around, {player}, or just tolerating the big loud guy?",
+   "talk_relationship_acting_off": "{name}'s guard is down, {player}, all week. Something's hitting them we can't see.",
+   "talk_relationship_respect_hate": "{name} and me won't ever be close, {player}. Still, when it gets ugly, they're always in my corner.",
+   "talk_confrontation_favour": "Meu irmao, {player}, a question. {name} keeps getting the best gloves, and the others are noticing.",
+   "talk_confrontation_dislike": "{name} and me clash, {player}, every time. I'd rather say it here than swing at them in a fight.",
+   "talk_confrontation_risks": "You're putting us in the ring with bigger fighters too often, {player}. Even I'd turn some of those down.",
+   "talk_confrontation_wrong": "I had {name} figured wrong, {player}, and I said it loud. Let me take it back.",
+   "talk_confrontation_trust": "Straight question, {player}, and don't pull the punch. Do you trust me, or just the big fists?",
+   "talk_confrontation_decided": "Somebody gave my gear to {name}, {player}, and never said a word. Ask me, champ, and it's theirs, with a hug.",
+   "talk_lands_aftermath": "Valeu, {player}, that helps. The air's coming back.",
+   "talk_lands_development": "Maybe, meu irmao, maybe. I'll work it out on the bag.",
+   "talk_lands_relationship": "Ta bom, fair, {player}. I'll go and say sorry, properly.",
+   "talk_lands_confrontation": "Ta bom, good, settled, handshake.",
+   "talk_shrug_aftermath": "Maybe, we'll see. There's always another round.",
+   "talk_shrug_development": "Could be, {player}. Takes time to learn a new punch.",
+   "talk_shrug_relationship": "In time, maybe, {player}. Some people take a few rounds to warm up.",
+   "talk_shrug_confrontation": "Okay, your call, {player}. Guard up, then.",
+   "talk_stings_aftermath": "Ouch, {player}, that's a low blow tonight.",
+   "talk_stings_development": "So I'm just the big smiling guy to you, huh. Okay, I hear you.",
+   "talk_stings_relationship": "That's below the belt, {player}. Let's not go there.",
+   "talk_stings_confrontation": "Okay, the bell's rung, that's the end of it. I'll be on the bag.",
+   "talk_door_closed": "That's my last round tonight, {player}. You'll hear me on the bag if you need me.",
+   "arc_cracks": "A recruit asked me why I smile so much, {player}, and for a second I didn't have an answer. Then I told her a joke.",
+   "arc_turn": "Somebody in the Order has to smile, I always say. Lately I think I smile so I don't have to explain what I'm smiling over.",
+   "arc_become": "I told the truth, meu povo, all of it, out loud. And I'm still smiling, and now it's a real one.",
+   "arc_failed": "Never mind all that, {player}. I'm the guy who smiles, that's all, and that's enough.",
+   "alt_turn": "The smile's starting to hurt, {player}, like a jaw that's taken too many shots. I keep it up anyway.",
+   "alt_become": "I still smile, {player}, every day, for the recruits. It's just a mouthguard now, and nothing behind it.",
+   "g_roast_after": "Meu povo, still the worst guard I've ever coached, and every one of you is in my corner anyway.",
+   "g_after_wipe_after": "Knocked down, okay, it happens. We get up honest, all of us, and finish it right.",
+   "g_toast_after": "To my corner, meu povo, and to telling the truth, which is harder than any twelve rounds, saude!",
+   "g_crew_after": "You're my corner, meu povo, and now you know everything. Thank you for still standing at the ropes.",
+   "g_quiet_line_after": "Well, back on our feet, honest this time.",
+   "g_loved_after": [
+    "Valeu, meu irmao, and this time I believe it.",
+    "Nossa, that's lovely. The smile's real, look."
+   ],
+   "g_roast_alt_after": "Meu povo, that was a terrible fight, ha, ha, see, I'm laughing, everything's fine, it's fine.",
+   "g_after_wipe_alt_after": "Okay, knocked down, up on eight, smile for the crowd. I'm smiling, look, I'm always smiling.",
+   "g_toast_alt_after": "Saude, meu povo, to the corner. Don't look too close at my face, okay, just drink.",
+   "g_crew_alt_after": "You're my corner, meu povo, always. I just can't let you see what's behind the smile, not ever.",
+   "g_quiet_line_alt_after": "Well, keep smiling, Bruno.",
+   "g_loved_alt_after": [
+    "Ha, valeu, champ, that's great, really great. Bora, next round.",
+    "Ah, stop, you're too kind. Don't look so worried, I'm fine."
+   ],
+   "t_raise": [
+    "Meu povo, round one of tonight's questions, and nobody's allowed to stay in their corner: {topic}",
+    "Bora, everybody answers this one, gloves off: {topic}"
+   ],
+   "t_react_warm": "Nossa, {name}, that one landed right on the heart, clean.",
+   "t_react_laugh": "Ha, porra, {name}, you knocked me flat with that one!",
+   "t_react_tease": "That's a clinch, {name}, you're hanging on to avoid answering. Throw a real one.",
+   "t_react_same": "Meu irmao, {name}, same answer as me, we're in the same corner!",
+   "t_ask_player": "And you, {player}? Gloves up, champ, your round.",
+   "t_guess_player": "Bet {player} throws a quiet little answer and it lands like a knockout.",
+   "topic_miss_most": "Saturday nights in Curitiba, meu povo, samba on the corner, a cold guarana, and my mother shouting at the television during the football.",
+   "topic_first_night": "I wrapped my hands, because that's what I do when I'm scared, and then I sat by the road waiting for a bell that never rang.",
+   "topic_worst_shift": "A fight in a hall in Londrina, twelve people in the crowd, my nose broken in the second round, and I won on points. The twelve went wild.",
+   "topic_last_meal": "My mother's feijoada on a Saturday, black beans, pork, rice, farofa, orange slices, and a nap afterwards that lasts until Monday.",
+   "topic_useless_skill": "I can tell from how a man ties his shoes whether he's going to drop his guard. Nobody here wears laces.",
+   "topic_here_better": "The recruits at the Bulwark, meu povo, terrible, all of them, and every single one keeps coming back. That's the best part of my day.",
+   "topic_kid_trouble": "At nine I tried to box the neighbour's goat, because it looked at me funny. The goat won on points, and I couldn't sit down for a week.",
+   "topic_settle_down": "A gym above a shop, a ring in the middle, kids lining up at the door, and my mother in the front row with her eyes open."
   },
   "callum_venomancer": {
    "g_roast": [
@@ -1950,7 +2109,7 @@
    "g_respect": "We won't ever be friends, {name}, I'm sorry. But you kept them off me while I worked, and that saved a life.",
    "g_call_out": "Sorry, {name}, but that one was yours. You moved while I was working, and that's how a needle slips.",
    "g_stung": "Ah, okay, that stung, like a missed vein, maalesh. I'll be sorting the kit.",
-   "g_concede": "Your point at the river, {name}, I turned it over carefully, and I'm sorry I argued.",
+   "g_concede": "I argued with you, {name}, and I shouldn't have. I turned it over carefully, and you were right.",
    "g_nod": "Merci, and the same to you. Enough said, doucement.",
    "g_callback_save": "When you hauled me clear, {name}, I was still holding someone's arm. You carried us both, and I never thanked you properly.",
    "g_callback_clutch": "Only you and me upright, {name}, everyone else down, and you kept them off while I worked. We brought everybody back.",
@@ -1975,7 +2134,7 @@
    "arg_reject": "No, I'm sorry, {player}, not that one. I'll be patching up the result for a week.",
    "arg_grumble": "Okay, I let it go, but it's going in the kit notes.",
    "arg_settled": "Voila, settled, everybody's pulse is normal, and nobody needs me, which is perfect.",
-   "seen_listens": "The nervous ones who ramble, you let them get to the end, {player}. That's very kind.",
+   "seen_listens": "You let the nervous ones ramble right to the end, {player}. That's very kind.",
    "seen_truth": "Hard news, softly, that's how you give it, {player}. The hardest thing in medicine, and you just do it.",
    "seen_jokes": "In the bad moments you get the nervous ones laughing, {player}, and it's over before they notice. That's my trick, and you're better at it.",
    "seen_stays_out": "You stay out of the shouting, {player}. Wise, it's bad for everyone's pulse.",
@@ -2686,6 +2845,165 @@
    "topic_kid_trouble": "I set a neighbour's dog's broken leg at nine with a ruler and tape. The dog lived, the ruler didn't, and I was in a great deal of trouble.",
    "topic_settle_down": "A house above a harbour, colleagues, with a clinic downstairs and the sea at the window."
   },
+  "facundo_chronomancer": {
+   "g_roast": [
+    "Everyone, that fight ran like a watch dropped on a tiled floor. All the parts are still here, just not in order.",
+    "I've seen cheap market clocks keep better time than that attack, and they lose ten minutes a day."
+   ],
+   "g_fire_back": [
+    "Coming from someone who wound his own watch backwards, che. I watched, and said nothing.",
+    "Fair, that's fair. I'll put it with the other things you've been right about, which is a small drawer."
+   ],
+   "g_pile_on": [
+    "They were also four seconds late, by my count.",
+    "Que lindo, a perfect disaster, I'll remember every second of it."
+   ],
+   "g_peacemake": "Tranqui, both of you, despacito. You're forcing it, and anything forced breaks, so stop and listen to each other first.",
+   "g_take_side": "Sorry, che, I think {name} is right. I listened to both of you carefully, and theirs runs true.",
+   "g_left_out": "That's alright, carry on without me. I'll sit with the watch, it's good company.",
+   "g_include": "Sit here, by me, if you like. It's quiet, and I'll only take your pulse once.",
+   "g_bad_plan": "My plan is to take the whole place apart, piece by piece, and put it back together without the enemies in it. It will take about a year.",
+   "g_plan_yes": "Bueno, that's sound. I'll be just behind you, quietly.",
+   "g_plan_no": "No, che, that plan forces the mechanism. Something will snap, and it will be one of us.",
+   "g_hype": "Despacito, everyone, slow hands and steady breath. A good movement never hurries, and neither do we.",
+   "g_toast": "A short toast, on time. To all of you, late as ever, and to every heart here still beating true.",
+   "g_cheers": "Salud, everyone, and a small glass of Malbec for me, if there's such a thing on this world.",
+   "g_quiet_line": "Well, that one slipped a gear.",
+   "g_after_wipe": "Everyone lie still, please, and breathe slowly. Let me hear your hearts first, one at a time, and then we stand up.",
+   "g_crew": "You're my movement now, everyone, all the little parts that make it run. Take one out and nothing keeps time.",
+   "g_exasperated": "La puta, everyone, I said despacito, and you all charged in like it was a clock with a broken spring.",
+   "g_love_sharp": "You find the faulty part in a second, {name}, and you name it. That's a rare eye, que lindo.",
+   "g_love_kind": "You handle hurt people the way I handle an old watch, {name}, gently, and only where it's needed.",
+   "g_love_funny": "I laugh when you're around, {name}, quietly, on the inside, where it counts. Few people manage that.",
+   "g_love_brave": "Into the dark ahead of us, {name}, without a tremor in your hands. I notice hands.",
+   "g_love_steady": "Your pulse never changes, {name}, not even in the worst of it. I've checked, several times.",
+   "g_love_clever": "You understand how a thing works before you touch it, {name}. My trade spends years teaching that.",
+   "g_love_honest": "Not once have you called a thing fine when it wasn't, {name}. A true mechanism doesn't lie, and neither do you.",
+   "g_love_quiet": "An hour beside you in silence, {name}, is the best hour of my day.",
+   "g_love_fierce": "You keep going when everything says stop, {name}, like a mainspring that refuses to run down.",
+   "g_love_warm": "Sitting near you is like the shop at noon, {name}, every clock striking, a little out of time, all of them alive.",
+   "g_loved": [
+    "Gracias, that's kind. I'll keep it somewhere safe.",
+    "Que lindo, that's a very well made thing to say, gracias."
+   ],
+   "g_hate_sharp": "You say things too hard, {name}, like a man forcing a screw. It strips the thread.",
+   "g_hate_kind": "I'm alright, {name}, truly, I've counted my own pulse. Go and sit with someone who needs it.",
+   "g_hate_funny": "Not now with the jokes, please, {name}. Somebody's hurt, and I'm listening to their heart.",
+   "g_hate_brave": "You rush at everything, {name}, and rushing is how a mainspring snaps. Despacito, please, for all our sakes.",
+   "g_hate_steady": "Sometimes there isn't time to listen first, {name}, even for me. Move your hands.",
+   "g_hate_clever": "You explain time to me, {name}? I've held it in pieces on my bench for twenty years.",
+   "g_hate_honest": "Yes, I'm slow, {name}, I know. Slow is the only way anything gets fixed properly.",
+   "g_hate_quiet": "Say something, {name}, please. Silence is my habit, and I can't hear what's wrong in yours.",
+   "g_hate_fierce": "Speed isn't the point, {name}. The fastest watch in the shop is always the broken one.",
+   "g_hate_warm": "You're very loud, {name}, all the time, and I can't hear anything ticking when you're near.",
+   "g_respect": "You and I grind, {name}, and I won't pretend otherwise. But you guarded me while I worked, and I don't forget that.",
+   "g_call_out": "That one was yours, {name}, and I'm sorry to be the one to say it. You moved while I was holding the moment, and it slipped.",
+   "g_stung": "Bueno, I heard that. I'll go and wind the watch.",
+   "g_concede": "I argued with you, {name}, and I was wrong to. I took the problem apart three times, slowly, and your answer was the only one that ran.",
+   "g_nod": "Gracias, and the same to you. That's enough said.",
+   "g_callback_save": "The day you pulled me clear, {name}, I'd stopped to listen to something, as I do. You didn't stop, and that's why I'm here.",
+   "g_callback_clutch": "Only you and I, at the end of that fight, {name}, and neither of us hurried once. Everything ran true.",
+   "g_callback_callout": "After you corrected me, {name}, I cleaned every gear I own, until midnight. They're very clean now.",
+   "g_former_rivals": "At first I took you for someone who forces things, {name}. You're not, and I was wrong to think it.",
+   "g_changed": "I forgot to count the seconds today, everyone, for a whole hour. I don't remember the last time that happened.",
+   "g_unguarded": [
+    "Only the two of you, so I'll say it. I wind this watch at the same minute every morning, and I'm afraid of what happens the day I don't.",
+    "Between us, I count seconds all the time, in my head. I've been doing it for years, and I can't stop."
+   ],
+   "g_clipped": "Bueno, I'll be at the bench.",
+   "g_noticed_open": "That was a whole story, beautifully told, every part in its place. Que lindo, tell me another.",
+   "arg_ask": [
+    "{player}, take it apart slowly for us, please, and tell us which piece is wrong.",
+    "Let {player} hear us both out, che, and decide which one runs true."
+   ],
+   "arg_backed_me": "Gracias, {player}, you listened carefully.",
+   "arg_backed_them": "Bueno, {player}, I'll take my reasoning apart again tonight.",
+   "arg_stayed_out": "A wise choice, {player}. Never put your hand between two gears.",
+   "arg_always_their_side": "It's always them, {player}. I listen to everything, and that's what I hear.",
+   "arg_wallflower": "No one's choosing, so the choice falls to me, despacito, and then we go on.",
+   "arg_reject": "No, che, I'm sorry, {player}, not that one. That's forcing the mechanism, and forced things break.",
+   "arg_grumble": "Bueno, I'll leave it, though it still ticks wrong to me.",
+   "arg_settled": "Settled, and running true again, que lindo.",
+   "seen_listens": "You listen before you touch anything, {player}, the way a good watchmaker does. Very few people can.",
+   "seen_truth": "You name what's wrong, {player}, gently and without fuss. That's my whole trade in one habit.",
+   "seen_jokes": "In the bad moments you find something to smile at, {player}, and everyone's pulse comes down. I've measured it.",
+   "seen_stays_out": "You keep out of the shouting, {player}. Sensible, nothing gets fixed in a loud room.",
+   "seen_biased": "The good things all go to one person, {player}. I listen to everything, and that one ticks loudly.",
+   "seen_harsh": "You wind people too tight, {player}, past what they're built for, and a spring wound too tight snaps.",
+   "seed_right": "Your words after we'd all gone down, {player}, I didn't accept them. A week later the same thing happened, and you were right.",
+   "seed_remember": "What you told me sits on my bench, {player}, while I work. I haven't finished taking it apart.",
+   "seed_wrong": "I gave your method a week, {player}, and it didn't run. My own way again, then.",
+   "talk_aftermath_near_death": "{player}, sit with me a moment, please. That one nearly stopped my heart, and I'd like to listen to it a while.",
+   "talk_aftermath_wipe": "Every one of us on the ground, {player}. I keep turning it back in my head, a few seconds at a time, looking for the moment.",
+   "talk_aftermath_blame_self": "I was too slow for {name}, {player}. I had the moment in my hand, and it slipped.",
+   "talk_aftermath_first_clear": "All of us out, {player}, every heart still beating true. I could almost hum.",
+   "talk_development": "A question, {player}, if you'll allow it. I forgot to count the seconds for an hour today. Is that good, or is something wrong with me?",
+   "talk_relationship_hard_on": "I've been curt with {name}, {player}. At the bench I forget that other people need words, not just silence.",
+   "talk_relationship_likes_me": "Am I welcome with {name}, {player}, or only tolerated, the quiet man with the loupe?",
+   "talk_relationship_acting_off": "{name}'s pulse is too quick, {player}, all week. I've checked, without asking, and it worries me.",
+   "talk_relationship_respect_hate": "{name} and I won't ever be close, {player}. Still, in a fight, I'd want their steady hands near mine.",
+   "talk_confrontation_favour": "Something I've noticed, {player}, quietly. The best of everything goes to {name}, and the rest of us can see it.",
+   "talk_confrontation_dislike": "{name} and I don't fit, {player}, like two gears with the wrong teeth. Better you hear it from me, quietly.",
+   "talk_confrontation_risks": "You're forcing us too hard, {player}, too often. Something's going to snap, and I'd rather it wasn't one of us.",
+   "talk_confrontation_wrong": "I was unfair to {name}, {player}, and in front of others. Let me set it right.",
+   "talk_confrontation_trust": "Do you trust me, {player}? I hear a great deal from the back, and you rarely ask about it.",
+   "talk_confrontation_decided": "My things are with {name} now, {player}. Gladly given, but I'd have liked to be asked.",
+   "talk_lands_aftermath": "Gracias, {player}, that steadies me.",
+   "talk_lands_development": "Maybe, che, maybe. Let me turn it over at the bench.",
+   "talk_lands_relationship": "That's fair, {player}. I'll find some words for them tomorrow.",
+   "talk_lands_confrontation": "Bueno, good, it runs true again.",
+   "talk_shrug_aftermath": "Maybe tomorrow will tick more evenly.",
+   "talk_shrug_development": "Possibly, {player}, possibly. Some springs wind slowly.",
+   "talk_shrug_relationship": "They may come round, {player}, eventually. People are slower than clocks.",
+   "talk_shrug_confrontation": "Bueno, as you see it, {player}. I'll keep listening.",
+   "talk_stings_aftermath": "That was unkind, {player}, tonight of all nights.",
+   "talk_stings_development": "So I'm only the quiet one with the watch to you. I understand that now.",
+   "talk_stings_relationship": "That's not fair, {player}, and I think you know it.",
+   "talk_stings_confrontation": "Then we're finished for tonight. I'll be at the bench.",
+   "talk_door_closed": "Enough for one night, {player}. The bench by the window, if you need me.",
+   "arc_cracks": "I wound the watch two minutes late this morning, {player}, and the world didn't end. I sat there waiting for it to.",
+   "arc_turn": "Every second, for years, I've counted, {player}, so I'd never miss one again. Lately I suspect the counting is the thing I'm missing.",
+   "arc_become": "I don't count any more, everyone, not out loud and not in my head. The watch still runs, and so do I.",
+   "arc_failed": "Forget I said it, {player}. The counting keeps me together, and I'll keep counting.",
+   "alt_turn": "I wound the watch three times this morning, {player}, to be sure. My hands wouldn't stop.",
+   "alt_become": "I keep the watch wound, {player}, and the seconds counted, every one. If I stop, something comes apart, and I can't say what.",
+   "g_roast_after": "Everyone, that was a dropped watch on a tiled floor again, and I'd still carry every piece of you home.",
+   "g_after_wipe_after": "Everyone lie still, breathe. I'm not counting, I'm just listening, and every heart here sounds fine.",
+   "g_toast_after": "To all of you, everyone, and to the hours I no longer count, salud.",
+   "g_crew_after": "You're my movement, everyone, and I've stopped counting the ticks. I just listen to you all run.",
+   "g_quiet_line_after": "Well, it'll run again, it always does.",
+   "g_loved_after": [
+    "Gracias, I hear it, and I don't need to count it.",
+    "Que lindo, thank you, that's well made."
+   ],
+   "g_roast_alt_after": "Everyone, that fight lost eleven seconds, I counted, I always count, and I can't make myself stop.",
+   "g_after_wipe_alt_after": "Everyone lie still, please, and let me count your hearts. One, two, three, all of them, again, to be sure.",
+   "g_toast_alt_after": "A toast, exactly on the minute. To all of you, and to the seconds, which I'm still counting.",
+   "g_crew_alt_after": "You're my movement, everyone, and I wind myself every morning to keep up with you. Some mornings it's very hard.",
+   "g_quiet_line_alt_after": "Well, that's another four seconds gone.",
+   "g_loved_alt_after": [
+    "Gracias, that's kind. Let me hold on to it, it steadies my hands.",
+    "Say it again tomorrow, please, at the same minute."
+   ],
+   "t_raise": [
+    "A question, everyone, and there's no hurry at all: {topic}",
+    "While the fire settles, one answer each, slowly, please: {topic}"
+   ],
+   "t_react_warm": "Que lindo, {name}, that's a beautifully made answer.",
+   "t_react_laugh": "Ha, {name}, that got a laugh out of me, and that takes some winding.",
+   "t_react_tease": "That answer's been forced, {name}, I can hear the spring straining. Try again, gently.",
+   "t_react_same": "Mine is the same, {name}, to the second. That almost never happens.",
+   "t_ask_player": "And you, {player}? Take all the time you need.",
+   "t_guess_player": "I'd guess {player} gives a quiet answer, carefully built, with one surprising part inside.",
+   "topic_miss_most": "The irrigation ditches in Mendoza, everyone, running along every street in the summer, and the sound of the water under the plane trees at siesta.",
+   "topic_first_night": "I sat very still and listened to the watch in my pocket until I was sure it was still running. Then I let myself look around.",
+   "topic_worst_shift": "A man brought me a watch he'd tried to fix with a hammer and a kitchen knife. It took me three weeks, and he complained about the price.",
+   "topic_last_meal": "An asado by the vineyards, slowly cooked, then a glass of Malbec from a winery up the road, and nothing at all to do afterwards.",
+   "topic_useless_skill": "I can tell you the time to the minute by the way the light falls on a wall. Here the light comes from three directions, and I'm out of practice.",
+   "topic_here_better": "The golems, everyone. No movement I've ever held comes close to theirs, and nobody here minds me sitting with them for hours.",
+   "topic_kid_trouble": "At seven I took apart every clock in our house to see how they worked. I put them all back, but they all struck at different times after that.",
+   "topic_settle_down": "A bench by a window, good light, quiet, and a wall of clocks that strike a few seconds apart, the way they should."
+  },
   "gianluca_guardian": {
    "g_roast": [
     "Ragazzi, I'm rating that fight a three out of ten, and the three is for effort, because the technique was a disaster, like a student trying to work my machine.",
@@ -2740,7 +3058,7 @@
    "g_respect": "We'll never be friends, {name}, I'm sorry, you're a five out of ten as company. But in that fight you held the counter with me, and that's a nine.",
    "g_call_out": "Bello, {name}, I have to say it, that one was yours. You stepped out from behind my shield, and the shield only works if you're behind it.",
    "g_stung": "Ah, okay, okay, that one stung, a seven out of ten. I'll go and polish my tamper for a while.",
-   "g_concede": "Bello, {name}, that business with the map, I argued with myself about it for days, out loud, everybody heard, and you won.",
+   "g_concede": "Bello, {name}, you were right. I argued with myself for days, out loud, everybody heard, and you still won.",
    "g_nod": "Grazie, bello, and you too, dai. That's enough, I'll start crying, and then I'll start talking.",
    "g_callback_save": "That day you dragged me out by the belt, {name}, I was still talking when I went down. You said shut up and pulled, and I did both.",
    "g_callback_clutch": "Only us two upright, {name}, me talking the whole time, you saying nothing. A perfect bar staff, ten out of ten.",
@@ -2766,7 +3084,7 @@
    "arg_grumble": "Va bene, I let it go, but I'll mention it again tomorrow, and the day after, I'm Italian.",
    "arg_settled": "Allora, sorted, nobody's angry, everybody's friends, a nine out of ten argument, the best kind.",
    "seen_listens": "People talk to you and you hear them right through to the last word, {player}, boring ones included. Bello, you'd make a wonderful barman.",
-   "seen_truth": "The honest rating, every time, from you, {player}, no flattery. Most people say everything's a seven, and that's useless.",
+   "seen_truth": "You give people the honest rating, {player}, no flattery. Most people say everything's a seven, and that's useless.",
    "seen_jokes": "When it's terrible you find the joke, {player}, and the whole room breathes out. That's a barman's trick, and you do it better than me.",
    "seen_stays_out": "You keep out of the shouting, {player}. Wise, an eight, I wish I could, but I talk.",
    "seen_biased": "One person gets all the good things, {player}, round after round. In my bar we'd call that the owner's cousin, and everybody resents the cousin.",
@@ -3783,7 +4101,7 @@
    "g_quiet_line_alt_after": "Well, one more lap, I suppose.",
    "g_loved_alt_after": [
     "Aupa, thank you, champion, I'll run on that all week.",
-    "Ostia, that's kind, I'll run on that for a few days."
+    "Ostia, that's kind. I needed a word like that more than a rest."
    ],
    "t_raise": [
     "Champions, quick round, everybody answers, nobody passes, go: {topic}",
@@ -4109,7 +4427,7 @@
     "Thank you, really, and I believe it, which is new for me.",
     "Okay, I'll keep that, without carving anything."
    ],
-   "g_roast_alt_after": "Everyone, that was bad, and my arms won't let me say how bad. Aigo, my arms.",
+   "g_roast_alt_after": "Everyone, that was bad, and I'm too worn out to explain how bad. Aigo, my shoulders.",
    "g_after_wipe_alt_after": "Everyone down, so rise slowly. I'll work again tomorrow, I always do, but my body's counting the hours now.",
    "g_toast_alt_after": "A short toast, sitting. To all of you, who still make me rest, and to resting, which I'm bad at.",
    "g_crew_alt_after": "I know all your names, everyone, and all your families. I'm wearing out, like a machine, and I wanted you to know.",
@@ -4191,7 +4509,7 @@
    "g_respect": "No warmth between us, {name}, and there won't be. You held your side, though, square and true, and that counts.",
    "g_call_out": "That was your mistake, {name}. You moved off the line before I'd called it, and the line is the whole point.",
    "g_stung": "Fair, I heard you. I'll walk the perimeter for a while.",
-   "g_concede": "Last week's point, {name}. I measured it again three times, and you had it.",
+   "g_concede": "Your reading last week was the correct one, {name}. I measured it three more times, and it held every time.",
    "g_nod": "Thank you, and the same to you. That's enough said.",
    "g_callback_save": "That day you dragged me off the line, {name}, I was sure the ground would have me. You moved faster than I measured.",
    "g_callback_clutch": "The pair of us left standing, that fight, {name}, shoulder to shoulder, and the survey still closed.",
@@ -4218,7 +4536,7 @@
    "arg_settled": "Closed, and nobody lost. A good survey.",
    "seen_listens": "You hear people out, {player}, to the end. In my experience that's a skill, not a temperament.",
    "seen_truth": "You give the real figures, {player}, not the comfortable ones. I'd hire you.",
-   "seen_jokes": "In the worst of it a joke comes out of you, {player}, and it lands. My jokes land too, but nobody notices.",
+   "seen_jokes": "When things go badly you joke about it, {player}, and it lands. My jokes land too, but nobody notices.",
    "seen_stays_out": "You keep clear of the noise, {player}. A man who knows where to stand.",
    "seen_biased": "The good kit travels in one direction, {player}, fight after fight. I measure things, and that's a straight line.",
    "seen_harsh": "You bear down on people, {player}, very heavily. Hard ground breaks more ankles than it holds.",
@@ -4271,7 +4589,7 @@
    "g_roast_alt_after": "All of you took the long way again. I noted it, and I felt nothing about it, which is new.",
    "g_after_wipe_alt_after": "Stay where you are. I'll survey the ground, and then we walk out. The green makes it simple.",
    "g_toast_alt_after": "To a survey that closed, all of you. I'll mark it on the map, and I won't remember liking it.",
-   "g_crew_alt_after": "You're on the map, all of you, in ink. I can't recall why that used to matter, and the list says it should.",
+   "g_crew_alt_after": "You're on the map, all of you, in ink. My notes say that used to matter to me, and I can't remember why.",
    "g_quiet_line_alt_after": "Well, the line's true, at least.",
    "g_loved_alt_after": [
     "I'll write that down, so I remember it was said.",
@@ -4396,9 +4714,9 @@
    "talk_confrontation_favour": "A quiet observation, {player}. Every good thing goes {name}'s way, and I'm trying to see the reason.",
    "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. I'd prefer you heard it from me, not from how I stand.",
    "talk_confrontation_risks": "The ground you're choosing is bad, {player}, too often. I scout it first, so believe me.",
-   "talk_confrontation_wrong": "My judgement of {name} was poor, {player}, and I said it where people heard. I'd like to correct that.",
+   "talk_confrontation_wrong": "I was unfair about {name}, {player}, and I said it where people heard. I'd like to correct that.",
    "talk_confrontation_trust": "Do you trust what I see, {player}? I scout every path, and you rarely ask me what's on it.",
-   "talk_confrontation_decided": "My kit went across to {name}, {player}, and I learned it by looking. A word first, and I'd have offered it myself.",
+   "talk_confrontation_decided": "Somebody gave my kit to {name}, {player}, and I only noticed because I notice everything. A word first, and I'd have offered it myself.",
    "talk_lands_aftermath": "That eases it, {player}, though my face won't say so.",
    "talk_lands_development": "It's possible, yes. Give me a dawn or two with it.",
    "talk_lands_relationship": "A fair point, {player}. Tomorrow at dawn I'll bring them coffee.",
@@ -4949,6 +5267,165 @@
    "topic_here_better": "Wounds close when you ask them to, team. Seventeen years I'd have given anything for that, and here it is.",
    "topic_kid_trouble": "I rode my bike off the bottom of the escarpment track at twelve and broke my arm in two places. Mum set it before the ambos got there.",
    "topic_settle_down": "Up in some mountains with fog, team, a little house, a barbie out back, and a bed I actually sleep in."
+  },
+  "luka_stormbringer": {
+   "g_roast": [
+    "Everyone aboard, I've watched tourists try to park a camper van on my car deck with more grace than that.",
+    "Ajme, that fight had the coordination of a ferry full of seasick Germans, and I've carried a lot of seasick Germans."
+   ],
+   "g_fire_back": [
+    "Big words from someone who got seasick on a pond. I was there, I held your hair.",
+    "Fair, very fair. I'll log it, captain's honour."
+   ],
+   "g_pile_on": [
+    "Same mistake, twice, everyone aboard, which at sea we call a pattern and on land we call a hobby.",
+    "Ma daj, I'll tell that one at every crossing for a year."
+   ],
+   "g_peacemake": "Polako, both of you, polako. You're two boats steering for the same berth, and somebody's going to scrape paint, so one of you give way.",
+   "g_take_side": "Sorry, but {name} has the better heading. I'd sail on their bearing.",
+   "g_left_out": "Go on without me, it's fine. I'll stand at the rail and watch the sky, it never argues back.",
+   "g_include": "Come and stand at the rail with me, there's room. The view's good, and I don't talk much.",
+   "g_bad_plan": "My plan, everyone aboard, is to call a storm on top of them and go and have a glass of wine while it works.",
+   "g_plan_yes": "Good, cast off, then. I'll stand at the bow.",
+   "g_plan_no": "No, kvragu, no. That's sailing into a bura with the hatches open, and I know how that ends.",
+   "g_hype": "Everyone aboard, lines secure, eyes on the horizon. Nobody panics on my deck, and nobody goes over the side.",
+   "g_toast": "To everyone aboard, and to a calm harbour at the end of a rough crossing, zivjeli!",
+   "g_cheers": "Zivjeli, and a glass of something red for me, if there's anything on this coast worth drinking.",
+   "g_quiet_line": "Well, the sea had an opinion.",
+   "g_after_wipe": "Everyone down, so stay down a moment, the way you'd ride out a swell. Then up, slowly, and we make for harbour.",
+   "g_crew": "You're my crew now, everyone aboard. Eight on the Marjan, and I'd have traded any of them for you lot, very nearly.",
+   "g_exasperated": "Jebemti, everyone, I read the sky out loud, I said squall, and every one of you walked straight into it.",
+   "g_love_sharp": "You call the trouble before it arrives, {name}, like a sharp mate on the night watch. That's a gift.",
+   "g_love_kind": "You look after the seasick ones without making them feel stupid, {name}. Most people just laugh.",
+   "g_love_funny": "You keep the whole deck laughing in bad weather, {name}, and that keeps people off the rail. I'm grateful for it.",
+   "g_love_brave": "You go out first into weather that would keep me in harbour, {name}. That's brave, or mad, and either's useful.",
+   "g_love_steady": "You never look worried, {name}, not even when you ought to. I recognise that face, I've worn it for fifteen years.",
+   "g_love_clever": "You see a fight turning the way I see the sky turning, {name}, early, and that's a rare eye.",
+   "g_love_honest": "You'd tell me the hull was leaking before we left the dock, {name}. I'd take that over calm weather.",
+   "g_love_quiet": "An hour at the rail with you, {name}, not a word between us, is the best part of the crossing.",
+   "g_love_fierce": "You hold your course whatever the wind does, {name}. I've known captains who couldn't.",
+   "g_love_warm": "Being near you is like the Riva in Split on a summer evening, {name}, everyone out, nobody in a hurry.",
+   "g_loved": [
+    "Hvala, that's kind of you. I'll log it.",
+    "Ajme, a compliment, at sea, from a passenger. That almost never happens."
+   ],
+   "g_hate_sharp": "You've a tongue like a bura, {name}, and it knocks people flat. Ease off the throttle.",
+   "g_hate_kind": "I'm fine, {name}, I've been wetter and colder and more lost than this. Look after someone else.",
+   "g_hate_funny": "Not now with the jokes, {name}. There's weather coming, and I'm reading it.",
+   "g_hate_brave": "You go out in anything, {name}, without reading the sky first. The sea doesn't care how brave you are.",
+   "g_hate_steady": "You sit in harbour so long, {name}, the good weather's gone before you cast off. Make up your mind.",
+   "g_hate_clever": "You explain storms to me, {name}? Fifteen years on the Adriatic, and now I make them.",
+   "g_hate_honest": "Yes, I'm gloomy about the weather, {name}, I know. That's why I'm still alive.",
+   "g_hate_quiet": "Talk to me, {name}, please. A silent deck means somebody's about to be sick.",
+   "g_hate_fierce": "This isn't a regatta, {name}. Win the race and sink the boat, and what have you got?",
+   "g_hate_warm": "You fill the deck with noise, {name}, and I can't hear the wind change.",
+   "g_respect": "You and I grate, {name}, and that's that. But you held the rail while I worked the storm, and I don't forget it.",
+   "g_call_out": "That one was yours, {name}, plain as a gale warning. You went before I'd read the sky, and the sky had a lot to say.",
+   "g_stung": "Fair, that one landed. I'll be at the rail.",
+   "g_concede": "You read the weather right that time, {name}, and I read it wrong. Happens to captains too, rarely.",
+   "g_nod": "Hvala, and the same to you. Now let's get in out of the wind.",
+   "g_callback_save": "When you pulled me out of the water, {name}, I was half under, like a man overboard in January. You had my collar before I'd sunk.",
+   "g_callback_clutch": "Only us two upright at the end, {name}, and neither of us panicked once. That's seamanship, that is.",
+   "g_callback_callout": "After you dressed me down, {name}, I checked every knot in camp before bed. They were fine, and I checked them twice.",
+   "g_former_rivals": "First impressions, {name}, I took you for someone who doesn't respect the sea. I misread the weather, badly.",
+   "g_changed": "I forgot the whistle last night, everyone aboard, for the first time since I came here. What that means, I can't tell you.",
+   "g_unguarded": [
+    "Only you two, so here it is. The first storm I called nearly drowned me, and that's how I knew it was mine. It still frightens me.",
+    "Between us, every evening at the time the last ferry left Split, I blow this whistle. Who it's for, I couldn't say."
+   ],
+   "g_clipped": "Fine, I'll be at the rail.",
+   "g_noticed_open": "Ajme, a whole story, all the way to harbour! That's a good crossing, so give us another.",
+   "arg_ask": [
+    "{player}, you're the captain on this one. Read it and tell us which heading's right.",
+    "Let {player} decide, everyone aboard, and whoever loses swabs the deck."
+   ],
+   "arg_backed_me": "Hvala, {player}, good heading.",
+   "arg_backed_them": "Fair enough, {player}, the captain's decided. I'll steer where I'm told.",
+   "arg_stayed_out": "Wise of you, {player}. Two boats coming into one berth is no place to stand.",
+   "arg_always_their_side": "Them again, {player}, every crossing. A captain notices who gets the good cabin.",
+   "arg_wallflower": "Nobody's taking the wheel, so I'll take it, polako, and we sail on.",
+   "arg_reject": "No, kvragu, {player}, not that one. I've watched boats go out on a plan like that and come back towed.",
+   "arg_grumble": "Fine, I'll drop it, but it's going in the log.",
+   "arg_settled": "Calm water again, and nobody overboard. A good crossing.",
+   "seen_listens": "Nervous passengers get your full attention, {player}, start to finish, and that's rarer than calm seas.",
+   "seen_truth": "The real forecast, never the comfortable one, that's what you give people, {player}. Nobody needs any other kind.",
+   "seen_jokes": "When the weather's bad you make the deck laugh, {player}, and everyone relaxes. Good captain's trick.",
+   "seen_stays_out": "You keep off the deck when two crews are shouting, {player}, which is smart seamanship.",
+   "seen_biased": "The good cabin goes to one person, {player}, crossing after crossing. The rest of the passengers notice.",
+   "seen_harsh": "You're harder on your crew than a bura, {player}, and a few of them will jump ship.",
+   "seed_right": "Your words after we'd all gone under, {player}, I didn't welcome. Then the next storm came the same way, and you'd called it.",
+   "seed_remember": "What you said comes back at the rail, {player}, when the wind changes. I haven't worked it out yet.",
+   "seed_wrong": "I tried your heading, {player}, for a week. Rough water every day, so I'm back on mine.",
+   "talk_aftermath_near_death": "{player}, stand with me at the rail a minute. That one nearly took me under, and I didn't see the wave coming.",
+   "talk_aftermath_wipe": "Everyone down, {player}, every soul aboard. I keep reading the sky in my head, looking for what I missed.",
+   "talk_aftermath_blame_self": "The storm caught {name}, {player}, my storm. I called it too close, and they paid for it.",
+   "talk_aftermath_first_clear": "Everyone in harbour, {player}, every soul, nobody lost! Ajme, I want to blow the whistle twice.",
+   "talk_development": "Answer me like a forecast, {player}, honestly. I forgot the whistle last night. Is that me settling, or forgetting?",
+   "talk_relationship_hard_on": "I've been barking at {name}, {player}. On a bad crossing I give orders, and I forget we're not on the Marjan.",
+   "talk_relationship_likes_me": "Is {name} fond of me, {player}, or is it only that they trust me in a storm?",
+   "talk_relationship_acting_off": "{name}'s off colour, {player}, like a passenger before the sick bag. Something's wrong, and it isn't the sea.",
+   "talk_relationship_respect_hate": "{name} and I won't ever be friends, {player}. Still, in a gale, they're the one I'd want at the rail.",
+   "talk_confrontation_favour": "A captain's observation, {player}. The good cabin goes to {name} on every crossing, and the crew's noticing.",
+   "talk_confrontation_dislike": "{name} and I don't sail well together, {player}. Better here, on land, than out at sea.",
+   "talk_confrontation_risks": "You're taking us out in weather I'd keep the ferry in for, {player}, too often. Even I say turn back sometimes.",
+   "talk_confrontation_wrong": "My reading of {name} was badly wrong, {player}, and I gave it in front of everyone. Let me correct the log.",
+   "talk_confrontation_trust": "Do you trust my read of the weather, {player}? I'm always watching it, and you never ask.",
+   "talk_confrontation_decided": "Somebody gave my gear to {name}, {player}, and never told the captain. Ask me first, and it's theirs, captain's honour.",
+   "talk_lands_aftermath": "Hvala, {player}, that steadies the deck.",
+   "talk_lands_development": "Maybe so, polako. Let me stand at the rail with that one.",
+   "talk_lands_relationship": "Fair enough, {player}. I'll say it to them properly, not like an order.",
+   "talk_lands_confrontation": "Good, calm water, then.",
+   "talk_shrug_aftermath": "Maybe the weather turns tomorrow.",
+   "talk_shrug_development": "Could be, {player}. The sea changes slowly.",
+   "talk_shrug_relationship": "In time, maybe, {player}. Some passengers take the whole crossing to stop clutching the rail.",
+   "talk_shrug_confrontation": "Fine, if that's your heading, {player}. My eyes stay on the sky.",
+   "talk_stings_aftermath": "That was a cold wind, {player}, for a bad night.",
+   "talk_stings_development": "So I'm just the weather man to you. Fine, I've noted it.",
+   "talk_stings_relationship": "That's not fair, {player}, and I won't argue it.",
+   "talk_stings_confrontation": "Then that's us finished tonight. You'll hear the whistle at nine.",
+   "talk_door_closed": "That's the last crossing tonight, {player}. The rail and the whistle, if you need me.",
+   "arc_cracks": "A fisherman here asked me to look at his boat today, {player}, and I spent the whole afternoon on it. I didn't think about Split once.",
+   "arc_turn": "I keep saying I'd take a boat home if I knew which way home was, {player}. Lately I'm thinking about the boat more than the home.",
+   "arc_become": "I've got a boat, everyone aboard, small, sound, and mine, and a crew I'd sail into anything with. That's more than enough for me.",
+   "arc_failed": "Forget I said it, {player}. A captain without his ferry is just a man waiting for one.",
+   "alt_turn": "I called the storm today, {player}, and I let it run longer than I needed to. It felt good. That's the problem.",
+   "alt_become": "The storm's mine, {player}, all of it, and I've stopped steering around it. I don't read the sky any more. I just tell it what to do.",
+   "g_roast_after": "Everyone aboard, still the worst parkers on any car deck, and I'd still have every one of you on my boat.",
+   "g_after_wipe_after": "Everyone down, so ride out the swell, then up. We're making for our own harbour now, and it's not far.",
+   "g_toast_after": "To my boat, everyone aboard, small and sound, and to the crew on it, zivjeli!",
+   "g_crew_after": "You're my crew, on my boat, and I don't need another ferry. This is the crossing I want.",
+   "g_quiet_line_after": "Well, we'll make harbour, we always do.",
+   "g_loved_after": [
+    "Hvala, kindly said, and it stays aboard.",
+    "Ajme, a compliment, and on my own boat. A very good day."
+   ],
+   "g_roast_alt_after": "Everyone aboard, that was a mess, and I fixed it, with the storm. It's very good at fixing things now.",
+   "g_after_wipe_alt_after": "Everyone down, so stay there. I'll clear the way, and the storm will do what I tell it, all of it.",
+   "g_toast_alt_after": "Zivjeli, everyone aboard, to the storm, which listens to me now, and to calm water, which I don't miss.",
+   "g_crew_alt_after": "You're my crew, still, all of you. I've just stopped steering around the weather, and you might want to stand back.",
+   "g_quiet_line_alt_after": "Well, the sky does what I say now.",
+   "g_loved_alt_after": [
+    "Hvala, that's kind. Say it before the wind gets up.",
+    "Ajme, a compliment. I'll hold on to it, if the storm lets me."
+   ],
+   "t_raise": [
+    "Everyone aboard, a question for the crossing, and no jumping overboard to avoid it: {topic}",
+    "While the wind's down, everyone gives an answer, polako: {topic}"
+   ],
+   "t_react_warm": "Ajme, {name}, calm water all the way on that one.",
+   "t_react_laugh": "Ha, {name}, I almost went over the rail laughing at that.",
+   "t_react_tease": "That's a tourist's answer, {name}, all sunburn and no sea legs. Have another go.",
+   "t_react_same": "We're on the same heading, {name}, exactly.",
+   "t_ask_player": "And you, {player}? The wind's down, plenty of time.",
+   "t_guess_player": "I'd say {player} gives a steady answer, and then a gust at the end nobody saw coming.",
+   "topic_miss_most": "The Riva in Split at dawn, everyone aboard, the ferries warming up, the old men already arguing over coffee, and the sea flat as a plate.",
+   "topic_first_night": "I woke on a beach with a ship's whistle in my hand and no ship. I blew it once, at nine, out of habit, and the gulls answered.",
+   "topic_worst_shift": "A jugo in November, rain sideways, and a tourist who wanted a refund because the islands weren't sunny. I gave him the sea's number.",
+   "topic_last_meal": "Grilled fish on the Riva, properly done, with blitva and olive oil, a glass of red from Hvar, and nowhere to be until morning.",
+   "topic_useless_skill": "I can dock a car ferry in a crosswind to within a hand's width of the quay. Here there's no ferry and no quay.",
+   "topic_here_better": "The storms, everyone aboard, the size of them. At home I steered around weather like this, and here I make it.",
+   "topic_kid_trouble": "At eleven I borrowed my father's fishing boat to take a girl to an island. A bura came up, and the coastguard brought us both back, very wet.",
+   "topic_settle_down": "A small boat, sound and mine, a mooring in a quiet harbour, and a whistle to blow at nine."
   },
   "marcelo_barbarian": {
    "g_roast": [
@@ -5749,6 +6226,165 @@
    "topic_kid_trouble": "I rode the whole bus route at ten without paying, end to end, three times. The driver knew, and he let me.",
    "topic_settle_down": "Near a road, a busy one, where people pass every day and say good morning."
   },
+  "mauricio_reaper": {
+   "g_roast": [
+    "My honoured guests, I've arranged forty funerals more smoothly than that fight, and in those the guest of honour wasn't moving at all.",
+    "Ay, that was a procession where every car took a different road to the cemetery. Lovely flowers, though."
+   ],
+   "g_fire_back": [
+    "Spoken like a man whose collar has been crooked all week. I've been straightening it in my head every morning.",
+    "Ni modo, a fair hit. I'll accept it graciously, the way I accept a complaint about the catering."
+   ],
+   "g_pile_on": [
+    "And twice, my honoured guests, the second time with feeling.",
+    "Ay, I'll be describing that one at supper, with a little diagram."
+   ],
+   "g_peacemake": "Please, both of you, sit down, here, and here. Nobody has ever said anything worth keeping at that volume, and I've heard every kind of shouting over a coffin.",
+   "g_take_side": "Forgive me, mi amigo, but {name} has the better of this. I listened very carefully, as I always do.",
+   "g_left_out": "Please, carry on, I'll see to the fire. A host is always a little apart from the party.",
+   "g_include": "Come, sit, I've kept a place for you, by the warm side. Let me straighten that collar first.",
+   "g_bad_plan": "My plan is simple, honoured guests. I walk up, I introduce myself, and I ask them very politely to lie down. It's worked before.",
+   "g_plan_yes": "A sus ordenes, then, let us proceed, calmly.",
+   "g_plan_no": "Ay, no, mi amigo. That plan ends in a service, and I'd rather not be arranging one of yours.",
+   "g_hype": "Calmly now, my honoured guests, and with dignity. We walk in as if we're expected, and we leave the room tidier than we found it.",
+   "g_toast": "To my honoured guests, every one of you at the table tonight, and to the empty chairs we keep for the ones we'll find.",
+   "g_cheers": "Salud, and a small tequila for me, the good kind from the valley, if anyone has been hiding some.",
+   "g_quiet_line": "Well, ni modo, nothing to be done.",
+   "g_after_wipe": "Lie still, all of you, please, and let me see to you one at a time. The dead have asked to wait, and they're very patient with me.",
+   "g_crew": "You're my family now, honoured guests, the ones I'd seat in the front row. I don't give that seat to just anybody.",
+   "g_exasperated": "Ay, Dios, my honoured guests, I arranged it all, every place, every step, and you all walked in the wrong door.",
+   "g_love_sharp": "You find the right words at exactly the right moment, {name}, the way a good eulogy should. That's an art.",
+   "g_love_kind": "You sit down beside the grieving before anyone asks you to, {name}. Most people stand at the back and look at their shoes.",
+   "g_love_funny": "You can get a laugh at a wake, {name}, and that's the hardest audience there is. I'm in awe.",
+   "g_love_brave": "You walk toward the thing everyone else backs away from, {name}. In my trade, that's the work.",
+   "g_love_steady": "Nothing rattles you, {name}, not even the dead, and I'd know. You'd make a fine director.",
+   "g_love_clever": "You see how everything fits together before anyone else, {name}, like arranging a service. A beautiful mind.",
+   "g_love_honest": "You've never once softened a thing just to make me comfortable, {name}. Honesty is the best flower on any altar.",
+   "g_love_quiet": "You know when to say nothing, {name}, which is the hardest thing a mourner can learn. You learned it already.",
+   "g_love_fierce": "You fight for every last one of us, {name}, as if nobody's allowed to leave early. I appreciate that, professionally.",
+   "g_love_warm": "You're a marigold on a grey day, {name}, the brightest thing in the room. Everybody turns toward you.",
+   "g_loved": [
+    "Ay, mi amigo, you're too kind. Here, let me fix your collar, it's the least I can do.",
+    "That's very gracious of you, and I accept it with thanks. Sit, please, there's food."
+   ],
+   "g_hate_sharp": "There's a cruelty in how you say things, {name}, and it's beneath you. Words should be arranged, not thrown.",
+   "g_hate_kind": "I'm quite well, {name}, truly. Save your kindness for the ones who are bleeding.",
+   "g_hate_funny": "Not now, {name}, please, there's someone hurt. Jokes belong at the wake, not the bedside.",
+   "g_hate_brave": "You rush at everything, {name}, as if there's a prize for arriving first at the cemetery.",
+   "g_hate_steady": "Sometimes one must move before one is ready, {name}. Even a funeral starts on time.",
+   "g_hate_clever": "You explain death to me, {name}? Ay, mi amigo, I've buried half of Guadalajara.",
+   "g_hate_honest": "Yes, I talk at length, {name}, so I'm told. A good host never runs out of conversation.",
+   "g_hate_quiet": "Say something, {name}, please, anything at all. Silence at a table means somebody's unhappy.",
+   "g_hate_fierce": "Haste wins nothing, {name}. The road you're racing down ends in a quiet room.",
+   "g_hate_warm": "You crowd everybody, {name}, very warmly, but even a mourner needs a little room to breathe.",
+   "g_respect": "You and I don't care for each other, {name}, and I won't pretend we do. But you guarded my back while I worked, and I'm grateful.",
+   "g_call_out": "Forgive me, {name}, but that one was yours. You stepped out of line before I'd shown everyone to their places.",
+   "g_stung": "Ay, that stung a little, I'll admit. I'll go and tend the fire for a while.",
+   "g_concede": "You had the right of it, {name}, and I argued at length, as I do. I've thought it over, and I was mistaken.",
+   "g_nod": "Thank you, mi amigo, and the same to you. Now, have you eaten?",
+   "g_callback_save": "The day you pulled me clear, {name}, I was in the middle of a sentence. You didn't let me finish it, and I'm alive because of it.",
+   "g_callback_clutch": "Everyone down but you and me, {name}, and I kept asking the dead to wait. They did, for you.",
+   "g_callback_callout": "After you took me to task, {name}, I rearranged every bedroll in camp, beautifully. Nobody thanked me, but they slept well.",
+   "g_former_rivals": "I first took you for a cynic, {name}, and I have very little patience for cynics. Happily, I was wrong.",
+   "g_changed": "I cried a little at the fire tonight, my honoured guests, for nobody in particular. That has never happened to me.",
+   "g_unguarded": [
+    "Only you two, so I'll confess it. I'm very good at other people's grief, and hopeless at my own.",
+    "Between us, I keep asking the dead to wait a while, and they always do. I've started wondering what they're waiting for."
+   ],
+   "g_clipped": "Ni modo, I'll see to the fire.",
+   "g_noticed_open": "Ay, a whole story, beautifully arranged, every part in its place. Sit, please, tell me another.",
+   "arg_ask": [
+    "{player}, mi amigo, you decide, graciously, and we'll all abide by it.",
+    "Let {player} settle it, my honoured guests, and whoever loses sets the table tomorrow."
+   ],
+   "arg_backed_me": "Thank you, {player}, a gracious decision.",
+   "arg_backed_them": "Ni modo, {player}, I accept, and I'll reconsider it quietly.",
+   "arg_stayed_out": "Very wise, {player}. A good guest never takes sides at the reading of the will.",
+   "arg_always_their_side": "Them, every time, {player}, mi amigo. A host notices who gets seated first.",
+   "arg_wallflower": "Nobody will decide? Then allow me, gently, and we'll move on to dessert.",
+   "arg_reject": "Ay, no, {player}, forgive me, not that one. I know where it ends, and I arranged the flowers.",
+   "arg_grumble": "Very well, I'll set it aside, as one sets aside a difficult relative.",
+   "arg_settled": "Settled, and everyone still at the table. That's a successful gathering.",
+   "seen_listens": "You let people say their whole piece, {player}, rambling and all. That's what the grieving need most.",
+   "seen_truth": "The truth, kindly, without dressing it up, that's what you give people, {player}. In my trade that's rarer than marigolds in winter.",
+   "seen_jokes": "In the darkest hour you find the joke, {player}, and the room breathes. I've done that at a hundred wakes.",
+   "seen_stays_out": "You stay clear of everyone's quarrels, {player}. Very gracious of you.",
+   "seen_biased": "One guest always gets seated first, {player}, at every gathering. A host notices, and so do the other guests.",
+   "seen_harsh": "You come down on your companions like a widow on a careless florist, {player}, and some are grieving quietly, out of sight.",
+   "seed_right": "Your words the night we were all beaten, {player}, I didn't care to hear. A week later it happened again, and you were right.",
+   "seed_remember": "I keep what you said on a shelf, {player}, like a card from a service. I take it down now and then.",
+   "seed_wrong": "Your way, {player}, a faithful week of it. It didn't suit me, so it's my own again.",
+   "talk_aftermath_near_death": "Sit with me a moment, {player}, please. I've seen a great deal of death, and that was the closest it's come to me.",
+   "talk_aftermath_wipe": "Everyone on the floor, {player}, like a service where the whole family fainted. I keep looking for the moment I lost the room.",
+   "talk_aftermath_blame_self": "I should have had {name} to their seat sooner, {player}. I was arranging everyone else, and they paid for it.",
+   "talk_aftermath_first_clear": "Every one of us, {player}, out and breathing! Ay, I could weep, and I'm a professional.",
+   "talk_development": "A delicate matter, {player}, and I'd value your honesty. I cried at the fire tonight, for nobody in particular. Is that grief, or merely fatigue?",
+   "talk_relationship_hard_on": "I've been rather overbearing with {name}, {player}. A host can forget that some guests want to be left alone.",
+   "talk_relationship_likes_me": "Does {name} enjoy my company, {player}, or merely tolerate the man who keeps straightening their collar?",
+   "talk_relationship_acting_off": "{name} has the look of someone at the back of a service, {player}. Grief, or something like it, and they won't say.",
+   "talk_relationship_respect_hate": "{name} and I will never share a table happily, {player}. But in a bad hour, they've always stood by me.",
+   "talk_confrontation_favour": "A host's observation, {player}, very gently. {name} is always seated first, and the other guests are beginning to notice.",
+   "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. Better to tell you quietly here than make a scene at the table.",
+   "talk_confrontation_risks": "You lead us into very dark rooms, {player}, rather often. Even I prefer to choose my funerals.",
+   "talk_confrontation_wrong": "I was unjust to {name}, {player}, at the table, with everyone listening. Allow me to correct it.",
+   "talk_confrontation_trust": "Do you trust me, {player}? I see everyone at this fire clearly, and you rarely ask what I see.",
+   "talk_confrontation_decided": "Somebody passed my things to {name}, {player}, and I was the last to hear. I'd have offered them myself, gladly, with a bow.",
+   "talk_lands_aftermath": "That's a great comfort, {player}, thank you. Let me get you something to eat.",
+   "talk_lands_development": "Perhaps, mi amigo, perhaps. I'll consider it by the fire.",
+   "talk_lands_relationship": "Quite right, {player}. I'll sit with them and simply listen, for once.",
+   "talk_lands_confrontation": "Good, settled, graciously.",
+   "talk_shrug_aftermath": "Ni modo, tomorrow will look different.",
+   "talk_shrug_development": "Perhaps so, {player}. Some griefs take years to arrive.",
+   "talk_shrug_relationship": "They may warm to me, {player}, or they may not. Some guests take a whole evening.",
+   "talk_shrug_confrontation": "As you wish, {player}. My eye stays on the table.",
+   "talk_stings_aftermath": "That was unkind, {player}, and tonight of all nights.",
+   "talk_stings_development": "So I'm only the man in the good suit to you. I'll remember it.",
+   "talk_stings_relationship": "That's beneath you, {player}. Let's say no more about it.",
+   "talk_stings_confrontation": "Then this evening is over, I think. I'll be by the fire.",
+   "talk_door_closed": "That's the evening over, {player}, graciously. I'll be by the fire if you need me.",
+   "arc_cracks": "Somebody asked me today who I grieve for, {player}, and for the first time in twenty years I had no polite answer.",
+   "arc_turn": "I've arranged a thousand goodbyes for other people, {player}. I'm beginning to see I never arranged one for myself.",
+   "arc_become": "I've grieved, my honoured guests, properly, at last, as a son and not a director. It was messy, and it was right.",
+   "arc_failed": "Forget I mentioned it, {player}. I'm the director, and the director doesn't weep.",
+   "alt_turn": "Everyone brings me their grief, {player}, and I carry it beautifully. I'm starting to buckle under it.",
+   "alt_become": "I still see to everyone's grief, {player}, every day, and I do it well. There's simply nothing left over for mine.",
+   "g_roast_after": "My honoured guests, still the worst procession I've ever arranged, and I'd seat every one of you in the front row.",
+   "g_after_wipe_after": "Lie still, all of you, please. I'll see to you, and then I'll let myself sit down and breathe, which is new.",
+   "g_toast_after": "To my honoured guests, and to the ones we've lost, mine included, at last, salud.",
+   "g_crew_after": "You're my family, honoured guests, and you've seen me weep. That's a seat I've never given anyone before.",
+   "g_quiet_line_after": "Well, ni modo, we grieve, and then we eat.",
+   "g_loved_after": [
+    "Ay, mi amigo, thank you, and I'll let myself feel that one.",
+    "That's lovely, truly. I'm keeping it, the way I keep a good flower."
+   ],
+   "g_roast_alt_after": "My honoured guests, that was a disaster, beautifully executed. I'll tidy it, as always, and then tidy myself.",
+   "g_after_wipe_alt_after": "Lie still, please, all of you. I'll see to everyone, I always do, and somehow there's never anyone left to see to me.",
+   "g_toast_alt_after": "To my honoured guests, and to every grief I've carried for you. It's an honour, it truly is, and it's very heavy.",
+   "g_crew_alt_after": "You're my family, honoured guests, and I'll carry anything for you. I just can't seem to set any of it down.",
+   "g_quiet_line_alt_after": "Well, ni modo, one more to carry.",
+   "g_loved_alt_after": [
+    "Ay, mi amigo, that's kind. I'll put it with the others, on the very top.",
+    "That's gracious, thank you. I'm a little too tired tonight to feel it properly."
+   ],
+   "t_raise": [
+    "My honoured guests, a question for the table, and every answer is welcome: {topic}",
+    "Allow me, a small question while the food settles, answer graciously: {topic}"
+   ],
+   "t_react_warm": "Ay, {name}, beautifully put, truly.",
+   "t_react_laugh": "Ha, {name}, you've made a funeral director laugh, and that's very rare.",
+   "t_react_tease": "That answer's dressed in a cheap suit, {name}. Try a better tailor.",
+   "t_react_same": "Mine exactly, {name}, to the letter. We'd make good business partners.",
+   "t_ask_player": "And you, {player}? There's no rush, take your seat first.",
+   "t_guess_player": "I suspect {player} will answer graciously, and leave us all a little moved.",
+   "topic_miss_most": "The marigolds on the Day of the Dead, my honoured guests, from the door of the funeral home all the way to the street, and the smell of honey and candle smoke.",
+   "topic_first_night": "I woke on a cloud, decided I'd died, and thought the arrangements were excellent. Then a man with crystal on his face asked me to fill in a form.",
+   "topic_worst_shift": "A family argued about the music at a service for two hours, and the guest of honour was the only calm one in the room. I sympathised with him entirely.",
+   "topic_last_meal": "Tortas ahogadas in Guadalajara, drowned in sauce, then birria on a Sunday, then a small tequila from the valley, and coffee, black.",
+   "topic_useless_skill": "I can seat four hundred mourners so that no two feuding cousins sit within sight of each other. Here nobody's feuding properly yet.",
+   "topic_here_better": "The Aetherians, my honoured guests, who ask me why we grieve the way we do, and write down every answer. I've never had such attentive students.",
+   "topic_kid_trouble": "At eight I held a funeral for a beetle, with full honours, and invited the whole street. Eleven people came, and the priest from the corner said a few words.",
+   "topic_settle_down": "A house with a long table, a courtyard full of marigolds, and enough chairs for everyone I love and everyone they bring."
+  },
   "minh_chronomancer": {
    "g_roast": [
     "Twenty-three years on a radar scope, everyone, and I never once watched five aircraft fly into the same mountain on purpose.",
@@ -6161,7 +6797,7 @@
    "arg_reject": "Sorry, {player}, I can't agree to that one. I've watched it go wrong before.",
    "arg_grumble": "Alright, I'll leave it, but I'm writing it down in case it matters later.",
    "arg_settled": "Oh, lovely, all sorted, and nobody shouted. That's a good afternoon.",
-   "seen_listens": "Ramblers included, everyone gets to finish with you, {player}. That's very rare, and it's very kind.",
+   "seen_listens": "You let everyone have their say, {player}, ramblers and all. That's rare, and it's very kind.",
    "seen_truth": "Bad news, gently, that's how you give it, {player}. It's the hardest part of my job, and you just do it.",
    "seen_jokes": "In the bad moments you're the one who lightens it, {player}, and everyone's shoulders drop. I wish I could do that.",
    "seen_stays_out": "You keep out of the shouting, {player}. I do too, it's the only sensible place to be.",
@@ -6509,7 +7145,7 @@
    "talk_confrontation_favour": "A thing I've noticed, {player}. {name} gets all the good parts, and nobody else does.",
    "talk_confrontation_dislike": "{name} and I clash, {player}, badly. Better from me now than from the shouting later.",
    "talk_confrontation_risks": "Too much fire, {player}, too often, and I'm the one who knows fire.",
-   "talk_confrontation_wrong": "I played {name} the wrong tune, {player}, and the whole fire heard it. I'll fix that.",
+   "talk_confrontation_wrong": "I called {name} wrong, {player}, and the whole fire heard it. I'll fix that.",
    "talk_confrontation_trust": "Do you trust me, {player}? I burned ships for pirates, so I'd understand if not.",
    "talk_confrontation_decided": "Somebody handed my kit to {name}, {player}, behind my back. Ask next time, and I'd give it.",
    "talk_lands_aftermath": "Thanks, {player}, really. That helped a little.",
@@ -6708,7 +7344,7 @@
    "g_roast_alt_after": "Now then, that was a bad one, everybody. I'd say more, but there's a voice I'm listening to.",
    "g_after_wipe_alt_after": "Everybody down, mind. Stay still, I'll get you up. It helps me, the dark does, more than I'd like.",
    "g_toast_alt_after": "Iechyd da, everybody, from the far end of the table. You're still the best voices I hear, mostly.",
-   "g_crew_alt_after": "You're my lovely lot, still, I promise. The dark's company too now, though, and I'm saying the worst first, as I promised.",
+   "g_crew_alt_after": "You're still my lovely lot, I promise. But the dark keeps me company now too, and I said I'd tell you the worst first.",
    "g_quiet_line_alt_after": "Well, it's very quiet out here, over.",
    "g_loved_alt_after": [
     "Duw, that's kind, bach. Say it louder than the other voice, would you.",
@@ -8611,7 +9247,7 @@
    "g_respect": "You and I will never be close, {name}, but you held the line beside me. I don't forget a spotter.",
    "g_call_out": "Habibi, {name}, that one was yours. You lifted before you'd set your feet, and feet come first, always.",
    "g_stung": "Alright, I heard it. I'll go and carry something heavy for a while.",
-   "g_concede": "That point you made, {name}, the one I argued with, I thought it through slowly, the way I do, and you were correct.",
+   "g_concede": "I argued with you, {name}, and then I thought it through slowly, the way I do. You were right.",
    "g_nod": "Thank you, and the same to you. That's enough, we don't need a speech.",
    "g_callback_save": "That day you pulled me up, {name}, and nobody can pull me up, I'm too heavy. You did it anyway.",
    "g_callback_clutch": "Only the pair of us upright, {name}, and you didn't rush once. Perfect form, under real weight.",
@@ -8689,7 +9325,7 @@
     "That's kind of you. Here, three biscuits tonight."
    ],
    "g_roast_alt_after": "My boys, that was bad form, and I'm in no mood to be patient about it tonight.",
-   "g_after_wipe_alt_after": "Down, all of you, so get up. Nobody comes through that door while I'm standing in it.",
+   "g_after_wipe_alt_after": "You're all down, so get up, slowly. Nobody comes through that door while I'm standing in it.",
    "g_toast_alt_after": "To my boys, all of you, and to the door, which I hold now, and don't open.",
    "g_crew_alt_after": "You're my boys, and nobody takes you, nobody. I've stopped asking them politely, habibi.",
    "g_quiet_line_alt_after": "Well, the door stays shut.",
@@ -9321,6 +9957,165 @@
    "topic_kid_trouble": "I took a priest's boat at eight to go fishing alone, and I caught nothing and lost an oar. I confessed for a month.",
    "topic_settle_down": "Anywhere with a harbour and a little church and a table outside. Give me the sea and some company and I'll be content."
   },
+  "yusuf_venomancer": {
+   "g_roast": [
+    "Ya jamaa, I've seen customers in Basra queue for cough syrup with more discipline than you showed today.",
+    "That fight was a prescription written by a doctor in a hurry, everyone. Nobody could read it, and everyone got the wrong dose."
+   ],
+   "g_fire_back": [
+    "Says someone who ate a mushroom off a log. I treated you, habibi, I remember everything.",
+    "A fair dose of truth, I'll accept it. Now sit, and eat something, you look pale."
+   ],
+   "g_pile_on": [
+    "Twice, ya jamaa, the same mistake twice, which my daughter would call a pattern.",
+    "Wallah, I'm writing that on a label and sticking it to the fire."
+   ],
+   "g_peacemake": "Sit, sit, both of you, and drink some tea. Nobody makes good decisions on an empty stomach and a raised voice.",
+   "g_take_side": "I'm sorry, habibi, but {name} has measured it correctly. I checked the numbers myself.",
+   "g_left_out": "Carry on, carry on. I'll label the vials, someone has to.",
+   "g_include": "Come, sit down, there's tea and there's bread. Eat first, then tell me what's wrong.",
+   "g_bad_plan": "My plan, ya jamaa, is to give them all a mild sedative in their supper and walk past while they nap. It's very effective, I've done it to my sons.",
+   "g_plan_yes": "Good, inshallah, we go. I'll be at the back with the vials.",
+   "g_plan_no": "No, habibi, that dose is wrong. Too much, too fast, and somebody doesn't wake up.",
+   "g_hype": "Ya jamaa, steady now, and exact. Fight like a good pharmacist counts, carefully, one at a time, and nobody guesses.",
+   "g_toast": "To all of you, ya jamaa, every one healthy tonight, and to Suhad and the children, who I'll tell about you all.",
+   "g_cheers": "Cheers, and tea for me, strong and sweet, the way my wife makes it.",
+   "g_quiet_line": "Well, that's the wrong dose.",
+   "g_after_wipe": "Everyone stay down, please, and don't move until I've looked at you. I'll go one by one, and nobody gets a guess.",
+   "g_crew": "You're my queue now, everyone, the people I know by name. In Basra the queue was half the medicine.",
+   "g_exasperated": "Astaghfirullah, ya jamaa, I gave clear instructions, I wrote them down, and nobody read the label.",
+   "g_love_sharp": "You say exactly how bad it is, {name}, no more, no less. That's the correct dose of truth.",
+   "g_love_kind": "You feed people before they ask, {name}. My mother would have approved of you instantly.",
+   "g_love_funny": "You make the sick ones laugh, {name}, and laughing people heal faster. That's medicine, wallah.",
+   "g_love_brave": "You stand in front of the dangerous things, {name}, so I can work behind you. I'm grateful every time.",
+   "g_love_steady": "Your numbers are always right, {name}, like mine. There are very few of us.",
+   "g_love_clever": "You read a problem like I read a prescription, {name}, quickly and correctly. A rare gift.",
+   "g_love_honest": "You never flatter me, {name}, and you never lie to me. Exactly as it should be.",
+   "g_love_quiet": "You let me work in peace, {name}, and hand me what I need without asking. That's a good assistant.",
+   "g_love_fierce": "No patient is ever lost to you until they're truly lost, {name}. I work the same way, and I'm glad of the company.",
+   "g_love_warm": "You're like our roof on a summer night, {name}, everyone up there together, nobody wanting to sleep.",
+   "g_loved": [
+    "Thank you, habibi, that's kind. Now eat something, you're too thin.",
+    "Wallah, that's a nice thing to say. I'll tell my wife about you."
+   ],
+   "g_hate_sharp": "Truth is medicine, {name}, and you give it in poisonous doses. Measure it before you pour.",
+   "g_hate_kind": "I'm perfectly well, {name}, I'm the pharmacist. Go and fuss over someone who's actually sick.",
+   "g_hate_funny": "Not now with the jokes, {name}. Someone's hurt, and I'm counting.",
+   "g_hate_brave": "You charge in without thinking, {name}, again and again, and I'm the one counting out the cure.",
+   "g_hate_steady": "Sometimes you must act before you're sure, {name}. A dose given late is a wrong dose.",
+   "g_hate_clever": "You explain poison to me, {name}? Nineteen years behind a counter, habibi, please.",
+   "g_hate_honest": "Yes, I'm bossy, {name}, I've been told by four children and a wife. It hasn't helped.",
+   "g_hate_quiet": "Tell me where it hurts, {name}, please. I can't treat what you won't describe.",
+   "g_hate_fierce": "Rushing helps nobody, {name}. The man who rushes the dose kills the patient.",
+   "g_hate_warm": "You crowd the sick, {name}, with the best intentions, but they need air. Give them room, please.",
+   "g_respect": "You and I don't agree on much, {name}, and we won't. But you kept them off my patients, and I'm grateful.",
+   "g_call_out": "That one was yours, {name}, habibi, and I won't dress it up. You moved while I was measuring, and the dose went wrong.",
+   "g_stung": "Very well, I heard it. I'll be with the vials.",
+   "g_concede": "Your measure was correct, {name}, and mine was off. I counted it again on the tray, and you had it.",
+   "g_nod": "Thank you, and the same to you. Now sit and eat.",
+   "g_callback_save": "That day you pulled me back, {name}, I was still counting the dose with my eyes on the tray. You saved the pharmacist and the medicine.",
+   "g_callback_clutch": "Only you and I still standing, {name}, me dosing and you guarding, and everyone woke up afterwards. A good day.",
+   "g_callback_callout": "After you corrected me, {name}, I relabelled every vial I own. My handwriting has never been neater.",
+   "g_former_rivals": "At first, {name}, I took you for someone who guesses. You don't, and I was wrong, which I don't say often.",
+   "g_changed": "I let someone else measure a dose today, ya jamaa, and I only checked it once, not twice. For me, that's enormous progress.",
+   "g_unguarded": [
+    "Only you two, so listen. I tell everyone my family is waiting for me, and I believe it. I have to.",
+    "Between us, I'm teaching two people to read my labels, because a dispensary nobody else can read dies with its pharmacist."
+   ],
+   "g_clipped": "Very well, I'll be at the back.",
+   "g_noticed_open": "That was a whole story, habibi, from beginning to end, very well told. Sit, tell me another.",
+   "arg_ask": [
+    "{player}, measure it carefully for us, please, and give us your reading.",
+    "Let {player} decide, ya jamaa, and whoever's wrong washes the vials tomorrow."
+   ],
+   "arg_backed_me": "Thank you, {player}, a correct measure.",
+   "arg_backed_them": "As you judge, {player}. I'll count it again tonight.",
+   "arg_stayed_out": "Sensible, {player}, very. Two bottles that might react are best left on separate shelves.",
+   "arg_always_their_side": "Them, again, {player}. I count everything, habibi, and I've counted this.",
+   "arg_wallflower": "No decision from anyone, so I'll make one, exactly, and we'll carry on.",
+   "arg_reject": "No, habibi, I'm sorry, {player}. That's the wrong dose, and a wrong dose doesn't forgive.",
+   "arg_grumble": "Very well, I'll leave it, but it's on a label now.",
+   "arg_settled": "Settled, and nobody poisoned. A good day at the counter.",
+   "seen_listens": "People get to say their whole piece with you, {player}, the way I let the queue talk. Half the cure is listening.",
+   "seen_truth": "You give people the truth in the right dose, {player}, never too much at once. That's a pharmacist's gift.",
+   "seen_jokes": "In the bad moments you get people laughing, {player}, and laughing people heal faster. Nineteen years, I've watched it.",
+   "seen_stays_out": "You keep clear of the quarrels, {player}, and I approve. They're bad for the digestion.",
+   "seen_biased": "One person gets the best of everything, {player}, week after week. In my shop the queue would riot.",
+   "seen_harsh": "You give people more than they can take, {player}, like a dose meant for a man twice their size. A few will be sick from it.",
+   "seed_right": "Your words after that wipe, {player}, were a bitter pill. Then I saw it happen again, and you'd measured it right.",
+   "seed_remember": "I keep your words on the tray, {player}, and I count them now and then. I haven't finished.",
+   "seed_wrong": "Your remedy, {player}, I took it exactly as prescribed. It didn't agree with me, so it's my own again.",
+   "talk_aftermath_near_death": "{player}, sit, sit with me a moment. That one nearly had me, and I'm the one who's supposed to be counting.",
+   "talk_aftermath_wipe": "All of us on the ground, {player}. I keep checking the doses in my head, looking for the one I got wrong.",
+   "talk_aftermath_blame_self": "I was too slow with {name}'s dose, {player}. I counted twice, and the second count was too late.",
+   "talk_aftermath_first_clear": "We all made it out, {player}, every one of us well! Wallah, I want to call Suhad and tell her.",
+   "talk_development": "Tell me plainly, {player}, as you would a patient. I let someone else measure a dose today. Is that wisdom, or tiredness?",
+   "talk_relationship_hard_on": "I've been bossy with {name}, {player}, worse than usual. I sit people down whether they want to sit or not.",
+   "talk_relationship_likes_me": "Is {name} fond of me, {player}, or only tolerating being fed?",
+   "talk_relationship_acting_off": "{name} isn't eating, {player}, three days now. I notice who leaves food on the plate.",
+   "talk_relationship_respect_hate": "{name} and I will never agree, {player}. But they've never once left my patients unguarded.",
+   "talk_confrontation_favour": "A small observation, habibi. The good things all go to {name}, and the others are counting too.",
+   "talk_confrontation_dislike": "{name} and I don't mix well, {player}, like two medicines that shouldn't share a bottle. Better you hear it from me.",
+   "talk_confrontation_risks": "Too much danger, {player}, and far too often. I can only cure so much.",
+   "talk_confrontation_wrong": "I put the wrong label on {name}, {player}, and read it out loudly. Let me correct it.",
+   "talk_confrontation_trust": "Do you trust my measures, {player}? I'm always right, and you rarely ask me.",
+   "talk_confrontation_decided": "I found out last that {name} has my vials, {player}. Ask, habibi, and I'd hand them over myself.",
+   "talk_lands_aftermath": "Thank you, {player}, it helps. Now eat something with me.",
+   "talk_lands_development": "Perhaps, habibi, perhaps. Let me sit with it, and my tea.",
+   "talk_lands_relationship": "That's fair, {player}. Some bread for them, then, and an apology.",
+   "talk_lands_confrontation": "Good, settled, correctly.",
+   "talk_shrug_aftermath": "Inshallah, tomorrow will be better.",
+   "talk_shrug_development": "Possibly, {player}, possibly. Some cures work slowly.",
+   "talk_shrug_relationship": "In time, {player}, perhaps. Not every medicine works at once.",
+   "talk_shrug_confrontation": "If that's your measure, {player}. I'll be watching it.",
+   "talk_stings_aftermath": "That was the wrong dose, {player}, for tonight.",
+   "talk_stings_development": "So I'm only the man with the vials to you. Very well, then.",
+   "talk_stings_relationship": "That's unkind, {player}. We'll leave it.",
+   "talk_stings_confrontation": "Then that's all for tonight, habibi. I'll be at the back.",
+   "talk_door_closed": "That's all for tonight, {player}. The tray and the tea, that's where I'll be.",
+   "arc_cracks": "Somebody asked me today how I can be so sure my family is waiting, {player}. I told them, and I was sure, and I still am.",
+   "arc_turn": "People believe me when I say it, {player}, that we'll all see our families again. I've started to see that my certainty holds them up too.",
+   "arc_become": "I'm certain, ya jamaa, and I say so for all of you. Hold on to mine until you find your own.",
+   "arc_failed": "Never mind all that, {player}. I'm certain, and that's all there is to say.",
+   "alt_turn": "I said it again today, {player}, that I'll see them. And for the first time, I heard myself say it, like a label I've read too often.",
+   "alt_become": "I still say it every day, {player}, that they're waiting. I'm just not sure any more if I believe it, or if it's a habit.",
+   "g_roast_after": "Ya jamaa, that was still a prescription written in a hurry, and I'd treat every one of you first.",
+   "g_after_wipe_after": "Everyone stay down, I'll look at you all. And listen, all of you, we'll see our people again, I'm certain of it.",
+   "g_toast_after": "To all of you, ya jamaa, and to the families we'll see again. Hold on to that, I'll hold it with you.",
+   "g_crew_after": "You're my queue, everyone, and I'll be certain for all of you, for however long you need it.",
+   "g_quiet_line_after": "Well, we'll see them again, inshallah.",
+   "g_loved_after": [
+    "Thank you, habibi. I'll keep it, and I'll tell Suhad.",
+    "Wallah, that's kind. Sit, sit, eat something."
+   ],
+   "g_roast_alt_after": "Ya jamaa, that was a careless dose, and I'm too tired tonight to scold you properly.",
+   "g_after_wipe_alt_after": "Everyone stay down, please, I'll come to each of you. I'm counting slower than I used to, habibi.",
+   "g_toast_alt_after": "To all of you, ya jamaa, and to my family, who are waiting. I say it every night, I know I do.",
+   "g_crew_alt_after": "You're my queue, everyone, still. I talk about them every day, my wife, my children, and some days it's only habit.",
+   "g_quiet_line_alt_after": "Well, inshallah, as I always say.",
+   "g_loved_alt_after": [
+    "Thank you, habibi, that's kind. I needed something certain tonight.",
+    "Wallah, that's lovely. Hold on to me a minute."
+   ],
+   "t_raise": [
+    "Ya jamaa, sit, sit, everyone answers this one, and then we eat: {topic}",
+    "A question for the fire, and give me a true answer, I'll know: {topic}"
+   ],
+   "t_react_warm": "Wallah, {name}, well answered. Have some more bread.",
+   "t_react_laugh": "Ha, {name}, you made me laugh, and I nearly dropped the tray.",
+   "t_react_tease": "That answer was underdosed, {name}. Give us the full measure.",
+   "t_react_same": "Mine is exactly the same, {name}, to the milligram, which is remarkable.",
+   "t_ask_player": "And you, {player}? Sit, eat, and then tell us.",
+   "t_guess_player": "I think {player} will give us the right amount of truth, habibi, no more and no less.",
+   "topic_miss_most": "The flat roof in Basra on a summer night, ya jamaa, all of us up there together, the children asleep, Suhad and I talking until the call to prayer.",
+   "topic_first_night": "I found the nearest sick person and treated them. Then I found the next. By morning I had a queue, and I felt much better.",
+   "topic_worst_shift": "A man in Basra insisted his donkey needed human cough syrup, and wouldn't leave until I'd sold him some. I sold him water with sugar in it, and the donkey recovered.",
+   "topic_last_meal": "Masgouf by the river, the fish grilled slowly over the fire, with bread and pickles, and tea so sweet the spoon stands up, with my whole family around the cloth.",
+   "topic_useless_skill": "I can count pills by the sound they make on a brass tray, without looking. Here nobody's invented pills yet.",
+   "topic_here_better": "The pressed crews at the Anchorage, everyone. Nobody else would treat them, and they're the most grateful patients I've ever had.",
+   "topic_kid_trouble": "At ten I mixed my father's date syrup with my mother's perfume to see what would happen. The kitchen smelled like a wedding for a month.",
+   "topic_settle_down": "A dispensary with a wall of drawers, labels anyone can read, my family upstairs, and a roof for the summer nights."
+  },
   "ziad_felsworn": {
    "g_roast": [
     "Shabab, I've seen Beirut traffic at rush hour move with more coordination than that fight.",
@@ -9501,6 +10296,10 @@
    "shape": "fray",
    "alt": "burnout"
   },
+  "bruno_templar": {
+   "shape": "redemption",
+   "alt": "fray"
+  },
   "callum_venomancer": {
    "shape": "won_over",
    "alt": "slide"
@@ -9545,6 +10344,10 @@
   "esteban_bloodmage": {
    "shape": "redemption",
    "alt": "slide"
+  },
+  "facundo_chronomancer": {
+   "shape": "let_go",
+   "alt": "fray"
   },
   "gianluca_guardian": {
    "shape": "settle",
@@ -9601,6 +10404,10 @@
    "shape": "belonging",
    "alt": "burnout"
   },
+  "luka_stormbringer": {
+   "shape": "settle",
+   "alt": "slide"
+  },
   "marcelo_barbarian": {
    "shape": "redemption",
    "alt": "settle"
@@ -9619,6 +10426,10 @@
   "matias_reaper": {
    "shape": "voice",
    "alt": "slide"
+  },
+  "mauricio_reaper": {
+   "shape": "let_go",
+   "alt": "burnout"
   },
   "minh_chronomancer": {
    "shape": "let_go",
@@ -9705,6 +10516,10 @@
   },
   "yiannis_paladin": {
    "anchor": true
+  },
+  "yusuf_venomancer": {
+   "shape": "faith",
+   "alt": "fray"
   },
   "ziad_felsworn": {
    "shape": "slide",
@@ -10062,6 +10877,83 @@
       "reply": "I say that too, every morning, like a prayer. It helps when somebody else says it, so thank you, canim.",
       "trust": 2,
       "impression": "protective"
+     }
+    ]
+   }
+  ],
+  "bruno_templar": [
+   {
+    "id": "the_tyre_shop",
+    "stage": 0,
+    "open": "I walked into a gym above a tyre shop in Curitiba at fifteen, {player}. Seu Valdir looked at me and said, you're big, but are you brave? Twenty three fights later, I'm still finding out.",
+    "options": [
+     {
+      "text": "Were you any good?",
+      "reply": "Eighteen wins, meu irmao, in small halls with loud crowds. Better than my record says, and I'll tell anyone that.",
+      "trust": 2,
+      "impression": "jokes"
+     },
+     {
+      "text": "What was Seu Valdir like?",
+      "reply": "Small, mean, seventy years old, and he could hit like a truck. He made me a fighter, and he made me a decent man.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Why boxing?",
+      "reply": "Because I was big and angry and fifteen, and somebody needed to show me where to put it. The ring was the place.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_wrap",
+    "stage": 1,
+    "open": "This black hand-wrap, {player}, it's from my last fight at home, and I won it. It was in my pocket when it happened, and I wrap it before every fight here too.",
+    "options": [
+     {
+      "text": "Who did you beat?",
+      "reply": "A big guy from Sao Paulo who talked a lot before the bell. He didn't talk much after.",
+      "trust": 2,
+      "impression": "jokes"
+     },
+     {
+      "text": "It's lucky, then.",
+      "reply": "Lucky, or just mine, I don't know. When I wrap it I'm back in the gym, and that's enough.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Do you miss fighting at home?",
+      "reply": "All the time, meu irmao. The crowd, the lights, the smell of the hall. Here the fights are real, and I miss the pretend ones.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_crowd",
+    "stage": 2,
+    "open": "My mother, Dona Graca, came to every fight I ever had, {player}, and covered her eyes for every one. I always looked for her before the bell. My father left when I was small, so she was all my corner.",
+    "options": [
+     {
+      "text": "She sounds wonderful.",
+      "reply": "She is, the bravest person I know, and she couldn't watch me get hit, not once. That's love, meu irmao.",
+      "trust": 3,
+      "impression": "listens"
+     },
+     {
+      "text": "You'll find her.",
+      "reply": "Inshallah, as the Arabic guys say. I hope she's somewhere, covering her eyes at somebody's fight.",
+      "trust": 3,
+      "impression": "protective"
+     },
+     {
+      "text": "Did she ever watch?",
+      "reply": "Never, not one punch. One day I want her to watch, the whole fight, eyes open. That's my dream.",
+      "trust": 3,
+      "impression": "truth"
      }
     ]
    }
@@ -10886,6 +11778,83 @@
       "reply": "You'd have been bored inside five minutes. They loved it, though, or they were very polite children.",
       "trust": 2,
       "impression": "jokes"
+     }
+    ]
+   }
+  ],
+  "facundo_chronomancer": [
+   {
+    "id": "the_bench",
+    "stage": 0,
+    "open": "Twenty years at a bench by a window in Mendoza, {player}, between a bakery and a shoe repairer. A loupe in my eye and a hundred little parts that all have to agree.",
+    "options": [
+     {
+      "text": "What's the hardest part?",
+      "reply": "Not forcing it. Every movement tells you what's wrong if you listen long enough. Most people won't listen.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Can you fix anything?",
+      "reply": "Anything with a spring in it, che. People are harder, they don't come with a manual.",
+      "trust": 2,
+      "impression": "jokes"
+     },
+     {
+      "text": "Sounds lonely.",
+      "reply": "Quiet, not lonely. The bakery sent bread through the door every morning, and the shoe man argued with me about football.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_noon_wall",
+    "stage": 1,
+    "open": "There was a wall of clocks in the shop, {player}, dozens of them. At noon they struck a few seconds apart, one after another, and I never once fixed it.",
+    "options": [
+     {
+      "text": "Why not?",
+      "reply": "Because it was beautiful, che. Every clock a little wrong, all of them alive. I'd have missed it.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "That must have driven you mad.",
+      "reply": "Not once, che. The only clock that drove me mad was the one that was always right. Nobody trusts a perfect clock.",
+      "trust": 2,
+      "impression": "jokes"
+     },
+     {
+      "text": "Do you miss it?",
+      "reply": "At noon, every day. I still hear it, a few seconds apart, when it's quiet.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_wager",
+    "stage": 2,
+    "open": "My wife, Rocio, teaches mathematics, {player}. We argued for fifteen years about whether a clock should run a little fast or a little slow. She said fast, so you're never late. I said slow, so you have more time.",
+    "options": [
+     {
+      "text": "Who was right?",
+      "reply": "She was, of course, but I never told her. She'd have been unbearable, and I'd have lost my favourite argument.",
+      "trust": 3,
+      "impression": "jokes"
+     },
+     {
+      "text": "Tell me about her.",
+      "reply": "Sharp, warm, and the only person who ever made me late, because I didn't want to leave the table, que linda.",
+      "trust": 3,
+      "impression": "listens"
+     },
+     {
+      "text": "You'll have that argument again.",
+      "reply": "Inshallah, as Yusuf says. I'm saving my best points for her.",
+      "trust": 3,
+      "impression": "protective"
      }
     ]
    }
@@ -11876,6 +12845,83 @@
     ]
    }
   ],
+  "luka_stormbringer": [
+   {
+    "id": "the_marjan",
+    "stage": 0,
+    "open": "Fifteen years I captained a car ferry, {player}, the Marjan, between Split and the islands. Eight crew, every weather, and the passengers never once saw me worried.",
+    "options": [
+     {
+      "text": "Were you ever worried?",
+      "reply": "Every crossing, a little. That's the job, to be worried so they don't have to be.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "What was the worst crossing?",
+      "reply": "A bura in February, waves over the bow, and a bus full of school children singing. I kept the tannoy cheerful the whole way.",
+      "trust": 2,
+      "impression": "truth"
+     },
+     {
+      "text": "Did you get seasick?",
+      "reply": "Never, and I'm very smug about it. The tourists were sick enough for all of us.",
+      "trust": 2,
+      "impression": "jokes"
+     }
+    ]
+   },
+   {
+    "id": "the_whistle",
+    "stage": 1,
+    "open": "This is the Marjan's whistle, {player}, from the bridge. I blow it once every evening, at the time the last ferry used to leave Split.",
+    "options": [
+     {
+      "text": "Why every evening?",
+      "reply": "Habit, maybe, or a promise to something. The last ferry always left at nine, and somebody should mark it.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Can I blow it once?",
+      "reply": "Once, at nine, and properly, a long one. It's a ship's whistle, not a toy.",
+      "trust": 2,
+      "impression": "jokes"
+     },
+     {
+      "text": "Does it help?",
+      "reply": "Some evenings it does. On a calm one it sounds almost like home.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_konoba",
+    "stage": 2,
+    "open": "My wife Ivana ran a konoba on Brac, {player}, a little tavern. I met her on a crossing in a storm, the only passenger who wasn't sick. Our son Marko plays water polo, badly, and I never missed a match.",
+    "options": [
+     {
+      "text": "She sounds tough.",
+      "reply": "Tougher than me, and a better cook than anybody on that island. She'd laugh at the weather while I was gripping the wheel.",
+      "trust": 3,
+      "impression": "listens"
+     },
+     {
+      "text": "How badly does Marko play?",
+      "reply": "Terribly, gloriously, he once scored in his own goal and celebrated. I was the loudest dad in the pool.",
+      "trust": 3,
+      "impression": "jokes"
+     },
+     {
+      "text": "They were on Brac when it happened?",
+      "reply": "They were, and I was on the water between. I don't know which way they went. I watch the sky and wonder.",
+      "trust": 3,
+      "impression": "truth"
+     }
+    ]
+   }
+  ],
   "marcelo_barbarian": [
    {
     "id": "cerro_baron",
@@ -12210,6 +13256,83 @@
       "text": "We'll keep looking.",
       "reply": "Ya, gracias, thank you. I look at every list. Every one, every hub. Thank you for saying we.",
       "trust": 2,
+      "impression": "protective"
+     }
+    ]
+   }
+  ],
+  "mauricio_reaper": [
+   {
+    "id": "the_blue_tiles",
+    "stage": 0,
+    "open": "My family has buried Guadalajara for three generations, {player}, from a funeral home with blue tiles on the front. I washed the hearse myself every morning, twenty two years.",
+    "options": [
+     {
+      "text": "Doesn't it get grim?",
+      "reply": "Never, mi amigo. A goodbye done properly is one of the most beautiful things a person can give. I gave it for a living.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Why wash the hearse yourself?",
+      "reply": "Because the family sees it first. If the car's clean, they know somebody cared before they've met me.",
+      "trust": 2,
+      "impression": "truth"
+     },
+     {
+      "text": "Are you ever scared of the dead?",
+      "reply": "Ay, no, they're the best guests I've ever had. They never complain about the seating.",
+      "trust": 2,
+      "impression": "jokes"
+     }
+    ]
+   },
+   {
+    "id": "the_marigolds",
+    "stage": 1,
+    "open": "Every Day of the Dead I built the biggest altar in the barrio, {player}, with marigolds from the door all the way to the street. People came from three neighbourhoods to see it.",
+    "options": [
+     {
+      "text": "What goes on an altar?",
+      "reply": "Photographs, candles, sugar skulls, the favourite food of the one you're remembering, and marigolds, so they can find their way home.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "We should build one here.",
+      "reply": "Ay, mi amigo, that's my dearest wish. I've asked the gardeners for anything orange enough.",
+      "trust": 2,
+      "impression": "protective"
+     },
+     {
+      "text": "Sounds beautiful.",
+      "reply": "It was, and it smelled like honey and smoke for a week. I miss that smell terribly.",
+      "trust": 2,
+      "impression": "truth"
+     }
+    ]
+   },
+   {
+    "id": "the_voice",
+    "stage": 2,
+    "open": "My wife Lupita sang at our services, {player}, and families chose us for her voice. We have three daughters, Paloma, Carmen and Lucero, and not one of them would touch the business, which pleases me.",
+    "options": [
+     {
+      "text": "Why glad?",
+      "reply": "Because they should choose their own lives, and the dead can wait for someone else. They tease me about it constantly, which I adore.",
+      "trust": 3,
+      "impression": "listens"
+     },
+     {
+      "text": "Tell me about Lupita's voice.",
+      "reply": "Low and warm, like a cello. When she sang, even the funeral home's cat came in to listen.",
+      "trust": 3,
+      "impression": "truth"
+     },
+     {
+      "text": "You'll hear her again.",
+      "reply": "Inshallah, as our friend Yusuf says. I'll ask her to sing at our first real dinner.",
+      "trust": 3,
       "impression": "protective"
      }
     ]
@@ -13755,6 +14878,83 @@
     ]
    }
   ],
+  "yusuf_venomancer": [
+   {
+    "id": "the_counter",
+    "stage": 0,
+    "open": "Nineteen years behind my own counter in Basra, {player}. A wall of drawers, labels in my own hand, and a queue that was half medicine and half gossip.",
+    "options": [
+     {
+      "text": "Half gossip?",
+      "reply": "Half, habibi, at least. People with no money for a doctor came to the pharmacist, and the pharmacist listened. That was the job.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "You must know a lot of poisons.",
+      "reply": "All of them, and their doses. The difference between a medicine and a poison is the amount, nothing else.",
+      "trust": 2,
+      "impression": "truth"
+     },
+     {
+      "text": "Can you read your own handwriting?",
+      "reply": "Perfectly, and so can my daughter. Nobody else, which is why I'm teaching two people now.",
+      "trust": 2,
+      "impression": "jokes"
+     }
+    ]
+   },
+   {
+    "id": "the_roof",
+    "stage": 1,
+    "open": "In Basra the summers are so hot we all slept on the flat roof, {player}, the whole family, under the stars. My daughter Zainab counts them, the way she counts pills on my tray.",
+    "options": [
+     {
+      "text": "Tell me about her.",
+      "reply": "She's the youngest, and she wants to be a pharmacist like me. She does her homework at the counter and corrects my arithmetic.",
+      "trust": 2,
+      "impression": "listens"
+     },
+     {
+      "text": "Sounds like a lovely house.",
+      "reply": "Too many people in it, always, and I wouldn't have it any other way. My wife Suhad runs it like a general.",
+      "trust": 2,
+      "impression": "truth"
+     },
+     {
+      "text": "How many stars did she count?",
+      "reply": "Four thousand and twelve, she says, and she argues with anyone who says otherwise. She'll be right.",
+      "trust": 2,
+      "impression": "jokes"
+     }
+    ]
+   },
+   {
+    "id": "the_tray",
+    "stage": 2,
+    "open": "This brass tray, {player}, I was counting pills on it when it happened. I'll see them again, my family. I'm certain of it, and I've been certain since the first day.",
+    "options": [
+     {
+      "text": "How can you be so sure?",
+      "reply": "Because I've found work in three countries, habibi, and every time the people I loved found me. It's what we do.",
+      "trust": 3,
+      "impression": "listens"
+     },
+     {
+      "text": "I believe you.",
+      "reply": "Good, thank you. Hold on to it, then, and I'll hold on to it with you.",
+      "trust": 3,
+      "impression": "protective"
+     },
+     {
+      "text": "That certainty helps people.",
+      "reply": "So I'm told. If my certainty helps someone else get up in the morning, then it's a good medicine.",
+      "trust": 3,
+      "impression": "truth"
+     }
+    ]
+   }
+  ],
   "ziad_felsworn": [
    {
     "id": "the_van",
@@ -14064,6 +15264,53 @@
      {
       "text": "No jokes at all?",
       "reply": "Okay, maybe one, at the very end, a small one. But it landed, so it counts as healing.",
+      "trust": 2
+     }
+    ]
+   }
+  },
+  "bruno_templar": {
+   "friend": {
+    "open": "A friend gets the truth, {player}. In the first months I joined the Scarlet Crusade, because they were winning, and they took big men who could fight. I'm not proud of all of it. I walked away with Rory, and I kept the Light.",
+    "options": [
+     {
+      "text": "You walked away. That matters.",
+      "reply": "It does, I know it does. But walking away doesn't undo the walking in. I'm still paying for that.",
+      "trust": 3
+     },
+     {
+      "text": "Thank you for telling me.",
+      "reply": "Valeu, meu irmao. Somebody in the Order has to smile, and now somebody knows why it's hard sometimes.",
+      "trust": 3
+     }
+    ]
+   },
+   "sworn": {
+    "open": "Sworn, {player}, you and me. In boxing, that means you're my corner, the one person I look for before the bell. Like my mother, but you'll keep your eyes open.",
+    "options": [
+     {
+      "text": "I'll watch every round.",
+      "reply": "Nossa, that's all I ever wanted, champ, somebody watching with their eyes open.",
+      "trust": 3
+     },
+     {
+      "text": "And you're mine.",
+      "reply": "Always, meu irmao, ropes and towel and water, every round.",
+      "trust": 3
+     }
+    ]
+   },
+   "reconciled": {
+    "open": "{name} and me touched gloves, {player}, sorted it out like fighters. All good now.",
+    "options": [
+     {
+      "text": "Glad to hear it.",
+      "reply": "Me too, champ. A grudge is like a bad shoulder, it ruins your whole fight.",
+      "trust": 2
+     },
+     {
+      "text": "Who threw the first apology?",
+      "reply": "Me, of course, I'm a heavyweight, I throw first. They countered with a better one.",
       "trust": 2
      }
     ]
@@ -14628,6 +15875,53 @@
      {
       "text": "Properly meaning what, exactly?",
       "reply": "Meaning we each named what we'd done, and the other agreed to it. Old habits, I'm afraid.",
+      "trust": 2
+     }
+    ]
+   }
+  },
+  "facundo_chronomancer": {
+   "friend": {
+    "open": "A friend, so here it is, {player}. My grandfather taught me the trade. He died while I was away at a watch fair in Buenos Aires. I wound his watch at the graveside, and I've wound it at the same minute every morning since.",
+    "options": [
+     {
+      "text": "You weren't there when it happened.",
+      "reply": "I wasn't, no. That's the part I count, I think, all the seconds I wasn't there for.",
+      "trust": 3
+     },
+     {
+      "text": "He'd be proud of you.",
+      "reply": "Perhaps he would. He'd tell me I'm winding it too tight. He was usually right about that.",
+      "trust": 3
+     }
+    ]
+   },
+   "sworn": {
+    "open": "Sworn, then, you and I, {player}. In my trade, that's the jewel at the heart of the movement, the one the whole thing turns on. That's you, for me.",
+    "options": [
+     {
+      "text": "I'll keep you running.",
+      "reply": "I know you will. And I'll keep yours, as carefully as anything I've ever held.",
+      "trust": 3
+     },
+     {
+      "text": "That's beautiful, Facundo.",
+      "reply": "Que lindo, isn't it. I've been saving that one for the right person.",
+      "trust": 3
+     }
+    ]
+   },
+   "reconciled": {
+    "open": "{name} and I made it right, {player}, slowly, at the bench. It runs true now.",
+    "options": [
+     {
+      "text": "Glad to hear it.",
+      "reply": "So am I. A grudge is like grit in a movement, everything grinds.",
+      "trust": 2
+     },
+     {
+      "text": "Who spoke first?",
+      "reply": "Neither of us, for a long time. Then we both reached for the same tool.",
       "trust": 2
      }
     ]
@@ -15291,6 +16585,53 @@
     ]
    }
   },
+  "luka_stormbringer": {
+   "friend": {
+    "open": "We're friends, {player}, so you can have the part I never talk about. The morning the Marjan disappeared, there were a hundred and twelve passengers aboard. I don't know if any of them made it. I was their captain.",
+    "options": [
+     {
+      "text": "That wasn't your fault.",
+      "reply": "I know that, in my head. It still sits on my bridge every morning. A captain counts his passengers off.",
+      "trust": 3
+     },
+     {
+      "text": "Some of them might be out here.",
+      "reply": "Maybe they are. I look at every face at every landing. Maybe one day one of them looks back.",
+      "trust": 3
+     }
+    ]
+   },
+   "sworn": {
+    "open": "Sworn, then, you and I, {player}. On the Marjan that would make you first mate, the one I'd trust with the wheel in any weather.",
+    "options": [
+     {
+      "text": "I'll keep her steady.",
+      "reply": "I'm sure of it. That's why I'm handing it over, and I never hand it over.",
+      "trust": 3
+     },
+     {
+      "text": "And you'll blow the whistle.",
+      "reply": "Every evening, for both of us now. Nine o'clock, a long one.",
+      "trust": 3
+     }
+    ]
+   },
+   "reconciled": {
+    "open": "{name} and I stood at the rail and sorted it, {player}. Calm water now.",
+    "options": [
+     {
+      "text": "Glad to hear it.",
+      "reply": "So am I. A grudge on a small boat is a very long crossing.",
+      "trust": 2
+     },
+     {
+      "text": "Who gave way first?",
+      "reply": "I did, by the rules of the sea. The bigger vessel gives way, and I'm the bigger vessel.",
+      "trust": 2
+     }
+    ]
+   }
+  },
   "marcelo_barbarian": {
    "friend": {
     "open": "Okay, {player}, you're a friend now, so you get this. The day it happened was meant to be my weekend with Isidora. I swapped it for overtime, for a wall, for money.",
@@ -15521,6 +16862,53 @@
      {
       "text": "Who talked first?",
       "reply": "Me, believe it or not. I am learning.",
+      "trust": 2
+     }
+    ]
+   }
+  },
+  "mauricio_reaper": {
+   "friend": {
+    "open": "A friend, so I'll tell you the one thing I don't say, {player}. When my father died, I ran his funeral myself, every detail, perfectly. And I never once stopped to grieve him. I was too busy being good at it.",
+    "options": [
+     {
+      "text": "You can still grieve him.",
+      "reply": "Twenty years late, mi amigo? Ay, I'd like to believe you. Perhaps I will.",
+      "trust": 3
+     },
+     {
+      "text": "He got a perfect funeral.",
+      "reply": "He did, yes. He got a director. I think he'd have liked a son a little more.",
+      "trust": 3
+     }
+    ]
+   },
+   "sworn": {
+    "open": "You're sworn to me now, {player}, and in my family that means a place at every table and a photograph on every altar, for as long as there are marigolds.",
+    "options": [
+     {
+      "text": "Not on the altar just yet.",
+      "reply": "Ay, of course not, mi amigo, that's a very long way off. But your place is reserved, front and centre.",
+      "trust": 3
+     },
+     {
+      "text": "Thank you, Mauricio.",
+      "reply": "The honour is entirely mine. Now sit, and let me straighten that collar properly.",
+      "trust": 3
+     }
+    ]
+   },
+   "reconciled": {
+    "open": "{name} and I shared a plate this evening, {player}, and made our peace over it. A very civilised end.",
+    "options": [
+     {
+      "text": "Glad to hear it.",
+      "reply": "As am I. A grudge at the table spoils every course.",
+      "trust": 2
+     },
+     {
+      "text": "Who served first?",
+      "reply": "I did, naturally, I'm the host. But they passed the bread, and that was the apology.",
       "trust": 2
      }
     ]
@@ -16555,6 +17943,53 @@
      {
       "text": "I'm glad, Yiannis.",
       "reply": "So am I, re. The sea is too big to share it with an enemy.",
+      "trust": 2
+     }
+    ]
+   }
+  },
+  "yusuf_venomancer": {
+   "friend": {
+    "open": "A friend, so I'll tell you what I'm afraid of, {player}. I'm afraid of a wrong dose, and of being the last person who can read my own labels. Nothing frightens me more.",
+    "options": [
+     {
+      "text": "Then teach me to read them.",
+      "reply": "Wallah, I will. You'll be my third student, and my best, I suspect.",
+      "trust": 3
+     },
+     {
+      "text": "You've never given a wrong dose.",
+      "reply": "Not yet, habibi, not yet. That's why I count twice, every single time.",
+      "trust": 3
+     }
+    ]
+   },
+   "sworn": {
+    "open": "You're sworn to me now, {player}. In my family that means a place on the roof in summer, with the rest of us, under the stars. You'll meet them all.",
+    "options": [
+     {
+      "text": "I'd be honoured.",
+      "reply": "Good, and you'll eat, and Suhad will tell you you're too thin, and she'll be right.",
+      "trust": 3
+     },
+     {
+      "text": "I'll help you find them.",
+      "reply": "Thank you, habibi. They'll find us first, I expect, but thank you.",
+      "trust": 3
+     }
+    ]
+   },
+   "reconciled": {
+    "open": "{name} and I sat down with tea, {player}, and settled it properly. All correct now.",
+    "options": [
+     {
+      "text": "Glad to hear it.",
+      "reply": "So am I. A grudge sits badly, like food eaten too fast.",
+      "trust": 2
+     },
+     {
+      "text": "Did you make them eat?",
+      "reply": "Of course I did, twice. That's how I apologise.",
       "trust": 2
      }
     ]
@@ -19948,6 +21383,322 @@
      "Very well, an experiment. I'll report the results to you exactly, in a week."
     ]
    ]
+  },
+  {
+   "id": "fight_through_it",
+   "between": [
+    "bruno_templar",
+    "elie_bloodmage"
+   ],
+   "asker": "elie_bloodmage",
+   "stakes": "low",
+   "sides": {
+    "elie_bloodmage": "a cut that deep needs him to stop and sit still while it's healed",
+    "bruno_templar": "a fighter finishes the round and gets stitched in the corner after"
+   },
+   "third": "Bruno sits for exactly one round's worth of healing, and Elie admits that's about how long it takes.",
+   "lines": [
+    [
+     "elie_bloodmage",
+     "Bruno, doucement, please, sit down. That cut is deep, and you keep swinging with it open."
+    ],
+    [
+     "bruno_templar",
+     "Elie, meu irmao, a fighter finishes the round. You stitch me in the corner, after the bell, that's how it works."
+    ],
+    [
+     "elie_bloodmage",
+     "Then the bell's ringing now, champ, and this is your corner. Three minutes, sit, make a fist for me."
+    ],
+    [
+     "bruno_templar",
+     "Ha, okay, okay, three minutes, ta bom. You'd have made a good corner man, you know that?"
+    ]
+   ]
+  },
+  {
+   "id": "eight_seconds_or_twelve_rounds",
+   "between": [
+    "bruno_templar",
+    "raul_barbarian"
+   ],
+   "asker": "raul_barbarian",
+   "stakes": "low",
+   "sides": {
+    "raul_barbarian": "eight seconds on a bull is the hardest thing in sport",
+    "bruno_templar": "twelve rounds against a man who hits back is harder, and longer"
+   },
+   "third": "They agree to try each other's sport once, and both lose badly.",
+   "lines": [
+    [
+     "raul_barbarian",
+     "Bruno, friend, eight seconds on a bull, that's the hardest thing a man can do. Nothing else even comes close."
+    ],
+    [
+     "bruno_templar",
+     "Eight seconds, meu irmao? I did twelve rounds, three minutes each, against a guy who hit back. Your bull doesn't plan."
+    ],
+    [
+     "raul_barbarian",
+     "Orale, okay, tomorrow you ride a raptor, and I'll put the gloves on for one round. Loser buys the beer."
+    ]
+   ]
+  },
+  {
+   "id": "despacito",
+   "between": [
+    "facundo_chronomancer",
+    "hector_witchdoctor"
+   ],
+   "asker": "facundo_chronomancer",
+   "stakes": "low",
+   "sides": {
+    "facundo_chronomancer": "a wounded man heals better with quiet and slow hands",
+    "hector_witchdoctor": "a wounded man heals better with a crowd cheering him on"
+   },
+   "third": "Hector cheers in a whisper, and Facundo admits the patient's pulse came up nicely.",
+   "lines": [
+    [
+     "facundo_chronomancer",
+     "Hector, please, despacito. He's hurt, and you're announcing him like he's walking into the ring."
+    ],
+    [
+     "hector_witchdoctor",
+     "Carnal, the public lifts a man up! A crowd shouting his name, that's medicine, ask any luchador."
+    ],
+    [
+     "facundo_chronomancer",
+     "Then shout it in a whisper, che, and I'll listen to his heart while you do. If it climbs, you win."
+    ],
+    [
+     "hector_witchdoctor",
+     "Orale, a whispered announcement, the quietest in history. Damas y caballeros, from the frozen floor, the patient."
+    ]
+   ]
+  },
+  {
+   "id": "the_quiet_bench",
+   "between": [
+    "facundo_chronomancer",
+    "gianluca_guardian"
+   ],
+   "asker": "gianluca_guardian",
+   "stakes": "low",
+   "sides": {
+    "gianluca_guardian": "a man working alone in silence needs company and conversation",
+    "facundo_chronomancer": "a man working on something delicate needs nobody talking at him"
+   },
+   "third": "Gianluca brings coffee and leaves without a word, and Facundo calls it the best conversation they've had.",
+   "lines": [
+    [
+     "gianluca_guardian",
+     "Facundo, bello, three hours at that bench and not a word! A man needs conversation, it's medicine, I'm a professional."
+    ],
+    [
+     "facundo_chronomancer",
+     "Gianluca, I'm holding a spring the width of a hair. If you make me laugh, it goes into the grass forever."
+    ],
+    [
+     "gianluca_guardian",
+     "Madonna, fine, fine. A coffee, then, silently, and I'll walk away without saying anything. Watch, I can do it."
+    ],
+    [
+     "facundo_chronomancer",
+     "Que lindo, that's the best conversation we've ever had."
+    ]
+   ]
+  },
+  {
+   "id": "a_pinch_or_a_milligram",
+   "between": [
+    "yusuf_venomancer",
+    "pedro_witchdoctor"
+   ],
+   "asker": "yusuf_venomancer",
+   "stakes": "low",
+   "sides": {
+    "yusuf_venomancer": "a remedy has a correct dose, measured exactly, every time",
+    "pedro_witchdoctor": "a good remedy is a pinch, by feel, judged by the person in front of you"
+   },
+   "third": "Pedro measures one batch on Yusuf's tray, and it comes out exactly the same as his pinch.",
+   "lines": [
+    [
+     "yusuf_venomancer",
+     "Pedro, habibi, a pinch is not a dose. How much lemon balm is a pinch? Give me a number."
+    ],
+    [
+     "pedro_witchdoctor",
+     "Look, my friend, a pinch is how much this person needs, today. My grandmother never weighed a leaf in her life, and nobody ever got sick."
+    ],
+    [
+     "yusuf_venomancer",
+     "Then put your pinch on my tray, once, and we'll see what your grandmother's hands weighed."
+    ],
+    [
+     "pedro_witchdoctor",
+     "Oxe, look at that, the exact same as your number. Three generations of pinches, my friend, that's a calibrated hand."
+    ]
+   ]
+  },
+  {
+   "id": "medicinal_stout",
+   "between": [
+    "yusuf_venomancer",
+    "gunnar_barbarian"
+   ],
+   "asker": "gunnar_barbarian",
+   "stakes": "low",
+   "sides": {
+    "gunnar_barbarian": "a pint of good stout cures most of what ails a person",
+    "yusuf_venomancer": "stout cures nothing, and he won't have it given to patients"
+   },
+   "third": "Yusuf permits one small glass after the treatment, and only for morale.",
+   "lines": [
+    [
+     "gunnar_barbarian",
+     "Yusuf, elskan, a pint of my stout, that's what he needs! Iron, barley, joy, my grandmother lived to ninety on it!"
+    ],
+    [
+     "yusuf_venomancer",
+     "Your grandmother lived to ninety despite it, habibi. He's had a poison in him, and he's not having beer on top."
+    ],
+    [
+     "gunnar_barbarian",
+     "HA, a small one, then, after your medicine, for his spirits, a tiny glass. Look at his face, he wants it."
+    ],
+    [
+     "yusuf_venomancer",
+     "After the treatment, one small glass, and I'm measuring it. For morale only, I'll write it on the label."
+    ]
+   ]
+  },
+  {
+   "id": "a_proper_goodbye",
+   "between": [
+    "mauricio_reaper",
+    "osvaldo_warlock"
+   ],
+   "asker": "mauricio_reaper",
+   "stakes": "medium",
+   "sides": {
+    "mauricio_reaper": "the fallen deserve a proper goodbye, with words and a moment of silence",
+    "osvaldo_warlock": "the dead don't hear speeches, and the living should get on with it"
+   },
+   "third": "Osvaldo says nothing during the goodbye, which Mauricio says was exactly the right thing to say.",
+   "lines": [
+    [
+     "mauricio_reaper",
+     "Osvaldo, mi amigo, we lost a scout today, and we haven't said a word for her. A proper goodbye, please, before we move on."
+    ],
+    [
+     "osvaldo_warlock",
+     "The dead don't hear speeches, asere. I've sat through too many in hotel ballrooms."
+    ],
+    [
+     "mauricio_reaper",
+     "Then don't speak. Stand with me a moment, in silence, and let her go properly. That's all I ask."
+    ],
+    [
+     "osvaldo_warlock",
+     "Fine, silence I can do, cono. Silence I'm good at."
+    ]
+   ]
+  },
+  {
+   "id": "counting_or_honouring",
+   "between": [
+    "mauricio_reaper",
+    "ziad_felsworn"
+   ],
+   "asker": "ziad_felsworn",
+   "stakes": "medium",
+   "sides": {
+    "ziad_felsworn": "you count the dead fast and move on, because the living are still bleeding",
+    "mauricio_reaper": "every one of the dead deserves a moment, however busy the living are"
+   },
+   "third": "Ziad counts and moves, and Mauricio follows behind him giving each a moment, and between them nobody's forgotten.",
+   "lines": [
+    [
+     "ziad_felsworn",
+     "Mauricio, habibi, yalla, we don't have time to bow to every body. Count them, move, the living are still bleeding."
+    ],
+    [
+     "mauricio_reaper",
+     "Ay, Ziad, every one of them was somebody's whole world. A moment each, it costs you nothing."
+    ],
+    [
+     "ziad_felsworn",
+     "It costs seconds, and seconds cost lives, wallah. I count, you honour, and we do both, khalas?"
+    ],
+    [
+     "mauricio_reaper",
+     "A fair division of labour, mi amigo. You see to the living, and I'll make sure nobody's forgotten."
+    ]
+   ]
+  },
+  {
+   "id": "respect_the_sea",
+   "between": [
+    "luka_stormbringer",
+    "connor_shaman"
+   ],
+   "asker": "luka_stormbringer",
+   "stakes": "medium",
+   "sides": {
+    "luka_stormbringer": "a sailor who's never frightened of the sea is the one who drowns his crew",
+    "connor_shaman": "a sailor who's frightened of the sea never leaves harbour"
+   },
+   "third": "Connor admits he'd have turned back that time, if Luka had been at the tiller, and Luka admits he'd have gone out.",
+   "lines": [
+    [
+     "luka_stormbringer",
+     "Connor, you went out into that squall laughing. I've buried sailors who laughed at squalls, kvragu."
+    ],
+    [
+     "connor_shaman",
+     "Ah, Luka, sure if you're frightened of the sea you never leave the pier. My father went out in worse, singing."
+    ],
+    [
+     "luka_stormbringer",
+     "Frightened isn't staying in. Frightened is watching it every second, and turning back the moment it turns."
+    ],
+    [
+     "connor_shaman",
+     "Grand, fair, I'll give you that one. Next time you're at the tiller, and I'll do the singing."
+    ]
+   ]
+  },
+  {
+   "id": "no_fire_on_deck",
+   "between": [
+    "luka_stormbringer",
+    "emiliano_pyromancer"
+   ],
+   "asker": "luka_stormbringer",
+   "stakes": "low",
+   "sides": {
+    "luka_stormbringer": "fire tricks have no place on a wooden boat, ever",
+    "emiliano_pyromancer": "eleven years and no burns, so a little flame on deck is perfectly safe"
+   },
+   "third": "Emiliano performs from the jetty instead, and Luka blows the whistle to start the show.",
+   "lines": [
+    [
+     "luka_stormbringer",
+     "Emiliano, put it out. That's a wooden boat full of tar and rope, and you're juggling fire on it."
+    ],
+    [
+     "emiliano_pyromancer",
+     "Captain, guey, eleven years at the lights, not one burn! The boat's perfectly safe with me."
+    ],
+    [
+     "luka_stormbringer",
+     "The boat's never safe with anyone, that's the first rule of the sea. Do your show on the jetty, and I'll blow the whistle to start it."
+    ],
+    [
+     "emiliano_pyromancer",
+     "A whistle start, chido, that's very professional. Damas y caballeros, from the jetty, tonight only!"
+    ]
+   ]
   }
  ],
  "topics": [
@@ -23216,6 +24967,350 @@
      [
       "bashir_witchhunter",
       "No decision, so we go round, correctly, and nobody falls."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_patient_hands",
+   "cast": [
+    "facundo_chronomancer",
+    "haruto_runemaster",
+    "alonso_pyromancer"
+   ],
+   "affinity": 0.4,
+   "lines": [
+    [
+     "alonso_pyromancer",
+     "Muchachos, look at us, three old craftsmen at one fire. A watchmaker, a calligrapher and a potter, and not one of us in a hurry."
+    ],
+    [
+     "haruto_runemaster",
+     "The ink decides when it's ready. The kiln decides. The spring decides. We only wait, correctly."
+    ],
+    [
+     "facundo_chronomancer",
+     "Che, that's the whole trade, isn't it. Listen first, touch second, never force it."
+    ],
+    [
+     "alonso_pyromancer",
+     "And {player} watches us like we're mad, mijo, I can see it. What do you think, are we wasting our lives being slow?"
+    ]
+   ],
+   "choice": {
+    "asker": "alonso_pyromancer",
+    "options": [
+     {
+      "text": "No. Slow is how anything good gets made.",
+      "impression": "listens",
+      "trust": {
+       "facundo_chronomancer": 1
+      },
+      "reply": [
+       [
+        "facundo_chronomancer",
+        "Que lindo, exactly that. You'd make a good apprentice."
+       ],
+       [
+        "haruto_runemaster",
+        "Then come to my mat at dawn, and we'll see how slow you can be."
+       ]
+      ]
+     },
+     {
+      "text": "A little. Some of us have monsters to fight.",
+      "impression": "jokes",
+      "reply": [
+       [
+        "alonso_pyromancer",
+        "Ha, mijo, the monsters will wait, they always do, que padre."
+       ],
+       [
+        "facundo_chronomancer",
+        "Despacito, the monsters are also slow, mostly."
+       ]
+      ]
+     },
+     {
+      "text": "Teach me one thing each. Slowly.",
+      "impression": "responsible",
+      "trust": {
+       "haruto_runemaster": 1
+      },
+      "reply": [
+       [
+        "haruto_runemaster",
+        "A brush stroke, then, and it will take you a month."
+       ],
+       [
+        "alonso_pyromancer",
+        "And a bowl from me, muchachos, and it will crack, and that's the lesson."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "haruto_runemaster",
+      "No answer, which is a patient answer. Good, sit with us."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_gentle_giants",
+   "cast": [
+    "bruno_templar",
+    "tariq_bloodmage",
+    "iker_guardian"
+   ],
+   "affinity": 0.4,
+   "lines": [
+    [
+     "iker_guardian",
+     "Champions, the three coaches of camp, together at last! Iker, Tariq, Bruno, aupa, the recruits don't stand a chance!"
+    ],
+    [
+     "bruno_templar",
+     "Ha, meu povo, the biggest corner in the world. Tariq lifts them, I teach them to punch, and you make them run till they cry."
+    ],
+    [
+     "tariq_bloodmage",
+     "Slowly, habibi, slowly, with good form. There's time, and nobody gets hurt in my gym."
+    ],
+    [
+     "iker_guardian",
+     "And {player}'s our first recruit of the day, venga! What do you want, champion, laps, lifts or punches?"
+    ]
+   ],
+   "choice": {
+    "asker": "iker_guardian",
+    "options": [
+     {
+      "text": "Punches, Bruno. Show me a jab.",
+      "impression": "backs_me",
+      "trust": {
+       "bruno_templar": 1
+      },
+      "reply": [
+       [
+        "bruno_templar",
+        "Bora, hands up, chin down, now snap it out and back, beautiful, champ!"
+       ],
+       [
+        "tariq_bloodmage",
+        "And elbows in, habibi, or your shoulder will complain tomorrow."
+       ]
+      ]
+     },
+     {
+      "text": "Lifts, Tariq, with proper form.",
+      "impression": "listens",
+      "trust": {
+       "tariq_bloodmage": 1
+      },
+      "reply": [
+       [
+        "tariq_bloodmage",
+        "Good choice, there's time. Feet here, back straight, shwaya shwaya."
+       ],
+       [
+        "iker_guardian",
+        "And then laps, venga, everybody does laps eventually!"
+       ]
+      ]
+     },
+     {
+      "text": "All three at once.",
+      "impression": "reckless",
+      "trust": {
+       "iker_guardian": 1
+      },
+      "reply": [
+       [
+        "iker_guardian",
+        "Aupa, a real champion! Run, lift, punch, repeat, go go go!"
+       ],
+       [
+        "tariq_bloodmage",
+        "Habibi, Iker, please, slowly, all three, or none of them."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "bruno_templar",
+      "No answer means warm up first, meu irmao. Shadowbox with me, bora."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "names_at_the_fire",
+   "cast": [
+    "mauricio_reaper",
+    "yusuf_venomancer",
+    "matias_reaper"
+   ],
+   "affinity": 0.4,
+   "lines": [
+    [
+     "mauricio_reaper",
+     "My honoured guests, a small custom from home. Each of us says one name at the fire tonight, somebody we're carrying with us."
+    ],
+    [
+     "yusuf_venomancer",
+     "Suhad, then, my wife, and the children, all of them, in that order. They're waiting for me, so they won't mind sharing the fire."
+    ],
+    [
+     "matias_reaper",
+     "The old lady on my bus, ya, every morning at the third stop. She gave me a sweet each day, and I never asked her name."
+    ],
+    [
+     "mauricio_reaper",
+     "Then she's the lady from the third stop, mi amigo, and that's a fine name for an altar. {player}, would you give us one?"
+    ]
+   ],
+   "choice": {
+    "asker": "mauricio_reaper",
+    "options": [
+     {
+      "text": "Say a name, quietly.",
+      "impression": "truth",
+      "trust": {
+       "mauricio_reaper": 1
+      },
+      "reply": [
+       [
+        "mauricio_reaper",
+        "Thank you for that, mi amigo. We'll keep it here with the others, by the fire."
+       ],
+       [
+        "yusuf_venomancer",
+        "A good name, habibi. Sit, eat, you've carried it far enough tonight."
+       ]
+      ]
+     },
+     {
+      "text": "Everyone we haven't found yet.",
+      "impression": "protective",
+      "reply": [
+       [
+        "matias_reaper",
+        "That's a lot of people, ya. It's a good answer, though."
+       ],
+       [
+        "mauricio_reaper",
+        "All of them, then, the whole list. Ay, we'll need a bigger altar."
+       ]
+      ]
+     },
+     {
+      "text": "I'd rather just listen tonight.",
+      "impression": "stays_out",
+      "reply": [
+       [
+        "mauricio_reaper",
+        "Of course, that's welcome too. A good guest listens."
+       ],
+       [
+        "yusuf_venomancer",
+        "Then listen and eat, both are medicine."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "matias_reaper",
+      "Nothing, ya, that's fine. Some names stay quiet."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_night_watch",
+   "cast": [
+    "luka_stormbringer",
+    "owen_cultist",
+    "mateo_starcaller"
+   ],
+   "affinity": 0.4,
+   "lines": [
+    [
+     "mateo_starcaller",
+     "Oye, chiquillos, look at that, the clearest sky we've had all month, po. You can see the whole band of the galaxy."
+    ],
+    [
+     "owen_cultist",
+     "Now then, on the M4 at three in the morning I'd pull into a layby just to look at a sky like that. Never told anyone, over."
+    ],
+    [
+     "luka_stormbringer",
+     "On the last crossing at night the sky looked exactly like this over the islands. Calm water, every star in the sea twice."
+    ],
+    [
+     "mateo_starcaller",
+     "Ya, and {player}'s still awake too, the fourth night owl. Which star are you looking at, cachai?"
+    ]
+   ],
+   "choice": {
+    "asker": "mateo_starcaller",
+    "options": [
+     {
+      "text": "The brightest one. Tell me its name.",
+      "impression": "listens",
+      "trust": {
+       "mateo_starcaller": 1
+      },
+      "reply": [
+       [
+        "mateo_starcaller",
+        "Ay, that one, po, I've named it myself, there's no proper name here yet. Sit, I'll tell you why."
+       ],
+       [
+        "owen_cultist",
+        "Get comfy, bach, he's off, this'll take a while."
+       ]
+      ]
+     },
+     {
+      "text": "None. I'm watching the weather.",
+      "impression": "responsible",
+      "trust": {
+       "luka_stormbringer": 1
+      },
+      "reply": [
+       [
+        "luka_stormbringer",
+        "Good, somebody sensible. There's a little wind coming from the west, but it'll hold till dawn."
+       ],
+       [
+        "mateo_starcaller",
+        "Chucha, a weatherman, as bad as Luka."
+       ]
+      ]
+     },
+     {
+      "text": "I'm just enjoying the quiet.",
+      "impression": "stays_out",
+      "reply": [
+       [
+        "owen_cultist",
+        "Now that's the best answer, that is. Quiet's the whole point, over."
+       ],
+       [
+        "luka_stormbringer",
+        "I'll second that. Calm night, nowhere to be, a good crossing."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "owen_cultist",
+      "No answer, that's alright. We'll just keep watching, over."
      ]
     ]
    }
