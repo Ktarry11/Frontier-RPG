@@ -165,11 +165,11 @@ def sea(gx, gy):
 
 #: Kyle, 29 Nov 2026: "For the chasm we can do the gilded canopy trick but with crystals" (tools/make_gemstone_backdrop.py):
 #: the gorge's crystal floor far below, two looser layers of spires rising toward you, violet haze between
-SKY = {"layers": [
-    {"name": "gem_n_far", "tiles": 9, "parallax": 0.22, "drift": 0.0, "mist": 0.26},
-    {"name": "gem_n_mid", "tiles": 13, "parallax": 0.42, "drift": 0.0, "mist": 0.16},
+SKY = {"side_drop": 4.0, "side_dark": 0.86, "side_col": (6, 10, 30), "lip_light": 30.0, "layers": [
+    {"name": "gem_n_far", "tiles": 9, "parallax": 0.22, "drift": 0.0, "mist": 0.18},
+    {"name": "gem_n_mid", "tiles": 13, "parallax": 0.42, "drift": 0.0, "mist": 0.08},
     {"name": "gem_n_near", "tiles": 19, "parallax": 0.62, "drift": 0.0},
-], "sun": 0.35, "underside": 4.0}
+], "sun": 0.14, "underside": 4.0}
 
 
 def plaza_field(P, wp):
@@ -491,7 +491,7 @@ def register_baked(zone):
 
 
 #: crystal dust hanging in the light
-SCREEN_LIGHT = {"layer": "light_sun_bloom", "strength": 0.22, "breathe": 0.08}
+SCREEN_LIGHT = {"layer": "light_sun_bloom", "strength": 0.12, "breathe": 0.08}
 SCREEN_PARTICLES = {"sprites": ["p_mote_arcane"], "count": 6, "size": 0.4, "fall": -2, "wind": 6, "sway": 8,
                     "spin": 0}
 
