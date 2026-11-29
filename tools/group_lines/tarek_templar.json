@@ -1,6 +1,9 @@
 {
  "voice": "tarek_templar.voice.md",
- "arc": {"shape": "let_go", "alt": "burnout"},
+ "arc": {
+  "shape": "let_go",
+  "alt": "burnout"
+ },
  "lines": {
   "g_roast": [
    "Fourteen years keeping water moving through Cairo, everybody, and nothing I ever saw leaked like this party's plans.",
@@ -138,6 +141,15 @@
   "g_loved_after": [
    "Thank you, and I believe you, straight away, with no checking. That's a new habit.",
    "Ha, now you've done it, I'm happy in public. Pass the bread."
+  ],
+  "g_roast_alt_after": "Everybody, that was bad, and I'd laugh, but I haven't slept in two days. I'll laugh tomorrow, maybe.",
+  "g_after_wipe_alt_after": "Everybody down, so drink first, clean water, I made it, and then up. I'll keep working, I always do.",
+  "g_toast_alt_after": "A short one, the food's cold anyway. To my people, who eat and sleep, and I manage neither.",
+  "g_crew_alt_after": "You're my people, everybody, still. I'm running on nothing, though, and I'd rather you heard it from me.",
+  "g_quiet_line_alt_after": "Well, the water's clean, at least.",
+  "g_loved_alt_after": [
+   "Thank you, that helps, really. Sit with me a minute, I'll stop working.",
+   "That's kind, habibi. I'll try to rest on it."
   ]
  },
  "history": [
@@ -146,9 +158,24 @@
    "stage": 0,
    "open": "Have you eaten, {player}? No, sit down, I mean it, I'm not talking until you've had something. Fourteen years on Cairo's water taught me that nothing works on an empty stomach, pumps included.",
    "options": [
-    {"text": "Pumps need feeding?", "reply": "Pumps need power, people need bread, it's the same idea. Everything stops if you forget the basics. Here, take this, and eat.", "trust": 2, "impression": "jokes"},
-    {"text": "You worked on water?", "reply": "Pumping stations, mains, pressure, all the work nobody thinks about until the tap runs dry. Here it's the same, only the poison walks.", "trust": 2, "impression": "listens"},
-    {"text": "I'm fine, really.", "reply": "Everybody says that. Then they fall over at the second fight. Eat, please, then tell me you're fine.", "trust": 2, "impression": "protective"}
+    {
+     "text": "Pumps need feeding?",
+     "reply": "Pumps need power, people need bread, it's the same idea. Everything stops if you forget the basics. Here, take this, and eat.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "You worked on water?",
+     "reply": "Pumping stations, mains, pressure, all the work nobody thinks about until the tap runs dry. Here it's the same, only the poison walks.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "I'm fine, really.",
+     "reply": "Everybody says that. Then they fall over at the second fight. Eat, please, then tell me you're fine.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   },
   {
@@ -156,8 +183,18 @@
    "stage": 1,
    "open": "The orcs at Splintertree have offered me a title twice, {player}. I said no both times. I know what becomes of a man who gets to decide who belongs.",
    "options": [
-    {"text": "Where did you see that?", "reply": "Back home, and in a few other places. It's always the same shape, a man with a stamp. I'd rather have a shovel.", "trust": 2, "impression": "listens"},
-    {"text": "You found a faith here, though.", "reply": "The oaths, yes. They ask what you do, not who you are. Sit with me one evening and I'll explain the difference, if you're serious.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Where did you see that?",
+     "reply": "Back home, and in a few other places. It's always the same shape, a man with a stamp. I'd rather have a shovel.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You found a faith here, though.",
+     "reply": "The oaths, yes. They ask what you do, not who you are. Sit with me one evening and I'll explain the difference, if you're serious.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -165,8 +202,18 @@
    "stage": 2,
    "open": "My father was a pharmacist, {player}, and my mother taught primary school. My little sister Salma was the loud one. When I was in Berlin she sent me messages about nothing, every single day, so I'd know she was still there. None of them are on the lists.",
    "options": [
-    {"text": "That doesn't mean they're gone.", "reply": "No, it doesn't, I know exactly how little it means. That's the trouble with understanding probability. But thank you.", "trust": 3, "impression": "listens"},
-    {"text": "What did she send you?", "reply": "Pictures of her lunch, mostly, and the cat, and complaints about traffic. I'd give anything for one more picture of her lunch.", "trust": 2, "impression": "protective"}
+    {
+     "text": "That doesn't mean they're gone.",
+     "reply": "No, it doesn't, I know exactly how little it means. That's the trouble with understanding probability. But thank you.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "What did she send you?",
+     "reply": "Pictures of her lunch, mostly, and the cat, and complaints about traffic. I'd give anything for one more picture of her lunch.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -174,22 +221,46 @@
   "friend": {
    "open": "You've seen me tap my pocket, {player}. It's a red pen. It belonged to Omar. He taught chemistry, he laughed at everything, and he marked my drawings in red as if they were homework. We were together six years, carefully, and then I had to leave Cairo, and he couldn't.",
    "options": [
-    {"text": "Tell me about him.", "reply": "He laughed at everything, me most of all. I learned to laugh from him, I didn't know how before. It's the thing I kept.", "trust": 3},
-    {"text": "Thank you for trusting me.", "reply": "Here nobody flinches when I say his name. You didn't either. That's why I could tell you.", "trust": 3}
+    {
+     "text": "Tell me about him.",
+     "reply": "He laughed at everything, me most of all. I learned to laugh from him, I didn't know how before. It's the thing I kept.",
+     "trust": 3
+    },
+    {
+     "text": "Thank you for trusting me.",
+     "reply": "Here nobody flinches when I say his name. You didn't either. That's why I could tell you.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "I build things to last, {player}, wells, walls, mains. Nobody before you has been allowed to build anything with me. I'd trust you with the drawings, the numbers, all of it.",
    "options": [
-    {"text": "We'll build it properly, Tarek.", "reply": "Properly, yes, and slowly, and with dinner in the middle. Good, then that's agreed.", "trust": 3},
-    {"text": "Even the red pen?", "reply": "Even that, one day. He'd like you, you know. He'd mark you in red and laugh.", "trust": 3}
+    {
+     "text": "We'll build it properly, Tarek.",
+     "reply": "Properly, yes, and slowly, and with dinner in the middle. Good, then that's agreed.",
+     "trust": 3
+    },
+    {
+     "text": "Even the red pen?",
+     "reply": "Even that, one day. He'd like you, you know. He'd mark you in red and laugh.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sat down, ate together, and sorted it out properly. All square now, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Tarek.", "reply": "Thank you, {player}, it's much easier to travel with a clean spring between us.", "trust": 2},
-    {"text": "Did you feed them first?", "reply": "Of course I did, that's half the method. The other half is listening.", "trust": 2}
+    {
+     "text": "Good, Tarek.",
+     "reply": "Thank you, {player}, it's much easier to travel with a clean spring between us.",
+     "trust": 2
+    },
+    {
+     "text": "Did you feed them first?",
+     "reply": "Of course I did, that's half the method. The other half is listening.",
+     "trust": 2
+    }
    ]
   }
  }

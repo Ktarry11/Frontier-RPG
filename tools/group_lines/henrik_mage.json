@@ -1,6 +1,9 @@
 {
  "voice": "henrik_mage.voice.md",
- "arc": {"shape": "let_go", "alt": "fray"},
+ "arc": {
+  "shape": "let_go",
+  "alt": "fray"
+ },
  "lines": {
   "g_roast": [
    "Twenty one years as a structural engineer, everyone, and I have never seen a load distributed as badly as this party distributes responsibility.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Thank you, and I accept that without reservation, which is a first.",
    "That's kind, and I'll file it under things I believe."
+  ],
+  "g_roast_alt_after": "Everyone, that was outside tolerance, and so am I lately. Still, I've seen worse structures stand up.",
+  "g_after_wipe_alt_after": "Everyone down, so we rebuild from the base. My hands are shaking, ja, but the calculation still holds.",
+  "g_toast_alt_after": "Skal, a short one, steadier than my hands. To everyone here, who've held more load than I estimated.",
+  "g_crew_alt_after": "People still ask me before they build, everyone. I've started telling them my own margin is thin, which is honest.",
+  "g_quiet_line_alt_after": "Well, that's near the limit.",
+  "g_loved_alt_after": [
+   "Thank you, that's within tolerance. Barely, but within.",
+   "Kind of you. It steadies the hands, which I'll admit I need."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Before we start, {player}, what is the actual objective? Twenty one years as a structural engineer in Copenhagen, and I never once agreed to build something before I knew what it was for.",
    "options": [
-    {"text": "To survive, mostly.", "reply": "Good, a clear objective. I can work with that. Survival has a very well defined failure mode.", "trust": 2, "impression": "jokes"},
-    {"text": "You were an engineer?", "reply": "Structures, bridges mostly. I was the person who said no to architects. It made me very unpopular and kept a lot of people alive.", "trust": 2, "impression": "listens"},
-    {"text": "I'll tell you as we go.", "reply": "That's outside my tolerance, but I'll accept it this once. Please tell me early, not late.", "trust": 2, "impression": "truth"}
+    {
+     "text": "To survive, mostly.",
+     "reply": "Good, a clear objective. I can work with that. Survival has a very well defined failure mode.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "You were an engineer?",
+     "reply": "Structures, bridges mostly. I was the person who said no to architects. It made me very unpopular and kept a lot of people alive.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "I'll tell you as we go.",
+     "reply": "That's outside my tolerance, but I'll accept it this once. Please tell me early, not late.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "Frost magic rewards caution more than boldness, {player}. I've calculated my own limits to four significant figures, and I never approach them. That method is the whole reason I'm alive.",
    "options": [
-    {"text": "Never?", "reply": "Never, not once in three years. I stop at seventy percent. Other mages think it's timid. Other mages are mostly dead.", "trust": 2, "impression": "listens"},
-    {"text": "What's in the Frostward Descent?", "reply": "Ice that behaves like steel, and I'm writing a standard for it. Load ratings, failure points. Somebody here should know how much the ice will hold.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Never?",
+     "reply": "Never, not once in three years. I stop at seventy percent. Other mages think it's timid. Other mages are mostly dead.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "What's in the Frostward Descent?",
+     "reply": "Ice that behaves like steel, and I'm writing a standard for it. Load ratings, failure points. Somebody here should know how much the ice will hold.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My wife Mette taught physics at the university, {player}. We argued about everything for twenty five years, happily. Our sons are in Aarhus and London. I find I keep saving arguments up for her.",
    "options": [
-    {"text": "What did you argue about?", "reply": "Whether the bridge on the harbour was over engineered. It was, and she was right, and I never once admitted it. I'd admit it now.", "trust": 3, "impression": "listens"},
-    {"text": "Save them up, then.", "reply": "I am, yes, in a notebook. It's quite long now.", "trust": 2, "impression": "protective"}
+    {
+     "text": "What did you argue about?",
+     "reply": "Whether the bridge on the harbour was over engineered. It was, and she was right, and I never once admitted it. I'd admit it now.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Save them up, then.",
+     "reply": "I am, yes, in a notebook. It's quite long now.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "There's a calculation I start every night, {player}, and I stop at the same point every time. It's about where Mette would have been when it happened. I know the building. I know the load. I've never let myself finish it.",
    "options": [
-    {"text": "You don't have to finish it tonight.", "reply": "No, I don't, and thank you. It's the first time anyone's known it was there.", "trust": 3},
-    {"text": "I'll be here when you do.", "reply": "Then perhaps I will, one night, though not tonight.", "trust": 3}
+    {
+     "text": "You don't have to finish it tonight.",
+     "reply": "No, I don't, and thank you. It's the first time anyone's known it was there.",
+     "trust": 3
+    },
+    {
+     "text": "I'll be here when you do.",
+     "reply": "Then perhaps I will, one night, though not tonight.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "I've calculated a great many things, {player}, and I can't put a margin on this. I'd trust you with any load, at any limit. That's the most an engineer can say.",
    "options": [
-    {"text": "Then we hold together, Henrik.", "reply": "Ja, we hold. And for once I won't check the figures.", "trust": 3},
-    {"text": "No margin at all?", "reply": "No margin at all, which is extremely uncomfortable, and I find I don't mind.", "trust": 3}
+    {
+     "text": "Then we hold together, Henrik.",
+     "reply": "Ja, we hold. And for once I won't check the figures.",
+     "trust": 3
+    },
+    {
+     "text": "No margin at all?",
+     "reply": "No margin at all, which is extremely uncomfortable, and I find I don't mind.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sat down and resolved it, calmly, on the evidence. It's settled, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Henrik.", "reply": "Thank you, {player}. The structure is sounder for it.", "trust": 2},
-    {"text": "Did you bring figures?", "reply": "Several pages of them. They brought coffee, which was more persuasive.", "trust": 2}
+    {
+     "text": "Good, Henrik.",
+     "reply": "Thank you, {player}. The structure is sounder for it.",
+     "trust": 2
+    },
+    {
+     "text": "Did you bring figures?",
+     "reply": "Several pages of them. They brought coffee, which was more persuasive.",
+     "trust": 2
+    }
    ]
   }
  }
