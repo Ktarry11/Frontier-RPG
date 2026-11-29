@@ -497,7 +497,7 @@ ZONE_BACKGROUND.update({
     "The Shattered Reaches": "cb_shattered_reaches", "Anchorhold": "cb_anchorhold",
     "The Severed Vein": "cb_severed_vein", "The Hanging Deep": "cb_hanging_deep",
     "The Gilded Canopy": "cb_gilded_canopy", "Loftwood": "cb_loftwood",
-    "The Lenswold": "cb_white_expanse",   # until the Lenswold's own background lands (art sheet to come)
+    "The Lenswold": "cb_white_expanse", "Lowstair": "cb_white_expanse",   # until the Lenswold's own background lands (art sheet to come)
     "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
     "The Stormreach": "cb_stormreach", "The Pylon Fields": "cb_pylon_fields", "The Boneshelf": "cb_boneshelf",
     "The Felling Camp": "cb_felling_camp", "The Strangled Sanctuary": "cb_strangled_sanctuary",

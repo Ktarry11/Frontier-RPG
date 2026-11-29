@@ -28,7 +28,8 @@
     "ct_firstlight": "*",
     "ct_lumen_reach": "*",
     "ct_anchorhold": "*",
-    "ct_loftwood": "*"
+    "ct_loftwood": "*",
+    "ct_lowstair": "*"
   },
   "profession_trainers": {
     "pt_vot_forge": [
@@ -608,6 +609,23 @@
       "skinning"
     ],
     "pt_loft_hearth": [
+      "cooking",
+      "fishing"
+    ],
+    "pt_low_forge": [
+      "blacksmithing",
+      "mining"
+    ],
+    "pt_low_herbs": [
+      "herbalism",
+      "alchemy"
+    ],
+    "pt_low_cloth": [
+      "tailoring",
+      "leatherworking",
+      "skinning"
+    ],
+    "pt_low_hearth": [
       "cooking",
       "fishing"
     ]

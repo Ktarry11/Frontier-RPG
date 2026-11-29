@@ -621,6 +621,16 @@
         122
       ],
       "continent": "eastern_kingdoms"
+    },
+    "lowstair": {
+      "name": "Lowstair",
+      "zone": "Lowstair",
+      "master": "ls_skiffmaster",
+      "pos": [
+        -24,
+        134
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -995,6 +1005,12 @@
       "inn"
     ],
     "ah_skiffmaster": [
+      "flight"
+    ],
+    "ls_innkeeper": [
+      "inn"
+    ],
+    "ls_skiffmaster": [
       "flight"
     ]
   }

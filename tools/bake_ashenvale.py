@@ -922,6 +922,16 @@ LENSWOLD_SHEET.update({
     "av_cliff_a":        _cs("cs_wall_white_marble"),
     "av_cliff_b":        _cs("cs_wall_ruined_marble"),
 })
+#: Lowstair, the Lenswold's college: white avenues and terrace paving through every court, silver marble in the halls'
+#: forecourts, clipped lawn in the Quad's squares, flower beds in the physic garden
+LOWSTAIR_SHEET = dict(LENSWOLD_SHEET)
+LOWSTAIR_SHEET.update({
+    "av_forest_floor":   _cs("cs_manicured_turf"),
+    "av_elven_paving":   _cs("cs_terrace_paving"),
+    "av_mossy_cobble":   _cs("cs_silver_marble"),
+    "av_road_centre":    _cs("cs_white_avenue"),
+    "av_road_edge":      _cs("cs_terrace_paving"),
+})
 #: Loftwood, the Canopy's hanging village: treehouse boards on the platforms, rope decking on the plank walks and the ring
 #: ("plaza"), the inn's planks in the courts, moss and gold flowers in the Bloomwardens' gardens
 LOFTWOOD_SHEET = dict(GILDED_CANOPY_SHEET)
@@ -1164,6 +1174,7 @@ ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_S
                "caelora_gilded_canopy": GILDED_CANOPY_SHEET,
                "caelora_loftwood": LOFTWOOD_SHEET,
                "caelora_lenswold": LENSWOLD_SHEET,
+               "caelora_lowstair": LOWSTAIR_SHEET,
                "worldtree_anchorfields": ANCHOR_SHEET,
                "worldtree_keelstone": KEELSTONE_SHEET,
                "worldtree_aurelion": AURELION_SHEET,
@@ -1699,7 +1710,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
