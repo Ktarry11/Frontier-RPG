@@ -3061,5 +3061,349 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_patient_hands",
+  "cast": [
+   "facundo_chronomancer",
+   "haruto_runemaster",
+   "alonso_pyromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "alonso_pyromancer",
+    "Muchachos, look at us, three old craftsmen at one fire. A watchmaker, a calligrapher and a potter, and not one of us in a hurry."
+   ],
+   [
+    "haruto_runemaster",
+    "The ink decides when it's ready. The kiln decides. The spring decides. We only wait, correctly."
+   ],
+   [
+    "facundo_chronomancer",
+    "Che, that's the whole trade, isn't it. Listen first, touch second, never force it."
+   ],
+   [
+    "alonso_pyromancer",
+    "And {player} watches us like we're mad, mijo, I can see it. What do you think, are we wasting our lives being slow?"
+   ]
+  ],
+  "choice": {
+   "asker": "alonso_pyromancer",
+   "options": [
+    {
+     "text": "No. Slow is how anything good gets made.",
+     "impression": "listens",
+     "trust": {
+      "facundo_chronomancer": 1
+     },
+     "reply": [
+      [
+       "facundo_chronomancer",
+       "Que lindo, exactly that. You'd make a good apprentice."
+      ],
+      [
+       "haruto_runemaster",
+       "Then come to my mat at dawn, and we'll see how slow you can be."
+      ]
+     ]
+    },
+    {
+     "text": "A little. Some of us have monsters to fight.",
+     "impression": "jokes",
+     "reply": [
+      [
+       "alonso_pyromancer",
+       "Ha, mijo, the monsters will wait, they always do, que padre."
+      ],
+      [
+       "facundo_chronomancer",
+       "Despacito, the monsters are also slow, mostly."
+      ]
+     ]
+    },
+    {
+     "text": "Teach me one thing each. Slowly.",
+     "impression": "responsible",
+     "trust": {
+      "haruto_runemaster": 1
+     },
+     "reply": [
+      [
+       "haruto_runemaster",
+       "A brush stroke, then, and it will take you a month."
+      ],
+      [
+       "alonso_pyromancer",
+       "And a bowl from me, muchachos, and it will crack, and that's the lesson."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "haruto_runemaster",
+     "No answer, which is a patient answer. Good, sit with us."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_gentle_giants",
+  "cast": [
+   "bruno_templar",
+   "tariq_bloodmage",
+   "iker_guardian"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "iker_guardian",
+    "Champions, the three coaches of camp, together at last! Iker, Tariq, Bruno, aupa, the recruits don't stand a chance!"
+   ],
+   [
+    "bruno_templar",
+    "Ha, meu povo, the biggest corner in the world. Tariq lifts them, I teach them to punch, and you make them run till they cry."
+   ],
+   [
+    "tariq_bloodmage",
+    "Slowly, habibi, slowly, with good form. There's time, and nobody gets hurt in my gym."
+   ],
+   [
+    "iker_guardian",
+    "And {player}'s our first recruit of the day, venga! What do you want, champion, laps, lifts or punches?"
+   ]
+  ],
+  "choice": {
+   "asker": "iker_guardian",
+   "options": [
+    {
+     "text": "Punches, Bruno. Show me a jab.",
+     "impression": "backs_me",
+     "trust": {
+      "bruno_templar": 1
+     },
+     "reply": [
+      [
+       "bruno_templar",
+       "Bora, hands up, chin down, now snap it out and back, beautiful, champ!"
+      ],
+      [
+       "tariq_bloodmage",
+       "And elbows in, habibi, or your shoulder will complain tomorrow."
+      ]
+     ]
+    },
+    {
+     "text": "Lifts, Tariq, with proper form.",
+     "impression": "listens",
+     "trust": {
+      "tariq_bloodmage": 1
+     },
+     "reply": [
+      [
+       "tariq_bloodmage",
+       "Good choice, there's time. Feet here, back straight, shwaya shwaya."
+      ],
+      [
+       "iker_guardian",
+       "And then laps, venga, everybody does laps eventually!"
+      ]
+     ]
+    },
+    {
+     "text": "All three at once.",
+     "impression": "reckless",
+     "trust": {
+      "iker_guardian": 1
+     },
+     "reply": [
+      [
+       "iker_guardian",
+       "Aupa, a real champion! Run, lift, punch, repeat, go go go!"
+      ],
+      [
+       "tariq_bloodmage",
+       "Habibi, Iker, please, slowly, all three, or none of them."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "bruno_templar",
+     "No answer means warm up first, meu irmao. Shadowbox with me, bora."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "names_at_the_fire",
+  "cast": [
+   "mauricio_reaper",
+   "yusuf_venomancer",
+   "matias_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "mauricio_reaper",
+    "My honoured guests, a small custom from home. Each of us says one name at the fire tonight, somebody we're carrying with us."
+   ],
+   [
+    "yusuf_venomancer",
+    "Suhad, then, my wife, and the children, all of them, in that order. They're waiting for me, so they won't mind sharing the fire."
+   ],
+   [
+    "matias_reaper",
+    "The old lady on my bus, ya, every morning at the third stop. She gave me a sweet each day, and I never asked her name."
+   ],
+   [
+    "mauricio_reaper",
+    "Then she's the lady from the third stop, mi amigo, and that's a fine name for an altar. {player}, would you give us one?"
+   ]
+  ],
+  "choice": {
+   "asker": "mauricio_reaper",
+   "options": [
+    {
+     "text": "Say a name, quietly.",
+     "impression": "truth",
+     "trust": {
+      "mauricio_reaper": 1
+     },
+     "reply": [
+      [
+       "mauricio_reaper",
+       "Thank you for that, mi amigo. We'll keep it here with the others, by the fire."
+      ],
+      [
+       "yusuf_venomancer",
+       "A good name, habibi. Sit, eat, you've carried it far enough tonight."
+      ]
+     ]
+    },
+    {
+     "text": "Everyone we haven't found yet.",
+     "impression": "protective",
+     "reply": [
+      [
+       "matias_reaper",
+       "That's a lot of people, ya. It's a good answer, though."
+      ],
+      [
+       "mauricio_reaper",
+       "All of them, then, the whole list. Ay, we'll need a bigger altar."
+      ]
+     ]
+    },
+    {
+     "text": "I'd rather just listen tonight.",
+     "impression": "stays_out",
+     "reply": [
+      [
+       "mauricio_reaper",
+       "Of course, that's welcome too. A good guest listens."
+      ],
+      [
+       "yusuf_venomancer",
+       "Then listen and eat, both are medicine."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "matias_reaper",
+     "Nothing, ya, that's fine. Some names stay quiet."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_night_watch",
+  "cast": [
+   "luka_stormbringer",
+   "owen_cultist",
+   "mateo_starcaller"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "mateo_starcaller",
+    "Oye, chiquillos, look at that, the clearest sky we've had all month, po. You can see the whole band of the galaxy."
+   ],
+   [
+    "owen_cultist",
+    "Now then, on the M4 at three in the morning I'd pull into a layby just to look at a sky like that. Never told anyone, over."
+   ],
+   [
+    "luka_stormbringer",
+    "On the last crossing at night the sky looked exactly like this over the islands. Calm water, every star in the sea twice."
+   ],
+   [
+    "mateo_starcaller",
+    "Ya, and {player}'s still awake too, the fourth night owl. Which star are you looking at, cachai?"
+   ]
+  ],
+  "choice": {
+   "asker": "mateo_starcaller",
+   "options": [
+    {
+     "text": "The brightest one. Tell me its name.",
+     "impression": "listens",
+     "trust": {
+      "mateo_starcaller": 1
+     },
+     "reply": [
+      [
+       "mateo_starcaller",
+       "Ay, that one, po, I've named it myself, there's no proper name here yet. Sit, I'll tell you why."
+      ],
+      [
+       "owen_cultist",
+       "Get comfy, bach, he's off, this'll take a while."
+      ]
+     ]
+    },
+    {
+     "text": "None. I'm watching the weather.",
+     "impression": "responsible",
+     "trust": {
+      "luka_stormbringer": 1
+     },
+     "reply": [
+      [
+       "luka_stormbringer",
+       "Good, somebody sensible. There's a little wind coming from the west, but it'll hold till dawn."
+      ],
+      [
+       "mateo_starcaller",
+       "Chucha, a weatherman, as bad as Luka."
+      ]
+     ]
+    },
+    {
+     "text": "I'm just enjoying the quiet.",
+     "impression": "stays_out",
+     "reply": [
+      [
+       "owen_cultist",
+       "Now that's the best answer, that is. Quiet's the whole point, over."
+      ],
+      [
+       "luka_stormbringer",
+       "I'll second that. Calm night, nowhere to be, a good crossing."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "owen_cultist",
+     "No answer, that's alright. We'll just keep watching, over."
+    ]
+   ]
+  }
  }
 ]
