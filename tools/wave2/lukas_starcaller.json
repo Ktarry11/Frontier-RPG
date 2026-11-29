@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The North Shardcut",
+    "dials": {
+      "warmth": 1.0,
+      "nerve": 1.6,
+      "pride": 0.8,
+      "restless": 0.7
+    },
+    "likes": [
+      "new_ground",
+      "boss"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Servus, I'm Lukas. I watch the night crews on the ledges. If you hear rock moving above you, you move first and ask me later.",
+      "acquaintance": "I'm from Hall, outside Innsbruck, in the Tyrol. I was a night-shift ski patroller above the city for nine years, grooming the runs and fetching people off the mountain in the dark. Most nights it was quiet, just me, the snow and the moon. I liked it that way.",
+      "companion": "There was a man I worked beside for eight years, Toni. He talked enough for both of us, so I never had to. We were checking a slope a hundred metres apart when the light came. My beacon's been searching for his signal ever since, and it's never found it.",
+      "friend": "The crews told me something last week. A year ago, before a collapse, somebody saw an Earthborn man in a red jacket in the Old Workings. Patrol jackets are red. I've been standing on these ledges every night, a few hundred metres from those galleries. I need to go down and look, with the beacon, and I'd like you beside me.",
+      "sworn": "It was his beacon, still working, on a little cairn the crews built after the collapse. He died a year ago, a few hundred metres from where I've been every night. I switched it off and sat with him. It's a terrible thing to say, but I'm glad I know where he is now."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to go down into the Old Workings with him, following his avalanche beacon.",
+        "options": [
+          {
+            "text": "We'll find him, wherever he is.",
+            "trust": 12,
+            "reply": "Thank you. Dress warm, it's cold down there, and stay where I can see your lamp."
+          },
+          {
+            "text": "Are you sure you want to know?",
+            "trust": 0,
+            "reply": "No, I'm not sure. But not knowing is worse, I've tried it for long enough."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's already on his feet, counting heads under the moonlight.",
+        "line": "Everyone answer me, one at a time. We went onto that slope without checking it, and it came down on us.",
+        "options": [
+          {
+            "text": "You warned us. We should have listened.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Next time you will. I've buried enough people who didn't."
+          },
+          {
+            "text": "Nobody could have seen that coming.",
+            "trust": 0,
+            "mood": -3,
+            "reply": "Somebody always can, if they look. That's the whole job."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "There's a night crew on the ledges without anyone watching the rock above them. If we're not doing anything, I should be there.",
+      "leaving_good": "Clean run, nobody hurt, and the weather held. I'll head back to the Shardcut before the night shift starts.",
+      "leaving_bored": "Nothing's happened for days, and the ledges need watching. I'm back to the Shardcut.",
+      "after_wipe": "Lie still and let me count you. Then we'll talk about the slope we shouldn't have crossed.",
+      "wipe_warning": "Twice now it's come down on us. Once more and I'm calling it, the way I'd close a run.",
+      "wipe_leave": "No, I'm closing this one. I won't bring people off the mountain who didn't have to be up there. You'll find me on the ledges in the Shardcut.",
+      "zone_warning": "Bad conditions, all of them. On the mountain I'd have closed this slope hours ago.",
+      "zone_leave": "I'm going back down, and you should too. This is beyond us. Look for my lamp in the Shardcut.",
+      "gear_refuse": "Sorry, I'll hang on to that. On the mountain you don't hand over the gear that keeps you alive.",
+      "gear_taken": "Take it, passt schon. I'll manage with what I've got.",
+      "gear_short": "My armour's dented where the rock caught it. Anything heavy would be welcome.",
+      "gear_upgrade": "That's solid, thank you. It's like getting a new jacket at the start of the season.",
+      "back": "Servus again, the crews have a lamp burning for me, so I can come out for a while. Which way are we heading?",
+      "send_word": "Lukas has sent word from the North Shardcut. The nights are quiet on the ledges, and he's ready to come out.",
+      "walkout_talk": "I closed the run on you without much warning, and I should explain. Sit down a minute.",
+      "neglect": "So the lamp worked after all. I'd started checking the ledges for your tracks.",
+      "asked_to_stay": "Another run's fine, but after that the night crews need me back.",
+      "on_break": "Lukas is watching the night crews on the ledges of the North Shardcut. He'll be ready to come out again soon.",
+      "mail_yes": "Good to hear from you. I'll see you in {town} the day after tomorrow, weather permitting.",
+      "mail_later": "Not this week, I'm afraid. There's loose rock above the cutting ledges and I'm watching it every night, so I'll write soon.",
+      "mail_see_me": "That's better said face to face. Come up to the ledges in the Shardcut, I'll keep the lamp lit."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Somewhere warm with something hot to drink, please. I've been cold since I got here.",
+        "kind": "open"
+      },
+      {
+        "text": "Anything with schnapps in it, if they've heard of schnapps up here.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "All heads counted, and the rock stayed where it was. I'd call that a quiet night on the mountain.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "Down and done. Check your footing before you celebrate.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Rock coming, move! Behind me, quickly!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Listen to that wind across the ledges. Watch the slope above us, please.",
+        "kind": "open"
+      }
+    ]
+  }
+}

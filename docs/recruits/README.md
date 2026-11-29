@@ -309,3 +309,7 @@ fourth).
 | 120 | Nadim Saab | Pyromancer 15 | Loftwood (the Gilded Canopy) | `nadim_saab.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
 | 121 | Florian Weber | Runemaster 18 | Lowstair (the Lenswold) | `florian_weber.md` | Sad | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
 | 122 | Valeria Sanz | Cultist 22 | The Crownlands | `valeria_sanz.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 123 | Ines Calderon | Druid 11 | The Gilded Canopy | `ines_calderon.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 124 | Lukas Brenner | Starcaller 11 | The North Shardcut | `lukas_brenner.md` | Sad | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 125 | Rafael Mendes | Tinker 17 | Lowstair (the Lenswold) | `rafael_mendes.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 126 | Samir Haddadin | Stormbringer 22 | The Coffer Ring | `samir_haddadin.md` | Still unknown | Draft 1, Waves 2 to 4 done (29 Nov 2026) |

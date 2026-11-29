@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The Gilded Canopy",
+    "dials": {
+      "warmth": 1.6,
+      "nerve": 1.0,
+      "pride": 0.7,
+      "restless": 0.6
+    },
+    "likes": [
+      "new_ground",
+      "full_party"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Hola, cariño, I'm Ines. Mind where you step, those little green things by your boot were seeds yesterday.",
+      "acquaintance": "I'm from Seville, from Triana, across the river. For five years I looked after the orange trees in the cathedral courtyard, the oldest in the city. I knew every one of them by its bark, and the tourists always wanted photos with me as long as they didn't pick the fruit.",
+      "companion": "Mira, I'll tell you what keeps me awake. Everything I plant up here grows overnight, much bigger than it should, and the whole forest is growing faster than anyone's ever seen. The Pruners say the surge will strangle the Canopy. Some nights I lie in my garden and wonder if it started the day I arrived.",
+      "friend": "I've got one seed left from the oldest orange tree in the cathedral courtyard. I've been too frightened to plant it, in case it turns into something wild like everything else does. I want to plant it in the old keepers' glade, where the Gnawers have been digging up the roots, and the Pruners say they'll burn anything I put there. Will you guard it with me while it grows?",
+      "sworn": "It's an ordinary orange tree, cariño, ordinary size, and covered in blossom. It smells exactly like Seville in spring. Even the Pruners stopped to breathe it in, and the keepers say it can stay. I sat under it and cried like a fool, and I don't care who saw."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "She's asked you to help her plant and guard her last seed from home.",
+        "options": [
+          {
+            "text": "Plant it. Nothing touches that tree while I'm standing there.",
+            "trust": 12,
+            "reply": "Ay, thank you. Bring a blanket, it's going to be a long night, and I'll bring the water."
+          },
+          {
+            "text": "What if it grows wild like the others?",
+            "trust": 0,
+            "reply": "Then I'll cut it back with my own hands. I'm a gardener, that's part of the job."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe she's kneeling in the dirt, pressing her hands to the ground, and something green is pushing up round everyone.",
+        "line": "Lie still, everyone, let the ground do some of the work. We went in too fast, like pulling a plant up to see if the roots have grown.",
+        "options": [
+          {
+            "text": "You're right. We'll go slower next time.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Good, slow is how anything worth having grows. Now drink some water."
+          },
+          {
+            "text": "We just needed more healing.",
+            "trust": 0,
+            "mood": -3,
+            "reply": "I can't heal faster than you can run into trouble, cariño, and nobody else can either."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "My garden's going to grow over my shelter if I'm away much longer for nothing. Find us something to do, por favor.",
+      "leaving_good": "Everyone's home in one piece, and that's my favourite harvest. I'll go and see how my garden's managed without me.",
+      "leaving_bored": "A whole week sitting about, and my garden on the west side's going wild without me. I'll see you soon, cariño.",
+      "after_wipe": "Stay down a moment, let me get some green under you. Then we can talk about what went wrong.",
+      "wipe_warning": "That's twice now. I can mend you, but I can't keep pulling you out of the same hole.",
+      "wipe_leave": "No, I need to stop for a while. I can't watch it happen again. You know where my garden is in the Canopy.",
+      "zone_warning": "This ground's far too hard for us, cariño. Even weeds know when not to grow somewhere.",
+      "zone_leave": "I won't stay here, it's beyond all of us. Come and find me in my garden when we're ready.",
+      "gear_refuse": "Ay, no, I need that one. A gardener can't work without her tools.",
+      "gear_taken": "Have it, it'll do more good on you. I've grown things from less.",
+      "gear_short": "My robes are more patches than robe by now. Something soft that doesn't snag on branches would be lovely.",
+      "gear_upgrade": "Que bonito, it's like being given new gloves in spring.",
+      "back": "Hola again, I've asked the keepers to water my garden. Where are we going today?",
+      "send_word": "Ines has sent word from her garden in the Gilded Canopy. It's growing well without her, and she's ready to come out.",
+      "walkout_talk": "You deserved better than me walking off with no word. Sit with me a moment, cariño, and I'll tell you what happened.",
+      "neglect": "Ay, you came back! I was starting to think you'd forgotten where I planted myself.",
+      "asked_to_stay": "I'll stay for another, but then my garden needs me.",
+      "on_break": "Ines is tending her garden in the Gilded Canopy. She'll be ready to come out again soon.",
+      "mail_yes": "Que bien, a letter! I'll be in {town} in two days, and I'll bring you something that's flowering.",
+      "mail_later": "Not yet, cariño. The Gnawers dug up half the keepers' glade and I'm replanting it. Soon, I promise.",
+      "mail_see_me": "That needs a proper conversation, not paper. Come to my garden in the Canopy and we'll talk under the leaves."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Is there a market? I'd love to see what seeds they sell up here.",
+        "kind": "open"
+      },
+      {
+        "text": "Somewhere with flowers on the table, if it exists, por favor.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everyone's still growing, so to speak. I'll call that a good day's gardening.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "It's gone, gracias a Dios. Hold still now, every one of you, while I mend those scratches.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Come in nearer, please, I can't reach you through the thorns!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Feel how hard this soil is. Whatever grows here has had to fight for it.",
+        "kind": "open"
+      }
+    ]
+  }
+}

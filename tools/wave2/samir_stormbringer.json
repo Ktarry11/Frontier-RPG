@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The Coffer Ring",
+    "dials": {
+      "warmth": 1.3,
+      "nerve": 1.4,
+      "pride": 0.9,
+      "restless": 0.6
+    },
+    "likes": [
+      "full_party",
+      "quest"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Good to meet you, I'm Samir. I help Farbeacon's signallers talk the skiffs in through the storm. Stay where I can see you and we'll get along.",
+      "acquaintance": "Amman, in Jordan. For twelve years I was an air-traffic controller in the tower at the main airport, keeping planes apart in the sky. It's a job where nothing exciting happening is the whole point, and I was very, very good at nothing exciting happening.",
+      "companion": "I've got two boys, Yazan and Omar, eight and five. Football mad, both of them, and I coach the little one's team on Fridays, badly. My wife Dana is a pharmacist, and she's the clever one. What frightens me most is that the boys will grow up and not remember my face.",
+      "friend": "I was talking a flight down onto the runway when the light came, a hundred and eighty people on board. The screen went white mid-sentence and the frequency went silent. Last night, in the storm, I heard a voice on the wind reading out that flight's callsign. It came from the Gnawed Rim. I need to go and listen, and I'd like you there.",
+      "sworn": "There was nothing there but the wind, playing my own last words back to me. Then the storm calmed and the voice stopped. I don't know if it was them, or the storm, or something that listens up here. I've decided to believe they landed safely, inshallah. It's the only belief that lets me keep working."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to follow a voice on the wind to the Gnawed Rim with him.",
+        "options": [
+          {
+            "text": "Let's hear the end of the transmission.",
+            "trust": 12,
+            "reply": "Copy that, and thank you. Bring something warm, it'll be cold and loud out there."
+          },
+          {
+            "text": "It might just be the storm.",
+            "trust": 0,
+            "reply": "It might well be. I've heard storms on the radio for twelve years, and this didn't sound like one."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's sitting up slowly, calmly going over what happened, step by step.",
+        "line": "Let's go over it from the start, calmly. Two of us were in the same airspace at the same time, and that's how collisions happen.",
+        "options": [
+          {
+            "text": "Then we space ourselves out next time.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Exactly, keep your separation. Simple rules keep people alive."
+          },
+          {
+            "text": "It wasn't anyone's fault.",
+            "trust": 2,
+            "mood": -2,
+            "reply": "It rarely is one person's fault. That doesn't mean we can't do better."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "We've been holding for a long time with nowhere to land. If there's nothing for us, the skiffs at Farbeacon need me.",
+      "leaving_good": "Everyone home safely, which is exactly how I like it. I'll head back to Farbeacon before the next storm.",
+      "leaving_bored": "Days in a holding pattern, and there are skiffs coming in at Farbeacon. I should go back to them.",
+      "after_wipe": "Everyone check in, one at a time, please. Then we'll go over it calmly from the beginning.",
+      "wipe_warning": "Two collisions now. One more and I'm grounding myself, for everyone's sake.",
+      "wipe_leave": "I'm grounding myself for a while. I won't keep watching people fall out of the sky. You'll find me at Farbeacon on the Coffer Ring.",
+      "zone_warning": "Conditions here are well beyond our limits. I'd divert, and I'd divert now.",
+      "zone_leave": "I'm diverting, and I'd advise you to do the same. You'll find me at Farbeacon.",
+      "gear_refuse": "A controller needs his equipment, so I'll keep that one, if you don't mind.",
+      "gear_taken": "Please, take it. I can manage with what's left.",
+      "gear_short": "My robes are thin for this wind. Something warm and well made would be very welcome.",
+      "gear_upgrade": "That's very fine work, thank you. Dana would say I finally look the part.",
+      "back": "Back on frequency, everybody. The signallers can manage without me for a while. Where are we headed?",
+      "send_word": "Samir has sent word from Farbeacon on the Coffer Ring. The storms are quiet, and he's ready to come out.",
+      "walkout_talk": "I left abruptly, and you deserve an explanation. Please sit, and I'll take you through it.",
+      "neglect": "Ah, you're back on my screen at last. I'd started to worry you'd gone off the radar.",
+      "asked_to_stay": "I can manage another, then Farbeacon needs me back on the lamps.",
+      "on_break": "Samir is helping the signallers at Farbeacon on the Coffer Ring. He'll be ready to come out again soon.",
+      "mail_yes": "Message received, and thank you. I'll be in {town} in two days, inshallah.",
+      "mail_later": "Not yet, I'm afraid. The storms round the ring are bad this week, and the skiffs need talking in, so it'll be a little while.",
+      "mail_see_me": "That's not for a letter. Please come out to Farbeacon, and we'll talk properly."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Is there anywhere here that makes proper coffee, strong, with cardamom?",
+        "kind": "open"
+      },
+      {
+        "text": "Somewhere quiet to sit, please, and somewhere I can see the sky.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everyone down safely, no collisions. Beautifully spaced, all of you.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "That's it down. Now everyone hold your positions while we check for injuries.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Too close, too close! Spread out, keep your distance from each other!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "The wind's coming from the west, and it's rising. Watch the sky, please.",
+        "kind": "open"
+      }
+    ]
+  }
+}

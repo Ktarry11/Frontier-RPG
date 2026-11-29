@@ -3327,5 +3327,113 @@
    ],
    "reveals_intent": "all"
   }
+ },
+ "ines_druid": {
+  "from": "Wave 4: 'what she resolves is that care is worth the risk. ... a grove springs up round the party, and for four turns any ally about to fall is caught and healed.'",
+  "ability": {
+   "ability_id": "personal_sworn_ines_the_grove",
+   "name": "Care Is Worth the Risk",
+   "engine": "live: party on_low_health catch, 4 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "A grove springs up round the party. For 4 turns, any ally who drops below 35% health is caught and heals for 40%.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 100
+    }
+   ],
+   "on_low_health": {
+    "pct": 35,
+    "heal_pct": 40
+   }
+  }
+ },
+ "lukas_starcaller": {
+  "from": "Wave 4: 'what he resolves is that he can't bring everyone home, but he can stand in the way. ... every enemy has to attack him for three turns, and the moonlight shields him while they do.'",
+  "ability": {
+   "ability_id": "personal_sworn_lukas_stands_in_the_way",
+   "name": "Stands in the Way",
+   "engine": "live: taunts_all with a refreshing absorb",
+   "effect_type": "buff",
+   "target_type": "self",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Lukas plants himself in front of the party under the moon. For 3 turns every enemy must attack him, and a moonlight shield on him renews each turn.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 100
+    }
+   ],
+   "taunts_all": true,
+   "absorb": 90,
+   "absorb_refreshes": true
+  }
+ },
+ "rafael_tinker": {
+  "from": "Wave 4: 'what he resolves is that he's good enough. ... his drone comes screaming back round at full throttle and strikes every enemy at once, and it never misses.'",
+  "ability": {
+   "ability_id": "personal_sworn_rafael_good_enough",
+   "name": "Good Enough",
+   "engine": "live: hit on every enemy that can't miss",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Rafael's drone comes screaming back round at full throttle and strikes every enemy at once. It can't miss.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 90
+    }
+   ],
+   "cannot_miss": true
+  }
+ },
+ "samir_stormbringer": {
+  "from": "Wave 4: 'what he resolves is that he can't keep everything apart, but he can still give the order. ... he calls the wind down on every enemy at once, battering them and slowing them for two turns.'",
+  "ability": {
+   "ability_id": "personal_sworn_samir_the_order",
+   "name": "He Still Gives the Order",
+   "engine": "live: nature damage on every enemy with enemy_mods haste -30 for 2 turns",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 2,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Samir calls the wind down on every enemy at once, battering them and slowing them by 30% for 2 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 90
+    }
+   ],
+   "damage_school": "nature",
+   "enemy_mods": {
+    "haste": -30
+   }
+  }
  }
 }
