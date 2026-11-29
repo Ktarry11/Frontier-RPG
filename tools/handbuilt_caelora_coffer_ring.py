@@ -37,9 +37,10 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(1, 46): LENSWOLD, (16, 112): "The Underhang", (48, 160): "The Bonded Vaults"}
-ARRIVALS = [(5, 46), (19, 112), (50, 157)]
-LATER_PORTALS = {(184, 186): "The Capital"}
+PORTALS = {(1, 46): LENSWOLD, (16, 112): "The Underhang", (48, 160): "The Bonded Vaults",
+           (184, 186): "The Crownlands"}
+ARRIVALS = [(5, 46), (19, 112), (50, 157), (180, 183)]
+LATER_PORTALS = {}
 START = (5, 46)
 
 # ---------------------------------------------------------------- the ring

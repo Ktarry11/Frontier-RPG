@@ -48,9 +48,12 @@ SKP = "assets/tiles/sky/props/"
 BLD = "assets/buildings/"
 
 C = (130.0, 120.0)
-PORTALS = {(130, 246): "The Celestial Expanse", (230, 87): "The Ascendant Bastions"}
-ARRIVALS = [(130, 241), (224, 86)]
-LATER_PORTALS = {(130, 4): "The North Road"}
+#: the north gate opens on the Crownlands (Kyle, 29 Nov 2026: the Aetherian start route's end), and the Skydocks' rim
+#: moors the two airships down to the Horde's towers outside Orgrimmar and the Undercity
+PORTALS = {(130, 246): "The Celestial Expanse", (230, 87): "The Ascendant Bastions", (130, 4): "The Crownlands",
+           (237, 60): "Zeppelin Tower", (236, 70): "Undercity Zeppelin Tower"}
+ARRIVALS = [(130, 241), (224, 86), (130, 8), (232, 60), (231, 70)]
+LATER_PORTALS = {}
 START = (130, 241)        # the sky-bridge's landing: everything must be reachable from here
 
 # ---------------------------------------------------------------- the rings
@@ -494,6 +497,7 @@ def dress(L):
     B("ae_sky_forge", 206, 62, 10)
     B("ae_airship_dock", 222, 82, 10)
     B("ae_airship_great", 226, 58, 10, allow_overlap=True)
+    B("ae_airship_liner", 244, 74, 9, allow_overlap=True)   # the Horde run, moored at the east rim (29 Nov 2026)
     B("ae_crystal_crates", 208, 88, 3)
     B("ae_supply_crates", 212, 62, 3)
     # ---- the North Gate (outer north)
