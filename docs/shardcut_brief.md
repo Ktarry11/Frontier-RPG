@@ -61,6 +61,13 @@ with a walk to the town.
 **Links:** switchback stairs down the walls, bridges across the chasm, and in the North Shardcut one collapsed bridge
 that means going round.
 
+**Finding the town** (Kyle, 29 Nov 2026: "We would certainly need quests that send players to both the canopy and to the
+town in shardcut. This will prevent players from entering the area and not knowing where town is"):
+- the Shattered Reaches' last hub quests offer both roads: one breadcrumb to Loftwood in the Canopy, one to Low Hoist;
+- the North Rim's cutters' post sends every arrival down to Low Hoist in its first quest chain;
+- the map marks Low Hoist with the town mark on the North and South Shardcut maps (done 29 Nov: every portal into a
+  town map and every settlement on an open map gets it).
+
 ## Caves (two, varied)
 
 - **The Old Workings (12-13):** an abandoned mine off the Haul Road, man-made galleries and a flooded lower level.
