@@ -26,7 +26,7 @@ then swap the Salar's four stand-in sprites in `tools/build_hidden_content.py` f
 | CB7 | 3 combat backgrounds: the Salar, the Coil, the Hedgewild | 2112x384 | 3 x 1 (704x384) | none |
 
 ---------------------------------------------------------------------
-## SHEET CS26: 4 CREATURES, THE SALAR (paste this whole block)
+## SHEET CS26: 4 CREATURES, THE SALAR (MERGED into the Crownlands sheet, CS25 + CS26, in `docs/caelora_crownlands_art_prompts.md`; only paste this one if drawing it alone)
 
 ```
 Generate ONE sprite sheet image, 1024x1024, a 2 columns x 2 rows grid = 4 separate creature sprites, each cell about 512x512. Flat pure #FF00FF magenta background everywhere. Each sprite is ONE single creature, centred in its own cell with a wide margin, not touching its neighbours or the image edge. These are enemies seen from a slight 3/4 top-down angle in a ready, alert or aggressive stance, never calm portraits, all drawn at the SAME cell height whatever their real size. No ground shadow, no ground plane, no text, no labels, no grid lines, and no magenta anywhere in the art (the flamingo is a soft salmon-coral, never magenta or hot pink). Painterly semi-realistic, World of Warcraft Classic art style, matching the attached references. Each must read as a clearly DIFFERENT creature.

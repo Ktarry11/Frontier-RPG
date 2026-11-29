@@ -8,7 +8,7 @@
     "no talent gate, no level requirement. They live in the spellbook's CORE tab, which is",
     "universals only: the basic attack, Shoot, Wand, and these.",
     "",
-    "SCOPE: the five races world/race_registry.py marks available=True. Goblin, Night Elf,",
+    "SCOPE: the six races world/race_registry.py marks available=True (Aetherian joined on 29 Nov 2026). Goblin, Night Elf,",
     "Troll, Dwarf and Gnome carry art but are available=False, so they are deliberately",
     "absent rather than authored and unreachable. Turning one on later means adding its",
     "entry here.",
@@ -274,6 +274,49 @@
         "_name": "Brawn",
         "_wow": "Tauren critical strikes deal more damage than other races'",
         "crit_damage_physical": 4
+      }
+    ]
+  },
+  "aetherian": {
+    "label": "Aetherian",
+    "note": "Kyle, 29 Nov 2026: Aetherians are new and need racials; picked 'Crystal and gravity'. No WoW original: the kit is built from the race's lore (crystal growths in the skin, gravity engines, scholarly houses) at the same weight as the other five.",
+    "passives": {
+      "_wow": "(none, homebrew) Crystalline Growths - the crystal in an Aetherian's skin turns magic",
+      "arcane_resistance": 10,
+      "nature_resistance": 10,
+      "_name": "Crystalline Growths"
+    },
+    "abilities": [
+      {
+        "ability_id": "racial_aetherian_gravity_well",
+        "name": "Gravity Well",
+        "wow": "(none, homebrew) the Aetherians' gravity engines in a hand: pins everything nearby",
+        "engine": "existing: a debuff on all_enemies with haste -30 (slower meter, so each enemy's next turn comes later) and dodge -100 (entities/monster.py floors dodge at 0)",
+        "effect_type": "debuff",
+        "target_type": "all_enemies",
+        "cooldown": 12,
+        "duration": 2,
+        "is_instant": true,
+        "stat_mods": {
+          "haste": -30,
+          "dodge": -100
+        },
+        "description": "Pins every enemy under crushing gravity for 2 turns: their turns come 30% slower, and they can't dodge.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0
+          }
+        ]
+      }
+    ],
+    "extra_passives": [
+      {
+        "_name": "Lattice Focus",
+        "_wow": "(none, homebrew) spells focused through the crystal lattice hit harder",
+        "crit_damage_spell": 4
       }
     ]
   }
