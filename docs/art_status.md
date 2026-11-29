@@ -24,6 +24,8 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 | `caelora_shardcut_art_prompts.md` | CS22 (30 props), CS23 (36 tiles), CS24 (36 creatures), CB5 (8 backgrounds) | 29 Nov |
 | `caelora_boss_redo_prompts.md` | CS21: eight Caelora bosses and rares redrawn | 29 Nov |
 | `caelora_coffer_ring_art_prompts.md` | CS20 (24 creatures), CB4 (8 backgrounds) | 29 Nov |
+| `caelora_canopy_art_prompts.md` | CS13 to CS18 (96 creatures, 30 props, 36 top-down crowns, 36 tiles) and CB1, CB2 (16 combat backgrounds). Spares parked: CS14's hedgehog, gecko, mantis, bramble, seedpods, mossback, sporecap; CS18's Expanse and Lenswold rows | 28 Nov |
+| `caelora_start_art_prompts.md` | CS1 to CS12: the Caelora route's tiles, props, buildings and 72 creatures | 28 Nov |
 | `map_icon_art_prompts.md` | MI1 (24 map icons, `assets/icons/map/`), MI2 (the town medallion) | Nov; MI2 29 Nov |
 | `aetherian_walk_prompts.md` | 8-frame walks for Aetherian looks p1 to p5 | 28-29 Nov |
 | `recruit_art_prompts_sheet8.md` | Sheet 8: recruit sprites and portraits (Pedro Alves, Marcelo Ibanez and the rest) | 28 Nov |
