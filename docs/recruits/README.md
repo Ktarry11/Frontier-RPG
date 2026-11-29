@@ -303,3 +303,9 @@ fourth).
 | 114 | Isabela Moura | Mage 52 | Aurelion | `isabela_moura.md` | Happy | Draft 1, Waves 2 to 4 done (21 Nov 2026) |
 | 115 | Pedro Alves | Witch Doctor 3 | Lumen Reach (the White Expanse) | `pedro_alves.md` | Still unknown | Draft 1, Waves 2 to 4 done (28 Nov 2026) |
 | 116 | Marcelo Ibanez | Barbarian 5 | The White Expanse | `marcelo_ibanez.md` | Sad | Draft 1, Waves 2 to 4 done (28 Nov 2026) |
+| 117 | Hugo Lindqvist | Guardian 8 | Anchorhold (the Shattered Reaches) | `hugo_lindqvist.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 118 | Matthias Kruger | Necromancer 10 | The Shattered Reaches | `matthias_kruger.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 119 | Andres Villalobos | Felsworn 13 | The Gilded Canopy | `andres_villalobos.md` | Sad | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 120 | Nadim Saab | Pyromancer 15 | Loftwood (the Gilded Canopy) | `nadim_saab.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 121 | Florian Weber | Runemaster 18 | Lowstair (the Lenswold) | `florian_weber.md` | Sad | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 122 | Valeria Sanz | Cultist 22 | The Crownlands | `valeria_sanz.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |

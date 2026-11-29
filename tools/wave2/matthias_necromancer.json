@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The Shattered Reaches",
+    "dials": {
+      "warmth": 1.1,
+      "nerve": 0.9,
+      "pride": 0.6,
+      "restless": 0.5
+    },
+    "likes": [
+      "undead",
+      "new_ground"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Matthias Kruger, how do you do. I'm recording the dead out on the broken islands. Please don't step on that, it's a wing bone.",
+      "acquaintance": "I'm from Leipzig. I spent fifteen years at the natural history museum putting skeletons back together for display, a mammoth, a cave bear, a medieval woman with a badly healed leg. I gave Sunday talks to school groups, and I was always surprised when the children liked me.",
+      "companion": "May I tell you something personal? There's a woman in Leipzig, Katrin, a radiographer. We met over an X-ray of a fossil and we were together eleven years, and we never married because neither of us saw the point. I think about asking her every single day now. It seems a very foolish thing to have waited for.",
+      "friend": "My father died when I was twelve, quite suddenly, and at the funeral I stood looking at the coffin and wondered what a person is underneath. That's how all of this started. There's a burial terrace on an island that's sinking, older than any record the houses keep, and it'll be in the cloud within days. Scavengers want it first. I'd like to copy every name before it goes, and I'd like you to come with me.",
+      "sworn": "I asked them, and they came. I didn't command a single one of them. And one of the names was the founder of the house that found me, which the scholars can hardly believe. They've given me a place in their archive. I wrote Katrin's name on the first page, for when she gets here."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to help him save the names on a sinking burial terrace.",
+        "options": [
+          {
+            "text": "Every name. We'll get every one of them.",
+            "trust": 12,
+            "reply": "Thank you. I'll bring the paper and the charcoal, and you bring something sharp, please."
+          },
+          {
+            "text": "The dead won't mind if we leave them.",
+            "trust": 0,
+            "reply": "They might not. I mind, though, and that has to count for something."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's sitting in the dust, cleaning his glasses over and over.",
+        "line": "I'm sorry, I hesitated. The bones were there and I didn't ask them in time. That's my fault.",
+        "options": [
+          {
+            "text": "You were right to hesitate. Ask them properly next time.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Yes, I'll ask them properly. Thank you for understanding why it matters to me."
+          },
+          {
+            "text": "Just make them fight next time.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "I won't do that. If that's what you need, you need somebody else."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "Forgive me, but there's a terrace full of unnamed dead waiting for me in the Reaches. If we're only standing here, I'd rather be with them.",
+      "leaving_good": "That went well, and nobody's bones were broken, which I always notice. My records are waiting in the Reaches, so I'll go and see to them.",
+      "leaving_bored": "We've done very little lately, and the islands keep sinking without me. I'll be back at my watchtower in the Reaches.",
+      "after_wipe": "Is everyone breathing? Please don't get up too quickly, I'd like to check for fractures.",
+      "wipe_warning": "I can't keep watching this happen. If it goes wrong once more, I think I'll have to step away.",
+      "wipe_leave": "I'm sorry, but I've seen enough of people dying for one week. I'll be at my watchtower in the Reaches, with the ones who already have.",
+      "zone_warning": "Excuse me, but I don't think we'll survive this place. I'd prefer not to add us to my records.",
+      "zone_leave": "No, I won't stay here. It's far too strong for us, and I'm not willing to watch. I'll be in the Reaches.",
+      "gear_refuse": "Please don't take it. I know it isn't much, but I'd rather keep it, if you don't mind.",
+      "gear_taken": "Of course, have it. I never needed much more than a brush and a magnifying glass.",
+      "gear_short": "My robe has a hole in the elbow from leaning on stone tables. Something warmer would be lovely.",
+      "gear_upgrade": "How kind of you, thank you. Katrin would say I finally look like I've dressed myself.",
+      "back": "Hello again, it's good to see you. I've left everything labelled so the scholars won't muddle it. Where are we going?",
+      "send_word": "Matthias has sent word from the Shattered Reaches. His records are in order, and he's free to come out.",
+      "walkout_talk": "I left rather abruptly, and you deserve to know why. Would you sit with me while I explain?",
+      "neglect": "Hello, it's been a while. I was beginning to think you'd been misfiled.",
+      "asked_to_stay": "Just the one, then. After that I really must get back to my terrace.",
+      "on_break": "Matthias is at his watchtower in the Shattered Reaches, cataloguing. He'll be ready to come out again soon.",
+      "mail_yes": "Thank you for writing. I'll be in {town} in a day or two, and I'll try very hard not to bring any bones.",
+      "mail_later": "I can't just now, I'm afraid. An island's sinking and I'm halfway through its graves. I'll write when I'm done.",
+      "mail_see_me": "That deserves more than a letter. Please come out to my watchtower in the Reaches, and I'll make coffee."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Is there somewhere quiet here? Not a tavern, somewhere with a table and decent light.",
+        "kind": "open"
+      },
+      {
+        "text": "I'll need ink and paper, please, if anyone sells it. I'm almost out of both.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Everyone's in one piece, and so are most of the skeletons. That's a very good day.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "It's finished now. That creature was very old, you know, look at the wear on its teeth.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Please stay back from it, its reach is longer than it looks.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "There are graves here somewhere, very old ones. I can feel them under my feet.",
+        "kind": "open"
+      }
+    ]
+  }
+}
