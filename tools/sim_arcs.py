@@ -63,6 +63,10 @@ def main(argv):
         CV.reset_conversations()
         cv = CV.get_conversations()
         roster = random.sample(two_way, 8)
+        together = defaultdict(int)
+        for rid in roster:
+            if rid in bm.bonds:
+                bm.bonds[rid].stage = 0
         party = roster[:4]
         bench = roster[4:]
         for n in range(args.outings):
@@ -73,6 +77,10 @@ def main(argv):
                 bench = [x for x in bench if x != inn] + [out]
                 rm.on_left(out, party)
             for rid in party:
+                # the bond grows with time together (arcs wait on it: group_dynamics.ARC_BOND_GATE)
+                together[rid] += 1
+                if rid in bm.bonds:
+                    bm.bonds[rid].stage = max(bm.bonds[rid].stage, min(4, together[rid] // 15))
                 seen_outings[(g.arcs[rid]["shape"])] += 1
                 seen_outings[(g.arcs[rid]["alt"])] += 1
             with contextlib.redirect_stdout(io.StringIO()):
