@@ -323,7 +323,9 @@ def main():
         entry = enc["zones"].setdefault(zone, {})
         entry["name"] = zone
         entry["open_zone"] = {"name": zone, "creatures": dict(table["open_zone"])}
-        entry["subzones"] = {s: {"name": s, "creatures": dict(c)} for s, c in table["subzones"].items()}
+        # an empty table is a settlement (Farbeacon): flag it safe, or it falls through to the open zone's table
+        entry["subzones"] = {s: dict({"name": s, "creatures": dict(c)}, **({"safe": True} if not c else {}))
+                             for s, c in table["subzones"].items()}
         entry.setdefault("caves", {}).update(
             {cave: {"name": cave, "creatures": {n: (0 if r[3] else 4) for n, r in roster.items()}}
              for cave, roster in CAVE_ROSTERS.items()})
