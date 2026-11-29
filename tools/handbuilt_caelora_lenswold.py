@@ -268,7 +268,7 @@ NPC_POSITIONS = {
     "lz_specimen_keeper": (40, 112),   # a lab keeper on the Steps, counting what got out
     "lz_platform_reader": (182, 108),  # a reader on Drift B, watching the undersides
     "lz_warden_deserter": (138, 136),  # a warden who's had doubts
-    "lz_tamsin":          (90, 180),   # Reader Tamsin Hale, at the foot of the Athenaeum
+    "lz_isaura":          (90, 180),   # Reader Isaura Ambry, at the foot of the Athenaeum
 }
 RECRUIT_SPOTS = {}
 

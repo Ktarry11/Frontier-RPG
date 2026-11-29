@@ -282,7 +282,7 @@ def build():
         "These pylons have fed the anchors for longer than the Reaches have had a name, and I've tended them for "
         "thirty years. The golems that keep them have gone wrong. The Cracked Rune Golems walk the fields smashing "
         "the very pylons they were made to mend. I think it's their cores. If I can see one up close, I might work out "
-        "what's turned them. Knock some down and bring me their cores.",
+        "what's turned them. Bring me the cores out of the ones you put down, and I'll read them like a ledger.",
         [fetch("srq_cracked_core", 5)],
         "They're slow, but they hit like a falling wall. Don't stand still in front of one.",
         "Look at the split in that. It's not from a fall, it's from the inside.\n\nSomething's been feeding on the "
