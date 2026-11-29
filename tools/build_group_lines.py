@@ -61,6 +61,10 @@ ARC_SHAPES = ("rise", "fray", "thaw", "voice", "settle", "let_go", "humbled", "r
 ARC_KEYS = ("arc_cracks", "arc_turn", "arc_become", "arc_failed")
 #: the lines an arc's Become replaces: each arc recruit writes "<key>_after" for these
 AFTER = ("g_roast", "g_after_wipe", "g_toast", "g_crew", "g_quiet_line", "g_loved")
+#: what the player notices about a two-road recruit on his arc, shown as "Lately:" on the Relationships tab
+#: (world.group_dynamics.lately). Third person, no name, no road named: one road per key, never a meter.
+LATELY = ("lately_lean", "lately_lean_alt", "lately_set", "lately_set_alt", "lately_done", "lately_done_alt",
+          "lately_failed")
 #: keys said TO someone, so {name} is allowed
 NAMED = re.compile(r"^(t_react_|g_love_|g_hate_|g_respect|g_nod|g_call_out|g_stung|g_concede|g_callback_|g_former_rivals|"
                    r"g_admire|g_include|arg_|talk_relationship_|talk_confrontation_(favour|dislike|wrong|decided)|"
@@ -224,7 +228,7 @@ def check(data, args, orient):
             need += list(ARC_KEYS) + [f"{k}_after" for k in AFTER]
             if arc.get("alt"):
                 # the changed everyday voice for someone who ended on the other road (world.group_dynamics.line_opts)
-                need += ["alt_turn", "alt_become"] + [f"{k}_alt_after" for k in AFTER]
+                need += ["alt_turn", "alt_become"] + [f"{k}_alt_after" for k in AFTER] + list(LATELY)
         else:
             bad.append(f"{rid}: no arc (a shape, or anchor: true)")
         if orient.get(rid):
