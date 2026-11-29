@@ -149,6 +149,8 @@ def check_scenes(data, bad):
         cast = en.get("cast") or []
         if not 2 <= len(cast) <= 4:
             bad.append(f"ensemble {eid}: cast must be 2 to 4 recruits (the player makes 3 to 5)")
+        if not 1 <= len(en.get("lines") or []) <= 7:
+            bad.append(f"ensemble {eid}: a group scene runs 1 to 7 lines (qa_relationships holds it there)")
         for rid in cast:
             if rid not in ids:
                 bad.append(f"ensemble {eid}: {rid} has no wave 4 file")
