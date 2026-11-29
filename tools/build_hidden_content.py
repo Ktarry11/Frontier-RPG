@@ -3225,7 +3225,7 @@ def sky124_quests():
            "At the top of the run there's a split in the wood where the tree broke, and that's where the sap came "
            "from. The first of it caught something as it ran, and it held it for a thousand years. It isn't holding "
            "it any more. The First Thing Caught is loose in the wound, and the Resin Borers are chewing the way open "
-           "for it.\n\nIt's been hungry for a thousand years. Take friends, and don't let it get you in its mouth.",
+           "for it. I've seen it from the end of the drip hall, and that was close enough for me.\n\nIt's been hungry for a thousand years. Take friends, and don't let it get you in its mouth.",
            "The wound's the split at the far north end of the run. The borers are working the walls on the way there.",
            "It's dead, and the wound's stopped bleeding sap for the first time since I got here.\n\nYou'd think I'd "
            "be sad about that, as an amber man, but I'm not. Pick something, you've earned it.",
@@ -3266,7 +3266,7 @@ def sky124_quests():
            "Every Spectrum Shard carries splinters of the prism in it, and every splinter throws its own little "
            "rainbow. If I can measure enough of them, I'll know how the prism splits the light.\n\nThe Violet "
            "Glare-Drones out on the violet ray burn anything that comes close, and they've already cracked two of my "
-           "lenses. Bring me the splinters, and thin the drones out while you're there.",
+           "lenses. I've measured the few I could reach, and it isn't nearly enough. Bring me the splinters, and thin the drones out while you're there.",
            "The shards drift on every ray. You'll find the drones hanging over the violet ray, south-east of the prism.",
            "These are perfect. Look at this one, it throws the whole spectrum across my hand.\n\nThe prism's "
            "splitting more than light. There's something living right in the middle of it.",
@@ -3308,7 +3308,7 @@ def sky124_quests():
            "one I ever found would fit in a wheelbarrow. This one's an island.\n\nThe Septum Crabs have moved into "
            "the outer chambers and the Coil Crawlers roll round the whorls like they own them. Clear the mouth and "
            "the outer whorl so I can start drawing.",
-           "The crabs and crawlers are thickest at the mouth and round the outer whorl, where you'll come in.",
+           "Watch the septa as you go round. Every wall's got one gap, and it's never on the side you'd guess.",
            "I've drawn the first three chambers now, and every wall between them has one gap, always on the other "
            "side from the last.\n\nSomebody walled this place off before me. The Lenswold's founders found it, and "
            "they didn't write it down.",
@@ -3320,8 +3320,8 @@ def sky124_quests():
            [f("founders_torn_page", 6), k("Old Ink", 5)],
            "The founders didn't write it down, but they did write. The Founder's Shades walk the inner whorl with "
            "pages torn out of their own books, the ones they decided nobody should read.\n\nThe Old Ink drifting "
-           "through the whorl is what's left of the rest of those books. Bring me the pages, and get rid of the ink before it "
-           "gets on everything.",
+           "through the whorl is what's left of the rest of those books. Some of the shades still tear pages out while you watch them. Bring me the pages, and get rid of "
+           "the ink before it gets on everything.",
            "You'll find the shades and the ink in the inner whorl, near the middle of the shell.",
            "They didn't find this shell, you know. One of them built a wall across its door so nobody else would.\n\n"
            "He's still here, Fellow Aldric Penmore, out in the middle whorl. He's been keeping the secret for four "
@@ -3336,7 +3336,7 @@ def sky124_quests():
            "it off and swore the others to silence, and when he died he stayed to make sure. He's out in the middle "
            "whorl, and the Shell-Grown Tortoises have grown right into the walls round him.\n\nI don't think anyone "
            "should be allowed to keep a thing like this to himself. Take friends, because he's very sure he's right.",
-           "Penmore walks the middle whorl, and you'll find the tortoises grown into the walls all the way round it.",
+           "He'll tell you it's for the best. He's had four hundred years to get good at saying it, so don't stop to listen.",
            "He's gone, and so is his wall.\n\nI'm going to write all of it down, every chamber. When I'm done the "
            "Lenswold's going to have a very awkward meeting.",
            R(_CO[1], ("Penmore's Rule", "main_hand", "of the Vanquisher", None, "mace_2h", "Two-Handed Mace (Str/Crit)"),
@@ -3460,7 +3460,8 @@ def sky124_quests():
            [k("Lady Imelda Delacorte, Who Planted It", 1)],
            "Lady Imelda Delacorte planted this maze and threw the last party the house ever gave. When the guests "
            "went in, she went to the family's tomb on the long walk and waited, and she's still waiting for them to "
-           "find their way to her.\n\nI'd like the guests to be allowed to leave. Go along the long walk to the tomb "
+           "find their way to her. I've seen her at the tomb door in a ball gown, holding a candle that never burns "
+           "down.\n\nI'd like the guests to be allowed to leave. Go along the long walk to the tomb "
            "and end her party.",
            "The long walk runs along the north edge of the island, outside the hedges, and the tomb's at its east end.",
            "The guests are leaving. I watched them walk out through the gate one at a time, all bowing to me.\n\n"
