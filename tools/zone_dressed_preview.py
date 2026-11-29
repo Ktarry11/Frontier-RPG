@@ -34,6 +34,7 @@ ZONES = {
     "shattered_reaches": "tools.handbuilt_caelora_shattered_reaches",
     "anchorhold": "tools.handbuilt_caelora_anchorhold",
     "gilded_canopy": "tools.handbuilt_caelora_gilded_canopy",
+    "lenswold": "tools.handbuilt_caelora_lenswold",
     "loftwood": "tools.handbuilt_caelora_loftwood",
     "lumen_reach": "tools.handbuilt_caelora_lumen_reach",
     "mossroof": "tools.handbuilt_worldtree_mossroof",

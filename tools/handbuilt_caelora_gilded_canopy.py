@@ -22,7 +22,7 @@ too far to cross, the Rootward to the Felling Camp. No waterfall sprites anywher
 HARD CONTRACTS (world/portal_manager.py)
   portals  the Shattered Reaches (108,2), up the Longspan; Loftwood (98,58), the lift at the Sunmother's foot;
            the Glimmerpools (22,96); the Rootmother's Hollow (60,150)
-  later    the Lenswold (110,178), down the Long Branch
+           the Lenswold (110,178), down the Long Branch
 """
 import numpy as np
 
@@ -42,9 +42,9 @@ BLD = "assets/buildings/"
 ASH = "assets/tiles/ashenvale/props/"
 FER = "assets/tiles/feralas/props/"
 
-PORTALS = {(108, 2): REACHES, (98, 58): TOWN, (22, 96): POOLS, (60, 150): HOLLOW}
-ARRIVALS = [(108, 5), (98, 61), (22, 99), (60, 153)]
-LATER_PORTALS = {(110, 178): "The Lenswold"}
+PORTALS = {(108, 2): REACHES, (98, 58): TOWN, (22, 96): POOLS, (60, 150): HOLLOW, (110, 178): "The Lenswold"}
+ARRIVALS = [(108, 5), (98, 61), (22, 99), (60, 153), (110, 175)]
+LATER_PORTALS = {}
 START = (108, 5)
 
 # ---------------------------------------------------------------- the islands
