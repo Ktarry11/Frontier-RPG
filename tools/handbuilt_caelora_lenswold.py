@@ -22,8 +22,9 @@ The terraces are long marble walls across the slope (RIDGES); every road climbs 
 going round.
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  the Gilded Canopy (100,2), up the Long Branch; Lowstair (66,27), through its gatehouse
-  later    the Specimen Vaults (22,118); the Undercroft (58,188); the Meridian Athenaeum (100,200),
+  portals  the Gilded Canopy (100,2), up the Long Branch; Lowstair (66,27), through its gatehouse; the Specimen
+           Vaults (22,118); the Undercroft (58,188)
+  later    the Meridian Athenaeum (100,200),
            the dungeon; the Crownlands (130,218)
 """
 import os
@@ -42,9 +43,9 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair"}
-ARRIVALS = [(100, 5), (70, 28)]
-LATER_PORTALS = {(22, 118): "The Specimen Vaults", (58, 188): "The Undercroft",
+PORTALS = {(100, 2): CANOPY, (66, 27): "Lowstair", (22, 118): "The Specimen Vaults", (58, 188): "The Undercroft"}
+ARRIVALS = [(100, 5), (70, 28), (22, 121), (61, 188)]
+LATER_PORTALS = {
                  (100, 200): "The Meridian Athenaeum", (130, 218): "The Crownlands"}
 START = (100, 5)
 

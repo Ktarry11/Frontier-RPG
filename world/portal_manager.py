@@ -658,7 +658,11 @@ class PortalManager:
             "The Lenswold": {
                 (100, 2): ("The Gilded Canopy", 110, 177),      # back up the Long Branch: arrive (110,175)
                 (66, 27): ("Lowstair", 126, 45),                # through the gatehouse: arrive (124,45)
+                (22, 118): ("The Specimen Vaults", 40, 73),     # down into the old labs under the Specimen Steps
+                (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
             },
+            "The Specimen Vaults": {(40, 73): ("The Lenswold", 22, 123)},
+            "The Undercroft": {(44, 85): ("The Lenswold", 63, 188)},
             "Lowstair": {(127, 45): ("The Lenswold", 72, 28)},  # back out of the gate: arrive (70,28)
             "The Glimmerpools": {(42, 77): ("The Gilded Canopy", 22, 101)},
             "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
