@@ -22,8 +22,8 @@ time). Lower levels in the north, higher in the south, Low Hoist between them.
       Hoistfall            the gorge's mouth, loose anchor-stone and the storm    rare: The Falling Stone
       The Seam Heart (cave, 16-17), the finale                                    boss: The Seam-Eater
 
-SPRITES. Everything stands in on art the Caelora and sky sheets already drew (the Coffer Ring's bandits and Gnawers,
-the Reaches' shardlings). Each names the art it's meant to have; sprite() takes it the moment it's on disk.
+SPRITES. The Gnawers and the mites keep the family art already drawn (CS13). Everything else stands in on borrowed art
+and names its own in docs/caelora_shardcut_art_prompts.md (CS24); sprite() takes it the moment it's on disk.
 
 THE NUMBERS are the start route's (tools/build_gilded_canopy_content.py): rares at x1.8, "Crowbar" Dunn x2.2, the
 Seam-Eater x2.4; ONE item per kill from four, item level the creature's level + 3 (+ 2 for the Old Workings, + 3 for
@@ -52,9 +52,9 @@ ZONE_LEVELS = {NORTH: [9, 13], TOWN: [13, 13], SOUTH: [13, 17], WORKINGS: [12, 1
 #: name -> (template, lo, hi, rare/boss multiplier or None, meant art, stand-in, kit shape, school, [ability names])
 ROSTER = {
     # ---- the North Rim (9-10)
-    "Seam Mite":               ("vermin_swarm", 9, 10, None, "sc_seam_mite", "cs_crystal_mite", "beast", "physical",
+    "Seam Mite":               ("vermin_swarm", 9, 10, None, "cs_crystal_mite", "cs_crystal_mite", "beast", "physical",
                                 ["Crystal Mandibles", "Skitter Up the Leg", "Grit Bitten"]),
-    "Rim Gnawer Scout":        ("beast_fast", 9, 10, None, "sc_gnawer_scout", "cs_gnawer_scout", "beast", "physical",
+    "Rim Gnawer Scout":        ("beast_fast", 9, 10, None, "cs_gnawer_scout", "cs_gnawer_scout", "beast", "physical",
                                 ["Testing Bite", "Over the Lip", "Gnawed"]),
     "Loose Shardling":         ("elemental_caster", 9, 10, None, "sc_loose_shardling", "crystal_shardling_1",
                                 "caster", "arcane", ["Shard Flick", "Ringing Note", "Splintered"]),
@@ -88,7 +88,7 @@ ROSTER = {
                                 "physical", ["Cutter's Chisel", "Old Grudge", "Bled"]),
     "Abandoned Saw Construct": ("elemental_bruiser", 13, 14, None, "sc_saw_construct", "cs_sawblade_construct",
                                 "bruiser", "physical", ["Crystal Saw", "Kick Back", "Sawn"]),
-    "Rim Gnawer Climber":      ("beast_fast", 13, 14, None, "sc_gnawer_climber", "cs_gnawer_climber", "beast",
+    "Rim Gnawer Climber":      ("beast_fast", 13, 14, None, "cs_gnawer_climber", "cs_gnawer_climber", "beast",
                                 "physical", ["Hooked Climb", "Up the Wall", "Gnawed"]),
     # ---- the Splitstone Camp (14-15)
     "Splitstone Cutter":       ("humanoid_warrior", 14, 15, None, "sc_splitstone_cutter", "bandit_human_2",
@@ -100,9 +100,9 @@ ROSTER = {
     "Bound Crystal Golem":     ("elemental_bruiser", 14, 15, None, "sc_bound_golem", "ae_crystal_golem", "bruiser",
                                 "arcane", ["Shackled Fist", "Strain at the Chain", "Weighed Down"]),
     # ---- the Brightvein (15-16)
-    "Brightvein Gnawer":       ("beast_fast", 15, 16, None, "sc_brightvein_gnawer", "cs_gnawer_drone", "beast",
+    "Brightvein Gnawer":       ("beast_fast", 15, 16, None, "cs_gnawer_drone", "cs_gnawer_drone", "beast",
                                 "physical", ["Grinding Mouth", "Swarm the Seam", "Crystal Dust"]),
-    "Vein Spitter":            ("beast_fast", 15, 16, None, "sc_vein_spitter", "cs_gnawer_spitter", "caster",
+    "Vein Spitter":            ("beast_fast", 15, 16, None, "cs_gnawer_spitter", "cs_gnawer_spitter", "caster",
                                 "nature", ["Spit", "Acid Arc", "Eaten Through"]),
     "Brightvein Burrower":     ("beast_large", 15, 16, None, "sc_brightvein_burrower", "cs_vein_burrower", "bruiser",
                                 "physical", ["Burrowing Jaws", "Out of the Wall", "Undermined"]),
@@ -140,15 +140,15 @@ WORK_ROSTER = {
                                 "fire", ["Lamp Oil", "Flare", "Singed"]),
     "Flooded Shardling":       ("elemental_caster", 12, 13, None, "sc_flooded_shardling", "crystal_shardling_2",
                                 "caster", "frost", ["Wet Shard", "Cold Drip", "Soaked"]),
-    "Workings Mite":           ("vermin_swarm", 12, 13, None, "sc_workings_mite", "cs_crystal_mite", "beast",
+    "Workings Mite":           ("vermin_swarm", 12, 13, None, "cs_crystal_mite", "cs_crystal_mite", "beast",
                                 "physical", ["Crystal Mandibles", "Out of the Rails", "Grit Bitten"]),
     '"Crowbar" Dunn':          ("humanoid_warrior", 13, 13, 2.2, "sc_boss_crowbar_dunn", "cs_salvage_brute", "boss",
                                 "physical", ["The Crowbar", "Prise You Open", "Levered", "Flood the Level"]),
 }
 HEART_ROSTER = {
-    "Seam Gnawer":             ("beast_fast", 16, 17, None, "sc_seam_gnawer", "cs_gnawer_burrower", "beast",
+    "Seam Gnawer":             ("beast_fast", 16, 17, None, "cs_gnawer_burrower", "cs_gnawer_burrower", "beast",
                                 "physical", ["Seam Jaws", "Up Through the Crystal", "Gnawed"]),
-    "Heart Borer":             ("beast_large", 16, 17, None, "sc_heart_borer", "cs_gnawer_root_borer", "bruiser",
+    "Heart Borer":             ("beast_large", 16, 17, None, "cs_gnawer_root_borer", "cs_gnawer_root_borer", "bruiser",
                                 "physical", ["Boring Mouth", "Drill Through", "Holed"]),
     "Geode Guardian":          ("elemental_bruiser", 16, 17, None, "sc_geode_guardian", "crystal_sentinel",
                                 "warrior", "arcane", ["Lined Fist", "Close the Geode", "Faceted"]),
