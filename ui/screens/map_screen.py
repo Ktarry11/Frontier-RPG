@@ -177,6 +177,7 @@ class MapScreen(BaseScreen):
                 self.state_manager.transition_to(GameState.OVERWORLD)
 
     def render(self, screen):
+        self._seen = {"player"}           # every marker kind this map draws, for the legend
         screen.fill((18, 18, 26))
         zm = self._zone_manager()
         if not zm or not zm.current_zone:
@@ -339,12 +340,34 @@ class MapScreen(BaseScreen):
                 if kind in poi_colors and (x, y) not in unmarked:
                     px, py = self._tile_to_screen(tilemap, rect, x, y)
                     medal = POI_MEDALLION.get(kind, "")
+                    self._seen.add({"npc": "npc", "quest_marker": "poi"}.get(kind, kind))
                     if kind == "portal" and self._leads_to_dungeon(zm, tilemap.name, x, y):
                         medal = "dungeon"
+                        self._seen.add("dungeon")
+                    elif kind == "portal" and self._leads_to_town(zm, tilemap.name, x, y):
+                        medal = "town"
+                        self._seen.add("town")
+                        if not self._medallion(screen, medal, px, py):
+                            self._draw_town_glyph(screen, px, py)
+                        continue
                     if self._medallion(screen, medal, px, py):
                         continue
                     pygame.draw.circle(screen, poi_colors[kind], (px, py), 4)
                     pygame.draw.circle(screen, (20, 20, 20), (px, py), 4, 1)
+
+        # Towns inside an open map (Kyle, 29 Nov 2026: "do we have a unique minimap icon showing towns on the map
+        # yet"): a settlement subzone flagged safe gets the town mark at its middle, the same mark a portal into a
+        # town map gets, so a player who comes in at the far end of a zone can see where the town is.
+        if not getattr(tilemap, "is_town", False):
+            cm = getattr(zm, "creature_manager", None)
+            for sz in getattr(tilemap, "subzones", []) or []:
+                key = sz.get("table_key")
+                if cm is None or not key or not cm.is_safe_subzone(tilemap.name, key):
+                    continue
+                px, py = self._tile_to_screen(tilemap, rect, sz["x"] + sz["w"] // 2, sz["y"] + sz["h"] // 2)
+                self._seen.add("town")
+                if not self._medallion(screen, "town", px, py):
+                    self._draw_town_glyph(screen, px, py)
 
         # Boss portraits. boss_marker interaction tiles carry no creature
         # identity of their own (they're just a red ground tile - see
@@ -367,6 +390,7 @@ class MapScreen(BaseScreen):
                 creature = zm.creature_manager.creatures.get(spawn.creature_name, {})
                 template = creature.get("template")
                 icon = self._get_boss_icon(template, name=spawn.creature_name)
+                self._seen.add("boss")
                 px, py = self._tile_to_screen(tilemap, rect, spawn.x, spawn.y)
                 if icon:
                     icon_rect = icon.get_rect(center=(px, py))
@@ -524,68 +548,82 @@ class MapScreen(BaseScreen):
         except Exception as exc:                                        # a marker must never cost the map
             print(f"[Map] turn-in markers: {exc}")
 
-        # Legend
+        # Legend. Kyle, 29 Nov 2026: "Our legend is getting populated. I think we should find a way to fix it." It
+        # lists only what THIS map shows (a wilderness map has no bank, a cave has no flight master), in three groups
+        # under their own headings; the crafting and gathering group gets the second column when one won't fit.
+        seen = set(self._seen)
         lx = SCREEN_WIDTH - 290
         ly = 110
         self.renderer.draw_text(screen, "Legend", (lx, ly), size="large",
                                 color=(220, 200, 120))
         ly += 36
-        legend = [
-            ((220, 40, 40), "You are here", "player"),
-            (poi_colors["portal"], "Portal / cave entrance", "portal"),
-            ((170, 30, 40), "Dungeon entrance", "dungeon"),
-            (poi_colors["npc"], "NPC / vendor", None),
-            (poi_colors["chest"], "Treasure", "chest"),
-            (poi_colors["quest_marker"], "Point of interest", "poi"),
-            ((255, 214, 92), "Quest ready to turn in", "turn_in"),
+        groups = [
+            ("Places", [
+                ("player", "dot", (220, 40, 40), "You are here"),
+                ("town", "town", (236, 196, 90), "Town"),
+                ("portal", "dot", poi_colors["portal"], "Portal / cave entrance"),
+                ("boat", "dot", poi_colors["boat"], "Boat"),
+                ("dungeon", "dot", (170, 30, 40), "Dungeon entrance"),
+                ("boss", "boss", None, "Boss"),
+                ("chest", "dot", poi_colors["chest"], "Treasure"),
+                ("poi", "dot", poi_colors["quest_marker"], "Point of interest"),
+                ("turn_in", "turn_in", None, "Quest ready to turn in"),
+                ("npc", "dot", poi_colors["npc"], "NPC"),
+            ]),
+            ("Services", [(k, "glyph", None, t) for k, t in (
+                ("flight", "Flight master"), ("inn", "Innkeeper (bind hearth)"), ("hearth", "Your hearth is bound here"),
+                ("ride", "Riding trainer / mounts"), ("shop", "Vendor (buy / sell)"), ("class", "Class trainer"),
+                ("rep", "Reputation quartermaster"), ("frontier", "Frontier Quartermaster"), ("mail", "Mailbox"),
+                ("auction", "Auction house"), ("bank", "Bank"), ("leader", "Faction leader"))]),
+            ("Crafting and gathering", [(k, "glyph", None, t) for k, t in (
+                ("prof", "Profession trainers"), ("forge", "Forge (ore to bars)"),
+                ("sawmill", "Sawmill (logs to planks)"))]
+             + [(k, "track", None, t) for k, t in (
+                ("ore", "Ore vein (Mining)"), ("herb", "Herb (Herbalism)"), ("wood", "Tree (Woodcutting)"),
+                ("fish", "Fishing pool (Fishing)"))
+                if self.TRACK_PROFESSION[k] in known]),
         ]
-        # Tracked gathering nodes - only the kinds this player can actually see.
-        # No crystal row: there are no crystal nodes to mine (Kyle, 12 Nov: "there is no crystal
-        # mining. Delete crystals."). Crystals only ever come out of an ore vein as a bonus.
-        gathering = [(kind, text) for kind, text in (("ore", "Ore vein (Mining)"),
-                                                     ("herb", "Herb (Herbalism)"), ("wood", "Tree (Woodcutting)"),
-                                                     ("fish", "Fishing pool (Fishing)"))
-                     if self.TRACK_PROFESSION[kind] in known]
-        # Service icons are glyphs, so the legend uses the same drawing code as the map.
-        services = (("shop", "Vendor (buy / sell)"), ("rep", "Reputation quartermaster"),
-                    ("frontier", "Frontier Quartermaster (Frontier Marks)"),
-                    ("flight", "Flight master"), ("inn", "Innkeeper (bind hearth)"),
-                    ("ride", "Riding trainer / mounts"), ("hearth", "Your hearth is bound here"),
-                    ("class", "Class trainer"), ("prof", "Profession trainers"),
-                    ("forge", "Forge (ore to bars)"), ("sawmill", "Sawmill (logs to planks)"),
-                    ("mail", "Mailbox"), ("auction", "Auction house"), ("bank", "Bank"),
-                    ("leader", "Faction leader"))
-        # Every row shares one spacing, worked out so the whole legend (and the size and position lines under it)
-        # fits above the footer even with all four gathering rows showing. It was 26 for the first rows and a
-        # squeezed 16 for the rest, which stopped fitting once the bank, leader and dungeon rows came in.
-        rows = len(legend) + len(gathering) + len(services) + 1          # + the Boss row
-        room = SCREEN_HEIGHT - 60 - 64 - ly
-        step = max(15, min(26, room // rows))
+        # the nodes you track always get their row (you chose them); everything else only if this map has one
+        tracked = {k for k in ("ore", "herb", "wood", "fish") if self.TRACK_PROFESSION[k] in known}
+        groups = [(head, [r for r in rows if r[0] in seen or r[0] in tracked]) for head, rows in groups]
+        groups = [(head, rows) for head, rows in groups if rows]
+        bottom = SCREEN_HEIGHT - 60 - 64
+        n_rows = sum(len(r) for _h, r in groups) + len(groups)
+        step = max(16, min(24, (bottom - ly) // max(1, n_rows)))
+        # one column if it fits, otherwise crafting and gathering moves to a second column to the left
+        cols = [groups] if n_rows * step <= bottom - ly or len(groups) < 2 else [groups[:-1], groups[-1:]]
         icon_scale = 0.8 if step >= 20 else 0.7
-        for color, text, medal in legend:
-            if medal == "turn_in":
-                self._draw_turn_in_mark(screen, lx + 7, ly + 8, radius=7)
-            elif not (medal and self._medallion(screen, medal, lx + 7, ly + 7, icon_scale)):
-                pygame.draw.circle(screen, color, (lx + 7, ly + 7), 6)
-            self.renderer.draw_text(screen, text, (lx + 22, ly), color=(200, 200, 210))
-            ly += step
-        for kind, text in gathering:
-            self._draw_track_dot(screen, kind, lx + 7, ly + 7)
-            self.renderer.draw_text(screen, text, (lx + 22, ly), color=(200, 200, 210))
-            ly += step
-        for kind, text in services:
-            self._draw_service_icon(screen, kind, lx + 7, ly + 7, scale=0.7)
-            self.renderer.draw_text(screen, text, (lx + 22, ly), color=(200, 200, 210))
-            ly += step
-        # Boss portrait swatch drawn separately from the plain-circle
-        # legend loop above since it's an icon, not a flat color.
-        boss_sample = self._get_boss_icon(None, size=20)  # "_default" template
-        if boss_sample:
-            screen.blit(boss_sample, (lx - 3, ly - 2))
-        else:
-            pygame.draw.circle(screen, (255, 0, 0), (lx + 7, ly + 7), 6)
-        self.renderer.draw_text(screen, "Boss", (lx + 22, ly), color=(200, 200, 210))
-        ly += step      # the Boss row's own height - without it "Size:" printed on top of it
+        top = ly
+        col_x = [lx] if len(cols) == 1 else [lx, lx - 250]
+        bottoms = []
+        for cx_, col in zip(col_x, cols):
+            y = top
+            for head, rows in col:
+                self.renderer.draw_text(screen, head, (cx_, y), color=(220, 200, 120))
+                y += step
+                for key, how, color, text in rows:
+                    ix, iy = cx_ + 7, y + 7
+                    if how == "turn_in":
+                        self._draw_turn_in_mark(screen, ix, iy + 1, radius=7)
+                    elif how == "glyph":
+                        self._draw_service_icon(screen, key, ix, iy, scale=0.7)
+                    elif how == "track":
+                        self._draw_track_dot(screen, key, ix, iy)
+                    elif how == "town":
+                        if not self._medallion(screen, "town", ix, iy, icon_scale):
+                            self._draw_town_glyph(screen, ix, iy + 2)
+                    elif how == "boss":
+                        boss_sample = self._get_boss_icon(None, size=20)
+                        if boss_sample:
+                            screen.blit(boss_sample, (cx_ - 3, y - 2))
+                        else:
+                            pygame.draw.circle(screen, (255, 0, 0), (ix, iy), 6)
+                    elif not self._medallion(screen, key, ix, iy, icon_scale):
+                        pygame.draw.circle(screen, color, (ix, iy), 6)
+                    self.renderer.draw_text(screen, text, (cx_ + 22, y), color=(200, 200, 210))
+                    y += step
+            bottoms.append(y)
+        ly = bottoms[0]
         self._legend_bottom = ly + 14 + 24 + 20
 
         # These three were UNREACHABLE: at some point a method got spliced into the middle of
@@ -635,11 +673,12 @@ class MapScreen(BaseScreen):
     #: THE PAINTED MEDALLIONS (sheet MI1, docs/map_icon_art_prompts.md, 22 Nov 2026). Kyle: "Let's just get an art
     #: prompt for all the map icons bro." Every glyph has its painted medallion in assets/icons/map/<name>.png; the
     #: drawn ones below stay as the fallback if a file's missing. Size is the diameter at scale 1.
-    MEDALLION_SIZE = {"hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
+    MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
                       "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20}
 
     def _draw_turn_in_mark(self, screen, cx, cy, radius=9):
         """A gold "?" on a dark disc with a gold ring: the overhead turn-in marker, map-sized."""
+        getattr(self, "_seen", set()).add("turn_in")
         gold = (255, 214, 92)
         pygame.draw.circle(screen, (20, 20, 20), (cx, cy), radius)
         pygame.draw.circle(screen, gold, (cx, cy), radius, 2)
@@ -662,6 +701,35 @@ class MapScreen(BaseScreen):
             MapScreen._leaders_cache = {(f.get("leader") or {}).get("npc_id") for f in facs.values()
                                         if not f.get("secret")} - {None}
         return MapScreen._leaders_cache
+
+    @staticmethod
+    def _leads_to_town(zm, zone, x, y):
+        """Is the portal at (x, y) the way into a town map (tilemap.is_town)? Hidden ways in stay plain portals."""
+        pm = getattr(zm, "portal_manager", None)
+        dest = pm.get_destination(zone, x, y) if pm is not None else None
+        if not dest:
+            return False
+        from world.hidden_zones import is_hidden
+        from world.secrets import get_secrets
+        if is_hidden(dest[0]) or get_secrets().is_hidden_tile(zone, x, y):
+            return False
+        z = (getattr(zm, "zones", {}) or {}).get(dest[0])
+        tm = z.get("tilemap") if isinstance(z, dict) else getattr(z, "tilemap", z)
+        return bool(getattr(tm, "is_town", False))
+
+    @staticmethod
+    def _draw_town_glyph(screen, cx, cy):
+        """The town mark until its painted medallion lands: a gold house with a pennant, outlined dark."""
+        gold, dark = (236, 196, 90), (30, 24, 16)
+        body = pygame.Rect(cx - 6, cy - 2, 12, 8)
+        roof = [(cx - 8, cy - 2), (cx, cy - 9), (cx + 8, cy - 2)]
+        pygame.draw.rect(screen, gold, body)
+        pygame.draw.polygon(screen, gold, roof)
+        pygame.draw.rect(screen, dark, body, 1)
+        pygame.draw.polygon(screen, dark, roof, 1)
+        pygame.draw.rect(screen, dark, pygame.Rect(cx - 1, cy + 1, 3, 5))
+        pygame.draw.line(screen, dark, (cx + 4, cy - 6), (cx + 4, cy - 13), 1)
+        pygame.draw.polygon(screen, (200, 60, 50), [(cx + 5, cy - 13), (cx + 10, cy - 11), (cx + 5, cy - 9)])
 
     @staticmethod
     def _leads_to_dungeon(zm, zone, x, y):
@@ -697,6 +765,7 @@ class MapScreen(BaseScreen):
         return True
 
     def _draw_track_dot(self, screen, kind, cx, cy):
+        getattr(self, "_seen", set()).add(kind)
         if self._medallion(screen, kind, cx, cy):
             return
         color = self.TRACK_COLORS[kind]
@@ -708,6 +777,7 @@ class MapScreen(BaseScreen):
     def _draw_service_icon(self, screen, kind, cx, cy, scale=1.0):
         """Small procedural map glyphs: flight '!' / inn house / horseshoe / hearth star. The painted medallion wins
         where there is one (the Frontier Mark keeps its own art and ring below)."""
+        getattr(self, "_seen", set()).add(kind)
         if kind != "frontier" and self._medallion(screen, kind, cx, cy, scale):
             return
         dark = (20, 20, 20)
