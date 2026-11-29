@@ -113,6 +113,9 @@ COMPANY_CAP = 1.5
 ARC_BOND_GATE = (1, 2, 3)
 #: how much a road's own events tip the lean, next to the talks
 LEAN_WEIGHT = 0.08
+#: below this lean (road events and company together), the Relationships tab only says it's hard to tell
+#: what's on his mind
+LATELY_CLEAR = 0.4
 #: events that pull an arc back (a slide caught in time, a thaw refreezing)
 UNDO = {"slide": {"pulled_back": 3.0}, "thaw": {"friend_left": 2.0, "crew_split": 2.0},
         "fray": {"crew_formed": 1.5}, "burnout": {"let_others": 2.5}}
@@ -785,6 +788,34 @@ class GroupDynamics:
                     self.arc_state.setdefault(rid, {"progress": 0.0, "stage": 0, "path": "primary", "failed": False,
                                                     "changed": [], "fail": 0.0})
                     self.arc_state[rid].setdefault("pending", []).append("g_changed")
+
+    def lately(self, rid):
+        """What you'd notice about a two-road recruit partway along his arc (Kyle, 28 Nov 2026: "a mental
+        indication ... where they are on their path", but not "OMG IM SLIDING"). One observed line, no road named
+        and no meter: nothing before the cracks, a hint of the lean once they show (or that it's hard to
+        tell what's on his mind while the lean is near even), firmer once the turn locks the road, and the new
+        him after the change."""
+        arc = self.arcs.get(rid) or {}
+        st = self.arc_state.get(rid) or {}
+        stage = st.get("stage", 0)
+        if not arc.get("alt") or arc.get("anchor") or stage < 1:
+            return None
+        mine = self.lines.get(rid) or {}
+        if st.get("failed"):
+            key = "lately_failed"
+        elif stage == 1:
+            total = st.get("lean", 0.0) + st.get("company", 0.0)
+            if abs(total) < LATELY_CLEAR:
+                return "Hard to tell what's on his mind."
+            key = "lately_lean" if total > 0 else "lately_lean_alt"
+        else:
+            key = "lately_set" if stage == 2 else "lately_done"
+            if st.get("path") == "alt":
+                key += "_alt"
+        t = mine.get(key)
+        if isinstance(t, list):
+            t = t[0] if t else None
+        return t or None
 
     def describe_drift(self, rid):
         d = self.drift.get(rid) or {}
