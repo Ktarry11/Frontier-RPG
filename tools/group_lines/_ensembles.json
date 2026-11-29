@@ -6155,5 +6155,451 @@
     ]
    ]
   }
+ },
+ {
+  "id": "who_goes_to_bed_first",
+  "cast": [
+   "ama_priest",
+   "graham_warlock",
+   "ines_druid"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "graham_warlock",
+    "Right, loves, it's gone midnight, and there are three healers at this fire and not one of us in bed."
+   ],
+   [
+    "ama_priest",
+    "You first, Graham. You've been up since dawn. I'll take the infirmary."
+   ],
+   [
+    "ines_druid",
+    "Ay, no, Ama, carino, you took it last night as well! I can see the bags under your eyes from here."
+   ],
+   [
+    "graham_warlock",
+    "Then somebody decides for us, because we never will. {player}, who goes to bed?"
+   ]
+  ],
+  "choice": {
+   "asker": "graham_warlock",
+   "options": [
+    {
+     "text": "Ama, bed. Now.",
+     "impression": "protective",
+     "trust": {
+      "ama_priest": 1
+     },
+     "reply": [
+      [
+       "ama_priest",
+       "Fine, fine, but I'm leaving my cards here so I've got a reason to come back."
+      ],
+      [
+       "ines_druid",
+       "Que bien, I'll tuck you in myself, carino."
+      ]
+     ]
+    },
+    {
+     "text": "Graham, you go first.",
+     "impression": "responsible",
+     "trust": {
+      "graham_warlock": 1
+     },
+     "reply": [
+      [
+       "graham_warlock",
+       "Ta, love, I'll put the kettle on for you two before I go."
+      ],
+      [
+       "ama_priest",
+       "Two hours, then I'm waking you."
+      ]
+     ]
+    },
+    {
+     "text": "Ines, you sleep, they'll manage.",
+     "impression": "listens",
+     "trust": {
+      "ines_druid": 1
+     },
+     "reply": [
+      [
+       "ines_druid",
+       "Gracias, carino, I'll sleep in the garden, it's quieter."
+      ],
+      [
+       "graham_warlock",
+       "Night, pet, don't let the ferns keep you up."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ama_priest",
+     "No answer, then nobody sleeps, which is what always happens with nurses."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "what_to_plant_at_the_oasis",
+  "cast": [
+   "amber_druid",
+   "ines_druid",
+   "carolina_shaman"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "amber_druid",
+    "First clean water at this oasis in years, folks. Now the question is what goes in first, and the answer is sedge."
+   ],
+   [
+    "ines_druid",
+    "Sedge, Amber, something with flowers, please, so the children have a reason to come down to the water!"
+   ],
+   [
+    "carolina_shaman",
+    "Reeds for the birds, meu bem, both of you. Water without birds is just a puddle."
+   ],
+   [
+    "amber_druid",
+    "Three opinions and one oasis. {player}, what goes in first?"
+   ]
+  ],
+  "choice": {
+   "asker": "amber_druid",
+   "options": [
+    {
+     "text": "Sedge first, Amber's right.",
+     "impression": "responsible",
+     "trust": {
+      "amber_druid": 1
+     },
+     "reply": [
+      [
+       "amber_druid",
+       "Good, roots before beauty. We'll talk about flowers in about five years."
+      ],
+      [
+       "ines_druid",
+       "Five years, ay, I'll be old."
+      ]
+     ]
+    },
+    {
+     "text": "Flowers, for the children.",
+     "impression": "truth",
+     "trust": {
+      "ines_druid": 1
+     },
+     "reply": [
+      [
+       "ines_druid",
+       "Gracias, I'll grow them slowly, Amber, I promise, carino."
+      ],
+      [
+       "amber_druid",
+       "Slowly, I'll be watching."
+      ]
+     ]
+    },
+    {
+     "text": "Reeds, for the birds.",
+     "impression": "listens",
+     "trust": {
+      "carolina_shaman": 1
+     },
+     "reply": [
+      [
+       "carolina_shaman",
+       "Boa, you'll see, the herons will come within a month."
+      ],
+      [
+       "amber_druid",
+       "Within a season. But fine, the reeds."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "carolina_shaman",
+     "No choice, then the water decides, and the water always wants a bit of everything."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_long_view",
+  "cast": [
+   "rosa_hunter",
+   "bakyt_hunter",
+   "lukas_starcaller"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "rosa_hunter",
+    "Three people at one fire who spend their lives watching the horizon. Somebody tell me what you're watching for."
+   ],
+   [
+    "bakyt_hunter",
+    "Weather, friends, and the herd. Always the herd. Jeldyz watches for the rest."
+   ],
+   [
+    "lukas_starcaller",
+    "The slope above me, mostly. Rock moves at night. The moon helps."
+   ],
+   [
+    "rosa_hunter",
+    "And I watch for anything that's about to change its mind. {player}, what do you watch for?"
+   ]
+  ],
+  "choice": {
+   "asker": "rosa_hunter",
+   "options": [
+    {
+     "text": "The people behind me.",
+     "impression": "protective",
+     "trust": {
+      "lukas_starcaller": 1
+     },
+     "reply": [
+      [
+       "lukas_starcaller",
+       "Good answer, that's the patrol's answer."
+      ],
+      [
+       "bakyt_hunter",
+       "Jakshy, the herd, the same thing."
+      ]
+     ]
+    },
+    {
+     "text": "Whatever's coming next.",
+     "impression": "truth",
+     "trust": {
+      "rosa_hunter": 1
+     },
+     "reply": [
+      [
+       "rosa_hunter",
+       "Sawa, that's the honest one. Most people only watch what's already there."
+      ],
+      [
+       "lukas_starcaller",
+       "The hard part's guessing which way it comes from."
+      ]
+     ]
+    },
+    {
+     "text": "The weather, mostly.",
+     "impression": "jokes",
+     "trust": {
+      "bakyt_hunter": 1
+     },
+     "reply": [
+      [
+       "bakyt_hunter",
+       "Ha, a sensible person. Weather decides everything, children."
+      ],
+      [
+       "rosa_hunter",
+       "Joder, two of you now, I'm outnumbered."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "bakyt_hunter",
+     "No answer, good. The best watchers are quiet ones."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "what_the_wall_says",
+  "cast": [
+   "sophia_mage",
+   "valeria_cultist",
+   "matthias_necromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "sophia_mage",
+    "The inscription's in three scripts, everyone. The first says rest here. The second says wait here. The third I'm not sure about yet."
+   ],
+   [
+    "valeria_cultist",
+    "The whispers say it's an invitation, carino, which is exactly why I don't trust it."
+   ],
+   [
+    "matthias_necromancer",
+    "The bones at its foot are laid out with great care. Whoever's here was loved. I'd like to read the names before anything else."
+   ],
+   [
+    "sophia_mage",
+    "Then we need a decision. {player}, what do we do with the wall?"
+   ]
+  ],
+  "choice": {
+   "asker": "sophia_mage",
+   "options": [
+    {
+     "text": "Sophia, finish the translation first.",
+     "impression": "responsible",
+     "trust": {
+      "sophia_mage": 1
+     },
+     "reply": [
+      [
+       "sophia_mage",
+       "Thank you, give me an hour and a lamp."
+      ],
+      [
+       "valeria_cultist",
+       "An hour, I'll talk back to the whispers while I wait."
+      ]
+     ]
+    },
+    {
+     "text": "Listen to Valeria, leave it.",
+     "impression": "listens",
+     "trust": {
+      "valeria_cultist": 1
+     },
+     "reply": [
+      [
+       "valeria_cultist",
+       "Gracias, carino, mira, some invitations you decline politely."
+      ],
+      [
+       "matthias_necromancer",
+       "May I at least copy the names first?"
+      ]
+     ]
+    },
+    {
+     "text": "Matthias reads the names, then we go.",
+     "impression": "truth",
+     "trust": {
+      "matthias_necromancer": 1
+     },
+     "reply": [
+      [
+       "matthias_necromancer",
+       "Danke, I'll be careful, and quick, and I'll say each one aloud."
+      ],
+      [
+       "sophia_mage",
+       "I'll write them down for you, in all three scripts."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "valeria_cultist",
+     "No decision, then the wall keeps its secrets, and we keep our skins."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "amas_card_game",
+  "cast": [
+   "ama_priest",
+   "adrian_templar",
+   "florian_runemaster",
+   "rafael_tinker"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "ama_priest",
+    "Right, you lot, cards. Ante up, adrian, stop holding them like that, I can read every one."
+   ],
+   [
+    "adrian_templar",
+    "Ama, I'm holding them exactly as the rules say. It is the rules that are wrong."
+   ],
+   [
+    "florian_runemaster",
+    "Na, I've worked out how she does it, ladies and gentlemen. It's the shuffle. She's a locksmith with cards."
+   ],
+   [
+    "rafael_tinker",
+    "Bah, I'm out, I've lost my spanner, my goggles and my dinner. {player}, who's cheating?"
+   ]
+  ],
+  "choice": {
+   "asker": "rafael_tinker",
+   "options": [
+    {
+     "text": "Nobody, Ama's just better.",
+     "impression": "truth",
+     "trust": {
+      "ama_priest": 1
+     },
+     "reply": [
+      [
+       "ama_priest",
+       "Thank you, love, another hand?"
+      ],
+      [
+       "adrian_templar",
+       "I'll be watching the shuffle very closely."
+      ]
+     ]
+    },
+    {
+     "text": "Adrian's right, check the deck.",
+     "impression": "backs_me",
+     "trust": {
+      "adrian_templar": 1
+     },
+     "reply": [
+      [
+       "adrian_templar",
+       "Thank you, a fair inspection, in the proper order."
+      ],
+      [
+       "ama_priest",
+       "Check away, love. You'll find fifty-two cards and your own bad luck."
+      ]
+     ]
+    },
+    {
+     "text": "Florian, show us the trick.",
+     "impression": "jokes",
+     "trust": {
+      "florian_runemaster": 1
+     },
+     "reply": [
+      [
+       "florian_runemaster",
+       "Ha, gladly, watch the left hand, everybody. No, the other left hand."
+      ],
+      [
+       "rafael_tinker",
+       "Tche, I still can't see it. I want my goggles back."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ama_priest",
+     "No accusations, then the game goes on, and so do my winnings."
+    ]
+   ]
+  }
  }
 ]

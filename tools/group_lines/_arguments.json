@@ -5494,5 +5494,285 @@
     "Ave Maria, the arrogance. {player}, help us, north or south?"
    ]
   ]
+ },
+ {
+  "id": "the_card_table",
+  "between": [
+   "ama_priest",
+   "adrian_templar"
+  ],
+  "asker": "adrian_templar",
+  "stakes": "low",
+  "sides": {
+   "ama_priest": "cards are a fight like any other, and you play to win, every hand",
+   "adrian_templar": "a game has laws, and a player who bends them, even a little, spoils it for everyone"
+  },
+  "third": "Adrian referees one hand with a proper whistle, Ama wins it fairly anyway, and they agree he'll never sit across from her again.",
+  "lines": [
+   [
+    "adrian_templar",
+    "Ama, with respect, the card you played was not in your hand when the hand began. I watched, a referee always watches."
+   ],
+   [
+    "ama_priest",
+    "Adrian, love, you hold your cards like a notebook full of bookings. I can read every one of them from across the fire."
+   ],
+   [
+    "adrian_templar",
+    "That is not the point, and you know it. {player}, was it fair, what she did?"
+   ]
+  ]
+ },
+ {
+  "id": "who_runs_triage",
+  "between": [
+   "ama_priest",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "ama_priest": "the worst goes first, always, and the sums decide, not your heart",
+   "nadim_pyromancer": "the frightened ones go first sometimes, because panic spreads faster than bleeding"
+  },
+  "third": "Ama does the counting and Nadim does the calming, and they find out they've been doing each other's jobs for weeks.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Ama, habibi, you walked past a screaming boy to get to a man with a cut! The boy was terrifying the whole ward!"
+   ],
+   [
+    "ama_priest",
+    "The man with the cut was bleeding into his boot, Nadim. The boy was loud. Loud isn't the same as dying."
+   ],
+   [
+    "nadim_pyromancer",
+    "Yalla, two nurses, one ward. {player}, you choose, who's right?"
+   ]
+  ]
+ },
+ {
+  "id": "slow_or_fast_growth",
+  "between": [
+   "amber_druid",
+   "ines_druid"
+  ],
+  "asker": "amber_druid",
+  "stakes": "medium",
+  "sides": {
+   "amber_druid": "fast growth hides bad roots, and anything worth having takes a season at least",
+   "ines_druid": "if the land can heal tonight, it would be cruel to make it wait"
+  },
+  "third": "Ines grows the cover fast and Amber plants the roots slow underneath it, and both of them claim it was their idea.",
+  "lines": [
+   [
+    "amber_druid",
+    "Ines, that hedge you grew last night is already rotting at the base. Fast growth always does. You have to wait."
+   ],
+   [
+    "ines_druid",
+    "Ay, Amber, carino, the keepers had nowhere to shelter! I can't tell frightened people to wait a season for a roof."
+   ],
+   [
+    "amber_druid",
+    "Then they'll have a roof that falls on them. {player}, you've seen both, which way?"
+   ]
+  ]
+ },
+ {
+  "id": "give_it_a_season",
+  "between": [
+   "amber_druid",
+   "florian_runemaster"
+  ],
+  "asker": "florian_runemaster",
+  "stakes": "low",
+  "sides": {
+   "amber_druid": "some things should be left for a season before anyone touches them",
+   "florian_runemaster": "a locked door left a season is just a door you didn't open"
+  },
+  "third": "Florian waits exactly one week, Amber calls that a start, and the vault is still there when he picks it.",
+  "lines": [
+   [
+    "florian_runemaster",
+    "Amber, oida, a season? It's a lock! I can open it in four minutes! What happens in a season that doesn't happen in four minutes?"
+   ],
+   [
+    "amber_druid",
+    "You find out what's behind it without opening it. Watch what comes and goes. Most people never bother."
+   ],
+   [
+    "florian_runemaster",
+    "Na geh, that's the most boring sentence I've ever heard. {player}, help me, now or a season?"
+   ]
+  ]
+ },
+ {
+  "id": "does_the_beast_mean_anything",
+  "between": [
+   "rosa_hunter",
+   "callum_venomancer"
+  ],
+  "asker": "callum_venomancer",
+  "stakes": "low",
+  "sides": {
+   "rosa_hunter": "an animal is hunger and habit, and nothing more, and making it mean something gets people killed",
+   "callum_venomancer": "every animal is frightened of something, and if you know what, you know what it'll do"
+  },
+  "third": "They agree that fear is a habit too, and Rosa admits, very grudgingly, that Callum reads snakes better than she does.",
+  "lines": [
+   [
+    "callum_venomancer",
+    "Rosa, mate, that hyena wasn't angry, she was frightened. You could see it in her ears. Just frightened, like a taipan."
+   ],
+   [
+    "rosa_hunter",
+    "Joder, Callum, she was hungry. Hunger isn't frightened or angry, it's just hungry. Stop giving her feelings."
+   ],
+   [
+    "callum_venomancer",
+    "No worries, we'll ask the boss. {player}, what was she, frightened or hungry?"
+   ]
+  ]
+ },
+ {
+  "id": "the_bars_of_lavapies",
+  "between": [
+   "rosa_hunter",
+   "valeria_cultist"
+  ],
+  "asker": "valeria_cultist",
+  "stakes": "low",
+  "sides": {
+   "rosa_hunter": "the best tortilla in Lavapies is at the old bar on the corner by the market, and nowhere else comes close",
+   "valeria_cultist": "the best tortilla in Lavapies is at the night bar that opens at two, because that's when a tortilla tastes right"
+  },
+  "third": "They agree their mothers would both have had opinions, and that the real tortilla was always at home.",
+  "lines": [
+   [
+    "valeria_cultist",
+    "Mira, Rosa, you grew up in Lavapies and you've never been to the bar that opens at two? Your childhood was wasted, carino."
+   ],
+   [
+    "rosa_hunter",
+    "I was asleep at two, Valeria, like a normal child. The old bar by the market, with onion, that's the only tortilla."
+   ],
+   [
+    "valeria_cultist",
+    "Hombre, por favor. {player}, settle it, morning tortilla or two in the morning?"
+   ]
+  ]
+ },
+ {
+  "id": "word_or_meaning",
+  "between": [
+   "sophia_mage",
+   "kesten_the_catalogued"
+  ],
+  "asker": "kesten_the_catalogued",
+  "stakes": "low",
+  "sides": {
+   "sophia_mage": "a translation that keeps every word and loses the meaning is a wrong translation",
+   "kesten_the_catalogued": "a record that changes a single word is no longer the record, whatever it means"
+  },
+  "third": "Kesten keeps the exact words in the archive, Sophia writes what they mean in the margin, and the scholars are delighted with both.",
+  "lines": [
+   [
+    "kesten_the_catalogued",
+    "Sophia, forgive me, but your translation of the plaque uses eleven words. The original has seven. Four of them are yours."
+   ],
+   [
+    "sophia_mage",
+    "Kesten, the original has seven words in a language with no tenses. In ours it needs eleven, or it means the opposite."
+   ],
+   [
+    "kesten_the_catalogued",
+    "Then perhaps both should be kept. {player}, which matters more, the words or the meaning?"
+   ]
+  ]
+ },
+ {
+  "id": "speaking_for_yourself",
+  "between": [
+   "sophia_mage",
+   "valeria_cultist"
+  ],
+  "asker": "sophia_mage",
+  "stakes": "medium",
+  "sides": {
+   "sophia_mage": "a good interpreter disappears, and her own opinions don't belong in the room",
+   "valeria_cultist": "a good host has a voice of her own, and the room's better for hearing it"
+  },
+  "third": "They agree to say one thing of their own at the next council, and both of them are terrified, and both of them do it.",
+  "lines": [
+   [
+    "sophia_mage",
+    "Valeria, you told the magister what you thought of him, in front of everyone. I'd never have done that, not in fourteen years."
+   ],
+   [
+    "valeria_cultist",
+    "Mira, carino, fourteen years and nobody heard your voice once. I did eight years and everyone in Madrid knew mine."
+   ],
+   [
+    "sophia_mage",
+    "That's rather the point I was making. {player}, should we speak, or stay invisible?"
+   ]
+  ]
+ },
+ {
+  "id": "sea_or_river",
+  "between": [
+   "carolina_shaman",
+   "sondre_stormbringer"
+  ],
+  "asker": "sondre_stormbringer",
+  "stakes": "low",
+  "sides": {
+   "carolina_shaman": "a river is the better water, because it's going somewhere and it changes every season",
+   "sondre_stormbringer": "the sea is the better water, because it's honest, and it doesn't hide its bottom from you"
+  },
+  "third": "They agree both will drown you if you're careless, and Sondre promises to teach her a bowline if she teaches him to read a channel.",
+  "lines": [
+   [
+    "sondre_stormbringer",
+    "Carolina, I think perhaps a river is only a small sea that hasn't made up its mind. The sea is the real thing."
+   ],
+   [
+    "carolina_shaman",
+    "Nossa, Sondre, the Amazon would swallow your whole fjord and not notice! And it moves, every season, it's alive."
+   ],
+   [
+    "sondre_stormbringer",
+    "Uff, that's not ideal for a sailor. {player}, which water would you trust?"
+   ]
+  ]
+ },
+ {
+  "id": "instruments_or_feel",
+  "between": [
+   "carolina_shaman",
+   "samir_stormbringer"
+  ],
+  "asker": "samir_stormbringer",
+  "stakes": "low",
+  "sides": {
+   "carolina_shaman": "you trust what you feel through the hull, because the water changes faster than any instrument",
+   "samir_stormbringer": "you trust the instruments, because feelings get tired at three in the morning and numbers don't"
+  },
+  "third": "Samir reads the wind and Carolina reads the water, and the skiff comes in perfectly between them.",
+  "lines": [
+   [
+    "samir_stormbringer",
+    "Carolina, you brought the skiff in with your eyes closed. I was watching. My heart stopped three times."
+   ],
+   [
+    "carolina_shaman",
+    "I could feel the bottom, meu bem! The old pilots on the Negro never used an instrument in their lives, and they never ran aground."
+   ],
+   [
+    "samir_stormbringer",
+    "Copy that, but I'd still like a lamp lit. {player}, feel, or instruments?"
+   ]
+  ]
  }
 ]
