@@ -30,7 +30,23 @@ between terraces). The Gnawers stay a question: the Lenswold shows more of them 
 | The scholar who guides you | **Reader Tamsin Hale**, a junior archivist at Lowstair who's been reading the Athenaeum's last letters |
 | The story cave | **The Undercroft**, beneath the Athenaeum, where the thing that woke the machines is |
 | The second cave | **The Specimen Vaults**, the old research labs, where the experiments got out |
+| The dungeon | **The Meridian Athenaeum** itself, levels 18-23, nine bosses on two layers (see below) |
 | The way out | **The Crown Stair**, off the top terrace south to the Crownlands (a later portal) |
+
+## The dungeon: the Meridian Athenaeum (18-23, nine bosses)
+
+Kyle, 28 Nov 2026: "This place can have a lvl 18-23 sprawling dungeon. Maybe 9 bosses, so large." Then: "Two layers
+for it. 5 and 4", and "We can still have 2 caves and a dungeon."
+
+- **The Athenaeum is the dungeon.** The sealed academy at the top of the slope, its door behind the Warden Line.
+- **Two layers, two maps.** The upper academy holds **five bosses** (the halls, the observatory, the libraries, the
+  artifice works); a way down at the far end leads to the **lower layer** with **four bosses**, the part of the
+  Athenaeum its scholars sealed off first. After the last boss the exit brings you back out at the front door, like
+  Glittervein's dungeon.
+- **Sprawling, not a hallway:** carved sections, side rooms and optional routes inside each layer, packs of 4-5 trash
+  per pull, every boss with something dangerous (Kyle's boss rules).
+- **The two caves stay as well:** the Specimen Vaults (the escaped experiments) and the Undercroft (the zone's story
+  finale at 19-20). The dungeon is its own thing on top, for the 18-23 group run.
 
 ## The map (about 200 x 220, tall)
 
@@ -45,7 +61,8 @@ toward the Athenaeum at the top.
     The Drift Platforms .. east: research platforms floating off the slope's edge, tied on by magical bridges, where the
                            Gnawers have started climbing the undersides (17-19)
     The Warden Line ...... the upper terraces: the Ascendancy cordon, checkpoints and carted crates (18-19)
-    The Meridian Athenaeum top: the shut academy coming back to life, the Undercroft beneath it (19-20)
+    The Meridian Athenaeum top: the shut academy coming back to life (its door is the dungeon, 18-23), and the
+                           Undercroft cave beneath the terrace (19-20)
     The Crown Stair ...... south off the top: the way to the Crownlands
 
 **Links:** stairs between the terraces (a long slope plays as a climb, not a maze), magical bridges out to the Drift
@@ -72,6 +89,7 @@ None planned for the Lenswold yet. Ines, Andres and Nadim still wait for the Can
 1. The open map and its sky (`tools/handbuilt_caelora_lenswold.py`).
 2. Lowstair, its own map (`tools/handbuilt_caelora_lowstair.py`).
 3. The caves: the Specimen Vaults and the Undercroft.
-4. Content: creatures (with rares), loot, gathering, fishing, secrets and caches.
-5. Quests (`tools/lenswold_quests.py`), about 24, most from Lowstair.
-6. The art prompt sheets for anything the Lenswold needs that doesn't exist yet.
+4. The dungeon: the Meridian Athenaeum's two layers, nine bosses, loot pools and dungeon quests given in Lowstair.
+5. Content: creatures (with rares), loot, gathering, fishing, secrets and caches.
+6. Quests (`tools/lenswold_quests.py`), about 24, most from Lowstair.
+7. The art prompt sheets for anything the Lenswold needs that doesn't exist yet.
