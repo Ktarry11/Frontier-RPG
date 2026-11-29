@@ -40,10 +40,12 @@ WREN, KESTA, ASTER, JOREN, BRYN = "gc_branch_pruner", "gc_wilds_hunter", "gc_blo
 # ---- Loftwood
 SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND = "lw_sylvane", "lw_halden", "lw_oriel", "lw_petra", "lw_garrick", \
     "lw_mender"
+#: the inn and the lift give a few too (29 Nov 2026: the Canopy was short of quests for 12-16)
+AUREL, ODRAN = "lw_innkeeper", "lw_lift_keeper"
 
-HUB_GIVERS = {SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND}
+HUB_GIVERS = {SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, ROSALIND, AUREL, ODRAN}
 #: every Aetherian giver pays the Aetherians; Rosalind is Earthborn and pays nobody
-AETHERIAN_GIVERS = {WREN, KESTA, ASTER, JOREN, BRYN, SYLVANE, HALDEN, ORIEL, PETREL, GARRICK}
+AETHERIAN_GIVERS = {WREN, KESTA, ASTER, JOREN, BRYN, SYLVANE, HALDEN, ORIEL, PETREL, GARRICK, AUREL, ODRAN}
 
 
 def k(target, n, zone=GC):
@@ -359,4 +361,126 @@ def build():
         "goes on, and the keepers will go on arguing about it, but we'll argue in the same room now. What she was, "
         "and what was feeding her from below, I can't tell you. The Lenswold's scholars will have to.",
         zone=LW, requires_quests=["gcx_the_bite_spreads"], elite=True))
+    # ============================================================================== MORE OF THE CANOPY (12-16)
+    # Kyle, 29 Nov 2026, after the XP audit ("Audit the number of quests from 1-24 and exp gain"): the Canopy road
+    # left players a level short from 14 to 18. Eleven more, from Loftwood, spread across the middle of the zone.
+    A(Q("gcx_toads_in_the_fishponds", "Toads in the Fishponds", PETREL, 12, 13, "Pond-Keeper's",
+        "Loftwood's fishponds are on the lowest bough, and they've kept the village in carp for longer than anyone "
+        "can remember. This spring the Surge-Bloated Toad came up out of the Gold Wilds and moved in, and they've "
+        "eaten every fish smaller than my hand. They're swollen with sap the way everything out there is, and they "
+        "spit it when they're cornered. Clear them out of the Gold Wilds before they find the rest of my ponds.",
+        [k("Surge-Bloated Toad", 6)],
+        "They'll puff up before they spit, so when one swells, step to the side.",
+        "That's the end of the toads, and my carp can come out from under the lily pads.\n\nI've grown gardens on "
+        "this tree all my life, and it's never grown anything like what it grows now. I tell the roses where not to "
+        "go, and they listen. The toads didn't.",
+        zone=LW))
+    A(Q("gcx_the_charging_stags", "The Charging Stags", GARRICK, 12, 13, "Pruner's",
+        "The Sap-Mad Stag eats the bark off the surge-wood in the Gold Wilds, and the sap gets into its blood and "
+        "drives it out of its mind. I watched one charge a tree yesterday until it broke its own antlers, and then "
+        "it came for me. My crews won't go out to cut while the stags are running. Bring them down in the Gold Wilds, "
+        "and I'll get my saws back in the wood.",
+        [k("Sap-Mad Stag", 6)],
+        "They'll charge anything that moves. Stand still beside a trunk, and let them hit the tree.",
+        "My crew went out this afternoon and came back with all their arms and legs.\n\nHalden says the sap's in "
+        "everything now, the beasts and the wood and the water. Sylvane says that's what healing looks like. I say "
+        "it looks like a stag running into a tree.",
+        zone=LW))
+    A(Q("gcx_lurkers_in_the_ivy", "Lurkers in the Ivy", SYLVANE, 12, 13, "Bloomwarden's",
+        "The Bloomwardens tend the old sanctuary's gardens, because the forest is healing and someone should help it. "
+        "Something's been taking them from the ivy walls. The Ivy Lurker hides in the vines of the Strangled Sanctuary "
+        "and pulls down whoever comes close, and two of my wardens have come back with ivy marks round their throats. "
+        "I'll defend the forest's growth to anyone, but not this. Drive the lurkers out of the sanctuary's walls.",
+        [k("Ivy Lurker", 6)],
+        "Watch the vines, not the ground. If the ivy moves and there's no wind, that's one.",
+        "My wardens went back to the gardens today and nobody was taken.\n\nHalden came to tell me he was sorry about "
+        "my wardens. He didn't say he was right. I think that's the kindest thing he's said to me in a year.",
+        zone=LW))
+    A(Q("gcx_owls_on_the_roof", "Owls on the Roof", AUREL, 13, 14, "Innkeeper's",
+        "The Treehouse Inn sways when the wind's up, and now it sways when the owls land on it too. The Great Canopy "
+        "Owl has grown to the size of a skiff out in the Gold Wilds, and three of them have started roosting on my "
+        "roof at night, tearing up the shingles looking for squirrels. My guests haven't slept in a week. Drive the "
+        "owls back out of the Gold Wilds, and I'll put a bed aside for you for as long as you like.",
+        [k("Great Canopy Owl", 6)],
+        "They hunt by sound. Keep still until they're close, then go for the wings.",
+        "Not an owl on the roof last night, and the guests came down to breakfast smiling.\n\nI've patched the "
+        "shingles, and I've put an owl feather over the bar for luck. It's longer than my arm, which I'm trying not "
+        "to think about.",
+        zone=LW))
+    A(Q("gcx_lynx_at_the_larder", "Lynx at the Larder", AUREL, 13, 14, "Innkeeper's",
+        "The inn's larder hangs on a rope under the lowest platform, because nothing could climb up to it. Something "
+        "can now. The Canopy Lynx has learned to climb the Sunmother's bark, and it's been in my larder three nights "
+        "running and left nothing but bones. They're coming up from the Gold Wilds. Hunt them down out there, please, "
+        "before they work out that guests are easier than hams.",
+        [k("Canopy Lynx", 6)],
+        "They'll drop from above, so if the leaves go quiet over your head, look up.",
+        "Three nights without a lynx in the larder, and I've finally got a ham to my name.\n\nThe lift-keeper "
+        "says they've been seen on the Long Branch too, going south. Everything in this forest's going somewhere this "
+        "year, and nobody knows where.",
+        requires_quests=["gcx_owls_on_the_roof"], zone=LW))
+    A(Q("gcx_leeches_in_the_pools", "Leeches in the Pools", ROSALIND, 13, 14, "Mender's",
+        "I was a nurse in Cork, and I've seen what a leech does to a wound. The Sap Leech in the Glimmerpools does "
+        "worse. It carries the sap's burn in its bite, and the keepers who bathe in those pools come up to my ward "
+        "with welts the size of saucers. The grotto's under the Strangled Sanctuary, west of the Sunmother. Go down "
+        "into the Glimmerpools and clear the leeches out of the water.",
+        [k("Sap Leech", 6, zone=POOLS)],
+        "Stay out of the deep water. They're thickest where you can't see your feet.",
+        "No new welts on the ward today, and the keepers can bathe again.\n\nAt home I'd have reported a thing like "
+        "that to the council, and they'd have put a sign up. Here I report it to you, and you go down and kill it. "
+        "I'm still not sure which I prefer.",
+        zone=LW))
+    A(Q("gcx_moss_on_the_cuttings", "Moss on the Cuttings", PETREL, 14, 15, "Gardener's",
+        "I take cuttings from the old sanctuary's gardens every year, because the oldest roses in Loftwood came from "
+        "there. This year the Moss Golem rose up out of the sanctuary's lawns and buried my cuttings beds under a foot "
+        "of moss. They're slow, and they're very heavy, and they don't like anyone disturbing their lawn. Break them "
+        "up in the Strangled Sanctuary, and let me get my cuttings back.",
+        [k("Moss Golem", 6)],
+        "Pull the moss off as you go. There's stone underneath, and stone breaks.",
+        "My cuttings beds are clear, and the oldest rose in the sanctuary has a bud on it.\n\nI'll graft it onto "
+        "every rose in Loftwood by the autumn. If the forest wants to grow, it can grow roses, and I'll show it how.",
+        requires_quests=["gcx_toads_in_the_fishponds"], zone=LW))
+    A(Q("gcx_grubs_in_the_ward", "Grubs in the Ward", ROSALIND, 14, 15, "Mender's",
+        "The Blight Grub comes up through the roots in the Rootward, and when it bites, it leaves its eggs in the "
+        "wound. I've cut grubs out of three patients this week, and one of them nearly lost his hand. The crews at the "
+        "south edge are working on the roots every day, and they keep coming to me. Clear the grubs out of the "
+        "Rootward, and give me a quieter ward.",
+        [k("Blight Grub", 7)],
+        "Don't let them bite you. If one does, come straight to me, don't wait to see.",
+        "No grub bites on the ward today, the first day in a fortnight.\n\nThe crews say the grubs come up behind "
+        "the Gnawers, as if they follow them. I don't know what that means. I only know I'd rather cut wood than cut "
+        "grubs out of people.",
+        requires_quests=["gcx_leeches_in_the_pools"], zone=LW))
+    A(Q("gcx_moths_on_the_rope", "Moths on the Rope", ODRAN, 15, 16, "Liftkeeper's",
+        "Loftwood's lift has been lengthened every year for nine hundred years, because the Sunmother grows. This "
+        "year I lengthened it twice. Now the Wither Moth has come up the Long Branch from the south, and it lays its "
+        "eggs in the lift's rope, and the caterpillars eat through the strands. I can't splice rope as fast as they "
+        "eat it. Clear the moths off the Long Branch before they get my rope.",
+        [k("Wither Moth", 6)],
+        "Their dust'll make you sleepy, so breathe through your sleeve and keep moving.",
+        "The rope's whole, and I spliced the last bad strand this morning.\n\nThe moths came up from the south, "
+        "the same way the Gnawers come. Whatever's down past the Rootward, everything's either running from it or "
+        "running after it.",
+        zone=LW))
+    A(Q("gcx_climbers_on_the_long_branch", "Climbers on the Long Branch", ODRAN, 15, 16, "Liftkeeper's",
+        "The Long Branch runs south from the Canopy down to the Lenswold, and it's the only way most people travel "
+        "between them. The Gnawer Climber has started coming up its underside and over the top, and travellers come "
+        "into Loftwood with stories that frighten my lift passengers half to death. A branch that size can't be "
+        "allowed to go. Clear the climbers off the Long Branch.",
+        [k("Gnawer Climber", 7)],
+        "They'll come up over the edge, so keep away from the sides and let them come to the middle.",
+        "The Long Branch is clear, and the travellers are coming up my lift with nothing worse to tell me than the "
+        "weather.\n\nThe Lenswold's scholars will want to know about the climbers. Everyone in the Canopy has a "
+        "story about the Gnawers now, and nobody has an answer.",
+        requires_quests=["gcx_moths_on_the_rope"], zone=LW))
+    A(Q("gcx_hulks_in_the_rootward", "Hulks in the Rootward", GARRICK, 15, 16, "Pruner's",
+        "My crews cut back the roots breaking the surface along the Rootward, and they've hit something that cuts "
+        "back. The Bark Hulk tears itself up out of the root-mass and the Rootward Spawn comes up after it, and between "
+        "them my crews can't hold a single clearing. Halden wants the roots cut back before they reach the Sunmother. "
+        "Go down to the Rootward and clear the way for my saws.",
+        [k("Bark Hulk", 4), k("Rootward Spawn", 4)],
+        "The hulks are slow and the spawn are quick, so kill the spawn first. You've got time for the hulks.",
+        "My crews cleared two full lengths of root this afternoon without losing a saw.\n\nHalden came down to see "
+        "it himself. He stood looking at the roots for a long time, and then he said they're growing toward something "
+        "underneath. He didn't say what. I don't think he knows.",
+        requires_quests=["gcx_the_charging_stags"], zone=LW))
     return out

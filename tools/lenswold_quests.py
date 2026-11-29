@@ -45,9 +45,12 @@ PORTER, GARDENER, KEEPER, READER, DESERTER, ISAURA = "lz_landing_porter", "lz_ga
 PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN = "ls_provost", "ls_dean", "ls_astronomer", "ls_physician", \
     "ls_librarian"
 
-HUB_GIVERS = {PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN}
+#: the refectory, the kitchen and the porters' lodge give a few too (29 Nov 2026: the Lenswold's 15-17 end was thin)
+HEDDA, BERTIL, ALDOUS = "ls_innkeeper", "pt_low_hearth", "ls_porter"
+HUB_GIVERS = {PROVOST, DEAN, ASTRONOMER, PHYSICIAN, LIBRARIAN, HEDDA, BERTIL, ALDOUS}
 #: every Aetherian giver pays the Aetherians; the physician is Earthborn and pays nobody
-AETHERIAN_GIVERS = {PORTER, GARDENER, KEEPER, READER, DESERTER, ISAURA, PROVOST, DEAN, ASTRONOMER, LIBRARIAN}
+AETHERIAN_GIVERS = {PORTER, GARDENER, KEEPER, READER, DESERTER, ISAURA, PROVOST, DEAN, ASTRONOMER, LIBRARIAN, HEDDA,
+                    BERTIL, ALDOUS}
 
 
 def k(target, n, zone=LZ):
@@ -433,4 +436,49 @@ def build():
                           "even hand: every shelf mark the Keeper of the Index held, with a note beside each that's "
                           "gone missing."),
         turn_in_npc_id="ad_archivist", zone=LS, requires_quests=["lzx_the_index"]))
+    # ---- more at the Lenswold's lower end (Kyle, 29 Nov 2026, after the XP audit): four from Lowstair, 15-18
+    A(Q("lzx_sweepers_on_the_terrace", "Sweepers on the Terrace", HEDDA, 15, 16, "Steward's",
+        "The refectory's deliveries come up the Landing Terrace every morning, flour and fruit and four hundred "
+        "students' worth of everything. The Terrace Sweeper Orb was built to keep the terrace clean, and since it woke "
+        "up, it's decided the deliveries are rubbish and sweeps them off the edge into the cloud. I lost a week of "
+        "bread to it on Monday. Shut the sweepers down on the Landing Terrace.",
+        [k("Terrace Sweeper Orb", 7)],
+        "They spin up before they sweep. Get underneath them while they're turning.",
+        "The flour came in this morning, every sack, and not one went over the edge.\n\nFour hundred years those "
+        "orbs swept the terrace and never touched a delivery. Now everything up here's waking with its own ideas, and "
+        "none of them are helpful.",
+        zone=LS))
+    A(Q("lzx_hounds_at_the_kitchen_door", "Hounds at the Kitchen Door", HEDDA, 17, 18, "Steward's",
+        "The Loose Lab Hound got out of the old labs on the Specimen Steps when the Athenaeum woke, and they've "
+        "learned that the refectory throws its scraps out the back door. They're not dogs, whatever they look like. "
+        "Last night one took a kitchen boy by the arm. Hunt them down on the Specimen Steps, west of the climb, before "
+        "they come to the door for something that isn't scraps.",
+        [k("Loose Lab Hound", 6)],
+        "They were bred to follow a scent. Don't bleed if you can help it.",
+        "No hounds at the kitchen door last night, and the kitchen boy's arm will mend, the physician says.\n\nThe "
+        "labs bred those things for something, four hundred years ago. Nobody's told me what, and I've stopped asking. "
+        "I've a refectory to run.",
+        requires_quests=["lzx_sweepers_on_the_terrace"], zone=LS))
+    A(Q("lzx_familiar_thieves", "Familiar Thieves", BERTIL, 16, 17, "Cook's",
+        "Four hundred students and every one of them hungry, and now something's stealing from my pantry. The Feral "
+        "Familiar belonged to the old lab scholars, little clever beasts that fetched and carried, and they've gone "
+        "wild out on the Specimen Steps. They come in through the pantry window at night and fetch and carry my "
+        "cheeses. Clear them off the Specimen Steps, and I'll feed you like a fellow.",
+        [k("Feral Familiar", 6)],
+        "They're clever, and they'll try to lead you somewhere. Don't follow them round corners.",
+        "Not a cheese missing this morning, and I've counted twice.\n\nLucia says I should set a trap, the way they "
+        "do in Bologna. I told her a trap's no good against something that was trained to open boxes. She said that "
+        "was why I needed you.",
+        zone=LS))
+    A(Q("lzx_arms_in_the_gardens", "Arms in the Gardens", ALDOUS, 16, 17, "Head Porter's",
+        "Every visitor to Lowstair carries their luggage through the Orrery Gardens, and my porters carry it for them. "
+        "The Orrery Arm Construct swings its great brass arms at anything that crosses the gardens' paths, and it's "
+        "knocked two of my porters flat and a trunk into a fountain. My porters won't go near the gardens now. Stop "
+        "the arm constructs in the Orrery Gardens, and let us carry again.",
+        [k("Orrery Arm Construct", 5)],
+        "They swing on a pattern, so watch two swings and step in on the third. It's always the same.",
+        "My porters carried six trunks through the gardens this afternoon and didn't drop one.\n\nThe astronomer "
+        "says the constructs are trying to keep the orrery turning, the way they were built to. I've told him they "
+        "can turn it without knocking my porters into the fountain.",
+        zone=LS))
     return out
