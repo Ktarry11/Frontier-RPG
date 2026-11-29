@@ -43,8 +43,9 @@ SKP = "assets/tiles/sky/props/"
 CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 
-PORTALS = {(100, 2): EXPANSE, (62, 52): TOWN, (122, 110): VEIN, (134, 162): DEEP, (116, 178): "The Gilded Canopy"}
-ARRIVALS = [(100, 5), (62, 55), (122, 113), (134, 159), (116, 175)]
+PORTALS = {(100, 2): EXPANSE, (62, 52): TOWN, (122, 110): VEIN, (134, 162): DEEP, (116, 178): "The Gilded Canopy",
+           (1, 144): "The North Shardcut"}
+ARRIVALS = [(100, 5), (62, 55), (122, 113), (134, 159), (116, 175), (5, 144)]
 LATER_PORTALS = {}
 START = (100, 5)
 #: the Lowfold's way in: behind the toppled watchtower at the end of the Chainwalk, where the chains stop
@@ -83,6 +84,7 @@ BRIDGES = [
     ([(94, 120), (68, 140)], 1.9),              # a great chain, the Pylon Fields to the Chainwalk
     ([(70, 150), (96, 150)], 1.9),              # a great chain, the Chainwalk to the Tether
     ([(116, 170), (116, 180)], 3.0),            # the Longspan, south to the Gilded Canopy
+    ([(34, 144), (0, 144)], 2.2),               # the Cutters' Span, west off the Chainwalk to the Shardcut
 ]
 NECKS = [
     ([(120, 24), (131, 14)], 1.4),              # the Spanfall out to its spur

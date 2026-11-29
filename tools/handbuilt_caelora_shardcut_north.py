@@ -35,7 +35,8 @@ W, H = 150, 200
 SKP = "assets/tiles/sky/props/"
 CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
-_DIRS = (CSP, SKP, BLD)
+GEM = "assets/tiles/caelora/gems/"
+_DIRS = (CSP, GEM, SKP, BLD)
 
 PORTALS = {(75, 1): "The Shattered Reaches", (75, 198): "Low Hoist", (26, 160): "The Old Workings"}
 ARRIVALS = [(75, 5), (75, 194), (29, 160)]
@@ -288,12 +289,12 @@ SUBZONES = [
 
 #: crystal trees on the rims and ledges, silver ones round the post and down the haul road: a gemstone map
 TREE_KINDS = {
-    "The North Rim": [("ae_crystal_tree", 7), ("sk_silver_tree", 7)],
-    "The Cutters' Post": [("sk_silver_tree", 7)],
-    "The Cutting Ledges": [("ae_crystal_tree", 7)],
-    "The Spoil Heaps": [("ae_crystal_tree", 6)],
-    "The Haul Road": [("sk_silver_tree", 7)],
-    None: [("ae_crystal_tree", 7)],
+    "The North Rim": [("cs_crystal_tree_blue", 7), ("cs_aquamarine_sapling", 5)],
+    "The Cutters' Post": [("cs_aquamarine_sapling", 5)],
+    "The Cutting Ledges": [("cs_sapphire_tree", 6)],
+    "The Spoil Heaps": [("cs_sapphire_tree", 6)],
+    "The Haul Road": [("cs_crystal_tree_blue", 7)],
+    None: [("cs_crystal_tree_blue", 7)],
 }
 
 
@@ -415,8 +416,9 @@ def sprinkle(L):
     ys, xs = np.nonzero(L.free_mask)
     idx = list(range(len(xs)))
     rnd.shuffle(idx)
-    kinds = [("sk_crystal_blue", 0.012, 16, 2), ("cs_split_outcrop", 0.020, 12, 3), ("cs_salvaged_blocks", 0.028, 14, 2),
-             ("sk_boulder", 0.038, 16, 2), ("cs_heaved_slab", 0.044, 10, 2)]
+    kinds = [("cs_gem_cyan_bed", 0.012, 14, 2), ("cs_gem_sapphire_spires", 0.018, 10, 3),
+             ("cs_gem_aquamarine_fan", 0.024, 10, 3), ("cs_spoil_pile", 0.032, 12, 2),
+             ("cs_gnawed_crystal_boulder", 0.035, 4, 3), ("sk_boulder", 0.042, 12, 2)]
     n = {k[0]: 0 for k in kinds}
     for i in idx:
         x, y = int(xs[i]), int(ys[i])
@@ -455,18 +457,18 @@ def dress(L):
         P(n, x, y, h, nudge=0)
     # ---- the North Rim: the bridgehead, the lift heads over the gorge, the Cutters' Post
     P("cs_waymarker", 82, 12, 3, solid=False)
-    P("cs_lift_pulley", 64, 32, 5)
-    P("cs_lift_pulley", 90, 34, 5)
-    P("cs_patched_shelter", 108, 30, 5)
+    P("cs_lift_tower", 64, 32, 5)
+    P("cs_lift_tower", 90, 34, 5)
+    P("cs_stilt_bunkhouse", 108, 30, 5)
     P("cs_salvage_workshop", 94, 16, 7)
     P("cs_camp_kettle", 102, 24, 2, solid=False)
     P("cs_crystal_winch", 40, 30, 4)
     # ---- the Cutting Ledges: quarry faces, saw rigs, cut blocks, a cutters' shelter
-    P("cs_crystal_saw_rig", 96, 52, 5)
-    P("cs_crystal_saw_rig", 100, 108, 5)
-    P("cs_salvaged_blocks", 98, 90, 3)
+    P("cs_crystal_saw_frame", 96, 52, 5)
+    P("cs_crystal_saw_frame", 100, 108, 5)
+    P("cs_cut_block_stack", 98, 90, 3)
     P("cs_measuring_post", 92, 92, 3)
-    P("cs_crystal_dark", 98, 146, 3)
+    P("cs_gem_blue_burst", 98, 146, 3)
     # ---- the Spoil Heaps: waste rock, a broken lift, the elementals' ground
     P("cs_heaved_slab", 50, 84, 4)
     P("cs_salvage_pile", 50, 110, 3)
@@ -474,8 +476,8 @@ def dress(L):
     P("cs_split_outcrop", 50, 126, 4)
     # ---- the Haul Road: overturned carts, the bandits' camps, the Old Workings' door
     P("cs_overturned_cart", 50, 170, 3)
-    P("cs_supply_cart", 96, 172, 3)
-    P("cs_collapsed_leanto", 104, 162, 3)
+    P("cs_crystal_haul_cart", 96, 172, 3)
+    P("cs_bandit_tarp_tent", 104, 162, 3)
     P("sk_lantern_pillar", 71, 186, 4, solid=False)
     P("sk_lantern_pillar", 79, 186, 4, solid=False)
 
