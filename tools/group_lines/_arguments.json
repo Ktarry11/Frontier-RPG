@@ -5214,5 +5214,285 @@
     "That's how you end up on the bed yourself. {player}, tell him, he won't listen to an old night nurse."
    ]
   ]
+ },
+ {
+  "id": "do_the_voices_lie",
+  "between": [
+   "valeria_cultist",
+   "matthias_necromancer"
+  ],
+  "asker": "valeria_cultist",
+  "stakes": "medium",
+  "sides": {
+   "valeria_cultist": "the voices up here always want something, so nothing they say should be trusted",
+   "matthias_necromancer": "the dead have no reason to lie, and they deserve to be listened to properly"
+  },
+  "third": "Valeria agrees the dead and the whispers aren't the same thing, and Matthias agrees to let her listen in before he asks them anything.",
+  "lines": [
+   [
+    "valeria_cultist",
+    "Matthias, carino, you asked that skeleton a question and then believed the answer. On my show we'd call that a very trusting caller."
+   ],
+   [
+    "matthias_necromancer",
+    "The dead have nothing left to gain, Valeria. It's the living who lie. I've never once been misled by a femur."
+   ],
+   [
+    "valeria_cultist",
+    "Mira, there's a first time for everything. {player}, who do we believe up here?"
+   ]
+  ]
+ },
+ {
+  "id": "the_whispering_vault",
+  "between": [
+   "florian_runemaster",
+   "valeria_cultist"
+  ],
+  "asker": "florian_runemaster",
+  "stakes": "high",
+  "sides": {
+   "florian_runemaster": "a door you're frightened of is still only a door, and the only way past fear is to open it carefully",
+   "valeria_cultist": "when something on the other side of a door is asking you to open it, that's the reason to leave it shut"
+  },
+  "third": "Florian reads the lock and Valeria listens to the voice, and they only open it if neither of them hears it ask.",
+  "lines": [
+   [
+    "florian_runemaster",
+    "Valeria, look at it, a seven pin rune lock, older than the college! I can hear it practically asking me to open it!"
+   ],
+   [
+    "valeria_cultist",
+    "That's exactly what worries me, Florian. I can hear it asking too, and in my experience the callers who beg you to pick up are never the friendly ones."
+   ],
+   [
+    "florian_runemaster",
+    "Na geh, it's a lock, not a radio show. {player}, help me out, do we open it or not?"
+   ]
+  ]
+ },
+ {
+  "id": "fire_in_the_canopy",
+  "between": [
+   "ines_druid",
+   "nadim_pyromancer"
+  ],
+  "asker": "ines_druid",
+  "stakes": "medium",
+  "sides": {
+   "ines_druid": "fire has no place in a living forest, whatever it's used for, because trees can't run",
+   "nadim_pyromancer": "his fire heals now, and he'll use whatever heals people fastest, even near the trees"
+  },
+  "third": "Nadim heals with his fire out on the bare rock, and Ines carries the wounded there for him herself.",
+  "lines": [
+   [
+    "ines_druid",
+    "Nadim, carino, you healed that keeper right under the old oak, and now there's a scorch mark on the bark the size of my hand."
+   ],
+   [
+    "nadim_pyromancer",
+    "Ya Ines, he was bleeding! I'll heal a man under an oak, a cedar, a palace, I don't care. The tree can grow new bark."
+   ],
+   [
+    "ines_druid",
+    "In about forty years, si. {player}, tell him, please, who comes first here?"
+   ]
+  ]
+ },
+ {
+  "id": "seville_or_madrid",
+  "between": [
+   "ines_druid",
+   "valeria_cultist"
+  ],
+  "asker": "valeria_cultist",
+  "stakes": "low",
+  "sides": {
+   "ines_druid": "Seville is the most beautiful city in Spain, and Madrid is just loud",
+   "valeria_cultist": "Madrid is the only city in Spain that's awake when anyone interesting is"
+  },
+  "third": "They agree Seville is more beautiful at dawn and Madrid more interesting at three in the morning, and that they'll never agree about anything else.",
+  "lines": [
+   [
+    "valeria_cultist",
+    "Ines, mi alma, I've been to Seville. It's lovely, for an afternoon, and then everyone goes to bed at eleven like children."
+   ],
+   [
+    "ines_druid",
+    "Ay, Valeria, by eleven in Madrid you're still stuck in traffic! Seville in April, the orange blossom, the Feria, there's nothing like it in the world."
+   ],
+   [
+    "valeria_cultist",
+    "There's Madrid at three in the morning, carino. {player}, settle it, which city?"
+   ]
+  ]
+ },
+ {
+  "id": "quiet_on_the_ledge",
+  "between": [
+   "lukas_starcaller",
+   "hugo_guardian"
+  ],
+  "asker": "lukas_starcaller",
+  "stakes": "medium",
+  "sides": {
+   "lukas_starcaller": "on a ledge you keep your voice down, because noise brings the rock down",
+   "hugo_guardian": "a team that doesn't shout to each other doesn't know where anyone is, and that's worse than a rockfall"
+  },
+  "third": "Hugo agrees to shout only warnings on the ledges, and Lukas agrees to say them louder than he'd like.",
+  "lines": [
+   [
+    "lukas_starcaller",
+    "Hugo, please, you shouted, on the ledge, and three tonnes of crystal came loose above us."
+   ],
+   [
+    "hugo_guardian",
+    "I shouted so everyone knew where the wolves were, Lukas! If nobody calls for it, nobody knows where anything is!"
+   ],
+   [
+    "lukas_starcaller",
+    "Somebody has to decide. {player}, on a ledge, do we shout or not?"
+   ]
+  ]
+ },
+ {
+  "id": "drones_over_the_ledges",
+  "between": [
+   "rafael_tinker",
+   "lukas_starcaller"
+  ],
+  "asker": "rafael_tinker",
+  "stakes": "low",
+  "sides": {
+   "rafael_tinker": "a drone can scout the ledges faster and safer than any person walking them",
+   "lukas_starcaller": "a drone buzzing round loose rock at night is exactly what brings it down on the crews"
+  },
+  "third": "Rafael flies the drone only in daylight and only where Lukas has checked the slope, and Lukas admits it's a very good drone.",
+  "lines": [
+   [
+    "rafael_tinker",
+    "Lukas, tche, let me send the drone along the ledges first! It sees everything, it never gets tired, and it doesn't mind falling."
+   ],
+   [
+    "lukas_starcaller",
+    "It buzzes, Rafael. It buzzed past a cornice last night, and the cornice moved. I'd rather walk it myself, slowly."
+   ],
+   [
+    "rafael_tinker",
+    "Bah, slowly, {player}, you decide, the drone or the man with the lamp?"
+   ]
+  ]
+ },
+ {
+  "id": "talking_to_machines",
+  "between": [
+   "rafael_tinker",
+   "diego_tinker"
+  ],
+  "asker": "diego_tinker",
+  "stakes": "low",
+  "sides": {
+   "rafael_tinker": "a machine is a set of parts, and you fix it by understanding the parts, not by talking to it",
+   "diego_tinker": "a machine has moods, and if you talk to it nicely it works better, everybody knows this"
+  },
+  "third": "Diego talks to the construct while Rafael fixes it, and both of them claim the credit when it starts.",
+  "lines": [
+   [
+    "diego_tinker",
+    "Rafael, my friend, you're doing it wrong, you have to talk to her! She's tired, she's been standing here a thousand years, be nice!"
+   ],
+   [
+    "rafael_tinker",
+    "Diego, pana, she's a box of gears! I could talk to her all day and the spring would still be broken."
+   ],
+   [
+    "diego_tinker",
+    "Sure, sure, and that's why she won't start for you. {player}, help me out here, does she need talking to or not?"
+   ]
+  ]
+ },
+ {
+  "id": "whose_coffee",
+  "between": [
+   "samir_stormbringer",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "samir_stormbringer": "coffee is Arabic coffee, light, with cardamom, poured in small cups",
+   "nadim_pyromancer": "coffee is Lebanese coffee, dark, boiled three times, and anything else is tea"
+  },
+  "third": "They make both, side by side, and each of them drinks the other's while pretending not to enjoy it.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Samir, habibi, what is this? It's yellow, you've made tea and called it coffee, I'm telling everyone."
+   ],
+   [
+    "samir_stormbringer",
+    "It's proper Arabic coffee, Nadim, with cardamom, the way my father poured it for guests. Yours could stand a spoon up."
+   ],
+   [
+    "nadim_pyromancer",
+    "Exactly, that's how you know it's coffee! {player}, you've tried both, yalla, which is real?"
+   ]
+  ]
+ },
+ {
+  "id": "the_voice_on_the_wind",
+  "between": [
+   "samir_stormbringer",
+   "valeria_cultist"
+  ],
+  "asker": "valeria_cultist",
+  "stakes": "high",
+  "sides": {
+   "samir_stormbringer": "if a voice on the wind says the flight's callsign, he has to go and listen, whatever the risk",
+   "valeria_cultist": "a voice that knows exactly what you most want to hear is the most dangerous caller there is"
+  },
+  "third": "Samir goes to listen, and Valeria goes with him, and she talks over anything that sounds too kind.",
+  "lines": [
+   [
+    "valeria_cultist",
+    "Samir, listen to me. A voice in the storm knows your flight's callsign. Nobody up here knows your callsign. Ask yourself who'd know that."
+   ],
+   [
+    "samir_stormbringer",
+    "I have asked myself, Valeria, every night since. And every night I hear a hundred and eighty people waiting for me to finish the transmission."
+   ],
+   [
+    "valeria_cultist",
+    "That's what frightens me, mi vida. {player}, should he go, or should he hang up?"
+   ]
+  ]
+ },
+ {
+  "id": "north_or_south",
+  "between": [
+   "rafael_tinker",
+   "pedro_witchdoctor"
+  ],
+  "asker": "pedro_witchdoctor",
+  "stakes": "low",
+  "sides": {
+   "rafael_tinker": "the south has the best food in Brazil, churrasco and chimarrao, and the north is just hot",
+   "pedro_witchdoctor": "the north east has the best food in Brazil, and the south drinks hot grass out of a gourd"
+  },
+  "third": "They agree the whole of Brazil is better than anywhere up here, and that the other one is still wrong.",
+  "lines": [
+   [
+    "pedro_witchdoctor",
+    "Look, Rafael, my friend, you drink hot grass out of a gourd through a metal straw. In Recife we have a word for that, and it's not a kind one."
+   ],
+   [
+    "rafael_tinker",
+    "Bah, Pedro, chimarrao is sacred, tche! And our churrasco would make your tapioca cry for its mother!"
+   ],
+   [
+    "pedro_witchdoctor",
+    "Ave Maria, the arrogance. {player}, help us, north or south?"
+   ]
+  ]
  }
 ]

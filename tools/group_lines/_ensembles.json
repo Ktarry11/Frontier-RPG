@@ -5710,5 +5710,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_night_shift_fire",
+  "cast": [
+   "valeria_cultist",
+   "lukas_starcaller",
+   "samir_stormbringer"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "valeria_cultist",
+    "Good evening, insomniacs. Three in the morning, and look, the whole night shift's here at one fire."
+   ],
+   [
+    "lukas_starcaller",
+    "Night patrol never really ends, Valeria. My body still thinks I've got a slope to groom."
+   ],
+   [
+    "samir_stormbringer",
+    "In the tower, three o'clock was the quiet hour, just the cargo flights and the stars. I miss it terribly."
+   ],
+   [
+    "valeria_cultist",
+    "Lovely, three professionals. {player}, you're up too, so what's keeping you awake tonight?"
+   ]
+  ],
+  "choice": {
+   "asker": "valeria_cultist",
+   "options": [
+    {
+     "text": "Same as you, I just can't sleep.",
+     "impression": "truth",
+     "trust": {
+      "valeria_cultist": 1
+     },
+     "reply": [
+      [
+       "valeria_cultist",
+       "Then you're one of us, carino. Welcome to the show."
+      ],
+      [
+       "samir_stormbringer",
+       "Copy that, we'll keep the frequency open for you."
+      ]
+     ]
+    },
+    {
+     "text": "I'm on watch, so I'm keeping you company.",
+     "impression": "protective",
+     "trust": {
+      "lukas_starcaller": 1
+     },
+     "reply": [
+      [
+       "lukas_starcaller",
+       "Good, watch with me, then. The moon's nearly up."
+      ],
+      [
+       "valeria_cultist",
+       "A volunteer, my producer would have loved you."
+      ]
+     ]
+    },
+    {
+     "text": "I'm listening to you three, it's better than sleep.",
+     "impression": "listens",
+     "trust": {
+      "samir_stormbringer": 1
+     },
+     "reply": [
+      [
+       "samir_stormbringer",
+       "Shukran, then I'll tell you about the night the radar went down over the Dead Sea."
+      ],
+      [
+       "lukas_starcaller",
+       "Go on, then, Samir. I've got all night anyway."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "lukas_starcaller",
+     "No answer, that's fine. At three in the morning, quiet is an answer too."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "three_spanish_kitchens",
+  "cast": [
+   "ines_druid",
+   "valeria_cultist",
+   "iker_guardian"
+  ],
+  "affinity": 0.5,
+  "lines": [
+   [
+    "iker_guardian",
+    "Aupa, champions, three of us from Spain at one table! Finally, somebody who understands proper food!"
+   ],
+   [
+    "ines_druid",
+    "Gazpacho, Iker, cold, in July, in the courtyard. Nothing in the world is better than that, and you can't argue."
+   ],
+   [
+    "valeria_cultist",
+    "Cocido, three courses, at my mother's, with my abuela telling a ghost story over the chickpeas. Sorry, carino, it's a fact."
+   ],
+   [
+    "iker_guardian",
+    "Ostia, you're both wrong, it's pintxos in Lekeitio by the harbour! {player}, tell them, which is best?"
+   ]
+  ],
+  "choice": {
+   "asker": "iker_guardian",
+   "options": [
+    {
+     "text": "Pintxos by the harbour, Iker.",
+     "impression": "backs_me",
+     "trust": {
+      "iker_guardian": 1
+     },
+     "reply": [
+      [
+       "iker_guardian",
+       "Venga, a person of taste! I'll make you a whole tray, champion!"
+      ],
+      [
+       "ines_druid",
+       "Ay, by the sea, everyone's food tastes better, that's cheating."
+      ]
+     ]
+    },
+    {
+     "text": "Ines's gazpacho, in July.",
+     "impression": "listens",
+     "trust": {
+      "ines_druid": 1
+     },
+     "reply": [
+      [
+       "ines_druid",
+       "Que bonito, gracias, carino! I'll make you some the moment I find tomatoes up here."
+      ],
+      [
+       "valeria_cultist",
+       "Cold soup, I'll never understand the south."
+      ]
+     ]
+    },
+    {
+     "text": "Cocido at Valeria's mother's.",
+     "impression": "truth",
+     "trust": {
+      "valeria_cultist": 1
+     },
+     "reply": [
+      [
+       "valeria_cultist",
+       "Mira, a sensible person. Three courses, and a ghost story for free."
+      ],
+      [
+       "iker_guardian",
+       "Fine, fine, but I'm bringing the cheesecake for after."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "valeria_cultist",
+     "No verdict, then it's Spain, all of it, and we eat everything until three in the morning."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_sleeping_construct",
+  "cast": [
+   "rafael_tinker",
+   "florian_runemaster",
+   "diego_tinker"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "rafael_tinker",
+    "Pit crew, look at her! A construct, a thousand years old, and she's only sleeping, I can feel it in the gears."
+   ],
+   [
+    "florian_runemaster",
+    "There's a rune lock on the back panel, Rafael, gorgeous, three tumblers. Two minutes and you can look inside."
+   ],
+   [
+    "diego_tinker",
+    "Wait, wait, my friends, be nice to her first! She's been asleep for a thousand years, imagine waking up with two strangers in your back!"
+   ],
+   [
+    "rafael_tinker",
+    "Diego, she's a machine, tche! {player}, how do we wake her up?"
+   ]
+  ],
+  "choice": {
+   "asker": "rafael_tinker",
+   "options": [
+    {
+     "text": "Rafael, open her up and look.",
+     "impression": "backs_me",
+     "trust": {
+      "rafael_tinker": 1
+     },
+     "reply": [
+      [
+       "rafael_tinker",
+       "Beleza, florian, the lock, then I'll take it from there."
+      ],
+      [
+       "diego_tinker",
+       "Sure, sure, but I'm saying sorry to her while you do it."
+      ]
+     ]
+    },
+    {
+     "text": "Let Florian pick the lock first.",
+     "impression": "responsible",
+     "trust": {
+      "florian_runemaster": 1
+     },
+     "reply": [
+      [
+       "florian_runemaster",
+       "Thank you, a person who respects a good lock. Stand back, ladies and gentlemen."
+      ],
+      [
+       "rafael_tinker",
+       "Okay, okay, but I get first look inside."
+      ]
+     ]
+    },
+    {
+     "text": "Diego's right, talk to her first.",
+     "impression": "listens",
+     "trust": {
+      "diego_tinker": 1
+     },
+     "reply": [
+      [
+       "diego_tinker",
+       "Thank you, hello, my beautiful, we're friends, we're only here to help you."
+      ],
+      [
+       "florian_runemaster",
+       "Na geh, I've seen it all now. A man flirting with a cabinet."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "diego_tinker",
+     "Nobody decides, then I'll talk to her, Florian picks the lock, and Rafael fixes her, all at once, like a real workshop."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_frozen_miner",
+  "cast": [
+   "lukas_starcaller",
+   "nadim_pyromancer",
+   "ines_druid"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "lukas_starcaller",
+    "He was under the snow for an hour, everyone. Cold right through. We warm him slowly, from the middle, or his heart goes."
+   ],
+   [
+    "nadim_pyromancer",
+    "Slowly, yes, but I can warm him with fire, habibi, gently, I've done it twice this week already."
+   ],
+   [
+    "ines_druid",
+    "And I can keep him breathing with the moss while you do it, carino. But somebody has to decide the order."
+   ],
+   [
+    "lukas_starcaller",
+    "Then decide it now, please, before he gets colder. {player}, who goes first?"
+   ]
+  ],
+  "choice": {
+   "asker": "lukas_starcaller",
+   "options": [
+    {
+     "text": "Lukas, you've done this before.",
+     "impression": "responsible",
+     "trust": {
+      "lukas_starcaller": 1
+     },
+     "reply": [
+      [
+       "lukas_starcaller",
+       "Danke, blankets first, then the middle, slowly. Nadim, gently after me."
+      ],
+      [
+       "nadim_pyromancer",
+       "Okay, okay, after you. Just tell me when."
+      ]
+     ]
+    },
+    {
+     "text": "Nadim, warm him with your fire.",
+     "impression": "truth",
+     "trust": {
+      "nadim_pyromancer": 1
+     },
+     "reply": [
+      [
+       "nadim_pyromancer",
+       "Yalla, gently, gently. Hold his hand, Ines, talk to him."
+      ],
+      [
+       "lukas_starcaller",
+       "Slowly, if his heart flutters, stop."
+      ]
+     ]
+    },
+    {
+     "text": "Ines keeps him breathing, the rest wait.",
+     "impression": "protective",
+     "trust": {
+      "ines_druid": 1
+     },
+     "reply": [
+      [
+       "ines_druid",
+       "Si, the moss first, so he can breathe. Then the warmth, little by little."
+      ],
+      [
+       "nadim_pyromancer",
+       "Fine, I'll wait, but I'm holding his other hand."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ines_druid",
+     "No answer, then we all do it at once, gently, the way a garden grows."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cardamom_at_the_fire",
+  "cast": [
+   "samir_stormbringer",
+   "nadim_pyromancer",
+   "mohammed_chronomancer"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "mohammed_chronomancer",
+    "My guests, three men from the same side of the world at one fire! Tfaddal, sit, I've made tea with sage."
+   ],
+   [
+    "nadim_pyromancer",
+    "Mohammed, habibi, tea is lovely, but a man needs coffee at this hour, proper Lebanese, dark as the night."
+   ],
+   [
+    "samir_stormbringer",
+    "With cardamom, please, if anyone's making it. Light, the way my father poured it, small cups."
+   ],
+   [
+    "mohammed_chronomancer",
+    "Three drinks, three men, one pot. {player}, you're the guest, so you choose what we make."
+   ]
+  ],
+  "choice": {
+   "asker": "mohammed_chronomancer",
+   "options": [
+    {
+     "text": "Mohammed's tea with sage, please.",
+     "impression": "listens",
+     "trust": {
+      "mohammed_chronomancer": 1
+     },
+     "reply": [
+      [
+       "mohammed_chronomancer",
+       "Ahlan wa sahlan, the good glass for you!"
+      ],
+      [
+       "nadim_pyromancer",
+       "Fine, tea, but tomorrow morning is coffee."
+      ]
+     ]
+    },
+    {
+     "text": "Nadim's coffee, as dark as he likes.",
+     "impression": "jokes",
+     "trust": {
+      "nadim_pyromancer": 1
+     },
+     "reply": [
+      [
+       "nadim_pyromancer",
+       "Yalla, finally, boiled three times, and you won't sleep for a week."
+      ],
+      [
+       "samir_stormbringer",
+       "I'll have half a cup. Perhaps a quarter."
+      ]
+     ]
+    },
+    {
+     "text": "Samir's, with the cardamom.",
+     "impression": "truth",
+     "trust": {
+      "samir_stormbringer": 1
+     },
+     "reply": [
+      [
+       "samir_stormbringer",
+       "Shukran, my father would be very pleased with you."
+      ],
+      [
+       "mohammed_chronomancer",
+       "Cardamom coffee, and then my tea after, everybody wins."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "mohammed_chronomancer",
+     "No choice, then we make all three, and nobody sleeps, and it's a wonderful night."
+    ]
+   ]
+  }
  }
 ]
