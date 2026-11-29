@@ -256,10 +256,14 @@ RACE_OPTIONS = [
         # cartographer, musician, captain, sun-temple keeper, apprentice, noble) and 24 women (indices 0-23, w1-w24, the
         # same order with a weaver, a botanist, a singer and a scribe in place of the dockworker, gardener, musician and
         # apprentice's neighbours). The AE sheets are front-only, like the furbolgs. NPC-only until the start zone.
+        # PLAYABLE, 29 Nov 2026 (Kyle: Aetherians "are new" and get racials, data/races/racials.json, and the race
+        # opens with them). The White Expanse is its suggested start. Men are offered only the five player looks
+        # (p1-p5, which have 8-frame walks); the m1-m24 townsmen stay NPC looks. Women are offered the AE-W looks,
+        # front-only like every race's women until theirs are drawn.
         genders=[GenderOption("male", "Male", "", [f"aetherian_p{i}" for i in range(1, 6)]
-                              + [f"aetherian_m{i}" for i in range(1, 25)]),
+                              + [f"aetherian_m{i}" for i in range(1, 25)], offer=list(range(5))),
                  GenderOption("female", "Female", "", [f"aetherian_w{i}" for i in range(1, 25)])],
-        available=False,      # NPC-only for now: the survey at the Sunward Crown and Lenswatch
+        available=True,
     ),
     RaceOption(
         race_id="troll",
