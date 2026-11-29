@@ -3158,5 +3158,174 @@
     }
    }
   }
+ },
+ "hugo_guardian": {
+  "from": "Wave 4: 'what he resolves is the penalty he never saw land. ... he throws himself in front of the next big hit aimed at an ally and takes it on his shield.'",
+  "ability": {
+   "ability_id": "personal_sworn_hugo_the_save",
+   "name": "The Save He Never Saw",
+   "engine": "live: damage_share on the most hurt ally (auto_lowest_ally), one hit, 60% less",
+   "effect_type": "buff",
+   "target_type": "ally",
+   "resource_type": "energy",
+   "cooldown": 13,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Hugo dives for the most hurt ally. For 3 turns the next hit on them lands on his shield instead, 60% smaller.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "auto_lowest_ally": true,
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 60,
+    "uses": 1
+   }
+  }
+ },
+ "matthias_necromancer": {
+  "from": "Wave 4: 'what he resolves is asking rather than commanding. ... he asks the dead under the battlefield to rise, and a host of old bones attacks every enemy for three turns of their own accord.'",
+  "ability": {
+   "ability_id": "personal_sworn_matthias_asked",
+   "name": "Asked, Not Told",
+   "engine": "live: shadow damage over time on every enemy, 3 turns",
+   "effect_type": "spell_dot",
+   "target_type": "all_enemies",
+   "resource_type": "life_force",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Matthias asks the dead under the ground, and they come of their own accord. Old bones claw at every enemy for 3 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 45
+    }
+   ],
+   "damage_school": "shadow"
+  }
+ },
+ "andres_felsworn": {
+  "from": "Wave 4: 'what he resolves is that he's the one holding the leash. ... he lets the demon out for three turns, taunting every enemy onto himself while it burns them.'",
+  "ability": {
+   "ability_id": "personal_sworn_andres_the_leash",
+   "name": "He Holds the Leash",
+   "engine": "live: taunts_all, and fire reflect on hits taken (reflect)",
+   "effect_type": "buff",
+   "target_type": "self",
+   "resource_type": "felfury",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Andres lets the demon out and keeps hold of it. For 3 turns every enemy must attack him, and half of every hit he takes burns back at the attacker.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "taunts_all": true,
+   "reflect": {
+    "pct": 50,
+    "school": "fire"
+   }
+  }
+ },
+ "nadim_pyromancer": {
+  "from": "Wave 4: 'what he resolves is that his fire heals. ... he sweeps healing flame over the whole party, mending every ally and burning away one harmful effect from each.'",
+  "ability": {
+   "ability_id": "personal_sworn_nadim_mends_with_fire",
+   "name": "The One Who Mends With Fire",
+   "engine": "live: party dispel, one of each kind per ally, with a party heal (heals_party_pct_max)",
+   "effect_type": "dispel",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 13,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Nadim sweeps healing flame over the party. Every ally loses one harmful effect and heals for 25% of their health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 0
+    }
+   ],
+   "dispel_type": [
+    "magic",
+    "curse",
+    "poison",
+    "disease"
+   ],
+   "dispel_count": 1,
+   "heals_party_pct_max": 25
+  }
+ },
+ "florian_runemaster": {
+  "from": "Wave 4: 'what he resolves is knowing which doors to leave shut. ... he cuts a rift through space, steps behind an enemy row and strikes, and seals the rift behind him.'",
+  "ability": {
+   "ability_id": "personal_sworn_florian_doors_left_shut",
+   "name": "Knows Which Doors to Leave Shut",
+   "engine": "live: melee hit on an enemy row that can't miss and ignores armour",
+   "effect_type": "damage",
+   "target_type": "enemy_aoe",
+   "resource_type": "mana",
+   "cooldown": 13,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Florian cuts a rift, steps out behind one enemy row and strikes it, then seals the rift. The blow can't miss and ignores 40% of armour.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 110
+    }
+   ],
+   "cannot_miss": true,
+   "armor_ignore_pct": 40
+  }
+ },
+ "valeria_cultist": {
+  "from": "Wave 4: 'what she resolves is that she decides who she listens to. ... she turns the whispers on every enemy at once, confusing them.'",
+  "ability": {
+   "ability_id": "personal_sworn_valeria_who_she_listens_to",
+   "name": "She Decides Who She Listens To",
+   "engine": "live: every enemy misses more (miss_chance_pct), and the party sees what each will do (reveals_intent)",
+   "effect_type": "debuff",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "miss_chance_pct": 35
+   },
+   "description": "Valeria turns the whispers on every enemy at once. For 3 turns they miss 35% more often, and the party sees what each one means to do.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 0
+    }
+   ],
+   "reveals_intent": "all"
+  }
  }
 }

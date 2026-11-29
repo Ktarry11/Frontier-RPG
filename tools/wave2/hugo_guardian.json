@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Anchorhold",
+    "dials": {
+      "warmth": 1.3,
+      "nerve": 1.5,
+      "pride": 1.0,
+      "restless": 1.2
+    },
+    "likes": [
+      "boss",
+      "full_party"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "Hugo, I keep the bridges round the settlement. If anything comes up out of the cloud, you get behind me and you stay there, yes?",
+      "acquaintance": "Gothenburg, the Hisingen side, across the river from the city. I kept goal for eleven years in the third division, which is a long way from the top, believe me. On my days off I carried sofas up stairwells for a removals firm, and that's why my back sounds like a door when I bend over.",
+      "companion": "Can I tell you something stupid? My little sister Elin keeps goal too, for the women's side, and she's better than I ever was. Some nights I can't get her face right in my head. I remember her kit and the way she shouts at her defenders, but the face is going, and that scares me more than anything on the bridges.",
+      "friend": "I've never told this properly. It was a penalty in the eighty-ninth minute, and I'd guessed the right way. I was in the air with the ball on my fingertips when the light came, and I never found out if I saved it. There's a girl in the settlement now, Saga, from Malmo, who won't talk to anyone and won't put down the stick she carries like a bat. The scholars want to write her down in a book. I want to teach her to stand her ground, and I'd like you to help me.",
+      "sworn": "She held, you saw her. Fifteen years old with my spare shield, and she didn't give an inch. This morning she spoke for the first time, mostly to tell me my footwork's terrible. Is this what coaching feels like? I think I like it more than playing ever was."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to help him train Saga, the girl from Malmo who won't talk.",
+        "options": [
+          {
+            "text": "Put her in front of us. We'll teach her together.",
+            "trust": 12,
+            "reply": "Yes, yes, yes! Tomorrow, early, before she can change her mind about us."
+          },
+          {
+            "text": "Maybe she needs time more than a shield.",
+            "trust": 0,
+            "reply": "Maybe she does, but out here time's the thing nobody gets enough of."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "He's flat on his back after the wipe, staring up at the sky.",
+        "line": "That's on me. I'm meant to be the last one standing, and I went down first. Somebody tell me what I missed.",
+        "options": [
+          {
+            "text": "Nobody called it. We all missed it.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Then next time we all call it, loud. I'll shout first, I'm good at shouting."
+          },
+          {
+            "text": "You came too far forward.",
+            "trust": 4,
+            "mood": -2,
+            "reply": "Hm, you're right, and I hate that you're right. I came off my line again."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "My legs are falling asleep. I'm built for something coming at me, not for standing about, so find us a fight or I'll find my own.",
+      "leaving_good": "Good run, really good, and nothing got past me. The bridges at Anchorhold will want me back, so I'll head off and sleep for a week first.",
+      "leaving_bored": "Days of nothing and I'm getting soft. The bridges at Anchorhold need me more than this does, so that's where I'll be.",
+      "after_wipe": "Up you get, everyone, slowly. Shake it off and we go again, and this time somebody shouts before it's too late.",
+      "wipe_warning": "That's twice they've got past me. One more like that and I'll start thinking the problem's in goal.",
+      "wipe_leave": "I can't keep picking myself up for this, sorry. A keeper who lets everything in should stop pretending he's a keeper. I'll be on the bridges at Anchorhold.",
+      "zone_warning": "These things hit like a lorry, and I'm not a lorry. We should go somewhere we've actually got a chance.",
+      "zone_leave": "No, this is beyond us, and I won't stand here and watch you all get flattened. Find me at Anchorhold when we're ready for it.",
+      "gear_refuse": "Sorry, but no. A keeper doesn't hand over his gloves, and this is the same thing.",
+      "gear_taken": "Take it, it'll do more good on you than on me. I'll manage with what's left.",
+      "gear_short": "This shield's held together with rope by now. If you see anything thick and heavy, think of me.",
+      "gear_upgrade": "Look at this, it's beautiful! I feel like I've signed for a bigger club.",
+      "back": "Here I am, loosened up and ready to go! Point me at whatever needs stopping.",
+      "send_word": "Hugo has sent word from Anchorhold. The bridges are quiet for once, and he's ready to come out.",
+      "walkout_talk": "Leaving like that was wrong of me. Sit with me a minute, because I owe you the reason.",
+      "neglect": "Hey, where have you been? I thought I'd been dropped from the squad.",
+      "asked_to_stay": "I'll give you one more, but after that the bridges get me back.",
+      "on_break": "Hugo is guarding the bridges round Anchorhold for now. He'll be ready to come out again soon.",
+      "mail_yes": "Brilliant, count me in! I'll be in {town}, and I'll bring cinnamon buns if anyone up here knows how to make them.",
+      "mail_later": "Not yet, sorry. Something keeps climbing the bridges at night, and I'm the only one who'll stand there. Soon, I promise.",
+      "mail_see_me": "That's too long for a letter. Come to Anchorhold and tell me on the bridge."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "First question, does anybody here bake? I'd fight a dragon for a cinnamon bun right now.",
+        "kind": "open"
+      },
+      {
+        "text": "Food first, then I'll look at shields, and then more food.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "That's a clean sheet! Nothing got through, and that's exactly how we like it.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "Nice one, nice one! That's the big one down, and I didn't even fall over.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Behind me, now! That one's mine!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Lots of open ground here, and that means lots of ways in. I'll take the open side.",
+        "kind": "open"
+      }
+    ]
+  }
+}

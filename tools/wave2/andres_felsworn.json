@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "The Gilded Canopy",
+    "dials": {
+      "warmth": 0.8,
+      "nerve": 1.6,
+      "pride": 1.2,
+      "restless": 0.6
+    },
+    "likes": [
+      "demon",
+      "dungeon"
+    ],
+    "dislikes": [
+      "quest_abandoned"
+    ],
+    "stages": {
+      "stranger": "Andres Villalobos, sir. I keep the walkways above Loftwood. Stay where I can see you, and we'll get along fine.",
+      "acquaintance": "Bogota, the south side, a neighbourhood called Bosa. I did my military service, then twelve years as a prison officer at La Picota, on the wing for the men nobody else would take. You learn a lot about people when you've got the keys and they don't.",
+      "companion": "You've seen the way I go still sometimes, in the middle of a fight. There's something in me that came through with me, and it talks. It tells me how easy it would be, and how good it would feel. I've never answered it once, but I hear every word, and some days that's worse.",
+      "friend": "In my ninth year there was a riot on my wing. A young officer named Julian was killed, and I held a stairwell for forty minutes until help came, and they gave me a medal for it I never earned. Now the thing inside me has started talking louder near an old Kharad shrine in the roots. It says if I let it out once, it'll leave me forever. I want to go and hear it out, and I need you to stop me if I say yes.",
+      "sworn": "I could have taken the deal, parce. It would have walked out of me and through those villages on its way. So I'm keeping it, for the rest of my life, so nobody else has to meet it. You don't have to agree with me. I only wanted you to know I chose it."
+    },
+    "moments": [
+      {
+        "id": "asking",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you to come to the Kharad shrine and stop him if he takes the demon's bargain.",
+        "options": [
+          {
+            "text": "I'll stop you. That's a promise.",
+            "trust": 12,
+            "reply": "Good, because I don't make promises lightly, so I'll hold you to that one."
+          },
+          {
+            "text": "Maybe you should take the deal.",
+            "trust": 0,
+            "reply": "Maybe so, but that's exactly what it would want me to hear, sir."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's on one knee, very still, his hand on the keys at his belt.",
+        "line": "Give me a moment, please. I let go of it for a second down there, and I need to put it back.",
+        "options": [
+          {
+            "text": "Take your time. We'll wait for you.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Thank you. It's back where it belongs now, so let's get moving."
+          },
+          {
+            "text": "Let it loose next time. It might have saved us.",
+            "trust": 0,
+            "mood": -4,
+            "reply": "I won't do that. You don't know what you're asking for, and I hope you never do."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "With respect, sir, I didn't leave my post to stand around. If there's nothing for us here, I'll be needed on the walkways.",
+      "leaving_good": "Well done, all of you, and nobody hurt who didn't have to be. I'll report back to my post above Loftwood.",
+      "leaving_bored": "Nothing's happened in days, and the villages are without a guard. I'm going to my post in the Canopy.",
+      "after_wipe": "Everybody up, slowly, and check the person next to you. Then we work out what went wrong.",
+      "wipe_warning": "That's twice now. Once more and I'm calling it, because I've stood over enough bodies for one life.",
+      "wipe_leave": "No more today. I won't watch good people fall for nothing, not again. I'll be at my post in the Gilded Canopy.",
+      "zone_warning": "We're outmatched here, sir. I've learned to tell when a fight's already lost, and this is one.",
+      "zone_leave": "I'm pulling out, and I'd advise you to do the same. You'll find me on the walkways above Loftwood.",
+      "gear_refuse": "I'd prefer to hang on to that, sir. A man on the line needs his kit.",
+      "gear_taken": "If it's needed elsewhere, take it, and use it well.",
+      "gear_short": "My armour's seen better days. If you find something heavy and well made, I'll put it to use.",
+      "gear_upgrade": "Thank you, sir. That's solid work, and I'll take care of it.",
+      "back": "I'm back on duty. The walkways are covered for a while, so put me wherever you need me.",
+      "send_word": "Andres has sent word from the Gilded Canopy. Another guard has his post for now, and he's free to come out.",
+      "walkout_talk": "I owe you an explanation for how I left. Sit down, please, and I'll give it to you straight.",
+      "neglect": "I'd started to wonder if you'd been posted somewhere else, sir.",
+      "asked_to_stay": "I can stay for another, and after that I go back to the walkways. They're my responsibility.",
+      "on_break": "Andres is on his post above Loftwood in the Gilded Canopy. He'll be free to come out again soon.",
+      "mail_yes": "Your letter came through. I'll be with you in {town} within two days.",
+      "mail_later": "Not yet, sir. The keepers have asked me to hold the walkways a while longer. I'll write when I'm relieved.",
+      "mail_see_me": "That's not for a letter. Come up to my post above Loftwood and we'll talk properly."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "I'll take a look at the exits first, if nobody minds. It's an old habit.",
+        "kind": "open"
+      },
+      {
+        "text": "Somewhere with a wall at my back, please, wherever we're eating.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "All accounted for, and nobody left behind. I'll take that.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "That's the end of it. Check your wounds before you celebrate.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Get back, behind me, and stay there!",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Three ways in that I can see, and probably one I can't. Keep your eyes open.",
+        "kind": "open"
+      }
+    ]
+  }
+}
