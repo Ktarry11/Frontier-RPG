@@ -504,7 +504,8 @@ ZONE_BACKGROUND.update({
     "The Shattered Reaches": "cb_shattered_reaches", "Anchorhold": "cb_anchorhold",
     "The Severed Vein": "cb_severed_vein", "The Hanging Deep": "cb_hanging_deep",
     "The Gilded Canopy": "cb_gilded_canopy", "Loftwood": "cb_loftwood",
-    "The Lenswold": "cb_white_expanse", "Lowstair": "cb_white_expanse",
+    "The Lenswold": "cb_lenswold", "Lowstair": "cb_lowstair",   # CB3, 29 Nov 2026: the Lenswold, two subzones, both caves, both floors
+    "The Orrery Gardens": "cb_orrery_gardens", "The Drift Platforms": "cb_drift_platforms",
     "The Coffer Ring": "cb_coffer_ring",          # CB4, 29 Nov 2026: the ring, its subzones and its two caves
     "The Underhang": "cb_underhang", "The Bonded Vaults": "cb_bonded_vaults",
     "The Wrack Shore": "cb_wrack_shore", "The Gnawed Rim": "cb_gnawed_rim", "The Tithe Yards": "cb_tithe_yards",
@@ -518,8 +519,8 @@ ZONE_BACKGROUND.update({
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",
     "The Folly Grottoes": "cb_folly_grottoes", "The Levy Vaults": "cb_levy_vaults",
-    "The Specimen Vaults": "cb_cistern_grotto", "The Undercroft": "cb_cistern_grotto",
-    "The Meridian Athenaeum": "cb_cistern_grotto", "The Meridian Athenaeum: The Sealed Wing": "cb_cistern_grotto",   # until their own land   # until the Lenswold's own background lands (art sheet to come)
+    "The Specimen Vaults": "cb_specimen_vaults", "The Undercroft": "cb_undercroft",
+    "The Meridian Athenaeum": "cb_athenaeum_academy", "The Meridian Athenaeum: The Sealed Wing": "cb_athenaeum_sealed_wing",
     "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
     "The Stormreach": "cb_stormreach", "The Pylon Fields": "cb_pylon_fields", "The Boneshelf": "cb_boneshelf",
     "The Felling Camp": "cb_felling_camp", "The Strangled Sanctuary": "cb_strangled_sanctuary",
