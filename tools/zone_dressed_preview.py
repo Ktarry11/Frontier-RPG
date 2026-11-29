@@ -39,6 +39,7 @@ ZONES = {
     "shardcut_north": "tools.handbuilt_caelora_shardcut_north",
     "shardcut_south": "tools.handbuilt_caelora_shardcut_south",
     "low_hoist": "tools.handbuilt_caelora_low_hoist",
+    "crownlands": "tools.handbuilt_caelora_crownlands",
     "lowstair": "tools.handbuilt_caelora_lowstair",
     "loftwood": "tools.handbuilt_caelora_loftwood",
     "lumen_reach": "tools.handbuilt_caelora_lumen_reach",
