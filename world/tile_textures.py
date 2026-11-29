@@ -395,6 +395,7 @@ ZONE_BIOME = {
     "The Shattered Reaches": "tropical",          # the route's second map: painted ground (baked)
     "Anchorhold": "tropical",                     # its camp: painted ground (baked)
     "The Gilded Canopy": "tropical",              # the route's third map: painted ground (baked)
+    "The Lenswold": "tropical",                   # the route's fourth map: painted ground (baked)
     "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)

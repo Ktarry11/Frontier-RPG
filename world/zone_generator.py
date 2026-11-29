@@ -5760,6 +5760,7 @@ def _build_all_zones():
     from tools import handbuilt_caelora_anchorhold as caah
     from tools import handbuilt_caelora_gilded_canopy as cagc
     from tools import handbuilt_caelora_loftwood as calw
+    from tools import handbuilt_caelora_lenswold as calz
     from tools import handbuilt_worldtree_keelstone as dwkl
     from tools import handbuilt_worldtree_dawnspear_wreck as dwdw
     from tools import handbuilt_worldtree_lastlight as dwll
@@ -5979,6 +5980,7 @@ def _build_all_zones():
         "Anchorhold": caah.generate_anchorhold(),                   # its refugee camp (inn, trainers, flight)
         "The Gilded Canopy": cagc.generate_gilded_canopy(),         # the route's third map, 10-16, over golden forest
         "Loftwood": calw.generate_loftwood(),                       # its hanging village in the Sunmother's boughs
+        "The Lenswold": calz.generate_lenswold(),                   # the route's fourth map, 15-20, the terraced slope
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
