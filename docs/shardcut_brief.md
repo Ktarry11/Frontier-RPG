@@ -95,3 +95,17 @@ Kyle, 28 Nov: the whole 1-24 route needs them. Placed blind as each map is built
 5. The caves: the Old Workings and the Seam Heart.
 6. Content, people, quests (55 to 60), caches.
 7. The art prompt sheets.
+
+## Status (29 Nov 2026)
+
+Built and pushed: both halves and Low Hoist in Kyle's CS22/CS23 art, both caves, the links (the Cutters' Span off the
+Reaches' Chainwalk, the Hoist Bridge onto the Lenswold's Landing Terrace), 44 creatures with 6 rares and the two cave
+bosses, 26 people, 56 quests (42 from Low Hoist and the Cutters' Post), and the caches. The Reaches carry the two
+breadcrumbs: Corra's satchel to Loftwood, Odile's quota order to Low Hoist.
+
+Changed on the way (Kyle, 29 Nov 2026): every gorge edge reads as a drop (a lip and a shadow on the side edges, the
+crystal depths dimmed to the Canopy's levels); the stepped ledge cliffs are gone, because they read as ghost strips, and
+the bridges and the gorge carry the map. The collapsed bridge is a quest stop, not a detour.
+
+Waiting on art: CS24 (36 creatures, `docs/caelora_shardcut_art_prompts.md`). Combat backgrounds borrow the crystal
+set until a CB sheet is written.
