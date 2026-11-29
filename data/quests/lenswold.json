@@ -2552,6 +2552,367 @@
       ],
       "gear_reward_gear_level": 22,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_sweepers_on_the_terrace",
+      "title": "Sweepers on the Terrace",
+      "giver_npc_id": "ls_innkeeper",
+      "zone": "lowstair",
+      "level_min": 15,
+      "level_max": 16,
+      "description": "The refectory's deliveries come up the Landing Terrace every morning, flour and fruit and four hundred students' worth of everything. The Terrace Sweeper Orb was built to keep the terrace clean, and since it woke up, it's decided the deliveries are rubbish and sweeps them off the edge into the cloud. I lost a week of bread to it on Monday. Shut the sweepers down on the Landing Terrace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Terrace Sweeper Orb",
+          "count": 7,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They spin up before they sweep. Get underneath them while they're turning.",
+      "turn_in_text": "The flour came in this morning, every sack, and not one went over the edge.\n\nFour hundred years those orbs swept the terrace and never touched a delivery. Now everything up here's waking with its own ideas, and none of them are helpful.",
+      "next_quest_id": null,
+      "reward_exp": 980,
+      "reward_gold": 3600,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Legguards",
+          "slot": "legs",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16
+          },
+          "armor_value": 68,
+          "required_level": 15,
+          "sell_price": 882,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Steward's Cloak",
+          "slot": "back",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": 13,
+          "required_level": 15,
+          "sell_price": 485,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Steward's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 17,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 86,
+          "required_level": 15,
+          "sell_price": 706,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_26"
+        }
+      ],
+      "gear_reward_gear_level": 17,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_hounds_at_the_kitchen_door",
+      "title": "Hounds at the Kitchen Door",
+      "giver_npc_id": "ls_innkeeper",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 18,
+      "description": "The Loose Lab Hound got out of the old labs on the Specimen Steps when the Athenaeum woke, and they've learned that the refectory throws its scraps out the back door. They're not dogs, whatever they look like. Last night one took a kitchen boy by the arm. Hunt them down on the Specimen Steps, west of the climb, before they come to the door for something that isn't scraps.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Loose Lab Hound",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They were bred to follow a scent. Don't bleed if you can help it.",
+      "turn_in_text": "No hounds at the kitchen door last night, and the kitchen boy's arm will mend, the physician says.\n\nThe labs bred those things for something, four hundred years ago. Nobody's told me what, and I've stopped asking. I've a refectory to run.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "lzx_sweepers_on_the_terrace"
+      ],
+      "reward_exp": 1100,
+      "reward_gold": 4100,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Staff",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1393,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_01",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Steward's Belt",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 33,
+          "required_level": 17,
+          "sell_price": 613,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Steward's Band",
+          "slot": "ring",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 669,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        }
+      ],
+      "gear_reward_gear_level": 19,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_familiar_thieves",
+      "title": "Familiar Thieves",
+      "giver_npc_id": "pt_low_hearth",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "Four hundred students and every one of them hungry, and now something's stealing from my pantry. The Feral Familiar belonged to the old lab scholars, little clever beasts that fetched and carried, and they've gone wild out on the Specimen Steps. They come in through the pantry window at night and fetch and carry my cheeses. Clear them off the Specimen Steps, and I'll feed you like a fellow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Feral Familiar",
+          "count": 6,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They're clever, and they'll try to lead you somewhere. Don't follow them round corners.",
+      "turn_in_text": "Not a cheese missing this morning, and I've counted twice.\n\nLucia says I should set a trap, the way they do in Bologna. I told her a trap's no good against something that was trained to open boxes. She said that was why I needed you.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Cook's Breastplate",
+          "slot": "chest",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 108,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate16"
+        },
+        {
+          "name": "Cook's Slippers",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 15,
+          "required_level": 16,
+          "sell_price": 647,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_08"
+        },
+        {
+          "name": "Cook's Wristguards",
+          "slot": "wrist",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 50,
+          "required_level": 16,
+          "sell_price": 497,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "lzx_arms_in_the_gardens",
+      "title": "Arms in the Gardens",
+      "giver_npc_id": "ls_porter",
+      "zone": "lowstair",
+      "level_min": 16,
+      "level_max": 17,
+      "description": "Every visitor to Lowstair carries their luggage through the Orrery Gardens, and my porters carry it for them. The Orrery Arm Construct swings its great brass arms at anything that crosses the gardens' paths, and it's knocked two of my porters flat and a trunk into a fountain. My porters won't go near the gardens now. Stop the arm constructs in the Orrery Gardens, and let us carry again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Orrery Arm Construct",
+          "count": 5,
+          "zone": "lenswold"
+        }
+      ],
+      "accept_text": "They swing on a pattern, so watch two swings and step in on the third. It's always the same.",
+      "turn_in_text": "My porters carried six trunks through the gardens this afternoon and didn't drop one.\n\nThe astronomer says the constructs are trying to keep the orrery turning, the way they were built to. I've told him they can turn it without knocking my porters into the fountain.",
+      "next_quest_id": null,
+      "reward_exp": 1040,
+      "reward_gold": 3850,
+      "unique_item_defs": [
+        {
+          "name": "Head Porter's Longbow",
+          "slot": "ranged",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_04",
+          "weapon_damage_min": 24,
+          "weapon_damage_max": 33,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Head Porter's Coif",
+          "slot": "head",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 61,
+          "required_level": 16,
+          "sell_price": 796,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_23"
+        },
+        {
+          "name": "Head Porter's Leggings",
+          "slot": "legs",
+          "item_level": 18,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 30,
+          "required_level": 16,
+          "sell_price": 995,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 18,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
