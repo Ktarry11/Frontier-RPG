@@ -16,14 +16,14 @@ PEOPLE = [
      "Notices go on the board, and the board fills up by noon. Half of them this month are about the Athenaeum, and "
      "the other half are students looking for lost cats."),
     ("ls_tf_gate_earth_student", "Kenji Arakawa", "human", M, "The Gate Court",
-     "I was doing a doctorate in Kyoto when it happened. Now I'm doing one here, on a subject nobody at home would "
+     "Kyoto was where I was doing a doctorate when it happened. Now I'm doing one here, on a subject nobody at home would "
      "believe exists. My supervisor's four hundred years old, if you count the portrait."),
     # ---- the Refectory Terrace
     ("ls_tf_refect_server", "Server Nell Abbot", "aetherian", F, "The Refectory Terrace",
      "Three sittings for dinner, and the high table eats last. The Provost and the Dean sit at opposite ends now, "
      "and the salt has to go the long way round."),
     ("ls_tf_refect_fellow", "Fellow Doran Kell", "aetherian", M, "The Refectory Terrace",
-     "I've been a fellow here forty years, and I've never once seen the Athenaeum's lamps lit. Now I can see them "
+     "Forty years a fellow here, and I've never once seen the Athenaeum's lamps lit. Now I can see them "
      "from my window every night. I've started sleeping with the curtains shut."),
     ("ls_tf_refect_stallkeep", "Hester Quay", "aetherian", F, "The Refectory Terrace",
      "Ink and paper sell faster than bread this month. Everybody's writing to somebody about the Athenaeum."),
@@ -45,7 +45,7 @@ PEOPLE = [
      "They're still arguing about it at dinner."),
     # ---- the Observatory Terrace
     ("ls_tf_obs_apprentice", "Apprentice Tobin Wrey", "aetherian", M, "The Observatory Terrace",
-     "I polish the lenses. All of them pointed down at the ground one night, by themselves, and the astronomer made "
+     "Polishing the lenses is my job. All of them pointed down at the ground one night, by themselves, and the astronomer made "
      "me polish them again as if that would help."),
     ("ls_tf_obs_patient", "Student Maren Hollis", "aetherian", F, "The Observatory Terrace",
      "I touched a hedge in the Orrery Gardens, and a construct trimmed my sleeve off. The physician says I was lucky "
@@ -57,6 +57,6 @@ PEOPLE = [
      "The skiff dock's the highest point in Lowstair. From here you can see the whole slope up to the Athenaeum, "
      "and on clear nights you can see its windows lit."),
     ("ls_tf_obs_earth_astronomer", "Arjun Mehta", "human", M, "The Observatory Terrace",
-     "I was an amateur astronomer in Pune, and the stars here are all wrong, which is the most exciting thing that's "
+     "Back in Pune I was an amateur astronomer, and the stars here are all wrong, which is the most exciting thing that's "
      "ever happened to me. The college lets me use the small telescope on Tuesdays."),
 ]
