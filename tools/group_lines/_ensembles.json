@@ -3663,5 +3663,180 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_front_line",
+  "cast": [
+   "pieter_guardian",
+   "dan_warrior",
+   "marco_paladin"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "pieter_guardian",
+    "Right, the three men who stand in front. I've done a risk assessment on all of us. We're each the biggest hazard to the other two."
+   ],
+   [
+    "dan_warrior",
+    "Give over, Pieter, I've stood in front of a furnace for twenty two years, I know where to put my feet."
+   ],
+   [
+    "marco_paladin",
+    "Allora, I stand where I am needed, and I do not move. That is the whole of my method."
+   ],
+   [
+    "pieter_guardian",
+    "Ja, and that's the problem, the pair of you never move. So, {player}, who stands in the very front tomorrow?"
+   ]
+  ],
+  "choice": {
+   "asker": "pieter_guardian",
+   "options": [
+    {
+     "text": "Pieter. You've done the paperwork.",
+     "impression": "backs_me",
+     "trust": {
+      "pieter_guardian": 1
+     },
+     "reply": [
+      [
+       "pieter_guardian",
+       "Dankie, boet, I'll have a briefing written by morning, three pages of it."
+      ],
+      [
+       "dan_warrior",
+       "Three pages of it, God help us all."
+      ]
+     ]
+    },
+    {
+     "text": "Dan. Furnaces are scarier than anything here.",
+     "impression": "jokes",
+     "trust": {
+      "dan_warrior": 1
+     },
+     "reply": [
+      [
+       "dan_warrior",
+       "Fair point, that. Right, I'll crack on."
+      ],
+      [
+       "marco_paladin",
+       "Va bene, but I stand one step behind, and I do not move."
+      ]
+     ]
+    },
+    {
+     "text": "All three, side by side.",
+     "impression": "truth",
+     "reply": [
+      [
+       "marco_paladin",
+       "A wall, then, good. Walls are honest."
+      ],
+      [
+       "pieter_guardian",
+       "Ja, fine, but I'm checking all three sets of straps."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "dan_warrior",
+     "No answer means we argue about it all night, brilliant."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_makers_bench",
+  "cast": [
+   "santiago_runemaster",
+   "haruto_runemaster",
+   "alonso_pyromancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "alonso_pyromancer",
+    "Muchachos, look at us, a potter, a calligrapher and a tattoo man, all sitting around one fire with dirty hands."
+   ],
+   [
+    "santiago_runemaster",
+    "Que chimba, Alonso, you're right. Three kinds of lines you can't take back, the glaze, the stroke and the needle."
+   ],
+   [
+    "haruto_runemaster",
+    "A glaze can be fired again. A stroke can be thrown away with the paper. Only your line stays on the person, Santiago."
+   ],
+   [
+    "santiago_runemaster",
+    "That's why mine are perfect, maestro. So, {player}, which of us has the hardest craft?"
+   ]
+  ],
+  "choice": {
+   "asker": "santiago_runemaster",
+   "options": [
+    {
+     "text": "Santiago. Skin can't be thrown away.",
+     "impression": "backs_me",
+     "trust": {
+      "santiago_runemaster": 1
+     },
+     "reply": [
+      [
+       "santiago_runemaster",
+       "Bacano, parce, I knew it. Haruto, write that down, beautifully."
+      ],
+      [
+       "haruto_runemaster",
+       "I will write it down, and then I will throw the paper away."
+      ]
+     ]
+    },
+    {
+     "text": "Alonso. Fire doesn't listen to anyone.",
+     "impression": "truth",
+     "trust": {
+      "alonso_pyromancer": 1
+     },
+     "reply": [
+      [
+       "alonso_pyromancer",
+       "Ay, gracias, finally somebody understands the kiln."
+      ],
+      [
+       "santiago_runemaster",
+       "Okay, okay, the kiln is scary, I'll give him that."
+      ]
+     ]
+    },
+    {
+     "text": "Haruto. He has to be patient with you two.",
+     "impression": "jokes",
+     "trust": {
+      "haruto_runemaster": 1
+     },
+     "reply": [
+      [
+       "haruto_runemaster",
+       "That is correct, and it is the hardest work I have ever done."
+      ],
+      [
+       "alonso_pyromancer",
+       "Ha, he's not wrong, muchachos."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "haruto_runemaster",
+     "You give no answer, which is wise, between three proud men."
+    ]
+   ]
+  }
  }
 ]
