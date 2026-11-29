@@ -113057,6 +113057,1458 @@
         "is_aoe": true,
         "hp_below": 0.25
       }
+    ],
+    "hidden_resin_gecko": [
+      {
+        "name": "Sticky Bite",
+        "kind": "damage",
+        "amount": 50,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drop From the Wall",
+        "kind": "damage",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Glued Down",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_amberwing_mantis": [
+      {
+        "name": "Raptorial Strike",
+        "kind": "damage",
+        "amount": 51,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Twin Scythes",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Deep Cut",
+        "kind": "dot",
+        "amount": 20,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_run_leech": [
+      {
+        "name": "Latch",
+        "kind": "damage",
+        "amount": 50,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drinking Deep",
+        "kind": "dot",
+        "amount": 22,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Swollen",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_ambercaught_wraith": [
+      {
+        "name": "Slow Cold",
+        "kind": "damage",
+        "amount": 51,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Setting Sap",
+        "kind": "dot",
+        "amount": 20,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Caught in Time",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_resin_borer": [
+      {
+        "name": "Mandibles",
+        "kind": "damage",
+        "amount": 54,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bore Through",
+        "kind": "damage",
+        "amount": 71,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Heartwood Shell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_thawed_crawler": [
+      {
+        "name": "Old Hunger",
+        "kind": "damage",
+        "amount": 51,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thousand-Year Venom",
+        "kind": "dot",
+        "amount": 23,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Out of the Amber",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_golden_spinner": [
+      {
+        "name": "Fangs",
+        "kind": "damage",
+        "amount": 124,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Webs of Hardened Sap",
+        "kind": "damage",
+        "amount": 124,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Venom That Sets",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 5
+      },
+      {
+        "name": "Spun Tight",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24
+        }
+      },
+      {
+        "name": "The Spinner Drops",
+        "kind": "damage",
+        "amount": 236,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_first_thing_caught": [
+      {
+        "name": "Jaws Set in Amber",
+        "kind": "damage",
+        "amount": 124,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "A Thousand Years Hungry",
+        "kind": "damage",
+        "amount": 124,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sap in the Wound",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 5
+      },
+      {
+        "name": "Amber Crust",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      },
+      {
+        "name": "Swallow",
+        "kind": "damage",
+        "amount": 248,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_redlight_skitter": [
+      {
+        "name": "Red-Hot Legs",
+        "kind": "damage",
+        "amount": 51,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Skitter In",
+        "kind": "damage",
+        "amount": 71,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Burning Bite",
+        "kind": "dot",
+        "amount": 20,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      }
+    ],
+    "hidden_goldlight_shardling": [
+      {
+        "name": "Shard Fist",
+        "kind": "damage",
+        "amount": 54,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gold Flash",
+        "kind": "damage",
+        "amount": 71,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Facets",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_greenlight_thornwing": [
+      {
+        "name": "Thorn Wings",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Green Sting",
+        "kind": "dot",
+        "amount": 21,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Dazzled Green",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_bluelight_wisp": [
+      {
+        "name": "Cold Blue Light",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Flicker",
+        "kind": "damage",
+        "amount": 74,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Blue-Struck",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -16
+        }
+      }
+    ],
+    "hidden_violet_glaredrone": [
+      {
+        "name": "Glare Beam",
+        "kind": "damage",
+        "amount": 53,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Ultraviolet Burn",
+        "kind": "dot",
+        "amount": 21,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Snow-Blind",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_spectrum_shard": [
+      {
+        "name": "Splinter",
+        "kind": "damage",
+        "amount": 51,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "All the Colours at Once",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Refracting",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_prismgrown_guardian": [
+      {
+        "name": "Crystal Fist",
+        "kind": "damage",
+        "amount": 56,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ground Slam",
+        "kind": "damage",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grown Thick",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_whole_light": [
+      {
+        "name": "White Light",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Split Six Ways",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Blinded",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "Sunburn Inside",
+        "kind": "dot",
+        "amount": 73,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 5
+      },
+      {
+        "name": "Noon",
+        "kind": "damage",
+        "amount": 278,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_the_dark_between": [
+      {
+        "name": "Absence",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "The Light Goes Out",
+        "kind": "damage",
+        "amount": 132,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Cold Without Colour",
+        "kind": "dot",
+        "amount": 73,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Grey Sight",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "Nothing Left to See",
+        "kind": "damage",
+        "amount": 264,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_coil_crawler": [
+      {
+        "name": "Hooked Legs",
+        "kind": "damage",
+        "amount": 60,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Curl and Roll",
+        "kind": "damage",
+        "amount": 84,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shell-Plated",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_septum_crab": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 63,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wall-Crack Snap",
+        "kind": "damage",
+        "amount": 90,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fossil Shell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_old_ink": [
+      {
+        "name": "Ink Lash",
+        "kind": "damage",
+        "amount": 62,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Ink in the Lungs",
+        "kind": "dot",
+        "amount": 25,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Blacked Out",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_shellgrown_tortoise": [
+      {
+        "name": "Beak",
+        "kind": "damage",
+        "amount": 65,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shell Slam",
+        "kind": "damage",
+        "amount": 87,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grown Into the Shell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_chamber_echo": [
+      {
+        "name": "Echo",
+        "kind": "damage",
+        "amount": 62,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Said Again",
+        "kind": "damage",
+        "amount": 87,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Ringing Ears",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_founders_shade": [
+      {
+        "name": "Cold Hand",
+        "kind": "damage",
+        "amount": 62,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "A Secret Kept",
+        "kind": "dot",
+        "amount": 25,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Sworn to Silence",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_the_coilmaker": [
+      {
+        "name": "Tentacle",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "The Shell Remembers",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Drawn Inward",
+        "kind": "dot",
+        "amount": 91,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Coiled",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "armor": -40
+        }
+      },
+      {
+        "name": "Back Into the Chamber",
+        "kind": "damage",
+        "amount": 346,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_fellow_aldric_penmore_who_walled_it": [
+      {
+        "name": "Founding Charter",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Nothing Written Down",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Struck From the Record",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -26,
+          "agility": -20
+        }
+      },
+      {
+        "name": "Ink Under the Skin",
+        "kind": "dot",
+        "amount": 91,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "The Wall Goes Up",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_salt_flamingo": [
+      {
+        "name": "Hooked Bill",
+        "kind": "damage",
+        "amount": 67,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wing Beat",
+        "kind": "damage",
+        "amount": 94,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stood On",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_altiplano_puma": [
+      {
+        "name": "Claws",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "From Behind the Rock",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Held by the Neck",
+        "kind": "dot",
+        "amount": 32,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_salt_crust_walker": [
+      {
+        "name": "Salt Fist",
+        "kind": "damage",
+        "amount": 70,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Plates Shift",
+        "kind": "damage",
+        "amount": 100,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hexagon Plating",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_mirrorwalker": [
+      {
+        "name": "Your Own Fist",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Upside Down",
+        "kind": "damage",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Which One's You",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_steam_spirit": [
+      {
+        "name": "Scald",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Steam Burn",
+        "kind": "dot",
+        "amount": 32,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Fogged",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_altiplano_condor": [
+      {
+        "name": "Hooked Beak",
+        "kind": "damage",
+        "amount": 67,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stoop From the Thin Air",
+        "kind": "damage",
+        "amount": 107,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Circling",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_mallku": [
+      {
+        "name": "Talons",
+        "kind": "damage",
+        "amount": 181,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wings Ten Feet Across",
+        "kind": "damage",
+        "amount": 181,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn on the Salt",
+        "kind": "dot",
+        "amount": 109,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Thin Air",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26
+        }
+      },
+      {
+        "name": "Out of the Sun",
+        "kind": "damage",
+        "amount": 344,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_salt_that_remembers": [
+      {
+        "name": "Fist of the Old Lake",
+        "kind": "damage",
+        "amount": 181,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Lake Comes Back",
+        "kind": "damage",
+        "amount": 181,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Salt in the Wounds",
+        "kind": "dot",
+        "amount": 109,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 5
+      },
+      {
+        "name": "Drying Out",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "A Mountain's Tears",
+        "kind": "damage",
+        "amount": 380,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_maze_bramble": [
+      {
+        "name": "Thorns",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bramble Scratches",
+        "kind": "dot",
+        "amount": 29,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Snagged",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_hedge_strangler": [
+      {
+        "name": "Vine Lash",
+        "kind": "damage",
+        "amount": 77,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Choke",
+        "kind": "damage",
+        "amount": 116,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wrapped Up",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20
+        }
+      }
+    ],
+    "hidden_maze_hedgehog": [
+      {
+        "name": "Spines",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rolled Charge",
+        "kind": "damage",
+        "amount": 101,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spines Up",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_gardenseed_swarm": [
+      {
+        "name": "Seed Pelting",
+        "kind": "damage",
+        "amount": 72,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Seeds in the Skin",
+        "kind": "dot",
+        "amount": 29,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Itching Pollen",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_rose_horror": [
+      {
+        "name": "Petal Lash",
+        "kind": "damage",
+        "amount": 77,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Sweet Rot",
+        "kind": "dot",
+        "amount": 35,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Heady Scent",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_lost_guest": [
+      {
+        "name": "A Dance Too Long",
+        "kind": "damage",
+        "amount": 77,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Lost for Good",
+        "kind": "dot",
+        "amount": 31,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Which Way Out",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_delacorte_footman": [
+      {
+        "name": "Silver Tray",
+        "kind": "damage",
+        "amount": 77,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shown Out",
+        "kind": "damage",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Dismissed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_the_hedgeking": [
+      {
+        "name": "Branch Fist",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Maze Closes",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hedged In",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26
+        }
+      },
+      {
+        "name": "Thorns Grown Through",
+        "kind": "dot",
+        "amount": 104,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 5
+      },
+      {
+        "name": "Three Centuries Thick",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_lady_imelda_delacorte_who_planted_it": [
+      {
+        "name": "The Last Waltz",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Guests Never Leave",
+        "kind": "damage",
+        "amount": 189,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Cold Hand on Your Arm",
+        "kind": "dot",
+        "amount": 104,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Charmed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -24,
+          "agility": -22
+        }
+      },
+      {
+        "name": "The Last Dance",
+        "kind": "damage",
+        "amount": 397,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
     ]
   }
 }

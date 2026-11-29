@@ -1895,7 +1895,7 @@ def write_people():
                     "x": x, "y": y, "greeting": n["greeting"], "facing": "down", "race": n["race"],
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    fresh = quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests()
+    fresh = quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -2884,6 +2884,593 @@ def lowfold_quests():
     ]
 
 
+# ============================================================================ CAELORA 1-24 (29 Nov 2026)
+# Kyle: "Build the skull and frontier zones first." Four skull zones and a frontier for the road from the Reaches to
+# Aurelion, one on each road out of the Reaches, one off the Lenswold with the frontier behind it, and one off the
+# Crownlands. Under level 30 there are no unique epics from a skull zone (Kyle's rule); the frontier's bosses carry one
+# each, as every frontier's do. Not to be told where any of them is.
+_AR = (14, 15)         # The Amber Run
+_SPL = (15, 16)        # The Splitlight
+_CO = (19, 20)         # The Coil
+_SA = (21, 22)         # The Salar (frontier)
+_HW = (22, 23)         # The Hedgewild
+
+ZONES["The Amber Run"] = dict(
+    kind="skull", parent="The Gilded Canopy", levels=_AR,
+    creatures={
+        "Resin Gecko": _creature("beast_fast", _AR[0], False, "cs_canopy_gecko", DMG("Sticky Bite"),
+                                 DMG("Drop From the Wall", 1.5, 3), DEB("Glued Down", agility=-16)),
+        "Amber-Wing Mantis": _creature("beast_fast", _AR[1], False, "cs_amber_mantis", DMG("Raptorial Strike"),
+                                       DMG("Twin Scythes", 1.5, 3), DOT("Deep Cut", 0.4, sch="physical")),
+        "Run Leech": _creature("beast_large", _AR[0], False, "cs_sap_leech", DMG("Latch"),
+                               DOT("Drinking Deep", 0.45, sch="physical"), BUF("Swollen", armor=60)),
+        "Amber-Caught Wraith": _creature("undead_caster", _AR[1], False, "cs_sap_wraith", DMG("Slow Cold", sch="magic"),
+                                         DOT("Setting Sap", 0.4, sch="nature"), DEB("Caught in Time", agility=-18)),
+        "Resin Borer": _creature("beast_large", _AR[1], False, "cs_heartwood_beetle", DMG("Mandibles", 1.05),
+                                 DMG("Bore Through", 1.4, 3), BUF("Heartwood Shell", armor=80)),
+        "Thawed Crawler": _creature("vermin_sneaky", _AR[1], False, "cs_root_crawler", DMG("Old Hunger"),
+                                    DOT("Thousand-Year Venom", 0.45, sch="nature"), DMG("Out of the Amber", 1.5, 3)),
+        "The Golden Spinner": _creature("beast_fast", _AR[1], True, "cs_rare_golden_weaver",
+            DMG("Fangs"), DMG("Webs of Hardened Sap", 1.0, 5, "nature"), DOT("Venom That Sets", 0.55, sch="nature", d=5),
+            DEB("Spun Tight", agility=-24), DMG("The Spinner Drops", 1.9, 4)),
+        "The First Thing Caught": _creature("beast_large", _AR[1], True, "cs_boss_lanternjaw",
+            DMG("Jaws Set in Amber"), DMG("A Thousand Years Hungry", 1.0, 5), DOT("Sap in the Wound", 0.55, sch="nature", d=5),
+            BUF("Amber Crust", armor=100), DMG("Swallow", 2.0, 4)),
+    },
+    encounters=_skull_table("The Amber Run", {"Resin Gecko": 2, "Run Leech": 2}, {
+        "The Seep": {"Resin Gecko": 3, "Run Leech": 2},
+        "The Pooling": {"Run Leech": 3, "Amber-Caught Wraith": 2},
+        "The Glass Gallery": {"Amber-Caught Wraith": 3, "Thawed Crawler": 2},
+        "The Gecko Ledges": {"Resin Gecko": 3, "Amber-Wing Mantis": 2},
+        "The Drip Hall": {"Amber-Wing Mantis": 3, "Resin Borer": 1, "The Golden Spinner": 0},
+        "The Wound": {"Thawed Crawler": 3, "Resin Borer": 2, "The First Thing Caught": 0},
+        "The Resin Cells": {"Resin Borer": 3, "Thawed Crawler": 1}}),
+    weights={},
+    loot={
+        "The Golden Spinner": [
+            ("Spinner's Silk Cord", "waist", "of the Owl", "Gold silk gone hard as wire. It doesn't fray.", "cloth", None),
+            ("Sap-Webbed Jerkin", "chest", "of the Monkey", "", "leather", None),
+            ("Amberglass Coif", "head", "of the Hunt", "", "mail", None),
+            ("Web-Cutter's Gauntlets", "hands", "of the Champion", "", "plate", None),
+            ("Fang of the Golden Spinner", "main_hand", "of the Tiger", "Still sticky at the tip.", None, "dagger"),
+        ],
+        "The First Thing Caught": [
+            ("Amber-Locked Talisman", "neck", "of the Sorcerer", "There's a seed inside it older than the Aetherians.", None, None),
+            ("Heartwood Maul", "two_hand", "of the Champion", "", None, "mace_2h"),
+            ("Thaw-Worn Leggings", "legs", "of the Wolf", "", "leather", None),
+            ("Robe of the Thousand Years", "chest", "of the Physician", "", "cloth", None),
+            ("Crust-Plated Spaulders", "shoulder", "of the Defender", "", "plate", None),
+        ],
+    },
+)
+
+ZONES["The Splitlight"] = dict(
+    kind="skull", parent="The South Shardcut", levels=_SPL,
+    creatures={
+        "Redlight Skitter": _creature("beast_fast", _SPL[0], False, "cs_chasm_skitter", DMG("Red-Hot Legs"),
+                                      DMG("Skitter In", 1.4, 3), DOT("Burning Bite", 0.4, sch="fire")),
+        "Goldlight Shardling": _creature("elemental_bruiser", _SPL[0], False, "sc_loose_shardling", DMG("Shard Fist", 1.05),
+                                         DMG("Gold Flash", 1.4, 3, "magic"), BUF("Facets", armor=70)),
+        "Greenlight Thornwing": _creature("beast_fast", _SPL[1], False, "cs_thornwing", DMG("Thorn Wings"),
+                                          DOT("Green Sting", 0.4, sch="nature"), DEB("Dazzled Green", agility=-14)),
+        "Bluelight Wisp": _creature("elemental_caster", _SPL[1], False, "cs_star_wisp", DMG("Cold Blue Light", sch="magic"),
+                                    DMG("Flicker", 1.4, 3, "magic"), DEB("Blue-Struck", intellect=-16)),
+        "Violet Glare-Drone": _creature("elemental_caster", _SPL[1], False, "cs_crystal_drone", DMG("Glare Beam", sch="magic"),
+                                        DOT("Ultraviolet Burn", 0.4, sch="fire"), DEB("Snow-Blind", agility=-16)),
+        "Spectrum Shard": _creature("elemental_bruiser", _SPL[0], False, "cs_splinter_shard", DMG("Splinter"),
+                                    DMG("All the Colours at Once", 1.5, 3, "magic"), BUF("Refracting", armor=60)),
+        "Prism-Grown Guardian": _creature("elemental_bruiser", _SPL[1], False, "sc_geode_guardian", DMG("Crystal Fist", 1.05),
+                                          DMG("Ground Slam", 1.5, 3), BUF("Grown Thick", armor=80)),
+        "The Whole Light": _creature("elemental_caster", _SPL[1], True, "sc_rare_old_glint",
+            DMG("White Light", sch="magic"), DMG("Split Six Ways", 1.0, 5, "magic"), DEB("Blinded", agility=-24, intellect=-24),
+            DOT("Sunburn Inside", 0.55, sch="fire", d=5), DMG("Noon", 2.1, 4, "magic")),
+        "The Dark Between": _creature("undead_caster", _SPL[1], True, "sc_shard_wraith",
+            DMG("Absence", sch="magic"), DMG("The Light Goes Out", 1.0, 5, "magic"), DOT("Cold Without Colour", 0.55, d=5),
+            DEB("Grey Sight", agility=-22, intellect=-22), DMG("Nothing Left to See", 2.0, 4, "magic")),
+    },
+    encounters=_skull_table("The Splitlight", {"Spectrum Shard": 2, "Redlight Skitter": 2}, {
+        "The Red Ray": {"Redlight Skitter": 3, "Spectrum Shard": 1},
+        "The Orange Ray": {"Goldlight Shardling": 3, "Redlight Skitter": 1},
+        "The Gold Ray": {"Goldlight Shardling": 3, "Spectrum Shard": 1},
+        "The Green Ray": {"Greenlight Thornwing": 3, "Spectrum Shard": 1, "The Dark Between": 0},
+        "The Blue Ray": {"Bluelight Wisp": 3, "Violet Glare-Drone": 1},
+        "The Violet Ray": {"Violet Glare-Drone": 3, "Bluelight Wisp": 1},
+        "The Prism": {"Prism-Grown Guardian": 3, "Spectrum Shard": 2, "The Whole Light": 0}}),
+    weights={},
+    loot={
+        "The Whole Light": [
+            ("Lens of the Whole Light", "off_hand", "of the Sorcerer", "Everything through it looks a little brighter than it is.", None, "tome"),
+            ("Sunsplit Mantle", "shoulder", "of the Prophet", "", "cloth", None),
+            ("Prismweave Vest", "chest", "of the Assassin", "", "leather", None),
+            ("Noonday Breastplate", "chest", "of the Champion", "", "plate", None),
+            ("Six-Colour Band", "ring", "of the Owl", "The stone's a different colour every time you look.", None, None),
+        ],
+        "The Dark Between": [
+            ("Greyed Crystal Staff", "two_hand", "of the Invoker", "A crystal with the colour drained out of it.", None, "staff"),
+            ("Colourless Wraps", "wrist", "of the Physician", "", "cloth", None),
+            ("Shadowline Leggings", "legs", "of the Hunt", "", "mail", None),
+            ("Lightless Greaves", "legs", "of the Defender", "", "plate", None),
+            ("Eclipse-Cut Blade", "main_hand", "of the Tiger", "", None, "sword_1h"),
+        ],
+    },
+)
+
+ZONES["The Coil"] = dict(
+    kind="skull", parent="The Lenswold", levels=_CO,
+    creatures={
+        "Coil Crawler": _creature("beast_large", _CO[0], False, "cs_cloud_crawler", DMG("Hooked Legs"),
+                                  DMG("Curl and Roll", 1.4, 3), BUF("Shell-Plated", armor=70)),
+        "Septum Crab": _creature("beast_large", _CO[0], False, "cs_glasswater_crab", DMG("Pincer", 1.05),
+                                 DMG("Wall-Crack Snap", 1.5, 3), BUF("Fossil Shell", armor=80)),
+        "Old Ink": _creature("elemental_caster", _CO[1], False, "cs_inkwyrm", DMG("Ink Lash", sch="magic"),
+                             DOT("Ink in the Lungs", 0.4), DEB("Blacked Out", intellect=-18)),
+        "Shell-Grown Tortoise": _creature("beast_large", _CO[1], False, "cs_crystal_tortoise", DMG("Beak", 1.05),
+                                          DMG("Shell Slam", 1.4, 3), BUF("Grown Into the Shell", armor=90)),
+        "Chamber Echo": _creature("elemental_caster", _CO[1], False, "cs_arcane_echo", DMG("Echo", sch="magic"),
+                                  DMG("Said Again", 1.4, 3, "magic"), DEB("Ringing Ears", agility=-16)),
+        "Founder's Shade": _creature("undead_caster", _CO[1], False, "cs_drop_shade", DMG("Cold Hand", sch="magic"),
+                                     DOT("A Secret Kept", 0.4), DEB("Sworn to Silence", intellect=-18)),
+        "The Coil-Maker": _creature("undead_caster", _CO[1], True, "cs_gilded_serpent",
+            DMG("Tentacle", sch="magic"), DMG("The Shell Remembers", 1.0, 5, "magic"), DOT("Drawn Inward", 0.55, d=5),
+            DEB("Coiled", agility=-24, armor=-40), DMG("Back Into the Chamber", 2.1, 4, "magic")),
+        "Fellow Aldric Penmore, Who Walled It": _creature("humanoid_caster", _CO[1], True, "cs_rogue_scholar",
+            DMG("Founding Charter", sch="magic"), DMG("Nothing Written Down", 1.0, 5, "magic"),
+            DEB("Struck From the Record", intellect=-26, agility=-20), DOT("Ink Under the Skin", 0.55, d=5),
+            DMG("The Wall Goes Up", 2.0, 4, "magic")),
+    },
+    encounters=_skull_table("The Coil", {"Coil Crawler": 2, "Septum Crab": 2}, {
+        "The Outer Whorl": {"Septum Crab": 3, "Coil Crawler": 2},
+        "The Middle Whorl": {"Shell-Grown Tortoise": 3, "Chamber Echo": 2, "Fellow Aldric Penmore, Who Walled It": 0},
+        "The Inner Whorl": {"Old Ink": 3, "Founder's Shade": 2},
+        "The Mouth": {"Coil Crawler": 3, "Septum Crab": 2},
+        "The Living Chamber": {"Chamber Echo": 3, "Old Ink": 1, "The Coil-Maker": 0}}),
+    weights={},
+    loot={
+        "The Coil-Maker": [
+            ("Nacre-Lined Cloak", "back", "of the Owl", "Pearl on the inside, plain on the outside, like the shell.", None, None),
+            ("Siphuncle Rod", "main_hand", "of the Invoker", "", None, "wand"),
+            ("Whorl-Plated Hauberk", "chest", "of the Hunt", "", "mail", None),
+            ("Tentacle-Grip Gloves", "hands", "of the Assassin", "", "leather", None),
+            ("Chamberstone Helm", "head", "of the Defender", "", "plate", None),
+        ],
+        "Fellow Aldric Penmore, Who Walled It": [
+            ("Penmore's Unwritten Ledger", "off_hand", "of the Prophet", "Every page is blank. He made sure of it.", None, "tome"),
+            ("Founding Fellow's Robe", "chest", "of the Sorcerer", "", "cloth", None),
+            ("Wall-Builder's Girdle", "waist", "of the Champion", "", "plate", None),
+            ("Silencer's Boots", "feet", "of the Monkey", "", "leather", None),
+            ("Charter-Seal Ring", "ring", "of the Physician", "The seal's been ground off.", None, None),
+        ],
+    },
+)
+
+ZONES["The Salar"] = dict(
+    kind="frontier", frontier_type="open", parent="The Coil", region="The Lenswold", levels=_SA,
+    creatures={
+        # SPRITES: the flamingo, the salt walker and both bosses are waiting on their own art (CS26); until it lands
+        # they wear the nearest look there is
+        "Salt Flamingo": _creature("beast_fast", _SA[0], False, "cs_stormcrest_gull", DMG("Hooked Bill"),
+                                   DMG("Wing Beat", 1.4, 3), DEB("Stood On", agility=-14)),
+        "Altiplano Puma": _creature("beast_fast", _SA[1], False, "st_cougar", DMG("Claws"),
+                                    DMG("From Behind the Rock", 1.7, 3), DOT("Held by the Neck", 0.45, sch="physical")),
+        "Salt Crust Walker": _creature("elemental_bruiser", _SA[0], False, "st_basalt_elemental", DMG("Salt Fist", 1.05),
+                                       DMG("The Plates Shift", 1.5, 3), BUF("Hexagon Plating", armor=90)),
+        "Mirror-Walker": _creature("elemental_caster", _SA[1], False, "cs_mirror_shade", DMG("Your Own Fist"),
+                                   DMG("Upside Down", 1.5, 3, "magic"), DEB("Which One's You", agility=-18, intellect=-18)),
+        "Steam Spirit": _creature("elemental_caster", _SA[1], False, "st_steam_elemental", DMG("Scald", sch="fire"),
+                                  DOT("Steam Burn", 0.45, sch="fire"), DEB("Fogged", agility=-16)),
+        "Altiplano Condor": _creature("beast_fast", _SA[0], False, "vulture_3", DMG("Hooked Beak"),
+                                      DMG("Stoop From the Thin Air", 1.6, 3), DEB("Circling", agility=-14)),
+        "Mallku": _creature("beast_fast", _SA[1], True, "pl_carrion_vulture",
+            DMG("Talons"), DMG("Wings Ten Feet Across", 1.0, 5), DOT("Torn on the Salt", 0.6, sch="physical", d=4),
+            DEB("Thin Air", agility=-26), DMG("Out of the Sun", 1.9, 3)),
+        "The Salt That Remembers": _creature("elemental_bruiser", _SA[1], True, "sk_crystal_elemental",
+            DMG("Fist of the Old Lake"), DMG("The Lake Comes Back", 1.0, 5, "nature"), DOT("Salt in the Wounds", 0.6, sch="nature", d=5),
+            DEB("Drying Out", agility=-24, intellect=-24), DMG("A Mountain's Tears", 2.1, 4)),
+    },
+    encounters=_skull_table("The Salar", {"Salt Crust Walker": 2, "Altiplano Condor": 2}, {
+        "The White": {"Salt Crust Walker": 3, "Altiplano Condor": 2},
+        "The Crack": {"Altiplano Puma": 2, "Mirror-Walker": 2},
+        "The Mirror": {"Mirror-Walker": 3, "Salt Crust Walker": 1},
+        "Incahuasi": {"Altiplano Puma": 3, "Altiplano Condor": 1, "Mallku": 0},
+        "The Red Lagoon": {"Salt Flamingo": 3, "Altiplano Puma": 1},
+        "The Morning Geysers": {"Steam Spirit": 3, "Salt Crust Walker": 1, "The Salt That Remembers": 0}}),
+    weights={},
+    loot={
+        "Mallku": [
+            ("Mallku's Primary", "back", "of the Monkey", "One flight feather from a condor the size of a skiff.", None, None, "epic"),
+            ("Thin-Air Hauberk", "chest", "of the Hunt", "", "mail", None),
+            ("Cactus-Island Wraps", "wrist", "of the Owl", "", "cloth", None),
+            ("Altiplano Stompers", "feet", "of the Champion", "", "plate", None),
+            ("Condor-Hook Knife", "main_hand", "of the Tiger", "", None, "dagger"),
+        ],
+        "The Salt That Remembers": [
+            ("Tear of the Mountain", "neck", "of the Physician", "A drop of salt water that never dries. It's warm.", None, None, "epic"),
+            ("Crust-Plate Greaves", "legs", "of the Defender", "", "plate", None),
+            ("Mirror-Salt Robe", "chest", "of the Sorcerer", "", "cloth", None),
+            ("Geyser-Steamed Leggings", "legs", "of the Assassin", "", "leather", None),
+            ("Old-Lake Staff", "two_hand", "of the Invoker", "", None, "staff"),
+        ],
+    },
+)
+
+ZONES["The Hedgewild"] = dict(
+    kind="skull", parent="The Crownlands", levels=_HW,
+    creatures={
+        "Maze Bramble": _creature("elemental_bruiser", _HW[0], False, "cs_thorn_bramble", DMG("Thorns", 1.05),
+                                  DOT("Bramble Scratches", 0.4, sch="physical"), DEB("Snagged", agility=-18)),
+        "Hedge Strangler": _creature("elemental_bruiser", _HW[1], False, "cs_vine_strangler", DMG("Vine Lash"),
+                                     DMG("Choke", 1.5, 3), DEB("Wrapped Up", agility=-20)),
+        "Maze Hedgehog": _creature("beast_fast", _HW[0], False, "cs_thornback_hedgehog", DMG("Spines"),
+                                   DMG("Rolled Charge", 1.4, 3), BUF("Spines Up", armor=70)),
+        "Gardenseed Swarm": _creature("beast_fast", _HW[0], False, "cs_seedpod_swarm", DMG("Seed Pelting"),
+                                      DOT("Seeds in the Skin", 0.4, sch="nature"), DEB("Itching Pollen", agility=-14)),
+        "Rose Horror": _creature("elemental_caster", _HW[1], False, "cs_bloom_horror", DMG("Petal Lash", sch="nature"),
+                                 DOT("Sweet Rot", 0.45, sch="nature"), DEB("Heady Scent", intellect=-18)),
+        "Lost Guest": _creature("undead_caster", _HW[1], False, "cs_hollow_shade", DMG("A Dance Too Long", sch="magic"),
+                                DOT("Lost for Good", 0.4), DEB("Which Way Out", agility=-18)),
+        "Delacorte Footman": _creature("undead_warrior", _HW[1], False, "cs_warden_thrall", DMG("Silver Tray"),
+                                       DMG("Shown Out", 1.4, 3), DEB("Dismissed", agility=-16)),
+        "The Hedge-King": _creature("elemental_bruiser", _HW[1], True, "cs_rare_strangler_queen",
+            DMG("Branch Fist"), DMG("The Maze Closes", 1.0, 5), DEB("Hedged In", agility=-26),
+            DOT("Thorns Grown Through", 0.55, sch="physical", d=5), BUF("Three Centuries Thick", armor=100)),
+        "Lady Imelda Delacorte, Who Planted It": _creature("undead_caster", _HW[1], True, "cs_vapour_wraith",
+            DMG("The Last Waltz", sch="magic"), DMG("Guests Never Leave", 1.0, 5, "magic"), DOT("Cold Hand on Your Arm", 0.55, d=5),
+            DEB("Charmed", intellect=-24, agility=-22), DMG("The Last Dance", 2.1, 4, "magic")),
+    },
+    encounters=_skull_table("The Hedgewild", {"Maze Bramble": 2, "Maze Hedgehog": 2}, {
+        "The Outer Walks": {"Maze Bramble": 3, "Maze Hedgehog": 2, "Gardenseed Swarm": 1},
+        "The Inner Walks": {"Rose Horror": 3, "Hedge Strangler": 2, "Lost Guest": 1},
+        "The Folly": {"Hedge Strangler": 3, "Rose Horror": 1, "The Hedge-King": 0},
+        "The Long Walk": {"Delacorte Footman": 3, "Lost Guest": 2, "Lady Imelda Delacorte, Who Planted It": 0},
+        "The Carriage Sweep": {"Maze Hedgehog": 3, "Gardenseed Swarm": 1}}),
+    weights={},
+    loot={
+        "The Hedge-King": [
+            ("Crown of Clipped Thorns", "head", "of the Champion", "Someone clipped it into shape once.", "plate", None),
+            ("Topiarist's Shears", "main_hand", "of the Tiger", "Two blades on a pivot, sharp enough for anything.", None, "sword_1h"),
+            ("Hedgerow Leggings", "legs", "of the Wolf", "", "leather", None),
+            ("Boxwood Bracers", "wrist", "of the Hunt", "", "mail", None),
+            ("Green-Heart Wand", "main_hand", "of the Physician", "", None, "wand"),
+        ],
+        "Lady Imelda Delacorte, Who Planted It": [
+            ("Dance Card of the Last Party", "off_hand", "of the Prophet", "Every name on it is crossed out but one.", None, "tome"),
+            ("Ballroom Gloves", "hands", "of the Sorcerer", "", "cloth", None),
+            ("Delacorte Signet", "ring", "of the Monkey", "The house's rose, worn almost smooth.", None, None),
+            ("Mourning-Silk Shawl", "back", "of the Owl", "", None, None),
+            ("Waltz-Step Boots", "feet", "of the Assassin", "", "leather", None),
+        ],
+    },
+)
+
+NPCS["hz_amber_ramon"] = dict(name="Ramon Alcantara", zone="The Amber Run", race="human", gender="male",
+                              greeting="Mind your feet, it's softer than it looks over by the pools. I dug amber in "
+                                       "the hills above Santiago for thirty years, and I've never seen this much of "
+                                       "it in one place.")
+NPCS["hz_splitlight_ingrid"] = dict(name="Ingrid Solberg", zone="The Splitlight", race="human", gender="female",
+                                    greeting="Don't stare straight at the prism, it'll leave spots in your eyes for an "
+                                             "hour. I ground lenses for the observatory in Tromso, and I'd have given "
+                                             "my right arm to bring my students here.")
+NPCS["hz_coil_gwen"] = dict(name="Gwen Pritchard", zone="The Coil", race="human", gender="female",
+                            greeting="You've walked into the biggest ammonite anyone's ever seen, and nobody's written "
+                                     "a word about it. I hunted fossils on the beach at Lyme Regis since I was eight, "
+                                     "and this is the best day of my life.")
+NPCS["hz_salar_wilmer"] = dict(name="Wilmer Choque", zone="The Salar", race="human", gender="male",
+                               greeting="Welcome to the salt. I drove tourists across it from Uyuni for fifteen "
+                                        "years, and I always told them the edge of the world was out there somewhere. "
+                                        "I didn't think I'd find it.")
+NPCS["hz_hedgewild_arthur"] = dict(name="Arthur Kemble", zone="The Hedgewild", race="human", gender="male",
+                                   greeting="Keep your left hand on the hedge and you'll always get out, that's what "
+                                            "we told the visitors at Hampton Court. It doesn't work here. I've tried "
+                                            "it for a year.")
+
+DROPS["Amber-Caught Wraith"] = ("bead_of_old_amber", "Bead of Old Amber", "A drop of amber that set round something "
+                                                                           "too small to see. It's warm.", 0.75)
+DROPS["Spectrum Shard"] = ("splinter_of_coloured_light", "Splinter of Coloured Light", "A sliver of crystal that "
+                                                                                        "throws a rainbow on anything "
+                                                                                        "you hold it over.", 0.75)
+DROPS["Founder's Shade"] = ("founders_torn_page", "Founder's Torn Page", "A page in a fine old hand, torn out of a "
+                                                                          "book. Half the words are crossed out.", 0.75)
+DROPS["Salt Crust Walker"] = ("plate_of_salt_crust", "Plate of Salt Crust", "A six-sided plate of salt as thick as "
+                                                                             "your thumb, cracked off a walker's back.",
+                              0.75)
+DROPS["Lost Guest"] = ("guests_dance_card", "Guest's Dance Card", "A little card on a ribbon with names written in it. "
+                                                                  "The ink's faded to brown.", 0.75)
+NODE_PARENT.update({"The Amber Run": "gilded_canopy", "The Splitlight": "south_shardcut", "The Coil": "lenswold",
+                    "The Salar": "lenswold", "The Hedgewild": "crownlands"})
+#: their levels go in data/zones/zone_levels.json with them (main)
+CAELORA_124_LEVELS = {"The Amber Run": list(_AR), "The Splitlight": list(_SPL), "The Coil": list(_CO),
+                      "The Salar": list(_SA), "The Hedgewild": list(_HW)}
+
+
+def sky124_quests():
+    """Each keeper's four, the third one elite. The keeper speaks the story in the journal and the accept beat is the
+    plain line of where in the place itself (never where the place is)."""
+    def Qw(qid, title, giver, zone, lvl, objectives, speech, where, turn_in, rewards, **kw):
+        return Q(qid, title, giver, zone, lvl, objectives, speech, where, turn_in, rewards, **kw)
+    ar, sl, co, sa, hw = "the_amber_run", "the_splitlight", "the_coil", "the_salar", "the_hedgewild"
+    k = lambda t, n: {"type": "kill", "target": t, "count": n}      # noqa: E731
+    f = lambda t, n: {"type": "fetch", "target": t, "count": n}     # noqa: E731
+    return [
+        # ------------------------------------------------------------------ The Amber Run
+        Qw("hz_amber_seep", "Soft Amber", "hz_amber_ramon", ar, _AR[0],
+           [k("Resin Gecko", 8), k("Run Leech", 6)],
+           "I'm Ramon Alcantara. Back home I dug amber out of the hills above Santiago de los Caballeros, a bead at a "
+           "time, and I woke up three years ago lying in the biggest piece of it in the world.\n\nIt's going soft. "
+           "The Resin Geckos are licking it off the walls and the Run Leeches are drinking the pools from underneath. "
+           "Clear enough of them out of the seep and the pooling that I can work in peace.",
+           "You'll find the geckos thick round the seep where you came in, and the leeches in the pooling just north of it.",
+           "That's the first quiet morning I've had down here.\n\nNow I can show you what's really wrong. The amber "
+           "isn't only going soft, it's letting go of what's inside it.",
+           R(_AR[0], ("Amber-Digger's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Seep-Walker Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Resin-Caked Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_amber_beads"),
+        Qw("hz_amber_beads", "What the Amber Kept", "hz_amber_ramon", ar, _AR[0] + 1,
+           [f("bead_of_old_amber", 6), k("Thawed Crawler", 5)],
+           "There's a long hall west of the pooling where the sap set round everything that was standing in it. The "
+           "people who walked in there a thousand years ago are still in there, and now they're walking out. The "
+           "Amber-Caught Wraiths carry beads of the old amber with them, and the Thawed Crawlers came out of it "
+           "hungry.\n\nBring me the beads. I've held amber my whole life, and I want to know what's in it before I "
+           "let anything else out.",
+           "You'll find the wraiths in the glass gallery west of the pooling. The crawlers have spread from there to the wound.",
+           "There are seeds in these, and a beetle, and one has a feather in it from no bird I've ever seen.\n\nThey're "
+           "older than the Aetherians' oldest book. Something up at the top of the run is older still, and it's "
+           "awake.",
+           R(_AR[0] + 1, ("Bead-Strung Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Gallery-Walker's Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Set-Sap Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_amber_first"),
+        Qw("hz_amber_first", "The First Thing Caught", "hz_amber_ramon", ar, _AR[1],
+           [k("The First Thing Caught", 1), k("Resin Borer", 5)],
+           "At the top of the run there's a split in the wood where the tree broke, and that's where the sap came "
+           "from. The first of it caught something as it ran, and it held it for a thousand years. It isn't holding "
+           "it any more. The First Thing Caught is loose in the wound, and the Resin Borers are chewing the way open "
+           "for it.\n\nIt's been hungry for a thousand years. Take friends, and don't let it get you in its mouth.",
+           "The wound's the split at the far north end of the run. The borers are working the walls on the way there.",
+           "It's dead, and the wound's stopped bleeding sap for the first time since I got here.\n\nYou'd think I'd "
+           "be sad about that, as an amber man, but I'm not. Pick something, you've earned it.",
+           R(_AR[1], ("Wound-Split Axe", "main_hand", "of the Vanquisher", None, "axe_2h", "Two-Handed Axe (Str/Crit)"),
+             ("Borer-Hide Jerkin", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+             ("Heartwood Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Long Sleep", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Amberline Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_amber_spinner"),
+        Qw("hz_amber_spinner", "The Golden Spinner", "hz_amber_ramon", ar, _AR[1],
+           [k("The Golden Spinner", 1)],
+           "There's a spider in the drip hall that spins its webs out of the sap before it sets. They go hard as "
+           "glass, and anything that walks into one stays there. The Golden Spinner, I call her, and she's been "
+           "catching the things the amber lets go.\n\nShe caught my hat last week, with nearly my head in it. Please "
+           "go up there and put an end to her.",
+           "The drip hall's north of the pooling, where the sap still drips from the roof. She hangs over the middle of it.",
+           "She's down, and I got my hat back.\n\nIt's got a web on it as hard as glass. I'm going to wear it anyway, "
+           "and I'll tell everyone in the Canopy how I got it.",
+           R(_AR[1], ("Spinner-Silk Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Web-Breaker Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Ring of Hardened Sap", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+        # ------------------------------------------------------------------ The Splitlight
+        Qw("hz_splitlight_red", "Down the Red Ray", "hz_splitlight_ingrid", sl, _SPL[0],
+           [k("Redlight Skitter", 8), k("Spectrum Shard", 6)],
+           "My name's Ingrid Solberg. I ground lenses for the observatory in Tromso, and I woke up on this ray "
+           "staring into the most perfect prism anyone's ever seen. I've been measuring it ever since.\n\nThe "
+           "Redlight Skitters run this ray and the Spectrum Shards wander every one of them, and between them I can't "
+           "set up a single instrument. Clear me some room.",
+           "The skitters run the red ray where you came in, and you'll find the shards drifting on all six.",
+           "There, I've set the big lens up at last.\n\nEverything on each ray has gone the colour of its light. I "
+           "want to know if the light's changing them, or if they came here because of it.",
+           R(_SPL[0], ("Lens-Grinder's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Red-Ray Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Prism-Belt of the Ray", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_splitlight_splinters"),
+        Qw("hz_splitlight_splinters", "Splinters of Light", "hz_splitlight_ingrid", sl, _SPL[0] + 1,
+           [f("splinter_of_coloured_light", 6), k("Violet Glare-Drone", 5)],
+           "Every Spectrum Shard carries splinters of the prism in it, and every splinter throws its own little "
+           "rainbow. If I can measure enough of them, I'll know how the prism splits the light.\n\nThe Violet "
+           "Glare-Drones out on the violet ray burn anything that comes close, and they've already cracked two of my "
+           "lenses. Bring me the splinters, and thin the drones out while you're there.",
+           "The shards drift on every ray. You'll find the drones hanging over the violet ray, south-east of the prism.",
+           "These are perfect. Look at this one, it throws the whole spectrum across my hand.\n\nThe prism's "
+           "splitting more than light. There's something living right in the middle of it.",
+           R(_SPL[0] + 1, ("Rainbow-Cut Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Glare-Shield Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Spectrum Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_splitlight_whole"),
+        Qw("hz_splitlight_whole", "The Whole Light", "hz_splitlight_ingrid", sl, _SPL[1],
+           [k("The Whole Light", 1), k("Prism-Grown Guardian", 5)],
+           "The light that goes into the prism comes out as six colours, and some of it doesn't come out at all. "
+           "It's stayed in there for so long it's woken up. The Whole Light, I call it, all six colours at once, and "
+           "the Prism-Grown Guardians stand round it.\n\nIt blinded a man who came here before me. Take friends, and "
+           "don't look straight at it.",
+           "It's at the prism, in the middle where every ray meets, and the guardians keep it there.",
+           "It's gone, and the prism's light is cleaner than it's ever been.\n\nI watched it come apart into six "
+           "colours on the way out. That's going in a paper, if anyone up here prints papers.",
+           R(_SPL[1], ("Prismblade Greatsword", "main_hand", "of the Vanquisher", None, "sword_2h", "Two-Handed Sword (Str/Crit)"),
+             ("Sun-Splitter's Vest", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+             ("Facet Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Six Colours", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Ray-Walker's Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_splitlight_dark"),
+        Qw("hz_splitlight_dark", "Where the Light Runs Out", "hz_splitlight_ingrid", sl, _SPL[1],
+           [k("The Dark Between", 1)],
+           "At the far end of the green ray the light gives out, and the crystal's gone grey. Something lives there "
+           "in what's left between the colours. The Dark Between, I call it, because I can't measure it at all.\n\n"
+           "Everything that goes near it comes back without its colour. I'd like the green ray to stay green. Please "
+           "go out there and finish it.",
+           "The green ray runs north from the prism. The Dark Between waits at its far end, where the crystal's grey.",
+           "The grey's already lifting off the crystal out there.\n\nI've no idea what it was, and I'm a scientist, so "
+           "that's very annoying. Here, take something for your trouble.",
+           R(_SPL[1], ("Greylight Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Colour-Kept Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Ring of the Green Ray", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+        # ------------------------------------------------------------------ The Coil
+        Qw("hz_coil_mouth", "The Mouth of the Shell", "hz_coil_gwen", co, _CO[0],
+           [k("Septum Crab", 8), k("Coil Crawler", 6)],
+           "I'm Gwen Pritchard. I hunted ammonites on the beach at Lyme Regis from the age of eight, and the biggest "
+           "one I ever found would fit in a wheelbarrow. This one's an island.\n\nThe Septum Crabs have moved into "
+           "the outer chambers and the Coil Crawlers roll round the whorls like they own them. Clear the mouth and "
+           "the outer whorl so I can start drawing.",
+           "The crabs and crawlers are thickest at the mouth and round the outer whorl, where you'll come in.",
+           "I've drawn the first three chambers now, and every wall between them has one gap, always on the other "
+           "side from the last.\n\nSomebody walled this place off before me. The Lenswold's founders found it, and "
+           "they didn't write it down.",
+           R(_CO[0], ("Fossil-Hunter's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Whorl-Walker Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Shell-Plate Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_coil_pages"),
+        Qw("hz_coil_pages", "Nothing Written Down", "hz_coil_gwen", co, _CO[0] + 1,
+           [f("founders_torn_page", 6), k("Old Ink", 5)],
+           "The founders didn't write it down, but they did write. The Founder's Shades walk the inner whorl with "
+           "pages torn out of their own books, the ones they decided nobody should read.\n\nThe Old Ink drifting "
+           "through the whorl is what's left of the rest of those books. Bring me the pages, and get rid of the ink before it "
+           "gets on everything.",
+           "You'll find the shades and the ink in the inner whorl, near the middle of the shell.",
+           "They didn't find this shell, you know. One of them built a wall across its door so nobody else would.\n\n"
+           "He's still here, Fellow Aldric Penmore, out in the middle whorl. He's been keeping the secret for four "
+           "hundred years.",
+           R(_CO[0] + 1, ("Torn-Page Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Inkstained Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Septum-Wood Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_coil_penmore"),
+        Qw("hz_coil_penmore", "The Fellow Who Walled It", "hz_coil_gwen", co, _CO[1],
+           [k("Fellow Aldric Penmore, Who Walled It", 1), k("Shell-Grown Tortoise", 5)],
+           "Fellow Aldric Penmore found this shell, and he decided the world didn't need to know about it. He walled "
+           "it off and swore the others to silence, and when he died he stayed to make sure. He's out in the middle "
+           "whorl, and the Shell-Grown Tortoises have grown right into the walls round him.\n\nI don't think anyone "
+           "should be allowed to keep a thing like this to himself. Take friends, because he's very sure he's right.",
+           "Penmore walks the middle whorl, and you'll find the tortoises grown into the walls all the way round it.",
+           "He's gone, and so is his wall.\n\nI'm going to write all of it down, every chamber. When I'm done the "
+           "Lenswold's going to have a very awkward meeting.",
+           R(_CO[1], ("Penmore's Rule", "main_hand", "of the Vanquisher", None, "mace_2h", "Two-Handed Mace (Str/Crit)"),
+             ("Whorl-Shell Jerkin", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+             ("Septum Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Unwritten", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Coil-Walker's Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_coil_tenant"),
+        Qw("hz_coil_tenant", "The Coil-Maker", "hz_coil_gwen", co, _CO[1],
+           [k("The Coil-Maker", 1)],
+           "The animal that grew this shell lived in the chamber at the very middle, and it's never left. The Last "
+           "Tenant, I've been calling it. It's been dead longer than the sky's been falling, and it still pulls "
+           "everything inward toward it.\n\nI'd like to draw the living chamber, and I can't while it's there. Please "
+           "go in and let it rest.",
+           "The living chamber's at the very middle of the coil, at the end of the inner whorl.",
+           "It's quiet in the middle now, and there's a door at the back of the chamber I've never seen before.\n\n"
+           "It's made of shell, and there's light coming through it from somewhere that isn't here. I'm not brave "
+           "enough to open it. You might be.",
+           R(_CO[1], ("Living-Chamber Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Inward-Pull Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Ring of the Last Whorl", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+        # ------------------------------------------------------------------ The Salar
+        Qw("hz_salar_white", "The White", "hz_salar_wilmer", sa, _SA[0],
+           [k("Salt Crust Walker", 8), k("Altiplano Condor", 6)],
+           "My name's Wilmer Choque. I drove tourists across this salt from Uyuni in a Land Cruiser with a cracked "
+           "windscreen, and one morning I woke up in the middle of it with the sky underneath as well as on top.\n\n"
+           "The Salt Crust Walkers are the plates of the salt themselves, standing up and walking, and the condors "
+           "follow them for whatever they kill. Out here there's nowhere to hide from either. Thin them out round the "
+           "camp for me.",
+           "The walkers and the condors are all over the open white. You'll see them coming, and they'll see you.",
+           "That's much better. I can walk to the cactus island again without looking over my shoulder the whole way.\n\n"
+           "There's more out there than walkers. The salt's doing something it never did at home.",
+           R(_SA[0], ("Salt-Flat Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Altiplano Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Crust-Plated Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_salar_mirror"),
+        Qw("hz_salar_mirror", "The Mirror", "hz_salar_wilmer", sa, _SA[0] + 1,
+           [k("Mirror-Walker", 6), f("plate_of_salt_crust", 6)],
+           "In the rainy season at home, the water lies on the salt so flat it shows the sky back, and the tourists "
+           "take photographs where you can't tell which way is up. There's a stretch like that out here, and "
+           "something's started stepping out of it. The Mirror-Walkers look like whoever's looking at them.\n\nThey "
+           "frighten me more than the condors. Put them down, and bring me plates of salt crust off the walkers so I "
+           "can see what the salt's made of up here.",
+           "The mirror's in the middle of the salt, north of the camp. The walkers are everywhere on the white.",
+           "These plates have the sky inside them, like the mirror does.\n\nThe salt remembers being a lake. I think "
+           "it's starting to remember too much.",
+           R(_SA[0] + 1, ("Sky-in-Salt Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Mirror-Glass Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Cardon-Wood Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_salar_remembers"),
+        Qw("hz_salar_remembers", "The Salt That Remembers", "hz_salar_wilmer", sa, _SA[1],
+           [k("The Salt That Remembers", 1), k("Steam Spirit", 5)],
+           "There's a story the old people told in the villages round the salar, about a mountain who cried, and how "
+           "her tears and her milk made the salt. I told it to every group I drove. Down at the geysers in the "
+           "south, the salt's stood up into something enormous, and it's crying salt water.\n\nThe Steam Spirits rise "
+           "out of the geysers round it. Take friends, because it's the size of a house and it's very sad.",
+           "The geysers steam at the south end of the salt, east of the camp, and it's standing among them.",
+           "It's gone back down into the salt.\n\nI stood there after and listened, and the geysers sounded like "
+           "someone breathing out for the last time. I'll tell that story differently now.",
+           R(_SA[1], ("Geyser-Forged Greataxe", "main_hand", "of the Vanquisher", None, "axe_2h", "Two-Handed Axe (Str/Crit)"),
+             ("Salt-Wind Jerkin", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+             ("Old-Lake Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Weeping Mountain", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Salar Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_salar_mallku"),
+        Qw("hz_salar_mallku", "Mallku", "hz_salar_wilmer", sa, _SA[1],
+           [k("Mallku", 1)],
+           "Mallku means the condor king in Aymara, the one who rules the mountains. There's one out here on the "
+           "cactus island bigger than any condor that ever lived, and it's started taking the pumas off the rocks "
+           "like they were rabbits.\n\nIt flies out of the sun, so you never see it coming. I'd like to walk out to "
+           "the island without wondering if today's the day. Please go and deal with it.",
+           "The cactus island's in the north-west of the salt, inside its ring of black rock. Mallku nests at the top.",
+           "It's down, and the sky's gone very quiet.\n\nMy grandmother would have scolded me for this. I'll light a "
+           "candle for it, and I'll keep the feather.",
+           R(_SA[1], ("Feather-Fletched Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Condor-Claw Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Ring of the Thin Air", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+        # ------------------------------------------------------------------ The Hedgewild
+        Qw("hz_hedgewild_walks", "Keeping the Walks", "hz_hedgewild_arthur", hw, _HW[0],
+           [k("Maze Bramble", 8), k("Maze Hedgehog", 6)],
+           "I'm Arthur Kemble. I kept the maze at Hampton Court for twenty years, and I've been lost in this one for "
+           "one. House Delacorte planted it for their parties, and nobody's cut it for three hundred years.\n\nThe "
+           "Maze Brambles have closed half the walks and the Maze Hedgehogs nest in what's left. Cut me back the outer "
+           "walks so I can see where I'm going.",
+           "You'll find the brambles and the hedgehogs all through the outer walks, between the gate and the middle ring.",
+           "I've got the outer walks drawn now, and the gate in the middle ring isn't where any sensible maze would "
+           "put it.\n\nThere are people in here too, or there were. Their dance cards are everywhere.",
+           R(_HW[0], ("Gardener's Gloves of the Walks", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+             ("Gravel-Walk Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+             ("Hedge-Cutter's Belt", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+           nxt="hz_hedgewild_guests"),
+        Qw("hz_hedgewild_guests", "The Guests Who Never Left", "hz_hedgewild_arthur", hw, _HW[0] + 1,
+           [f("guests_dance_card", 6), k("Rose Horror", 5)],
+           "On the house's last night, the guests went into the maze at midnight for a game, and none of them came "
+           "out. They're still in here looking for the way. The Lost Guests carry their dance cards, with every "
+           "partner's name written in.\n\nThe Rose Horrors grew out of the beds round them and keep them company. "
+           "Bring me the cards, and I'll find out who they were.",
+           "You'll find the guests wandering the inner walks inside the middle ring. The rose horrors grow in the same beds.",
+           "Every card's got the same name on it at the bottom, Imelda Delacorte. She danced with all of them.\n\n"
+           "She planted this maze. Arthur, I said to myself, I don't think that game was an accident.",
+           R(_HW[0] + 1, ("Dance-Card Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+             ("Rose-Thorn Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+             ("Boxwood Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+           nxt="hz_hedgewild_king"),
+        Qw("hz_hedgewild_king", "The Hedge-King", "hz_hedgewild_arthur", hw, _HW[1],
+           [k("The Hedge-King", 1), k("Hedge Strangler", 5)],
+           "There's something in the folly at the middle that the hedges grow out of. It's a hedge itself, three "
+           "hundred years thick, and it moves the walks when it wants to. The Hedge-King, I've named it, and the "
+           "Hedge Stranglers are its hands.\n\nAs long as it's there, nobody gets out of this maze. Take friends, "
+           "and take something sharp.",
+           "The folly's at the very middle, inside the inner ring. Its gate's on the west side.",
+           "It's down, and the walks have stopped moving.\n\nI could get out of here tomorrow, if I wanted to. I "
+           "might stay a while and cut the place back into shape. It deserves that much.",
+           R(_HW[1], ("Topiarist's Great Shears", "main_hand", "of the Vanquisher", None, "polearm", "Polearm (Str/Crit)"),
+             ("Hedgerow Jerkin", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+             ("Clipped-Yew Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+             ("Hood of the Lost Party", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)"),
+             ("Maze-Runner's Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)")),
+           elite=True, nxt="hz_hedgewild_lady"),
+        Qw("hz_hedgewild_lady", "The Lady Who Planted It", "hz_hedgewild_arthur", hw, _HW[1],
+           [k("Lady Imelda Delacorte, Who Planted It", 1)],
+           "Lady Imelda Delacorte planted this maze and threw the last party the house ever gave. When the guests "
+           "went in, she went to the family's tomb on the long walk and waited, and she's still waiting for them to "
+           "find their way to her.\n\nI'd like the guests to be allowed to leave. Go along the long walk to the tomb "
+           "and end her party.",
+           "The long walk runs along the north edge of the island, outside the hedges, and the tomb's at its east end.",
+           "The guests are leaving. I watched them walk out through the gate one at a time, all bowing to me.\n\n"
+           "I bowed back. It seemed the only polite thing to do, and Hampton Court would have expected it.",
+           R(_HW[1], ("Mourning-Lace Cloak", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+             ("Tomb-Step Greaves", "legs", "of the Champion", "plate", None, "Plate Legs (Str/Sta)"),
+             ("Ring of the Last Party", "ring", "of the Sorcerer", None, None, "Ring (Int/SP)"))),
+    ]
+
+
 def caelora_quests():
     """Four givers, four quests each, the third one elite. The giver speaks the story and the log gets the one plain
     line of where in the place itself (never where the place is)."""
@@ -3229,6 +3816,11 @@ def main():
                                                   encoding="utf-8")
     (DATA / "creatures/hidden_sprites.json").write_text(json.dumps(sprite_rules(), indent=2, ensure_ascii=False) + "\n",
                                                         encoding="utf-8")
+    # the 1-24 sky's hidden maps carry their levels themselves (the parents' builders list the older ones)
+    lp = DATA / "zones/zone_levels.json"
+    lv = json.loads(lp.read_text(encoding="utf-8"))
+    lv["zones"].update(CAELORA_124_LEVELS)
+    lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()
     print(f"{len(registry)} hidden zones, {len(creatures)} creatures, {sum(len(v) for k, v in loot.items() if not k.startswith('_'))} boss items")

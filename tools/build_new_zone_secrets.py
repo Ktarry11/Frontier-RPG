@@ -34,7 +34,11 @@ WANT = {"Rootwater Isle": 2, "The Lower Boughs": 2, "The Middle Boughs": 2, "The
         # Dawnhaven, the blood elves' isle (21 Nov 2026)
         "Amberleaf Glade": 2, "Duskfall Woods": 2,
         # the Shattered Reaches (28 Nov 2026): its caches are its own builder's; listed so the Lowfold's door is cut
-        "The Shattered Reaches": 0}
+        "The Shattered Reaches": 0,
+        # the 1-24 sky's hidden maps (29 Nov 2026): a cache where there's rock thick enough, and the parents listed so
+        # their doors are cut
+        "The Amber Run": 2, "The Salar": 1, "The Hedgewild": 1, "The Coil": 0, "The Splitlight": 0,
+        "The Gilded Canopy": 0, "The South Shardcut": 0, "The Lenswold": 0, "The Crownlands": 0}
 
 
 #: maps that stand over a drop (a module with DROP): their collision is mostly the void, and a hidden place cut into

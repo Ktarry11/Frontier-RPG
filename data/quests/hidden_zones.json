@@ -6920,6 +6920,1681 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_amber_seep",
+      "title": "Soft Amber",
+      "giver_npc_id": "hz_amber_ramon",
+      "zone": "the_amber_run",
+      "level_min": 14,
+      "level_max": 16,
+      "elite": false,
+      "description": "I'm Ramon Alcantara. Back home I dug amber out of the hills above Santiago de los Caballeros, a bead at a time, and I woke up three years ago lying in the biggest piece of it in the world.\n\nIt's going soft. The Resin Geckos are licking it off the walls and the Run Leeches are drinking the pools from underneath. Clear enough of them out of the seep and the pooling that I can work in peace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Resin Gecko",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Run Leech",
+          "count": 6
+        }
+      ],
+      "reward_exp": 1529,
+      "reward_gold": 5852,
+      "accept_text": "You'll find the geckos thick round the seep where you came in, and the leeches in the pooling just north of it.",
+      "turn_in_text": "That's the first quiet morning I've had down here.\n\nNow I can show you what's really wrong. The amber isn't only going soft, it's letting go of what's inside it.",
+      "unique_item_defs": [
+        {
+          "name": "Amber-Digger's Gloves",
+          "slot": "hands",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "armor_type": "cloth",
+          "armor_value": 20,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Seep-Walker Boots",
+          "slot": "feet",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 40,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Resin-Caked Girdle",
+          "slot": "waist",
+          "item_level": 18,
+          "rarity": "rare",
+          "required_level": 14,
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 98,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_amber_beads"
+    },
+    {
+      "quest_id": "hz_amber_beads",
+      "title": "What the Amber Kept",
+      "giver_npc_id": "hz_amber_ramon",
+      "zone": "the_amber_run",
+      "level_min": 15,
+      "level_max": 17,
+      "elite": false,
+      "description": "There's a long hall west of the pooling where the sap set round everything that was standing in it. The people who walked in there a thousand years ago are still in there, and now they're walking out. The Amber-Caught Wraiths carry beads of the old amber with them, and the Thawed Crawlers came out of it hungry.\n\nBring me the beads. I've held amber my whole life, and I want to know what's in it before I let anything else out.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bead_of_old_amber",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Thawed Crawler",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1638,
+      "reward_gold": 6270,
+      "accept_text": "You'll find the wraiths in the glass gallery west of the pooling. The crawlers have spread from there to the wound.",
+      "turn_in_text": "There are seeds in these, and a beetle, and one has a feather in it from no bird I've ever seen.\n\nThey're older than the Aetherians' oldest book. Something up at the top of the run is older still, and it's awake.",
+      "unique_item_defs": [
+        {
+          "name": "Bead-Strung Pendant",
+          "slot": "neck",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7,
+            "crit_chance_spell": 2
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Gallery-Walker's Coif",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_type": "mail",
+          "armor_value": 84,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Set-Sap Staff",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_amber_first"
+    },
+    {
+      "quest_id": "hz_amber_first",
+      "title": "The First Thing Caught (Elite)",
+      "giver_npc_id": "hz_amber_ramon",
+      "zone": "the_amber_run",
+      "level_min": 15,
+      "level_max": 17,
+      "elite": true,
+      "description": "At the top of the run there's a split in the wood where the tree broke, and that's where the sap came from. The first of it caught something as it ran, and it held it for a thousand years. It isn't holding it any more. The First Thing Caught is loose in the wound, and the Resin Borers are chewing the way open for it.\n\nIt's been hungry for a thousand years. Take friends, and don't let it get you in its mouth.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The First Thing Caught",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Resin Borer",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2850,
+      "reward_gold": 11400,
+      "accept_text": "The wound's the split at the far north end of the run. The borers are working the walls on the way there.",
+      "turn_in_text": "It's dead, and the wound's stopped bleeding sap for the first time since I got here.\n\nYou'd think I'd be sad about that, as an amber man, but I'm not. Pick something, you've earned it.",
+      "unique_item_defs": [
+        {
+          "name": "Wound-Split Axe",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "weapon_type": "axe_2h",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 9,
+            "hit_rating": 4
+          },
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 3.6,
+          "label": "Two-Handed Axe (Str/Crit)"
+        },
+        {
+          "name": "Borer-Hide Jerkin",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "hit_rating": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 62,
+          "label": "Leather Chest (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Heartwood Pauldrons",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5,
+            "dodge_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 126,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Long Sleep",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_type": "cloth",
+          "armor_value": 26,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Amberline Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "agility": 7,
+            "spirit": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 62,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_amber_spinner"
+    },
+    {
+      "quest_id": "hz_amber_spinner",
+      "title": "The Golden Spinner",
+      "giver_npc_id": "hz_amber_ramon",
+      "zone": "the_amber_run",
+      "level_min": 15,
+      "level_max": 17,
+      "elite": false,
+      "description": "There's a spider in the drip hall that spins its webs out of the sap before it sets. They go hard as glass, and anything that walks into one stays there. The Golden Spinner, I call her, and she's been catching the things the amber lets go.\n\nShe caught my hat last week, with nearly my head in it. Please go up there and put an end to her.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Golden Spinner",
+          "count": 1
+        }
+      ],
+      "reward_exp": 1638,
+      "reward_gold": 6270,
+      "accept_text": "The drip hall's north of the pooling, where the sap still drips from the roof. She hangs over the middle of it.",
+      "turn_in_text": "She's down, and I got my hat back.\n\nIt's got a web on it as hard as glass. I'm going to wear it anyway, and I'll tell everyone in the Canopy how I got it.",
+      "unique_item_defs": [
+        {
+          "name": "Spinner-Silk Cloak",
+          "slot": "back",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Web-Breaker Greaves",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 149,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Ring of Hardened Sap",
+          "slot": "ring",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_splitlight_red",
+      "title": "Down the Red Ray",
+      "giver_npc_id": "hz_splitlight_ingrid",
+      "zone": "the_splitlight",
+      "level_min": 15,
+      "level_max": 17,
+      "elite": false,
+      "description": "My name's Ingrid Solberg. I ground lenses for the observatory in Tromso, and I woke up on this ray staring into the most perfect prism anyone's ever seen. I've been measuring it ever since.\n\nThe Redlight Skitters run this ray and the Spectrum Shards wander every one of them, and between them I can't set up a single instrument. Clear me some room.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Redlight Skitter",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Spectrum Shard",
+          "count": 6
+        }
+      ],
+      "reward_exp": 1638,
+      "reward_gold": 6270,
+      "accept_text": "The skitters run the red ray where you came in, and you'll find the shards drifting on all six.",
+      "turn_in_text": "There, I've set the big lens up at last.\n\nEverything on each ray has gone the colour of its light. I want to know if the light's changing them, or if they came here because of it.",
+      "unique_item_defs": [
+        {
+          "name": "Lens-Grinder's Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "armor_type": "cloth",
+          "armor_value": 21,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Red-Ray Boots",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 43,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Prism-Belt of the Ray",
+          "slot": "waist",
+          "item_level": 19,
+          "rarity": "rare",
+          "required_level": 15,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 103,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_splitlight_splinters"
+    },
+    {
+      "quest_id": "hz_splitlight_splinters",
+      "title": "Splinters of Light",
+      "giver_npc_id": "hz_splitlight_ingrid",
+      "zone": "the_splitlight",
+      "level_min": 16,
+      "level_max": 18,
+      "elite": false,
+      "description": "Every Spectrum Shard carries splinters of the prism in it, and every splinter throws its own little rainbow. If I can measure enough of them, I'll know how the prism splits the light.\n\nThe Violet Glare-Drones out on the violet ray burn anything that comes close, and they've already cracked two of my lenses. Bring me the splinters, and thin the drones out while you're there.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "splinter_of_coloured_light",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Violet Glare-Drone",
+          "count": 5
+        }
+      ],
+      "reward_exp": 1747,
+      "reward_gold": 6688,
+      "accept_text": "The shards drift on every ray. You'll find the drones hanging over the violet ray, south-east of the prism.",
+      "turn_in_text": "These are perfect. Look at this one, it throws the whole spectrum across my hand.\n\nThe prism's splitting more than light. There's something living right in the middle of it.",
+      "unique_item_defs": [
+        {
+          "name": "Rainbow-Cut Pendant",
+          "slot": "neck",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 7,
+            "crit_chance_spell": 2
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Glare-Shield Coif",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_type": "mail",
+          "armor_value": 88,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Spectrum Staff",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "weapon_damage_min": 22,
+          "weapon_damage_max": 30,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_splitlight_whole"
+    },
+    {
+      "quest_id": "hz_splitlight_whole",
+      "title": "The Whole Light (Elite)",
+      "giver_npc_id": "hz_splitlight_ingrid",
+      "zone": "the_splitlight",
+      "level_min": 16,
+      "level_max": 18,
+      "elite": true,
+      "description": "The light that goes into the prism comes out as six colours, and some of it doesn't come out at all. It's stayed in there for so long it's woken up. The Whole Light, I call it, all six colours at once, and the Prism-Grown Guardians stand round it.\n\nIt blinded a man who came here before me. Take friends, and don't look straight at it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Whole Light",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Prism-Grown Guardian",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3040,
+      "reward_gold": 12160,
+      "accept_text": "It's at the prism, in the middle where every ray meets, and the guardians keep it there.",
+      "turn_in_text": "It's gone, and the prism's light is cleaner than it's ever been.\n\nI watched it come apart into six colours on the way out. That's going in a paper, if anyone up here prints papers.",
+      "unique_item_defs": [
+        {
+          "name": "Prismblade Greatsword",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "weapon_type": "sword_2h",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 9,
+            "hit_rating": 4
+          },
+          "weapon_damage_min": 55,
+          "weapon_damage_max": 74,
+          "attack_speed": 3.4,
+          "label": "Two-Handed Sword (Str/Crit)"
+        },
+        {
+          "name": "Sun-Splitter's Vest",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "hit_rating": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_type": "leather",
+          "armor_value": 65,
+          "label": "Leather Chest (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Facet Pauldrons",
+          "slot": "shoulder",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5,
+            "dodge_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 133,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Six Colours",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_type": "cloth",
+          "armor_value": 27,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Ray-Walker's Leggings",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "agility": 8,
+            "spirit": 8
+          },
+          "armor_type": "leather",
+          "armor_value": 65,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_splitlight_dark"
+    },
+    {
+      "quest_id": "hz_splitlight_dark",
+      "title": "Where the Light Runs Out",
+      "giver_npc_id": "hz_splitlight_ingrid",
+      "zone": "the_splitlight",
+      "level_min": 16,
+      "level_max": 18,
+      "elite": false,
+      "description": "At the far end of the green ray the light gives out, and the crystal's gone grey. Something lives there in what's left between the colours. The Dark Between, I call it, because I can't measure it at all.\n\nEverything that goes near it comes back without its colour. I'd like the green ray to stay green. Please go out there and finish it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Dark Between",
+          "count": 1
+        }
+      ],
+      "reward_exp": 1747,
+      "reward_gold": 6688,
+      "accept_text": "The green ray runs north from the prism. The Dark Between waits at its far end, where the crystal's grey.",
+      "turn_in_text": "The grey's already lifting off the crystal out there.\n\nI've no idea what it was, and I'm a scientist, so that's very annoying. Here, take something for your trouble.",
+      "unique_item_defs": [
+        {
+          "name": "Greylight Cloak",
+          "slot": "back",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Colour-Kept Greaves",
+          "slot": "legs",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 157,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Ring of the Green Ray",
+          "slot": "ring",
+          "item_level": 20,
+          "rarity": "rare",
+          "required_level": 16,
+          "primary_stats": {
+            "intellect": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "spell_power": 4
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_coil_mouth",
+      "title": "The Mouth of the Shell",
+      "giver_npc_id": "hz_coil_gwen",
+      "zone": "the_coil",
+      "level_min": 19,
+      "level_max": 21,
+      "elite": false,
+      "description": "I'm Gwen Pritchard. I hunted ammonites on the beach at Lyme Regis from the age of eight, and the biggest one I ever found would fit in a wheelbarrow. This one's an island.\n\nThe Septum Crabs have moved into the outer chambers and the Coil Crawlers roll round the whorls like they own them. Clear the mouth and the outer whorl so I can start drawing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Septum Crab",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Coil Crawler",
+          "count": 6
+        }
+      ],
+      "reward_exp": 2075,
+      "reward_gold": 7942,
+      "accept_text": "The crabs and crawlers are thickest at the mouth and round the outer whorl, where you'll come in.",
+      "turn_in_text": "I've drawn the first three chambers now, and every wall between them has one gap, always on the other side from the last.\n\nSomebody walled this place off before me. The Lenswold's founders found it, and they didn't write it down.",
+      "unique_item_defs": [
+        {
+          "name": "Fossil-Hunter's Gloves",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "armor_type": "cloth",
+          "armor_value": 26,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Whorl-Walker Boots",
+          "slot": "feet",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 52,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Shell-Plate Girdle",
+          "slot": "waist",
+          "item_level": 23,
+          "rarity": "rare",
+          "required_level": 19,
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 3
+          },
+          "armor_type": "plate",
+          "armor_value": 125,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_coil_pages"
+    },
+    {
+      "quest_id": "hz_coil_pages",
+      "title": "Nothing Written Down",
+      "giver_npc_id": "hz_coil_gwen",
+      "zone": "the_coil",
+      "level_min": 20,
+      "level_max": 22,
+      "elite": false,
+      "description": "The founders didn't write it down, but they did write. The Founder's Shades walk the inner whorl with pages torn out of their own books, the ones they decided nobody should read.\n\nThe Old Ink drifting through the whorl is what's left of the rest of those books. Bring me the pages, and get rid of the ink before it gets on everything.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "founders_torn_page",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Old Ink",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2185,
+      "reward_gold": 8360,
+      "accept_text": "You'll find the shades and the ink in the inner whorl, near the middle of the shell.",
+      "turn_in_text": "They didn't find this shell, you know. One of them built a wall across its door so nobody else would.\n\nHe's still here, Fellow Aldric Penmore, out in the middle whorl. He's been keeping the secret for four hundred years.",
+      "unique_item_defs": [
+        {
+          "name": "Torn-Page Pendant",
+          "slot": "neck",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 9,
+            "crit_chance_spell": 2
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Inkstained Coif",
+          "slot": "head",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 106,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Septum-Wood Staff",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 35,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_coil_penmore"
+    },
+    {
+      "quest_id": "hz_coil_penmore",
+      "title": "The Fellow Who Walled It (Elite)",
+      "giver_npc_id": "hz_coil_gwen",
+      "zone": "the_coil",
+      "level_min": 20,
+      "level_max": 22,
+      "elite": true,
+      "description": "Fellow Aldric Penmore found this shell, and he decided the world didn't need to know about it. He walled it off and swore the others to silence, and when he died he stayed to make sure. He's out in the middle whorl, and the Shell-Grown Tortoises have grown right into the walls round him.\n\nI don't think anyone should be allowed to keep a thing like this to himself. Take friends, because he's very sure he's right.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fellow Aldric Penmore, Who Walled It",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Shell-Grown Tortoise",
+          "count": 5
+        }
+      ],
+      "reward_exp": 3800,
+      "reward_gold": 15200,
+      "accept_text": "Penmore walks the middle whorl, and you'll find the tortoises grown into the walls all the way round it.",
+      "turn_in_text": "He's gone, and so is his wall.\n\nI'm going to write all of it down, every chamber. When I'm done the Lenswold's going to have a very awkward meeting.",
+      "unique_item_defs": [
+        {
+          "name": "Penmore's Rule",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "weapon_type": "mace_2h",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.6,
+          "label": "Two-Handed Mace (Str/Crit)"
+        },
+        {
+          "name": "Whorl-Shell Jerkin",
+          "slot": "chest",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 78,
+          "label": "Leather Chest (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Septum Pauldrons",
+          "slot": "shoulder",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 159,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Unwritten",
+          "slot": "head",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_type": "cloth",
+          "armor_value": 33,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Coil-Walker's Leggings",
+          "slot": "legs",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "agility": 9,
+            "spirit": 9
+          },
+          "armor_type": "leather",
+          "armor_value": 78,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_coil_tenant"
+    },
+    {
+      "quest_id": "hz_coil_tenant",
+      "title": "The Coil-Maker",
+      "giver_npc_id": "hz_coil_gwen",
+      "zone": "the_coil",
+      "level_min": 20,
+      "level_max": 22,
+      "elite": false,
+      "description": "The animal that grew this shell lived in the chamber at the very middle, and it's never left. The Last Tenant, I've been calling it. It's been dead longer than the sky's been falling, and it still pulls everything inward toward it.\n\nI'd like to draw the living chamber, and I can't while it's there. Please go in and let it rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Coil-Maker",
+          "count": 1
+        }
+      ],
+      "reward_exp": 2185,
+      "reward_gold": 8360,
+      "accept_text": "The living chamber's at the very middle of the coil, at the end of the inner whorl.",
+      "turn_in_text": "It's quiet in the middle now, and there's a door at the back of the chamber I've never seen before.\n\nIt's made of shell, and there's light coming through it from somewhere that isn't here. I'm not brave enough to open it. You might be.",
+      "unique_item_defs": [
+        {
+          "name": "Living-Chamber Cloak",
+          "slot": "back",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Inward-Pull Greaves",
+          "slot": "legs",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_type": "plate",
+          "armor_value": 189,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Ring of the Last Whorl",
+          "slot": "ring",
+          "item_level": 24,
+          "rarity": "rare",
+          "required_level": 20,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 5
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_salar_white",
+      "title": "The White",
+      "giver_npc_id": "hz_salar_wilmer",
+      "zone": "the_salar",
+      "level_min": 21,
+      "level_max": 23,
+      "elite": false,
+      "description": "My name's Wilmer Choque. I drove tourists across this salt from Uyuni in a Land Cruiser with a cracked windscreen, and one morning I woke up in the middle of it with the sky underneath as well as on top.\n\nThe Salt Crust Walkers are the plates of the salt themselves, standing up and walking, and the condors follow them for whatever they kill. Out here there's nowhere to hide from either. Thin them out round the camp for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Salt Crust Walker",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Altiplano Condor",
+          "count": 6
+        }
+      ],
+      "reward_exp": 2294,
+      "reward_gold": 8778,
+      "accept_text": "The walkers and the condors are all over the open white. You'll see them coming, and they'll see you.",
+      "turn_in_text": "That's much better. I can walk to the cactus island again without looking over my shoulder the whole way.\n\nThere's more out there than walkers. The salt's doing something it never did at home.",
+      "unique_item_defs": [
+        {
+          "name": "Salt-Flat Gloves",
+          "slot": "hands",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 28,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Altiplano Boots",
+          "slot": "feet",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 56,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Crust-Plated Girdle",
+          "slot": "waist",
+          "item_level": 25,
+          "rarity": "rare",
+          "required_level": 21,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 136,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_salar_mirror"
+    },
+    {
+      "quest_id": "hz_salar_mirror",
+      "title": "The Mirror",
+      "giver_npc_id": "hz_salar_wilmer",
+      "zone": "the_salar",
+      "level_min": 22,
+      "level_max": 24,
+      "elite": false,
+      "description": "In the rainy season at home, the water lies on the salt so flat it shows the sky back, and the tourists take photographs where you can't tell which way is up. There's a stretch like that out here, and something's started stepping out of it. The Mirror-Walkers look like whoever's looking at them.\n\nThey frighten me more than the condors. Put them down, and bring me plates of salt crust off the walkers so I can see what the salt's made of up here.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mirror-Walker",
+          "count": 6
+        },
+        {
+          "type": "fetch",
+          "target": "plate_of_salt_crust",
+          "count": 6
+        }
+      ],
+      "reward_exp": 2403,
+      "reward_gold": 9196,
+      "accept_text": "The mirror's in the middle of the salt, north of the camp. The walkers are everywhere on the white.",
+      "turn_in_text": "These plates have the sky inside them, like the mirror does.\n\nThe salt remembers being a lake. I think it's starting to remember too much.",
+      "unique_item_defs": [
+        {
+          "name": "Sky-in-Salt Pendant",
+          "slot": "neck",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10,
+            "crit_chance_spell": 3
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Mirror-Glass Coif",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_type": "mail",
+          "armor_value": 115,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Cardon-Wood Staff",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "weapon_damage_min": 27,
+          "weapon_damage_max": 37,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_salar_remembers"
+    },
+    {
+      "quest_id": "hz_salar_remembers",
+      "title": "The Salt That Remembers (Elite)",
+      "giver_npc_id": "hz_salar_wilmer",
+      "zone": "the_salar",
+      "level_min": 22,
+      "level_max": 24,
+      "elite": true,
+      "description": "There's a story the old people told in the villages round the salar, about a mountain who cried, and how her tears and her milk made the salt. I told it to every group I drove. Down at the geysers in the south, the salt's stood up into something enormous, and it's crying salt water.\n\nThe Steam Spirits rise out of the geysers round it. Take friends, because it's the size of a house and it's very sad.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Salt That Remembers",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Steam Spirit",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4180,
+      "reward_gold": 16720,
+      "accept_text": "The geysers steam at the south end of the salt, east of the camp, and it's standing among them.",
+      "turn_in_text": "It's gone back down into the salt.\n\nI stood there after and listened, and the geysers sounded like someone breathing out for the last time. I'll tell that story differently now.",
+      "unique_item_defs": [
+        {
+          "name": "Geyser-Forged Greataxe",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "weapon_type": "axe_2h",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "hit_rating": 5
+          },
+          "weapon_damage_min": 68,
+          "weapon_damage_max": 92,
+          "attack_speed": 3.6,
+          "label": "Two-Handed Axe (Str/Crit)"
+        },
+        {
+          "name": "Salt-Wind Jerkin",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 85,
+          "label": "Leather Chest (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Old-Lake Pauldrons",
+          "slot": "shoulder",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 6,
+            "dodge_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 173,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Weeping Mountain",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 36,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Salar Leggings",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "agility": 10,
+            "spirit": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 85,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_salar_mallku"
+    },
+    {
+      "quest_id": "hz_salar_mallku",
+      "title": "Mallku",
+      "giver_npc_id": "hz_salar_wilmer",
+      "zone": "the_salar",
+      "level_min": 22,
+      "level_max": 24,
+      "elite": false,
+      "description": "Mallku means the condor king in Aymara, the one who rules the mountains. There's one out here on the cactus island bigger than any condor that ever lived, and it's started taking the pumas off the rocks like they were rabbits.\n\nIt flies out of the sun, so you never see it coming. I'd like to walk out to the island without wondering if today's the day. Please go and deal with it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mallku",
+          "count": 1
+        }
+      ],
+      "reward_exp": 2403,
+      "reward_gold": 9196,
+      "accept_text": "The cactus island's in the north-west of the salt, inside its ring of black rock. Mallku nests at the top.",
+      "turn_in_text": "It's down, and the sky's gone very quiet.\n\nMy grandmother would have scolded me for this. I'll light a candle for it, and I'll keep the feather.",
+      "unique_item_defs": [
+        {
+          "name": "Feather-Fletched Cloak",
+          "slot": "back",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Condor-Claw Greaves",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 204,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Ring of the Thin Air",
+          "slot": "ring",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_hedgewild_walks",
+      "title": "Keeping the Walks",
+      "giver_npc_id": "hz_hedgewild_arthur",
+      "zone": "the_hedgewild",
+      "level_min": 22,
+      "level_max": 24,
+      "elite": false,
+      "description": "I'm Arthur Kemble. I kept the maze at Hampton Court for twenty years, and I've been lost in this one for one. House Delacorte planted it for their parties, and nobody's cut it for three hundred years.\n\nThe Maze Brambles have closed half the walks and the Maze Hedgehogs nest in what's left. Cut me back the outer walks so I can see where I'm going.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Maze Bramble",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Maze Hedgehog",
+          "count": 6
+        }
+      ],
+      "reward_exp": 2403,
+      "reward_gold": 9196,
+      "accept_text": "You'll find the brambles and the hedgehogs all through the outer walks, between the gate and the middle ring.",
+      "turn_in_text": "I've got the outer walks drawn now, and the gate in the middle ring isn't where any sensible maze would put it.\n\nThere are people in here too, or there were. Their dance cards are everywhere.",
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Gloves of the Walks",
+          "slot": "hands",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 29,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Gravel-Walk Boots",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 59,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Hedge-Cutter's Belt",
+          "slot": "waist",
+          "item_level": 26,
+          "rarity": "rare",
+          "required_level": 22,
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 141,
+          "label": "Plate Belt (Str/Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_hedgewild_guests"
+    },
+    {
+      "quest_id": "hz_hedgewild_guests",
+      "title": "The Guests Who Never Left",
+      "giver_npc_id": "hz_hedgewild_arthur",
+      "zone": "the_hedgewild",
+      "level_min": 23,
+      "level_max": 25,
+      "elite": false,
+      "description": "On the house's last night, the guests went into the maze at midnight for a game, and none of them came out. They're still in here looking for the way. The Lost Guests carry their dance cards, with every partner's name written in.\n\nThe Rose Horrors grew out of the beds round them and keep them company. Bring me the cards, and I'll find out who they were.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "guests_dance_card",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Rose Horror",
+          "count": 5
+        }
+      ],
+      "reward_exp": 2512,
+      "reward_gold": 9614,
+      "accept_text": "You'll find the guests wandering the inner walks inside the middle ring. The rose horrors grow in the same beds.",
+      "turn_in_text": "Every card's got the same name on it at the bottom, Imelda Delacorte. She danced with all of them.\n\nShe planted this maze. Arthur, I said to myself, I don't think that game was an accident.",
+      "unique_item_defs": [
+        {
+          "name": "Dance-Card Pendant",
+          "slot": "neck",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10,
+            "crit_chance_spell": 3
+          },
+          "label": "Necklace (Int/SP/Crit)"
+        },
+        {
+          "name": "Rose-Thorn Coif",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_type": "mail",
+          "armor_value": 119,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Boxwood Staff",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "stamina": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "weapon_damage_min": 28,
+          "weapon_damage_max": 38,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_hedgewild_king"
+    },
+    {
+      "quest_id": "hz_hedgewild_king",
+      "title": "The Hedge-King (Elite)",
+      "giver_npc_id": "hz_hedgewild_arthur",
+      "zone": "the_hedgewild",
+      "level_min": 23,
+      "level_max": 25,
+      "elite": true,
+      "description": "There's something in the folly at the middle that the hedges grow out of. It's a hedge itself, three hundred years thick, and it moves the walks when it wants to. The Hedge-King, I've named it, and the Hedge Stranglers are its hands.\n\nAs long as it's there, nobody gets out of this maze. Take friends, and take something sharp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Hedge-King",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Hedge Strangler",
+          "count": 5
+        }
+      ],
+      "reward_exp": 4370,
+      "reward_gold": 17480,
+      "accept_text": "The folly's at the very middle, inside the inner ring. Its gate's on the west side.",
+      "turn_in_text": "It's down, and the walks have stopped moving.\n\nI could get out of here tomorrow, if I wanted to. I might stay a while and cut the place back into shape. It deserves that much.",
+      "unique_item_defs": [
+        {
+          "name": "Topiarist's Great Shears",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 3.3,
+          "label": "Polearm (Str/Crit)"
+        },
+        {
+          "name": "Hedgerow Jerkin",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "crit_chance_physical": 6
+          },
+          "armor_type": "leather",
+          "armor_value": 88,
+          "label": "Leather Chest (Agi/Hit/Crit)"
+        },
+        {
+          "name": "Clipped-Yew Pauldrons",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 4
+          },
+          "armor_type": "plate",
+          "armor_value": 179,
+          "label": "Plate Shoulders (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Hood of the Lost Party",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 37,
+          "label": "Cloth Helm (Int/Spi/Healing)"
+        },
+        {
+          "name": "Maze-Runner's Leggings",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "agility": 11,
+            "spirit": 11
+          },
+          "armor_type": "leather",
+          "armor_value": 88,
+          "label": "Leather Legs (Agi/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_hedgewild_lady"
+    },
+    {
+      "quest_id": "hz_hedgewild_lady",
+      "title": "The Lady Who Planted It",
+      "giver_npc_id": "hz_hedgewild_arthur",
+      "zone": "the_hedgewild",
+      "level_min": 23,
+      "level_max": 25,
+      "elite": false,
+      "description": "Lady Imelda Delacorte planted this maze and threw the last party the house ever gave. When the guests went in, she went to the family's tomb on the long walk and waited, and she's still waiting for them to find their way to her.\n\nI'd like the guests to be allowed to leave. Go along the long walk to the tomb and end her party.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lady Imelda Delacorte, Who Planted It",
+          "count": 1
+        }
+      ],
+      "reward_exp": 2512,
+      "reward_gold": 9614,
+      "accept_text": "The long walk runs along the north edge of the island, outside the hedges, and the tomb's at its east end.",
+      "turn_in_text": "The guests are leaving. I watched them walk out through the gate one at a time, all bowing to me.\n\nI bowed back. It seemed the only polite thing to do, and Hampton Court would have expected it.",
+      "unique_item_defs": [
+        {
+          "name": "Mourning-Lace Cloak",
+          "slot": "back",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Tomb-Step Greaves",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 212,
+          "label": "Plate Legs (Str/Sta)"
+        },
+        {
+          "name": "Ring of the Last Party",
+          "slot": "ring",
+          "item_level": 27,
+          "rarity": "rare",
+          "required_level": 23,
+          "primary_stats": {
+            "intellect": 5,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "spell_power": 6
+          },
+          "label": "Ring (Int/SP)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }
