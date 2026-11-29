@@ -9,12 +9,28 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 | Sheet | What | Where | Notes |
 |---|---|---|---|
-| **WALK** | Walk cycles on the new player sprites | not written | **Parked** (Kyle, 20 Nov: "Walk cycles will come after better sprites") |
+| **CS19** | 36 creatures: the Lenswold and the Meridian Athenaeum (4 rares, 2 cave bosses, the dungeon's 9 bosses and new trash, 13 kinds on borrowed art) | `caelora_lenswold_art_prompts.md` | Written 28 Nov; ids already wired, they take the art when sliced |
+| **CB3** | 8 combat backgrounds: the Lenswold, two subzones, Lowstair, both caves, the Athenaeum's two floors | `caelora_lenswold_art_prompts.md` | Written 28 Nov |
+| **CS25** | 24 creatures: the Crownlands (`cw_*`) | `caelora_crownlands_art_prompts.md` | Written 29 Nov; warm gold palette, not the Lenswold's marble |
+| **CB6** | 8 combat backgrounds: the Crownlands, Ardenhall's island, two caves | `caelora_crownlands_art_prompts.md` | Written 29 Nov |
+| **CS26** | 4 creatures for the hidden maps | `caelora_hidden_art_prompts.md` | Written 29 Nov |
+| **CB7** | 3 combat backgrounds for the hidden maps | `caelora_hidden_art_prompts.md` | Written 29 Nov |
+| *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game
 
 | Doc | Sheets | Landed |
 |---|---|---|
+| `caelora_shardcut_art_prompts.md` | CS22 (30 props), CS23 (36 tiles), CS24 (36 creatures), CB5 (8 backgrounds) | 29 Nov |
+| `caelora_boss_redo_prompts.md` | CS21: eight Caelora bosses and rares redrawn | 29 Nov |
+| `caelora_coffer_ring_art_prompts.md` | CS20 (24 creatures), CB4 (8 backgrounds) | 29 Nov |
+| `map_icon_art_prompts.md` | MI1 (24 map icons, `assets/icons/map/`), MI2 (the town medallion) | Nov; MI2 29 Nov |
+| `aetherian_walk_prompts.md` | 8-frame walks for Aetherian looks p1 to p5 | 28-29 Nov |
+| `recruit_art_prompts_sheet8.md` | Sheet 8: recruit sprites and portraits (Pedro Alves, Marcelo Ibanez and the rest) | 28 Nov |
+| `coa_batch_icon_prompts.md` | C1 to C3: the CoA talent icons; every talent has one | 28 Nov |
+| `walk_cycle_8frame_prompts.md` | 8-frame walk cycles for all 25 playable male looks | 26 Nov |
+| `townsfolk_npc_art_prompts.md` | the twelve townsfolk sheets (Earthborn, human, orc, Forsaken, troll, tauren, men and women) | Nov |
+| `caelora_gate_art_prompts.md` | CG1: Caelora's 36 gates, town gates, landings and cave doors | Nov |
 | `trait_and_sworn_icon_prompts.md` | TS1-TS7 (T1-T4, S1-S3): 138 character trait icons and 109 Sworn skill icons with the gold ring, sliced by `tools/asset_pipeline/slice_ability_icons.py` to `assets/icons/abilities/`. All 247 in | 21 Nov |
 | `sky_and_dawnhaven_figures_art_prompts.md` | FG1: fourteen figures, Corvo and Lysse, Ilaren Vey and Leandro Arrieta, and Dawnhaven's six cave bosses and four rares | 21 Nov |
 | `start_zone_art_prompts.md` | SZ1: the four start zone paintings for character creation's picker, sliced by `tools/slice_start_zone_art.py` | 21 Nov |
