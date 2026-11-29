@@ -363,4 +363,19 @@ def build():
         "every week. Most travellers take the Crownlands to Aurelion, but this road's quicker and quieter, if you "
         "don't mind the company. Whichever way you go, go carefully, and come back and tell us what you find.",
         zone=CR))
+    # ---- on to the Crownlands (29 Nov 2026): the Sunward Causeway runs on to the Sun Road, and the one open house there
+    A(Q("crx_soup_for_ardenhall", "Soup for Ardenhall", HOSTESS, 21, 22, "Courier's",
+        "My sister Mirelle keeps the guesthouse at Ardenhall, the estate of House Ardenne, at the end of the Sunward "
+        "Causeway. The house has opened its gates to the people coming down from the broken north, and she writes "
+        "that she's feeding a meadow full of them on what the levy leaves. I've packed her my spice box, so at least "
+        "the soup tastes of something. Follow the Causeway west onto the Sun Road, and go north to the Middle Plaza, "
+        "then east over the bridge to the house's island.",
+        [deliver("crq_spice_box", "Take Bette's spice box to Housekeeper Mirelle Aske in Ardenhall")],
+        "Tell her it's the good pepper, and not to give it all away in the first week.",
+        "Bette's spice box! She's sent the good pepper, the old miser, and I'll give half of it away by Friday.\n\n"
+        "You came up the Causeway, then. You'll have seen the soldiers on the road. Stay, and help us. The Matriarch "
+        "will tell you everything that's wrong round here, and it's a long list.",
+        grant_items=carry("crq_spice_box", "Bette's Spice Box", "A small lacquered box of spices, pepper and dried "
+                          "herbs in twists of paper, a note on top that says don't give it all away."),
+        turn_in_npc_id="ad_innkeeper", requires_quests=["crx_the_sunward_causeway"]))
     return out

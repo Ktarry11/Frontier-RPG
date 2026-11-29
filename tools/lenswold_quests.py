@@ -417,4 +417,20 @@ def build():
         "down. What she was holding is loose, or it's gone back where it came from, and I can't tell you which. I'm "
         "going to the capital myself, and I want you there when I ask them what they already know.",
         zone=LS, elite=True))
+    # ---- on to the Crownlands (29 Nov 2026): the Crown Stair off the top of the slope, and the one open house there
+    A(Q("lzx_a_copy_for_ardenhall", "A Copy for Ardenhall", LIBRARIAN, 20, 21, "Courier's",
+        "With the Keeper's cards I can tell what the Athenaeum held and what the Ascendancy carried off, and there's one "
+        "person who'll want a copy more than anyone. Archivist Lucan Merriweather keeps House Ardenne's records at "
+        "Ardenhall, in the Crownlands, and we've written to each other for thirty years without ever meeting. I've "
+        "copied the list for him. Take the Crown Stair down off the top of the slope, follow the Sun Road south, and "
+        "cross to the house's island from the Middle Plaza.",
+        [deliver("lzq_list_for_lucan", "Take Ottoline's copy to Archivist Lucan Merriweather in Ardenhall")],
+        "The Ascendancy holds the road down there. If they ask, it's a reading list, and it's dull.",
+        "Ottoline's hand, after thirty years of letters. She writes exactly the way she talks.\n\nThis is everything "
+        "the Ascendancy took out of the Athenaeum, and half of it went through the Bastide on this road. Stay a while. "
+        "The Matriarch can use you, and so can I.",
+        grant_items=carry("lzq_list_for_lucan", "Ottoline's Copy", "A thick fold of pages in the librarian's small, "
+                          "even hand: every shelf mark the Keeper of the Index held, with a note beside each that's "
+                          "gone missing."),
+        turn_in_npc_id="ad_archivist", zone=LS, requires_quests=["lzx_the_index"]))
     return out

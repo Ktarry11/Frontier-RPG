@@ -31,7 +31,8 @@
     "ct_loftwood": "*",
     "ct_lowstair": "*",
     "cr_trainer": "*",
-    "sc_trainer": "*"
+    "sc_trainer": "*",
+    "ad_trainer": "*"
   },
   "profession_trainers": {
     "pt_vot_forge": [
@@ -634,6 +635,15 @@
     "pt_hoist_forge": [
       "blacksmithing",
       "mining"
+    ],
+    "pt_arden_herbs": [
+      "herbalism",
+      "alchemy"
+    ],
+    "pt_arden_cloth": [
+      "tailoring",
+      "leatherworking",
+      "skinning"
     ]
   }
 }

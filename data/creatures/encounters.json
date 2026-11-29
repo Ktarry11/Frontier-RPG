@@ -8767,6 +8767,104 @@
           }
         }
       }
+    },
+    "The Crownlands": {
+      "name": "The Crownlands",
+      "open_zone": {
+        "name": "The Crownlands",
+        "creatures": {
+          "Gilded Hart": 3,
+          "Estate Hunting Lynx": 2,
+          "Sunwing Falcon": 2
+        }
+      },
+      "subzones": {
+        "The Crown Stair Foot": {
+          "name": "The Crown Stair Foot",
+          "creatures": {
+            "Gilded Hart": 5,
+            "Estate Hunting Lynx": 4,
+            "Sunwing Falcon": 4,
+            "The Emperor Stag": 0
+          }
+        },
+        "The Hanging Gardens": {
+          "name": "The Hanging Gardens",
+          "creatures": {
+            "Runaway Topiary": 4,
+            "Gilded Peafowl": 4,
+            "Honeyguard Wasp": 4,
+            "Menagerie Ape": 3,
+            "The Hedge Wyrm": 0
+          }
+        },
+        "The Sun Road": {
+          "name": "The Sun Road",
+          "creatures": {
+            "Sun Road Legionary": 5,
+            "Levy Assessor": 3,
+            "Road Sky Lancer": 3,
+            "Checkpoint Construct": 3,
+            "Tollmaster Aurin Daskell": 0
+          }
+        },
+        "Ardenhall's Gate": {
+          "name": "Ardenhall's Gate",
+          "creatures": {},
+          "safe": true
+        },
+        "The Founders' Isles": {
+          "name": "The Founders' Isles",
+          "creatures": {
+            "Woken Founder's Statue": 4,
+            "Monument Sentinel": 4,
+            "Plinth Wisp": 3,
+            "Marble Hound": 4,
+            "The First Founder": 0
+          }
+        },
+        "The Valcrest Bastide": {
+          "name": "The Valcrest Bastide",
+          "creatures": {
+            "Valcrest Household Guard": 5,
+            "Bastide Gravity Binder": 3,
+            "Bastide Inquisitor": 3,
+            "Bastide Siege Walker": 2,
+            "Castellan Dovrin Quell": 0
+          }
+        },
+        "The Gate Approach": {
+          "name": "The Gate Approach",
+          "creatures": {
+            "North Gate Sentinel": 5,
+            "Gate Storm Caller": 3,
+            "North Gate Warden": 4,
+            "Gate-Captain Lysenne Orrow": 0
+          }
+        }
+      },
+      "caves": {
+        "The Folly Grottoes": {
+          "name": "The Folly Grottoes",
+          "creatures": {
+            "Grotto Lynx": 4,
+            "Shell-Room Crawler": 4,
+            "Folly Wisp": 4,
+            "Menagerie Escapee": 4,
+            "Sovereign": 0
+          }
+        },
+        "The Levy Vaults": {
+          "name": "The Levy Vaults",
+          "creatures": {
+            "Vault Assessor": 4,
+            "Levy Strongroom Construct": 4,
+            "Levy Vault Legionary": 4,
+            "Seal Warden": 4,
+            "Lord-Warden Ilvane Kestrane": 0
+          }
+        }
+      }
     }
   }
 }

@@ -1,0 +1,3236 @@
+{
+  "quests": [
+    {
+      "quest_id": "cwx_loose_at_the_stair",
+      "title": "Loose at the Stair",
+      "giver_npc_id": "cl_stair_footman",
+      "zone": "crownlands",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "House Ardenne sends someone to the foot of the Crown Stair every morning, and this week it's me. The Estate Hunting Lynx belonged to the houses that fled the levy, and when the houses went, the cats got out of their kennels. They've learned that tired travellers come down that stair. I was a footman, not a huntsman, and I'd rather not learn to be one today. Clear the lynx off the Crown Stair Foot.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Estate Hunting Lynx",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're still wearing their collars, so if you hear a bell, look behind you.",
+      "turn_in_text": "That's a quieter stair than I've seen in a month.\n\nYou'll want somewhere to sleep, and there's only one house on the Sun Road with its gates open. Take this to the Matriarch, and she'll see you're looked after.",
+      "next_quest_id": "cwx_one_open_gate",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Footman's Cap",
+          "slot": "head",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 42,
+          "required_level": 18,
+          "sell_price": 993,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_49"
+        },
+        {
+          "name": "Footman's Band",
+          "slot": "ring",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 745,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        },
+        {
+          "name": "Footman's Gauntlets",
+          "slot": "hands",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 55,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_28"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_one_open_gate",
+      "title": "One Open Gate",
+      "giver_npc_id": "cl_stair_footman",
+      "zone": "crownlands",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "Every estate on the Sun Road has shut its gates since the Ascendancy took the road, every one but ours. Matriarch Corisande Ardenne opened Ardenhall to the people walking down from the broken north, and she'll open it to you. This is a note from me saying you can be trusted. Follow the Sun Road south to the Middle Plaza, then east over the bridge to the house's island, and through the gate at the far end.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_footmans_note",
+          "count": 1,
+          "label": "Take Rowan's note to Matriarch Corisande Ardenne in Ardenhall"
+        }
+      ],
+      "accept_text": "The soldiers at the plaza will stop you. Tell them you're for Ardenhall, and they'll let you pass, mostly.",
+      "turn_in_text": "That's Rowan's hand, and he writes like he's still learning, because he is.\n\nWelcome to Ardenhall. My house has sat on Aurelion's council for nine hundred years, and these days it sits there without a voice, because the Lord-Warden holds our seal. I've a great deal of work and very few hands, and I'd be glad of yours.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "cwq_footmans_note",
+            "name": "Rowan's Note",
+            "description": "A folded note in a careful, unpractised hand, vouching for the bearer to the Matriarch of House Ardenne.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ad_matriarch",
+      "requires_quests": [
+        "cwx_loose_at_the_stair"
+      ],
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Footman's Staff",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 1552,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 17,
+          "weapon_damage_max": 23,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Footman's Jerkin",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 50,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Footman's Waistguard",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_hungry_mouths",
+      "title": "Hungry Mouths",
+      "giver_npc_id": "ad_refugee_elder",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "We walked down from Lowmere and the broken north, three hundred of us, and the Matriarch's feeding every one. Her orchard can't do it alone. The Gilded Hart ran loose from the estates when the houses fled, and there's a herd of them on the Crown Stair Foot, grown fat on the houses' lawns. Bring me venison from them, and the meadow eats meat tonight for the first time in a month.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cwq_venison",
+          "count": 6
+        }
+      ],
+      "accept_text": "They charge with their heads down, so step aside and the antlers'll go past you.",
+      "turn_in_text": "Gilded venison, and enough of it. The children will remember this supper.\n\nThe Matriarch says not to thank her, so we thank anyone who'll let us. You'll have a seat by our fire whenever you want one.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Elder's Mantle",
+          "slot": "shoulder",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 22,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_19"
+        },
+        {
+          "name": "Elder's Breeches",
+          "slot": "legs",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 52,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Elder's Vambraces",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 87,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_18"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_blankets_for_the_plaza",
+      "title": "Blankets for the Plaza",
+      "giver_npc_id": "ad_refugee_elder",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "Not everyone who walked down with us came in through the Matriarch's gate. Some went on to the capital to wait for the city to open, and they're still waiting at the Middle Plaza, sleeping on the stones. One of them is Mara Coyle, who walked all the way from the Shattered Reaches on her own. Take her these blankets, and tell her there's room in the meadow if she'll take it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_blankets",
+          "count": 1,
+          "label": "Take the meadow's blankets to Mara Coyle at the Middle Plaza"
+        }
+      ],
+      "accept_text": "She's a proud woman, so give her the blankets first and the offer after.",
+      "turn_in_text": "These are from Ardenhall, are they? I thought the house had forgotten us out here.\n\nI'll keep waiting a little longer. Eleven days I've sat by this fountain, and the gate has to open sometime. If it doesn't, I'll walk to the meadow. Tell the elder I said so.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "cwq_blankets",
+            "name": "The Meadow's Blankets",
+            "description": "A bundle of grey wool blankets, mended at the corners, tied with a strip of Ardenne green.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "cl_road_pilgrim",
+      "requires_quests": [
+        "cwx_hungry_mouths"
+      ],
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Elder's Shield",
+          "slot": "off_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 171,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 20
+        },
+        {
+          "name": "Elder's Greaves",
+          "slot": "feet",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 61,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Elder's Robe",
+          "slot": "chest",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 27,
+          "required_level": 20,
+          "sell_price": 1516,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_12"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_liferoot_for_the_meadow",
+      "title": "Liferoot for the Meadow",
+      "giver_npc_id": "ad_mender",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "I was a midwife in Amman, and I woke up on an island with nobody to deliver. Now I've a meadow full of people who walked too far on too little, and three babies due before the season turns. Liferoot grows along the streams in the Crownlands, and steeped right it builds the blood back up. Bring me enough, and I'll keep the mothers strong.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_liferoot",
+          "count": 6
+        }
+      ],
+      "accept_text": "Take the root, and leave the leaves on the bank. They'll grow back by spring.",
+      "turn_in_text": "That's enough for every mother in the meadow.\n\nAt home there'd be a hospital, and a doctor, and a bed with clean sheets. Here there's me and a tent. We'll manage, and the babies won't know any different.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Midwife's Legguards",
+          "slot": "legs",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "nature_spell_power": 8,
+            "haste": 5
+          },
+          "armor_value": 93,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Midwife's Cloak",
+          "slot": "back",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 22,
+          "required_level": 19,
+          "sell_price": 756,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Midwife's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 107,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_22"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_honey_for_wounds",
+      "title": "Honey for Wounds",
+      "giver_npc_id": "ad_mender",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "Half the people in the meadow have feet torn open from the walk, and the cuts keep going bad. My grandmother cleaned wounds with honey, and it works better than anything the still-room makes. The Honeyguard Wasp keeps wild hives all through the Hanging Gardens, west across the bridge off the Sun Road. Bring me their honeycomb, and I'll dress every foot in the meadow.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cwq_honeycomb",
+          "count": 5
+        }
+      ],
+      "accept_text": "Smoke keeps them calm, if you've got any. If you haven't, run.",
+      "turn_in_text": "Look at the colour of that. My grandmother would have traded a goat for it.\n\nThe feet will heal now. It's a small thing, but people who can walk can choose where to go, and that matters more than it sounds.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_liferoot_for_the_meadow"
+      ],
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Midwife's Breastplate",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 126,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate03"
+        },
+        {
+          "name": "Midwife's Slippers",
+          "slot": "feet",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 25,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_01"
+        },
+        {
+          "name": "Midwife's Wristguards",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 65,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_topiary_gone_wild",
+      "title": "Topiary Gone Wild",
+      "giver_npc_id": "ad_gardener",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The houses that fled to the city left their gardens behind, and the gardens have stopped waiting for them. The Runaway Topiary pulled itself up out of the clipped beds and walks the Hanging Gardens like it owns them, and it attacks anyone carrying shears. I trained half the gardeners on the Sun Road, and I can't stand to see good topiary go to the bad. Cut them down in the Hanging Gardens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway Topiary",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "Go for the trunk. The shape's only for show, and it'll grow back if you leave the root.",
+      "turn_in_text": "Cut down, and not a moment too soon.\n\nThe Matriarch's great-grandmother planted half those gardens herself, before the houses fell out with each other. It's strange to think they were all friends once, the houses, and gardened together on the same road.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Greatsword",
+          "slot": "main_hand",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 1719,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_35",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 59,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Gardener's Bracers",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 36,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Gardener's Hood",
+          "slot": "head",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 30,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_56"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_peafowl_in_the_pears",
+      "title": "Peafowl in the Pears",
+      "giver_npc_id": "ad_gardener",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The Gilded Peafowl got out when the houses fled, and they've found the orchards. They strip the pear trees in an afternoon and blind anyone who chases them off with that great shining fan. Half of what this orchard bears already goes to the levy, and the other half feeds the meadow. Drive them out of the Hanging Gardens before they find their way over here.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gilded Peafowl",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "Don't look at the fan when it opens. Look at its feet, and swing.",
+      "turn_in_text": "That's the end of them, for this season anyway.\n\nThe pears will come ripe in a fortnight. I'll send a basket to the steward for the levy, and three to the meadow, and if anyone asks, I'll say the peafowl got two of the baskets.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_topiary_gone_wild"
+      ],
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Hauberk",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 84,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Gardener's Sash",
+          "slot": "waist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 19,
+          "sell_price": 756,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Gardener's Sabatons",
+          "slot": "feet",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 87,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_old_menagerie",
+      "title": "The Old Menagerie",
+      "giver_npc_id": "ad_gardener",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "Under the Hanging Gardens there are grottoes the old houses dug for their parties, follies and fountains and a room lined with shells. One of the houses kept a menagerie down there, and when they fled, they left the cages open. The Menagerie Escapee is the worst of what got out, great apes with chains still on their wrists. Go down into the Folly Grottoes and put them out of their misery.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Menagerie Escapee",
+          "count": 5,
+          "zone": "folly_grottoes"
+        }
+      ],
+      "accept_text": "The grotto loops round. If you're cornered, keep walking, and you'll come out where you started.",
+      "turn_in_text": "It's done, then. I used to take my apprentices down there on feast days to see the fountains.\n\nThe housekeeper served the house that kept the menagerie, before she came to us. Ask her what else they left down there. She won't like being asked, but she'll tell you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_peafowl_in_the_pears"
+      ],
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Grips",
+          "slot": "hands",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 38,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Gardener's Spaulders",
+          "slot": "shoulder",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 74,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Gardener's Pendant",
+          "slot": "neck",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 910,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_sovereign",
+      "title": "Sovereign (Elite)",
+      "giver_npc_id": "ad_innkeeper",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "Before I kept house for the Matriarch, I kept house for House Lisandre, two islands west. They kept a menagerie in the Folly Grottoes, and the jewel of it was a gilded lion they called Sovereign. When the levy came, they fled to the city in a night and left him in his den with the door open. He's still down there, in the Menagerie Grotto at the far end, and he's killed two gardeners who went looking for him. Put him down, please, for his sake as much as anyone's.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sovereign",
+          "count": 1,
+          "zone": "folly_grottoes"
+        }
+      ],
+      "accept_text": "He'll pin you under a paw. Don't let him get you against a wall.",
+      "turn_in_text": "So Sovereign's gone, then. I fed him from my hand when he was a cub.\n\nThe Lisandres never came back for him, and they never came back for me either. The Matriarch took me in the same week. I don't say it often, but this house is a better one than the one I served.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_the_old_menagerie"
+      ],
+      "elite": true,
+      "reward_exp": 1920,
+      "reward_gold": 7275,
+      "unique_item_defs": [
+        {
+          "name": "Grotto Cap",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 63,
+          "required_level": 20,
+          "sell_price": 1998,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Grotto Band",
+          "slot": "ring",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1498,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        },
+        {
+          "name": "Grotto Gauntlets",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 83,
+          "required_level": 20,
+          "sell_price": 1623,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cwx_supper_for_the_temple",
+      "title": "Supper for the Temple",
+      "giver_npc_id": "ad_innkeeper",
+      "zone": "ardenhall",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The sun temple on its island north-east of the Crown Stair has had a priest in it for a thousand years, and she's still there, though the levy took the gold off her altar. Sun-Priest Isolde Varran won't leave the light, and she won't take charity, so I send her supper and call it an offering. Take this basket over the bridge off the Sun Road to the temple. Tell her it's for the altar.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_temple_basket",
+          "count": 1,
+          "label": "Take Mirelle's basket to Sun-Priest Isolde Varran at the sun temple"
+        }
+      ],
+      "accept_text": "If she asks, you've never heard of Ardenhall. She'll know, but she'll pretend she doesn't.",
+      "turn_in_text": "An offering for the altar. Mirelle's bread, still warm.\n\nI'll set it on the altar, and I'll eat it after the evening light, which is what offerings are for, whatever the young priests think. Thank the house for me, quietly.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "cwq_temple_basket",
+            "name": "Mirelle's Basket",
+            "description": "A covered basket of fresh bread, cheese and a jar of orchard preserves, with an Ardenne green ribbon tucked out of sight.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "cl_temple_priest",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Housekeeper's Staff",
+          "slot": "main_hand",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 18,
+          "sell_price": 1552,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 17,
+          "weapon_damage_max": 23,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Housekeeper's Jerkin",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 50,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Housekeeper's Waistguard",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 83,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_26"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_apes_in_the_gardens",
+      "title": "Apes in the Gardens",
+      "giver_npc_id": "ad_trainer",
+      "zone": "ardenhall",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "I trained the house's sons with a blade for thirty years, and now I'm training refugees who've never held one. They need something real to practise against, and the Menagerie Ape will do. They got out of the grottoes with the rest of the beasts, and they've taken over the Hanging Gardens' west lawns. Clear them out, and show my students it can be done.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Menagerie Ape",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're strong, not clever. Make them swing, and step inside the swing.",
+      "turn_in_text": "My students watched from the bridge, and half of them want to try it themselves now.\n\nI'll start them on the peafowl. You don't learn the sword by fighting apes, whatever you've just shown them.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Master-at-Arms' Mantle",
+          "slot": "shoulder",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 22,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Master-at-Arms' Breeches",
+          "slot": "legs",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 52,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Master-at-Arms' Vambraces",
+          "slot": "wrist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 87,
+          "required_level": 19,
+          "sell_price": 688,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_bread_at_the_plaza",
+      "title": "Bread at the Plaza",
+      "giver_npc_id": "ad_matriarch",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "The Lord-Warden's soldiers turned back the meadow's bread cart at the Middle Plaza this morning, because the levy on bread came due and I hadn't paid it. I've paid every levy for three years, and he's started inventing new ones. The Sun Road Legionary holds every plaza from the Crown Stair to the gate. I won't have children go hungry over a tax on bread. Clear the legionaries off the Sun Road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sun Road Legionary",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They fight in a line. Break the line, and they're just soldiers far from home.",
+      "turn_in_text": "The cart came through at noon, and the bread with it.\n\nThe Lord-Warden will hear of it by tonight, and he'll send me a new levy by morning, for the soldiers you've cost him. He's welcome to. Every levy he invents is another one the council will hear about, the day we have our voice back.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_one_open_gate"
+      ],
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Matriarch's Shield",
+          "slot": "off_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 171,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 20
+        },
+        {
+          "name": "Matriarch's Greaves",
+          "slot": "feet",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 61,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Matriarch's Robe",
+          "slot": "chest",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 37,
+          "required_level": 20,
+          "sell_price": 1516,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_49"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_halt_at_the_checkpoint",
+      "title": "Halt at the Checkpoint",
+      "giver_npc_id": "ad_steward",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "I keep the house's accounts, and these days that means the levy. The Checkpoint Construct stands at every bridge on the Sun Road and stops every cart until its toll's paid, and the toll goes up every week. I've counted every coin this house has paid at those bridges, and it's more than the house took in last year. Shut them down on the Sun Road, and let our carts through for once without paying twice.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Checkpoint Construct",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll lower the barrier arm before they fight, so get under it, not round it.",
+      "turn_in_text": "Our carts crossed three bridges this afternoon and paid nothing at any of them.\n\nI wrote it in the ledger as a saving, which made me smile for the first time this season. It won't last, but I'll take the smile.",
+      "next_quest_id": null,
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Spear",
+          "slot": "main_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1896,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 61,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Steward's Hood",
+          "slot": "head",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 23,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_44"
+        },
+        {
+          "name": "Steward's Grips",
+          "slot": "hands",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 49,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_everyone_pays_twice",
+      "title": "Everyone Pays Twice",
+      "giver_npc_id": "ad_steward",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "Every estate on the Sun Road gets a levy writ each season, and the Levy Assessor carries them from house to house. I've started to think the writs aren't the same as the ones the council approved. If I can lay a season's writs side by side, I can show the sums have been written over. Bring me levy writs from the assessors on the Sun Road.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cwq_levy_writ",
+          "count": 5
+        }
+      ],
+      "accept_text": "They'll try to burn the writs if they're losing. Don't give them the time.",
+      "turn_in_text": "Look at this one, and this one. The same estate, the same season, and the sum's doubled in a different hand.\n\nThat's not the council's levy. That's the Lord-Warden's, and he's been keeping the difference. The archivist will want to see these. So will the council, the day we've a voice to show them with.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_halt_at_the_checkpoint"
+      ],
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Legguards",
+          "slot": "legs",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "nature_spell_power": 11,
+            "haste": 5
+          },
+          "armor_value": 92,
+          "required_level": 21,
+          "sell_price": 1665,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Steward's Cloak",
+          "slot": "back",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 21,
+          "sell_price": 916,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Steward's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 126,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_26"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_lancers_on_the_road",
+      "title": "Lancers on the Road",
+      "giver_npc_id": "ad_gate_captain",
+      "zone": "ardenhall",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "House Ardenne's guard keeps this gate, and the Ascendancy keeps everything outside it. The Road Sky Lancer rides the Sun Road from the Crown Stair to the gate, and they've started riding down anyone wearing our green, my guards included. I lost a good man on the plaza last week. Run the lancers off the Sun Road, and let my guards walk it again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Road Sky Lancer",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll dive from above, so wait for the dive and hit them when they land.",
+      "turn_in_text": "My guards walked to the plaza and back this afternoon, in green, and nobody rode them down.\n\nThe man I lost was called Corwin. He'd have liked to see that. I'll tell his mother you did it for him, if you don't mind.",
+      "next_quest_id": null,
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Guard-Captain's Breastplate",
+          "slot": "chest",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 142,
+          "required_level": 20,
+          "sell_price": 1516,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Guard-Captain's Slippers",
+          "slot": "feet",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 19,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_01"
+        },
+        {
+          "name": "Guard-Captain's Wristguards",
+          "slot": "wrist",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 61,
+          "required_level": 20,
+          "sell_price": 758,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_03"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_falcons_over_the_meadow",
+      "title": "Falcons over the Meadow",
+      "giver_npc_id": "ad_gate_captain",
+      "zone": "ardenhall",
+      "level_min": 18,
+      "level_max": 19,
+      "description": "The Sunwing Falcon was the houses' hunting bird, trained to take hares off the lawns, and now it's loose it takes whatever it likes. Yesterday it took a meadow child's hen, and the day before it went for the child. The falcons roost along the Crown Stair Foot, where the houses kept their mews. Bring them down before they take anything worse than a hen.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sunwing Falcon",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll stoop from high up, so when the shadow goes over, look up.",
+      "turn_in_text": "Not a falcon over the meadow all afternoon, and the children are out playing.\n\nThe child whose hen it was made you a drawing. It's mostly feathers. I've been told to give it to you, so here it is.",
+      "next_quest_id": null,
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [
+        {
+          "name": "Guard-Captain's Hauberk",
+          "slot": "chest",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 80,
+          "required_level": 18,
+          "sell_price": 1241,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Guard-Captain's Sash",
+          "slot": "waist",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 17,
+          "required_level": 18,
+          "sell_price": 683,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "Guard-Captain's Sabatons",
+          "slot": "feet",
+          "item_level": 20,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 89,
+          "required_level": 18,
+          "sell_price": 807,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 20,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_founders_in_marble",
+      "title": "Founders in Marble",
+      "giver_npc_id": "ad_archivist",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "Every house on the Sun Road had a founder, and every founder stands in marble on the Founders' Isles, east of the road. The keeper says they've started moving, and I want to know why. The oldest stands on the first islet, House Ardenne's own founder beside him. There's an inscription on his plinth I've only ever read in copies. Go and read it for me, and tell me exactly what it says.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "crownlands",
+          "target_x": 164,
+          "target_y": 158,
+          "radius": 4,
+          "label": "Read the inscription on the first founder's plinth"
+        }
+      ],
+      "accept_text": "Copy it carefully. The copies I've got were made by people who wanted it to say something else.",
+      "turn_in_text": "\"We built the road together, and we hold it together, or we don't hold it at all.\"\n\nThe copies leave off the last part. Nine hundred years, and nobody wanted to remember it. The founders swore to hold the road as one, and now the Ascendancy holds it for them. No wonder they're waking up.",
+      "next_quest_id": null,
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Archivist's Grips",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 39,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_11"
+        },
+        {
+          "name": "Archivist's Spaulders",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 78,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Archivist's Pendant",
+          "slot": "neck",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 999,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_woken_founders",
+      "title": "Woken Founders",
+      "giver_npc_id": "ad_archivist",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "The founders' statues are getting down off their plinths. The Woken Founder's Statue walks the Founders' Isles at night and attacks anyone who comes near, the keeper included, and he's polished them for forty years. I don't think they know who they're fighting. I think they only know the oath's been broken. Put them back to rest on the Founders' Isles before they hurt someone.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Woken Founder's Statue",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're slow and very heavy. Don't stand where they'll fall.",
+      "turn_in_text": "They're still again, and the keeper's back polishing them.\n\nHe asked me if they'll wake again. I told him they will, as long as the road's held by the Ascendancy and not the houses. That's not the answer he wanted, but it's the only one I've got.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_founders_in_marble"
+      ],
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Archivist's Cap",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 48,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_16"
+        },
+        {
+          "name": "Archivist's Band",
+          "slot": "ring",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 999,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        },
+        {
+          "name": "Archivist's Gauntlets",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 70,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_marble_hounds",
+      "title": "Marble Hounds",
+      "giver_npc_id": "ad_trainer",
+      "zone": "ardenhall",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "The founders kept marble hounds at the feet of their statues, and the hounds have woken with their masters. The Marble Hound guards the plinths on the Founders' Isles, and it doesn't care who you are. I took my best students out there yesterday, and we came back running. I'd like them to see it done properly. Clear the hounds off the Founders' Isles.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Marble Hound",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They bite and hold. Hit them while they're holding on, they can't dodge then.",
+      "turn_in_text": "Done properly, and my students saw every swing of it.\n\nOne of them asked me how long it takes to get that good. I told him thirty years. I don't think he liked the answer.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_apes_in_the_gardens"
+      ],
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Master-at-Arms' Amice",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 24,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Master-at-Arms' Leggings",
+          "slot": "legs",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 57,
+          "required_level": 21,
+          "sell_price": 1665,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Master-at-Arms' Bracers",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 107,
+          "required_level": 21,
+          "sell_price": 832,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_into_the_bastide",
+      "title": "Into the Bastide",
+      "giver_npc_id": "ad_matriarch",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "House Valcrest opened its gates to the garrison and its seal to the Lord-Warden, and Lady Orsolya Valcrest thinks that buys her house safety. The Valcrest Household Guard keeps the Bastide for the Ascendancy now, in Valcrest colours, and they've started raiding the estates either side for the levy. Orsolya and I learned our letters together. Go west over the bridge off the Sun Road, and push the household guard back into the Bastide.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Valcrest Household Guard",
+          "count": 7,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're house guard, not soldiers. They'll break if the fight goes badly for them.",
+      "turn_in_text": "Pushed back, and the estates either side of the Bastide slept without a raid last night.\n\nThe Lord-Warden keeps the seals under the Bastide, in the strongrooms Valcrest built for its own silver. Orsolya gave him the keys. I don't know if she knew what he'd put down there.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_bread_at_the_plaza"
+      ],
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Matriarch's Buckler",
+          "slot": "off_hand",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 187,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 21
+        },
+        {
+          "name": "Matriarch's Treads",
+          "slot": "feet",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 66,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Matriarch's Vestments",
+          "slot": "chest",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 22,
+          "sell_price": 1820,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_02"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_what_valcrest_owes",
+      "title": "What Valcrest Owes",
+      "giver_npc_id": "ad_steward",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "The Bastide Gravity Binder holds the Bastide's gates with the weight of the Ascendancy's orders, and nothing gets in or out without their say. Every levied cart from the estates goes through those gates, and none of it comes back. I've a ledger of every coin and every basket this house has paid, and it all went into the Bastide. Break the binders' hold on the Valcrest Bastide.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastide Gravity Binder",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They pull you in close. Let them, and hit them while they're holding on.",
+      "turn_in_text": "The gates are open, for a while at least, and the steward at the Bastide's sent a message asking for terms.\n\nNot the Lady's steward, mind. Her steward's steward. Valcrest's household is frightened, and frightened households talk. The archivist will want to hear what they're saying.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_everyone_pays_twice"
+      ],
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Glaive",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 2276,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_06",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Steward's Cowl",
+          "slot": "head",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 25,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_16"
+        },
+        {
+          "name": "Steward's Gloves",
+          "slot": "hands",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 41,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_seal_registry",
+      "title": "The Seal Registry",
+      "giver_npc_id": "ad_archivist",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "If the Lord-Warden holds the house seals, he keeps a record of them, because the Ascendancy keeps a record of everything. The Bastide Inquisitor carries the seal registry from strongroom to strongroom, checking every seal is where it should be. If I had that registry, I'd know which seals he holds and where. Find an inquisitor in the Valcrest Bastide with the registry, and bring it to me.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cwq_seal_registry",
+          "count": 1
+        }
+      ],
+      "accept_text": "There's only ever one registry. If you find it, don't stop to read it there.",
+      "turn_in_text": "There are eleven seals here, eleven houses with no voice in council, and the Lord-Warden speaking for every one.\n\nOurs is in the Seal Room, the north strongroom, with the rest. The Matriarch needs to see this tonight.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_woken_founders"
+      ],
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Archivist's Legguards",
+          "slot": "legs",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "nature_spell_power": 12,
+            "haste": 5
+          },
+          "armor_value": 96,
+          "required_level": 22,
+          "sell_price": 1820,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Archivist's Cloak",
+          "slot": "back",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 22,
+          "sell_price": 1001,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Archivist's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 122,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_04"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_siege_walkers",
+      "title": "Siege Walkers",
+      "giver_npc_id": "ad_gate_captain",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "The Ascendancy's brought siege walkers into the Valcrest Bastide, great stamping constructs that throw stone. The Bastide Siege Walker could flatten Ardenhall's gate in an afternoon, and I don't think the Lord-Warden's brought them to guard his strongrooms. My guards can hold the gate against soldiers. They can't hold it against those. Bring them down inside the Bastide before they're pointed at us.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastide Siege Walker",
+          "count": 4,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "Get under the legs. They can't bombard what's standing between their feet.",
+      "turn_in_text": "Down, every one, and my gate's still standing.\n\nThe Matriarch asked me what I'd have done if they'd come. I told her I'd have opened the gate and let the meadow out the back. She said that's why she keeps me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_lancers_on_the_road"
+      ],
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Guard-Captain's Staff",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 2276,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_08",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Guard-Captain's Belt",
+          "slot": "waist",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 49,
+          "required_level": 22,
+          "sell_price": 1001,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Guard-Captain's Band",
+          "slot": "ring",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 1092,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_levy_vaults",
+      "title": "The Levy Vaults (Elite)",
+      "giver_npc_id": "ad_matriarch",
+      "zone": "ardenhall",
+      "level_min": 23,
+      "level_max": 24,
+      "description": "The registry says the Lord-Warden holds eleven seals in the strongrooms under the Valcrest Bastide, ours among them. Without its seal, a house can't vote in council, so the Ascendancy votes for it. Lord-Warden Ilvane Kestrane keeps them in the Seal Room himself, at the north end of the vaults. Go down the stair inside the Bastide's yard into the Levy Vaults, and take my house's seal back from him, and every other seal he's holding.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lord-Warden Ilvane Kestrane",
+          "count": 1,
+          "zone": "levy_vaults"
+        }
+      ],
+      "accept_text": "He'll burn the seals sooner than lose them. Don't let the fight run long.",
+      "turn_in_text": "That's all eleven seals, and I never thought I'd hold ours again.\n\nThis doesn't end the Ascendancy, and it doesn't tell us what's killing the sky. But tomorrow eleven houses walk into the council with their voices back, and I'll be walking in first, and I'll be telling them who brought these out. The north gate will open for you. I'll see to it myself.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_into_the_bastide",
+        "cwx_the_seal_registry"
+      ],
+      "elite": true,
+      "reward_exp": 2190,
+      "reward_gold": 8400,
+      "unique_item_defs": [
+        {
+          "name": "Levy Breastplate",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 212,
+          "required_level": 23,
+          "sell_price": 3230,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Levy Slippers",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 34,
+          "required_level": 23,
+          "sell_price": 2100,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Levy Wristguards",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 99,
+          "required_level": 23,
+          "sell_price": 1615,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cwx_turned_away_at_the_gate",
+      "title": "Turned Away at the Gate",
+      "giver_npc_id": "ad_refugee_elder",
+      "zone": "ardenhall",
+      "level_min": 23,
+      "level_max": 24,
+      "description": "The people waiting at the north gate try to get in every morning, and every morning they're driven back. The Gate Storm Caller calls lightning down on the crowd to break it up, and last week it struck a boy who was only standing there. These are people from my own island. Go down to the Gate Approach at the south end of the Sun Road, and stop the storm callers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gate Storm Caller",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They need a clear sky to call it. Get close, and the storm's above you both.",
+      "turn_in_text": "No lightning at the gate this morning, and the crowd stayed to sing instead.\n\nThe boy will live, the mender says. His mother wants to walk to the city the moment the gate opens, and I've told her she can, with our blessing. Most of us will stay. This meadow's starting to feel like home.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_blankets_for_the_plaza"
+      ],
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Elder's Longbow",
+          "slot": "ranged",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 23,
+          "sell_price": 1587,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 31,
+          "weapon_damage_max": 43,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Elder's Coif",
+          "slot": "head",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 94,
+          "required_level": 23,
+          "sell_price": 1587,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_08"
+        },
+        {
+          "name": "Elder's Leggings",
+          "slot": "legs",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 31,
+          "required_level": 23,
+          "sell_price": 1983,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_last_checkpoint",
+      "title": "The Last Checkpoint",
+      "giver_npc_id": "ad_gate_captain",
+      "zone": "ardenhall",
+      "level_min": 23,
+      "level_max": 24,
+      "description": "The last checkpoint before Aurelion is at the north gate itself, at the south end of the Sun Road. The North Gate Sentinel and the North Gate Warden hold the plaza in front of it, and they turn back everyone the Lord-Warden hasn't approved. If the Matriarch's to walk through that gate with her seal, someone has to clear the way. Clear the Gate Approach.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "North Gate Sentinel",
+          "count": 6,
+          "zone": "crownlands"
+        },
+        {
+          "type": "kill",
+          "target": "North Gate Warden",
+          "count": 4,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "The wardens hold and the sentinels hit, so it's the wardens you break first.",
+      "turn_in_text": "The plaza's clear, and the gate-clerk's opened his book for the first time in a year.\n\nI'll walk the Matriarch down there myself when she's ready. You'll want to be there, I'd think. You've earned the first look through.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_siege_walkers"
+      ],
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Guard-Captain's Knife",
+          "slot": "main_hand",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 23,
+          "sell_price": 1884,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_17",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Guard-Captain's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 53,
+          "required_level": 23,
+          "sell_price": 1587,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Guard-Captain's Stompers",
+          "slot": "feet",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 104,
+          "required_level": 23,
+          "sell_price": 1289,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_gold_off_the_altar",
+      "title": "Gold off the Altar",
+      "giver_npc_id": "cl_temple_priest",
+      "zone": "crownlands",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "The levy took the gold off the sun temple's altar last spring, plate by plate, a thousand years of offerings. The Sun Road Legionary who carried it off kept some for himself, I'm told, folded small in their packs. The light's still burning without it, but the altar looks naked, and the pilgrims notice. Take back what you can from the legionaries on the Sun Road.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cwq_altar_plate",
+          "count": 4
+        }
+      ],
+      "accept_text": "If they've folded it, don't try to straighten it. I'll do that, gently.",
+      "turn_in_text": "Folded double, every one, but it's ours. I'll beat them flat again by the evening light.\n\nThe Ascendancy levies the houses, and the houses pay. Nobody thought they'd levy the sun. I suppose nobody thought they'd need to.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_supper_for_the_temple"
+      ],
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Sun-Priest's Greatsword",
+          "slot": "main_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1896,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_30",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 61,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Sun-Priest's Bracers",
+          "slot": "wrist",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 38,
+          "required_level": 20,
+          "sell_price": 758,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Sun-Priest's Hood",
+          "slot": "head",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 23,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_23"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_hedges_and_hives",
+      "title": "Hedges and Hives",
+      "giver_npc_id": "cl_gardener",
+      "zone": "crownlands",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "My house fled to the city when the levy came, and they left me behind with the gardens and a wage they haven't paid since. I've kept the paths open, but the Honeyguard Wasp has built hives in every hedge in the Hanging Gardens, and I can't clip a bush without being stung half to death. Knock down the wasps, and I'll have the hedges back in shape by the end of the week.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Honeyguard Wasp",
+          "count": 7,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They're slow when it's cold. If you can, go early, before the sun's on the hedges.",
+      "turn_in_text": "I clipped the whole east walk this afternoon and got stung once, which I'll count as a victory.\n\nNobody's coming back to see it. I know that. I keep the gardens anyway, because somebody should.",
+      "next_quest_id": null,
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Chainshirt",
+          "slot": "chest",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 84,
+          "required_level": 19,
+          "sell_price": 1375,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_10"
+        },
+        {
+          "name": "Gardener's Cord",
+          "slot": "waist",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 18,
+          "required_level": 19,
+          "sell_price": 756,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_11"
+        },
+        {
+          "name": "Gardener's Stompers",
+          "slot": "feet",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 94,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_08"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_my_houses_hall",
+      "title": "My House's Hall",
+      "giver_npc_id": "cl_gardener",
+      "zone": "crownlands",
+      "level_min": 19,
+      "level_max": 20,
+      "description": "The manor house in the Hanging Gardens was my house's seat, and nobody's been inside since they fled. I can't bring myself to go in alone. There's a portrait of the old lord in the hall that I'd like to know is still hanging, and the beasts get into everything. Go up to the manor in the Hanging Gardens, north of the grotto mouth, and tell me what's left of it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "crownlands",
+          "target_x": 30,
+          "target_y": 68,
+          "radius": 4,
+          "label": "Look at the fled house's manor in the Hanging Gardens"
+        }
+      ],
+      "accept_text": "The door sticks. Lean on it, it isn't locked, they left in too much of a hurry.",
+      "turn_in_text": "The portrait's still there, and the peafowl have been roosting on the frame.\n\nI'll go in tomorrow and clean it, now I know what I'll find. Thank you. Some things are easier to face when somebody's looked first.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_hedges_and_hives"
+      ],
+      "reward_exp": 1220,
+      "reward_gold": 4600,
+      "unique_item_defs": [
+        {
+          "name": "Gardener's Gloves",
+          "slot": "hands",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 36,
+          "required_level": 19,
+          "sell_price": 894,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Gardener's Shoulderguards",
+          "slot": "shoulder",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 71,
+          "required_level": 19,
+          "sell_price": 1100,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Gardener's Choker",
+          "slot": "neck",
+          "item_level": 21,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 19,
+          "sell_price": 825,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_02"
+        }
+      ],
+      "gear_reward_gear_level": 21,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_plinth_wisps",
+      "title": "Plinth Wisps",
+      "giver_npc_id": "cl_monument_keeper",
+      "zone": "crownlands",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "I've polished the founders for forty years, and last month they started moving. The Plinth Wisp came first, little lights rising off the plinths at dusk, and now they flare at anyone who comes near the statues, me included. I've burns on both hands from my own cloth catching. Put out the wisps on the Founders' Isles, and let me finish my polishing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Plinth Wisp",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll burst bright before they flare, so look away when they swell.",
+      "turn_in_text": "Out, every one, and I've polished three founders since you left without a burn.\n\nThe archivist up at Ardenhall says they're the founders' oaths, waking because they've been broken. I don't know about that. I only know they're quieter when the statues are clean.",
+      "next_quest_id": null,
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Keeper's Cap",
+          "slot": "head",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 48,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_36"
+        },
+        {
+          "name": "Keeper's Band",
+          "slot": "ring",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 21,
+          "sell_price": 999,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Keeper's Gauntlets",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 75,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_monument_sentinels",
+      "title": "Monument Sentinels",
+      "giver_npc_id": "cl_monument_keeper",
+      "zone": "crownlands",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "Each founder had sentinels at their plinth, gilded halberdiers carved to stand guard forever. The Monument Sentinel's taken that literally since it woke, and it won't let me near the founders it guards. I've let the second and third islets go dull for a month. Clear the sentinels off the Founders' Isles, and I'll get my cloths out again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Monument Sentinel",
+          "count": 6,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They don't leave their post. Pull them off it, and they lose their footing.",
+      "turn_in_text": "Cleared, and I've done the second islet already.\n\nForty years I've polished them, and I never once thought about what they were guarding. The archivist told me it's the oath. I'll think about that while I polish.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_plinth_wisps"
+      ],
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Keeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 33,
+          "required_level": 21,
+          "sell_price": 1332,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Keeper's Breeches",
+          "slot": "legs",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 57,
+          "required_level": 21,
+          "sell_price": 1665,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Keeper's Vambraces",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 95,
+          "required_level": 21,
+          "sell_price": 832,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_what_the_household_fears",
+      "title": "What the Household Fears",
+      "giver_npc_id": "cl_valcrest_maid",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "I'm in service at the Bastide, and I'm not supposed to be out here. The Bastide Inquisitor moved into the Lady's own rooms last month, and they question the servants every night about who's loyal. Two of the girls have gone and haven't come back. The household's terrified, and the Lady's too frightened to stop it. Drive the inquisitors out of the Valcrest Bastide, please.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastide Inquisitor",
+          "count": 5,
+          "zone": "crownlands"
+        }
+      ],
+      "accept_text": "They'll read you before they fight you. Don't give them anything to read.",
+      "turn_in_text": "They're gone from the Lady's rooms, and the girls are sleeping in their own beds tonight.\n\nThe Lady sat with us in the kitchen last night, for the first time since I came into service. She didn't say much. I think she's starting to see what she let in.",
+      "next_quest_id": "cwx_a_letter_out",
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Maid's Shield",
+          "slot": "off_hand",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 187,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 21
+        },
+        {
+          "name": "Maid's Greaves",
+          "slot": "feet",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 66,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Maid's Robe",
+          "slot": "chest",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 22,
+          "sell_price": 1820,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_red_01"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_a_letter_out",
+      "title": "A Letter Out",
+      "giver_npc_id": "cl_valcrest_maid",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "The Lady gave me a letter last night, and told me to take it to Ardenhall, to the Matriarch, and to nobody else. She can't send it herself, because the garrison reads everything that leaves the Bastide. I can't take it either, because they'd miss me. Will you carry it? The Matriarch's on the manor steps at the end of the estate.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_valcrest_letter",
+          "count": 1,
+          "label": "Take Lady Valcrest's letter to Matriarch Corisande Ardenne in Ardenhall"
+        }
+      ],
+      "accept_text": "It's sealed with her own ring, not the house seal. She hasn't got the house seal any more.",
+      "turn_in_text": "That's Orsolya's hand. I'd know it anywhere, we learned our letters at the same desk.\n\nShe's asking for terms. She says she'll open the Bastide's yard when the time comes, and she wants her seal back with the rest. She also says she's sorry. I believe the first part. I'll decide about the second when I see her face.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "cwq_valcrest_letter",
+            "name": "Lady Valcrest's Letter",
+            "description": "A letter folded small and sealed with a plain signet ring, not a house seal, addressed to Corisande in a hurried hand.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ad_matriarch",
+      "requires_quests": [
+        "cwx_what_the_household_fears"
+      ],
+      "reward_exp": 1400,
+      "reward_gold": 5350,
+      "unique_item_defs": [
+        {
+          "name": "Maid's Spear",
+          "slot": "main_hand",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 22,
+          "sell_price": 2276,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_07",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 66,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Maid's Hood",
+          "slot": "head",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 25,
+          "required_level": 22,
+          "sell_price": 1456,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_25"
+        },
+        {
+          "name": "Maid's Grips",
+          "slot": "hands",
+          "item_level": 24,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 49,
+          "required_level": 22,
+          "sell_price": 1183,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 24,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_turned_away_list",
+      "title": "The Turned-Away List",
+      "giver_npc_id": "cl_gate_clerk",
+      "zone": "crownlands",
+      "level_min": 23,
+      "level_max": 24,
+      "description": "I've written down everyone who came through the north gate for fifty years. Since the Ascendancy took the road, I mostly write down the people they turn away, and the list's long. There are house names on it, sons and daughters of the council, turned away at their own city's gate. Somebody at Ardenhall should see this. Take it to the house archivist, if you're going that way.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "cwq_turned_away_list",
+          "count": 1,
+          "label": "Take Barnaby's list to Archivist Lucan Merriweather in Ardenhall"
+        }
+      ],
+      "accept_text": "It's in the order they came. I never could write anything out of order, and I'm too old to start.",
+      "turn_in_text": "Fifty years of a clerk's hand, and the last two of it nothing but refusals.\n\nThere are three Ardennes on this list, cousins of the Matriarch, turned away at their own city's gate. I'll put this beside the seal registry. Between them, they tell the whole story.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "cwq_turned_away_list",
+            "name": "Barnaby's List",
+            "description": "A long ledger page of names in a neat, old clerk's hand, each with the date and the words turned away.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ad_archivist",
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Gate-Clerk's Legguards",
+          "slot": "legs",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "nature_spell_power": 14,
+            "haste": 5
+          },
+          "armor_value": 100,
+          "required_level": 23,
+          "sell_price": 1983,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_04"
+        },
+        {
+          "name": "Gate-Clerk's Cloak",
+          "slot": "back",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 19,
+          "required_level": 23,
+          "sell_price": 1091,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Gate-Clerk's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 127,
+          "required_level": 23,
+          "sell_price": 1587,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}
