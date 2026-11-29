@@ -1,6 +1,9 @@
 {
  "voice": "eino_barbarian.voice.md",
- "arc": {"shape": "humbled", "alt": "fray"},
+ "arc": {
+  "shape": "humbled",
+  "alt": "fray"
+ },
  "lines": {
   "g_roast": [
    "Twenty six years felling trees. No tree ever fell as badly as this party.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Kiitos, and I believe it, which is new for me.",
    "No niin, thank you, I'll keep that one quietly."
+  ],
+  "g_roast_alt_after": "That was bad, all of you. I'm too hot and too tired to say more.",
+  "g_after_wipe_alt_after": "Everyone is down, so rise slowly. I'll swing again tomorrow, but there's less in the swing now.",
+  "g_toast_alt_after": "Short toast, all. To you, and to snow, which I'm starting to forget.",
+  "g_crew_alt_after": "You're my crew, all of you, louder than the forest. I'm thinner than I was, though, and you should know it.",
+  "g_quiet_line_alt_after": "Well, it's still too hot.",
+  "g_loved_alt_after": [
+   "Thank you, really. That one is cool water.",
+   "Kind words, all of you. I keep them, like snow."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Before you say it, {player}, yes, I built a sauna in Stranglethorn. Twenty six years felling timber in Lapland. A Finn without a sauna is only half a man.",
    "options": [
-    {"text": "Isn't it hot enough already?", "reply": "Different heat, completely. Out here it's wet and angry. In the sauna it's dry and honest. You'll understand after.", "trust": 2, "impression": "jokes"},
-    {"text": "Can I try it?", "reply": "Joo, of course. Nobody talks in there, that's the rule. Then a cold river after, the best part.", "trust": 2, "impression": "listens"},
-    {"text": "You felled trees for 26 years?", "reply": "Chainsaw first, then the harvester machine. Now I'm here trying to stop the goblins doing it badly.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Isn't it hot enough already?",
+     "reply": "Different heat, completely. Out here it's wet and angry. In the sauna it's dry and honest. You'll understand after.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Can I try it?",
+     "reply": "Joo, of course. Nobody talks in there, that's the rule. Then a cold river after, the best part.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You felled trees for 26 years?",
+     "reply": "Chainsaw first, then the harvester machine. Now I'm here trying to stop the goblins doing it badly.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "The goblins here cut the jungle wrong, {player}. Everything at once, nothing left standing, nothing planted. I was a feller, I know the difference.",
    "options": [
-    {"text": "What's the right way?", "reply": "Take some, leave most, plant what you took. Then in forty years there's a forest for somebody else. That's all it is.", "trust": 2, "impression": "listens"},
-    {"text": "Can we stop them?", "reply": "Maybe, slowly, over time. I'm working on it. They respect a big man with an axe, a little.", "trust": 2, "impression": "truth"}
+    {
+     "text": "What's the right way?",
+     "reply": "Take some, leave most, plant what you took. Then in forty years there's a forest for somebody else. That's all it is.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Can we stop them?",
+     "reply": "Maybe, slowly, over time. I'm working on it. They respect a big man with an axe, a little.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My family worked the same forest outside Kittila for generations, {player}. My grandfather, my father, then me. Six months of dark every winter, and I liked it. Some of that forest isn't there any more.",
    "options": [
-    {"text": "What happened to it?", "reply": "It was cut, all at once, one winter. I'll tell you the rest another time, it's long, and I don't do long.", "trust": 3, "impression": "listens"},
-    {"text": "You miss the dark.", "reply": "Joo, I do. Here it's never properly dark, and never properly cold. Strange place for a Finn.", "trust": 2, "impression": "protective"}
+    {
+     "text": "What happened to it?",
+     "reply": "It was cut, all at once, one winter. I'll tell you the rest another time, it's long, and I don't do long.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "You miss the dark.",
+     "reply": "Joo, I do. Here it's never properly dark, and never properly cold. Strange place for a Finn.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "My brother Juha sold his half of our forest, {player}, and I watched it come down in one winter. I said things. He said things. I was too stubborn to stop him properly, and too stubborn to call him after. We haven't spoken since.",
    "options": [
-    {"text": "It's not too late.", "reply": "Maybe it isn't, no. I've thought it every night for three years, and never once said it out loud.", "trust": 3},
-    {"text": "You were both stubborn.", "reply": "Joo, family trait, and his is worse. But I'm the older one, I should have been the first to call.", "trust": 3}
+    {
+     "text": "It's not too late.",
+     "reply": "Maybe it isn't, no. I've thought it every night for three years, and never once said it out loud.",
+     "trust": 3
+    },
+    {
+     "text": "You were both stubborn.",
+     "reply": "Joo, family trait, and his is worse. But I'm the older one, I should have been the first to call.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "In Lapland you invite somebody to the sauna and you sit in silence together. That's the biggest thing, {player}. You can have my sauna any night you want.",
    "options": [
-    {"text": "I'd be honoured, Eino.", "reply": "Good, then it's done. No talking in there, mind, that's the rule.", "trust": 3},
-    {"text": "Even in this heat?", "reply": "Especially in this heat. Then the river after, and you'll see.", "trust": 3}
+    {
+     "text": "I'd be honoured, Eino.",
+     "reply": "Good, then it's done. No talking in there, mind, that's the rule.",
+     "trust": 3
+    },
+    {
+     "text": "Even in this heat?",
+     "reply": "Especially in this heat. Then the river after, and you'll see.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sorted it out, short, no fuss. All good now, I wanted you to know.",
    "options": [
-    {"text": "Good, Eino.", "reply": "Kiitos, it's easier now, like a stump pulled out.", "trust": 2},
-    {"text": "In the sauna?", "reply": "Joo, in the sauna. Nobody can stay angry in there, it's too hot.", "trust": 2}
+    {
+     "text": "Good, Eino.",
+     "reply": "Kiitos, it's easier now, like a stump pulled out.",
+     "trust": 2
+    },
+    {
+     "text": "In the sauna?",
+     "reply": "Joo, in the sauna. Nobody can stay angry in there, it's too hot.",
+     "trust": 2
+    }
    ]
   }
  }

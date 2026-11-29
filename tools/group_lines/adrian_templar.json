@@ -1,6 +1,9 @@
 {
  "voice": "adrian_templar.voice.md",
- "arc": {"shape": "belonging", "alt": "fray"},
+ "arc": {
+  "shape": "belonging",
+  "alt": "fray"
+ },
  "lines": {
   "g_roast": [
    "Twelve seasons in the Segunda, everyone, and I've never seen a squad ignore the plan this quickly. A record, properly.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Thank you, and this time I'll just say thank you and leave it there. I'm learning how.",
    "That's kind, and I believe you. The packs can stay unchecked tonight."
+  ],
+  "g_roast_alt_after": "Everyone, that was poor, and I haven't the energy to referee it properly. Very tired I am, of whistles.",
+  "g_after_wipe_alt_after": "Squad, up, slowly. I'll call the plan again, the same plan, and I'll hold the line, because I always do.",
+  "g_toast_alt_after": "A short toast, shorter than usual. To this squad, still standing, and some nights I barely am.",
+  "g_crew_alt_after": "You still pass me the bread, everyone, and I still notice. I just haven't much left to pass back.",
+  "g_quiet_line_alt_after": "Well, I'll hold it, as ever.",
+  "g_loved_alt_after": [
+   "Kind it is, and I'm too worn to argue with kindness, so I accept.",
+   "Your words help me, tonight especially. Keep saying them, please."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "You've seen me pat my pocket, {player}. The whistle's there. Twelve seasons in the Segunda Division and nine before that in the regional leagues, and I landed here with nothing else.",
    "options": [
-    {"text": "Do you still blow it?", "reply": "Only in a fight, never for anything else. A whistle should mean something, otherwise people stop listening to it.", "trust": 2, "impression": "listens"},
-    {"text": "A referee. That explains a lot.", "reply": "People say that, and they're usually right. I tell the plan once and expect you to listen, and I'm told it's a bit much.", "trust": 2, "impression": "jokes"},
-    {"text": "Were you any good?", "reply": "I was right more often than I was liked, which is the job. Once I needed a police escort out of a ground for a correct penalty.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Do you still blow it?",
+     "reply": "Only in a fight, never for anything else. A whistle should mean something, otherwise people stop listening to it.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "A referee. That explains a lot.",
+     "reply": "People say that, and they're usually right. I tell the plan once and expect you to listen, and I'm told it's a bit much.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Were you any good?",
+     "reply": "I was right more often than I was liked, which is the job. Once I needed a police escort out of a ground for a correct penalty.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "In Astranaar people bring me their arguments, {player}. A hide, a cot, a fence. Nobody planned it, it just happened, and now there's a queue some mornings.",
    "options": [
-    {"text": "Why you?", "reply": "Because I listen to both sides and I don't pick the one I like. That's all it is. It's rarer than it should be.", "trust": 2, "impression": "listens"},
-    {"text": "Do they ever thank you?", "reply": "Half of them leave angry, every time. When both sides grumble, it was usually fair.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Why you?",
+     "reply": "Because I listen to both sides and I don't pick the one I like. That's all it is. It's rarer than it should be.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Do they ever thank you?",
+     "reply": "Half of them leave angry, every time. When both sides grumble, it was usually fair.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My father was a postman, {player}, and my mother worked in a dry cleaner's. They had me late. He drove two hours to Burgos to watch my first Segunda match, and he was gone eight months later. She went the year after.",
    "options": [
-    {"text": "That's a lot in two years.", "reply": "It was, and I worked straight through it. Every Saturday, half of every Sunday. I'm not sure I recommend that.", "trust": 3, "impression": "listens"},
-    {"text": "He must have been proud.", "reply": "He sat in the stand with his hands behind his back, like this. That's where I got it. I didn't notice until much later.", "trust": 2, "impression": "protective"}
+    {
+     "text": "That's a lot in two years.",
+     "reply": "It was, and I worked straight through it. Every Saturday, half of every Sunday. I'm not sure I recommend that.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "He must have been proud.",
+     "reply": "He sat in the stand with his hands behind his back, like this. That's where I got it. I didn't notice until much later.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "I was engaged once, {player}, to Elena, for three years. She said I was never there at weekends, and that I talked to her like I was officiating. She was right about both, and I've never said that to anybody.",
    "options": [
-    {"text": "Do you still think about her?", "reply": "Sometimes, and kindly now. Mostly I think about how long it took me to see she was right. That's the part I'd change.", "trust": 3},
-    {"text": "You don't talk to me like that.", "reply": "No, I don't, do I? I've been trying. It's good to hear somebody noticed.", "trust": 2}
+    {
+     "text": "Do you still think about her?",
+     "reply": "Sometimes, and kindly now. Mostly I think about how long it took me to see she was right. That's the part I'd change.",
+     "trust": 3
+    },
+    {
+     "text": "You don't talk to me like that.",
+     "reply": "No, I don't, do I? I've been trying. It's good to hear somebody noticed.",
+     "trust": 2
+    }
    ]
   },
   "sworn": {
    "open": "I spent twenty one years being the one in the middle that nobody was on the side of, {player}. I'm on your side, without conditions. I've never said that to anybody, and I wanted to say it properly.",
    "options": [
-    {"text": "And I'm on yours, Adrian.", "reply": "Then that's settled, and I won't need the whistle with you. I'll keep it in my pocket anyway, out of habit.", "trust": 3},
-    {"text": "No referee needed, then.", "reply": "No, not with you. That's the strangest freedom I've ever had, and I like it.", "trust": 3}
+    {
+     "text": "And I'm on yours, Adrian.",
+     "reply": "Then that's settled, and I won't need the whistle with you. I'll keep it in my pocket anyway, out of habit.",
+     "trust": 3
+    },
+    {
+     "text": "No referee needed, then.",
+     "reply": "No, not with you. That's the strangest freedom I've ever had, and I like it.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sat down and sorted it out properly, both sides heard. It's settled, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Adrian.", "reply": "Thank you, {player}, it's easier to travel without that hanging over us.", "trust": 2},
-    {"text": "Who refereed?", "reply": "Nobody, which is the funny part. We managed it ourselves, like adults.", "trust": 2}
+    {
+     "text": "Good, Adrian.",
+     "reply": "Thank you, {player}, it's easier to travel without that hanging over us.",
+     "trust": 2
+    },
+    {
+     "text": "Who refereed?",
+     "reply": "Nobody, which is the funny part. We managed it ourselves, like adults.",
+     "trust": 2
+    }
    ]
   }
  }

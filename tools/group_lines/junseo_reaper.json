@@ -1,6 +1,9 @@
 {
  "voice": "junseo_reaper.voice.md",
- "arc": {"shape": "settle", "alt": "burnout"},
+ "arc": {
+  "shape": "settle",
+  "alt": "burnout"
+ },
  "lines": {
   "g_roast": [
    "Nine years on the line in Busan, everyone, and the foreman never once saw a shift this disorganised. He'd have had a heart attack.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Thank you, really, and I believe it, which is new for me.",
    "Okay, I'll keep that, without carving anything."
+  ],
+  "g_roast_alt_after": "Everyone, that was bad, and my arms won't let me say how bad. Aigo, my arms.",
+  "g_after_wipe_alt_after": "Everyone down, so rise slowly. I'll work again tomorrow, I always do, but my body's counting the hours now.",
+  "g_toast_alt_after": "A short toast, sitting. To all of you, who still make me rest, and to resting, which I'm bad at.",
+  "g_crew_alt_after": "I know all your names, everyone, and all your families. I'm wearing out, like a machine, and I wanted you to know.",
+  "g_quiet_line_alt_after": "Well, that's another shift done.",
+  "g_loved_alt_after": [
+   "Hearing that is easier than the factory, much easier.",
+   "Gamsahamnida, really, I'll sit with that a while."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "This is easier than the factory, {player}, really, all of it. Nine years on a shipyard line in Busan, mostly nights, the same two motions ten thousand times a shift.",
    "options": [
-    {"text": "Easier? It's a war out here.", "reply": "Here people stop sometimes. On the line nobody stopped, ever. So yes, easier, even with the monsters.", "trust": 2, "impression": "truth"},
-    {"text": "What did you make?", "reply": "Welds, on hull sections. You never see the ship. I saw one launched once, on television, and I couldn't tell which bit was mine.", "trust": 2, "impression": "listens"},
-    {"text": "You deserve a holiday.", "reply": "Ha, maybe I do. What happens on one, though? Somebody will have to show me.", "trust": 2, "impression": "jokes"}
+    {
+     "text": "Easier? It's a war out here.",
+     "reply": "Here people stop sometimes. On the line nobody stopped, ever. So yes, easier, even with the monsters.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What did you make?",
+     "reply": "Welds, on hull sections. You never see the ship. I saw one launched once, on television, and I couldn't tell which bit was mine.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You deserve a holiday.",
+     "reply": "Ha, maybe I do. What happens on one, though? Somebody will have to show me.",
+     "trust": 2,
+     "impression": "jokes"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "I carve wood now, {player}, every rest. I'm terrible at it. That's the point. It can't be hurried, and nobody can make me do it faster.",
    "options": [
-    {"text": "What are you making?", "reply": "A bird, I think. It looks like a potato. In a month it might look like a bird, or a better potato.", "trust": 2, "impression": "jokes"},
-    {"text": "Can I see?", "reply": "Okay, but don't laugh, here it is. You're laughing, but it's okay, it's a kind laugh.", "trust": 2, "impression": "listens"}
+    {
+     "text": "What are you making?",
+     "reply": "A bird, I think. It looks like a potato. In a month it might look like a bird, or a better potato.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Can I see?",
+     "reply": "Okay, but don't laugh, here it is. You're laughing, but it's okay, it's a kind laugh.",
+     "trust": 2,
+     "impression": "listens"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My parents are in Busan, {player}. My father carried fish at the market, my mother sewed. I sent them money every month, every month for nine years. That's why I worked the nights. I don't know if they're on any list.",
    "options": [
-    {"text": "They'd be proud of you.", "reply": "Maybe they would. My mother would say I'm too thin, and she'd be right. She'd make kimchi until I was fat.", "trust": 3, "impression": "protective"},
-    {"text": "We could look for them.", "reply": "Busan is very far from anywhere here, maybe past the ice. But thank you. Nobody's offered before.", "trust": 2, "impression": "listens"}
+    {
+     "text": "They'd be proud of you.",
+     "reply": "Maybe they would. My mother would say I'm too thin, and she'd be right. She'd make kimchi until I was fat.",
+     "trust": 3,
+     "impression": "protective"
+    },
+    {
+     "text": "We could look for them.",
+     "reply": "Busan is very far from anywhere here, maybe past the ice. But thank you. Nobody's offered before.",
+     "trust": 2,
+     "impression": "listens"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "In a fight my body moves before I decide, {player}. Nine years of the same motions, and now it kills things without asking me. It keeps us alive, and I didn't choose any of it. That's why I carve, because I choose every cut.",
    "options": [
-    {"text": "You're still choosing who to protect.", "reply": "Am I really? I never thought of it like that, and thank you for it.", "trust": 3},
-    {"text": "That must be frightening.", "reply": "It is, very. Nobody else has heard it from me. It's easier, saying it.", "trust": 3}
+    {
+     "text": "You're still choosing who to protect.",
+     "reply": "Am I really? I never thought of it like that, and thank you for it.",
+     "trust": 3
+    },
+    {
+     "text": "That must be frightening.",
+     "reply": "It is, very. Nobody else has heard it from me. It's easier, saying it.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "I'm going to carve you something, {player}. It'll take a long time, maybe a year, because I'll do every cut slowly, by choice. It'll be the first thing I've ever made that I meant.",
    "options": [
-    {"text": "I'll wait as long as it takes, Jun-seo.", "reply": "Good, because it'll be a long wait. Thank you, really.", "trust": 3},
-    {"text": "As long as it's not a potato.", "reply": "Ha, no promises. It might be a very meaningful potato.", "trust": 3}
+    {
+     "text": "I'll wait as long as it takes, Jun-seo.",
+     "reply": "Good, because it'll be a long wait. Thank you, really.",
+     "trust": 3
+    },
+    {
+     "text": "As long as it's not a potato.",
+     "reply": "Ha, no promises. It might be a very meaningful potato.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I talked and sorted it, quietly. It's okay now, and I wanted you to know.",
    "options": [
-    {"text": "Good, Jun-seo.", "reply": "Thank you, it's easier now. Like the end of a shift.", "trust": 2},
-    {"text": "Did you carve them anything?", "reply": "A small thing, like a potato. They kept it anyway.", "trust": 2}
+    {
+     "text": "Good, Jun-seo.",
+     "reply": "Thank you, it's easier now. Like the end of a shift.",
+     "trust": 2
+    },
+    {
+     "text": "Did you carve them anything?",
+     "reply": "A small thing, like a potato. They kept it anyway.",
+     "trust": 2
+    }
    ]
   }
  }

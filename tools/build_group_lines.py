@@ -221,7 +221,8 @@ def check(data, args, orient):
                     bad.append(f"{rid}: arc {k} '{arc[k]}' isn't a shape the game knows ({', '.join(ARC_SHAPES)})")
             need += list(ARC_KEYS) + [f"{k}_after" for k in AFTER]
             if arc.get("alt"):
-                need += ["alt_turn", "alt_become"]
+                # the changed everyday voice for someone who ended on the other road (world.group_dynamics.line_opts)
+                need += ["alt_turn", "alt_become"] + [f"{k}_alt_after" for k in AFTER]
         else:
             bad.append(f"{rid}: no arc (a shape, or anchor: true)")
         if orient.get(rid):

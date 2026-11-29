@@ -1,6 +1,9 @@
 {
  "voice": "mateo_starcaller.voice.md",
- "arc": {"shape": "redemption", "alt": "homesick"},
+ "arc": {
+  "shape": "redemption",
+  "alt": "homesick"
+ },
  "lines": {
   "g_roast": [
    "Seventeen years on a mountaintop keeping a telescope pointed at the right bit of sky, chiquillos, and you can't keep a party pointed at the right bit of road.",
@@ -137,6 +140,15 @@
   "g_loved_after": [
    "Gracias, po, and I believe it, first time, which is new for me.",
    "Ay, that's lovely, and I'll keep it. I'll write it next to the star chart."
+  ],
+  "g_roast_alt_after": "Chiquillos, that fight was like clouds over the Atacama, po, ruining everything and leaving me thinking of home.",
+  "g_after_wipe_alt_after": "Everybody down, ya, lie back and look up. I'll find you the stars that look like Chile, while we catch our breath.",
+  "g_toast_alt_after": "A short one, po. To the southern stars, chiquillos, and to the ones that look like home.",
+  "g_crew_alt_after": "You lot are my nights now, chiquillos, and I'm grateful. But half of me is still on that mountain with the mirror.",
+  "g_quiet_line_alt_after": "Well, the Cross is up tonight, almost.",
+  "g_loved_alt_after": [
+   "Gracias, po, that's lovely. It sounds like something my sister would say.",
+   "Ya, thank you, chiquillo. I'll keep it with the stars."
   ]
  },
  "history": [
@@ -145,9 +157,24 @@
    "stage": 0,
    "open": "Look up, {player}, go on, look, just once. Seventeen years I worked on a mountaintop above the Elqui valley in Chile. Technician, not astronomer, people always get that wrong.",
    "options": [
-    {"text": "What's the difference?", "reply": "The astronomers get the credit and I kept the telescope working, po. Mirrors, cooling, dust, a hundred cables. Without me, they'd have been looking at a very expensive tube.", "trust": 2, "impression": "listens"},
-    {"text": "Okay, Mr Astronomer.", "reply": "Ay, no, you did that on purpose, I can see it. Fine, I'll forgive you, but only because the sky's good tonight.", "trust": 2, "impression": "jokes"},
-    {"text": "The sky's different here, isn't it?", "reply": "Completely, po, every star in the wrong place. I spent my first winter on my back in the grass learning it from scratch. Happiest I'd been in years.", "trust": 2, "impression": "truth"}
+    {
+     "text": "What's the difference?",
+     "reply": "The astronomers get the credit and I kept the telescope working, po. Mirrors, cooling, dust, a hundred cables. Without me, they'd have been looking at a very expensive tube.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Okay, Mr Astronomer.",
+     "reply": "Ay, no, you did that on purpose, I can see it. Fine, I'll forgive you, but only because the sky's good tonight.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "The sky's different here, isn't it?",
+     "reply": "Completely, po, every star in the wrong place. I spent my first winter on my back in the grass learning it from scratch. Happiest I'd been in years.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -155,8 +182,18 @@
    "stage": 1,
    "open": "I'm making a map of this sky, {player}, drawn properly. A sky is a calendar and a clock and a compass, and nobody here has written it down the way we would. Eleven months in, ya.",
    "options": [
-    {"text": "Can I see it?", "reply": "Oye, of course, nobody ever asks! Here, this is the part I'm proudest of, the two moons' paths. Don't spill anything on it, po.", "trust": 2, "impression": "listens"},
-    {"text": "What happens when it's finished?", "reply": "Then anybody can find their way home at night, wherever home is. That's the point of a map, chiquillo, it's for other people.", "trust": 2, "impression": "truth"}
+    {
+     "text": "Can I see it?",
+     "reply": "Oye, of course, nobody ever asks! Here, this is the part I'm proudest of, the two moons' paths. Don't spill anything on it, po.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "What happens when it's finished?",
+     "reply": "Then anybody can find their way home at night, wherever home is. That's the point of a map, chiquillo, it's for other people.",
+     "trust": 2,
+     "impression": "truth"
+    }
    ]
   },
   {
@@ -164,8 +201,18 @@
    "stage": 2,
    "open": "My wife Paula is a nurse in La Serena, {player}, and we have two girls, Antonia and Josefa. They thought my mountain was boring. I agreed with them, po, and I went up anyway, every month.",
    "options": [
-    {"text": "What are your girls like?", "reply": "Antonia argues with everybody, like me, and Josefa draws all day, better than me. I keep their names in my pocket, written on paper. It's a silly habit, ya.", "trust": 3, "impression": "listens"},
-    {"text": "That's not silly.", "reply": "No, maybe not. It's the only map I carry that I didn't make myself.", "trust": 2, "impression": "protective"}
+    {
+     "text": "What are your girls like?",
+     "reply": "Antonia argues with everybody, like me, and Josefa draws all day, better than me. I keep their names in my pocket, written on paper. It's a silly habit, ya.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "That's not silly.",
+     "reply": "No, maybe not. It's the only map I carry that I didn't make myself.",
+     "trust": 2,
+     "impression": "protective"
+    }
    ]
   }
  ],
@@ -173,22 +220,46 @@
   "friend": {
    "open": "I loved the sky more easily than I loved being home, {player}. I knew it, and I went up the mountain anyway, month after month. Paula held everything together while I was gone. I'm not proud of that, and this is the first time it's been spoken.",
    "options": [
-    {"text": "You can still go home to them.", "reply": "Inshallah, as a friend of mine says. If they came through, I'd walk any distance. And this time I'd stay on the ground.", "trust": 3},
-    {"text": "Thank you for telling me.", "reply": "Gracias for listening, po. It's easier to say under a sky I didn't use to hide in.", "trust": 3}
+    {
+     "text": "You can still go home to them.",
+     "reply": "Inshallah, as a friend of mine says. If they came through, I'd walk any distance. And this time I'd stay on the ground.",
+     "trust": 3
+    },
+    {
+     "text": "Thank you for telling me.",
+     "reply": "Gracias for listening, po. It's easier to say under a sky I didn't use to hide in.",
+     "trust": 3
+    }
    ]
   },
   "sworn": {
    "open": "I'm naming a star after you, {player}, a bright one, in the south, where I'll see it every night. On the mountain I'd only have done that for family. That's what you are now, po.",
    "options": [
-    {"text": "I'd be honoured, Mateo.", "reply": "Then it's done, ya. When I finish the map, your name goes on it, in ink.", "trust": 3},
-    {"text": "Make sure it's not a dim one.", "reply": "Ha, the brightest in its corner, I promise, I checked the magnitude twice.", "trust": 3}
+    {
+     "text": "I'd be honoured, Mateo.",
+     "reply": "Then it's done, ya. When I finish the map, your name goes on it, in ink.",
+     "trust": 3
+    },
+    {
+     "text": "Make sure it's not a dim one.",
+     "reply": "Ha, the brightest in its corner, I promise, I checked the magnitude twice.",
+     "trust": 3
+    }
    ]
   },
   "reconciled": {
    "open": "{name} and I sat down under the sky and sorted it out, po, calmly. All good now, and I wanted you to hear it from me.",
    "options": [
-    {"text": "Good, Mateo.", "reply": "Gracias, it feels lighter, like a cloud moving off.", "trust": 2},
-    {"text": "Did you show them the stars?", "reply": "Of course, for an hour, and they stayed. That's how I knew we were fine.", "trust": 2}
+    {
+     "text": "Good, Mateo.",
+     "reply": "Gracias, it feels lighter, like a cloud moving off.",
+     "trust": 2
+    },
+    {
+     "text": "Did you show them the stars?",
+     "reply": "Of course, for an hour, and they stayed. That's how I knew we were fine.",
+     "trust": 2
+    }
    ]
   }
  }
