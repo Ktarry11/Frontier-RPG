@@ -652,6 +652,11 @@ class PortalManager:
                 (98, 58): ("Loftwood", 60, 103),                # up the lift into the Sunmother: arrive (60,101)
                 (22, 96): ("The Glimmerpools", 42, 77),         # down into the pool grotto under the Sanctuary
                 (60, 150): ("Rootmother's Hollow", 46, 89),     # down among the fastest tree's roots
+                (110, 178): ("The Lenswold", 100, 7),           # down the Long Branch: arrive (100,5)
+            },
+            # ===== THE LENSWOLD (docs/lenswold_brief.md): the route's fourth map, 15-20 =====
+            "The Lenswold": {
+                (100, 2): ("The Gilded Canopy", 110, 177),      # back up the Long Branch: arrive (110,175)
             },
             "The Glimmerpools": {(42, 77): ("The Gilded Canopy", 22, 101)},
             "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
