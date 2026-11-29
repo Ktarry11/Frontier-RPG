@@ -8381,5 +8381,361 @@
     ]
    ]
   }
+ },
+ {
+  "id": "off_the_falls",
+  "cast": [
+   "renata_rogue",
+   "hana_shaman",
+   "ratih_ranger"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "renata_rogue",
+    "Okay, crew, thirty metres down, a deep pool at the bottom, I checked it. Who's jumping first, I'll count."
+   ],
+   [
+    "hana_shaman",
+    "Chur, I'll go! I've jumped off worse at Piha. Feet first, arms in, sorted."
+   ],
+   [
+    "ratih_ranger",
+    "Hm, or we walk down the path. Quietly, nobody makes a splash the whole valley hears."
+   ],
+   [
+    "renata_rogue",
+    "Two jumpers, one walker. {player}, who goes first?"
+   ]
+  ],
+  "choice": {
+   "asker": "renata_rogue",
+   "options": [
+    {
+     "text": "Renata jumps first.",
+     "impression": "backs_me",
+     "trust": {
+      "renata_rogue": 1
+     },
+     "reply": [
+      [
+       "renata_rogue",
+       "Que padre, straps checked. Three, two, one, andale!"
+      ],
+      [
+       "hana_shaman",
+       "Mate, clean entry, I'm next!"
+      ]
+     ]
+    },
+    {
+     "text": "Hana goes first.",
+     "impression": "jokes",
+     "trust": {
+      "hana_shaman": 1
+     },
+     "reply": [
+      [
+       "hana_shaman",
+       "Watch and learn, team, feet first!"
+      ],
+      [
+       "renata_rogue",
+       "Ha, good form, guey. Little bit of splash."
+      ]
+     ]
+    },
+    {
+     "text": "Ratih's path.",
+     "impression": "responsible",
+     "trust": {
+      "ratih_ranger": 1
+     },
+     "reply": [
+      [
+       "ratih_ranger",
+       "Good, walk where I walk."
+      ],
+      [
+       "renata_rogue",
+       "Chale, okay, but I'm jumping on the way back."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "hana_shaman",
+     "Nobody, then we all go at once, mate, and the valley can hear what it likes."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "three_on_the_road",
+  "cast": [
+   "marisol_priest",
+   "freja_priest",
+   "liam_suncleric"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "marisol_priest",
+    "Three wounded on the forest road. Three of us. I'm going to say who takes whom, unless anyone objects, calmly."
+   ],
+   [
+    "freja_priest",
+    "I object, obviously. The woman's in labour, she's mine. I don't care what else is happening."
+   ],
+   [
+    "liam_suncleric",
+    "I'll take the big bloke with the leg, mate. He's scared, he needs someone talking him down."
+   ],
+   [
+    "marisol_priest",
+    "Three healers, three patients, one plan. {player}, who decides?"
+   ]
+  ],
+  "choice": {
+   "asker": "marisol_priest",
+   "options": [
+    {
+     "text": "Marisol runs the triage.",
+     "impression": "responsible",
+     "trust": {
+      "marisol_priest": 1
+     },
+     "reply": [
+      [
+       "marisol_priest",
+       "Good, freja, the mother. Liam, the leg. I've got the boy. Keep talking to them."
+      ],
+      [
+       "freja_priest",
+       "Ha, point to you, go."
+      ]
+     ]
+    },
+    {
+     "text": "Freja takes the birth, then decide.",
+     "impression": "truth",
+     "trust": {
+      "freja_priest": 1
+     },
+     "reply": [
+      [
+       "freja_priest",
+       "Thank you, right, everybody else out of my light."
+      ],
+      [
+       "marisol_priest",
+       "Ya, I'll take the boy. Liam, the leg."
+      ]
+     ]
+    },
+    {
+     "text": "Liam calms them all first.",
+     "impression": "listens",
+     "trust": {
+      "liam_suncleric": 1
+     },
+     "reply": [
+      [
+       "liam_suncleric",
+       "Righto, everyone, breathe out loud for me. We've got you, all three."
+      ],
+      [
+       "marisol_priest",
+       "He's good at that. I'm going to start on the boy now."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "liam_suncleric",
+     "Nobody, then we each grab one and sort it as we go, like a Saturday night on the ambos."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "up_all_night",
+  "cast": [
+   "valentina_starcaller",
+   "astrid_starcaller",
+   "lucia_suncleric"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "valentina_starcaller",
+    "Chiquillos, there's a meteor shower tonight! Big one, we stay up all night by the lake, no lights, cachai?"
+   ],
+   [
+    "astrid_starcaller",
+    "All night is fine. Quietly, lying down. Nobody talking for at least an hour at a time."
+   ],
+   [
+    "lucia_suncleric",
+    "All night, ai, my loves, I'm up at dawn to pray. Wake me for the best one, and I'll bless the whole sky."
+   ],
+   [
+    "valentina_starcaller",
+    "Three people, one night. {player}, how do we do it?"
+   ]
+  ],
+  "choice": {
+   "asker": "valentina_starcaller",
+   "options": [
+    {
+     "text": "Valentina gives a tour all night.",
+     "impression": "backs_me",
+     "trust": {
+      "valentina_starcaller": 1
+     },
+     "reply": [
+      [
+       "valentina_starcaller",
+       "Bacan, okay, first, see that bright one? I named it."
+      ],
+      [
+       "astrid_starcaller",
+       "She's going to talk all night. Ja, it's fine."
+      ]
+     ]
+    },
+    {
+     "text": "Astrid's way, quiet.",
+     "impression": "listens",
+     "trust": {
+      "astrid_starcaller": 1
+     },
+     "reply": [
+      [
+       "astrid_starcaller",
+       "Good, lie down. Look up, wait."
+      ],
+      [
+       "valentina_starcaller",
+       "Ay, okay, quiet. Oh, meteor, sorry, sorry."
+      ]
+     ]
+    },
+    {
+     "text": "Wake Lucia for the best one.",
+     "impression": "jokes",
+     "trust": {
+      "lucia_suncleric": 1
+     },
+     "reply": [
+      [
+       "lucia_suncleric",
+       "Graca a Deus. Wake me gently, querida."
+      ],
+      [
+       "valentina_starcaller",
+       "I'll wake you for the biggest! I promise, po!"
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "lucia_suncleric",
+     "Nobody, then we take turns, and whoever's awake shouts when a big one comes."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "three_kitchens_one_fire",
+  "cast": [
+   "renata_rogue",
+   "marisol_priest",
+   "valentina_starcaller"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "renata_rogue",
+    "Okay, guey, three of us and one fire. I'm making tacos al pastor. I found something that's almost pineapple."
+   ],
+   [
+    "marisol_priest",
+    "Ajiaco, Renata, it takes three hours, I'm going to start now, and I'll narrate every step."
+   ],
+   [
+    "valentina_starcaller",
+    "Empanadas, po, baked, with pebre! We can do them in the ashes!"
+   ],
+   [
+    "renata_rogue",
+    "Three kitchens, one fire. {player}, whose dinner?"
+   ]
+  ],
+  "choice": {
+   "asker": "renata_rogue",
+   "options": [
+    {
+     "text": "Renata's tacos.",
+     "impression": "backs_me",
+     "trust": {
+      "renata_rogue": 1
+     },
+     "reply": [
+      [
+       "renata_rogue",
+       "Que padre, two minutes a taco, guey."
+      ],
+      [
+       "valentina_starcaller",
+       "Bacan, I'll do the salsa, po."
+      ]
+     ]
+    },
+    {
+     "text": "Marisol's ajiaco.",
+     "impression": "listens",
+     "trust": {
+      "marisol_priest": 1
+     },
+     "reply": [
+      [
+       "marisol_priest",
+       "Gracias, I'm adding the potatoes now. Three kinds, keep talking to me."
+      ],
+      [
+       "renata_rogue",
+       "Three hours, chale. Okay, worth it."
+      ]
+     ]
+    },
+    {
+     "text": "Valentina's empanadas.",
+     "impression": "jokes",
+     "trust": {
+      "valentina_starcaller": 1
+     },
+     "reply": [
+      [
+       "valentina_starcaller",
+       "Ja, everybody fold one! Like this, po!"
+      ],
+      [
+       "marisol_priest",
+       "Yours is falling apart, mija. Let me fix it."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "marisol_priest",
+     "Nobody, then all three, and we eat at midnight. I've done longer shifts."
+    ]
+   ]
+  }
  }
 ]
