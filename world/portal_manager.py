@@ -189,10 +189,12 @@ class PortalManager:
                 (32, 58): ("Durotar", 112, 35),
                 (32, 6): ("Undercity Zeppelin Tower", 32, 11),
                 (58, 32): ("Grom'gol Zeppelin Tower", 32, 11),
+                (6, 32): ("Aurelion", 232, 62),                     # the west berth: the airship up to Aurelion
             },
             "Undercity Zeppelin Tower": {
                 (32, 58): ("Eastern Tirisfal", 21, 97),
                 (32, 6): ("Zeppelin Tower", 32, 11),
+                (58, 32): ("Aurelion", 231, 72),                    # the east berth: the airship up to Aurelion
             },
 
             # ===== THE BARRENS =====
@@ -645,7 +647,7 @@ class PortalManager:
                 (122, 110): ("The Severed Vein", 40, 81),       # down into the crack under the Pylon Fields
                 (134, 162): ("The Hanging Deep", 90, 7),        # down the Tether's chains onto Veyl: arrive (90,5)
                 (116, 178): ("The Gilded Canopy", 108, 7),      # across the Long Bough: arrive (108,5)
-                (1, 144): ("The North Shardcut", 75, 5),        # west over the Cutters' Span: arrive (75,5)
+                (1, 144): ("The North Shardcut", 75, 7),        # west over the Cutters' Span: arrive (75,5)
             },
             # ===== THE GILDED CANOPY (docs/gilded_canopy_brief.md): the route's third map, 10-16 =====
             "The Gilded Canopy": {
@@ -663,33 +665,47 @@ class PortalManager:
                 (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
                 (100, 200): ("The Meridian Athenaeum", 85, 134),  # the Athenaeum's door: arrive (85,134)
                 (198, 123): ("The Coffer Ring", 5, 46),         # out along the light bridge off Drift B: arrive (5,46)
-                (1, 32): ("The South Shardcut", 152, 144),      # west over the Hoist Bridge: arrive (152,144)
+                (1, 32): ("The South Shardcut", 152, 146),      # west over the Hoist Bridge: arrive (152,144)
+                (130, 218): ("The Crownlands", 100, 7),         # down the Crown Stair: arrive (100,5)
             },
             # ===== THE COFFER RING (docs/coffer_ring_brief.md): the island off the Lenswold, 18-22 =====
             "The Coffer Ring": {
                 (1, 46): ("The Lenswold", 193, 122),            # back along the light bridge to Drift B
                 (16, 112): ("The Underhang", 40, 74),           # down under the Gnawed Rim
                 (48, 160): ("The Bonded Vaults", 9, 40),        # down the loading stair under the Tithe Yards
+                (184, 186): ("The Crownlands", 193, 234),       # up the Sunward Causeway: arrive (193,232)
             },
             "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112)},
             "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
             # ===== THE SHARDCUT (docs/shardcut_brief.md): the crystal quarries, 9-17, cut in half by Low Hoist =====
             "The North Shardcut": {
-                (75, 1): ("The Shattered Reaches", 5, 144),     # back over the Cutters' Span: arrive (5,144)
-                (75, 198): ("Low Hoist", 35, 5),                # down the haul road into town: arrive (35,5)
-                (26, 160): ("The Old Workings", 6, 40),         # into the abandoned mine off the haul road
+                (75, 1): ("The Shattered Reaches", 5, 146),     # back over the Cutters' Span: arrive (5,144)
+                (75, 198): ("Low Hoist", 35, 7),                # down the haul road into town: arrive (35,5)
+                (26, 160): ("The Old Workings", 6, 42),         # into the abandoned mine off the haul road
             },
             "Low Hoist": {
-                (35, 1): ("The North Shardcut", 75, 194),       # back up the haul road: arrive (75,194)
-                (118, 72): ("The South Shardcut", 5, 40),       # out the east gate: arrive (5,40)
+                (35, 1): ("The North Shardcut", 75, 196),       # back up the haul road: arrive (75,194)
+                (118, 72): ("The South Shardcut", 5, 42),       # out the east gate: arrive (5,40)
             },
             "The South Shardcut": {
-                (1, 40): ("Low Hoist", 114, 72),                # back to town: arrive (114,72)
-                (152, 148): ("The Lenswold", 5, 32),            # over the Hoist Bridge: arrive (5,32)
-                (186, 96): ("The Seam Heart", 80, 11),          # down along the vein under the Brightvein
+                (1, 40): ("Low Hoist", 114, 74),                # back to town: arrive (114,72)
+                (152, 148): ("The Lenswold", 5, 34),            # over the Hoist Bridge: arrive (5,32)
+                (186, 96): ("The Seam Heart", 80, 12),          # down along the vein under the Brightvein
             },
             "The Old Workings": {(4, 40): ("The North Shardcut", 29, 160)},
             "The Seam Heart": {(80, 8): ("The South Shardcut", 183, 96)},
+            # ===== THE CROWNLANDS (docs/crownlands_brief.md): the route's last map, 18-24, on to Aurelion =====
+            "The Crownlands": {
+                (100, 2): ("The Lenswold", 130, 216),           # back up the Crown Stair: arrive (130,214)
+                (194, 114): ("Ardenhall", 5, 52),               # through House Ardenne's gate: arrive (5,50)
+                (20, 86): ("The Folly Grottoes", 6, 38),        # down into the grottoes under the Hanging Gardens
+                (28, 214): ("The Levy Vaults", 48, 77),         # down the stair under the Valcrest Bastide
+                (100, 258): ("Aurelion", 130, 10),               # through the north gate: arrive (130,8)
+                (198, 232): ("The Coffer Ring", 180, 185),      # down the Sunward Causeway: arrive (180,183)
+            },
+            "Ardenhall": {(1, 50): ("The Crownlands", 189, 116)},
+            "The Folly Grottoes": {(4, 36): ("The Crownlands", 22, 90)},
+            "The Levy Vaults": {(48, 77): ("The Crownlands", 30, 210)},
             # The Meridian Athenaeum (tools/handbuilt_meridian_athenaeum.py): two floors, a stair between, a fast exit
             "The Meridian Athenaeum": {
                 (85, 139): ("The Lenswold", 100, 198),          # out of the door: arrive (100,197)
@@ -926,6 +942,11 @@ class PortalManager:
             "Aurelion": {
                 (130, 246): ("The Celestial Expanse", 226, 9),      # down the sky-bridge: arrive (226,7) at its foot
                 (230, 87): ("The Ascendant Bastions", 10, 208),     # the free skiff from the Skydocks: arrive (10,206) at the wreck
+                (130, 4): ("The Crownlands", 100, 255),             # out of the north gate: arrive (100,253)
+                # the airships down to the Horde (Kyle, 29 Nov 2026), landing on the towers' free berths (written 2
+                # tiles south of where you land, as the towers' own entries are)
+                (237, 60): ("Zeppelin Tower", 9, 34),               # to Orgrimmar's tower, its west berth
+                (236, 70): ("Undercity Zeppelin Tower", 55, 34),    # to the Undercity's tower, its east berth
             },
             "The Ascendant Bastions": {
                 (4, 206): ("Aurelion", 224, 88),                    # the free skiff home: arrive (224,86) on the Skydocks

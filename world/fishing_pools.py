@@ -69,6 +69,8 @@ ZONE_POOLS = {
     "north_shardcut": ("pool_fresh",),                     # the sump pools and the flooded quarry face (29 Nov 2026)
     "south_shardcut": ("pool_fresh",),                     # the violet sump pools (29 Nov 2026)
     "low_hoist": ("pool_fresh",),                          # the Assay Yard's cistern (29 Nov 2026)
+    "crownlands": ("pool_fresh",),                         # the Sun Road's canals and the temple pool (29 Nov 2026)
+    "ardenhall": ("pool_fresh",),                          # the parterre canal (29 Nov 2026)
     "lenswold": ("pool_fresh",),                           # the old reflecting pools on the terraces (28 Nov 2026)
     "gilded_canopy": ("pool_fresh",),                      # the forest floor's pools and the Sanctuary's (28 Nov 2026)
     "anchorfields": ("pool_fresh",),                       # the Estates' pool, the coolant pond, Tiltside's spring

@@ -5,8 +5,8 @@ CROSS floating over the ground far below.
 ARCHETYPE: THE CROSS (hub + four arms).  Kyle's call: it is the continent's transport node, so every arm is a gate.
     N arm  - airship berth 1  -> the other tower's north berth (Orgrimmar <-> Undercity shuttle)
     S arm  - the stair head   -> down to the ground (Durotar / Eastern Tirisfal)
-    E arm  - airship berth 2  - RESERVED (Grom'gol / Stranglethorn route), empty berth for now
-    W arm  - airship berth 3  - RESERVED (Thunder Bluff route), empty berth for now
+    E arm  - airship berth 2  - the Stranglethorn run to Grom'gol (Durotar); the airship to Aurelion (Tirisfal)
+    W arm  - airship berth 3  - the airship to Aurelion (Durotar, 29 Nov 2026; it was held for Thunder Bluff)
 One octagonal hub in the middle holds the engine works and four searchlight towers; each arm is a 9-wide gangway ending in a
 15-wide docking apron.  Everything outside the deck is a sheer drop (collision "cliff", painted as haze over the far ground).
 
@@ -47,11 +47,11 @@ LIVE_PORTALS = ("N", "S", "E")
 
 SITES = {
     "Zeppelin Tower": dict(region="Durotar", slug="zeppelin_tower", skin="orc", baked=BAKED_DIR,
-                           live=("N", "S", "E"),
+                           live=("N", "S", "E", "W"),          # W: the airship to Aurelion (29 Nov 2026)
                            desc="A creaking tower of lashed timber outside Orgrimmar's gates. "
                                 "Its airships run to the Undercity, and the berths to either side are waiting for more routes."),
     "Undercity Zeppelin Tower": dict(region="Eastern Kingdoms - Lordaeron", slug="undercity_zeppelin_tower",
-                                     skin="forsaken", baked=BAKED_DIR + "_forsaken", live=("N", "S"),
+                                     skin="forsaken", baked=BAKED_DIR + "_forsaken", live=("N", "S", "E"),   # E: Aurelion
                                      desc="The Horde's mooring tower above the Tirisfal glades, bolted together by goblin hands. "
                                           "Airships from Orgrimmar dock at the north berth."),
     # The far end of the Stranglethorn run. Same deck, same orc skin, and only two live arms: the
@@ -236,7 +236,11 @@ def _dress(L, kit):
 #: out of Durotar are told apart at a glance from the deck. Kyle, 2026-10-31: "the east one goes
 #: to grom'gol. Can we recolour a horde zepplin and put it there?"
 SHIPS = {"orc": CP + "zeppelin_orc.png", "forsaken": CP + "zeppelin_undead.png",
-         "jungle": CP + "zeppelin_orc_jungle.png"}
+         "jungle": CP + "zeppelin_orc_jungle.png",
+         "aetherian": "assets/buildings/ae_airship_liner.png"}     # the Aurelion run (29 Nov 2026)
+#: which livery is moored at each side berth, per site: the ship flies the colours of where it goes
+SIDE_SHIPS = {"Zeppelin Tower": {"E": "jungle", "W": "aetherian"},
+              "Undercity Zeppelin Tower": {"E": "aetherian"}}
 
 
 def _ship(L, skin, height=8, cx=32, base_y=8):
@@ -258,8 +262,10 @@ def build_layout(site="Zeppelin Tower"):
     # coming" - bollards, a crate and nothing moored. An empty berth over a live portal is why
     # the run was invisible from the deck. The east ship flies the jungle livery because that is
     # where it goes; the north one stays Horde red for the Undercity shuttle.
-    if "E" in SITES[site].get("live", ()):
-        _ship(L, "jungle", cx=54, base_y=32)
+    # Since the Aurelion run (29 Nov 2026) the side berths fly different routes per site: SIDE_SHIPS says which.
+    for arm, livery in SIDE_SHIPS.get(site, {}).items():
+        if arm in SITES[site].get("live", ()):
+            _ship(L, livery, cx=54 if arm == "E" else 10, base_y=32)
     return L
 
 
