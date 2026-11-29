@@ -660,6 +660,16 @@ class PortalManager:
                 (66, 27): ("Lowstair", 126, 45),                # through the gatehouse: arrive (124,45)
                 (22, 118): ("The Specimen Vaults", 40, 73),     # down into the old labs under the Specimen Steps
                 (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
+                (100, 200): ("The Meridian Athenaeum", 85, 134),  # the Athenaeum's door: arrive (85,134)
+            },
+            # The Meridian Athenaeum (tools/handbuilt_meridian_athenaeum.py): two floors, a stair between, a fast exit
+            "The Meridian Athenaeum": {
+                (85, 139): ("The Lenswold", 100, 198),          # out of the door: arrive (100,197)
+                (85, 2): ("The Meridian Athenaeum: The Sealed Wing", 20, 6),   # the stair down: arrive (20,6)
+            },
+            "The Meridian Athenaeum: The Sealed Wing": {
+                (20, 2): ("The Meridian Athenaeum", 85, 6),     # back up the stair: arrive (85,6)
+                (158, 111): ("The Lenswold", 100, 198),         # the fast exit past Archmagister Solenne
             },
             "The Specimen Vaults": {(40, 73): ("The Lenswold", 22, 123)},
             "The Undercroft": {(44, 85): ("The Lenswold", 63, 188)},

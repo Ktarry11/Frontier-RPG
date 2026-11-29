@@ -43,8 +43,21 @@ for it. 5 and 4", and "We can still have 2 caves and a dungeon."
   artifice works); a way down at the far end leads to the **lower layer** with **four bosses**, the part of the
   Athenaeum its scholars sealed off first. After the last boss the exit brings you back out at the front door, like
   Glittervein's dungeon.
-- **Sprawling, not a hallway:** carved sections, side rooms and optional routes inside each layer, packs of 4-5 trash
-  per pull, every boss with something dangerous (Kyle's boss rules).
+- **Sprawling, not a hallway:** carved sections, side rooms and optional routes inside each layer, packs of 3-4 trash
+  per pull (the band's size below 30), every boss with something dangerous (Kyle's boss rules).
+- **Built (28 Nov 2026):** `tools/handbuilt_meridian_athenaeum.py`, `tools/bake_meridian_athenaeum.py`,
+  `tools/build_meridian_athenaeum_content.py`. Room shapes vary (stepped theatre, round dome, pillared library, works
+  hall, square court; a lab grid, a natural breach, a long instrument hall, a chamfered vault).
+
+      THE ACADEMY (18-21)                         THE SEALED WING (21-23)
+      The Proctor, the Lecture Theatre            The Founding Specimen, the Sealed Laboratories
+      Astronomer Venn's Echo, the Dome            The Breach-Queen, the Gnawer Breach
+      The Keeper of the Index, the Library        The Downward Lens, the Instrument of the Deep
+      The Masterwork, the Artifice Works          Archmagister Solenne, the Founders' Vault (last)
+      Dean Aurelian Vey, the Dean's Court         then the fast exit to the Athenaeum's door
+
+  Each boss pays Aetherian rep; Solenne carries the heroic-only Founding Seal. Still to do: the boss and trash art
+  sheet (all stand-ins now) and the dungeon quests in Lowstair.
 - **The two caves stay as well:** the Specimen Vaults (the escaped experiments) and the Undercroft (the zone's story
   finale at 19-20). The dungeon is its own thing on top, for the 18-23 group run.
 
@@ -88,14 +101,18 @@ gives options... so that's 7 maps before lvl 24 and the capital."
 
     the White Expanse (1-6) -> the Shattered Reaches (6-11) -> the Gilded Canopy (10-16) ---\
                                                          \-> a new zone (9-17) ----------> the Lenswold (15-20)
-                                                                                              |-> a dead-end island (18-22)
-                                                                                              \-> the Crownlands (18-24)
+                                                                                              |-> the island (18-22) ----\
+                                                                                              \-> the Crownlands (18-24) --> the capital (24)
 
 - **The 9-17 zone** branches off the Shattered Reaches and comes out at the Lenswold, so players take the Canopy or
   the new zone and both roads meet at 15-20. The Lenswold needs a second way in for it (a later portal on its west
   side, placed when that zone is built). Its brief comes after the Lenswold.
 - **The 18-22 island** hangs off the Drift Platforms: every platform instrument points at it, and a long light bridge
-  runs from Drift B out to it. It leads nowhere else. Its brief comes after the Lenswold.
+  runs from Drift B out to it. First planned as a dead end; Kyle, later the same night: "Separate zone can be an
+  alternative to Crownlands to get to the capital too". So it's a second road to the capital, and the Crownlands
+  stays the main one. Its brief comes after the Lenswold.
+- **Skull and frontier zones** (Kyle, 28 Nov): the whole 1-24 route still needs them, and there are more now with the
+  fork and the island. None in 1-6. Placed as each map is built; where they are stays off every doc Kyle reads.
 - **Order** (Kyle): finish the Lenswold first, then the island, then the 9-17 zone, then the Crownlands.
 
 ## Recruits (placed after the route's zones)

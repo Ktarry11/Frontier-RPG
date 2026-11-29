@@ -1,0 +1,627 @@
+{
+  "_notes": "Boss loot for the Meridian Athenaeum (18-23), the Lenswold's dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_meridian_athenaeum_content.py.",
+  "The Proctor": [
+    {
+      "name": "Invigilator's Mantle",
+      "slot": "shoulder",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 29,
+      "stat_template": "spi_healer",
+      "item_id": "mai_invigilators_mantle"
+    },
+    {
+      "name": "Red Pen",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "mai_red_pen"
+    },
+    {
+      "name": "Examination Gauntlets",
+      "slot": "hands",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 114,
+      "stat_template": "str_physical",
+      "item_id": "mai_examination_gauntlets"
+    },
+    {
+      "name": "Hall-Pass Bracers",
+      "slot": "wrist",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 47,
+      "stat_template": "agi_physical",
+      "item_id": "mai_hall_pass_bracers"
+    }
+  ],
+  "Astronomer Venn's Echo": [
+    {
+      "name": "Venn's Star Chart",
+      "slot": "off_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mai_venns_star_chart"
+    },
+    {
+      "name": "Observatory Cowl",
+      "slot": "head",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "int_caster",
+      "item_id": "mai_observatory_cowl"
+    },
+    {
+      "name": "Starfall Leggings",
+      "slot": "legs",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 115,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mai_starfall_leggings"
+    },
+    {
+      "name": "Fallen-Star Pendant",
+      "slot": "neck",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "mai_fallen_star_pendant"
+    }
+  ],
+  "The Keeper of the Index": [
+    {
+      "name": "Index-Card Vest",
+      "slot": "chest",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 75,
+      "stat_template": "agi_physical",
+      "item_id": "mai_index_card_vest"
+    },
+    {
+      "name": "Cross-Reference Ring",
+      "slot": "ring",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "mai_cross_reference_ring"
+    },
+    {
+      "name": "Catalogue Greaves",
+      "slot": "feet",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "strength": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 125,
+      "stat_template": "str_int_hybrid",
+      "item_id": "mai_catalogue_greaves"
+    },
+    {
+      "name": "Bookbinder's Mallet",
+      "slot": "main_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "mai_bookbinders_mallet"
+    }
+  ],
+  "The Masterwork": [
+    {
+      "name": "Masterwork Spanner",
+      "slot": "two_hand",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "mai_masterwork_spanner"
+    },
+    {
+      "name": "Artificer's Coil Belt",
+      "slot": "waist",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 83,
+      "stat_template": "agi_physical",
+      "item_id": "mai_artificers_coil_belt"
+    },
+    {
+      "name": "Spark-Wound Gloves",
+      "slot": "hands",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "mai_spark_wound_gloves"
+    },
+    {
+      "name": "Calibrated Lens Charm",
+      "slot": "trinket",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mai_calibrated_lens_charm"
+    }
+  ],
+  "Dean Aurelian Vey": [
+    {
+      "name": "Dean's Gown",
+      "slot": "chest",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 39,
+      "stat_template": "int_caster",
+      "item_id": "mai_deans_gown"
+    },
+    {
+      "name": "Rod of the Sealed Doors",
+      "slot": "two_hand",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "weapon_damage_min": 26,
+      "weapon_damage_max": 35,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "mai_rod_of_the_sealed_doors"
+    },
+    {
+      "name": "Faculty Pauldrons",
+      "slot": "shoulder",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 159,
+      "stat_template": "str_physical",
+      "item_id": "mai_faculty_pauldrons"
+    },
+    {
+      "name": "Vey's Signet",
+      "slot": "ring",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "agility": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mai_veys_signet"
+    }
+  ],
+  "The Founding Specimen": [
+    {
+      "name": "Specimen-Tag Bracer",
+      "slot": "wrist",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "strength": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 130,
+      "stat_template": "str_int_hybrid",
+      "item_id": "mai_specimen_tag_bracer"
+    },
+    {
+      "name": "Graft-Stitched Jerkin",
+      "slot": "chest",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "agility": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 78,
+      "stat_template": "agi_physical",
+      "item_id": "mai_graft_stitched_jerkin"
+    },
+    {
+      "name": "First Jar's Stopper",
+      "slot": "off_hand",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "mai_first_jars_stopper"
+    },
+    {
+      "name": "Containment Cloak",
+      "slot": "back",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "mai_containment_cloak"
+    }
+  ],
+  "The Breach-Queen": [
+    {
+      "name": "Queen's Mandible Blade",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "mai_queens_mandible_blade"
+    },
+    {
+      "name": "Breach-Chitin Hauberk",
+      "slot": "chest",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 131,
+      "stat_template": "spi_healer",
+      "item_id": "mai_breach_chitin_hauberk"
+    },
+    {
+      "name": "Underclimber's Leggings",
+      "slot": "legs",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_physical",
+      "item_id": "mai_underclimbers_leggings"
+    },
+    {
+      "name": "Acid-Etched Band",
+      "slot": "ring",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "mai_acid_etched_band"
+    }
+  ],
+  "The Downward Lens": [
+    {
+      "name": "Downward Lens Shard",
+      "slot": "trinket",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "mai_downward_lens_shard"
+    },
+    {
+      "name": "Focus-Ground Spectacles",
+      "slot": "head",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 111,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mai_focus_ground_spectacles"
+    },
+    {
+      "name": "Plumb-Line Sabatons",
+      "slot": "feet",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 28,
+      "stat_template": "spi_healer",
+      "item_id": "mai_plumb_line_sabatons"
+    },
+    {
+      "name": "Aperture Ring Crossbow",
+      "slot": "ranged",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 56,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "mai_aperture_ring_crossbow"
+    }
+  ],
+  "Archmagister Solenne": [
+    {
+      "name": "Solenne's Founding Staff",
+      "slot": "two_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "weapon_damage_min": 27,
+      "weapon_damage_max": 37,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "mai_solennes_founding_staff"
+    },
+    {
+      "name": "Robes of the Sealed Wing",
+      "slot": "chest",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 42,
+      "stat_template": "spi_healer",
+      "item_id": "mai_robes_of_the_sealed_wing"
+    },
+    {
+      "name": "Seal-Keeper's Breastplate",
+      "slot": "chest",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 204,
+      "stat_template": "str_physical",
+      "item_id": "mai_seal_keepers_breastplate"
+    },
+    {
+      "name": "Archmagister's Hood",
+      "slot": "head",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 72,
+      "stat_template": "agi_physical",
+      "item_id": "mai_archmagisters_hood"
+    }
+  ]
+}
