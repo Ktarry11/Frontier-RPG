@@ -43,7 +43,8 @@ def build_scores(P, spec):
     d_wi = np.maximum(wet, 0)
     d_co = ndi.gaussian_filter(np.maximum(-rock, 0), 1.2)
     d_ci = ndi.gaussian_filter(np.maximum(rock, 0), 1.2)
-    P.fields = dict(d_wo=d_wo, d_wi=d_wi, d_co=d_co, d_ci=d_ci, cf=rock_f)
+    P.fields = dict(d_wo=d_wo, d_wi=d_wi, d_co=d_co, d_ci=d_ci, cf=rock_f,
+                    drop=np.clip(deep, -4, 4).astype(np.float32))
 
     mats = spec["materials"]
     S["land"] = (0.55 + 0.35 * (n_big - 0.5)).astype(np.float32)
@@ -121,6 +122,42 @@ def _prismatic(spec, rgb, X, Y, P, cf):
     return out
 
 
+def _sky_depth(spec, rgb, X, Y, P):
+    """THE DROP READS AS A DROP (Kyle, 29 Nov 2026: "I want an obvious distance from the walkable ground to the gorge.
+    You do it perfectly in gilded Canopy"). Under every southern edge the island's rock underside hangs down into the
+    drop, banded and fading away, and beside the east and west edges a shadow falls into it, so the cloud below is
+    plainly far below. The land's own lip catches the light. spec["sky_depth"] is the underside's depth in tiles."""
+    depth = float(spec["sky_depth"])
+    drop = P.fields["drop"]
+    s = P.sample_field(drop, X, Y)                       # > 0 in the drop
+    in_drop = smoothstep(-0.1, 0.4, s)
+    T = TILE_PX
+    under = np.zeros_like(s)
+    for d in np.linspace(0.3, depth, 10):
+        above = 1 - smoothstep(-0.2, 0.3, P.sample_field(drop, X, Y - d * T))
+        under = np.maximum(under, above * (1 - d / depth) ** 0.8)
+    under = under * in_drop
+    side = np.zeros_like(s)
+    for d in np.linspace(0.3, 3.0, 6):
+        for sx in (-1, 1):
+            beside = 1 - smoothstep(-0.2, 0.3, P.sample_field(drop, X + sx * d * T, Y))
+            side = np.maximum(side, beside * (1 - d / 3.0))
+    side = side * in_drop
+    tex = P.tex(spec.get("underside", "sky/ground/sk_island_underside"))
+    th, tw = tex.shape[:2]
+    rock = tex[((Y * 0.45) % th).astype(np.int32), (X % tw).astype(np.int32)].astype(np.float32)
+    band = 0.80 + 0.20 * np.sin(Y / T * 2.3 + P.sample_field(P.noise(5.0, "strata"), X, Y) * 3.0)
+    rock = rock * (band * (0.36 + 0.55 * under))[..., None]
+    a = np.clip(under * 1.15, 0, 1)[..., None]
+    out = rgb * (1 - a) + rock * a
+    out = out * (1 - 0.55 * side * (1 - under))[..., None]
+    # the far cloud sits in shadow under the land and brightens away from it
+    far = smoothstep(0.4, 4.0, s)
+    out = out * (1 - 0.18 * in_drop * (1 - far))[..., None]
+    lip = smoothstep(-0.9, -0.15, s) * (1 - smoothstep(-0.15, 0.1, s))
+    return out * (1 + 0.16 * lip)[..., None]
+
+
 def make_post(spec):
     tint = np.array(spec.get("tint", (1, 1, 1)), np.float32)
     dark = float(spec.get("dark", 0.0))
@@ -146,6 +183,8 @@ def make_post(spec):
             rgb = rgb * (1 - dk[..., None]) + rgb * tint_d[None, None, :] * dk[..., None]
         if spec.get("prismatic"):
             rgb = _prismatic(spec, rgb, X, Y, P, cf)
+        if spec.get("sky_depth"):
+            rgb = _sky_depth(spec, rgb, X, Y, P)
         # the mood: a cast over everything and a drift of murk, low and patchy, like weather
         murk = P.sample_field(P.noise(12.0, "murk", octaves=2), X, Y)
         rgb = rgb * tint[None, None, :] * (1 - dark * (0.6 + 0.8 * murk))[..., None]

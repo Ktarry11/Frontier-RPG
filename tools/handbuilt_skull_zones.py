@@ -1317,6 +1317,10 @@ def fields(spec, gx, gy):
     rock = edge
     for n, (cx, cy, rx, ry) in enumerate(spec["rocks"]):
         rock = np.maximum(rock, ell(gx, gy, cx, cy, rx, ry) + 0.5 * wob(gx * 1.6, gy * 1.6, n))
+    # LINES OF ROCK: a hedge, a shell's septum, a ridge of bark. (pts, width): solid along the line, so a maze is drawn
+    # as its walls and the gaps are wherever a line stops (29 Nov 2026)
+    for n, (pts, w) in enumerate(spec.get("rock_lines", [])):
+        rock = np.maximum(rock, w / 2 - seg_dist(gx, gy, pts) + 0.25 * wob(gx * 1.4, gy * 1.4, 20.0 + n))
     # RINGS OF ROCK with gates: the ledges of a sinkhole, the walls of a stone circle
     for n, ring in enumerate(spec.get("rock_rings", [])):
         if len(ring) == 5:
@@ -1370,7 +1374,7 @@ SKY_DROP, SKY_CLOUD = 5, 6
 #: into SPECS with its parent's region.
 PARKED_SPECS = {}
 PARKED_SPECS["The Lowfold"] = dict(
-    slug="lowfold", W=104, H=96, region=None, seed=981, sky=True,
+    slug="lowfold", W=104, H=96, region=None, seed=981, sky=True, sky_depth=4.0,
     desc="A farming fold that slid off its island centuries ago and came to rest on a shelf of cloud, tilted and whole. "
          "Its fields, its houses and its orchard step down the cloud one under another, and its people never left.",
     mode="islands", shore_w=1.4,
@@ -1417,6 +1421,366 @@ PARKED_SPECS["The Lowfold"] = dict(
 #: REVIVED for the Shattered Reaches (28 Nov 2026): its door is behind the toppled watchtower at the end of the
 #: Chainwalk (tools/handbuilt_caelora_shattered_reaches.LOWFOLD_DOOR), 11-12.
 SPECS["The Lowfold"] = dict(PARKED_SPECS.pop("The Lowfold"), region="The Shattered Reaches")
+
+# ===================================================================================== CAELORA 1-24 (29 Nov 2026)
+# Kyle: "Build the skull and frontier zones first." The Lowfold already serves the Shattered Reaches; these four skull
+# zones and one frontier fill the rest of the road to Aurelion. Not to be told where any of them is. Every shape here is
+# new: a run of channels inside a trunk, a starburst, a spiral, a hedge maze, and a salt flat you can see across.
+import math as _m
+
+
+def _spiral(cx, cy, r0, r1, turns, end_deg, step=10):
+    """An Archimedean spiral as a polyline, from r0 at the middle out to r1, its outer end at end_deg (screen degrees,
+    0 east, 90 south)."""
+    pts = []
+    total = turns * 360.0
+    n = int(total / step) + 1
+    for i in range(n + 1):
+        t = i / n
+        a = _m.radians(end_deg - total * (1 - t))
+        r = r0 + (r1 - r0) * t
+        pts.append((round(cx + r * _m.cos(a), 1), round(cy + r * _m.sin(a), 1)))
+    return pts
+
+
+def _ray(c, deg, r):
+    a = _m.radians(deg)
+    return (round(c[0] + r * _m.cos(a), 1), round(c[1] + r * _m.sin(a), 1))
+
+
+CG = "caelora/ground/"
+
+
+# THE AMBER RUN. A gold-wood that fell before the Aetherians kept records lies in the cloud with a hollow down its heart,
+# and the sap ran through that hollow for a thousand years and set. Inside it's all channels and pools of amber under
+# walls of heartwood, lit gold from the amber itself, with things standing caught in it where the sap took them. It's
+# softening now. Some of the things inside are getting out.
+SPECS["The Amber Run"] = dict(
+    slug="amber_run", W=104, H=100, region="The Gilded Canopy", seed=991, sky=False,
+    desc="A hollow down the heart of a fallen gold-wood, where the sap ran for a thousand years and set into amber. It's "
+         "softening, and the things caught in it are getting out.",
+    mode="canyon", shore_w=1.0,
+    # CHANNELS AND POOLS, NOT A ROUND CAVE: every chamber is drawn as its own outline (the run's pools set at angles, the
+    # gallery long and narrow, the wound a ragged split), and the passes between them are the channels the sap cut. Two
+    # loops, so there's always a second way round.
+    open=[],
+    outline=[[(38, 95), (35, 85), (43, 78), (58, 78), (67, 84), (62, 95)],                 # the Seep
+             [(29, 66), (36, 56), (50, 51), (66, 53), (75, 62), (69, 72), (52, 75), (36, 73)],  # the Pooling
+             [(9, 60), (11, 40), (17, 29), (29, 31), (29, 48), (22, 62)],                 # the Glass Gallery
+             [(77, 52), (83, 39), (95, 37), (97, 50), (91, 61), (80, 61)],                # the Gecko Ledges
+             [(35, 41), (39, 27), (54, 25), (59, 34), (52, 43), (40, 45)],                # the Drip Hall
+             [(47, 19), (53, 5), (72, 3), (86, 11), (81, 23), (62, 25)],                  # the Wound
+             [(71, 87), (75, 76), (88, 73), (95, 82), (89, 93), (76, 93)]],               # the Resin Cells
+    passes=[([(50, 81), (50, 71)], 8), ([(35, 62), (24, 55)], 7), ([(69, 59), (82, 53)], 7), ([(64, 70), (79, 80)], 7),
+            ([(25, 37), (38, 36)], 7), ([(54, 29), (59, 20)], 7), ([(88, 39), (79, 20)], 7), ([(48, 54), (46, 42)], 6)],
+    lakes=[], rivers=[], flats=[],
+    # amber pillars: sap that set standing, with something inside most of them (the props say what)
+    rocks=[(17, 44, 1.6, 2.2), (22, 36, 1.4, 1.8), (14, 52, 1.5, 2.0), (62, 13, 2.2, 1.6), (88, 46, 1.4, 1.8)],
+    pools=[],
+    roads=[],
+    portal=(50, 93),
+    giver=("hz_amber_ramon", (56, 89)),
+    subzones=[("The Seep", 34, 76, 34, 24), ("The Pooling", 28, 50, 48, 26), ("The Glass Gallery", 8, 28, 22, 36),
+              ("The Gecko Ledges", 76, 36, 22, 26), ("The Drip Hall", 34, 24, 26, 22), ("The Wound", 46, 2, 42, 24),
+              ("The Resin Cells", 70, 72, 26, 22)],
+    materials={"land": (CG + "cs_sap_glaze", CG + "cs_amber_litter"),
+               "set": (CG + "cs_sap_rock", "sky/ground/sk_gold_sap"),
+               "raw": ("sky/ground/sk_gold_sap", CG + "cs_sap_glaze"),
+               "water_s": ("sky/ground/sk_gold_sap", None),
+               "water_d": (CG + "cs_sap_glaze", None),
+               "rock": ("sky/ground/sk_crown_bark", CG + "cs_wall_deep_bark")},
+    regions={"set": [(17, 44, 7, 10), (86, 48, 7, 7), (82, 84, 8, 6)],
+             "raw": [(52, 63, 12, 6), (64, 13, 12, 5), (47, 34, 7, 5)]},
+    tint=(1.06, 0.98, 0.84), dark=0.08,
+    scatter=[("cs_sap_crystal_cluster", CSP, 2, False, 14, "edge", 991, 7),
+             ("cs_withered_ferns", CSP, 2, False, 8, "edge", 992, 9)],
+    props=[
+        # the seep, where Ramon's camped by the hole he came in through
+        ("cs_patched_shelter", CSP, 44, 88, 4, "core"), ("cs_camp_kettle", CSP, 60, 91, 2, "core"),
+        # the pooling: the sap's biggest pool, half of it still soft
+        ("cs_amber_sap_pool", CSP, 52, 64, 3, False), ("cs_sap_column", CSP, 40, 60, 5, "core"),
+        ("cs_sap_column", CSP, 66, 66, 5, "core"),
+        # the glass gallery: the long hall where the sap set round whatever was standing in it
+        ("cs_specimen_case", CSP, 19, 40, 4, "core"), ("cs_sap_column", CSP, 13, 48, 5, "core"),
+        ("cs_root_cocoon", CSP, 24, 54, 4, "core"), ("cs_sap_column", CSP, 24, 33, 4, "core"),
+        # the gecko ledges, stepped like shelf fungus up the wall
+        ("cs_hollow_trunk", CSP, 92, 56, 5, "core"), ("cs_gold_fern", CSP, 82, 44, 3, False),
+        # the drip hall, where it still drips
+        ("cs_sap_crystal_cluster", CSP, 44, 36, 3, False), ("cs_root_knot", CSP, 52, 40, 3, "core"),
+        # the wound: the split where the tree broke, and where the sap's still coming from
+        ("cs_root_heart", CSP, 66, 16, 6, "core"), ("cs_gnawed_root", CSP, 56, 10, 4, "core"),
+        ("cs_sap_column", CSP, 78, 16, 5, "core"),
+        # the resin cells: small chambers the sap closed off, one after another
+        ("cs_root_cocoon", CSP, 84, 80, 4, "core"), ("cs_mite_eggs", CSP, 78, 88, 2, False),
+    ],
+)
+
+
+# THE SPLITLIGHT. A natural prism the height of a tower stands on a rag of island in the cloud and splits the sun into
+# its colours, and the colours run off it in six long rays of ground, one colour each, because the light's been falling
+# on the same rock for so long the rock took the colour. What lives on each ray grew into its colour too. Two broken arcs
+# of a rim join the rays' ends on either side; the far ray runs out where the light does.
+_SL_C = (54, 50)
+_SL_R = 42
+_SL_A = {"red": 90, "orange": 150, "gold": 210, "green": 270, "blue": 330, "violet": 30}
+SPECS["The Splitlight"] = dict(
+    slug="splitlight", W=108, H=104, region="The South Shardcut", seed=992, sky=True, sky_depth=4.0,
+    desc="A prism the height of a tower splits the sun into six rays of coloured ground, and everything on each ray has "
+         "grown into its colour.",
+    mode="islands", shore_w=1.0,
+    # A STARBURST: the prism's island in the middle and six rays off it, each ending in a wider lens of ground, and two
+    # arcs of rim joining neighbouring ends on the east and the west, so the middle isn't the only way across
+    land=[(_SL_C[0], _SL_C[1], 10, 9, 0)] + [(*_ray(_SL_C, a, _SL_R), 7, 6, 0) for a in _SL_A.values()],
+    atoll_poly=[(_line([_SL_C, _ray(_SL_C, a, _SL_R)]), 9.0, []) for a in _SL_A.values()]
+               + [(_line([_ray(_SL_C, a, _SL_R) for a in (330, 0, 30)]), 7.0, []),
+                  (_line([_ray(_SL_C, a, _SL_R) for a in (150, 180, 210)]), 7.0, [])],
+    flats=[], lakes=[], rivers=[], open=[], outline=[], passes=[],
+    rocks=[],
+    pools=[(*_ray(_SL_C, 30, _SL_R + 2), 2.4, 1.8, 0), (*_ray(_SL_C, 210, _SL_R + 2), 2.2, 1.8, 0)],
+    roads=[],
+    portal=(54, 98),
+    giver=("hz_splitlight_ingrid", (59, 93)),
+    subzones=[("The Prism", 42, 39, 24, 22), ("The Red Ray", 46, 61, 16, 43), ("The Orange Ray", 8, 56, 38, 36),
+              ("The Gold Ray", 8, 10, 38, 36), ("The Green Ray", 46, 0, 16, 39), ("The Blue Ray", 62, 10, 38, 36),
+              ("The Violet Ray", 62, 56, 40, 36)],
+    materials={"land": (CG + "cs_crystal_dust", "sky/ground/sk_white_stone"),
+               "prism": ("sky/ground/sk_crystal_glass", CG + "cs_sawn_crystal_floor"),
+               "red": ("southern_needles/materials/sn_salt_crust", CG + "cs_rose_sand"),
+               "orange": ("sky/ground/sk_gold_sandstone", CG + "cs_amber_litter"),
+               "gold": (CG + "cs_gold_sand", "sky/ground/sk_gold_flowers"),
+               "green": (CG + "cs_emerald_moss", CG + "cs_crystal_grass"),
+               "blue": (CG + "cs_sapphire_gravel", CG + "cs_sapphire_dust"),
+               "violet": (CG + "cs_amethyst_gravel", CG + "cs_amethyst_dust"),
+               "pool_s": ("sky/ground/sk_sky_pool", None),
+               "pool_d": ("sky/ground/sk_lake_deep", None),
+               "water_s": ("sky/ground/sk_cloud_solid", None),
+               "water_d": ("sky/ground/sk_cloud_sun", None),
+               "rock": ("sky/ground/sk_island_rock", None)},
+    regions=dict({k: [(*_ray(_SL_C, a, r), 5.5, 5.5) for r in range(11, 46, 3)] for k, a in _SL_A.items()},
+                 prism=[(_SL_C[0], _SL_C[1], 8, 7)]),
+    tint=(1.02, 1.0, 1.04), dark=0.03,
+    scatter=[("sk_crystal_dim", SKP, 2, False, 18, "edge", 993, 7)],
+    props=[
+        # the prism itself, and the six crystals round its foot that each catch one colour
+        ("sk_crystal_spire", SKP, 54, 47, 10, "core"),
+        ("sk_crystal_gold", SKP, 46, 54, 3, "core"), ("sk_crystal_blue", SKP, 62, 44, 3, "core"),
+        # the red ray where you come in: Ingrid's camp, her lenses on a stand
+        ("ff_patched_tent", SKP, 50, 90, 4, "core"), ("cs_lens_telescope", CSP, 60, 90, 4, "core"),
+        # along the rays: crystal grown in each one's colour
+        ("cs_gem_rose_bed", "assets/tiles/caelora/gems/", 50, 78, 2, False),
+        ("cs_crystal_burst", CSP, *_ray(_SL_C, 150, 30), 3, "core"),
+        ("sk_crystal_gold", SKP, *_ray(_SL_C, 210, 28), 4, "core"),
+        ("cs_crystal_tree_blue", CSP, *_ray(_SL_C, 330, 34), 5, "core"),
+        ("cs_crystal_tree_violet", CSP, *_ray(_SL_C, 30, 30), 5, "core"),
+        ("cs_gem_amethyst_spires", "assets/tiles/caelora/gems/", *_ray(_SL_C, 30, 40), 4, "core"),
+        ("cs_gem_sapphire_spires", "assets/tiles/caelora/gems/", *_ray(_SL_C, 330, 41), 4, "core"),
+        # the green ray's far end, where the light runs out and the crystal's gone grey
+        ("cs_crystal_grey_core", CSP, 54, 9, 5, "core"), ("cs_crystal_dark", CSP, 51, 15, 3, "core"),
+    ],
+)
+
+
+# THE COIL. The Lenswold's founders found a fossil shell the size of an island in the cloud, coiled like a ram's horn,
+# and walled it off and wrote nothing down. You walk it from the mouth inward, round and round, through the walls it
+# grew between its chambers, each with one gap in it, to the chamber at the middle where the animal lived. The shell's
+# been dead for longer than the sky's been falling, and it's still not empty.
+_CO_C = (54, 52)
+_CO_PATH = _spiral(_CO_C[0], _CO_C[1], 6, 43, 2.15, 100)
+SPECS["The Coil"] = dict(
+    slug="coil", W=108, H=104, region="The Lenswold", seed=993, sky=True, sky_depth=4.5,
+    desc="A fossil shell the size of an island, coiled like a ram's horn. You walk it from the mouth inward, through the "
+         "walls between its chambers, to where the animal lived.",
+    mode="islands", shore_w=1.0,
+    # A SPIRAL: one wide band coiling in from the mouth to the living chamber, with the drop between the whorls. The
+    # septa cross the band with one gap each, on alternate sides, so the walk weaves; two breaches through the shell let
+    # you cut across a whorl when you know where they are.
+    land=[(_CO_C[0], _CO_C[1], 9, 8, 0), (*_CO_PATH[-1], 7, 5, 0)],
+    atoll_poly=[(_line(_CO_PATH), 11.0, []),
+                (_line([(54, 26), (54, 14)]), 7.0, []),          # a breach through the north whorls
+                (_line([(78, 64), (90, 70)]), 7.0, [])],         # and one through the east
+    flats=[], lakes=[], rivers=[], open=[], outline=[], passes=[],
+    rocks=[],
+    pools=[(46, 56, 2.2, 1.6, 0)],
+    roads=[],
+    portal=(int(_CO_PATH[-1][0]), int(_CO_PATH[-1][1]) + 3),
+    giver=("hz_coil_gwen", (int(_CO_PATH[-1][0]) + 6, int(_CO_PATH[-1][1]) + 1)),
+    subzones=[("The Living Chamber", 42, 41, 24, 22), ("The Inner Whorl", 26, 24, 56, 56),
+              ("The Middle Whorl", 12, 8, 84, 88), ("The Mouth", 30, 84, 50, 20), ("The Outer Whorl", 0, 0, 108, 104)],
+    materials={"land": (CG + "cs_travertine", "sky/ground/sk_white_stone"),
+               "nacre": (CG + "cs_pool_stone", "sky/ground/kh_white_marble"),
+               "suture": ("sky/ground/sk_sandstone", CG + "cs_white_scree"),
+               "pool_s": (CG + "cs_turquoise_pool", None),
+               "pool_d": ("sky/ground/sk_lake_deep", None),
+               "water_s": ("sky/ground/sk_cloud_solid", None),
+               "water_d": ("sky/ground/sk_cloud_dusk", None),
+               "rock": ("sky/ground/sk_gold_sandstone", "sky/ground/sk_sandstone")},
+    regions={"nacre": [(_CO_C[0], _CO_C[1], 9, 8)] + [(*_CO_PATH[i], 5, 5) for i in range(4, 30, 6)],
+             "suture": [(*_CO_PATH[i], 4, 4) for i in range(33, len(_CO_PATH), 7)]},
+    # the septa: walls across the band, every one with a gap at one side (the gap side alternates)
+    rock_lines=[],
+    tint=(1.0, 0.98, 1.02), dark=0.06,
+    scatter=[("sk_rubble_flowers", SKP, 2, False, 10, "edge", 994, 9)],
+    props=[
+        # the mouth, where Gwen's camped with her hammer and her notebooks
+        ("ff_patched_tent", SKP, int(_CO_PATH[-1][0]) + 11, int(_CO_PATH[-1][1]) + 3, 4, "core"),
+        ("cs_notetaking_desk", CSP, int(_CO_PATH[-1][0]) + 2, int(_CO_PATH[-1][1]) - 4, 3, "core"),
+        # along the whorls: what the founders left, and what the shell grew
+        ("cs_specimen_case", CSP, *_CO_PATH[60], 4, "core"), ("cs_scholar_statue", CSP, *_CO_PATH[44], 5, "core"),
+        ("sk_crystal_slab", SKP, *_CO_PATH[34], 4, "core"), ("cs_broken_lens", CSP, *_CO_PATH[24], 3, "core"),
+        ("sk_dome_fragment", SKP, *_CO_PATH[14], 4, "core"),
+    ],
+    # the way on: a door of shell at the back of the living chamber, and the light behind it from somewhere else
+    great_tree=("wt_crystal_door", SKP, _CO_C[0], _CO_C[1] + 6, 9),
+    tree_leads_to="The Salar",
+)
+
+
+def _coil_septa():
+    """Walls across the Coil's band at every sixth point of the spiral, starting a whorl in, each with its gap on
+    alternate sides (the inner side, then the outer)."""
+    out = []
+    path = _CO_PATH
+    for k, i in enumerate(range(10, len(path) - 6, 7)):
+        (x0, y0), (x1, y1) = path[i - 1], path[i + 1]
+        tx, ty = x1 - x0, y1 - y0
+        L = _m.hypot(tx, ty) or 1.0
+        nx, ny = -ty / L, tx / L
+        cx, cy = path[i]
+        # the band is 11 wide: the wall runs from one side to about 4 tiles short of the other
+        if k % 2 == 0:
+            a, b = (cx + nx * 5.0, cy + ny * 5.0), (cx - nx * 1.5, cy - ny * 1.5)
+        else:
+            a, b = (cx - nx * 5.0, cy - ny * 5.0), (cx + nx * 1.5, cy + ny * 1.5)
+        out.append(([(round(a[0], 1), round(a[1], 1)), (round(b[0], 1), round(b[1], 1))], 2.2))
+    return out
+
+
+SPECS["The Coil"]["rock_lines"] = _coil_septa()
+
+
+# THE HEDGEWILD. House Delacorte planted a maze on its own island for the pleasure of its guests, and when the house fell
+# nobody came to cut it. Three centuries on the hedges are twice a man's height, the paths between them have gone to
+# meadow, and the guests who went in on the last night of the last party never came out. The maze still keeps its
+# shape: three rings round a folly, every ring with its gate somewhere you don't expect, and a long walk outside the
+# hedges along the island's north edge to the family's tomb.
+SPECS["The Hedgewild"] = dict(
+    slug="hedgewild", W=104, H=104, region="The Crownlands", seed=994, sky=True, sky_depth=4.0,
+    desc="A garden maze three centuries overgrown on an island of its own. The guests who went in on the house's last "
+         "night never came out.",
+    mode="islands", shore_w=1.2,
+    land=[(52, 97, 9, 5, 0)],
+    land_poly=[[(8, 10), (30, 5), (70, 4), (96, 9), (99, 40), (97, 70), (98, 90), (82, 96), (64, 95), (52, 101),
+                (40, 95), (24, 96), (6, 91), (4, 60), (7, 34)]],
+    flats=[], lakes=[], rivers=[], open=[], outline=[], passes=[],
+    rocks=[],
+    # THE MAZE, drawn as its hedges: an outer ring, a middle ring and an inner ring round the folly, each broken where
+    # its gates are, and spurs between the rings that close off the obvious way round
+    rock_lines=[
+        # the outer ring: the gate's in the south; a breach in the north-west corner lets out onto the long walk, and a
+        # second at the north-east lets back in
+        ([(28, 16), (78, 16)], 2.8), ([(90, 26), (90, 86)], 2.8), ([(14, 86), (46, 86)], 2.8), ([(58, 86), (90, 86)], 2.8),
+        ([(14, 86), (14, 28)], 2.8),
+        # the middle ring: its gates are in the north and the east
+        ([(28, 30), (46, 30)], 2.6), ([(58, 30), (76, 30)], 2.6), ([(76, 30), (76, 46)], 2.6), ([(76, 58), (76, 72)], 2.6),
+        ([(28, 72), (76, 72)], 2.6), ([(28, 30), (28, 72)], 2.6),
+        # the inner ring round the folly: its gate's in the west
+        ([(40, 40), (64, 40)], 2.4), ([(64, 40), (64, 62)], 2.4), ([(40, 62), (64, 62)], 2.4), ([(40, 40), (40, 46)], 2.4),
+        ([(40, 56), (40, 62)], 2.4),
+        # the spurs: east of the south gate (so you go west first), across the north corridor (so the long walk's the
+        # way round), and between the middle and inner rings in the south-east and north
+        ([(60, 72), (60, 86)], 2.4), ([(52, 16), (52, 30)], 2.4), ([(64, 62), (76, 62)], 2.4), ([(52, 30), (52, 40)], 2.4),
+    ],
+    pools=[(20, 22, 2.0, 1.6, 0), (82, 23, 2.0, 1.6, 0)],
+    roads=[],
+    portal=(52, 99),
+    giver=("hz_hedgewild_arthur", (59, 96)),
+    subzones=[("The Folly", 40, 40, 24, 22), ("The Inner Walks", 28, 30, 48, 42), ("The Outer Walks", 14, 16, 76, 70),
+              ("The Long Walk", 4, 2, 96, 14), ("The Carriage Sweep", 36, 86, 34, 18)],
+    materials={"land": (CG + "cs_manicured_turf", CG + "cs_flower_meadow"),
+               "gravel": (CG + "cs_white_gravel", CG + "cs_overgrown_paving"),
+               "court": (CG + "cs_mossy_courtyard", CG + "cs_overgrown_paving"),
+               "pool_s": (CG + "cs_turquoise_pool", None),
+               "pool_d": ("sky/ground/sk_lake_deep", None),
+               "water_s": ("sky/ground/sk_cloud_solid", None),
+               "water_d": ("sky/ground/sk_cloud_gold", None),
+               "rock": (CG + "cs_fern_floor", CG + "cs_emerald_moss")},
+    regions={"court": [(52, 51, 9, 8), (52, 96, 8, 4)],
+             "gravel": [(52, 9, 30, 3), (20, 22, 5, 4), (84, 22, 5, 4)]},
+    tint=(1.03, 1.0, 0.94), dark=0.03,
+    scatter=[("cs_rose_sapling", CSP, 2, False, 16, "edge", 995, 8)],
+    props=[
+        # the carriage sweep, outside the gate: Arthur's barrow and his shears, the house's gate standing open
+        ("cs_estate_gate", CSP, 52, 90, 6, False), ("cs_wheelbarrow", CSP, 44, 96, 2, "core"),
+        # the folly in the middle, and the fountain in front of it
+        ("cs_tiered_fountain", CSP, 52, 49, 4, "core"), ("cs_pergola_bench", CSP, 46, 56, 3, "core"),
+        ("cs_guardian_statue", CSP, 58, 45, 5, "core"),
+        # the walks: topiary gone shaggy, benches nobody's sat on
+        ("cs_spiral_topiary", CSP, 22, 78, 4, "core"), ("cs_spiral_topiary", CSP, 84, 78, 4, "core"),
+        ("cs_cube_hedge", CSP, 34, 36, 3, "core"), ("cs_star_bench", CSP, 70, 36, 3, "core"),
+        ("cs_marble_planter", CSP, 70, 66, 3, "core"), ("cs_flower_arch", CSP, 21, 40, 4, False),
+        # the long walk: a line of cypress along the edge, and the family's tomb at the east end
+        ("cs_cypress_row", CSP, 30, 10, 5, "core"), ("cs_cypress_row", CSP, 64, 10, 5, "core"),
+        ("cs_keepsake_memorial", CSP, 88, 12, 4, "core"), ("sk_temple_gate", SKP, 80, 12, 6, "core"),
+    ],
+)
+
+
+# THE SALAR. Behind the Coil's shell door, and out of a hole in the cloud: the salt flat of Uyuni from the Bolivian
+# altiplano, whole, sitting in the sky. White salt in plates to the edge of the world, a stretch where the rain's lying
+# on it and it shows the sky back so well you can't tell which way is up, an island of black rock and giant cactus in
+# the middle of the white, the red lagoon where the flamingos are, and the geysers steaming at the south end. It's open
+# all the way across. Everything out there can see you coming, and you can see it.
+SPECS["The Salar"] = dict(
+    slug="salar", W=128, H=112, region="The Lenswold", seed=995, sky=True, sky_depth=5.0,
+    desc="The salt flat of Uyuni, whole, sitting in the sky. White salt to the edge of the world, a mirror of rainwater "
+         "you can't tell from the sky, a cactus island, a red lagoon and the geysers.",
+    mode="islands", shore_w=0.8,
+    # ONE GREAT OPEN FLAT, NOTHING LIKE A MAZE: a ragged white outline as big as the map will hold, bitten into by the
+    # drop in deep bays, and split almost across by the Crack, a rift in the salt you cross at either end or at the
+    # salt bridge in the middle. The open ground is the point: you're seen, and you see.
+    land=[(18, 96, 8, 6, 0.3)],
+    land_poly=[[(10, 30), (22, 14), (44, 8), (54, 20), (64, 12), (86, 6), (110, 14), (122, 32), (104, 44), (124, 62),
+                (114, 90), (96, 104), (78, 92), (58, 106), (36, 102), (20, 92), (30, 76), (12, 76), (18, 60), (6, 46)]],
+    flats=[], lakes=[(84, 78, 4.0, 3.0, 0), (94, 84, 2.4, 2.0, 0), (78, 88, 2.4, 2.0, 0)],
+    rivers=[], open=[], outline=[], passes=[],
+    # the black rock of the cactus island standing up in a broken ring, and the Crack: a rift in the salt nearly all the
+    # way across, with two salt bridges over it
+    rocks=[],
+    rock_lines=[([(14, 60), (24, 57), (34, 59)], 3.2), ([(42, 58), (54, 55), (66, 57), (78, 54), (86, 55)], 3.2),
+                ([(94, 53), (104, 50)], 3.2)],
+    rock_rings=[(42, 30, 11, 2.6, [20, 140, 250])],
+    pools=[(96, 28, 7.0, 4.5, 0.2),                                          # the red lagoon
+           (84, 78, 3.0, 2.2, 0), (94, 84, 1.8, 1.4, 0), (78, 88, 1.8, 1.4, 0)],    # the geysers
+    roads=[],
+    portal=(58, 103),
+    giver=("hz_salar_wilmer", (65, 100)),
+    subzones=[("The White", 0, 0, 128, 112), ("The Mirror", 52, 40, 44, 34), ("Incahuasi", 28, 16, 28, 28),
+              ("The Red Lagoon", 84, 14, 36, 28), ("The Morning Geysers", 68, 70, 38, 30), ("The Crack", 18, 46, 100, 16)],
+    materials={"land": ("shimmering_flats/materials/sf_salt_white", "shimmering_flats/materials/sf_salt_polygon"),
+               "crust": ("shimmering_flats/materials/sf_salt_plates", None),
+               "mirror": ("shimmering_flats/materials/sf_salt_glazed", "sky/ground/ae_reflecting_pool"),
+               "black": ("sky/ground/vy_storm_rock", "sky/ground/sk_storm_rock"),
+               "pink": ("southern_needles/materials/sn_salt_crust", None),
+               "pool_s": (CG + "cs_violet_pool", None),
+               "pool_d": (CG + "cs_violet_pool", "sky/ground/sk_lake_deep"),
+               "water_s": ("sky/ground/sk_cloud_solid", None),
+               "water_d": ("sky/ground/sk_cloud_sun", None),
+               "rock": ("sky/ground/vy_spire_rock", "sky/ground/sk_storm_rock")},
+    regions={"mirror": [(74, 46, 18, 10)], "crust": [(26, 82, 12, 9), (106, 70, 9, 11), (70, 22, 12, 8), (44, 72, 10, 7)],
+             "black": [(42, 30, 9, 9)], "pink": [(96, 28, 10, 7)]},
+    prismatic=True,
+    tint=(1.03, 1.02, 1.04), dark=0.0,
+    scatter=[("sk_rock_pillar", SKP, 4, "core", 6, "edge", 996, 14),
+             # the giant cactus on the island, a grove of them (rows would read as planted)
+             ("10_tall_saguaro_cactus", "assets/tiles/durotar/", 5, "core", 12, (33, 21, 51, 39), 997, 4)],
+    props=[
+        # where you come out: Wilmer's camp, a fire and his maps
+        ("vy_signal_fire", BLD, 52, 101, 4, "core"), ("ae_supply_crates", BLD, 66, 98, 3, "core"),
+        # the stone tree, standing alone on the white
+        ("sk_crag", SKP, 26, 88, 6, "core"),
+    ],
+)
+
 
 def tile_kind(spec, gx, gy):
     """0 land, 1 shallow, 2 deep, 3 rock; on a sky map 5 the drop and 6 walkable cloud."""
@@ -1677,7 +2041,10 @@ ISLAND_DOORS = {"The Saltgrave": ("Arathi East", (151, 10)),
 
 #: hidden zones whose door is placed by hand on an open map, behind a picture the map stands there for: zone ->
 #: (parent, door tile). The Lowfold's is behind the toppled watchtower at the Chainwalk's far end.
-EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167))}
+EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
+               # the 1-24 sky's (29 Nov 2026): each behind a cover at the end of something (the parent's HIDDEN_DOOR)
+               "The Amber Run": ("The Gilded Canopy", (54, 165)), "The Splitlight": ("The South Shardcut", (9, 17)),
+               "The Coil": ("The Lenswold", (57, 174)), "The Hedgewild": ("The Crownlands", (67, 238))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)

@@ -325,10 +325,14 @@ def on_a_bridge(pad=1.5):
     return bridge_mask(*_grid()) < pad
 
 
+#: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear of trees, with its cover in front
+HIDDEN_DOOR = (57, 174)
+
+
 def in_a_camp():
     gx, gy = _grid()
     m = np.zeros((H, W), bool)
-    for (cx, cy, rx, ry) in [(100, 9, 6, 5), (68, 28, 8, 5), (100, 64, 12, 7), (24, 117, 6, 5), (112, 148, 13, 7),
+    for (cx, cy, rx, ry) in [(HIDDEN_DOOR[0], HIDDEN_DOOR[1] - 1, 4, 4), (100, 9, 6, 5), (68, 28, 8, 5), (100, 64, 12, 7), (24, 117, 6, 5), (112, 148, 13, 7),
                              (100, 193, 17, 9), (60, 187, 5, 4), (130, 212, 4, 4), (184, 112, 6, 5)]:
         m |= (np.abs(gx - cx) < rx) & (np.abs(gy - cy) < ry)
     return m
@@ -465,6 +469,7 @@ COVERS = [("cs_scholar_statue", 157, 8, 5), ("ab_broken_construct", 7, 155, 4), 
 
 
 def dress(L):
+    L.prop("cs_magister_lens_statue", HIDDEN_DOOR[0], HIDDEN_DOOR[1] + 2, 6, path_dir=CSP, solid="core", nudge=0)
     def P(n, x, y, h, **kw):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)

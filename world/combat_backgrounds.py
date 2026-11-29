@@ -520,6 +520,9 @@ ZONE_BACKGROUND.update({
     "The Stormreach": "cb_stormreach", "The Pylon Fields": "cb_pylon_fields", "The Boneshelf": "cb_boneshelf",
     "The Felling Camp": "cb_felling_camp", "The Strangled Sanctuary": "cb_strangled_sanctuary",
     "The Rootward": "cb_rootward",
+    # the 1-24 sky's hidden maps (29 Nov 2026), on the nearest of the route's own art until their sheet (CB7) lands
+    "The Amber Run": "cb_rootmothers_hollow", "The Splitlight": "cb_brightvein", "The Coil": "cb_white_expanse",
+    "The Hedgewild": "cb_gilded_canopy", "The Salar": "cb_white_expanse",
 })
 
 
