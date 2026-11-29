@@ -1,0 +1,262 @@
+{
+  "_notes": "The Lenswold's open-world rares (15-20). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_lenswold_content.py.",
+  "Head Gardener Unit Seven": [
+    {
+      "name": "Unit Seven's Pruning Shears",
+      "slot": "two_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 25
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "lzi_unit_sevens_pruning_shears"
+    },
+    {
+      "name": "Gardener's Brass Gauntlets",
+      "slot": "hands",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 109,
+      "stat_template": "str_physical",
+      "item_id": "lzi_gardeners_brass_gauntlets"
+    },
+    {
+      "name": "Topiary-Trimmed Mantle",
+      "slot": "shoulder",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 27,
+      "stat_template": "spi_healer",
+      "item_id": "lzi_topiary_trimmed_mantle"
+    },
+    {
+      "name": "Clockwork Seed Pouch",
+      "slot": "trinket",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "lzi_clockwork_seed_pouch"
+    }
+  ],
+  "The Thing in Case Twelve": [
+    {
+      "name": "Specimen Jar Lid",
+      "slot": "off_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 42,
+      "block_value": 53,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lzi_specimen_jar_lid"
+    },
+    {
+      "name": "Case Twelve Label",
+      "slot": "neck",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "lzi_case_twelve_label"
+    },
+    {
+      "name": "Brine-Soaked Wraps",
+      "slot": "wrist",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 47,
+      "stat_template": "agi_physical",
+      "item_id": "lzi_brine_soaked_wraps"
+    },
+    {
+      "name": "Glass-Shard Shiv",
+      "slot": "main_hand",
+      "item_level": 21,
+      "rarity": "rare",
+      "required_level": 18,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "lzi_glass_shard_shiv"
+    }
+  ],
+  "The Underside Mother": [
+    {
+      "name": "Underside Brood Carapace",
+      "slot": "chest",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 115,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lzi_underside_brood_carapace"
+    },
+    {
+      "name": "Mother's Mandible Axe",
+      "slot": "main_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "lzi_mothers_mandible_axe"
+    },
+    {
+      "name": "Hollow-Chitin Boots",
+      "slot": "feet",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 119,
+      "stat_template": "str_physical",
+      "item_id": "lzi_hollow_chitin_boots"
+    },
+    {
+      "name": "Crystal-Grit Ring",
+      "slot": "ring",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "lzi_crystal_grit_ring"
+    }
+  ],
+  "Requisitioner Dace": [
+    {
+      "name": "Dace's Requisition Seal",
+      "slot": "ring",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "lzi_daces_requisition_seal"
+    },
+    {
+      "name": "Confiscated Scholar's Staff",
+      "slot": "two_hand",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 24,
+      "weapon_damage_max": 32,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "lzi_confiscated_scholars_staff"
+    },
+    {
+      "name": "Warden Line Greaves",
+      "slot": "legs",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 173,
+      "stat_template": "str_physical",
+      "item_id": "lzi_warden_line_greaves"
+    },
+    {
+      "name": "Requisitioner's Cloak",
+      "slot": "back",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "lzi_requisitioners_cloak"
+    }
+  ]
+}
