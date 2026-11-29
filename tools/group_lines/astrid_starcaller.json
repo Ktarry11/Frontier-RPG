@@ -1,0 +1,279 @@
+{
+ "voice": "astrid_starcaller.voice.md",
+ "arc": {
+  "shape": "belonging",
+  "alt": "homesick"
+ },
+ "lines": {
+  "g_roast": [
+   "That was overexposed, everyone. Too much light, too much noise, and nobody waited for the moment.",
+   "Six of you fired at once and hit nothing. I fired once, late, and hit it, just saying."
+  ],
+  "g_fire_back": [
+   "Says the one who lit a lantern in the middle of my watch and ruined the dark for an hour.",
+   "Ja, fair, that one was well timed."
+  ],
+  "g_pile_on": [
+   "Twice now, in the snow, twice means you go back to the cabin and try again tomorrow.",
+   "Wait for the moment. It always comes. You just have to be lying there when it does."
+  ],
+  "g_peacemake": "Stop, both of you. Sit, one speaks, the other waits. Long exposure, we'll see what develops.",
+  "g_take_side": "I listened to you both. {name} saw what was there. The other saw a wish. I'm with {name}.",
+  "g_left_out": "Go, I'm better on my own in the dark anyway.",
+  "g_include": "Sit here if you want. Look up, don't talk. Give it ten minutes.",
+  "g_bad_plan": "My plan: we lie in the snow for six hours and wait for them to do something interesting. Worked on the aurora.",
+  "g_plan_yes": "Good, quiet, patient, everyone knows their mark. I'll be at the back, waiting.",
+  "g_plan_no": "No, that plan is all flash and no exposure. We'd see nothing.",
+  "g_hype": "Quiet, everyone, wait for my shot. When I loose, you go, not before.",
+  "g_toast": "To all of you. Clear sky, nobody hurt. Lagom, just enough.",
+  "g_cheers": "Skal, everyone, kanelbullar and real coffee, here, and I'd guard anyone's sleep forever.",
+  "g_quiet_line": "Clear sky tonight, everyone's home.",
+  "g_after_wipe": "Don't move, let your eyes adjust. I'll come to each of you. Then slowly out, in the dark, by our own tracks.",
+  "g_crew": "You're a good company, everyone. Words I don't say, once, now.",
+  "g_exasperated": "Fan, everyone, wait, I told you! Nobody did, the moment's gone!",
+  "g_love_sharp": "It moved, {name}, and you caught it first. Twelve winters in the snow and you beat me, sharp eyes.",
+  "g_love_kind": "You went back for the one who fell behind, {name}. Quietly, nobody asked you, I noticed.",
+  "g_love_funny": "An actual laugh, out loud, {name}. In the dark. Nobody gets that from me in the dark.",
+  "g_love_brave": "It came at you and you stayed perfectly still, {name}. Long exposure, not a blur.",
+  "g_love_steady": "Steady as a tripod, {name}. From me, that's high praise.",
+  "g_love_clever": "The pattern, {name}, before I'd even mapped it. Rare, very rare.",
+  "g_love_honest": "You told me I keep everyone at arm's length, {name}. I do, thank you for saying it.",
+  "g_love_quiet": "A whole night at your side, {name}, wordless. I know nothing better.",
+  "g_love_fierce": "It went for the young one and you were there before my arrow was, {name}.",
+  "g_love_warm": "You're like a fika in a warm kitchen after a night in the snow, {name}, everyone thaws.",
+  "g_loved": [
+   "Don't, now I need a long look at the sky.",
+   "Ja, thank you. I'll write that in the margin of my map."
+  ],
+  "g_hate_sharp": "Quieter, {name}, loud people ruin the dark for everyone.",
+  "g_hate_kind": "A scratch, the snow did worse. Somebody's actually hurt over there.",
+  "g_hate_funny": "Shh, {name}, stars.",
+  "g_hate_brave": "Rushing again, {name}, and the moment gone again.",
+  "g_hate_steady": "Move, {name}, waiting too long, you miss it too.",
+  "g_hate_clever": "Stars, {name}, twelve winters, I know.",
+  "g_hate_honest": "Heard, once, {name}.",
+  "g_hate_quiet": "One word, {name}. Even I manage one.",
+  "g_hate_fierce": "Breathe, {name}, angry archers flinch.",
+  "g_hate_warm": "Later, {name}, I'm watching.",
+  "g_respect": "Close we're not, {name}, and I'm content with that. But you waited for the moment today, exactly, and I respect that.",
+  "g_call_out": "Yours, {name}, too soon, you moved, and it saw us.",
+  "g_stung": "Fair, I was watching the sky, not the ground.",
+  "g_concede": "I ran it back. {name} had it, I didn't.",
+  "g_nod": "You too, show me where.",
+  "g_callback_save": "Pinned by that fel thing, I was, {name}, until you yanked me free by the bowstring. I check that string every morning.",
+  "g_callback_clutch": "Remember the ridge at the end, {name}? It all came at us, and neither of us rushed, perfect exposure.",
+  "g_callback_callout": "Alone so nobody can leave, you said of me, {name}. I sulked till nightfall. Then I came and sat with you.",
+  "g_former_rivals": "I thought you were noisy, {name}. You're not, you just say things out loud I'd keep, sorry.",
+  "g_changed": "The Sentinels asked me to teach the young ones how to wait today, everyone. I agreed on the spot. I've never taught anyone anything.",
+  "g_unguarded": [
+   "Between us, my camera stopped working in the first week. That was harder than landing here. Photographing the sky was how I understood it.",
+   "This lens cap belongs to a camera that hasn't worked in three years. I touch it before every shot. No reason I can give you."
+  ],
+  "g_clipped": "Fine, your choice.",
+  "g_noticed_open": "I've talked a lot. I'm not used to that.",
+  "arg_ask": [
+   "{player}, two readings of the same sky. Which is right?",
+   "Decide, {player}, before the light changes."
+  ],
+  "arg_backed_me": "Tack, {player}, I was sure. Still, a second opinion sharpens the picture.",
+  "arg_backed_them": "Ja, fine, I'll look again tomorrow night.",
+  "arg_stayed_out": "Wise, two stargazers disagreeing, keep well back.",
+  "arg_always_their_side": "Them again, {player}. Back to the dark for me, then.",
+  "arg_wallflower": "Nobody chooses, then we wait. Something always happens if you wait.",
+  "arg_reject": "No, that gets someone hurt.",
+  "arg_grumble": "Fine, left alone, still right.",
+  "arg_settled": "Good, quiet now.",
+  "seen_listens": "Slow talkers get the whole exposure with you, {player}. Like waiting on the sky. I like that.",
+  "seen_truth": "You never put bad news in flattering light, {player}, good.",
+  "seen_jokes": "Before every bad place you give people something to laugh at, {player}, and they unclench. I can't, I go quiet.",
+  "seen_stays_out": "Small quarrels fade around you, {player}, a cloud crossing the moon, wise.",
+  "seen_biased": "The same name always first with you, {player}. People see it.",
+  "seen_harsh": "Too hard, {player}. An archer who's afraid flinches, and a flinch misses.",
+  "seed_right": "Teach someone to wait, you said, {player}. I did, already she's better at it than me.",
+  "seed_remember": "You don't have to be alone to be quiet, you said, {player}. I think about that on the ridge.",
+  "seed_wrong": "Your way, {player}, going out with the whole camp. Too much noise. We saw nothing. Back to small groups.",
+  "talk_aftermath_near_death": "One moment, {player}. For a second everything went white, like a blown exposure.",
+  "talk_aftermath_wipe": "Every one of us on the ground, {player}. In my head I'm developing it, a ruined roll, frame by frame.",
+  "talk_aftermath_blame_self": "I was looking up, {player}, and {name} needed me looking down.",
+  "talk_aftermath_first_clear": "Nobody hurt, {player}. Everyone home, clear sky. That's a perfect night.",
+  "talk_development": "Something to ask, {player}. Lately I go out with the Sentinels, not alone. Gaining something, or losing it?",
+  "talk_relationship_hard_on": "Colder than the snow, I was, to {name}, {player}. An apology's due.",
+  "talk_relationship_likes_me": "Truthfully, {player}, fond of me, {name}? Or only of my aim?",
+  "talk_relationship_acting_off": "Watch {name} for me, {player}. Quiet, and the wrong kind of quiet.",
+  "talk_relationship_respect_hate": "Friends, {name} and I? Never, {player}, patient, though. That earns something.",
+  "talk_confrontation_favour": "{name} goes first, again and again, {player}. Not for me. The others see it.",
+  "talk_confrontation_dislike": "{name} and I sit badly together, {player}, worth knowing.",
+  "talk_confrontation_risks": "Never any patience, {player}. One night we walk straight into it.",
+  "talk_confrontation_wrong": "I was cold about {name} at the fire, {player}. The same faces will hear me warm it back up.",
+  "talk_confrontation_decided": "{name} got a new bow and a Sentinel mentioned it first, {player}. I'd rather it came from you.",
+  "talk_lands_aftermath": "Tack, {player}, better. Now I'll sleep.",
+  "talk_lands_development": "Hm, perhaps, perhaps that's allowed.",
+  "talk_lands_relationship": "Ja, tomorrow, then.",
+  "talk_lands_confrontation": "Fair, that's the end of it.",
+  "talk_shrug_aftermath": "It'll look different tomorrow night.",
+  "talk_shrug_development": "Maybe, we'll see.",
+  "talk_shrug_relationship": "Perhaps they'll thaw, perhaps not.",
+  "talk_shrug_confrontation": "As you say. My eyes are on it.",
+  "talk_stings_aftermath": "Not tonight, {player}.",
+  "talk_stings_development": "Only the one in the dark, then, ja.",
+  "talk_stings_relationship": "That was low, {player}.",
+  "talk_stings_confrontation": "Fine, I'm going to the ridge.",
+  "talk_door_closed": "Not now, the sky's doing something.",
+  "arc_cracks": "A Sentinel sat with me on the ridge last night, {player}, quiet, and stayed. I didn't mind. I usually mind.",
+  "arc_turn": "I've always liked being alone, {player}. In Kiruna there was nobody for miles. Here I keep choosing it, even when people are right there. I think I could belong somewhere. I'd like to try.",
+  "arc_become": "I'm one of the Sentinels now, everyone, properly. I teach the young ones to wait. They sit with me on the ridge, and I like it. I didn't know I would.",
+  "arc_failed": "I'll stay on the ridge, {player}. On my own. It suits me.",
+  "alt_turn": "Erik's on my mind, {player}. His voice, his stupid jokes. Every clear night I look up and I'm back outside Kiruna, and he's about to ring. Half of me never left the snow.",
+  "alt_become": "Still on the ridge, everyone. In body, the rest is in the Kiruna snow, listening for a voice I can't hear.",
+  "g_roast_after": "Overexposed again, everyone, and every one of you still has a place on my ridge. Sit, I'll explain the light.",
+  "g_after_wipe_after": "Don't move, let your eyes adjust. Then back together, the Sentinels' way, quiet and slow.",
+  "g_toast_after": "To all of you, and to the Sentinels, who let me belong.",
+  "g_crew_after": "You're my company, everyone, and so are the Sentinels. I said it, twice, now.",
+  "g_quiet_line_after": "Clear sky, and the young ones are on watch with me.",
+  "g_loved_after": [
+   "Don't, ja, thank you. I mean it.",
+   "Thank you, that goes in my map, in ink."
+  ],
+  "g_roast_alt_after": "Noisy, as usual, never mind.",
+  "g_after_wipe_alt_after": "Lie still, I'll come, slowly.",
+  "g_toast_alt_after": "To all of you, another night.",
+  "g_crew_alt_after": "You're a good company. I'm somewhere else tonight.",
+  "g_quiet_line_alt_after": "Quiet, always quiet.",
+  "g_loved_alt_after": [
+   "Thank you, ja.",
+   "Thanks, my head's far north tonight."
+  ],
+  "lately_lean": "Lets a Sentinel sit beside her on the ridge now, some nights.",
+  "lately_lean_alt": "Looks north at every clear sky, and says less each week.",
+  "lately_set": "Teaches the young Sentinels how to wait.",
+  "lately_set_alt": "Mentions Kiruna at the fire most nights now.",
+  "lately_done": "Is one of the Sentinels, and teaches the young ones on the ridge.",
+  "lately_done_alt": "Still calm and dry, and always half in the Kiruna snow.",
+  "lately_failed": "Stays on the ridge alone, and says it suits her.",
+  "talk_confrontation_trust": "My timing, {player}. Is it trusted? I say wait, and you're already halfway down the slope."
+ },
+ "history": [
+  {
+   "id": "the_aurora",
+   "stage": 0,
+   "open": "Twelve years photographing the aurora outside Kiruna, {player}. Tourists, magazines, and a cabin with no road to it in winter.",
+   "options": [
+    {
+     "text": "What was it like?",
+     "reply": "Cold, dark, waiting for hours. Then the sky moves, and it's worth every minute.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Was it lonely?",
+     "reply": "Very, I liked it that way.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Did the tourists help?",
+     "reply": "They complained about the cold and then cried at the sky, every time.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "lulea",
+   "stage": 1,
+   "open": "I grew up in Lulea, {player}, on the coast. My father was a mining engineer, my mother a nurse. I was always on the roof at night.",
+   "options": [
+    {
+     "text": "Why the roof?",
+     "reply": "Fewer lights, closer to the sky. Away from people.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Do you miss it?",
+     "reply": "The sea freezing in winter. You could walk on it.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Did they mind?",
+     "reply": "My mother shouted. My father brought me a blanket.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "erik",
+   "stage": 2,
+   "open": "I have a brother, {player}. Erik, in Stockholm. Older, he called every week to ask if I was still alive. I always said barely, and he always laughed.",
+   "options": [
+    {
+     "text": "You'll hear him laugh again.",
+     "reply": "I'd like that. I try not to think about it too much.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Tell me about him.",
+     "reply": "Loud, funny, in banking, hated the cold. The opposite of me. I loved him for it.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Barely?",
+     "reply": "It was our joke. I still say it, sometimes, to nobody.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Every Sunday evening, {player}, I stop. Whatever I'm doing. For the time Erik used to call. It's pointless, there's no phone. But I'm afraid if I stop stopping, it means there's nobody to call.",
+   "options": [
+    {
+     "text": "Keep stopping, I'll stop with you.",
+     "reply": "Ja, thank you. Nobody's ever offered that.",
+     "trust": 3
+    },
+    {
+     "text": "He's out there.",
+     "reply": "Maybe, I want to believe that. You make it easier.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, on the ridge you're covered, all night if need be, and I'll never loose until the moment's right.",
+   "options": [
+    {
+     "text": "And I'll always wait with you.",
+     "reply": "Ja, nobody's promised me better.",
+     "trust": 3
+    },
+    {
+     "text": "However long?",
+     "reply": "However long, all night, if I have to.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I sat on the ridge and talked, {player}, it's settled.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Ja, a quarrel is like a cloud. It passes if you wait.",
+     "trust": 2
+    },
+    {
+     "text": "Who was wrong?",
+     "reply": "Both, a little each.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}

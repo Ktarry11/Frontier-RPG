@@ -7491,5 +7491,450 @@
     ]
    ]
   }
+ },
+ {
+  "id": "the_fire_line",
+  "cast": [
+   "skye_pyromancer",
+   "leif_primalist",
+   "dale_reaper"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "skye_pyromancer",
+    "Right, crew, there's a fire coming up the ridge and the wind's turning. One-sentence briefing: we need a break before it hits the trees."
+   ],
+   [
+    "leif_primalist",
+    "I'll drop a line of trees. Make a gap. Fire can't jump what isn't there."
+   ],
+   [
+    "dale_reaper",
+    "I'd dig a furrow, myself. Plough a strip down to bare dirt. Done it every dry August."
+   ],
+   [
+    "skye_pyromancer",
+    "Two good plans and ten minutes. {player}, what do we do?"
+   ]
+  ],
+  "choice": {
+   "asker": "skye_pyromancer",
+   "options": [
+    {
+     "text": "Skye, backburn it.",
+     "impression": "backs_me",
+     "trust": {
+      "skye_pyromancer": 1
+     },
+     "reply": [
+      [
+       "skye_pyromancer",
+       "Beauty, stand upwind, everyone, and if I yell move, you bloody move."
+      ],
+      [
+       "dale_reaper",
+       "Well, never seen it done on purpose. Here we go."
+      ]
+     ]
+    },
+    {
+     "text": "Leif drops the trees.",
+     "impression": "responsible",
+     "trust": {
+      "leif_primalist": 1
+     },
+     "reply": [
+      [
+       "leif_primalist",
+       "Yep, stand clear. I'll call it before each one goes."
+      ],
+      [
+       "skye_pyromancer",
+       "Good on you, mate. Clean gap, that is."
+      ]
+     ]
+    },
+    {
+     "text": "Dale digs the break.",
+     "impression": "listens",
+     "trust": {
+      "dale_reaper": 1
+     },
+     "reply": [
+      [
+       "dale_reaper",
+       "Alright, grab a shovel, folks. Down to bare dirt."
+      ],
+      [
+       "skye_pyromancer",
+       "Slow, but she'll hold. I'll watch the wind."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "leif_primalist",
+     "Nobody picks, then we do all three and hope the fire's polite about it."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_shore_show",
+  "cast": [
+   "reka_necromancer",
+   "gunnar_barbarian",
+   "rhodri_knight"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "reka_necromancer",
+    "The children on the shore want a show tonight, my dears, and I've been asked to provide one. I'm not doing it alone."
+   ],
+   [
+    "gunnar_barbarian",
+    "HA, I'll sing! Every child loves a big man singing about beer! Well, about brewing, mostly beer!"
+   ],
+   [
+    "rhodri_knight",
+    "Story, butt, a proper Welsh one, with a dragon in it, and I'll do all the voices, is it."
+   ],
+   [
+    "reka_necromancer",
+    "Three acts, one night. {player}, who's on first?"
+   ]
+  ],
+  "choice": {
+   "asker": "reka_necromancer",
+   "options": [
+    {
+     "text": "Reka's crow dances.",
+     "impression": "backs_me",
+     "trust": {
+      "reka_necromancer": 1
+     },
+     "reply": [
+      [
+       "reka_necromancer",
+       "Jo, he's been practising. Watch his left foot, it's the best bit."
+      ],
+      [
+       "gunnar_barbarian",
+       "A dancing dead crow! The children will love it! Or scream, both!"
+      ]
+     ]
+    },
+    {
+     "text": "Gunnar sings.",
+     "impression": "jokes",
+     "trust": {
+      "gunnar_barbarian": 1
+     },
+     "reply": [
+      [
+       "gunnar_barbarian",
+       "Takk, a song about a stout that ran away from home!"
+      ],
+      [
+       "reka_necromancer",
+       "Na, that's surprisingly moving, actually."
+      ]
+     ]
+    },
+    {
+     "text": "Rhodri tells the dragon story.",
+     "impression": "listens",
+     "trust": {
+      "rhodri_knight": 1
+     },
+     "reply": [
+      [
+       "rhodri_knight",
+       "Tidy, sit down, all of you. Once, in the valleys, there was a dragon who was afraid of sheep."
+      ],
+      [
+       "reka_necromancer",
+       "My crow is enjoying this. Look at him."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "rhodri_knight",
+     "Nobody, then all three at once, mun, and the kids can pick the best bit."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "three_kinds_of_coffee",
+  "cast": [
+   "astrid_starcaller",
+   "henrik_mage",
+   "freja_priest"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "freja_priest",
+    "Right, three Scandinavians, one pot, one bag of beans. This is going to end badly."
+   ],
+   [
+    "henrik_mage",
+    "It is simple. Twelve grams to two hundred millilitres, ninety-four degrees, four minutes. I have measured it."
+   ],
+   [
+    "astrid_starcaller",
+    "Boil it in a pot over the fire and let the grounds settle. That's how you drink it in a cabin at minus thirty."
+   ],
+   [
+    "freja_priest",
+    "I make it fast and strong, the way a night shift needs it. {player}, whose coffee?"
+   ]
+  ],
+  "choice": {
+   "asker": "freja_priest",
+   "options": [
+    {
+     "text": "Henrik measures it.",
+     "impression": "responsible",
+     "trust": {
+      "henrik_mage": 1
+     },
+     "reply": [
+      [
+       "henrik_mage",
+       "Thank you, please do not speak during the four minutes."
+      ],
+      [
+       "astrid_starcaller",
+       "Ja, it's quite good. Don't tell him."
+      ]
+     ]
+    },
+    {
+     "text": "Astrid boils it in the pot.",
+     "impression": "listens",
+     "trust": {
+      "astrid_starcaller": 1
+     },
+     "reply": [
+      [
+       "astrid_starcaller",
+       "Good, sit, it takes as long as it takes."
+      ],
+      [
+       "freja_priest",
+       "Ha, grounds in my teeth. I love it."
+      ]
+     ]
+    },
+    {
+     "text": "Freja makes it fast.",
+     "impression": "backs_me",
+     "trust": {
+      "freja_priest": 1
+     },
+     "reply": [
+      [
+       "freja_priest",
+       "Point to me! Here, drink, it'll wake the dead."
+      ],
+      [
+       "henrik_mage",
+       "It is outside tolerance. I will have a second cup."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "astrid_starcaller",
+     "Nobody chooses, then we each make a pot and drink all three. That's a proper fika."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "who_deals",
+  "cast": [
+   "zofia_cultist",
+   "rafael_tinker",
+   "callum_venomancer"
+  ],
+  "affinity": 0.4,
+  "lines": [
+   [
+    "zofia_cultist",
+    "Cards, then, before anyone asks, yes, I cheat. Everybody should assume everybody cheats."
+   ],
+   [
+    "rafael_tinker",
+    "Beleza, I'll deal! I'm fast, tche, nobody can follow my hands!"
+   ],
+   [
+    "callum_venomancer",
+    "I'd deal, myself, mate. Calm hands, snake handler, nothing slips."
+   ],
+   [
+    "zofia_cultist",
+    "Three dealers, one deck. {player}, who deals?"
+   ]
+  ],
+  "choice": {
+   "asker": "zofia_cultist",
+   "options": [
+    {
+     "text": "Zofia deals.",
+     "impression": "truth",
+     "trust": {
+      "zofia_cultist": 1
+     },
+     "reply": [
+      [
+       "zofia_cultist",
+       "Good, nobody watch my left hand. Or do, it won't help."
+      ],
+      [
+       "rafael_tinker",
+       "That's five aces! I counted five!"
+      ]
+     ]
+    },
+    {
+     "text": "Rafael deals.",
+     "impression": "jokes",
+     "trust": {
+      "rafael_tinker": 1
+     },
+     "reply": [
+      [
+       "rafael_tinker",
+       "Watch this, watch! Oh, no, they're everywhere!"
+      ],
+      [
+       "zofia_cultist",
+       "Hm, fifty-two cards on the floor, interesting technique."
+      ]
+     ]
+    },
+    {
+     "text": "Callum deals.",
+     "impression": "responsible",
+     "trust": {
+      "callum_venomancer": 1
+     },
+     "reply": [
+      [
+       "callum_venomancer",
+       "No worries, nice and slow, nobody gets bitten."
+      ],
+      [
+       "zofia_cultist",
+       "Very clean, suspiciously clean. I'm watching you."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "callum_venomancer",
+     "Nobody, then we play snap, mate. Can't cheat at snap."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "the_long_shot",
+  "cast": [
+   "isla_witchhunter",
+   "astrid_starcaller",
+   "ratih_ranger"
+  ],
+  "affinity": 0.45,
+  "lines": [
+   [
+    "isla_witchhunter",
+    "There's one on the far ridge. Four hundred yards, wind across. One shot, who takes it?"
+   ],
+   [
+    "astrid_starcaller",
+    "I'll wait for it to stand. It always stands, eventually. Then it's an easy shot."
+   ],
+   [
+    "ratih_ranger",
+    "Hm, or we walk round, quietly, very close. Then it's no shot at all, only a knife."
+   ],
+   [
+    "isla_witchhunter",
+    "Three hunters, {player}, who takes it?"
+   ]
+  ],
+  "choice": {
+   "asker": "isla_witchhunter",
+   "options": [
+    {
+     "text": "Isla takes the long shot.",
+     "impression": "backs_me",
+     "trust": {
+      "isla_witchhunter": 1
+     },
+     "reply": [
+      [
+       "isla_witchhunter",
+       "Aye, breathe out, wait."
+      ],
+      [
+       "astrid_starcaller",
+       "Clean, very clean."
+      ]
+     ]
+    },
+    {
+     "text": "Astrid waits for it to stand.",
+     "impression": "listens",
+     "trust": {
+      "astrid_starcaller": 1
+     },
+     "reply": [
+      [
+       "astrid_starcaller",
+       "Good, sit, this could be an hour."
+      ],
+      [
+       "ratih_ranger",
+       "Hm, patient, I like this one."
+      ]
+     ]
+    },
+    {
+     "text": "Ratih stalks it close.",
+     "impression": "reckless",
+     "trust": {
+      "ratih_ranger": 1
+     },
+     "reply": [
+      [
+       "ratih_ranger",
+       "Good, walk where I walk. Not a sound."
+      ],
+      [
+       "isla_witchhunter",
+       "Close work, I'll cover you from the ridge."
+      ]
+     ]
+    }
+   ],
+   "silent": [
+    [
+     "ratih_ranger",
+     "Nobody chooses, then it walks away. That's also fine."
+    ]
+   ]
+  }
  }
 ]

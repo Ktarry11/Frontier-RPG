@@ -6334,5 +6334,285 @@
     "Could be, could be not. {player}, what do you think?"
    ]
   ]
+ },
+ {
+  "id": "the_burns_ward",
+  "between": [
+   "skye_pyromancer",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "skye_pyromancer": "a fire caster who's careful is the best protection there is, because she knows exactly how fire behaves",
+   "nadim_pyromancer": "a fire caster is still a fire, because every burn he ever dressed came from someone who said they were careful"
+  },
+  "third": "Skye agrees to teach Nadim's helpers how a fire moves, and Nadim agrees to teach her volunteers to dress a burn, and both lessons run long.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Skye, habibti, I've dressed more burns than you've lit fires. Every one of those people said the same thing: I was careful."
+   ],
+   [
+    "skye_pyromancer",
+    "Mate, I was a firie for eleven seasons. I know exactly where my fire goes. That's the whole job. I don't play with it."
+   ],
+   [
+    "nadim_pyromancer",
+    "Everybody plays with it once. {player}, is a careful pyromancer safe, or just a fire with manners?"
+   ]
+  ]
+ },
+ {
+  "id": "who_turns_up",
+  "between": [
+   "skye_pyromancer",
+   "callum_venomancer"
+  ],
+  "asker": "callum_venomancer",
+  "stakes": "low",
+  "sides": {
+   "skye_pyromancer": "a volunteer who says they'll be there turns up, every time, because a brigade only works if people come",
+   "callum_venomancer": "a volunteer turns up when they can, because people with lives stop volunteering the minute it feels like a job"
+  },
+  "third": "Skye puts up a roster with swaps allowed, and Callum signs up for two nights and comes to three.",
+  "lines": [
+   [
+    "callum_venomancer",
+    "No worries if two of your lot didn't show, Skye. They're volunteers, mate. Bit of slack and they'll keep coming."
+   ],
+   [
+    "skye_pyromancer",
+    "Nah, Callum, say you'll be there, be there. A fire doesn't care that you had a big night."
+   ],
+   [
+    "callum_venomancer",
+    "Fair, but you'll scare them off. {player}, do we hold them to it or cut them some slack?"
+   ]
+  ]
+ },
+ {
+  "id": "art_or_anatomy",
+  "between": [
+   "reka_necromancer",
+   "matthias_necromancer"
+  ],
+  "asker": "matthias_necromancer",
+  "stakes": "low",
+  "sides": {
+   "reka_necromancer": "raising the dead is a craft like animation, timing and weight and feel, and you learn it by doing it",
+   "matthias_necromancer": "raising the dead is anatomy first, because you can't move a body well until you know every bone by name"
+  },
+  "third": "Matthias names every bone in Reka's crow, and Reka shows him how it walks, and both of them learn something they pretend they already knew.",
+  "lines": [
+   [
+    "matthias_necromancer",
+    "Reka, forgive me. Your crow's left wing is attached at the wrong joint. The carpometacarpus, specifically."
+   ],
+   [
+    "reka_necromancer",
+    "Na, Matthias, it flies beautifully. I don't need to know what the bone is called. I need to know how it moves."
+   ],
+   [
+    "matthias_necromancer",
+    "You'd move it better if you knew. {player}, anatomy or feel?"
+   ]
+  ]
+ },
+ {
+  "id": "is_it_wicked",
+  "between": [
+   "reka_necromancer",
+   "isla_witchhunter"
+  ],
+  "asker": "isla_witchhunter",
+  "stakes": "medium",
+  "sides": {
+   "reka_necromancer": "raising the dead carefully, and cleaning up after, is a craft and not a crime, and people who call it evil haven't watched it properly",
+   "isla_witchhunter": "anything that walks after it's died is what she hunts, and whoever raised it, it can still get loose"
+  },
+  "third": "Isla watches Reka work for an evening and agrees that the crow is no threat, and Reka agrees to keep her raisings where Isla can see them.",
+  "lines": [
+   [
+    "isla_witchhunter",
+    "That crow on your shoulder, Reka. I've put down a hundred things like it on the eastern road. I'll not pretend I'm easy with it."
+   ],
+   [
+    "reka_necromancer",
+    "He's shy, Isla, and he's tidy, and he's never bitten anyone who didn't deserve it. Watch me work before you call it wicked."
+   ],
+   [
+    "isla_witchhunter",
+    "I've watched plenty. {player}, does it matter who raised it?"
+   ]
+  ]
+ },
+ {
+  "id": "lights_out",
+  "between": [
+   "astrid_starcaller",
+   "rafael_tinker"
+  ],
+  "asker": "rafael_tinker",
+  "stakes": "low",
+  "sides": {
+   "astrid_starcaller": "a camp keeps its lights low at night, because a dark camp sees everything coming and a bright one sees nothing past its own lamps",
+   "rafael_tinker": "a camp keeps its lamps burning, because you can't fix anything, find anything or eat anything in the dark"
+  },
+  "third": "Rafael builds a lamp with a hood that only lights the workbench, and Astrid calls it the first decent invention she's seen.",
+  "lines": [
+   [
+    "rafael_tinker",
+    "Astrid, I'm trying to solder a gearbox here, tche! I need the lantern, ten minutes, I promise!"
+   ],
+   [
+    "astrid_starcaller",
+    "Ten minutes of lantern and my eyes need forty to adjust again. Every light you burn, I lose the whole sky."
+   ],
+   [
+    "rafael_tinker",
+    "The sky's not going anywhere! {player}, lamp or dark?"
+   ]
+  ]
+ },
+ {
+  "id": "when_is_fika",
+  "between": [
+   "astrid_starcaller",
+   "henrik_mage"
+  ],
+  "asker": "henrik_mage",
+  "stakes": "low",
+  "sides": {
+   "astrid_starcaller": "fika happens when it's needed, because the whole point is stopping when you feel like it",
+   "henrik_mage": "coffee happens at ten and three, because a break at an agreed time is a break everyone can plan around"
+  },
+  "third": "They agree on ten and three, plus one more whenever Astrid says, and Henrik writes it down as a tolerance.",
+  "lines": [
+   [
+    "henrik_mage",
+    "Astrid, coffee is at ten and at three. You made coffee at eleven forty. Nobody was ready."
+   ],
+   [
+    "astrid_starcaller",
+    "Fika isn't a timetable, Henrik. You stop when it's time to stop. Swedes know this. Danes apparently don't."
+   ],
+   [
+    "henrik_mage",
+    "Danes know it is at ten. {player}, scheduled coffee or whenever?"
+   ]
+  ]
+ },
+ {
+  "id": "the_file_on_her",
+  "between": [
+   "zofia_cultist",
+   "fiona_witchhunter"
+  ],
+  "asker": "fiona_witchhunter",
+  "stakes": "medium",
+  "sides": {
+   "zofia_cultist": "what someone did before they walked out is theirs to keep, and nobody gets to audit it",
+   "fiona_witchhunter": "anyone who's walked out of a cult should have their record checked, because that's how you know they really left"
+  },
+  "third": "Fiona agrees to audit what Zofia does now, not what she did, and Zofia agrees to keep receipts.",
+  "lines": [
+   [
+    "fiona_witchhunter",
+    "Zofia, I've read the file the Order keeps on you. There's a whole year with nothing in it. I'll need that in writing."
+   ],
+   [
+    "zofia_cultist",
+    "You'll need it a long time, then. I don't talk about that year, Fiona. Not to you. Not to anyone. Check what I do now."
+   ],
+   [
+    "fiona_witchhunter",
+    "A year with nothing in it is the line that doesn't fit. {player}, do I open it or close it?"
+   ]
+  ]
+ },
+ {
+  "id": "cheating_is_a_skill",
+  "between": [
+   "zofia_cultist",
+   "marta_tinker"
+  ],
+  "asker": "marta_tinker",
+  "stakes": "low",
+  "sides": {
+   "zofia_cultist": "cheating at cards is a skill, and everyone at the table knows it's allowed if you don't get caught",
+   "marta_tinker": "cheating at cards is cheating, and if you want to play, you play straight"
+  },
+  "third": "They play one hand straight and one hand crooked, and Zofia wins both and Marta swears in Polish.",
+  "lines": [
+   [
+    "marta_tinker",
+    "Kurwa, Zofia, that's the third ace. There's only four in the deck and I've got one."
+   ],
+   [
+    "zofia_cultist",
+    "No, Marta, you had one. Now I have it. If you didn't see me take it, it's fair."
+   ],
+   [
+    "marta_tinker",
+    "It's not fair, it's stealing with extra steps. {player}, is cheating allowed?"
+   ]
+  ]
+ },
+ {
+  "id": "shinty_or_camogie",
+  "between": [
+   "isla_witchhunter",
+   "saoirse_starcaller"
+  ],
+  "asker": "saoirse_starcaller",
+  "stakes": "low",
+  "sides": {
+   "isla_witchhunter": "shinty is the better game, because it's older, faster, and you're allowed to use both sides of the stick",
+   "saoirse_starcaller": "camogie is the better game, because it's got skill in it, not just Highlanders swinging at ankles"
+  },
+  "third": "They play a mixed match with both rules, and nobody can agree on the score, and both of them call it a draw in their own favour.",
+  "lines": [
+   [
+    "saoirse_starcaller",
+    "Ah now, Isla, shinty's grand, but it's just camogie with the manners taken out, so it is."
+   ],
+   [
+    "isla_witchhunter",
+    "Shinty's older than your game by a good few centuries, Saoirse. And faster, and we use both sides of the caman."
+   ],
+   [
+    "saoirse_starcaller",
+    "Both sides because ye can't hit straight with one! {player}, shinty or camogie?"
+   ]
+  ]
+ },
+ {
+  "id": "hawk_or_bolt",
+  "between": [
+   "isla_witchhunter",
+   "rhys_ranger"
+  ],
+  "asker": "rhys_ranger",
+  "stakes": "low",
+  "sides": {
+   "isla_witchhunter": "one clean shot from far off is kindest, because the beast never knows it was there",
+   "rhys_ranger": "a hawk flushing it out is fairer, because the animal gets a chance and the hawk gets to do what she's for"
+  },
+  "third": "Rhys flies Tegan first and Isla takes the shot only if the hawk misses, and the hawk doesn't miss.",
+  "lines": [
+   [
+    "rhys_ranger",
+    "If it's alright with you, Isla, I'd like Tegan to take this one. She's been sat on my glove all week, poor thing."
+   ],
+   [
+    "isla_witchhunter",
+    "One bolt from the ridge and it never knows. That's cleaner, Rhys. A hawk's a chase."
+   ],
+   [
+    "rhys_ranger",
+    "A chase gives it a chance, though. {player}, the hawk or the bolt?"
+   ]
+  ]
  }
 ]
