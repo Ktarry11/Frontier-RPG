@@ -1,0 +1,279 @@
+{
+ "voice": "wes_warrior.voice.md",
+ "arc": {
+  "shape": "thaw",
+  "alt": "slide"
+ },
+ "lines": {
+  "g_roast": [
+   "Folks, that fight wouldn't have passed a suit check. Three of you went in with your hoods down.",
+   "On the tank farm that's a stand down, a report, and a long talk with the safety officer. Everybody gets the long talk."
+  ],
+  "g_fire_back": [
+   "From the guy who signed the log without reading it. I saw that. I read the log.",
+   "Copy that, fair hit. I'll laugh later, where nobody can see."
+  ],
+  "g_pile_on": [
+   "Same mistake twice, folks. At Hanford, the second time, they take your badge.",
+   "I'll put that in the binder, under things we don't do anymore."
+  ],
+  "g_peacemake": "Stand by, both of you. Nobody says another word for one minute. Then one at a time, slow, like a shift turnover. What happened, and when.",
+  "g_take_side": "I heard both. {name} followed the procedure. The other one skipped a step and is hoping nobody noticed.",
+  "g_left_out": "Go ahead, folks. I've got seals to check.",
+  "g_include": "Pull up a crate, if you want. The mule doesn't mind. Neither do I.",
+  "g_bad_plan": "My plan, folks: we put up a fence, a sign, and a guy in a suit, and wait fifty years. That's how they did it back home.",
+  "g_plan_yes": "Copy that, it's by the book. I'll take point and hold.",
+  "g_plan_no": "Nope, that plan skips a step. We read it again, top to bottom, before anybody moves.",
+  "g_hype": "Eyes on, everybody. Hoods up, seals checked, buddy beside you. Nobody goes in alone.",
+  "g_toast": "To everybody here. Same number out as went in, and nobody hurt on the way.",
+  "g_cheers": "Cheers, folks, and an apple for the mule, who did more work than he's paid for.",
+  "g_quiet_line": "Copy that, all clear.",
+  "g_after_wipe": "Nobody move, folks, stay down and breathe. Head count first, injuries second, and after that everybody walks out slow, by the book.",
+  "g_crew": "You folks pass my suit check, every one of you. I don't say that to many people.",
+  "g_exasperated": "Folks, I read you the whole procedure twice, out loud, and every one of you skipped step one!",
+  "g_love_sharp": "You catch the bad seal first, {name}, every entry. I'd partner with you on any shift.",
+  "g_love_kind": "{name}, you're patient with scared people, the way a coach is with a kid who's afraid of the ball.",
+  "g_love_funny": "You're funny, {name}, which not many people manage with me. Take my word for it, my face doesn't move.",
+  "g_love_brave": "You stand in front of the bad thing and you don't step out of line, {name}. Right there, that's what a warrior is for.",
+  "g_love_steady": "You don't rush, {name}. The guys who rush are the guys in the incident reports.",
+  "g_love_clever": "You read the whole manual before you touch anything, {name}. I waited about ten years to meet somebody else who does that.",
+  "g_love_honest": "You say when something's wrong, {name}, even when everybody wants it to be fine. That keeps people alive.",
+  "g_love_quiet": "A whole shift beside you and maybe twenty words, {name}. That's my kind of shift.",
+  "g_love_fierce": "When you hold the line, {name}, it stays held. I'd put you on the fence with me any day.",
+  "g_love_warm": "You're like a softball game on a warm evening, {name}. Everybody's out on the bleachers, and nobody wants to go home.",
+  "g_loved": [
+   "Well, thanks for that. I'm not sure where to file it, but thanks.",
+   "Copy that, it goes on the list on the fridge, if I ever get a fridge again."
+  ],
+  "g_hate_sharp": "Ease off, {name}. A scared guy who gets yelled at forgets the procedure.",
+  "g_hate_kind": "I'm fine, it's a scratch. Check on the folks who are bleeding.",
+  "g_hate_funny": "Not now, {name}. Jokes after the suit comes off.",
+  "g_hate_brave": "You keep going past the fence without a suit check, {name}. Guys like that end up as a page in the binder.",
+  "g_hate_steady": "Sometimes the procedure says move, {name}, while you're still on the same page.",
+  "g_hate_clever": "You're explaining hazards to me, {name}? Twenty years on the tank farms. Go ahead, though.",
+  "g_hate_honest": "Yep, I'm slow, {name}. Slow's how you get twenty years with zero incidents.",
+  "g_hate_quiet": "Talk to me, {name}. I'll find a leak in a suit in a minute, but yours I can't find if you won't say.",
+  "g_hate_fierce": "Not everything needs fighting, {name}. Plenty of it you just fence off and leave.",
+  "g_hate_warm": "Lot of noise, {name}. I'm trying to hear whether the fence is holding.",
+  "g_respect": "You and me don't mix, {name}, and I'm not going to pretend. But you held your end of the fence when it counted, and I logged it.",
+  "g_call_out": "That one's on you, {name}. You skipped the step, and we all paid for it.",
+  "g_stung": "Copy that, fair enough. I'll go feed the mule.",
+  "g_concede": "I ran a full incident review on it, {name}, every step. You had it right. I was wrong.",
+  "g_nod": "Same to you. Now keep still, and show me that cut.",
+  "g_callback_save": "When I hit the ground, {name}, you dragged me out by the shield strap. That's a buddy, by the book, and I don't forget a buddy.",
+  "g_callback_clutch": "At the end it was you and me on the fence, {name}, like a two man team on a tank, and the fence held.",
+  "g_callback_callout": "You told me I was running everybody like a tank farm, {name}. Hated hearing it. I read it over that night, and you were right.",
+  "g_former_rivals": "First time I met you, {name}, I figured you for the guy who skips the suit check. I was wrong. You check it twice.",
+  "g_changed": "Three people asked to stand the fence with me today, folks. I said yes to all three. That's a first.",
+  "g_unguarded": [
+   "Just us at this fire, so here it is. Twenty years at Hanford with zero incidents. Out here I've had two, and nobody died, and I still read the reports at night.",
+   "My guess on the mule is this. He knows I'll always come back to the fence, and he likes things you can count on."
+  ],
+  "g_clipped": "Copy that, fine.",
+  "g_noticed_open": "Huh, that was a lot of words for me. Felt alright, though.",
+  "arg_ask": [
+   "{player}, you heard us both. Who followed the procedure?",
+   "{player} decides, folks, and whoever's wrong feeds the mule for a week."
+  ],
+  "arg_backed_me": "Copy that, thanks. I figured it was by the book.",
+  "arg_backed_them": "Alright, that's fair. I'll read it over again.",
+  "arg_stayed_out": "Smart move, staying out of it. A supervisor doesn't take sides at shift turnover.",
+  "arg_always_their_side": "Their call wins, {player}, every single review. I keep logs, and it's in there.",
+  "arg_wallflower": "No decision coming? Then I'll make it, by the book, and anybody can check it.",
+  "arg_reject": "Nope, I'm not signing off on that. It skips a step.",
+  "arg_grumble": "Copy that, I'll drop it. It's still in the log, though.",
+  "arg_settled": "Good, settled, all clear.",
+  "seen_listens": "You let folks finish talking, {player}, the way a careful shift turnover works. That's when you hear about the leak.",
+  "seen_truth": "You give people bad numbers plain, {player}, like a dosimetry report. Here's the reading, here's what we do.",
+  "seen_jokes": "You find the joke before the hard entry, {player}. On the tank farm, the guy who did that had the steadiest crew.",
+  "seen_stays_out": "You stay out of the squabbles, {player}, like a supervisor who knows they'll settle at lunch.",
+  "seen_biased": "Same one gets first pick, {player}, every time. The rest of the crew's started to notice.",
+  "seen_harsh": "You come down harder than the mistake, {player}. A guy who's yelled at forgets the procedure next time.",
+  "seed_right": "You told me to let somebody else check the fence one night, {player}. Didn't want to, and did it anyway. They did it right, and I slept.",
+  "seed_remember": "What you said is still on my list, {player}. Haven't checked it off yet. Haven't crossed it out either.",
+  "seed_wrong": "I tried it your way for a week, {player}, by the book. It didn't hold, so I'm back to the old procedure.",
+  "talk_aftermath_near_death": "Give me a minute, {player}. That one was the closest I've come, suit or no suit.",
+  "talk_aftermath_wipe": "The whole crew on the ground, {player}, and I've run the incident review in my head, ten times now. I can't find the step.",
+  "talk_aftermath_blame_self": "I was on point, {player}. I was supposed to hold. I didn't, and {name} caught it instead of me.",
+  "talk_aftermath_first_clear": "Same number out as went in, {player}, and nobody hurt. That's the best report there is.",
+  "talk_development": "Question for you, {player}. Three folks asked to stand the fence with me. I've always done it alone out here. Should I let them?",
+  "talk_relationship_hard_on": "I was short with {name} at the fence, {player}, end of a long shift. That's on me, and I'll fix it.",
+  "talk_relationship_likes_me": "Is {name} around me because they want to be, {player}, or is it the mule they like?",
+  "talk_relationship_acting_off": "Keep an eye on {name}, {player}. Off their food, quiet, standing apart. I've seen guys do that before they make a mistake.",
+  "talk_relationship_respect_hate": "{name} and I won't be fishing buddies, {player}. Still, that end of the fence holds, and I respect that.",
+  "talk_confrontation_favour": "Same one gets the good assignments, {player}, every time. The crew's starting to talk about it.",
+  "talk_confrontation_dislike": "{name} and I don't mesh, {player}. I'd rather report it now than have it turn up in a fight.",
+  "talk_confrontation_risks": "You've been skipping steps lately, {player}. A fence only holds so much weight, even with me on it.",
+  "talk_confrontation_wrong": "I was out of line about {name} at supper, {player}. I'll correct it, same table, same folks.",
+  "talk_confrontation_trust": "Do you trust my calls, {player}? I tell you the fence won't hold, and you go out anyway.",
+  "talk_confrontation_decided": "That gear was issued to {name}, {player}, and I read about it in the log. Supervisor tells the crew before the log.",
+  "talk_lands_aftermath": "Thanks, {player}, I needed that. I'll feed the mule and sleep.",
+  "talk_lands_development": "Could be you're right. I'll read it over tonight.",
+  "talk_lands_relationship": "Copy that, they're on the fence tomorrow, and I'll talk to them there.",
+  "talk_lands_confrontation": "Alright, that's fair. Logged and closed.",
+  "talk_shrug_aftermath": "Maybe it looks different at breakfast.",
+  "talk_shrug_development": "Maybe, maybe not. We'll see how it goes.",
+  "talk_shrug_relationship": "They'll come around, eventually.",
+  "talk_shrug_confrontation": "Your call, then. I'll keep eyes on.",
+  "talk_stings_aftermath": "That wasn't called for, {player}, not tonight.",
+  "talk_stings_development": "So I'm just the guy with the checklist. Copy that, then.",
+  "talk_stings_relationship": "That was out of line, {player}, and I think you know it.",
+  "talk_stings_confrontation": "We're done talking for tonight. I'll be at the fence.",
+  "talk_door_closed": "Not now, {player}. I've got seals to check.",
+  "arc_cracks": "One of the new liquidators asked me to show her the suit check today, {player}. I showed her twice, slow, like I used to show the softball girls how to catch. She got it right the first time on her own.",
+  "arc_turn": "My younger girl, Jenna, played catcher, {player}. I coached her team six seasons and never raised my voice once. She got a scholarship. I drove six hours to every home game. I haven't told anybody here that. I'm telling you.",
+  "arc_become": "I lost my wife, Diane, to cancer when the girls were six and four, folks. I raised them by the procedure, because it was the only way I knew. I've stood this fence alone for three years the same way. Turns out a partner's in the procedure too.",
+  "arc_failed": "The new folks went back to their own posts, {player}, and that's alright. The fence is mine, the way it always was.",
+  "alt_turn": "I turned three folks back at the fence today, {player}. Their suits were fine. I checked them again anyway, and again. Nobody gets past now without my say.",
+  "alt_become": "Nobody passes the fence, folks, nobody, not without my say, and my say takes a while. Nobody's been hurt since. Nobody's been anywhere much, either.",
+  "g_roast_after": "That fight wouldn't pass a suit check either, folks. Best crew I've had out here anyway.",
+  "g_after_wipe_after": "Stay down, breathe, head count, injuries, then walk out slow, with a buddy beside you every time.",
+  "g_toast_after": "To everybody here, and to partners. Took me three years out here to remember they're in the procedure.",
+  "g_crew_after": "You folks are my crew, and I've told you about my girls. That's about as far in as anybody gets.",
+  "g_quiet_line_after": "All clear, partner.",
+  "g_loved_after": [
+   "Well, thanks for that. I'll tell my girls about you, when I see them.",
+   "Copy that, that one's going on the fridge."
+  ],
+  "g_roast_alt_after": "That fight wouldn't pass a suit check, folks. From now on nobody moves without my say.",
+  "g_after_wipe_alt_after": "Nobody gets up until I've checked every one of you, and then I check again.",
+  "g_toast_alt_after": "To everybody here. Nobody hurt, nobody where they shouldn't be, and that's how it stays.",
+  "g_crew_alt_after": "You folks are a good crew. You'll stay a good crew, because you'll do what I say.",
+  "g_quiet_line_alt_after": "All clear, and everybody stays put.",
+  "g_loved_alt_after": [
+   "Thanks for that. Now get back behind the line.",
+   "Copy that, it's appreciated. Suits on, folks."
+  ],
+  "lately_lean": "Showed a new liquidator the suit check like he used to coach softball.",
+  "lately_lean_alt": "Checks the same suits twice and then again before he lets anyone past.",
+  "lately_set": "Lets three people stand the fence with him, and doesn't hover.",
+  "lately_set_alt": "Turns people back at the fence whose suits are fine.",
+  "lately_done": "Talks about his girls, and calls the people on the fence his partners.",
+  "lately_done_alt": "Lets nobody past without his say now, and his say takes a while.",
+  "lately_failed": "Stands the fence alone again, and says it was always his."
+ },
+ "history": [
+  {
+   "id": "the_tank_farm",
+   "stage": 0,
+   "open": "Twenty years on the Hanford tank farms, {player}. Nuclear waste, in a suit, by the procedure, with a partner. Never one incident, not once.",
+   "options": [
+    {
+     "text": "That's impressive.",
+     "reply": "It's just the procedure. You read it, you follow it, you don't skip steps. Most incidents are somebody skipping a step.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Wasn't it frightening?",
+     "reply": "Nope, it wasn't. Scary is not knowing what you're doing. I always knew what I was doing.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Never one incident?",
+     "reply": "One near miss, in year three. A guy sneezed in his hood. We laughed about it for nineteen years.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "the_mule",
+   "stage": 1,
+   "open": "The camp mule follows me around, {player}, and I can't tell you why. I give him apples. That's probably the reason.",
+   "options": [
+    {
+     "text": "Does he have a name?",
+     "reply": "The camp calls him Mule. I call him Partner, when nobody's listening.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "You like him.",
+     "reply": "Yep, I do. He shows up every morning, same time. You can count on him. I like things you can count on.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Animals trust steady people.",
+     "reply": "Kids are the same. I coached softball for six seasons. The scared ones always came and stood next to me.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "jenna",
+   "stage": 2,
+   "open": "My younger girl, Jenna, played catcher, {player}. I coached her team six seasons. She got a scholarship to play in college, and I drove six hours to every home game.",
+   "options": [
+    {
+     "text": "You must be proud.",
+     "reply": "I am, very. She caught everything. Never flinched, never once. Got that from me, I think.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "And your other girl?",
+     "reply": "Kelsey, the older one. Studying engineering, smarter than me by a mile. She used to correct my math on the grocery list.",
+     "trust": 3,
+     "impression": "jokes"
+    },
+    {
+     "text": "Do they know you're alive?",
+     "reply": "I don't know, and it's the hardest thing out here. I can stand in front of anything. I can't do anything about that.",
+     "trust": 3,
+     "impression": "truth"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "You've earned this, {player}, so here it is. My wife Diane died of cancer when the girls were six and four. I raised them by the procedure. Lunches the night before, a list on the fridge. It was the only way I knew to do it without her.",
+   "options": [
+    {
+     "text": "You did it well.",
+     "reply": "I did it right, by the book. Whether that's the same as well, I've thought about a lot.",
+     "trust": 3
+    },
+    {
+     "text": "What was she like?",
+     "reply": "Funny, quick, and she never once read an instruction manual. She'd have laughed at me out here, checking every seal.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, you and me. On the tank farm that means you're my buddy. I check your suit, you check mine, every entry.",
+   "options": [
+    {
+     "text": "Every entry.",
+     "reply": "Every entry, by the book, no exceptions.",
+     "trust": 3
+    },
+    {
+     "text": "And the mule?",
+     "reply": "The mule's already sworn. You're second, but it's close.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I went over it, {player}, step by step, like an incident review, and it's closed.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Copy that, good. Open incidents are bad for a crew.",
+     "trust": 2
+    },
+    {
+     "text": "Who was at fault?",
+     "reply": "Both of us, some. Most reviews come out that way.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}
