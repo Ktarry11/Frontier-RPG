@@ -514,6 +514,10 @@ ZONE_BACKGROUND.update({
     "The Cutting Ledges": "cb_cutting_ledges", "The Haul Road": "cb_haul_road",
     "The Splitstone Camp": "cb_splitstone_camp", "The Brightvein": "cb_brightvein",
     "The Old Workings": "cb_old_workings", "The Seam Heart": "cb_seam_heart",
+    "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
+    "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
+    "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",
+    "The Folly Grottoes": "cb_folly_grottoes", "The Levy Vaults": "cb_levy_vaults",
     "The Specimen Vaults": "cb_cistern_grotto", "The Undercroft": "cb_cistern_grotto",
     "The Meridian Athenaeum": "cb_cistern_grotto", "The Meridian Athenaeum: The Sealed Wing": "cb_cistern_grotto",   # until their own land   # until the Lenswold's own background lands (art sheet to come)
     "The Glimmerpools": "cb_glimmerpools", "Rootmother's Hollow": "cb_rootmothers_hollow",
@@ -521,8 +525,8 @@ ZONE_BACKGROUND.update({
     "The Felling Camp": "cb_felling_camp", "The Strangled Sanctuary": "cb_strangled_sanctuary",
     "The Rootward": "cb_rootward",
     # the 1-24 sky's hidden maps (29 Nov 2026), on the nearest of the route's own art until their sheet (CB7) lands
-    "The Amber Run": "cb_rootmothers_hollow", "The Splitlight": "cb_brightvein", "The Coil": "cb_white_expanse",
-    "The Hedgewild": "cb_gilded_canopy", "The Salar": "cb_white_expanse",
+    "The Amber Run": "cb_rootmothers_hollow", "The Splitlight": "cb_brightvein", "The Coil": "cb_coil",
+    "The Hedgewild": "cb_hedgewild", "The Salar": "cb_salar"   # CB7, 29 Nov 2026,
 })
 
 

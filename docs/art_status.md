@@ -12,15 +12,14 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 | **CS19** | 36 creatures: the Lenswold and the Meridian Athenaeum (4 rares, 2 cave bosses, the dungeon's 9 bosses and new trash, 13 kinds on borrowed art) | `caelora_lenswold_art_prompts.md` | Written 28 Nov; ids already wired, they take the art when sliced |
 | **CB3** | 8 combat backgrounds: the Lenswold, two subzones, Lowstair, both caves, the Athenaeum's two floors | `caelora_lenswold_art_prompts.md` | Written 28 Nov |
 | **CS25 + CS26** | 28 creatures in one 7 x 4 sheet: the Crownlands (`cw_*`) and the hidden Salar's four (column 7) | `caelora_crownlands_art_prompts.md` | Merged 29 Nov; set `caelora_cs25_26` |
-| **CB6** | 8 combat backgrounds: the Crownlands, Ardenhall's island, two caves | `caelora_crownlands_art_prompts.md` | Written 29 Nov |
-| **CB7** | 3 combat backgrounds for the hidden maps | `caelora_hidden_art_prompts.md` | Written 29 Nov |
-| **SA1** | 14 icons: the last 12 Sworn skills (Andres, Florian, Hugo, Ines, Lukas, Marcelo, Matthias, Nadim, Pedro, Rafael, Samir, Valeria) and the Aetherian racials Gravity Well and Lattice Focus | `sworn_and_aetherian_icon_prompts.md` | Written 29 Nov |
 | *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game
 
 | Doc | Sheets | Landed |
 |---|---|---|
+| `sworn_and_aetherian_icon_prompts.md` | SA1: the last 12 Sworn skill icons and the Aetherian racials (portrait cards cropped square, gold ring redrawn on the Sworn ones) | 29 Nov |
+| `caelora_crownlands_art_prompts.md`, `caelora_hidden_art_prompts.md` | CB6 (the Crownlands' 8 backgrounds) and CB7 (the hidden maps' 3) | 29 Nov |
 | `caelora_shardcut_art_prompts.md` | CS22 (30 props), CS23 (36 tiles), CS24 (36 creatures), CB5 (8 backgrounds) | 29 Nov |
 | `caelora_boss_redo_prompts.md` | CS21: eight Caelora bosses and rares redrawn | 29 Nov |
 | `caelora_coffer_ring_art_prompts.md` | CS20 (24 creatures), CB4 (8 backgrounds) | 29 Nov |
