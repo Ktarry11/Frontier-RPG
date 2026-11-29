@@ -9,7 +9,7 @@ THE COLLEGE (Kyle, 28 Nov 2026: "A sealed academy reopens", "Academy on terraces
 foot of the slope for four hundred years in the shadow of the Meridian Athenaeum, which shut its doors one winter and
 never opened them. Now the Athenaeum is working again on its own. Provost Ilane Verrow wants it opened and studied;
 Dean Corvin Ashe wants it left shut, because whatever shut it is still in there. The Ascendancy's Warden Line has
-orders to keep it shut and carry its contents to the capital, and Reader Tamsin Hale has been reading its last letters.
+orders to keep it shut and carry its contents to the capital, and Reader Isaura Ambry has been reading its last letters.
 
 LOOKS follow the White Expanse's rule (tools/build_white_expanse_people.py); the Earthborn wear the Earth townsfolk looks.
 """
@@ -42,7 +42,7 @@ AMBIENT = {
     "lz_warden_deserter": (LZ, "Warden Ivo Kessel", "aetherian", M, 6, "down",
                            "I'm meant to keep people away from the Athenaeum. Some nights I hear it working behind the "
                            "doors, and I'm not sure who I'm keeping away from whom.", {}),
-    "lz_tamsin": (LZ, "Reader Tamsin Hale", "aetherian", F, 11, "down",
+    "lz_isaura": (LZ, "Reader Isaura Ambry", "aetherian", F, 11, "down",
                   "The Athenaeum's last letters are in the college's reading room, and nobody's read them in four "
                   "hundred years, until I read them last month. They mention something under Caelora the scholars were measuring the winter "
                   "they shut the doors.", {}),
@@ -113,7 +113,7 @@ FLIGHT_NODE = ("lowstair", {"name": "Lowstair", "zone": "Lowstair", "master": "l
 
 #: the quest people, for the quest builder
 GIVERS = ["lz_landing_porter", "lz_gardener", "lz_specimen_keeper", "lz_platform_reader", "lz_warden_deserter",
-          "lz_tamsin", "ls_provost", "ls_dean", "ls_astronomer", "ls_physician", "ls_librarian"]
+          "lz_isaura", "ls_provost", "ls_dean", "ls_astronomer", "ls_physician", "ls_librarian"]
 
 
 def main():

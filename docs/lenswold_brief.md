@@ -26,8 +26,8 @@ between terraces). The Gnawers stay a question: the Lenswold shows more of them 
 | The hub | **Lowstair**, the Lower College at the foot of the slope, still teaching |
 | Who runs it | **Provost Ilane Verrow**, who wants the old academy opened and studied |
 | The sealed academy | **The Meridian Athenaeum**, crowning the top of the slope, shut four hundred years ago after something its scholars never wrote down |
-| The Ascendancy | **The Warden Line**, a cordon round the Athenaeum under **Warden-Captain Severin Cael**, who has orders to keep it shut and to carry out anything worth having |
-| The scholar who guides you | **Reader Tamsin Hale**, a junior archivist at Lowstair who's been reading the Athenaeum's last letters |
+| The Ascendancy | **The Warden Line**, a cordon round the Athenaeum under **Warden-Captain Castor Thole**, who has orders to keep it shut and to carry out anything worth having |
+| The scholar who guides you | **Reader Isaura Ambry**, a junior archivist at Lowstair who's been reading the Athenaeum's last letters |
 | The story cave | **The Undercroft**, beneath the Athenaeum, where the thing that woke the machines is |
 | The second cave | **The Specimen Vaults**, the old research labs, where the experiments got out |
 | The dungeon | **The Meridian Athenaeum** itself, levels 18-23, nine bosses on two layers (see below) |
@@ -87,8 +87,8 @@ Four hundred years ago the Meridian Athenaeum was the greatest academy in Caelor
 and nobody inside came out. The Lower College grew up at the foot of the slope in its shadow. Since the World Tree
 touched the continent, the Athenaeum has started working again on its own: its lamps lit, its orreries turning, its
 constructs waking up and going back to tasks four centuries out of date, its specimens getting loose. Provost Verrow
-wants it opened and studied. Warden-Captain Cael has orders to keep it shut and to carry its contents to Aurelion. Reader
-Tamsin Hale has found the academy's last letters, and they mention something under Caelora the scholars were measuring
+wants it opened and studied. Warden-Captain Thole has orders to keep it shut and to carry its contents to Aurelion. Reader
+Isaura Ambry has found the academy's last letters, and they mention something under Caelora the scholars were measuring
 when they closed the doors. The finale is the Undercroft. It shows the player that the Athenaeum shut itself to stop
 whatever it was measuring, and that the World Tree's touch has started it again. It still answers nothing about the
 Gnawers, and it sends the question on to the capital.
