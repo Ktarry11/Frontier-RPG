@@ -288,6 +288,14 @@ def findings():
         shape = g.arcs[arc_rid]["shape"]
         ev = next(iter(__import__("world.group_dynamics", fromlist=["x"]).DRIVERS[shape]))
         g.arc_state.pop(arc_rid, None)
+        # Kyle: no whole arc with a stranger in one bad run. At stranger the arc can't even crack.
+        bm.bonds[arc_rid].stage = 0
+        for _ in range(40):
+            g.push(arc_rid, ev)
+            (g.arc_state.get(arc_rid) or {}).update(due=None, await_talk=None)
+        if (g.arc_state.get(arc_rid) or {}).get("stage", 0) > 0:
+            bad.append(f"arc: {arc_rid} cracked while still a stranger to the player")
+        bm.bonds[arc_rid].stage = 3
         for _ in range(40):
             g.push(arc_rid, ev)
             # each turning point waits for its beat to be heard and the crack's talk to be had
@@ -305,6 +313,7 @@ def findings():
             else:
                 ev2 = next(iter(GD_DRIVERS[arc["shape"]]))
                 g.arc_state.pop(two, None)
+                bm.bonds[two].stage = 3
                 while (g.arc_state.get(two) or {}).get("stage", 0) < 1:
                     g.push(two, ev2)
                 g.arc_state[two].update(due=None)
