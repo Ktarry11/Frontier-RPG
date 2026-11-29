@@ -1,0 +1,141 @@
+{
+  "_notes": "Boss loot for the Crownlands' caves: Sovereign (the Folly Grottoes, 21, item level + 2) and Lord-Warden Ilvane Kestrane (the Levy Vaults, 24, item level + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_crownlands_content.py.",
+  "Sovereign": [
+    {
+      "name": "Sovereign's Gilded Mane",
+      "slot": "back",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "agility": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "clb_sovereigns_gilded_mane"
+    },
+    {
+      "name": "Menagerie Keeper's Boots",
+      "slot": "feet",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 52,
+      "stat_template": "agi_physical",
+      "item_id": "clb_menagerie_keepers_boots"
+    },
+    {
+      "name": "Grotto-Pearl Diadem",
+      "slot": "head",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "int_caster",
+      "item_id": "clb_grotto_pearl_diadem"
+    },
+    {
+      "name": "Lion-Tamer's Gauntlets",
+      "slot": "hands",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 125,
+      "stat_template": "str_physical",
+      "item_id": "clb_lion_tamers_gauntlets"
+    }
+  ],
+  "Lord-Warden Ilvane Kestrane": [
+    {
+      "name": "Lord-Warden's Blade",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 95,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "clb_lord_wardens_blade"
+    },
+    {
+      "name": "Seal of the Approaches",
+      "slot": "neck",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "clb_seal_of_the_approaches"
+    },
+    {
+      "name": "Kestrane's Levy Robes",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "int_caster",
+      "item_id": "clb_kestranes_levy_robes"
+    },
+    {
+      "name": "Approach-Warden's Hauberk",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "str_int_hybrid",
+      "item_id": "clb_approach_wardens_hauberk"
+    }
+  ]
+}

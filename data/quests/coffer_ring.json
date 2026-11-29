@@ -2157,6 +2157,107 @@
       ],
       "gear_reward_gear_level": 23,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "crx_soup_for_ardenhall",
+      "title": "Soup for Ardenhall",
+      "giver_npc_id": "cr_innkeeper",
+      "zone": "coffer_ring",
+      "level_min": 21,
+      "level_max": 22,
+      "description": "My sister Mirelle keeps the guesthouse at Ardenhall, the estate of House Ardenne, at the end of the Sunward Causeway. The house has opened its gates to the people coming down from the broken north, and she writes that she's feeding a meadow full of them on what the levy leaves. I've packed her my spice box, so at least the soup tastes of something. Follow the Causeway west onto the Sun Road, and go north to the Middle Plaza, then east over the bridge to the house's island.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "crq_spice_box",
+          "count": 1,
+          "label": "Take Bette's spice box to Housekeeper Mirelle Aske in Ardenhall"
+        }
+      ],
+      "accept_text": "Tell her it's the good pepper, and not to give it all away in the first week.",
+      "turn_in_text": "Bette's spice box! She's sent the good pepper, the old miser, and I'll give half of it away by Friday.\n\nYou came up the Causeway, then. You'll have seen the soldiers on the road. Stay, and help us. The Matriarch will tell you everything that's wrong round here, and it's a long list.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "crq_spice_box",
+            "name": "Bette's Spice Box",
+            "description": "A small lacquered box of spices, pepper and dried herbs in twists of paper, a note on top that says don't give it all away.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ad_innkeeper",
+      "requires_quests": [
+        "crx_the_sunward_causeway"
+      ],
+      "reward_exp": 1340,
+      "reward_gold": 5100,
+      "unique_item_defs": [
+        {
+          "name": "Courier's Breastplate",
+          "slot": "chest",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 148,
+          "required_level": 21,
+          "sell_price": 1665,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Courier's Slippers",
+          "slot": "feet",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 19,
+          "required_level": 21,
+          "sell_price": 1082,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Courier's Wristguards",
+          "slot": "wrist",
+          "item_level": 23,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 70,
+          "required_level": 21,
+          "sell_price": 832,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 23,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

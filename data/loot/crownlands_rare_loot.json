@@ -1,0 +1,412 @@
+{
+  "_notes": "The Crownlands' open-world rares (18-24). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_crownlands_content.py.",
+  "The Emperor Stag": [
+    {
+      "name": "Emperor's Antler Crown",
+      "slot": "head",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 61,
+      "stat_template": "agi_physical",
+      "item_id": "cli_emperors_antler_crown"
+    },
+    {
+      "name": "Stag-Hide Cloak",
+      "slot": "back",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "cli_stag_hide_cloak"
+    },
+    {
+      "name": "Hart's-Heart Charm",
+      "slot": "trinket",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "cli_harts_heart_charm"
+    },
+    {
+      "name": "Gold-Tipped Bow",
+      "slot": "ranged",
+      "item_level": 22,
+      "rarity": "rare",
+      "required_level": 19,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 50,
+      "attack_speed": 2.8,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "cli_gold_tipped_bow"
+    }
+  ],
+  "The Hedge Wyrm": [
+    {
+      "name": "Hedge-Scale Leggings",
+      "slot": "legs",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 120,
+      "stat_template": "str_int_hybrid",
+      "item_id": "cli_hedge_scale_leggings"
+    },
+    {
+      "name": "Clipped-Thorn Wand",
+      "slot": "ranged",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "weapon_damage_min": 38,
+      "weapon_damage_max": 52,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "cli_clipped_thorn_wand"
+    },
+    {
+      "name": "Coiled Girdle",
+      "slot": "waist",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "strength": 6,
+        "agility": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 52,
+      "stat_template": "agi_physical",
+      "item_id": "cli_coiled_girdle"
+    },
+    {
+      "name": "Overgrowth Sabatons",
+      "slot": "feet",
+      "item_level": 23,
+      "rarity": "rare",
+      "required_level": 20,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 125,
+      "stat_template": "str_physical",
+      "item_id": "cli_overgrowth_sabatons"
+    }
+  ],
+  "Tollmaster Aurin Daskell": [
+    {
+      "name": "Tollmaster's Ledger",
+      "slot": "off_hand",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "cli_tollmasters_ledger"
+    },
+    {
+      "name": "Levy-Gold Signet",
+      "slot": "ring",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "cli_levy_gold_signet"
+    },
+    {
+      "name": "Toll-Road Gauntlets",
+      "slot": "hands",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 130,
+      "stat_template": "str_physical",
+      "item_id": "cli_toll_road_gauntlets"
+    },
+    {
+      "name": "Assessor's Cord",
+      "slot": "waist",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "agility": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 87,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "cli_assessors_cord"
+    }
+  ],
+  "The First Founder": [
+    {
+      "name": "Founder's Sceptre",
+      "slot": "main_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "cli_founders_sceptre"
+    },
+    {
+      "name": "Marble Mantle",
+      "slot": "shoulder",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 166,
+      "stat_template": "str_physical",
+      "item_id": "cli_marble_mantle"
+    },
+    {
+      "name": "Oath-Carved Vambraces",
+      "slot": "wrist",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 90,
+      "stat_template": "str_int_hybrid",
+      "item_id": "cli_oath_carved_vambraces"
+    },
+    {
+      "name": "Plinth-Stone Pendant",
+      "slot": "neck",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "int_caster",
+      "item_id": "cli_plinth_stone_pendant"
+    }
+  ],
+  "Castellan Dovrin Quell": [
+    {
+      "name": "Castellan's Blade",
+      "slot": "main_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 6,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 50,
+      "weapon_damage_max": 68,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "cli_castellans_blade"
+    },
+    {
+      "name": "Bastide Keyring",
+      "slot": "trinket",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "cli_bastide_keyring"
+    },
+    {
+      "name": "Valcrest Tabard-Robe",
+      "slot": "chest",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 42,
+      "stat_template": "int_caster",
+      "item_id": "cli_valcrest_tabard_robe"
+    },
+    {
+      "name": "Garrison Greaves",
+      "slot": "legs",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "agility": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 85,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "cli_garrison_greaves"
+    }
+  ],
+  "Gate-Captain Lysenne Orrow": [
+    {
+      "name": "Gate-Captain's Lance",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 95,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "cli_gate_captains_lance"
+    },
+    {
+      "name": "North Gate Pauldrons",
+      "slot": "shoulder",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 119,
+      "stat_template": "str_int_hybrid",
+      "item_id": "cli_north_gate_pauldrons"
+    },
+    {
+      "name": "Captain's Sash",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "spi_healer",
+      "item_id": "cli_captains_sash"
+    },
+    {
+      "name": "No-One-Passes Bulwark",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 12
+      },
+      "armor_value": 55,
+      "block_value": 68,
+      "stat_template": "str_physical",
+      "item_id": "cli_no_one_passes_bulwark"
+    }
+  ]
+}

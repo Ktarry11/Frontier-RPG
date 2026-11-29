@@ -651,6 +651,16 @@
         128
       ],
       "continent": "eastern_kingdoms"
+    },
+    "ardenhall": {
+      "name": "Ardenhall",
+      "zone": "Ardenhall",
+      "master": "ad_skiffmaster",
+      "pos": [
+        -20,
+        150
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1043,6 +1053,12 @@
       "inn"
     ],
     "sc_skiffmaster": [
+      "flight"
+    ],
+    "ad_innkeeper": [
+      "inn"
+    ],
+    "ad_skiffmaster": [
       "flight"
     ]
   }
