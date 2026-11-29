@@ -314,12 +314,17 @@ def findings():
                 ev2 = next(iter(GD_DRIVERS[arc["shape"]]))
                 g.arc_state.pop(two, None)
                 bm.bonds[two].stage = 3
+                # the Relationships tab's "Lately:" hint: silent before the cracks, then one observed line
+                if g.lately(two) is not None:
+                    bad.append(f"arc: {two} shows a 'Lately' hint before his arc has cracked")
                 while (g.arc_state.get(two) or {}).get("stage", 0) < 1:
                     g.push(two, ev2)
                 g.arc_state[two].update(due=None)
                 cv.wants[two] = {"kind": "development", "sub": None, "about": None, "since": cv.outings,
                                  "reason": "arc_cracks"}
                 cv.choose(two, pick)
+                if g.lately(two) != g.lines[two].get("lately_lean_alt"):
+                    bad.append(f"arc: {two} was steered toward his alternate road but 'Lately' doesn't hint at it")
                 ev3 = next(iter(GD_DRIVERS[arc["alt"]]))
                 for _ in range(40):
                     g.push(two, ev3)
@@ -330,6 +335,8 @@ def findings():
                         g.line_opts(two, "g_toast") != [g.lines[two]["g_toast_alt_after"]] and \
                         g.line_opts(two, "g_toast") != g.lines[two]["g_toast_alt_after"]:
                     bad.append(f"arc: {two} ended on the alternate road but doesn't use its alt_after voice")
+                elif g.lately(two) != g.lines[two].get("lately_done_alt"):
+                    bad.append(f"arc: {two} changed on the alternate road but 'Lately' doesn't say so")
     if anchor:
         for ev in ("wipe", "crew_formed", "fondness_to", "carried"):
             g.push(anchor, ev)

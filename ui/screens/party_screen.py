@@ -984,6 +984,14 @@ class PartyScreen(BaseScreen):
             toward = f"  -  trust {int(b.trust)}/{nxt} to {STAGE_NAMES[STAGES[b.stage + 1]]}" if nxt else ""
             self.renderer.draw_text(screen, f"With you: {stage}{toward}", (x, y), font_size=16, color=COLOR_GOLD)
             y += 26
+            # WHERE HIS ARC STANDS, as something you'd notice about him, never a meter or a road's name (Kyle, 28 Nov
+            # 2026: "I don't want it to be tacky or OMG IM SLIDING"). Nothing shows before the arc's first cracks.
+            try:
+                note = rm.groups.lately(rid)
+            except Exception:                              # noqa: BLE001
+                note = None
+            if note:
+                y = self._draw_wrapped(screen, f"Lately: {note}", x, y, width, color=COLOR_MUTED) + 6
             # a rule between the bond with you and the recruits' own ties, so the two lists never read as one
             pygame.draw.line(screen, (90, 80, 60), (x, y), (x + width, y))
             y += 10

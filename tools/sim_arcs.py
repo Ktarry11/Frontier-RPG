@@ -31,6 +31,9 @@ def main(argv):
     ap.add_argument("--pace", action="store_true")
     ap.add_argument("--seed", type=int, default=3)
     ap.add_argument("--steer", choices=("primary", "alt"), help="the player always encourages this road")
+    ap.add_argument("--lately", action="store_true",
+                    help="how the Relationships tab's 'Lately:' hint reads while the cracks show, "
+                         "and how often it calls the road right")
     args = ap.parse_args(argv)
 
     from world import bond_manager as BM
@@ -58,7 +61,9 @@ def main(argv):
     rm = bm.rel
     g = rm.groups
     two_way = sorted(r for r, a in g.arcs.items() if a and a.get("alt") and not a.get("anchor"))
+    hint = {"unclear": 0, "shown": 0, "right": 0, "wrong": 0}
     for run in range(args.runs):
+        last_hint = {}
         g.arc_state.clear()
         CV.reset_conversations()
         cv = CV.get_conversations()
@@ -113,6 +118,19 @@ def main(argv):
                     else:
                         cv.choose(rid, random.choice(CV.APPROACHES))
                 rm.queue.clear()
+            for rid in roster:
+                st = g.arc_state.get(rid) or {}
+                if st.get("stage") == 1 and not st.get("failed"):
+                    total = st.get("lean", 0.0) + st.get("company", 0.0)
+                    if abs(total) < GD.LATELY_CLEAR:
+                        hint["unclear"] += 1
+                    else:
+                        hint["shown"] += 1
+                        last_hint[rid] = "primary" if total > 0 else "alt"
+        for rid, said in last_hint.items():
+            st = g.arc_state.get(rid) or {}
+            if st.get("stage", 0) >= 2:
+                hint["right" if said == st["path"] else "wrong"] += 1
         for rid in roster:
             st = g.arc_state.get(rid) or {}
             pair = f"{g.arcs[rid]['shape']}/{g.arcs[rid]['alt']}"
@@ -137,6 +155,12 @@ def main(argv):
     print(f"\nrecruits with alt between 35% and 65%: {inside} of {len(rows)}")
     for s, r in rows:
         print(f"  {r:24s} alt {s:5.1f}%")
+    if args.lately:
+        seen = hint["unclear"] + hint["shown"]
+        called = hint["right"] + hint["wrong"]
+        print(f"\n'Lately:' while the cracks show: hard to tell {100.0 * hint['unclear'] / max(1, seen):.0f}% of "
+              f"outings; the last hint before the turn named the road it took {100.0 * hint['right'] / max(1, called):.0f}%"
+              f" of the time ({called} turns)")
     if args.pace:
         rate = {s: gain[s] / max(1, seen_outings[s]) for s in gain}
         mean = sum(rate.values()) / len(rate)
