@@ -1,0 +1,279 @@
+{
+ "voice": "mariana_priest.voice.md",
+ "arc": {
+  "shape": "let_go",
+  "alt": "burnout"
+ },
+ "lines": {
+  "g_roast": [
+   "A ver, everyone. That fight had the aim of a beam set up by an intern on his first day. Everything got hit except the tumour.",
+   "If I charted that fight, the notes would just say: patient refused to listen, see previous entry."
+  ],
+  "g_fire_back": [
+   "Says the one who asked me yesterday whether the Light could fix a hangover. It can, I chose not to.",
+   "Orale, that was well aimed, noted."
+  ],
+  "g_pile_on": [
+   "Same error, twice. On the treatment floor, twice means we stop, recheck everything, and start again.",
+   "Line up, then act. Not act, then line up. I've explained this to frightened patients with less trouble."
+  ],
+  "g_peacemake": "Let's pause, both of you. I'll explain what happens next. One of you speaks, I take notes, then the other. Nobody interrupts, a ver.",
+  "g_take_side": "I've heard both, and I took notes. {name}'s account matches what I saw. The other one doesn't, {name}.",
+  "g_left_out": "Go ahead, I have charts to finish. Someone has to.",
+  "g_include": "Sit with me, mija. First I explain, then I do. Give me your wrist. There, now we're both working.",
+  "g_bad_plan": "My plan: I explain to them, very calmly, exactly what's about to happen, step by step. Nobody fights after a proper explanation.",
+  "g_plan_yes": "Good, it's precise, it's explained, and everybody knows their mark. I'll be behind you, aiming.",
+  "g_plan_no": "No, nobody in it checks twice, and that's how the dose goes wrong.",
+  "g_hype": "Here's what happens next. Stay inside my line, tell me early if you're hurt, and I'll aim the Light where you need it, andale.",
+  "g_toast": "To all of you. Every chart clean tonight. That's the best toast I know.",
+  "g_cheers": "Salud, everyone, proper carne asada, here, and anyone gets a full checkup, free, with explanations.",
+  "g_quiet_line": "Clean charts tonight.",
+  "g_after_wipe": "Nobody move yet. Here's the procedure: one by one I check, then treat. Then home, and it all goes in the log.",
+  "g_crew": "A good team, all of you. Any one of you could work my treatment floor.",
+  "g_exasperated": "A ver, everyone! I explained this! I explained it twice, nobody listened!",
+  "g_love_sharp": "You caught that error before I checked it, {name}. Ten years on the floor and you beat me, orale.",
+  "g_love_kind": "You held the scared one's hand while I worked, {name}. Nobody asked you. That matters more than the dose.",
+  "g_love_funny": "That was very dark, {name}. Medic-dark, I laughed. Don't tell the patients.",
+  "g_love_brave": "You held perfectly still while it came, {name}. Like a patient on the table who trusts the beam.",
+  "g_love_steady": "Steady hands, {name}. You could help me line up a beam.",
+  "g_love_clever": "You read the symptoms before I'd charted them, {name}, that's rare.",
+  "g_love_honest": "You told me I was hiding behind my notebooks, {name}. I was, thank you for saying it kindly.",
+  "g_love_quiet": "An evening at your side, quiet, {name}. Like the treatment floor at five in the morning, before anybody arrives.",
+  "g_love_fierce": "It went for the young one, {name}, and you were there before my hand came up, good.",
+  "g_love_warm": "You're like a taco stand by the stadium on match day, {name}. The whole city comes to you.",
+  "g_loved": [
+   "Mija, stop, I'll need it in writing before I believe it.",
+   "Gracias, that goes in the notebook. The good page."
+  ],
+  "g_hate_sharp": "Quieter, {name}, frightened people don't hear instructions over shouting.",
+  "g_hate_kind": "Graze, I'll see to it after the ones who are actually hurt.",
+  "g_hate_funny": "Not now, {name}. Counting the dose.",
+  "g_hate_brave": "Rushing again, {name}, and me recalculating again.",
+  "g_hate_steady": "Move, {name}, standing there treats nothing.",
+  "g_hate_clever": "Doses, {name}, ten years. I've got it.",
+  "g_hate_honest": "Heard and noted, {name}.",
+  "g_hate_quiet": "Tell me where, {name}. I can't treat a shrug.",
+  "g_hate_fierce": "Breathe, {name}, angry patients tense up.",
+  "g_hate_warm": "In a minute, {name}. My hands are aiming.",
+  "g_respect": "We disagree, {name}, I won't pretend we don't. But today you listened when I explained, every step. That's what I need.",
+  "g_call_out": "Yours, {name}, before I'd finished explaining you were off, and I had to recalculate.",
+  "g_stung": "Fair, I was looking at my notes, not the patient.",
+  "g_concede": "Double-checked, {name} was right. I wasn't, in ink.",
+  "g_nod": "You too, sit. I'll explain, then I'll look.",
+  "g_callback_save": "When the fallout knocked me flat, {name}, you carried me out and read my own notes back to me so I'd know what to do. I've never forgotten that.",
+  "g_callback_clutch": "Remember the end, {name}? I aimed and you held, and every dose landed.",
+  "g_callback_callout": "Writing everything down so I don't have to feel it, you said, {name}. A day of silence from me. Then I wrote you a thank-you note.",
+  "g_former_rivals": "I thought you were reckless, {name}. You're not, you just decide fast. That's different, lo siento.",
+  "g_changed": "I put the notebook down today, everyone, and sat with a dying liquidator for an hour, just holding his hand. I didn't write a word. I think that was the right dose.",
+  "g_unguarded": [
+   "Between us, the priests in Orgrimmar said I prayed like an accountant. I took it as a compliment. I still do.",
+   "This teal lanyard was round my neck on the treatment floor. My hospital badge is still on it. I touch it before every hard case."
+  ],
+  "g_clipped": "Okay, your decision.",
+  "g_noticed_open": "That was a lot of talking. I usually save this much for consent forms.",
+  "arg_ask": [
+   "Both of you heard, {player}, and I've taken notes, your verdict?",
+   "Decide, {player}, quickly, I've a patient waiting."
+  ],
+  "arg_backed_me": "Gracias, {player}, I'll note that.",
+  "arg_backed_them": "Okay, I'll recheck my notes.",
+  "arg_stayed_out": "Wise, don't step between two medics arguing about a dose.",
+  "arg_always_their_side": "Them, again, {player}, filed.",
+  "arg_wallflower": "No one decides? Then I'll decide, carefully, with notes.",
+  "arg_reject": "No, that's a guess, and guesses kill people.",
+  "arg_grumble": "Fine, noted, still right.",
+  "arg_settled": "Good, settled, now, who needs a checkup?",
+  "seen_listens": "You let people explain all the way through, {player}. Doctors almost never did that.",
+  "seen_truth": "What's coming, people hear from you plainly, {player}, before it comes. That calms them.",
+  "seen_jokes": "Just before the painful bit you crack people up, {player}, and they unclench. Medics do that. You'd fit in.",
+  "seen_stays_out": "Small arguments you let resolve themselves, {player}. Like a symptom you watch before treating, sensible.",
+  "seen_biased": "The same name first on your rota every time, {player}, people notice.",
+  "seen_harsh": "That was harsh, {player}. Frightened patients tense, and then the treatment hurts more.",
+  "seed_right": "Sit with one without writing, you told me, {player}. I did, it mattered more than any note.",
+  "seed_remember": "A dose can't be taken back, you said, {player}, but it can be put down. That's on my inside cover.",
+  "seed_wrong": "Your way, {player}, treating by feel. I got two doses wrong. Back to the notebook.",
+  "talk_aftermath_near_death": "One moment, {player}. A tremor in my hands. They never tremble on the floor.",
+  "talk_aftermath_wipe": "Everyone down, {player}. I'm rereading it like a chart, entry by entry, hunting the miscalculation.",
+  "talk_aftermath_blame_self": "Wrong patient in my sights, {player}, {name} paid.",
+  "talk_aftermath_first_clear": "Nobody hurt, {player}. Every chart clean. I want to ring a bell.",
+  "talk_development": "May I ask you something? Lately the notebook gets put down, sometimes. Growth, or carelessness?",
+  "talk_relationship_hard_on": "Curt, I was, with {name}, {player}. Like a doctor who doesn't explain. I'll fix it.",
+  "talk_relationship_likes_me": "As a medic, {player}: fond of me, is {name}? Or fond of being kept alive?",
+  "talk_relationship_acting_off": "Watch {name}, {player}. Their colour's off, and they won't be examined.",
+  "talk_relationship_respect_hate": "Not friends, {name} and me, {player}. They listen when I explain, though. I respect that.",
+  "talk_confrontation_favour": "Always {name} on point, {player}. It's not about me. The team's keeping score.",
+  "talk_confrontation_dislike": "{name} and I interact badly, {player}, like two doses, worth knowing.",
+  "talk_confrontation_risks": "Nobody waits for the explanation, {player}. One day the dose is wrong, and I can't take it back.",
+  "talk_confrontation_wrong": "Unkind words about {name} over supper, mine, {player}. The correction goes to the same table.",
+  "talk_confrontation_trust": "My instructions, {player}. Do you trust them? I explain, and you're already moving.",
+  "talk_confrontation_decided": "{name} has a new staff, and an apothecary told me first, {player}. Put me on the distribution list.",
+  "talk_lands_aftermath": "Gracias, {player}, okay, I'll rest.",
+  "talk_lands_development": "A ver, perhaps it's permitted.",
+  "talk_lands_relationship": "You're right, in the morning, with an explanation.",
+  "talk_lands_confrontation": "Fair, noted and closed.",
+  "talk_shrug_aftermath": "In the morning I'll read it fresh.",
+  "talk_shrug_development": "Maybe, I'll observe and see.",
+  "talk_shrug_relationship": "People heal at their own pace, or not.",
+  "talk_shrug_confrontation": "Your call, I'm taking notes.",
+  "talk_stings_aftermath": "Unkind, {player}, that goes in the notes too.",
+  "talk_stings_development": "Just the one with the notebook, okay.",
+  "talk_stings_relationship": "That was beneath you, {player}.",
+  "talk_stings_confrontation": "Fine, the infirmary needs me.",
+  "talk_door_closed": "Not now, I'm in the middle of a dose.",
+  "arc_cracks": "A young liquidator asked me today why I write everything down, {player}. So the next healer has something, I said. Then he asked what I do with the ones I can't write down. Silence, from me.",
+  "arc_turn": "I've been carrying every dose I ever doubted, {player}, every one. I write them all down so I'll never forget. But I'm not sure I'm supposed to carry them forever. Maybe the log can hold them, and I can put them down.",
+  "arc_become": "I still keep the log, everyone. Every case, but last night I closed it and slept. The first full night in three years. The cases are in the book now, not in me.",
+  "arc_failed": "I'll keep writing, {player}. Every case, paper is how I cope.",
+  "alt_turn": "The log isn't finished, {player}, and it has to be before the fallout gets into me. So I work. Eighteen hours, twenty. The apothecaries tell me to rest. I'll rest when it's finished.",
+  "alt_become": "Still in the infirmary, everyone. Day and night. The log's nearly done. I'm not sleeping much. I don't run any more. There isn't time.",
+  "g_roast_after": "Intern-level aiming again, everyone, and I'd still let every one of you on my floor. Sit, I'll explain.",
+  "g_after_wipe_after": "Nobody move, explanation first, then treatment. Then home, and I'll sleep tonight, I promise.",
+  "g_toast_after": "To all of you, every chart clean, and to the log, which holds what I don't have to.",
+  "g_crew_after": "You're my team, all of you. And I'm lighter than I was. You helped with that.",
+  "g_quiet_line_after": "Clean charts, and I'm going to sleep.",
+  "g_loved_after": [
+   "Mija, stop, gracias. I'll keep that one in my head, not the book.",
+   "Thank you, that doesn't need writing down."
+  ],
+  "g_roast_alt_after": "Bad aim again, everyone. Never mind, late shift for me.",
+  "g_after_wipe_alt_after": "Lie still, I'll treat you. Then back to the log.",
+  "g_toast_alt_after": "To all of you, another case.",
+  "g_crew_alt_after": "Good team, the infirmary needs me, though.",
+  "g_quiet_line_alt_after": "Quiet, the log's waiting.",
+  "g_loved_alt_after": [
+   "Gracias, truly, thank you.",
+   "Thank you, back to work for me."
+  ],
+  "lately_lean": "Has been seen sitting with a patient without her notebook.",
+  "lately_lean_alt": "Works in the infirmary far into the night, every night.",
+  "lately_set": "Closes the log at night now, and has started running again.",
+  "lately_set_alt": "Has stopped running, and the apothecaries worry about her.",
+  "lately_done": "Keeps the log, and sleeps the night through without carrying every case.",
+  "lately_done_alt": "Still calm and precise, and worn to the bone by the log.",
+  "lately_failed": "Writes every case down, and calls it how she copes."
+ },
+ "history": [
+  {
+   "id": "the_floor",
+   "stage": 0,
+   "open": "Ten years a radiation therapist at a cancer centre in Monterrey, {player}. Lining up beams to the millimetre, so they hit the tumour and nothing else.",
+   "options": [
+    {
+     "text": "That sounds precise.",
+     "reply": "It is, a millimetre off and you hurt something you shouldn't. I never guess.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What did you love about it?",
+     "reply": "Explaining it to a frightened patient until they weren't frightened. Then doing it right.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Did patients like you?",
+     "reply": "I remembered every birthday. They thought I was psychic. I just wrote it down.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "running",
+   "stage": 1,
+   "open": "I ran every morning at five, {player}, with a club. Before work, every day. Ten kilometres, the Cerro de la Silla going pink.",
+   "options": [
+    {
+     "text": "Every day?",
+     "reply": "Every day, it's how I cleared my head for the floor.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "Do you still run?",
+     "reply": "Not here, everything glows. I'd like to, somewhere that doesn't.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Five in the morning?",
+     "reply": "Six of us, always complaining. Nobody ever missed.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  },
+  {
+   "id": "beto",
+   "stage": 2,
+   "open": "My brother Beto ran a taco stand by the stadium, {player}. On match days he fed half of Monterrey. I hope he's feeding someone now.",
+   "options": [
+    {
+     "text": "I'm sure he is.",
+     "reply": "If anyone could open a taco stand in another world, it's Beto.",
+     "trust": 3,
+     "impression": "truth"
+    },
+    {
+     "text": "Tell me about him.",
+     "reply": "Loud, generous, terrible at money. He gave away more tacos than he sold.",
+     "trust": 3,
+     "impression": "listens"
+    },
+    {
+     "text": "Were the tacos good?",
+     "reply": "The best in the city. I'm not biased. Okay, I'm biased. They were the best.",
+     "trust": 3,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "I keep a list, {player}. Not in the log. In my head. Every patient I lost on the floor. Fourteen in ten years. I know their names and their birthdays. I've never stopped carrying them.",
+   "options": [
+    {
+     "text": "You don't have to carry them alone.",
+     "reply": "Gracias, I'll try to let you hold one or two.",
+     "trust": 3
+    },
+    {
+     "text": "Were they your fault?",
+     "reply": "No, most weren't. I carry them anyway. That's the problem.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, a medic's oath: I explain what's happening to you before I do it, and I'll always check the dose twice.",
+   "options": [
+    {
+     "text": "And I'll always listen.",
+     "reply": "Orale, no patient ever told me anything better.",
+     "trust": 3
+    },
+    {
+     "text": "Always twice?",
+     "reply": "Always twice, three times for you.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "{name} and I worked through it, {player}, item by item, with notes, it's resolved.",
+   "options": [
+    {
+     "text": "Good to hear.",
+     "reply": "Yes, an untreated grudge spreads.",
+     "trust": 2
+    },
+    {
+     "text": "Did you write it down?",
+     "reply": "Of course, page forty.",
+     "trust": 2
+    }
+   ]
+  }
+ }
+}
