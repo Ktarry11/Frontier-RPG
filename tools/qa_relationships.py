@@ -123,7 +123,8 @@ def main(argv):
                 if not lines:
                     break
                 beats += 1
-                check(1 <= len(lines) <= 6, f"a beat with {len(lines)} lines")
+                # pair beats run to 6 lines; the written group scenes (_ensembles.json) run to 7
+                check(1 <= len(lines) <= 7, f"a beat with {len(lines)} lines")
                 for rid, text in lines:
                     check("{" not in text, f"unfilled brace: {text!r}")
                     for other in ids:
