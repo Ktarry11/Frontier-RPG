@@ -85,3 +85,16 @@ The whole 1-24 route still needs them, placed blind.
 4. The caves: the Folly Grottoes and the Levy Vaults.
 5. Content, people, quests, caches.
 6. The art prompt sheets.
+
+## Status (29 Nov 2026)
+
+Built and pushed: the map, Ardenhall, both caves, the links (the Lenswold's Crown Stair, the Coffer Ring's Sunward
+Causeway, Aurelion's north gate) and the two airships off Aurelion's Skydocks to the Horde's towers (Orgrimmar's west
+berth, the Undercity's east berth). 38 creatures with 6 rares and the two cave bosses, 24 people, 35 quests (25 from
+Ardenhall), four caches. The Lenswold and the Coffer Ring each gained a breadcrumb into Ardenhall.
+
+Changed on the way (Kyle, 29 Nov 2026: "crownlands looks to similar to lenswold"): warm gold grassland and poppies,
+sandstone road, turquoise canals and gold palace stone instead of white marble, clipped lawns and silver trees; the
+avenue kept open and lined with gold pillars; no emblem tiles in the ground.
+
+Waiting on art: CS25 (24 creatures) and CB6 (8 backgrounds), `docs/caelora_crownlands_art_prompts.md`.

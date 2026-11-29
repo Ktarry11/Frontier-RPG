@@ -2445,6 +2445,113 @@
       ],
       "gear_reward_gear_level": 25,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "lzx_a_copy_for_ardenhall",
+      "title": "A Copy for Ardenhall",
+      "giver_npc_id": "ls_librarian",
+      "zone": "lowstair",
+      "level_min": 20,
+      "level_max": 21,
+      "description": "With the Keeper's cards I can tell what the Athenaeum held and what the Ascendancy carried off, and there's one person who'll want a copy more than anyone. Archivist Lucan Merriweather keeps House Ardenne's records at Ardenhall, in the Crownlands, and we've written to each other for thirty years without ever meeting. I've copied the list for him. Take the Crown Stair down off the top of the slope, follow the Sun Road south, and cross to the house's island from the Middle Plaza.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "lzq_list_for_lucan",
+          "count": 1,
+          "label": "Take Ottoline's copy to Archivist Lucan Merriweather in Ardenhall"
+        }
+      ],
+      "accept_text": "The Ascendancy holds the road down there. If they ask, it's a reading list, and it's dull.",
+      "turn_in_text": "Ottoline's hand, after thirty years of letters. She writes exactly the way she talks.\n\nThis is everything the Ascendancy took out of the Athenaeum, and half of it went through the Bastide on this road. Stay a while. The Matriarch can use you, and so can I.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "lzq_list_for_lucan",
+            "name": "Ottoline's Copy",
+            "description": "A thick fold of pages in the librarian's small, even hand: every shelf mark the Keeper of the Index held, with a note beside each that's gone missing.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ad_archivist",
+      "requires_quests": [
+        "lzx_the_index"
+      ],
+      "reward_exp": 1280,
+      "reward_gold": 4850,
+      "unique_item_defs": [
+        {
+          "name": "Courier's Spear",
+          "slot": "main_hand",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 20,
+          "sell_price": 1896,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_05",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 61,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Courier's Hood",
+          "slot": "head",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 23,
+          "required_level": 20,
+          "sell_price": 1213,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Courier's Grips",
+          "slot": "hands",
+          "item_level": 22,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 38,
+          "required_level": 20,
+          "sell_price": 986,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_29"
+        }
+      ],
+      "gear_reward_gear_level": 22,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
