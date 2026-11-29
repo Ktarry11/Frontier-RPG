@@ -538,13 +538,17 @@ class MapScreen(BaseScreen):
                 if getattr(npc, "hidden", False) or getattr(npc, "is_mailbox", False):
                     continue
                 nid = getattr(npc, "vendor_id", None) or getattr(npc, "npc_id", None)
-                if not nid or qm.get_indicator_for_npc(nid, level) != "gold_question":
+                mark = qm.get_indicator_for_npc(nid, level) if nid else None
+                # Kyle, 29 Nov 2026: "Let's also have an ! On quest givers like we have? For turn ins": the gold
+                # "!" the NPC wears overhead when they've a quest for you at your level, on the map too
+                if mark not in ("gold_question", "gold_exclaim"):
                     continue
                 if secrets.is_hidden_tile(tilemap.name, npc.x, npc.y):
                     continue
                 qx, qy = self._tile_to_screen(tilemap, rect, npc.x, npc.y)
-                self._draw_turn_in_mark(screen, qx, qy - 14)
-                self._turn_in_marks.append(nid)
+                self._draw_turn_in_mark(screen, qx, qy - 14, glyph="?" if mark == "gold_question" else "!")
+                if mark == "gold_question":
+                    self._turn_in_marks.append(nid)
         except Exception as exc:                                        # a marker must never cost the map
             print(f"[Map] turn-in markers: {exc}")
 
@@ -567,6 +571,7 @@ class MapScreen(BaseScreen):
                 ("boss", "boss", None, "Boss"),
                 ("chest", "dot", poi_colors["chest"], "Treasure"),
                 ("poi", "dot", poi_colors["quest_marker"], "Point of interest"),
+                ("quest", "quest", None, "Quest available"),
                 ("turn_in", "turn_in", None, "Quest ready to turn in"),
                 ("npc", "dot", poi_colors["npc"], "NPC"),
             ]),
@@ -605,6 +610,8 @@ class MapScreen(BaseScreen):
                     ix, iy = cx_ + 7, y + 7
                     if how == "turn_in":
                         self._draw_turn_in_mark(screen, ix, iy + 1, radius=7)
+                    elif how == "quest":
+                        self._draw_turn_in_mark(screen, ix, iy + 1, radius=7, glyph="!")
                     elif how == "glyph":
                         self._draw_service_icon(screen, key, ix, iy, scale=0.7)
                     elif how == "track":
@@ -676,16 +683,17 @@ class MapScreen(BaseScreen):
     MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
                       "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20}
 
-    def _draw_turn_in_mark(self, screen, cx, cy, radius=9):
-        """A gold "?" on a dark disc with a gold ring: the overhead turn-in marker, map-sized."""
-        getattr(self, "_seen", set()).add("turn_in")
+    def _draw_turn_in_mark(self, screen, cx, cy, radius=9, glyph="?"):
+        """A gold "?" (ready to turn in) or "!" (a quest to take) on a dark disc with a gold ring: the overhead
+        markers, map-sized."""
+        getattr(self, "_seen", set()).add("turn_in" if glyph == "?" else "quest")
         gold = (255, 214, 92)
         pygame.draw.circle(screen, (20, 20, 20), (cx, cy), radius)
         pygame.draw.circle(screen, gold, (cx, cy), radius, 2)
         from ui import theme
         font = pygame.font.Font(theme.FONT_BOLD if hasattr(theme, "FONT_BOLD") else theme.FONT_REGULAR,
                                 radius + 6)
-        g = font.render("?", True, gold)
+        g = font.render(glyph, True, gold)
         screen.blit(g, g.get_rect(center=(cx, cy)))
 
     @staticmethod
