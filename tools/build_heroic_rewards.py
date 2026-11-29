@@ -243,6 +243,11 @@ HEROIC_ONLY = {
     "Giant Crab": ("hb_grotto_pearl_ring", "Grotto Pearl Ring", "ring", "armor", None, "int_caster",
                    "A black pearl the size of a thumbnail, found inside the crab. Nobody asks how it got there.",
                    None),
+    "The Underjaw": ("hb_underjaw_chain_belt", "Underjaw Chain Belt", "waist", "armor", "mail", "agi_physical",
+                     "A length of Veyl's anchor chain the Underjaw swallowed, cut down to a belt.", None),
+    "Archmagister Solenne": ("hb_solennes_founding_seal", "Solenne's Founding Seal", "neck", "armor", None,
+                             "spi_healer", "The seal she shut the Athenaeum with. It's still warm from holding.",
+                             None),
 }
 
 

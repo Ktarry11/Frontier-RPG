@@ -41,7 +41,9 @@
     "Mutanus the Devourer": "hb_mutanus_dreaming_staff",
     "Matriarch Velaxis": "hb_widowsilk_leggings",
     "Bazzalan": "hb_bazzalans_burning_knuckles",
-    "Giant Crab": "hb_grotto_pearl_ring"
+    "Giant Crab": "hb_grotto_pearl_ring",
+    "The Underjaw": "hb_underjaw_chain_belt",
+    "Archmagister Solenne": "hb_solennes_founding_seal"
   },
   "items": {
     "fq_pathweaver_hood": {
@@ -2845,6 +2847,54 @@
       "identity": "caster",
       "icon_id": "gear_inv_jewelry_ring_08",
       "heroic_only": "Giant Crab",
+      "bound": true
+    },
+    "hb_underjaw_chain_belt": {
+      "name": "Underjaw Chain Belt",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 40
+      },
+      "armor_value": 253,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "A length of Veyl's anchor chain the Underjaw swallowed, cut down to a belt.",
+      "identity": "agility",
+      "icon_id": "gear_inv_belt_22",
+      "heroic_only": "The Underjaw",
+      "bound": true
+    },
+    "hb_solennes_founding_seal": {
+      "name": "Solenne's Founding Seal",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "The seal she shut the Athenaeum with. It's still warm from holding.",
+      "identity": "healer",
+      "icon_id": "gear_inv_jewelry_necklace_04",
+      "heroic_only": "Archmagister Solenne",
       "bound": true
     }
   }
