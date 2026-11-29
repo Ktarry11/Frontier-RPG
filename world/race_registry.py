@@ -258,8 +258,8 @@ RACE_OPTIONS = [
         # apprentice's neighbours). The AE sheets are front-only, like the furbolgs. NPC-only until the start zone.
         # PLAYABLE, 29 Nov 2026 (Kyle: Aetherians "are new" and get racials, data/races/racials.json, and the race
         # opens with them). The White Expanse is its suggested start. Men are offered only the five player looks
-        # (p1-p5, which have 8-frame walks); the m1-m24 townsmen stay NPC looks. Women are offered the AE-W looks,
-        # front-only like every race's women until theirs are drawn.
+        # (p1-p5, which have 8-frame walks); the m1-m24 townsmen stay NPC looks. The AE-W women are NPC looks too:
+        # character creation offers men only (ui/screens/character_screen.py _genders).
         genders=[GenderOption("male", "Male", "", [f"aetherian_p{i}" for i in range(1, 6)]
                               + [f"aetherian_m{i}" for i in range(1, 25)], offer=list(range(5))),
                  GenderOption("female", "Female", "", [f"aetherian_w{i}" for i in range(1, 25)])],
