@@ -399,6 +399,7 @@ ZONE_BIOME = {
     "The Lenswold": "tropical",                   # the route's fourth map: painted ground (baked)
     "The Coffer Ring": "tropical",                # the island off the Lenswold: painted ground (baked)
     "The North Shardcut": "tropical", "Low Hoist": "tropical", "The South Shardcut": "tropical",   # baked
+    "The Crownlands": "tropical", "Ardenhall": "tropical",   # baked
     "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)

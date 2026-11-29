@@ -252,6 +252,7 @@ ZONE_BACKGROUND = {
     "The Underhang": "sky", "The Bonded Vaults": "crystal",
     "The North Shardcut": "crystal", "Low Hoist": "crystal", "The South Shardcut": "crystal",   # the gem quarries
     "The Old Workings": "crystal", "The Seam Heart": "crystal",
+    "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
     "Loftwood": "mythical_forest",                # its hanging village (no fights)
     "The Severed Vein": "crystal",                # the crack down the anchor's root
