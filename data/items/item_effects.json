@@ -1,0 +1,2043 @@
+{
+  "_notes": "Written by tools/build_item_effects.py; read by entities/item.py. An item of this name and slot with no proc or on-use of its own gets this.",
+  "effects": {
+    "Ancient's Heartwood Charm": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "restore_resource",
+        "restore_resource_type": "mana",
+        "name": "Heartwood Calm",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0,
+            "mana_restore_pct": 12
+          }
+        ],
+        "describe": "Use: restore 12% of your mana. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "mana_use"
+    },
+    "Jade Owl": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 8,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your spells have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_cast"
+    },
+    "Libram of the Standing Oath": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "apply_effect": {
+          "effect_id": "item_standing_oath",
+          "name": "Standing Oath",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 21
+          },
+          "on_target": false
+        },
+        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 21 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Marksman's Eye Glass": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_steady_eye",
+          "name": "Steady Eye",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 36
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 36 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "Millstone Shard Charm": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 4,
+        "heal_flat": 90,
+        "describe": "When you are hit, you have a chance to heal for 174."
+      },
+      "slot": "trinket",
+      "kind": "heal_hit"
+    },
+    "Rifleman's Powder Horn": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 60
+        },
+        "name": "Dry Powder",
+        "describe": "Use: gain 60 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Sergeant's Whistle": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "strength": 27
+        },
+        "name": "Fall In",
+        "describe": "Use: gain 27 strength for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "str_use"
+    },
+    "Rim-Watch Charm": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_rim_watch_focus",
+          "name": "Rim-Watch Focus",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 25
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 25 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Sable's Houndhorn": {
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "damage_flat": 62,
+        "describe": "Your weapon strikes have a chance to deal 120 extra damage."
+      },
+      "slot": "trinket",
+      "kind": "swing_dmg"
+    },
+    "Tear of the Weeping Ice": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 50
+        },
+        "name": "Weeping Ice",
+        "describe": "Use: gain 50 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Yvaine's Ledger Clasp": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Bloodhorn Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_bloodhorn_thunder",
+          "name": "Bloodhorn Thunder",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 22
+          },
+          "on_target": false
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 22 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Freewind Gambler's Charm": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Pumice-Stone Charm": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_pumice_skin",
+          "name": "Pumice Skin",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 288
+          },
+          "on_target": false
+        },
+        "describe": "When you are hit, you have a chance to gain 288 armour for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "armor_hit"
+    },
+    "Thawstone": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 46
+        },
+        "name": "Thaw",
+        "describe": "Use: gain 46 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Carnelian Fox": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 26
+        },
+        "name": "Fox's Quickness",
+        "describe": "Use: gain 26 agility for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "agi_use"
+    },
+    "Goblin-in-Amber Trinket": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_amber_glow",
+          "name": "Amber Glow",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 37
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 37 healing power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_proc"
+    },
+    "Goldenleaf Grove Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Goldenleaf Tide Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Libram of Thin Dawn": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "apply_effect": {
+          "effect_id": "item_thin_dawn",
+          "name": "Thin Dawn",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 24
+          },
+          "on_target": false
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to grant 24 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Magmacore Heart": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_magmacore_surge",
+          "name": "Magmacore Surge",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 27
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 27 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Mistwalker Charm": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "splash_heal": {
+          "pct": 0.2,
+          "max_targets": 3
+        },
+        "describe": "Your heals have a chance to also heal up to three other allies for a fifth as much."
+      },
+      "slot": "trinket",
+      "kind": "splash"
+    },
+    "Totem of the Smouldering Vent": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "apply_effect": {
+          "effect_id": "item_warm_spring",
+          "name": "Warm Spring",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 24
+          },
+          "on_target": false
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to grant 24 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Feather of the Storm": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    },
+    "Goldenleaf Libram of Mercy": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Idol of the Eldest": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_wrath",
+          "druid_starfire"
+        ],
+        "apply_effect": {
+          "effect_id": "item_eldest_s_light",
+          "name": "Eldest's Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 24
+          },
+          "on_target": false
+        },
+        "describe": "Wrath and Starfire have a chance to grant 24 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Libram of the Standing Giants": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 20,
+        "icd": 5,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "paladin_holy_shock",
+            "sun_cleric_daybreak",
+            "templar_testament_of_faith"
+          ]
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to finish the cooldown on Holy Shock, Daybreak and Testament of Faith."
+      },
+      "slot": "ranged",
+      "kind": "relic_reset"
+    },
+    "Living Bark Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 30,
+        "icd": 4,
+        "ability_filter": [
+          "druid_maul",
+          "druid_mangle"
+        ],
+        "heal_flat": 105,
+        "describe": "Maul and Mangle have a chance to heal you for 211."
+      },
+      "slot": "ranged",
+      "kind": "relic_heal_self"
+    },
+    "Nightshade Moon Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "druid_moonfire",
+          "druid_insect_swarm"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Moonfire and Insect Swarm have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Sapglow Storm Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_earth_shock",
+          "shaman_flame_shock",
+          "shaman_frost_shock",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_sapglow_charge",
+          "name": "Sapglow Charge",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 21
+          },
+          "on_target": false
+        },
+        "describe": "Your Shocks and Primal Rush have a chance to grant 21 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Seal of the Pale Flame Initiate": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_pale_flame",
+          "name": "Pale Flame",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 48
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 48 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "Idol of the Long Winter": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "apply_effect": {
+          "effect_id": "item_long_winter_hunger",
+          "name": "Long Winter Hunger",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 25
+          },
+          "on_target": false
+        },
+        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to grant 25 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Keyring of the Outer Ward": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 504,
+          "stamina": 22
+        },
+        "name": "Bar the Gate",
+        "describe": "Use: gain 504 armour and 22 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Trophy of the Standing Count": {
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "apply_effect": {
+          "effect_id": "item_counted",
+          "name": "Counted",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 54
+          },
+          "on_target": false
+        },
+        "describe": "Killing an enemy grants 54 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "kill_ap"
+    },
+    "Witherbark Harbinger's Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Censer of Grey Smoke": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "restore_resource",
+        "restore_resource_type": "mana",
+        "name": "Grey Smoke",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0,
+            "mana_restore_pct": 12
+          }
+        ],
+        "describe": "Use: restore 12% of your mana. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "mana_use"
+    },
+    "Floodmark Pendant": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Libram of the Kept Vigil": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    },
+    "Redbark Earthshaker Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_stormstrike",
+          "primalist_wildclaw",
+          "primalist_seismic_crash",
+          "primalist_totemic_smash",
+          "primalist_raptor_talons",
+          "primalist_wildaxe"
+        ],
+        "apply_effect": {
+          "effect_id": "item_earthshake",
+          "name": "Earthshake",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 22
+          },
+          "on_target": false
+        },
+        "describe": "Stormstrike and your primal strikes have a chance to grant 22 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Redbark Libram of Zeal": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "apply_effect": {
+          "effect_id": "item_zeal",
+          "name": "Zeal",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 22
+          },
+          "on_target": false
+        },
+        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 22 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Thornveil Claw Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "damage_flat": 71,
+        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to deal 147 extra damage."
+      },
+      "slot": "ranged",
+      "kind": "relic_dmg"
+    },
+    "Idol of the Thornmother": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 20,
+        "icd": 5,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "druid_swiftmend"
+          ]
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to finish the cooldown on Swiftmend."
+      },
+      "slot": "ranged",
+      "kind": "relic_reset"
+    },
+    "Lens of the Saltspur Surveyor": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 63
+        },
+        "name": "Surveyor's Focus",
+        "describe": "Use: gain 63 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Pan-Glass Charm": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "restore_resource",
+        "restore_resource_type": "mana",
+        "name": "Pan-Glass Gleam",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0,
+            "mana_restore_pct": 12
+          }
+        ],
+        "describe": "Use: restore 12% of your mana. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "mana_use"
+    },
+    "Ysmil's Clutch-Brooch": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Bloodroot Barkguard Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_maul",
+          "druid_mangle"
+        ],
+        "apply_effect": {
+          "effect_id": "item_barkguard",
+          "name": "Barkguard",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 320
+          },
+          "on_target": false
+        },
+        "describe": "Maul and Mangle have a chance to grant 320 armor for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Bloodroot Libram of the Bulwark": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_avengers_shield",
+          "paladin_consecration",
+          "sun_cleric_gavel_of_light",
+          "sun_cleric_sunslam",
+          "templar_righteous_upheaval",
+          "templar_holy_cleave"
+        ],
+        "apply_effect": {
+          "effect_id": "item_bulwark",
+          "name": "Bulwark",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 320
+          },
+          "on_target": false
+        },
+        "describe": "Your threat spells (Avenger's Shield, Consecration, Sunslam and the like) have a chance to grant 320 armor for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Charm Against the Dark": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 4,
+        "heal_flat": 120,
+        "describe": "When you are hit, you have a chance to heal for 255."
+      },
+      "slot": "trinket",
+      "kind": "heal_hit"
+    },
+    "Fisherman's Lucky Knot": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 92
+        },
+        "name": "Lucky Catch",
+        "describe": "Use: gain 92 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Libram of the Last Rite": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Pearl of the Drowned Mere": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "healing_power": 72
+        },
+        "name": "Drowned Pearl",
+        "describe": "Use: gain 72 healing power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_use"
+    },
+    "Silt-Mother's Spawning Idol": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    },
+    "Warden's Splitting Lens": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_split_light",
+          "name": "Split Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 32
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 32 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Betting Token of the Last Pit": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Catalogue-Totem of the Stacks": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "The Last Open Space": {
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "damage_flat": 82,
+        "describe": "Your weapon strikes have a chance to deal 176 extra damage."
+      },
+      "slot": "trinket",
+      "kind": "swing_dmg"
+    },
+    "Libram of the Steadfast Oath": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 30,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "heal_flat": 145,
+        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to heal you for 316."
+      },
+      "slot": "ranged",
+      "kind": "relic_heal_self"
+    },
+    "Whistle of the Lower Shift": {
+      "proc": {
+        "trigger": "on_block",
+        "chance": 35,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_shift_change",
+          "name": "Shift Change",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 420
+          },
+          "on_target": false
+        },
+        "describe": "When you block, you have a chance to gain 420 armour for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "block_buff"
+    },
+    "Grinding-Stone Fragment": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "strength": 39
+        },
+        "name": "Grindstone Edge",
+        "describe": "Use: gain 39 strength for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "str_use"
+    },
+    "Keenest Eye": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_keenest_sight",
+          "name": "Keenest Sight",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 52
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 52 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "Lure of the Pearl Floor": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 60
+        },
+        "name": "Pearl Lure",
+        "describe": "Use: gain 60 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Nursery Candle-Stub": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_candlelight",
+          "name": "Candlelight",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 47
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 47 healing power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_proc"
+    },
+    "The Whole Network Answers": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "splash_heal": {
+          "pct": 0.2,
+          "max_targets": 3
+        },
+        "describe": "Your heals have a chance to also heal up to three other allies for a fifth as much."
+      },
+      "slot": "trinket",
+      "kind": "splash"
+    },
+    "What the Deep Floor Gave Up": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_deep_floor_echo",
+          "name": "Deep Floor Echo",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 34
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 34 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Medallion of the Tanaris Watch": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 708,
+          "stamina": 30
+        },
+        "name": "Watch Stand",
+        "describe": "Use: gain 708 armour and 30 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Totem of the Rolling Thunder": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 20,
+        "icd": 5,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "shaman_lava_burst",
+            "primalist_magma_fissure"
+          ]
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to finish the cooldown on Lava Burst and Magma Fissure."
+      },
+      "slot": "ranged",
+      "kind": "relic_reset"
+    },
+    "Drowned Purser's Signet": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "restore_resource",
+        "restore_resource_type": "mana",
+        "name": "Purser's Purse",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 0,
+            "effect_value": 0,
+            "mana_restore_pct": 12
+          }
+        ],
+        "describe": "Use: restore 12% of your mana. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "mana_use"
+    },
+    "Tapmaster's Spyglass": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 94
+        },
+        "name": "Spotted",
+        "describe": "Use: gain 94 attack power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_use"
+    },
+    "Feather of the Sunward Crown": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "healing_power": 99
+        },
+        "name": "Sunward Grace",
+        "describe": "Use: gain 99 healing power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_use"
+    },
+    "Talisman of the Restless Dead": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_restless_dead",
+          "name": "Restless Dead",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 45 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Moonpetal Grove Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "apply_effect": {
+          "effect_id": "item_moonpetal_bloom",
+          "name": "Moonpetal Bloom",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 35
+          },
+          "on_target": false
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to grant 35 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Old Riser's Tooth": {
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "heal_flat": 200,
+        "describe": "Killing an enemy heals you for 492."
+      },
+      "slot": "trinket",
+      "kind": "kill_heal"
+    },
+    "Velvet Antler Charm": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Fallen-Ground Charm": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Moonpetal Libram of Mercy": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_holy_light",
+          "paladin_flash_of_light",
+          "paladin_holy_shock",
+          "sun_cleric_illumination",
+          "sun_cleric_shine",
+          "sun_cleric_daybreak",
+          "templar_benediction",
+          "templar_testament_of_faith",
+          "templar_mend_ward"
+        ],
+        "apply_effect": {
+          "effect_id": "item_moonpetal_mercy",
+          "name": "Moonpetal Mercy",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 36
+          },
+          "on_target": false
+        },
+        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to grant 36 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Eye of the Hollow Storm": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 73
+        },
+        "name": "Hollow Storm",
+        "describe": "Use: gain 73 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Old Walker's Granite Heart": {
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_granite_heart",
+          "name": "Granite Heart",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 468
+          },
+          "on_target": false
+        },
+        "describe": "When you are hit, you have a chance to gain 468 armour for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "armor_hit"
+    },
+    "Frostheart Claw Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "apply_effect": {
+          "effect_id": "item_frostheart_fury",
+          "name": "Frostheart Fury",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 37
+          },
+          "on_target": false
+        },
+        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to grant 37 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Shard of the Unbound Core": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_unbound",
+          "name": "Unbound",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 42
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 42 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Frostheart Tide Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "apply_effect": {
+          "effect_id": "item_frostheart_tide",
+          "name": "Frostheart Tide",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 38
+          },
+          "on_target": false
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to grant 38 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Ebonthorn Barkguard Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 30,
+        "icd": 4,
+        "ability_filter": [
+          "druid_maul",
+          "druid_mangle"
+        ],
+        "heal_flat": 165,
+        "describe": "Maul and Mangle have a chance to heal you for 442."
+      },
+      "slot": "ranged",
+      "kind": "relic_heal_self"
+    },
+    "Ebonthorn Earthshaker Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_stormstrike",
+          "primalist_wildclaw",
+          "primalist_seismic_crash",
+          "primalist_totemic_smash",
+          "primalist_raptor_talons",
+          "primalist_wildaxe"
+        ],
+        "damage_flat": 121,
+        "describe": "Stormstrike and your primal strikes have a chance to deal 324 extra damage."
+      },
+      "slot": "ranged",
+      "kind": "relic_dmg"
+    },
+    "Ebonthorn Libram of the Bulwark": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 30,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_avengers_shield",
+          "paladin_consecration",
+          "sun_cleric_gavel_of_light",
+          "sun_cleric_sunslam",
+          "templar_righteous_upheaval",
+          "templar_holy_cleave"
+        ],
+        "heal_flat": 165,
+        "describe": "Your threat spells (Avenger's Shield, Consecration, Sunslam and the like) have a chance to heal you for 442."
+      },
+      "slot": "ranged",
+      "kind": "relic_heal_self"
+    },
+    "Engine Seven's Governor": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 50
+        },
+        "name": "Overdrive",
+        "describe": "Use: gain 50 agility for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "agi_use"
+    },
+    "Keel-Heart Crystal": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 50,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_crit"
+    },
+    "Shard of Starfall": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_starfall",
+          "name": "Starfall",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 45 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Starleaf Moon Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_wrath",
+          "druid_starfire"
+        ],
+        "apply_effect": {
+          "effect_id": "item_starleaf",
+          "name": "Starleaf",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 39
+          },
+          "on_target": false
+        },
+        "describe": "Wrath and Starfire have a chance to grant 39 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Chieftain's Grave Totem": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "off_hand",
+      "kind": "relic_splash"
+    },
+    "Stormoak Libram of Zeal": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "damage_flat": 128,
+        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to deal 362 extra damage."
+      },
+      "slot": "ranged",
+      "kind": "relic_dmg"
+    },
+    "Idol of the Glade": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "apply_effect": {
+          "effect_id": "item_glade_s_gift",
+          "name": "Glade's Gift",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 47
+          },
+          "on_target": false
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to grant 47 healing power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Stormoak Storm Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_stormoak_charge",
+          "name": "Stormoak Charge",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 41
+          },
+          "on_target": false
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 41 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Every Gun Loaded": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 84
+        },
+        "name": "Every Gun",
+        "describe": "Use: gain 84 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Black Lattice Shard": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_lattice_light",
+          "name": "Lattice Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 49
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 49 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Couto's Charm": {
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "item_couto_s_nerve",
+          "name": "Couto's Nerve",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 73
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to grant 73 attack power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "ap_crit"
+    },
+    "The Unsung's Song": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_unsung_verse",
+          "name": "Unsung Verse",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 67
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 67 healing power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "hp_proc"
+    },
+    "One Last Step Charm": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 87
+        },
+        "name": "One Last Step",
+        "describe": "Use: gain 87 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Heart of the Wound": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 20,
+        "icd": 5,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "druid_swiftmend"
+          ]
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to finish the cooldown on Swiftmend."
+      },
+      "slot": "off_hand",
+      "kind": "relic_reset"
+    },
+    "Every Ship at Once": {
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "damage_flat": 128,
+        "describe": "Your weapon strikes have a chance to deal 407 extra damage."
+      },
+      "slot": "trinket",
+      "kind": "swing_dmg"
+    },
+    "Totem of the Lost Spires": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Voidwood Idol": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "druid_rejuvenation",
+          "druid_regrowth",
+          "druid_wild_growth"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Rejuvenation, Regrowth and Wild Growth have a chance to give back 3% of your mana."
+      },
+      "slot": "ranged",
+      "kind": "relic_mana"
+    },
+    "Voidwood Libram": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "apply_effect": {
+          "effect_id": "item_voidwood_zeal",
+          "name": "Voidwood Zeal",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 46
+          },
+          "on_target": false
+        },
+        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 46 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Voidwood Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_voidwood_storm",
+          "name": "Voidwood Storm",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 46
+          },
+          "on_target": false
+        },
+        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 46 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Totem of the Four Spires": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    }
+  }
+}

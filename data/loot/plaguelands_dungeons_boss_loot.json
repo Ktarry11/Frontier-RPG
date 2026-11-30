@@ -1068,7 +1068,7 @@
       "stat_template": "agi_physical",
       "item_id": "pld_cannoneers_fuse",
       "proc": {
-        "trigger": "on_hit",
+        "trigger": "on_weapon_swing",
         "chance": 8,
         "icd": 5,
         "apply_effect": {
@@ -1081,7 +1081,7 @@
           },
           "on_target": false
         },
-        "describe": "Your attacks have a chance to grant 80 attack power for 3 turns."
+        "describe": "Your weapon strikes have a chance to grant 80 attack power for 3 turns."
       }
     }
   ],
@@ -1555,7 +1555,7 @@
       "stat_template": "agi_int_hybrid",
       "item_id": "pld_deathchargers_reins",
       "proc": {
-        "trigger": "on_hit",
+        "trigger": "on_weapon_swing",
         "chance": 8,
         "icd": 5,
         "apply_effect": {
@@ -1564,11 +1564,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "haste": 10
+            "haste": 100
           },
           "on_target": false
         },
-        "describe": "Your attacks have a chance to grant 10% haste for 3 turns."
+        "describe": "Your weapon strikes have a chance to grant 10% haste for 3 turns."
       }
     },
     {

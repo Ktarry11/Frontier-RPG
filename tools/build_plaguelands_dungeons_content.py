@@ -796,15 +796,15 @@ PROCS = {
                          "duration": 3, "stat_mods": {"healing_power": 56}, "on_target": False},
         "describe": "Your healing spells have a chance to grant 56 healing power for 3 turns."},
     "Cannoneer's Fuse": {
-        "trigger": "on_hit", "chance": 8, "icd": 5,
+        "trigger": "on_weapon_swing", "chance": 8, "icd": 5,
         "apply_effect": {"effect_id": "cannoneers_fuse", "name": "Lit Fuse", "effect_type": "buff",
                          "duration": 3, "stat_mods": {"attack_power": 80}, "on_target": False},
-        "describe": "Your attacks have a chance to grant 80 attack power for 3 turns."},
+        "describe": "Your weapon strikes have a chance to grant 80 attack power for 3 turns."},
     "Deathcharger's Reins": {
-        "trigger": "on_hit", "chance": 8, "icd": 5,
+        "trigger": "on_weapon_swing", "chance": 8, "icd": 5,
         "apply_effect": {"effect_id": "deathchargers_reins", "name": "Unholy Charge", "effect_type": "buff",
-                         "duration": 3, "stat_mods": {"haste": 10}, "on_target": False},
-        "describe": "Your attacks have a chance to grant 10% haste for 3 turns."},
+                         "duration": 3, "stat_mods": {"haste": 100}, "on_target": False},
+        "describe": "Your weapon strikes have a chance to grant 10% haste for 3 turns."},
     "Armsmaster's Whetstone": {
         "trigger": "on_damage_taken", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "armsmasters_whetstone", "name": "Honed Edge", "effect_type": "buff",

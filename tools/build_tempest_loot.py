@@ -144,8 +144,8 @@ PROCS = {
         "trigger": "on_damage_taken", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "eye_of_entropy", "name": "Unmade Skin",
                          "effect_type": "buff", "duration": 3,
-                         "stat_mods": {"dodge_rating": 6}, "on_target": False},
-        "describe": "When you are hit, you have a chance to gain 6 dodge for 3 turns.",
+                         "stat_mods": {"dodge_rating": 60}, "on_target": False},
+        "describe": "When you are hit, you have a chance to gain 6% dodge for 3 turns.",
     },
     "Zar'gothrax's Burning Heart": {
         "trigger": "on_crit", "chance": 15, "icd": 5,
@@ -158,8 +158,8 @@ PROCS = {
         "trigger": "on_damage_cast", "chance": 8, "icd": 5,
         "apply_effect": {"effect_id": "last_egg_hatches", "name": "The Egg Hatches",
                          "effect_type": "buff", "duration": 3,
-                         "stat_mods": {"spell_power": 36, "haste": 4}, "on_target": False},
-        "describe": "Your damaging spells have a chance to grant 36 spell power and 4 haste for 3 turns.",
+                         "stat_mods": {"spell_power": 44}, "on_target": False},
+        "describe": "Your damaging spells have a chance to grant 44 spell power for 3 turns.",
     },
 }
 
