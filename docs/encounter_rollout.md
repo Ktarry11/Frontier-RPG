@@ -362,7 +362,7 @@ the Thirst and Admiral Crane.
 - Jen'shala's kit is light for a finale: even after the script she went 6 of 6 on heroic with no deaths. Her kit damage
   is now 1.25x on normal and 2.1x on heroic (smart 5 of 6, 1.5 deaths). Her heroic data row is worth a look.
 - Known outliers: heroic Garrick Thorne and Maelis (kit walls, 0-1 of 5 even at 0.6-0.65 kit damage; like Sable in
-  batch 2), heroic Azshir, Oona Flay, Ake and Resonance (1 of 5 or less, inside sample noise of the overall target), and
+  batch 2), heroic Azshir and Oona Flay (0-1 of 5, fine with scripts off: next to look at), Ake and Crane (2 of 5), and
   normal careless in the Lashings (Grell, Wick, Ardessa about 2 of 5: their kits at 46-49 are heavy for a careless
   party even with scripts off; smart wins 5 of 5).
 
