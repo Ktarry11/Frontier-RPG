@@ -461,9 +461,10 @@
       "name": "Shield Challenge",
       "resource_type": "energy",
       "cooldown": 4,
-      "effect_type": "buff",
-      "duration": 2,
+      "effect_type": "debuff",
+      "duration": 1,
       "stat_mods": {
+        "taunt": 1,
         "threat_generation_pct": 150
       },
       "description": "Batter your shield and single out one enemy, who can think of nothing else.",
@@ -477,9 +478,10 @@
       ],
       "icon_id": null,
       "_source": "Single-target taunt, cheaper and shorter than the cry.",
-      "target_type": "self",
+      "target_type": "enemy",
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "_fix": "29 Nov 2026, tools/add_tank_taunts.py: described as a single-target taunt, built as a threat buff on the Guardian that pulled nothing. Now the taunt it says it is."
     },
     {
       "ability_id": "guardian_hammer_of_the_law",

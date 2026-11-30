@@ -2824,8 +2824,10 @@ class Ability:
             # A BOSS SHRUGS OFF STUNS (see StatusEffectMixin.apply_status_effect): a spell that is nothing but a
             # stun is refused before it's paid for, the same courtesy as the wrong creature type. A hit with a
             # stun rider still lands its damage.
+            # EXCEPT WHILE IT'S WINDING UP (combat/windup.py, 29 Nov 2026): Kick, Pummel, Gouge, Hammer of Justice and
+            # the rest are exactly what breaks a boss's gathered cast. It still shrugs off the stun itself.
             if (self.is_stun and getattr(target, "is_boss", False)
-                    and self.effect_type in ("debuff", "stun")):
+                    and self.effect_type in ("debuff", "stun") and not getattr(target, "_windup", None)):
                 return False, f"{getattr(target, 'name', 'The boss')} is immune to stuns."
 
         # Execute-style HP gate (Warrior Execute's real 20%, Stormbringer

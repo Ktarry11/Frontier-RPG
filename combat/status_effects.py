@@ -1025,6 +1025,11 @@ class StatusEffectMixin:
         # and relying on is_stunned to ignore it, so the immunity is visible
         # in the combat log as a real resisted effect instead of a silent
         # no-op stun that still occupies a status-effect slot.
+        # A WIND-UP BREAKS BEFORE ANY IMMUNITY (combat/windup.py, 29 Nov 2026): a boss shrugs off the stun itself, but
+        # the stun, silence or kick still interrupts the big cast it is gathering.
+        if getattr(self, "_windup", None):
+            from combat.windup import interrupt
+            interrupt(self, effect)
         # A boss can be silenced, but only for a turn - the same "bosses resist hard control"
         # rule that keeps type-specific crowd control off them, without making an interrupt
         # worthless in the fights it matters most.

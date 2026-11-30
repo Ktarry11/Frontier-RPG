@@ -9,6 +9,7 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 | Sheet | What | Where | Notes |
 |---|---|---|---|
+| **TT1** | 8 icons: the new tank taunts (Taunt, Hand of Reckoning, Growl and five CoA tanks) | `tank_taunt_icon_prompts.md` | Written 29 Nov; ids wired, blank until sliced |
 | *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game

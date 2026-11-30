@@ -743,6 +743,27 @@ class CombatEngine:
                     top = max(self.threat_tables.get(enemy, {}).values(), default=0)
                     self.gain_threat(actor, enemy, max(500, getattr(enemy, "level", 1) * 500) + top)
 
+            # A TAUNT TAKES THE TOP OF THE TABLE (29 Nov 2026), as Classic's does: the taunter's threat goes to 110% of
+            # whoever leads, and the enemy turns. It only added a flat spike (500 a level), which a long boss fight's
+            # damage dealers outgrow, so a tank taunting back a boss a Rogue had pulled got nothing
+            # (tools/sim_endgame.py, tools/add_tank_taunts.py).
+            if (getattr(ability, "stat_mods", None) or {}).get("taunt"):
+                if isinstance(target, (list, tuple)):
+                    taunted = [t for t in target if not self.is_ally(t)]
+                elif target is not None and not self.is_ally(target):
+                    taunted = [target]
+                else:
+                    taunted = []
+                if getattr(ability, "target_type", "") in ("enemy_aoe", "all_enemies"):
+                    taunted = self.living_enemies()
+                for enemy in taunted:
+                    if not enemy.is_alive():
+                        continue
+                    table = self.threat_tables.setdefault(enemy, {})
+                    top = max((v for a, v in table.items() if a is not actor), default=0)
+                    table[actor] = max(table.get(actor, 0), top * self.STICKY_FRONT + 1)
+                    self._aggro[enemy] = actor
+
             if getattr(ability, "wipes_threat", False):
                 for enemy, table in self.threat_tables.items():
                     if not getattr(enemy, "is_boss", False):
@@ -940,6 +961,12 @@ class CombatEngine:
             self._end_turn(enemy)
             return
 
+        # A HEROIC BOSS'S WIND-UP (combat/windup.py): gathering its big cast, or letting it go
+        from combat.windup import monster_turn
+        if monster_turn(self, enemy):
+            self._end_turn(enemy)
+            return
+
         chosen_ability = enemy.choose_action(target)
         # AoE monster abilities (Cleave, Whirlwind, Tail Sweep, breath
         # attacks, ...) hit every living ally at once - pass the full list
@@ -1119,6 +1146,14 @@ class CombatEngine:
         """Shared turn-end logic: consume turn, decrement cooldowns, restore resources."""
         # anything that isn't a tagged spell (a monster's swing, a pass, an item) is a medium action
         from combat.abilities import MEDIUM_SPEED
+        if self.is_ally(actor):
+            from combat.windup import ally_turn_ended
+            ally_turn_ended(self)
+        for e in self.enemies:
+            note = getattr(e, "_windup_note", None)
+            if note:
+                self.combat_log.append(note)
+                e._windup_note = None
         speed = getattr(actor, "_cast_speed", MEDIUM_SPEED) or MEDIUM_SPEED
         actor._cast_speed = MEDIUM_SPEED
         self.turn_meter.consume_turn(actor, speed)
@@ -1708,6 +1743,10 @@ class CombatEngine:
     def intent_of(self, enemy):
         """Name of what this enemy will do on its next turn, or None."""
         try:
+            from combat.windup import winding
+            held = winding(enemy)
+            if held:
+                return f"{held} on the whole party (gathering it: interrupt it!)"
             if getattr(enemy, "is_stunned", False):
                 return "nothing (stunned)"
             target = self.default_target_for(enemy, commit=False)
@@ -1741,6 +1780,9 @@ class CombatEngine:
             marked = [max(marked, key=lambda e: (bool(getattr(e, "is_boss", False)),
                                                  getattr(e, "attack_power", 0), getattr(e, "level", 0)))]
         seen.update(marked)
+        # a wind-up is announced out loud: everyone sees it coming
+        from combat.windup import winding
+        seen.update(e for e in enemies if winding(e))
         out = {}
         for e in enemies:
             if e in seen:
