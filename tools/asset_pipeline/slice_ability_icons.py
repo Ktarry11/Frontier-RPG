@@ -20,14 +20,33 @@ OUT = ROOT / "assets" / "icons" / "abilities"
 SIZE = 64
 
 
+def _longest_run(mask):
+    """Start and end (exclusive) of the longest unbroken True run."""
+    best, start, cur = (0, 0), None, 0
+    for i, v in enumerate(list(mask) + [False]):
+        if v and start is None:
+            start = i
+        elif not v and start is not None:
+            if i - start > best[1] - best[0]:
+                best = (start, i)
+            start = None
+    return best
+
+
+INSET = 6     # trims the card's rounded bevel, so no dark corner shows in a 64px icon
+
+
 def art_box(cell):
-    """The picture's bounds inside a cell: the rows and columns that aren't gutter black."""
+    """The picture's bounds inside a cell. The longest unbroken run of lit rows and columns, not the first and last
+    lit ones: a grid that isn't perfectly even leaves a sliver of the next card in the crop, and that read as black
+    lines down the icon's edge (Kyle, CX1, 29 Nov 2026)."""
     a = np.asarray(cell.convert("RGB"), dtype=np.int16)
-    lit = a.max(axis=2) > 28
-    rows, cols = np.where(lit.mean(axis=1) > 0.35)[0], np.where(lit.mean(axis=0) > 0.35)[0]
-    if len(rows) < 8 or len(cols) < 8:
+    lit = a.sum(axis=2) > 40
+    r0, r1 = _longest_run(lit.mean(axis=1) > 0.35)
+    c0, c1 = _longest_run(lit.mean(axis=0) > 0.35)
+    if r1 - r0 < 8 or c1 - c0 < 8:
         return None
-    return int(cols[0]), int(rows[0]), int(cols[-1]) + 1, int(rows[-1]) + 1
+    return c0 + INSET, r0 + INSET, c1 - INSET, r1 - INSET
 
 
 def main():
