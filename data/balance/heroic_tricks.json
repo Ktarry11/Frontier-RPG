@@ -1,0 +1,1642 @@
+{
+ "_about": "Which trick each heroic boss runs (combat/boss_tricks.py). Written by tools/build_heroic_tricks.py; rerun after a dungeon boss's kit changes.",
+ "bosses": {
+  "Giant Crab": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Undead Pirate Captain": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Naga Shrine Guardian": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Oggleflint": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Taragaman the Hungerer": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Jergosh the Invoker": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Bazzalan": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Grulgash the Pitbreaker": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Acolyte Zhurra Bloodhex": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Cinderfang": {
+   "dungeon": "Ragefire Chasm",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Interrogator Maelis": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Ironspine": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Azshir the Sleepless": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Fallen Champion": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Bloodmage Thalnos": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Inquisitor Vellan Rook": {
+   "dungeon": "Scarlet Monastery: Library",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Houndmaster Loksey": {
+   "dungeon": "Scarlet Monastery: Library",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Archivist Dana Mercer": {
+   "dungeon": "Scarlet Monastery: Library",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Curator Halbrecht": {
+   "dungeon": "Scarlet Monastery: Library",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Arcanist Doan": {
+   "dungeon": "Scarlet Monastery: Library",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Sergeant Major Cole Brennan": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Quartermaster Bram Ellison": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Smithmaster Corra Bellweather": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Master-at-Arms Dorran Pike": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Herod": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Brother Garrick Thorne": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "Captain Elric Stane": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "High Inquisitor Aldric": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Brother Corwin Ashe": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "High Inquisitor Whitemane": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Scarlet Commander Mograine": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lady Anacondra": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lord Cobrahn": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Kresh": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lord Pythas": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Skum": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lord Serpentis": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Verdan the Everliving": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Mutanus the Devourer": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Old Hissfang": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Drowsyroot the Dreamer": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Sporeback the Bloated": {
+   "dungeon": "Wailing Caverns",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Roogug": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Aggem Thorncurse": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Death Speaker Jargba": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Overlord Ramtusk": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Agathelos the Raging": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Charlga Razorflank": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Blind Hunter": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Earthcaller Halmgar": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Thornjaw the Gorger": {
+   "dungeon": "Razorfen Kraul",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Carapace Warden": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "The Broodkeeper": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Larval Broodguard": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Broodspiral Queen": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Mother Amberwing": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Gnash the Hollow-Maw": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Chitterlord Skrix": {
+   "dungeon": "The Broodspiral",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Ghamoo-ra": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lady Sarevess": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Gelihast": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lorgus Jett": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "Old Serra'kis": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Twilight Lord Kelris": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Aku'mai": {
+   "dungeon": "Blackfathom Deeps",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Satyr Warlord": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Void Handmaiden": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Doomguard Sentinel": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Corrupted Ancient": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Felguard Overseer": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lord Nightmare": {
+   "dungeon": "Grom's Rest",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Broodmother Silka": {
+   "dungeon": "Widow's Lair",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Weaver Skitter": {
+   "dungeon": "Widow's Lair",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Matriarch Velaxis": {
+   "dungeon": "Widow's Lair",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Rethilgore": {
+   "dungeon": "Shadowfang Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Razorclaw the Butcher": {
+   "dungeon": "Shadowfang Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Baron Silverlaine": {
+   "dungeon": "Shadowfang Keep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Fenrus the Devourer": {
+   "dungeon": "Shadowfang Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Archmage Arugal": {
+   "dungeon": "Shadowfang Keep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Magister Hawren": {
+   "dungeon": "Ambermill Tower",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Apothecary Helbrim": {
+   "dungeon": "Ambermill Tower",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Archmage Atiesh": {
+   "dungeon": "Ambermill Tower",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Bonewarden Aldric": {
+   "dungeon": "Shadowpine Altar",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Curse Keeper Tael": {
+   "dungeon": "Shadowpine Altar",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Alpha Fenris": {
+   "dungeon": "Shadowpine Altar",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Plagueweaver Vex": {
+   "dungeon": "Plague Depths",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Infected Noble": {
+   "dungeon": "Plague Depths",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Plague Keeper Voss": {
+   "dungeon": "Plague Depths",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Vile Plague Abomination": {
+   "dungeon": "Plague Depths",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Dark Sorcerer Zul'keth": {
+   "dungeon": "Plague Depths",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Warden Stillwater": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Sergeant-at-Arms Varth": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Houndmaster Sable": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Magister Yvaine": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Turnkey": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Baron Aliden Perenolde": {
+   "dungeon": "Durnholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Index": {
+   "dungeon": "The Deep Bloom",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Second Copy": {
+   "dungeon": "The Deep Bloom",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Scriptor": {
+   "dungeon": "The Deep Bloom",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Errata": {
+   "dungeon": "The Deep Bloom",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Deep Bloom": {
+   "dungeon": "The Deep Bloom",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "Vek'tar the Unbeaten": {
+   "dungeon": "Gurbashi Arena",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Grateward Mok'tal": {
+   "dungeon": "Gurbashi Arena",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Rakjan the Ribcracker": {
+   "dungeon": "Gurbashi Arena",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Zul'gar Hammerfall": {
+   "dungeon": "Gurbashi Arena",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Jen'shala, the House Favourite": {
+   "dungeon": "Gurbashi Arena",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Bosun Harl Greave": {
+   "dungeon": "The Bloodsail Raider",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Topman Yanni Sear": {
+   "dungeon": "The Bloodsail Raider",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "First Mate Oskar Vane": {
+   "dungeon": "The Raider's Hold",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Captain Ruel Scuttler": {
+   "dungeon": "The Raider's Hold",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Mastmaster Corbin Ake": {
+   "dungeon": "The Galleon's Weather Deck",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Powdermaster Juno Felk": {
+   "dungeon": "The Galleon's Hold",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Keelwarden Orso Brann": {
+   "dungeon": "The Galleon's Hold",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Admiral Hedessa Crane": {
+   "dungeon": "The Captain's Cabin",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Fleet-Captain Orin Dace": {
+   "dungeon": "The Captain's Cabin",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Bosun Grell Tarpot": {
+   "dungeon": "The Lashings",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Sailmaker Oona Flay": {
+   "dungeon": "The Lashings",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Powder-Master Juss Wick": {
+   "dungeon": "The Lashings",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Quartermaster Nadd Kell": {
+   "dungeon": "The Lashings",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Captain Ardessa Rake": {
+   "dungeon": "The Lashings",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Pitboss Grebble Vask": {
+   "dungeon": "The Mother Vein",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "The Sump": {
+   "dungeon": "The Mother Vein",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Glassmaw": {
+   "dungeon": "The Mother Vein",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Resonance": {
+   "dungeon": "The Cistern",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Siphon": {
+   "dungeon": "The Cistern",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Standing Wave": {
+   "dungeon": "The Cistern",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Thirst": {
+   "dungeon": "The Cistern",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Grevan the Gatekeeper": {
+   "dungeon": "Stromgarde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Sister Mollis": {
+   "dungeon": "Stromgarde Keep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lord Falconcrest": {
+   "dungeon": "Stromgarde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Vault-Thing": {
+   "dungeon": "Stromgarde Keep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Gatewarden Hrun": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Crusher": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Smelter-Master Vaud": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Powderkeg Nix": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Overseer Grall": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Forge-Lord Darrok": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Iron Mask": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Ashwretch Brood": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "The Rock-Borer Queen": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Flamespeaker Maud": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Shadow of the Forge": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Thane Morrun the Unmade": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "tricks": [
+    "crush",
+    "windup"
+   ]
+  },
+  "Pack-Alpha Cinderhound": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Thrass, the Geyser Spirit": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Basalt Guardian Vok": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Molten Serpent": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Flame Oracle Ysmel": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Mountain's Heart": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Caldera": {
+   "dungeon": "The Emberdeep",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Hive-Warden Kasz'ar": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Brood Nurse": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Resin-Mother Vex'ith": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Tunnel-King Ruzzak": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Hive-Mother Ahn'thera": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Royal Consort Zhir'ak": {
+   "dungeon": "The Royal Hive",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Vor'alith the Turncloak": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Hold-Warden Gorvash": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Inquisitor Xel'thas": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Duskwhisper Sisters": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Zeth'rak the Pactbound": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Master Summoner Kaz'reth": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Entropic Horror": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Doomlord Kazrak": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Grimbark the Chained": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "Zar'gothrax the Unbound": {
+   "dungeon": "Jaedenar",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Rigboss Gazzle": {
+   "dungeon": "The Eldest Sequoia",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Heartrot Queen": {
+   "dungeon": "The Eldest Sequoia",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Ambermaw": {
+   "dungeon": "The Eldest Sequoia",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Old Talonwing": {
+   "dungeon": "The Eldest's Crown",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Topper Kezzik": {
+   "dungeon": "The Eldest's Crown",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Eldest": {
+   "dungeon": "The Eldest's Crown",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Kirtonos the Herald": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Jandice Barov": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Rattlegore": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Marduk Blackpool": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Vectus": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Ras Frostwhisper": {
+   "dungeon": "Scholomance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Instructor Malicia": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Doctor Theolen Krastinov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lorekeeper Polkelt": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "The Ravenian": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lord Alexei Barov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Lady Illucia Barov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Darkmaster Gandling": {
+   "dungeon": "Scholomance: Lower Halls",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "High Protector Tarsen": {
+   "dungeon": "Hearthglen",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Huntsman Radley": {
+   "dungeon": "Hearthglen",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Chirurgeon Maeve Ostrowski": {
+   "dungeon": "Hearthglen",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "High Clerist Hendrick": {
+   "dungeon": "Hearthglen",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "High Protector Lorik": {
+   "dungeon": "Hearthglen",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Scarlet Commander Marjhan": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Armsmaster Grell": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Drillmaster Osric Pell": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "High General Abbendis": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Grand Crusader Victor Hale": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "tricks": [
+    "affliction",
+    "windup"
+   ],
+   "dispel": "magic"
+  },
+  "Skul": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Hearthsinger Forresten": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Unforgiven": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Timmy the Cruel": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Cannon Master Willey": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Archivist Galford": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Grand Crusader Dathrohan": {
+   "dungeon": "Stratholme",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Magistrate Barthilas": {
+   "dungeon": "Stratholme: Service Entrance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Stonespine": {
+   "dungeon": "Stratholme: Service Entrance",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Nerub'enkan": {
+   "dungeon": "Stratholme: Service Entrance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Baroness Anastari": {
+   "dungeon": "Stratholme: Service Entrance",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Maleki the Pallid": {
+   "dungeon": "Stratholme: Service Entrance",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Ramstein the Gorger": {
+   "dungeon": "Stratholme: Slaughter Square",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Baron Rivendare": {
+   "dungeon": "Stratholme: Slaughter Square",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Old Mossjaw": {
+   "dungeon": "The Rotroot Deeps",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Mother Sporeheart": {
+   "dungeon": "The Rotroot Deeps",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "disease"
+  },
+  "Rotwarden Kaz'thul": {
+   "dungeon": "The Rotroot Deeps",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Thornblight": {
+   "dungeon": "The Rotroot Deeps",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Xavras the Gloomtender": {
+   "dungeon": "The Rotroot Deeps",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Lady Ssiriss": {
+   "dungeon": "The Drowned Palace",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Drowned Chamberlain": {
+   "dungeon": "The Drowned Palace",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "curse"
+  },
+  "Tidelord Vashj'ren": {
+   "dungeon": "The Drowned Palace",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Moonguard Revenant": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Magistrix Elaria the Undying": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Echo of the Queen": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Gristlemaw": {
+   "dungeon": "The Exclusion Zone",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Broodmother Vexis": {
+   "dungeon": "The Exclusion Zone",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "Archivist Nine": {
+   "dungeon": "The Exclusion Zone",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Glow-Eater": {
+   "dungeon": "The Exclusion Zone: The Reactor Hall",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Stopped Man": {
+   "dungeon": "The Exclusion Zone: The Reactor Hall",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Wound's Heart": {
+   "dungeon": "The Exclusion Zone: The Foot",
+   "tricks": [
+    "windup",
+    "crush"
+   ]
+  },
+  "Intake-Warden Brannoc Teal": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "The Slag Colossus": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Pourmaster Ilka": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Pourmaster Dov": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Prototype Nine": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Foundry-Master Cassor Vane": {
+   "dungeon": "The Gravity Foundry",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Gantry-Chief Dessa Marn": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Gravity-Wright Iselle Varr": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Coreless": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Warheart": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Drillmaster Kaine Vorr": {
+   "dungeon": "The Ascendant Spire",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Lance-Commander Aris Thane": {
+   "dungeon": "The Ascendant Spire",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Storm Choir": {
+   "dungeon": "The Ascendant Spire",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Archivist-Censor Mallen Roe": {
+   "dungeon": "The Ascendant Spire",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "High Inquisitor Seren Vash": {
+   "dungeon": "The Ascendant Spire",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Aegis Engine": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Warmarshal Dravin Kell": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Ascendant Guard Corvo": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Ascendant Guard Lysse": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Exarch Lucan Thessaly": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Foreman Corvin Ash": {
+   "dungeon": "The Hanging Deep",
+   "tricks": [
+    "crush"
+   ]
+  },
+  "Old Galewing": {
+   "dungeon": "The Hanging Deep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Anchor-Warden": {
+   "dungeon": "The Hanging Deep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Brood-Mother Skarn": {
+   "dungeon": "The Hanging Deep",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "poison"
+  },
+  "The Underjaw": {
+   "dungeon": "The Hanging Deep",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Proctor": {
+   "dungeon": "The Meridian Athenaeum",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Astronomer Venn's Echo": {
+   "dungeon": "The Meridian Athenaeum",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Keeper of the Index": {
+   "dungeon": "The Meridian Athenaeum",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Masterwork": {
+   "dungeon": "The Meridian Athenaeum",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "Dean Aurelian Vey": {
+   "dungeon": "The Meridian Athenaeum",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Founding Specimen": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "tricks": [
+    "windup"
+   ]
+  },
+  "The Breach-Queen": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "The Downward Lens": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  },
+  "Archmagister Solenne": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "tricks": [
+    "affliction"
+   ],
+   "dispel": "magic"
+  }
+ }
+}

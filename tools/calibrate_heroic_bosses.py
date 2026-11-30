@@ -15,9 +15,9 @@ level-60 damage the same way when the heroic lifts it.
 Per boss, at level 60 in a heroic (world/heroic.active on, this file's own factors off with FRONTIER_HEROIC_NORM=off):
 its health, and the average damage of one action against a geared level-60 Protection Warrior. Each is moved to
 
-    the median of its group x clamp((its own / that median) ^ KEEP, *SPREAD)
+    the ordinary bosses' median x clamp((its own / that median) ^ KEEP, *SPREAD)
 
-where the group is a run's LAST bosses (the ones that always drop their T0 token) or every other boss. KEEP keeps a
+and a run's LAST boss (the ones that always drop their T0 token) at LAST_OVER times that median. KEEP keeps a
 little personality (a boss that hit harder than its peers still does), SPREAD caps it. The heroic row's "boss" sub-row
 in data/balance/monster_difficulty.json then sets how hard the whole lot is. Rerun after a boss kit changes.
 """
@@ -48,16 +48,23 @@ def quiet():
     return contextlib.redirect_stdout(io.StringIO())
 
 
+#: a run's last boss lands this far above the ordinary bosses' median (29 Nov 2026). Held to its own group's median,
+#: it sat about 50% harder than everyone else, and with two tricks a careful, prepared party beat 11% of them.
+LAST_OVER = 1.15
+
+
 def fit(measured):
     from calibrate_boss_damage import finals
     last = finals()
     out = {}
     for what in ("health", "damage"):
+        ordinary = [m[what] for n, m in measured.items() if n not in last]
+        base = statistics.median(ordinary) if ordinary else 1.0
         for is_last in (True, False):
             group = {n: m for n, m in measured.items() if (n in last) == is_last}
             if not group:
                 continue
-            med = statistics.median(m[what] for m in group.values())
+            med = base * (LAST_OVER if is_last else 1.0)
             for n, m in group.items():
                 rel = max(SPREAD[0], min(SPREAD[1], (m[what] / med) ** KEEP)) if med > 0 else 1.0
                 out.setdefault(n, {})[what] = round(med * rel / m[what], 3) if m[what] > 0 else 1.0

@@ -101,9 +101,23 @@ def best_potion(kind, level):
     return best
 
 
-def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns):
+def _dispels(char, school):
+    """This character's abilities that remove a debuff of this dispel school."""
+    out = []
+    for a in char.get_learned_abilities():
+        if getattr(a, "effect_type", "") != "dispel":
+            continue
+        dt = getattr(a, "dispel_type", None)
+        dts = dt if isinstance(dt, (list, tuple)) else [dt]
+        if school in dts:
+            out.append(a)
+    return out
+
+
+def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=None):
     """The smart player's extras before its ordinary turn. True if it spent the turn."""
     from combat.windup import winding
+    from combat.boss_tricks import bracing_on
     hp = actor.current_health / max(1, actor.health)
     if turns - potion_turn.get(id(actor), -99) >= POTION_EVERY:
         kind = "health_potion" if hp < 0.35 else (
@@ -128,6 +142,39 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns):
             for a in ints:
                 if engine.execute_ability(actor, a.ability_id, foe)[0]:
                     return True
+    heals, _att, defensives = plan or ([], [], [])
+    # a raised crush (combat/boss_tricks.py): the one under it braces, the healer fills them up first
+    for foe in foes:
+        target = bracing_on(foe)
+        if target is None or not target.is_alive():
+            continue
+        if target is actor:
+            for d in defensives:
+                # Recklessness sits in the defensives list and makes you take MORE: never brace with it
+                if (getattr(d, "stat_mods", None) or {}).get("damage_taken_pct", 0) > 0:
+                    continue
+                if engine.execute_ability(actor, d.ability_id, actor)[0]:
+                    return True
+        if getattr(actor, "_sim_role", None) == "healer" and target.current_health < target.health * 0.98:
+            for h in heals:
+                if engine.execute_ability(actor, h.ability_id, target)[0]:
+                    return True
+    # an affliction: whoever carries the right cleanse takes it off, worst first
+    hit = []
+    for c in chars:
+        if not c.is_alive():
+            continue
+        for e in getattr(c, "active_effects", []):
+            if str(getattr(e, "effect_id", "")).startswith("heroic_affliction_"):
+                hit.append((getattr(e, "potency", 0), c, e.dispel_type))
+    # the healer cleanses only while nobody is in danger: a dispel that costs the heal someone needed loses the fight
+    if getattr(actor, "_sim_role", None) == "healer" and any(
+            c.is_alive() and c.current_health < c.health * 0.5 for c in chars):
+        hit = []
+    for _p, c, school in sorted(hit, key=lambda x: -x[0]):
+        for a in _dispels(actor, school):
+            if engine.execute_ability(actor, a.ability_id, c)[0]:
+                return True
     return False
 #: what each role wants from an elixir, food or oil (--consumables: "what do professions add?")
 ROLE_STATS = {"tank": ("stamina", "armor", "defense", "dodge", "parry", "block", "strength", "agility"),
@@ -360,7 +407,8 @@ def fight(chars, roles, enemies):
         acted = False
         with quiet():
             if POLICY == "smart":
-                acted = smart_move(actor, engine, chars, enemies, ints[id(actor)], potion_turn, turns)
+                acted = smart_move(actor, engine, chars, enemies, ints[id(actor)], potion_turn, turns,
+                                   plans[id(actor)])
             if acted:
                 pass
             elif heals and hurt.current_health / max(1, hurt.health) < threshold and (healer or hurt is actor):
