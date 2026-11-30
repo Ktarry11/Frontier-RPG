@@ -75,7 +75,11 @@ Lord Nightmare) aren't cleanse problems; the party already carries those cleanse
 
 ## Open
 
-- Icons are copies of the nearest existing art until Kyle's sheets land: `docs/crafting_nov29_icon_prompts.md`
-  (CX1 and CX2).
+- Icons are copies of the nearest existing art until Kyle's sheet lands: `docs/crafting_nov29_icon_prompts.md` (CX1,
+  18 icons; Kyle: "just merge CX1 and CX2").
+- **Next crafting pass (after the dungeons; Kyle: "i think we need to expand crafting in a bit...but finish dungeons
+  first")**: new ingredients for the warding dishes and the other kits, from monster drops ("We have monster drops
+  anyways"), instead of the generic spice, stock and bread they use now. Their icons go on that pass's sheet ("why
+  not bundle icons for the new ingredients too").
 - `tools/qa_auction_house.py` has five failures that predate this (checked on the previous commit): a trader whose
   home is a hidden place, and no mailbox by four innkeepers.
