@@ -1884,7 +1884,7 @@ UNDEAD_KITS = {
         ("Barnacle Scrape", "dot", 8, 3, 0, "physical", {"duration": 3}),
     ],
     "fleet_captain": [
-        # The Lost Fleet's boss - distinct from Undead Pirate Captain
+        # The Lost Fleet's boss - distinct from Captain Silas Blackwake
         # (Sunken Grotto of the Deep's own boss): a curse/debuff caster
         # layer instead of a rotting-DoT melee hybrid, so the two
         # undead-pirate bosses read as different fights, not a reskin.

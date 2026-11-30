@@ -58,13 +58,13 @@ def stun_effect(turns, name="Riptide Hex"):
                         # The boss cast it, not the victim. This decides
                         # whether the effect gets the "landed this turn"
                         # grace turn - see apply_status_effect.
-                        source_name="Naga Shrine Guardian")
+                        source_name="Ves'thalla the Shrinekeeper")
 
 
 def build_fight(hero_level=24):
     hero = Character(name="Bear", char_class="Druid", level=hero_level)
     party = Party(hero)
-    boss = Monster("Naga Shrine Guardian", "humanoid_warrior", level=hero_level + 2)
+    boss = Monster("Ves'thalla the Shrinekeeper", "humanoid_warrior", level=hero_level + 2)
     # Nobody dies: the fight must not end while turns are being counted.
     boss.current_health = boss.max_health = 999999
     hero.health = hero.current_health = 999999

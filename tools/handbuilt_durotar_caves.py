@@ -531,8 +531,8 @@ def build_grotto():
     zone.add_subzone("Sunken Grotto of the Deep", 0, 0, zone.width, zone.height)
 
     _finish(L, zone, SG_PORTAL,
-            [(SG_CRAB[0], SG_CRAB[1], "Giant Crab"), (SG_PIRATE[0], SG_PIRATE[1], "Undead Pirate Captain"),
-             (SG_GUARDIAN[0], SG_GUARDIAN[1], "Naga Shrine Guardian")], SG_CHESTS)
+            [(SG_CRAB[0], SG_CRAB[1], "Old Ironshell"), (SG_PIRATE[0], SG_PIRATE[1], "Captain Silas Blackwake"),
+             (SG_GUARDIAN[0], SG_GUARDIAN[1], "Ves'thalla the Shrinekeeper")], SG_CHESTS)
 
     p = L.prop
     # mouth: the tide-washed entrance, a drowned anchor

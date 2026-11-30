@@ -4,7 +4,7 @@ from its own hand-authored pool instead of combat/combat_engine.py's
 normal generate_boss_loot() fully-procedural roll.
 
 Kyle's ask (2026-09-06): design real loot for Sunken Grotto of the Deep's
-three bosses (Giant Crab, Undead Pirate Captain, Naga Shrine Guardian),
+three bosses (Old Ironshell, Captain Silas Blackwake, Ves'thalla the Shrinekeeper),
 with specific stat combos per item ("crab will have int/sp shield, str/sp
 boots, and tank trinket", etc). That's an entirely new capability, not a
 tweak - previously EVERY boss in the game, dungeon or otherwise, only
