@@ -46,6 +46,10 @@ def plague(enc, a):
 class ThePlague(BossRule):
     NORMAL = {"every": 4, "plague": 0.03}
     HEROIC = {"every": 5, "plague": 0.025}
+    ATLAS_NAME = 'The Plague'
+    ATLAS = (
+        ('The Plague', "Disease. Every {v:every} boss turns, the plague takes a party member: {dmg:plague} Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns. On heroic, Zul'keth spreads it twice as often.", {'seen': ('plague takes',)}),
+    )
 
     def _every(self):
         n = self.v("every")
@@ -74,6 +78,10 @@ class PlagueweaverVex(Encounter):
     OWNS = ("Pestilence", "Shadow Shield")
     NORMAL = {"every": 4, "shield": 0}
     HEROIC = {"every": 5, "shield": 0.08, "kit_damage": 0.85}
+    ATLAS = (
+        ('Pestilence', 'Every {v:every} turns, a 2-turn cast. Gives every party member a stack of the plague.'),
+        ('Shadow Shield', 'As the cast begins, shields himself for {hp:shield} for 3 turns.', {'when': 'shield', 'seen': ('Pestilence',)}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -105,6 +113,10 @@ class InfectedNoble(Encounter):
     OWNS = ("Curse of Nobility", "Undead Might")
     NORMAL = {"every": 4, "weak": -40, "might": 0}
     HEROIC = {"every": 4, "weak": -50, "might": 10}
+    ATLAS = (
+        ('Curse of Nobility', 'Curse. Every {v:every} turns, curses the tank for 6 turns: the damage they deal is reduced by {pctp:weak}.'),
+        ('Undead Might', 'While the tank is cursed, {boss} deals {pctp:might} more damage for every boss turn.', {'when': 'might', 'seen': ('Curse of Nobility',)}),
+    )
 
     def start(self):
         self.might = 0
@@ -142,6 +154,10 @@ class PlagueKeeperVoss(Encounter):
     OWNS = ("Plague Transmission",)
     NORMAL = {"every": 4, "burst": 0.109, "worms": False}
     HEROIC = {"every": 5, "burst": 0.1, "worms": True}
+    ATLAS = (
+        ('Plague Transmission', "Every {v:every} turns, marks a party member. 2 turns later the plague in them bursts across their row: {dmg:burst} Nature damage per plague stack they carry. Nothing happens if they're clean."),
+        ('Rot Worms', 'Every Rot Worm alive bites a stack of the plague into a party member each of its turns.', {'when': 'worms', 'seen': ('Plague Transmission',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("trans")
@@ -191,6 +207,10 @@ class VilePlagueAbomination(Encounter):
     OWNS = ("Putrid Explosion", "Plague Aura")
     NORMAL = {"every": 4, "boom": 0.273, "per_stack": 0.02, "aura": 0}
     HEROIC = {"every": 5, "boom": 0.25, "per_stack": 0.03, "aura": 0.015}
+    ATLAS = (
+        ('Putrid Explosion', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:boom} Shadow damage to every party member, plus {dmg:per_stack} for every plague stack in the party.'),
+        ('Plague Aura', 'Deals {dmg:aura} Nature damage to every party member every turn.', {'when': 'aura', 'seen': ('Putrid Explosion',)}),
+    )
 
     def boss_turn(self):
         if self.v("aura"):
@@ -216,6 +236,12 @@ class DarkSorcererZulketh(Encounter):
     OWNS = ("Corruption Hex", "Plague Heart Power", "Sorcerer's Aegis")
     NORMAL = {"hex_every": 4, "hex": -50, "per_stack": 6, "aegis": 0.1, "bolt": 0.218, "bolt_every": 3}
     HEROIC = {"hex_every": 5, "hex": -50, "per_stack": 6, "aegis": 0.12, "bolt": 0.25, "bolt_every": 3}
+    ATLAS = (
+        ('Corruption Hex', 'Every {v:hex_every} turns, hexes the healer for 4 turns: healing done reduced by {pctp:hex}. Magic.'),
+        ('Plague Heart Power', 'Below 60% health: deals {pctp:per_stack} more damage for every plague stack in the party.'),
+        ("Sorcerer's Aegis", 'At 25% health, raises a shield of {hp:aegis}.'),
+        ('Plague Bolts', 'Below 25% health, every {v:bolt_every} turns: deals {dmg:bolt} Shadow damage to every party member.'),
+    )
 
     def boss_turn(self):
         if self.crossed(0.6, "p2"):

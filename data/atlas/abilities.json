@@ -1,5 +1,173 @@
 {
  "_rules": {
+  "Sunken Grotto of the Deep": {
+   "normal": [
+    {
+     "name": "The Tide",
+     "text": "Every 6 boss turns the tide comes in for 2 turns, after a 1-turn warning: the grotto's drowned things deal 15% more damage while it's high."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Tide",
+     "text": "Every 4 boss turns the tide comes in for 2 turns, after a 1-turn warning: the grotto's drowned things deal 25% more damage while it's high."
+    }
+   ]
+  },
+  "The Hanging Deep": {
+   "normal": [
+    {
+     "name": "The Sway",
+     "text": "Every 4 boss turns the cavern swings one row out over the drop for 2 turns, after a 1-turn warning: that row takes 15% more damage."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Sway",
+     "text": "Every 3 boss turns the cavern swings one row out over the drop for 2 turns, after a 1-turn warning: that row takes 30% more damage."
+    }
+   ]
+  },
+  "Ragefire Chasm": {
+   "normal": [
+    {
+     "name": "The Searing Blade",
+     "text": "A Searing Blade Invoker chants at the boss's side for the whole fight: while he lives, the boss deals 15% more damage."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Searing Blade",
+     "text": "A Searing Blade Invoker chants at the boss's side for the whole fight: while he lives, the boss deals 20% more damage."
+    }
+   ]
+  },
+  "Wailing Caverns": {
+   "normal": [
+    {
+     "name": "The Dreaming",
+     "text": "Magic. Every 6 boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for 2 turns."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Dreaming",
+     "text": "Magic. Every 4 boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for 2 turns."
+    }
+   ]
+  },
+  "Widow's Lair": {
+   "normal": [
+    {
+     "name": "Lair Venom",
+     "text": "Poison. Every 4 boss turns, the boss's bite stacks venom on the tank: 23 Nature damage every turn per stack, up to 4 stacks. Lasts 6 turns."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Lair Venom",
+     "text": "Poison. Every 4 boss turns, the boss's bite stacks venom on the tank: 112 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    }
+   ]
+  },
+  "Shadowpine Altar": {
+   "normal": [
+    {
+     "name": "The Curse of Fenris",
+     "text": "Curse. Every 5 boss turns, a party member other than the tank gains a stack: 55 Shadow damage every turn per stack for 6 turns. At three stacks the wolf takes them: stunned for 1 turn."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Curse of Fenris",
+     "text": "Curse. Every 4 boss turns, a party member other than the tank gains a stack: 180 Shadow damage every turn per stack for 6 turns. At three stacks the wolf takes them: stunned for 1 turn."
+    }
+   ]
+  },
+  "Shadowfang Keep": {
+   "normal": [
+    {
+     "name": "The Keep Remembers",
+     "text": "Every 6 boss turns, a Tormented Officer rises and haunts a party member: they take 20% more damage while it lingers."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Keep Remembers",
+     "text": "Every 5 boss turns, a Tormented Officer rises and haunts a party member: they take 35% more damage while it lingers."
+    }
+   ]
+  },
+  "Ambermill Tower": {
+   "normal": [
+    {
+     "name": "Arcane Overload",
+     "text": "Magic. Every 6 boss turns, the tower's wards charge a party member. 2 turns later it bursts across their row for 393 Arcane damage."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Arcane Overload",
+     "text": "Magic. Every 5 boss turns, the tower's wards charge a party member. 2 turns later it bursts across their row for 1,807 Arcane damage."
+    }
+   ]
+  },
+  "Blackfathom Deeps": {
+   "normal": [
+    {
+     "name": "Things in the Water",
+     "text": "Every 5 boss turns, after a 1-turn warning, a Murloc Hydra heaves out of the water behind the party and goes for the healer. On heroic, Aku'mai calls them twice as often."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Things in the Water",
+     "text": "Every 5 boss turns, after a 1-turn warning, a Murloc Hydra heaves out of the water behind the party and goes for the healer. On heroic, Aku'mai calls them twice as often."
+    }
+   ]
+  },
+  "Razorfen Kraul": {
+   "normal": [
+    {
+     "name": "The Totems",
+     "text": "A Razorfen Totemic plants a spirit totem beside the boss. While it lives, the boss carries a Spirit Ward of 2,419, refilled every 3 turns."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Totems",
+     "text": "A Razorfen Totemic plants a spirit totem beside the boss. While it lives, the boss carries a Spirit Ward of 15,096, refilled every 3 turns."
+    }
+   ]
+  },
+  "Durnholde Keep": {
+   "normal": [
+    {
+     "name": "The Watch",
+     "text": "Every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 30% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Watch",
+     "text": "Every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 35% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
+    }
+   ]
+  },
+  "Grom's Rest": {
+   "normal": [
+    {
+     "name": "The Corruption Spreads",
+     "text": "Magic. Every 5 boss turns, fel corruption seeps into a party member: 129 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Corruption Spreads",
+     "text": "Magic. Every 5 boss turns, fel corruption seeps into a party member: 180 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
+    }
+   ]
+  },
   "Scarlet Monastery: Graveyard": {
    "normal": [
     {
@@ -11,6 +179,48 @@
     {
      "name": "The Unquiet Graves",
      "text": "Every 6 boss turns an Anguished Dead claws out of the ground. If it's still standing 3 turns later it sinks into Bloodmage Thalnos, who deals 20% more damage for each one taken, for the rest of the fight."
+    }
+   ]
+  },
+  "Plague Depths": {
+   "normal": [
+    {
+     "name": "The Plague",
+     "text": "Disease. Every 4 boss turns, the plague takes a party member: 117 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns. On heroic, Zul'keth spreads it twice as often."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Plague",
+     "text": "Disease. Every 5 boss turns, the plague takes a party member: 112 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns. On heroic, Zul'keth spreads it twice as often."
+    }
+   ]
+  },
+  "The Eldest Sequoia": {
+   "normal": [
+    {
+     "name": "Falling Timber",
+     "text": "Every 4 boss turns, a saw screams somewhere above. 1 turn later a branch comes down on a row for 1,069 Physical damage. On heroic, it falls twice as often around The Eldest."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Falling Timber",
+     "text": "Every 4 boss turns, a saw screams somewhere above. 1 turn later a branch comes down on a row for 1,807 Physical damage. On heroic, it falls twice as often around The Eldest."
+    }
+   ]
+  },
+  "Stromgarde Keep": {
+   "normal": [
+    {
+     "name": "The Old Wards",
+     "text": "Every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 982 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Old Wards",
+     "text": "Every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 1,807 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
     }
    ]
   },
@@ -166,13 +376,13 @@
    {
     "name": "Savage Rend",
     "text": "Deals 390 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shell Harden",
+    "text": "Every 5 turns, pulls into its shell for 2 turns: takes 75% less damage."
    }
   ],
   "heroic": [
-   {
-    "name": "Pincer Crush",
-    "text": "Deals 5,841 Physical damage to one party member."
-   },
    {
     "name": "Scuttle",
     "text": "Deals 4,756 Physical damage to one party member. Also increases Giant Crab's agility by 14 for 3 turns. Cooldown: 3 turns."
@@ -192,6 +402,14 @@
    {
     "name": "Savage Rend",
     "text": "Deals 9,905 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shell Harden",
+    "text": "Every 3 turns, pulls into its shell for 2 turns: takes 85% less damage."
+   },
+   {
+    "name": "Pincer Crush",
+    "text": "Bursts out of its shell with a crush on the tank for 7,682 Physical damage."
    }
   ]
  },
@@ -220,6 +438,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 378 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Black Spot",
+    "text": "Every 5 turns, marks a party member with the Black Spot and cuts them down 2 turns later for 222 Physical damage."
    }
   ],
   "heroic": [
@@ -246,6 +468,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 12,954 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Black Spot",
+    "text": "Every 3 turns, marks a party member with the Black Spot and cuts them down 2 turns later for 4,519 Physical damage."
+   },
+   {
+    "name": "All Hands",
+    "text": "At 50% health, two Drowned Deckhands climb out of the water to join the fight. An unanswered Black Spot passes to someone new."
    }
   ]
  },
@@ -270,6 +500,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 14 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Coralspeaker",
+    "text": "Every 6 turns, calls a Naga Coralspeaker to the shrine. While it sings, Naga Shrine Guardian heals for 231 every turn."
    }
   ],
   "heroic": [
@@ -292,6 +526,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 14 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Coralspeaker",
+    "text": "Every 5 turns, calls a Naga Coralspeaker to the shrine. While it sings, Naga Shrine Guardian heals for 8,125 every turn."
+   },
+   {
+    "name": "Shrine Curse",
+    "text": "Below 70% health, every 4 turns: a 2-turn cast. Deals 2,259 Shadow damage to every party member."
    }
   ]
  },
@@ -324,6 +566,10 @@
    {
     "name": "Nothing Left to Lose",
     "text": "Increases attack power by 40 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Bossing the Lads",
+    "text": "While his lads stand, Foreman Corvin Ash deals 20% more damage."
    }
   ],
   "heroic": [
@@ -354,6 +600,14 @@
    {
     "name": "Nothing Left to Lose",
     "text": "Increases attack power by 40 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Bossing the Lads",
+    "text": "While his lads stand, Foreman Corvin Ash deals 80% more damage."
+   },
+   {
+    "name": "Clear the Site",
+    "text": "Every 3 turns, after a 2-turn warning, sweeps the front row for 5,875 Physical damage."
    }
   ]
  },
@@ -386,6 +640,10 @@
    {
     "name": "The Storm in Her",
     "text": "Increases attack power by 42 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Lightning on the Bell",
+    "text": "Every 6 turns, a 2-turn cast. Deals 37 Nature damage to every party member."
    }
   ],
   "heroic": [
@@ -416,6 +674,14 @@
    {
     "name": "The Storm in Her",
     "text": "Increases attack power by 42 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Lightning on the Bell",
+    "text": "Every 4 turns, a 2-turn cast. Deals 1,807 Nature damage to every party member."
+   },
+   {
+    "name": "Feeding the Brood",
+    "text": "Each Galewing Fledgling alive increases the damage Old Galewing deals by 12%."
    }
   ]
  },
@@ -448,6 +714,10 @@
    {
     "name": "Hold Fast",
     "text": "Increases attack power by 42 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Warding Plates",
+    "text": "Every 7 turns, closes its Warding Plates: a shield of 515, and while it holds The Anchor-Warden deals 10% more damage."
    }
   ],
   "heroic": [
@@ -478,6 +748,14 @@
    {
     "name": "Hold Fast",
     "text": "Increases attack power by 42 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Warding Plates",
+    "text": "Every 5 turns, closes its Warding Plates: a shield of 24,375, and while it holds The Anchor-Warden deals 50% more damage."
+   },
+   {
+    "name": "Anchor Tenders",
+    "text": "Each Anchor Tender alive patches the plates for 4,875 every turn."
    }
   ]
  },
@@ -514,6 +792,10 @@
    {
     "name": "Mother of the Brood",
     "text": "Increases attack power by 45 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Eaten Alive",
+    "text": "Every 5 turns, latches onto a party member and feeds for up to 3 turns: 40 Physical damage each turn, healing Brood-Mother Skarn for 2.0 times the damage dealt."
    }
   ],
   "heroic": [
@@ -546,8 +828,12 @@
     "text": "Deals 2,616 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
+    "name": "Eaten Alive",
+    "text": "Every 3 turns, latches onto a party member and feeds for up to 3 turns: 2,937 Physical damage each turn, healing Brood-Mother Skarn for 3.0 times the damage dealt."
+   },
+   {
     "name": "Mother of the Brood",
-    "text": "Increases attack power by 45 for 30 turns. Used below 35% health. Once per fight."
+    "text": "Each Gnawer Drone alive increases the damage Brood-Mother Skarn deals by 20%."
    }
   ]
  },
@@ -580,6 +866,14 @@
    {
     "name": "Veyl Lurches",
     "text": "Deals 129 Physical damage to every party member. Used below 30% health. Once per fight."
+   },
+   {
+    "name": "Pull Them Under",
+    "text": "Every 7 turns, drags a party member over the edge: out of the fight for 2 turns, or until The Underjaw takes 455 damage. Deals 13 Frost damage to them every turn while held."
+   },
+   {
+    "name": "It Lets Go of the Anchor",
+    "text": "At 30% health: deals 15% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -610,6 +904,18 @@
    {
     "name": "Veyl Lurches",
     "text": "Deals 1,606 Physical damage to every party member. Used below 30% health. Once per fight."
+   },
+   {
+    "name": "Pull Them Under",
+    "text": "Every 4 turns, drags a party member over the edge: out of the fight for 2 turns, or until The Underjaw takes 17,531 damage. Deals 903 Frost damage to them every turn while held."
+   },
+   {
+    "name": "It Lets Go of the Anchor",
+    "text": "At 30% health: deals 40% more damage for the rest of the fight."
+   },
+   {
+    "name": "Frozen Fog",
+    "text": "Below 50% health, every 3 turns: deals 1,355 Frost damage to every party member."
    }
   ]
  },
@@ -618,10 +924,6 @@
    {
     "name": "Cleave",
     "text": "Deals 313 Physical damage to one party member."
-   },
-   {
-    "name": "Warband Bellow",
-    "text": "Deals 246 Physical damage to one party member. Also increases Oggleflint's attack power by 30 for 4 turns. Cooldown: 3 turns."
    },
    {
     "name": "Boulder Maul",
@@ -634,16 +936,16 @@
    {
     "name": "Oggleflint's Ward",
     "text": "Deals 268 Physical damage to one party member. Shields Oggleflint for 234 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Warband Bellow",
+    "text": "Every 5 turns, 2 Ragefire Troggs come running."
    }
   ],
   "heroic": [
    {
     "name": "Cleave",
     "text": "Deals 6,637 Physical damage to one party member."
-   },
-   {
-    "name": "Warband Bellow",
-    "text": "Deals 5,234 Physical damage to one party member. Also increases Oggleflint's attack power by 30 for 4 turns. Cooldown: 3 turns."
    },
    {
     "name": "Boulder Maul",
@@ -656,6 +958,14 @@
    {
     "name": "Oggleflint's Ward",
     "text": "Deals 5,662 Physical damage to one party member. Shields Oggleflint for 234 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Warband Bellow",
+    "text": "Every 4 turns, 2 Ragefire Troggs come running."
+   },
+   {
+    "name": "Crushing Roar",
+    "text": "Below 50% health, every 4 turns: after a 2-turn warning, deals 1,581 Physical damage to every party member."
    }
   ]
  },
@@ -680,6 +990,10 @@
    {
     "name": "Taragaman's Ward",
     "text": "Deals 262 Physical damage to one party member. Shields Taragaman the Hungerer for 268 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Molten Hide",
+    "text": "Every 5 turns, his hide runs molten for 2 turns: anyone who hits him with a weapon takes 93 Fire damage."
    }
   ],
   "heroic": [
@@ -702,6 +1016,14 @@
    {
     "name": "Taragaman's Ward",
     "text": "Deals 2,361 Physical damage to one party member. Shields Taragaman the Hungerer for 268 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Molten Hide",
+    "text": "Every 3 turns, his hide runs molten for 2 turns: anyone who hits him with a weapon takes 2,711 Fire damage."
+   },
+   {
+    "name": "Fire Nova",
+    "text": "Below 80% health, every 3 turns: a 2-turn cast. Deals 2,711 Fire damage to every party member."
    }
   ]
  },
@@ -734,6 +1056,10 @@
    {
     "name": "Shadow Burst",
     "text": "Deals 608 Shadow damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Dark Mending",
+    "text": "Every 5 turns, a 2-turn cast. Heals Jergosh the Invoker for 404."
    }
   ],
   "heroic": [
@@ -764,6 +1090,14 @@
    {
     "name": "Shadow Burst",
     "text": "Deals 5,696 Shadow damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Dark Mending",
+    "text": "Every 4 turns, a 2-turn cast. Heals Jergosh the Invoker for 31,199."
+   },
+   {
+    "name": "Searing Chains",
+    "text": "Every 4 turns, wraps a party member in chains that tighten 2 turns later for 3,615 Fire damage."
    }
   ]
  },
@@ -796,6 +1130,10 @@
    {
     "name": "Call the Shamans",
     "text": "Summons 2 Ragefire Shaman, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Shaman's Ward",
+    "text": "Each Ragefire Shaman alive adds a 89 shield to Bazzalan every turn, up to 718."
    }
   ],
   "heroic": [
@@ -826,6 +1164,14 @@
    {
     "name": "Call the Shamans",
     "text": "Summons 2 Ragefire Shaman, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Shaman's Ward",
+    "text": "Each Ragefire Shaman alive adds a 2,726 shield to Bazzalan every turn, up to 20,449."
+   },
+   {
+    "name": "Bazzalan's Curse",
+    "text": "Curse. Below 50% health, every 6 turns: curses two party members for 180 Shadow damage every turn for 5 turns."
    }
   ]
  },
@@ -842,6 +1188,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 19 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pit-Hammer",
+    "text": "Every 5 turns, raises the hammer over the tank and brings it down 2 turns later for 321 Physical damage."
    }
   ],
   "heroic": [
@@ -856,6 +1206,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 19 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pit-Hammer",
+    "text": "Every 3 turns, raises the hammer over the tank and brings it down 2 turns later for 5,875 Physical damage."
+   },
+   {
+    "name": "Quake Slam",
+    "text": "When the hammer lands, the floor quakes under everyone else for 1,807 Physical damage."
    }
   ]
  },
@@ -880,6 +1238,10 @@
    {
     "name": "Call the Diggers",
     "text": "Summons 2 Ragefire Digger, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Blood Mending",
+    "text": "Each Ragefire Digger alive heals Acolyte Zhurra Bloodhex for 55 every turn."
    }
   ],
   "heroic": [
@@ -902,6 +1264,14 @@
    {
     "name": "Call the Diggers",
     "text": "Summons 2 Ragefire Digger, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Blood Mending",
+    "text": "Each Ragefire Digger alive heals Acolyte Zhurra Bloodhex for 1,871 every turn."
+   },
+   {
+    "name": "Hex of Weakness",
+    "text": "Magic. Every 6 turns, hexes a party member for 4 turns: their healing done is reduced by 50%."
    }
   ]
  },
@@ -926,6 +1296,10 @@
    {
     "name": "Inferno Surge",
     "text": "Increases attack power by 18 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Ember Frenzy",
+    "text": "Every 6 turns, works into a frenzy for 2 turns: deals 25% more damage."
    }
   ],
   "heroic": [
@@ -948,6 +1322,14 @@
    {
     "name": "Inferno Surge",
     "text": "Increases attack power by 18 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Ember Frenzy",
+    "text": "Every 5 turns, works into a frenzy for 2 turns: deals 25% more damage."
+   },
+   {
+    "name": "Pyroclasm",
+    "text": "Below 50% health, every 5 turns: deals 542 Fire damage to every party member."
    }
   ]
  },
@@ -968,6 +1350,10 @@
    {
     "name": "Call the Broodlings",
     "text": "Summons 2 Deviate Broodling, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Drowsy Dream",
+    "text": "Every 5 turns, a 2-turn cast. Puts every party member to sleep for 1 turn."
    }
   ],
   "heroic": [
@@ -986,6 +1372,14 @@
    {
     "name": "Call the Broodlings",
     "text": "Summons 2 Deviate Broodling, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Drowsy Dream",
+    "text": "Every 4 turns, a 2-turn cast. Puts every party member to sleep for 1 turn."
+   },
+   {
+    "name": "Thrashing Storm",
+    "text": "Each Drowsy Dream also deals 1,355 Nature damage to every sleeper."
    }
   ]
  },
@@ -1010,6 +1404,10 @@
    {
     "name": "Call the Pythons",
     "text": "Summons 2 Deviate Python, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Serpent Form",
+    "text": "Every 6 turns, twists into Serpent Form for 3 turns: deals 35% more damage and takes 30% more damage from spells."
    }
   ],
   "heroic": [
@@ -1032,6 +1430,14 @@
    {
     "name": "Call the Pythons",
     "text": "Summons 2 Deviate Python, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Serpent Form",
+    "text": "Every 6 turns, twists into Serpent Form for 3 turns: deals 25% more damage and takes 30% more damage from spells."
+   },
+   {
+    "name": "Poison Cloud",
+    "text": "Poison. Each shift also fills the air: 112 Nature damage to every party member every turn for 4 turns."
    }
   ]
  },
@@ -1056,6 +1462,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 25 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Snapping Jaws",
+    "text": "Every 4 turns, smells blood on a party member and snaps 1 turn later for 553 Physical damage."
    }
   ],
   "heroic": [
@@ -1078,6 +1488,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 25 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Snapping Jaws",
+    "text": "Every 4 turns, smells blood on a party member and snaps 1 turn later for 2,485 Physical damage."
+   },
+   {
+    "name": "Withdraw",
+    "text": "Every 6 turns, withdraws into his shell for 2 turns: takes 80% less damage and heals 5,574 each turn."
    }
   ]
  },
@@ -1098,6 +1516,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 277 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Thunderclap",
+    "text": "Every 5 turns, after a 1-turn warning, deals 469 Nature damage to the front row."
    }
   ],
   "heroic": [
@@ -1116,6 +1538,14 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 1,664 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Thunderclap",
+    "text": "Every 5 turns, after a 1-turn warning, deals 1,355 Nature damage to the front row."
+   },
+   {
+    "name": "Healing Touch",
+    "text": "Every 6 turns, a 2-turn cast. Heals Lord Pythas for 13,653."
    }
   ]
  },
@@ -1136,6 +1566,10 @@
    {
     "name": "Skum's Ward",
     "text": "Absorbs 219 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Thunder Roar",
+    "text": "Every 5 turns, after a 2-turn warning, deals 422 Nature damage to every party member."
    }
   ],
   "heroic": [
@@ -1154,6 +1588,14 @@
    {
     "name": "Skum's Ward",
     "text": "Absorbs 219 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Thunder Roar",
+    "text": "Every 5 turns, after a 2-turn warning, deals 1,355 Nature damage to every party member."
+   },
+   {
+    "name": "Lightning Nova",
+    "text": "Every 5 turns, a 2-turn cast. Deals 1,129 Nature damage to every party member."
    }
   ]
  },
@@ -1182,6 +1624,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 268 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Serpent's Gaze",
+    "text": "Every 5 turns, fixes his gaze on 1 party member for 2 turns. If they attack him, they're turned to stone for 2 turns. Magic."
    }
   ],
   "heroic": [
@@ -1208,6 +1654,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 1,586 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Serpent's Gaze",
+    "text": "Every 5 turns, fixes his gaze on 1 party member for 2 turns. If they attack him, they're turned to stone for 1 turn. Magic."
    }
   ]
  },
@@ -1232,6 +1682,10 @@
    {
     "name": "Skull Crack",
     "text": "Deals 1,171 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Everliving Bark",
+    "text": "Heals 296 every turn unless a damage-over-time effect is ticking on him."
    }
   ],
   "heroic": [
@@ -1254,6 +1708,14 @@
    {
     "name": "Skull Crack",
     "text": "Deals 7,104 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Everliving Bark",
+    "text": "Heals 4,528 every turn unless a damage-over-time effect is ticking on him."
+   },
+   {
+    "name": "Grasping Vines",
+    "text": "Magic. Every 5 turns, roots the healer where they stand: stunned for 2 turns."
    }
   ]
  },
@@ -1274,6 +1736,14 @@
    {
     "name": "Whirlwind",
     "text": "Deals 402 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Nightmare Sleep",
+    "text": "Every 5 turns, a 2-turn cast at a party member other than the tank. Magic: asleep for 2 turns."
+   },
+   {
+    "name": "Thundercrack",
+    "text": "Below 40% health, every 3 turns: deals 331 Nature damage to every party member."
    }
   ],
   "heroic": [
@@ -1292,6 +1762,18 @@
    {
     "name": "Whirlwind",
     "text": "Deals 2,268 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Nightmare Sleep",
+    "text": "Every 4 turns, a 2-turn cast at a party member other than the tank. Magic: asleep for 2 turns."
+   },
+   {
+    "name": "Thundercrack",
+    "text": "Below 40% health, every 3 turns: deals 1,129 Nature damage to every party member."
+   },
+   {
+    "name": "Devour",
+    "text": "Every 6 turns, swallows a party member other than the tank: out of the fight for 3 turns or until Mutanus the Devourer takes 13,388 damage, taking 361 Nature damage every turn inside."
    }
   ]
  },
@@ -1320,6 +1802,10 @@
    {
     "name": "Savage Rend",
     "text": "Deals 749 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Crushing Coil",
+    "text": "Every 5 turns, coils around a party member other than the tank: out of the fight for 2 turns or until Old Hissfang takes 291 damage, taking 57 Physical damage every turn."
    }
   ],
   "heroic": [
@@ -1346,6 +1832,10 @@
    {
     "name": "Savage Rend",
     "text": "Deals 6,043 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Crushing Coil",
+    "text": "Every 4 turns, coils around a party member other than the tank: out of the fight for 3 turns or until Old Hissfang takes 12,475 damage, taking 542 Physical damage every turn."
    }
   ]
  },
@@ -1374,6 +1864,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 246 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Lullaby",
+    "text": "Every 5 turns, a 2-turn cast. Puts every party member to sleep for 1 turn."
    }
   ],
   "heroic": [
@@ -1400,6 +1894,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 1,552 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Lullaby",
+    "text": "Every 5 turns, a 2-turn cast. Puts every party member to sleep for 1 turn."
    }
   ]
  },
@@ -1432,6 +1930,10 @@
    {
     "name": "Savage Rend",
     "text": "Deals 938 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Swell",
+    "text": "Deals 8% more damage for every boss turn, up to 6 stacks. A stun or interrupt pops him back down."
    }
   ],
   "heroic": [
@@ -1462,6 +1964,10 @@
    {
     "name": "Savage Rend",
     "text": "Deals 6,743 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Swell",
+    "text": "Deals 12% more damage for every boss turn, up to 8 stacks. A stun or interrupt pops him back down."
    }
   ]
  },
@@ -1582,6 +2088,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 541 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Brood Call",
+    "text": "Every 5 turns, calls 2 Lair Hatchlings. Each one alive increases the damage Broodmother Silka deals by 10%."
    }
   ],
   "heroic": [
@@ -1608,6 +2118,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 6,719 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Brood Call",
+    "text": "Every 5 turns, calls 2 Lair Hatchlings. Each one alive increases the damage Broodmother Silka deals by 12%."
+   },
+   {
+    "name": "Web Wrap",
+    "text": "Below 50% health, every 5 turns: wraps a party member in silk, out of the fight for 3 turns or until Broodmother Silka takes 9,012 damage."
    }
   ]
  },
@@ -1632,6 +2150,10 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 606 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Entangling Silk",
+    "text": "Every 5 turns, spins silk at a party member. 1 turn later it binds their hands: no spells for 2 turns."
    }
   ],
   "heroic": [
@@ -1654,6 +2176,14 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 9,158 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Entangling Silk",
+    "text": "Every 5 turns, spins silk at a party member. 1 turn later it binds their hands: no spells for 1 turn."
+   },
+   {
+    "name": "Weaver's Curse",
+    "text": "Curse. Every 5 turns, curses two party members for 135 Shadow damage every turn for 5 turns."
    }
   ]
  },
@@ -1678,6 +2208,14 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 749 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Widow's Kiss",
+    "text": "Every 5 turns, fixes her eyes on a party member and bites 2 turns later. Poison: 92 Nature damage every turn for 4 turns."
+   },
+   {
+    "name": "Brood Call",
+    "text": "At 30% health, two Lair Hatchlings answer her."
    }
   ],
   "heroic": [
@@ -1700,6 +2238,22 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 10,076 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Widow's Kiss",
+    "text": "Every 4 turns, fixes her eyes on a party member and bites 2 turns later. Poison: 723 Nature damage every turn for 4 turns."
+   },
+   {
+    "name": "Brood Call",
+    "text": "At 30% health, two Lair Hatchlings answer her."
+   },
+   {
+    "name": "Brood Wardens",
+    "text": "At 60% health, two Brood Wardens close around her. While they stand, she takes 80% less damage."
+   },
+   {
+    "name": "Necrotic Venom",
+    "text": "From 25% health, every 3 turns: deals 542 Shadow damage to every party member."
    }
   ]
  },
@@ -1890,6 +2444,18 @@
    {
     "name": "Call the Drones",
     "text": "Summons 2 Hive Drone, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Hardened Shell",
+    "text": "Starts hardened: takes 60% less Physical damage."
+   },
+   {
+    "name": "Molting",
+    "text": "Every 3 turns it switches. Molting, it takes 60% less magic damage and 25% more Physical damage."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
@@ -1924,6 +2490,18 @@
    {
     "name": "Call the Drones",
     "text": "Summons 2 Hive Drone, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Hardened Shell",
+    "text": "Starts hardened: takes 75% less Physical damage."
+   },
+   {
+    "name": "Molting",
+    "text": "Every 3 turns it switches. Molting, it takes 75% less magic damage and 40% more Physical damage."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -1932,10 +2510,6 @@
    {
     "name": "Venom Bolt",
     "text": "Deals 428 Nature damage to one party member."
-   },
-   {
-    "name": "Brood Mending",
-    "text": "Heals an ally for 62. Cooldown: 6 turns."
    },
    {
     "name": "Hatching Call",
@@ -1960,16 +2534,24 @@
    {
     "name": "Venom Burst",
     "text": "Deals 771 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Brood Mending",
+    "text": "Every 5 turns, a 2-turn cast. Heals The Broodkeeper for 869."
+   },
+   {
+    "name": "Brood Tenders",
+    "text": "At 66% health, two Brood Tenders arrive. Each one alive heals The Broodkeeper for 144 every turn."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
    {
     "name": "Venom Bolt",
     "text": "Deals 2,015 Nature damage to one party member."
-   },
-   {
-    "name": "Brood Mending",
-    "text": "Heals an ally for 111. Cooldown: 6 turns."
    },
    {
     "name": "Hatching Call",
@@ -1994,6 +2576,18 @@
    {
     "name": "Venom Burst",
     "text": "Deals 3,631 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Brood Mending",
+    "text": "Every 4 turns, a 2-turn cast. Heals The Broodkeeper for 15,928."
+   },
+   {
+    "name": "Brood Tenders",
+    "text": "At 66% health, two Brood Tenders arrive. Each one alive heals The Broodkeeper for 2,654 every turn."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2018,6 +2612,14 @@
    {
     "name": "Wild Surge",
     "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Larval Screen",
+    "text": "Hides behind 2 Gorged Larva: takes 50% less damage while any of them live. The screen returns after it has stood bare for 4 of its turns."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
@@ -2040,6 +2642,14 @@
    {
     "name": "Wild Surge",
     "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Larval Screen",
+    "text": "Hides behind 3 Gorged Larva: takes 65% less damage while any of them live. The screen returns after it has stood bare for 3 of its turns."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2048,14 +2658,6 @@
    {
     "name": "Queen's Rend",
     "text": "Deals 863 Physical damage to one party member."
-   },
-   {
-    "name": "Hivemind Screech",
-    "text": "Deals 556 Nature damage to one party member. Also reduces the target's attack power by 32 for 4 turns. Cooldown: 4 turns."
-   },
-   {
-    "name": "Brood Frenzy",
-    "text": "Deals 697 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's attack power by 42 for 1 turn. Cooldown: 4 turns."
    },
    {
     "name": "Corrosive Ichor",
@@ -2072,20 +2674,28 @@
    {
     "name": "Call the Guardians",
     "text": "Summons 2 Silithid Guardian, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Hivemind Screech",
+    "text": "Above 60% health, every 5 turns: deals 276 Nature damage to every party member and silences them for 1 turn."
+   },
+   {
+    "name": "Royal Guardians",
+    "text": "At 60% health, two Silithid Guardians close over her. While any stand, she takes 60% less damage."
+   },
+   {
+    "name": "Brood Frenzy",
+    "text": "Below 25% health: deals 6% more damage for every boss turn."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
    {
     "name": "Queen's Rend",
     "text": "Deals 5,601 Physical damage to one party member."
-   },
-   {
-    "name": "Hivemind Screech",
-    "text": "Deals 3,606 Nature damage to one party member. Also reduces the target's attack power by 32 for 4 turns. Cooldown: 4 turns."
-   },
-   {
-    "name": "Brood Frenzy",
-    "text": "Deals 4,522 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's attack power by 42 for 1 turn. Cooldown: 4 turns."
    },
    {
     "name": "Corrosive Ichor",
@@ -2102,6 +2712,22 @@
    {
     "name": "Call the Guardians",
     "text": "Summons 2 Silithid Guardian, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Hivemind Screech",
+    "text": "Above 60% health, every 5 turns: deals 677 Nature damage to every party member and silences them for 1 turn."
+   },
+   {
+    "name": "Royal Guardians",
+    "text": "At 60% health, two Silithid Guardians close over her. While any stand, she takes 75% less damage."
+   },
+   {
+    "name": "Brood Frenzy",
+    "text": "Below 25% health: deals 8% more damage for every boss turn."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2116,10 +2742,6 @@
     "text": "Deals 409 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's attack power by 30 for 1 turn. Cooldown: 4 turns."
    },
    {
-    "name": "Sticky Web",
-    "text": "Deals 325 Nature damage to one party member. Also reduces the target's agility by 26 for 3 turns. Cooldown: 3 turns."
-   },
-   {
     "name": "Crushing Blow",
     "text": "Deals 665 Physical damage to one party member. Cooldown: 4 turns."
    },
@@ -2130,6 +2752,14 @@
    {
     "name": "Cleaving Sweep",
     "text": "Deals 288 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Sticky Web",
+    "text": "Poison. Every 4 turns, wraps a party member other than the tank: stunned for 2 turns."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
@@ -2142,10 +2772,6 @@
     "text": "Deals 2,553 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's attack power by 30 for 1 turn. Cooldown: 4 turns."
    },
    {
-    "name": "Sticky Web",
-    "text": "Deals 2,026 Nature damage to one party member. Also reduces the target's agility by 26 for 3 turns. Cooldown: 3 turns."
-   },
-   {
     "name": "Crushing Blow",
     "text": "Deals 4,138 Physical damage to one party member. Cooldown: 4 turns."
    },
@@ -2156,6 +2782,14 @@
    {
     "name": "Cleaving Sweep",
     "text": "Deals 1,791 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Sticky Web",
+    "text": "Poison. Every 5 turns, wraps a party member other than the tank: stunned for 1 turn."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2192,6 +2826,14 @@
    {
     "name": "Whirlwind",
     "text": "Deals 371 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Swallow Whole",
+    "text": "Every 5 turns, swallows a party member other than the tank: out of the fight for 3 turns or until Gnash the Hollow-Maw takes 948 damage, taking 149 Nature damage every turn inside. If nobody gets them out, they're retched up for 621 Nature damage."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
@@ -2226,6 +2868,14 @@
    {
     "name": "Whirlwind",
     "text": "Deals 2,422 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Swallow Whole",
+    "text": "Every 3 turns, swallows a party member other than the tank: out of the fight for 3 turns or until Gnash the Hollow-Maw takes 24,154 damage, taking 632 Nature damage every turn inside. If nobody gets them out, they're retched up for 3,389 Nature damage."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2258,6 +2908,14 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 786 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Swarm",
+    "text": "A cloud of chitterers grows around him every boss turn: 52 Nature damage to every party member each turn per stack. An interrupt scatters it."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 6 boss turns, the wall splits and 1 Gorged Larva spill out. Each one alive increases the damage the boss deals by 6%."
    }
   ],
   "heroic": [
@@ -2288,6 +2946,14 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 3,180 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "The Swarm",
+    "text": "A cloud of chitterers grows around him every boss turn: 67 Nature damage to every party member each turn per stack. An interrupt scatters it."
+   },
+   {
+    "name": "The Hive Wakes",
+    "text": "Every 4 boss turns, the wall splits and 2 Gorged Larva spill out. Each one alive increases the damage the boss deals by 10%."
    }
   ]
  },
@@ -2300,14 +2966,6 @@
    {
     "name": "Red Pen",
     "text": "Deals 429 Arcane damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Time Is Up",
-    "text": "Deals 143 Arcane damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Pens Down",
-    "text": "Deals 308 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Red Pen, Lingering",
@@ -2324,6 +2982,14 @@
    {
     "name": "Take Your Seats",
     "text": "Summons 1 Lecture Hall Phantom, up to 2 at once. Cooldown: 6 turns."
+   },
+   {
+    "name": "Pens Down",
+    "text": "Every 4 turns, calls pens down until its next turn: anyone who attacks takes 270 Arcane damage from the Red Pen."
+   },
+   {
+    "name": "Time Is Up",
+    "text": "Below 30% health: deals 75 Arcane damage to every party member every turn."
    }
   ],
   "heroic": [
@@ -2334,14 +3000,6 @@
    {
     "name": "Red Pen",
     "text": "Deals 3,849 Arcane damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Time Is Up",
-    "text": "Deals 1,289 Arcane damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Pens Down",
-    "text": "Deals 2,760 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Red Pen, Lingering",
@@ -2358,6 +3016,14 @@
    {
     "name": "Take Your Seats",
     "text": "Summons 1 Lecture Hall Phantom, up to 2 at once. Cooldown: 6 turns."
+   },
+   {
+    "name": "Pens Down",
+    "text": "Every 3 turns, calls pens down until its next turn: anyone who attacks takes 2,711 Arcane damage from the Red Pen."
+   },
+   {
+    "name": "Time Is Up",
+    "text": "Below 30% health: deals 497 Arcane damage to every party member every turn."
    }
   ]
  },
@@ -2394,6 +3060,10 @@
    {
     "name": "Starburn",
     "text": "Magic. Deals 149 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Fallen Starlight",
+    "text": "Every 5 turns, calls 1 star down from the dome. If it still burns 3 turns later, it detonates for 230 Fire damage on every party member."
    }
   ],
   "heroic": [
@@ -2428,6 +3098,10 @@
    {
     "name": "Starburn",
     "text": "Magic. Deals 1,230 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Fallen Starlight",
+    "text": "Every 4 turns, calls 1 star down from the dome. If it still burns 3 turns later, it detonates for 2,033 Fire damage on every party member."
    }
   ]
  },
@@ -2446,10 +3120,6 @@
     "text": "Deals 218 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Filed Away",
-    "text": "Deals 472 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Cross-Reference, Lingering",
     "text": "Magic. Deals 181 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
@@ -2462,8 +3132,12 @@
     "text": "Summons 1 Loose Bookswarm, up to 3 at once. Cooldown: 5 turns."
    },
    {
+    "name": "Filed Away",
+    "text": "Every 6 turns, files a party member other than the tank into the Index for 2 turns, and 1 Loose Bookswarm come off the shelves."
+   },
+   {
     "name": "Overdue",
-    "text": "Deals 943 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "A 2-turn cast while they're filed. If it lands, they take 1,106 Arcane damage when they're shelved."
    }
   ],
   "heroic": [
@@ -2480,10 +3154,6 @@
     "text": "Deals 1,380 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Filed Away",
-    "text": "Deals 2,983 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Cross-Reference, Lingering",
     "text": "Magic. Deals 1,146 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
@@ -2496,8 +3166,12 @@
     "text": "Summons 1 Loose Bookswarm, up to 3 at once. Cooldown: 5 turns."
    },
    {
+    "name": "Filed Away",
+    "text": "Every 5 turns, files a party member other than the tank into the Index for 2 turns, and 2 Loose Bookswarm come off the shelves."
+   },
+   {
     "name": "Overdue",
-    "text": "Deals 5,959 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "A 2-turn cast while they're filed. If it lands, they take 4,067 Arcane damage when they're shelved."
    }
   ]
  },
@@ -2534,6 +3208,10 @@
    {
     "name": "Overload",
     "text": "Deals 296 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Assistants",
+    "text": "Every 6 turns, builds an assistant, in turn: a Welder that repairs it for 199 every turn, a Calibrator that makes it deal 25% more damage, and a Riveter that makes it take 25% less damage. Up to three at once."
    }
   ],
   "heroic": [
@@ -2568,6 +3246,10 @@
    {
     "name": "Overload",
     "text": "Deals 2,045 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Assistants",
+    "text": "Every 5 turns, builds an assistant, in turn: a Welder that repairs it for 4,062 every turn, a Calibrator that makes it deal 35% more damage, and a Riveter that makes it take 35% less damage. Up to three at once."
    }
   ]
  },
@@ -2582,14 +3264,6 @@
     "text": "Deals 502 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dismissed",
-    "text": "Deals 167 Shadow damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Hold Your Tongue",
-    "text": "Deals 361 Shadow damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Expulsion, Lingering",
     "text": "Curse. Deals 138 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
@@ -2598,16 +3272,24 @@
     "text": "Increases attack power by 53 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "The Fellows Stayed",
-    "text": "Summons 1 Fellow's Revenant, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "Censure",
     "text": "Deals 279 Shadow damage to one party member. Also reduces the target's healing power by 14 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "Dismissed, All of You",
     "text": "Deals 409 Shadow damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Hold Your Tongue",
+    "text": "Above 60% health, every 5 turns: deals 234 Shadow damage to every caster and silences them for 1 turn."
+   },
+   {
+    "name": "The Fellows Stayed",
+    "text": "At 60% health, three Fellow's Revenants rise. Each one alive reduces the damage Dean Aurelian Vey takes by 15%."
+   },
+   {
+    "name": "Dismissed",
+    "text": "Below 25% health, every 4 turns: throws a party member out of the court for 2 turns."
    }
   ],
   "heroic": [
@@ -2620,14 +3302,6 @@
     "text": "Deals 2,945 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dismissed",
-    "text": "Deals 981 Shadow damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Hold Your Tongue",
-    "text": "Deals 2,116 Shadow damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Expulsion, Lingering",
     "text": "Curse. Deals 811 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
@@ -2636,16 +3310,24 @@
     "text": "Increases attack power by 53 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "The Fellows Stayed",
-    "text": "Summons 1 Fellow's Revenant, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "Censure",
     "text": "Deals 1,635 Shadow damage to one party member. Also reduces the target's healing power by 14 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "Dismissed, All of You",
     "text": "Deals 2,397 Shadow damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Hold Your Tongue",
+    "text": "Above 60% health, every 4 turns: deals 542 Shadow damage to every caster and silences them for 1 turn."
+   },
+   {
+    "name": "The Fellows Stayed",
+    "text": "At 60% health, three Fellow's Revenants rise. Each one alive reduces the damage Dean Aurelian Vey takes by 15%."
+   },
+   {
+    "name": "Dismissed",
+    "text": "Below 25% health, every 4 turns: throws a party member out of the court for 2 turns."
    }
   ]
  },
@@ -2660,10 +3342,6 @@
     "text": "Deals 480 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Burst Cases",
-    "text": "Deals 160 Nature damage to every party member. Cooldown: 5 turns."
-   },
-   {
     "name": "Pinned to the Bench",
     "text": "Deals 345 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
@@ -2676,16 +3354,24 @@
     "text": "Increases attack power by 53 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "Feed on the Cases",
-    "text": "Heals an ally for 116. Cooldown: 6 turns."
-   },
-   {
     "name": "Leaking Graft",
     "text": "Poison. Deals 171 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "It Divides",
     "text": "Deals 369 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Burst Cases",
+    "text": "Every 5 turns, two Sealed Specimens crawl out of the broken glass."
+   },
+   {
+    "name": "Feed on the Cases",
+    "text": "A 2-turn cast. Eats every Sealed Specimen left and heals 1,965 for each one."
+   },
+   {
+    "name": "Divided",
+    "text": "At 25% health, tears itself in two. Both halves have to die, and each deals 35% less damage."
    }
   ],
   "heroic": [
@@ -2696,10 +3382,6 @@
    {
     "name": "Grafted Limb",
     "text": "Deals 3,250 Nature damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Burst Cases",
-    "text": "Deals 1,083 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Pinned to the Bench",
@@ -2714,16 +3396,24 @@
     "text": "Increases attack power by 53 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "Feed on the Cases",
-    "text": "Heals an ally for 208. Cooldown: 6 turns."
-   },
-   {
     "name": "Leaking Graft",
     "text": "Poison. Deals 1,160 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "It Divides",
     "text": "Deals 2,496 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Burst Cases",
+    "text": "Every 4 turns, two Sealed Specimens crawl out of the broken glass."
+   },
+   {
+    "name": "Feed on the Cases",
+    "text": "A 2-turn cast. Eats every Sealed Specimen left and heals 33,917 for each one."
+   },
+   {
+    "name": "Divided",
+    "text": "At 25% health, tears itself in two. Both halves have to die, and each deals 35% less damage."
    }
   ]
  },
@@ -2742,10 +3432,6 @@
     "text": "Deals 271 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Dragged Under",
-    "text": "Deals 583 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Brood-Bite, Lingering",
     "text": "Magic. Deals 226 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
@@ -2762,8 +3448,12 @@
     "text": "Poison. Deals 289 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
+    "name": "Dragged Under",
+    "text": "Every 5 turns, the floor gives under a party member other than the tank: out of the fight for 3 turns or until The Breach-Queen takes 872 damage, taking 99 Physical damage every turn. Two Breach Gnawers climb out of the hole."
+   },
+   {
     "name": "The Floor Goes",
-    "text": "Deals 624 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Below 25% health, drags someone under every 4 turns."
    }
   ],
   "heroic": [
@@ -2778,10 +3468,6 @@
    {
     "name": "The Floor Gives",
     "text": "Deals 1,825 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Dragged Under",
-    "text": "Deals 3,926 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Brood-Bite, Lingering",
@@ -2800,8 +3486,12 @@
     "text": "Poison. Deals 1,951 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
+    "name": "Dragged Under",
+    "text": "Every 3 turns, the floor gives under a party member other than the tank: out of the fight for 3 turns or until The Breach-Queen takes 33,917 damage, taking 677 Physical damage every turn. Two Breach Gnawers climb out of the hole."
+   },
+   {
     "name": "The Floor Goes",
-    "text": "Deals 4,196 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Below 25% health, drags someone under every 3 turns."
    }
   ]
  },
@@ -2837,11 +3527,11 @@
    },
    {
     "name": "Held in Focus",
-    "text": "Deals 40 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "The beam fixes on a party member other than the tank and burns them every turn: 248 Arcane damage, multiplied by 1.3 each turn it stays on them."
    },
    {
     "name": "Something Looks Back Up",
-    "text": "Deals 82 Shadow damage to every party member. Used below 25% health. Once per fight."
+    "text": "Below 25% health, every 4 turns: deals 248 Shadow damage to every party member."
    }
   ],
   "heroic": [
@@ -2875,11 +3565,11 @@
    },
    {
     "name": "Held in Focus",
-    "text": "Deals 52 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "The beam fixes on a party member other than the tank and burns them every turn: 723 Arcane damage, multiplied by 1.5 each turn it stays on them."
    },
    {
     "name": "Something Looks Back Up",
-    "text": "Deals 107 Shadow damage to every party member. Used below 25% health. Once per fight."
+    "text": "Below 25% health, every 3 turns: deals 677 Shadow damage to every party member."
    }
   ]
  },
@@ -2910,10 +3600,6 @@
     "text": "Increases attack power by 57 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "Wardens, Hold",
-    "text": "Summons 1 Founder's Warden, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "The Seal Weighs",
     "text": "Deals 184 Arcane damage to one party member. Also reduces the target's haste by 15 and spell power by 14 for 3 turns. Cooldown: 5 turns."
    },
@@ -2922,8 +3608,16 @@
     "text": "Deals 530 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
+    "name": "The Founders' Seal",
+    "text": "Magic. Lays the Seal on a party member. It grows heavier every turn, and at weight 6 it crushes them for 1,575 Arcane damage and moves on."
+   },
+   {
+    "name": "Wardens, Hold",
+    "text": "At 60% health, two Founder's Wardens take their places at her side. Each one alive reduces the damage Archmagister Solenne takes by 30%."
+   },
+   {
     "name": "She Lets Go",
-    "text": "Deals 285 Shadow damage to every party member. Used below 25% health. Once per fight."
+    "text": "At 25% health, the Seal breaks. From then on its weight falls on every party member every turn: Arcane damage, 105 more each turn than the last."
    }
   ],
   "heroic": [
@@ -2952,10 +3646,6 @@
     "text": "Increases attack power by 57 for 30 turns. Used below 30% health. Once per fight."
    },
    {
-    "name": "Wardens, Hold",
-    "text": "Summons 1 Founder's Warden, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "The Seal Weighs",
     "text": "Deals 1,153 Arcane damage to one party member. Also reduces the target's haste by 15 and spell power by 14 for 3 turns. Cooldown: 5 turns."
    },
@@ -2964,8 +3654,16 @@
     "text": "Deals 3,313 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
+    "name": "The Founders' Seal",
+    "text": "Magic. Lays the Seal on a party member. It grows heavier every turn, and at weight 6 it crushes them for 2,711 Arcane damage and moves on."
+   },
+   {
+    "name": "Wardens, Hold",
+    "text": "At 60% health, two Founder's Wardens take their places at her side. Each one alive reduces the damage Archmagister Solenne takes by 25%."
+   },
+   {
     "name": "She Lets Go",
-    "text": "Deals 1,784 Shadow damage to every party member. Used below 25% health. Once per fight."
+    "text": "At 25% health, the Seal breaks. From then on its weight falls on every party member every turn: Arcane damage, 180 more each turn than the last."
    }
   ]
  },
@@ -2990,6 +3688,10 @@
    {
     "name": "Ground Slam",
     "text": "Deals 299 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Grave Rot",
+    "text": "Disease. Every 4 turns, stacks on the tank: each stack reduces healing taken by 15%, up to 4 stacks. Lasts 8 turns."
    }
   ],
   "heroic": [
@@ -3012,6 +3714,14 @@
    {
     "name": "Ground Slam",
     "text": "Deals 3,040 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Grave Rot",
+    "text": "Disease. Every 3 turns, stacks on the tank: each stack reduces healing taken by 20%, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Marrow Shatter",
+    "text": "Every 5 turns, lifts the bone hammer over the tank and brings it down 2 turns later for 5,423 Physical damage."
    }
   ]
  },
@@ -3036,6 +3746,10 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 274 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Moonbane",
+    "text": "Every 5 turns, a 2-turn cast. Lays a stack of the Curse of Fenris on every party member."
    }
   ],
   "heroic": [
@@ -3058,6 +3772,14 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 1,591 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Moonbane",
+    "text": "Every 4 turns, a 2-turn cast. Lays a stack of the Curse of Fenris on every party member."
+   },
+   {
+    "name": "Dark Frenzy",
+    "text": "Deals 6% more damage for every boss turn, up to 8 stacks. An interrupt resets it."
    }
   ]
  },
@@ -3082,6 +3804,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 1,201 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Moonfire Frenzy",
+    "text": "At 40% health: deals 35% more damage for the rest of the fight."
+   },
+   {
+    "name": "Howl of the Curse",
+    "text": "Every 5 turns, deepens the Curse of Fenris on everyone already carrying it and calls a Moonhowl Worgen."
    }
   ],
   "heroic": [
@@ -3104,6 +3834,18 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 6,861 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Moonfire Frenzy",
+    "text": "At 40% health: deals 40% more damage for the rest of the fight."
+   },
+   {
+    "name": "Howl of the Curse",
+    "text": "Every 5 turns, deepens the Curse of Fenris on everyone already carrying it and calls a Moonhowl Worgen."
+   },
+   {
+    "name": "Spreading Curse",
+    "text": "Each howl also lays the curse on 2 party members who are not carrying it yet."
    }
   ]
  },
@@ -3132,6 +3874,10 @@
    {
     "name": "Rethilgore's Ward",
     "text": "Deals 428 Physical damage to one party member. Shields Rethilgore for 284 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Skull Crack",
+    "text": "Every 5 turns, draws back at a party member and swings 1 turn later: 587 Physical damage and a 1-turn stun. Half damage and no stun if they brace."
    }
   ],
   "heroic": [
@@ -3158,6 +3904,14 @@
    {
     "name": "Rethilgore's Ward",
     "text": "Deals 3,423 Physical damage to one party member. Shields Rethilgore for 284 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Skull Crack",
+    "text": "Every 4 turns, draws back at a party member and swings 1 turn later: 2,711 Physical damage and a 1-turn stun. Half damage and no stun if they brace."
+   },
+   {
+    "name": "Howl of Rage",
+    "text": "Each Skull Crack that lands clean increases the damage Rethilgore deals by 20%."
    }
   ]
  },
@@ -3182,6 +3936,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 1,041 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Meat Hook",
+    "text": "Every 5 turns, hooks a party member and drags them to the front row for 2 turns."
+   },
+   {
+    "name": "Gushing Wound",
+    "text": "The hook leaves a wound: 124 Physical damage every turn for 4 turns."
    }
   ],
   "heroic": [
@@ -3204,6 +3966,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 7,255 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Meat Hook",
+    "text": "Every 4 turns, hooks a party member and drags them to the front row for 2 turns."
+   },
+   {
+    "name": "Gushing Wound",
+    "text": "The hook leaves a wound: 542 Physical damage every turn for 4 turns."
    }
   ]
  },
@@ -3232,6 +4002,10 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 295 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Veil of Shadow",
+    "text": "Magic. Every 5 turns, veils a party member for 5 turns: healing taken reduced by 50%."
    }
   ],
   "heroic": [
@@ -3258,6 +4032,14 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 1,757 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Veil of Shadow",
+    "text": "Magic. Every 4 turns, veils a party member for 5 turns: healing taken reduced by 60%."
+   },
+   {
+    "name": "Banshee Wail",
+    "text": "Every 5 turns, a 2-turn cast. Deals 1,581 Shadow damage to every party member."
    }
   ]
  },
@@ -3278,6 +4060,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 26 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Toxic Spittle",
+    "text": "Poison. Every 5 turns, spits on two party members: 82 Nature damage every turn per stack, up to 3 stacks. Lasts 5 turns."
    }
   ],
   "heroic": [
@@ -3296,6 +4082,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 26 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Toxic Spittle",
+    "text": "Poison. Every 4 turns, spits on two party members: 271 Nature damage every turn per stack, up to 3 stacks. Lasts 5 turns."
+   },
+   {
+    "name": "Devouring Rage",
+    "text": "Deals 10% more damage for every boss turn, up to 8 stacks. A stun or interrupt resets it."
    }
   ]
  },
@@ -3324,6 +4118,14 @@
    {
     "name": "Call the Warriors",
     "text": "Summons 2 Forsaken Warrior, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Void Bolt",
+    "text": "Every 4 turns, a 2-turn cast at the healer. Deals 868 Shadow damage. Below 40% health he casts it every 4 turns."
+   },
+   {
+    "name": "Curse of the Wolf",
+    "text": "Curse. Below 40% health, every 5 turns: a party member other than the tank is stunned for 3 turns."
    }
   ],
   "heroic": [
@@ -3350,6 +4152,14 @@
    {
     "name": "Call the Warriors",
     "text": "Summons 2 Forsaken Warrior, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Void Bolt",
+    "text": "Every 4 turns, a 2-turn cast at the healer. Deals 2,485 Shadow damage. Below 40% health he casts it every 3 turns."
+   },
+   {
+    "name": "Curse of the Wolf",
+    "text": "Curse. Below 40% health, every 4 turns: a party member other than the tank is stunned for 3 turns."
    }
   ]
  },
@@ -3370,6 +4180,10 @@
    {
     "name": "Arcane Overload",
     "text": "Increases attack power by 23 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Spell Rupture",
+    "text": "Every 5 turns, weaves a Spell Rupture for 2 turns: anyone who casts a spell at him takes 373 Arcane damage and is silenced for 2 turns."
    }
   ],
   "heroic": [
@@ -3388,6 +4202,14 @@
    {
     "name": "Arcane Overload",
     "text": "Increases attack power by 23 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Spell Rupture",
+    "text": "Every 4 turns, weaves a Spell Rupture for 2 turns: anyone who casts a spell at him takes 1,807 Arcane damage and is silenced for 2 turns."
+   },
+   {
+    "name": "Mana Shield",
+    "text": "While the rupture is up, a shield of 15,928 covers him."
    }
   ]
  },
@@ -3412,6 +4234,10 @@
    {
     "name": "Venom Burst",
     "text": "Deals 723 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Elixir of Fury",
+    "text": "Every 6 turns, drinks an Elixir of Fury: deals 40% more damage for 3 turns."
    }
   ],
   "heroic": [
@@ -3434,6 +4260,14 @@
    {
     "name": "Venom Burst",
     "text": "Deals 4,986 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Elixir of Fury",
+    "text": "Every 6 turns, drinks an Elixir of Fury: deals 35% more damage for 2 turns."
+   },
+   {
+    "name": "Rot Flask",
+    "text": "Poison. Each elixir also splashes the party: 135 Nature damage every turn for 4 turns."
    }
   ]
  },
@@ -3450,6 +4284,14 @@
    {
     "name": "Arcane Overload",
     "text": "Increases attack power by 25 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Banishing Pulse",
+    "text": "Every 5 turns, a 2-turn cast at a party member. Throws them out of the fight for 2 turns. Below 40% health it reaches 1 at once."
+   },
+   {
+    "name": "Void Collapse",
+    "text": "At 40% health he tears the orrery open. From then on, every 3 turns: deals 315 Shadow damage to every party member."
    }
   ],
   "heroic": [
@@ -3464,6 +4306,14 @@
    {
     "name": "Arcane Overload",
     "text": "Increases attack power by 25 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Banishing Pulse",
+    "text": "Every 4 turns, a 2-turn cast at a party member. Throws them out of the fight for 2 turns. Below 40% health it reaches 2 at once."
+   },
+   {
+    "name": "Void Collapse",
+    "text": "At 40% health he tears the orrery open. From then on, every 3 turns: deals 1,355 Shadow damage to every party member."
    }
   ]
  },
@@ -3538,6 +4388,10 @@
    {
     "name": "Whirlwind",
     "text": "Deals 403 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Aqua Shell",
+    "text": "Every 5 turns, pulls up a shell of 1,547. While it holds, Ghamoo-ra deals 20% more damage."
    }
   ],
   "heroic": [
@@ -3556,6 +4410,14 @@
    {
     "name": "Whirlwind",
     "text": "Deals 2,422 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Aqua Shell",
+    "text": "Every 5 turns, pulls up a shell of 17,796. While it holds, Ghamoo-ra deals 35% more damage."
+   },
+   {
+    "name": "Trample",
+    "text": "Every 4 turns, lowers its head at the tank and tramples them 2 turns later for 4,971 Physical damage."
    }
   ]
  },
@@ -3576,6 +4438,10 @@
    {
     "name": "Call the Warriors",
     "text": "Summons 2 Naga Warrior, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Forked Lightning",
+    "text": "Every 4 turns, a 2-turn cast. Deals 1,102 Nature damage to three party members."
    }
   ],
   "heroic": [
@@ -3594,6 +4460,14 @@
    {
     "name": "Call the Warriors",
     "text": "Summons 2 Naga Warrior, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Forked Lightning",
+    "text": "Every 4 turns, a 2-turn cast. Deals 2,033 Nature damage to three party members."
+   },
+   {
+    "name": "Tidal Ward",
+    "text": "Each Naga Warrior alive reduces the damage Lady Sarevess takes by 25%."
    }
   ]
  },
@@ -3618,6 +4492,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 273 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Fishing Net",
+    "text": "Every 5 turns, nets a party member other than the tank: out of the fight for 2 turns or until Gelihast takes 481 damage."
    }
   ],
   "heroic": [
@@ -3640,6 +4518,14 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 1,516 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Fishing Net",
+    "text": "Every 4 turns, nets a party member other than the tank: out of the fight for 3 turns or until Gelihast takes 12,477 damage."
+   },
+   {
+    "name": "Stinging Net",
+    "text": "The net stings while it holds: 451 Nature damage every turn."
    }
   ]
  },
@@ -3664,6 +4550,10 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 863 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lorgus' Venom",
+    "text": "Every 4 turns, sprays the whole party: 81 Nature damage every turn per stack, up to 4 stacks. Lasts 6 turns."
    }
   ],
   "heroic": [
@@ -3686,6 +4576,14 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 5,228 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lorgus' Venom",
+    "text": "Every 4 turns, sprays the whole party: 112 Nature damage every turn per stack, up to 4 stacks. Lasts 6 turns."
+   },
+   {
+    "name": "Lightning Shield",
+    "text": "Anyone who hits him with a weapon takes 271 Nature damage."
    }
   ]
  },
@@ -3710,6 +4608,10 @@
    {
     "name": "Old's Ward",
     "text": "Deals 601 Physical damage to one party member. Shields Old Serra'kis for 328 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Thundercrack",
+    "text": "Every 4 turns, after a 2-turn warning, deals 1,102 Physical damage to every party member."
    }
   ],
   "heroic": [
@@ -3732,6 +4634,14 @@
    {
     "name": "Old's Ward",
     "text": "Deals 3,195 Physical damage to one party member. Shields Old Serra'kis for 328 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Thundercrack",
+    "text": "Every 4 turns, after a 2-turn warning, deals 1,807 Physical damage to every party member."
+   },
+   {
+    "name": "Skull Crack",
+    "text": "Each Thundercrack also cracks one party member across the skull for 4,067 Physical damage."
    }
   ]
  },
@@ -3756,6 +4666,10 @@
    {
     "name": "Call the Hydras",
     "text": "Summons 2 Murloc Hydra, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Mind Sleep",
+    "text": "Every 4 turns, a 2-turn cast at the healer. Magic: asleep for 2 turns."
    }
   ],
   "heroic": [
@@ -3778,6 +4692,14 @@
    {
     "name": "Call the Hydras",
     "text": "Summons 2 Murloc Hydra, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Mind Sleep",
+    "text": "Every 4 turns, a 2-turn cast at the healer. Magic: asleep for 2 turns."
+   },
+   {
+    "name": "Twilight's Curse",
+    "text": "Curse. Every 5 turns, curses two party members for 180 Shadow damage every turn for 5 turns."
    }
   ]
  },
@@ -3802,6 +4724,18 @@
    {
     "name": "Aku'mai's Ward",
     "text": "Deals 627 Physical damage to one party member. Shields Aku'mai for 345 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Poison Cloud",
+    "text": "Poison. Every 4 turns, breathes over the party: 166 Nature damage every turn for 4 turns."
+   },
+   {
+    "name": "Frenzied Rage",
+    "text": "At 60% health: deals 30% more damage for the rest of the fight."
+   },
+   {
+    "name": "Ground Slam",
+    "text": "Below 25% health, every 3 turns: deals 660 Physical damage to every party member."
    }
   ],
   "heroic": [
@@ -3824,6 +4758,18 @@
    {
     "name": "Aku'mai's Ward",
     "text": "Deals 3,675 Physical damage to one party member. Shields Aku'mai for 345 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Poison Cloud",
+    "text": "Poison. Every 4 turns, breathes over the party: 225 Nature damage every turn for 4 turns."
+   },
+   {
+    "name": "Frenzied Rage",
+    "text": "At 60% health: deals 45% more damage for the rest of the fight."
+   },
+   {
+    "name": "Ground Slam",
+    "text": "Below 25% health, every 3 turns: deals 1,355 Physical damage to every party member."
    }
   ]
  },
@@ -3844,6 +4790,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 37 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Roogug's Fury",
+    "text": "Deals 8% more damage for every boss turn, up to 8 stacks. A stun or interrupt knocks it out of him."
    }
   ],
   "heroic": [
@@ -3862,6 +4812,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 37 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Roogug's Fury",
+    "text": "Deals 12% more damage for every boss turn, up to 8 stacks. A stun or interrupt knocks it out of him."
+   },
+   {
+    "name": "Rend Flesh",
+    "text": "Every 4 turns, tears into the tank: 271 Physical damage every turn for 5 turns."
    }
   ]
  },
@@ -3890,6 +4848,10 @@
    {
     "name": "Call the Bristleboars",
     "text": "Summons 2 Kraul Bristleboar, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Thorn Curse",
+    "text": "Curse. Every 4 turns, curses two party members: 161 Nature damage every turn per stack, up to 3 stacks. Lasts 6 turns."
    }
   ],
   "heroic": [
@@ -3916,6 +4878,14 @@
    {
     "name": "Call the Bristleboars",
     "text": "Summons 2 Kraul Bristleboar, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Thorn Curse",
+    "text": "Curse. Every 4 turns, curses two party members: 158 Nature damage every turn per stack, up to 3 stacks. Lasts 6 turns."
+   },
+   {
+    "name": "Boar Spirits",
+    "text": "Each Kraul Bristleboar alive increases the damage Aggem Thorncurse deals by 10%."
    }
   ]
  },
@@ -3944,6 +4914,10 @@
    {
     "name": "Grasp of Darkness",
     "text": "Deals 1,138 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Dominate Mind",
+    "text": "Every 4 turns, a 2-turn cast. Takes a party member out of the fight for 2 turns."
    }
   ],
   "heroic": [
@@ -3970,6 +4944,14 @@
    {
     "name": "Grasp of Darkness",
     "text": "Deals 4,460 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Dominate Mind",
+    "text": "Every 4 turns, a 2-turn cast. Takes a party member out of the fight for 2 turns."
+   },
+   {
+    "name": "Turned Ally",
+    "text": "While dominated, they turn on another party member every turn for 903 Physical damage."
    }
   ]
  },
@@ -3998,6 +4980,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 1,617 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Trampling Charge",
+    "text": "Every 4 turns, after a 2-turn warning, deals 1,688 Physical damage to the back row."
    }
   ],
   "heroic": [
@@ -4024,6 +5010,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 10,043 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Trampling Charge",
+    "text": "Every 4 turns, after a 2-turn warning, deals 1,581 Physical damage to the back row."
+   },
+   {
+    "name": "War Cry",
+    "text": "Each charge increases the damage Overlord Ramtusk deals by 8% for the rest of the fight."
    }
   ]
  },
@@ -4044,6 +5038,10 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 46 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Raging Charge",
+    "text": "Every 3 turns, turns on a party member other than the tank and gores them 1 turn later for 2,026 Physical damage."
    }
   ],
   "heroic": [
@@ -4062,6 +5060,14 @@
    {
     "name": "Enrage",
     "text": "Increases attack power by 46 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Raging Charge",
+    "text": "Every 4 turns, turns on a party member other than the tank and gores them 1 turn later for 2,937 Physical damage."
+   },
+   {
+    "name": "Savage Roar",
+    "text": "Each charge starts with a roar: 903 Physical damage to every party member."
    }
   ]
  },
@@ -4086,6 +5092,18 @@
    {
     "name": "Call the Spearhides",
     "text": "Summons 2 Razorfen Spearhide, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Chieftain's Mending",
+    "text": "Above 60% health, every 4 turns: a 2-turn cast. Heals Charlga Razorflank for 2,608."
+   },
+   {
+    "name": "Mighty Cursing",
+    "text": "Curse. Below 60% health, every 3 turns: 180 Shadow damage to every party member every turn for 5 turns."
+   },
+   {
+    "name": "Thornwrack",
+    "text": "Below 25% health: deals 286 Nature damage to every party member every turn."
    }
   ],
   "heroic": [
@@ -4108,6 +5126,18 @@
    {
     "name": "Call the Spearhides",
     "text": "Summons 2 Razorfen Spearhide, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Chieftain's Mending",
+    "text": "Above 60% health, every 4 turns: a 2-turn cast. Heals Charlga Razorflank for 18,824."
+   },
+   {
+    "name": "Mighty Cursing",
+    "text": "Curse. Below 60% health, every 4 turns: 135 Shadow damage to every party member every turn for 5 turns."
+   },
+   {
+    "name": "Thornwrack",
+    "text": "Below 25% health: deals 225 Nature damage to every party member every turn."
    }
   ]
  },
@@ -4132,6 +5162,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 1,598 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hunter's Mark",
+    "text": "Magic. Every 4 turns, marks 1 party member(s). Every turn a mark stays, a Serrated Arrow follows it for 370 Physical damage."
    }
   ],
   "heroic": [
@@ -4154,6 +5188,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 7,645 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hunter's Mark",
+    "text": "Magic. Every 4 turns, marks 2 party member(s). Every turn a mark stays, a Serrated Arrow follows it for 632 Physical damage."
    }
   ]
  },
@@ -4182,13 +5220,13 @@
    {
     "name": "Venom Burst",
     "text": "Deals 1,112 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Earthbind",
+    "text": "Every 5 turns, a Razorfen Geomancer holds an Earthbind: every party member's haste is reduced by 20 while it stands."
    }
   ],
   "heroic": [
-   {
-    "name": "Earthshock",
-    "text": "Deals 2,468 Nature damage to one party member."
-   },
    {
     "name": "Stoneclaw Ward",
     "text": "Heals an ally for 123. Cooldown: 6 turns."
@@ -4208,6 +5246,14 @@
    {
     "name": "Venom Burst",
     "text": "Deals 4,445 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Earthbind",
+    "text": "Every 5 turns, a Razorfen Geomancer holds an Earthbind: every party member's haste is reduced by 20 while it stands."
+   },
+   {
+    "name": "Earthshock",
+    "text": "When the Earthbind breaks, sends an Earthshock into the healer for 1,581 Nature damage."
    }
   ]
  },
@@ -4236,6 +5282,10 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 1,815 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thorn-Hide",
+    "text": "Every 4 turns, thorns bristle from his hide for 2 turns: anyone who hits him with a weapon takes 526 Physical damage."
    }
   ],
   "heroic": [
@@ -4262,6 +5312,14 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 8,414 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thorn-Hide",
+    "text": "Every 4 turns, thorns bristle from his hide for 2 turns: anyone who hits him with a weapon takes 903 Physical damage."
+   },
+   {
+    "name": "Gorging Bite",
+    "text": "Every 3 turns, gorges on the tank for 903 Physical damage and heals for 6,038."
    }
   ]
  },
@@ -4378,6 +5436,10 @@
    {
     "name": "Whirlwind",
     "text": "Deals 606 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Bleed Them Out",
+    "text": "Every 3 turns, opens the tank up a little further: 145 Physical damage every turn per stack, up to 5 stacks. Lasts 8 turns."
    }
   ],
   "heroic": [
@@ -4400,6 +5462,14 @@
    {
     "name": "Whirlwind",
     "text": "Deals 2,880 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Bleed Them Out",
+    "text": "Every 3 turns, opens the tank up a little further: 225 Physical damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Stillwater's Sundering",
+    "text": "Every 5 turns, brings the blade down on the tank 2 turns later for 4,971 Physical damage."
    }
   ]
  },
@@ -4420,6 +5490,10 @@
    {
     "name": "Call the Spellbinders",
     "text": "Summons 2 Syndicate Spellbinder, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Bar the Gate",
+    "text": "While a Syndicate Spellbinder stands, Sergeant-at-Arms Varth takes 50% less damage."
    }
   ],
   "heroic": [
@@ -4438,6 +5512,14 @@
    {
     "name": "Call the Spellbinders",
     "text": "Summons 2 Syndicate Spellbinder, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Bar the Gate",
+    "text": "While a Syndicate Spellbinder stands, Sergeant-at-Arms Varth takes 60% less damage."
+   },
+   {
+    "name": "Pike Sweep",
+    "text": "While the gate is barred, every 3 turns: deals 1,355 Physical damage to the front row."
    }
   ]
  },
@@ -4466,6 +5548,10 @@
    {
     "name": "Call the Bandits",
     "text": "Summons 2 Syndicate Bandit, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Set the Pack On",
+    "text": "Every 4 turns, sets the pack on a party member other than the tank for 2 turns: 596 Physical damage each turn. A taunt on Houndmaster Sable calls them off."
    }
   ],
   "heroic": [
@@ -4492,6 +5578,14 @@
    {
     "name": "Call the Bandits",
     "text": "Summons 2 Syndicate Bandit, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Set the Pack On",
+    "text": "Every 5 turns, sets the pack on a party member other than the tank for 2 turns: 361 Physical damage each turn. A taunt on Houndmaster Sable calls them off."
+   },
+   {
+    "name": "Throat-Tearer",
+    "text": "Each mauling leaves a wound: 135 Physical damage every turn for 4 turns."
    }
   ]
  },
@@ -4520,6 +5614,10 @@
    {
     "name": "Arcane Barrage",
     "text": "Deals 1,095 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Leech Arcana",
+    "text": "Every 4 turns, a 2-turn cast. Drains 30% of every caster's mana and heals Magister Yvaine for 615."
    }
   ],
   "heroic": [
@@ -4546,6 +5644,14 @@
    {
     "name": "Arcane Barrage",
     "text": "Deals 4,611 Arcane damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Leech Arcana",
+    "text": "Every 4 turns, a 2-turn cast. Drains 40% of every caster's mana and heals Magister Yvaine for 12,851."
+   },
+   {
+    "name": "Yvaine's Hex",
+    "text": "Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by 50%."
    }
   ]
  },
@@ -4578,6 +5684,10 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 2,148 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Still Turning the Lock",
+    "text": "Every 4 turns, a 2-turn cast at 1 party member(s). Shuts them out of the fight for 2 turns."
    }
   ],
   "heroic": [
@@ -4608,6 +5718,10 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 7,982 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Still Turning the Lock",
+    "text": "Every 4 turns, a 2-turn cast at 2 party member(s). Shuts them out of the fight for 2 turns."
    }
   ]
  },
@@ -4632,6 +5746,18 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 2,071 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Bleed the Lowlands",
+    "text": "Every 3 turns, opens a cut on every party member: 126 Physical damage every turn for 4 turns."
+   },
+   {
+    "name": "Call the Syndicate",
+    "text": "At 60% health, two Syndicate Bandits pour in."
+   },
+   {
+    "name": "Perenolde's Fury",
+    "text": "At 25% health: deals 35% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -4654,6 +5780,18 @@
    {
     "name": "Brutal Cleave",
     "text": "Deals 8,305 Physical damage to one party member. Cooldown: 3 turns."
+   },
+   {
+    "name": "Bleed the Lowlands",
+    "text": "Every 4 turns, opens a cut on every party member: 203 Physical damage every turn for 4 turns."
+   },
+   {
+    "name": "Call the Syndicate",
+    "text": "At 60% health, two Syndicate Bandits pour in."
+   },
+   {
+    "name": "Perenolde's Fury",
+    "text": "At 25% health: deals 50% more damage for the rest of the fight."
    }
   ]
  },
@@ -4682,6 +5820,10 @@
    {
     "name": "Skull Crack",
     "text": "Deals 1,187 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Rampage",
+    "text": "Every 4 turns, rampages for 2 turns: each turn hits a random party member for 714 Physical damage. A taunt drags him back."
    }
   ],
   "heroic": [
@@ -4708,6 +5850,14 @@
    {
     "name": "Skull Crack",
     "text": "Deals 8,159 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Rampage",
+    "text": "Every 4 turns, rampages for 2 turns: each turn hits a random party member for 1,355 Physical damage. A taunt drags him back."
+   },
+   {
+    "name": "Warlord's Roar",
+    "text": "Each rampage opens with a roar: every party member takes 25% more damage while it lasts."
    }
   ]
  },
@@ -4732,6 +5882,10 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 356 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Siphon Hope",
+    "text": "Every 4 turns, a 2-turn cast. Deals 495 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
    }
   ],
   "heroic": [
@@ -4754,6 +5908,14 @@
    {
     "name": "Wave of Dread",
     "text": "Deals 1,635 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Siphon Hope",
+    "text": "Every 4 turns, a 2-turn cast. Deals 632 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
+   },
+   {
+    "name": "Veil of the Void",
+    "text": "Each Siphon Hope also veils her in a shield of 10,922 for 3 turns."
    }
   ]
  },
@@ -4774,6 +5936,10 @@
    {
     "name": "Inferno Surge",
     "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Burning Ground",
+    "text": "Every 4 turns, drives his blade into the ground under a row. 1 turn later it burns: 370 Fire damage every turn for 2 turns."
    }
   ],
   "heroic": [
@@ -4792,6 +5958,14 @@
    {
     "name": "Inferno Surge",
     "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Burning Ground",
+    "text": "Every 4 turns, drives his blade into the ground under a row. 1 turn later it burns: 542 Fire damage every turn for 2 turns."
+   },
+   {
+    "name": "Infernal Plating",
+    "text": "Every 6 turns, plates himself in a shield of 19,008. While it holds, Doomguard Sentinel deals 35% more damage."
    }
   ]
  },
@@ -4820,6 +5994,10 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 405 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Choking Roots",
+    "text": "Magic. Every 4 turns, roots a party member other than the tank: stunned for 2 turns."
    }
   ],
   "heroic": [
@@ -4846,6 +6024,14 @@
    {
     "name": "Thorn Burst",
     "text": "Deals 1,938 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Choking Roots",
+    "text": "Magic. Every 5 turns, roots a party member other than the tank: stunned for 2 turns."
+   },
+   {
+    "name": "Bark of Ages",
+    "text": "While anyone is rooted, Corrupted Ancient heals 3,210 every turn."
    }
   ]
  },
@@ -4878,6 +6064,10 @@
    {
     "name": "Call the Treants",
     "text": "Summons 2 Corrupted Treant, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Mortal Rend",
+    "text": "Every 3 turns, swings at the tank 1 turn later: 984 Physical damage and healing taken reduced by 50% for 3 turns. Half damage and no wound if they brace."
    }
   ],
   "heroic": [
@@ -4908,6 +6098,14 @@
    {
     "name": "Call the Treants",
     "text": "Summons 2 Corrupted Treant, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Mortal Rend",
+    "text": "Every 4 turns, swings at the tank 1 turn later: 1,807 Physical damage and healing taken reduced by 50% for 3 turns. Half damage and no wound if they brace."
+   },
+   {
+    "name": "Overseeing",
+    "text": "Each Corrupted Treant alive increases the damage Felguard Overseer deals by 10%."
    }
   ]
  },
@@ -4932,6 +6130,18 @@
    {
     "name": "Call the Revenants",
     "text": "Summons 2 Buried Revenant, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Eldritch Horror",
+    "text": "Magic. Every 3 turns, a party member other than the tank sees something in his face: stunned for 2 turns."
+   },
+   {
+    "name": "Void Corruption",
+    "text": "Below 60% health, every 3 turns: 204 Shadow damage to every party member every turn for 4 turns."
+   },
+   {
+    "name": "Consuming Dread",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 1,688 Shadow damage to every party member."
    }
   ],
   "heroic": [
@@ -4954,6 +6164,18 @@
    {
     "name": "Call the Revenants",
     "text": "Summons 2 Buried Revenant, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Eldritch Horror",
+    "text": "Magic. Every 5 turns, a party member other than the tank sees something in his face: stunned for 2 turns."
+   },
+   {
+    "name": "Void Corruption",
+    "text": "Below 60% health, every 3 turns: 158 Shadow damage to every party member every turn for 4 turns."
+   },
+   {
+    "name": "Consuming Dread",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 1,581 Shadow damage to every party member."
    }
   ]
  },
@@ -5346,6 +6568,10 @@
    {
     "name": "Dark Frenzy",
     "text": "Increases attack power by 27 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pestilence",
+    "text": "Every 4 turns, a 2-turn cast. Gives every party member a stack of the plague."
    }
   ],
   "heroic": [
@@ -5364,6 +6590,14 @@
    {
     "name": "Dark Frenzy",
     "text": "Increases attack power by 27 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pestilence",
+    "text": "Every 5 turns, a 2-turn cast. Gives every party member a stack of the plague."
+   },
+   {
+    "name": "Shadow Shield",
+    "text": "As the cast begins, shields himself for 11,072 for 3 turns."
    }
   ]
  },
@@ -5380,6 +6614,10 @@
    {
     "name": "Dark Frenzy",
     "text": "Increases attack power by 30 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Curse of Nobility",
+    "text": "Curse. Every 4 turns, curses the tank for 6 turns: the damage they deal is reduced by 40%."
    }
   ],
   "heroic": [
@@ -5394,6 +6632,14 @@
    {
     "name": "Dark Frenzy",
     "text": "Increases attack power by 30 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Curse of Nobility",
+    "text": "Curse. Every 4 turns, curses the tank for 6 turns: the damage they deal is reduced by 50%."
+   },
+   {
+    "name": "Undead Might",
+    "text": "While the tank is cursed, The Infected Noble deals 10% more damage for every boss turn."
    }
   ]
  },
@@ -5426,6 +6672,10 @@
    {
     "name": "Call the Worms",
     "text": "Summons 2 Rot Worm, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Plague Transmission",
+    "text": "Every 4 turns, marks a party member. 2 turns later the plague in them bursts across their row: 404 Nature damage per plague stack they carry. Nothing happens if they're clean."
    }
   ],
   "heroic": [
@@ -5456,6 +6706,14 @@
    {
     "name": "Call the Worms",
     "text": "Summons 2 Rot Worm, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Plague Transmission",
+    "text": "Every 5 turns, marks a party member. 2 turns later the plague in them bursts across their row: 451 Nature damage per plague stack they carry. Nothing happens if they're clean."
+   },
+   {
+    "name": "Rot Worms",
+    "text": "Every Rot Worm alive bites a stack of the plague into a party member each of its turns."
    }
   ]
  },
@@ -5476,6 +6734,10 @@
    {
     "name": "Vile's Ward",
     "text": "Absorbs 375 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Putrid Explosion",
+    "text": "Every 4 turns, after a 2-turn warning, deals 1,042 Shadow damage to every party member, plus 76 for every plague stack in the party."
    }
   ],
   "heroic": [
@@ -5494,6 +6756,14 @@
    {
     "name": "Vile's Ward",
     "text": "Absorbs 375 damage. Cooldown: 6 turns."
+   },
+   {
+    "name": "Putrid Explosion",
+    "text": "Every 5 turns, after a 2-turn warning, deals 1,129 Shadow damage to every party member, plus 135 for every plague stack in the party."
+   },
+   {
+    "name": "Plague Aura",
+    "text": "Deals 67 Nature damage to every party member every turn."
    }
   ]
  },
@@ -5518,6 +6788,22 @@
    {
     "name": "Call the Rats",
     "text": "Summons 2 Plagued Rat, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Corruption Hex",
+    "text": "Every 4 turns, hexes the healer for 4 turns: healing done reduced by 50%. Magic."
+   },
+   {
+    "name": "Plague Heart Power",
+    "text": "Below 60% health: deals 6% more damage for every plague stack in the party."
+   },
+   {
+    "name": "Sorcerer's Aegis",
+    "text": "At 25% health, raises a shield of 2,086."
+   },
+   {
+    "name": "Plague Bolts",
+    "text": "Below 25% health, every 3 turns: deals 856 Shadow damage to every party member."
    }
   ],
   "heroic": [
@@ -5540,6 +6826,22 @@
    {
     "name": "Call the Rats",
     "text": "Summons 2 Plagued Rat, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Corruption Hex",
+    "text": "Every 5 turns, hexes the healer for 4 turns: healing done reduced by 50%. Magic."
+   },
+   {
+    "name": "Plague Heart Power",
+    "text": "Below 60% health: deals 6% more damage for every plague stack in the party."
+   },
+   {
+    "name": "Sorcerer's Aegis",
+    "text": "At 25% health, raises a shield of 17,613."
+   },
+   {
+    "name": "Plague Bolts",
+    "text": "Below 25% health, every 3 turns: deals 1,129 Shadow damage to every party member."
    }
   ]
  },
@@ -5556,6 +6858,10 @@
    {
     "name": "Riggers, Down!",
     "text": "Summons 2 Venture Co. Trunk Rigger, up to 3 at once. Cooldown: 5 turns."
+   },
+   {
+    "name": "Hazard Pay",
+    "text": "Each Venture Co. Trunk Rigger alive increases the damage Rigboss Gazzle deals by 15%."
    }
   ],
   "heroic": [
@@ -5570,6 +6876,14 @@
    {
     "name": "Riggers, Down!",
     "text": "Summons 2 Venture Co. Trunk Rigger, up to 3 at once. Cooldown: 5 turns."
+   },
+   {
+    "name": "Hazard Pay",
+    "text": "Each Venture Co. Trunk Rigger alive increases the damage Rigboss Gazzle deals by 25%."
+   },
+   {
+    "name": "Cut the Rope",
+    "text": "Every 5 turns, after a 2-turn warning, a pulley block swings through a row for 1,807 Physical damage."
    }
   ]
  },
@@ -5586,6 +6900,10 @@
    {
     "name": "The Brood Wakes",
     "text": "Summons 2 Heartrot Borer, up to 4 at once. Cooldown: 4 turns."
+   },
+   {
+    "name": "Heartrot",
+    "text": "Every 3 turns, stacks on the tank: 170 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    }
   ],
   "heroic": [
@@ -5600,6 +6918,14 @@
    {
     "name": "The Brood Wakes",
     "text": "Summons 2 Heartrot Borer, up to 4 at once. Cooldown: 4 turns."
+   },
+   {
+    "name": "Heartrot",
+    "text": "Every 3 turns, stacks on the tank: 225 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Egg-Sac Bursts",
+    "text": "Each Heartrot Borer that hatches bites every party member for 677 Physical damage."
    }
   ]
  },
@@ -5620,6 +6946,10 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 805 Nature damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Engulf",
+    "text": "Every 5 turns, engulfs a party member other than the tank in amber: out of the fight for 2 turns or until Ambermaw takes 1,957 damage, taking 270 Nature damage every turn inside."
    }
   ],
   "heroic": [
@@ -5638,6 +6968,14 @@
    {
     "name": "Corrosive Spit",
     "text": "Deals 3,819 Nature damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Engulf",
+    "text": "Every 5 turns, engulfs a party member other than the tank in amber: out of the fight for 3 turns or until Ambermaw takes 16,450 damage, taking 451 Nature damage every turn inside."
+   },
+   {
+    "name": "Hardening Amber",
+    "text": "While someone is engulfed, Ambermaw takes 50% less damage."
    }
   ]
  },
@@ -5654,6 +6992,10 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 974 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Storm Dive",
+    "text": "Every 3 turns, wheels over a party member other than the tank and dives 1 turn later for 2,085 Nature damage."
    }
   ],
   "heroic": [
@@ -5668,6 +7010,14 @@
    {
     "name": "Bone-Breaker",
     "text": "Deals 4,460 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Storm Dive",
+    "text": "Every 4 turns, wheels over a party member other than the tank and dives 1 turn later for 2,937 Nature damage."
+   },
+   {
+    "name": "Pinned to the Branch",
+    "text": "An unbraced dive pins its target: stunned for 1 turn."
    }
   ]
  },
@@ -5688,6 +7038,10 @@
    {
     "name": "Skull Crack",
     "text": "Deals 1,058 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Overdrive",
+    "text": "Deals 8% more damage for every boss turn, up to 8 stacks. A stun or interrupt jams the saw and resets it."
    }
   ],
   "heroic": [
@@ -5706,6 +7060,14 @@
    {
     "name": "Skull Crack",
     "text": "Deals 4,893 Physical damage to one party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Overdrive",
+    "text": "Deals 12% more damage for every boss turn, up to 8 stacks. A stun or interrupt jams the saw and resets it."
+   },
+   {
+    "name": "Plating Up",
+    "text": "Every 5 turns, bolts on another plate: a shield of 12,666."
    }
   ]
  },
@@ -5720,12 +7082,20 @@
     "text": "Absorbs 760 damage. Cooldown: 6 turns."
    },
    {
-    "name": "Wardens of the Eldest",
-    "text": "Summons 1 Eldest's Warden, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
     "name": "It Will Not Fall",
     "text": "Increases attack power by 52 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Rooted",
+    "text": "Magic. Every 4 turns, roots close over the feet of a party member other than the tank: stunned for 2 turns."
+   },
+   {
+    "name": "Wardens of the Eldest",
+    "text": "Below 60% health, each Eldest's Warden alive reduces the damage The Eldest takes by 25%."
+   },
+   {
+    "name": "The Weight of a Thousand Years",
+    "text": "Below 25% health: deals Nature damage to every party member every turn, 137 more each turn than the last."
    }
   ],
   "heroic": [
@@ -5738,12 +7108,20 @@
     "text": "Absorbs 760 damage. Cooldown: 6 turns."
    },
    {
-    "name": "Wardens of the Eldest",
-    "text": "Summons 1 Eldest's Warden, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
     "name": "It Will Not Fall",
     "text": "Increases attack power by 52 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Rooted",
+    "text": "Magic. Every 4 turns, roots close over the feet of a party member other than the tank: stunned for 2 turns."
+   },
+   {
+    "name": "Wardens of the Eldest",
+    "text": "Below 60% health, each Eldest's Warden alive reduces the damage The Eldest takes by 30%."
+   },
+   {
+    "name": "The Weight of a Thousand Years",
+    "text": "Below 25% health: deals Nature damage to every party member every turn, 203 more each turn than the last."
    }
   ]
  },
@@ -5768,6 +7146,10 @@
    {
     "name": "Cleaving Sweep",
     "text": "Deals 652 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shove Back",
+    "text": "Every 5 turns, shoves the tank into the back row and turns on the rest of the party until taunted."
    }
   ],
   "heroic": [
@@ -5790,6 +7172,14 @@
    {
     "name": "Cleaving Sweep",
     "text": "Deals 2,458 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Shove Back",
+    "text": "Every 5 turns, shoves the tank into the back row and turns on the rest of the party until taunted."
+   },
+   {
+    "name": "Barred Way",
+    "text": "While the tank is shoved back, Grevan the Gatekeeper takes 50% less damage."
    }
   ]
  },
@@ -5814,6 +7204,10 @@
    {
     "name": "Call the Watchmans",
     "text": "Summons 2 Syndicate Watchman, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "False Absolution",
+    "text": "Every 4 turns, a 2-turn cast. Heals Sister Mollis for 1,863."
    }
   ],
   "heroic": [
@@ -5836,6 +7230,10 @@
    {
     "name": "Call the Watchmans",
     "text": "Summons 2 Syndicate Watchman, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "False Absolution",
+    "text": "Every 4 turns, a 2-turn cast. Heals Sister Mollis for 17,031."
    }
   ]
  },
@@ -5860,6 +7258,10 @@
    {
     "name": "Call the Footpads",
     "text": "Summons 2 Syndicate Footpad, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Executioner's Cut",
+    "text": "Every 3 turns, measures the weakest party member and cuts 1 turn later for 2,145 Physical damage."
    }
   ],
   "heroic": [
@@ -5882,6 +7284,14 @@
    {
     "name": "Call the Footpads",
     "text": "Summons 2 Syndicate Footpad, up to 3 at once. Cooldown: 7 turns."
+   },
+   {
+    "name": "Executioner's Cut",
+    "text": "Every 4 turns, measures the weakest party member and cuts 1 turn later for 3,163 Physical damage."
+   },
+   {
+    "name": "Last Son of Alterac",
+    "text": "At 30% health: deals 45% more damage for the rest of the fight."
    }
   ]
  },
@@ -5906,6 +7316,18 @@
    {
     "name": "Vault-Thing's Hex",
     "text": "Magic. Deals 335 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Grasp From Below",
+    "text": "Every 5 turns, drags a party member down into the vault floor: out of the fight for 2 turns or until The Vault-Thing takes 1,278 damage."
+   },
+   {
+    "name": "Reclaim",
+    "text": "Below 60% health, every turn: takes a beneficial effect off a party member and heals for 639."
+   },
+   {
+    "name": "Arcane Storm",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 1,787 Arcane damage to every party member."
    }
   ],
   "heroic": [
@@ -5928,6 +7350,18 @@
    {
     "name": "Vault-Thing's Hex",
     "text": "Magic. Deals 1,089 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Grasp From Below",
+    "text": "Every 5 turns, drags a party member down into the vault floor: out of the fight for 3 turns or until The Vault-Thing takes 13,290 damage."
+   },
+   {
+    "name": "Reclaim",
+    "text": "Below 60% health, every turn: takes a beneficial effect off a party member and heals for 4,430."
+   },
+   {
+    "name": "Arcane Storm",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 2,033 Arcane damage to every party member."
    }
   ]
  },
@@ -12168,10 +13602,6 @@
     "text": "Deals 918 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Hound, Take Them",
-    "text": "Deals 1,576 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Guard, to the Door",
     "text": "Summons 1 Foundry Guard, up to 2 at once. Cooldown: 5 turns."
    },
@@ -12180,12 +13610,20 @@
     "text": "Deals 4,291 Arcane damage to one party member. Cooldown: 5 turns."
    },
    {
-    "name": "Lock It Down",
-    "text": "Deals 2,169 Physical damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Shut the Gate",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Hound, Take Them",
+    "text": "Every 5 turns, his Intake Hound fixes on a party member for 3 turns and hits harder while it hunts."
+   },
+   {
+    "name": "Lock It Down",
+    "text": "At 30% health, two Foundry Guards come running."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12206,10 +13644,6 @@
     "text": "Deals 1,153 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Hound, Take Them",
-    "text": "Deals 1,979 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Guard, to the Door",
     "text": "Summons 1 Foundry Guard, up to 2 at once. Cooldown: 5 turns."
    },
@@ -12218,12 +13652,20 @@
     "text": "Deals 5,392 Arcane damage to one party member. Cooldown: 5 turns."
    },
    {
-    "name": "Lock It Down",
-    "text": "Deals 2,724 Physical damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Shut the Gate",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Hound, Take Them",
+    "text": "Every 3 turns, his Intake Hound fixes on a party member for 3 turns and hits harder while it hunts."
+   },
+   {
+    "name": "Lock It Down",
+    "text": "At 30% health, two Foundry Guards come running."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12236,10 +13678,6 @@
    {
     "name": "Molten Spatter",
     "text": "Deals 1,734 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Pour Over",
-    "text": "Deals 2,566 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Slag Wave",
@@ -12258,12 +13696,20 @@
     "text": "Magic. Deals 987 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Breaks Open",
-    "text": "Deals 1,896 Fire damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Reheated",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pour Over",
+    "text": "Every 5 turns, pours molten slag across the floor: 282 Fire damage to every party member every turn for 3 turns."
+   },
+   {
+    "name": "Breaks Open",
+    "text": "At 30% health, two Slag Elementals lurch free, and The Slag Colossus deals 30% less damage."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12274,10 +13720,6 @@
    {
     "name": "Molten Spatter",
     "text": "Deals 2,571 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Pour Over",
-    "text": "Deals 3,805 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Slag Wave",
@@ -12296,12 +13738,20 @@
     "text": "Magic. Deals 1,464 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Breaks Open",
-    "text": "Deals 2,811 Fire damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Reheated",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Pour Over",
+    "text": "Every 4 turns, pours molten slag across the floor: 316 Fire damage to every party member every turn for 3 turns."
+   },
+   {
+    "name": "Breaks Open",
+    "text": "At 30% health, two Slag Elementals lurch free, and The Slag Colossus deals 30% less damage."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12332,12 +13782,20 @@
     "text": "Deals 709 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
-    "name": "For My Brother",
-    "text": "Deals 946 Fire damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Pour It All",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Molten",
+    "text": "Magic. Every 4 turns, marks a party member Molten for 5 turns. Anyone carrying Molten and Quenched at once takes 2,580 Fire damage from Thermal Shock."
+   },
+   {
+    "name": "For My Brother",
+    "text": "If Pourmaster Dov falls first, Pourmaster Ilka deals 60% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12366,12 +13824,20 @@
     "text": "Deals 811 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
-    "name": "For My Brother",
-    "text": "Deals 1,081 Fire damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Pour It All",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Molten",
+    "text": "Magic. Every 2 turns, marks a party member Molten for 5 turns. Anyone carrying Molten and Quenched at once takes 2,485 Fire damage from Thermal Shock."
+   },
+   {
+    "name": "For My Brother",
+    "text": "If Pourmaster Dov falls first, Pourmaster Ilka deals 75% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12402,12 +13868,20 @@
     "text": "Deals 2,127 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
-    "name": "For My Sister",
-    "text": "Deals 1,074 Frost damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Steam and Fury",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Quenched",
+    "text": "Magic. Every 4 turns, marks a party member Quenched for 5 turns. Anyone carrying Quenched and Molten at once takes 2,580 Fire damage from Thermal Shock."
+   },
+   {
+    "name": "For My Sister",
+    "text": "If Pourmaster Ilka falls first, Pourmaster Dov deals 60% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12436,12 +13910,20 @@
     "text": "Deals 1,996 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
-    "name": "For My Sister",
-    "text": "Deals 1,008 Frost damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Steam and Fury",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Quenched",
+    "text": "Magic. Every 2 turns, marks a party member Quenched for 5 turns. Anyone carrying Quenched and Molten at once takes 2,485 Fire damage from Thermal Shock."
+   },
+   {
+    "name": "For My Sister",
+    "text": "If Pourmaster Ilka falls first, Pourmaster Dov deals 75% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12468,10 +13950,6 @@
     "text": "Deals 1,321 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
-    "name": "Reflecting Shield",
-    "text": "Absorbs 518 damage. Cooldown: 6 turns."
-   },
-   {
     "name": "Returned to Sender",
     "text": "Deals 3,590 Arcane damage to one party member. Cooldown: 5 turns."
    },
@@ -12482,6 +13960,18 @@
    {
     "name": "Never Switched Off",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Reflecting Shield",
+    "text": "Every 6 turns, raises its shield for 2 turns: any spell cast at it comes back on the caster for 1,612 Arcane damage."
+   },
+   {
+    "name": "Arm Open",
+    "text": "When the shield drops, it takes 35% more damage for 1 turn."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12506,10 +13996,6 @@
     "text": "Deals 1,582 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
-    "name": "Reflecting Shield",
-    "text": "Absorbs 518 damage. Cooldown: 6 turns."
-   },
-   {
     "name": "Returned to Sender",
     "text": "Deals 4,296 Arcane damage to one party member. Cooldown: 5 turns."
    },
@@ -12520,6 +14006,18 @@
    {
     "name": "Never Switched Off",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Reflecting Shield",
+    "text": "Every 5 turns, raises its shield for 2 turns: any spell cast at it comes back on the caster for 2,033 Arcane damage."
+   },
+   {
+    "name": "Arm Open",
+    "text": "When the shield drops, it takes 50% more damage for 1 turn."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12542,14 +14040,6 @@
     "text": "Deals 674 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Doubled Weight",
-    "text": "Deals 1,160 Arcane damage to one party member. Also reduces the target's haste by 15 and agility by 30 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Bring Me a Frame",
-    "text": "Summons 1 Assembly Construct, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "Drop the Ceiling",
     "text": "Deals 1,293 Physical damage to every party member. Cooldown: 6 turns."
    },
@@ -12558,12 +14048,24 @@
     "text": "Deals 3,317 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
-    "name": "Everything Falls",
-    "text": "Deals 1,691 Arcane damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "The Foundry Answers",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Doubled Weight",
+    "text": "Magic. Every 4 turns, lays weight on a party member other than the tank, heavier each turn. At three it crushes them for 3,225 Physical damage."
+   },
+   {
+    "name": "Bring Me a Frame",
+    "text": "Below 60% health, every 5 turns: a Proving Frame clatters into place. If it still stands 3 turns later, it walks as an Assembly Construct."
+   },
+   {
+    "name": "Everything Falls",
+    "text": "Below 25% health: the ceiling comes down on every party member every turn, Physical damage 258 more each turn than the last."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12584,14 +14086,6 @@
     "text": "Deals 775 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Doubled Weight",
-    "text": "Deals 1,333 Arcane damage to one party member. Also reduces the target's haste by 15 and agility by 30 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Bring Me a Frame",
-    "text": "Summons 1 Assembly Construct, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
     "name": "Drop the Ceiling",
     "text": "Deals 1,486 Physical damage to every party member. Cooldown: 6 turns."
    },
@@ -12600,12 +14094,24 @@
     "text": "Deals 3,811 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
-    "name": "Everything Falls",
-    "text": "Deals 1,943 Arcane damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "The Foundry Answers",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Doubled Weight",
+    "text": "Magic. Every 4 turns, lays weight on a party member other than the tank, heavier each turn. At three it crushes them for 2,259 Physical damage."
+   },
+   {
+    "name": "Bring Me a Frame",
+    "text": "Below 60% health, every 5 turns: a Proving Frame clatters into place. If it still stands 4 turns later, it walks as an Assembly Construct."
+   },
+   {
+    "name": "Everything Falls",
+    "text": "Below 25% health: the ceiling comes down on every party member every turn, Physical damage 180 more each turn than the last."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12618,10 +14124,6 @@
    {
     "name": "Bomb-Crystal",
     "text": "Deals 1,468 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Satchel Charge",
-    "text": "Deals 2,172 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bombing Run",
@@ -12646,6 +14148,18 @@
    {
     "name": "Light the Fuses",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Satchel Charge",
+    "text": "Magic. Every 5 turns, sticks a charge on a party member. 2 turns later it blows on their whole row for 1,657 Fire damage. Below 35% health she hands one out every 3 turns."
+   },
+   {
+    "name": "Gantry Bomber",
+    "text": "Her little bomber hangs back in the back row for the whole fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12656,10 +14170,6 @@
    {
     "name": "Bomb-Crystal",
     "text": "Deals 1,793 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Satchel Charge",
-    "text": "Deals 2,651 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bombing Run",
@@ -12684,6 +14194,18 @@
    {
     "name": "Light the Fuses",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Satchel Charge",
+    "text": "Magic. Every 4 turns, sticks a charge on a party member. 2 turns later it blows on their whole row for 1,807 Fire damage. Below 35% health she hands one out every 2 turns."
+   },
+   {
+    "name": "Gantry Bomber",
+    "text": "Her little bomber hangs back in the back row for the whole fight."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12706,10 +14228,6 @@
     "text": "Deals 848 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Pinned to the Ceiling",
-    "text": "Deals 1,458 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Crushing Weight",
     "text": "Deals 1,458 Arcane damage to one party member. Also reduces the target's haste by 15 and attack power by 60 for 3 turns. Cooldown: 5 turns."
    },
@@ -12722,8 +14240,16 @@
     "text": "Deals 3,958 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
+    "name": "Pinned to the Ceiling",
+    "text": "Every 5 turns, pins a party member to the ceiling: out of the fight for 2 turns or until Gravity-Wright Iselle Varr takes 3,106 damage. If they ride it out, they fall for 2,320 Physical damage."
+   },
+   {
     "name": "Weightless",
-    "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+    "text": "Below 35% health, pins someone every 4 turns."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12744,10 +14270,6 @@
     "text": "Deals 1,018 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Pinned to the Ceiling",
-    "text": "Deals 1,751 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
     "name": "Crushing Weight",
     "text": "Deals 1,751 Arcane damage to one party member. Also reduces the target's haste by 15 and attack power by 60 for 3 turns. Cooldown: 5 turns."
    },
@@ -12760,8 +14282,16 @@
     "text": "Deals 4,751 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
+    "name": "Pinned to the Ceiling",
+    "text": "Every 4 turns, pins a party member to the ceiling: out of the fight for 2 turns or until Gravity-Wright Iselle Varr takes 8,515 damage. If they ride it out, they fall for 2,259 Physical damage."
+   },
+   {
     "name": "Weightless",
-    "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+    "text": "Below 35% health, pins someone every 3 turns."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12788,10 +14318,6 @@
     "text": "Deals 1,242 Nature damage to one party member. Also reduces the target's haste by 15 and spell power by 40 for 3 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Containment Rings",
-    "text": "Deals 1,419 Arcane damage to one party member. Also increases The Coreless's armour by 300 for 3 turns. Cooldown: 6 turns."
-   },
-   {
     "name": "Overload",
     "text": "Deals 1,384 Nature damage to every party member. Cooldown: 6 turns."
    },
@@ -12800,12 +14326,20 @@
     "text": "Magic. Deals 888 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Core Meltdown",
-    "text": "Deals 1,810 Arcane damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Overload Building",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Containment Rings",
+    "text": "Three Keel Sentinels hold it. Its Overload climbs 6 each turn, plus 5 for every ring broken."
+   },
+   {
+    "name": "Core Meltdown",
+    "text": "At 100 Overload: deals 3,978 Arcane damage to every party member, then drops back to 30."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12830,10 +14364,6 @@
     "text": "Deals 1,514 Nature damage to one party member. Also reduces the target's haste by 15 and spell power by 40 for 3 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Containment Rings",
-    "text": "Deals 1,729 Arcane damage to one party member. Also increases The Coreless's armour by 300 for 3 turns. Cooldown: 6 turns."
-   },
-   {
     "name": "Overload",
     "text": "Deals 1,687 Nature damage to every party member. Cooldown: 6 turns."
    },
@@ -12842,12 +14372,20 @@
     "text": "Magic. Deals 1,080 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Core Meltdown",
-    "text": "Deals 2,206 Arcane damage to every party member. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Overload Building",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Containment Rings",
+    "text": "Three Keel Sentinels hold it. Its Overload climbs 5 each turn, plus 5 for every ring broken."
+   },
+   {
+    "name": "Core Meltdown",
+    "text": "At 100 Overload: deals 3,163 Arcane damage to every party member, then drops back to 30."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },
@@ -12860,10 +14398,6 @@
    {
     "name": "Deck Cannon",
     "text": "Deals 1,912 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Broadside",
-    "text": "Deals 2,829 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Engine Wash",
@@ -12886,16 +14420,24 @@
     "text": "Deals 1,697 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
-    "name": "Ram",
-    "text": "Deals 4,353 Physical damage to one party member. Cooldown: 6 turns."
-   },
-   {
     "name": "The Engine Burns",
     "text": "Deals 2,350 Fire damage to every party member. Used below 30% health. Once per fight."
    },
    {
+    "name": "Broadside",
+    "text": "Each Keelworks Marine alive fires a deck gun every boss turn: 397 Fire damage to a party member."
+   },
+   {
     "name": "Full Burn",
-    "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+    "text": "Below 60% health: a 1-turn cast, over and over. Each one that lands deals 530 Fire damage to every party member."
+   },
+   {
+    "name": "Ram",
+    "text": "Below 25% health, every 4 turns: a 2-turn cast that can't be stopped. Deals 1,989 Physical damage to every party member."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 12 haste and takes 12% more damage. Light: everyone gains 12 haste."
    }
   ],
   "heroic": [
@@ -12906,10 +14448,6 @@
    {
     "name": "Deck Cannon",
     "text": "Deals 2,195 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Broadside",
-    "text": "Deals 3,245 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Engine Wash",
@@ -12932,16 +14470,24 @@
     "text": "Deals 1,947 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
-    "name": "Ram",
-    "text": "Deals 4,994 Physical damage to one party member. Cooldown: 6 turns."
-   },
-   {
     "name": "The Engine Burns",
     "text": "Deals 2,695 Fire damage to every party member. Used below 30% health. Once per fight."
    },
    {
+    "name": "Broadside",
+    "text": "Each Keelworks Marine alive fires a deck gun every boss turn: 406 Fire damage to a party member."
+   },
+   {
     "name": "Full Burn",
-    "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
+    "text": "Below 60% health: a 1-turn cast, over and over. Each one that lands deals 903 Fire damage to every party member."
+   },
+   {
+    "name": "Ram",
+    "text": "Below 25% health, every 3 turns: a 2-turn cast that can't be stopped. Deals 2,485 Physical damage to every party member."
+   },
+   {
+    "name": "The Gravity Engines",
+    "text": "Every 4 turns the engines switch. Heavy: everyone in the fight loses 15 haste and takes 18% more damage. Light: everyone gains 15 haste."
    }
   ]
  },

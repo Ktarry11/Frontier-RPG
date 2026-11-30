@@ -19,6 +19,10 @@ from combat.encounters.base import BossRule, Encounter, braced, tank_of, warn, u
 class TheTide(BossRule):
     NORMAL = {"every": 6, "high": 2, "surge": 15}
     HEROIC = {"every": 4, "high": 2, "surge": 25}
+    ATLAS_NAME = 'The Tide'
+    ATLAS = (
+        ('The Tide', "Every {v:every} boss turns the tide comes in for {turns:high}, after a 1-turn warning: the grotto's drowned things deal {pctp:surge} more damage while it's high."),
+    )
 
     def start(self):
         self.high = 0
@@ -50,6 +54,10 @@ class GiantCrab(Encounter):
     OWNS = ('Shell Harden',)
     NORMAL = {"every": 5, "turns": 2, "shell": -0.75, "crush": 0}
     HEROIC = {"every": 3, "turns": 2, "shell": -0.85, "crush": 1.7}
+    ATLAS = (
+        ('Shell Harden', 'Every {v:every} turns, pulls into its shell for {turns:turns}: takes {pct:shell} less damage.', {'seen': ('Shell Up',)}),
+        ('Pincer Crush', 'Bursts out of its shell with a crush on the tank for {dmg:crush} Physical damage.', {'when': 'crush', 'seen': ('Pincer Crush',)}),
+    )
 
     def start(self):
         self.shell = 0
@@ -97,6 +105,10 @@ class UndeadPirateCaptain(Encounter):
     OWNS = ('Cursed Blade',)
     NORMAL = {"every": 5, "fuse": 2, "cut": 0.3, "passes": False}
     HEROIC = {"every": 3, "fuse": 2, "cut": 1.0, "passes": True}
+    ATLAS = (
+        ('Black Spot', 'Every {v:every} turns, marks a party member with the Black Spot and cuts them down {turns:fuse} later for {dmg:cut} Physical damage.'),
+        ('All Hands', 'At 50% health, two Drowned Deckhands climb out of the water to join the fight. An unanswered Black Spot passes to someone new.', {'when': 'passes', 'seen': ('All hands',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("spot")
@@ -138,6 +150,10 @@ class NagaShrineGuardian(Encounter):
     OWNS = ('Shrine Curse',)
     NORMAL = {"every": 6, "heal": 0.03, "speaker_hp": 0.08, "curse": 0}
     HEROIC = {"every": 5, "heal": 0.05, "speaker_hp": 0.06, "curse": 0.5, "curse_every": 4, "curse_from": 0.7}
+    ATLAS = (
+        ('Coralspeaker', 'Every {v:every} turns, calls a Naga Coralspeaker to the shrine. While it sings, {boss} heals for {hp:heal} every turn.', {'seen': ('Coralspeaker',)}),
+        ('Shrine Curse', 'Below {pct:curse_from} health, every {v:curse_every} turns: a 2-turn cast. Deals {dmg:curse} Shadow damage to every party member.', {'when': 'curse'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
