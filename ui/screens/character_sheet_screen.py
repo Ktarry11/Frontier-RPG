@@ -48,6 +48,10 @@ class CharacterSheetScreen(BaseScreen):
         self.skills_button = pygame.Rect(SCREEN_WIDTH - 240, 20, 110, 50)
         self.talents_button = pygame.Rect(SCREEN_WIDTH - 370, 20, 110, 50)
         self.gear_button = pygame.Rect(SCREEN_WIDTH - 500, 20, 110, 50)
+        # TOTEMS for a Shaman, PETS for a class with pets (Kyle, 30 Nov 2026: "We should have a totem loadout screen
+        # and pet screen in our UI. I had literally no idea"; "At least in the character profile"). Both screens were
+        # reachable only by the overworld's G key, with nothing on screen to say so.
+        self.companion_button = pygame.Rect(COL_RIGHT_X, PRESTIGE_Y + 70, 200, 50)
         # In the RIGHT column, not at screen centre.
         #
         # This was pygame.Rect(SCREEN_WIDTH // 2 - 100, SCREEN_HEIGHT - 80, ...),
@@ -102,6 +106,15 @@ class CharacterSheetScreen(BaseScreen):
                 if inventory is not None:
                     inventory.set_subject(player, return_state=GameState.CHARACTER_SHEET)
                     self.state_manager.transition_to(GameState.INVENTORY)
+                return
+
+            if self.companion_button.collidepoint(mouse_pos):
+                state = self._companion_state(player)
+                if state is not None:
+                    screen_ = self.state_manager.states[state]
+                    screen_.character = player
+                    screen_.return_state = GameState.CHARACTER_SHEET
+                    self.state_manager.transition_to(state)
                 return
 
             if self.prestige_button.collidepoint(mouse_pos):
@@ -381,6 +394,10 @@ class CharacterSheetScreen(BaseScreen):
 
         # Top-right buttons
         self.renderer.draw_button(screen, self.gear_button, "Gear")
+        _state = self._companion_state(player)
+        if _state is not None:
+            self.renderer.draw_button(screen, self.companion_button,
+                                      "Totem Loadout" if _state == GameState.TOTEM else "Pets")
         self.renderer.draw_button(screen, self.skills_button, "Skills")
         self.renderer.draw_button(screen, self.talents_button, "Talents")
         self.renderer.draw_button(screen, self.close_button, "Close")
@@ -389,6 +406,17 @@ class CharacterSheetScreen(BaseScreen):
         mouse_pos = pygame.mouse.get_pos()
         self._draw_stat_tooltip(screen, player, mouse_pos)
 
+
+    @staticmethod
+    def _companion_state(player):
+        """GameState.TOTEM for a Shaman, GameState.PET for a class with pets, or None."""
+        from core.class_names import class_key
+        if player is None:
+            return None
+        if class_key(player.char_class) == "shaman":
+            return GameState.TOTEM
+        from ui.screens.pet_screen import PetScreen
+        return GameState.PET if PetScreen._pet_type_for_class(None, player.char_class) else None
 
     def _draw_panel_bg(self, screen, x, y, w, h):
         """Subtle panel background + border so each column reads as a

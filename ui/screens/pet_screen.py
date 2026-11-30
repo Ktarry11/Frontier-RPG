@@ -55,8 +55,11 @@ class PetScreen(BaseScreen):
                     return
 
     def _back(self):
+        """Back to wherever this was opened from: the character sheet's button, or the overworld's G key."""
         from core.game_states import GameState
-        self.state_manager.transition_to(GameState.OVERWORLD)
+        back = getattr(self, "return_state", None) or GameState.OVERWORLD
+        self.return_state = None
+        self.state_manager.transition_to(back)
 
     def _pick(self, template_id):
         if self.character is None:

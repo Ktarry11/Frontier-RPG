@@ -93,6 +93,10 @@ class CombatEngine:
                      or ([m.active_pet] if getattr(m, "active_pet", None) else [])]
 
         self.combatants = self.allies + self.pets + self.enemies
+        # Every fight starts with no totems down (combat/totems.py).
+        for _a in self.allies:
+            if hasattr(_a, "active_totems"):
+                _a.active_totems = {}
 
         # ENEMY TEMPO (Kyle, 26 Nov 2026: "enemies NEVER go before us? ... so its either omfg one shot or nothing?";
         # chose "more, smaller turns"). The meter is fair per combatant, but five heroes and two pets against one
@@ -1239,6 +1243,10 @@ class CombatEngine:
             actor.ability_book.decrement_all_cooldowns()
         elif hasattr(actor, "decrement_all_cooldowns"):
             actor.decrement_all_cooldowns()
+        # A Shaman's totems run down on the same clock (combat/totems.py).
+        if getattr(actor, "active_totems", None):
+            from combat import totems as _totems
+            _totems.tick(actor)
 
         # Restore resources for next turn (Characters only - monsters don't
         # use mana/rage/energy pools).
