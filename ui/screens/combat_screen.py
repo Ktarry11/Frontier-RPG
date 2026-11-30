@@ -56,6 +56,11 @@ class CombatScreen(BaseScreen):
         self._init_hotbar_positions()
         self.stance_positions = {}  # stance_id -> Rect, Warrior-only selector
         self._init_stance_positions()
+        # THE TOTEM BAR (Kyle, 30 Nov 2026: "we need a shaman totem UI"): one slot per element in the stance column,
+        # which a Shaman never uses. element -> Rect. _totem_picker is (element, [(Rect, totem_id)]) while open.
+        self.totem_positions = {}
+        self._totem_picker = None
+        self._init_totem_positions()
         self.action_positions = {}  # Attack/Pass/Flee - always available, every class
         self._init_action_positions()
 
@@ -242,6 +247,124 @@ class CombatScreen(BaseScreen):
                 x, y0 + i * (BTN_H + 8), BTN_W, BTN_H
             )
     
+    def _init_totem_positions(self):
+        """Four stacked slots, Earth to Air, in the stance column on the right edge."""
+        from combat.totems import ELEMENTS
+        BTN_W, BTN_H, GAP = 150, 36, 6
+        x = SCREEN_WIDTH - BTN_W - 30
+        y0 = SCREEN_HEIGHT - (BTN_H + GAP) * len(ELEMENTS) - 34
+        for i, element in enumerate(ELEMENTS):
+            self.totem_positions[element] = pygame.Rect(x, y0 + i * (BTN_H + GAP), BTN_W, BTN_H)
+
+    @staticmethod
+    def _has_totems(actor):
+        return actor is not None and getattr(actor, "char_class", None) == "Shaman" and hasattr(actor, "totem_loadout")
+
+    def _learned_totems(self, actor, element):
+        from combat.totems import totems_for_element
+        out = []
+        for tid in totems_for_element(element):
+            ab = actor.ability_book.get_ability(tid) if hasattr(actor, "ability_book") else None
+            if ab is not None and getattr(ab, "is_learned", False):
+                out.append((tid, ab))
+        return out
+
+    def _open_totem_picker(self, actor, element):
+        """The element's learned totems, listed to the left of its slot. Picking one sets the slot (no turn spent)."""
+        rect = self.totem_positions[element]
+        options = self._learned_totems(actor, element)
+        if not options:
+            from combat.totems import ELEMENT_LABELS
+            self.message_log.append(f"{actor.name} knows no {ELEMENT_LABELS[element]} totems yet.")
+            self._totem_picker = None
+            return
+        W, H = 210, 30
+        rows = []
+        top = min(rect.bottom - H * len(options), SCREEN_HEIGHT - 10 - H * len(options))
+        for i, (tid, _ab) in enumerate(options):
+            rows.append((pygame.Rect(rect.left - W - 6, top + i * H, W, H), tid))
+        self._totem_picker = (element, rows)
+
+    def _click_totem_bar(self, actor, pos, button):
+        """True if the click landed on the totem bar or its picker. Left click casts the slot's totem (the normal
+        targeting flow, so it costs the turn like any cast); right click opens the picker."""
+        if self._totem_picker is not None:
+            element, rows = self._totem_picker
+            for rect, tid in rows:
+                if rect.collidepoint(pos):
+                    ok, _msg = actor.set_totem(tid)
+                    ab = actor.ability_book.get_ability(tid)
+                    if ok and ab is not None:
+                        self.message_log.append(f"{actor.name}'s {element} slot: {ab.name}.")
+                    self._totem_picker = None
+                    return True
+            self._totem_picker = None
+            if not any(r.collidepoint(pos) for r in self.totem_positions.values()):
+                return False
+        for element, rect in self.totem_positions.items():
+            if not rect.collidepoint(pos):
+                continue
+            tid = actor.totem_loadout.get(element)
+            if button == 3 or not tid:
+                self._open_totem_picker(actor, element)
+                return True
+            ab = actor.ability_book.get_ability(tid)
+            if ab is None:
+                return True
+            self._enter_targeting_mode(tid, f"totem:{element}", ab, actor)
+            return True
+        return False
+
+    def _draw_totem_bar(self, screen, actor):
+        """Each element's slot: the totem down right now and its turns left, or the slotted one waiting to be cast."""
+        if not self._has_totems(actor):
+            return
+        from combat.totems import ELEMENT_COLORS, ELEMENT_LABELS
+        active = getattr(actor, "active_totems", {}) or {}
+        for element, rect in self.totem_positions.items():
+            colour = ELEMENT_COLORS[element]
+            down = active.get(element)
+            tid = down["id"] if down else actor.totem_loadout.get(element)
+            ab = actor.ability_book.get_ability(tid) if tid else None
+            bg = tuple(int(c * 0.35) for c in colour) if down else (24, 24, 30)
+            pygame.draw.rect(screen, bg, rect, border_radius=3)
+            pygame.draw.rect(screen, colour if down else (90, 90, 100), rect, 2 if down else 1, border_radius=3)
+            pygame.draw.rect(screen, colour, (rect.x, rect.y, 5, rect.h), border_top_left_radius=3,
+                             border_bottom_left_radius=3)
+            x = rect.x + 9
+            if ab is not None:
+                icon = self._ability_icon(ab, rect.h - 8)
+                if icon is not None:
+                    screen.blit(icon, (x, rect.y + 4))
+                    x += rect.h - 4
+            name = ab.name.replace(" Totem", "") if ab is not None else f"{ELEMENT_LABELS[element]}: none"
+            self.renderer.draw_text(screen, name[:16], (x, rect.y + 3), font_size=13,
+                                    color=COLOR_WHITE if ab is not None else (130, 130, 140))
+            if down:
+                sub, sub_col = f"{down['turns']} turn{'s' if down['turns'] != 1 else ''} left", COLOR_GOLD
+            elif ab is not None and not ab.is_available():
+                sub, sub_col = f"cooldown {ab.turns_remaining}", COLOR_RED
+            elif ab is not None:
+                sub, sub_col = "click to drop", (150, 200, 150)
+            else:
+                sub, sub_col = "right-click to choose", (130, 130, 140)
+            self.renderer.draw_text(screen, sub, (x, rect.y + 19), font_size=11, color=sub_col)
+        if self._totem_picker is not None:
+            element, rows = self._totem_picker
+            colour = ELEMENT_COLORS[element]
+            for rect, tid in rows:
+                ab = actor.ability_book.get_ability(tid)
+                chosen = actor.totem_loadout.get(element) == tid
+                pygame.draw.rect(screen, (50, 42, 18) if chosen else (22, 22, 30), rect)
+                pygame.draw.rect(screen, COLOR_GOLD if chosen else colour, rect, 1)
+                icon = self._ability_icon(ab, rect.h - 6) if ab is not None else None
+                tx = rect.x + 6
+                if icon is not None:
+                    screen.blit(icon, (tx, rect.y + 3))
+                    tx += rect.h
+                self.renderer.draw_text(screen, ab.name if ab is not None else tid, (tx, rect.y + 7), font_size=13,
+                                        color=COLOR_GOLD if chosen else COLOR_WHITE)
+
     def _init_combat(self):
         """Initialize combat when entering screen."""
         # A hover from the last fight isn't a hover in this one: its tooltip stayed up over the new bar until the
@@ -378,6 +501,16 @@ class CombatScreen(BaseScreen):
                         break
                 if hit:
                     break
+            # the totem bar and its picker say what each totem does on hover too
+            if self.hovered_ability is None and self._has_totems(actor):
+                spots = [(r, actor.totem_loadout.get(el) or (actor.active_totems.get(el) or {}).get("id"))
+                         for el, r in self.totem_positions.items()]
+                if self._totem_picker is not None:
+                    spots = list(self._totem_picker[1]) + spots
+                for r, tid in spots:
+                    if tid and r.collidepoint(event.pos):
+                        self.hovered_ability = actor.ability_book.get_ability(tid)
+                        break
 
         if event.type == pygame.MOUSEWHEEL and self._log_rect is not None \
                 and self._log_rect.collidepoint(getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()):
@@ -454,6 +587,11 @@ class CombatScreen(BaseScreen):
                 if rect.collidepoint(mouse_pos):
                     self._do_action(action)
                     return
+
+            # The totem bar (and its picker) before the hotbar: the picker can sit over other buttons.
+            _acting = self._acting_member()
+            if self._has_totems(_acting) and self._click_totem_bar(_acting, mouse_pos, getattr(event, "button", 1)):
+                return
 
             # Check hotbar clicks
             for i, rect in enumerate(self.hotbar_positions):
@@ -2056,6 +2194,7 @@ class CombatScreen(BaseScreen):
                 pygame.draw.rect(screen, (90, 80, 60), rect, 1)
 
         self._draw_stance_selector(screen, player)
+        self._draw_totem_bar(screen, player)
         self._draw_action_buttons(screen)
 
         # Real hover tooltip for hotbar abilities - per Kyle's ask, same

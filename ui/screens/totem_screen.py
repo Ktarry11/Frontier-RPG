@@ -38,8 +38,20 @@ class TotemScreen(BaseScreen):
                     return
 
     def _back(self):
+        """Back to wherever this was opened from: the character sheet's button, or the overworld's G key."""
         from core.game_states import GameState
-        self.state_manager.transition_to(GameState.OVERWORLD)
+        back = getattr(self, "return_state", None) or GameState.OVERWORLD
+        self.return_state = None
+        self.state_manager.transition_to(back)
+
+    @staticmethod
+    def _icon(ability, size):
+        """The ability's icon, the same art the combat bar and hotbar use."""
+        try:
+            from ui.screens.combat_screen import CombatScreen
+            return CombatScreen._ability_icon(CombatScreen, ability, size)
+        except Exception:                                       # noqa: BLE001
+            return None
 
     def _pick(self, totem_ability_id):
         if self.character is None:
@@ -51,10 +63,12 @@ class TotemScreen(BaseScreen):
         char = self.character or getattr(self.state_manager, "player", None)
 
         self.renderer.draw_text(screen, "Totem Loadout", (40, 30), size="large", color=COLOR_GOLD)
-        self.renderer.draw_text(screen, "ESC to go back - select one totem per element",
-                                (40, 65), font_size=14, color=COLOR_DARK_GRAY)
+        self.renderer.draw_text(screen, "Pick one totem for each element. In a fight, the totem bar on the right drops "
+                                "a slot's totem, and Call of the Ancestors drops them all at once. ESC to go back.",
+                                (40, 70), font_size=14, color=(185, 185, 195))
 
-        if char is None or char.char_class != "Shaman":
+        from core.class_names import class_key
+        if char is None or class_key(char.char_class) != "shaman":
             self.renderer.draw_text(screen, "Only Shaman have totems.", (40, 100), color=COLOR_RED)
             return
 
@@ -76,7 +90,7 @@ class TotemScreen(BaseScreen):
                 ability = char.ability_book.get_ability(totem_id) if hasattr(char, "ability_book") else None
                 if ability is None:
                     continue
-                rect = pygame.Rect(x, y, col_w - 15, 50)
+                rect = pygame.Rect(x, y, col_w - 15, 66)
                 is_learned = getattr(ability, "is_learned", True)
                 is_selected = char.totem_loadout.get(element) == totem_id
 
@@ -91,30 +105,41 @@ class TotemScreen(BaseScreen):
                 pygame.draw.rect(screen, border, rect, 2 if is_selected else 1)
 
                 name_color = COLOR_WHITE if is_learned else (100, 100, 100)
-                self.renderer.draw_text(screen, ability.name, (rect.x + 8, rect.y + 6),
+                tx = rect.x + 8
+                icon = self._icon(ability, 40)
+                if icon is not None:
+                    if not is_learned:
+                        icon = icon.copy()
+                        icon.set_alpha(90)
+                    screen.blit(icon, (rect.x + 6, rect.y + 6))
+                    tx = rect.x + 52
+                self.renderer.draw_text(screen, ability.name, (tx, rect.y + 6),
                                         color=name_color, font_size=13)
+                what = (ability.description or "").split(". ", 1)[-1].rstrip(".")
+                self.renderer.draw_text(screen, what[:44] + ("..." if len(what) > 44 else ""),
+                                        (rect.x + 8, rect.y + 48), color=(150, 150, 160), font_size=11)
 
                 if is_learned:
                     lvl_text = "Selected" if is_selected else "Select"
                     lvl_color = COLOR_GOLD if is_selected else COLOR_GREEN
-                    self.renderer.draw_text(screen, lvl_text, (rect.x + 8, rect.y + 28),
+                    self.renderer.draw_text(screen, lvl_text, (tx, rect.y + 26),
                                             color=lvl_color, font_size=12)
                     self._row_rects.append((rect, lambda t=totem_id: self._pick(t)))
                 else:
                     lvl = ability.ranks[0]["level_req"] if ability.ranks else "?"
-                    self.renderer.draw_text(screen, f"Req. level {lvl}", (rect.x + 8, rect.y + 28),
+                    self.renderer.draw_text(screen, f"Req. level {lvl}", (tx, rect.y + 26),
                                             color=COLOR_RED, font_size=12)
 
-                y += 58
+                y += 74
 
         # Show the Call ability's readiness at the bottom
         call_ability = char.ability_book.get_ability("shaman_call_of_ancestors") if hasattr(char, "ability_book") else None
         if call_ability and getattr(call_ability, "is_learned", False):
             slotted = len(char.totem_loadout)
             self.renderer.draw_text(
-                screen, f"Call of the Ancestors ready - {slotted}/4 totems slotted",
+                screen, f"Call of the Ancestors is ready, with {slotted} of 4 totems slotted.",
                 (40, SCREEN_HEIGHT - 50), color=COLOR_GREEN, font_size=16)
         else:
             self.renderer.draw_text(
-                screen, "Call of the Ancestors not yet learned - totems must be cast individually.",
-                (40, SCREEN_HEIGHT - 50), color=COLOR_DARK_GRAY, font_size=14)
+                screen, "Call of the Ancestors isn't learned yet, so each totem is cast on its own for now.",
+                (40, SCREEN_HEIGHT - 50), color=(170, 170, 180), font_size=14)

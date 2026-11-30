@@ -2756,8 +2756,24 @@ class Ability:
         """Check if ability is off cooldown."""
         return self.turns_remaining <= 0
     
-    def use(self, caster, target=None, party=None, in_combat=True, free=False,
-            engine=None):
+    def use(self, caster, target=None, party=None, in_combat=True, free=False, engine=None):
+        """Use the ability (see _use_core). A totem that lands also takes its element's place on the caster's totem
+        bar (combat/totems.py), whether it was cast on its own or by Call of the Ancestors."""
+        result = self._use_core(caster, target, party=party, in_combat=in_combat, free=free, engine=engine)
+        try:
+            ok = result[0] if isinstance(result, tuple) else bool(result)
+        except Exception:                                       # noqa: BLE001
+            ok = False
+        if ok and in_combat:
+            from combat import totems
+            if totems.element_of(self.ability_id):
+                replaced = totems.record_cast(caster, self, engine=engine, party=party)
+                if replaced and isinstance(result, tuple) and len(result) == 2 and isinstance(result[1], str):
+                    result = (result[0], f"{result[1]} ({replaced} is replaced.)")
+        return result
+
+    def _use_core(self, caster, target=None, party=None, in_combat=True, free=False,
+                  engine=None):
         """Use the ability. Returns success and message.
 
         `party` is an optional list of the caster's living allies, supplied
@@ -5466,8 +5482,8 @@ class Ability:
                         f"({mod_text})!")
             who = recipients[0]
             if who is caster:
-                return f"{caster.name} gains {self.name} ({mod_text})!"
-            return f"{caster.name} grants {who.name} {self.name} ({mod_text})!"
+                return f"{caster.name} gains {self.name} ({mod_text})!" if mod_text else f"{caster.name} gains {self.name}!"
+            return f"{caster.name} grants {who.name} {self.name} ({mod_text})!" if mod_text else f"{caster.name} grants {who.name} {self.name}!"
 
         elif self.effect_type == "debuff":
             # Temporary enemy debuff. Values in stat_mods should be NEGATIVE.

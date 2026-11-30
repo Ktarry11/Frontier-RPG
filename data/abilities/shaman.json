@@ -845,7 +845,7 @@
       "stat_mods": {
         "spirit": 4
       },
-      "description": "Calls the tides to restore your focus, increasing your Spirit for a short time.",
+      "description": "Water totem. Calls the tides to restore your focus, increasing your party's Spirit for a short time.",
       "ranks": [
         {
           "rank": 1,
@@ -1120,7 +1120,7 @@
       "stat_mods": {
         "mp5": 4
       },
-      "description": "A totem that increases your party's mana per turn.",
+      "description": "Water totem. Increases your party's mana per turn.",
       "ranks": [
         {
           "rank": 1,
@@ -1763,7 +1763,7 @@
       "stat_mods": {
         "armor": 200
       },
-      "description": "Earth totem. Shields the caster, absorbing a burst of damage.",
+      "description": "Earth totem. Hardens the stone around you, sharply raising your Armor for a short time.",
       "ranks": [
         {
           "rank": 1,
@@ -2079,7 +2079,7 @@
       "stat_mods": {
         "fire_resistance": 12
       },
-      "description": "Fire totem. Grants your party a large Fire resistance bonus.",
+      "description": "Water totem. Grants your party a large Fire resistance bonus.",
       "_design_note": "Fire totem. Grants your party a large Fire resistance bonus. PLACEHOLDER: real WOTLK totems are placed, persistent objects with a range check - no totem-placement system exists here, so this instantly buffs the whole party instead, matching the same simplification every other party totem uses.",
       "exclusive_group": "shaman_totem_water",
       "_source": "Element slot 'water' added 6 Nov 2026 as exclusive_group 'shaman_totem_water', giving the real one-totem-per-element rule. Enforcement is per-target (status_effects.py:717), so it holds against same-element totems that land on the same side - see tools/fix_shaman_totems.py for the two documented leaks.",
@@ -2128,7 +2128,7 @@
       "stat_mods": {
         "frost_resistance": 12
       },
-      "description": "Frost totem. Grants your party a large Frost resistance bonus.",
+      "description": "Fire totem. Grants your party a large Frost resistance bonus.",
       "_design_note": "Frost totem. Grants your party a large Frost resistance bonus. PLACEHOLDER: real WOTLK totems are placed, persistent objects with a range check - no totem-placement system exists here, so this instantly buffs the whole party instead, matching the same simplification every other party totem uses.",
       "exclusive_group": "shaman_totem_fire",
       "_source": "Element slot 'fire' added 6 Nov 2026 as exclusive_group 'shaman_totem_fire', giving the real one-totem-per-element rule. Enforcement is per-target (status_effects.py:717), so it holds against same-element totems that land on the same side - see tools/fix_shaman_totems.py for the two documented leaks.",
@@ -2177,7 +2177,7 @@
       "stat_mods": {
         "nature_resistance": 12
       },
-      "description": "Earth totem. Grants your party a large Nature resistance bonus.",
+      "description": "Air totem. Grants your party a large Nature resistance bonus.",
       "_design_note": "Earth totem. Grants your party a large Nature resistance bonus. PLACEHOLDER: real WOTLK totems are placed, persistent objects with a range check - no totem-placement system exists here, so this instantly buffs the whole party instead, matching the same simplification every other party totem uses.",
       "exclusive_group": "shaman_totem_air",
       "_source": "Element slot 'air' added 6 Nov 2026 as exclusive_group 'shaman_totem_air', giving the real one-totem-per-element rule. Enforcement is per-target (status_effects.py:717), so it holds against same-element totems that land on the same side - see tools/fix_shaman_totems.py for the two documented leaks.",
