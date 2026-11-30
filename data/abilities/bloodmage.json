@@ -2906,6 +2906,35 @@
       ],
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "bloodmage_blood_summons",
+      "name": "Blood Summons",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Calls to the blood in the target's veins, and it can think of nothing but you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "specs": [
+        "bloodmage_eternal"
+      ],
+      "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
     }
   ]
 }

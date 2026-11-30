@@ -1921,6 +1921,35 @@
       "stat_mods": {},
       "icon_id": null,
       "_source": "28 Nov 2026, Kyle: 'Ensure skills and spells are fleshed out for the new classes'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line."
+    },
+    {
+      "ability_id": "templar_oath_of_challenge",
+      "name": "Oath of Challenge",
+      "resource_type": "combo",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Swears an oath against the target, and it answers by attacking you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "specs": [
+        "templar_oathkeeper"
+      ],
+      "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
     }
   ]
 }

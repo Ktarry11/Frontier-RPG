@@ -1971,6 +1971,35 @@
       "buff_scope": "combat",
       "cast_speed": "instant",
       "_source": "28 Nov 2026, Kyle: 'It's a very limited class before lvl 10.' CoA's class curse (coa-preservation-data: fire damage taken and fire crit chance +3%), as magic damage taken here, given at level 2."
+    },
+    {
+      "ability_id": "knight_of_xoroth_dread_challenge",
+      "name": "Dread Challenge",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "A challenge in the voice of the pit. The target turns on you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "specs": [
+        "knight_of_xoroth_defiance"
+      ],
+      "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
     }
   ]
 }

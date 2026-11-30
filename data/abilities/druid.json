@@ -1672,6 +1672,39 @@
       "_tuning": [
         "16 Nov 2026, support pass: added so this healer can cleanse a party member (tools/add_missing_cleanses.py)"
       ]
+    },
+    {
+      "ability_id": "druid_growl",
+      "name": "Growl",
+      "resource_type": "rage",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Taunts the target to attack you. Bear Form only.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "specs": [
+        "druid_feral"
+      ],
+      "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back).",
+      "requires_form": [
+        "bear",
+        "dire_bear"
+      ]
     }
   ]
 }

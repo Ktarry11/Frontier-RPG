@@ -56,6 +56,79 @@ BOSSES = [("Ragefire Chasm", "Taragaman the Hungerer", 15), ("Ragefire Chasm", "
 
 BUFFS = True
 CONSUMABLES = False
+#: How the party plays (29 Nov 2026, tools/sim_endgame.py; Kyle: "not being an idiot and using CC should matter"):
+#:   careless  no crowd control, no potions: the rotation, heals and defensives
+#:   plain     the old behaviour: a stun goes out whenever one is ready, no potions
+#:   smart     reads the fight: interrupts a boss's wind-up (combat/windup.py) with a stun, silence or kick, stuns
+#:             trash freely but saves its stuns on a boss for the wind-up, drinks a health potion under 35% and a
+#:             mana potion under 20%
+POLICY = "plain"
+POTION_EVERY = 6
+
+
+def interrupts_of(char):
+    """The abilities that break a wind-up (a stun, a silence or a kick), cheapest cooldown first."""
+    from combat.windup import breaks
+    from combat.status_effects import StatusEffect, EffectType
+    out = []
+    for a in char.get_learned_abilities():
+        mods = getattr(a, "stat_mods", None) or {}
+        if getattr(a, "target_type", "enemy") not in (None, "enemy", "single_enemy", "enemy_aoe", "all_enemies"):
+            continue
+        if (getattr(a, "is_stun", False) or mods.get("silenced") or mods.get("hit_chance_spell", 0) <= -50):
+            out.append(a)
+    return sorted(out, key=lambda a: getattr(a, "cooldown", 0) or 0)
+
+
+_POTIONS = {}
+
+
+def best_potion(kind, level):
+    if (kind, level) in _POTIONS:
+        return _POTIONS[(kind, level)]
+    from entities.consumable_manager import get_consumable_manager
+    cm = get_consumable_manager()
+    best = None
+    for cid in cm.get_all_consumable_ids():
+        c = cm.get_consumable(cid)
+        if c is None or c.consumable_type != kind:
+            continue
+        if c is None or (getattr(c, "required_level", 0) or 0) > level:
+            continue
+        if best is None or c.restore_amount(level) > best.restore_amount(level):
+            best = c
+    _POTIONS[(kind, level)] = best
+    return best
+
+
+def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns):
+    """The smart player's extras before its ordinary turn. True if it spent the turn."""
+    from combat.windup import winding
+    hp = actor.current_health / max(1, actor.health)
+    if turns - potion_turn.get(id(actor), -99) >= POTION_EVERY:
+        kind = "health_potion" if hp < 0.35 else (
+            "mana_potion" if getattr(actor, "mana", 0) and actor.current_mana / max(1, actor.mana) < 0.2 else None)
+        if kind:
+            pot = best_potion(kind, actor.level)
+            if pot is not None:
+                pot.quantity = 5
+                if pot.use(actor, []):
+                    potion_turn[id(actor)] = turns
+    foes = engine.living_enemies() if hasattr(engine, "living_enemies") else [e for e in enemies if e.is_alive()]
+    # the tank takes back whatever has walked off it (tools/add_tank_taunts.py)
+    if getattr(actor, "_sim_role", None) == "tank":
+        for foe in foes:
+            if getattr(engine, "_aggro", {}).get(foe) not in (None, actor):
+                for a in actor.get_learned_abilities():
+                    if (getattr(a, "stat_mods", None) or {}).get("taunt"):
+                        if engine.execute_ability(actor, a.ability_id, foe)[0]:
+                            return True
+    for foe in foes:
+        if winding(foe):
+            for a in ints:
+                if engine.execute_ability(actor, a.ability_id, foe)[0]:
+                    return True
+    return False
 #: what each role wants from an elixir, food or oil (--consumables: "what do professions add?")
 ROLE_STATS = {"tank": ("stamina", "armor", "defense", "dodge", "parry", "block", "strength", "agility"),
               "healer": ("healing_power", "intellect", "spirit", "mp5", "spell_power"),
@@ -65,23 +138,49 @@ ROLE_STATS = {"tank": ("stamina", "armor", "defense", "dodge", "parry", "block",
                          "holy_spell_power")}
 
 
-def use_consumables(c, role):
-    """The best elixir in each slot, food and a weapon oil for this character's role and level."""
-    from entities.consumable_manager import get_consumable_manager
+#: How much each point of a consumable's stat is worth to a role (29 Nov 2026). The first version summed every stat
+#: at 1, so a tank drank the +110 Attack Power flask over stamina and a Hunter, filed as "ranged dps", took the caster
+#: elixirs: +103 spell power and 28 attack power, measured. Rough Classic stat weights: a point of a primary stat is
+#: worth about two of attack or spell power.
+WEIGHTS = {
+    "tank": {"stamina": 4, "armor": 0.3, "defense": 3, "dodge": 20, "parry": 20, "block": 15, "hp5": 2,
+             "strength": 1, "agility": 1.5, "attack_power": 0.2},
+    "healer": {"healing_power": 1, "intellect": 1.5, "spirit": 1, "mp5": 3, "spell_power": 0.6, "stamina": 0.5},
+    "physical": {"attack_power": 1, "strength": 2, "agility": 2.2, "crit_chance_physical": 25, "hit_rating": 2,
+                 "stamina": 0.5},
+    "caster": {"spell_power": 1, "intellect": 1, "crit_chance_spell": 25, "fire_spell_power": 0.9,
+               "frost_spell_power": 0.9, "shadow_spell_power": 0.9, "nature_spell_power": 0.9,
+               "arcane_spell_power": 0.9, "holy_spell_power": 0.9, "stamina": 0.5},
+}
+
+
+def consumable_weights(c, role):
     import sim_matrix as M
+    from entities.spec_gear import profile
+    spec = getattr(c, "_matrix_spec", "")
+    real = M.real_role(spec, role)
+    if real in ("tank", "healer"):
+        return WEIGHTS[real]
+    template = (profile(spec) or {}).get("stat_template", "")
+    return WEIGHTS["caster" if "caster" in template or template.startswith("int") else "physical"]
+
+
+def use_consumables(c, role):
+    """The best elixir in each slot (battle, guardian, oil), the best meal and the best drink for this character's
+    role and level. Meals and drinks count (151 meals and 45 drinks carry a buff_category; only the 8 'food' items
+    used to)."""
+    from entities.consumable_manager import get_consumable_manager
     cm = get_consumable_manager()
-    real = M.real_role(getattr(c, "_matrix_spec", ""), role)
-    want = ROLE_STATS["tank" if real == "tank" else "healer" if real == "healer"
-                      else "melee" if real == "melee_dps" else "caster"]
+    w = consumable_weights(c, role)
     best = {}
     for cid in cm.get_all_consumable_ids():
         cons = cm.get_consumable(cid)
         cat = getattr(cons, "buff_category", None)
-        if cons is None or cons.consumable_type not in ("elixir", "food") or not cat:
+        if cons is None or cons.consumable_type not in ("elixir", "food", "meal", "drink") or not cat:
             continue
         if (cons.required_level or 1) > c.level:
             continue
-        score = sum(v for k, v in (cons.stat_bonuses or {}).items() if k in want and isinstance(v, (int, float)))
+        score = sum(v * w.get(k, 0) for k, v in (cons.stat_bonuses or {}).items() if isinstance(v, (int, float)))
         if score > best.get(cat, (0, None))[0]:
             best[cat] = (score, cons)
     for cat, (_sc, cons) in best.items():
@@ -90,6 +189,7 @@ def use_consumables(c, role):
         except Exception:                                       # noqa: BLE001
             pass
     c._recalculate_derived_stats()
+    return {cat: cons.consumable_id if hasattr(cons, "consumable_id") else cons.name for cat, (_s, cons) in best.items()}
 
 
 def quiet():
@@ -111,9 +211,39 @@ def make(spec, role, level, tier, gen):
     return c
 
 
+def posture(chars, engine):
+    """Each tank into its tank posture. Run before the buffs and again after them: a caster buff (Mark of the Wild)
+    drops a Druid out of Bear Form, so a real player buffs first and shifts last."""
+    # THE TANK'S POSTURE, ALWAYS (29 Nov 2026). Defensive Stance, Righteous Fury and the other tank toggles
+    # (combat/tank_stance.py) are how a tank holds threat (x3), not an optional buff, and nothing here ever put them
+    # up: precast_stances only casts effect_type "buff" in an exclusive group, and a Warrior's stance is
+    # Character.set_stance, not an ability. Every group sim until today had its tank in Battle Stance, so a buffed
+    # Hunter (Hawk + Trueshot) pulled the boss and the "buffed" party lost more than the unbuffed one.
+    with quiet():
+        for c in chars:
+            if getattr(c, "_sim_role", None) != "tank":
+                continue
+            if getattr(c, "current_stance", None) is not None:
+                c.set_stance("defensive", free=True)
+            from combat.tank_stance import TANK_FORMS
+            if getattr(c, "current_form", None) not in TANK_FORMS:
+                forms = [a for a in c.get_learned_abilities() if getattr(a, "shapeshift_form_id", None) in TANK_FORMS]
+                forms.sort(key=lambda a: a.shapeshift_form_id != "dire_bear")
+                for a in forms[:1]:
+                    a.turns_remaining = 0
+                    engine.execute_ability(c, a.ability_id, c)
+                    a.turns_remaining = 0
+            for a in c.get_learned_abilities():
+                if getattr(a, "effect_type", "") == "tank_stance" and not getattr(c, "tank_stance", None):
+                    a.turns_remaining = 0
+                    engine.execute_ability(c, a.ability_id, c)
+                    a.turns_remaining = 0
+
+
 def prepull(chars, engine):
     """Stances, aspects, forms, then every long party buff anyone carries, on everyone, before the pull."""
     import sim_role_balance as R
+    posture(chars, engine)
     if not BUFFS:
         return
     with quiet():
@@ -133,14 +263,41 @@ def prepull(chars, engine):
         if CONSUMABLES:
             for c in chars:
                 use_consumables(c, getattr(c, "_sim_role", "dps"))
+    posture(chars, engine)
+    with quiet():
         for c in chars:
             c.current_health = c.health
             if getattr(c, "mana", 0):
                 c.current_mana = c.mana
 
 
+_PARTY_TARGETING = []
+
+
+def party_targeting():
+    """Aim party-wide abilities at the whole party, as the combat screen does (ui/screens/combat_screen.py hands a
+    "party" ability every living ally). The sim called execute_ability with one character, and Ability._recipients
+    falls back to the caster when it isn't given a list, so until 29 Nov 2026 every group sim had Fortitude,
+    Commanding Shout and Arcane Intellect buffing only their caster and Prayer of Healing healing only the priest."""
+    if _PARTY_TARGETING:
+        return
+    from combat.combat_engine import CombatEngine
+    real = CombatEngine.execute_ability
+
+    def execute_ability(self, actor, ability_id, target):
+        if not isinstance(target, (list, tuple)):
+            book = getattr(actor, "ability_book", None)
+            ab = book.get_ability(ability_id) if book is not None and hasattr(book, "get_ability") else None
+            if ab is not None and getattr(ab, "target_type", None) == "party" and self.is_ally(actor):
+                target = self.living_allies() or [actor]
+        return real(self, actor, ability_id, target)
+    CombatEngine.execute_ability = execute_ability
+    _PARTY_TARGETING.append(real)
+
+
 def fight(chars, roles, enemies):
     """One fight to its end -> (won, deaths, turns, {name: hp fraction})."""
+    party_targeting()
     from combat.combat_engine import CombatEngine
     from entities.party import Party
     from tools.sim_class_balance import plan
@@ -173,6 +330,8 @@ def fight(chars, roles, enemies):
     tools_of = {id(c): mana_tools(c) for c in chars}
     turns = 0
     last_def = {}
+    ints = {id(c): interrupts_of(c) for c in chars}
+    potion_turn = {}
     for _ in range(MAX_TICKS):
         with quiet():
             engine.update(TICK)
@@ -200,7 +359,11 @@ def fight(chars, roles, enemies):
         threshold = 0.8 if healer else 0.45
         acted = False
         with quiet():
-            if heals and hurt.current_health / max(1, hurt.health) < threshold and (healer or hurt is actor):
+            if POLICY == "smart":
+                acted = smart_move(actor, engine, chars, enemies, ints[id(actor)], potion_turn, turns)
+            if acted:
+                pass
+            elif heals and hurt.current_health / max(1, hurt.health) < threshold and (healer or hurt is actor):
                 for h in heals:
                     if engine.execute_ability(actor, h.ability_id, hurt)[0]:
                         acted = True
@@ -227,6 +390,8 @@ def fight(chars, roles, enemies):
                 live = {getattr(fx, "effect_id", None) for fx in foes[0]._effects()} if hasattr(foes[0], "_effects") else set()
                 from tools.sim_class_balance import stun_now
                 st = stun_now(attacks, foes[0])
+                if POLICY == "careless" or (POLICY == "smart" and getattr(foes[0], "is_boss", False)):
+                    st = None
                 if st is not None and engine.execute_ability(actor, st.ability_id, foes[0])[0]:
                     acted = True
                 for a in ([] if acted else attacks):
