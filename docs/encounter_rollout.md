@@ -62,12 +62,12 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 
 | Batch | Levels | Dungeons | Status |
 |---|---|---|---|
-| Pilot | 18-24, 56-58 | The Broodspiral, The Meridian Athenaeum, The Gravity Foundry | Done 29 Nov, awaiting playtest |
+| Pilot | 18-24, 56-58 | The Broodspiral, The Meridian Athenaeum, The Gravity Foundry | Done 29 Nov, awaiting playtest; re-sim after batch 1's set-damage armour fix (its physical mechanics now land at full size) and add OWNS where its kits share names |
 | 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Built 29 Nov; normal tuned, heroic needs a second pass |
 | 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Not started |
 | 3 | 34-52 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Not started |
 | 4 | 51-58 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (both halls) | Not started |
-| 5 | 57-60 | Stratholme (three parts), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
+| 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
 
 Each batch: design, build, `qa_endgame` coverage, sim (careless vs smart, normal and heroic), this ledger, commit, push.
 
