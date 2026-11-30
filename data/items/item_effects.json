@@ -60,7 +60,7 @@
           },
           "on_target": false
         },
-        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 21 attack power for 3 turns."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to grant 21 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -91,7 +91,7 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 90,
-        "describe": "When you are hit, you have a chance to heal for 174."
+        "describe": "When you are hit, you have a chance to heal for 90."
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -152,7 +152,7 @@
         "chance": 12,
         "icd": 3,
         "damage_flat": 62,
-        "describe": "Your weapon strikes have a chance to deal 120 extra damage."
+        "describe": "Your weapon strikes have a chance to deal 62 extra damage."
       },
       "slot": "trinket",
       "kind": "swing_dmg"
@@ -210,7 +210,7 @@
           },
           "on_target": false
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 22 spell power for 3 turns."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to grant 22 spell power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -336,7 +336,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to give back 3% of your mana."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -367,7 +367,7 @@
           },
           "on_target": false
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to grant 24 healing power for 3 turns."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to grant 24 healing power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -430,7 +430,7 @@
           },
           "on_target": false
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to grant 24 healing power for 3 turns."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to grant 24 healing power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -453,7 +453,7 @@
           "pct": 0.25,
           "max_targets": 3
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to also heal up to three other allies for a quarter as much."
       },
       "slot": "ranged",
       "kind": "relic_splash"
@@ -478,7 +478,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to give back 3% of your mana."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -530,7 +530,7 @@
             "templar_testament_of_faith"
           ]
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to finish the cooldown on Holy Shock, Daybreak and Testament of Faith."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to finish the cooldown on Holy Shock, Daybreak and Testament of Faith."
       },
       "slot": "ranged",
       "kind": "relic_reset"
@@ -545,7 +545,7 @@
           "druid_mangle"
         ],
         "heal_flat": 105,
-        "describe": "Maul and Mangle have a chance to heal you for 211."
+        "describe": "Maul and Mangle have a chance to heal you for 105."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -589,7 +589,7 @@
           },
           "on_target": false
         },
-        "describe": "Your Shocks and Primal Rush have a chance to grant 21 spell power for 3 turns."
+        "describe": "Earth Shock, Flame Shock, Frost Shock and Primal Rush have a chance to grant 21 spell power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -636,7 +636,7 @@
           },
           "on_target": false
         },
-        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to grant 25 attack power for 3 turns."
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to grant 25 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -695,7 +695,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to give back 3% of your mana."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -755,7 +755,7 @@
           "pct": 0.25,
           "max_targets": 3
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to also heal up to three other allies for a quarter as much."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to also heal up to three other allies for a quarter as much."
       },
       "slot": "ranged",
       "kind": "relic_splash"
@@ -783,7 +783,7 @@
           },
           "on_target": false
         },
-        "describe": "Stormstrike and your primal strikes have a chance to grant 22 attack power for 3 turns."
+        "describe": "Stormstrike, Wildclaw, Seismic Crash, Totemic Smash, Raptor Talons and Wildaxe have a chance to grant 22 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -812,7 +812,7 @@
           },
           "on_target": false
         },
-        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 22 attack power for 3 turns."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to grant 22 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -830,7 +830,7 @@
           "druid_ferocious_bite"
         ],
         "damage_flat": 71,
-        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to deal 147 extra damage."
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to deal 71 extra damage."
       },
       "slot": "ranged",
       "kind": "relic_dmg"
@@ -952,7 +952,7 @@
           },
           "on_target": false
         },
-        "describe": "Your threat spells (Avenger's Shield, Consecration, Sunslam and the like) have a chance to grant 320 armor for 3 turns."
+        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to grant 320 armor for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -963,7 +963,7 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 120,
-        "describe": "When you are hit, you have a chance to heal for 255."
+        "describe": "When you are hit, you have a chance to heal for 120."
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -1003,7 +1003,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to give back 3% of your mana."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -1094,7 +1094,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to give back 3% of your mana."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -1105,7 +1105,7 @@
         "chance": 12,
         "icd": 3,
         "damage_flat": 82,
-        "describe": "Your weapon strikes have a chance to deal 176 extra damage."
+        "describe": "Your weapon strikes have a chance to deal 82 extra damage."
       },
       "slot": "trinket",
       "kind": "swing_dmg"
@@ -1125,7 +1125,7 @@
           "templar_sacred_swing"
         ],
         "heal_flat": 145,
-        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to heal you for 316."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to heal you for 145."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1290,7 +1290,7 @@
             "primalist_magma_fissure"
           ]
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to finish the cooldown on Lava Burst and Magma Fissure."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to finish the cooldown on Lava Burst and Magma Fissure."
       },
       "slot": "ranged",
       "kind": "relic_reset"
@@ -1397,7 +1397,7 @@
         "chance": 100,
         "icd": 2,
         "heal_flat": 200,
-        "describe": "Killing an enemy heals you for 492."
+        "describe": "Killing an enemy heals you for 200."
       },
       "slot": "trinket",
       "kind": "kill_heal"
@@ -1456,7 +1456,7 @@
           },
           "on_target": false
         },
-        "describe": "Your heals (Holy Light, Flash of Light, Illumination, Benediction and the like) have a chance to grant 36 healing power for 3 turns."
+        "describe": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of Faith and Mend Ward have a chance to grant 36 healing power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -1518,7 +1518,7 @@
           },
           "on_target": false
         },
-        "describe": "Your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite) have a chance to grant 37 attack power for 3 turns."
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to grant 37 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -1567,7 +1567,7 @@
           },
           "on_target": false
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to grant 38 healing power for 3 turns."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to grant 38 healing power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -1582,7 +1582,7 @@
           "druid_mangle"
         ],
         "heal_flat": 165,
-        "describe": "Maul and Mangle have a chance to heal you for 442."
+        "describe": "Maul and Mangle have a chance to heal you for 165."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1601,7 +1601,7 @@
           "primalist_wildaxe"
         ],
         "damage_flat": 121,
-        "describe": "Stormstrike and your primal strikes have a chance to deal 324 extra damage."
+        "describe": "Stormstrike, Wildclaw, Seismic Crash, Totemic Smash, Raptor Talons and Wildaxe have a chance to deal 121 extra damage."
       },
       "slot": "ranged",
       "kind": "relic_dmg"
@@ -1620,7 +1620,7 @@
           "templar_holy_cleave"
         ],
         "heal_flat": 165,
-        "describe": "Your threat spells (Avenger's Shield, Consecration, Sunslam and the like) have a chance to heal you for 442."
+        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to heal you for 165."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1716,7 +1716,7 @@
           "pct": 0.25,
           "max_targets": 3
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to also heal up to three other allies for a quarter as much."
       },
       "slot": "off_hand",
       "kind": "relic_splash"
@@ -1736,7 +1736,7 @@
           "templar_sacred_swing"
         ],
         "damage_flat": 128,
-        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to deal 362 extra damage."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 128 extra damage."
       },
       "slot": "ranged",
       "kind": "relic_dmg"
@@ -1790,7 +1790,7 @@
           },
           "on_target": false
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 41 spell power for 3 turns."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to grant 41 spell power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -1911,7 +1911,7 @@
         "chance": 12,
         "icd": 3,
         "damage_flat": 128,
-        "describe": "Your weapon strikes have a chance to deal 407 extra damage."
+        "describe": "Your weapon strikes have a chance to deal 128 extra damage."
       },
       "slot": "trinket",
       "kind": "swing_dmg"
@@ -1934,7 +1934,7 @@
           "resource": "mana",
           "pct_max": 0.03
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to give back 3% of your mana."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to give back 3% of your mana."
       },
       "slot": "ranged",
       "kind": "relic_mana"
@@ -1982,7 +1982,7 @@
           },
           "on_target": false
         },
-        "describe": "Your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like) have a chance to grant 46 attack power for 3 turns."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to grant 46 attack power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -2011,7 +2011,7 @@
           },
           "on_target": false
         },
-        "describe": "Your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like) have a chance to grant 46 spell power for 3 turns."
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to grant 46 spell power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"
@@ -2034,7 +2034,7 @@
           "pct": 0.25,
           "max_targets": 3
         },
-        "describe": "Your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like) have a chance to also heal up to three other allies for a quarter as much."
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to also heal up to three other allies for a quarter as much."
       },
       "slot": "ranged",
       "kind": "relic_splash"

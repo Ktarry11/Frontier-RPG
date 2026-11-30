@@ -153,7 +153,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Hurls molten lava that deals heavy fire damage.",
+      "description": "Hurls molten lava at the target for heavy fire damage. Always a critical strike on a target burning with Flame Shock.",
       "ranks": [
         {
           "rank": 1,
@@ -188,7 +188,8 @@
       ],
       "icon_id": null,
       "damage_school": "fire",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "crits_if_target_has": "shaman_flame_shock"
     },
     {
       "ability_id": "shaman_flame_shock",

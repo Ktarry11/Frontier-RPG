@@ -2036,7 +2036,12 @@ class Ability:
         crit_chance = max(0.0, crit_chance - crit_taken_reduction)
 
         # always_crits: "an attack that always critically strikes" (Esteban Ruiz).
-        is_crit = getattr(self, "always_crits", False) or random.uniform(0, 100) < crit_chance
+        # crits_if_target_has: a certain crit on a target carrying that effect - Lava Burst on a target burning with
+        # Flame Shock (Kyle, 30 Nov 2026: "we need to fix lava burst to be proper").
+        _needs = getattr(self, "crits_if_target_has", None)
+        _primed = bool(_needs) and target is not None and hasattr(target, "has_status_effect") and any(
+            target.has_status_effect(e) for e in ([_needs] if isinstance(_needs, str) else _needs))
+        is_crit = getattr(self, "always_crits", False) or _primed or random.uniform(0, 100) < crit_chance
         if not is_crit:
             return False, 1.0
         if school == "healing":
@@ -3381,6 +3386,7 @@ class Ability:
     #: The target takes their next turn at once (Berat Yilmaz, "A Frightened Patient Moves").
     grants_turn = False
     always_crits = False
+    crits_if_target_has = None
     health_buys_mana = False
     #: The caster is stunned for this many of their own turns after the cast (Sondre Haugen,
     #: "Something He Had Not Asked For").
@@ -6360,6 +6366,8 @@ def _ability_from_data(entry):
     for key in ("always_crits", "grants_turn", "health_buys_mana", "swaps_rows", "returns_dispelled_damage", "party_pets", "self_turn"):
         if entry.get(key):
             setattr(ability, key, True)
+    if entry.get("crits_if_target_has"):
+        ability.crits_if_target_has = entry["crits_if_target_has"]
     if isinstance(entry.get("low_health_bonus"), dict):
         ability.low_health_bonus = dict(entry["low_health_bonus"])
     for key in ("high_health_bonus", "consecutive_target_bonus", "per_use_bonus"):
