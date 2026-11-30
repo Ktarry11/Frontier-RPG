@@ -1779,6 +1779,7 @@
     },
     {
       "ability_id": "stormbringer_call_lightning",
+      "icon_id": "stormbringer_call_of_the_lightning",
       "name": "Call Lightning",
       "resource_type": "static",
       "cooldown": 3,
@@ -1832,12 +1833,12 @@
       ],
       "damage_school": "nature",
       "cast_speed": "long",
-      "icon_id": null,
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
       "_resized": "27 Nov 2026: resized against the class's own spells on the authored rank line (Shock is 58 at level 1); first pass had Megawatt Missile at 5x Shock and the Maelstrom out-damaging Frost Mage two to one."
     },
     {
       "ability_id": "stormbringer_body_of_lightning",
+      "icon_id": "stormbringer_ride_the_lightning",
       "name": "Body of Lightning",
       "resource_type": "static",
       "cooldown": 8,
@@ -1856,11 +1857,11 @@
         }
       ],
       "is_instant": true,
-      "icon_id": null,
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line."
     },
     {
       "ability_id": "stormbringer_updraft",
+      "icon_id": "stormbringer_wind_air_flow",
       "name": "Updraft",
       "resource_type": "static",
       "cooldown": 5,
@@ -1897,7 +1898,6 @@
       ],
       "damage_school": "nature",
       "cast_speed": "instant",
-      "icon_id": null,
       "_source": "27 Nov 2026, Kyle: 'fleshing out some of our empty CoA classes'. A CoA Stormbringer spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: its role, cost type and cooldown kept, numbers on our rank line.",
       "_trim": "27 Nov 2026: cooldown 3 -> 5. Measured, the Stormbringer had a big spender or DoT ready every turn; a turn-based kit needs gaps (Kyle: 'don't take EVERYTHING. This is turn based').",
       "_resized": "27 Nov 2026: resized against the class's own spells on the authored rank line (Shock is 58 at level 1); first pass had Megawatt Missile at 5x Shock and the Maelstrom out-damaging Frost Mage two to one."
@@ -1958,7 +1958,6 @@
       },
       "damage_school": "nature",
       "cast_speed": "instant",
-      "icon_id": null,
       "specs": [
         "stormbringer_maelstrom"
       ],
@@ -1994,7 +1993,6 @@
       ],
       "buff_scope": "combat",
       "cast_speed": "instant",
-      "icon_id": null,
       "specs": [
         "stormbringer_maelstrom"
       ],
