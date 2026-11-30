@@ -188,6 +188,54 @@ def build_one(gen, name, slot, kind, atype, ilvl, template):
                   f"suffix that leads with it")
 
 
+#: NO DRIP STATS (Kyle, 30 Nov 2026): "we need to ensure there are no garbage drip stats. this was a problem before
+#: were you'd see shit with like +2 attack power or +1 healing power as a add on to gear". A stat worth less than
+#: this share of the item's stat budget is a drip: it comes off, and what it was worth goes to the item's main stat,
+#: so the item loses nothing but the clutter.
+DRIP_SHARE = 0.15
+#: every epic keeps at least its top stat
+DRIP_KEEP = 1
+#: ... and no stat under these, whatever its share: "+3 mp5" or "+2 spell power" on an epic is a drip on sight
+POWER_STATS = {"attack_power", "spell_power", "healing_power", "fire_spell_power", "frost_spell_power",
+               "shadow_spell_power", "nature_spell_power", "arcane_spell_power", "holy_spell_power"}
+
+
+def drip_floor(stat, item_level):
+    if stat in POWER_STATS:
+        return max(8, item_level // 4)
+    if stat == "mp5":
+        return 4
+    if stat in ("strength", "agility", "intellect", "stamina", "spirit"):
+        return 5
+    if stat == "armor":
+        return 0
+    return 5                                     # ratings: half a percent
+
+
+def dedrip(d, gen):
+    """Strip the drips off an item dict in place. Returns the stats it removed."""
+    costs = gen.stat_budget_costs
+    groups = [d.setdefault("primary_stats", {}), d.setdefault("secondary_stats", {})]
+    stats = [(g, k, v) for g in groups for k, v in g.items() if isinstance(v, (int, float)) and v > 0]
+    if len(stats) <= DRIP_KEEP:
+        return []
+    worth = {(id(g), k): v * costs.get(k, 1.0) for g, k, v in stats}
+    total = sum(worth.values())
+    ranked = sorted(stats, key=lambda s: -worth[(id(s[0]), s[1])])
+    il = int(d.get("item_level") or 0)
+    keep = ranked[:DRIP_KEEP] + [s for s in ranked[DRIP_KEEP:] if worth[(id(s[0]), s[1])] >= DRIP_SHARE * total
+                                 and s[2] >= drip_floor(s[1], il)]
+    drop = [s for s in ranked if s not in keep]
+    if not drop:
+        return []
+    freed = sum(worth[(id(g), k)] for g, k, _v in drop)
+    for g, k, _v in drop:
+        g.pop(k, None)
+    lead_g, lead_k, _lv = ranked[0]
+    lead_g[lead_k] = int(round(lead_g[lead_k] + freed / costs.get(lead_k, 1.0)))
+    return [f"+{v} {k}" for _g, k, v in drop]
+
+
 def check_ranged_slots(rows):
     """A ranged weapon type authored into a melee slot - the regression I
     reintroduced after fixing it once, so the check sits on the table."""
@@ -282,8 +330,8 @@ def main():
         icon = r[7]
         if not icon:
             continue
-        if users.get(icon):
-            problems.append(f"{r[0]}'s icon {icon} is already {sorted(users[icon])[0]}'s")
+        # Kyle, 30 Nov 2026: "we can reuse some of the older art, not every epic needs to be some crazy icon". An
+        # epic may draw art an older non-epic item also uses; two epics still never share one.
         if icon in seen:
             problems.append(f"{r[0]} and {seen[icon]} share the icon {icon}")
         seen[icon] = r[0]
@@ -310,6 +358,7 @@ def main():
            "final_bosses": {b: {"dungeon": d, "chance": ch} for b, (d, ch) in FINAL_BOSSES.items()},
            "world": [], "dungeon": [], "pending": []}
     kept = rolled = 0
+    drips = []
     for key, table in (("world", WORLD), ("dungeon", DUNGEON)):
         for row in table:
             name, slot, kind, atype, ilvl, template, flavour, icon = row[:8]
@@ -330,6 +379,9 @@ def main():
                     apply_mix(d, MIX[name])
                 fit_to_curve(d)
                 rolled += 1
+            dripped = dedrip(d, gen)
+            if dripped:
+                drips.append(f"{name}: {', '.join(dripped)}")
             d["name"] = name
             d["flavor_text"] = flavour
             d["item_id"] = item_id
@@ -355,7 +407,7 @@ def main():
     off = [d["name"] for k in ("world", "dungeon") for d in out[k]
            if (budget_ratio(d) or 1) < 0.65 or (budget_ratio(d) or 1) > 1.45]
     print(f"\n  world {len(out['world'])}, dungeon {len(out['dungeon'])}, pending an icon {len(out.get('pending', []))}")
-    print(f"  kept {kept} unchanged, rolled {rolled} new")
+    print(f"  kept {kept} unchanged, rolled {rolled} new, {len(drips)} cleared of drip stats")
     if off:
         print(f"  off the item curve: {', '.join(off)}")
     print(f"wrote {p.relative_to(ROOT)}")

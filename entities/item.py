@@ -74,7 +74,7 @@ class Item:
                  is_crafted=False, crafting_material=None,
                  upgrade_count=0, upgrade_deltas=None, attachment=None,
                  recipe_id=None, recipe_profession=None, vendor_price=None,
-                 proc=None):
+                 proc=None, use=None):
         self.item_id = item_id
         self.name = name
         self.slot = slot  # e.g. "chest", "main_hand", "ring1", "bag1"-"bag4"
@@ -158,6 +158,11 @@ class Item:
         # hangs it on the wearer as a synthetic effect while the item is equipped. None for
         # every ordinary item. Copied, so two drops of the same item never share one dict.
         self.proc = dict(proc) if proc else None
+        # AN ON-USE (30 Nov 2026, Kyle: trinkets and relics are "half-ass stat sticks with no proc or on use
+        # function"). An ability entry in data/abilities/*.json shape (effect_type, cooldown, stat_mods, ranks...)
+        # that Character._sync_item_uses puts in the wearer's ability book while the item is equipped. None for
+        # every ordinary item.
+        self.use = dict(use) if use else None
 
         self.set_id = set_id
         # WHICH SPEC'S VERSION of a set piece this is ("enhancement", "elemental"...). One set
@@ -359,6 +364,7 @@ class Item:
             "recipe_id": self.recipe_id,
             "recipe_profession": self.recipe_profession,
             "proc": self.proc,
+            "use": self.use,
             "collection_id": self.collection_id,
             "heirloom_id": self.heirloom_id,
             # which spell power and healing scale its numbers are on (entities/power_scale.py)
@@ -403,6 +409,7 @@ class Item:
             recipe_id=data.get("recipe_id"),
             recipe_profession=data.get("recipe_profession"),
             proc=data.get("proc"),
+            use=data.get("use"),
         )
         item.collection_id = data.get("collection_id")
         item.heirloom_id = data.get("heirloom_id")

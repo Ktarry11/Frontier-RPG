@@ -513,9 +513,10 @@ def build_unique_reward_set(item_defs):
             armor_value=item_def.get("armor_value", 0),
             required_level=item_def.get("required_level", 1),
             sell_price=item_def.get("sell_price"),      # None = priced by entities/pricing.py
-            flavor_text=item_def.get("flavor_text") or (
-                get_weapon_flavor_text(item_def["weapon_type"]) if item_def.get("weapon_type") else ""
-            ) or "",
+            # Only the item's own line. The Earth-arrival weapon lines are a one-time pool spent in the Valley of
+            # Trials (tools/fix_vot_unique_rewards.py); stamping them on every weapon without its own text put the same
+            # "Back home..." line on hundreds of quest rewards across the world (Kyle, 30 Nov 2026).
+            flavor_text=item_def.get("flavor_text") or "",
             weapon_damage_min=item_def.get("weapon_damage_min", 0),
             weapon_damage_max=item_def.get("weapon_damage_max", 0),
             attack_speed=item_def.get("attack_speed", 0.0),
@@ -609,7 +610,7 @@ def build_reward_gear_set(loot_generator, item_level, slot="chest", rarity="unco
             # one-liners, this session) - applies even to white/common
             # weapon rewards, not just green+ ones, per Kyle's explicit
             # "they need flavor text even if they're just white".
-            item.flavor_text = get_weapon_flavor_text(type_id) or item.flavor_text
+            # No Earth-arrival line here either: that pool is spent in the Valley of Trials (see above).
         else:
             item = loot_generator.generate_armor_piece(
                 slot=slot, armor_type=type_id, stat_template=stat_template,

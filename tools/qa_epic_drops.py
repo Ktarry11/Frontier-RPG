@@ -144,8 +144,12 @@ def main():
             if not getattr(it, "flavor_text", ""):
                 fails.append(f"{bucket}/{it.name} has no flavour text")
             icons[d.get("icon_id")] += 1
-            if users.get(d.get("icon_id")):
-                fails.append(f"{it.name}'s icon is also {sorted(users[d['icon_id']])[0]}'s")
+            # older non-epic art may be reused (Kyle, 30 Nov 2026); two epics never share one (checked below)
+            from tools.build_epic_drops import drip_floor
+            for grp in ("primary_stats", "secondary_stats"):
+                for st, v in (d.get(grp) or {}).items():
+                    if isinstance(v, (int, float)) and 0 < v < drip_floor(st, d.get("item_level", 0)):
+                        fails.append(f"{it.name} carries a drip stat: +{v} {st}")
             if not (ROOT / "assets/icons/gear" / f"{d.get('icon_id')}.png").exists():
                 fails.append(f"{it.name}'s icon {d.get('icon_id')} is not on disk")
             if d.get("item_level", 0) >= 50 and d.get("slot") == "trinket" and not d.get("proc"):
