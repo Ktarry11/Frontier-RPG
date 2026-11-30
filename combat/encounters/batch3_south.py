@@ -64,6 +64,10 @@ def _row_of(a):
 class BloodForTheCrowd(BossRule):
     NORMAL = {"every": 5, "turns": 2, "roar": 25}
     HEROIC = {"every": 4, "turns": 2, "roar": 40}
+    ATLAS_NAME = 'Blood for the Crowd'
+    ATLAS = (
+        ('Blood for the Crowd', 'Every {v:every} boss turns the crowd picks out the most wounded party member for {turns:turns}. If they fall while the crowd is watching, {boss} deals {pctp:roar} more damage for the rest of the fight, for each one.'),
+    )
 
     def start(self):
         self.marked, self.left, self.roars = None, 0, 0
@@ -101,6 +105,10 @@ class VektarUnbeaten(Encounter):
     OWNS = ("Works the Body", "Plays to the Rim")
     NORMAL = {"every": 3, "per": -0.0, "soft": 0.06, "cap": 5, "rim": 0}
     HEROIC = {"every": 3, "soft": 0.09, "cap": 5, "rim": 8}
+    ATLAS = (
+        ('Works the Body', "Every {v:every} turns, a blow that softens the tank: each stack makes them take {pct:soft} more damage, up to {v:cap} stacks. Lasts 10 turns. A braced tank isn't hit.", {'seen': ('Worked Over',)}),
+        ('Plays to the Rim', 'Each stack on the tank increases the damage {boss} deals by {pctp:rim}.', {'when': 'rim'}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -128,6 +136,10 @@ class GratewardMoktal(Encounter):
     OWNS = ("The Floor Gets Hot", "Open the Vents")
     NORMAL = {"every": 4, "heat": 0.06, "vents": 0}
     HEROIC = {"every": 4, "heat": 0.08, "vents": 0.3, "vents_every": 6, "kit_damage": 0.75}
+    ATLAS = (
+        ('The Floor Gets Hot', 'Every {v:every} turns the grates open under one row, then the other: {dmg:heat} Fire damage every turn for 3 turns to each party member in it.'),
+        ('Open the Vents', 'Every {v:vents_every} turns, a 2-turn cast. Deals {dmg:vents} Fire damage to every party member.', {'when': 'vents'}),
+    )
 
     def start(self):
         self.row = "front"
@@ -164,6 +176,9 @@ class RakjanRibcracker(Encounter):
     OWNS = ("Holds You Still", "Leans On It")
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "lean": 0.04}
     HEROIC = {"every": 5, "turns": 3, "free": 0.09, "lean": 0.12}
+    ATLAS = (
+        ('Holds You Still', 'Every {v:every} turns, holds a party member other than the tank: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:lean} Physical damage to them every turn while held.', {'seen': ('Held Still',)}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -181,6 +196,10 @@ class ZulgarHammerfall(Encounter):
     OWNS = ("Sets His Feet", "Shears the Plate")
     NORMAL = {"every": 4, "blow": 0.45, "shear": 0}
     HEROIC = {"every": 4, "blow": 1.0, "shear": 0.25}
+    ATLAS = (
+        ('Sets His Feet', 'Every {v:every} turns, marks the tank and brings the hammer down 2 turns later for {dmg:blow} Physical damage.'),
+        ('Shears the Plate', 'The blow leaves the tank taking {pct:shear} more damage for 3 turns.', {'when': 'shear', 'seen': ('Sheared Plate',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("feet")
@@ -209,6 +228,11 @@ class JenshalaHouseFavourite(Encounter):
     OWNS = ("Breaks the Guard", "Gives the Rim a Show", "What the House Paid For")
     NORMAL = {"every": 4, "guard": 0.5, "paid": 40, "pit": 0.06, "kit_damage": 1.25}
     HEROIC = {"every": 3, "guard": 1.1, "paid": 60, "pit": 0.1, "kit_damage": 2.1}
+    ATLAS = (
+        ('Breaks the Guard', 'Every {v:every} turns, marks the tank and breaks their guard 1 turn later for {dmg:guard} Physical damage.'),
+        ('Gives the Rim a Show', 'At 60% health, two Pit-Bound Gladiators join the fight.', {'seen': ('plays to the rim',)}),
+        ('What the House Paid For', 'From 25% health: deals {pctp:paid} more damage for the rest of the fight.'),
+    )
 
     def boss_turn(self):
         due = self.tele_due("guard")
@@ -245,6 +269,10 @@ class JenshalaHouseFavourite(Encounter):
 class Spores(BossRule):
     NORMAL = {"every": 5, "spore": 0.04}
     HEROIC = {"every": 4, "spore": 0.08}
+    ATLAS_NAME = 'Spores'
+    ATLAS = (
+        ('Spores', 'Poison. Every {v:every} boss turns, spores settle over one row: {dmg:spore} Nature damage every turn for 5 turns to each party member in it.'),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 3):
@@ -271,6 +299,10 @@ class TheIndex(Encounter):
     OWNS = ("See Also: Pain", "Cross-Reference")
     NORMAL = {"every": 5, "pain": 0.3, "cross": False}
     HEROIC = {"every": 5, "pain": 0.45, "cross": True, "kit_damage": 0.8}
+    ATLAS = (
+        ('See Also: Pain', 'Every {v:every} turns, a 2-turn cast at a party member. Deals {dmg:pain} Arcane damage.'),
+        ('Cross-Reference', 'While a Bloom Thrall stands, See Also: Pain hits a second party member too.', {'when': 'cross'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -281,6 +313,7 @@ class TheIndex(Encounter):
                 others = [a for a in self.allies() if a not in hit]
                 if others:
                     hit.append(random.choice(others))
+                    self._atlas("Cross-Reference")
             for a in hit:
                 self.hit(a, self.set_damage(self.v("pain")), "arcane")
             self.say(f"See Also: Pain. It lands on {', '.join(a.name for a in hit)}.")
@@ -304,6 +337,10 @@ class TheSecondCopy(Encounter):
     OWNS = ("And Again", "Duplicate the Error")
     NORMAL = {"every": 4, "again": 0.35, "dup": False}
     HEROIC = {"every": 4, "again": 0.8, "dup": True}
+    ATLAS = (
+        ('And Again', 'Every {v:every} turns, marks the tank and repeats its blow 1 turn later for {dmg:again} Physical damage.'),
+        ('Duplicate the Error', 'At 50% health, a second copy of it joins the fight.', {'when': 'dup', 'seen': ('duplicates the error',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("again")
@@ -335,6 +372,10 @@ class TheScriptor(Encounter):
     OWNS = ("Strike It Through", "Transcribe the Wound")
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "wound": 0}
     HEROIC = {"every": 5, "turns": 3, "free": 0.09, "wound": 0.08}
+    ATLAS = (
+        ('Strike It Through', 'Every {v:every} turns, strikes a party member other than the tank out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage.', {'seen': ('Struck Through',)}),
+        ('Transcribe the Wound', 'Whoever is written back in bleeds for {dmg:wound} Physical damage every turn for 4 turns.', {'when': 'wound', 'seen': ('Transcribed Wound',)}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -361,6 +402,10 @@ class Errata(Encounter):
     OWNS = ("Compounding Error", "Printed As Written")
     NORMAL = {"per": 8, "cap": 6, "shield": 0}
     HEROIC = {"per": 10, "cap": 6, "shield": 0.06}
+    ATLAS = (
+        ('Compounding Error', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt resets it.'),
+        ('Printed As Written', 'Every 5 turns, shields {boss} for {hp:shield}.', {'when': 'shield'}),
+    )
 
     def start(self):
         self.err = 0
@@ -394,6 +439,11 @@ class TheDeepBloomBoss(Encounter):
     OWNS = ("Reaching Through", "The Whole Network Answers", "What It Has Learned")
     NORMAL = {"every": 5, "reach": 0.04, "shield": -0.25, "learn": 6}
     HEROIC = {"every": 4, "reach": 0.09, "shield": -0.3, "learn": 10}
+    ATLAS = (
+        ('Reaching Through', 'Every {v:every} turns, drags a party member from the back row to the front. Poison: {dmg:reach} Nature damage every turn for 4 turns.', {'seen': ('Reached Through',)}),
+        ('The Whole Network Answers', 'At 60% health, two Spore Scribes grow out of the walls. Each one alive reduces the damage {boss} takes by {pct:shield}.'),
+        ('What It Has Learned', 'From 25% health: deals {pctp:learn} more damage every turn, without limit.'),
+    )
 
     def start(self):
         self.learned = 0
@@ -443,6 +493,10 @@ class TheDeepBloomBoss(Encounter):
 class PowderKegs(BossRule):
     NORMAL = {"every": 6, "hp": 0.04, "boom": 0.25}
     HEROIC = {"every": 5, "hp": 0.04, "boom": 0.55}
+    ATLAS_NAME = 'Powder Kegs'
+    ATLAS = (
+        ('Powder Kegs', "Every {v:every} boss turns a Bloodsail Swab runs in with a lit keg. If he's still alive 2 turns later the keg goes off on one row for {dmg:boom} Fire damage to each party member in it."),
+    )
 
     def start(self):
         self.kegs = {}
@@ -479,6 +533,9 @@ class BosunHarlGreave(Encounter):
     OWNS = ("Rally the Watch",)
     NORMAL = {"per": 10, "kit_damage": 0.9}
     HEROIC = {"per": 15, "kit_damage": 0.85}
+    ATLAS = (
+        ('Rally the Watch', 'Each Bloodsail Swab alive increases the damage {boss} deals by {pctp:per}.'),
+    )
 
     def tick(self, actor):
         n = len(self.kit_adds("Bloodsail Swab"))
@@ -497,6 +554,10 @@ class TopmanYanniSear(Encounter):
     OWNS = ("Drop from the Rigging", "Cut the Lines")
     NORMAL = {"every": 4, "drop": 0.35, "lines": 0.1}
     HEROIC = {"every": 4, "drop": 0.6, "lines": 0.15}
+    ATLAS = (
+        ('Drop from the Rigging', 'Every {v:every} turns, marks a party member other than the tank and drops on them 1 turn later for {dmg:drop} Physical damage.'),
+        ('Cut the Lines', 'As he drops, rigging comes down on that row for {dmg:lines} Physical damage to each party member in it.', {'when': 'lines'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("drop")
@@ -507,6 +568,7 @@ class TopmanYanniSear(Encounter):
                 self.say(f"{self.boss.name} drops out of the rigging onto {t.name} ({dealt})!")
                 if self.v("lines"):
                     self.hit_all(self.v("lines"), pool=[a for a in self.allies() if _row_of(a) == _row_of(t)])
+                    self._atlas("Cut the Lines")
             return True
         if not self.telegraphed("drop") and self.every(self.v("every"), 2):
             t = _not_tank(self)
@@ -525,6 +587,10 @@ class FirstMateOskarVane(Encounter):
     OWNS = ("Clear the Hatchway", "No One Passes")
     NORMAL = {"every": 4, "sweep": 0.3, "shove": True}
     HEROIC = {"every": 4, "sweep": 0.6, "shove": True}
+    ATLAS = (
+        ('Clear the Hatchway', 'Every {v:every} turns, after a 2-turn warning, sweeps the front row for {dmg:sweep} Physical damage.'),
+        ('No One Passes', 'Every 6 turns, shoves the tank back and turns on the rest of the party until taunted.', {'when': 'shove', 'seen': ('Shoved Back',)}),
+    )
 
     def start(self):
         self.shoved = None
@@ -566,6 +632,11 @@ class CaptainRuelScuttler(Encounter):
     OWNS = ("Pistol at the Belt", "Fight for the Ship", "Sweep the Cabin")
     NORMAL = {"shot_every": 4, "shot": 0.3, "per": 15, "sweep": 0.15, "sweep_every": 3}
     HEROIC = {"shot_every": 3, "shot": 0.65, "per": 25, "sweep": 0.35, "sweep_every": 3}
+    ATLAS = (
+        ('Pistol at the Belt', 'Every {v:shot_every} turns, shoots the most wounded party member for {dmg:shot} Physical damage.', {'seen': ('pistol at his belt',)}),
+        ('Fight for the Ship', 'From 60% health: each Bloodsail Swab alive increases the damage {boss} deals by {pctp:per}.'),
+        ('Sweep the Cabin', 'From 25% health, every {v:sweep_every} turns: deals {dmg:sweep} Physical damage to each party member in the front row.', {'seen': ('sweeps the cabin',)}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.6, "p2"):

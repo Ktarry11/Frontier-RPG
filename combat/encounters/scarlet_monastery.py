@@ -93,6 +93,10 @@ def _some(enc, n):
 class UnquietGraves(BossRule):
     NORMAL = {"every": 6, "hp": 0.04, "feed": 15}
     HEROIC = {"every": 6, "hp": 0.04, "feed": 20}
+    ATLAS_NAME = 'The Unquiet Graves'
+    ATLAS = (
+        ('The Unquiet Graves', "Every {v:every} boss turns an Anguished Dead claws out of the ground. If it's still standing 3 turns later it sinks into {boss}, who deals {pctp:feed} more damage for each one taken, for the rest of the fight."),
+    )
 
     def start(self):
         self.risen = {}
@@ -131,6 +135,10 @@ class InterrogatorMaelis(Encounter):
     OWNS = ("Tell Me Everything", "Searing Brand", "The Rack")
     NORMAL = {"every": 5, "turns": 2, "free": 0.06, "brand": 0}
     HEROIC = {"every": 5, "turns": 2, "free": 0.07, "brand": 0.05, "kit_damage": 0.65}
+    ATLAS = (
+        ('Tell Me Everything', "Every {v:every} turns, a 2-turn cast at a party member other than the tank. When it lands they're put on the rack: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage."),
+        ('Searing Brand', 'Whoever is on the rack burns for {dmg:brand} Fire damage every turn.', {'when': 'brand'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -139,6 +147,8 @@ class InterrogatorMaelis(Encounter):
             if t is not None and t.is_alive() and t in self.allies():
                 _removal(self, t, self.v("turns"), "On the Rack", "rack", self.v("free"), "is on the rack",
                          dot=self.set_damage(self.v("brand")) if self.v("brand") else 0, school="fire")
+                if self.v("brand"):
+                    self._atlas("Searing Brand")
                 self.say(f"\"Tell me everything.\" {t.name} is strapped to the rack.")
             return True
         if not self.casting() and not self.removed and self.every(self.v("every"), 2):
@@ -163,6 +173,10 @@ class Ironspine(Encounter):
     OWNS = ("Graveyard Poison", "Bonequake")
     NORMAL = {"every": 3, "poison": 0.03, "cap": 4, "quake": 0}
     HEROIC = {"every": 3, "poison": 0.04, "cap": 4, "quake": 0.3, "quake_every": 6}
+    ATLAS = (
+        ('Graveyard Poison', 'Poison. Stacks on the tank every {v:every} turns: deals {dmg:poison} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.'),
+        ('Bonequake', 'Every {v:quake_every} turns, after a 2-turn warning, deals {dmg:quake} Physical damage to every party member.', {'when': 'quake'}),
+    )
 
     def boss_turn(self):
         if self.tele_due("quake"):
@@ -198,6 +212,10 @@ class AzshirSleepless(Encounter):
     OWNS = ("Terrify", "Siphon Soul")
     NORMAL = {"every": 5, "fear": 1, "count": 1, "siphon": 0}
     HEROIC = {"every": 6, "fear": 1, "count": 2, "siphon": 0.08, "siphon_every": 6, "kit_damage": 0.75}
+    ATLAS = (
+        ('Terrify', 'Magic. Every {v:every} turns, freezes party members in fear for {turns:fear}, {v:count} at a time.'),
+        ('Siphon Soul', 'Every {v:siphon_every} turns, a 2-turn cast. Deals {dmg:0.1} Shadow damage to every party member and heals {boss} for {hp:siphon}.', {'when': 'siphon'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -238,6 +256,10 @@ class FallenChampion(Encounter):
     OWNS = ("Shield of the Tomb", "Executioner's Swing")
     NORMAL = {"every": 5, "turns": 2, "swing": 0}
     HEROIC = {"every": 4, "turns": 2, "swing": 0.8, "swing_every": 4}
+    ATLAS = (
+        ('Shield of the Tomb', 'Every {v:every} turns, reduces the physical damage he takes by 80% for {turns:turns}.'),
+        ("Executioner's Swing", 'Every {v:swing_every} turns, marks the most wounded party member and strikes 1 turn later for {dmg:swing} Physical damage.', {'when': 'swing'}),
+    )
 
     def start(self):
         self.shield = 0
@@ -280,6 +302,11 @@ class BloodmageThalnos(Encounter):
     OWNS = ("Blood Curse", "Flame Nova", "The Blood Boils")
     NORMAL = {"curse_every": 4, "curse": 0.03, "nova": 0.2, "nova_every": 4, "boil": 0.03}
     HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.45, "nova_every": 3, "boil": 0.06}
+    ATLAS = (
+        ('Blood Curse', 'Curse. Every {v:curse_every} turns, stacks on two party members: deals {dmg:curse} Shadow damage every turn per stack, up to 3 stacks. Lasts 6 turns.'),
+        ('Flame Nova', 'From 60% health: a 2-turn cast every {v:nova_every} turns. Deals {dmg:nova} Fire damage to every party member.'),
+        ('The Blood Boils', 'From 25% health: deals Fire damage to every party member every turn, starting at {dmg:boil} and rising by that much each turn, up to five times as much.'),
+    )
 
     def start(self):
         self.boil = 0
@@ -332,6 +359,10 @@ class BloodmageThalnos(Encounter):
 class Heresy(BossRule):
     NORMAL = {"every": 5, "brand": 0.25, "turns": 4}
     HEROIC = {"every": 5, "brand": 0.3, "turns": 4}
+    ATLAS_NAME = 'Heresy'
+    ATLAS = (
+        ('Heresy', 'Magic. Every {v:every} boss turns, brands a party member a heretic for {turns:turns}: they take {pct:brand} more damage.'),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2) and not any(self.effect(a, "enc_heresy") for a in self.allies()):
@@ -344,6 +375,7 @@ class Heresy(BossRule):
                 b = next((s for s in self.engine._encounters if isinstance(s, InquisitorVellanRook)), None)
                 if b is not None and b.v("burn"):
                     dealt = self.hit(t, self.set_damage(b.v("burn")), "holy")
+                    b._atlas("Burn the Heretic")
                     self.say(f"\"Burn the heretic!\" ({dealt})")
         return False
 
@@ -362,6 +394,10 @@ class InquisitorVellanRook(Encounter):
     OWNS = ("Consecrated Floor", "Burn the Heretic")
     NORMAL = {"every": 4, "floor": 0.06, "burn": 0}
     HEROIC = {"every": 4, "floor": 0.09, "burn": 0.2}
+    ATLAS = (
+        ('Consecrated Floor', 'Every {v:every} turns, after a 1-turn warning, burns the front row for {dmg:floor} Holy damage every turn for 2 turns.'),
+        ('Burn the Heretic', 'When a heretic is branded, deals {dmg:burn} Holy damage to them.', {'when': 'burn'}),
+    )
 
     def boss_turn(self):
         if self.tele_due("floor"):
@@ -381,6 +417,10 @@ class HoundmasterLoksey(Encounter):
     OWNS = ("Set the Dogs", "Let Them Feed")
     NORMAL = {"every": 5, "per": 0}
     HEROIC = {"every": 4, "per": 15}
+    ATLAS = (
+        ('Set the Dogs', 'Every {v:every} turns, sends his Scarlet Tracking Hounds after a party member other than the tank.'),
+        ('Let Them Feed', 'Each Scarlet Tracking Hound alive increases the damage {boss} deals by {pctp:per}.', {'when': 'per'}),
+    )
 
     def start(self):
         self.prey = None
@@ -423,6 +463,10 @@ class ArchivistDanaMercer(Encounter):
     OWNS = ("Hush", "The Whole Stack Comes Down")
     NORMAL = {"every": 5, "hush": 2, "stack": 0}
     HEROIC = {"every": 4, "hush": 2, "stack": 0.45, "stack_every": 5}
+    ATLAS = (
+        ('Hush', 'Every {v:every} turns, a 2-turn cast. Silences every spellcaster in the party for {turns:hush}.'),
+        ('The Whole Stack Comes Down', 'Every {v:stack_every} turns, marks one row and brings a shelf down on it 2 turns later for {dmg:stack} Physical damage to each party member in it.', {'when': 'stack'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -465,6 +509,10 @@ class CuratorHalbrecht(Encounter):
     OWNS = ("Under Glass",)
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "guard": 0}
     HEROIC = {"every": 6, "turns": 2, "free": 0.05, "guard": -0.12, "kit_damage": 0.75}
+    ATLAS = (
+        ('Under Glass', 'Every {v:every} turns, seals a party member other than the tank under glass: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage.'),
+        ('Gallery Guards', 'Each Scarlet Monk alive reduces the damage {boss} takes by {pct:guard}, up to 60%.', {'when': 'guard'}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -493,6 +541,12 @@ class ArcanistDoan(Encounter):
     OWNS = ("Polymorph", "Silence of the Stacks", "Detonation", "Shielded by Pages")
     NORMAL = {"every": 5, "sheep": 2, "silence_every": 4, "pages": 0.08, "boom": 0.25}
     HEROIC = {"every": 4, "sheep": 3, "silence_every": 3, "pages": 0.12, "boom": 0.55}
+    ATLAS = (
+        ('Polymorph', 'Every {v:every} turns, a 2-turn cast at the healer. Magic. Turns them into a sheep for {turns:sheep}.'),
+        ('Silence of the Stacks', 'From 60% health, every {v:silence_every} turns: silences every spellcaster in the party for 1 turn.'),
+        ('Shielded by Pages', 'At 25% health, shields {boss} for {hp:pages}.'),
+        ('Detonation', 'From 25% health: a 2-turn cast every 3 turns. Deals {dmg:boom} Arcane damage to every party member.'),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -549,6 +603,10 @@ class ArcanistDoan(Encounter):
 class TheDrill(BossRule):
     NORMAL = {"every": 4, "off": 30, "def": -0.4}
     HEROIC = {"every": 4, "off": 35, "def": -0.4}
+    ATLAS_NAME = 'The Drill'
+    ATLAS = (
+        ('The Drill', 'Every {v:every} boss turns the boss switches stance. Offensive Stance: deals {pctp:off} more damage. Defensive Stance: takes {pct:def} less damage.'),
+    )
 
     def start(self):
         self.stance = None
@@ -580,6 +638,9 @@ class SergeantMajorBrennan(Encounter):
     OWNS = ("On Your Feet",)
     NORMAL = {"per": 15}
     HEROIC = {"per": 25}
+    ATLAS = (
+        ('Drilling the Ranks', 'Each Scarlet Trainee alive increases the damage {boss} deals by {pctp:per}.'),
+    )
 
     def tick(self, actor):
         n = len(self.kit_adds("Scarlet Trainee"))
@@ -600,6 +661,10 @@ class QuartermasterEllison(Encounter):
     OWNS = ("Crate Drop", "Pinned Under the Stock")
     NORMAL = {"every": 4, "crate": 0.3, "pin": False}
     HEROIC = {"every": 4, "crate": 0.45, "pin": True, "pin_every": 7, "free": 0.06}
+    ATLAS = (
+        ('Crate Drop', 'Every {v:every} turns, marks one row and drops crates on it 2 turns later for {dmg:crate} Physical damage to each party member in it.'),
+        ('Pinned Under the Stock', 'Every {v:pin_every} turns, pins a party member other than the tank: out of the fight for 2 turns, or until {boss} takes {hp:free} damage.', {'when': 'pin'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("crate")
@@ -626,6 +691,10 @@ class SmithmasterBellweather(Encounter):
     OWNS = ("Temper", "Molten Slag")
     NORMAL = {"every": 5, "turns": 2, "slag": 0, "temper": -60}
     HEROIC = {"every": 5, "turns": 2, "slag": 0.07, "temper": -55, "kit_damage": 0.9}
+    ATLAS = (
+        ('Temper', 'Every {v:every} turns, reduces the physical damage she takes by {pctp:temper} for {turns:turns}.'),
+        ('Molten Slag', 'As she tempers, burns one row for {dmg:slag} Fire damage every turn for 2 turns.', {'when': 'slag'}),
+    )
 
     def start(self):
         self.temper = 0
@@ -658,6 +727,10 @@ class MasterAtArmsPike(Encounter):
     OWNS = ("Disarm", "Riposte")
     NORMAL = {"every": 4, "weak": -50, "open": 0.2, "riposte": 0}
     HEROIC = {"every": 4, "weak": -50, "open": 0.3, "riposte": 0.15}
+    ATLAS = (
+        ('Disarm', 'Every {v:every} turns, marks the tank and strikes at their weapon 1 turn later: for 2 turns they deal {pctp:weak} less damage and take {pct:open} more.'),
+        ('Riposte', 'While anyone is disarmed, every weapon attack on {boss} is answered with {dmg:riposte} Physical damage.', {'when': 'riposte'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("disarm")
@@ -686,6 +759,7 @@ class MasterAtArmsPike(Encounter):
         targets = target if isinstance(target, (list, tuple)) else [target]
         if self.boss in targets:
             self.hit(actor, self.set_damage(self.v("riposte")))
+            self._atlas("Riposte")
 
     def hint(self, out):
         s = self.telegraphed("disarm")
@@ -698,6 +772,11 @@ class Herod(Encounter):
     OWNS = ("Rushing Charge", "Whirlwind", "Bladestorm")
     NORMAL = {"every": 4, "charge": 0.3, "whirl": 0.15, "whirl_every": 3, "storm": 35}
     HEROIC = {"every": 4, "charge": 0.65, "whirl": 0.35, "whirl_every": 3, "storm": 50}
+    ATLAS = (
+        ('Rushing Charge', 'Every {v:every} turns, marks a party member other than the tank and charges them 1 turn later for {dmg:charge} Physical damage.'),
+        ('Whirlwind', 'From 60% health, every {v:whirl_every} turns: deals {dmg:whirl} Physical damage to each party member in the front row.'),
+        ('Bladestorm', 'From 25% health: deals {pctp:storm} more damage for the rest of the fight.'),
+    )
 
     def boss_turn(self):
         due = self.tele_due("charge")
@@ -742,6 +821,10 @@ class TheFaithful(BossRule):
     SKIP = ("High Inquisitor Whitemane",)        # she's the healer of the cathedral; a chaplain on top is too much
     NORMAL = {"hp": 0.04, "heal": 0.015}
     HEROIC = {"hp": 0.05, "heal": 0.025}
+    ATLAS_NAME = 'The Faithful'
+    ATLAS = (
+        ('The Faithful', "A Scarlet Chaplain stands at the boss's side and heals it for {hp:heal} every turn while he lives."),
+    )
 
     def start(self):
         if not self.active:
@@ -766,6 +849,10 @@ class BrotherGarrickThorne(Encounter):
     OWNS = ("Entangling Roots", "Bramble Eruption")
     NORMAL = {"every": 5, "turns": 1, "count": 1, "bramble": 0}
     HEROIC = {"every": 5, "turns": 1, "count": 2, "bramble": 0.2, "kit_damage": 0.6}
+    ATLAS = (
+        ('Entangling Roots', 'Magic. Every {v:every} turns, roots party members in place for {turns:turns}, {v:count} at a time.'),
+        ('Bramble Eruption', "As they're rooted, deals {dmg:bramble} Nature damage to that row.", {'when': 'bramble'}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -776,6 +863,7 @@ class BrotherGarrickThorne(Encounter):
                 from combat import rows
                 row = rows.row_of(picked[0])
                 self.hit_all(self.v("bramble"), "nature", pool=[a for a in self.allies() if rows.row_of(a) == row])
+                self._atlas("Bramble Eruption")
             warn(self.engine, "roots", "Entangling Roots: a magic dispel frees them", self.v("turns"))
             self.say("Roots burst out of the cathedral garden.")
             return True
@@ -796,6 +884,10 @@ class CaptainElricStane(Encounter):
     OWNS = ("Shield Wall", "Hold the Line")
     NORMAL = {"every": 6, "turns": 2, "wall": -0.6, "share": 0}
     HEROIC = {"every": 5, "turns": 3, "wall": -0.8, "share": -0.15}
+    ATLAS = (
+        ('Shield Wall', 'Every {v:every} turns, reduces the damage he takes by {pct:wall} for {turns:turns}.'),
+        ('Hold the Line', 'Each Scarlet Centurion alive reduces the damage {boss} takes by {pct:share}, up to 50%.', {'when': 'share'}),
+    )
 
     def start(self):
         self.wall = 0
@@ -836,6 +928,10 @@ class HighInquisitorAldric(Encounter):
     OWNS = ("Grave Grip", "Curse of Blood")
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "curse": 0}
     HEROIC = {"every": 6, "turns": 2, "free": 0.07, "curse": 0.03, "kit_damage": 0.7}
+    ATLAS = (
+        ('Grave Grip', 'Every {v:every} turns, drags a party member other than the tank half into the grave: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:0.04} Shadow damage to them every turn while held.'),
+        ('Curse of Blood', 'Curse. As he grips, deals {dmg:curse} Shadow damage to every party member every turn for 5 turns.', {'when': 'curse'}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -862,6 +958,10 @@ class BrotherCorwinAshe(Encounter):
     OWNS = ("Sermon of the Nave", "Shield of Faith")
     NORMAL = {"every": 5, "sermon": 0.15, "shield": 0, "kit_damage": 0.9}
     HEROIC = {"every": 4, "sermon": 0.45, "shield": 0.1}
+    ATLAS = (
+        ('Sermon of the Nave', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:sermon} Holy damage to every party member.'),
+        ('Shield of Faith', 'As he starts preaching, shields {boss} for {hp:shield}.', {'when': 'shield'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -892,6 +992,10 @@ class ScarletCommanderMograine(Encounter):
     OWNS = ("Divine Shield", "Consecration")
     NORMAL = {"cons": 0.06, "cons_every": 4}
     HEROIC = {"cons": 0.13, "cons_every": 3}
+    ATLAS = (
+        ('Divine Shield', 'At 50% health, takes no damage for 2 turns.'),
+        ('Consecration', 'Every {v:cons_every} turns, burns the front row for {dmg:cons} Holy damage every turn for 2 turns.'),
+    )
 
     def start(self):
         self.bubble = 0
@@ -927,6 +1031,11 @@ class HighInquisitorWhitemane(Encounter):
     OWNS = ("Deep Sleep", "Arise, My Champion", "Scarlet Resurrection")
     NORMAL = {"every": 5, "sleep": 1, "count": 2, "champ_hp": 0.25, "res": 0.15, "kit_damage": 0.85}
     HEROIC = {"every": 5, "sleep": 1, "count": 5, "champ_hp": 0.3, "res": 0.2, "kit_damage": 0.75}
+    ATLAS = (
+        ('Deep Sleep', 'Every {v:every} turns, a 2-turn cast. Puts {v:count} party members to sleep for {turns:sleep}.'),
+        ('Arise, My Champion', 'At 50% health, Scarlet Commander Mograine rises at her side with {pct:champ_hp} of his health.'),
+        ('Scarlet Resurrection', 'From 25% health: a 2-turn cast every 4 turns. Heals {boss} for {hp:res}.'),
+    )
 
     def boss_turn(self):
         held = self.gathered()

@@ -39,6 +39,8 @@ class AtlasScreen(BaseScreen):
         self.bar = ScrollBar()
         self.close_rect = pygame.Rect(SCREEN_WIDTH - 150, 22, 126, 44)
         self.rows, self.boss_rects, self.tab_rects, self.back_rect = [], [], [], None
+        self.drop_rects = []          # (rect, item name) for the found drops: hover shows the item's card
+        self._items = {}              # (boss, diff, name) -> Item, built once
         self._page_h = 0
 
     # ------------------------------------------------------------ data
@@ -129,7 +131,7 @@ class AtlasScreen(BaseScreen):
             self.run = vis[0]["run"]
         self._list(screen, vis, rec)
         d = self._entry(self.run) if self.run else None
-        self.boss_rects, self.tab_rects, self.back_rect = [], [], None
+        self.boss_rects, self.tab_rects, self.back_rect, self.drop_rects = [], [], None, []
         page = pygame.Rect(PAGE_X, TOP, PAGE_W, SCREEN_HEIGHT - TOP - 20)
         self.renderer.draw_rect(screen, page, PANEL)
         self.renderer.draw_rect(screen, page, PANEL_EDGE, fill=False)
@@ -144,6 +146,34 @@ class AtlasScreen(BaseScreen):
             y = self._dungeon_page(screen, d, rec, page, y)
         screen.set_clip(clip)
         self._page_h = max(0, (y + self.page_scroll) - (page.bottom - 20))
+        self._hover(screen, page)
+
+    def _hover(self, screen, page):
+        """A found drop's card, the same one the auction house shows (Kyle: "hover over the items to see stats")."""
+        pos = pygame.mouse.get_pos()
+        if not page.collidepoint(pos):
+            return
+        for rect, name in self.drop_rects:
+            if rect.collidepoint(pos):
+                from world import atlas
+                key = (self.boss, self.diff, name)
+                if key not in self._items:
+                    self._items[key] = atlas.drop_item(self.boss, self.diff, name)
+                item = self._items[key]
+                if item is None:
+                    # a set token isn't gear: its own short card (world/set_tokens.py)
+                    from world import set_tokens
+                    tok = next((t for t in set_tokens.data().get("tokens", {}).values() if t.get("name") == name), None)
+                    if tok:
+                        from ui.market_widgets import draw_tooltip
+                        draw_tooltip(self.renderer, screen, [(name, RARITY["epic"]), ("Set token", GREY),
+                                                             (tok.get("description", ""), COLOR_WHITE)], pos, width=320)
+                    return
+                from world.market import goods as G
+                from ui.market_widgets import good_lines, draw_tooltip
+                lines = [(t, c) for t, c in good_lines(G.pack(item)) if not str(t).startswith("__coins__")]
+                draw_tooltip(self.renderer, screen, lines, pos, width=320)
+                return
 
     def _list(self, screen, vis, rec):
         from world import atlas
@@ -250,9 +280,6 @@ class AtlasScreen(BaseScreen):
             self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
             y += 23
             y = self._wrap(screen, texts[name], x + 28, y, w - 28, color=GREY, size="small", gap=19) + 6
-        for name in [n for n in seen if n not in texts]:
-            self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
-            y += 29
         if unseen and rec.has_fought(self.boss, self.diff):
             self.renderer.draw_text(screen, f"??? ({unseen} not yet seen)", (x + 14, y), color=DIM)
             y += 28
@@ -271,8 +298,10 @@ class AtlasScreen(BaseScreen):
         for i, (name, rar) in enumerate(info.items()):
             cx, cy = x + 14 + (i % 2) * col_w, y + (i // 2) * 30
             if name in got:
-                self.renderer.draw_text(screen, self.renderer.truncate(name, col_w - 12), (cx, cy),
-                                        color=RARITY.get(rar, COLOR_WHITE))
+                shown = self.renderer.truncate(name, col_w - 12)
+                self.renderer.draw_text(screen, shown, (cx, cy), color=RARITY.get(rar, COLOR_WHITE))
+                fw = self.renderer._get_font("normal").size(shown)[0]
+                self.drop_rects.append((pygame.Rect(cx, cy, fw, 24), name))
             else:
                 self.renderer.draw_text(screen, "?", (cx, cy), color=DIM)
         return y + ((len(info) + 1) // 2) * 30 + 10
