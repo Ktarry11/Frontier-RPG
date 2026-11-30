@@ -34,6 +34,7 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 | `townsfolk_npc_art_prompts.md` | the twelve townsfolk sheets (Earthborn, human, orc, Forsaken, troll, tauren, men and women) | Nov |
 | `caelora_gate_art_prompts.md` | CG1: Caelora's 36 gates, town gates, landings and cave doors | Nov |
 | `trait_and_sworn_icon_prompts.md` | TS1-TS7 (T1-T4, S1-S3): 138 character trait icons and 109 Sworn skill icons with the gold ring, sliced by `tools/asset_pipeline/slice_ability_icons.py` to `assets/icons/abilities/`. All 247 in | 21 Nov |
+| `trait_icons_t5_prompts.md` | T5: 36 character trait icons for the twelve newest recruits (Pedro, Marcelo, Hugo, Matthias, Andres, Nadim, Florian, Valeria, Ines, Lukas, Rafael, Samir), sliced to `assets/icons/abilities/`. `tools/qa_trait_icons.py` lists any trait still without art. Waiting on art | 29 Nov |
 | `sky_and_dawnhaven_figures_art_prompts.md` | FG1: fourteen figures, Corvo and Lysse, Ilaren Vey and Leandro Arrieta, and Dawnhaven's six cave bosses and four rares | 21 Nov |
 | `start_zone_art_prompts.md` | SZ1: the four start zone paintings for character creation's picker, sliced by `tools/slice_start_zone_art.py` | 21 Nov |
 | `keepsake_icons_k4_art_prompts.md` | K4: the last 16 keepsake icons (Dawnhaven's three bears, Sheet 6's twelve and the Mural Shard). Every keepsake now has its own icon | 21 Nov |
