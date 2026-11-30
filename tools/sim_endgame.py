@@ -58,12 +58,14 @@ import sim_matrix as M        # noqa: E402
 import sim_viability as V     # noqa: E402
 
 M.GEAR.setdefault("fresh", ("rare", 0))
+M.GEAR.setdefault("green", ("uncommon", 0))
 M.GEAR.setdefault("h66", ("rare", 6))
 M.GEAR.setdefault("t1", ("epic", 8))
 
 CONFIGS = {
     # (gear tier, class buffs, consumables, enchants)
     "fresh": ("fresh", False, False),
+    "green_buffed": ("green", True, False),       # a levelling group: at-level greens, class buffs
     "fresh_buffed": ("fresh", True, False),
     "fresh_full": ("fresh", True, True),
     "h66": ("h66", True, False),
@@ -103,6 +105,8 @@ def enchant_all(c, role):
         c._sync_equipment_procs()
     c._recalculate_derived_stats()
     return done
+#: level bands the normal-dungeon report splits by
+BANDS = [(10, 24), (25, 39), (40, 49), (50, 54), (55, 57), (58, 60)]
 PARTY = [("tank", V.BASE_PARTY["tank"]), ("healer", V.BASE_PARTY["healer"])] + \
         [("dps", s) for s in V.BASE_PARTY["dps"]]
 
@@ -171,7 +175,7 @@ def dungeon_trash(cm):
     return {k: sorted(v) for k, v in out.items()}
 
 
-def one(cm, gen, boss, level, heroic, cfg, pack=None, rep=0):
+def one(cm, gen, boss, level, heroic, cfg, pack=None, rep=0, party_level=60, zone=None):
     """One fight. pack: a list of trash names to pull instead of the boss. The gear rolls are seeded from the boss
     and the repeat number (common random numbers), so fresh, h66 and t1 meet the same item mixes: the gear's own
     random spread (a T1 tank anywhere from 3,900 to 8,500 health) buried the difference between tiers."""
@@ -180,7 +184,7 @@ def one(cm, gen, boss, level, heroic, cfg, pack=None, rep=0):
     tier, buffs, cons, *rest = CONFIGS[cfg]
     V.BUFFS, V.CONSUMABLES = buffs, cons
     with quiet():
-        chars = [V.make(s, r, 60, tier, gen) for r, s in PARTY]
+        chars = [V.make(s, r, party_level, tier, gen) for r, s in PARTY]
         if rest and rest[0]:
             for c, (r, _s) in zip(chars, PARTY):
                 enchant_all(c, r)
@@ -188,6 +192,11 @@ def one(cm, gen, boss, level, heroic, cfg, pack=None, rep=0):
         c.name = f"{c.name}#{i}"
     roles = {id(c): r for c, (r, _s) in zip(chars, PARTY)}
     foes = [spawn(cm, n, level, heroic) for n in pack] if pack else [spawn(cm, boss, level, heroic)]
+    if zone:
+        from world.difficulty import apply_health
+        for f in foes:
+            f.spawn_zone = zone
+            apply_health(f)
     won, deaths, turns, hp = V.fight(chars, roles, foes)
     return won, deaths, turns
 
@@ -207,8 +216,16 @@ def main():
     ap.add_argument("--boss-damage", type=float, help="try this heroic BOSS damage multiplier (heroic -> boss)")
     ap.add_argument("--windup-power", type=float)
     ap.add_argument("--windup-every", type=int)
+    ap.add_argument("--ramp", help="try a dungeon_ramp: JSON for monster_difficulty.json's dungeon_ramp")
     ap.add_argument("--json")
     args = ap.parse_args()
+    if args.ramp:
+        import world.difficulty as D
+        real_t = D.table
+        ramp = json.loads(args.ramp)
+        base = real_t()
+        base["dungeon_ramp"] = ramp
+        D.table = lambda: base
     if args.heroic_health or args.heroic_damage or args.boss_health or args.boss_damage or args.windup_power or args.windup_every:
         import world.difficulty as D
         real_table = D.table
@@ -249,7 +266,25 @@ def main():
     rows = []
     for content in args.content.split(","):
         packs = {}
-        if content == "normal60":
+        plevel = {}
+        if content == "normal":
+            # every dungeon boss at its own level, the party at that level too (an at-level group)
+            pool = [(d, b, lv, False) for d, b, lv in allb]
+            plevel = {b: lv for d, b, lv in allb}
+        elif content == "normal_trash":
+            rng = random.Random(args.seed)
+            trash = dungeon_trash(cm)
+            pool = []
+            for d in sorted(trash):
+                key = f"{d}: pack"
+                names = [rng.choice(trash[d]) for _ in range(V.PULL["dungeon"])]
+                lv = max(int((cm.creatures[n].get("level_range") or [1, 1])[1]) for n in names)
+                packs[key] = names
+                plevel[key] = lv
+                pool.append((d, key, lv, False))
+            if args.sample and len(pool) > args.sample:
+                pool = rng.sample(pool, args.sample)
+        elif content == "normal60":
             pool = [(d, b, lv, False) for d, b, lv in allb if lv >= 54]
         elif content == "heroic_trash":
             rng = random.Random(args.seed)
@@ -271,12 +306,12 @@ def main():
             for d, b, lv, hero in pool:
                 for rep in range(args.fights):
                     try:
-                        won, deaths, turns = one(cm, gen, b, lv, hero, cfg, packs.get(b), rep)
+                        won, deaths, turns = one(cm, gen, b, lv, hero, cfg, packs.get(b), rep, plevel.get(b, 60), d if content.startswith("normal") else None)
                     except Exception as e:                   # noqa: BLE001
                         print(f"  {b}: {type(e).__name__}: {e}")
                         continue
                     res.append(dict(content=content, config=cfg, policy=pol, dungeon=d, boss=b, won=won,
-                                    deaths=deaths, turns=turns))
+                                    deaths=deaths, turns=turns, level=lv))
             rows += res
             if not res:
                 continue
@@ -284,6 +319,15 @@ def main():
             clean = sum(r["won"] and r["deaths"] == 0 for r in res) / len(res)
             dd = statistics.mean(r["deaths"] for r in res if r["won"]) if any(r["won"] for r in res) else 5
             t = statistics.median(r["turns"] for r in res)
+            if content in ("normal", "normal_trash"):
+                for lo, hi in BANDS:
+                    sub = [r for r in res if lo <= r["level"] <= hi]
+                    if sub:
+                        ww = sum(r["won"] for r in sub) / len(sub)
+                        cl = sum(r["won"] and r["deaths"] == 0 for r in sub) / len(sub)
+                        tt = statistics.median(r["turns"] for r in sub)
+                        print(f"   {content} {pol:8} {cfg:13} levels {lo:2}-{hi:2}  fights {len(sub):3}  win {ww:5.0%}  "
+                              f"no deaths {cl:5.0%}  median party turns {tt:.0f}", flush=True)
             print(f"{content:9} {pol:8} {cfg:13} fights {len(res):4}  win {w:5.0%}  no deaths {clean:5.0%}  "
                   f"deaths when won {dd:3.1f}  median party turns {t:.0f}", flush=True)
     if args.json:

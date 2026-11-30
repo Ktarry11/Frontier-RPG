@@ -34,6 +34,9 @@ import sys
 from pathlib import Path
 
 os.environ["FRONTIER_BOSS_DAMAGE"] = "off"
+#: the normal-dungeon ramp (world/difficulty.dungeon_ramp, 29 Nov 2026) sits on top of these factors on purpose:
+#: measuring with it on would fit every ramped boss straight back down to its target
+os.environ["FRONTIER_DUNGEON_RAMP"] = "off"
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))

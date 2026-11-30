@@ -29,12 +29,18 @@ from combat.status_effects import EffectType
 
 
 def config(monster):
-    """The wind-up settings for this monster, or None if it doesn't wind up."""
-    if not (getattr(monster, "is_boss", False) and getattr(monster, "_heroic", False)):
+    """The wind-up settings for this monster, or None if it doesn't wind up. Heroic bosses use heroic -> windup; the
+    top normal dungeons' bosses a gentler one (dungeon_ramp -> windup, from its from_level up), so a heroic isn't the
+    first place a party meets it."""
+    if not getattr(monster, "is_boss", False):
         return getattr(monster, "windup", None) or None
-    from world.difficulty import table
-    cfg = (table().get("heroic") or {}).get("windup")
-    return cfg or None
+    from world.difficulty import table, in_normal_dungeon
+    if getattr(monster, "_heroic", False):
+        return (table().get("heroic") or {}).get("windup") or None
+    cfg = (table().get("dungeon_ramp") or {}).get("windup")
+    if cfg and in_normal_dungeon(monster) and (getattr(monster, "level", 1) or 1) >= int(cfg.get("from_level", 99)):
+        return cfg
+    return getattr(monster, "windup", None) or None
 
 
 def _hardest(monster):
@@ -44,9 +50,10 @@ def _hardest(monster):
 
 
 def winding(monster):
-    """The name of what it's gathering, or None."""
+    """The name of the spell it's gathering (an interruptible wind-up), or None. A raised crush
+    (combat/boss_tricks.py) is not a wind-up: nothing interrupts it."""
     held = getattr(monster, "_windup", None)
-    return held["name"] if held else None
+    return held["name"] if held and held.get("kind", "windup") == "windup" else None
 
 
 def breaks(effect):
@@ -60,7 +67,7 @@ def breaks(effect):
 def interrupt(monster, effect):
     """Called as an effect lands on a monster, before any immunity: break its wind-up if this effect does."""
     held = getattr(monster, "_windup", None)
-    if not held or not breaks(effect):
+    if not held or held.get("kind", "windup") != "windup" or not breaks(effect):
         return
     monster._windup = None
     who = getattr(effect, "source_name", "") or "Someone"
@@ -78,7 +85,12 @@ def monster_turn(engine, monster):
     if held:
         monster._windup = None
         ability = held["ability"]
-        share = float(cfg.get("power", 0.45))
+        power = cfg.get("power", 0.45)
+        if isinstance(power, list):
+            # a ramp of [level, share] points (the normal dungeons' gentler wind-up grows with their level)
+            from world.difficulty import _ramp_at
+            power = _ramp_at(power, getattr(monster, "level", 1) or 1)
+        share = float(power)
         school = getattr(ability, "school", "physical") or "physical"
         engine.combat_log.append(f"{monster.name} unleashes {held['name']} on the whole party!")
         # A PHYSICAL RELEASE GOES THROUGH ARMOUR (measured 29 Nov: Herod landed four Greataxe wind-ups on a party that
