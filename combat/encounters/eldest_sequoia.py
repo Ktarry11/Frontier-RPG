@@ -1,0 +1,268 @@
+"""
+The Eldest Sequoia (30-33, with the Eldest's Crown as its upper floor): the Venture Co. cutting into the oldest tree in
+the world. docs/encounter_rollout.md, batch 2. One dungeon, one entrance: the Crown is only reached from inside.
+
+The rule: falling timber. Every few boss turns the Venture Co.'s cutting brings a branch down on one row, a turn's
+warning ahead. A shield or a defensive halves it. The Eldest Sequoia teaches reading the warning and bracing the right
+people.
+Every heroic (level 60) adds a twist.
+
+  Rigboss Gazzle (31)        Hazard Pay: every rigger his kit calls makes him hit harder (kill them). Heroic: Cut the
+                             Rope, a pulley swung through a row two turns out.
+  The Heartrot Queen (32)    Heartrot: a disease on the tank that stacks (cure it). Heroic: Egg-Sac Bursts, the borers
+                             her kit calls hatch with a bite on everyone.
+  Ambermaw (32)              Engulf: swallows someone into the amber, out of the fight until the party hurts it enough.
+                             Heroic: Hardening Amber, it takes much less damage while someone's inside.
+  Old Talonwing (33, Crown)  Storm Dive: picks someone and dives on them a turn later (shield them). Heroic: Pinned to
+                             the Branch, the one it dives on can't act for a turn.
+  Topper Kezzik (33, Crown)  Overdrive: harder every turn until a stun or interrupt jams the saw. Heroic: Plating Up, a
+                             damage shield every few turns.
+  The Eldest (33, last)      Three phases: Rooted, someone held fast (a magic dispel frees them); from 60%, every warden
+                             its kit calls shields it (kill them); from 25%, The Weight of a Thousand Years on everyone,
+                             heavier every turn. Heroic: the timber falls twice as often.
+"""
+import random
+
+from combat.encounters import boss, rule
+from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_interrupt, tank_of, warn, unwarn)
+
+
+@rule("The Eldest Sequoia", "The Eldest's Crown")
+class FallingTimber(BossRule):
+    NORMAL = {"every": 4, "timber": 0.28}
+    HEROIC = {"every": 4, "timber": 0.4}
+
+    def _every(self):
+        n = self.v("every")
+        return max(2, n // 2) if (self.heroic and self.boss.name == "The Eldest") else n
+
+    def boss_turn(self):
+        due = self.tele_due("timber")
+        if due:
+            from combat import rows
+            row = due["row"]
+            self.hit_all(self.v("timber"), braced_halves=True, pool=[a for a in self.allies() if rows.row_of(a) == row])
+            self.say(f"A branch the size of a house comes down on the {row} row!")
+        elif self.every(self._every(), 3):
+            row = random.choice(["front", "back"])
+            self.telegraph("timber", None, 1, f"Timber falling on the {row} row: brace")
+            self.__dict__["_tele"]["timber"]["row"] = row
+            self.say(f"A saw screams somewhere above. Something is coming down on the {row} row.")
+        return False
+
+    def hint(self, out):
+        t = self.telegraphed("timber")
+        if t:
+            from combat import rows
+            out["defend"] += [a for a in self.allies() if rows.row_of(a) == t["row"]]
+
+
+@boss("Rigboss Gazzle")
+class RigbossGazzle(Encounter):
+    OWNS = ("Hazard Pay", "Cut the Rope")
+    NORMAL = {"per": 15, "rope": 0}
+    HEROIC = {"per": 25, "rope": 0.4, "rope_every": 5}
+
+    def boss_turn(self):
+        due = self.tele_due("rope")
+        if due:
+            from combat import rows
+            row = due["row"]
+            self.hit_all(self.v("rope"), braced_halves=True, pool=[a for a in self.allies() if rows.row_of(a) == row])
+            self.say(f"{self.boss.name} cuts the rope, and a pulley block swings through the {row} row!")
+            return True
+        if self.v("rope") and not self.telegraphed("rope") and self.every(self.v("rope_every"), 3):
+            row = random.choice(["front", "back"])
+            self.telegraph("rope", None, 2, f"Cut the Rope: a pulley swings through the {row} row, brace")
+            self.__dict__["_tele"]["rope"]["row"] = row
+        return False
+
+    def tick(self, actor):
+        n = len(self.kit_adds("Venture Co. Trunk Rigger"))
+        if n and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_hazard", "Hazard Pay", 99, stat_mods={"damage_dealt_pct": n * self.v("per")},
+                           kind="buff")
+            warn(self.engine, "hazard", "Hazard Pay: every rigger makes him hit harder")
+        elif self.effect(self.boss, "enc_hazard"):
+            self._strip(self.boss, "enc_hazard")
+            unwarn(self.engine, "hazard")
+
+    def hint(self, out):
+        out["focus"] += self.kit_adds("Venture Co. Trunk Rigger")
+
+
+@boss("The Heartrot Queen")
+class HeartrotQueen(Encounter):
+    OWNS = ("Heartrot", "Egg-Sac Bursts")
+    NORMAL = {"every": 3, "rot": 0.046, "cap": 4, "burst": 0}
+    HEROIC = {"every": 3, "rot": 0.05, "cap": 4, "burst": 0.15}
+
+    def start(self):
+        self.seen = set()
+
+    def boss_turn(self):
+        if self.every(self.v("every"), 2):
+            t = tank_of(self.engine) or self.pick()
+            if t:
+                n = self.stack_on(t, "enc_heartrot", "Heartrot", self.v("cap"), 8, power=self.v("rot"),
+                                  school="nature", dispel="disease")
+                warn(self.engine, "heartrot", f"Heartrot x{n} on {t.name}: cure the disease", None, t)
+        return False
+
+    def tick(self, actor):
+        if self.v("burst"):
+            for b in self.kit_adds("Heartrot Borer"):
+                if id(b) not in self.seen:
+                    self.seen.add(id(b))
+                    self.hit_all(self.v("burst"))
+                    self.say("An egg sac bursts and the borers come out biting.")
+        if not any(self.effect(a, "enc_heartrot") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "heartrot")
+
+    def hint(self, out):
+        for a in self.allies():
+            e = self.effect(a, "enc_heartrot")
+            if e is not None and getattr(e, "_stacks", 1) >= 2:
+                out["dispel"].append((a, "disease"))
+
+
+@boss("Ambermaw")
+class Ambermaw(Encounter):
+    OWNS = ("Engulf", "Hardening Amber")
+    NORMAL = {"every": 5, "turns": 2, "free": 0.07, "sap": 0.073, "harden": 0}
+    HEROIC = {"every": 5, "turns": 3, "free": 0.1, "sap": 0.1, "harden": -0.5}
+
+    def boss_turn(self):
+        if not self.removed and self.every(self.v("every"), 3):
+            tank = tank_of(self.engine)
+            t = self.pick(exclude=(tank,) if tank else ())
+            if t:
+                need = int(self.boss.max_health * self.v("free"))
+                self.remove(t, self.v("turns"), "Engulfed", "enc_engulf", dot=self.set_damage(self.v("sap")),
+                            school="nature", free_damage=need, freed=f"The amber cracks and {t.name} spills out!",
+                            on_return=lambda a: unwarn(self.engine, "engulf"))
+                warn(self.engine, "engulf", f"{t.name} engulfed: deal {need} damage to crack them out",
+                     self.v("turns"), t)
+                self.say(f"{self.boss.name} engulfs {t.name} in amber! Hurt it ({need}) to crack them out.")
+                return True
+        return False
+
+    def tick(self, actor):
+        if self.v("harden"):
+            if self.removed and self.boss.is_alive():
+                self.effect_on(self.boss, "enc_harden", "Hardening Amber", 99,
+                               stat_mods={"damage_taken_pct": self.v("harden")}, kind="buff")
+            elif self.effect(self.boss, "enc_harden"):
+                self._strip(self.boss, "enc_harden")
+
+
+@boss("Old Talonwing")
+class OldTalonwing(Encounter):
+    OWNS = ("Storm Dive", "Pinned to the Branch")
+    NORMAL = {"every": 3, "dive": 0.546, "pin": False}
+    HEROIC = {"every": 4, "dive": 0.65, "pin": True}
+
+    def boss_turn(self):
+        due = self.tele_due("dive")
+        if due:
+            t = due["target"]
+            if t.is_alive() and t in self.allies():
+                dealt = self.hit(t, self.set_damage(self.v("dive")) // (2 if braced(t) else 1), "nature")
+                self.say(f"{self.boss.name} storm-dives on {t.name} for {dealt}!")
+                if self.v("pin") and not braced(t):
+                    self.effect_on(t, "enc_pinned", "Pinned to the Branch", 1, is_stun=True)
+            return True
+        if not self.telegraphed("dive") and self.every(self.v("every"), 2):
+            tank = tank_of(self.engine)
+            t = self.pick(exclude=(tank,) if tank else ())
+            if t:
+                self.telegraph("dive", t, 1, f"Storm Dive at {t.name}: shield them")
+                self.say(f"{self.boss.name} climbs, and wheels over {t.name}.")
+        return False
+
+    def hint(self, out):
+        s = self.telegraphed("dive")
+        if s:
+            out["defend"].append(s["target"])
+
+
+@boss("Topper Kezzik")
+class TopperKezzik(Encounter):
+    OWNS = ("Overdrive", "Plating Up")
+    NORMAL = {"per": 8, "cap": 8, "plating": 0}
+    HEROIC = {"per": 12, "cap": 8, "plating": 0.08}
+
+    def start(self):
+        self.drive = 0
+        self.boss._interruptible = True
+
+    def boss_turn(self):
+        self.drive = min(self.v("cap"), self.drive + 1)
+        self.effect_on(self.boss, "enc_overdrive", f"Overdrive x{self.drive}", 99,
+                       stat_mods={"damage_dealt_pct": self.drive * self.v("per")}, kind="buff")
+        if self.drive >= 4:
+            warn(self.engine, "drive", f"Overdrive x{self.drive}: stun or interrupt to jam the saw")
+        if self.v("plating") and self.every(5, 3):
+            self.effect_on(self.boss, "enc_plating_up", "Plating Up", 99, kind="buff",
+                           absorb=int(self.boss.max_health * self.v("plating")))
+            self.say(f"{self.boss.name} bolts on another plate.")
+        return False
+
+    def on_ability(self, actor, ability, target, ok):
+        if ok and target is self.boss and is_interrupt(ability) and self.drive:
+            self.drive = 0
+            self._strip(self.boss, "enc_overdrive")
+            unwarn(self.engine, "drive")
+            self.say(f"{actor.name} jams {self.boss.name}'s saw, and the Overdrive grinds down.")
+
+    def hint(self, out):
+        if self.drive >= 5:
+            out["interrupt"].append(self.boss)
+
+
+@boss("The Eldest")
+class TheEldest(Encounter):
+    OWNS = ("Rooted", "The Weight of a Thousand Years")
+    NORMAL = {"root_every": 4, "per_warden": -0.25, "weight": 0.036}
+    HEROIC = {"root_every": 4, "per_warden": -0.3, "weight": 0.045}
+
+    def start(self):
+        self.weight = 0
+
+    def boss_turn(self):
+        if self.crossed(0.6, "p2"):
+            self.phase = 2
+            self.say(f"{self.boss.name}'s wardens step out of the bark to stand between it and the saws.")
+        if self.crossed(0.25, "p3"):
+            self.phase = 3
+            self.say(f"{self.boss.name} leans, and the Weight of a Thousand Years comes down on everyone.")
+        if self.phase == 3:
+            self.weight += 1
+            self.hit_all(self.v("weight") * self.weight, "nature")
+            warn(self.engine, "weight", f"The Weight of a Thousand Years: heavier every turn ({self.weight})")
+        if self.every(self.v("root_every"), 2):
+            tank = tank_of(self.engine)
+            t = self.pick(exclude=(tank,) if tank else ())
+            if t:
+                self.effect_on(t, "enc_rooted", "Rooted", 2, is_stun=True, dispel="magic")
+                warn(self.engine, "rooted", f"{t.name} Rooted: a magic dispel frees them", 2, t)
+                self.say(f"Roots close over {t.name}'s feet.")
+                return True
+        return False
+
+    def tick(self, actor):
+        n = len(self.kit_adds("Eldest's Warden")) if self.phase >= 2 else 0
+        if n and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_wardens", "Wardens of the Eldest", 99,
+                           stat_mods={"damage_taken_pct": max(-0.75, n * self.v("per_warden"))}, kind="buff")
+        elif self.effect(self.boss, "enc_wardens"):
+            self._strip(self.boss, "enc_wardens")
+        if not any(self.effect(a, "enc_rooted") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "rooted")
+
+    def hint(self, out):
+        if self.phase >= 2:
+            out["focus"] += self.kit_adds("Eldest's Warden")
+        for a in getattr(self.engine, "allies", []):
+            if self.effect(a, "enc_rooted"):
+                out["dispel"].append((a, "magic"))

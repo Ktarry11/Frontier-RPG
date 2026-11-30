@@ -45,8 +45,9 @@ and the run has one finale. A wing is its own dungeon with its own last boss.
   (finale Dathrohan), and dead Stratholme through the service gate, the Service Entrance with Slaughter Square as its
   floor (finale Rivendare).
 - To confirm from the portals (treated as floors until checked): Scholomance's Lower Halls, Hearthglen's Mardenholde Keep, the Drowned Palace's Queen's Vault, the Ascendant Spire's
-  Command Spire, the Exclusion Zone's Reactor Hall and the Foot, the galleon's three decks, the Eldest's Crown, and the
-  Bloodsail Raider with the Raider's Hold.
+  Command Spire, the Exclusion Zone's Reactor Hall and the Foot, the galleon's three decks, and the Bloodsail Raider with
+  the Raider's Hold.
+- The Eldest's Crown is a floor of the Eldest Sequoia (only reached from inside; checked in the portals).
 
 ## Applying Kyle's playtest feedback everywhere
 
@@ -64,7 +65,7 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 |---|---|---|---|
 | Pilot | 18-24, 56-58 | The Broodspiral, The Meridian Athenaeum, The Gravity Foundry | Done 29 Nov, awaiting playtest; re-sim after batch 1's set-damage armour fix (its physical mechanics now land at full size) and add OWNS where its kits share names |
 | 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Done 29 Nov; normal and heroic on target |
-| 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Not started |
+| 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Done 29 Nov; normal and heroic on target, outliers noted |
 | 3 | 34-52 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Not started |
 | 4 | 51-58 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (both halls) | Not started |
 | 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
@@ -172,6 +173,87 @@ New building blocks in `combat/encounters/base.py`: `BossRule` (a rule that runs
 `tele_due` (a mark that counts down and lands), `healer_of`, `kit_adds`, `OWNS`. New sim hints: `hold_for` (allies who
 mustn't attack now) and `dot` (keep a damage-over-time on this enemy). `tools/qa_endgame.py` 8f fights every scripted
 boss eight turns, normal and heroic, so a script can't crash a real fight.
+
+### Batch 2 (levels 24-34): 7 dungeons, 43 bosses, landed 29 Nov 2026
+
+Files: `combat/encounters/blackfathom_deeps.py`, `razorfen_kraul.py`, `durnholde_keep.py`, `groms_rest.py`,
+`plague_depths.py`, `eldest_sequoia.py` (the Eldest's Crown is its floor: one entrance), `stromgarde_keep.py`. Each
+file's docstring lists every boss's mechanic, its answer and its heroic twist.
+
+| Dungeon | Rule (boss fights) | What it teaches |
+|---|---|---|
+| Blackfathom Deeps (24-27) | Things in the Water: a hydra surfaces and goes for the healer | peeling (taunt it off) |
+| Razorfen Kraul (25-34) | The Totems: a Totemic keeps refilling the boss's Spirit Ward | kill the support first |
+| Durnholde Keep (26-30) | The Watch: a Watchman in the back row makes the boss hit harder | back-row targets |
+| Grom's Rest (26-32) | The Corruption Spreads: fel corruption jumps to another member (up to three) | dispel early |
+| Plague Depths (30-34) | The Plague: stacking disease; several bosses feed on it | curing disease |
+| The Eldest Sequoia (30-33) | Falling Timber: a branch comes down on a row, a turn's warning | bracing the right row |
+| Stromgarde Keep (31-34) | The Old Wards: a flare burns anyone casting at the enemy that turn | holding on the warning |
+
+Normal last bosses here get three phases (above level 25): Aku'mai, Charlga, Perenolde, Lord Nightmare, Zul'keth, the
+Eldest and the Vault-Thing. New sim hint: `taunt` (Sable's pack, the Satyr Warlord's rampage, Grevan's shove); new base
+helpers `hit_all`, `stack_on`, `fixate`.
+
+| Dungeon | Boss | Normal careless | Normal smart | Heroic careless | Heroic smart |
+|---|---|---|---|---|---|
+| Blackfathom Deeps | Ghamoo-ra | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Blackfathom Deeps | Lady Sarevess | 4/4, 1.2 | 4/4, 0.0 | 2/4, 3.0 | 4/4, 0.0 |
+| Blackfathom Deeps | Gelihast | 4/4, 0.0 | 4/4, 0.0 | 2/4, 3.2 | 2/4, 3.0 |
+| Blackfathom Deeps | Lorgus Jett | 4/4, 0.0 | 4/4, 0.0 | 3/4, 2.5 | 2/4, 3.0 |
+| Blackfathom Deeps | Old Serra'kis | 4/4, 0.0 | 4/4, 0.2 | 4/4, 0.0 | 4/4, 0.2 |
+| Blackfathom Deeps | Twilight Lord Kelris | 4/4, 0.0 | 4/4, 0.0 | 4/4, 1.0 | 4/4, 1.0 |
+| Blackfathom Deeps | Aku'mai | 4/4, 0.5 | 4/4, 0.2 | 4/4, 0.2 | 4/4, 0.2 |
+| Razorfen Kraul | Roogug | 4/4, 1.0 | 4/4, 0.5 | 3/4, 1.8 | 4/4, 0.0 |
+| Razorfen Kraul | Blind Hunter | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Razorfen Kraul | Aggem Thorncurse | 4/4, 0.0 | 4/4, 0.0 | 2/4, 3.8 | 2/4, 3.8 |
+| Razorfen Kraul | Death Speaker Jargba | 4/4, 0.0 | 4/4, 0.0 | 1/4, 4.2 | 4/4, 1.0 |
+| Razorfen Kraul | Earthcaller Halmgar | 4/4, 0.2 | 4/4, 0.0 | 0/4, 5.0 | 2/4, 2.8 |
+| Razorfen Kraul | Thornjaw the Gorger | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Razorfen Kraul | Overlord Ramtusk | 4/4, 1.5 | 4/4, 1.0 | 2/4, 3.0 | 2/4, 3.5 |
+| Razorfen Kraul | Agathelos the Raging | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.2 | 4/4, 0.0 |
+| Razorfen Kraul | Charlga Razorflank | 2/4, 3.2 | 4/4, 0.2 | 1/4, 3.8 | 0/4, 5.0 |
+| Durnholde Keep | Warden Stillwater | 4/4, 0.8 | 4/4, 0.2 | 4/4, 0.2 | 4/4, 0.2 |
+| Durnholde Keep | Sergeant-at-Arms Varth | 4/4, 2.8 | 4/4, 0.0 | 3/4, 2.0 | 4/4, 0.0 |
+| Durnholde Keep | Houndmaster Sable | 4/4, 0.2 | 4/4, 0.0 | 0/4, 5.0 | 0/4, 5.0 |
+| Durnholde Keep | Magister Yvaine | 4/4, 0.0 | 4/4, 0.0 | 3/4, 1.5 | 4/4, 0.2 |
+| Durnholde Keep | The Turnkey | 4/4, 0.2 | 4/4, 0.0 | 3/4, 2.0 | 4/4, 0.0 |
+| Durnholde Keep | Baron Aliden Perenolde | 4/4, 0.0 | 4/4, 0.0 | 4/4, 1.0 | 4/4, 0.0 |
+| Grom's Rest | Satyr Warlord | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.2 | 4/4, 0.0 |
+| Grom's Rest | Void Handmaiden | 4/4, 0.0 | 4/4, 0.0 | 3/4, 2.0 | 2/4, 3.2 |
+| Grom's Rest | Doomguard Sentinel | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Grom's Rest | Corrupted Ancient | 4/4, 0.0 | 4/4, 0.0 | 4/4, 1.0 | 4/4, 1.0 |
+| Grom's Rest | Felguard Overseer | 4/4, 0.0 | 4/4, 0.0 | 4/4, 1.0 | 0/4, 5.0 |
+| Grom's Rest | Lord Nightmare | 4/4, 1.0 | 3/4, 1.8 | 1/4, 4.2 | 1/4, 4.0 |
+| Plague Depths | Plagueweaver Vex | 4/4, 0.0 | 4/4, 0.0 | 1/4, 4.2 | 0/4, 5.0 |
+| Plague Depths | The Infected Noble | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.8 | 4/4, 0.2 |
+| Plague Depths | Plague Keeper Voss | 4/4, 0.2 | 4/4, 0.0 | 1/4, 4.0 | 3/4, 2.5 |
+| Plague Depths | Vile Plague Abomination | 4/4, 3.2 | 2/4, 4.0 | 4/4, 0.5 | 3/4, 2.8 |
+| Plague Depths | Dark Sorcerer Zul'keth | 4/4, 0.0 | 4/4, 0.2 | 3/4, 2.2 | 2/4, 3.0 |
+| The Eldest Sequoia | Rigboss Gazzle | 4/4, 0.0 | 4/4, 0.0 | 4/4, 1.0 | 4/4, 0.2 |
+| The Eldest Sequoia | The Heartrot Queen | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.5 |
+| The Eldest Sequoia | Ambermaw | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.8 | 4/4, 0.0 |
+| The Eldest Sequoia | Old Talonwing | 3/4, 2.5 | 4/4, 1.0 | 1/4, 4.2 | 2/4, 3.2 |
+| The Eldest Sequoia | Topper Kezzik | 4/4, 0.2 | 4/4, 0.0 | 4/4, 0.2 | 4/4, 0.2 |
+| The Eldest Sequoia | The Eldest | 1/4, 4.8 | 4/4, 1.5 | 1/4, 4.0 | 2/4, 3.2 |
+| Stromgarde Keep | Grevan the Gatekeeper | 4/4, 0.2 | 4/4, 0.0 | 3/4, 2.2 | 4/4, 0.0 |
+| Stromgarde Keep | Sister Mollis | 4/4, 1.8 | 3/4, 1.8 | 0/4, 5.0 | 0/4, 5.0 |
+| Stromgarde Keep | Lord Falconcrest | 4/4, 2.2 | 4/4, 0.5 | 2/4, 3.8 | 3/4, 1.8 |
+| Stromgarde Keep | The Vault-Thing | 4/4, 0.0 | 4/4, 0.0 | 0/4, 5.0 | 2/4, 2.8 |
+
+
+**Totals:** normal careless 97% (0.7 deaths a fight), smart 98%; heroic careless 68%, smart 73% (target about 75%).
+
+**Tuning notes:**
+- First pass: normal was too soft (careless 98%, 0.3 deaths) because fights at this level are short and a 5-6 turn
+  mechanic fired once or twice. Normal powers went up about 80% in two steps and normal timers came round a turn sooner.
+- First-pass heroic walls were mine: Grom's Rest's corruption spread every turn with no cap (now every other turn, three
+  carriers at most), plague stacked too fast (cap 3), the Corrupted Ancient rooted the healer who was the only dispeller
+  (now a random non-tank), and Stromgarde's wards burned the healer for healing (now only spells cast at the enemy).
+- Known outliers: heroic Houndmaster Sable (his kit's bandits, at heroic strength since the summon fix, were already
+  hard before the script: smart 2 of 4; now about 1 of 5 with kit damage cut to 0.75), and Plagueweaver Vex, Charlga
+  and the Felguard Overseer (smart does worse than careless on the Overseer: the sim policy issue noted in batch 1).
+- Open question to Kyle: how a group without a given cleanse handles cleanse-heavy heroics (proposed: crafted cure
+  consumables, one per school).
 
 ## Feedback
 
