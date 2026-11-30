@@ -75,8 +75,7 @@ Lord Nightmare) aren't cleanse problems; the party already carries those cleanse
 
 ## Open
 
-- Icons are copies of the nearest existing art until Kyle's sheet lands: `docs/crafting_nov29_icon_prompts.md` (CX1,
-  18 icons; Kyle: "just merge CX1 and CX2").
+- Icons: Kyle's CX1 sheet (`docs/crafting_nov29_icon_prompts.md`) landed 29 Nov; each family's icon is on every tier.
 - **Next crafting pass (after the dungeons; Kyle: "i think we need to expand crafting in a bit...but finish dungeons
   first")**: new ingredients for the warding dishes and the other kits, from monster drops ("We have monster drops
   anyways"), instead of the generic spice, stock and bread they use now. Their icons go on that pass's sheet ("why
