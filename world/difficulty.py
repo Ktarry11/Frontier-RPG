@@ -118,6 +118,48 @@ def boss_damage(name):
     return float(_BOSS_DAMAGE.get(name, 1.0))
 
 
+@lru_cache(maxsize=1)
+def _dungeon_names():
+    from world.zone_classification import DUNGEONS
+    return frozenset(DUNGEONS)
+
+
+def in_normal_dungeon(monster):
+    """A monster standing in a five-player dungeon (not a hidden place). Dungeon spawns carry the dungeon as their
+    spawn_zone (world/cave_spawns.py); a dungeon boss counts by name too."""
+    from world.hidden_zones import creature_kinds
+    name = getattr(monster, "name", None)
+    if name in creature_kinds():
+        return False
+    if getattr(monster, "spawn_zone", None) in _dungeon_names():
+        return True
+    return bool(getattr(monster, "is_boss", False)) and name in dungeon_bosses()
+
+
+def _ramp_at(points, level):
+    """Piecewise-linear over [[level, value], ...]; flat outside the ends."""
+    pts = sorted((float(p[0]), float(p[1])) for p in points or [])
+    if not pts:
+        return 1.0
+    if level <= pts[0][0]:
+        return pts[0][1]
+    for (l0, v0), (l1, v1) in zip(pts, pts[1:]):
+        if level <= l1:
+            return v0 + (v1 - v0) * (level - l0) / max(1e-9, l1 - l0)
+    return pts[-1][1]
+
+
+def dungeon_ramp(monster, what):
+    """The normal-dungeon ramp's factor for this monster: monster_difficulty.json dungeon_ramp -> boss or trash ->
+    health or damage, a list of [level, factor] points."""
+    import os
+    if os.environ.get("FRONTIER_DUNGEON_RAMP", "").lower() == "off":
+        return 1.0      # tools/calibrate_boss_damage.py measures under this, or it would fit the ramp back out
+    row = table().get("dungeon_ramp") or {}
+    part = row.get("boss" if getattr(monster, "is_boss", False) else "trash") or {}
+    return _ramp_at(part.get(what), getattr(monster, "level", 1) or 1)
+
+
 _HEROIC_NORM = None
 
 
@@ -176,6 +218,11 @@ def factor(monster, what):
     # whatever kind of creature it is.
     # A HEROIC (world/heroic.py, Kyle 18 Nov 2026: "Level 60 elites"): every monster in a heroic run is level 60, and
     # elite on top of whatever row it already has.
+    # THE NORMAL DUNGEON RAMP (29 Nov 2026, Kyle: "a bit of a steady ramp in normals too. Lvl 60 Dungeons should
+    # still be a bit of a challenge, less than heroic but not a loot bag"): a normal dungeon's monsters get harder as
+    # its level climbs, on top of their row (dungeon_ramp below; tools/sim_endgame.py --content normal,normal_trash).
+    if not getattr(monster, "_heroic", False) and in_normal_dungeon(monster):
+        f *= dungeon_ramp(monster, what)
     # HEROIC BOSSES (29 Nov 2026) have their own sub-row ("boss") and a per-boss normaliser (heroic_norm below): a
     # heroic Ragefire boss lifted to 60 hit half as hard as a native level-60 one, so one multiplier made the low
     # dungeons' heroics pushovers and the high ones walls (tools/sim_endgame.py).

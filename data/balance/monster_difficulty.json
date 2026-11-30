@@ -153,7 +153,23 @@
       "every": 3,
       "power": 0.5,
       "window": 2,
-      "_why": "29 Nov 2026, combat/windup.py: a heroic boss gathers its hardest hit every three of its turns and lets it go on the whole party (half of each member's own maximum health, through armour) unless a stun, silence or kick breaks it; two party turns always pass first. Kyle: 'not being an idiot and using CC should matter'."
+      "_why": "29 Nov 2026, combat/windup.py: a heroic caster gathers its hardest hit every three of its turns and lets it go on the whole party (half of each member's own maximum health, through armour) unless a stun, silence or kick breaks it; two party turns always pass first. Kyle: 'not being an idiot and using CC should matter'."
+    },
+    "crush": {
+      "first": 2,
+      "every": 3,
+      "power": 0.9,
+      "window": 2,
+      "_why": "29 Nov 2026, combat/boss_tricks.py: the bruisers raise their hardest hit over whoever they're fighting and bring it down next turn for this share of that one's health, through armour. Nothing interrupts it; a defensive cooldown, an absorb, a full health bar or a taunt answers it."
+    },
+    "affliction": {
+      "first": 1,
+      "every": 3,
+      "targets": 2,
+      "power": 0.05,
+      "growth": 1.4,
+      "duration": 6,
+      "_why": "29 Nov 2026, combat/boss_tricks.py: bosses that already lay dispellable debuffs mark two of the party with a damage-over-time of that school (this share of each one's health a turn), growing x1.5 when it lands again on someone still carrying it. Dispel it."
     }
   },
   "zones": {
@@ -174,5 +190,118 @@
     "health": 1.75,
     "damage": 1.75,
     "_why": "Kyle, 26 Nov 2026: 'in terms of difficulty, the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps it... just stomping wailing caverns with 2x hp and 2x damage.' Every creature from level 10 to 25, on top of its own row; it fades back to 1x by fade_to so level 26 is not a cliff. Below 10 the low_level row still applies."
+  },
+  "dungeon_ramp": {
+    "_why": "Kyle, 29 Nov 2026: 'I think there should be a bit of a steady ramp in normals too. Lvl 60 Dungeons should still be a bit of a challenge, less than heroic but not a loot bag.' tools/sim_endgame.py --content normal had an at-level party in level-appropriate blues winning 99-100% of normal dungeon bosses from 25 to 60, nearly all without a death, in three or four turns a character. Multiplies a normal five-player dungeon's monsters (world/difficulty.in_normal_dungeon) on top of their row; [level, factor] points, straight lines between. It starts where the 10-25 level_band fades out (28). Measured after it, a careful at-level party: 25-39 wins all, a death now and then; 40-54 nearly all, deaths common; 55-60 about three in four (heroic: under half in the same gear). A party that ignores the wind-up: about a third at 58-60.",
+    "boss": {
+      "health": [
+        [
+          25,
+          1.0
+        ],
+        [
+          28,
+          1.9
+        ],
+        [
+          40,
+          2.1
+        ],
+        [
+          50,
+          2.8
+        ],
+        [
+          55,
+          2.8
+        ],
+        [
+          60,
+          3.0
+        ]
+      ],
+      "damage": [
+        [
+          25,
+          1.0
+        ],
+        [
+          28,
+          1.8
+        ],
+        [
+          40,
+          1.95
+        ],
+        [
+          50,
+          2.6
+        ],
+        [
+          55,
+          2.5
+        ],
+        [
+          60,
+          2.7
+        ]
+      ],
+      "_note": "Flat from 50 to 55: the native 55-60 dungeons' bosses are stronger kits (the run-enders that drop T0 live there), so the curve takes the step instead of adding to it."
+    },
+    "trash": {
+      "health": [
+        [
+          25,
+          1.0
+        ],
+        [
+          28,
+          1.3
+        ],
+        [
+          60,
+          1.8
+        ]
+      ],
+      "damage": [
+        [
+          25,
+          1.0
+        ],
+        [
+          28,
+          1.8
+        ],
+        [
+          40,
+          2.4
+        ],
+        [
+          60,
+          3.6
+        ]
+      ]
+    },
+    "windup": {
+      "from_level": 45,
+      "first": 3,
+      "every": 4,
+      "power": [
+        [
+          45,
+          0.15
+        ],
+        [
+          52,
+          0.25
+        ],
+        [
+          60,
+          0.3
+        ]
+      ],
+      "window": 2,
+      "_why": "The heroic wind-up's gentle cousin (combat/windup.py), on normal dungeon bosses from 45: every four turns, a share of each party member's health that grows with the dungeon's level. A heroic isn't the first place a party meets it."
+    }
   }
 }

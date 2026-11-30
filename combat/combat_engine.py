@@ -961,8 +961,8 @@ class CombatEngine:
             self._end_turn(enemy)
             return
 
-        # A HEROIC BOSS'S WIND-UP (combat/windup.py): gathering its big cast, or letting it go
-        from combat.windup import monster_turn
+        # A BOSS'S TRICK (combat/boss_tricks.py): a wind-up, a raised crush or an affliction
+        from combat.boss_tricks import monster_turn
         if monster_turn(self, enemy):
             self._end_turn(enemy)
             return
@@ -1744,9 +1744,13 @@ class CombatEngine:
         """Name of what this enemy will do on its next turn, or None."""
         try:
             from combat.windup import winding
+            from combat.boss_tricks import bracing_on
             held = winding(enemy)
             if held:
                 return f"{held} on the whole party (gathering it: interrupt it!)"
+            braced = bracing_on(enemy)
+            if braced is not None:
+                return f"a crushing blow on {braced.name} (brace for it!)"
             if getattr(enemy, "is_stunned", False):
                 return "nothing (stunned)"
             target = self.default_target_for(enemy, commit=False)
@@ -1782,7 +1786,8 @@ class CombatEngine:
         seen.update(marked)
         # a wind-up is announced out loud: everyone sees it coming
         from combat.windup import winding
-        seen.update(e for e in enemies if winding(e))
+        from combat.boss_tricks import bracing_on
+        seen.update(e for e in enemies if winding(e) or bracing_on(e) is not None)
         out = {}
         for e in enemies:
             if e in seen:

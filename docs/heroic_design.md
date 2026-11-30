@@ -102,7 +102,7 @@ QA: `tools/qa_heroic_rewards.py`.
 
 ## Stage 3: tricks and spice
 
-**The wind-up is in (29 Nov 2026, `combat/windup.py`, `docs/endgame_balance.md`):** every heroic boss gathers its hardest hit every three turns and lets it go on the whole party unless a stun, silence or kick breaks it. Heroic bosses now have their own row and a per-boss normaliser, so every dungeon's heroic plays the same.
+**One trick per boss is in (29 Nov 2026, `combat/boss_tricks.py`, `docs/endgame_balance.md`):** casters wind up (interrupt it), bruisers raise a crush over their target (brace for it), and bosses that already lay curses, poisons, diseases or hexes spread an affliction (dispel it); a run's last boss carries two. Heroic bosses have their own row and a per-boss normaliser, so every dungeon's heroic is on one footing. Still to do: heroic-only spice bosses.
 
 - One heroic-only ability per boss, from the boss mechanics already in the game.
 - Now and then a heroic-only boss.
