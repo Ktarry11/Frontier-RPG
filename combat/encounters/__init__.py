@@ -49,6 +49,7 @@ def _load():
                                    plague_depths, eldest_sequoia, stromgarde_keep)  # (batch 2)
     from combat.encounters import scarlet_monastery, batch3_south, batch3_north  # noqa: F401  (batch 3)
     from combat.encounters import batch4  # noqa: F401  (batch 4: built from patterns.py)
+    from combat.encounters import batch5  # noqa: F401  (batch 5: level 57-60, several mechanics a boss)
 
 
 def scripted(name):
