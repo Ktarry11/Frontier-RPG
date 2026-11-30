@@ -213,7 +213,7 @@ def main():
     ap.add_argument("--sample", type=int, default=0, help="heroic: this many bosses at random (0 = all)")
     ap.add_argument("--fights", type=int, default=1)
     ap.add_argument("--seed", type=int, default=1)
-    ap.add_argument("--only", help="comma list of boss names")
+    ap.add_argument("--only", help="comma list of boss names (or ; separated when a name has a comma)")
     ap.add_argument("--policies", default="plain", help="comma list of careless, plain, smart (sim_viability.POLICY)")
     ap.add_argument("--heroic-health", type=float, help="try this heroic health multiplier instead of the file's")
     ap.add_argument("--heroic-damage", type=float, help="try this heroic damage multiplier instead of the file's")
@@ -266,7 +266,8 @@ def main():
         gen = LootGenerator()
     allb = dungeon_bosses(cm)
     if args.only:
-        want = set(args.only.split(","))
+        # ";" separates when a name has a comma in it ("Jen'shala, the House Favourite")
+        want = {n.strip() for n in args.only.split(";" if ";" in args.only else ",") if n.strip()}
         allb = [b for b in allb if b[1] in want]
     rows = []
     for content in args.content.split(","):

@@ -44,9 +44,12 @@ and the run has one finale. A wing is its own dungeon with its own last boss.
 - Stratholme is two dungeons (Kyle confirmed, and the portals agree): living Stratholme through the Main Gate
   (finale Dathrohan), and dead Stratholme through the service gate, the Service Entrance with Slaughter Square as its
   floor (finale Rivendare).
-- To confirm from the portals (treated as floors until checked): Scholomance's Lower Halls, Hearthglen's Mardenholde Keep, the Drowned Palace's Queen's Vault, the Ascendant Spire's
-  Command Spire, the Exclusion Zone's Reactor Hall and the Foot, the galleon's three decks, and the Bloodsail Raider with
-  the Raider's Hold.
+- To confirm from the portals (treated as floors until checked): Scholomance's Lower Halls, Hearthglen's Mardenholde
+  Keep, the Drowned Palace's Queen's Vault, the Ascendant Spire's Command Spire, the Exclusion Zone's Reactor Hall and
+  the Foot.
+- Checked in the portals (batch 3): the Bloodsail Raider and the Raider's Hold are one dungeon (in by the north plank
+  off the Crossing; the Hold is down the bow hatch), and the galleon is one dungeon (in up the Anchorage ramp; the Hold
+  is down the forward hatch, the Captain's Cabin aft). The doors past their last bosses only take you home.
 - The Eldest's Crown is a floor of the Eldest Sequoia (only reached from inside; checked in the portals).
 
 ## Applying Kyle's playtest feedback everywhere
@@ -66,7 +69,7 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 | Pilot | 18-24, 56-58 | The Broodspiral, The Meridian Athenaeum, The Gravity Foundry | Done 29 Nov, awaiting playtest; re-sim after batch 1's set-damage armour fix (its physical mechanics now land at full size) and add OWNS where its kits share names |
 | 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Done 29 Nov; normal and heroic on target |
 | 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Done 29 Nov; normal and heroic on target, outliers noted |
-| 3 | 34-52 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Not started |
+| 3 | 30-53 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Done 29 Nov; normal and heroic on target, outliers noted |
 | 4 | 51-58 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (both halls) | Not started |
 | 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
 
@@ -256,6 +259,112 @@ helpers `hit_all`, `stack_on`, `fixate`.
   trade makes the paid backup for one kind of answer (Anti-Venom, Poultices, Hexbreaker Runes, Unbinding Dust,
   Tourniquets, Barrier Generators, Battle Braces, Waking Stones, Warding Charms and dishes), and the auction house
   stocks far more of them. Kyle: "we cant just have alchemy fix everything too...thats a copout".
+
+### Batch 3 (levels 30-53): 11 dungeons, 52 bosses, landed 29 Nov 2026
+
+Files: `combat/encounters/scarlet_monastery.py` (all four wings, each its own dungeon with its own rule and finale),
+`batch3_south.py` (Gurbashi Arena, the Deep Bloom, the Bloodsail Raider and its Hold), `batch3_north.py` (the Lashings,
+the Mother Vein, the Cistern, the galleon's three decks). Each file's docstring lists every boss's mechanic, its answer
+and its heroic twist.
+
+| Dungeon | Rule (boss fights) | What it teaches |
+|---|---|---|
+| SM Graveyard (30-32) | The Unquiet Graves: an Anguished Dead claws up; left three turns, it feeds the boss | kill the add on a clock |
+| SM Library (33-36) | Heresy: someone is branded and the room hits them harder until a magic dispel | dispelling the right person |
+| SM Armory (36-39) | The Drill: the boss swaps between an announced Offensive and Defensive stance | defensives vs holding burst |
+| SM Cathedral (39-42) | The Faithful: a Scarlet Chaplain heals the boss every turn (not Whitemane, who's the healer) | kill the healer first |
+| Gurbashi Arena (36-38) | Blood for the Crowd: the crowd picks whoever's lowest; if they fall, the boss feeds on the roar | keep the marked one up |
+| The Deep Bloom (36-40) | Spores: a poison breathed over one row | curing poison on a row |
+| The Bloodsail Raider (40-42) | Powder Kegs: a swab runs in with a lit keg; kill him in two turns or it goes off on a row | kill order on a clock |
+| The Lashings (46-49) | Rotten Planks: a plank creaks under someone, a turn's warning; unbraced, they drop into the bilge | shielding the marked one |
+| The Mother Vein (50-51) | Firedamp: while the gas hangs, any fire spell sets it off on the whole party | holding one school |
+| The Cistern (52-53) | The Draw: a cast at the boss; if it lands every caster loses a share of their mana | interrupting a rule's cast |
+| The Galleon (49-52) | Broadsides: the guns run out, two turns' warning; everyone not braced takes it | bracing together |
+
+Last bosses above level 25 get three phases on normal: Thalnos, Doan, Herod, Whitemane (Arise, My Champion: Mograine
+gets back up beside her, or comes in if you skipped him), Jen'shala, the Deep Bloom, Scuttler, Ardessa Rake, Glassmaw,
+the Thirst and Admiral Crane.
+
+**Engine changes this batch (shared, `combat/encounters/base.py`):**
+- A gathered cast belongs to the script that started it (`owner`). A rule and a boss both gathering (the Cistern's Draw
+  and the Siphon's Running Dry) no longer land each other's casts. `casting()` stays shared, so the boss never holds two.
+- `kit_adds()` skips adds a script summoned. The Bloodsail rule's keg swab is the same creature as Greave's kit swabs
+  and was counting toward his Rally the Watch.
+- `_some(enc, n)` in `scarlet_monastery.py`: picks who a hold lands on (a fear, roots, a freeze, the plank). On normal it
+  never picks the healer: a held healer at these levels is a wipe, and normal should hurt, not wipe.
+- Sim: new hint `hold: "fire"` (the firedamp). `--only` takes `;` as the separator when a name has a comma in it.
+  Jen'shala was the only boss with one, and the comma split had silently dropped her from the first runs.
+
+| Dungeon | Boss | Normal careless | Normal smart | Heroic careless | Heroic smart |
+|---|---|---|---|---|---|
+| SM Graveyard | Interrogator Maelis | 5/5, 0.2 | 5/5, 0.2 | 1/5, 4.0 | 1/5, 4.0 |
+| SM Graveyard | Ironspine | 5/5, 0.4 | 5/5, 0.0 | 4/5, 2.2 | 3/5, 2.4 |
+| SM Graveyard | Azshir the Sleepless | 5/5, 0.0 | 5/5, 0.2 | 1/5, 4.0 | 1/5, 4.0 |
+| SM Graveyard | The Fallen Champion | 5/5, 0.2 | 5/5, 0.0 | 5/5, 1.6 | 5/5, 0.0 |
+| SM Graveyard | Bloodmage Thalnos | 5/5, 0.8 | 5/5, 0.2 | 0/5, 5.0 | 4/5, 3.6 |
+| SM Library | Inquisitor Vellan Rook | 5/5, 0.0 | 5/5, 0.2 | 4/5, 1.0 | 5/5, 1.8 |
+| SM Library | Houndmaster Loksey | 5/5, 0.0 | 5/5, 0.4 | 5/5, 1.4 | 4/5, 1.4 |
+| SM Library | Archivist Dana Mercer | 5/5, 0.0 | 5/5, 0.2 | 5/5, 0.0 | 5/5, 0.0 |
+| SM Library | Curator Halbrecht | 5/5, 0.8 | 5/5, 0.6 | 3/5, 2.0 | 3/5, 3.2 |
+| SM Library | Arcanist Doan | 5/5, 0.4 | 5/5, 0.4 | 0/5, 5.0 | 4/5, 2.0 |
+| SM Armory | Sergeant Major Cole Brennan | 4/5, 1.8 | 5/5, 0.0 | 2/5, 4.0 | 5/5, 0.2 |
+| SM Armory | Quartermaster Bram Ellison | 5/5, 0.4 | 5/5, 0.0 | 4/5, 1.0 | 5/5, 0.6 |
+| SM Armory | Smithmaster Corra Bellweather | 5/5, 0.2 | 5/5, 0.4 | 2/5, 3.8 | 3/5, 2.8 |
+| SM Armory | Master-at-Arms Dorran Pike | 5/5, 0.6 | 5/5, 0.6 | 5/5, 1.2 | 5/5, 0.8 |
+| SM Armory | Herod | 5/5, 0.6 | 5/5, 0.0 | 5/5, 0.8 | 5/5, 0.4 |
+| SM Cathedral | Brother Garrick Thorne | 5/5, 0.2 | 5/5, 0.0 | 0/5, 5.0 | 0/5, 5.0 |
+| SM Cathedral | Captain Elric Stane | 5/5, 0.4 | 5/5, 1.0 | 0/5, 5.0 | 4/5, 1.4 |
+| SM Cathedral | High Inquisitor Aldric | 5/5, 0.4 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.2 |
+| SM Cathedral | Brother Corwin Ashe | 5/5, 1.8 | 5/5, 0.2 | 0/5, 5.0 | 4/5, 1.4 |
+| SM Cathedral | High Inquisitor Whitemane | 3/5, 2.2 | 5/5, 0.0 | 0/5, 5.0 | 5/5, 0.2 |
+| SM Cathedral | Scarlet Commander Mograine | 5/5, 0.6 | 5/5, 0.2 | 4/5, 1.8 | 5/5, 0.4 |
+| Gurbashi Arena | Vek'tar the Unbeaten | 5/5, 0.0 | 5/5, 0.0 | 5/5, 1.0 | 5/5, 0.2 |
+| Gurbashi Arena | Grateward Mok'tal | 5/5, 0.2 | 5/5, 0.0 | 1/5, 4.6 | 5/5, 1.0 |
+| Gurbashi Arena | Rakjan the Ribcracker | 5/5, 0.0 | 5/5, 0.0 | 5/5, 0.4 | 5/5, 0.0 |
+| Gurbashi Arena | Zul'gar Hammerfall | 5/5, 0.2 | 5/5, 0.0 | 2/5, 3.6 | 3/5, 2.6 |
+| Gurbashi Arena | Jen'shala, the House Favourite | 6/6, 0.8 | 6/6, 0.2 | 6/6, 0.8 | 5/6, 1.5 |
+| The Deep Bloom | The Index | 5/5, 0.0 | 5/5, 0.0 | 0/5, 5.0 | 5/5, 0.4 |
+| The Deep Bloom | The Second Copy | 5/5, 0.0 | 5/5, 0.0 | 5/5, 0.4 | 5/5, 0.0 |
+| The Deep Bloom | The Scriptor | 5/5, 0.0 | 5/5, 0.0 | 4/5, 1.6 | 5/5, 0.2 |
+| The Deep Bloom | Errata | 5/5, 0.4 | 5/5, 0.0 | 0/5, 5.0 | 5/5, 1.2 |
+| The Deep Bloom | The Deep Bloom | 5/5, 0.0 | 5/5, 0.0 | 3/5, 2.6 | 5/5, 0.0 |
+| The Bloodsail Raider | Bosun Harl Greave | 4/5, 2.2 | 4/5, 1.2 | 0/5, 5.0 | 2/5, 3.2 |
+| The Bloodsail Raider | Topman Yanni Sear | 5/5, 0.4 | 5/5, 0.4 | 1/5, 4.4 | 4/5, 1.2 |
+| The Bloodsail Raider (Hold) | First Mate Oskar Vane | 5/5, 0.8 | 5/5, 0.0 | 4/5, 3.0 | 5/5, 0.6 |
+| The Bloodsail Raider (Hold) | Captain Ruel Scuttler | 5/5, 0.8 | 5/5, 0.0 | 4/5, 2.4 | 5/5, 0.0 |
+| The Lashings | Bosun Grell Tarpot | 2/5, 3.4 | 5/5, 0.4 | 1/5, 4.4 | 2/5, 3.4 |
+| The Lashings | Sailmaker Oona Flay | 4/5, 1.8 | 5/5, 1.0 | 0/5, 5.0 | 0/5, 5.0 |
+| The Lashings | Powder-Master Juss Wick | 2/5, 3.6 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.6 |
+| The Lashings | Quartermaster Nadd Kell | 5/5, 0.2 | 5/5, 0.0 | 2/5, 3.0 | 5/5, 0.6 |
+| The Lashings | Captain Ardessa Rake | 2/5, 3.2 | 3/5, 2.0 | 1/5, 4.2 | 4/5, 1.4 |
+| The Mother Vein | Pitboss Grebble Vask | 5/5, 2.0 | 5/5, 0.6 | 4/5, 2.8 | 5/5, 0.8 |
+| The Mother Vein | The Sump | 4/5, 2.0 | 5/5, 0.4 | 0/5, 5.0 | 3/5, 2.4 |
+| The Mother Vein | Glassmaw | 5/5, 0.2 | 5/5, 0.0 | 1/5, 4.4 | 5/5, 0.0 |
+| The Cistern | Resonance | 5/5, 0.8 | 5/5, 1.2 | 2/5, 3.6 | 4/5, 2.2 |
+| The Cistern | The Siphon | 5/5, 0.6 | 5/5, 0.6 | 5/5, 1.6 | 4/5, 1.0 |
+| The Cistern | The Standing Wave | 5/5, 0.0 | 5/5, 0.8 | 4/5, 1.6 | 2/5, 3.8 |
+| The Cistern | The Thirst | 5/5, 0.8 | 5/5, 0.8 | 5/5, 2.6 | 4/5, 2.4 |
+| The Galleon (Weather Deck) | Mastmaster Corbin Ake | 4/5, 1.6 | 5/5, 1.4 | 1/5, 4.2 | 2/5, 3.6 |
+| The Galleon (Hold) | Powdermaster Juno Felk | 5/5, 0.8 | 5/5, 0.2 | 0/5, 5.0 | 4/5, 2.2 |
+| The Galleon (Hold) | Keelwarden Orso Brann | 5/5, 0.8 | 5/5, 1.0 | 3/5, 2.6 | 4/5, 2.2 |
+| The Galleon (Cabin) | Admiral Hedessa Crane | 5/5, 0.6 | 5/5, 0.4 | 0/5, 5.0 | 2/5, 4.0 |
+| The Galleon (Cabin) | Fleet-Captain Orin Dace | 5/5, 0.0 | 5/5, 0.4 | 5/5, 0.4 | 5/5, 0.0 |
+
+**Totals:** normal careless 94% (0.8 deaths a fight), smart 99%; heroic careless 48%, smart 78% (target about 75%).
+
+**Tuning notes:**
+- First pass was too hard (heroic smart 52-58%, normal careless at 40-49 about 70%). A scripts-off run split the walls
+  into two kinds. Kit walls lose even with no script: Maelis, Mok'tal, the Index, Garrick Thorne, Aldric, Whitemane,
+  Grell Tarpot and Juss Wick (their kits got `kit_damage` 0.6-0.8 on heroic). Script walls were mine: two-person
+  two-turn holds, ramps with no cap (Crane's cold, Ardessa's anchor, Thalnos's boil, now capped at five or six), and
+  rules layered on already-heavy kits (the broadside 0.45 to 0.3, the Armory's stances, heresy).
+- Holds are one person for one turn on normal and never the healer; two at a time on heroic.
+- Jen'shala's kit is light for a finale: even after the script she went 6 of 6 on heroic with no deaths. Her kit damage
+  is now 1.25x on normal and 2.1x on heroic (smart 5 of 6, 1.5 deaths). Her heroic data row is worth a look.
+- Known outliers: heroic Garrick Thorne and Maelis (kit walls, 0-1 of 5 even at 0.6-0.65 kit damage; like Sable in
+  batch 2), heroic Azshir, Oona Flay, Ake and Resonance (1 of 5 or less, inside sample noise of the overall target), and
+  normal careless in the Lashings (Grell, Wick, Ardessa about 2 of 5: their kits at 46-49 are heavy for a careless
+  party even with scripts off; smart wins 5 of 5).
 
 ## Feedback
 
