@@ -305,6 +305,38 @@ class Encounter:
         return held if held and held.get("script") else None
 
 
+    # ---------------------------------------------------------------- batch 2 helpers
+    def hit_all(self, power, school="physical", braced_halves=False, pool=None):
+        """Set damage on every party member in the fight (or `pool`). braced_halves: a shield or defensive halves it."""
+        total = 0
+        for a in (pool if pool is not None else self.allies()):
+            amt = self.set_damage(power)
+            if braced_halves and braced(a):
+                amt //= 2
+            total += self.hit(a, amt, school)
+        return total
+
+    def stack_on(self, target, eid, label, cap, turns, power=0.0, school="physical", dispel=None, stat=None,
+                 per_stat=0, kind=None):
+        """One more stack of a stacking effect (up to `cap`): a dot of power x stacks, and/or a stat mod of per_stat x
+        stacks. Returns the stack count."""
+        e = self.effect(target, eid)
+        stacks = min(cap, (getattr(e, "_stacks", 0) if e is not None else 0) + 1)
+        mods = {stat: per_stat * stacks} if stat else None
+        new = self.effect_on(target, eid, f"{label} x{stacks}", turns, stat_mods=mods,
+                             kind=kind or ("dot" if power else "debuff"), potency=self.set_damage(power * stacks)
+                             if power else 0, school=school, dispel=dispel)
+        if new is not None:
+            new._stacks = stacks
+        return stacks
+
+    def fixate(self, enemy, ally):
+        """Point `enemy` at `ally` (a big threat spike and a sticky target). A taunt pulls it back off."""
+        table = self.engine.threat_tables.setdefault(enemy, {})
+        top = max(table.values(), default=0)
+        table[ally] = top * 3 + 10000
+        self.engine._aggro[enemy] = ally
+
     # ---------------------------------------------------------------- telegraphs (encounter rollout, 29 Nov 2026)
     def telegraph(self, key, target, turns, text):
         """Mark something that lands in `turns` boss turns, aimed at `target` (or None for everyone). Shown on the

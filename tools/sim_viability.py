@@ -174,6 +174,13 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
     except Exception:                                               # noqa: BLE001
         H = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
     actor._sim_hint = H
+    # a mechanic that wants the tank to taunt (Sable's pack, a rampage, Grevan's shove)
+    tf = H.get("taunt")
+    if tf is not None and tf.is_alive() and getattr(actor, "_sim_role", None) == "tank":
+        from combat.encounters.base import is_taunt
+        for a in getattr(actor, "abilities", []) or []:
+            if is_taunt(a) and engine.execute_ability(actor, a.ability_id, tf)[0]:
+                return True
     for foe in H.get("interrupt", []):
         if foe.is_alive():
             for a in ints:
