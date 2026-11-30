@@ -174,6 +174,8 @@ def restore(level, cost, pct):
              "effect_value": 100, "mana_restore_pct": pct}]
 
 
+# Energy costs follow the rogue model (Kyle, 29 Nov 2026: "skills should require choice and thought"):
+# a no-cooldown filler costs 30, a cleave 40, short-cooldown hitters 30-35, against 25 energy back a turn.
 def ability(aid, name, effect_type, description, rank_table, *, cooldown=0,
             # icon=None, NOT "ability_melee". The old default stamped an
             # explicit icon_id of "ability_melee" onto every ability that
@@ -222,7 +224,7 @@ ABILITIES = [
     # ---- core chassis, all three specs
     ability("ancestral_strike", "Ancestral Strike", "damage",
             "A straight, heavy swing with the whole shoulder behind it.",
-            ranks(40, 11, 20), target_type="enemy",
+            ranks(40, 11, 30), target_type="enemy",
             source="CoA: 'Smash and Ancestral Strike as your Energy fillers'. "
                    "The cheap no-cooldown filler every spec presses, so it "
                    "carries Warrior heroic_strike's curve exactly."),
@@ -239,7 +241,7 @@ ABILITIES = [
     ability("barbaric_whirl", "Barbaric Whirl", "damage",
             "Spin with both arms out and let the weapon find everything "
             "close enough to matter.",
-            ranks(34, 9, 30, start=14, count=7), cooldown=3,
+            ranks(34, 9, 35, start=14, count=7), cooldown=3,
             target_type="enemy_aoe", max_targets=5,
             source="CoA: 'Barbaric Whirl on any pull of 3+ mobs'. The shared "
                    "cleave. enemy_aoe rather than the is_aoe flag - is_aoe "
@@ -271,7 +273,7 @@ ABILITIES = [
                    "low_health_damage_reduction_pct in the Brutality tree."),
     ability("jawbreaker", "Jawbreaker", "debuff",
             "One short punch to the jaw. Whatever they were saying stops.",
-            one(8, 15), cooldown=5, duration=1,
+            one(8, 25), cooldown=5, duration=1,
             stat_mods={}, target_type="enemy", is_stun=True,
             icon=None,
             source="CoA: 'Jawbreaker - interrupting them and preventing any "
@@ -294,7 +296,7 @@ ABILITIES = [
     ability("headhunters_spear", "Headhunter's Spear", "ranged_damage",
             "A light spear, thrown fast and low. You are moving again before "
             "it lands.",
-            ranks(44, 13, 20, start=16, count=6), cooldown=4,
+            ranks(44, 13, 30, start=16, count=6), cooldown=4,
             target_type="enemy", generates={"resource": "energy", "amount": 25},
             source="CoA: 'Headhunter's Spear ... restores 30% of your maximum "
                    "Energy'. The `generates` field is how a builder pays in "
@@ -303,7 +305,7 @@ ABILITIES = [
                    "Barbarian's weapon map includes thrown/gun/crossbow."),
     ability("maiming_spear", "Maiming Spear", "debuff",
             "Thrown at the legs. They can still come for you, just slowly.",
-            one(18, 15), cooldown=5, duration=2,
+            one(18, 25), cooldown=5, duration=2,
             stat_mods={"attack_power": -35}, target_type="enemy", icon=None,
             source="CoA: 'Throw your ranged weapon at your enemy's legs ... "
                    "slowing their movement speed by -50%'. There is no "
@@ -385,7 +387,7 @@ ABILITIES = [
     ability("brutal_swing", "Brutal Swing", "damage",
             "A wide, careless arc. Whoever stood too close to your target "
             "shares in it.",
-            ranks(36, 10, 20, start=12, count=7), target_type="enemy_aoe",
+            ranks(36, 10, 40, start=12, count=7), target_type="enemy_aoe",
             max_targets=3, is_instant=True,
             source="CoA: 'Brutal Swing is your off-global cleave dump between "
                    "specials', 'swing violently at an enemy and up to 2 "
@@ -463,7 +465,7 @@ ABILITIES = [
     # ---- Headhunting
     ability("throw_weapon", "Throw Weapon", "ranged_damage",
             "Whatever is in your hand, at whoever is too far to punch.",
-            ranks(34, 9, 15, start=10, count=8), target_type="enemy",
+            ranks(34, 9, 20, start=10, count=8), target_type="enemy",
             source="CoA: 'filler Throw Weapon/Berserker Axe'. The spec's "
                    "cheap ranged filler and the hub of its whole kit - Spear "
                    "Thrower resets Spears off it, Gurubashi Technique "
@@ -482,7 +484,7 @@ ABILITIES = [
                    "part the rotation actually asks for."),
     ability("gutspiller", "Gutspiller", "dot",
             "A heavy axe, thrown into the middle of them. It stays there.",
-            ranks(84, 24, 25, start=20, count=5), cooldown=4, duration=3,
+            ranks(84, 24, 30, start=20, count=5), cooldown=4, duration=3,
             target_type="enemy",
             source="CoA: 'Launch a heavy axe at an enemy, causing them to "
                    "bleed for 96 damage over 12 seconds. Every 6 sec the "
@@ -491,7 +493,7 @@ ABILITIES = [
     ability("berserker_rush", "Berserker Rush", "damage",
             "In at a dead run, and out again before they have straightened "
             "up.",
-            ranks(70, 20, 20, start=22, count=5), cooldown=5,
+            ranks(70, 20, 30, start=22, count=5), cooldown=5,
             target_type="enemy",
             source="CoA: 'Berserker Rush's charge-root-then-leap-back', "
                    "'rooting them for 2 seconds, then leap backwards'. Root "
@@ -501,7 +503,7 @@ ABILITIES = [
     ability("berserker_axe", "Berserker Axe", "ranged_damage",
             "Two axes, one after the other, through whatever they were using "
             "for cover.",
-            ranks(48, 14, 20, start=24, count=6), cooldown=2,
+            ranks(48, 14, 30, start=24, count=6), cooldown=2,
             target_type="enemy",
             source="CoA: 'weave Berserker Axe while Enraged', 'Hurl two axes "
                    "at an enemy ... reducing enemy armor by 80'. Enrage gate "
@@ -539,7 +541,7 @@ ABILITIES = [
                    "Barbaric Whirl."),
     ability("javelin_toss", "Javelin Toss", "ranged_damage",
             "Taken slowly, aimed properly, thrown once.",
-            ranks(120, 34, 30, start=38, count=4), cooldown=3,
+            ranks(120, 34, 25, start=38, count=4), cooldown=3,
             target_type="enemy",
             source="CoA: \"Open at range with Javelin Toss/Throw Weapon\", "
                    "and Sen'jin's Guidance 'Transforms your Throw Weapon into "
@@ -557,7 +559,7 @@ ABILITIES = [
     # ---- Ancestry
     ability("keg_smash", "Keg Smash", "damage",
             "Swing the tankard like it was built for this. It mostly was.",
-            ranks(38, 10, 25, start=12, count=8), cooldown=2,
+            ranks(38, 10, 35, start=12, count=8), cooldown=2,
             target_type="enemy_aoe", max_targets=5,
             source="CoA: 'Keg Smash on cooldown (boosted by Trip to the "
                    "Alehouse) as your core AoE/ST frost+physical hit'. Kept "
@@ -590,7 +592,7 @@ ABILITIES = [
     ability("breath_of_the_north", "Breath of the North", "spell_damage",
             "You breathe out and the air in front of you stops being "
             "survivable.",
-            ranks(46, 13, 25, start=20, count=5), cooldown=4,
+            ranks(46, 13, 30, start=20, count=5), cooldown=4,
             target_type="enemy_aoe", max_targets=4, damage_school="frost",
             icon=None,
             source="CoA: 'Breath of the North whenever the Tankard is empty', "
