@@ -165,7 +165,84 @@ class Encounter:
         return table.get(key, self.NORMAL.get(key))
 
     def say(self, text):
+        self._atlas(text)
         self.engine.combat_log.append(text)
+
+    # ---------------------------------------------------------------- the Dungeon Atlas (world/atlas.py)
+    #: the names this script's mechanics go by in the Atlas; OWNS unless a script lists more
+    ATLAS_NAMES = ()
+    #: a rule's name in the Atlas (BossRule); by default its class name, spaced out
+    ATLAS_NAME = None
+
+    #: the Atlas text for a hand-written script: (name, template) or (name, template, {"when": key}). Templates are
+    #: filled from this script's own numbers, so they can't drift: {dmg:key} set damage of v(key) (the fight's own
+    #: formula, normal punishment included), {v:key} the raw value, {pct:key} a fraction as a percent, {pctp:key} a
+    #: percent value, {turns:key} "n turns", {hp:key} v(key) of the boss's health, {boss} its name. "when": the
+    #: entry only shows when v(key) is set (a heroic-only twist reads 0 on normal).
+    ATLAS = ()
+
+    def atlas_names(self):
+        names = tuple(self.ATLAS_NAMES) or tuple(getattr(self, "OWNS", ()) or ())
+        return names + tuple(e[0] for e in self.ATLAS if e[0] not in names)
+
+    def atlas_entries(self):
+        import re
+        out = []
+        for entry in self.ATLAS:
+            name, tmpl = entry[0], entry[1]
+            opt = entry[2] if len(entry) > 2 else {}
+            if opt.get("when") and not self.v(opt["when"]):
+                continue
+
+            def fill(m):
+                kind, key = m.group(1), m.group(2)
+                val = self.v(key) if kind not in ("boss",) else None
+                if kind == "dmg":
+                    return f"{int(round(self.set_damage(val))):,}"
+                if kind == "v":
+                    return f"{val:,}" if isinstance(val, (int, float)) and not isinstance(val, bool) else str(val)
+                if kind == "pct":
+                    return f"{int(round(abs(val) * 100))}%"
+                if kind == "pctp":
+                    return f"{int(round(abs(val)))}%"
+                if kind == "turns":
+                    return f"{int(val)} turn" + ("" if int(val) == 1 else "s")
+                if kind == "hp":
+                    return f"{int(self.boss.max_health * val):,}"
+                return m.group(0)
+            text = re.sub(r"\{(dmg|v|pct|pctp|turns|hp):(\w+)\}", fill, tmpl).replace("{boss}", self.boss.name)
+            out.append((name, text))
+        return out
+
+    def atlas_rule_name(self):
+        if self.ATLAS_NAME:
+            return self.ATLAS_NAME
+        import re
+        words = re.sub(r"(?<!^)(?=[A-Z])", " ", type(self).__name__).split()
+        small = {"Of", "For", "The", "A", "To", "In", "On"}
+        return " ".join(w.lower() if i and w in small else w for i, w in enumerate(words))
+
+    def _atlas(self, text):
+        """Something this script did just showed itself (a line, a warning, an effect, a cast). A rule counts as seen
+        the first time it acts; a boss's mechanic the first time something it does carries the mechanic's name."""
+        try:
+            from world import atlas
+            text = str(text or "")
+            if isinstance(self, BossRule):
+                if self.active and not getattr(self, "_atlas_rule_seen", False):
+                    self._atlas_rule_seen = True
+                    run = atlas.run_of_boss(getattr(self.boss, "name", ""))
+                    if run:
+                        atlas.record().note_rule(run, self.atlas_rule_name())
+                return
+            low = text.lower()
+            seen = self.__dict__.setdefault("_atlas_seen", set())
+            for n in self.atlas_names():
+                if n not in seen and n.lower() in low:
+                    seen.add(n)
+                    atlas.on_mechanic(self.engine, self.boss, n)
+        except Exception:
+            pass
 
     def hp(self, who=None):
         m = who or self.boss
@@ -191,6 +268,7 @@ class Encounter:
 
     def effect_on(self, target, eid, name, duration, stat_mods=None, kind="debuff", potency=0, school="physical",
                   dispel=None, is_stun=False, absorb=0):
+        self._atlas(name)
         etype = {"debuff": EffectType.DEBUFF, "buff": EffectType.BUFF, "dot": EffectType.DOT}[kind]
         old = self.effect(target, eid)
         if old is not None:
@@ -223,6 +301,7 @@ class Encounter:
                on_return=None):
         """Take `ally` out of the fight for `turns` of their turns. free_damage: the party frees them early by
         dealing that much damage to the boss."""
+        self._atlas(label)
         self.effect_on(ally, eid, label, turns, stat_mods={REMOVED: 1}, is_stun=True)
         if dot:
             self.effect_on(ally, eid + "_dot", label, turns, kind="dot", potency=dot, school=school)
@@ -235,6 +314,7 @@ class Encounter:
 
     def summon(self, creature, count=1, role=None, hp=0.1, level=None, damage=1.0, row=None):
         """Bring `count` adds into the fight. hp: each add's health as a share of the boss's max health."""
+        self._atlas(creature)
         from entities.monster import Monster
         cm = getattr(Monster, "_creature_manager", None)
         if cm is None:
@@ -309,6 +389,7 @@ class Encounter:
     def gather(self, name, window=2, interruptible=True, **data):
         """Start a cast the party can see coming (foresight shows it). With interruptible, any stun, silence or kick
         breaks it (combat/windup.py). Land it with gathered() on a later boss turn."""
+        self._atlas(name)
         self.boss._windup = dict(data, name=name, window=int(window), kind="windup" if interruptible else "cast",
                                  script=True, owner=id(self))
         how = "Interrupt it!" if interruptible else "Get ready!"
@@ -368,6 +449,7 @@ class Encounter:
     def telegraph(self, key, target, turns, text):
         """Mark something that lands in `turns` boss turns, aimed at `target` (or None for everyone). Shown on the
         warning line with its countdown and the "! n" tag on the target's card. Count it down with tele_due()."""
+        self._atlas(text)
         tele = self.__dict__.setdefault("_tele", {})
         tele[key] = {"target": target, "left": int(turns), "text": text}
         warn(self.engine, key, text, int(turns), target)

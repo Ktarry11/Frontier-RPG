@@ -665,6 +665,12 @@ class ZoneManager:
                 on_zone_change(getattr(leaving, "name", None), new_zone.name)
             except Exception:
                 pass
+            # THE DUNGEON ATLAS: a hidden dungeon appears in the Atlas once the account has been inside it
+            try:
+                from world.atlas import on_zone_entered
+                on_zone_entered(new_zone.name)
+            except Exception:
+                pass
 
             # BANTER. A town gets the town trigger and everywhere else gets the zone one; leaving a
             # dungeon whose boss is down is its own beat. The manager decides whether anybody actually

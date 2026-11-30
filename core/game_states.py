@@ -38,5 +38,6 @@ class GameState(Enum):
     CUTSCENE = "cutscene"
     BARBER = "barber"            # ui/screens/barber_screen.py: a new face when the old look is gone
     COLLECTION = "collection"
+    ATLAS = "atlas"
     PAUSED = "paused"
     QUIT = "quit"

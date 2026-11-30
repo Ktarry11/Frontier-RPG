@@ -273,6 +273,11 @@ class OverworldScreen(BaseScreen):
                 self._release_movement_keys()
                 self.state_manager.transition_to(GameState.COLLECTION)
                 return
+            # The Dungeon Atlas (world/atlas.py): every dungeon, its bosses, what they do and drop
+            if event.key == pygame.K_j:
+                self._release_movement_keys()
+                self.state_manager.transition_to(GameState.ATLAS)
+                return
 
             # Quest Journal - was a dead placeholder tab ("L" advertised
             # since early on with no screen behind it, see
@@ -1209,6 +1214,8 @@ class OverworldScreen(BaseScreen):
                 self.state_manager.transition_to(GameState.PROFESSIONS)
             elif action == "soul":
                 self._open_soul()
+            elif action == "atlas":
+                self.state_manager.transition_to(GameState.ATLAS)
             elif action == "collection":
                 self._release_movement_keys()
                 self.state_manager.transition_to(GameState.COLLECTION)
@@ -1239,7 +1246,7 @@ class OverworldScreen(BaseScreen):
             ("map", "Map (M)"),
             ("party", "Party (P)"),
             ("quest", "Quest Journal (L)"),
-            ("skills", "Skills (J)"),
+            ("skills", "Skills"),
             ("professions", "Professions (K)"),
             # Kyle, 14 Nov 2026: "need some way to easily find our soul to apply runes" - it was only
             # reachable from a party member's buttons on the Party screen.
@@ -1247,6 +1254,7 @@ class OverworldScreen(BaseScreen):
             # the Collection (docs/collection_design.md). Kyle: "We should be able to see our stuff from
             # character. So anywhere."
             ("collection", "Collection (U)"),
+            ("atlas", "Dungeon Atlas (J)"),
         ]
 
         y = menu_rect.bottom + 14
