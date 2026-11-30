@@ -2217,6 +2217,13 @@ class StatusEffectMixin:
             if ability_filter and ability_id not in ability_filter:
                 continue
 
+            # THE HAND (30 Nov 2026): a weapon swing says which hand made it. An off-hand imbue answers only the off
+            # hand's swings, and everything else (main-hand imbues, Windfury Totem, trinkets) only the main hand's,
+            # exactly as before the off hand had a swing of its own.
+            if trigger == ProcTrigger.ON_WEAPON_SWING:
+                if (context.get("hand") or "main") != (proc.get("hand") or "main"):
+                    continue
+
             # A DoT TICK only reaches the procs that drain or ask for ticks (see _tick_status_effects).
             if context.get("is_tick") and not (proc.get("leech_pct") or proc.get("include_ticks")):
                 continue

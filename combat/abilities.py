@@ -3264,7 +3264,16 @@ class Ability:
                     proc_msgs += caster.fire_proc_trigger(
                         ProcTrigger.ON_WEAPON_SWING,
                         {"amount": evt_amount, "target": evt_target,
-                         "ability_id": self.ability_id}, engine=engine)
+                         "ability_id": self.ability_id, "hand": "main"}, engine=engine)
+                    # THE OFF HAND'S OWN SWING: only off-hand imbues listen (proc "hand": "off"), sized off what
+                    # the off hand dealt, so nothing that answered one swing a cast now answers two.
+                    _oh = getattr(self, "_oh_landed", None)
+                    self._oh_landed = None
+                    if _oh:
+                        proc_msgs += caster.fire_proc_trigger(
+                            ProcTrigger.ON_WEAPON_SWING,
+                            {"amount": _oh[1], "target": _oh[0],
+                             "ability_id": self.ability_id, "hand": "off"}, engine=engine)
 
                 if self._last_crit:
                     proc_msgs += caster.fire_proc_trigger(
@@ -4710,6 +4719,8 @@ class Ability:
                 # weapon (Fury 734 a Cleave against Arms' 1,120 a Heroic Strike). Both-weapon strikes
                 # (Stormstrike...) carry the off hand INSIDE the strike instead: it lands and crits with it.
                 _oh_swing = None
+                #: (target, damage) when the off hand lands this cast, for the off hand's own ON_WEAPON_SWING
+                self._oh_landed = None
                 if (self.effect_type == "damage" and not _ranged and not self.is_basic_attack(caster)
                         and not getattr(self, "strikes_both_weapons", False)
                         and hasattr(caster, "offhand_swing_roll")):
@@ -4735,6 +4746,7 @@ class Ability:
                                 if first_hit_amount is None:
                                     first_hit_amount = actual
                                 self._last_threat_events.append((t, actual, True))
+                                self._oh_landed = (t, actual)
                                 hit_lines.append(f"{actual} to {t.name}" + _landed_note(t) + " (main hand misses, off hand lands)")
                                 _oh_note = " (main hand misses, off hand lands)"
                                 continue
@@ -4779,11 +4791,15 @@ class Ability:
                                                 attacker=caster)
                         if landed:
                             self._last_threat_events.append((t0, landed, True))
+                            self._oh_landed = (t0, landed)
                             _oh_note = f" (off hand swings +{landed}{', crit' if is_c else ''})"
                         else:
                             _oh_note = " (off hand dodged/parried)"
                     elif _oh_swing == 0:
                         _oh_note = " (off hand misses)"
+                # a white swing or a both-weapons strike carries the off hand inside its hit: when that hit landed
+                if self._oh_landed is None and _oh_part and any_hit:
+                    self._oh_landed = (recipients[0], max(1, int(_oh_part * _phys_mult)))
                 if is_aoe and len(recipients) > 1:
                     return f"{caster.name} uses {self.name} on {self._aoe_scope(recipients)} ({', '.join(hit_lines)}){_oh_note}!"
                 if not any_hit:
@@ -5335,14 +5351,22 @@ class Ability:
             for recipient in recipients:
                 # a rank may carry its own shield size (recruit abilities grow at 15/30/45/60)
                 shield_amt = self.shield_amount(caster, recipient)
+                # AN IMBUE ON THE OFF HAND (Kyle, 30 Nov 2026: "Can we add shaman weapon buffs to offhands too"; a
+                # dual-wielder picks the hand as they cast). Its own effect and its own one-at-a-time group, so each
+                # hand holds one, and its proc answers only the off hand's own swings (fire_proc_trigger's "hand").
+                _off = getattr(self, "_imbue_hand", None) == "off" and bool(self.exclusive_group)
+                _proc = self.active_proc
+                if _off and isinstance(_proc, dict):
+                    _proc = dict(_proc, hand="off")
                 effect = StatusEffect(
                     absorb=shield_amt,
-                    effect_id=self.ability_id, name=self.name,
+                    effect_id=f"{self.ability_id}_oh" if _off else self.ability_id,
+                    name=f"{self.name} (Off Hand)" if _off else self.name,
                     effect_type=EffectType.BUFF, duration=self.talented_duration(caster),
                     stat_mods=mods, source_name=caster.name,
                     real_time_seconds=real_time,
-                    exclusive_group=self.exclusive_group,
-                    proc=self.active_proc,
+                    exclusive_group=f"{self.exclusive_group}_oh" if _off else self.exclusive_group,
+                    proc=_proc,
                     # a proc's bonus damage (weapon imbues) resolves through this school's resistance
                     damage_school=(self.damage_school if isinstance(self.damage_school, str)
                                    and self.damage_school in DamageSchool.ALL_SCHOOLS else "physical"),
