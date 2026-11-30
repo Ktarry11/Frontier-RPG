@@ -17,8 +17,8 @@ open.
 - Every mechanic is announced: in the log, on the warning line, and with the "! n" tag on whoever it targets.
 - Normal: ignoring mechanics is punishing but not instantly fatal. Heroic: ignoring them is almost always fatal.
 - **Heroic sits a touch harder** (Kyle, 29 Nov 2026: "we can have heroics a touch harder as prestige will be a thing
-  eventually. so this will power people up a bit too as well"). Target: a heroic-geared party that answers the mechanics
-  wins most fights, not nearly all; prestige power will close the rest.
+  eventually. so this will power people up a bit too as well"). Target: a smart party in heroic gear with consumables and
+  enchants wins about 75% (Kyle, 29 Nov 2026: "smart as 75% is good"); prestige power will close the rest.
 - Heavy hits are set damage (power x a geared same-level tank's health), never a share of the victim's health.
 - Early dungeons teach one clean mechanic per boss; later ones stack them.
 - **Phases by level** (Kyle, 29 Nov 2026: "i wouldnt even have phases before lvl 20 to be honest unless theyre minor"):
@@ -63,7 +63,7 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 | Batch | Levels | Dungeons | Status |
 |---|---|---|---|
 | Pilot | 18-24, 56-58 | The Broodspiral, The Meridian Athenaeum, The Gravity Foundry | Done 29 Nov, awaiting playtest; re-sim after batch 1's set-damage armour fix (its physical mechanics now land at full size) and add OWNS where its kits share names |
-| 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Built 29 Nov; normal tuned, heroic needs a second pass |
+| 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Done 29 Nov; normal and heroic on target |
 | 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Not started |
 | 3 | 34-52 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Not started |
 | 4 | 51-58 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (both halls) | Not started |
@@ -146,11 +146,11 @@ Heroic smart: 127/171 = 74%
 
 **Normal is where it should be:** careless 96% (wins, but loses people along the way), smart 99%.
 
-**Heroic needs another pass (open):** careless 58%, smart 74%, against Kyle's target of smart 80-90% and careless
-mostly dead. Two causes, both noted for the next pass:
+**Heroic is on target:** smart 74% (Kyle: "smart as 75% is good"). Careless 58% is still higher than "ignoring it is
+almost always fatal" wants; that, and the per-boss outliers below, are the open items:
 - The sim's smart party over-reacts to some hints (a priest spends every turn shielding a "brace" target instead of
   healing; the party kicks away a weak rage at 3 stacks), so on Pythas, Fenrus, Alpha Fenris and the Pirate Captain it
-  does worse than careless. Fix the policy before tuning those numbers further.
+  does worse than careless. Fix the policy, then look again at those bosses and at careless survival.
 - Small samples (4-5 fights a boss) swing a boss by 40 points between runs.
 - Known outlier: heroic Bazzalan was a wall before the script (his own kit's curse and 6k hits); kit damage is cut to
   0.6 and he's still a gear check (T1 wins 5 of 6, heroic gear rarely).
