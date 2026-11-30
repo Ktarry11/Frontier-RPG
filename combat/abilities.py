@@ -2756,6 +2756,19 @@ class Ability:
         """Check if ability is off cooldown."""
         return self.turns_remaining <= 0
     
+    def _group_for(self, caster, off_hand=False):
+        """The buff's one-at-a-time group as it lands. exclusive_per_caster keeps it per caster: each Paladin holds
+        one blessing on a person, and a second Paladin's blessing sits beside it (Kyle, 30 Nov 2026). An off-hand
+        imbue gets its own group, so each hand holds one."""
+        group = self.exclusive_group
+        if not group:
+            return group
+        if off_hand:
+            group = f"{group}_oh"
+        if getattr(self, "exclusive_per_caster", False):
+            group = f"{group}:{getattr(caster, 'name', '')}"
+        return group
+
     def use(self, caster, target=None, party=None, in_combat=True, free=False, engine=None):
         """Use the ability (see _use_core). A totem that lands also takes its element's place on the caster's totem
         bar (combat/totems.py), whether it was cast on its own or by Call of the Ancestors."""
@@ -3412,6 +3425,7 @@ class Ability:
     grants_turn = False
     always_crits = False
     crits_if_target_has = None
+    exclusive_per_caster = False
     health_buys_mana = False
     #: The caster is stunned for this many of their own turns after the cast (Sondre Haugen,
     #: "Something He Had Not Asked For").
@@ -5365,7 +5379,7 @@ class Ability:
                     effect_type=EffectType.BUFF, duration=self.talented_duration(caster),
                     stat_mods=mods, source_name=caster.name,
                     real_time_seconds=real_time,
-                    exclusive_group=f"{self.exclusive_group}_oh" if _off else self.exclusive_group,
+                    exclusive_group=self._group_for(caster, _off),
                     proc=_proc,
                     # a proc's bonus damage (weapon imbues) resolves through this school's resistance
                     damage_school=(self.damage_school if isinstance(self.damage_school, str)
@@ -6406,6 +6420,8 @@ def _ability_from_data(entry):
     for key in ("always_crits", "grants_turn", "health_buys_mana", "swaps_rows", "returns_dispelled_damage", "party_pets", "self_turn"):
         if entry.get(key):
             setattr(ability, key, True)
+    if entry.get("exclusive_per_caster"):
+        ability.exclusive_per_caster = True
     if entry.get("crits_if_target_has"):
         ability.crits_if_target_has = entry["crits_if_target_has"]
     if isinstance(entry.get("low_health_bonus"), dict):

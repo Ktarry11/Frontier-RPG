@@ -332,7 +332,7 @@ CLASS_ABILITY_TREE_OVERRIDES = {
     "paladin_cleanse": "paladin_holy",
     "paladin_crusader_strike": "paladin_retribution",
     "paladin_blessing_of_might": "paladin_retribution",
-    "paladin_blessing_of_kings": "paladin_retribution",
+    "paladin_blessing_of_kings": "paladin_protection",     # a Protection blessing, as in Classic (Kyle, 30 Nov 2026)
     "paladin_exorcism": "paladin_retribution",
     "paladin_turn_evil": "paladin_retribution",
     "paladin_seal_of_righteousness": "paladin_retribution",
