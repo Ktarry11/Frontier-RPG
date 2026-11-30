@@ -21,16 +21,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.04,
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "witch_hunter_houndmaster_sharpshooter"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim, and already a scalar in CoA over 2 ranks, so it stays one. Authored as the full-investment CEILING at one rank and left to the rank policy to spread - writing CoA's rank-1 value with ranks=2 and then having the policy bump it to 3 is what left three descriptions in this tree quoting a per-rank number that no longer existed.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -44,14 +42,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "crit_chance_from_intellect_pct": 0.08
       },
-      "connected_to": [
-        "witch_hunter_houndmaster_sharpshooter"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 30 Passive. Increases your critical strike rating by 25% of your Intellect.' A live conversion: crit_chance is in STAT_CONVERSION_TARGETS (mapping to crit_chance_physical) and intellect is a source. Pairs with Boltslinger's Arbalist as the second reason a physical Witch Hunter wants Intellect."
     },
     {
@@ -62,15 +58,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
         "pet_damage": 0.01
       },
-      "connected_to": [
-        "witch_hunter_houndmaster_dark_ranger"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of you and your Shadow Hound by 4%.' A pet's crit is not one of the three keys entities/pet.py reads off its owner, so the hound half becomes pet_damage - the closest thing to 'your hound hits harder' that the engine will actually apply. crit_chance_physical is a PERCENT and pet_damage is a FRACTION, in the same effects block."
     },
     {
@@ -81,15 +75,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cooldown_pct": 0.08,
         "ability_witch_hunter_shadow_trap_cooldown_pct": 0.08
       },
-      "connected_to": [
-        "witch_hunter_houndmaster_dark_ranger"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Reduces the cooldown of your Trap spells by -25%.' Written out per ability because there is no key for a named group of abilities. POSITIVE is the reduction direction, which is the opposite of CoA's own '-25%' notation."
     },
     {
@@ -100,14 +92,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "haste": 3
       },
-      "connected_to": [
-        "witch_hunter_houndmaster_reload"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your ranged haste by 10%.' No separate ranged haste pool exists, and haste here means acting more often on the turn meter."
     },
     {
@@ -118,11 +108,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_coordinated_killing"
+        "witch_hunter_houndmaster_expert_shot"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -146,13 +136,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "pet_damage": 0.01
       },
       "connected_to": [
-        "witch_hunter_houndmaster_kennel_master"
+        "witch_hunter_houndmaster_dark_mind"
       ],
       "_source": "CoA verbatim: 'Increases the Shadow damage dealt by your Shadow Hounds by 5%.' pet_damage is school-agnostic - it scales the pet's attack_power and spell_power together - so the Shadow restriction is lost. A FRACTION, not points."
     },
@@ -164,11 +154,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_scent_of_magic"
+        "witch_hunter_houndmaster_dark_mind"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -200,7 +190,7 @@
         "ability_witch_hunter_quickdraw_cooldown_pct": 0.12
       },
       "connected_to": [
-        "witch_hunter_houndmaster_pure_agony"
+        "witch_hunter_houndmaster_trapper"
       ],
       "_source": "CoA: 'Reduces the cooldown of Quickdraw by 4 sec.' Quickdraw's CoA cooldown is 10 sec, so 4 sec is 40% of it; expressed as a percentage because cooldowns are counted in turns here and a flat 4 would round to one turn either way. Trimmed to 35% rather than 40% because Expulsion of Evil and Scent of Magic are already shortening this spec's cooldowns."
     },
@@ -218,7 +208,7 @@
         "ability_witch_hunter_quickdraw_crit_damage": 0.17
       },
       "connected_to": [
-        "witch_hunter_houndmaster_darkhunter"
+        "witch_hunter_houndmaster_trapper"
       ],
       "_source": "CoA verbatim. ability_*_crit_damage is in the dynamic key family the engine resolves by name, and it is a FRACTION - unlike ability_*_crit beside it, which is a percent."
     },
@@ -230,11 +220,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_decimate"
+        "witch_hunter_houndmaster_sharpshooter"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -265,14 +255,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.02,
         "pet_health": 0.04
       },
       "connected_to": [
-        "witch_hunter_houndmaster_decimate"
+        "witch_hunter_houndmaster_dark_ranger"
       ],
       "_source": "CoA: 'Casting Unleash The Hounds now has a 25% chance to summon an additional Lesser Shadow Hound for 15 sec.' A proc COULD cast_ability the summon again, but that is a summon re-triggering its own trigger - the Rockslide self-chain pattern is fine for a damage spell and genuinely dangerous for a pet summon, since nothing caps how many hounds exist. Routed into the hounds you already have instead, which is the honest version of 'more hound'."
     },
@@ -284,7 +274,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.03,
@@ -292,7 +282,7 @@
         "ability_witch_hunter_unleash_the_hounds_cost_pct": 0.05
       },
       "connected_to": [
-        "witch_hunter_houndmaster_silver_bullets"
+        "witch_hunter_houndmaster_expulsion_of_evil"
       ],
       "_source": "CoA: 'Reduces the Rage cost of Shadowblast, Vault, and Unleash the Hounds by -10.' Rage -> Focus, and the flat 10 becomes a percentage so it does not go stale against three different costs. POSITIVE reduces."
     },
@@ -304,11 +294,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_silver_bullets"
+        "witch_hunter_houndmaster_expulsion_of_evil"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -331,11 +321,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_anguish"
+        "witch_hunter_houndmaster_reload"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -366,14 +356,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.02,
         "armor_penetration_pct": 3
       },
       "connected_to": [
-        "witch_hunter_houndmaster_daredevil"
+        "witch_hunter_houndmaster_coordinated_killing"
       ],
       "_source": "CoA: '2 min cooldown. Empowers your Shadow Hounds for 20 sec, granting them 30% increased damage and haste and allowing them to ignore Armor.' Built as a passive rather than an activated window, because a 2-minute cooldown is not a shape this tree has and 30% for 20 seconds every two minutes averages out near 15% always. Pet haste is not a reachable key. 'Ignore Armor' is the Witch Hunter's own armor penetration, since there is no pet penetration key."
     },
@@ -385,13 +375,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_darkslayer_damage": 0.05
       },
       "connected_to": [
-        "witch_hunter_houndmaster_daredevil"
+        "witch_hunter_houndmaster_kennel_master"
       ],
       "_source": "CoA: 'Increases the damage of Darkslayer by 10%, increased by an additional 10% against Undead.' No effect key reads the target's creature type, so the Undead bonus is dropped and CoA's base 10% kept."
     },
@@ -403,14 +393,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.01,
         "pet_health": 0.03
       },
       "connected_to": [
-        "witch_hunter_houndmaster_veiled_in_darkness"
+        "witch_hunter_houndmaster_darkrider"
       ],
       "_source": "CoA: 'Your Shadow Hounds melee attacks now cleave 1 additional nearby enemy.' No key adds a target to anything, least of all to a pet's auto attack, which no talent touches at all. Routed into the two pet keys that do work. This node and Kennel Master are both 'CoA wanted more hound and the engine offers pet_damage', which is why they sit in different tiers rather than next to each other reading as the same pick twice."
     },
@@ -422,11 +412,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_veiled_in_darkness"
+        "witch_hunter_houndmaster_scent_of_magic"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -446,11 +436,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_deal_with_the_devil"
+        "witch_hunter_houndmaster_darkhunter"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -477,11 +467,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_lethal_pursuit"
+        "witch_hunter_houndmaster_decimate"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -509,13 +499,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "attack_power_pct": 2
       },
       "connected_to": [
-        "witch_hunter_houndmaster_lethal_pursuit"
+        "witch_hunter_houndmaster_silver_bullets"
       ],
       "_source": "CoA: 'A veil of dark magic encircles you at all times, granting 5% increased Attack Power to party and raid members within 100 yds.' A talent effect applies to its own character and there is no aura mechanism, so the description says 'your' rather than promising the party a buff it will never receive. attack_power_pct takes percentage POINTS."
     },
@@ -527,13 +517,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.03
       },
       "connected_to": [
-        "witch_hunter_houndmaster_rearmament"
+        "witch_hunter_houndmaster_rampaging_hounds"
       ],
       "_source": "CoA: 'Increases the damage of Shadow Rage by 20% of your ranged attack power.' Shadow Rage in this tree is a damage_dealt_pct buff, not an ability with damage of its own, so there is nothing for that to scale - and no key adds attack power scaling to a status effect. Rebuilt as DoT damage, which this spec has real use for: Darkflock and Death Trap are both periodic."
     },
@@ -545,14 +535,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cooldown_pct": 0.07,
         "ability_witch_hunter_shadow_trap_cooldown_pct": 0.07
       },
       "connected_to": [
-        "witch_hunter_houndmaster_feast_of_talons"
+        "witch_hunter_houndmaster_anguish"
       ],
       "_source": "CoA: '5 min cooldown. Arm yourself against evil, resetting the cooldown of all Traps and Decimate.' Frontier has no witch_hunter_rearmament ability to unlock, and a 5-minute reset button is not a shape this tree has, so it becomes a permanent cut to the same cooldowns it would have reset. Stacks with Trapper at tier 0, deliberately: both are 'traps come back faster' and together they are the trap build."
     },
@@ -564,11 +554,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_houndmaster_feast_of_talons"
+        "witch_hunter_houndmaster_defender_of_darkshire"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -599,13 +589,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "shadow_crit_damage_pct": 0.17
       },
       "connected_to": [
-        "witch_hunter_houndmaster_feast_of_talons"
+        "witch_hunter_houndmaster_loksey_journal"
       ],
       "_source": "CoA: 'Your and your Shadow Hounds critical damage dealt with Shadow damage is increased by 50%, but the cost of your spells and abilities is increased by 25%.' <school>_crit_damage_pct is a key the engine builds by interpolation, so shadow_crit_damage_pct is live. The hound half is unreachable. THE DRAWBACK IS DROPPED, and that is a real loss of CoA's design: cost keys are reduction-signed, so a 25% surcharge has to be written negative, which is indistinguishable from the sign error the audit now flags and which eight talents in this project already made. Flagged rather than faked - this node is strictly better than CoA's."
     },
@@ -617,13 +607,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "pet_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_houndmaster_feast_of_talons"
+        "witch_hunter_houndmaster_hunter_dark_regeneration_unlock"
       ],
       "_source": "CoA: 'Shadow Rage now also grants your Shadow Hounds 10% increased haste and it now stacks 3 additional times.' Pet haste is unreachable, and the extra stacks are already folded into Coordinated Killing's payload at tier 2 (4 stacks = CoA's 1 plus these 3), because no key edits a sibling node's effect. What is left is the intent - the hounds get more out of a long fight - as pet damage."
     },
@@ -638,7 +628,9 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "witch_hunter_houndmaster_hunter_witchblaster_unlock"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -671,7 +663,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_hunter_unleash_the_hounds"
@@ -709,7 +701,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_hunter_houndmasters_call"
@@ -728,7 +720,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_hunter_darkfeast"
@@ -747,7 +739,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_hunter_dark_regeneration"
@@ -766,7 +758,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_witchblaster"
@@ -785,7 +777,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_hunter_decimate"

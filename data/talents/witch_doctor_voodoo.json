@@ -26,9 +26,7 @@
       "effects": {
         "spell_power_from_spirit_pct": 0.1
       },
-      "connected_to": [
-        "witch_doctor_voodoo_puppeteers_threads"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell damage by 50% of your Spirit and your spell hit rating by 5% of your Spirit.' The hit conversion is NOT built - hit_rating is not in STAT_CONVERSION_TARGETS, so it would be skipped in silence, the fourth time this exact pairing has come up. Spell power from Spirit is the whole class fantasy: a caster that stacks the healer stat.",
       "_classic_cap": "28 Nov 2026: spell_power_from_spirit_pct 0.17 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
     },
@@ -47,9 +45,7 @@
         "hit_rating": 1.0,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "witch_doctor_voodoo_puppeteers_threads"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases your Spirit by 8% and your hit chance by 2%.' Authored as the full-investment ceiling at one rank and left to the rank policy. spirit_pct takes percentage POINTS; with Voodoo Power above, Spirit is this spec's damage stat, so this is a damage node wearing a healer's clothes.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -70,9 +66,7 @@
         "crit_chance_spell": 1,
         "threat_generation_pct": -0.07
       },
-      "connected_to": [
-        "witch_doctor_voodoo_loa_spirits"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim. Both halves live. threat_generation_pct is a FRACTION as a talent effect and NEGATIVE reduces, which is the opposite sign to the _cost_pct and _cooldown_pct family."
     },
     {
@@ -83,7 +77,7 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_witch_doctor_hex_of_malice_damage": 0.08,
@@ -91,9 +85,7 @@
         "ability_witch_doctor_lethargy_jinx_duration": 1,
         "ability_witch_doctor_malignant_jinx_duration": 1
       },
-      "connected_to": [
-        "witch_doctor_voodoo_ritual_hexing"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of Hex of Malice by 15% and the duration of Jinxes by 2 sec.' All three Jinxes exist in Frontier - Shrinking, Lethargy and Malignant - and are written out because no key names a group. 2 sec rounds to 1 turn. NOTE this node is deliberately outside the rank policy's reach: it carries small integer durations, which cannot be divided across ranks, so tools/talent_ranks.rankable() refuses it."
     },
     {
@@ -104,14 +96,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_witch_doctor_shadowflare_damage": 0.05
       },
-      "connected_to": [
-        "witch_doctor_voodoo_hollow_spirit"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim. Shadowflare is the spec's enemy_aoe nuke, so this is its area damage node."
     },
     {
@@ -122,11 +112,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_loa_spirits"
+        "witch_doctor_voodoo_voodoo_power"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -160,11 +150,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_hexplosion"
+        "witch_doctor_voodoo_staff_of_the_coven"
       ],
       "proc": {
         "trigger": "on_damage_or_heal_cast",
@@ -193,7 +183,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_malefic_wrath_damage": 0.04,
@@ -201,7 +191,7 @@
         "ability_witch_doctor_bad_juju_damage": 0.04
       },
       "connected_to": [
-        "witch_doctor_voodoo_ritual_hexing"
+        "witch_doctor_voodoo_stranglethorn_style"
       ],
       "_source": "CoA: 'Increases the spell power scaling of Malefic Wrath, Shadowflare, and Bad Juju by 20%.' There is no key for how much an ability scales with spell power - the coefficients live on the abilities - so it is expressed as damage, which is what the scaling buys."
     },
@@ -213,14 +203,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_hexfire_crit": 5.0,
         "ability_witch_doctor_hexfire_crit_damage": 0.08
       },
       "connected_to": [
-        "witch_doctor_voodoo_growing_malice"
+        "witch_doctor_voodoo_zalazanes_malice"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance and critical damage of Hexfire by 25%.' Both halves live, and note the units differ in the same effects block: ability_*_crit is a PERCENT while ability_*_crit_damage is a FRACTION."
     },
@@ -232,11 +222,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_growing_malice"
+        "witch_doctor_voodoo_its_da_voodoo"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -268,7 +258,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "ability_witch_doctor_bad_juju_damage": 0.04,
@@ -276,7 +266,7 @@
         "ability_witch_doctor_hexfire_damage": 0.04
       },
       "connected_to": [
-        "witch_doctor_voodoo_malignant"
+        "witch_doctor_voodoo_puppeteers_threads"
       ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Bad Juju, Malefic Wrath and Hexfire by 10% against enemies affected by Hex of Malice.' No effect key reads whether the target carries a debuff, so the condition is dropped - and Hex of Malice is on everything in this spec's rotation anyway, so it was nearly always true."
     },
@@ -288,13 +278,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "witch_doctor_voodoo_malignant"
+        "witch_doctor_voodoo_loa_spirits"
       ],
       "_source": "CoA: 'Each tick of Hex of Malice increases the damage of the next tick on the enemy by 3%, stacking 10 times.' A per-tick ramp needs a periodic trigger, which this engine does not have, and a dot cannot read its own previous tick. Ten stacks of 3% is 30%, granted flat - which loses CoA's build-up but lands on the same ceiling, and applies to Shadow Puppets and Puppeteer's Threads too rather than Hex of Malice alone.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -307,11 +297,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_voodoo_unleashed"
+        "witch_doctor_voodoo_overflowing_juju"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -339,14 +329,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_witch_doctor_malefic_wrath_cost_pct": 0.07,
         "ability_witch_doctor_bad_juju_cost_pct": 0.07
       },
       "connected_to": [
-        "witch_doctor_voodoo_voodoo_unleashed"
+        "witch_doctor_voodoo_overflowing_juju"
       ],
       "_source": "CoA: 'Reduces the cast time of Malefic Wrath and Bad Juju by -0.5 sec.' There are no cast times here, so nothing of this talent survives as written. Rerouted to cost, which is what a shorter cast buys in practice - more casts per unit of mana. POSITIVE reduces."
     },
@@ -358,13 +348,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "ability_witch_doctor_mimic_ward_duration": 1
       },
       "connected_to": [
-        "witch_doctor_voodoo_de_other_side"
+        "witch_doctor_voodoo_jindos_wrath"
       ],
       "_source": "CoA over 2 ranks: 'Increases the duration of Mimic Ward and Spirits by 4 sec.' The Spirits half would mean editing Loa Spirits' payload, which no key does. Mimic Ward is a real Frontier ability and its duration is reachable. Like Zalazane's Malice, the small integer keeps this node out of the rank policy."
     },
@@ -376,11 +366,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_voodoo_strings"
+        "witch_doctor_voodoo_ritual_hexing"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -406,11 +396,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_voodoo_spirits"
+        "witch_doctor_voodoo_growing_malice"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -439,11 +429,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_voodoo_spirits"
+        "witch_doctor_voodoo_hexplosion"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -469,11 +459,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_prolonged_malice"
+        "witch_doctor_voodoo_dark_magic"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -504,11 +494,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_malicious_golems"
+        "witch_doctor_voodoo_malignant"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -545,13 +535,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_witch_doctor_hex_of_malice_duration": 2
       },
       "connected_to": [
-        "witch_doctor_voodoo_malicious_golems"
+        "witch_doctor_voodoo_voodoo_strings"
       ],
       "_source": "CoA: 'Increases the duration of your Hex of Malice by 6 sec and the range of your offensive Voodoo spells by 6 yds.' Range means nothing here. 6 sec is 2 turns."
     },
@@ -563,13 +553,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_voice_of_bwonsamdi"
       },
       "connected_to": [
-        "witch_doctor_voodoo_dark_effigy"
+        "witch_doctor_voodoo_voodoo_unleashed"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -592,13 +582,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.01
       },
       "connected_to": [
-        "witch_doctor_voodoo_dark_effigy"
+        "witch_doctor_voodoo_de_other_side"
       ],
       "_source": "CoA: 'Increases the all damage dealt by party and raid members by 3%. Does not stack with similar effects. In addition, your Shadow Puppets now deals damage -20% faster.' The raid aura has no mechanism, so the 3% lands on the Witch Doctor and the description says 'you'. 'Deals damage faster' has no meaning when ticks are per-turn."
     },
@@ -610,13 +600,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_witch_doctor_shadowflare_damage": 0.09
       },
       "connected_to": [
-        "witch_doctor_voodoo_soul_marionette"
+        "witch_doctor_voodoo_voodoo_spirits"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -646,7 +636,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_voodoo_soul_marionette"
+        "witch_doctor_voodoo_voice_of_bwonsamdi"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -677,14 +667,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "spirit_pct": 5.0,
         "spell_damage": 0.03
       },
       "connected_to": [
-        "witch_doctor_voodoo_soul_marionette"
+        "witch_doctor_voodoo_encroaching_night"
       ],
       "_source": "CoA: 'Voice of Bwonsamdi now increases your Spirit by 100%.' A 'while this buff is active' gate does not exist for an effect key, and 100% Spirit permanently would be the strongest node in the game given Voodoo Power converts it to spell damage. Priced at 20% plus a flat damage bonus - a fifth of CoA's number, applying always rather than in a 20-second window on a 1-minute cooldown.",
       "_classic_cap": "28 Nov 2026: spirit_pct 7 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
@@ -697,13 +687,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_witch_doctor_malefic_wrath_damage": 0.16,
         "ability_witch_doctor_bad_juju_damage": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_voodoo_malicious_golems"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -736,7 +728,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_death_draught"
@@ -755,7 +747,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_doctor_shadow_puppets"
@@ -774,7 +766,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_doctor_war_golem"
@@ -793,7 +785,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "crit_chance_spell": 1.0

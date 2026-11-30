@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "spell_power_from_agility_pct": 0.1,
         "crit_chance_spell_from_intellect_pct": 0.05
       },
-      "connected_to": [
-        "templar_crusader_aggramars_rage"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 20 passive, verbatim: 'Increases your spell power by 30% of your Agility and your critical strike rating by 15% of your Intellect.' PORTS WHOLE - spell_power and crit_chance_spell are both in STAT_CONVERSION_TARGETS, agility and intellect both in STAT_CONVERSION_SOURCES. The third double conversion in Templar, after Zealot's Calm Combatant and Oathkeeper's Graceful Fighter. Both are FRACTIONS."
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 2,
         "expertise": 3
       },
-      "connected_to": [
-        "templar_crusader_pure_focus"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Holy critical strike chance by 3% and your expertise by 5.' Doubled for the two ranks. There is no per-school crit key, so Holy crit becomes spell crit - this spec's spell damage is all Holy. BOTH HALVES PORT because creature avoidance went in earlier today, making `expertise` a real stat; before that it reduced a target dodge and parry that did not exist. Both keys are PERCENT."
     },
     {
@@ -59,16 +55,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_templar_chastise_damage": 0.02,
         "spell_hit_rating": 1,
         "hit_rating": 1
       },
-      "connected_to": [
-        "templar_crusader_chivalric"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the chance to trigger Scourgebane by 5% and your chance to hit by 2%.' FRONTIER HAS NO SCOURGEBANE ABILITY, and a 'chance to trigger' it would need the proc that does not exist either. The hit half is doubled for the two ranks and ports; the Scourgebane half is re-pointed at Chastise, which CoA's Righteousness node pairs with Scourgebane.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
@@ -82,14 +76,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "crit_damage_physical": 0.05
       },
-      "connected_to": [
-        "templar_crusader_paladin_training"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your critical damage with Holy spells and abilities by 15%.' No per-school crit damage key exists, so it lands on the physical side - this spec's damage is weapon strikes typed Holy, and crit_damage_physical is what scales them. A FRACTION, unlike crit_chance_physical which is a PERCENT."
     },
     {
@@ -100,15 +92,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_templar_righteous_lunge_damage": 0.04,
         "ability_templar_argent_blade_damage": 0.04
       },
-      "connected_to": [
-        "templar_crusader_warrior_of_tyr"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of Righteous Lunge and Argent Blade by 20%.' Ports exactly - both abilities exist in Frontier and both are combo generators."
     },
     {
@@ -119,11 +109,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_retribution"
+        "templar_crusader_lights_chosen"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -152,11 +142,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_warrior_of_dawn"
+        "templar_crusader_aggramars_rage"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -182,11 +172,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_scourge_defense_training"
+        "templar_crusader_aggramars_rage"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -214,14 +204,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "ability_templar_argent_blade_damage": 0.04,
         "ability_templar_argent_blade_crit": 4.0
       },
       "connected_to": [
-        "templar_crusader_righteousness"
+        "templar_crusader_pure_focus"
       ],
       "_source": "CoA verbatim: 'Warrior of Dawn now also increases the damage and critical strike chance of your next Argent Blade by 20%.' A talent modifying another talent's proc to empower a named next cast fails twice over. Granted flat on the ability itself at CoA's own 20% for both halves - which is what the empowerment delivered, without the setup. Note the units differ: ability_*_damage is a FRACTION, ability_*_crit a PERCENT."
     },
@@ -233,11 +223,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_teachings_of_the_cathedral"
+        "templar_crusader_chivalric"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -268,13 +258,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "crit_chance_physical": 2
       },
       "connected_to": [
-        "templar_crusader_tyrs_blessing"
+        "templar_crusader_warrior_of_tyr"
       ],
       "_source": "CoA verbatim: 'Your Oath: Condemn now provides 5% additional critical strike chance.' Oaths do not exist (see the Zealot builder) and NOTHING READS ANOTHER EFFECT'S STACK COUNT, so a talent that improves what a Condemn stack provides has nothing to improve. Granted as flat crit at CoA's own 5%. This is the first of four Condemn-stack talents in this tree, all re-pointed."
     },
@@ -292,7 +282,7 @@
         "ability_templar_condemn_damage": 0.05
       },
       "connected_to": [
-        "templar_crusader_templars_might"
+        "templar_crusader_warrior_of_dawn"
       ],
       "_source": "CoA verbatim: 'Condemn now stacks 1 additional time.' NO KEY MODIFIES ANOTHER EFFECT'S max_stacks - the same wall that took Venomancer Fortitude's Beetle Poison and Pyromancer Incineration's Flames of Focus - so an extra stack cannot be granted. Re-pointed at Condemn's damage, which is what another stack was worth."
     },
@@ -304,14 +294,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_templar_righteous_lunge_damage": 0.05,
         "ability_templar_chastise_damage": 0.05
       },
       "connected_to": [
-        "templar_crusader_scarlet_secrets"
+        "templar_crusader_righteousness"
       ],
       "_source": "CoA verbatim: 'Your Righteous Lunge and Chastise used on enemies affected by your Condemn now deal 6% increased damage per stack.' Two walls: no effect key reads whether a target carries a debuff, and nothing reads a stack count. Five Condemn stacks at 6% is 30%, granted flat - the ceiling a fully-stacked target would have reached."
     },
@@ -323,11 +313,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "templar_crusader_focused"
+        "templar_crusader_decisive_strikes"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -355,14 +345,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "ability_templar_blade_of_faith_damage": 0.05,
         "ability_templar_righteous_tempest_damage": 0.05
       },
       "connected_to": [
-        "templar_crusader_holy_tempest"
+        "templar_crusader_teachings_of_the_cathedral"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Blade of Faith and Righteous Tempest by 25%.' Ports exactly - both exist in Frontier. Righteous Tempest is unlocked at tier 4 below, so this node is worth taking alongside it."
     },
@@ -378,7 +368,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "templar_crusader_judgement"
+        "templar_crusader_tyrs_blessing"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -403,14 +393,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_templar_scarlet_hammer_damage": 0.05,
         "ability_templar_titanstrike_damage": 0.05
       },
       "connected_to": [
-        "templar_crusader_crusaders_brand"
+        "templar_crusader_templars_might"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Scourgebane, Scarlet Hammer, and Titanstrike by 25% on enemies below 20% health.' Scourgebane does not exist in Frontier. NO EFFECT KEY READS A TARGET'S HEALTH PERCENTAGE - high_health_damage_threshold_pct is dead and the working low_health pair on Venomancer Fortitude is about the carrier's own health - so the execute condition is dropped and CoA's 25% applies always."
     },
@@ -422,13 +412,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "templar_crusaders_brand"
       },
       "connected_to": [
-        "templar_crusader_righteous_tempest"
+        "templar_crusader_scarlet_secrets"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -463,13 +453,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "templar_righteous_tempest"
       },
       "connected_to": [
-        "templar_crusader_whirling_tempest"
+        "templar_crusader_focused"
       ],
       "_source": "CoA verbatim: 'Unleash a whirling Oath Breaker, dealing Weapon Damage plus spell damage to nearby enemies every 1 sec for 3 sec. Consumes your Oaths, dealing additional damage for each consumed.' LOAD-BEARING UNLOCK: templar_righteous_tempest carries requires_talent, so without this node it is unobtainable forever. It is the ONLY one of Templar's three gated abilities not at tier 6 - Zealot's Norgannon's Wrath and Oathkeeper's Tome of Light are both capstones - and it is kept at tier 4 exactly where the shipped tree had it. The Oath consumption lives on the ability or not at all."
     },
@@ -481,13 +471,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "templar_crusader_scarlet_training"
+        "templar_crusader_holy_tempest"
       ],
       "_source": "CoA verbatim: 'While Righteous Tempest is active you gain 20% increased movement speed.' MOVEMENT SPEED IS NOT MODELLED and there is no 'while active' gate either. Rerouted to haste, which is what speed means in a turn-based fight - acting more often. NOT a faithful copy and flagged as such."
     },
@@ -499,13 +489,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "templar_crusader_holy_fervor"
+        "templar_crusader_crusaders_brand"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$66' - the Builder payload never expands it - so there is no verbatim text and this is NOT a faithful copy. Named from CoA's own title and built as flat damage. Flagged so a later pass can correct it; the same situation as Zealot's Divine Fury ('$64'), Incineration's Magmatic ('$8a') and Draconic's Draconic Aspect ('$8e')."
     },
@@ -517,11 +507,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_templar_zeal"
+        "templar_crusader_righteous_tempest"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -544,7 +534,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_templar_righteous_lunge_crit": 2,
@@ -555,7 +545,7 @@
         "ability_templar_argent_blade_crit": 2
       },
       "connected_to": [
-        "templar_crusader_crusading_strike"
+        "templar_crusader_whirling_tempest"
       ],
       "_source": "CoA's Pure Focus and Aggramar's Rage both point at crit, and this node carries the per-ability version neither does - written out across all six combo builders, since no key names a group. NOT a direct port of a single CoA talent: built so tier 5 carries a real stat node for the rotation rather than a fourth flat damage line, and flagged as such."
     },
@@ -567,11 +557,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "templar_crusader_titanstrike_mastery"
+        "templar_crusader_whirling_tempest"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -605,7 +595,9 @@
         "ability_templar_titanstrike_damage": 0.27,
         "all_damage": 0.05
       },
-      "connected_to": [],
+      "connected_to": [
+        "templar_crusader_templar_zeal"
+      ],
       "_source": "Templar's three gated abilities are one per tree and this tree's sits at tier 4 (Righteous Tempest), so unlike Zealot and Oathkeeper this capstone grants no ability - it is a pure payoff node. Built on CoA's execute pair, Titanstrike and Scarlet Hammer, which Judgement at tier 3 also feeds, plus flat damage. The shipped tree had no tier-6 node at all for Crusader, so this is new rather than a rebuild, and it is NOT a port of a specific CoA talent - flagged as such."
     },
     {
@@ -616,7 +608,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "templar_argent_blade"
@@ -635,7 +627,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "templar_testament_of_strength"
@@ -654,7 +646,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1.0

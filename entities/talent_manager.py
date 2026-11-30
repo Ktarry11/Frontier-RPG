@@ -50,8 +50,15 @@ class TalentManager:
                 data.get("description", "")
             )
             
+            # A tree that zig-zags is drawn as a waterfall anyway (entities/talent_layout.py), so a builder re-run
+            # that brings the snake back can't reach the screen. A copy: the data itself is never touched here.
+            from entities.talent_layout import is_zigzag, waterfall
+            nodes = data.get("nodes", [])
+            if is_zigzag(nodes):
+                nodes = waterfall([dict(n, connected_to=list(n.get("connected_to") or [])) for n in nodes])
+
             # Add nodes
-            for node_data in data.get("nodes", []):
+            for node_data in nodes:
                 node = TalentNode(
                     node_data["talent_id"],
                     node_data["name"],

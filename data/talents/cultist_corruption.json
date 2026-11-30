@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_intellect_pct": 0.02
       },
-      "connected_to": [
-        "cultist_corruption_feeding_darkness"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Corruption - Level 15 Passive. Spell damage + spell haste rating from Intellect.'"
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "ability_cultist_horrorbolt_damage": 0.02
       },
-      "connected_to": [
-        "cultist_corruption_horrorbolt_volley"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_corruption_lightbreaker",
@@ -56,14 +52,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "crit_damage_spell": 0.04
       },
-      "connected_to": [
-        "cultist_corruption_occultism"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_corruption_writhing_mass",
@@ -73,14 +67,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "shadow_damage_taken_pct": -0.02
       },
-      "connected_to": [
-        "cultist_corruption_voidborn_affliction"
-      ],
+      "connected_to": [],
       "_tuning": [
         "15 Nov 2026: shadow_resist_pct (read by nothing) -> shadow_damage_taken_pct, negative fraction per rank, as the description says (tools/audit_dead_talent_keys.py)"
       ]
@@ -179,14 +171,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_darkwither"
       },
       "connected_to": [
-        "cultist_corruption_feeding_darkness",
-        "cultist_corruption_dark_revelation"
+        "cultist_corruption_feeding_darkness"
       ],
       "_source": "CoA tooltip confirmed: Lvl 18, Generates 10 Insanity, '190 Shadow damage over 15 sec. Each instance of damage reduces their periodic healing taken by 5%, stacking up to 4 times.'"
     },
@@ -198,7 +189,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_obliteration_beam"
@@ -216,12 +207,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_corruption_darkwither",
-        "cultist_corruption_glimpse_of_madness"
+        "cultist_corruption_darkwither"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 40 Passive. Periodic/direct damage chance to reset Gaze of C'Thun + generate 5 Insanity.' Keeps Gaze available as a free-cast filler alongside Horrorbolt.",
       "proc": {
@@ -245,14 +235,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_cultist_obliteration_beam_cooldown_pct": 0.06
       },
       "connected_to": [
-        "cultist_corruption_obliteration_beam",
-        "cultist_corruption_dark_revelation"
+        "cultist_corruption_obliteration_beam"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -281,14 +270,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_eldritch_devastation"
       },
       "connected_to": [
-        "cultist_corruption_glimpse_of_madness",
-        "cultist_corruption_corrupting_whispers"
+        "cultist_corruption_glimpse_of_madness"
       ],
       "_source": "Confirmed screenshot: Lvl 24, 'Channel upon an enemy, chaining to nearby enemies, dealing 120 Shadow damage over 4 sec, dealing less damage with each enemy struck.'"
     },
@@ -300,11 +288,11 @@
       "tier": 4,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "cultist_corruption_eldritch_devastation"
+        "cultist_corruption_mind_rot"
       ],
       "_source": "CoA handoff doc confirmed as Corruption's core Insanity-height reward: 'Damage dealt chance to grant Corrupting Whispers.' Nearly every spell feeds Insanity, and staying high keeps this proccing.",
       "proc": {
@@ -332,7 +320,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_ancient_curse"
@@ -350,7 +338,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -387,14 +375,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_visions"
       },
       "connected_to": [
-        "cultist_corruption_darkwither",
-        "cultist_corruption_obliteration_beam"
+        "cultist_corruption_horrorbolt_volley"
       ],
       "_source": "CoA handoff doc: 'Party/raid spell haste buff (no stacking with similar); boosts your Shadow damage.'"
     },
@@ -406,11 +393,11 @@
       "tier": 5,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "cultist_corruption_ancient_curse"
+        "cultist_corruption_eldritch_devastation"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -437,11 +424,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_corruption_glimpse_of_madness"
+        "cultist_corruption_visions"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -471,13 +458,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_psychic_suppression"
       },
       "connected_to": [
-        "cultist_corruption_corrupting_whispers"
+        "cultist_corruption_dark_revelation"
       ],
       "_source": "CoA handoff doc confirmed as Corruption's hard control signature (retail Psychic Horror analog): 'Airborne stun + repeating Shadow damage; target takes more spell damage while channeled.'"
     },
@@ -507,13 +494,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_enslave"
       },
       "connected_to": [
-        "cultist_corruption_obliteration_beam"
+        "cultist_corruption_swift_blasts"
       ],
       "_source": "CoA handoff doc: 'Polymorph-style CC on an enemy; removes harmful magic. Damage may break it.'"
     },
@@ -525,11 +512,11 @@
       "tier": 3,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_corruption_glimpse_of_madness"
+        "cultist_corruption_enslave"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -555,13 +542,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_summon_faceless_servant"
       },
       "connected_to": [
-        "cultist_corruption_corrupting_whispers"
+        "cultist_corruption_glimpse_of_madness"
       ],
       "_source": "CoA handoff doc: 'Summons a minion buffing nearby party/raid crit chance.'"
     },
@@ -573,13 +560,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_shatter_void_rune"
       },
       "connected_to": [
-        "cultist_corruption_unrelenting_void"
+        "cultist_corruption_psychic_suppression"
       ]
     },
     {
@@ -590,7 +577,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_abyssal_decay"
@@ -609,7 +596,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_psychic_leech"

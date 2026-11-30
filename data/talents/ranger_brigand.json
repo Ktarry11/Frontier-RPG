@@ -27,9 +27,7 @@
         "crit_chance_physical": 1,
         "all_ability_cost_pct": 0.03
       },
-      "connected_to": [
-        "ranger_brigand_close_quarters"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your critical strike chance by 2% and Focus regeneration by 15%.' The crit ports (doubled). FOCUS REGENERATION HAS NO KEY: energy_regen, energy_regen_pct and resource_regen_pct are all dead data, authored by several talents and read by nothing. Repriced as a cost reduction, which reaches the same place - more shots per pool - through a key that works. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
     {
@@ -46,10 +44,7 @@
         "attack_power_pct": 2,
         "agility_pct": 2
       },
-      "connected_to": [
-        "ranger_brigand_jagged_cuts",
-        "ranger_brigand_beatdown"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your attack power and Agility by 3%.' PORTS EXACTLY, doubled for the two ranks. BOTH KEYS ARE PERCENTAGE POINTS - and I first authored attack_power_pct as 0.06, assuming it was a fraction like attack_power's cousins, which audit_talents caught as '0.02%, not 2.0%'. That is the second time in one night the audit corrected a convention I guessed from the key name (the other was stun_duration_reduction_pct on Chronomancer's Timemage, which IS a fraction). There is no rule to infer it from: the audit is the only reliable check. Was a pure scalar on our side."
     },
     {
@@ -60,7 +55,7 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_ranger_toxic_dart_damage": 0.14,
@@ -68,9 +63,7 @@
         "ability_ranger_toxic_dart_duration": 2,
         "ability_ranger_ravage_duration": 2
       },
-      "connected_to": [
-        "ranger_brigand_knuckleduster"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage and duration of Toxic Dart and Ravage by 25%.' PORTS EXACTLY, both halves and both abilities - duration as a flat 2 turns since the key is an integer. BOTH ARE REAL DAMAGE INCREASES: abilities.py:2777 derives per-turn damage from the ability's OWN base duration, so a talent extension adds TICKS at full value rather than thinning a fixed total. Both dots go 3 -> 5 turns. SMALL INTEGERS IN TURNS, so spread() refuses to rank this node - correct, since a third of a turn per rank reads as nothing. Was a pure scalar on our side."
     },
     {
@@ -81,15 +74,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_ranger_wild_strike_crit": 2.0,
         "ability_ranger_assault_crit": 2.0
       },
-      "connected_to": [
-        "ranger_brigand_bounty_hunter"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of Wild Strike and Assault by 5%.' PORTS EXACTLY, both abilities, doubled. Wild Strike generates 14 Focus - the second-biggest generator - so this feeds Archery Master's crit-to-Focus loop too. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
     {
@@ -100,12 +91,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_excessive_but_necessary",
-        "ranger_brigand_highwayman"
+        "ranger_brigand_close_quarters"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -126,13 +116,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "armor_penetration": 20
       },
       "connected_to": [
-        "ranger_brigand_highwayman"
+        "ranger_brigand_banditry"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -160,14 +150,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_ranger_elude_cooldown_pct": 0.12,
         "ability_ranger_knockout_cooldown_pct": 0.12
       },
       "connected_to": [
-        "ranger_brigand_bounty_hunter"
+        "ranger_brigand_beatdown"
       ],
       "_source": "CoA: 'Reduces the cooldown of Elude and Knockout by 4 sec.' Both are 6-turn cooldowns, so 4 sec is about 35% there. Extended to Cutthroat from CoA's Stalker ('Reduces the cooldown of Cutthroat by -15 sec, but reduces the range by -10 yds'), whose drawback is a range mechanic and therefore free here - flagged rather than quietly pocketed. *_cooldown_pct keys are FRACTIONS where POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn."
     },
@@ -179,11 +169,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_ambuscade"
+        "ranger_brigand_knuckleduster"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -215,7 +205,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_pilfering"
+        "ranger_brigand_bounty_hunter"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -243,7 +233,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_ranger_skullpiercer_damage": 0.06,
@@ -251,7 +241,7 @@
         "physical_damage": 0.01
       },
       "connected_to": [
-        "ranger_brigand_quick_witted"
+        "ranger_brigand_wild_man"
       ],
       "_source": "CoA: 'Increases the base damage of Skullpiercer and Flank by 20%, plus an additional 35% if you have a polearm equipped.' CoA gates this on a weapon type (polearm or daggers). NOTHING READS WEAPON TYPE anywhere in this engine, and there is no off-hand damage key either, so the condition is dropped and the node priced for the unconditional version. Eleven of Brigand's 39 CoA talents carry such a gate. The two values are merged at 35% rather than stacking to 55%, since the condition is gone. The small global comes from CoA's Trueshot Lodge Training ('+25% off-hand weapon damage; while wielding a polearm your Physical damage is increased by 3%'), which fails on both halves - no off-hand key and no weapon type - so only its unconditional intent lands. Was a pure scalar on our side."
     },
@@ -263,7 +253,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_ranger_flank_cost_pct": 0.07,
@@ -271,7 +261,7 @@
         "ability_ranger_assault_cost_pct": 0.07
       },
       "connected_to": [
-        "ranger_brigand_marked_for_death"
+        "ranger_brigand_knockout_unlock"
       ],
       "_source": "CoA: 'Reduces the Focus cost of Flank, Blackjack, and Wild Strike by -10%.' Blackjack is not in our Ranger book, so Assault takes its place - it is the spec's execute and the most expensive thing in the rotation. Doubled to 20%. CoA's Focus is our archery_points, so these are real cost reductions on a real pool. FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
@@ -283,11 +273,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_pilfering"
+        "ranger_brigand_highwayman"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -317,13 +307,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_ranger_dirty_blades_potency": 0.03
       },
       "connected_to": [
-        "ranger_brigand_tip_of_the_spear"
+        "ranger_brigand_ambuscade"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -341,11 +331,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_dastardly"
+        "ranger_brigand_quick_witted"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -363,13 +353,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "low_health_damage_pct": 0.06
       },
       "connected_to": [
-        "ranger_brigand_dastardly"
+        "ranger_brigand_pilfering"
       ],
       "_source": "CoA: 'While you have daggers equipped, direct critical strikes on enemies below 35% health now have a chance to allow the use of abilities as if you were in Elude for 5 seconds.' CoA gates this on a weapon type (polearm or daggers). NOTHING READS WEAPON TYPE anywhere in this engine, and there is no off-hand damage key either, so the condition is dropped and the node priced for the unconditional version. Eleven of Brigand's 39 CoA talents carry such a gate. 'As if you were in Elude' has no mechanism either - nothing grants a pseudo-state that other abilities test. What survives is the execute framing, built with low_health_damage_pct (the key added 6 Nov 2026 for the 48 CoA talents across 18 classes worded this way). THIS NODE DOES NOT SET low_health_threshold_pct: Archery's One Shot, One Kill owns it for the whole class at CoA's 20%, that key SUMS across talents, and a character can spend in several Ranger trees - a second setter would push the window to 40%. Asserted in main() and enforced class-wide by tools/qa_summing_thresholds.py. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -382,11 +372,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "ranger_brigand_dastardly"
+        "ranger_brigand_lacerations"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -435,14 +425,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_ranger_wild_strike_damage": 0.05,
         "ability_ranger_quills_damage": 0.05
       },
       "connected_to": [
-        "ranger_brigand_focused_fighter"
+        "ranger_brigand_knuckleduster"
       ],
       "_source": "CoA: 'Your Wild Strike now strikes 2 additional nearby enemies, but deals reduced damage with each enemy struck.' NOTHING ADDS TARGETS TO AN ABILITY - no effect key and no proc payload touches an ability's target count, which also killed Quills' own per-stack target scaling and Reaper Soul's Ghastly Hilt - so both the upside and the stated drawback are dropped together and the node becomes flat damage. Extended to Quills, whose CoA talent fails the same way. Wild Strike generates 14 Focus. Was a pure scalar on our side."
     },
@@ -454,13 +444,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "ranger_brigand_quick_witted"
+        "ranger_brigand_underhanded"
       ],
       "_source": "CoA level 40 passive: 'Allows the periodic damage dealt by Ravage to critically strike.' NOT BUILDABLE: dot and hot ticks NEVER roll crit in this engine, and there is no key to let them - status_effects.py applies a tick as a bare take_damage call with no crit roll anywhere in the path. CoA leans on this repeatedly (Archery's Bleeding Edge, Chronomancer's shared Impeccable Timing) and it fails every time. Repriced as dot_damage, which is what letting a bleed crit amounts to numerically and reaches every periodic effect this spec applies. A FRACTION. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -479,7 +469,7 @@
         "attack_power_from_agility_pct": 0.05
       },
       "connected_to": [
-        "ranger_brigand_highwayman"
+        "ranger_brigand_excessive_but_necessary"
       ],
       "_source": "CoA over 2 ranks: 'Increases the attack power scaling of Skullpiercer by 15%.' A per-ability attack-power SCALING coefficient is not something any key reaches - the ability keys are _damage, _healing, _crit, _crit_damage, _cost, _cooldown, _duration and _potency, and none of them touch how an ability scales off a stat. Rebuilt as a real conversion instead: attack_power is in STAT_CONVERSION_TARGETS and agility in SOURCES, so a Brigand turning Agility into attack power is legal and reaches every ability rather than one. A FRACTION. Was a pure scalar on our side."
     },
@@ -498,7 +488,9 @@
         "low_health_damage_pct": 0.2,
         "dot_damage": 0.15
       },
-      "connected_to": [],
+      "connected_to": [
+        "ranger_brigand_marked_for_death"
+      ],
       "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 15% on enemies above 80% health or below 20% health.' The below-20% half builds with low_health_damage_pct; THE ABOVE-80% HALF CANNOT - high_health_damage_threshold_pct is dead data, authored and read by nothing, which also killed Archery's Opportunist. There is no conditional CRIT key either, only conditional damage, so CoA's 'critical damage' half becomes an unconditional crit_damage_physical plus conditional ordinary damage. The dot_damage ties the capstone to the bleed theme Jagged Cuts and Barbed Quills build. This node does NOT set low_health_threshold_pct - Archery owns it at 20%, so this stacks to 50% execute damage with Marked for Death on the same window. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.25 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
     },
@@ -510,7 +502,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "ranger_knockout"
@@ -548,7 +540,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "ranger_vipers_bite"
@@ -567,7 +559,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "ranger_venom_blade"
@@ -586,7 +578,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "ranger_cannon_blast"

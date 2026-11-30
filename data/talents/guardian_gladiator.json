@@ -26,9 +26,7 @@
       "effects": {
         "attack_power_pct": 3
       },
-      "connected_to": [
-        "guardian_gladiator_built_different"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your attack power by 5%.' Doubled for the two ranks and authored as the full-investment ceiling. Percentage POINTS."
     },
     {
@@ -45,9 +43,7 @@
         "strength_pct": 1,
         "stamina_pct": 1
       },
-      "connected_to": [
-        "guardian_gladiator_sword_training"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Strength and Stamina by 4%.' Both keys take percentage POINTS. Strength matters doubly here - the spec's level 20 passive turns it into block rating and its level 40 passive turns block rating back into attack power."
     },
     {
@@ -63,9 +59,7 @@
       "effects": {
         "haste": 5
       },
-      "connected_to": [
-        "guardian_gladiator_axe_training"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'While a sword is equipped, your melee haste is increased by 10%.' NO WEAPON-TYPE GATE EXISTS, so this is unconditional. CoA's three ranks would be 30% haste; priced at 15% because CoA charges for a bonus that stops working when you swap weapons and this one never does. Authored as the CEILING at one rank and spread to 3 by the rank policy - hand-authoring ranks=3 would have kept 15.0 per rank and delivered 45%, since get_effective_effects() multiplies by points spent. PERCENT."
     },
     {
@@ -76,15 +70,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
         "crit_damage_physical": 0.03
       },
-      "connected_to": [
-        "guardian_gladiator_mace_training"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'While an axe is equipped, your critical strike chance is increased by 2% and critical damage increased by 5%.' Unconditional and halved, as Sword Training above - CoA's three ranks would be 6% and 15%. TWO UNITS IN ONE BLOCK: crit_chance_physical is a PERCENT, crit_damage_physical a FRACTION."
     },
     {
@@ -95,14 +87,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "armor_penetration_pct": 4
       },
-      "connected_to": [
-        "guardian_gladiator_polearm_training"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'While a mace is equipped, your armor penetration is increased by 8%.' Unconditional and halved - CoA's three ranks would be 24%. armor_penetration_pct IS live, read in entities/monster.py, which is the only reason this node survives at all; it takes percentage POINTS."
     },
     {
@@ -113,13 +103,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "physical_damage": 0.03
       },
       "connected_to": [
-        "guardian_gladiator_upper_hand"
+        "guardian_gladiator_might"
       ],
       "_source": "CoA over 3 ranks: 'Allows you to wield polearms and to wield them with a shield equipped. While a polearm is equipped, your melee abilities have 2 yds increased range.' BOTH HALVES ARE UNBUILDABLE: equip rules live on items, not talents, and there is no positioning in this engine, so increased range means nothing. Rerouted to flat physical damage so the node is worth a point at all - the one Training node whose CoA bonus had nothing behind it, rather than just no gate."
     },
@@ -131,14 +121,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_guardian_centurion_strike_crit_damage": 0.07,
         "ability_guardian_reprisal_crit_damage": 0.07
       },
       "connected_to": [
-        "guardian_gladiator_upper_hand"
+        "guardian_gladiator_built_different"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical damage of Centurion Strike and Reprisal by 10%.' Doubled for the two ranks. Both abilities exist in Frontier. ability_*_crit_damage is a FRACTION, unlike ability_*_crit beside it in other nodes, which is a PERCENT."
     },
@@ -150,14 +140,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_guardian_centurion_strike_damage": 0.05,
         "ability_guardian_reprisal_damage": 0.05
       },
       "connected_to": [
-        "guardian_gladiator_tactical_combat"
+        "guardian_gladiator_sword_training"
       ],
       "_source": "CoA over 2 ranks: 'Increases the damage of your Centurion Strike and Reprisal by 15%.' Doubled for the two ranks."
     },
@@ -169,14 +159,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "hit_rating": 1.0,
         "expertise": 1
       },
       "connected_to": [
-        "guardian_gladiator_tactical_combat"
+        "guardian_gladiator_sword_training"
       ],
       "_source": "CoA verbatim: 'Increases your hit chance by 5% and expertise by 4.' BOTH HALVES NOW PORT. This was the second CoA tree in a row to want `expertise` - Vanguard's Stalwart wanted the same 4 - and flagging it as a pattern rather than a one-off is what prompted Kyle to have creature avoidance encoded (dodge on every creature template, parry on humanoids only, block as a hook for shield-carrying humanoids). 20 CoA talents across 11 classes want the stat, so it is now live for the 8 of those classes still to be rebuilt. The two halves are NOT duplicates: hit_rating beats the attacker-side hit roll, expertise reduces the target's dodge and parry, which are separate checks.",
       "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
@@ -189,11 +179,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_waste_no_movement"
+        "guardian_gladiator_axe_training"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -211,14 +201,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "block_value_pct": 0.05,
         "block": 1
       },
       "connected_to": [
-        "guardian_gladiator_supremacy"
+        "guardian_gladiator_polearm_training"
       ],
       "_source": "CoA over 2 ranks: 'Increases your block value by 8% and chance to block by 2%.' Doubled for the two ranks. A DPS spec wanting block is not a mistake here - Shield Combat, the spec's level 40 passive, turns block rating into attack power. TWO UNITS: block_value_pct is a raw FRACTION on both sides of the talent/status divide, while `block` is a PERCENT added to the base chance; block_chance is DEAD."
     },
@@ -230,7 +220,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_guardian_broad_sweep_cost_pct": 0.05,
@@ -238,7 +228,7 @@
         "ability_guardian_centurion_strike_cost_pct": 0.05
       },
       "connected_to": [
-        "guardian_gladiator_champion"
+        "guardian_gladiator_crashing_force"
       ],
       "_source": "CoA verbatim: 'Reduces the Energy cost of Broad Sweep, Spear Throw, and Centurion Strike by -5.' A flat 5 Energy is expressed as a percentage because costs differ per ability and per rank. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -250,14 +240,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_guardian_ram_damage": 0.05,
         "ability_guardian_broad_sweep_damage": 0.05
       },
       "connected_to": [
-        "guardian_gladiator_bulwark_rush"
+        "guardian_gladiator_double_duty"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Ram and Broad Sweep by 25%.' Ports exactly."
     },
@@ -269,13 +259,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "guardian_gladiator_deadly_blow"
+        "guardian_gladiator_broad_sweep_unlock"
       ],
       "_source": "CoA verbatim: 'Increases your damage dealt by 10% while a one-handed weapon is equipped.' No weapon-type gate exists, as with the four Training nodes, so this is unconditional. Kept at CoA's full 10% rather than halved, because a sword-and-board DPS is holding a one-hander in every build this tree supports - the condition was nearly always true rather than a real choice."
     },
@@ -287,11 +277,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_momentum"
+        "guardian_gladiator_tactical_combat"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -314,13 +304,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "ability_guardian_raise_shield_duration": 1
       },
       "connected_to": [
-        "guardian_gladiator_momentum"
+        "guardian_gladiator_tactical_combat"
       ],
       "_source": "CoA verbatim: 'Your Centurion Strike now extends the duration of Raise Shield on you by 3 sec.' No payload extends a live effect's duration, so it is built as a flat duration bonus on Raise Shield itself - the same outcome without the trigger. 3 sec is a turn. The small integer keeps this node out of the rank policy's reach."
     },
@@ -332,11 +322,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_deadly_blow"
+        "guardian_gladiator_waste_no_movement"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -367,11 +357,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_no_retreating"
+        "guardian_gladiator_myrmidon"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -401,11 +391,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_heroic_effort"
+        "guardian_gladiator_supremacy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -437,7 +427,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_heroic_effort"
+        "guardian_gladiator_bulwark_rush"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -467,7 +457,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_clinch_brawler"
+        "guardian_gladiator_bulwark_rush"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -498,11 +488,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "guardian_gladiator_clinch_brawler"
+        "guardian_gladiator_centurion_strike_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -533,13 +523,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_guardian_centurion_strike_crit": 5.0
       },
       "connected_to": [
-        "guardian_gladiator_final_verdict_mastery"
+        "guardian_gladiator_momentum"
       ],
       "_source": "CoA verbatim: 'Centurion Strike is now guaranteed to critically strike against enemies affected by Net Throw.' A GUARANTEED CRIT HAS NO KEY and the debuff condition cannot be read, so a flat crit bonus is the honest nearest thing. Priced at 25% rather than 100%, since it applies always rather than only after a Net Throw. ability_*_crit is a PERCENT."
     },
@@ -557,7 +547,7 @@
         "ability_guardian_spear_throw_damage": 0.08
       },
       "connected_to": [
-        "guardian_gladiator_final_verdict_mastery"
+        "guardian_gladiator_no_escape"
       ],
       "_source": "CoA verbatim: 'While in combat, every 2 sec, increase the range and Energy cost of your next Spear Throw by 1 and its damage dealt by 3%, stacking up to 15 times.' Three walls: there is no periodic trigger to tick a stack on, no key adds to a cost, and range means nothing. Fifteen stacks of 3% is 45%, granted flat - the same ceiling a full ramp would have reached, without the wind-up or the rising cost."
     },
@@ -575,7 +565,7 @@
         "ability_guardian_broad_sweep_cost_pct": 0.07
       },
       "connected_to": [
-        "guardian_gladiator_final_verdict_mastery"
+        "guardian_gladiator_pinned_down"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -600,12 +590,14 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_guardian_final_verdict_damage": 0.27
       },
-      "connected_to": [],
+      "connected_to": [
+        "guardian_gladiator_no_retreating"
+      ],
       "proc": {
         "trigger": "on_kill",
         "chance": 100,
@@ -624,7 +616,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "guardian_broad_sweep"
@@ -643,7 +635,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "guardian_centurion_strike"
@@ -662,7 +654,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "guardian_press_the_attack"

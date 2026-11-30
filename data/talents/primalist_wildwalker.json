@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 3,
         "hit_rating": 1
       },
-      "connected_to": [
-        "primalist_wildwalker_rips_and_tears"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your attack power by 5% and your chance to hit by 2%.' One of the few CoA Wildwalker talents that really is a flat scalar, so it stays one. attack_power_pct takes percentage POINTS, so 5.0."
     },
     {
@@ -40,14 +38,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "strength_pct": 3
       },
-      "connected_to": [
-        "primalist_wildwalker_rips_and_tears"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your Strength by 5% and your expertise by 4.' The expertise half is dropped: 'expertise' is read by no engine code, so authoring it would have been a dead key. strength_pct takes percentage POINTS."
     },
     {
@@ -58,14 +54,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "dot_damage": 0.04
       },
-      "connected_to": [
-        "primalist_wildwalker_torn_to_shreds"
-      ],
+      "connected_to": [],
       "_source": "WAS bleed_dot_damage, which was DEAD. The engine assembles that key as f'{flavour}_dot_damage' in Ability._damage_multiplier and only reads it while some ability's id contains 'bleed' - and no ability in the game does, in any class, so this node scaled nothing. dot_damage is unconditionally live. The description now says 'damage-over-time' rather than 'bleeds' because that is what it applies to."
     },
     {
@@ -76,14 +70,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_primalist_totemic_smash_crit": 4.0
       },
-      "connected_to": [
-        "primalist_wildwalker_totemic_smash"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Totemic Smash by 10%.' ability_*_crit is a PERCENT. CoA has a second, different talent also called Pulverize - see pulverizing_strikes below, renamed so the tree does not show the word twice."
     },
     {
@@ -94,14 +86,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_primalist_rylaks_bite_cost_pct": 0.33
       },
-      "connected_to": [
-        "primalist_wildwalker_rylaks_bite"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Removes the Rage cost of Rylak's Bite.' A full 1.0 reduction, and POSITIVE is the reduction direction - talented_cost does cost * (1 - pct). Authored negative it would have DOUBLED the cost, which is the mistake eight talents in this project already made."
     },
     {
@@ -112,13 +102,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_primal_shred"
       },
       "connected_to": [
-        "primalist_wildwalker_primal_resurgence"
+        "primalist_wildwalker_wild_rampage"
       ],
       "_source": "CoA: 'Command your pet to shred up to 5 enemies within 8 yds, causing them to bleed over 21 seconds.' Kept from the previous tree. The yard radius is dropped; the ability is already enemy_aoe."
     },
@@ -130,11 +120,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_primal_resurgence"
+        "primalist_wildwalker_raptor_talons_passive"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -155,13 +145,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_rylaks_bite"
       },
       "connected_to": [
-        "primalist_wildwalker_torn_to_shreds"
+        "primalist_wildwalker_rending_claws"
       ],
       "_source": "CoA: '20 Rage, 2 charges, 10 sec recharge. You and your pet rush towards an enemy and strike them for 120% Weapon Damage.' Charges have no engine support and are already a cooldown on the ability. MOVED from tier 4 to tier 1: four nodes in this tree reference this ability (Wild Rage, Torn to Shreds, Primal Rage, Lacerations) and with the unlock at tier 4 you could take all of them before you could take the thing they modify."
     },
@@ -173,13 +163,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_spirit_beast_master"
       },
       "connected_to": [
-        "primalist_wildwalker_packmaster"
+        "primalist_wildwalker_pulverize"
       ],
       "_source": "The pet itself, so everything pet-side in this tree depends on it. Kept from the previous tree."
     },
@@ -191,11 +181,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_earthshaker"
+        "primalist_wildwalker_wild_rage"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -219,13 +209,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_totemic_smash"
       },
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_primal_shred"
       ],
       "_source": "MOVED from tier 5 to tier 2 for the same reason as Rylak's Bite: Pulverize, Torn to Shreds, Primal Rage, Elemental Berserker and Pulverizing Strikes all modify it."
     },
@@ -237,11 +227,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_lacerations"
+        "primalist_wildwalker_rips_and_tears"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -272,13 +262,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_raptor_talons"
       },
       "connected_to": [
-        "primalist_wildwalker_primal_rage"
+        "primalist_wildwalker_rips_and_tears"
       ],
       "_source": "Kept from the previous tree, which already paired this name with the raptor_talons ability. CoA's own Spinebreaker text is one of several entries in this export whose description is a broken template reference, so there is nothing to port from it."
     },
@@ -290,7 +280,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.02,
@@ -298,7 +288,7 @@
         "ability_primalist_seismic_wave_damage": 0.02
       },
       "connected_to": [
-        "primalist_wildwalker_tremors"
+        "primalist_wildwalker_rylaks_bite"
       ],
       "_source": "CoA: 'Increases the damage dealt by Seismic abilities by 10% and allows their periodic damage to critically strike.' The crit half is an engine-wide rule about whether DoT ticks can crit, not a per-character bonus, so it is not a talent effect and is dropped. Written out per ability because there is no key for a named group of abilities."
     },
@@ -310,14 +300,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "pet_damage": 0.02,
         "pet_health": 0.05
       },
       "connected_to": [
-        "primalist_wildwalker_savage_frenzy"
+        "primalist_wildwalker_totem_warrior"
       ],
       "_source": "Not a CoA node by this name, but it is the shape every one of CoA's pet-scaling talents has to take here: pet_damage, pet_health and pet_armor are the only three keys entities/pet.py reads off its owner. Carries CoA's Fury of the Wild ('when you cast a Boon, you cast it on your pet at 50% effectiveness'), which is not buildable as written - a talent cannot make an ability fire twice at different targets. Fractions, not points.",
       "_classic_cap": "28 Nov 2026: pet_health 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -330,13 +320,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "ability_primalist_primal_rush_damage": 0.2
       },
       "connected_to": [
-        "primalist_wildwalker_bring_me_their_bones"
+        "primalist_wildwalker_totemic_smash"
       ],
       "_source": "Kept from the previous tree.",
       "_tuning": [
@@ -355,7 +345,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_pulverizing_strikes"
+        "primalist_wildwalker_spinebreaker"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -378,11 +368,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_sharpened_claws"
+        "primalist_wildwalker_packmaster"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -410,13 +400,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {
         "max_health_pct": 0.02
       },
       "connected_to": [
-        "primalist_wildwalker_savage_frenzy"
+        "primalist_wildwalker_ursocs_bellow_unlock"
       ],
       "_source": "Not a CoA node - kept from the previous tree. A melee spec with a pet needs somewhere to put points that is not more damage, and this tier is otherwise all offence."
     },
@@ -428,13 +418,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_savage_frenzy"
       },
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_primal_rush"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -462,11 +452,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_pulverizing_strikes"
+        "primalist_wildwalker_primal_rage"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -494,11 +484,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_lacerations"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -522,13 +512,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "primalist_bring_me_their_bones"
       },
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_savage_frenzy"
       ],
       "_source": "CoA: 'Mark an enemy for 15 sec, causing damage dealt by your pet's abilities to the target to add a stack. At 5 stacks, your pet consumes this buff to deal damage ignoring Armor.' The whole stack-and-consume wrapper is pet-proc driven and therefore not buildable; the ability itself exists in Frontier and is unlocked here, which is the part that works. Kept from the previous tree, where it was named Frenzied Roar."
     },
@@ -540,11 +530,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_sharpened_claws"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -565,13 +555,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 1.0
       },
       "connected_to": [
-        "primalist_wildwalker_elemental_berserker"
+        "primalist_wildwalker_wildaxe_unlock"
       ],
       "_source": "Not a CoA node - carries the two scalar crit nodes the previous tree had under different names (Killer's Path, Hunter's Focus) into one place, because everything else at this depth is a proc and the tier needs a plain pick. crit_chance_physical is a PERCENT."
     },
@@ -588,7 +578,9 @@
       "effects": {
         "aoe_damage": 0.3
       },
-      "connected_to": [],
+      "connected_to": [
+        "primalist_wildwalker_pulverizing_strikes"
+      ],
       "_source": "CoA verbatim: 'Increases the area damage dealt by Totemic Smash by 30%, but it now costs 5 additional Rage.' The Rage surcharge is dropped rather than authored as a negative _cost: the flat and percentage cost keys are both reduction-signed, so a surcharge has to be written negative, which is indistinguishable from the sign error eight talents in this project have already made and which the audit now flags. aoe_damage only applies to abilities whose target_type is enemy_aoe - Totemic Smash and Primal Shred both are, which is why the description names both instead of promising a Totemic-Smash-only bonus it cannot deliver."
     },
     {
@@ -599,7 +591,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_natures_call"
@@ -618,7 +610,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_ursocs_bellow"
@@ -637,7 +629,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_wildaxe"

@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "parry": 1,
         "dodge": 1
       },
-      "connected_to": [
-        "primalist_mountain_king_king_of_the_mountain"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your parry and dodge chance by 3% and your Armor contribution from mail and plate by 25%.' Armour-by-armour-type is not a key - there is no per-armour-class scaling in this engine - so that half is dropped. Split over CoA's 2 ranks, so a full investment is CoA's 3%. Was armor_pct 6.0, which is neither half of this talent."
     },
     {
@@ -40,14 +38,12 @@
       "tier": 0,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "armor_pct": 2.0
       },
-      "connected_to": [
-        "primalist_mountain_king_king_of_the_mountain"
-      ],
+      "connected_to": [],
       "_source": "Not a CoA node - kept from the previous tree. A tank tree needs a plain armour pick and this is it; armor_pct takes percentage POINTS.",
       "_classic_cap": "28 Nov 2026: armor_pct 3.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
@@ -59,14 +55,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "threat_generation_pct": 0.03
       },
-      "connected_to": [
-        "primalist_mountain_king_blessed_by_the_earth"
-      ],
+      "connected_to": [],
       "_source": "Not a CoA node - kept from the previous tree at 2% -> 3%. Threat is how a tank does its job and this is the only node in the tree that supplies it directly. FRACTION as a talent effect, unlike the status-effect buff version the engine divides by 100."
     },
     {
@@ -77,12 +71,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_mountain_king_spiritbound"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -105,15 +97,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 2,
         "hit_rating": 1
       },
-      "connected_to": [
-        "primalist_mountain_king_bash"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage of your off hand weapon by 30% and your chance to hit by 3%.' Off-hand weapons are not a separate damage source in this engine, so that half becomes general attack power rather than a key that would read as nothing. Hit split over CoA's 2 ranks."
     },
     {
@@ -124,7 +114,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "parry_from_strength_pct": 0.05,
@@ -132,7 +122,7 @@
         "haste_from_strength_pct": 0.05
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_mover"
+        "primalist_mountain_king_unyielding_form"
       ],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your parry, dodge, and haste rating by 15% of your Strength.' All three pairings are live - parry, dodge and haste are all in STAT_CONVERSION_TARGETS and strength is in STAT_CONVERSION_SOURCES. Conversions are FRACTIONS. The previous tree had this at 0.01 per rank over 4 ranks, i.e. 4% against CoA's 15%."
     },
@@ -144,13 +134,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_mountain_hammer"
       },
       "connected_to": [
-        "primalist_mountain_king_everythings_a_nail"
+        "primalist_mountain_king_granite_hide"
       ],
       "_source": "CoA: 'Throw a hammer at an enemy dealing Physical damage and stunning them for 5 seconds.' Kept from the previous tree, where this unlock was confusingly named Mountain Mover."
     },
@@ -162,11 +152,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_raging_earth"
+        "primalist_mountain_king_earthen_resolve"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -199,13 +189,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_quake"
       },
       "connected_to": [
-        "primalist_mountain_king_quakeformer"
+        "primalist_mountain_king_seismically_efficient"
       ],
       "_source": "CoA: 'Stomp the ground, dealing Weapon Damage plus Nature damage to enemies within 8 yds and reduces their melee and ranged haste by 20% for 10 sec.' Kept from the previous tree. One of the two Earth's Rage generators, so it has to be learnable at the same depth as Blessed by the Earth."
     },
@@ -217,11 +207,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_mountain_mover"
+        "primalist_mountain_king_stone_soldier"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -250,11 +240,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_call_of_the_mountain"
+        "primalist_mountain_king_king_of_the_mountain"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -282,11 +272,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_tilling_the_earth"
+        "primalist_mountain_king_mountain_hammer"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -312,13 +302,13 @@
       "tier": 2,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_primalist_mountain_hammer_duration": 1
       },
       "connected_to": [
-        "primalist_mountain_king_earthenforged_barrier"
+        "primalist_mountain_king_blessed_by_the_earth"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Mountain Hammer by 50%.' Split over 2 ranks at the same ceiling. Replaces the previous tree's Mountain Hammer Mastery, which was 5 ranks of +8%."
     },
@@ -330,11 +320,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_raging_earth"
+        "primalist_mountain_king_quake"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -357,11 +347,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_tilling_the_earth"
+        "primalist_mountain_king_spiritbound"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -393,7 +383,7 @@
         "unlock_ability": "primalist_rock_barrier"
       },
       "connected_to": [
-        "primalist_mountain_king_call_of_the_mountain"
+        "primalist_mountain_king_mountain_mover"
       ],
       "_source": "Kept from the previous tree."
     },
@@ -412,7 +402,7 @@
         "all_ability_cost_pct": 0.03
       },
       "connected_to": [
-        "primalist_mountain_king_primal_guardian"
+        "primalist_mountain_king_bash"
       ],
       "_source": "CoA: 'Increases the Armor provided by Rock Barrier by 50% and it now reduces the cost of your spells and abilities by -25% for the duration.' The armour half ports exactly. The cost reduction cannot be conditioned on Rock Barrier being active - there is no 'while this buff is up' gate for an effect key - so it is unconditional and cut from 25% to 15% to pay for that. Positive is the reduction direction for _cost_pct. Also carries CoA's Rock Solid ('+5 charges of Rock Barrier'), which charges do not exist to support.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -429,7 +419,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_earthen_avatar"
+        "primalist_mountain_king_everythings_a_nail"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -464,7 +454,7 @@
         "stamina_pct": 2
       },
       "connected_to": [
-        "primalist_mountain_king_earthen_avatar"
+        "primalist_mountain_king_thanes_guidance"
       ],
       "_source": "CoA: 'Increases your Stamina by 5% and causes Earth's Rage to stack 1 additional time.' Split over CoA's 2 ranks. The extra Earth's Rage stack is dropped: max_stacks lives on the effect Blessed by the Earth applies, and no key edits a sibling node's payload. stamina_pct takes percentage POINTS."
     },
@@ -482,7 +472,7 @@
         "ability_primalist_wildclaw_crit": 1
       },
       "connected_to": [
-        "primalist_mountain_king_shattering"
+        "primalist_mountain_king_quakeformer"
       ],
       "_source": "CoA: 'Increases the chance to trigger Bash by 3% and increases your expertise by 5.' Neither half is buildable as written: 'expertise' is read by no engine code, and a talent cannot raise ANOTHER node's proc chance - the chance lives on Bash's own payload. Rerouted to crit on Wildclaw, the auto-attack-adjacent ability Bash hangs off, so the point still buys more out of swinging. Flagged rather than authored as a key that reads as nothing."
     },
@@ -494,13 +484,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_earthen_avatar"
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_fury"
+        "primalist_mountain_king_rock_barrier"
       ],
       "_source": "CoA: 'Become an avatar of the earth, increasing your damage dealt and reducing your damage taken by 15%, and increasing your melee haste by 20% for 20 seconds. Immune to stuns, roots, and snares.' Kept from the previous tree."
     },
@@ -512,14 +502,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "parry": 2,
         "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_fury"
+        "primalist_mountain_king_earthenforged_barrier"
       ],
       "_source": "CoA: 'Level 40 Passive. Reaching 5 stacks of Earth's Rage now grants Call of the Mountain: increases your parry chance by 5% and reduces damage taken by -5%.' Nothing reads another effect's stack count, so the gate is dropped and the payout is permanent - the same limit Geomancy's Earthshaping payoffs run into. CoA's numbers kept because they are modest enough to stand unconditionally. NEGATIVE is the reduction direction for physical_damage_taken_pct as a talent effect, which is the opposite of the _cost_pct and _cooldown_pct convention - the previous tree's Steadfast Stance had this right."
     },
@@ -531,11 +521,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_mountain_fury"
+        "primalist_mountain_king_mountain_thane"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -564,14 +554,14 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "ability_primalist_terrasurge_damage": 0.2,
         "ability_primalist_terrasurge_cooldown": 1
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_fury"
+        "primalist_mountain_king_tilling_the_earth"
       ],
       "_source": "CoA: 'Unleash a massive globule of earth at an enemy, dealing Physical damage and reducing their Armor by -50% for 10 sec. Pierces through absorption, deflection, and reflection effects.' Kept from the previous tree. Worth knowing: Geomancy's capstone Heavy Earth buffs Terrasurge, and THIS is the only node in the game that unlocks it - a Geomancer taking that capstone has to reach into this tree for the ability, which is a real cross-spec dependency rather than an oversight.",
       "_tuning": [
@@ -586,13 +576,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "primalist_mountain_fury"
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_avatar"
+        "primalist_mountain_king_earthen_avatar"
       ],
       "_source": "CoA's Judgement of The Three Hammers: 'While active, dealing direct damage has a 20% chance to hurl 3 hammers over 2 seconds, each dealing Physical damage.' Kept from the previous tree, which already paired this name with that ability. CoA's Mountain Fury is a separate frontal-cone pull that Frontier has no ability for; the cone and the pull are both positional anyway."
     },
@@ -604,11 +594,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "primalist_mountain_king_mountain_avatar"
+        "primalist_mountain_king_call_of_the_mountain"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -642,7 +632,7 @@
         "ability_primalist_judgement_of_the_three_hammers_duration": 1
       },
       "connected_to": [
-        "primalist_mountain_king_mountain_avatar"
+        "primalist_mountain_king_primal_guardian"
       ],
       "_source": "CoA: 'Reduces the cooldown of Mountain Fury by -20 sec and increases the duration by 4 sec.' Routed onto the ability this tree actually unlocks under the Mountain Fury name. Expressed as a percentage because cooldowns are counted in turns here, not seconds. Positive is the reduction direction. The duration half is dropped: ability_*_duration applies to dots and hots, and this is an activated buff window."
     },
@@ -657,7 +647,9 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "primalist_mountain_king_shattering"
+      ],
       "proc": {
         "trigger": "on_block",
         "chance": 100,

@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
         "hit_rating": 1
       },
-      "connected_to": [
-        "knight_of_xoroth_war_mutilation"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your critical strike and hit chance by 3%.' Both halves port exactly. Both keys are PERCENT."
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_gore_damage": 0.05,
         "ability_knight_of_xoroth_sever_damage": 0.05
       },
-      "connected_to": [
-        "knight_of_xoroth_war_consuming_blade"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases the damage of Gore and Sever by 10%.' Authored at CoA's own PER-RANK 10% with CoA's 3 ranks, so the policy skips it and get_effective_effects() multiplies by points spent to reach 30% - the description states the ceiling. Authoring 0.30 here with ranks=3 would have delivered 90%, the bug that shipped on Guardian Vanguard's Iron Guardian."
     },
     {
@@ -59,15 +55,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_gore_crit": 10.0,
         "expertise": 3
       },
-      "connected_to": [
-        "knight_of_xoroth_war_murderous_might"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Gore by 25% and your expertise by 5.' Doubled for the two ranks. BOTH HALVES PORT because creature avoidance went in on Kyle's call earlier today - before that `expertise` reduced a target dodge and parry that did not exist, and Guardian's Stalwart and Gladiator's Double Duty both had to drop it. Expertise is in PERCENTAGE POINTS and strips the target's dodge AND parry independently."
     },
     {
@@ -78,16 +72,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.05,
         "ability_knight_of_xoroth_warbringer_damage": 0.05,
         "ability_knight_of_xoroth_meatsaw_damage": 0.05
       },
-      "connected_to": [
-        "knight_of_xoroth_war_absolutism"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the base damage of abilities that spend Demonfire by 25%.' Demonfire is Frontier's DEATHFIRE and it exists as a real secondary resource - but no key names 'abilities that spend' it as a group, so CoA's three spenders are written out: Skulltaker, Warbringer and Meatsaw. CoA's 25% kept."
     },
     {
@@ -98,14 +90,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "armor_penetration_pct": 3
       },
-      "connected_to": [
-        "knight_of_xoroth_war_gore"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Damage dealt by Meatsaw now ignores -10% of the target's Armor.' NO KEY SCOPES ARMOUR PENETRATION TO ONE ABILITY - armor_penetration_pct is a character stat read attacker-side in entities/monster.py - so it applies to everything. CoA's 10% kept. CoA's second Burning Blade node ('Skulltaker ignores -25% armour') is the same mechanic on a different ability and is folded in rather than built twice. Takes percentage POINTS."
     },
     {
@@ -122,7 +112,7 @@
         "unlock_ability": "knight_of_xoroth_gore"
       },
       "connected_to": [
-        "knight_of_xoroth_war_gored"
+        "knight_of_xoroth_war_hellfire_striker"
       ],
       "_source": "CoA verbatim: 'Gore. 30 Rage. Requires Melee Weapon. 2 Charges, 8 sec recharge. Generates 1 Demonfire. Quickly gore an enemy, dealing 100% Weapon Damage plus 15.' LOAD-BEARING UNLOCK: knight_of_xoroth_gore carries requires_talent, so without this node it is unobtainable forever - and four other nodes in this tree name it. CHARGES DO NOT EXIST, so CoA's 2-charge shape lives on the ability as a cooldown or not at all; the talent only grants it. Kept at tier 1 where the shipped tree had it."
     },
@@ -138,7 +128,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_ripper"
+        "knight_of_xoroth_war_mutilation"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -176,7 +166,7 @@
         "ability_knight_of_xoroth_gore_cooldown_pct": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_war_fiend"
+        "knight_of_xoroth_war_consuming_blade"
       ],
       "_source": "CoA's level 20 passive: 'Damaging abilities that spend Demonfire now refresh a charge of Gore.' THERE IS NO CHARGE SYSTEM - abilities have a cooldown, not a pool of charges - so there is no charge to refresh. Re-pointed at Gore's cooldown, which is the single-charge equivalent, the same translation as Guardian Gladiator's Supremacy and Venomancer Vizier's Melioration."
     },
@@ -194,7 +184,7 @@
         "ability_knight_of_xoroth_infernal_strike_cost_pct": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_war_bringer_of_destruction"
+        "knight_of_xoroth_war_murderous_might"
       ],
       "_source": "CoA verbatim: 'Casting Sever now removes the cost of your next Infernal Strike.' NOTHING MAKES A NAMED NEXT CAST FREE - no charge counter and no payload that discounts a later specific ability - so the discount becomes permanent at 30% rather than total on one cast. POSITIVE reduces."
     },
@@ -210,7 +200,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_carver"
+        "knight_of_xoroth_war_absolutism"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -235,7 +225,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_pestilence_of_death"
+        "knight_of_xoroth_war_gore"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -266,7 +256,7 @@
         "unlock_ability": "knight_of_xoroth_pestilence_of_death"
       },
       "connected_to": [
-        "knight_of_xoroth_war_boundless_fury"
+        "knight_of_xoroth_war_gored"
       ],
       "_source": "CoA verbatim: 'Emanate a pestilence, increasing your critical damage by 10%.' Frontier HAS Pestilence of Death as an ability and it is not gated, so this is not its unlock. Doubled to 20% to carry a tier-2 node on its own. crit_damage_physical is a FRACTION, unlike crit_chance_physical which is a PERCENT."
     },
@@ -278,13 +268,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_unleash_pestilence_damage": 0.05
       },
       "connected_to": [
-        "knight_of_xoroth_war_screamin_demon"
+        "knight_of_xoroth_war_fiend"
       ],
       "_source": "CoA verbatim: 'Increases the effectiveness of the unleash effect from Pestilence of Death by 30%.' CoA's 'unleash effect' is Unleash Pestilence, which Frontier has as its own ability - so the 30% lands there rather than on a rider that does not exist."
     },
@@ -296,13 +286,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "ability_knight_of_xoroth_unleash_pestilence_cooldown_pct": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_war_burning_blade"
+        "knight_of_xoroth_war_bringer_of_destruction"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Unleash Pestilence by 15 sec.' Expressed as a percentage against the ability's own cooldown. POSITIVE reduces."
     },
@@ -318,7 +308,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_hellsmelted"
+        "knight_of_xoroth_war_carver"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -345,7 +335,7 @@
         "ability_knight_of_xoroth_searing_blade_damage": 0.16
       },
       "connected_to": [
-        "knight_of_xoroth_war_burning_swings"
+        "knight_of_xoroth_war_pestilence_of_death"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance and damage of Burning Blade by 30%.' Both halves port onto the real ability, and Searing Blade is included because Frontier has it as the paired ability and CoA's text covers 'your burning weapon' broadly. ability_*_damage is a FRACTION and ability_*_crit a PERCENT - both in one block."
     },
@@ -357,13 +347,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_searing_blade_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_hand_of_doom"
+        "knight_of_xoroth_war_boundless_fury"
       ],
       "_source": "CoA verbatim: 'Your Burning Blade now affects 4 additional attacks.' There is no attack counter to extend (see Burning Blade), so more attacks cannot be granted. Re-pointed at Searing Blade's damage, which is what four more burning swings delivered."
     },
@@ -375,13 +365,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_knight_of_xoroth_sever_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_decimation"
+        "knight_of_xoroth_war_screamin_demon"
       ],
       "_source": "CoA verbatim: 'Increases the Weapon Damage dealt by Sever by 10%, increased by 10% for each Demonfire you have active.' NOTHING READS A LIVE RESOURCE AMOUNT - the same wall that flattened Stormbringer's five Static talents and Pyromancer's Ember nodes - so the per-Demonfire scaling cannot exist. A realistic bank is three Demonfire, so 10% plus 3x10% is 40%, flat."
     },
@@ -393,14 +383,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_crit": 6.0,
         "ability_knight_of_xoroth_warbringer_crit": 6.0
       },
       "connected_to": [
-        "knight_of_xoroth_war_warbringer"
+        "knight_of_xoroth_war_burning_blade"
       ],
       "_source": "CoA verbatim: 'Your next Skulltaker or Warbringer is guaranteed to critically strike for 25% increased damage. Lasts 30 seconds.' A GUARANTEED CRIT HAS NO KEY and nothing empowers a named next cast. Frontier HAS Decimation as an ability and it is not gated. Built as flat crit on exactly CoA's two abilities, priced at 30% rather than 100% because it applies always."
     },
@@ -412,13 +402,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_knight_of_xoroth_warbringer_damage": 0.07
       },
       "connected_to": [
-        "knight_of_xoroth_war_conquerors_will"
+        "knight_of_xoroth_war_hellsmelted"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -449,13 +439,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "crit_chance_physical": 1
       },
       "connected_to": [
-        "knight_of_xoroth_war_brimstone_bludgeon"
+        "knight_of_xoroth_war_hand_of_doom"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -483,7 +473,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_damage": 0.09,
@@ -491,7 +481,7 @@
         "unlock_ability": "knight_of_xoroth_skulltaker"
       },
       "connected_to": [
-        "knight_of_xoroth_war_brimstone_bludgeon"
+        "knight_of_xoroth_war_decimation"
       ],
       "_source": "CoA's second Burning Blade node: 'Your Skulltaker now ignores -25% of the target's Armor.' Armour penetration cannot be scoped to one ability (see Absolutism at tier 0), so CoA's 25% becomes a further 15% of character-wide penetration alongside flat Skulltaker damage - the ability the node is about. Stacks with Absolutism for 25% total on a full War build, which is CoA's own figure arrived at from the other direction."
     },
@@ -503,11 +493,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_war_brimstone_bludgeon"
+        "knight_of_xoroth_war_warbringer"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -539,7 +529,9 @@
         "ability_knight_of_xoroth_warbringer_damage": 0.16,
         "ability_knight_of_xoroth_meatsaw_damage": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_war_fury_of_xoroth"
+      ],
       "_source": "LOAD-BEARING UNLOCK: knight_of_xoroth_brimstone_bludgeon carries requires_talent, so without this node it is unobtainable forever. Knight of Xoroth has five gated abilities across three trees - this and Gore in War, Shieldgore and Call Hellfire Abyssal in Defiance, Hellmaw in Hellfire - and main() asserts both of this tree's. The spender damage is added because a capstone granting only an ability is thin, and it pays off the Deathfire economy the whole tree builds."
     },
     {
@@ -550,7 +542,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "attack_power_pct": 2.0

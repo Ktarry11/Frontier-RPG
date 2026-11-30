@@ -27,9 +27,7 @@
         "ability_reaper_reap_damage": 0.05,
         "ability_reaper_murder_damage": 0.05
       },
-      "connected_to": [
-        "reaper_harvest_maw_knight"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage of Reap and Murder by 25%.' PORTS EXACTLY, both abilities. Reap and Murder are the spec's two cheapest soul generators (10 and 15 souls), so this is the node that makes the filler worth pressing. Was a pure scalar on our side. Per-ability damage keys are FRACTIONS."
     },
     {
@@ -45,10 +43,7 @@
       "effects": {
         "ability_reaper_doomrend_crit": 2.0
       },
-      "connected_to": [
-        "reaper_harvest_sanguine_harvester",
-        "reaper_harvest_dark_fate"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Doomrend by 5%.' PORTS EXACTLY, doubled for the two ranks. Doomrend generates 15 souls and is the opener this tree keeps coming back to - three later nodes read it. Was a pure scalar on our side. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions; the two sit side by side all over this project and read opposite ways."
     },
     {
@@ -64,9 +59,7 @@
       "effects": {
         "haste": 6.0
       },
-      "connected_to": [
-        "reaper_harvest_red_wake"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your melee haste by 10%.' Doubled for the two ranks. The melee scoping is dropped - there is no separate melee-haste key, only `haste`, which in a turn-based engine means acting more often rather than swinging faster. Was a pure scalar on our side. PERCENTAGE POINTS.",
       "_classic_cap": "28 Nov 2026: haste 7 per point capped to the classic maximum total 20 (tools/talent_classic_caps.py)"
     },
@@ -84,9 +77,7 @@
         "ability_reaper_crows_harvest_cost_pct": 0.07,
         "ability_reaper_wraithblade_cost_pct": 0.07
       },
-      "connected_to": [
-        "reaper_harvest_crimson_wraith"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Reduces the cost of Crow's Harvest by -10 Runic Power.' CoA'S RUNIC POWER IS OUR MANA - every Reaper ability in our data is resource_type mana - so a Runic Power cost reduction ports as a mana cost reduction. 10 off Crow's Harvest's 30 is a third; set at 20% and extended to Wraithblade (CoA's Blood Wraith reduces that one too) so the node is not a one-ability pick. *_cost_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION - the opposite sign convention from most of this file. Was a pure scalar on our side."
     },
     {
@@ -102,9 +93,7 @@
       "effects": {
         "crit_damage_physical": 0.07
       },
-      "connected_to": [
-        "reaper_harvest_hemorrhage"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your critical stike damage by 10%.' (CoA's own typo.) Doubled for the two ranks, scoped to physical because this spec's damage is all weapon-based. Was a pure scalar on our side. crit_damage_* keys are FRACTIONS; crit_chance_* keys are percentage points."
     },
     {
@@ -115,12 +104,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_harvest_time",
-        "reaper_harvest_crimson_death"
+        "reaper_harvest_bountiful_harvest"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -147,7 +135,7 @@
         "low_health_damage_pct": 0.05
       },
       "connected_to": [
-        "reaper_harvest_genocide"
+        "reaper_harvest_crimson_wraith"
       ],
       "_source": "CoA: 'Increases the damage and critical strike chance of your abilities by 10% against enemies below 35% health.' Uses low_health_damage_pct, added to the engine on 6 Nov 2026 specifically because this tree needed it seven times and there was no key for 'damage against enemies below X% health' - the most common unbuildable conditional in the CoA data (48 talents, 18 of 21 classes). It is read in _damage_multiplier when a recipient is known, is a FRACTION, and shares low_health_threshold_pct (default 35%) with every other conditional in the engine. THAT THRESHOLD KEY SUMS ACROSS TALENTS - two nodes at 0.35 would give 'below 70%' - so this tree carries exactly one, on Executioner, and main() asserts it. The crit-chance half is dropped: there is no conditional crit key, only conditional damage, so the damage half is set at 15% to carry the node. Was a pure scalar on our side - and the scalar it was reduced to is exactly the failure this rebuild exists to undo."
     },
@@ -159,13 +147,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "reaper_harvest_time"
       },
       "connected_to": [
-        "reaper_harvest_darkrend_scythe"
+        "reaper_harvest_red_wake"
       ],
       "_source": "CoA: 'Increases your damage and critical strike chance by 15% and gives your spells that require Soul Infusion a 50% chance to not consume the effect for 15 sec.' LOAD-BEARING UNLOCK - reaper_harvest_time carries requires_talent and this is its only unlock node; dropping it makes the ability unobtainable forever. The damage and crit buff lives on the ability itself. The refund clause cannot be built: nothing intercepts a resource SPEND, only grants, so 'a chance not to consume' has no hook. CoA's Deathbringer ('doubles the duration of Blood Frenzy, Harvest Time and Harvesting Grounds') is folded into the capstone instead."
     },
@@ -177,11 +165,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_souls_for_the_slaughter"
+        "reaper_harvest_red_wake"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -199,14 +187,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_reaper_slaughter_damage": 0.04,
         "ability_reaper_slaughter_crit_damage": 0.07
       },
       "connected_to": [
-        "reaper_harvest_extinction"
+        "reaper_harvest_callous_soul"
       ],
       "_source": "CoA: 'Increases the critical damage and critical strike chance of Slaughter by 10%.' The crit-damage half ports as a per-ability key (one of the few abilities in the project with both _damage and _crit_damage authored). The crit-CHANCE half is swapped for straight damage, since Crimson Death already keys this tree off crits and a third crit-chance node would stack into the same wall. Doubled from CoA's 10%. Was a pure scalar on our side. Both FRACTIONS."
     },
@@ -218,11 +206,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_blood_knight"
+        "reaper_harvest_harvest_time"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -250,11 +238,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_ruin"
+        "reaper_harvest_crimson_death"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -282,11 +270,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_doomer"
+        "reaper_harvest_genocide"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -315,11 +303,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_blood_frenzy"
+        "reaper_harvest_darkrend_scythe"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -340,11 +328,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "reaper_harvest_deathbringer"
+        "reaper_harvest_souls_for_the_slaughter"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -372,14 +360,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_reaper_doomrend_damage": 0.05,
         "ability_reaper_slaughter_damage": 0.05
       },
       "connected_to": [
-        "reaper_harvest_executioner"
+        "reaper_harvest_extinction"
       ],
       "_source": "CoA: 'Increases the damage of Doomrend and Slaughter by 30%.' PORTS EXACTLY, both abilities. Stacks with Genocide's 20% on Slaughter for a Reaper who takes both, which is CoA's own arrangement. Was a pure scalar on our side. Both FRACTIONS."
     },
@@ -391,13 +379,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "reaper_blood_frenzy"
       },
       "connected_to": [
-        "reaper_harvest_deathbringer"
+        "reaper_harvest_blood_knight"
       ],
       "_source": "CoA: 'Casting Harvest Time with an enemy targeted now unleashes a Blood Frenzy. Deals Shadow Damage to your target every 0.75 sec for 7.5 seconds. At the end of the duration, the target takes an additional 457 + 45% AP Shadow Damage.' LOAD-BEARING UNLOCK - reaper_blood_frenzy carries requires_talent and this is its only unlock node. CoA has it fire automatically off Harvest Time, which needs a per-ability trigger that does not exist, so it stays a castable. The end-of-duration burst cannot be built: no trigger fires on an effect EXPIRING, which is the same gap that killed Chronomancer's End of Time and The Vast Infinite."
     },
@@ -409,7 +397,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "crit_chance_from_strength_pct": 0.07,
@@ -417,7 +405,7 @@
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
-        "reaper_harvest_deathbringer"
+        "reaper_harvest_ruin"
       ],
       "_source": "CoA level 40 passive: 'Increases your critical strike rating by 20% of your Strength. In addition, increases your Armor penetration by 30% against enemies below 35% health.' BOTH HALVES BUILD. The conversion is a LEGAL PAIR nobody had used before: 'crit_chance' is in STAT_CONVERSION_TARGETS (mapping to crit_chance_physical) and 'strength' is in STAT_CONVERSION_SOURCES. A conversion target must name a REAL attribute - 'block' wrote a phantom one for months and killed Sun Cleric Seraphim's Clarity of the Heavens outright - and crit_chance_physical is real. The armour-penetration half becomes conditional damage instead: armor_penetration is live (monster.py:659) but FLAT, so a '30%' of it has no meaning. Uses low_health_damage_pct, added to the engine on 6 Nov 2026 specifically because this tree needed it seven times and there was no key for 'damage against enemies below X% health' - the most common unbuildable conditional in the CoA data (48 talents, 18 of 21 classes). It is read in _damage_multiplier when a recipient is known, is a FRACTION, and shares low_health_threshold_pct (default 35%) with every other conditional in the engine. THAT THRESHOLD KEY SUMS ACROSS TALENTS - two nodes at 0.35 would give 'below 70%' - so this tree carries exactly one, on Executioner, and main() asserts it. THIS IS THE ONE NODE IN THE TREE THAT SETS low_health_threshold_pct, deliberately: that key SUMS across talents, so a second node setting it would push the window to 70% rather than 35%. 0.35 restates the engine default explicitly so CoA's own number is recorded rather than inherited by accident. Asserted in main().",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -430,14 +418,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_reaper_reliquary_of_the_lost_damage": 0.07,
         "crit_damage_physical": 0.05
       },
       "connected_to": [
-        "reaper_harvest_executioner"
+        "reaper_harvest_doomer"
       ],
       "_source": "CoA: 'Your Reliquary of the Lost is now guaranteed to critically strike for 25% increased damage on enemies below 20% health.' Three separate problems: nothing grants a guaranteed crit on a specific ability; a second low_health_threshold_pct would SUM with Executioner's and move the whole tree's window to 55%; and CoA's 20% differs from the 35% every other node here uses. Rebuilt as flat per-ability damage plus crit damage, which is where a guaranteed crit would have landed anyway."
     },
@@ -449,13 +437,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "armor_penetration": 20
       },
       "connected_to": [
-        "reaper_harvest_genocide"
+        "reaper_harvest_sanguine_harvester"
       ],
       "_source": "CoA: 'Increases the amount of armor Soulrend causes you to ignore by 10%.' armor_penetration is live (monster.py:659, via _pen_flat) but FLAT, not proportional, so CoA's '10% more of an amount' has no expressible form - there is no armor_pen_pct key and inventing one would have been silent. Built as a flat 60 rating, and generalised off Soulrend because the key is attacker-side and global rather than per-ability. A FLAT RATING, deliberately not a fraction, which is why the value looks out of place next to this tree's 0.x effects."
     },
@@ -467,14 +455,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "ability_reaper_wraithblade_damage": 0.09,
         "ability_reaper_wraithblade_cost_pct": 0.05
       },
       "connected_to": [
-        "reaper_harvest_executioner"
+        "reaper_harvest_harvesting_grounds_unlock"
       ],
       "_source": "CoA: 'Wraithblade now deals an additional 100% Weapon Damage and its Runic Power cost is reduced by -20.' Both halves port - CoA's Runic Power is our mana - with the damage priced at 50% rather than 100% because Wraithblade is already this class's biggest soul generator at 25 and Dark Fate at tier 0 discounts it too. Stacking the two cost reductions reaches 35%, and *_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION."
     },
@@ -493,7 +481,9 @@
         "ability_reaper_harvest_time_duration": 3,
         "low_health_damage_pct": 0.2
       },
-      "connected_to": [],
+      "connected_to": [
+        "reaper_harvest_unbound"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 100,
@@ -514,7 +504,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "reaper_doomrend"
@@ -533,7 +523,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "reaper_slaughter"
@@ -552,7 +542,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "reaper_harvesting_grounds"
@@ -571,7 +561,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "reaper_soulslam"
@@ -590,7 +580,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "reaper_cull"
@@ -609,7 +599,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "reaper_masochistic_rage"

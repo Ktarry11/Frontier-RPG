@@ -21,16 +21,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.02,
         "fire_spell_damage": 0.02,
         "hit_rating": 1
       },
-      "connected_to": [
-        "felsworn_infernal_felfire_adept"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Magic damage dealt by 3% and your spell hit chance by 2%.' PORTS EXACTLY, doubled. 'Magic damage' on this class means Shadowflame, which carries damage_school ['shadow','fire'] - and _school_damage_bonus WALKS EVERY COMPONENT OF A SCHOOL LIST (abilities.py:1358-1372, whose own comment says bailing out on lists 'meant a combined-school ability could never receive ANY school damage bonus'), so both keys apply to every Shadowflame spell and stack. Authoring the two separately rather than a combined shadow_fire_spell_damage key also means they reach the spec's pure-shadow abilities (sargeron_smite, bane_of_chaos) and pure fire (immolation_aura). hit_rating is live as a FLAT bonus in PERCENTAGE POINTS - it is only invalid as a CONVERSION target. The two school keys are FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -41,16 +39,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "ability_felsworn_sargeron_smite_crit": 2.0,
         "ability_felsworn_fel_fireball_crit": 2.0
       },
-      "connected_to": [
-        "felsworn_infernal_black_magic",
-        "felsworn_infernal_hidden_power"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Sargeron Smite by 10%.' PORTS EXACTLY, extended to Fel Fireball, which four other nodes in this tree read. This spec keys off crits six times, so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
     {
@@ -61,15 +56,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_intellect_pct": 0.05,
         "spell_damage_from_spirit_pct": 0.05
       },
-      "connected_to": [
-        "felsworn_infernal_illidari_smiter"
-      ],
+      "connected_to": [],
       "_source": "CoA level 20 passive: 'Increases your spell damage by 15% of your Intellect and Spirit. In addition, Inner Demon now increases your spell damage and critical strike chance by an additional 20% of your Spirit.' THE FIRST HALF PORTS EXACTLY as two conversions - spell_damage is in STAT_CONVERSION_TARGETS and both intellect and spirit are in SOURCES, so both pairs are legal. CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, with the value priced unconditional. Five Infernal talents carry this gate. Both FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -80,15 +73,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_felsworn_bane_of_chaos_damage": 0.04,
         "ability_felsworn_ruin_damage": 0.04
       },
-      "connected_to": [
-        "felsworn_infernal_nether_spirit"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of your Bane of Chaos and Ruin by 10%.' PORTS EXACTLY, both abilities, doubled. Bane of Chaos is a shadow spell_dot that generates 20 felfury; Ruin is the spec's Shadowflame nuke. Both FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -99,12 +90,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_cursed_flames",
-        "felsworn_infernal_illidari_magi"
+        "felsworn_infernal_felfire_adept"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -125,13 +115,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "crit_chance_spell_from_spirit_pct": 0.07
       },
       "connected_to": [
-        "felsworn_infernal_illidari_magi"
+        "felsworn_infernal_hidden_power"
       ],
       "_source": "CoA: 'Increases your spell critical strike rating by 20% of your Spirit.' PORTS EXACTLY - crit_chance_spell is in STAT_CONVERSION_TARGETS and spirit is in SOURCES, a legal pair that four other trees in this project already use. Spirit is this spec's secondary stat (Hidden Power converts it to spell damage too), so the two nodes compound. A FRACTION. Was a pure scalar on our side."
     },
@@ -147,7 +137,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_infernal_summoner"
+        "felsworn_infernal_nether_spirit"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -172,7 +162,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_malice_of_guldan"
+        "felsworn_infernal_illidari_smiter"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -200,11 +190,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_oppressive_ruin"
+        "felsworn_infernal_cursed_flames"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -224,11 +214,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_unphased"
+        "felsworn_infernal_fel_cannon"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -260,11 +250,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "felsworn_infernal_fel_infusion"
+        "felsworn_infernal_infernal_summoner"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -292,7 +282,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "spell_penetration": 7,
@@ -300,7 +290,7 @@
         "fire_spell_damage": 0.02
       },
       "connected_to": [
-        "felsworn_infernal_mannari_teachings"
+        "felsworn_infernal_malice_of_guldan"
       ],
       "_source": "CoA level 40 passive: 'Increases your spell penetration by 20, scaling with your level. In addition, reduces spell pushback suffered from damaging attacks by 50% while Inner Demon is active.' The penetration PORTS EXACTLY: spell_penetration is a FLAT rating fed into a real attribute (character.py:1382) and read attacker-side by both Character and Monster take_damage against magic_resistance, so it works today - and it is one of the talents that will pay for Kyle's shelved per-school resistance system. Spell pushback does not exist as a mechanic, and CoA gates this on INNER DEMON BEING ACTIVE, and nothing reads whether another effect is live. Dropped, with the value priced unconditional. Five Infernal talents carry this gate. The level-scaling clause is dropped: talent effects do not scale with character level. Was a pure scalar on our side."
     },
@@ -312,14 +302,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "crit_chance_spell": 1,
         "ability_felsworn_fel_infusion_cooldown_pct": 0.12
       },
       "connected_to": [
-        "felsworn_infernal_mannari_teachings"
+        "felsworn_infernal_oppressive_ruin"
       ],
       "_source": "CoA: 'Increases critical strike chance of all party and raid members within 100 by 3%. Does not stack with similar effects. In addition, increases your critical strike chance by 3%.' THE PARTY HALF IS REAL BUT NOT FROM HERE: a talent effect can never reach an ally. The felsworn_fel_infusion ABILITY carries the party crit (crit_chance_physical and crit_chance_spell) and was converted from target_type 'self' to 'party' on 6 Nov 2026 - the same call Kyle made for Guardian's four auras on 5 Nov and that was applied to Reaper's two and Necromancer's three today. So this talent does what a talent can: CoA's own selfish 3% plus making that aura available more often. The does-not-stack clause has no mechanism short of every class's equivalent aura sharing an exclusive_group, which is a project-wide decision. Was a pure scalar on our side."
     },
@@ -331,7 +321,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "ability_felsworn_sargeras_embrace_damage": 0.24,
@@ -339,7 +329,7 @@
         "unlock_ability": "felsworn_sargeras_embrace"
       },
       "connected_to": [
-        "felsworn_infernal_mannari_teachings"
+        "felsworn_infernal_oppressive_ruin"
       ],
       "_source": "CoA: 'Channel a beam of fel magic upon an enemy, slowing their movement speed by 60% for 5.5 sec and dealing Shadowflame Damage at the end of the duration.' The ability already exists as a 2-turn shadow spell_dot. CoA's channel, its slow and its end-of-duration payload are all unbuildable - there is no channelling, movement speed is not a mechanic, and no trigger fires when an effect expires - so the node boosts the dot we have. +2 TURNS IS +2 FULL-VALUE TICKS, not a dilution: abilities.py:2777 derives per-turn damage from the ability's OWN base duration, so the dot doubles from 2 turns to 4 at unchanged per-tick damage. SMALL INTEGER IN TURNS, so talent_ranks.spread() refuses to rank this node."
     },
@@ -351,7 +341,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_felsworn_fel_fireball_damage": 0.05,
@@ -390,7 +380,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_felsworn_annihilation_cooldown_pct": 0.12,
@@ -417,7 +407,7 @@
         "spell_damage": 0.02
       },
       "connected_to": [
-        "felsworn_infernal_oppressive_ruin"
+        "felsworn_infernal_annihilation_unlock"
       ],
       "_source": "CoA: 'Your Fel Fireballs used with Felforged active now deal 30% increased damage.' Felforged is a cast-time proc ('your next 3 Fel Fireballs have a -30% reduced cast time') and there are no cast times, so it does not exist here - which means nothing can gate off it either. CoA's 30% is therefore kept unconditional on Fel Fireball, with a small global added. Fel Fireball is the spec's filler and a 20-felfury generator, so three nodes in this tree point at it. Both FRACTIONS. Was a pure scalar on our side."
     },
@@ -429,7 +419,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -461,14 +451,16 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "crit_damage_pct": 1.0,
         "shadow_spell_damage": 0.1,
         "fire_spell_damage": 0.1
       },
-      "connected_to": [],
+      "connected_to": [
+        "felsworn_infernal_fel_infusion"
+      ],
       "_source": "CoA level 50 passive: 'Increases your critical damage dealt by 100%.' PORTS VERBATIM, which for a capstone of this size is worth noting - CoA really does double crit damage here. crit_damage_pct is read at abilities.py:1438 and is a FRACTION, so 1.00 is +100%; it stacks on top of CRIT_DAMAGE_MULTIPLIER rather than replacing it. Paired with the tree's school theme so the capstone pays off everything below it: with Wrath of Sargeras and Unphased that is +21% to every Shadowflame spell, and this spec crits six different ways to cash the crit damage in. All three keys are FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -479,7 +471,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "felsworn_annihilation"
@@ -517,7 +509,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "felsworn_bane_of_chaos"
@@ -536,7 +528,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "felsworn_reckoning"

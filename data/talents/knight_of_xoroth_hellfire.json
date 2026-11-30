@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "attack_power_from_intellect_pct": 0.33,
         "spell_damage_from_strength_pct": 0.17
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_cinderblade"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 20 passive, verbatim: 'Increases your attack power by 100% of your Intellect and your spell damage by 50% of your Strength.' PORTS WHOLE, and it is the strangest stat pairing in this audit: attack_power and spell_damage are both in STAT_CONVERSION_TARGETS, intellect and strength both in STAT_CONVERSION_SOURCES, so CoA's deliberate crossing works exactly. A melee demon knight whose Intellect IS its attack power is a real build here. Both are FRACTIONS."
     },
     {
@@ -40,16 +38,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_intellect_pct": 0.07,
         "hit_rating": 1.0,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_combusting_blade"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 30 passive: 'Increases your critical strike rating by 20% of your Intellect and your spell hit chance by 6%.' The conversion PORTS EXACTLY. The hit half is a flat 6% rather than a conversion, since hit_rating is NOT in STAT_CONVERSION_TARGETS - the sixth time in this audit that has cost a node. Together with Burning Power above, Intellect buys this spec attack power AND crit, which is why a plate melee class wants a caster stat.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -64,15 +60,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "intellect_pct": 3,
         "ability_knight_of_xoroth_infernal_strike_cost_pct": 0.07
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_to_ashes"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Intellect by 5% and reduces the Rage cost of Infernal Strike by 5.' Doubled for the two ranks. Intellect is this spec's real scaling stat through Burning Power and Cinderblade, so this is a damage node wearing a caster's clothes. A flat 5 Rage is expressed as a percentage; POSITIVE reduces."
     },
     {
@@ -83,16 +77,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_skulltaker_crit": 1.0,
         "ability_knight_of_xoroth_warbringer_crit": 1.0,
         "ability_knight_of_xoroth_meatsaw_crit": 1.0
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_flamewrath"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the critical strike chance of abilities that spend Demonfire by 5%.' Demonfire is Frontier's DEATHFIRE and real, but no key names 'abilities that spend it' as a group, so CoA's three spenders are written out - the same treatment as War's Murderous Might. CoA's 5% kept."
     },
     {
@@ -103,14 +95,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_knight_of_xoroth_seeking_flame_crit": 4.0
       },
-      "connected_to": [
-        "knight_of_xoroth_hellfire_hellmaw"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Seeking Flame by 20%.' Ports exactly - Seeking Flame exists in Frontier and is a Deathfire generator."
     },
     {
@@ -127,7 +117,7 @@
         "unlock_ability": "knight_of_xoroth_hellmaw"
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_invasion"
+        "knight_of_xoroth_hellfire_burning_power"
       ],
       "_source": "CoA verbatim: 'Burn an enemy with a fiery strike, dealing Shadowflame Damage, plus an additional amount over 12 seconds. Deals 20% increased damage per Demonfire consumed.' LOAD-BEARING UNLOCK: knight_of_xoroth_hellmaw carries requires_talent, so without this node it is unobtainable forever. The per-Demonfire scaling cannot be read (nothing reads a live resource amount) and lives on the ability or not at all; the talent only grants it. Kept at tier 1 where the shipped tree had it."
     },
@@ -145,7 +135,7 @@
         "all_damage": 0.03
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_pestilence_of_apocalypse"
+        "knight_of_xoroth_hellfire_cinderblade"
       ],
       "_source": "CoA over 2 ranks: 'All Fire damage dealt is increased by 10% to enemies above 80% health.' Doubled for the two ranks. TWO WALLS: there is no per-school damage key, and NO EFFECT KEY READS A TARGET'S HEALTH PERCENTAGE. So it becomes all_damage applying always - broader and more reliable than CoA's, stated rather than hidden. This spec deals almost nothing but fire and shadowflame, so the school widening costs little."
     },
@@ -161,7 +151,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_seeking_flame"
+        "knight_of_xoroth_hellfire_combusting_blade"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -201,7 +191,7 @@
         "ability_knight_of_xoroth_seeking_flame_cooldown_pct": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_hellfire_embers"
+        "knight_of_xoroth_hellfire_to_ashes"
       ],
       "_source": "CoA verbatim: 'Seeking Flame. 20 Rage. 6 sec cooldown. Generates 1 Demonfire. Sear an enemy, dealing Fire damage.' Frontier HAS Seeking Flame and it is NOT gated, so this cannot be its unlock. Built as damage and cooldown on the real ability. CoA's Grotesque ('while Hellfire Form is active, Seeking Flame has no cooldown') needs a 'while active' gate that no key provides, and is folded in here as the cooldown reduction rather than built separately."
     },
@@ -219,7 +209,7 @@
         "pet_damage": 0.04
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_calamity"
+        "knight_of_xoroth_hellfire_flamewrath"
       ],
       "_source": "CoA verbatim: 'Increases the Fire damage dealt by your Hellfire Imp by 30% against enemies above 80% maximum health.' PET_DAMAGE IS LIVE ON THIS CLASS - Knight of Xoroth genuinely summons (call_hellfire_imp, call_hellfire_abyssal, summon_greater_imp all carry summon fields), so the key reaches something real. That is not true of most classes: the same key would have been dead data on the Witch Doctor and Venomancer, which is what tools/qa_pet_keys.py checks. The health-threshold condition cannot be read, so CoA's 30% applies always."
     },
@@ -237,7 +227,7 @@
         "ability_knight_of_xoroth_unleash_pestilence_damage": 0.05
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_claws_of_hell"
+        "knight_of_xoroth_hellfire_hellmaw"
       ],
       "_source": "CoA verbatim: 'Increases the damage of the Unleash effect of Pestilence of Apocalypse by 25% and its duration is increased by 5 sec.' CoA's 'Unleash effect' is Unleash Pestilence, which Frontier has as its own ability. The duration half is dropped: it refers to the Pestilence buff rather than the Unleash, and no key extends another effect's duration."
     },
@@ -257,7 +247,7 @@
         "ability_knight_of_xoroth_meatsaw_damage": 0.04
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_seething_strikes"
+        "knight_of_xoroth_hellfire_invasion"
       ],
       "_source": "CoA verbatim: 'When you spend at least 4 Demonfire stacks you now refresh the duration of your Unleash Apocalypse on the target.' Two walls: nothing reads how much Deathfire a cast spent, and no payload refreshes a live effect's duration. So neither half is buildable. Re-pointed at the spenders' damage, which is what spending four Demonfire was for."
     },
@@ -275,7 +265,7 @@
         "ability_knight_of_xoroth_sever_damage": 0.05
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_inferno_blast"
+        "knight_of_xoroth_hellfire_pestilence_of_apocalypse"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -312,7 +302,7 @@
         "crit_damage_physical": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_infernal_pummeling"
+        "knight_of_xoroth_hellfire_seeking_flame"
       ],
       "_source": "CoA over 2 ranks: 'Increases your critical damage against Burning targets by 20%.' Doubled for the two ranks. The Burning condition cannot be read, so CoA's figure applies always. crit_damage_physical is a FRACTION.",
       "_classic_cap": "28 Nov 2026: crit_damage_physical 0.13 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
@@ -329,7 +319,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_rain_of_chaos"
+        "knight_of_xoroth_hellfire_calamity"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -364,7 +354,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_hellfire_rituals"
+        "knight_of_xoroth_hellfire_claws_of_hell"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -393,14 +383,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "pet_health": 0.05,
         "pet_armor": 0.1
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_indiscriminate"
+        "knight_of_xoroth_hellfire_inferno_blast"
       ],
       "_source": "CoA verbatim: 'Critical strikes with Skulltaker now increases the haste of your Greater Imp by 15% for 8 seconds.' TWO WALLS: PET_HASTE IS READ BY NOTHING, and no proc payload can apply an effect to a pet - apply_effect reaches the caster or the trigger's target only. Re-pointed at the two remaining live pet keys, which is a longer-lived demon rather than a faster one. The keys DO work here because this class really summons; the same node on the Witch Doctor would have been dead data.",
       "_classic_cap": "28 Nov 2026: pet_health 0.1 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -413,11 +403,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_doom"
+        "knight_of_xoroth_hellfire_of_xoroth_demon_heart_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -442,13 +432,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "pet_damage": 0.05
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_hellbringer"
+        "knight_of_xoroth_hellfire_infernal_pummeling"
       ],
       "_source": "CoA verbatim: 'Transforms your Greater Imp into a Doomguard for 12 seconds. While transformed, your Doomguard deals 20% more damage, and its auto attacks ignite the target, dealing 10% of the damage dealt as Fire damage over 6 seconds, stacking 6 times.' NOTHING TRANSFORMS A PET, and PETS NEVER FIRE PROCS - there is no fire_proc_trigger anywhere in entities/pet.py - so the ignite rider cannot exist either. Re-pointed at pet_damage, stacking with Hellfire Embers at tier 1 for 70% on a full Hellfire build, which is what a Doomguard was worth."
     },
@@ -460,13 +450,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_grotesque"
+        "knight_of_xoroth_hellfire_rain_of_chaos"
       ],
       "_source": "CoA verbatim: 'Increases the all damage dealt by party and raid members by 3%. Does not stack with similar effects.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - so the 3% lands on the Knight and the description says 'you'. Raised to 10% because it covers one character instead of five, the same reasoning as the Witch Doctor's Spirit of Battle."
     },
@@ -478,11 +468,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_hellfire_form"
+        "knight_of_xoroth_hellfire_rain_of_chaos"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -508,14 +498,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.03,
         "crit_chance_spell": 2.0
       },
       "connected_to": [
-        "knight_of_xoroth_hellfire_molten_fury"
+        "knight_of_xoroth_hellfire_doom"
       ],
       "_source": "CoA verbatim: 'Enter your Hellfire Form, increasing your Fire damage dealt by 20% and Fire critical strike chance by 15% for 15 sec.' Frontier HAS Hellfire Form as an ability and it is NOT talent-gated - the shipped tree carried an unlock node for it at tier 6, which therefore granted an ability the character already had and did nothing. This replaces that with the form's own numbers as a permanent passive: CoA's 20% and 15%, with the per-school scoping dropped (no per-school damage or crit key exists). Moved from tier 6 to 5 so tier 6 can carry a real capstone.",
       "_classic_cap": "28 Nov 2026: spell_damage 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -528,11 +518,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "knight_of_xoroth_hellfire_hellstorm"
+        "knight_of_xoroth_hellfire_flamewrath_unlock"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -565,7 +555,9 @@
         "ability_knight_of_xoroth_flames_of_xoroth_damage": 0.22,
         "dot_damage": 0.15
       },
-      "connected_to": [],
+      "connected_to": [
+        "knight_of_xoroth_hellfire_hellfire_form"
+      ],
       "_source": "Frontier HAS Hellstorm as an ability and it is not gated, so this capstone grants nothing - the tree's only gated ability is Hellmaw at tier 1. Built as a pure payoff node on the three fire strikes the tree is about plus Hellstorm itself, and the dot bonus reaches Hellmaw's burn and Rain of Chaos at tier 3. NOT a port of a specific CoA talent - the shipped tree's tier 6 was a dead unlock node for Hellfire Form, whose real numbers now sit at tier 5 - and flagged as such.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.25 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -596,7 +588,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "knight_of_xoroth_unseal"
@@ -615,7 +607,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "knight_of_xoroth_flamewrath"

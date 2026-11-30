@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "healing_power_from_intellect_pct": 0.01
       },
-      "connected_to": [
-        "sun_cleric_blessings_sun_worship"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Blessings - Level 15 Passive. Healing power from Intellect.'"
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "intellect": 3
       },
-      "connected_to": [
-        "sun_cleric_blessings_daybreak"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Intellect; periodic mana regen (% of max).'"
     },
     {
@@ -57,14 +53,13 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "ability_sun_cleric_illumination_healing": 0.02
       },
       "connected_to": [
-        "sun_cleric_blessings_ancient_rites",
-        "sun_cleric_blessings_daybreak"
+        "sun_cleric_blessings_ancient_rites"
       ]
     },
     {
@@ -75,14 +70,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_daybreak"
       },
       "connected_to": [
-        "sun_cleric_blessings_sunlight_refraction",
-        "sun_cleric_blessings_bless"
+        "sun_cleric_blessings_sunlight_refraction"
       ],
       "_source": "Confirmed screenshot: Lvl 24, '2 Charges, 10 sec recharge, healing an ally for 273.' Covers instant-heal gaps between GCDs."
     },
@@ -94,12 +88,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "sun_cleric_blessings_daybreak",
-        "sun_cleric_blessings_radiant_cascade"
+        "sun_cleric_blessings_daybreak"
       ],
       "_source": "CoA handoff doc: 'Reduces next Shine's cast time + mana cost, stacking.'",
       "proc": {
@@ -131,7 +124,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_sun_cleric_illumination_cost_pct": 0.03
@@ -148,7 +141,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -177,7 +170,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_sunshine"
@@ -195,14 +188,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_bless"
       },
       "connected_to": [
-        "sun_cleric_blessings_sun_worship",
-        "sun_cleric_blessings_blessing_of_purity"
+        "sun_cleric_blessings_sun_worship"
       ],
       "_source": "CoA handoff doc confirmed as this spec's signature mechanic: 'HoT on an ally, one target at a time.' The Blessed ally is who Purity/Retribution/Triumph/Absolution can target."
     },
@@ -214,14 +206,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "sun_cleric_blessing_of_purity"
       },
       "connected_to": [
-        "sun_cleric_blessings_bless",
-        "sun_cleric_blessings_blessing_of_retribution"
+        "sun_cleric_blessings_bless"
       ],
       "_source": "CoA handoff doc confirmed: 'Blessed ally immune to all damage for a window, but their own damage+healing reduced. Only on Blessed ally.' Real full-immunity cooldown."
     },
@@ -233,14 +224,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "sun_cleric_blessing_of_retribution"
       },
       "connected_to": [
-        "sun_cleric_blessings_blessing_of_purity",
-        "sun_cleric_blessings_blessing_of_triumph"
+        "sun_cleric_blessings_blessing_of_purity"
       ],
       "_source": "CoA handoff doc confirmed: 'Deflects the next harmful spell on Blessed ally within a window. Only on Blessed ally.'"
     },
@@ -252,7 +242,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "sun_cleric_blessing_of_triumph"
@@ -270,7 +260,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_blessing_of_absolution"
@@ -288,15 +278,14 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "healing_power_from_intellect_pct": 0.01,
         "haste_from_intellect_pct": 0.02
       },
       "connected_to": [
-        "sun_cleric_blessings_blessings_15",
-        "sun_cleric_blessings_bless"
+        "sun_cleric_blessings_blessings_15"
       ],
       "_source": "CoA handoff doc: 'Level 20 Passive. Healing power + spell haste rating from Intellect.'"
     },
@@ -308,11 +297,11 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_blessings_radiant_cascade"
+        "sun_cleric_blessings_lead_me_not_astray"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 10 Passive. Fulfilling Vow unleashes healing to lowest-health nearby allies.'",
       "proc": {
@@ -333,14 +322,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "sun_cleric_radiant_cascade"
       },
       "connected_to": [
-        "sun_cleric_blessings_sunlight",
-        "sun_cleric_blessings_sunwalker"
+        "sun_cleric_blessings_sunlight"
       ],
       "_source": "Confirmed screenshot: Lvl 30, 'Refract light into a restorative beam, healing an ally for 207, and then jumps to up to 4 additional allies, healing for less with each bounce.' Blessings' real spread-heal tool."
     },
@@ -352,7 +340,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -386,7 +374,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -411,7 +399,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -441,14 +429,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "healing_power_pct": 1
       },
-      "connected_to": [
-        "sun_cleric_blessings_sunlight"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts healing done.'"
     },
     {
@@ -459,14 +445,13 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "ability_sun_cleric_bless_healing": 0.04
       },
       "connected_to": [
-        "sun_cleric_blessings_angelic_touch",
-        "sun_cleric_blessings_sunlight"
+        "sun_cleric_blessings_angelic_touch"
       ],
       "_source": "CoA handoff doc: 'Doubles Bless healing' (scaled down to a percentage rank-up here rather than a flat double, to fit the standard rank-scaling pattern used across every other class this session)."
     },
@@ -484,7 +469,7 @@
         "low_health_healing_pct": 0.02
       },
       "connected_to": [
-        "sun_cleric_blessings_blessing_of_purity"
+        "sun_cleric_blessings_solar_priest"
       ]
     },
     {
@@ -495,14 +480,14 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "stamina_pct": 1.0,
         "spirit_pct": 1.0
       },
       "connected_to": [
-        "sun_cleric_blessings_blessing_of_retribution"
+        "sun_cleric_blessings_blessing_of_purity"
       ],
       "_source": "CoA handoff doc: 'Effective healing boosts your Stamina + Spirit, stacking.'",
       "proc": {
@@ -530,7 +515,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -562,7 +547,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_revivify"
@@ -580,7 +565,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "heal_cost_pct": 0.02

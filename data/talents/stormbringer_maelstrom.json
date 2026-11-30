@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "haste_from_intellect_pct": 0.07
       },
-      "connected_to": [
-        "stormbringer_maelstrom_cloudsurfer"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell haste by 20% of your Intellect.' PORTS WHOLE - haste is in STAT_CONVERSION_TARGETS and intellect in STAT_CONVERSION_SOURCES, so this is a legal pair and CoA's 20% is kept exactly. It is a FRACTION. A caster whose primary stat buys turn speed is the spec's whole identity, the same shape as the Witch Doctor's three Spirit conversions."
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "ability_stormbringer_shock_damage": 0.04
       },
-      "connected_to": [
-        "stormbringer_maelstrom_torrential_rage"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of Shock by 20%.' Ports exactly. Shock is the spec's Static builder, so this is its filler node."
     },
     {
@@ -57,15 +53,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_stormbringer_torrential_wrath_damage": 0.05,
         "ability_stormbringer_stormflow_damage": 0.05
       },
-      "connected_to": [
-        "stormbringer_maelstrom_disciple_of_thorim"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Torrential Wrath and Stormflow by 15%.' Doubled for the two ranks and authored as the full-investment ceiling. Both abilities exist in Frontier."
     },
     {
@@ -76,14 +70,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "stormbringer_maelstrom_hydro_powered"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Reduces the cast time of your Torrential Wrath by 0.2 sec and increases your hit chance by 2%.' There are no cast times, so only the hit half survives. Authored at CoA's own PER-RANK 2% with CoA's 3 ranks, which reaches 6% at full investment - get_effective_effects() multiplies by points spent, so the per-rank value is what goes in the file and the description states the ceiling. Authoring 6.0 here with ranks=3 would have delivered 18%, which is the bug that shipped on Guardian Vanguard's Iron Guardian earlier today.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): now spell hit (its spec deals mostly spells)"
@@ -98,14 +90,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "crit_damage_spell": 0.2
       },
-      "connected_to": [
-        "stormbringer_maelstrom_prodigy_of_lei_shen"
-      ],
+      "connected_to": [],
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'"
     },
     {
@@ -122,7 +112,7 @@
         "ability_stormbringer_stormflow_crit": 5.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_blessing_of_lei_shen"
+        "stormbringer_maelstrom_whirling_maelstrom"
       ],
       "_source": "CoA verbatim: 'Allows your Stormflow to critically strike.' There is no per-ability 'can crit' flag - every ability can crit here - so the talent has nothing to switch on. Rerouted to crit chance on the same ability, which is what CoA's version delivers in practice: Stormflow crits where it did not before."
     },
@@ -138,7 +128,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_undertow"
+        "stormbringer_maelstrom_cloudsurfer"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -167,7 +157,7 @@
         "ability_stormbringer_drown_crit": 10.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_conduit"
+        "stormbringer_maelstrom_torrential_rage"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Drown by 25%.' Doubled for the two ranks."
     },
@@ -186,7 +176,7 @@
         "ability_stormbringer_electrocute_crit_damage": 0.1
       },
       "connected_to": [
-        "stormbringer_maelstrom_conduit"
+        "stormbringer_maelstrom_disciple_of_thorim"
       ],
       "_source": "CoA verbatim: 'Increases the critical damage of your Torrential Wrath and Electrocute by 30%.' Ports exactly. ability_*_crit_damage is a FRACTION, while ability_*_crit on the two nodes beside it is a PERCENT - the same tree carries both."
     },
@@ -202,7 +192,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_washed_away"
+        "stormbringer_maelstrom_hydro_powered"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -242,7 +232,7 @@
         "ability_stormbringer_drown_cooldown_pct": 0.12
       },
       "connected_to": [
-        "stormbringer_maelstrom_flow_of_wrath"
+        "stormbringer_maelstrom_prodigy_of_lei_shen"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Drown by -15 sec.' Expressed as a percentage because CoA's 15 seconds is measured against a 1-minute cooldown that does not exist in those units here. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -260,7 +250,7 @@
         "crit_chance_spell": 2.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_voltaic_mastery"
+        "stormbringer_maelstrom_blessing_of_lei_shen"
       ],
       "_source": "CoA verbatim: 'Increases your critical strike chance by 15% against enemies affected by Drown.' No effect key reads whether a target carries a debuff, so the condition is dropped and CoA's 15% applies always. Drown is a 1-minute cooldown rather than a rotational debuff, so this IS a real buff over CoA's version rather than a formality - stated rather than hidden, and it sits at tier 2 accordingly.",
       "_classic_cap": "28 Nov 2026: crit_chance_spell 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -279,7 +269,7 @@
         "ability_stormbringer_deluge_damage": 0.05
       },
       "connected_to": [
-        "stormbringer_maelstrom_kinetic_energy"
+        "stormbringer_maelstrom_undertow"
       ],
       "_source": "CoA verbatim: 'Damage dealt by Deluge is increased by 5% for each stack of Conductive.' CONDUCTIVE CANNOT EXIST - nothing reads another effect's stack count, and CoA's own Conductive description is the unresolved token '$56', so even its cap is unknown. Five stacks at 5% is the standard assumption across CoA's stacking buffs, giving 25% flat."
     },
@@ -295,7 +285,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_lethal_current"
+        "stormbringer_maelstrom_raining_and_pouring"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -329,7 +319,7 @@
         "ability_stormbringer_electrocute_crit": 5.0
       },
       "connected_to": [
-        "stormbringer_maelstrom_bursting"
+        "stormbringer_maelstrom_washed_away"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Electrocute by 30% against enemies below 20% health.' THERE IS NO EXECUTE GATE AVAILABLE TO A TALENT - execute_threshold is an ABILITY property and high_health_damage_threshold_pct is a dead key - so the condition cannot be expressed. Priced at 25% total rather than CoA's 60% over two ranks, because it now applies at every health level instead of only the last fifth."
     },
@@ -347,7 +337,7 @@
         "ability_stormbringer_drown_damage": 0.05
       },
       "connected_to": [
-        "stormbringer_maelstrom_unbridled_flow"
+        "stormbringer_maelstrom_flow_of_wrath"
       ],
       "_source": "CoA verbatim: 'Increases the stack value of Drowning by 20%.' Drowning is Drown's own stacking mechanic (CoA: 'each time you generate a stack of Conductive you increase their...' - the text is truncated in the Builder payload itself), and no key modifies another effect's per-stack value. Rerouted to the ability's damage, which is what a bigger stack value buys."
     },
@@ -359,13 +349,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_stormbringer_shock_damage": 0.03
       },
       "connected_to": [
-        "stormbringer_maelstrom_unstable"
+        "stormbringer_maelstrom_kinetic_energy"
       ],
       "_source": "CoA's level 30 passive: 'Damage dealt by Shock is now increased by 15% while channeling Stormflow.' THERE IS NO CHANNELLING - a cast resolves within a turn - so the gate cannot exist. CoA's 15% is granted permanently. This is the first of three talents whose whole condition is 'while channeling Stormflow' (with Storm Synergy and Amped Flow); Storm Synergy is not built at all, since 'Electrocute can be used while channeling' has nothing left once channelling is gone."
     },
@@ -377,11 +367,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_unstable"
+        "stormbringer_maelstrom_drown_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -406,11 +396,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_stormcloud"
+        "stormbringer_maelstrom_lethal_current"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -438,13 +428,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "stormbringer_stormcloud"
       },
       "connected_to": [
-        "stormbringer_maelstrom_hydromatic"
+        "stormbringer_maelstrom_bursting"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -476,13 +466,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_stormbringer_electrocute_damage": 0.09
       },
       "connected_to": [
-        "stormbringer_maelstrom_static_electricity"
+        "stormbringer_maelstrom_bursting"
       ],
       "_source": "CoA's level 50 passive: 'Your Electrocute is now affected by Conductive, increasing its damage by 10% per stack.' Conductive cannot exist (see Voltaic Mastery). Five stacks at 10% is 50% flat - the ceiling a fully-stacked Maelstrom would have reached."
     },
@@ -494,13 +484,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.01
       },
       "connected_to": [
-        "stormbringer_maelstrom_static_electricity"
+        "stormbringer_maelstrom_unbridled_flow"
       ],
       "_source": "CoA verbatim: 'Increases all damage dealt by party and raid members by 3% and your Frost damage dealt by 5%. Does not stack with similar effects.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - and there is no per-school damage key for the Frost half. Both halves land on the Stormbringer as a single 8% (CoA's 3 plus 5), and the description says 'you' rather than promising a raid buff the engine will not deliver. Contrast Wind, where the party buffs are real because they are ABILITIES."
     },
@@ -512,11 +502,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_stormfury"
+        "stormbringer_maelstrom_unstable"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -542,11 +532,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "stormbringer_maelstrom_stormfury"
+        "stormbringer_maelstrom_hydromatic"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -565,13 +555,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "ability_stormbringer_torrential_wrath_damage": 0.07
       },
       "connected_to": [
-        "stormbringer_maelstrom_stormfury"
+        "stormbringer_maelstrom_megawatt_missile"
       ],
       "_source": "CoA verbatim: 'Interrupt the target's current spell cast and then mark them for 5 seconds. If they cast again while marked they are silenced for 3 seconds.' NEITHER INTERRUPT NOR SILENCE HAS A KEY, and a mark read by a later action needs a debuff-presence check that does not exist - so none of this talent is buildable as written. It is the second node in this audit to lose everything to the missing silence key (after Lightning's Tome of Lightning). Rerouted to damage on the spec's Static spender so the node is worth a point."
     },
@@ -586,7 +576,9 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "stormbringer_maelstrom_spheres_of_power"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -619,7 +611,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "stormbringer_megawatt_missile"
