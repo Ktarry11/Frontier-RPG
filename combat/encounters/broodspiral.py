@@ -69,7 +69,7 @@ class CarapaceWarden(Encounter):
         self.effect_on(self.boss, "enc_hard", "Hardened Shell", 99,
                        stat_mods={"physical_damage_taken_pct": -self.v("cut")}, kind="buff")
         self.say(f"{self.boss.name}'s shell hardens: weapons glance off it. Spells still go in.")
-        warn(self.engine, "shell", "Hardened: physical damage glances off")
+        warn(self.engine, "shell", "Hardened: physical damage glances off", quiet=True)
 
     def _molt(self):
         self.form = "molting"
@@ -78,7 +78,7 @@ class CarapaceWarden(Encounter):
                        stat_mods={"magic_damage_taken_pct": -self.v("cut"), "physical_damage_taken_pct": self.v("soft")},
                        kind="buff")
         self.say(f"{self.boss.name} molts! Its soft body shrugs off spells, but blades bite deep.")
-        warn(self.engine, "shell", "Molting: spells glance off, blades bite")
+        warn(self.engine, "shell", "Molting: spells glance off, blades bite", quiet=True)
 
     def boss_turn(self):
         if self.every(self.v("every")):
@@ -145,7 +145,7 @@ class LarvalBroodguard(Encounter):
                 self.exposed = 0
                 self._screen()
                 return True
-            warn(self.engine, "screen", f"Exposed! The screen re-forms in {self.v('every') - self.exposed}")
+            warn(self.engine, "screen", "Exposed! Burst it before the screen re-forms", self.v("every") - self.exposed)
         return False
 
     def tick(self, actor):

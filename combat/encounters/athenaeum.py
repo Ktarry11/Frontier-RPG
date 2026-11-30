@@ -134,8 +134,8 @@ class AstronomerVenn(Encounter):
                 self.say("A fallen star detonates across the dome!")
         stars = self.adds("star")
         if stars:
-            warn(self.engine, "stars", f"Fallen stars: {len(stars)} burning, the first blows in "
-                                       f"{min(s._fuse for s in stars)}", min(s._fuse for s in stars))
+            warn(self.engine, "stars", f"Fallen stars: {len(stars)} burning, kill them before they blow",
+                 min(s._fuse for s in stars))
         else:
             unwarn(self.engine, "stars")
         if self.every(self.v("every"), 2):
