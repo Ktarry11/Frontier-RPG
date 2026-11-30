@@ -61,7 +61,7 @@ CAVES = {
     "Sunken Grotto of the Deep": {"name": "Sunken Grotto of the Deep", "creatures": {
         "Naga Myrmidon": 2, "Naga Siren": 2, "Naga Coralspeaker": 1,
         "Drowned Buccaneer": 1, "Drowned Deckhand": 1, "Saltcrust Crab": 1,
-        "Giant Crab": 0, "Undead Pirate Captain": 0, "Naga Shrine Guardian": 0}},
+        "Old Ironshell": 0, "Captain Silas Blackwake": 0, "Ves'thalla the Shrinekeeper": 0}},
 }
 
 # ----------------------------------------------------------------------
@@ -157,8 +157,8 @@ def pools():
              "Pearl-white shell fragments, lined with down. The Broodmother does not take loss gently.",
              armor_type="cloth"),
     ]
-    # Sunken Grotto - Giant Crab (L13 -> 16): shield / plate boots / dps trinket / 2H
-    P["Giant Crab"] = [
+    # Sunken Grotto - Old Ironshell (L13 -> 16): shield / plate boots / dps trinket / 2H
+    P["Old Ironshell"] = [
         make("Cracked Pincer Shield", "off_hand", "of the Bulwark", 16,
              "Still twitching, somehow.", weapon_type="shield"),
         make("Barnacled Greatboots", "feet", "of the Defender", 16,
@@ -169,8 +169,8 @@ def pools():
              "One pincer, ground to an edge by a century of tide.",
              weapon_type="axe_2h"),
     ]
-    # Sunken Grotto - Undead Pirate Captain (L13 -> 16): cutlass / leather head / mail healer / ring
-    P["Undead Pirate Captain"] = [
+    # Sunken Grotto - Captain Silas Blackwake (L13 -> 16): cutlass / leather head / mail healer / ring
+    P["Captain Silas Blackwake"] = [
         make("Drowned Captain's Cutlass", "main_hand", "of the Assassin", 16,
              "Still tastes of brine and mutiny.", weapon_type="sword_1h"),
         make("Tricorn of the Drowned", "head", "of the Monkey", 16,
@@ -180,8 +180,8 @@ def pools():
         make("Gold-Rotted Signet", "ring", "of the Sorcerer", 16,
              "He was buried with it. He did not stay buried."),
     ]
-    # Sunken Grotto - Naga Shrine Guardian (L13 -> 16): polearm / ritual dagger / plate hands / bracers
-    P["Naga Shrine Guardian"] = [
+    # Sunken Grotto - Ves'thalla the Shrinekeeper (L13 -> 16): polearm / ritual dagger / plate hands / bracers
+    P["Ves'thalla the Shrinekeeper"] = [
         make("Tidebound Trident", "main_hand", "of the Champion", 16,
              "The shrine's own weapon, still humming with tidal current.",
              weapon_type="polearm"),

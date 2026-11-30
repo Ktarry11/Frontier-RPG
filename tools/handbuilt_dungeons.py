@@ -439,10 +439,10 @@ def generate_sunken_grotto_of_the_deep():
 
     Landing -> Flooded Hall (tidepool, coiled serpent skeleton) with two side
     wings (west: Pearl Nook treasure alcove, east: Kelp Garden) and a fork:
-      WEST  Shipwreck Cove   - Undead Pirate Captain (wrecked bow, cannons, skeletons)
-      EAST  Crab Den         - Giant Crab (nest, molted shells, tide pools)
+      WEST  Shipwreck Cove   - Captain Silas Blackwake (wrecked bow, cannons, skeletons)
+      EAST  Crab Den         - Old Ironshell (nest, molted shells, tide pools)
     Both forks rejoin at the Naga Shrine (statues, shell altars), which leads
-    north into the Naga Sanctum - Naga Shrine Guardian before a coral throne.
+    north into the Naga Sanctum - Ves'thalla the Shrinekeeper before a coral throne.
     Hard contract kept: portal (55, 92) <-> Durotar (120, 40).
     """
     zone = Tilemap("Sunken Grotto of the Deep", 110, 95,
@@ -511,9 +511,9 @@ def generate_sunken_grotto_of_the_deep():
         zone.set_tile(cx, cy, "chest", "interaction")
     zone.boss_position = guardian
     zone.boss_positions = [
-        (crab[0], crab[1], "Giant Crab"),
-        (pirate[0], pirate[1], "Undead Pirate Captain"),
-        (guardian[0], guardian[1], "Naga Shrine Guardian"),
+        (crab[0], crab[1], "Old Ironshell"),
+        (pirate[0], pirate[1], "Captain Silas Blackwake"),
+        (guardian[0], guardian[1], "Ves'thalla the Shrinekeeper"),
     ]
 
     # --- Props ---
