@@ -265,6 +265,10 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
             if is_taunt(a) and engine.execute_ability(actor, a.ability_id, tf)[0]:
                 return True
     for foe in H.get("interrupt", []):
+        # a cast that can't be stopped (gather(interruptible=False): the Warheart's Ram) only wastes the kick
+        held = getattr(foe, "_windup", None)
+        if held and held.get("kind") == "cast":
+            continue
         if foe.is_alive():
             for a in ints:
                 if engine.execute_ability(actor, a.ability_id, foe)[0]:
@@ -281,6 +285,10 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
                     continue
                 if engine.execute_ability(actor, d.ability_id, actor)[0]:
                     return True
+        # a shield on someone who's about to take a big hit, but never instead of the heal a falling ally needs:
+        # the old version had the priest shielding a brace target while the tank went under (task 128)
+        if any(c.is_alive() and c.current_health < c.health * 0.4 for c in chars if c is not ally):
+            continue
         for h in heals:
             if getattr(h, "effect_type", "") in ("absorb", "shield") or getattr(h, "absorb_pct_max_health", 0):
                 if engine.execute_ability(actor, h.ability_id, ally)[0]:
