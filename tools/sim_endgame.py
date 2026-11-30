@@ -105,6 +105,8 @@ def enchant_all(c, role):
         c._sync_equipment_procs()
     c._recalculate_derived_stats()
     return done
+#: bosses fought together: spawning one spawns the other
+TWINS = {"Pourmaster Ilka": "Pourmaster Dov"}
 #: level bands the normal-dungeon report splits by
 BANDS = [(10, 24), (25, 39), (40, 49), (50, 54), (55, 57), (58, 60)]
 PARTY = [("tank", V.BASE_PARTY["tank"]), ("healer", V.BASE_PARTY["healer"])] + \
@@ -192,6 +194,9 @@ def one(cm, gen, boss, level, heroic, cfg, pack=None, rep=0, party_level=60, zon
         c.name = f"{c.name}#{i}"
     roles = {id(c): r for c, (r, _s) in zip(chars, PARTY)}
     foes = [spawn(cm, n, level, heroic) for n in pack] if pack else [spawn(cm, boss, level, heroic)]
+    if not pack and boss in TWINS:
+        # a twin fight pulls both (the Pourmasters are one fight)
+        foes.append(spawn(cm, TWINS[boss], level, heroic))
     if zone:
         from world.difficulty import apply_health
         for f in foes:
@@ -269,7 +274,7 @@ def main():
         plevel = {}
         if content == "normal":
             # every dungeon boss at its own level, the party at that level too (an at-level group)
-            pool = [(d, b, lv, False) for d, b, lv in allb]
+            pool = [(d, b, lv, False) for d, b, lv in allb if b not in TWINS.values()]
             plevel = {b: lv for d, b, lv in allb}
         elif content == "normal_trash":
             rng = random.Random(args.seed)
@@ -297,7 +302,7 @@ def main():
             if args.sample and len(pool) > args.sample:
                 pool = rng.sample(pool, args.sample)
         else:
-            pool = [(d, b, 60, True) for d, b, _lv in allb]
+            pool = [(d, b, 60, True) for d, b, _lv in allb if b not in TWINS.values()]
             if args.sample and len(pool) > args.sample:
                 pool = random.Random(args.seed).sample(pool, args.sample)
         for cfg, pol in [(c, p) for p in args.policies.split(",") for c in args.configs.split(",")]:

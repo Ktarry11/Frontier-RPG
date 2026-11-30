@@ -151,16 +151,16 @@
     "windup": {
       "first": 2,
       "every": 3,
-      "power": 0.5,
+      "power": 0.4,
       "window": 2,
-      "_why": "29 Nov 2026, combat/windup.py: a heroic caster gathers its hardest hit every three of its turns and lets it go on the whole party (half of each member's own maximum health, through armour) unless a stun, silence or kick breaks it; two party turns always pass first. Kyle: 'not being an idiot and using CC should matter'."
+      "_why": "29 Nov 2026, combat/windup.py: a heroic caster gathers its hardest spell every three of its turns and lets it go on the whole party unless a stun, silence or kick breaks it; two party turns always pass first. power x T(L) (a geared same-level tank's health) to each of the party, SET damage through armour, resistances and defensives: Kyle, 'heavy hits are better as set damage, not percentages....otherwise gear is pointless'."
     },
     "crush": {
       "first": 2,
       "every": 3,
-      "power": 0.9,
+      "power": 1.0,
       "window": 2,
-      "_why": "29 Nov 2026, combat/boss_tricks.py: the bruisers raise their hardest hit over whoever they're fighting and bring it down next turn for this share of that one's health, through armour. Nothing interrupts it; a defensive cooldown, an absorb, a full health bar or a taunt answers it."
+      "_why": "29 Nov 2026, combat/boss_tricks.py: the bruisers raise their hardest hit over whoever they're fighting and bring it down next turn for power x T(L), set damage through armour. Nothing interrupts it; a defensive cooldown, an absorb, a full health bar, dodge, block or a taunt answers it."
     },
     "affliction": {
       "first": 1,
@@ -169,7 +169,7 @@
       "power": 0.05,
       "growth": 1.4,
       "duration": 6,
-      "_why": "29 Nov 2026, combat/boss_tricks.py: bosses that already lay dispellable debuffs mark two of the party with a damage-over-time of that school (this share of each one's health a turn), growing x1.5 when it lands again on someone still carrying it. Dispel it."
+      "_why": "29 Nov 2026, combat/boss_tricks.py: bosses that already lay dispellable debuffs mark two of the party with a damage-over-time of that school, power x T(L) set damage a turn, growing x1.4 when it lands again on someone still carrying it. Dispel it."
     }
   },
   "zones": {
@@ -289,19 +289,19 @@
       "power": [
         [
           45,
-          0.15
+          0.12
         ],
         [
           52,
-          0.25
+          0.2
         ],
         [
           60,
-          0.3
+          0.25
         ]
       ],
       "window": 2,
-      "_why": "The heroic wind-up's gentle cousin (combat/windup.py), on normal dungeon bosses from 45: every four turns, a share of each party member's health that grows with the dungeon's level. A heroic isn't the first place a party meets it."
+      "_why": "The heroic wind-up's gentle cousin (combat/windup.py), on normal dungeon bosses from 45: every four turns, power x T(L) set damage to each of the party, growing with the dungeon's level."
     }
   }
 }

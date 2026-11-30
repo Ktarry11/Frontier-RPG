@@ -9,12 +9,16 @@ tools/build_heroic_tricks.py), and a run's last bosses carry two:
 
     windup      the casters. Gathers its hardest spell, then lets it go on the whole party. A stun, silence or kick
                 breaks it (combat/windup.py). Asks: interrupt.
-    crush       the bruisers. Raises its weapon over whoever it's fighting, then brings it down for most of that
-                one's health, through armour. Nothing interrupts it. Asks: brace (a defensive cooldown), or top them
+    crush       the bruisers. Raises its weapon over whoever it's fighting, then brings it down: set damage sized to
+                the boss's level, so armour and health decide how much it hurts. Nothing interrupts it. Asks: brace (a defensive cooldown), or top them
                 up and shield them first, or taunt it onto someone who can take it.
     affliction  the ones that already lay curses, poisons, diseases or hexes. Every few turns it marks two of the
                 party with a damage-over-time of its own school that grows each time it lands again. Asks: dispel,
                 which means bringing someone who can (a party with no poison cleanse feels a poison boss).
+
+Every hit here is SET damage sized to the boss's level (windup.set_damage), never a share of the victim's health.
+Kyle, 29 Nov 2026: "heavy hits are better as set damage, not percentages....otherwise gear is pointless" and "each
+tank is different bro. They have to be": armour, dodge, block, absorbs and resistances each answer a different trick.
 
 Numbers: data/balance/monster_difficulty.json, heroic -> windup / crush / affliction. A normal dungeon boss from
 level 45 gets the gentle wind-up only (dungeon_ramp -> windup).
@@ -39,8 +43,13 @@ def assignments():
 
 
 def tricks_of(monster):
-    """[(trick, settings)] this monster runs this fight."""
+    """[(trick, settings)] this monster runs this fight. A boss with its own encounter script (combat/encounters)
+    runs that instead."""
     if not getattr(monster, "is_boss", False):
+        return []
+    import os
+    from combat import encounters
+    if encounters.scripted(getattr(monster, "name", None)) and os.environ.get("FRONTIER_ENCOUNTERS", "") != "off":
         return []
     if getattr(monster, "_heroic", False):
         from world.difficulty import table
@@ -126,13 +135,8 @@ def _release_crush(engine, monster, held, cfg):
         target = engine.default_target_for(monster)
     if target is None:
         return True
-    saved = getattr(monster, "armor_penetration_pct", 0.0)
-    monster.armor_penetration_pct = 1.0
     before = target.current_health
-    try:
-        target.take_damage(int(target.health * float(cfg.get("power", 0.85))), "physical", attacker=monster)
-    finally:
-        monster.armor_penetration_pct = saved
+    target.take_damage(W.set_damage(monster, cfg.get("power", 1.0)), "physical", attacker=monster)
     engine.combat_log.append(f"{monster.name} brings {held['name']} down on {target.name} for "
                              f"{int(before - max(0, target.current_health))}!")
     if not target.is_alive():
@@ -151,7 +155,7 @@ def _afflict(engine, monster, cfg):
              "magic": "Unravelling Hex"}.get(school, "Affliction")
     names = []
     for v in victims:
-        tick = max(1, int(v.health * float(cfg.get("power", 0.07))))
+        tick = W.set_damage(monster, cfg.get("power", 0.05))
         old = next((e for e in getattr(v, "active_effects", []) if getattr(e, "effect_id", None) == eid), None)
         if old is not None:
             # it grows each time it lands again while it's still on them

@@ -68,6 +68,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--actions", type=int, default=24)
     ap.add_argument("--only")
+    ap.add_argument("--missing", action="store_true",
+                    help="measure only bosses with no measurement yet, keeping every existing factor (29 Nov 2026: the "
+                         "Citadel of Ascent, the Hanging Deep and the Athenaeum were built after the last run and hit "
+                         "at their raw kit damage, about 70% over their peers)")
     ap.add_argument("--refit", action="store_true", help="recompute the factors from the saved measurements")
     args = ap.parse_args()
     if args.refit:
@@ -90,6 +94,11 @@ def main():
     bosses = sorted(n for n, d in cm.creatures.items() if d.get("is_boss"))
     if args.only:
         bosses = [b for b in bosses if b == args.only]
+    old_all = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    if args.missing:
+        have = set((old_all.get("measured") or {}))
+        bosses = [b for b in bosses if b not in have]
+        print(f"  {len(bosses)} bosses with no measurement")
     tanks = {}
     measured = {}
     for i, name in enumerate(bosses):
@@ -122,11 +131,13 @@ def main():
     # --only ADDS one boss and leaves every other factor exactly as it was: refitting them all would shift the
     # neighbours' level medians and quietly retune bosses nobody asked to touch (found 19 Nov 2026, when 36 new
     # rares moved 102 old factors, late dungeon bosses down 7%).
-    old = json.loads(OUT.read_text(encoding="utf-8")) if (OUT.exists() and args.only) else {}
+    keep = bool(args.only or args.missing)
+    old = old_all if (OUT.exists() and keep) else {}
+    new_names = set(measured)
     measured = {**(old.get("measured") or {}), **measured}
     factors = fit(measured)
-    if args.only and old.get("bosses"):
-        factors = {**factors, **{k: v for k, v in old["bosses"].items() if k != args.only}}
+    if keep and old.get("bosses"):
+        factors = {**factors, **{k: v for k, v in old["bosses"].items() if k not in new_names}}
     data = {
         "_about": "Per-boss damage factor putting a boss's average action at a share of T(L), the healing formula's "
                   "reference tank. Written by tools/calibrate_boss_damage.py; read by world/difficulty.factor.",

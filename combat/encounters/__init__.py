@@ -1,0 +1,129 @@
+"""
+Encounter scripts: what makes each dungeon, and each boss, its own fight (29 Nov 2026).
+
+Kyle, 29 Nov 2026: "I want each dungeon memorable!", "If we need systems. We build them. Anything", and "This will be
+important for when raids are a thing". The design is docs/memorable_dungeons_pilot.md.
+
+Two kinds of script, both plain classes that subclass encounters.base.Encounter:
+
+    a BOSS script      runs a named boss's signature and phases (BOSSES[name])
+    a DUNGEON RULE     runs for every fight inside a dungeon, trash included (RULES[dungeon name], and its floors)
+
+The engine calls in at six points (combat/combat_engine.py): attach() when a fight starts, monster_turn() before a
+monster acts (True means the script used its turn), on_ability() after any ally's ability resolves, after_turn() at
+the end of every turn, and end() when the fight is won or lost. A boss with a script runs it INSTEAD of the generic
+heroic tricks (combat/boss_tricks.py); a script reads monster._heroic for its heroic numbers.
+
+Raids will register here the same way: a raid boss is a boss script with more phases.
+"""
+from combat.encounters import base  # noqa: F401  (Encounter, helpers)
+
+BOSSES = {}
+RULES = {}
+
+
+def boss(*names):
+    """Class decorator: this script runs the named boss(es)."""
+    def wrap(cls):
+        for n in names:
+            BOSSES[n] = cls
+        return cls
+    return wrap
+
+
+def rule(*dungeons):
+    """Class decorator: this rule runs every fight inside the named dungeon(s) and their floors."""
+    def wrap(cls):
+        for d in dungeons:
+            RULES[d] = cls
+        return cls
+    return wrap
+
+
+def _load():
+    # importing the dungeon modules registers their scripts
+    from combat.encounters import broodspiral, athenaeum, gravity_foundry  # noqa: F401
+
+
+def scripted(name):
+    _load()
+    return name in BOSSES
+
+
+def _dungeon_of(monster):
+    zone = getattr(monster, "spawn_zone", None) or ""
+    for d in RULES:
+        if zone == d or zone.startswith(d + ":"):
+            return d
+    if getattr(monster, "is_boss", False):
+        from world.difficulty import dungeon_bosses
+        if getattr(monster, "name", None) in dungeon_bosses():
+            # a boss spawned without its zone (a sim, a test): find its dungeon by name
+            from combat.encounters.base import boss_dungeon
+            d = boss_dungeon(monster.name)
+            for r in RULES:
+                if d and (d == r or d.startswith(r + ":")):
+                    return r
+    return None
+
+
+def attach(engine):
+    """Set up this fight's scripts. Safe to call on any fight: most have none. FRONTIER_ENCOUNTERS=off disables them
+    (a measuring switch for tools/sim_endgame.py)."""
+    import os
+    if os.environ.get("FRONTIER_ENCOUNTERS", "").lower() == "off":
+        engine._encounters = []
+        return
+    _load()
+    from combat.encounters.athenaeum import clear_lessons_outside
+    clear_lessons_outside(engine)
+    scripts = []
+    seen_rule = set()
+    for e in list(getattr(engine, "enemies", [])):
+        cls = BOSSES.get(getattr(e, "name", None))
+        if cls is not None:
+            scripts.append(cls(engine, e))
+        d = _dungeon_of(e)
+        if d and d not in seen_rule:
+            seen_rule.add(d)
+            scripts.append(RULES[d](engine, e))
+    engine._encounters = scripts
+    for s in scripts:
+        s.scale_kit()
+        s.start()
+
+
+def _scripts(engine):
+    return getattr(engine, "_encounters", None) or []
+
+
+def monster_turn(engine, monster):
+    for s in _scripts(engine):
+        if s.monster_turn(monster):
+            return True
+    return False
+
+
+def on_ability(engine, actor, ability, target, ok):
+    for s in _scripts(engine):
+        s.on_ability(actor, ability, target, ok)
+
+
+def after_turn(engine, actor):
+    for s in _scripts(engine):
+        s.after_turn(actor)
+
+
+def end(engine, victory):
+    for s in _scripts(engine):
+        s.end(victory)
+
+
+def hints(engine):
+    """What the scripts want a careful party to do right now (for the sim and, later, the UI): a dict of
+    {"focus": [enemies to kill first], "hold": "attack"|"spells"|None, "defend": [allies who should defend],
+     "dispel": [(ally, school)], "interrupt": [enemies]}."""
+    out = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
+    for s in _scripts(engine):
+        s.hint(out)
+    return out
