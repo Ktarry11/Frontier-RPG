@@ -1,0 +1,278 @@
+"""The Dungeon Atlas (J): every dungeon, its lore, its bosses, what they do and what they drop (world/atlas.py,
+docs/dungeon_atlas_design.md).
+
+Kyle, 30 Nov 2026: "a tab that shows dungeon name and level, as well as where it is (parent zone only) when you click
+on the dungeon it opens up and has a paragraph of lore on the dungeon itself. This will have all the bosses in it too.
+Each boss can be clicked on and it has some lore on them, but also has a spot for drops and abilities (normal and
+heroic). These are all blank until you fight the boss or get the drop."
+
+Three views: the list (left column, always), a dungeon's page, and a boss's page with Normal / Heroic tabs. A boss is
+"???" until fought; an ability shows once it has been used on that difficulty; every possible drop has a slot, "?"
+until it has dropped. Account-wide: every character fills in the same book. It never says how to beat anything.
+"""
+import pygame
+
+from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
+from core.game_states import GameState
+from ui.screens.base_screen import BaseScreen
+from ui.scrollbar import ScrollBar
+
+LEFT, TOP = 24, 96
+LIST_W = 430
+ROW_H = 46
+PAGE_X = LEFT + LIST_W + 26
+PAGE_W = SCREEN_WIDTH - PAGE_X - 24
+GREY, DIM, GREEN, GOLD = (170, 170, 180), (95, 95, 105), (140, 220, 160), (230, 200, 120)
+RARITY = {"common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 221), "epic": (163, 53, 238)}
+PANEL, PANEL_EDGE, SELECTED = (18, 18, 26), (60, 60, 78), (44, 52, 78)
+
+
+class AtlasScreen(BaseScreen):
+    def __init__(self, state_manager, icon_ui_helper=None):
+        super().__init__(state_manager)
+        self.icon_ui_helper = icon_ui_helper or getattr(state_manager, "icon_ui_helper", None)
+        self.run = None              # selected dungeon run
+        self.boss = None             # selected boss (None: the dungeon page)
+        self.diff = "normal"
+        self.scroll = 0              # the list
+        self.page_scroll = 0         # the page, in pixels
+        self.bar = ScrollBar()
+        self.close_rect = pygame.Rect(SCREEN_WIDTH - 150, 22, 126, 44)
+        self.rows, self.boss_rects, self.tab_rects, self.back_rect = [], [], [], None
+        self._page_h = 0
+
+    # ------------------------------------------------------------ data
+    def _visible(self):
+        from world import atlas
+        return atlas.visible()
+
+    def _entry(self, run):
+        from world import atlas
+        return next((d for d in atlas.catalogue() if d["run"] == run), None)
+
+    def _location(self, d):
+        from world import atlas
+        if d["hidden"]:
+            parent = d.get("parent")
+            return f"Beneath {atlas.display_name(atlas.run_of_zone(parent) or parent)}" if parent else "Hidden"
+        return d.get("parent") or "Unknown"
+
+    def _drops_found(self, d, rec):
+        from world import atlas
+        have = total = 0
+        for b in d["bosses"]:
+            owner = b if not atlas.hoard_of(b) else None
+            if owner is None:
+                continue
+            for diff in ("normal", "heroic"):
+                poss = atlas.possible_drops(b, diff)
+                total += len(poss)
+                have += len(set(poss) & set(rec.seen_drops(b, diff)))
+        return have, total
+
+    # ------------------------------------------------------------ input
+    def handle_event(self, event):
+        new = self.bar.handle_event(event, self.scroll)
+        if new is not None:
+            self.scroll = new
+            return
+        if event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_ESCAPE:
+                if self.boss:
+                    self.boss, self.page_scroll = None, 0
+                else:
+                    self.state_manager.transition_to(GameState.OVERWORLD)
+            elif event.key == pygame.K_j:
+                self.state_manager.transition_to(GameState.OVERWORLD)
+            return
+        if event.type == pygame.MOUSEWHEEL:
+            pos = pygame.mouse.get_pos()
+            if pos[0] < PAGE_X - 10:
+                self.scroll = max(0, self.scroll - event.y)
+            else:
+                self.page_scroll = max(0, min(self._page_h, self.page_scroll - event.y * 40))
+            return
+        if event.type != pygame.MOUSEBUTTONDOWN or getattr(event, "button", 1) != 1:
+            return
+        pos = event.pos
+        if self.close_rect.collidepoint(pos):
+            self.state_manager.transition_to(GameState.OVERWORLD)
+            return
+        for rect, run in self.rows:
+            if rect.collidepoint(pos):
+                self.run, self.boss, self.page_scroll = run, None, 0
+                return
+        if self.back_rect and self.back_rect.collidepoint(pos):
+            self.boss, self.page_scroll = None, 0
+            return
+        for rect, diff in self.tab_rects:
+            if rect.collidepoint(pos):
+                self.diff = diff
+                return
+        for rect, boss in self.boss_rects:
+            if rect.collidepoint(pos):
+                self.boss, self.page_scroll = boss, 0
+                return
+
+    # ------------------------------------------------------------ drawing
+    def render(self, screen):
+        from world import atlas
+        rec = atlas.record()
+        screen.fill((10, 10, 16))
+        self.renderer.draw_text(screen, "DUNGEON ATLAS", (LEFT, 18), size="large", color=COLOR_GOLD)
+        vis = self._visible()
+        cleared = sum(1 for d in vis if d["bosses"] and all(rec.has_fought(b) for b in d["bosses"]))
+        self.renderer.draw_text(screen, f"Shared by every character on this install.  {len(vis)} dungeons known, "
+                                        f"{cleared} fully explored.", (LEFT, 62), color=GREY)
+        self.renderer.draw_button(screen, self.close_rect, "Close (J)")
+        if self.run is None and vis:
+            self.run = vis[0]["run"]
+        self._list(screen, vis, rec)
+        d = self._entry(self.run) if self.run else None
+        self.boss_rects, self.tab_rects, self.back_rect = [], [], None
+        page = pygame.Rect(PAGE_X, TOP, PAGE_W, SCREEN_HEIGHT - TOP - 20)
+        self.renderer.draw_rect(screen, page, PANEL)
+        self.renderer.draw_rect(screen, page, PANEL_EDGE, fill=False)
+        if d is None:
+            return
+        clip = screen.get_clip()
+        screen.set_clip(page.inflate(-4, -4))
+        y = page.y + 14 - self.page_scroll
+        if self.boss:
+            y = self._boss_page(screen, d, rec, page, y)
+        else:
+            y = self._dungeon_page(screen, d, rec, page, y)
+        screen.set_clip(clip)
+        self._page_h = max(0, (y + self.page_scroll) - (page.bottom - 20))
+
+    def _list(self, screen, vis, rec):
+        from world import atlas
+        self.rows = []
+        area_h = SCREEN_HEIGHT - TOP - 20
+        per = area_h // ROW_H
+        self.scroll = max(0, min(self.scroll, max(0, len(vis) - per)))
+        self.bar.draw(screen, ScrollBar.track_for(pygame.Rect(LEFT, TOP, LIST_W, per * ROW_H)), self.scroll,
+                      max(0, len(vis) - per), per)
+        for i, d in enumerate(vis[self.scroll:self.scroll + per]):
+            r = pygame.Rect(LEFT, TOP + i * ROW_H, LIST_W - 14, ROW_H - 4)
+            self.renderer.draw_rect(screen, r, SELECTED if d["run"] == self.run else PANEL)
+            self.renderer.draw_rect(screen, r, PANEL_EDGE, fill=False)
+            lv = d["levels"]
+            lvl = f"{lv[0]}" if lv[0] == lv[1] else f"{lv[0]}-{lv[1]}"
+            name = self.renderer.truncate(atlas.display_name(d["run"]), LIST_W - 110)
+            self.renderer.draw_text(screen, name, (r.x + 10, r.y + 3), color=COLOR_WHITE)
+            self.renderer.draw_text(screen, self.renderer.truncate(self._location(d), LIST_W - 110, size="small"),
+                                    (r.x + 10, r.y + 23), size="small", color=GREY)
+            self.renderer.draw_text(screen, f"Lv {lvl}", (r.right - 74, r.y + 12), color=GOLD)
+            self.rows.append((r, d["run"]))
+
+    def _wrap(self, screen, text, x, y, width, color=COLOR_WHITE, size="normal", gap=22):
+        for line in self.renderer.wrap_text(text, width, size=size):
+            self.renderer.draw_text(screen, line, (x, y), color=color, size=size)
+            y += gap
+        return y
+
+    def _dungeon_page(self, screen, d, rec, page, y):
+        from world import atlas
+        x, w = page.x + 18, page.w - 36
+        lv = d["levels"]
+        self.renderer.draw_text(screen, atlas.display_name(d["run"]), (x, y), size="large", color=COLOR_GOLD)
+        y += 46
+        lvl = f"{lv[0]}" if lv[0] == lv[1] else f"{lv[0]}-{lv[1]}"
+        self.renderer.draw_text(screen, f"Level {lvl}   |   {self._location(d)}", (x, y), color=GREY)
+        y += 30
+        story = (atlas.lore().get("dungeons") or {}).get(d["run"])
+        y = self._wrap(screen, story or "Its story hasn't been written into the Atlas yet.", x, y, w,
+                       color=COLOR_WHITE if story else DIM) + 10
+        rules = rec.rules.get(d["run"]) or []
+        if rules:
+            text = atlas.ability_text().get("_rules", {}).get(d["run"], {})
+            entries = {e["name"]: e["text"] for diff in ("normal", "heroic") for e in text.get(diff, [])}
+            for name in rules:
+                self.renderer.draw_text(screen, name, (x, y), color=GOLD)
+                y += 24
+                if entries.get(name):
+                    y = self._wrap(screen, entries[name], x + 14, y, w - 14, color=GREY, size="small", gap=19)
+                y += 6
+        have, total = self._drops_found(d, rec)
+        y += 6
+        self.renderer.draw_text(screen, f"Bosses   ({have} of {total} drops found)", (x, y), color=GOLD)
+        y += 30
+        for b in d["bosses"]:
+            fought = rec.has_fought(b)
+            r = pygame.Rect(x, y, w, 40)
+            self.renderer.draw_rect(screen, r, (26, 26, 36))
+            self.renderer.draw_rect(screen, r, PANEL_EDGE, fill=False)
+            self.renderer.draw_text(screen, b if fought else "???", (r.x + 12, r.y + 9),
+                                    color=COLOR_WHITE if fought else DIM)
+            marks = []
+            if rec.has_fought(b, "normal"):
+                marks.append("Normal")
+            if rec.has_fought(b, "heroic"):
+                marks.append("Heroic")
+            if marks:
+                self.renderer.draw_text(screen, "  ".join(marks), (r.right - 170, r.y + 11), size="small",
+                                        color=GREEN)
+            if fought:
+                self.boss_rects.append((r, b))
+            y += 46
+        return y
+
+    def _boss_page(self, screen, d, rec, page, y):
+        from world import atlas
+        x, w = page.x + 18, page.w - 36
+        self.back_rect = pygame.Rect(x, y, 150, 34)
+        self.renderer.draw_button(screen, self.back_rect, "< " + self.renderer.truncate(
+            atlas.display_name(d["run"]), 120, size="small"))
+        y += 46
+        self.renderer.draw_text(screen, self.boss, (x, y), size="large", color=COLOR_GOLD)
+        y += 46
+        story = (atlas.lore().get("bosses") or {}).get(self.boss)
+        y = self._wrap(screen, story or "Their story hasn't been written into the Atlas yet.", x, y, w,
+                       color=COLOR_WHITE if story else DIM) + 12
+        # Normal / Heroic
+        tx = x
+        for diff, label in (("normal", "Normal"), ("heroic", "Heroic")):
+            r = pygame.Rect(tx, y, 130, 36)
+            self.renderer.draw_button(screen, r, label, color=(70, 90, 130) if self.diff == diff else (36, 40, 56))
+            self.tab_rects.append((r, diff))
+            tx += 138
+        y += 50
+        # abilities
+        texts = {e["name"]: e["text"] for e in (atlas.ability_text().get(self.boss) or {}).get(self.diff, [])}
+        seen = rec.seen_abilities(self.boss, self.diff)
+        unseen = max(0, len(texts) - len([n for n in seen if n in texts]))
+        self.renderer.draw_text(screen, "Abilities", (x, y), color=GOLD)
+        y += 28
+        if not rec.has_fought(self.boss, self.diff):
+            y = self._wrap(screen, f"Not yet fought on {self.diff}.", x + 14, y, w - 14, color=DIM)
+        for name in [n for n in texts if n in seen]:
+            self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
+            y += 23
+            y = self._wrap(screen, texts[name], x + 28, y, w - 28, color=GREY, size="small", gap=19) + 6
+        for name in [n for n in seen if n not in texts]:
+            self.renderer.draw_text(screen, name, (x + 14, y), color=COLOR_WHITE)
+            y += 29
+        if unseen and rec.has_fought(self.boss, self.diff):
+            self.renderer.draw_text(screen, f"??? ({unseen} not yet seen)", (x + 14, y), color=DIM)
+            y += 28
+        y += 10
+        # drops
+        owner = atlas.hoard_of(self.boss)
+        self.renderer.draw_text(screen, "Drops", (x, y), color=GOLD)
+        y += 28
+        if owner:
+            return self._wrap(screen, f"Shares {owner}'s hoard: see {owner}.", x + 14, y, w - 14, color=GREY)
+        info = atlas.drop_info(self.boss, self.diff)
+        got = set(rec.seen_drops(self.boss, self.diff))
+        self.renderer.draw_text(screen, f"{len(got & set(info))} of {len(info)} found", (x + 120, y - 28),
+                                color=GREY)
+        col_w = (w - 14) // 2
+        for i, (name, rar) in enumerate(info.items()):
+            cx, cy = x + 14 + (i % 2) * col_w, y + (i // 2) * 30
+            if name in got:
+                self.renderer.draw_text(screen, self.renderer.truncate(name, col_w - 12), (cx, cy),
+                                        color=RARITY.get(rar, COLOR_WHITE))
+            else:
+                self.renderer.draw_text(screen, "?", (cx, cy), color=DIM)
+        return y + ((len(info) + 1) // 2) * 30 + 10

@@ -28,6 +28,7 @@ from ui.screens.socket_screen import SocketScreen
 from ui.screens.enchant_screen import EnchantScreen
 from ui.screens.soul_screen import SoulScreen
 from ui.screens.collection_screen import CollectionScreen
+from ui.screens.atlas_screen import AtlasScreen
 from ui.screens.testing_screen import TestingScreen
 from ui.screens.travel_service_screen import TravelServiceScreen
 from ui.screens.cutscene_screen import CutsceneScreen
@@ -113,6 +114,7 @@ class GameStateManager:
             GameState.ENCHANTING: EnchantScreen(self),
             GameState.SOUL: SoulScreen(self),
             GameState.COLLECTION: CollectionScreen(self, icon_ui_helper=self.icon_ui_helper),
+            GameState.ATLAS: AtlasScreen(self, icon_ui_helper=self.icon_ui_helper),
             GameState.TESTING: TestingScreen(self),
             GameState.TRAVEL: TravelServiceScreen(self),
             GameState.CUTSCENE: CutsceneScreen(self),

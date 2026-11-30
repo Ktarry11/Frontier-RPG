@@ -170,6 +170,12 @@ class CombatEngine:
         except Exception as _e:                                    # noqa: BLE001
             self._encounters = []
             self.combat_log.append(f"(encounter script failed to start: {type(_e).__name__}: {_e})")
+        # THE DUNGEON ATLAS (world/atlas.py): a dungeon boss in this fight is now known to the account
+        try:
+            from world import atlas as _atlas
+            _atlas.on_boss_fight(self)
+        except Exception:                                          # noqa: BLE001
+            pass
 
     # ------------------------------------------------------------------
     # Combatant queries
@@ -1021,6 +1027,13 @@ class CombatEngine:
             success, message = chosen_ability.use(enemy, target, engine=self)
 
         if success:
+            # THE DUNGEON ATLAS: a boss's ability shows in the Atlas once it has been used (Kyle, 30 Nov 2026)
+            if getattr(enemy, "is_boss", False):
+                try:
+                    from world import atlas as _atlas
+                    _atlas.on_ability(self, enemy, getattr(chosen_ability, "name", ""))
+                except Exception:                                  # noqa: BLE001
+                    pass
             self.combat_log.append(message)
         else:
             # Shouldn't normally happen (basic attack always available), but
@@ -1660,6 +1673,21 @@ class CombatEngine:
                     self.combat_log.append(
                         f"{enemy.name} dropped {drop_def['name']}, but your bags are full!")
                     self.loot_missed.append(drop_def['name'])
+
+        # THE DUNGEON ATLAS: a boss's drop counts once it has dropped, taken or not (Kyle: "Drops count when they drop
+        # only"). Attributed by name: a boss's list in world/atlas.possible_drops holds only that boss's own items.
+        try:
+            from world import atlas as _atlas
+            dropped = {getattr(x, "name", None) for x in self.loot_gained} | set(self.loot_missed)
+            diff = "heroic" if _atlas._heroic(self) else "normal"
+            for enemy in self.enemies:
+                if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False):
+                    owner = _atlas.hoard_of(enemy.name) or enemy.name     # a shared hoard counts on its owner's page
+                    for n in _atlas.possible_drops(owner, diff):
+                        if n in dropped:
+                            _atlas.on_drop(self, owner, n)
+        except Exception:                                          # noqa: BLE001
+            pass
 
         # Coin + vendor trash (entities/vendor_trash.py, data/items/vendor_trash.json). WoW logic: only humanoid-type
         # creatures carry coin (dungeon mobs pay 1.5x, bosses 4x); everything else drops vendor trash by style (hides,
