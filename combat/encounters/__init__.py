@@ -47,6 +47,7 @@ def _load():
                                    shadowpine_altar, shadowfang_keep, ambermill_tower)  # (batch 1)
     from combat.encounters import (blackfathom_deeps, razorfen_kraul, durnholde_keep, groms_rest,  # noqa: F401
                                    plague_depths, eldest_sequoia, stromgarde_keep)  # (batch 2)
+    from combat.encounters import scarlet_monastery, batch3_south, batch3_north  # noqa: F401  (batch 3)
 
 
 def scripted(name):
