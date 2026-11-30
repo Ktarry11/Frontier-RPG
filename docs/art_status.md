@@ -9,13 +9,13 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 | Sheet | What | Where | Notes |
 |---|---|---|---|
-| **TT1** | 8 icons: the new tank taunts (Taunt, Hand of Reckoning, Growl and five CoA tanks) | `tank_taunt_icon_prompts.md` | Written 29 Nov; ids wired, blank until sliced |
 | *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game
 
 | Doc | Sheets | Landed |
 |---|---|---|
+| `tank_taunt_icon_prompts.md` | TT1: the 8 new tank taunts (portrait cards cropped to a centred square, frame trimmed) | 29 Nov |
 | `caelora_lenswold_art_prompts.md` | CS19 (the Lenswold's and the Athenaeum's 36 creatures, cut by row and column gaps since the blob finder merged thin pieces) and CB3 (8 backgrounds) | 29 Nov |
 | `caelora_crownlands_art_prompts.md` | CS25 + CS26: the Crownlands' 24 creatures and the Salar's four, one 7 x 4 sheet | 29 Nov |
 | `sworn_and_aetherian_icon_prompts.md` | SA1: the last 12 Sworn skill icons and the Aetherian racials (portrait cards cropped square, gold ring redrawn on the Sworn ones) | 29 Nov |
