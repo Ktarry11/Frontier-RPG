@@ -16,10 +16,9 @@ immune to the stun itself; the interrupt is the part that lands. So every class'
 The numbers live in data/balance/monster_difficulty.json, heroic -> windup:
     first   the boss's own turn on which the first wind-up starts
     every   boss turns from one wind-up's start to the next
-    power   what the released cast hits each party member for, as a share of THEIR OWN maximum health, before
-            their resistances, armour, absorbs and defensives. A flat hit sized off the boss either killed the cloth
-            wearers outright or tickled the tank (measured 29 Nov: 100% of a mage's health, 18% of the tank's); a share
-            makes one miss hurt everyone and two in a row a wipe
+    power   what the released cast hits each party member for: power x T(L), a geared same-level tank's health at
+            the boss's level (set_damage), through the usual armour, resistances, absorbs and defensives. Set damage,
+            not a share of the victim's health: Kyle, 29 Nov 2026, "otherwise gear is pointless"
     window  party turns that must pass before it can be let go (a fast boss acting twice in a row made the first
             version unanswerable: gathered and released with nobody able to move in between). If its turn comes
             first it fights on as usual while the cast keeps building.
@@ -47,6 +46,14 @@ def _hardest(monster):
     """The ability it gathers: its biggest single hit (the basic attack counts if nothing beats it)."""
     hits = [a for a in getattr(monster, "abilities", []) if getattr(a, "kind", "") == "damage" and a.amount > 0]
     return max(hits, key=lambda a: a.amount) if hits else None
+
+
+def set_damage(monster, power):
+    """A heavy hit's damage: power x T(L), a geared same-level tank's health at the boss's level
+    (combat/heal_formula.tank). SET damage, not a share of the victim's health (Kyle, 29 Nov 2026: "heavy hits are better
+    as set damage, not percentages....otherwise gear is pointless"): more stamina, armour and resistance all help."""
+    from combat.heal_formula import tank
+    return max(1, int(float(power) * tank(getattr(monster, "level", 1) or 1)))
 
 
 def winding(monster):
@@ -90,26 +97,15 @@ def monster_turn(engine, monster):
             # a ramp of [level, share] points (the normal dungeons' gentler wind-up grows with their level)
             from world.difficulty import _ramp_at
             power = _ramp_at(power, getattr(monster, "level", 1) or 1)
-        share = float(power)
+        amount = set_damage(monster, power)
         school = getattr(ability, "school", "physical") or "physical"
         engine.combat_log.append(f"{monster.name} unleashes {held['name']} on the whole party!")
-        # A PHYSICAL RELEASE GOES THROUGH ARMOUR (measured 29 Nov: Herod landed four Greataxe wind-ups on a party that
-        # ignored them and killed nobody - armour soaked a physical release, so every humanoid warrior's trick was
-        # toothless). Dodge, parry and block can still save someone: Evasion and Shield Block are fair answers.
-        saved_pen = getattr(monster, "armor_penetration_pct", 0.0)
-        if school == "physical":
-            monster.armor_penetration_pct = 1.0
         for v in engine.living_allies():
             before = v.current_health
-            try:
-                v.take_damage(int(v.health * share), school, attacker=monster)
-            except Exception:
-                monster.armor_penetration_pct = saved_pen
-                raise
+            v.take_damage(amount, school, attacker=monster)
             engine.combat_log.append(f"  {v.name} takes {int(before - max(0, v.current_health))}.")
             if not v.is_alive():
                 engine.combat_log.append(f"{v.name} has fallen!")
-        monster.armor_penetration_pct = saved_pen
         return True
     monster._windup_turns = getattr(monster, "_windup_turns", 0) + 1
     n, first, every = monster._windup_turns, int(cfg.get("first", 2)), max(1, int(cfg.get("every", 4)))

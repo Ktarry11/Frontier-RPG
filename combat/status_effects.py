@@ -759,6 +759,9 @@ def is_displayable_buff(effect):
         return False
     if str(getattr(effect, "effect_id", "")).startswith((TALENT_PROC_PREFIX, ITEM_PROC_PREFIX)):
         return False
+    # an encounter's own tuning (combat/encounters: a twin's halved kit, an add's damage) isn't something to read
+    if str(getattr(effect, "effect_id", "")).startswith(("enc_kit_scale", "enc_add_damage")):
+        return False
     return True
 
 
@@ -2958,6 +2961,15 @@ class StatusEffectMixin:
         """
         out = []
         for e in self._effects():
+            eid = str(getattr(e, "effect_id", ""))
+            # an encounter's own tuning (combat/encounters: a twin's halved kit, an add's damage) isn't a status the
+            # player can do anything about, so it doesn't get a chip
+            if eid.startswith(("enc_kit_scale", "enc_add_damage")):
+                continue
             absorb = getattr(e, "absorb", 0) or 0
-            out.append((e.name, absorb if absorb else e.duration, e.effect_type))
+            label = absorb if absorb else e.duration
+            # an encounter state that lasts until something changes it (Hardened Shell, Heavy Gravity) has no timer
+            if not absorb and eid.startswith("enc_") and e.duration >= 99:
+                label = ""
+            out.append((e.name, label, e.effect_type))
         return out
