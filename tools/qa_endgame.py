@@ -273,7 +273,8 @@ def main():
         bad.append(f"heroic_tricks.json looks thin: {len(tricks)} bosses, {counts}")
 
     # 7: the normal dungeon ramp: on a normal dungeon's monsters only, never a heroic, gentle wind-up from 45
-    nb = next((b for d, b, lv in E.dungeon_bosses(cm) if lv >= 58), None)
+    from combat.encounters import scripted as _scripted
+    nb = next((b for d, b, lv in E.dungeon_bosses(cm) if lv >= 58 and not _scripted(b)), None)   # a script replaces it
     norm = E.spawn(cm, nb, 60, False)
     norm.spawn_zone = next(d for d, b, lv in E.dungeon_bosses(cm) if b == nb)
     if not D.in_normal_dungeon(norm) or D.dungeon_ramp(norm, "health") <= 1.0:

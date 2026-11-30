@@ -1,0 +1,647 @@
+"""
+Batch 4 (docs/encounter_rollout.md): Khaz Varun (52-54), Jaedenar (53-55), the Royal Hive (54-56), the Emberdeep
+(55-58), the Rotroot Deeps (55-58), Scholomance with the Lower Halls as its floor (57-60).
+
+Bosses are built from combat/encounters/patterns.py: each M(...) line is one mechanic with its (normal, heroic)
+numbers, and heroic=True marks the heroic twist. The rules are written out in full below.
+
+RULES
+  Khaz Varun          Forge-Quench: the boss is quenched in a ward every few turns; break it in two turns or it
+                      bursts as fire across the party (burst on time).
+  Jaedenar            Doom: a curse on someone; if it's still on them after three turns it lands as a heavy hit
+                      (heroic: and an imp comes through). Remove the curse.
+  The Royal Hive      The Swarm Rises: silithid swarmers pour in every few turns, each one nibbling the whole party
+                      every boss turn it lives. Area damage clears them.
+  The Emberdeep       Living Flame: a magma elemental rises and drives the boss while it lives; it bursts on the
+                      front row when it dies. Kill it, and brace the front row as it goes.
+  The Rotroot Deeps   The Rot Spreads: a stacking disease that cuts the healing its carrier takes. Cure disease.
+  Scholomance         Taking Notes: a student turns up and takes notes; if he's still writing two boss turns later,
+                      the boss has learned the lesson and hits harder for the rest of the fight. Kill or interrupt
+                      him.
+
+FINALES (three phases above level 25): Thane Morrun, Zar'gothrax, Hive-Mother Ahn'thera, the Caldera, Xavras and
+Darkmaster Gandling. Each boss's mechanics, answers and twists are its M lines.
+"""
+from combat.encounters import boss, rule
+from combat.encounters.base import BossRule, braced, is_interrupt, warn, unwarn
+from combat.encounters.patterns import M, Patterned, _row
+
+
+class B4(Patterned):
+    """At 52-60 the kits already carry the difficulty: with no script a careless party won 63% on normal and a smart
+    one 74% on heroic. So each script takes its share back out of the kit (Kyle, 29 Nov 2026: normal "punishing but
+    not fatal", heroic about 75% for a smart party)."""
+    KIT = (0.75, 1.0)
+
+
+# ====================================================================== RULES
+@rule("Khaz Varun, the Black Hollow")
+class ForgeQuench(BossRule):
+    NORMAL = {"every": 6, "ward": 0.05, "burst": 0.18}
+    HEROIC = {"every": 5, "ward": 0.07, "burst": 0.38}
+
+    def start(self):
+        self.left = 0
+
+    def boss_turn(self):
+        if self.left:
+            self.left -= 1
+            if not self.left:
+                if self.effect(self.boss, "enc_quench"):
+                    self._strip(self.boss, "enc_quench")
+                    self.hit_all(self.v("burst"), "fire")
+                    self.say(f"The quench-ward bursts off {self.boss.name} in a sheet of fire!")
+                unwarn(self.engine, "quench")
+        elif self.every(self.v("every"), 3):
+            self.left = 2
+            self.effect_on(self.boss, "enc_quench", "Forge-Quench", 99, kind="buff",
+                           absorb=int(self.boss.max_health * self.v("ward")))
+            warn(self.engine, "quench", "Forge-Quench: break the ward in 2 turns or it bursts", 2)
+            self.say(f"{self.boss.name} plunges into the quench and comes up warded.")
+        return False
+
+    def tick(self, actor):
+        if self.left and not self.effect(self.boss, "enc_quench"):
+            self.left = 0
+            unwarn(self.engine, "quench")
+
+
+@rule("Jaedenar")
+class Doom(BossRule):
+    NORMAL = {"every": 6, "doom": 0.4, "imp": False}
+    HEROIC = {"every": 5, "doom": 0.8, "imp": True}
+
+    def start(self):
+        self.doomed, self.left = None, 0
+
+    def boss_turn(self):
+        if self.doomed is not None:
+            self.left -= 1
+            if self.left <= 0:
+                t, self.doomed = self.doomed, None
+                unwarn(self.engine, "doom")
+                if t.is_alive() and self.effect(t, "enc_doom"):
+                    self._strip(t, "enc_doom")
+                    dealt = self.hit(t, self.set_damage(self.v("doom")), "shadow")
+                    self.say(f"Doom falls on {t.name} ({dealt})!")
+                    if self.v("imp"):
+                        self.summon("Jaedenar Imp", 1, role="imp", hp=0.03, damage=0.4, row="front")
+        elif self.every(self.v("every"), 3):
+            t = self.pick()
+            if t:
+                self.doomed, self.left = t, 3
+                self.effect_on(t, "enc_doom", "Doom", 4, dispel="curse")
+                warn(self.engine, "doom", f"Doom on {t.name}: remove the curse within 3 turns", 3, t)
+        return False
+
+    def tick(self, actor):
+        if self.doomed is not None and not self.effect(self.doomed, "enc_doom"):
+            self.doomed = None
+            unwarn(self.engine, "doom")
+
+    def hint(self, out):
+        if self.doomed is not None:
+            out["dispel"].append((self.doomed, "curse"))
+        out["focus"] += self.adds("imp")
+
+
+@rule("The Royal Hive")
+class TheSwarmRises(BossRule):
+    NORMAL = {"every": 5, "count": 3, "nibble": 0.015, "cap": 4}
+    HEROIC = {"every": 4, "count": 3, "nibble": 0.03, "cap": 4}
+
+    def boss_turn(self):
+        swarm = self.adds("swarm")
+        if swarm:
+            self.hit_all(self.v("nibble") * len(swarm))
+        room = self.v("cap") - len(swarm)          # never more than four alive: a party with no area damage
+        if room > 0 and self.every(self.v("every"), 2):  # is punished, not buried
+            self.summon("Silithid Swarmer", min(room, self.v("count")), role="swarm", hp=0.012, damage=0.2, row="front")
+            warn(self.engine, "swarm", "The swarm rises: area damage clears them")
+            self.say("The walls crawl, and a swarm of silithid pours in.")
+        if not self.adds("swarm"):
+            unwarn(self.engine, "swarm")
+        return False
+
+    def hint(self, out):
+        out["focus"] = self.adds("swarm") + out["focus"]
+
+
+@rule("The Emberdeep")
+class LivingFlame(BossRule):
+    NORMAL = {"every": 6, "hp": 0.05, "drive": 15, "burst": 0.15}
+    HEROIC = {"every": 6, "hp": 0.05, "drive": 25, "burst": 0.3}
+
+    def start(self):
+        self.flame = None
+
+    def boss_turn(self):
+        if self.flame is None and self.every(self.v("every"), 3):
+            got = self.summon("Magma Elemental", 1, role="flame", hp=self.v("hp"), damage=0.4, row="front")
+            if got:
+                self.flame = got[0]
+                warn(self.engine, "flame", "Living Flame drives the boss: kill it, front row brace as it bursts")
+                self.say("A magma elemental heaves itself up out of the floor.")
+        return False
+
+    def tick(self, actor):
+        if self.flame is not None:
+            if self.flame.is_alive():
+                self.effect_on(self.boss, "enc_living_flame", "Living Flame", 99,
+                               stat_mods={"damage_dealt_pct": self.v("drive")}, kind="buff")
+            else:
+                self.flame = None
+                self._strip(self.boss, "enc_living_flame")
+                unwarn(self.engine, "flame")
+                self.hit_all(self.v("burst"), "fire", braced_halves=True,
+                             pool=[a for a in self.allies() if _row(a) == "front"])
+                self.say("The magma elemental bursts across the front row!")
+
+    def hint(self, out):
+        if self.flame is not None and self.flame.is_alive():
+            out["focus"].insert(0, self.flame)
+            if self.flame.current_health < self.flame.max_health * 0.3:
+                out["defend"] += [a for a in self.allies() if _row(a) == "front"]
+
+
+@rule("The Rotroot Deeps")
+class TheRotSpreads(BossRule):
+    NORMAL = {"every": 4, "rot": 0.025, "heal_cut": -15, "cap": 3}
+    HEROIC = {"every": 3, "rot": 0.045, "heal_cut": -20, "cap": 3}
+
+    def boss_turn(self):
+        if self.every(self.v("every"), 2):
+            t = self.pick()
+            if t:
+                n = self.stack_on(t, "enc_rot", "The Rot", self.v("cap"), 8, power=self.v("rot"), school="nature",
+                                  dispel="disease", stat="healing_taken_pct", per_stat=self.v("heal_cut"))
+                warn(self.engine, "rot", f"The Rot x{n} on {t.name}: cure the disease", None, t)
+        return False
+
+    def tick(self, actor):
+        if not any(self.effect(a, "enc_rot") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "rot")
+
+    def hint(self, out):
+        for a in self.allies():
+            if self.effect(a, "enc_rot"):
+                out["dispel"].append((a, "disease"))
+
+
+@rule("Scholomance")
+class TakingNotes(BossRule):
+    NORMAL = {"every": 6, "hp": 0.035, "lesson": 15, "cap": 4}
+    HEROIC = {"every": 5, "hp": 0.04, "lesson": 25, "cap": 4}
+
+    def start(self):
+        self.student, self.left, self.lessons = None, 0, 0
+
+    def boss_turn(self):
+        if self.student is not None:
+            if not self.student.is_alive():
+                self.student = None
+                unwarn(self.engine, "notes")
+            else:
+                self.left -= 1
+                if self.left <= 0:
+                    self.lessons = min(self.v("cap"), self.lessons + 1)
+                    self.effect_on(self.boss, "enc_lesson", f"Lesson Learned x{self.lessons}", 99,
+                                   stat_mods={"damage_dealt_pct": self.lessons * self.v("lesson")}, kind="buff")
+                    self.student.current_health = 0
+                    self.student = None
+                    unwarn(self.engine, "notes")
+                    self.say(f"The student closes his notebook. {self.boss.name} has learned the lesson.")
+        elif self.every(self.v("every"), 3):
+            got = self.summon("Scholomance Student", 1, role="student", hp=self.v("hp"), damage=0.3, row="back")
+            if got:
+                self.student, self.left = got[0], 2
+                warn(self.engine, "notes", "A student is taking notes: kill or interrupt him in 2 turns", 2)
+                self.say("A student slips in at the back and starts taking notes.")
+        return False
+
+    def on_ability(self, actor, ability, target, ok):
+        if ok and self.student is not None and target is self.student and is_interrupt(ability):
+            self.student.current_health = 0
+            self.student = None
+            unwarn(self.engine, "notes")
+            self.say(f"{actor.name} snatches the notebook away. The student flees.")
+
+    def hint(self, out):
+        if self.student is not None and self.student.is_alive():
+            out["focus"].insert(0, self.student)
+            out["interrupt"].append(self.student)
+
+
+# ====================================================================== KHAZ VARUN, THE BLACK HOLLOW
+@boss("Gatewarden Hrun")
+class GatewardenHrun(B4):
+    KIT = (0.95, 1.4)
+    MECHS = [M("wall", "Bar the Gate", every=(5, 5), power=(-0.6, -0.7), turns=2),
+             M("blow", "Shield Crack", heroic=True, every=(4, 4), at="tank", turns=1, power=(0.4, 0.8),
+               open=(0.2, 0.25), answer="defensive cooldown")]
+
+
+@boss("The Crusher")
+class TheCrusher(B4):
+    KIT = (0.95, 1.4)
+    MECHS = [M("blow", "Piston Fall", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True,
+               answer="defensive cooldown"),
+             M("row", "Shrapnel", heroic=True, every=(5, 5), power=(0.3, 0.35))]
+
+
+@boss("Smelter-Master Vaud")
+class SmelterMasterVaud(B4):
+    KIT = (0.7, 0.75)
+    MECHS = [M("row", "Spill the Crucible", every=(4, 4), turns=2, power=(0.3, 0.6), school="fire"),
+             M("adds", "Call the Slag", heroic=True, creatures=("Slag Ooze",), per=(10, 15))]
+
+
+@boss("Powderkeg Nix")
+class PowderkegNix(B4):
+    KIT = (0.7, 1.0)
+    MECHS = [M("cast", "Detonation", every=(5, 4), power=(0.2, 0.45), school="fire"),
+             M("blow", "Thrown Charge", heroic=True, every=(4, 4), at="other", turns=1, power=(0.3, 0.6),
+               splash=(0.1, 0.2), school="fire")]
+
+
+@boss("Overseer Grall")
+class OverseerGrall(B4):
+    MECHS = [M("blow", "Make an Example", every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7)),
+             M("stack", "Docked Pay", heroic=True, every=(4, 4), at="other", cap=(3, 3), stat="damage_dealt_pct",
+               per=(-10, -10), dispel="magic", answer="dispel the magic")]
+
+
+@boss("Forge-Lord Darrok")
+class ForgeLordDarrok(B4):
+    MECHS = [M("stack", "White Heat", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="fire",
+               dispel="magic", answer="dispel the magic"),
+             M("cast", "Forge Breath", heroic=True, every=(5, 5), power=(0.2, 0.4), school="fire")]
+
+
+@boss("The Iron Mask")
+class TheIronMask(B4):
+    KIT = (0.85, 1.4)
+    MECHS = [M("cast", "Sermon of Rivets", every=(5, 4), effect="silence", turns=(2, 2)),
+             M("wall", "Visor Down", heroic=True, every=(6, 6), power=(-0.5, -0.5), turns=2)]
+
+
+@boss("The Ashwretch Brood")
+class TheAshwretchBrood(B4):
+    KIT = (0.75, 0.75)
+    MECHS = [M("adds", "More of Them", creatures=("Ash-Wretch",), per=(12, 20)),
+             M("row", "Pile On", heroic=True, every=(5, 5), power=(0.3, 0.4))]
+
+
+@boss("The Rock-Borer Queen")
+class TheRockBorerQueen(B4):
+    MECHS = [M("remove", "Cave-In", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05)),
+             M("row", "Tunnel Charge", heroic=True, every=(5, 5), power=(0.3, 0.4))]
+
+
+@boss("Flamespeaker Maud")
+class FlamespeakerMaud(B4):
+    KIT = (0.75, 0.75)
+    MECHS = [M("cast", "The Fire Answers", every=(5, 4), at="healer", effect="hit", power=(0.4, 0.8), school="fire"),
+             M("hold", "Wreathed", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1))]
+
+
+@boss("The Shadow of the Forge")
+class TheShadowOfTheForge(B4):
+    KIT = (0.75, 0.5)
+    MECHS = [M("hold", "Soot in the Eyes", every=(5, 5), count=(1, 2), turns=(1, 1)),
+             M("cast", "Choking Smoke", heroic=True, every=(6, 5), power=(0.2, 0.35), school="shadow")]
+
+
+@boss("Thane Morrun the Unmade")
+class ThaneMorrun(B4):
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"To me, the garrison!\" Molten shapes climb out of the walls.",
+                   "The stone takes more of him. He stops feeling the blows.")
+    MECHS = [M("blow", "Oath-Breaker", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.25)),
+             M("summon", "Call the Garrison", phase=2, every=(1, 1), creature="Molten Thane", count=(2, 2),
+               hp=(0.05, 0.06), damage=(0.5, 0.6)),
+             M("ramp", "Half-Fused with Stone", phase=3, per=(6, 9), cap=(6, 6)),
+             M("cast", "The Thane's Due", heroic=True, every=(5, 5), power=(0.2, 0.4), school="fire")]
+
+
+# ====================================================================== JAEDENAR
+@boss("Hold-Warden Gorvash")
+class HoldWardenGorvash(B4):
+    MECHS = [M("adds", "Rally to the Banner", creatures=("Jaedenar Felguard",), guard=(-0.15, -0.2)),
+             M("blow", "Sentence at the Gate", heroic=True, every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
+               answer="defensive cooldown")]
+
+
+@boss("Inquisitor Xel'thas")
+class InquisitorXelthas(B4):
+    MECHS = [M("cast", "Confession", every=(5, 4), at="other", effect="hit", power=(0.4, 0.8), school="shadow"),
+             M("hold", "Question the Weak", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1))]
+
+
+@boss("The Duskwhisper Sisters")
+class TheDuskwhisperSisters(B4):
+    MECHS = [M("stack", "Sister's Curse", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="shadow",
+               dispel="curse", answer="remove the curse"),
+             M("cast", "Rain of Shadow", heroic=True, every=(5, 5), power=(0.2, 0.4), school="shadow")]
+
+
+@boss("Zeth'rak the Pactbound")
+class ZethrakThePactbound(B4):
+    KIT = (0.7, 0.7)
+    MECHS = [M("remove", "Seize", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
+               school="fire"),
+             M("cast", "Fel Nova", heroic=True, every=(5, 5), power=(0.2, 0.4), school="fire")]
+
+
+@boss("Master Summoner Kaz'reth")
+class MasterSummonerKazreth(B4):
+    KIT = (0.6, 0.6)
+    MECHS = [M("adds", "Open a Portal", creatures=("Jaedenar Imp", "Bound Voidwalker"), per=(8, 12), focus=False),
+             M("cast", "The Gate Stands Open", heroic=True, every=(5, 5), power=(0.2, 0.35), school="fire")]
+
+
+@boss("The Entropic Horror")
+class TheEntropicHorror(B4):
+    MECHS = [M("stack", "Unravel", every=(3, 3), at="tank", cap=(4, 4), stat="damage_taken_pct", per=(0.06, 0.08),
+               dispel="magic", answer="dispel the magic"),
+             M("blow", "Unmaking Gaze", heroic=True, every=(4, 4), at="other", turns=1, power=(0.35, 0.7),
+               school="shadow")]
+
+
+@boss("Doomlord Kazrak")
+class DoomlordKazrak(B4):
+    KIT = (0.7, 0.9)
+    MECHS = [M("blow", "Execution of the Legion", every=(4, 4), at="lowest", turns=2, power=(0.45, 0.9),
+               answer="heal them up or shield them"),
+             M("row", "Fel Firestorm", heroic=True, every=(5, 5), power=(0.3, 0.4), school="fire")]
+
+
+@boss("Grimbark the Chained")
+class GrimbarkTheChained(B4):
+    MECHS = [M("stack", "Fel Spores", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
+               dispel="poison", answer="cure the poison"),
+             M("cast", "Drink the Fel", heroic=True, every=(6, 5), effect="heal", power=(0.06, 0.1))]
+
+
+@boss("Vor'alith the Turncloak")
+class VoralithTheTurncloak(B4):
+    MECHS = [M("blow", "Hilt to the Jaw", every=(4, 4), at="tank", turns=1, power=(0.4, 0.8), stun=True),
+             M("row", "Sweep the Watch", heroic=True, every=(5, 5), power=(0.3, 0.4))]
+
+
+@boss("Zar'gothrax the Unbound")
+class ZargothraxTheUnbound(B4):
+    KIT = (0.5, 0.65)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"The Legion answers!\" Doomguard step through the burning air.",
+                   "The last chain snaps. Zar'gothrax is unbound.")
+    MECHS = [M("cast", "Grip of the Nether", every=(5, 4), at="healer", effect="hit", power=(0.35, 0.7),
+               school="shadow"),
+             M("adds", "Call the Legion", phase=2, creatures=("Jaedenar Doomguard",), per=(15, 25)),
+             M("ramp", "Unbound", phase=3, per=(6, 9), cap=(6, 6)),
+             M("row", "Fel Immolation", heroic=True, every=(5, 5), power=(0.3, 0.4), school="fire")]
+
+
+# ====================================================================== THE ROYAL HIVE
+@boss("Hive-Warden Kasz'ar")
+class HiveWardenKaszar(B4):
+    KIT = (0.75, 1.4)
+    MECHS = [M("wall", "Carapace Locks", every=(5, 5), power=(-0.6, -0.7), turns=2),
+             M("blow", "Sentence of the Hive", heroic=True, every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
+               answer="defensive cooldown")]
+
+
+@boss("The Brood Nurse")
+class TheBroodNurse(B4):
+    KIT = (0.6, 0.6)
+    MECHS = [M("adds", "Wake the Clutch", creatures=("Brood Larva",), per=(8, 12), focus=False),
+             M("cast", "Feed on the Clutch", heroic=True, every=(6, 5), effect="heal", power=(0.06, 0.1))]
+
+
+@boss("Resin-Mother Vex'ith")
+class ResinMotherVexith(B4):
+    KIT = (0.7, 0.9)
+    MECHS = [M("remove", "Seal in Amber", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+             M("row", "Acid Rain", heroic=True, every=(5, 5), power=(0.3, 0.35), school="nature")]
+
+
+@boss("Tunnel-King Ruzzak")
+class TunnelKingRuzzak(B4):
+    KIT = (0.95, 1.4)
+    MECHS = [M("row", "The Floor Gives Way", every=(4, 4), turns=2, power=(0.3, 0.6)),
+             M("blow", "Burst From Below", heroic=True, every=(5, 5), at="other", turns=1, power=(0.35, 0.7))]
+
+
+@boss("Royal Consort Zhir'ak")
+class RoyalConsortZhirak(B4):
+    KIT = (0.85, 1.4)
+    MECHS = [M("blow", "Consort's Verdict", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
+               answer="defensive cooldown"),
+             M("wall", "Living Wall", heroic=True, every=(6, 6), power=(-0.5, -0.5), turns=2)]
+
+
+@boss("Hive-Mother Ahn'thera")
+class HiveMotherAhnthera(B4):
+    KIT = (0.6, 0.85)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"Guard your queen!\" The royal guard pours out of the brood cells.",
+                   "The hive's song rises to a scream. It will not end.")
+    MECHS = [M("cast", "Deafening Screech", every=(5, 4), effect="silence", turns=(1, 2)),
+             M("adds", "Call the Royal Guard", phase=2, creatures=("Royal Hive Guard",), per=(15, 25)),
+             M("ramp", "The Hive Will Not End", phase=3, per=(6, 9), cap=(6, 6)),
+             M("blow", "The Queen's Judgement", heroic=True, every=(5, 5), at="lowest", turns=1, power=(0.4, 0.8))]
+
+
+# ====================================================================== THE EMBERDEEP
+@boss("Pack-Alpha Cinderhound")
+class PackAlphaCinderhound(B4):
+    KIT = (0.7, 0.65)
+    MECHS = [M("stack", "Tear Out", every=(3, 3), at="tank", cap=(4, 4), power=(0.025, 0.04), cure="bleed",
+               answer="a tourniquet or heal through it"),
+             M("blow", "Run Them Down", heroic=True, every=(4, 4), at="other", turns=1, power=(0.35, 0.7))]
+
+
+@boss("Thrass, the Geyser Spirit")
+class ThrassTheGeyserSpirit(B4):
+    KIT = (0.75, 0.7)
+    MECHS = [M("row", "Boiling Column", every=(4, 4), turns=2, power=(0.3, 0.45), school="fire"),
+             M("cast", "Full Pressure", heroic=True, every=(6, 5), power=(0.2, 0.3), school="fire")]
+
+
+@boss("Basalt Guardian Vok")
+class BasaltGuardianVok(B4):
+    MECHS = [M("wall", "Unbroken Stone", every=(5, 5), power=(-0.6, -0.7), turns=2),
+             M("hold", "Rune Shock", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1))]
+
+
+@boss("The Molten Serpent")
+class TheMoltenSerpent(B4):
+    MECHS = [M("remove", "Coil and Crush", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05)),
+             M("row", "Lava Wave", heroic=True, every=(5, 5), power=(0.3, 0.4), school="fire")]
+
+
+@boss("Flame Oracle Ysmel")
+class FlameOracleYsmel(B4):
+    KIT = (0.7, 0.9)
+    MECHS = [M("blow", "Read to the Weakest", every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7), school="fire",
+               answer="heal them up or shield them"),
+             M("cast", "The Last Prophecy", heroic=True, every=(5, 5), power=(0.2, 0.4), school="fire")]
+
+
+@boss("The Mountain's Heart")
+class TheMountainsHeart(B4):
+    MECHS = [M("cast", "Heat of the Deep", every=(5, 4), power=(0.2, 0.45), school="fire"),
+             M("blow", "Stone Through the Crack", heroic=True, every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
+               answer="defensive cooldown")]
+
+
+@boss("The Caldera")
+class TheCaldera(B4):
+    KIT = (0.65, 1.0)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("The mountain stirs. Lava lords rise out of the crater lake.",
+                   "The volcano wakes. The whole caldera is coming up.")
+    MECHS = [M("row", "Falling Lava", every=(4, 4), turns=2, power=(0.3, 0.6), school="fire"),
+             M("adds", "The Mountain Stirs", phase=2, creatures=("Lava Lord",), per=(15, 25)),
+             M("ramp", "The Volcano Wakes", phase=3, per=(6, 9), cap=(6, 6)),
+             M("cast", "Eruption", heroic=True, every=(5, 5), power=(0.2, 0.45), school="fire")]
+
+
+# ====================================================================== THE ROTROOT DEEPS
+@boss("Old Mossjaw")
+class OldMossjaw(B4):
+    KIT = (0.85, 1.4)
+    MECHS = [M("adds", "Wake the Clan", creatures=("Rotroot Furbolg",), per=(12, 20)),
+             M("blow", "Bier-Breaker", heroic=True, every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
+               answer="defensive cooldown")]
+
+
+@boss("Mother Sporeheart")
+class MotherSporeheart(B4):
+    KIT = (0.65, 0.6)
+    MECHS = [M("stack", "Mycelial Rot", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
+               dispel="poison", answer="cure the poison"),
+             M("adds", "Seed the Air", heroic=True, creatures=("Drifting Sporecloud",), per=(10, 15))]
+
+
+@boss("Rotwarden Kaz'thul")
+class RotwardenKazthul(B4):
+    MECHS = [M("remove", "Caged", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+             M("adds", "Open the Cages", heroic=True, creatures=("Rootbound Horror",), per=(10, 12))]
+
+
+@boss("Thornblight")
+class Thornblight(B4):
+    MECHS = [M("hold", "Entangling Roots", every=(5, 5), count=(1, 2), turns=(1, 1)),
+             M("row", "The Roof Comes Down", heroic=True, every=(5, 5), power=(0.35, 0.45))]
+
+
+@boss("Xavras the Gloomtender")
+class XavrasTheGloomtender(B4):
+    KIT = (0.65, 0.55)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"Tenders, to me!\" Satyrs come running through the gloom.",
+                   "The garden wakes, and everything in it turns toward you.")
+    MECHS = [M("stack", "Seed of Rot", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
+               dispel="disease", answer="cure the disease"),
+             M("adds", "Tenders, to Me", phase=2, creatures=("Gloomhollow Satyr",), per=(15, 25)),
+             M("ramp", "The Garden Wakes", phase=3, per=(6, 9), cap=(6, 6)),
+             M("cast", "Fel Tide", heroic=True, every=(5, 5), power=(0.2, 0.45), school="nature")]
+
+
+# ====================================================================== SCHOLOMANCE (and the Lower Halls)
+@boss("Kirtonos the Herald")
+class KirtonosTheHerald(B4):
+    MECHS = [M("blow", "Swoop From Above", every=(4, 4), at="other", turns=1, power=(0.35, 0.7)),
+             M("hold", "Disarming Shriek", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1))]
+
+
+@boss("Jandice Barov")
+class JandiceBarov(B4):
+    KIT = (0.6, 0.85)
+    MECHS = [M("adds", "Mirror Images", creatures=("Spectral Researcher",), per=(12, 20)),
+             M("stack", "Curse of the Barovs", heroic=True, every=(4, 4), at="other", cap=(3, 3), power=(0.03, 0.045),
+               school="shadow", dispel="curse", answer="remove the curse")]
+
+
+@boss("Rattlegore")
+class Rattlegore(B4):
+    MECHS = [M("blow", "Grave Slam", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True,
+               answer="defensive cooldown"),
+             M("wall", "Bone Armour", heroic=True, every=(6, 6), power=(-0.5, -0.5), turns=2)]
+
+
+@boss("Marduk Blackpool")
+class MardukBlackpool(B4):
+    MECHS = [M("cast", "Death Coil", every=(5, 4), at="healer", effect="hit", power=(0.35, 0.7), school="shadow"),
+             M("row", "Death and Decay", heroic=True, every=(5, 5), power=(0.3, 0.4), school="shadow")]
+
+
+@boss("Vectus")
+class Vectus(B4):
+    MECHS = [M("row", "Fire on the Floor", every=(4, 4), turns=2, power=(0.3, 0.5), school="fire"),
+             M("cast", "Firestorm", heroic=True, every=(6, 5), power=(0.2, 0.3), school="fire")]
+
+
+@boss("Ras Frostwhisper")
+class RasFrostwhisper(B4):
+    MECHS = [M("hold", "Freeze", every=(5, 5), count=(1, 2), turns=(1, 1)),
+             M("cast", "Frozen Tomb", heroic=True, every=(6, 6), at="other", effect="hit", power=(0.3, 0.55),
+               school="frost")]
+
+
+@boss("Instructor Malicia")
+class InstructorMalicia(B4):
+    KIT = (0.7, 0.7)
+    MECHS = [M("adds", "Class Is in Session", creatures=("Scholomance Student",), per=(12, 20)),
+             M("cast", "Final Examination", heroic=True, every=(5, 5), power=(0.2, 0.4), school="shadow")]
+
+
+@boss("Doctor Theolen Krastinov")
+class DoctorTheolenKrastinov(B4):
+    MECHS = [M("stack", "Rend Flesh", every=(3, 3), at="tank", cap=(5, 5), power=(0.03, 0.045), cure="bleed",
+               answer="a tourniquet or heal through it"),
+             M("blow", "Hack Apart", heroic=True, every=(4, 4), at="other", turns=1, power=(0.35, 0.7))]
+
+
+@boss("Lorekeeper Polkelt")
+class LorekeeperPolkelt(B4):
+    KIT = (0.7, 1.0)
+    MECHS = [M("stack", "Volatile Infection", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045),
+               school="nature", dispel="disease", answer="cure the disease"),
+             M("cast", "Catalyst Erupts", heroic=True, every=(5, 5), power=(0.2, 0.4), school="nature")]
+
+
+@boss("The Ravenian")
+class TheRavenian(B4):
+    KIT = (0.95, 1.4)
+    MECHS = [M("blow", "Sundering Blow", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.3)),
+             M("row", "Great Cleave", heroic=True, every=(5, 5), power=(0.3, 0.4))]
+
+
+@boss("Lord Alexei Barov")
+class LordAlexeiBarov(B4):
+    KIT = (0.7, 1.0)
+    MECHS = [M("cast", "Unholy Nova", every=(5, 4), power=(0.2, 0.45), school="shadow"),
+             M("stack", "Barov Rot", heroic=True, every=(4, 4), at="other", cap=(3, 3), power=(0.03, 0.045),
+               school="nature", dispel="disease", answer="cure the disease")]
+
+
+@boss("Lady Illucia Barov")
+class LadyIlluciaBarov(B4):
+    MECHS = [M("hold", "Dominate Mind", every=(5, 5), count=(1, 2), turns=(1, 1)),
+             M("cast", "Silence", heroic=True, every=(6, 6), effect="silence", turns=(1, 1))]
+
+
+@boss("Darkmaster Gandling")
+class DarkmasterGandling(B4):
+    KIT = (0.65, 0.95)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"You will learn your place.\" The Darkmaster's curse settles on the class.",
+                   "\"School's out!\" The Headmaster's patience is gone.")
+    MECHS = [M("remove", "Shadow Portal", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
+               school="shadow"),
+             M("stack", "Curse of the Darkmaster", phase=2, every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045),
+               school="shadow", dispel="curse", answer="remove the curse"),
+             M("ramp", "The Headmaster's Wrath", phase=3, per=(6, 9), cap=(6, 6)),
+             M("cast", "School's Out", heroic=True, every=(5, 5), power=(0.2, 0.45), school="shadow")]
