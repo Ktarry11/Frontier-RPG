@@ -42,8 +42,8 @@ built yet. Until they are, the hidden places stay as they are and are never hero
   same run. Walking back out of the dungeons ends the run.
 - **Lockout.** Each heroic can be run once per market day (the market's clock, 24 market hours). It locks when you
   walk in, and a save keeps the run and the day's locks (`TravelManager.heroic_run`, `heroic_locks`).
-- **Monsters.** Everything in a heroic run is level 60, and elite on top of its own difficulty row: health x1.3,
-  damage x1.15 (`data/balance/monster_difficulty.json` "heroic"). That's a first guess, to tune once played.
+- **Monsters.** Everything in a heroic run is level 60, and elite on top of its own difficulty row. Tuned 29 Nov 2026
+  (`docs/endgame_balance.md`): trash health x3 / damage x5, bosses their own row (x5.75 / x4.2) and a per-boss normaliser.
 - **Boss loot.** A boss drops the same item as on normal, rebuilt at item level 66, worn at 60. It keeps its name
   and stat mix, its stats are put on the item curve, and its weapon damage and armour grow as the loot generator's
   would. Pythas's Thunderstaff goes from 9 Intellect / 23 spell power at 24 to 32 / 82 at 66. A boss with no fixed
@@ -101,6 +101,8 @@ art is sheet HB1 (`docs/heroic_art_prompts.md`, `tools/slice_heroic_icons.py`).
 QA: `tools/qa_heroic_rewards.py`.
 
 ## Stage 3: tricks and spice
+
+**The wind-up is in (29 Nov 2026, `combat/windup.py`, `docs/endgame_balance.md`):** every heroic boss gathers its hardest hit every three turns and lets it go on the whole party unless a stun, silence or kick breaks it. Heroic bosses now have their own row and a per-boss normaliser, so every dungeon's heroic plays the same.
 
 - One heroic-only ability per boss, from the boss mechanics already in the game.
 - Now and then a heroic-only boss.

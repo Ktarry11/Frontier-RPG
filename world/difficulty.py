@@ -118,6 +118,27 @@ def boss_damage(name):
     return float(_BOSS_DAMAGE.get(name, 1.0))
 
 
+_HEROIC_NORM = None
+
+
+def heroic_norm(name, what):
+    """A heroic boss's own health or damage factor, pulling every dungeon's heroic bosses onto the same footing
+    (data/balance/heroic_bosses.json, tools/calibrate_heroic_bosses.py). 1.0 for a boss it hasn't measured, or with
+    FRONTIER_HEROIC_NORM=off (which the calibrator measures under)."""
+    global _HEROIC_NORM
+    if _HEROIC_NORM is None:
+        import os
+        if os.environ.get("FRONTIER_HEROIC_NORM", "").lower() == "off":
+            _HEROIC_NORM = {}
+        else:
+            try:
+                _HEROIC_NORM = json.loads((_PATH.parent / "heroic_bosses.json").read_text(encoding="utf-8")).get(
+                    "bosses") or {}
+            except (OSError, ValueError):
+                _HEROIC_NORM = {}
+    return float((_HEROIC_NORM.get(name) or {}).get(what, 1.0))
+
+
 _RARE_TUNE = None
 
 
@@ -155,8 +176,15 @@ def factor(monster, what):
     # whatever kind of creature it is.
     # A HEROIC (world/heroic.py, Kyle 18 Nov 2026: "Level 60 elites"): every monster in a heroic run is level 60, and
     # elite on top of whatever row it already has.
+    # HEROIC BOSSES (29 Nov 2026) have their own sub-row ("boss") and a per-boss normaliser (heroic_norm below): a
+    # heroic Ragefire boss lifted to 60 hit half as hard as a native level-60 one, so one multiplier made the low
+    # dungeons' heroics pushovers and the high ones walls (tools/sim_endgame.py).
     if getattr(monster, "_heroic", False):
-        f *= float((table().get("heroic") or {}).get(what, 1.0))
+        row = table().get("heroic") or {}
+        if getattr(monster, "is_boss", False):
+            f *= float((row.get("boss") or row).get(what, 1.0)) * heroic_norm(getattr(monster, "name", None), what)
+        else:
+            f *= float(row.get(what, 1.0))
     # THE 10-25 BAND (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps
     # it"): every creature in it, on top of its row, easing back to 1x between to_level and fade_to.
     band = table().get("level_band") or {}

@@ -1277,6 +1277,35 @@
       ],
       "icon_id": null,
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "paladin_hand_of_reckoning",
+      "name": "Hand of Reckoning",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Commands the target to attack you, and strikes it with holy light.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "specs": [
+        "paladin_protection"
+      ],
+      "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
     }
   ]
 }

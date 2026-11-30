@@ -1,0 +1,2612 @@
+{
+ "_about": "Per-boss heroic health and damage factors, putting every dungeon's heroic bosses on the same footing. Written by tools/calibrate_heroic_bosses.py; read by world/difficulty.heroic_norm.",
+ "keep": 0.3,
+ "spread": [
+  0.85,
+  1.2
+ ],
+ "bosses": {
+  "Thane Morrun the Unmade": {
+   "health": 0.813,
+   "damage": 1.727
+  },
+  "The Caldera": {
+   "health": 0.725,
+   "damage": 1.173
+  },
+  "Hive-Mother Ahn'thera": {
+   "health": 0.731,
+   "damage": 1.19
+  },
+  "Zar'gothrax the Unbound": {
+   "health": 0.813,
+   "damage": 1.162
+  },
+  "Darkmaster Gandling": {
+   "health": 1.19,
+   "damage": 0.925
+  },
+  "Grand Crusader Victor Hale": {
+   "health": 1.0,
+   "damage": 0.941
+  },
+  "Grand Crusader Dathrohan": {
+   "health": 1.0,
+   "damage": 0.925
+  },
+  "Baron Rivendare": {
+   "health": 1.0,
+   "damage": 0.943
+  },
+  "The Wound's Heart": {
+   "health": 1.094,
+   "damage": 1.0
+  },
+  "Giant Crab": {
+   "health": 0.936,
+   "damage": 4.512
+  },
+  "Undead Pirate Captain": {
+   "health": 1.292,
+   "damage": 7.182
+  },
+  "Naga Shrine Guardian": {
+   "health": 0.789,
+   "damage": 3.17
+  },
+  "Oggleflint": {
+   "health": 1.114,
+   "damage": 3.91
+  },
+  "Taragaman the Hungerer": {
+   "health": 0.863,
+   "damage": 1.614
+  },
+  "Jergosh the Invoker": {
+   "health": 1.488,
+   "damage": 1.53
+  },
+  "Bazzalan": {
+   "health": 1.187,
+   "damage": 2.587
+  },
+  "Grulgash the Pitbreaker": {
+   "health": 1.21,
+   "damage": 2.532
+  },
+  "Acolyte Zhurra Bloodhex": {
+   "health": 1.488,
+   "damage": 1.795
+  },
+  "Cinderfang": {
+   "health": 1.47,
+   "damage": 1.578
+  },
+  "Interrogator Maelis": {
+   "health": 0.885,
+   "damage": 1.537
+  },
+  "Ironspine": {
+   "health": 0.938,
+   "damage": 1.751
+  },
+  "Azshir the Sleepless": {
+   "health": 1.083,
+   "damage": 1.048
+  },
+  "The Fallen Champion": {
+   "health": 0.938,
+   "damage": 1.537
+  },
+  "Bloodmage Thalnos": {
+   "health": 1.0,
+   "damage": 0.969
+  },
+  "Inquisitor Vellan Rook": {
+   "health": 1.083,
+   "damage": 0.977
+  },
+  "Houndmaster Loksey": {
+   "health": 1.048,
+   "damage": 1.198
+  },
+  "Archivist Dana Mercer": {
+   "health": 1.148,
+   "damage": 0.945
+  },
+  "Curator Halbrecht": {
+   "health": 1.083,
+   "damage": 1.009
+  },
+  "Arcanist Doan": {
+   "health": 1.0,
+   "damage": 0.948
+  },
+  "Sergeant Major Cole Brennan": {
+   "health": 0.885,
+   "damage": 1.107
+  },
+  "Quartermaster Bram Ellison": {
+   "health": 0.885,
+   "damage": 1.078
+  },
+  "Smithmaster Corra Bellweather": {
+   "health": 0.938,
+   "damage": 0.945
+  },
+  "Master-at-Arms Dorran Pike": {
+   "health": 0.885,
+   "damage": 1.056
+  },
+  "Herod": {
+   "health": 0.818,
+   "damage": 1.0
+  },
+  "Brother Garrick Thorne": {
+   "health": 1.083,
+   "damage": 0.954
+  },
+  "Captain Elric Stane": {
+   "health": 0.885,
+   "damage": 0.995
+  },
+  "High Inquisitor Aldric": {
+   "health": 0.938,
+   "damage": 0.919
+  },
+  "Brother Corwin Ashe": {
+   "health": 1.083,
+   "damage": 0.94
+  },
+  "High Inquisitor Whitemane": {
+   "health": 1.114,
+   "damage": 0.882
+  },
+  "Scarlet Commander Mograine": {
+   "health": 0.938,
+   "damage": 0.882
+  },
+  "Lady Anacondra": {
+   "health": 1.362,
+   "damage": 1.335
+  },
+  "Lord Cobrahn": {
+   "health": 1.312,
+   "damage": 1.259
+  },
+  "Kresh": {
+   "health": 1.13,
+   "damage": 1.335
+  },
+  "Lord Pythas": {
+   "health": 1.184,
+   "damage": 1.227
+  },
+  "Skum": {
+   "health": 1.1,
+   "damage": 1.676
+  },
+  "Lord Serpentis": {
+   "health": 1.114,
+   "damage": 1.227
+  },
+  "Verdan the Everliving": {
+   "health": 0.936,
+   "damage": 1.274
+  },
+  "Mutanus the Devourer": {
+   "health": 0.735,
+   "damage": 1.227
+  },
+  "Old Hissfang": {
+   "health": 1.547,
+   "damage": 1.668
+  },
+  "Drowsyroot the Dreamer": {
+   "health": 1.418,
+   "damage": 1.283
+  },
+  "Sporeback the Bloated": {
+   "health": 1.195,
+   "damage": 1.485
+  },
+  "Roogug": {
+   "health": 1.362,
+   "damage": 1.099
+  },
+  "Aggem Thorncurse": {
+   "health": 1.223,
+   "damage": 1.056
+  },
+  "Death Speaker Jargba": {
+   "health": 1.223,
+   "damage": 0.977
+  },
+  "Overlord Ramtusk": {
+   "health": 1.0,
+   "damage": 1.175
+  },
+  "Agathelos the Raging": {
+   "health": 0.936,
+   "damage": 1.066
+  },
+  "Charlga Razorflank": {
+   "health": 0.855,
+   "damage": 1.195
+  },
+  "Blind Hunter": {
+   "health": 1.373,
+   "damage": 1.175
+  },
+  "Earthcaller Halmgar": {
+   "health": 1.418,
+   "damage": 1.052
+  },
+  "Thornjaw the Gorger": {
+   "health": 0.936,
+   "damage": 1.155
+  },
+  "Carapace Warden": {
+   "health": 1.461,
+   "damage": 2.27
+  },
+  "The Broodkeeper": {
+   "health": 1.266,
+   "damage": 1.19
+  },
+  "Larval Broodguard": {
+   "health": 1.27,
+   "damage": 1.122
+  },
+  "Broodspiral Queen": {
+   "health": 0.695,
+   "damage": 1.308
+  },
+  "Mother Amberwing": {
+   "health": 1.547,
+   "damage": 1.585
+  },
+  "Gnash the Hollow-Maw": {
+   "health": 0.936,
+   "damage": 1.497
+  },
+  "Chitterlord Skrix": {
+   "health": 1.488,
+   "damage": 1.105
+  },
+  "Ghamoo-ra": {
+   "health": 0.977,
+   "damage": 1.557
+  },
+  "Lady Sarevess": {
+   "health": 1.21,
+   "damage": 1.208
+  },
+  "Gelihast": {
+   "health": 1.587,
+   "damage": 1.392
+  },
+  "Lorgus Jett": {
+   "health": 1.266,
+   "damage": 1.111
+  },
+  "Old Serra'kis": {
+   "health": 1.022,
+   "damage": 1.325
+  },
+  "Twilight Lord Kelris": {
+   "health": 1.266,
+   "damage": 1.268
+  },
+  "Aku'mai": {
+   "health": 0.715,
+   "damage": 1.444
+  },
+  "Satyr Warlord": {
+   "health": 0.968,
+   "damage": 1.157
+  },
+  "Void Handmaiden": {
+   "health": 1.184,
+   "damage": 1.127
+  },
+  "Doomguard Sentinel": {
+   "health": 0.836,
+   "damage": 1.138
+  },
+  "Corrupted Ancient": {
+   "health": 0.812,
+   "damage": 1.167
+  },
+  "Felguard Overseer": {
+   "health": 0.911,
+   "damage": 1.271
+  },
+  "Lord Nightmare": {
+   "health": 1.053,
+   "damage": 1.23
+  },
+  "Broodmother Silka": {
+   "health": 1.357,
+   "damage": 2.444
+  },
+  "Weaver Skitter": {
+   "health": 1.266,
+   "damage": 2.172
+  },
+  "Matriarch Velaxis": {
+   "health": 1.195,
+   "damage": 1.786
+  },
+  "Rethilgore": {
+   "health": 1.035,
+   "damage": 1.668
+  },
+  "Razorclaw the Butcher": {
+   "health": 1.31,
+   "damage": 1.51
+  },
+  "Baron Silverlaine": {
+   "health": 0.968,
+   "damage": 1.283
+  },
+  "Fenrus the Devourer": {
+   "health": 1.225,
+   "damage": 1.452
+  },
+  "Archmage Arugal": {
+   "health": 1.053,
+   "damage": 1.25
+  },
+  "Magister Hawren": {
+   "health": 1.266,
+   "damage": 1.214
+  },
+  "Apothecary Helbrim": {
+   "health": 1.266,
+   "damage": 1.148
+  },
+  "Archmage Atiesh": {
+   "health": 1.114,
+   "damage": 1.187
+  },
+  "Bonewarden Aldric": {
+   "health": 1.153,
+   "damage": 1.479
+  },
+  "Curse Keeper Tael": {
+   "health": 1.184,
+   "damage": 1.227
+  },
+  "Alpha Fenris": {
+   "health": 1.09,
+   "damage": 1.244
+  },
+  "Plagueweaver Vex": {
+   "health": 1.148,
+   "damage": 1.19
+  },
+  "The Infected Noble": {
+   "health": 0.911,
+   "damage": 1.185
+  },
+  "Plague Keeper Voss": {
+   "health": 1.114,
+   "damage": 1.247
+  },
+  "Vile Plague Abomination": {
+   "health": 0.861,
+   "damage": 1.219
+  },
+  "Dark Sorcerer Zul'keth": {
+   "health": 1.0,
+   "damage": 1.19
+  },
+  "Warden Stillwater": {
+   "health": 1.073,
+   "damage": 1.227
+  },
+  "Sergeant-at-Arms Varth": {
+   "health": 1.114,
+   "damage": 1.381
+  },
+  "Houndmaster Sable": {
+   "health": 1.114,
+   "damage": 1.408
+  },
+  "Magister Yvaine": {
+   "health": 1.362,
+   "damage": 1.028
+  },
+  "The Turnkey": {
+   "health": 1.195,
+   "damage": 0.936
+  },
+  "Baron Aliden Perenolde": {
+   "health": 1.035,
+   "damage": 1.03
+  },
+  "The Index": {
+   "health": 1.362,
+   "damage": 1.129
+  },
+  "The Second Copy": {
+   "health": 0.899,
+   "damage": 1.017
+  },
+  "The Scriptor": {
+   "health": 1.241,
+   "damage": 1.016
+  },
+  "Errata": {
+   "health": 1.27,
+   "damage": 1.021
+  },
+  "The Deep Bloom": {
+   "health": 0.922,
+   "damage": 0.954
+  },
+  "Vek'tar the Unbeaten": {
+   "health": 1.114,
+   "damage": 1.092
+  },
+  "Grateward Mok'tal": {
+   "health": 1.418,
+   "damage": 1.074
+  },
+  "Rakjan the Ribcracker": {
+   "health": 1.073,
+   "damage": 0.99
+  },
+  "Zul'gar Hammerfall": {
+   "health": 1.073,
+   "damage": 1.007
+  },
+  "Jen'shala, the House Favourite": {
+   "health": 1.035,
+   "damage": 1.035
+  },
+  "Bosun Harl Greave": {
+   "health": 0.885,
+   "damage": 1.092
+  },
+  "Topman Yanni Sear": {
+   "health": 1.083,
+   "damage": 1.167
+  },
+  "First Mate Oskar Vane": {
+   "health": 0.885,
+   "damage": 1.066
+  },
+  "Captain Ruel Scuttler": {
+   "health": 0.885,
+   "damage": 1.381
+  },
+  "Mastmaster Corbin Ake": {
+   "health": 1.083,
+   "damage": 1.088
+  },
+  "Powdermaster Juno Felk": {
+   "health": 1.083,
+   "damage": 1.423
+  },
+  "Keelwarden Orso Brann": {
+   "health": 0.885,
+   "damage": 1.109
+  },
+  "Admiral Hedessa Crane": {
+   "health": 1.083,
+   "damage": 1.127
+  },
+  "Fleet-Captain Orin Dace": {
+   "health": 0.885,
+   "damage": 0.974
+  },
+  "Bosun Grell Tarpot": {
+   "health": 1.0,
+   "damage": 0.822
+  },
+  "Sailmaker Oona Flay": {
+   "health": 1.184,
+   "damage": 0.91
+  },
+  "Powder-Master Juss Wick": {
+   "health": 0.968,
+   "damage": 0.923
+  },
+  "Quartermaster Nadd Kell": {
+   "health": 1.148,
+   "damage": 0.735
+  },
+  "Captain Ardessa Rake": {
+   "health": 0.861,
+   "damage": 0.898
+  },
+  "Pitboss Grebble Vask": {
+   "health": 0.938,
+   "damage": 0.79
+  },
+  "The Sump": {
+   "health": 0.836,
+   "damage": 0.99
+  },
+  "Glassmaw": {
+   "health": 0.735,
+   "damage": 0.864
+  },
+  "Resonance": {
+   "health": 1.078,
+   "damage": 0.983
+  },
+  "The Siphon": {
+   "health": 0.789,
+   "damage": 0.881
+  },
+  "The Standing Wave": {
+   "health": 1.016,
+   "damage": 0.922
+  },
+  "The Thirst": {
+   "health": 0.968,
+   "damage": 0.946
+  },
+  "Grevan the Gatekeeper": {
+   "health": 0.885,
+   "damage": 1.012
+  },
+  "Sister Mollis": {
+   "health": 1.083,
+   "damage": 1.15
+  },
+  "Lord Falconcrest": {
+   "health": 0.885,
+   "damage": 1.048
+  },
+  "The Vault-Thing": {
+   "health": 0.986,
+   "damage": 0.904
+  },
+  "Gatewarden Hrun": {
+   "health": 0.779,
+   "damage": 0.933
+  },
+  "The Crusher": {
+   "health": 0.736,
+   "damage": 0.935
+  },
+  "Smelter-Master Vaud": {
+   "health": 0.953,
+   "damage": 1.082
+  },
+  "Powderkeg Nix": {
+   "health": 0.978,
+   "damage": 0.987
+  },
+  "Overseer Grall": {
+   "health": 0.779,
+   "damage": 1.099
+  },
+  "Forge-Lord Darrok": {
+   "health": 0.694,
+   "damage": 0.935
+  },
+  "The Iron Mask": {
+   "health": 0.779,
+   "damage": 1.048
+  },
+  "The Ashwretch Brood": {
+   "health": 0.92,
+   "damage": 1.076
+  },
+  "The Rock-Borer Queen": {
+   "health": 1.51,
+   "damage": 1.132
+  },
+  "Flamespeaker Maud": {
+   "health": 0.953,
+   "damage": 0.936
+  },
+  "The Shadow of the Forge": {
+   "health": 0.953,
+   "damage": 0.998
+  },
+  "Pack-Alpha Cinderhound": {
+   "health": 0.843,
+   "damage": 1.064
+  },
+  "Thrass, the Geyser Spirit": {
+   "health": 0.922,
+   "damage": 0.992
+  },
+  "Basalt Guardian Vok": {
+   "health": 0.694,
+   "damage": 1.066
+  },
+  "The Molten Serpent": {
+   "health": 0.619,
+   "damage": 0.943
+  },
+  "Flame Oracle Ysmel": {
+   "health": 0.922,
+   "damage": 0.958
+  },
+  "The Mountain's Heart": {
+   "health": 0.736,
+   "damage": 0.974
+  },
+  "Hive-Warden Kasz'ar": {
+   "health": 0.779,
+   "damage": 0.683
+  },
+  "The Brood Nurse": {
+   "health": 1.51,
+   "damage": 0.993
+  },
+  "Resin-Mother Vex'ith": {
+   "health": 0.953,
+   "damage": 0.974
+  },
+  "Tunnel-King Ruzzak": {
+   "health": 0.619,
+   "damage": 0.848
+  },
+  "Royal Consort Zhir'ak": {
+   "health": 0.826,
+   "damage": 0.874
+  },
+  "Vor'alith the Turncloak": {
+   "health": 0.968,
+   "damage": 0.903
+  },
+  "Hold-Warden Gorvash": {
+   "health": 0.779,
+   "damage": 1.111
+  },
+  "Inquisitor Xel'thas": {
+   "health": 0.953,
+   "damage": 0.893
+  },
+  "The Duskwhisper Sisters": {
+   "health": 0.981,
+   "damage": 0.821
+  },
+  "Zeth'rak the Pactbound": {
+   "health": 0.826,
+   "damage": 0.914
+  },
+  "Master Summoner Kaz'reth": {
+   "health": 0.953,
+   "damage": 1.107
+  },
+  "The Entropic Horror": {
+   "health": 0.736,
+   "damage": 0.904
+  },
+  "Doomlord Kazrak": {
+   "health": 0.779,
+   "damage": 0.89
+  },
+  "Grimbark the Chained": {
+   "health": 0.736,
+   "damage": 0.811
+  },
+  "Rigboss Gazzle": {
+   "health": 1.048,
+   "damage": 1.328
+  },
+  "The Heartrot Queen": {
+   "health": 0.695,
+   "damage": 1.452
+  },
+  "Ambermaw": {
+   "health": 0.768,
+   "damage": 1.203
+  },
+  "Old Talonwing": {
+   "health": 1.09,
+   "damage": 1.268
+  },
+  "Topper Kezzik": {
+   "health": 0.839,
+   "damage": 1.271
+  },
+  "The Eldest": {
+   "health": 0.694,
+   "damage": 1.389
+  },
+  "Kirtonos the Herald": {
+   "health": 0.932,
+   "damage": 0.776
+  },
+  "Jandice Barov": {
+   "health": 1.083,
+   "damage": 0.873
+  },
+  "Rattlegore": {
+   "health": 0.885,
+   "damage": 0.666
+  },
+  "Marduk Blackpool": {
+   "health": 0.938,
+   "damage": 0.761
+  },
+  "Vectus": {
+   "health": 1.148,
+   "damage": 0.8
+  },
+  "Ras Frostwhisper": {
+   "health": 1.0,
+   "damage": 0.762
+  },
+  "Instructor Malicia": {
+   "health": 1.083,
+   "damage": 0.802
+  },
+  "Doctor Theolen Krastinov": {
+   "health": 0.938,
+   "damage": 0.709
+  },
+  "Lorekeeper Polkelt": {
+   "health": 1.148,
+   "damage": 0.787
+  },
+  "The Ravenian": {
+   "health": 0.885,
+   "damage": 0.671
+  },
+  "Lord Alexei Barov": {
+   "health": 1.362,
+   "damage": 0.817
+  },
+  "Lady Illucia Barov": {
+   "health": 1.488,
+   "damage": 0.752
+  },
+  "High Protector Tarsen": {
+   "health": 0.885,
+   "damage": 0.698
+  },
+  "Huntsman Radley": {
+   "health": 1.111,
+   "damage": 0.702
+  },
+  "Chirurgeon Maeve Ostrowski": {
+   "health": 1.148,
+   "damage": 0.538
+  },
+  "High Clerist Hendrick": {
+   "health": 1.083,
+   "damage": 0.783
+  },
+  "High Protector Lorik": {
+   "health": 0.818,
+   "damage": 0.603
+  },
+  "Scarlet Commander Marjhan": {
+   "health": 1.083,
+   "damage": 0.776
+  },
+  "Armsmaster Grell": {
+   "health": 0.938,
+   "damage": 0.616
+  },
+  "Drillmaster Osric Pell": {
+   "health": 0.885,
+   "damage": 0.749
+  },
+  "High General Abbendis": {
+   "health": 0.885,
+   "damage": 0.778
+  },
+  "Skul": {
+   "health": 1.148,
+   "damage": 0.782
+  },
+  "Hearthsinger Forresten": {
+   "health": 1.083,
+   "damage": 0.804
+  },
+  "The Unforgiven": {
+   "health": 0.885,
+   "damage": 0.808
+  },
+  "Timmy the Cruel": {
+   "health": 1.045,
+   "damage": 0.651
+  },
+  "Cannon Master Willey": {
+   "health": 1.048,
+   "damage": 0.797
+  },
+  "Archivist Galford": {
+   "health": 1.083,
+   "damage": 0.771
+  },
+  "Magistrate Barthilas": {
+   "health": 1.083,
+   "damage": 0.71
+  },
+  "Stonespine": {
+   "health": 0.988,
+   "damage": 0.665
+  },
+  "Nerub'enkan": {
+   "health": 0.932,
+   "damage": 0.768
+  },
+  "Baroness Anastari": {
+   "health": 1.083,
+   "damage": 0.788
+  },
+  "Maleki the Pallid": {
+   "health": 1.0,
+   "damage": 0.753
+  },
+  "Ramstein the Gorger": {
+   "health": 0.885,
+   "damage": 0.662
+  },
+  "Old Mossjaw": {
+   "health": 0.885,
+   "damage": 0.724
+  },
+  "Mother Sporeheart": {
+   "health": 1.048,
+   "damage": 0.903
+  },
+  "Rotwarden Kaz'thul": {
+   "health": 1.083,
+   "damage": 0.841
+  },
+  "Thornblight": {
+   "health": 0.789,
+   "damage": 0.815
+  },
+  "Xavras the Gloomtender": {
+   "health": 0.938,
+   "damage": 0.839
+  },
+  "Lady Ssiriss": {
+   "health": 1.083,
+   "damage": 0.837
+  },
+  "The Drowned Chamberlain": {
+   "health": 1.083,
+   "damage": 0.873
+  },
+  "Tidelord Vashj'ren": {
+   "health": 0.818,
+   "damage": 0.712
+  },
+  "The Moonguard Revenant": {
+   "health": 0.885,
+   "damage": 0.688
+  },
+  "Magistrix Elaria the Undying": {
+   "health": 1.083,
+   "damage": 0.817
+  },
+  "Echo of the Queen": {
+   "health": 0.968,
+   "damage": 0.794
+  },
+  "Gristlemaw": {
+   "health": 0.789,
+   "damage": 0.67
+  },
+  "Broodmother Vexis": {
+   "health": 1.161,
+   "damage": 0.93
+  },
+  "Archivist Nine": {
+   "health": 1.083,
+   "damage": 0.771
+  },
+  "The Glow-Eater": {
+   "health": 0.789,
+   "damage": 0.82
+  },
+  "The Stopped Man": {
+   "health": 0.885,
+   "damage": 0.81
+  },
+  "Intake-Warden Brannoc Teal": {
+   "health": 0.885,
+   "damage": 0.506
+  },
+  "The Slag Colossus": {
+   "health": 0.789,
+   "damage": 0.487
+  },
+  "Pourmaster Ilka": {
+   "health": 1.488,
+   "damage": 0.404
+  },
+  "Pourmaster Dov": {
+   "health": 1.21,
+   "damage": 0.395
+  },
+  "Prototype Nine": {
+   "health": 0.789,
+   "damage": 0.42
+  },
+  "Foundry-Master Cassor Vane": {
+   "health": 1.0,
+   "damage": 0.375
+  },
+  "Gantry-Chief Dessa Marn": {
+   "health": 1.083,
+   "damage": 0.501
+  },
+  "Gravity-Wright Iselle Varr": {
+   "health": 1.083,
+   "damage": 0.361
+  },
+  "The Coreless": {
+   "health": 1.048,
+   "damage": 0.431
+  },
+  "The Warheart": {
+   "health": 0.729,
+   "damage": 0.422
+  },
+  "Drillmaster Kaine Vorr": {
+   "health": 0.885,
+   "damage": 0.548
+  },
+  "Lance-Commander Aris Thane": {
+   "health": 0.885,
+   "damage": 0.375
+  },
+  "The Storm Choir": {
+   "health": 1.083,
+   "damage": 0.45
+  },
+  "Archivist-Censor Mallen Roe": {
+   "health": 1.083,
+   "damage": 0.371
+  },
+  "High Inquisitor Seren Vash": {
+   "health": 1.0,
+   "damage": 0.302
+  },
+  "The Aegis Engine": {
+   "health": 1.048,
+   "damage": 0.403
+  },
+  "Warmarshal Dravin Kell": {
+   "health": 0.885,
+   "damage": 0.359
+  },
+  "Ascendant Guard Corvo": {
+   "health": 1.21,
+   "damage": 0.472
+  },
+  "Ascendant Guard Lysse": {
+   "health": 1.21,
+   "damage": 0.339
+  },
+  "Exarch Lucan Thessaly": {
+   "health": 1.0,
+   "damage": 0.344
+  },
+  "Foreman Corvin Ash": {
+   "health": 0.885,
+   "damage": 1.592
+  },
+  "Old Galewing": {
+   "health": 0.715,
+   "damage": 1.222
+  },
+  "The Anchor-Warden": {
+   "health": 0.789,
+   "damage": 1.134
+  },
+  "Brood-Mother Skarn": {
+   "health": 0.715,
+   "damage": 1.466
+  },
+  "The Underjaw": {
+   "health": 0.66,
+   "damage": 1.06
+  },
+  "The Proctor": {
+   "health": 0.789,
+   "damage": 1.046
+  },
+  "Astronomer Venn's Echo": {
+   "health": 1.083,
+   "damage": 1.009
+  },
+  "The Keeper of the Index": {
+   "health": 0.789,
+   "damage": 1.026
+  },
+  "The Masterwork": {
+   "health": 0.789,
+   "damage": 0.914
+  },
+  "Dean Aurelian Vey": {
+   "health": 1.0,
+   "damage": 0.948
+  },
+  "The Founding Specimen": {
+   "health": 0.715,
+   "damage": 0.843
+  },
+  "The Breach-Queen": {
+   "health": 0.715,
+   "damage": 1.092
+  },
+  "The Downward Lens": {
+   "health": 1.048,
+   "damage": 0.762
+  },
+  "Archmagister Solenne": {
+   "health": 1.0,
+   "damage": 0.795
+  }
+ },
+ "measured": {
+  "Giant Crab": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "level": 13,
+   "health": 36465,
+   "damage": 0.078
+  },
+  "Undead Pirate Captain": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "level": 13,
+   "health": 23025,
+   "damage": 0.049
+  },
+  "Naga Shrine Guardian": {
+   "dungeon": "Sunken Grotto of the Deep",
+   "level": 13,
+   "health": 46566,
+   "damage": 0.111
+  },
+  "Oggleflint": {
+   "dungeon": "Ragefire Chasm",
+   "level": 15,
+   "health": 28442,
+   "damage": 0.09
+  },
+  "Taragaman the Hungerer": {
+   "dungeon": "Ragefire Chasm",
+   "level": 16,
+   "health": 40977,
+   "damage": 0.218
+  },
+  "Jergosh the Invoker": {
+   "dungeon": "Ragefire Chasm",
+   "level": 16,
+   "health": 18961,
+   "damage": 0.23
+  },
+  "Bazzalan": {
+   "dungeon": "Ragefire Chasm",
+   "level": 17,
+   "health": 25966,
+   "damage": 0.136
+  },
+  "Grulgash the Pitbreaker": {
+   "dungeon": "Ragefire Chasm",
+   "level": 14,
+   "health": 25283,
+   "damage": 0.139
+  },
+  "Acolyte Zhurra Bloodhex": {
+   "dungeon": "Ragefire Chasm",
+   "level": 15,
+   "health": 18961,
+   "damage": 0.196
+  },
+  "Cinderfang": {
+   "dungeon": "Ragefire Chasm",
+   "level": 16,
+   "health": 19184,
+   "damage": 0.223
+  },
+  "Interrogator Maelis": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "level": 30,
+   "health": 39507,
+   "damage": 0.229
+  },
+  "Ironspine": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "level": 31,
+   "health": 36344,
+   "damage": 0.201
+  },
+  "Azshir the Sleepless": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "level": 31,
+   "health": 29628,
+   "damage": 0.387
+  },
+  "The Fallen Champion": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "level": 31,
+   "health": 36344,
+   "damage": 0.229
+  },
+  "Bloodmage Thalnos": {
+   "dungeon": "Scarlet Monastery: Graveyard",
+   "level": 32,
+   "health": 33185,
+   "damage": 0.433
+  },
+  "Inquisitor Vellan Rook": {
+   "dungeon": "Scarlet Monastery: Library",
+   "level": 33,
+   "health": 29628,
+   "damage": 0.428
+  },
+  "Houndmaster Loksey": {
+   "dungeon": "Scarlet Monastery: Library",
+   "level": 34,
+   "health": 31044,
+   "damage": 0.32
+  },
+  "Archivist Dana Mercer": {
+   "dungeon": "Scarlet Monastery: Library",
+   "level": 35,
+   "health": 27257,
+   "damage": 0.449
+  },
+  "Curator Halbrecht": {
+   "dungeon": "Scarlet Monastery: Library",
+   "level": 35,
+   "health": 29628,
+   "damage": 0.409
+  },
+  "Arcanist Doan": {
+   "dungeon": "Scarlet Monastery: Library",
+   "level": 36,
+   "health": 33185,
+   "damage": 0.447
+  },
+  "Sergeant Major Cole Brennan": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "level": 36,
+   "health": 39507,
+   "damage": 0.358
+  },
+  "Quartermaster Bram Ellison": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "level": 37,
+   "health": 39507,
+   "damage": 0.372
+  },
+  "Smithmaster Corra Bellweather": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "level": 37,
+   "health": 36344,
+   "damage": 0.449
+  },
+  "Master-at-Arms Dorran Pike": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "level": 38,
+   "health": 39507,
+   "damage": 0.383
+  },
+  "Herod": {
+   "dungeon": "Scarlet Monastery: Armory",
+   "level": 39,
+   "health": 44245,
+   "damage": 0.414
+  },
+  "Brother Garrick Thorne": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 39,
+   "health": 29628,
+   "damage": 0.443
+  },
+  "Captain Elric Stane": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 40,
+   "health": 39507,
+   "damage": 0.417
+  },
+  "High Inquisitor Aldric": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 40,
+   "health": 36344,
+   "damage": 0.467
+  },
+  "Brother Corwin Ashe": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 41,
+   "health": 29628,
+   "damage": 0.452
+  },
+  "High Inquisitor Whitemane": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 42,
+   "health": 28442,
+   "damage": 0.495
+  },
+  "Scarlet Commander Mograine": {
+   "dungeon": "Scarlet Monastery: Cathedral",
+   "level": 42,
+   "health": 36344,
+   "damage": 0.495
+  },
+  "Lady Anacondra": {
+   "dungeon": "Wailing Caverns",
+   "level": 19,
+   "health": 21333,
+   "damage": 0.274
+  },
+  "Lord Cobrahn": {
+   "dungeon": "Wailing Caverns",
+   "level": 20,
+   "health": 22518,
+   "damage": 0.298
+  },
+  "Kresh": {
+   "dungeon": "Wailing Caverns",
+   "level": 20,
+   "health": 27885,
+   "damage": 0.274
+  },
+  "Lord Pythas": {
+   "dungeon": "Wailing Caverns",
+   "level": 21,
+   "health": 26071,
+   "damage": 0.309
+  },
+  "Skum": {
+   "dungeon": "Wailing Caverns",
+   "level": 21,
+   "health": 28957,
+   "damage": 0.21
+  },
+  "Lord Serpentis": {
+   "dungeon": "Wailing Caverns",
+   "level": 21,
+   "health": 28442,
+   "damage": 0.309
+  },
+  "Verdan the Everliving": {
+   "dungeon": "Wailing Caverns",
+   "level": 22,
+   "health": 36465,
+   "damage": 0.293
+  },
+  "Mutanus the Devourer": {
+   "dungeon": "Wailing Caverns",
+   "level": 24,
+   "health": 51480,
+   "damage": 0.309
+  },
+  "Old Hissfang": {
+   "dungeon": "Wailing Caverns",
+   "level": 19,
+   "health": 18232,
+   "damage": 0.211
+  },
+  "Drowsyroot the Dreamer": {
+   "dungeon": "Wailing Caverns",
+   "level": 21,
+   "health": 20147,
+   "damage": 0.29
+  },
+  "Sporeback the Bloated": {
+   "dungeon": "Wailing Caverns",
+   "level": 22,
+   "health": 25740,
+   "damage": 0.237
+  },
+  "Roogug": {
+   "dungeon": "Razorfen Kraul",
+   "level": 28,
+   "health": 21333,
+   "damage": 0.362
+  },
+  "Aggem Thorncurse": {
+   "dungeon": "Razorfen Kraul",
+   "level": 30,
+   "health": 24885,
+   "damage": 0.383
+  },
+  "Death Speaker Jargba": {
+   "dungeon": "Razorfen Kraul",
+   "level": 30,
+   "health": 24885,
+   "damage": 0.428
+  },
+  "Overlord Ramtusk": {
+   "dungeon": "Razorfen Kraul",
+   "level": 32,
+   "health": 33185,
+   "damage": 0.329
+  },
+  "Agathelos the Raging": {
+   "dungeon": "Razorfen Kraul",
+   "level": 32,
+   "health": 36465,
+   "damage": 0.378
+  },
+  "Charlga Razorflank": {
+   "dungeon": "Razorfen Kraul",
+   "level": 34,
+   "health": 41480,
+   "damage": 0.321
+  },
+  "Blind Hunter": {
+   "dungeon": "Razorfen Kraul",
+   "level": 29,
+   "health": 21106,
+   "damage": 0.329
+  },
+  "Earthcaller Halmgar": {
+   "dungeon": "Razorfen Kraul",
+   "level": 31,
+   "health": 20147,
+   "damage": 0.385
+  },
+  "Thornjaw the Gorger": {
+   "dungeon": "Razorfen Kraul",
+   "level": 31,
+   "health": 36465,
+   "damage": 0.337
+  },
+  "Carapace Warden": {
+   "dungeon": "The Broodspiral",
+   "level": 19,
+   "health": 19305,
+   "damage": 0.155
+  },
+  "The Broodkeeper": {
+   "dungeon": "The Broodspiral",
+   "level": 21,
+   "health": 23704,
+   "damage": 0.323
+  },
+  "Larval Broodguard": {
+   "dungeon": "The Broodspiral",
+   "level": 22,
+   "health": 23595,
+   "damage": 0.351
+  },
+  "Broodspiral Queen": {
+   "dungeon": "The Broodspiral",
+   "level": 24,
+   "health": 55770,
+   "damage": 0.282
+  },
+  "Mother Amberwing": {
+   "dungeon": "The Broodspiral",
+   "level": 20,
+   "health": 18232,
+   "damage": 0.222
+  },
+  "Gnash the Hollow-Maw": {
+   "dungeon": "The Broodspiral",
+   "level": 22,
+   "health": 36465,
+   "damage": 0.235
+  },
+  "Chitterlord Skrix": {
+   "dungeon": "The Broodspiral",
+   "level": 23,
+   "health": 18961,
+   "damage": 0.359
+  },
+  "Ghamoo-ra": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 34320,
+   "damage": 0.226
+  },
+  "Lady Sarevess": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 25283,
+   "damage": 0.316
+  },
+  "Gelihast": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 17776,
+   "damage": 0.258
+  },
+  "Lorgus Jett": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 23704,
+   "damage": 0.356
+  },
+  "Old Serra'kis": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 32175,
+   "damage": 0.277
+  },
+  "Twilight Lord Kelris": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 23704,
+   "damage": 0.295
+  },
+  "Aku'mai": {
+   "dungeon": "Blackfathom Deeps",
+   "level": 26,
+   "health": 53625,
+   "damage": 0.245
+  },
+  "Satyr Warlord": {
+   "dungeon": "Grom's Rest",
+   "level": 28,
+   "health": 34764,
+   "damage": 0.336
+  },
+  "Void Handmaiden": {
+   "dungeon": "Grom's Rest",
+   "level": 29,
+   "health": 26071,
+   "damage": 0.349
+  },
+  "Doomguard Sentinel": {
+   "dungeon": "Grom's Rest",
+   "level": 29,
+   "health": 42837,
+   "damage": 0.344
+  },
+  "Corrupted Ancient": {
+   "dungeon": "Grom's Rest",
+   "level": 30,
+   "health": 44701,
+   "damage": 0.332
+  },
+  "Felguard Overseer": {
+   "dungeon": "Grom's Rest",
+   "level": 31,
+   "health": 37923,
+   "damage": 0.294
+  },
+  "Lord Nightmare": {
+   "dungeon": "Grom's Rest",
+   "level": 32,
+   "health": 30813,
+   "damage": 0.308
+  },
+  "Broodmother Silka": {
+   "dungeon": "Widow's Lair",
+   "level": 17,
+   "health": 21450,
+   "damage": 0.144
+  },
+  "Weaver Skitter": {
+   "dungeon": "Widow's Lair",
+   "level": 18,
+   "health": 23700,
+   "damage": 0.162
+  },
+  "Matriarch Velaxis": {
+   "dungeon": "Widow's Lair",
+   "level": 19,
+   "health": 25740,
+   "damage": 0.197
+  },
+  "Rethilgore": {
+   "dungeon": "Shadowfang Keep",
+   "level": 21,
+   "health": 31605,
+   "damage": 0.211
+  },
+  "Razorclaw the Butcher": {
+   "dungeon": "Shadowfang Keep",
+   "level": 22,
+   "health": 22573,
+   "damage": 0.233
+  },
+  "Baron Silverlaine": {
+   "dungeon": "Shadowfang Keep",
+   "level": 23,
+   "health": 34764,
+   "damage": 0.29
+  },
+  "Fenrus the Devourer": {
+   "dungeon": "Shadowfang Keep",
+   "level": 24,
+   "health": 24827,
+   "damage": 0.243
+  },
+  "Archmage Arugal": {
+   "dungeon": "Shadowfang Keep",
+   "level": 25,
+   "health": 30813,
+   "damage": 0.301
+  },
+  "Magister Hawren": {
+   "dungeon": "Ambermill Tower",
+   "level": 22,
+   "health": 23704,
+   "damage": 0.314
+  },
+  "Apothecary Helbrim": {
+   "dungeon": "Ambermill Tower",
+   "level": 23,
+   "health": 23704,
+   "damage": 0.34
+  },
+  "Archmage Atiesh": {
+   "dungeon": "Ambermill Tower",
+   "level": 23,
+   "health": 28442,
+   "damage": 0.324
+  },
+  "Bonewarden Aldric": {
+   "dungeon": "Shadowpine Altar",
+   "level": 21,
+   "health": 27089,
+   "damage": 0.238
+  },
+  "Curse Keeper Tael": {
+   "dungeon": "Shadowpine Altar",
+   "level": 22,
+   "health": 26071,
+   "damage": 0.309
+  },
+  "Alpha Fenris": {
+   "dungeon": "Shadowpine Altar",
+   "level": 24,
+   "health": 29343,
+   "damage": 0.303
+  },
+  "Plagueweaver Vex": {
+   "dungeon": "Plague Depths",
+   "level": 31,
+   "health": 27257,
+   "damage": 0.323
+  },
+  "The Infected Noble": {
+   "dungeon": "Plague Depths",
+   "level": 32,
+   "health": 37923,
+   "damage": 0.325
+  },
+  "Plague Keeper Voss": {
+   "dungeon": "Plague Depths",
+   "level": 32,
+   "health": 28442,
+   "damage": 0.302
+  },
+  "Vile Plague Abomination": {
+   "dungeon": "Plague Depths",
+   "level": 33,
+   "health": 41086,
+   "damage": 0.312
+  },
+  "Dark Sorcerer Zul'keth": {
+   "dungeon": "Plague Depths",
+   "level": 34,
+   "health": 33185,
+   "damage": 0.323
+  },
+  "Warden Stillwater": {
+   "dungeon": "Durnholde Keep",
+   "level": 27,
+   "health": 30022,
+   "damage": 0.309
+  },
+  "Sergeant-at-Arms Varth": {
+   "dungeon": "Durnholde Keep",
+   "level": 27,
+   "health": 28442,
+   "damage": 0.261
+  },
+  "Houndmaster Sable": {
+   "dungeon": "Durnholde Keep",
+   "level": 28,
+   "health": 28442,
+   "damage": 0.254
+  },
+  "Magister Yvaine": {
+   "dungeon": "Durnholde Keep",
+   "level": 28,
+   "health": 21333,
+   "damage": 0.398
+  },
+  "The Turnkey": {
+   "dungeon": "Durnholde Keep",
+   "level": 29,
+   "health": 25732,
+   "damage": 0.455
+  },
+  "Baron Aliden Perenolde": {
+   "dungeon": "Durnholde Keep",
+   "level": 30,
+   "health": 31605,
+   "damage": 0.397
+  },
+  "The Index": {
+   "dungeon": "The Deep Bloom",
+   "level": 38,
+   "health": 21333,
+   "damage": 0.348
+  },
+  "The Second Copy": {
+   "dungeon": "The Deep Bloom",
+   "level": 38,
+   "health": 38610,
+   "damage": 0.404
+  },
+  "The Scriptor": {
+   "dungeon": "The Deep Bloom",
+   "level": 39,
+   "health": 24378,
+   "damage": 0.405
+  },
+  "Errata": {
+   "dungeon": "The Deep Bloom",
+   "level": 39,
+   "health": 23591,
+   "damage": 0.402
+  },
+  "The Deep Bloom": {
+   "dungeon": "The Deep Bloom",
+   "level": 40,
+   "health": 37252,
+   "damage": 0.443
+  },
+  "Vek'tar the Unbeaten": {
+   "dungeon": "Gurbashi Arena",
+   "level": 36,
+   "health": 28442,
+   "damage": 0.365
+  },
+  "Grateward Mok'tal": {
+   "dungeon": "Gurbashi Arena",
+   "level": 36,
+   "health": 20147,
+   "damage": 0.374
+  },
+  "Rakjan the Ribcracker": {
+   "dungeon": "Gurbashi Arena",
+   "level": 37,
+   "health": 30022,
+   "damage": 0.42
+  },
+  "Zul'gar Hammerfall": {
+   "dungeon": "Gurbashi Arena",
+   "level": 37,
+   "health": 30022,
+   "damage": 0.41
+  },
+  "Jen'shala, the House Favourite": {
+   "dungeon": "Gurbashi Arena",
+   "level": 38,
+   "health": 31605,
+   "damage": 0.394
+  },
+  "Bosun Harl Greave": {
+   "dungeon": "The Bloodsail Raider",
+   "level": 40,
+   "health": 39507,
+   "damage": 0.365
+  },
+  "Topman Yanni Sear": {
+   "dungeon": "The Bloodsail Raider",
+   "level": 41,
+   "health": 29628,
+   "damage": 0.332
+  },
+  "First Mate Oskar Vane": {
+   "dungeon": "The Raider's Hold",
+   "level": 41,
+   "health": 39507,
+   "damage": 0.378
+  },
+  "Captain Ruel Scuttler": {
+   "dungeon": "The Raider's Hold",
+   "level": 42,
+   "health": 39507,
+   "damage": 0.261
+  },
+  "Mastmaster Corbin Ake": {
+   "dungeon": "The Galleon's Weather Deck",
+   "level": 49,
+   "health": 29628,
+   "damage": 0.367
+  },
+  "Powdermaster Juno Felk": {
+   "dungeon": "The Galleon's Hold",
+   "level": 50,
+   "health": 29628,
+   "damage": 0.25
+  },
+  "Keelwarden Orso Brann": {
+   "dungeon": "The Galleon's Hold",
+   "level": 51,
+   "health": 39507,
+   "damage": 0.357
+  },
+  "Admiral Hedessa Crane": {
+   "dungeon": "The Captain's Cabin",
+   "level": 52,
+   "health": 29628,
+   "damage": 0.349
+  },
+  "Fleet-Captain Orin Dace": {
+   "dungeon": "The Captain's Cabin",
+   "level": 52,
+   "health": 39507,
+   "damage": 0.43
+  },
+  "Bosun Grell Tarpot": {
+   "dungeon": "The Lashings",
+   "level": 46,
+   "health": 33185,
+   "damage": 0.548
+  },
+  "Sailmaker Oona Flay": {
+   "dungeon": "The Lashings",
+   "level": 46,
+   "health": 26071,
+   "damage": 0.474
+  },
+  "Powder-Master Juss Wick": {
+   "dungeon": "The Lashings",
+   "level": 47,
+   "health": 34764,
+   "damage": 0.464
+  },
+  "Quartermaster Nadd Kell": {
+   "dungeon": "The Lashings",
+   "level": 47,
+   "health": 27257,
+   "damage": 0.643
+  },
+  "Captain Ardessa Rake": {
+   "dungeon": "The Lashings",
+   "level": 49,
+   "health": 41086,
+   "damage": 0.483
+  },
+  "Pitboss Grebble Vask": {
+   "dungeon": "The Mother Vein",
+   "level": 50,
+   "health": 36344,
+   "damage": 0.58
+  },
+  "The Sump": {
+   "dungeon": "The Mother Vein",
+   "level": 50,
+   "health": 42837,
+   "damage": 0.42
+  },
+  "Glassmaw": {
+   "dungeon": "The Mother Vein",
+   "level": 51,
+   "health": 51480,
+   "damage": 0.51
+  },
+  "Resonance": {
+   "dungeon": "The Cistern",
+   "level": 52,
+   "health": 29799,
+   "damage": 0.424
+  },
+  "The Siphon": {
+   "dungeon": "The Cistern",
+   "level": 52,
+   "health": 46566,
+   "damage": 0.496
+  },
+  "The Standing Wave": {
+   "dungeon": "The Cistern",
+   "level": 52,
+   "health": 32455,
+   "damage": 0.465
+  },
+  "The Thirst": {
+   "dungeon": "The Cistern",
+   "level": 53,
+   "health": 34768,
+   "damage": 0.448
+  },
+  "Grevan the Gatekeeper": {
+   "dungeon": "Stromgarde Keep",
+   "level": 33,
+   "health": 39507,
+   "damage": 0.407
+  },
+  "Sister Mollis": {
+   "dungeon": "Stromgarde Keep",
+   "level": 34,
+   "health": 29628,
+   "damage": 0.339
+  },
+  "Lord Falconcrest": {
+   "dungeon": "Stromgarde Keep",
+   "level": 34,
+   "health": 39507,
+   "damage": 0.387
+  },
+  "The Vault-Thing": {
+   "dungeon": "Stromgarde Keep",
+   "level": 34,
+   "health": 33859,
+   "damage": 0.478
+  },
+  "Gatewarden Hrun": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 52,
+   "health": 47408,
+   "damage": 0.457
+  },
+  "The Crusher": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 52,
+   "health": 51405,
+   "damage": 0.456
+  },
+  "Smelter-Master Vaud": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 53,
+   "health": 35553,
+   "damage": 0.37
+  },
+  "Powderkeg Nix": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 53,
+   "health": 34271,
+   "damage": 0.422
+  },
+  "Overseer Grall": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 53,
+   "health": 47408,
+   "damage": 0.362
+  },
+  "Forge-Lord Darrok": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 55879,
+   "damage": 0.456
+  },
+  "The Iron Mask": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 47408,
+   "damage": 0.387
+  },
+  "The Ashwretch Brood": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 37379,
+   "damage": 0.373
+  },
+  "The Rock-Borer Queen": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 18682,
+   "damage": 0.347
+  },
+  "Flamespeaker Maud": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 35553,
+   "damage": 0.455
+  },
+  "The Shadow of the Forge": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 35553,
+   "damage": 0.415
+  },
+  "Thane Morrun the Unmade": {
+   "dungeon": "Khaz Varun, the Black Hollow",
+   "level": 54,
+   "health": 53094,
+   "damage": 0.346
+  },
+  "Pack-Alpha Cinderhound": {
+   "dungeon": "The Emberdeep",
+   "level": 56,
+   "health": 42330,
+   "damage": 0.379
+  },
+  "Thrass, the Geyser Spirit": {
+   "dungeon": "The Emberdeep",
+   "level": 56,
+   "health": 37252,
+   "damage": 0.419
+  },
+  "Basalt Guardian Vok": {
+   "dungeon": "The Emberdeep",
+   "level": 57,
+   "health": 55879,
+   "damage": 0.378
+  },
+  "The Molten Serpent": {
+   "dungeon": "The Emberdeep",
+   "level": 57,
+   "health": 64350,
+   "damage": 0.45
+  },
+  "Flame Oracle Ysmel": {
+   "dungeon": "The Emberdeep",
+   "level": 58,
+   "health": 37252,
+   "damage": 0.44
+  },
+  "The Mountain's Heart": {
+   "dungeon": "The Emberdeep",
+   "level": 58,
+   "health": 51405,
+   "damage": 0.43
+  },
+  "The Caldera": {
+   "dungeon": "The Emberdeep",
+   "level": 58,
+   "health": 62580,
+   "damage": 0.56
+  },
+  "Hive-Warden Kasz'ar": {
+   "dungeon": "The Royal Hive",
+   "level": 54,
+   "health": 47408,
+   "damage": 0.714
+  },
+  "The Brood Nurse": {
+   "dungeon": "The Royal Hive",
+   "level": 55,
+   "health": 18682,
+   "damage": 0.418
+  },
+  "Resin-Mother Vex'ith": {
+   "dungeon": "The Royal Hive",
+   "level": 55,
+   "health": 35553,
+   "damage": 0.43
+  },
+  "Tunnel-King Ruzzak": {
+   "dungeon": "The Royal Hive",
+   "level": 56,
+   "health": 64350,
+   "damage": 0.524
+  },
+  "Hive-Mother Ahn'thera": {
+   "dungeon": "The Royal Hive",
+   "level": 56,
+   "health": 61776,
+   "damage": 0.548
+  },
+  "Royal Consort Zhir'ak": {
+   "dungeon": "The Royal Hive",
+   "level": 56,
+   "health": 43612,
+   "damage": 0.502
+  },
+  "Vor'alith the Turncloak": {
+   "dungeon": "Jaedenar",
+   "level": 55,
+   "health": 34764,
+   "damage": 0.479
+  },
+  "Hold-Warden Gorvash": {
+   "dungeon": "Jaedenar",
+   "level": 53,
+   "health": 47408,
+   "damage": 0.356
+  },
+  "Inquisitor Xel'thas": {
+   "dungeon": "Jaedenar",
+   "level": 53,
+   "health": 35553,
+   "damage": 0.487
+  },
+  "The Duskwhisper Sisters": {
+   "dungeon": "Jaedenar",
+   "level": 54,
+   "health": 34131,
+   "damage": 0.549
+  },
+  "Zeth'rak the Pactbound": {
+   "dungeon": "Jaedenar",
+   "level": 54,
+   "health": 43612,
+   "damage": 0.471
+  },
+  "Master Summoner Kaz'reth": {
+   "dungeon": "Jaedenar",
+   "level": 54,
+   "health": 35553,
+   "damage": 0.358
+  },
+  "The Entropic Horror": {
+   "dungeon": "Jaedenar",
+   "level": 54,
+   "health": 51405,
+   "damage": 0.478
+  },
+  "Doomlord Kazrak": {
+   "dungeon": "Jaedenar",
+   "level": 55,
+   "health": 47408,
+   "damage": 0.489
+  },
+  "Grimbark the Chained": {
+   "dungeon": "Jaedenar",
+   "level": 55,
+   "health": 51405,
+   "damage": 0.558
+  },
+  "Zar'gothrax the Unbound": {
+   "dungeon": "Jaedenar",
+   "level": 55,
+   "health": 53094,
+   "damage": 0.567
+  },
+  "Rigboss Gazzle": {
+   "dungeon": "The Eldest Sequoia",
+   "level": 31,
+   "health": 31044,
+   "damage": 0.276
+  },
+  "The Heartrot Queen": {
+   "dungeon": "The Eldest Sequoia",
+   "level": 32,
+   "health": 55770,
+   "damage": 0.243
+  },
+  "Ambermaw": {
+   "dungeon": "The Eldest Sequoia",
+   "level": 32,
+   "health": 48426,
+   "damage": 0.318
+  },
+  "Old Talonwing": {
+   "dungeon": "The Eldest's Crown",
+   "level": 33,
+   "health": 29343,
+   "damage": 0.295
+  },
+  "Topper Kezzik": {
+   "dungeon": "The Eldest's Crown",
+   "level": 33,
+   "health": 42666,
+   "damage": 0.294
+  },
+  "The Eldest": {
+   "dungeon": "The Eldest's Crown",
+   "level": 33,
+   "health": 55879,
+   "damage": 0.259
+  },
+  "Kirtonos the Herald": {
+   "dungeon": "Scholomance",
+   "level": 57,
+   "health": 36687,
+   "damage": 0.595
+  },
+  "Jandice Barov": {
+   "dungeon": "Scholomance",
+   "level": 57,
+   "health": 29628,
+   "damage": 0.503
+  },
+  "Rattlegore": {
+   "dungeon": "Scholomance",
+   "level": 58,
+   "health": 39507,
+   "damage": 0.74
+  },
+  "Marduk Blackpool": {
+   "dungeon": "Scholomance",
+   "level": 58,
+   "health": 36344,
+   "damage": 0.612
+  },
+  "Vectus": {
+   "dungeon": "Scholomance",
+   "level": 58,
+   "health": 27257,
+   "damage": 0.569
+  },
+  "Ras Frostwhisper": {
+   "dungeon": "Scholomance",
+   "level": 58,
+   "health": 33185,
+   "damage": 0.611
+  },
+  "Instructor Malicia": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.567
+  },
+  "Doctor Theolen Krastinov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 59,
+   "health": 36344,
+   "damage": 0.676
+  },
+  "Lorekeeper Polkelt": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 59,
+   "health": 27257,
+   "damage": 0.583
+  },
+  "The Ravenian": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 59,
+   "health": 39507,
+   "damage": 0.732
+  },
+  "Lord Alexei Barov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 60,
+   "health": 21333,
+   "damage": 0.553
+  },
+  "Lady Illucia Barov": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 60,
+   "health": 18961,
+   "damage": 0.622
+  },
+  "Darkmaster Gandling": {
+   "dungeon": "Scholomance: Lower Halls",
+   "level": 60,
+   "health": 30813,
+   "damage": 0.786
+  },
+  "High Protector Tarsen": {
+   "dungeon": "Hearthglen",
+   "level": 58,
+   "health": 39507,
+   "damage": 0.692
+  },
+  "Huntsman Radley": {
+   "dungeon": "Hearthglen",
+   "level": 58,
+   "health": 28559,
+   "damage": 0.686
+  },
+  "Chirurgeon Maeve Ostrowski": {
+   "dungeon": "Hearthglen",
+   "level": 58,
+   "health": 27257,
+   "damage": 0.923
+  },
+  "High Clerist Hendrick": {
+   "dungeon": "Hearthglen",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.587
+  },
+  "High Protector Lorik": {
+   "dungeon": "Hearthglen",
+   "level": 59,
+   "health": 44245,
+   "damage": 0.824
+  },
+  "Scarlet Commander Marjhan": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.595
+  },
+  "Armsmaster Grell": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "level": 59,
+   "health": 36344,
+   "damage": 0.807
+  },
+  "Drillmaster Osric Pell": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.626
+  },
+  "High General Abbendis": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.593
+  },
+  "Grand Crusader Victor Hale": {
+   "dungeon": "Hearthglen: Mardenholde Keep",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.767
+  },
+  "Skul": {
+   "dungeon": "Stratholme",
+   "level": 57,
+   "health": 27257,
+   "damage": 0.588
+  },
+  "Hearthsinger Forresten": {
+   "dungeon": "Stratholme",
+   "level": 57,
+   "health": 29628,
+   "damage": 0.565
+  },
+  "The Unforgiven": {
+   "dungeon": "Stratholme",
+   "level": 58,
+   "health": 39507,
+   "damage": 0.561
+  },
+  "Timmy the Cruel": {
+   "dungeon": "Stratholme",
+   "level": 58,
+   "health": 31149,
+   "damage": 0.763
+  },
+  "Cannon Master Willey": {
+   "dungeon": "Stratholme",
+   "level": 59,
+   "health": 31044,
+   "damage": 0.572
+  },
+  "Archivist Galford": {
+   "dungeon": "Stratholme",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.6
+  },
+  "Grand Crusader Dathrohan": {
+   "dungeon": "Stratholme",
+   "level": 59,
+   "health": 39507,
+   "damage": 0.786
+  },
+  "Magistrate Barthilas": {
+   "dungeon": "Stratholme: Service Entrance",
+   "level": 58,
+   "health": 29628,
+   "damage": 0.675
+  },
+  "Stonespine": {
+   "dungeon": "Stratholme: Service Entrance",
+   "level": 58,
+   "health": 33750,
+   "damage": 0.741
+  },
+  "Nerub'enkan": {
+   "dungeon": "Stratholme: Service Entrance",
+   "level": 59,
+   "health": 36687,
+   "damage": 0.604
+  },
+  "Baroness Anastari": {
+   "dungeon": "Stratholme: Service Entrance",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.582
+  },
+  "Maleki the Pallid": {
+   "dungeon": "Stratholme: Service Entrance",
+   "level": 59,
+   "health": 33185,
+   "damage": 0.621
+  },
+  "Ramstein the Gorger": {
+   "dungeon": "Stratholme: Slaughter Square",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.747
+  },
+  "Baron Rivendare": {
+   "dungeon": "Stratholme: Slaughter Square",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.764
+  },
+  "Old Mossjaw": {
+   "dungeon": "The Rotroot Deeps",
+   "level": 55,
+   "health": 39507,
+   "damage": 0.657
+  },
+  "Mother Sporeheart": {
+   "dungeon": "The Rotroot Deeps",
+   "level": 56,
+   "health": 31044,
+   "damage": 0.479
+  },
+  "Rotwarden Kaz'thul": {
+   "dungeon": "The Rotroot Deeps",
+   "level": 57,
+   "health": 29628,
+   "damage": 0.53
+  },
+  "Thornblight": {
+   "dungeon": "The Rotroot Deeps",
+   "level": 57,
+   "health": 46566,
+   "damage": 0.555
+  },
+  "Xavras the Gloomtender": {
+   "dungeon": "The Rotroot Deeps",
+   "level": 58,
+   "health": 36351,
+   "damage": 0.532
+  },
+  "Lady Ssiriss": {
+   "dungeon": "The Drowned Palace",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.534
+  },
+  "The Drowned Chamberlain": {
+   "dungeon": "The Drowned Palace",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.503
+  },
+  "Tidelord Vashj'ren": {
+   "dungeon": "The Drowned Palace",
+   "level": 60,
+   "health": 44245,
+   "damage": 0.672
+  },
+  "The Moonguard Revenant": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.707
+  },
+  "Magistrix Elaria the Undying": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "level": 60,
+   "health": 29628,
+   "damage": 0.553
+  },
+  "Echo of the Queen": {
+   "dungeon": "The Drowned Palace: The Queen's Vault",
+   "level": 60,
+   "health": 34768,
+   "damage": 0.576
+  },
+  "Gristlemaw": {
+   "dungeon": "The Exclusion Zone",
+   "level": 57,
+   "health": 46566,
+   "damage": 0.733
+  },
+  "Broodmother Vexis": {
+   "dungeon": "The Exclusion Zone",
+   "level": 58,
+   "health": 26812,
+   "damage": 0.459
+  },
+  "Archivist Nine": {
+   "dungeon": "The Exclusion Zone",
+   "level": 59,
+   "health": 29628,
+   "damage": 0.6
+  },
+  "The Glow-Eater": {
+   "dungeon": "The Exclusion Zone: The Reactor Hall",
+   "level": 58,
+   "health": 46566,
+   "damage": 0.55
+  },
+  "The Stopped Man": {
+   "dungeon": "The Exclusion Zone: The Reactor Hall",
+   "level": 59,
+   "health": 39507,
+   "damage": 0.559
+  },
+  "The Wound's Heart": {
+   "dungeon": "The Exclusion Zone: The Foot",
+   "level": 60,
+   "health": 34768,
+   "damage": 0.703
+  },
+  "Intake-Warden Brannoc Teal": {
+   "dungeon": "The Gravity Foundry",
+   "level": 56,
+   "health": 39507,
+   "damage": 0.981
+  },
+  "The Slag Colossus": {
+   "dungeon": "The Gravity Foundry",
+   "level": 56,
+   "health": 46566,
+   "damage": 1.021
+  },
+  "Pourmaster Ilka": {
+   "dungeon": "The Gravity Foundry",
+   "level": 57,
+   "health": 18961,
+   "damage": 1.229
+  },
+  "Pourmaster Dov": {
+   "dungeon": "The Gravity Foundry",
+   "level": 57,
+   "health": 25283,
+   "damage": 1.257
+  },
+  "Prototype Nine": {
+   "dungeon": "The Gravity Foundry",
+   "level": 57,
+   "health": 46566,
+   "damage": 1.183
+  },
+  "Foundry-Master Cassor Vane": {
+   "dungeon": "The Gravity Foundry",
+   "level": 57,
+   "health": 33185,
+   "damage": 1.324
+  },
+  "Gantry-Chief Dessa Marn": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "level": 58,
+   "health": 29628,
+   "damage": 0.991
+  },
+  "Gravity-Wright Iselle Varr": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "level": 58,
+   "health": 29628,
+   "damage": 1.376
+  },
+  "The Coreless": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "level": 58,
+   "health": 31044,
+   "damage": 1.152
+  },
+  "The Warheart": {
+   "dungeon": "The Gravity Foundry: The Keelworks",
+   "level": 58,
+   "health": 52150,
+   "damage": 1.178
+  },
+  "Drillmaster Kaine Vorr": {
+   "dungeon": "The Ascendant Spire",
+   "level": 60,
+   "health": 39507,
+   "damage": 0.907
+  },
+  "Lance-Commander Aris Thane": {
+   "dungeon": "The Ascendant Spire",
+   "level": 60,
+   "health": 39507,
+   "damage": 1.324
+  },
+  "The Storm Choir": {
+   "dungeon": "The Ascendant Spire",
+   "level": 60,
+   "health": 29628,
+   "damage": 1.104
+  },
+  "Archivist-Censor Mallen Roe": {
+   "dungeon": "The Ascendant Spire",
+   "level": 60,
+   "health": 29628,
+   "damage": 1.339
+  },
+  "High Inquisitor Seren Vash": {
+   "dungeon": "The Ascendant Spire",
+   "level": 60,
+   "health": 33185,
+   "damage": 1.645
+  },
+  "The Aegis Engine": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "level": 60,
+   "health": 31044,
+   "damage": 1.232
+  },
+  "Warmarshal Dravin Kell": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "level": 60,
+   "health": 39507,
+   "damage": 1.384
+  },
+  "Ascendant Guard Corvo": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "level": 60,
+   "health": 25283,
+   "damage": 1.053
+  },
+  "Ascendant Guard Lysse": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "level": 60,
+   "health": 25283,
+   "damage": 1.466
+  },
+  "Exarch Lucan Thessaly": {
+   "dungeon": "The Ascendant Spire: The Command Spire",
+   "level": 60,
+   "health": 33185,
+   "damage": 1.444
+  },
+  "Foreman Corvin Ash": {
+   "dungeon": "The Hanging Deep",
+   "level": 10,
+   "health": 39507,
+   "damage": 0.221
+  },
+  "Old Galewing": {
+   "dungeon": "The Hanging Deep",
+   "level": 11,
+   "health": 53625,
+   "damage": 0.311
+  },
+  "The Anchor-Warden": {
+   "dungeon": "The Hanging Deep",
+   "level": 11,
+   "health": 46566,
+   "damage": 0.346
+  },
+  "Brood-Mother Skarn": {
+   "dungeon": "The Hanging Deep",
+   "level": 12,
+   "health": 53625,
+   "damage": 0.24
+  },
+  "The Underjaw": {
+   "dungeon": "The Hanging Deep",
+   "level": 12,
+   "health": 60056,
+   "damage": 0.381
+  },
+  "The Proctor": {
+   "dungeon": "The Meridian Athenaeum",
+   "level": 18,
+   "health": 46566,
+   "damage": 0.388
+  },
+  "Astronomer Venn's Echo": {
+   "dungeon": "The Meridian Athenaeum",
+   "level": 19,
+   "health": 29628,
+   "damage": 0.409
+  },
+  "The Keeper of the Index": {
+   "dungeon": "The Meridian Athenaeum",
+   "level": 20,
+   "health": 46566,
+   "damage": 0.399
+  },
+  "The Masterwork": {
+   "dungeon": "The Meridian Athenaeum",
+   "level": 20,
+   "health": 46566,
+   "damage": 0.471
+  },
+  "Dean Aurelian Vey": {
+   "dungeon": "The Meridian Athenaeum",
+   "level": 21,
+   "health": 33185,
+   "damage": 0.447
+  },
+  "The Founding Specimen": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "level": 21,
+   "health": 53625,
+   "damage": 0.528
+  },
+  "The Breach-Queen": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "level": 22,
+   "health": 53625,
+   "damage": 0.365
+  },
+  "The Downward Lens": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "level": 22,
+   "health": 31044,
+   "damage": 0.61
+  },
+  "Archmagister Solenne": {
+   "dungeon": "The Meridian Athenaeum: The Sealed Wing",
+   "level": 23,
+   "health": 33185,
+   "damage": 0.575
+  }
+ }
+}

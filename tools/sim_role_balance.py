@@ -241,6 +241,14 @@ def precast_stances(char, engine):
             for f in (rf if isinstance(rf, (list, tuple)) else ([rf] if rf else [])):
                 counts[f] = counts.get(f, 0) + 1
         best_form = max(counts, key=counts.get) if counts else SIM_SPEC_FORM.get(spec)
+    # A TANK FIGHTS IN ITS TANK FORM (29 Nov 2026): counting spells picked Cat for a tank Feral, which then had no Growl
+    # and no Bear armour (tools/sim_endgame.py).
+    if getattr(char, "_sim_role", None) == "tank":
+        from combat.tank_stance import TANK_FORMS
+        tank_forms = [getattr(a, "shapeshift_form_id", None) for a in learned
+                      if getattr(a, "shapeshift_form_id", None) in TANK_FORMS]
+        if tank_forms:
+            best_form = "dire_bear" if "dire_bear" in tank_forms else tank_forms[0]
     setup = [a for a in learned
              if getattr(a, "effect_type", "") == "buff"
              and getattr(a, "target_type", None) in (None, "self")
