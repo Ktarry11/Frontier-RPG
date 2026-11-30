@@ -1441,6 +1441,7 @@ class Character(StatusEffectMixin):
         # worn - equip, unequip, load, creation, and the death wipe (clear_status_effects
         # recalculates), which would otherwise strip a trinket's proc until the next swap.
         self._sync_equipment_procs()
+        self._sync_item_uses()
         # Gear (with its gems and enchantments) carries RATINGS since 15 Nov ("+20 Crit Rating");
         # everything below reads percent, so they're turned back here (entities/power_scale.py).
         bonuses = _PS.ratings_to_percent(self.equipment.get_total_stat_bonuses())
@@ -2539,6 +2540,53 @@ class Character(StatusEffectMixin):
                 real_time_seconds=None,
                 proc=dict(proc),
             ))
+
+    #: an equipped item's on-use ability lives in the book under this prefix (entities/item.py Item.use)
+    ITEM_USE_PREFIX = "item_use_"
+
+    def _sync_item_uses(self):
+        """Put every equipped item's on-use ability (Item.use) in the ability book, and take it out when the item
+        comes off. Keyed by the item's name, so the hotbar remembers where the player put it, and a swap to another
+        copy of the same trinket keeps its slot. The ability keeps its cooldown across recalcs: an unchanged entry is
+        left exactly as it is."""
+        book = getattr(self, "ability_book", None)
+        slots = getattr(getattr(self, "equipment", None), "slots", None)
+        if book is None or slots is None:
+            return
+        from combat.abilities import _ability_from_data
+        wanted = {}
+        for slot, item in slots.items():
+            use = getattr(item, "use", None) if item is not None else None
+            if not use:
+                continue
+            slug = "".join(ch if ch.isalnum() else "_" for ch in str(item.name).lower()).strip("_")
+            aid = f"{self.ITEM_USE_PREFIX}{slug}"
+            entry = {"resource_type": "mana", "duration": 0, "stat_mods": {}, "target_type": "self",
+                     "icon_id": getattr(item, "icon_id", None), **use, "ability_id": aid}
+            entry.setdefault("name", item.name)
+            entry.setdefault("description", use.get("describe", ""))
+            entry.setdefault("ranks", [{"rank": 1, "level_req": 1, "cost": 0, "effect_value": use.get("effect_value", 0)}])
+            wanted[aid] = entry
+        added = False
+        for aid in [a for a in list(book.abilities) if str(a).startswith(self.ITEM_USE_PREFIX)]:
+            if aid not in wanted:
+                del book.abilities[aid]
+        for aid, entry in wanted.items():
+            if aid in book.abilities:
+                continue
+            try:
+                ability = _ability_from_data(entry)
+                ability.item_use = True
+                ability.refresh_rank_for_level(int(getattr(self, "level", 1) or 1))
+                book.add_ability(ability)
+                added = True
+            except Exception as exc:                                    # noqa: BLE001
+                print(f"WARNING: on-use for {entry.get('name')} would not build: {exc}")
+        if added and hasattr(self, "_autofill_hotbar"):
+            try:
+                self._autofill_hotbar()
+            except Exception:                                           # noqa: BLE001
+                pass
 
     def _refresh_ability_ranks(self):
         """Unlock the correct rank of every ability for self.level. Called on

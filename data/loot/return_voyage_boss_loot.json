@@ -154,11 +154,10 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 13
+        "stamina": 15
       },
       "secondary_stats": {
-        "parry_rating": 8,
-        "attack_power": 4
+        "parry_rating": 8
       },
       "armor_value": 83,
       "weapon_damage_min": 0,
@@ -265,9 +264,8 @@
         "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 7,
-        "attack_power": 5
+        "spell_power": 26,
+        "crit_chance_spell": 7
       },
       "armor_value": 54,
       "weapon_damage_min": 0,
@@ -372,11 +370,10 @@
       "stat_template": "str_physical",
       "primary_stats": {
         "strength": 10,
-        "stamina": 14
+        "stamina": 16
       },
       "secondary_stats": {
-        "crit_chance_physical": 9,
-        "attack_power": 4
+        "crit_chance_physical": 9
       },
       "armor_value": 197,
       "weapon_damage_min": 0,
@@ -410,9 +407,8 @@
       "stat_template": "int_caster",
       "primary_stats": {},
       "secondary_stats": {
-        "arcane_spell_power": 33,
-        "nature_spell_power": 33,
-        "spell_power": 4
+        "arcane_spell_power": 38,
+        "nature_spell_power": 33
       },
       "armor_value": 54,
       "weapon_damage_min": 0,
@@ -557,9 +553,8 @@
         "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 23,
-        "crit_chance_spell": 8,
-        "healing_power": 5
+        "spell_power": 27,
+        "crit_chance_spell": 8
       },
       "armor_value": 0,
       "weapon_damage_min": 0,
@@ -854,8 +849,7 @@
         "stamina": 11
       },
       "secondary_stats": {
-        "defense_rating": 20,
-        "attack_power": 4
+        "defense_rating": 23
       },
       "armor_value": 229,
       "weapon_damage_min": 0,
@@ -962,12 +956,10 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 14,
+        "intellect": 16,
         "stamina": 14
       },
-      "secondary_stats": {
-        "attack_power": 4
-      },
+      "secondary_stats": {},
       "armor_value": 104,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -1000,9 +992,8 @@
       "stat_template": "spi_healer",
       "primary_stats": {},
       "secondary_stats": {
-        "arcane_spell_power": 36,
-        "nature_spell_power": 36,
-        "healing_power": 5
+        "arcane_spell_power": 41,
+        "nature_spell_power": 36
       },
       "armor_value": 0,
       "weapon_damage_min": 90,
@@ -1115,8 +1106,7 @@
         "stamina": 10
       },
       "secondary_stats": {
-        "defense_rating": 17,
-        "attack_power": 4
+        "defense_rating": 20
       },
       "armor_value": 106,
       "weapon_damage_min": 0,
@@ -1190,8 +1180,7 @@
         "stamina": 9
       },
       "secondary_stats": {
-        "dodge_rating": 15,
-        "attack_power": 3
+        "dodge_rating": 16
       },
       "armor_value": 0,
       "weapon_damage_min": 126,
@@ -1258,11 +1247,9 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 44
+        "stamina": 48
       },
-      "secondary_stats": {
-        "attack_power": 7
-      },
+      "secondary_stats": {},
       "armor_value": 324,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -1295,9 +1282,8 @@
       "stat_template": "spi_healer",
       "primary_stats": {},
       "secondary_stats": {
-        "arcane_spell_power": 40,
-        "fire_spell_power": 40,
-        "spell_power": 6
+        "arcane_spell_power": 47,
+        "fire_spell_power": 40
       },
       "armor_value": 67,
       "weapon_damage_min": 0,
@@ -1333,8 +1319,7 @@
       "stat_template": "int_caster",
       "primary_stats": {},
       "secondary_stats": {
-        "shadow_spell_power": 67,
-        "spell_power": 4
+        "shadow_spell_power": 72
       },
       "armor_value": 65,
       "weapon_damage_min": 0,
@@ -1368,9 +1353,8 @@
       "stat_template": "agi_int_hybrid",
       "primary_stats": {},
       "secondary_stats": {
-        "holy_spell_power": 33,
-        "frost_spell_power": 33,
-        "attack_power": 5
+        "holy_spell_power": 38,
+        "frost_spell_power": 33
       },
       "armor_value": 165,
       "weapon_damage_min": 0,
@@ -1443,8 +1427,7 @@
         "stamina": 15
       },
       "secondary_stats": {
-        "arcane_resistance": 15,
-        "attack_power": 5
+        "arcane_resistance": 15
       },
       "armor_value": 0,
       "weapon_damage_min": 128,
@@ -1514,12 +1497,11 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "spirit": 20,
+        "spirit": 24,
         "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 33,
-        "spell_power": 6
+        "healing_power": 33
       },
       "armor_value": 330,
       "weapon_damage_min": 0,
@@ -1553,8 +1535,7 @@
       "stat_template": "spi_healer",
       "primary_stats": {},
       "secondary_stats": {
-        "fire_spell_power": 55,
-        "spell_power": 4
+        "fire_spell_power": 60
       },
       "armor_value": 34,
       "weapon_damage_min": 0,
@@ -1621,12 +1602,10 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 23,
+        "agility": 27,
         "intellect": 23
       },
-      "secondary_stats": {
-        "spell_power": 6
-      },
+      "secondary_stats": {},
       "armor_value": 137,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,

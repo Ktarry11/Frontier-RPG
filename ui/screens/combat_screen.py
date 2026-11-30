@@ -1034,7 +1034,9 @@ class CombatScreen(BaseScreen):
     # form, blue when you can't pay for it. The name, reach, cost, cast speed and cooldown are on hover
     # (ui/ability_tooltip.py). An ability or consumable with no art keeps the old labelled box.
     # ------------------------------------------------------------------------------------------------------
-    _ICON_DIRS = ("assets/icons/abilities", "assets/icons/talents", "assets/icons/coa", "assets/icons/consumables")
+    # gear last: an on-use trinket's ability draws the trinket's own icon (Character._sync_item_uses)
+    _ICON_DIRS = ("assets/icons/abilities", "assets/icons/talents", "assets/icons/coa", "assets/icons/consumables",
+                  "assets/icons/gear")
     _icon_cache = {}
 
     @classmethod
