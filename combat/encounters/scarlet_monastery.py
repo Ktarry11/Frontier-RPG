@@ -1,0 +1,971 @@
+"""
+Scarlet Monastery (30-42): four wings, four dungeons (one entrance each off the grounds). docs/encounter_rollout.md,
+batch 3. Each wing has its own rule and its own finale.
+
+GRAVEYARD (30-32). The rule: the unquiet graves. Every few boss turns the dead claw up out of the ground; leave one
+standing three turns and it feeds the boss.
+  Interrogator Maelis       Tell Me Everything: gathered on someone; if it lands they're on the rack, out of the fight,
+                            until the party hurts him enough (interrupt it). Heroic: Searing Brand on whoever's racked.
+  Ironspine                 Graveyard Poison: a poison on the tank that stacks (cure it). Heroic: Bonequake, two turns
+                            out, on everyone.
+  Azshir the Sleepless      Terrify: someone frozen in fear for a turn (a magic dispel frees them; never the healer on
+                            normal). Heroic: two at a time, and Siphon Soul, gathered (interrupt it).
+  The Fallen Champion       Shield of the Tomb: for two turns weapons barely scratch him, spells still burn (casters
+                            carry it). Heroic: Executioner's Swing at whoever's lowest a turn later.
+  Bloodmage Thalnos (last)  Three phases: Blood Curse (remove it); from 60%, Flame Nova, gathered (interrupt it); from
+                            25%, The Blood Boils on everyone, hotter every turn.
+
+LIBRARY (33-36). The rule: heresy. Every few boss turns the Inquisition brands someone a heretic, and the whole room
+hits them harder until a magic dispel takes the brand off.
+  Inquisitor Vellan Rook    Consecrated Floor: the front row burns for two turns, a turn's warning. Heroic: Burn the
+                            Heretic, the branded one takes a heavy hit when the brand lands.
+  Houndmaster Loksey        Set the Dogs: the hounds his kit calls go for someone until the tank taunts them off.
+                            Heroic: Let Them Feed, every hound alive drives him harder.
+  Archivist Dana Mercer     Hush: gathered; if it lands every caster is silenced for two turns (interrupt it). Heroic:
+                            The Whole Stack Comes Down, a shelf on a row two turns out.
+  Curator Halbrecht         Under Glass: someone cased out of the fight until the party breaks it with damage. Heroic:
+                            the monks his kit calls guard him while they stand.
+  Arcanist Doan (last)      Three phases: Polymorph on the healer, gathered (interrupt it; a magic dispel ends it);
+                            from 60%, Silence of the Stacks on the casters every few turns; from 25%, Shielded by Pages
+                            then Detonation, gathered (break the shield, interrupt it).
+
+ARMORY (36-39). The rule: the drill. Every few boss turns the boss switches stance, announced: Offensive (hits much
+harder: defensives up) and Defensive (takes much less: hold the burst).
+  Sergeant Major Brennan    Fall In: while any trainee his kit calls stands, he's drilling them and hits harder.
+  Quartermaster Ellison     Crate Drop: crates on a row two turns out (brace). Heroic: Pinned Under the Stock, someone
+                            pinned out of the fight until the party hurts him enough.
+  Smithmaster Bellweather   Temper: for two turns her plate shrugs off weapons; spells still bite. Heroic: Molten Slag
+                            on a row as she tempers.
+  Master-at-Arms Pike       Disarm: a blow at the tank's weapon a turn out; unbraced, they hit for half and take more
+                            for two turns. Heroic: Riposte, weapon hits on him are turned back while he's disarmed them.
+  Herod (last)              Three phases: Rushing Charge at someone a turn out (shield them); from 60%, Whirlwind
+                            through the front row every few turns; from 25%, Bladestorm, much harder hits (brace, race).
+
+CATHEDRAL (39-42). The rule: the faithful. Every boss fight a Scarlet Chaplain stands at the boss's side and heals them
+every turn while he lives. Kill the chaplain.
+  Brother Garrick Thorne    Entangling Roots: someone held fast for a turn (a magic dispel frees them; never the healer
+                            on normal). Heroic: two at a time, and Bramble Eruption under a row as they're rooted.
+  Captain Elric Stane       Shield Wall: three turns of taking almost nothing, announced (hold the burst). Heroic:
+                            every centurion his kit calls holds the line with him (they take a share).
+  High Inquisitor Aldric    Grave Grip: someone dragged half into the grave, out of the fight until the party hurts him
+                            enough. Heroic: Curse of Blood on the party as he grips (remove it).
+  Brother Corwin Ashe       Sermon of the Nave: gathered on everyone (interrupt it). Heroic: Shield of Faith as he
+                            starts preaching.
+  Scarlet Commander Mograine Divine Shield: at half health, two turns of taking nothing (hold the burst), and
+                            Consecration under the front row.
+  High Inquisitor Whitemane (last) Three phases: Deep Sleep, gathered (interrupt it): two asleep on normal (never the
+                            healer), the whole party on heroic; from 50%, Arise, My
+                            Champion: her commander rises at her side; from 25%, Scarlet Resurrection, a big heal,
+                            gathered (interrupt it).
+"""
+import random
+
+from combat.encounters import boss, rule
+from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_interrupt, is_offensive, is_spell,
+                                    is_taunt, shielded, tank_of, warn, unwarn)
+
+
+def _removal(enc, t, turns, label, eid, free, text, dot=0, school="physical"):
+    need = int(enc.boss.max_health * free)
+    enc.remove(t, turns, label, eid, dot=dot, school=school, free_damage=need,
+               freed=f"{t.name} breaks free of {enc.boss.name}!", on_return=lambda a, k=eid: unwarn(enc.engine, k))
+    warn(enc.engine, eid, f"{t.name} {text}: deal {need} damage to free them", turns, t)
+    return need
+
+
+def _not_tank(enc):
+    tank = tank_of(enc.engine)
+    return enc.pick(exclude=(tank,) if tank else ())
+
+
+def _some(enc, n):
+    """Up to `n` of the party for a hold (a fear, roots, a freeze). On normal the healer is spared: ignoring a mechanic
+    on normal should hurt, not wipe the run, and a held healer at these levels is a wipe."""
+    pool = enc.allies()
+    if not enc.heroic:
+        h = healer_of(enc.engine, pool)
+        pool = [a for a in pool if a is not h] or pool
+    return random.sample(pool, min(n, len(pool)))
+
+
+# ====================================================================== GRAVEYARD
+@rule("Scarlet Monastery: Graveyard")
+class UnquietGraves(BossRule):
+    NORMAL = {"every": 6, "hp": 0.04, "feed": 15}
+    HEROIC = {"every": 6, "hp": 0.04, "feed": 20}
+
+    def start(self):
+        self.risen = {}
+        self.fed = 0
+
+    def boss_turn(self):
+        for add in list(self.risen):
+            if not add.is_alive():
+                self.risen.pop(add)
+                continue
+            self.risen[add] -= 1
+            if self.risen[add] <= 0:
+                self.risen.pop(add)
+                add.current_health = 0
+                self.fed += 1
+                self.effect_on(self.boss, "enc_fed", f"Fed by the Dead x{self.fed}", 99,
+                               stat_mods={"damage_dealt_pct": self.fed * self.v("feed")}, kind="buff")
+                self.say(f"An Anguished Dead sinks back into the earth and into {self.boss.name}.")
+        if self.every(self.v("every"), 3):
+            got = self.summon("Anguished Dead", 1, role="dead", hp=self.v("hp"), damage=0.4, row="front")
+            for g in got:
+                self.risen[g] = 3
+            if got:
+                warn(self.engine, "dead", "An Anguished Dead: kill it within 3 turns or it feeds the boss", 3)
+                self.say("The ground splits and an Anguished Dead claws its way up.")
+        if not self.risen:
+            unwarn(self.engine, "dead")
+        return False
+
+    def hint(self, out):
+        out["focus"] += [a for a in self.risen if a.is_alive()]
+
+
+@boss("Interrogator Maelis")
+class InterrogatorMaelis(Encounter):
+    OWNS = ("Tell Me Everything", "Searing Brand", "The Rack")
+    NORMAL = {"every": 5, "turns": 2, "free": 0.06, "brand": 0}
+    HEROIC = {"every": 5, "turns": 2, "free": 0.07, "brand": 0.05, "kit_damage": 0.65}
+
+    def boss_turn(self):
+        held = self.gathered()
+        if held:
+            t = held.get("who")
+            if t is not None and t.is_alive() and t in self.allies():
+                _removal(self, t, self.v("turns"), "On the Rack", "rack", self.v("free"), "is on the rack",
+                         dot=self.set_damage(self.v("brand")) if self.v("brand") else 0, school="fire")
+                self.say(f"\"Tell me everything.\" {t.name} is strapped to the rack.")
+            return True
+        if not self.casting() and not self.removed and self.every(self.v("every"), 2):
+            t = _not_tank(self)
+            if t:
+                self.gather("Tell Me Everything", window=2, who=t)
+                warn(self.engine, "tell", f"Tell Me Everything at {t.name}: interrupt it", 2, t)
+                return True
+        return False
+
+    def tick(self, actor):
+        if not self.casting():
+            unwarn(self.engine, "tell")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+
+
+@boss("Ironspine")
+class Ironspine(Encounter):
+    OWNS = ("Graveyard Poison", "Bonequake")
+    NORMAL = {"every": 3, "poison": 0.03, "cap": 4, "quake": 0}
+    HEROIC = {"every": 3, "poison": 0.04, "cap": 4, "quake": 0.3, "quake_every": 6}
+
+    def boss_turn(self):
+        if self.tele_due("quake"):
+            self.hit_all(self.v("quake"), braced_halves=True)
+            self.say("Bonequake! The graveyard heaves under everyone.")
+            return True
+        if self.v("quake") and not self.telegraphed("quake") and self.every(self.v("quake_every"), 4):
+            self.telegraph("quake", None, 2, "Bonequake on everyone: brace, heal ahead")
+            return True
+        if self.every(self.v("every"), 2):
+            t = tank_of(self.engine) or self.pick()
+            if t:
+                n = self.stack_on(t, "enc_gy_poison", "Graveyard Poison", self.v("cap"), 8, power=self.v("poison"),
+                                  school="nature", dispel="poison")
+                warn(self.engine, "gypoison", f"Graveyard Poison x{n} on {t.name}: cure the poison", None, t)
+        return False
+
+    def tick(self, actor):
+        if not any(self.effect(a, "enc_gy_poison") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "gypoison")
+
+    def hint(self, out):
+        for a in self.allies():
+            e = self.effect(a, "enc_gy_poison")
+            if e is not None and getattr(e, "_stacks", 1) >= 2:
+                out["dispel"].append((a, "poison"))
+        if self.telegraphed("quake"):
+            out["defend"] += self.allies()
+
+
+@boss("Azshir the Sleepless")
+class AzshirSleepless(Encounter):
+    OWNS = ("Terrify", "Siphon Soul")
+    NORMAL = {"every": 5, "fear": 1, "count": 1, "siphon": 0}
+    HEROIC = {"every": 6, "fear": 1, "count": 2, "siphon": 0.08, "siphon_every": 6, "kit_damage": 0.75}
+
+    def boss_turn(self):
+        if self.gathered():
+            amt = int(self.boss.max_health * self.v("siphon"))
+            self.boss.heal(amt)
+            self.hit_all(0.1, "shadow")
+            self.say(f"{self.boss.name}'s Siphon Soul drags the life out of the party (+{amt}).")
+            unwarn(self.engine, "siphon")
+            return True
+        if self.v("siphon") and not self.casting() and self.every(self.v("siphon_every"), 4):
+            self.gather("Siphon Soul", window=2)
+            warn(self.engine, "siphon", "Siphon Soul: interrupt it", 2)
+            return True
+        if self.every(self.v("every"), 2):
+            for t in _some(self, self.v("count")):
+                self.effect_on(t, "enc_terrify", "Terrified", self.v("fear"), is_stun=True, dispel="magic")
+            warn(self.engine, "terrify", "Terrified: a magic dispel frees them", self.v("fear"))
+            self.say(f"{self.boss.name} screams, and terror takes hold.")
+            return True
+        return False
+
+    def tick(self, actor):
+        if not self.casting():
+            unwarn(self.engine, "siphon")
+        if not any(self.effect(a, "enc_terrify") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "terrify")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+        for a in getattr(self.engine, "allies", []):
+            if self.effect(a, "enc_terrify"):
+                out["dispel"].append((a, "magic"))
+
+
+@boss("The Fallen Champion")
+class FallenChampion(Encounter):
+    OWNS = ("Shield of the Tomb", "Executioner's Swing")
+    NORMAL = {"every": 5, "turns": 2, "swing": 0}
+    HEROIC = {"every": 4, "turns": 2, "swing": 0.8, "swing_every": 4}
+
+    def start(self):
+        self.shield = 0
+
+    def boss_turn(self):
+        due = self.tele_due("swing")
+        if due:
+            t = due["target"]
+            if t.is_alive() and t in self.allies():
+                dealt = self.hit(t, self.set_damage(self.v("swing")) // (2 if braced(t) else 1))
+                self.say(f"The Executioner's Swing falls on {t.name} for {dealt}!")
+            return True
+        if self.shield:
+            self.shield -= 1
+            if not self.shield:
+                self._strip(self.boss, "enc_tomb_shield")
+                unwarn(self.engine, "tomb")
+        if self.v("swing") and not self.telegraphed("swing") and self.every(self.v("swing_every"), 3):
+            pool = self.allies()
+            if pool:
+                t = min(pool, key=lambda a: a.current_health / max(1, a.health))
+                self.telegraph("swing", t, 1, f"Executioner's Swing at {t.name}: top them up or shield them")
+        if not self.shield and self.every(self.v("every"), 2):
+            self.shield = self.v("turns")
+            self.effect_on(self.boss, "enc_tomb_shield", "Shield of the Tomb", 99, kind="buff",
+                           stat_mods={"physical_damage_taken_pct": -80})
+            warn(self.engine, "tomb", "Shield of the Tomb: weapons barely scratch him, spells burn", self.shield)
+            self.say(f"{self.boss.name} raises the Shield of the Tomb. Steel won't touch him; spells will.")
+            return True
+        return False
+
+    def hint(self, out):
+        s = self.telegraphed("swing")
+        if s:
+            out["defend"].append(s["target"])
+
+
+@boss("Bloodmage Thalnos")
+class BloodmageThalnos(Encounter):
+    OWNS = ("Blood Curse", "Flame Nova", "The Blood Boils")
+    NORMAL = {"curse_every": 4, "curse": 0.03, "nova": 0.2, "nova_every": 4, "boil": 0.03}
+    HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.45, "nova_every": 3, "boil": 0.06}
+
+    def start(self):
+        self.boil = 0
+
+    def boss_turn(self):
+        if self.gathered():
+            self.hit_all(self.v("nova"), "fire")
+            self.say(f"{self.boss.name}'s Flame Nova engulfs the party!")
+            unwarn(self.engine, "nova")
+            return True
+        if self.crossed(0.6, "p2"):
+            self.phase = 2
+            self.say(f"{self.boss.name}'s hands catch fire.")
+        if self.crossed(0.25, "p3"):
+            self.phase = 3
+            self.say(f"\"The blood boils!\" Every one of you starts to burn from the inside.")
+        if self.phase == 3:
+            self.boil += 1
+            self.hit_all(self.v("boil") * min(self.boil, 5), "fire")
+            warn(self.engine, "boil", f"The Blood Boils: hotter every turn ({self.boil})")
+        if self.phase == 2 and not self.casting() and self.every(self.v("nova_every"), 1):
+            self.gather("Flame Nova", window=2)
+            warn(self.engine, "nova", "Flame Nova: interrupt it", 2)
+            return True
+        if self.every(self.v("curse_every"), 2):
+            pool = self.allies()
+            for t in random.sample(pool, min(2, len(pool))):
+                self.stack_on(t, "enc_blood_curse", "Blood Curse", 3, 6, power=self.v("curse"), school="shadow",
+                              dispel="curse")
+            warn(self.engine, "bcurse", "Blood Curse: remove the curse")
+            return True
+        return False
+
+    def tick(self, actor):
+        if not self.casting():
+            unwarn(self.engine, "nova")
+        if not any(self.effect(a, "enc_blood_curse") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "bcurse")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+        for a in self.allies():
+            if self.effect(a, "enc_blood_curse"):
+                out["dispel"].append((a, "curse"))
+
+
+# ====================================================================== LIBRARY
+@rule("Scarlet Monastery: Library")
+class Heresy(BossRule):
+    NORMAL = {"every": 5, "brand": 0.25, "turns": 4}
+    HEROIC = {"every": 5, "brand": 0.3, "turns": 4}
+
+    def boss_turn(self):
+        if self.every(self.v("every"), 2) and not any(self.effect(a, "enc_heresy") for a in self.allies()):
+            t = self.pick()
+            if t:
+                self.effect_on(t, "enc_heresy", "Branded a Heretic", self.v("turns"),
+                               stat_mods={"damage_taken_pct": self.v("brand")}, dispel="magic")
+                warn(self.engine, "heresy", f"{t.name} branded a Heretic: dispel the magic", self.v("turns"), t)
+                self.say(f"The Inquisition brands {t.name} a heretic. The whole room hits them harder.")
+                b = next((s for s in self.engine._encounters if isinstance(s, InquisitorVellanRook)), None)
+                if b is not None and b.v("burn"):
+                    dealt = self.hit(t, self.set_damage(b.v("burn")), "holy")
+                    self.say(f"\"Burn the heretic!\" ({dealt})")
+        return False
+
+    def tick(self, actor):
+        if not any(self.effect(a, "enc_heresy") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "heresy")
+
+    def hint(self, out):
+        for a in self.allies():
+            if self.effect(a, "enc_heresy"):
+                out["dispel"].append((a, "magic"))
+
+
+@boss("Inquisitor Vellan Rook")
+class InquisitorVellanRook(Encounter):
+    OWNS = ("Consecrated Floor", "Burn the Heretic")
+    NORMAL = {"every": 4, "floor": 0.06, "burn": 0}
+    HEROIC = {"every": 4, "floor": 0.09, "burn": 0.2}
+
+    def boss_turn(self):
+        if self.tele_due("floor"):
+            from combat import rows
+            for a in [a for a in self.allies() if rows.row_of(a) == "front"]:
+                self.effect_on(a, "enc_consecrated", "Consecrated Floor", 2, kind="dot",
+                               potency=self.set_damage(self.v("floor")), school="holy")
+            self.say("The front row's floor flares white: Consecrated Floor.")
+            return True
+        if not self.telegraphed("floor") and self.every(self.v("every"), 2):
+            self.telegraph("floor", None, 1, "Consecrated Floor under the front row: shields and heals")
+        return False
+
+
+@boss("Houndmaster Loksey")
+class HoundmasterLoksey(Encounter):
+    OWNS = ("Set the Dogs", "Let Them Feed")
+    NORMAL = {"every": 5, "per": 0}
+    HEROIC = {"every": 4, "per": 15}
+
+    def start(self):
+        self.prey = None
+
+    def boss_turn(self):
+        hounds = self.kit_adds("Scarlet Tracking Hound")
+        if hounds and self.every(self.v("every"), 2):
+            t = _not_tank(self)
+            if t:
+                self.prey = t
+                for h in hounds:
+                    self.fixate(h, t)
+                warn(self.engine, "dogs", f"The hounds are on {t.name}: taunt them off", None, t)
+                self.say(f"\"Set the dogs on {t.name}!\"")
+                return True
+        return False
+
+    def tick(self, actor):
+        hounds = self.kit_adds("Scarlet Tracking Hound")
+        if not hounds:
+            self.prey = None
+            unwarn(self.engine, "dogs")
+        n = len(hounds) if self.v("per") else 0
+        if n and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_feed", "Let Them Feed", 99, stat_mods={"damage_dealt_pct": n * self.v("per")},
+                           kind="buff")
+        elif self.effect(self.boss, "enc_feed"):
+            self._strip(self.boss, "enc_feed")
+
+    def hint(self, out):
+        out["focus"] += self.kit_adds("Scarlet Tracking Hound")
+        if self.prey is not None:
+            h = self.kit_adds("Scarlet Tracking Hound")
+            if h:
+                out["taunt"] = h[0]
+
+
+@boss("Archivist Dana Mercer")
+class ArchivistDanaMercer(Encounter):
+    OWNS = ("Hush", "The Whole Stack Comes Down")
+    NORMAL = {"every": 5, "hush": 2, "stack": 0}
+    HEROIC = {"every": 4, "hush": 2, "stack": 0.45, "stack_every": 5}
+
+    def boss_turn(self):
+        if self.gathered():
+            h = healer_of(self.engine, self.allies())
+            for a in self.allies():
+                if sum(1 for ab in (getattr(a, "abilities", None) or []) if is_spell(ab)) >= 3:
+                    self.effect_on(a, "enc_hush", "Hushed", self.v("hush"), stat_mods={"silenced": 1})
+            self.say(f"\"Hush.\" {self.boss.name}'s word lands and every caster's voice is gone.")
+            unwarn(self.engine, "hush")
+            return True
+        due = self.tele_due("stack")
+        if due:
+            from combat import rows
+            self.hit_all(self.v("stack"), braced_halves=True,
+                         pool=[a for a in self.allies() if rows.row_of(a) == due["row"]])
+            self.say(f"The whole stack comes down on the {due['row']} row!")
+            return True
+        if self.v("stack") and not self.telegraphed("stack") and self.every(self.v("stack_every"), 4):
+            row = random.choice(["front", "back"])
+            self.telegraph("stack", None, 2, f"A shelf is coming down on the {row} row: brace")
+            self.__dict__["_tele"]["stack"]["row"] = row
+            return True
+        if not self.casting() and self.every(self.v("every"), 2):
+            self.gather("Hush", window=2)
+            warn(self.engine, "hush", "Hush: interrupt it or every caster is silenced", 2)
+            return True
+        return False
+
+    def tick(self, actor):
+        if not self.casting():
+            unwarn(self.engine, "hush")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+
+
+@boss("Curator Halbrecht")
+class CuratorHalbrecht(Encounter):
+    OWNS = ("Under Glass",)
+    NORMAL = {"every": 6, "turns": 2, "free": 0.06, "guard": 0}
+    HEROIC = {"every": 6, "turns": 2, "free": 0.05, "guard": -0.12, "kit_damage": 0.75}
+
+    def boss_turn(self):
+        if not self.removed and self.every(self.v("every"), 3):
+            t = _not_tank(self)
+            if t:
+                _removal(self, t, self.v("turns"), "Under Glass", "glass", self.v("free"), "is under glass")
+                self.say(f"\"Do not touch.\" {t.name} is sealed under glass.")
+                return True
+        return False
+
+    def tick(self, actor):
+        monks = self.kit_adds("Scarlet Monk") if self.v("guard") else []
+        if monks and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_gallery", "Gallery Guards", 99,
+                           stat_mods={"damage_taken_pct": max(-0.6, len(monks) * self.v("guard"))}, kind="buff")
+        elif self.effect(self.boss, "enc_gallery"):
+            self._strip(self.boss, "enc_gallery")
+
+    def hint(self, out):
+        if self.v("guard"):
+            out["focus"] += self.kit_adds("Scarlet Monk")
+
+
+@boss("Arcanist Doan")
+class ArcanistDoan(Encounter):
+    OWNS = ("Polymorph", "Silence of the Stacks", "Detonation", "Shielded by Pages")
+    NORMAL = {"every": 5, "sheep": 2, "silence_every": 4, "pages": 0.08, "boom": 0.25}
+    HEROIC = {"every": 4, "sheep": 3, "silence_every": 3, "pages": 0.12, "boom": 0.55}
+
+    def boss_turn(self):
+        held = self.gathered()
+        if held:
+            if held.get("name") == "Detonation":
+                self.hit_all(self.v("boom"), "arcane")
+                self.say(f"Detonation! Arcane fire tears through the whole party.")
+            else:
+                t = held.get("who")
+                if t is not None and t.is_alive() and t in self.allies():
+                    self.effect_on(t, "enc_sheep", "Polymorphed", self.v("sheep"), is_stun=True, dispel="magic")
+                    warn(self.engine, "sheep", f"{t.name} polymorphed: a magic dispel ends it", self.v("sheep"), t)
+                    self.say(f"{t.name} is turned into a sheep.")
+            unwarn(self.engine, "doan")
+            return True
+        if self.crossed(0.6, "p2"):
+            self.phase = 2
+        if self.crossed(0.25, "p3"):
+            self.phase = 3
+            self.effect_on(self.boss, "enc_pages", "Shielded by Pages", 99, kind="buff",
+                           absorb=int(self.boss.max_health * self.v("pages")))
+            self.say(f"Pages whirl up around {self.boss.name}. He's getting ready to detonate.")
+        if self.phase == 3 and not self.casting() and self.every(3, 1):
+            self.gather("Detonation", window=2)
+            warn(self.engine, "doan", "Detonation: interrupt it", 2)
+            return True
+        if self.phase >= 2 and self.every(self.v("silence_every"), 1):
+            for a in self.allies():
+                if sum(1 for ab in (getattr(a, "abilities", None) or []) if is_spell(ab)) >= 3:
+                    self.effect_on(a, "enc_stacks_silence", "Silence of the Stacks", 1, stat_mods={"silenced": 1})
+            self.say("Silence of the Stacks: every caster loses their voice for a turn.")
+        if self.phase == 1 and not self.casting() and self.every(self.v("every"), 2):
+            t = healer_of(self.engine, self.allies()) or self.pick()
+            if t:
+                self.gather("Polymorph", window=2, who=t)
+                warn(self.engine, "doan", f"Polymorph at {t.name}: interrupt it", 2, t)
+                return True
+        return False
+
+    def tick(self, actor):
+        if not any(self.effect(a, "enc_sheep") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "sheep")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+        for a in getattr(self.engine, "allies", []):
+            if self.effect(a, "enc_sheep"):
+                out["dispel"].append((a, "magic"))
+
+
+# ====================================================================== ARMORY
+@rule("Scarlet Monastery: Armory")
+class TheDrill(BossRule):
+    NORMAL = {"every": 4, "off": 30, "def": -0.4}
+    HEROIC = {"every": 4, "off": 35, "def": -0.4}
+
+    def start(self):
+        self.stance = None
+
+    def boss_turn(self):
+        if self.every(self.v("every"), 2):
+            self._strip(self.boss, "enc_drill")
+            self.stance = "defensive" if self.stance == "offensive" else "offensive"
+            if self.stance == "offensive":
+                self.effect_on(self.boss, "enc_drill", "Offensive Stance", 99,
+                               stat_mods={"damage_dealt_pct": self.v("off")}, kind="buff")
+                warn(self.engine, "drill", "Offensive Stance: he hits much harder, defensives up", self.v("every"))
+            else:
+                self.effect_on(self.boss, "enc_drill", "Defensive Stance", 99,
+                               stat_mods={"damage_taken_pct": self.v("def")}, kind="buff")
+                warn(self.engine, "drill", "Defensive Stance: he takes much less, hold the burst", self.v("every"))
+            self.say(f"\"Drill!\" {self.boss.name} drops into {self.stance} stance.")
+        return False
+
+    def hint(self, out):
+        if self.stance == "offensive":
+            t = tank_of(self.engine)
+            if t:
+                out["defend"].append(t)
+
+
+@boss("Sergeant Major Cole Brennan")
+class SergeantMajorBrennan(Encounter):
+    OWNS = ("On Your Feet",)
+    NORMAL = {"per": 15}
+    HEROIC = {"per": 25}
+
+    def tick(self, actor):
+        n = len(self.kit_adds("Scarlet Trainee"))
+        if n and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_drilling", "Drilling the Ranks", 99,
+                           stat_mods={"damage_dealt_pct": n * self.v("per")}, kind="buff")
+            warn(self.engine, "trainees", "Drilling the ranks: every trainee makes him hit harder")
+        elif self.effect(self.boss, "enc_drilling"):
+            self._strip(self.boss, "enc_drilling")
+            unwarn(self.engine, "trainees")
+
+    def hint(self, out):
+        out["focus"] += self.kit_adds("Scarlet Trainee")
+
+
+@boss("Quartermaster Bram Ellison")
+class QuartermasterEllison(Encounter):
+    OWNS = ("Crate Drop", "Pinned Under the Stock")
+    NORMAL = {"every": 4, "crate": 0.3, "pin": False}
+    HEROIC = {"every": 4, "crate": 0.45, "pin": True, "pin_every": 7, "free": 0.06}
+
+    def boss_turn(self):
+        due = self.tele_due("crate")
+        if due:
+            from combat import rows
+            self.hit_all(self.v("crate"), braced_halves=True,
+                         pool=[a for a in self.allies() if rows.row_of(a) == due["row"]])
+            self.say(f"Crates come down on the {due['row']} row!")
+            return True
+        if self.v("pin") and not self.removed and self.every(self.v("pin_every"), 5):
+            t = _not_tank(self)
+            if t:
+                _removal(self, t, 2, "Pinned", "pinned", self.v("free"), "is pinned under the stock")
+                return True
+        if not self.telegraphed("crate") and self.every(self.v("every"), 2):
+            row = random.choice(["front", "back"])
+            self.telegraph("crate", None, 2, f"Crate Drop on the {row} row: brace")
+            self.__dict__["_tele"]["crate"]["row"] = row
+        return False
+
+
+@boss("Smithmaster Corra Bellweather")
+class SmithmasterBellweather(Encounter):
+    OWNS = ("Temper", "Molten Slag")
+    NORMAL = {"every": 5, "turns": 2, "slag": 0, "temper": -60}
+    HEROIC = {"every": 5, "turns": 2, "slag": 0.07, "temper": -55, "kit_damage": 0.9}
+
+    def start(self):
+        self.temper = 0
+
+    def boss_turn(self):
+        if self.temper:
+            self.temper -= 1
+            if not self.temper:
+                self._strip(self.boss, "enc_temper")
+                unwarn(self.engine, "temper")
+            return False
+        if self.every(self.v("every"), 2):
+            self.temper = self.v("turns")
+            self.effect_on(self.boss, "enc_temper", "Tempered", 99, kind="buff",
+                           stat_mods={"physical_damage_taken_pct": self.v("temper")})
+            warn(self.engine, "temper", "Tempered: weapons glance off, spells bite", self.temper)
+            if self.v("slag"):
+                row = random.choice(["front", "back"])
+                from combat import rows
+                for a in [a for a in self.allies() if rows.row_of(a) == row]:
+                    self.effect_on(a, "enc_slag", "Molten Slag", 2, kind="dot", potency=self.set_damage(self.v("slag")),
+                                   school="fire")
+            self.say(f"{self.boss.name} tempers her plate in the forge. Steel won't bite her for a moment.")
+            return True
+        return False
+
+
+@boss("Master-at-Arms Dorran Pike")
+class MasterAtArmsPike(Encounter):
+    OWNS = ("Disarm", "Riposte")
+    NORMAL = {"every": 4, "weak": -50, "open": 0.2, "riposte": 0}
+    HEROIC = {"every": 4, "weak": -50, "open": 0.3, "riposte": 0.15}
+
+    def boss_turn(self):
+        due = self.tele_due("disarm")
+        if due:
+            t = due["target"]
+            if t.is_alive() and t in self.allies():
+                if braced(t):
+                    self.say(f"{t.name} keeps hold of their weapon.")
+                else:
+                    self.effect_on(t, "enc_disarmed", "Disarmed", 2,
+                                   stat_mods={"damage_dealt_pct": self.v("weak"), "damage_taken_pct": self.v("open")})
+                    warn(self.engine, "disarmed", f"{t.name} disarmed", 2, t)
+                    self.say(f"{self.boss.name} strips {t.name}'s weapon away!")
+            return True
+        if not self.telegraphed("disarm") and self.every(self.v("every"), 2):
+            t = tank_of(self.engine) or self.pick()
+            if t:
+                self.telegraph("disarm", t, 1, f"Disarm at {t.name}: brace")
+        return False
+
+    def on_ability(self, actor, ability, target, ok):
+        if not (self.v("riposte") and ok and is_offensive(ability) and not is_spell(ability)):
+            return
+        if not any(self.effect(a, "enc_disarmed") for a in getattr(self.engine, "allies", [])):
+            return
+        targets = target if isinstance(target, (list, tuple)) else [target]
+        if self.boss in targets:
+            self.hit(actor, self.set_damage(self.v("riposte")))
+
+    def hint(self, out):
+        s = self.telegraphed("disarm")
+        if s:
+            out["defend"].append(s["target"])
+
+
+@boss("Herod")
+class Herod(Encounter):
+    OWNS = ("Rushing Charge", "Whirlwind", "Bladestorm")
+    NORMAL = {"every": 4, "charge": 0.3, "whirl": 0.15, "whirl_every": 3, "storm": 35}
+    HEROIC = {"every": 4, "charge": 0.65, "whirl": 0.35, "whirl_every": 3, "storm": 50}
+
+    def boss_turn(self):
+        due = self.tele_due("charge")
+        if due:
+            t = due["target"]
+            if t.is_alive() and t in self.allies():
+                dealt = self.hit(t, self.set_damage(self.v("charge")) // (2 if braced(t) else 1))
+                self.say(f"{self.boss.name}'s Rushing Charge slams into {t.name} for {dealt}!")
+            return True
+        if self.crossed(0.6, "p2"):
+            self.phase = 2
+            self.say(f"\"Ah, I've been waiting for a real challenge!\" {self.boss.name} starts to whirl.")
+        if self.crossed(0.25, "p3"):
+            self.phase = 3
+            self.effect_on(self.boss, "enc_bladestorm", "Bladestorm", 99, stat_mods={"damage_dealt_pct": self.v("storm")},
+                           kind="buff")
+            warn(self.engine, "bladestorm", "Bladestorm: brace and burn him down", None, tank_of(self.engine))
+        if self.phase >= 2 and self.every(self.v("whirl_every"), 1):
+            from combat import rows
+            self.hit_all(self.v("whirl"), pool=[a for a in self.allies() if rows.row_of(a) == "front"])
+            self.say("Whirlwind! Steel through the whole front row.")
+            return True
+        if not self.telegraphed("charge") and self.every(self.v("every"), 2):
+            t = _not_tank(self)
+            if t:
+                self.telegraph("charge", t, 1, f"Rushing Charge at {t.name}: shield them")
+        return False
+
+    def hint(self, out):
+        s = self.telegraphed("charge")
+        if s:
+            out["defend"].append(s["target"])
+        if self.phase == 3:
+            t = tank_of(self.engine)
+            if t:
+                out["defend"].append(t)
+
+
+# ====================================================================== CATHEDRAL
+@rule("Scarlet Monastery: Cathedral")
+class TheFaithful(BossRule):
+    SKIP = ("High Inquisitor Whitemane",)        # she's the healer of the cathedral; a chaplain on top is too much
+    NORMAL = {"hp": 0.04, "heal": 0.015}
+    HEROIC = {"hp": 0.05, "heal": 0.025}
+
+    def start(self):
+        if not self.active:
+            return
+        got = self.summon("Scarlet Chaplain", 1, role="chaplain", hp=self.v("hp"), damage=0.3, row="front")
+        if got:
+            warn(self.engine, "chaplain", "A Scarlet Chaplain heals the boss every turn: kill him")
+            self.say(f"A Scarlet Chaplain stands at {self.boss.name}'s side, praying. Kill him first.")
+
+    def tick(self, actor):
+        if actor is self.boss and self.boss.is_alive() and self.adds("chaplain"):
+            self.boss.heal(int(self.boss.max_health * self.v("heal")))
+        if not self.adds("chaplain"):
+            unwarn(self.engine, "chaplain")
+
+    def hint(self, out):
+        out["focus"] += self.adds("chaplain")
+
+
+@boss("Brother Garrick Thorne")
+class BrotherGarrickThorne(Encounter):
+    OWNS = ("Entangling Roots", "Bramble Eruption")
+    NORMAL = {"every": 5, "turns": 1, "count": 1, "bramble": 0}
+    HEROIC = {"every": 5, "turns": 1, "count": 2, "bramble": 0.2, "kit_damage": 0.6}
+
+    def boss_turn(self):
+        if self.every(self.v("every"), 2):
+            picked = _some(self, self.v("count"))
+            for t in picked:
+                self.effect_on(t, "enc_roots_sm", "Entangling Roots", self.v("turns"), is_stun=True, dispel="magic")
+            if self.v("bramble") and picked:
+                from combat import rows
+                row = rows.row_of(picked[0])
+                self.hit_all(self.v("bramble"), "nature", pool=[a for a in self.allies() if rows.row_of(a) == row])
+            warn(self.engine, "roots", "Entangling Roots: a magic dispel frees them", self.v("turns"))
+            self.say("Roots burst out of the cathedral garden.")
+            return True
+        return False
+
+    def tick(self, actor):
+        if not any(self.effect(a, "enc_roots_sm") for a in getattr(self.engine, "allies", [])):
+            unwarn(self.engine, "roots")
+
+    def hint(self, out):
+        for a in getattr(self.engine, "allies", []):
+            if self.effect(a, "enc_roots_sm"):
+                out["dispel"].append((a, "magic"))
+
+
+@boss("Captain Elric Stane")
+class CaptainElricStane(Encounter):
+    OWNS = ("Shield Wall", "Hold the Line")
+    NORMAL = {"every": 6, "turns": 2, "wall": -0.6, "share": 0}
+    HEROIC = {"every": 5, "turns": 3, "wall": -0.8, "share": -0.15}
+
+    def start(self):
+        self.wall = 0
+
+    def boss_turn(self):
+        if self.wall:
+            self.wall -= 1
+            if not self.wall:
+                self._strip(self.boss, "enc_shield_wall")
+                unwarn(self.engine, "wall")
+            return False
+        if self.every(self.v("every"), 3):
+            self.wall = self.v("turns")
+            self.effect_on(self.boss, "enc_shield_wall", "Shield Wall", 99, stat_mods={"damage_taken_pct": self.v("wall")},
+                           kind="buff")
+            warn(self.engine, "wall", "Shield Wall: he takes almost nothing, hold your cooldowns", self.wall)
+            self.say(f"{self.boss.name} sets his Shield Wall. Save your best for when it drops.")
+            return True
+        return False
+
+    def tick(self, actor):
+        c = self.kit_adds("Scarlet Centurion") if self.v("share") else []
+        if c and self.boss.is_alive():
+            self.effect_on(self.boss, "enc_hold_line", "Hold the Line", 99,
+                           stat_mods={"damage_taken_pct": max(-0.5, len(c) * self.v("share"))}, kind="buff")
+        elif self.effect(self.boss, "enc_hold_line"):
+            self._strip(self.boss, "enc_hold_line")
+
+    def hint(self, out):
+        if self.wall:
+            out["hold"] = "burst"
+        if self.v("share"):
+            out["focus"] += self.kit_adds("Scarlet Centurion")
+
+
+@boss("High Inquisitor Aldric")
+class HighInquisitorAldric(Encounter):
+    OWNS = ("Grave Grip", "Curse of Blood")
+    NORMAL = {"every": 6, "turns": 2, "free": 0.06, "curse": 0}
+    HEROIC = {"every": 6, "turns": 2, "free": 0.07, "curse": 0.03, "kit_damage": 0.7}
+
+    def boss_turn(self):
+        if not self.removed and self.every(self.v("every"), 3):
+            t = _not_tank(self)
+            if t:
+                _removal(self, t, self.v("turns"), "Grave Grip", "grip", self.v("free"), "is dragged into the grave",
+                         dot=self.set_damage(0.04), school="shadow")
+                if self.v("curse"):
+                    for a in self.allies():
+                        self.effect_on(a, "enc_curse_blood", "Curse of Blood", 5, kind="dot",
+                                       potency=self.set_damage(self.v("curse")), school="shadow", dispel="curse")
+                self.say(f"A cold hand closes on {t.name} and drags them half into the grave.")
+                return True
+        return False
+
+    def hint(self, out):
+        for a in self.allies():
+            if self.effect(a, "enc_curse_blood"):
+                out["dispel"].append((a, "curse"))
+
+
+@boss("Brother Corwin Ashe")
+class BrotherCorwinAshe(Encounter):
+    OWNS = ("Sermon of the Nave", "Shield of Faith")
+    NORMAL = {"every": 5, "sermon": 0.15, "shield": 0, "kit_damage": 0.9}
+    HEROIC = {"every": 4, "sermon": 0.45, "shield": 0.1}
+
+    def boss_turn(self):
+        if self.gathered():
+            self.hit_all(self.v("sermon"), "holy")
+            self.say(f"{self.boss.name}'s Sermon of the Nave scours the whole party.")
+            unwarn(self.engine, "sermon")
+            return True
+        if not self.casting() and self.every(self.v("every"), 2):
+            self.gather("Sermon of the Nave", window=2)
+            if self.v("shield"):
+                self.effect_on(self.boss, "enc_faith", "Shield of Faith", 3, kind="buff",
+                               absorb=int(self.boss.max_health * self.v("shield")))
+            warn(self.engine, "sermon", "Sermon of the Nave: interrupt it", 2)
+            return True
+        return False
+
+    def tick(self, actor):
+        if not self.casting():
+            unwarn(self.engine, "sermon")
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+
+
+@boss("Scarlet Commander Mograine")
+class ScarletCommanderMograine(Encounter):
+    OWNS = ("Divine Shield", "Consecration")
+    NORMAL = {"cons": 0.06, "cons_every": 4}
+    HEROIC = {"cons": 0.13, "cons_every": 3}
+
+    def start(self):
+        self.bubble = 0
+
+    def boss_turn(self):
+        if self.bubble:
+            self.bubble -= 1
+            if not self.bubble:
+                self._strip(self.boss, "enc_divine_shield")
+                unwarn(self.engine, "bubble")
+        if self.crossed(0.5, "bubble"):
+            self.bubble = 2
+            self.effect_on(self.boss, "enc_divine_shield", "Divine Shield", 99, stat_mods={"damage_taken_pct": -1.0},
+                           kind="buff")
+            warn(self.engine, "bubble", "Divine Shield: he takes nothing, hold your cooldowns", 2)
+            self.say(f"{self.boss.name} wraps himself in a Divine Shield.")
+            return True
+        if self.every(self.v("cons_every"), 2):
+            from combat import rows
+            for a in [a for a in self.allies() if rows.row_of(a) == "front"]:
+                self.effect_on(a, "enc_consecration", "Consecration", 2, kind="dot",
+                               potency=self.set_damage(self.v("cons")), school="holy")
+            self.say("Consecration burns under the front row.")
+        return False
+
+    def hint(self, out):
+        if self.bubble:
+            out["hold"] = "burst"
+
+
+@boss("High Inquisitor Whitemane")
+class HighInquisitorWhitemane(Encounter):
+    OWNS = ("Deep Sleep", "Arise, My Champion", "Scarlet Resurrection")
+    NORMAL = {"every": 5, "sleep": 1, "count": 2, "champ_hp": 0.25, "res": 0.15, "kit_damage": 0.85}
+    HEROIC = {"every": 5, "sleep": 1, "count": 5, "champ_hp": 0.3, "res": 0.2, "kit_damage": 0.75}
+
+    def boss_turn(self):
+        held = self.gathered()
+        if held:
+            if held.get("name") == "Scarlet Resurrection":
+                amt = int(self.boss.max_health * self.v("res"))
+                self.boss.heal(amt)
+                self.say(f"Scarlet Resurrection! {self.boss.name} rises again (+{amt}).")
+            else:
+                for a in _some(self, self.v("count")):
+                    self.effect_on(a, "enc_deep_sleep", "Deep Sleep", self.v("sleep"), is_stun=True, dispel="magic")
+                self.say(f"{self.boss.name}'s Deep Sleep takes hold.")
+            unwarn(self.engine, "wm")
+            return True
+        if self.crossed(0.5, "champ"):
+            self.phase = 2
+            mo = next((e for e in self.engine.enemies if e.name == "Scarlet Commander Mograine"), None)
+            if mo is not None and not mo.is_alive():
+                mo.current_health = int(mo.max_health * self.v("champ_hp"))
+                self.say(f"\"Arise, my champion!\" {mo.name} gets back up.")
+            elif mo is None:
+                self.summon("Scarlet Commander Mograine", 1, role="champion", hp=self.v("champ_hp"), damage=0.7,
+                            row="front")
+                self.say(f"\"Arise, my champion!\" Her commander stands at her side.")
+            warn(self.engine, "champ", "Her champion fights beside her")
+            return True
+        if self.crossed(0.25, "p3"):
+            self.phase = 3
+        if self.phase == 3 and not self.casting() and self.every(4, 1):
+            self.gather("Scarlet Resurrection", window=2)
+            warn(self.engine, "wm", "Scarlet Resurrection: interrupt it", 2)
+            return True
+        if self.phase < 3 and not self.casting() and self.every(self.v("every"), 2):
+            self.gather("Deep Sleep", window=2)
+            warn(self.engine, "wm", "Deep Sleep: interrupt it or the whole party sleeps", 2)
+            return True
+        return False
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+        out["focus"] += self.adds("champion")

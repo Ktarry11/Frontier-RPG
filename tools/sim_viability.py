@@ -580,6 +580,10 @@ def fight(chars, roles, enemies):
                     if hint.get("hold") == "spells":
                         from combat.encounters.base import is_spell as _is_spell
                         attacks = [a for a in attacks if not _is_spell(a)]
+                    if hint.get("hold") == "fire":
+                        # the Mother Vein's firedamp: no fire while the gas is up
+                        from combat.encounters.batch3_north import is_fire as _is_fire
+                        attacks = [a for a in attacks if not _is_fire(a)]
                 if not foes:
                     break
                 live = {getattr(fx, "effect_id", None) for fx in foes[0]._effects()} if hasattr(foes[0], "_effects") else set()

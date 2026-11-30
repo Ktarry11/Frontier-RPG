@@ -245,7 +245,8 @@ class Encounter:
     def kit_adds(self, *names):
         """Living enemies the boss's OWN kit summoned (its "Lads, Over Here", "Call the Shamans"), by creature name.
         A script that hangs a mechanic on these doesn't summon a second set of its own."""
-        return [e for e in self.engine.living_enemies() if e is not self.boss and getattr(e, "name", None) in names]
+        return [e for e in self.engine.living_enemies() if e is not self.boss and getattr(e, "name", None) in names
+                and getattr(e, "_enc_owner", None) is None]          # a script's own summon isn't the kit's
 
     def adds(self, role=None):
         return [e for e in self.engine.living_enemies()
@@ -285,7 +286,7 @@ class Encounter:
         """Start a cast the party can see coming (foresight shows it). With interruptible, any stun, silence or kick
         breaks it (combat/windup.py). Land it with gathered() on a later boss turn."""
         self.boss._windup = dict(data, name=name, window=int(window), kind="windup" if interruptible else "cast",
-                                 script=True)
+                                 script=True, owner=id(self))
         how = "Interrupt it!" if interruptible else "Get ready!"
         self.say(f"{self.boss.name} begins {name}! {how}")
 
@@ -294,6 +295,8 @@ class Encounter:
         or the party's window hasn't passed yet (the boss fights on meanwhile)."""
         held = getattr(self.boss, "_windup", None)
         if not held or not held.get("script"):
+            return None
+        if held.get("owner", id(self)) != id(self):         # another script's cast (a rule and a boss both gathering)
             return None
         if held.get("window", 0) > 0:
             return None
