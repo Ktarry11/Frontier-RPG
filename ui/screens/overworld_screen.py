@@ -323,12 +323,14 @@ class OverworldScreen(BaseScreen):
             # feedback looks like a bug rather than "not applicable to you".
             if event.key == pygame.K_g:
                 target_char = self.state_manager.player
-                if target_char.char_class in ("Hunter", "Warlock"):
-                    self.state_manager.states[GameState.PET].character = target_char
-                    self.state_manager.transition_to(GameState.PET)
-                elif target_char.char_class == "Shaman":
-                    self.state_manager.states[GameState.TOTEM].character = target_char
-                    self.state_manager.transition_to(GameState.TOTEM)
+                # The same question the character sheet's Pets/Totems button asks: every class with pets, not the
+                # two this used to list (eleven more had pets authored and were told they couldn't summon).
+                from ui.screens.character_sheet_screen import CharacterSheetScreen
+                state = CharacterSheetScreen._companion_state(target_char)
+                if state is not None:
+                    self.state_manager.states[state].character = target_char
+                    self.state_manager.states[state].return_state = GameState.OVERWORLD
+                    self.state_manager.transition_to(state)
                 else:
                     self._notify(f"{target_char.char_class}s cannot summon pets or totems.", (240, 140, 140))
                 return

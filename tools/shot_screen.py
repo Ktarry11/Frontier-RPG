@@ -243,6 +243,14 @@ def main():
         sm.current_zone = None
         scr = CombatScreen(sm)
         scr._init_combat()
+    elif which == "totem":
+        # The Shaman's loadout screen (30 Nov 2026), with a full loadout slotted.
+        from ui.screens.totem_screen import TotemScreen
+        for t in ("shaman_strength_of_earth_totem", "shaman_searing_totem", "shaman_mana_spring_totem",
+                  "shaman_windfury_totem"):
+            player.set_totem(t)
+        scr = TotemScreen(sm)
+        scr.character = player
     elif which == "skills":
         # The spellbook. Defaults high so the tabs and a full kit are on
         # screen - at level 1 there is almost nothing to look at.

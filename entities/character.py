@@ -336,6 +336,8 @@ class Character(StatusEffectMixin):
         # effect_type in combat/abilities.py). Empty dict for every
         # non-Shaman - nothing else reads this for other classes.
         self.totem_loadout = {}
+        # The totems down right now in a fight, element -> {"id", "name", "turns", "max"} (combat/totems.py).
+        self.active_totems = {}
 
         # Secondary / CoA class resources (Static, Insanity, Deathfire, ...).
         # Rage/Energy/Mana/Health have dedicated attributes for historical
@@ -4633,6 +4635,8 @@ class Character(StatusEffectMixin):
             "current_rage": self.current_rage,
             "current_energy": self.current_energy,
             "hotbar": self.hotbar,
+            # The Shaman's totem loadout was never saved: Call of the Ancestors forgot its totems on every reload.
+            "totem_loadout": dict(getattr(self, "totem_loadout", {}) or {}),
             "hotbar_autofilled_ids": sorted(self.hotbar_autofilled_ids),
             "extra_slots": self.extra_slots,
             "race": self.race,
@@ -4738,6 +4742,8 @@ class Character(StatusEffectMixin):
         char.current_rage = data.get("current_rage", 0)
         char.current_energy = data.get("current_energy", 100)
         char.hotbar = data.get("hotbar", [None] * 20)
+        from combat.totems import clean_loadout
+        char.totem_loadout = clean_loadout(data.get("totem_loadout"))
         # Asher Coleman's ability_book must be rebuilt from his fixed kit
         # right after his hotbar is restored above - bug fix
         # (AttributeError: 'NoneType' object has no attribute
