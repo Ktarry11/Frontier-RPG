@@ -25,6 +25,10 @@ from combat.encounters.base import BossRule, Encounter, braced, is_interrupt, ta
 class TheSway(BossRule):
     NORMAL = {"every": 4, "turns": 2, "exposed": 0.15}  # damage_taken_pct is a fraction
     HEROIC = {"every": 3, "turns": 2, "exposed": 0.30}
+    ATLAS_NAME = 'The Sway'
+    ATLAS = (
+        ('The Sway', 'Every {v:every} boss turns the cavern swings one row out over the drop for {turns:turns}, after a 1-turn warning: that row takes {pct:exposed} more damage.'),
+    )
 
     def start(self):
         self.next_row = "front"
@@ -63,6 +67,10 @@ class ForemanCorvinAsh(Encounter):
     OWNS = ('Clear the Site',)
     NORMAL = {"bossing": 20, "clear": 0}
     HEROIC = {"bossing": 80, "clear": 1.3, "clear_every": 3, "clear_from": 1.0}
+    ATLAS = (
+        ('Bossing the Lads', 'While his lads stand, {boss} deals {pctp:bossing} more damage.', {'seen': ('Bossing the Lads',)}),
+        ('Clear the Site', 'Every {v:clear_every} turns, after a 2-turn warning, sweeps the front row for {dmg:clear} Physical damage.', {'when': 'clear'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("clear")
@@ -102,6 +110,10 @@ class OldGalewing(Encounter):
     OWNS = ('Lightning on the Bell',)
     NORMAL = {"every": 6, "bolt": 0.06, "brood": 0}       # heroic: her own fledglings drive her
     HEROIC = {"every": 4, "bolt": 0.4, "brood": 2, "per_chick": 12}
+    ATLAS = (
+        ('Lightning on the Bell', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:bolt} Nature damage to every party member.'),
+        ('Feeding the Brood', 'Each Galewing Fledgling alive increases the damage {boss} deals by {pctp:per_chick}.', {'when': 'brood'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -139,6 +151,10 @@ class AnchorWarden(Encounter):
     OWNS = ('Warding Plates',)
     NORMAL = {"every": 7, "plates": 0.08, "plated": 10, "tenders": 0}
     HEROIC = {"every": 5, "plates": 0.15, "plated": 50, "tenders": 2, "patch": 0.03}
+    ATLAS = (
+        ('Warding Plates', 'Every {v:every} turns, closes its Warding Plates: a shield of {hp:plates}, and while it holds {boss} deals {pctp:plated} more damage.'),
+        ('Anchor Tenders', 'Each Anchor Tender alive patches the plates for {hp:patch} every turn.', {'when': 'tenders', 'seen': ('Warding Plates',)}),
+    )
 
     def _plated(self):
         e = self.effect(self.boss, "enc_plates")
@@ -181,6 +197,10 @@ class BroodMotherSkarn(Encounter):
     OWNS = ('Eaten Alive',)
     NORMAL = {"every": 5, "turns": 3, "bite": 0.06, "feed": 2.0, "per_drone": 0}
     HEROIC = {"every": 3, "turns": 3, "bite": 0.65, "feed": 3.0, "per_drone": 20}   # Mother of the Brood
+    ATLAS = (
+        ('Eaten Alive', 'Every {v:every} turns, latches onto a party member and feeds for up to {turns:turns}: {dmg:bite} Physical damage each turn, healing {boss} for {v:feed} times the damage dealt.'),
+        ('Mother of the Brood', 'Each Gnawer Drone alive increases the damage {boss} deals by {pctp:per_drone}.', {'when': 'per_drone', 'seen': ('Mother of the Brood',)}),
+    )
 
     def start(self):
         self.latched, self.left = None, 0
@@ -245,6 +265,11 @@ class TheUnderjaw(Encounter):
     OWNS = ('Pull Them Under', 'Frozen Fog', 'It Lets Go of the Anchor')
     NORMAL = {"every": 7, "turns": 2, "chill": 0.02, "free": 0.05, "lets_go": 15, "fog": 0}
     HEROIC = {"every": 4, "turns": 2, "chill": 0.2, "free": 0.1, "lets_go": 40, "fog": 0.3, "fog_every": 3}
+    ATLAS = (
+        ('Pull Them Under', 'Every {v:every} turns, drags a party member over the edge: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:chill} Frost damage to them every turn while held.', {'seen': ('Pulled Under',)}),
+        ('It Lets Go of the Anchor', 'At 30% health: deals {pctp:lets_go} more damage for the rest of the fight.', {'seen': ('lets go of the anchor',)}),
+        ('Frozen Fog', 'Below 50% health, every {v:fog_every} turns: deals {dmg:fog} Frost damage to every party member.', {'when': 'fog'}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.3, "lets_go"):

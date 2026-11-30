@@ -30,6 +30,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_t
 class CorruptionSpreads(BossRule):
     NORMAL = {"every": 5, "fel": 0.035, "max": 3}
     HEROIC = {"every": 5, "fel": 0.04, "max": 3}
+    ATLAS_NAME = 'The Corruption Spreads'
+    ATLAS = (
+        ('The Corruption Spreads', 'Magic. Every {v:every} boss turns, fel corruption seeps into a party member: {dmg:fel} Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to {v:max} carriers.', {'seen': ('Fel corruption', 'fel corruption')}),
+    )
 
     def boss_turn(self):
         carriers = [a for a in self.allies() if self.effect(a, "enc_fel")]
@@ -67,6 +71,10 @@ class SatyrWarlord(Encounter):
     OWNS = ("Fel Rampage", "Warlord's Roar")
     NORMAL = {"every": 4, "turns": 2, "maul": 0.218, "roar": 0}
     HEROIC = {"every": 4, "turns": 2, "maul": 0.3, "roar": 0.25}
+    ATLAS = (
+        ('Fel Rampage', 'Every {v:every} turns, rampages for {turns:turns}: each turn hits a random party member for {dmg:maul} Physical damage. A taunt drags him back.'),
+        ("Warlord's Roar", 'Each rampage opens with a roar: every party member takes {pct:roar} more damage while it lasts.', {'when': 'roar', 'seen': ('Fel Rampage',)}),
+    )
 
     def start(self):
         self.rampage = 0
@@ -118,6 +126,10 @@ class VoidHandmaiden(Encounter):
     OWNS = ("Siphon Hope", "Veil of the Void")
     NORMAL = {"every": 4, "siphon": 0.146, "heal": 1.0, "veil": 0}
     HEROIC = {"every": 4, "siphon": 0.14, "heal": 1.0, "veil": 0.08}
+    ATLAS = (
+        ('Siphon Hope', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:siphon} Shadow damage to every party member and heals {boss} for the damage dealt.'),
+        ('Veil of the Void', 'Each Siphon Hope also veils her in a shield of {hp:veil} for 3 turns.', {'when': 'veil', 'seen': ('Siphon Hope',)}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -149,6 +161,10 @@ class DoomguardSentinel(Encounter):
     OWNS = ("Burning Ground", "Infernal Plating")
     NORMAL = {"every": 4, "burn": 0.109, "turns": 2, "plating": 0}
     HEROIC = {"every": 4, "burn": 0.12, "turns": 2, "plating": 0.12, "plated": 35}
+    ATLAS = (
+        ('Burning Ground', 'Every {v:every} turns, drives his blade into the ground under a row. 1 turn later it burns: {dmg:burn} Fire damage every turn for {turns:turns}.'),
+        ('Infernal Plating', 'Every 6 turns, plates himself in a shield of {hp:plating}. While it holds, {boss} deals {pctp:plated} more damage.', {'when': 'plating'}),
+    )
 
     def _plated(self):
         e = self.effect(self.boss, "enc_plating")
@@ -169,6 +185,7 @@ class DoomguardSentinel(Encounter):
                            absorb=int(self.boss.max_health * self.v("plating")),
                            stat_mods={"damage_dealt_pct": self.v("plated")})
             warn(self.engine, "plating", "Infernal Plating: it hits harder until you break it")
+            self._atlas("Infernal Plating")
             return True
         if not self.telegraphed("burn") and self.every(self.v("every"), 2):
             row = random.choice(["front", "back"])
@@ -189,6 +206,10 @@ class CorruptedAncient(Encounter):
     OWNS = ("Choking Roots", "Bark of Ages")
     NORMAL = {"every": 4, "turns": 2, "regrow": 0}
     HEROIC = {"every": 5, "turns": 2, "regrow": 0.02}
+    ATLAS = (
+        ('Choking Roots', 'Magic. Every {v:every} turns, roots a party member other than the tank: stunned for {turns:turns}.'),
+        ('Bark of Ages', 'While anyone is rooted, {boss} heals {hp:regrow} every turn.', {'when': 'regrow'}),
+    )
 
     def boss_turn(self):
         rooted = [a for a in self.allies() if self.effect(a, "enc_roots")] + \
@@ -221,6 +242,10 @@ class FelguardOverseer(Encounter):
     OWNS = ("Mortal Rend",)
     NORMAL = {"every": 3, "rend": 0.273, "mortal": -50, "per_treant": 0}
     HEROIC = {"every": 4, "rend": 0.4, "mortal": -50, "per_treant": 10}
+    ATLAS = (
+        ('Mortal Rend', 'Every {v:every} turns, swings at the tank 1 turn later: {dmg:rend} Physical damage and healing taken reduced by {pctp:mortal} for 3 turns. Half damage and no wound if they brace.'),
+        ('Overseeing', 'Each Corrupted Treant alive increases the damage {boss} deals by {pctp:per_treant}.', {'when': 'per_treant'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("rend")
@@ -262,6 +287,11 @@ class LordNightmare(Encounter):
     OWNS = ("Eldritch Horror", "Void Corruption", "Consuming Dread")
     NORMAL = {"horror_every": 3, "void": 0.055, "void_every": 3, "dread": 0.455, "dread_every": 3}
     HEROIC = {"horror_every": 5, "void": 0.035, "void_every": 3, "dread": 0.35, "dread_every": 3}
+    ATLAS = (
+        ('Eldritch Horror', 'Magic. Every {v:horror_every} turns, a party member other than the tank sees something in his face: stunned for 2 turns.', {'seen': ("can't move",)}),
+        ('Void Corruption', 'Below 60% health, every {v:void_every} turns: {dmg:void} Shadow damage to every party member every turn for 4 turns.'),
+        ('Consuming Dread', 'Below 25% health, every {v:dread_every} turns: a 2-turn cast. Deals {dmg:dread} Shadow damage to every party member.'),
+    )
 
     def boss_turn(self):
         if self.gathered():

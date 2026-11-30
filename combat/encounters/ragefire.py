@@ -33,6 +33,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_o
 class SearingBlade(BossRule):
     NORMAL = {"hp": 0.06, "empower": 15}
     HEROIC = {"hp": 0.05, "empower": 20}
+    ATLAS_NAME = 'The Searing Blade'
+    ATLAS = (
+        ('The Searing Blade', "A Searing Blade Invoker chants at the boss's side for the whole fight: while he lives, the boss deals {pctp:empower} more damage.", {'seen': ('Searing Chant',)}),
+    )
 
     def start(self):
         if not self.active:
@@ -60,6 +64,10 @@ class Oggleflint(Encounter):
     OWNS = ('Crushing Roar',)
     NORMAL = {"every": 5, "count": 2, "hp": 0.05, "roar": 0}
     HEROIC = {"every": 4, "count": 2, "hp": 0.04, "roar": 0.35, "roar_every": 4}
+    ATLAS = (
+        ('Warband Bellow', 'Every {v:every} turns, {v:count} Ragefire Troggs come running.', {'seen': ('Warband Bellow',)}),
+        ('Crushing Roar', 'Below 50% health, every {v:roar_every} turns: after a 2-turn warning, deals {dmg:roar} Physical damage to every party member.', {'when': 'roar'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("roar")
@@ -90,6 +98,10 @@ class Taragaman(Encounter):
     OWNS = ('Molten Hide', 'Fire Nova')
     NORMAL = {"every": 5, "turns": 2, "burn": 0.1, "nova": 0}
     HEROIC = {"every": 3, "turns": 2, "burn": 0.6, "nova": 0.6, "nova_every": 3, "nova_from": 0.8}
+    ATLAS = (
+        ('Molten Hide', 'Every {v:every} turns, his hide runs molten for {turns:turns}: anyone who hits him with a weapon takes {dmg:burn} Fire damage.'),
+        ('Fire Nova', 'Below {pct:nova_from} health, every {v:nova_every} turns: a 2-turn cast. Deals {dmg:nova} Fire damage to every party member.', {'when': 'nova'}),
+    )
 
     def start(self):
         self.hide = 0
@@ -146,6 +158,10 @@ class Jergosh(Encounter):
     OWNS = ('Dark Mending', 'Searing Chains')
     NORMAL = {"every": 5, "heal": 0.1, "chains": 0}
     HEROIC = {"every": 4, "heal": 0.25, "chains": 0.8, "chains_every": 4}
+    ATLAS = (
+        ('Dark Mending', 'Every {v:every} turns, a 2-turn cast. Heals {boss} for {hp:heal}.'),
+        ('Searing Chains', 'Every {v:chains_every} turns, wraps a party member in chains that tighten 2 turns later for {dmg:chains} Fire damage.', {'when': 'chains'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("chains")
@@ -191,6 +207,10 @@ class Bazzalan(Encounter):
     OWNS = ("Bazzalan's Curse",)
     NORMAL = {"ward": 0.015, "ward_cap": 0.12, "curse": 0}          # per shaman his kit called, per boss turn
     HEROIC = {"ward": 0.02, "ward_cap": 0.15, "curse": 0.04, "curse_every": 6, "kit_damage": 0.6}  # his own kit was a wall here before the script
+    ATLAS = (
+        ("Shaman's Ward", 'Each Ragefire Shaman alive adds a {hp:ward} shield to {boss} every turn, up to {hp:ward_cap}.', {'seen': ("Shaman's Ward",)}),
+        ("Bazzalan's Curse", 'Curse. Below 50% health, every {v:curse_every} turns: curses two party members for {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
+    )
 
     def boss_turn(self):
         if self.v("curse") and self.hp() <= 0.5 and self.every(self.v("curse_every"), 1):
@@ -231,6 +251,10 @@ class Grulgash(Encounter):
     OWNS = ('Pit-Hammer', 'Quake Slam')
     NORMAL = {"every": 5, "hammer": 0.4, "quake": 0}
     HEROIC = {"every": 3, "hammer": 1.3, "quake": 0.4}
+    ATLAS = (
+        ('Pit-Hammer', 'Every {v:every} turns, raises the hammer over the tank and brings it down 2 turns later for {dmg:hammer} Physical damage.'),
+        ('Quake Slam', 'When the hammer lands, the floor quakes under everyone else for {dmg:quake} Physical damage.', {'when': 'quake', 'seen': ('floor quakes',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("hammer")
@@ -265,6 +289,10 @@ class ZhurraBloodhex(Encounter):
     OWNS = ('Hex of Weakness', 'Blood Mending')
     NORMAL = {"mend": 0.015, "hex": 0}                              # per digger her kit called, per boss turn
     HEROIC = {"mend": 0.015, "hex": -50, "hex_every": 6}
+    ATLAS = (
+        ('Blood Mending', 'Each Ragefire Digger alive heals {boss} for {hp:mend} every turn.'),
+        ('Hex of Weakness', 'Magic. Every {v:hex_every} turns, hexes a party member for 4 turns: their healing done is reduced by {pctp:hex}.', {'when': 'hex'}),
+    )
 
     def boss_turn(self):
         if self.v("hex") and self.every(self.v("hex_every"), 2):
@@ -281,6 +309,7 @@ class ZhurraBloodhex(Encounter):
         diggers = self.kit_adds("Ragefire Digger")
         if actor is self.boss and self.boss.is_alive() and diggers:
             self.boss.heal(int(self.boss.max_health * self.v("mend") * len(diggers)))
+            self._atlas("Blood Mending")
             warn(self.engine, "digger", "Blood Mending feeds on the diggers: kill them")
         elif not diggers:
             unwarn(self.engine, "digger")
@@ -299,6 +328,10 @@ class Cinderfang(Encounter):
     OWNS = ('Ember Frenzy', 'Pyroclasm')
     NORMAL = {"every": 6, "turns": 2, "frenzy": 25, "pyro": 0}
     HEROIC = {"every": 5, "turns": 2, "frenzy": 25, "pyro": 0.12, "pyro_every": 5, "kit_damage": 0.8}
+    ATLAS = (
+        ('Ember Frenzy', 'Every {v:every} turns, works into a frenzy for {turns:turns}: deals {pctp:frenzy} more damage.'),
+        ('Pyroclasm', 'Below 50% health, every {v:pyro_every} turns: deals {dmg:pyro} Fire damage to every party member.', {'when': 'pyro'}),
+    )
 
     def start(self):
         self.frenzy = 0

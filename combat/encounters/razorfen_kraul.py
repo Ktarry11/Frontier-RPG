@@ -37,6 +37,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_i
 class TheTotems(BossRule):
     NORMAL = {"hp": 0.06, "ward": 0.12, "every": 3}
     HEROIC = {"hp": 0.06, "ward": 0.1, "every": 3}
+    ATLAS_NAME = 'The Totems'
+    ATLAS = (
+        ('The Totems', 'A Razorfen Totemic plants a spirit totem beside the boss. While it lives, the boss carries a Spirit Ward of {hp:ward}, refilled every {v:every} turns.', {'seen': ('Spirit Ward',)}),
+    )
 
     def start(self):
         if self.active:
@@ -73,6 +77,10 @@ class Roogug(Encounter):
     OWNS = ("Roogug's Fury", "Rend Flesh")
     NORMAL = {"per": 8, "cap": 8, "rend": 0}
     HEROIC = {"per": 12, "cap": 8, "rend": 0.06}
+    ATLAS = (
+        ("Roogug's Fury", 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt knocks it out of him.'),
+        ('Rend Flesh', 'Every 4 turns, tears into the tank: {dmg:rend} Physical damage every turn for 5 turns.', {'when': 'rend'}),
+    )
 
     def start(self):
         self.fury = 0
@@ -88,6 +96,7 @@ class Roogug(Encounter):
             t = tank_of(self.engine)
             if t:
                 self.effect_on(t, "enc_rend", "Rend Flesh", 5, kind="dot", potency=self.set_damage(self.v("rend")))
+                self._atlas("Rend Flesh")
         return False
 
     def on_ability(self, actor, ability, target, ok):
@@ -107,6 +116,9 @@ class BlindHunter(Encounter):
     OWNS = ("Hunter's Mark", "Serrated Arrow")
     NORMAL = {"every": 4, "marks": 1, "arrow": 0.109}
     HEROIC = {"every": 4, "marks": 2, "arrow": 0.14}
+    ATLAS = (
+        ("Hunter's Mark", 'Magic. Every {v:every} turns, marks {v:marks} party member(s). Every turn a mark stays, a Serrated Arrow follows it for {dmg:arrow} Physical damage.', {'seen': ("Hunter's Mark", 'Serrated Arrow')}),
+    )
 
     def boss_turn(self):
         marked = [a for a in self.allies() if self.effect(a, "enc_mark")]
@@ -137,6 +149,10 @@ class AggemThorncurse(Encounter):
     OWNS = ("Thorn Curse",)
     NORMAL = {"every": 4, "curse": 0.046, "cap": 3, "per_boar": 0}
     HEROIC = {"every": 4, "curse": 0.035, "cap": 3, "per_boar": 10}
+    ATLAS = (
+        ('Thorn Curse', 'Curse. Every {v:every} turns, curses two party members: {dmg:curse} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 6 turns.'),
+        ('Boar Spirits', 'Each Kraul Bristleboar alive increases the damage {boss} deals by {pctp:per_boar}.', {'when': 'per_boar'}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -172,6 +188,10 @@ class DeathSpeakerJargba(Encounter):
     OWNS = ("Dominate Mind",)
     NORMAL = {"every": 4, "turns": 2, "betray": 0}
     HEROIC = {"every": 4, "turns": 2, "betray": 0.2}
+    ATLAS = (
+        ('Dominate Mind', 'Every {v:every} turns, a 2-turn cast. Takes a party member out of the fight for {turns:turns}.'),
+        ('Turned Ally', 'While dominated, they turn on another party member every turn for {dmg:betray} Physical damage.', {'when': 'betray', 'seen': ('turns on',)}),
+    )
 
     def start(self):
         self.puppet = None
@@ -212,6 +232,10 @@ class EarthcallerHalmgar(Encounter):
     OWNS = ("Earthbind",)
     NORMAL = {"every": 5, "slow": 20, "hp": 0.05, "shock": 0}
     HEROIC = {"every": 5, "slow": 20, "hp": 0.05, "shock": 0.35}
+    ATLAS = (
+        ('Earthbind', "Every {v:every} turns, a Razorfen Geomancer holds an Earthbind: every party member's haste is reduced by {v:slow} while it stands.", {'seen': ('Earthbind',)}),
+        ('Earthshock', 'When the Earthbind breaks, sends an Earthshock into the healer for {dmg:shock} Nature damage.', {'when': 'shock'}),
+    )
 
     def boss_turn(self):
         if not self.adds("totem") and self.every(self.v("every"), 2):
@@ -244,6 +268,10 @@ class ThornjawGorger(Encounter):
     OWNS = ("Thorn-Hide", "Gorging Bite")
     NORMAL = {"every": 4, "turns": 2, "thorns": 0.146, "gorge": 0}
     HEROIC = {"every": 4, "turns": 2, "thorns": 0.2, "gorge": 0.04}
+    ATLAS = (
+        ('Thorn-Hide', 'Every {v:every} turns, thorns bristle from his hide for {turns:turns}: anyone who hits him with a weapon takes {dmg:thorns} Physical damage.'),
+        ('Gorging Bite', 'Every 3 turns, gorges on the tank for {dmg:0.2} Physical damage and heals for {hp:gorge}.', {'when': 'gorge', 'seen': ('gorges on',)}),
+    )
 
     def start(self):
         self.hide = 0
@@ -287,6 +315,10 @@ class OverlordRamtusk(Encounter):
     OWNS = ("Trampling Charge", "War Cry")
     NORMAL = {"every": 4, "charge": 0.455, "cry": 0}
     HEROIC = {"every": 4, "charge": 0.35, "cry": 8}
+    ATLAS = (
+        ('Trampling Charge', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:charge} Physical damage to the back row.'),
+        ('War Cry', 'Each charge increases the damage {boss} deals by {pctp:cry} for the rest of the fight.', {'when': 'cry'}),
+    )
 
     def start(self):
         self.cries = 0
@@ -319,6 +351,10 @@ class AgathelosRaging(Encounter):
     OWNS = ("Raging Charge", "Savage Roar")
     NORMAL = {"every": 3, "gore": 0.546, "roar": 0}
     HEROIC = {"every": 4, "gore": 0.65, "roar": 0.2}
+    ATLAS = (
+        ('Raging Charge', 'Every {v:every} turns, turns on a party member other than the tank and gores them 1 turn later for {dmg:gore} Physical damage.', {'seen': ('Raging Charge',)}),
+        ('Savage Roar', 'Each charge starts with a roar: {dmg:roar} Physical damage to every party member.', {'when': 'roar', 'seen': ('roars and',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("gore")
@@ -349,6 +385,11 @@ class CharlgaRazorflank(Encounter):
     OWNS = ("Chieftain's Mending", "Mighty Cursing", "Thornwrack")
     NORMAL = {"every": 4, "mend": 0.1, "curse": 0.046, "curse_every": 3, "wrack": 0.073}
     HEROIC = {"every": 4, "mend": 0.12, "curse": 0.03, "curse_every": 4, "wrack": 0.05}
+    ATLAS = (
+        ("Chieftain's Mending", 'Above 60% health, every {v:every} turns: a 2-turn cast. Heals {boss} for {hp:mend}.'),
+        ('Mighty Cursing', 'Curse. Below 60% health, every {v:curse_every} turns: {dmg:curse} Shadow damage to every party member every turn for 5 turns.', {'seen': ('Mighty Cursing',)}),
+        ('Thornwrack', 'Below 25% health: deals {dmg:wrack} Nature damage to every party member every turn.', {'seen': ('Thornwrack',)}),
+    )
 
     def boss_turn(self):
         if self.gathered():

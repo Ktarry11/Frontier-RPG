@@ -42,6 +42,10 @@ def _sleep(enc, a, turns, eid="enc_sleep", label="Asleep"):
 class TheDreaming(BossRule):
     NORMAL = {"every": 6, "turns": 2}
     HEROIC = {"every": 4, "turns": 2}
+    ATLAS_NAME = 'The Dreaming'
+    ATLAS = (
+        ('The Dreaming', 'Magic. Every {v:every} boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for {turns:turns}.', {'seen': ('drops into a dream',)}),
+    )
 
     def boss_turn(self):
         if self.due_next(self.v("every"), 4):
@@ -71,6 +75,10 @@ class LadyAnacondra(Encounter):
     OWNS = ('Drowsy Dream', 'Thrashing Storm')
     NORMAL = {"every": 5, "storm": 0}
     HEROIC = {"every": 4, "storm": 0.3}
+    ATLAS = (
+        ('Drowsy Dream', 'Every {v:every} turns, a 2-turn cast. Puts every party member to sleep for 1 turn.'),
+        ('Thrashing Storm', 'Each Drowsy Dream also deals {dmg:storm} Nature damage to every sleeper.', {'when': 'storm', 'seen': ('Drowsy Dream',)}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -103,6 +111,10 @@ class LordCobrahn(Encounter):
     OWNS = ('Serpent Form', 'Poison Cloud')
     NORMAL = {"every": 6, "turns": 3, "fang": 35, "soft": 0.3, "cloud": 0}
     HEROIC = {"every": 6, "turns": 3, "fang": 25, "soft": 0.3, "cloud": 0.025, "kit_damage": 0.9}
+    ATLAS = (
+        ('Serpent Form', 'Every {v:every} turns, twists into Serpent Form for {turns:turns}: deals {pctp:fang} more damage and takes {pct:soft} more damage from spells.'),
+        ('Poison Cloud', 'Poison. Each shift also fills the air: {dmg:cloud} Nature damage to every party member every turn for 4 turns.', {'when': 'cloud'}),
+    )
 
     def start(self):
         self.form = 0
@@ -146,6 +158,10 @@ class Kresh(Encounter):
     OWNS = ('Withdraw',)
     NORMAL = {"every": 4, "snap": 0.25, "withdraw": 0}
     HEROIC = {"every": 4, "snap": 0.55, "withdraw": 0.04, "withdraw_every": 6}
+    ATLAS = (
+        ('Snapping Jaws', 'Every {v:every} turns, smells blood on a party member and snaps 1 turn later for {dmg:snap} Physical damage.', {'seen': ('smells blood',)}),
+        ('Withdraw', 'Every {v:withdraw_every} turns, withdraws into his shell for 2 turns: takes 80% less damage and heals {hp:withdraw} each turn.', {'when': 'withdraw', 'seen': ('withdraws into his shell',)}),
+    )
 
     def start(self):
         self.shell = 0
@@ -191,6 +207,10 @@ class LordPythas(Encounter):
     OWNS = ('Thunderclap', 'Healing Touch')
     NORMAL = {"every": 5, "clap": 0.2, "touch": 0}
     HEROIC = {"every": 5, "clap": 0.3, "touch": 0.1, "touch_every": 6}
+    ATLAS = (
+        ('Thunderclap', 'Every {v:every} turns, after a 1-turn warning, deals {dmg:clap} Nature damage to the front row.'),
+        ('Healing Touch', 'Every {v:touch_every} turns, a 2-turn cast. Heals {boss} for {hp:touch}.', {'when': 'touch'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -233,6 +253,10 @@ class Skum(Encounter):
     OWNS = ('Thunder Roar', 'Lightning Nova')
     NORMAL = {"every": 5, "roar": 0.18, "nova": 0}
     HEROIC = {"every": 5, "roar": 0.3, "nova": 0.25}
+    ATLAS = (
+        ('Thunder Roar', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:roar} Nature damage to every party member.'),
+        ('Lightning Nova', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:nova} Nature damage to every party member.', {'when': 'nova'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -274,6 +298,9 @@ class LordSerpentis(Encounter):
     OWNS = ("Serpent's Gaze",)
     NORMAL = {"every": 5, "turns": 2, "gazes": 1, "stone": 2}
     HEROIC = {"every": 5, "turns": 2, "gazes": 1, "stone": 1}
+    ATLAS = (
+        ("Serpent's Gaze", "Every {v:every} turns, fixes his gaze on {v:gazes} party member for {turns:turns}. If they attack him, they're turned to stone for {turns:stone}. Magic."),
+    )
 
     def start(self):
         self.gazed = {}
@@ -318,6 +345,10 @@ class VerdanEverliving(Encounter):
     OWNS = ('Grasping Vines', 'Everliving Bark')
     NORMAL = {"regen": 0.025, "vines": 0}
     HEROIC = {"regen": 0.03, "vines": 2, "vines_every": 5}
+    ATLAS = (
+        ('Everliving Bark', 'Heals {hp:regen} every turn unless a damage-over-time effect is ticking on him.', {'seen': ('Everliving',)}),
+        ('Grasping Vines', 'Magic. Every {v:vines_every} turns, roots the healer where they stand: stunned for {turns:vines}.', {'when': 'vines'}),
+    )
 
     def _dotted(self):
         return any(getattr(e, "effect_type", None) == EffectType.DOT for e in getattr(self.boss, "active_effects", []))
@@ -338,6 +369,7 @@ class VerdanEverliving(Encounter):
                 unwarn(self.engine, "everliving")
             else:
                 self.boss.heal(int(self.boss.max_health * self.v("regen")))
+                self._atlas("Everliving Bark")
                 warn(self.engine, "everliving", "Everliving: he regrows unless a dot, bleed or burn is ticking on him")
         if not any(self.effect(a, "enc_vines") for a in getattr(self.engine, "allies", [])):
             unwarn(self.engine, "vines")
@@ -356,6 +388,11 @@ class MutanusDevourer(Encounter):
     NORMAL = {"every": 5, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False}
     HEROIC = {"every": 4, "sleep": 2, "crack": 0.25, "crack_every": 3, "devour": True, "devour_every": 6,
               "free": 0.08, "acid": 0.08}
+    ATLAS = (
+        ('Nightmare Sleep', 'Every {v:every} turns, a 2-turn cast at a party member other than the tank. Magic: asleep for {turns:sleep}.'),
+        ('Thundercrack', 'Below 40% health, every {v:crack_every} turns: deals {dmg:crack} Nature damage to every party member.'),
+        ('Devour', 'Every {v:devour_every} turns, swallows a party member other than the tank: out of the fight for 3 turns or until {boss} takes {hp:free} damage, taking {dmg:acid} Nature damage every turn inside.', {'when': 'devour'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -411,6 +448,9 @@ class OldHissfang(Encounter):
     OWNS = ('Crushing Coil',)
     NORMAL = {"every": 5, "turns": 2, "squeeze": 0.05, "free": 0.06}
     HEROIC = {"every": 4, "turns": 3, "squeeze": 0.12, "free": 0.1}
+    ATLAS = (
+        ('Crushing Coil', 'Every {v:every} turns, coils around a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:squeeze} Physical damage every turn.'),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -432,6 +472,9 @@ class Drowsyroot(Encounter):
     OWNS = ('Lullaby',)
     NORMAL = {"every": 5}
     HEROIC = {"every": 5}
+    ATLAS = (
+        ('Lullaby', 'Every {v:every} turns, a 2-turn cast. Puts every party member to sleep for 1 turn.'),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -460,6 +503,9 @@ class Sporeback(Encounter):
     OWNS = ('Swell',)
     NORMAL = {"per": 8, "cap": 6}
     HEROIC = {"per": 12, "cap": 8}
+    ATLAS = (
+        ('Swell', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt pops him back down.'),
+    )
 
     def start(self):
         self.swell = 0

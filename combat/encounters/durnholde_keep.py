@@ -31,6 +31,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_s
 class TheWatch(BossRule):
     NORMAL = {"every": 5, "hp": 0.04, "keen": 30}
     HEROIC = {"every": 5, "hp": 0.04, "keen": 35}
+    ATLAS_NAME = 'The Watch'
+    ATLAS = (
+        ('The Watch', "Every {v:every} boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals {pctp:keen} more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde.", {'seen': ('Durnholde Watchman',)}),
+    )
 
     def _every(self):
         n = self.v("every")
@@ -62,6 +66,10 @@ class WardenStillwater(Encounter):
     OWNS = ("Bleed Them Out", "Stillwater's Sundering")
     NORMAL = {"every": 3, "bleed": 0.046, "cap": 5, "sunder": 0}
     HEROIC = {"every": 3, "bleed": 0.05, "cap": 5, "sunder": 1.1, "sunder_every": 5}
+    ATLAS = (
+        ('Bleed Them Out', 'Every {v:every} turns, opens the tank up a little further: {dmg:bleed} Physical damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.', {'seen': ('opens', "bleed doesn't deepen")}),
+        ("Stillwater's Sundering", 'Every {v:sunder_every} turns, brings the blade down on the tank 2 turns later for {dmg:sunder} Physical damage.', {'when': 'sunder'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("sunder")
@@ -104,6 +112,10 @@ class SergeantVarth(Encounter):
     OWNS = ("Bar the Gate", "Pike Sweep")
     NORMAL = {"barred": -0.5, "sweep": 0}
     HEROIC = {"barred": -0.6, "sweep": 0.3}
+    ATLAS = (
+        ('Bar the Gate', 'While a Syndicate Spellbinder stands, {boss} takes {pct:barred} less damage.', {'seen': ('Bar the Gate',)}),
+        ('Pike Sweep', 'While the gate is barred, every 3 turns: deals {dmg:sweep} Physical damage to the front row.', {'when': 'sweep'}),
+    )
 
     def boss_turn(self):
         if self.v("sweep") and self.kit_adds("Syndicate Spellbinder") and self.every(3, 2):
@@ -131,6 +143,10 @@ class HoundmasterSable(Encounter):
     OWNS = ("Set the Pack On", "Throat-Tearer")
     NORMAL = {"every": 4, "turns": 2, "maul": 0.182, "tear": 0}
     HEROIC = {"every": 5, "turns": 2, "maul": 0.08, "tear": 0.03, "kit_damage": 0.75}  # his bandits hit hard
+    ATLAS = (
+        ('Set the Pack On', 'Every {v:every} turns, sets the pack on a party member other than the tank for {turns:turns}: {dmg:maul} Physical damage each turn. A taunt on {boss} calls them off.', {'seen': ('Set the pack on',)}),
+        ('Throat-Tearer', 'Each mauling leaves a wound: {dmg:tear} Physical damage every turn for 4 turns.', {'when': 'tear', 'seen': ('pack savages',)}),
+    )
 
     def start(self):
         self.prey, self.left = None, 0
@@ -180,6 +196,10 @@ class MagisterYvaine(Encounter):
     OWNS = ("Leech Arcana", "Yvaine's Hex")
     NORMAL = {"every": 4, "drain": 0.3, "heal": 0.06, "hex": 0}
     HEROIC = {"every": 4, "drain": 0.4, "heal": 0.1, "hex": -50}
+    ATLAS = (
+        ('Leech Arcana', "Every {v:every} turns, a 2-turn cast. Drains {pct:drain} of every caster's mana and heals {boss} for {hp:heal}."),
+        ("Yvaine's Hex", 'Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by {pctp:hex}.', {'when': 'hex'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -224,6 +244,9 @@ class TheTurnkey(Encounter):
     OWNS = ("Still Turning the Lock",)
     NORMAL = {"every": 4, "turns": 2, "takes": 1}
     HEROIC = {"every": 4, "turns": 2, "takes": 2}
+    ATLAS = (
+        ('Still Turning the Lock', 'Every {v:every} turns, a 2-turn cast at {v:takes} party member(s). Shuts them out of the fight for {turns:turns}.'),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -255,6 +278,11 @@ class BaronPerenolde(Encounter):
     OWNS = ("Bleed the Lowlands", "Call the Syndicate")
     NORMAL = {"bleed_every": 3, "bleed": 0.036, "fury": 35}
     HEROIC = {"bleed_every": 4, "bleed": 0.045, "fury": 50}
+    ATLAS = (
+        ('Bleed the Lowlands', 'Every {v:bleed_every} turns, opens a cut on every party member: {dmg:bleed} Physical damage every turn for 4 turns.'),
+        ('Call the Syndicate', 'At 60% health, two Syndicate Bandits pour in.', {'seen': ('Syndicate!',)}),
+        ("Perenolde's Fury", 'At 25% health: deals {pctp:fury} more damage for the rest of the fight.', {'seen': ('stops holding back',)}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.6, "p2"):

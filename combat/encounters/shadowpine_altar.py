@@ -41,6 +41,10 @@ def curse(enc, a, add=1, power=None):
 class CurseOfFenris(BossRule):
     NORMAL = {"every": 5, "bite": 0.02}
     HEROIC = {"every": 4, "bite": 0.04}
+    ATLAS_NAME = 'The Curse of Fenris'
+    ATLAS = (
+        ('The Curse of Fenris', 'Curse. Every {v:every} boss turns, a party member other than the tank gains a stack: {dmg:bite} Shadow damage every turn per stack for 6 turns. At three stacks the wolf takes them: stunned for 1 turn.', {'seen': ('Curse of Fenris',)}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 3):
@@ -67,6 +71,10 @@ class BonewardenAldric(Encounter):
     OWNS = ('Grave Rot', 'Marrow Shatter')
     NORMAL = {"every": 4, "rot": -15, "cap": 4, "shatter": 0}
     HEROIC = {"every": 3, "rot": -20, "cap": 4, "shatter": 1.2, "shatter_every": 5}
+    ATLAS = (
+        ('Grave Rot', 'Disease. Every {v:every} turns, stacks on the tank: each stack reduces healing taken by {pctp:rot}, up to {v:cap} stacks. Lasts 8 turns.'),
+        ('Marrow Shatter', 'Every {v:shatter_every} turns, lifts the bone hammer over the tank and brings it down 2 turns later for {dmg:shatter} Physical damage.', {'when': 'shatter'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("shatter")
@@ -114,6 +122,10 @@ class CurseKeeperTael(Encounter):
     OWNS = ('Moonbane', 'Dark Frenzy')
     NORMAL = {"every": 5, "frenzy": 0}
     HEROIC = {"every": 4, "frenzy": 6, "cap": 8}
+    ATLAS = (
+        ('Moonbane', 'Every {v:every} turns, a 2-turn cast. Lays a stack of the Curse of Fenris on every party member.'),
+        ('Dark Frenzy', 'Deals {pctp:frenzy} more damage for every boss turn, up to {v:cap} stacks. An interrupt resets it.', {'when': 'frenzy'}),
+    )
 
     def start(self):
         self.stacks = 0
@@ -160,6 +172,11 @@ class AlphaFenris(Encounter):
     OWNS = ('Howl of the Curse', 'Moonfire Frenzy')
     NORMAL = {"every": 5, "frenzy": 35, "extra": 0}
     HEROIC = {"every": 5, "frenzy": 40, "extra": 2}
+    ATLAS = (
+        ('Moonfire Frenzy', 'At 40% health: deals {pctp:frenzy} more damage for the rest of the fight.'),
+        ('Howl of the Curse', 'Every {v:every} turns, deepens the Curse of Fenris on everyone already carrying it and calls a Moonhowl Worgen.', {'seen': ('Howl of the Curse',)}),
+        ('Spreading Curse', 'Each howl also lays the curse on {v:extra} party members who are not carrying it yet.', {'when': 'extra', 'seen': ('Howl of the Curse',)}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.4, "frenzy"):
