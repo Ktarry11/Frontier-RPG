@@ -526,6 +526,24 @@
       "connected_to": [
         "paladin_protection_shield_of_the_templar"
       ]
+    },
+    {
+      "talent_id": "paladin_protection_blessing_of_kings",
+      "name": "Blessing of Kings",
+      "description": "Teaches Blessing of Kings, which blesses one ally with the might of kings, increasing all their primary stats.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "paladin_blessing_of_kings"
+      },
+      "_source": "Classic's Protection talent (Kyle, 30 Nov 2026: \"lets have it as a talent for lvl 20\"). Tier 3 needs 15 points in the tree: talent points start at level 5, so a Paladin has them at 19, and Kings' first rank needs 20. The only unlock for paladin_blessing_of_kings, which is requires_talent.",
+      "connected_to": [
+        "paladin_protection_reckoning"
+      ]
     }
   ]
 }

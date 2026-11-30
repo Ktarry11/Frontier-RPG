@@ -27,9 +27,7 @@
         "armor_penetration": 40,
         "expertise": 3
       },
-      "connected_to": [
-        "felsworn_slayer_spite"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases your Armor penetration by 10% and your expertise by 4.' BOTH HALVES PORT, and the second would not have a day ago: `expertise` was read by NO engine code for most of this audit - it reduces a target's dodge and parry, and monsters had neither - which cost Guardian's Stalwart and Gladiator's Double Duty their text outright. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids) and expertise became a real stat. It is in PERCENTAGE POINTS and subtracts from dodge AND parry independently. armor_penetration is FLAT, not proportional, so CoA's '10%' has no expressible form - there is no armor_pen_pct key. Both tripled for the three ranks. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: expertise 4 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
@@ -47,10 +45,7 @@
         "agility_pct": 5,
         "dodge": 2
       },
-      "connected_to": [
-        "felsworn_slayer_chaos_soldier",
-        "felsworn_slayer_twin_fury"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Agility by 8% and dodge chance by 3%.' PORTS EXACTLY, doubled. NOTE `dodge` IS THE LIVE KEY: `dodge_chance` is dead data that several talents in this project author, and the same trap exists for parry/parry_chance and block/block_chance. agility_pct is PERCENTAGE POINTS (character.py:1266 divides by 100) and so is dodge - two keys, same convention for once. Was a pure scalar on our side."
     },
     {
@@ -61,15 +56,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_felsworn_azzinoths_assault_crit": 2.0,
         "ability_felsworn_sargeron_smite_crit": 2.0
       },
-      "connected_to": [
-        "felsworn_slayer_legionfall"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the critical strike chance of Azzinoth's Assault and Sargeron Smite by 5%.' PORTS EXACTLY, both abilities, doubled. This tree keys off crits five times (Twin Fury, Legionfall, Demonic Machinations, Oblivion, the capstone), so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
     {
@@ -80,14 +73,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "dodge_from_agility_pct": 0.05
       },
-      "connected_to": [
-        "felsworn_slayer_fel_blades"
-      ],
+      "connected_to": [],
       "_source": "CoA level 30 passive: 'Increases your dodge by 15% of your Agility and your hit rating by 6% of your Agility.' The dodge half PORTS EXACTLY - dodge is in STAT_CONVERSION_TARGETS and agility in STAT_CONVERSION_SOURCES, a legal pair. The hit half is DROPPED: hit_rating is NOT a valid conversion target, which with stamina has now cost nine nodes half their text across eight classes and is the most-repeated mistake in this audit. A conversion target must name a REAL attribute - 'block' wrote a phantom one for months and silently killed Sun Cleric Seraphim's Clarity of the Heavens. A FRACTION. Was a pure scalar on our side."
     },
     {
@@ -98,11 +89,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_fel_instincts"
+        "felsworn_slayer_spite"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -123,11 +114,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_fel_instincts"
+        "felsworn_slayer_chaos_soldier"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -151,7 +142,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_demonic_machinations"
+        "felsworn_slayer_legionfall"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -186,7 +177,7 @@
         "ability_felsworn_azzinoths_assault_damage": 0.04
       },
       "connected_to": [
-        "felsworn_slayer_a_thousand_cuts"
+        "felsworn_slayer_twin_fury"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -214,11 +205,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_pit_lords_strength"
+        "felsworn_slayer_fel_instincts"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -245,11 +236,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_slayer_scars_of_the_past"
+        "felsworn_slayer_glaiving"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -267,14 +258,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_felsworn_annihilation_potency": 0.1,
         "ability_felsworn_annihilan_strike_damage": 0.05
       },
       "connected_to": [
-        "felsworn_slayer_oblivion"
+        "felsworn_slayer_demonic_machinations"
       ],
       "_source": "CoA over 2 ranks: 'Your Annihilation now affects 1 additional attack.' Annihilation is a self-buff in our data, not an attack-counting mechanic, and nothing adds attacks to an ability (extra_attack is a proc payload, not an ability modifier), so the node becomes flat damage on both Annihilan abilities. Annihilan Strike generates 25 felfury. Both FRACTIONS."
     },
@@ -286,13 +277,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "ability_felsworn_chaos_rush_damage": 0.05
       },
       "connected_to": [
-        "felsworn_slayer_oblivion"
+        "felsworn_slayer_a_thousand_cuts"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -316,7 +307,7 @@
         "unlock_ability": "felsworn_oblivion"
       },
       "connected_to": [
-        "felsworn_slayer_pit_lords_rage"
+        "felsworn_slayer_pit_lords_strength"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -345,13 +336,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "crit_damage_physical": 0.1
       },
       "connected_to": [
-        "felsworn_slayer_pit_lords_rage"
+        "felsworn_slayer_chaos_storm_unlock"
       ],
       "_source": "CoA: 'Increases your critical damage by 50% against enemies above 75% health.' CoA gates this on the target being ABOVE 75% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped. So CoA's 50% is kept unconditional, which is a straight buff relative to CoA and is flagged as such rather than quietly pocketed - the alternative was a node that silently never fired. Folded in Annihilan Strike's 'guaranteed to critically strike against enemies above 75% health', which fails for the same reason plus a second one: nothing grants a guaranteed crit on a specific ability. crit_damage_* keys are FRACTIONS, unlike the crit_chance_* family. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: crit_damage_physical 0.17 per point capped to the classic maximum total 0.3 (tools/talent_classic_caps.py)"
@@ -405,7 +396,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_felsworn_felhoof_charge_cooldown_pct": 0.12,
@@ -484,7 +475,9 @@
         "physical_damage": 0.15,
         "crit_chance_physical": 6.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "felsworn_slayer_oblivion"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 100,
@@ -523,7 +516,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "felsworn_annihilan_strike"
@@ -561,7 +554,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "felsworn_fury_of_the_illidari"
@@ -580,7 +573,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "felsworn_chaos_storm"

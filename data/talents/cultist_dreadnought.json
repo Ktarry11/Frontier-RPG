@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_strength_pct": 0.02
       },
-      "connected_to": [
-        "cultist_dreadnought_void_reaver"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Level 20 Passive. Spell damage from Strength; spell hit from Intellect.'"
     },
     {
@@ -45,9 +43,7 @@
         "armor_pct": 2.0,
         "stamina_pct": 2.0
       },
-      "connected_to": [
-        "cultist_dreadnought_inner_darkness"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_dreadnought_dreadnought_passive",
@@ -63,9 +59,7 @@
         "ability_cultist_dreadnought_shield_duration": 1,
         "stun_duration_reduction_pct": 0.2
       },
-      "connected_to": [
-        "cultist_dreadnought_test_of_pride"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc confirmed: 'Reaching 100 Insanity no longer causes Total Madness. Teaches Dreadnought.' Removes the class-wide overload risk for the tank spec that naturally sits high on Insanity."
     },
     {
@@ -76,12 +70,10 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "cultist_dreadnought_void_resilience"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Party/raid damage reduction (no stacking with similar); boosts your resistances (scales with level).'",
       "proc": {
         "trigger": "on_damage_taken",
@@ -167,7 +159,7 @@
         "threat_generation_pct": 0.04
       },
       "connected_to": [
-        "cultist_dreadnought_void_resilience"
+        "cultist_dreadnought_dreadnought_passive"
       ],
       "proc": {
         "trigger": "on_block",
@@ -199,8 +191,7 @@
         "shadow_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "cultist_dreadnought_voidwarding",
-        "cultist_dreadnought_entropic_retaliation"
+        "cultist_dreadnought_voidwarding"
       ],
       "_tuning": [
         "15 Nov 2026: shadow_resist_pct (read by nothing) -> shadow_damage_taken_pct, negative fraction per rank, as the description says (tools/audit_dead_talent_keys.py)"
@@ -214,7 +205,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_dreadfall_tank"
@@ -232,7 +223,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_cultist_void_strikes_cooldown_pct": 0.06
@@ -258,14 +249,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_void_strikes"
       },
       "connected_to": [
-        "cultist_dreadnought_dreadfall",
-        "cultist_dreadnought_deep_secrets"
+        "cultist_dreadnought_dreadfall"
       ],
       "_source": "CoA handoff doc confirmed as Dreadnought's core Insanity spender: 'spends with Void Strikes.'"
     },
@@ -277,12 +267,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_dreadnought_void_strikes",
-        "cultist_dreadnought_void_enhanced_shield"
+        "cultist_dreadnought_horrifying_presence_unlock"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 30 Passive. Each Insanity point reduces instant spell/ability mana cost.' This spec's mana-sustain solution.",
       "proc": {
@@ -322,8 +311,7 @@
         "block": 3.0
       },
       "connected_to": [
-        "cultist_dreadnought_deep_secrets",
-        "cultist_dreadnought_bulwark_of_shadow"
+        "cultist_dreadnought_deep_secrets"
       ],
       "_source": "CoA handoff doc confirmed as Dreadnought's core defensive scaling: 'above 60-80 Insanity, Void-Enhanced Shield's absorb+block value scale up.'",
       "proc": {
@@ -359,7 +347,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_bulwark_of_shadow"
@@ -377,7 +365,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "cultist_eldritch_bastion"
@@ -395,14 +383,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_crushing_dissonance"
       },
       "connected_to": [
-        "cultist_dreadnought_dreadfall",
-        "cultist_dreadnought_shadowy_symbiosis"
+        "cultist_dreadnought_eldritch_force"
       ],
       "_source": "CoA handoff doc confirmed as a real AoE interrupt: 'Interrupts + school-locks all nearby enemy casts.' Rare shutdown tool for a bruiser tank."
     },
@@ -414,7 +401,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_armageddon"
@@ -450,14 +437,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_doomcloak"
       },
       "connected_to": [
-        "cultist_dreadnought_dreadfall",
-        "cultist_dreadnought_shadowy_symbiosis"
+        "cultist_dreadnought_inner_darkness"
       ],
       "_source": "CoA handoff doc: 'Absorb shield; reduces Magic damage taken while active.'"
     },
@@ -469,13 +455,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "ability_cultist_bulwark_of_shadow_potency": 0.06
       },
       "connected_to": [
-        "cultist_dreadnought_void_strikes"
+        "cultist_dreadnought_dreadfall"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -501,13 +487,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_void_monstrosity_form"
       },
       "connected_to": [
-        "cultist_dreadnought_void_enhanced_shield"
+        "cultist_dreadnought_embodiment_of_yshaarj"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 40 Passive. Sheds mortal form into a void monstrosity, reducing damage taken.'"
     },
@@ -519,7 +505,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_cultist_armageddon_damage": 0.03,
@@ -559,7 +545,7 @@
         "unlock_ability": "cultist_eldritch_force"
       },
       "connected_to": [
-        "cultist_dreadnought_inner_darkness"
+        "cultist_dreadnought_strength_of_the_sha"
       ],
       "_source": "CoA tooltip confirmed: 'Generates 30 Insanity. Frontal wave: Shadow damage + slow.'"
     },
@@ -571,7 +557,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_horrifying_presence"
@@ -590,7 +576,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_netherstrike"
@@ -628,7 +614,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "spell_damage_taken_pct": -0.02

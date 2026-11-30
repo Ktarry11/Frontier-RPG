@@ -26,9 +26,7 @@
       "effects": {
         "spell_penetration": 7
       },
-      "connected_to": [
-        "reaper_soul_mark_of_death"
-      ],
+      "connected_to": [],
       "_source": "CoA level 20 passive: 'Increases your spell penetration by 20, scaling with your level.' PORTS EXACTLY. spell_penetration is a FLAT rating (not a percentage), fed from bonuses into a real attribute at character.py:1382 and read attacker-side by both Character.take_damage and Monster.take_damage against their magic_resistance - so it does something today, not just in principle. THIS IS THE TALENT THAT WILL PAY FOR KYLE'S SHELVED per-school resistance system ('a caster should be punished if they use fireball against a flame elemental, unless they have spell penetration'): when the six base_*_resist fields land on creature templates, this node is already wired to beat them. The level scaling is dropped - talent effects do not scale with character level. Was a pure scalar on our side, which in this one case is what CoA wrote too."
     },
     {
@@ -46,10 +44,7 @@
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "reaper_soul_ghostly_magic",
-        "reaper_soul_deathwail"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage dealt by Deathchaser by 15% and your hit chance by 3%.' BOTH HALVES PORT EXACTLY. `hit_rating` is live and in PERCENTAGE POINTS - note it is only invalid as a CONVERSION TARGET (the 'hit rating from Spirit' half of seven nodes across six classes had to be dropped for that reason), not as a flat bonus. Was a pure scalar on our side. The ability key is a FRACTION, hit_rating is points: two conventions in one dict, which is this project's default state.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -70,9 +65,7 @@
         "ability_reaper_dirge_damage": 0.04,
         "ability_reaper_reliquary_of_the_lost_damage": 0.04
       },
-      "connected_to": [
-        "reaper_soul_soul_generator"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Reap, Dirge, and Reliquary of the Lost by 10%.' PORTS EXACTLY, all three abilities, doubled for the two ranks. Dirge generates 20 souls and Reap 10, so this is the node that pays for the spec's generators. Was a pure scalar on our side. All FRACTIONS."
     },
     {
@@ -89,9 +82,7 @@
         "ability_reaper_wraithblade_cost_pct": 0.17,
         "ability_reaper_ghastly_screech_cost_pct": 0.07
       },
-      "connected_to": [
-        "reaper_soul_spectres_call"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Reduces the Runic Power cost of Wraithblade by -50%.' CoA's Runic Power is our mana (every Reaper ability is resource_type mana), so this ports as written. Folded in CoA's Ravenous Thirst ('Reduces the Runic Power cost of Ghastly Screech and Soul Strike by 10') so the node is not a one-ability pick; Soul Strike is left out because Spectre's Call already buffs it. *_cost_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION. Wraithblade generates 25 souls, the most of any generator, so halving its cost is the spec's economy talent. Was a pure scalar on our side."
     },
     {
@@ -109,9 +100,7 @@
         "ability_reaper_soul_strike_damage": 0.05,
         "ability_reaper_deathwind_healing": 0.04
       },
-      "connected_to": [
-        "reaper_soul_lamenting"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Deathwind, Murder, and Soul Strike by 15%.' Doubled for the two ranks. Deathwind is a HOT in our data, not a damage ability, so it takes ability_<id>_HEALING - a key that went unread for a long time while 18 talents across four classes authored it, because only _damage was ever looked up. Both names work now, but _healing is the correct one on a heal and using _damage there would be the kind of thing that passes every check and does nothing. Was a pure scalar on our side. All FRACTIONS."
     },
     {
@@ -122,12 +111,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "reaper_soul_death_dealer",
-        "reaper_soul_spirit_chaser"
+        "reaper_soul_mark_of_death"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -148,11 +136,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "reaper_soul_spirit_chaser"
+        "reaper_soul_deathwail"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -170,14 +158,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_reaper_ghostly_weapon_duration": 2,
         "ability_reaper_soulrend_duration": 2
       },
       "connected_to": [
-        "reaper_soul_anima_ambusher"
+        "reaper_soul_soulforged_weaponry"
       ],
       "_source": "CoA: 'Increases the duration of Ghostly Weapon and Soulrend by 5 sec.' PORTS EXACTLY, both abilities, 5 sec -> 2 turns. THIS NODE WAS DEAD DATA UNTIL 6 Nov 2026 and nothing in the talent file would ever have shown it: Ghostly Weapon never stated buff_scope, so it inherited the engine's 'raid' default, which sets real_time_seconds to 30 real minutes and makes tick_status_effects skip the effect - the `duration` field was never read, so extending it did nothing at all. All eleven Reaper buffs of that shape were set to 'combat' scope in the same commit as this tree, precisely because four talents across these three trees extend one of them. Soulrend is a spell_dot and was always fine: the dot branch reads talented_duration and ADDS TICKS at full per-turn value (abilities.py:2777), so this is a straight damage increase there. SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node - correct, since a third of a turn per rank reads as nothing."
     },
@@ -189,7 +177,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_reaper_reap_crit": 2.0,
@@ -198,7 +186,7 @@
         "crit_damage_physical": 0.05
       },
       "connected_to": [
-        "reaper_soul_purgatory"
+        "reaper_soul_soul_generator"
       ],
       "_source": "CoA: 'Increases the critical strike chance and critical damage of Reap, Deathchaser, and Wraithblade by 10%.' The crit-chance half ports per ability. The crit-damage half becomes a global, because this spec's whole structure keys off crits (Soul Generator, Lamenting and the capstone all trigger on them) and three per-ability crit-damage keys would be narrower than CoA intends. Was a pure scalar on our side. PER-ABILITY CRIT KEYS ARE PERCENTAGE POINTS, crit_damage_* IS A FRACTION - the two sit in this one dict and read opposite ways, which is the single most common source of error in this project."
     },
@@ -210,11 +198,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "reaper_soul_reaver"
+        "reaper_soul_death_dealer"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -241,11 +229,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "reaper_soul_the_jailers_call"
+        "reaper_soul_shattered_souls"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -274,7 +262,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "ability_reaper_soulslam_cooldown_pct": 0.13,
@@ -282,7 +270,7 @@
         "ability_reaper_requiem_cooldown_pct": 0.13
       },
       "connected_to": [
-        "reaper_soul_deaths_presence"
+        "reaper_soul_anima_ambusher"
       ],
       "_source": "CoA: 'Reduces the cooldown of Deathstalker, Soul Shear, and Soulstone Lure by -50%.' None of those three abilities exist in our Reaper book, so the node is re-pointed at three that do and that this spec actually presses, keeping CoA's shape (one talent, three cooldowns). Folded in CoA's Fleeting Soul ('Reduces the cooldown of Soulslam by -15 sec'), which names the same ability. 50% -> 40%. *_cooldown_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn so stacked reductions cannot make these spammable."
     },
@@ -294,13 +282,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "dodge": 2.0
       },
       "connected_to": [
-        "reaper_soul_the_jailers_call"
+        "reaper_soul_anima_ambusher"
       ],
       "proc": {
         "trigger": "on_dodge",
@@ -321,13 +309,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "reaper_deaths_presence"
       },
       "connected_to": [
-        "reaper_soul_endbringer"
+        "reaper_soul_reaver"
       ],
       "_source": "CoA: 'Increases all damage dealt by party and raid members by 3%. Does not stack with similar effects.' LOAD-BEARING UNLOCK - reaper_deaths_presence carries requires_talent and this is its only unlock node. THE PARTY HALF IS REAL, but only because the ability was converted on 6 Nov 2026 from target_type 'self' to 'party': a TALENT effect can never reach an ally, while a party-targeted ABILITY resolves to all living allies (abilities.py:2064) and degrades to the caster alone with no party context. That is the same call Kyle made for Guardian's four auras on 5 Nov 2026. Its duration 0 and 'raid' scope are left alone deliberately - a passive aura is meant to sit there, unlike the eleven short Reaper cooldowns fixed in the same commit. The does-not-stack clause has no mechanism; exclusive_group would need every class's equivalent aura to share a tag, which is a project-wide decision rather than this tree's."
     },
@@ -339,13 +327,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "low_health_damage_pct": 0.06
       },
       "connected_to": [
-        "reaper_soul_endbringer"
+        "reaper_soul_soul_bane"
       ],
       "_source": "CoA: 'Attacks against enemies below 20% health deal an additional 140 + AP*0.18 Shadow damage.' Uses low_health_damage_pct, added to the engine on 6 Nov 2026 because 48 talents across 18 of the 21 classes are worded this way and there was no key for it. CoA'S 20% IS DELIBERATELY NOT HONOURED and this node does NOT set low_health_threshold_pct, for a reason that is easy to get wrong: that key SUMS across talents, it is UNSCALED (talent_node.py:16) so rank does not divide it, and a character can spend points in more than one tree of their class. Harvest's Executioner already sets 0.35 for the whole class; adding 0.20 here would give a Reaper who takes both a 55% execute window, which is most of a fight. Tinker once shipped two summing to 0.8. So this inherits Harvest's 35%, main() asserts no node here sets it, and tools/qa_summing_thresholds.py enforces the one-per-class rule everywhere. The flat-damage form (140 + AP*0.18) becomes a percentage because that is the shape the key takes.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -376,13 +364,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_reaper_wraithblade_damage": 0.07
       },
       "connected_to": [
-        "reaper_soul_purgatory"
+        "reaper_soul_soul_generator"
       ],
       "_source": "CoA: 'Your Wraithblade now deals double damage to enemies affected by Soulrend.' The conditional cannot be built - nothing reads a target's debuffs anywhere in the engine - so rather than ship a condition that silently never fires, it becomes unconditional at 40% instead of CoA's 100%. Priced down precisely because it is now always on. Wraithblade is the spec's biggest generator at 25 souls, so this is the node that makes it worth the cooldown. Was a pure scalar on our side. A FRACTION."
     },
@@ -401,7 +389,7 @@
         "ability_reaper_deathchaser_damage": 0.03
       },
       "connected_to": [
-        "reaper_soul_the_jailers_call"
+        "reaper_soul_shadow_wraith"
       ],
       "_source": "CoA: 'Increases the damage of Spectre Stride by 30% and reduces the chance for enemies to see you while stealthed.' The damage half ports exactly. The stealth half is dropped: there is no stealth system, and nothing reads enemy perception. Extended to Deathchaser so the node pairs with Anima Ambusher next to it. Was a pure scalar on our side. Both FRACTIONS."
     },
@@ -413,14 +401,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_reaper_reliquary_of_the_lost_cooldown_pct": 0.1,
         "ability_reaper_ghastly_screech_cooldown_pct": 0.1
       },
       "connected_to": [
-        "reaper_soul_the_jailers_call"
+        "reaper_soul_purgatory"
       ],
       "_source": "CoA: 'Reduces the cooldown of Reliquary of the Lost by 5 sec.' Reliquary's cooldown is 3 turns, and 5 sec is a touch under two turns there, so 30% is the proportional equivalent the key can express. Extended to Ghastly Screech, which Deathwail already discounts, so the two economy nodes point the same way. *_cooldown_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn."
     },
@@ -436,7 +424,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "reaper_soul_the_jailers_call"
+        "reaper_soul_soulspear_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -460,7 +448,9 @@
         "unlock_ability": "reaper_endbringer",
         "ability_reaper_dirge_damage": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "reaper_soul_the_jailers_call"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 100,
@@ -480,7 +470,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "reaper_deathchaser"
@@ -499,7 +489,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "reaper_ghostly_weapon"
@@ -518,7 +508,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "reaper_corporeal_flay"
@@ -537,7 +527,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "reaper_soulspear"
@@ -556,7 +546,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "crit_chance_physical": 1.0

@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_intellect_pct": 0.08,
         "haste_from_intellect_pct": 0.07
       },
-      "connected_to": [
-        "venomancer_venom_acid_bolt"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell damage by 25% of your Intellect and your haste rating by 20% of your Intellect.' PORTS WHOLE - spell_damage and haste are both in STAT_CONVERSION_TARGETS and intellect is in STAT_CONVERSION_SOURCES, so both halves are legal and CoA's numbers are kept exactly. Both are FRACTIONS."
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "ability_venomancer_venom_bolt_damage": 0.05,
         "ability_venomancer_venom_bolt_crit": 1
       },
-      "connected_to": [
-        "venomancer_venom_rotpriest"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases the damage of Venom Bolt by 10% and its critical strike chance by 2%.' Authored at CoA's own PER-RANK values with CoA's 3 ranks, so get_effective_effects() multiplies by points spent to reach 30% and 6% - the description states the ceiling. Authoring the ceiling here with ranks=3 would have delivered 90% and 18%, the bug that shipped on Guardian Vanguard's Iron Guardian. Note the two keys differ in unit: ability_*_damage is a FRACTION, ability_*_crit a PERCENT."
     },
     {
@@ -59,14 +55,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "crit_damage_spell": 0.17
       },
-      "connected_to": [
-        "venomancer_venom_protraction"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your spell critical damage by 100%.' Priced at 50%: CoA's figure sits on a different crit-damage baseline, and doubling crit damage from a tier-0 node would make crit the only stat this spec wants. crit_damage_spell is a FRACTION."
     },
     {
@@ -77,15 +71,13 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_venomancer_wilt_duration": 1,
         "ability_venomancer_spore_duration": 1
       },
-      "connected_to": [
-        "venomancer_venom_serpents_embrace"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the duration of your Venomancer periodic damage effects by 3 sec.' No key names a group of effects, so the spec's two real dots are written out. 3 sec is a turn. The small integers keep this node out of the rank policy's reach - a duration cannot be divided across ranks (see tools/talent_ranks.rankable())."
     },
     {
@@ -96,14 +88,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_venomancer_serpents_fang_damage": 0.05
       },
-      "connected_to": [
-        "venomancer_venom_fungal_growth"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Serpent's Fang and its spell power scaling by 15%.' Doubled for the two ranks. There is no key for how much an ability scales with spell power - the coefficients live on the ability - so both halves are expressed as damage."
     },
     {
@@ -114,11 +104,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_rotting_away"
+        "venomancer_venom_shadras_gift"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -146,11 +136,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_wilting_away"
+        "venomancer_venom_acid_bolt"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -176,7 +166,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_necessary_preparations"
+        "venomancer_venom_rotpriest"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -207,7 +197,7 @@
         "ability_venomancer_venom_bolt_cost_pct": 0.07
       },
       "connected_to": [
-        "venomancer_venom_necessary_preparations"
+        "venomancer_venom_protraction"
       ],
       "_source": "CoA verbatim: 'Reduces the cast time of Venom Bolt by -0.3 sec.' There are no cast times here, so nothing of this talent survives as written. Rerouted to cost, which is what a shorter cast buys. POSITIVE reduces."
     },
@@ -219,7 +209,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "ability_venomancer_wilt_damage": 0.04,
@@ -227,7 +217,7 @@
         "hit_rating": 1
       },
       "connected_to": [
-        "venomancer_venom_mycosis"
+        "venomancer_venom_serpents_embrace"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Wilt by 20% and it now increases the chance to hit the target with spells by 3% for 20 seconds.' The hit bonus is a buff applied by landing Wilt, which would need a proc; folded into the node as a flat 3% instead, since Wilt is on every target in this rotation and the condition was nearly always true. hit_rating is a PERCENT.",
       "_tuning": [
@@ -242,14 +232,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_mycosis_damage": 0.09,
         "unlock_ability": "venomancer_mycosis"
       },
       "connected_to": [
-        "venomancer_venom_captivation"
+        "venomancer_venom_fungal_growth"
       ],
       "_source": "CoA verbatim: 'Fungus grows throughout the body of an enemy, dealing Nature damage and applying a shield that absorbs the next healing done to them. Deals 20% increased damage for each stack of Fungal Growth on the target.' Frontier HAS Mycosis as an ability, so this is not its unlock. NOTHING READS ANOTHER EFFECT'S STACK COUNT, so the per-stack scaling off Fungal Growth cannot exist; a realistic stack count mid-fight is 2-3, giving 50% flat rather than CoA's uncapped 20% per stack (which at 10 stacks would be 200%).",
       "_unlock_merged": "28 Nov 2026: this node teaches the spell with its first point (it was beside a second node of the same name)."
@@ -262,13 +252,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_mycosis_damage": 0.05
       },
       "connected_to": [
-        "venomancer_venom_a_pit_of_snakes"
+        "venomancer_venom_rotting_away"
       ],
       "_source": "CoA verbatim: 'Increases Mycosis's damage through Fungal Growth stacks by 5%.' A talent modifying how another talent scales off a third effect's stack count fails three ways over. Granted as flat damage on the same ability, deliberately stacking with the node above it, as CoA's two do."
     },
@@ -284,7 +274,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_a_pit_of_snakes"
+        "venomancer_venom_wilting_away"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -320,7 +310,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_blightfang"
+        "venomancer_venom_envenom"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -351,11 +341,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_venom_saturation"
+        "venomancer_venom_mycosis"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -386,7 +376,7 @@
         "dot_damage": 0.05
       },
       "connected_to": [
-        "venomancer_venom_septic_trauma"
+        "venomancer_venom_captivation"
       ],
       "_source": "CoA verbatim: 'Increases the damage of your poison effects by 25% against enemies above 50% health.' No effect key reads a target's health percentage - high_health_damage_threshold_pct is a dead key, confirmed earlier in this audit - so the condition is dropped and CoA's 25% applies always. dot_damage is the live key for 'poison effects', since nothing names a poison group.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -399,13 +389,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_wilt_duration": 1
       },
       "connected_to": [
-        "venomancer_venom_infestation"
+        "venomancer_venom_a_pit_of_snakes"
       ],
       "_source": "CoA verbatim: 'Harmful critical strikes now increase the duration of Wilt by 2 sec.' NO PAYLOAD EXTENDS A LIVE EFFECT'S DURATION - consumes_stacks_of is the only thing that lengthens a dot and it reads the caster's own stacks - so the on-crit extension cannot exist. Built as a flat turn on Wilt, stacking with Protraction at tier 0. Small integer, so outside the rank policy."
     },
@@ -417,11 +407,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_decay_mastery"
+        "venomancer_venom_spore_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -441,14 +431,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_decay_damage": 0.07,
         "ability_venomancer_decay_cooldown_pct": 0.08
       },
       "connected_to": [
-        "venomancer_venom_from_death_comes_life"
+        "venomancer_venom_blightfang"
       ],
       "_source": "CoA verbatim: 'Apply Wilt to up to 5 enemies at target location and drop a Mushroom that will explode after 2 sec.' Frontier HAS Decay as an ability, so this is not its unlock - the old tree's unlock node for it did nothing, since Decay is not requires_talent. Built as damage and cooldown on the real ability. CoA's Limb Decayer node ('reduces the cast time and increases the mana cost of Decay by 50%') is folded in as the cooldown half, its cast time being meaningless and no key adding a cost. POSITIVE on a _cooldown_pct reduces."
     },
@@ -460,11 +450,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_fungic"
+        "venomancer_venom_blightfang"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -490,11 +480,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_sporelord"
+        "venomancer_venom_venom_saturation"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -524,14 +514,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "haste": 1,
         "threat_generation_pct": -0.07
       },
       "connected_to": [
-        "venomancer_venom_sporelord"
+        "venomancer_venom_venom_saturation"
       ],
       "_source": "CoA verbatim: 'Increases the spell haste of all party and raid members by 3%. Does not stack with similar effects. In addition, the range of your Rot spells is increased by 20% and the threat they generate is reduced by -20%.' A TALENT CANNOT REACH AN ALLY, so the haste lands on the Venomancer at CoA's own 3% and the description says 'your'. Range means nothing here. The threat reduction ports exactly - threat_generation_pct is a FRACTION where NEGATIVE reduces, the opposite sign to the _cost_pct family."
     },
@@ -543,11 +533,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_cycle_of_decay"
+        "venomancer_venom_fungic"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -572,13 +562,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_weaver_form"
       },
       "connected_to": [
-        "venomancer_venom_cycle_of_decay"
+        "venomancer_venom_decay_mastery"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$b4'. LOAD-BEARING UNLOCK, and newly so: Kyle's call on 5 Nov 2026 was that the DPS and healing forms should be level-40 talents 'like Tree of life or moonkin', while Spider Form and Beetle Form stay 'learnt via level up' like Bear and Cat. So venomancer_weaver_form now carries requires_talent with level_req 40, and without this node it is unobtainable forever - qa_abilities_obtainable flagged it the moment the ability was gated. Placed at tier 5 rather than 6: tier 5 opens at 25 points in the tree, which a level-40 Venomancer can reach, whereas tier 6 needs 30. Before this change all four forms were auto-learned, so every Venomancer had the tank form from level 10 and both caster forms regardless of spec, and this node did nothing."
     },
@@ -590,11 +580,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_venoxis_rage"
+        "venomancer_venom_venoxis_fang_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -622,11 +612,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_venom_rot_lich"
+        "venomancer_venom_serpents_cunning"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -657,14 +647,16 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -6,
       "hex_y": 6,
       "effects": {
         "dot_damage": 0.15,
         "ability_venomancer_wilt_damage": 0.27,
         "ability_venomancer_spore_damage": 0.27
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_venom_weaver_form"
+      ],
       "_source": "CoA's own description for the Rot Lich ability is the unresolved token '$b2', and its Suffocating Coils talent is '$b0', so there is no verbatim text for either and this capstone is NOT a faithful copy - it is named from CoA's own title and built as the payoff the tree points at. Flagged so a later pass can correct it if the real text surfaces, the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42') and Wind's Tempest Calling ('$4c'). CoA's Mycelial Ring is the other candidate for this slot and is not built: it places a damaging ring with twelve Mushrooms and then heals allies inside it, which needs ground placement, delayed detonation and an area heal, none of which exist.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.4 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -676,7 +668,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "venomancer_spore"
@@ -695,7 +687,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_venoxis_fang"
@@ -714,7 +706,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_web_wrap"
@@ -733,7 +725,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 9,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "crit_chance_spell": 1.0
@@ -751,7 +743,7 @@
       "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 6,
       "effects": {
         "all_ability_cost_pct": 0.03

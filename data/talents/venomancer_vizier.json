@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell_from_intellect_pct": 0.07,
         "healing_power_from_intellect_pct": 0.04
       },
-      "connected_to": [
-        "venomancer_vizier_fang_blessing"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell critical strike rating and your healing power by 20% of your Intellect.' PORTS WHOLE - crit_chance_spell and healing_power are both in STAT_CONVERSION_TARGETS and intellect is in STAT_CONVERSION_SOURCES, so both halves are legal and CoA's 20% is kept exactly. Both are FRACTIONS. The same pairing that made the Witch Doctor's Spirit Healer the cleanest node in Brewing."
     },
     {
@@ -40,14 +38,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 2
       },
-      "connected_to": [
-        "venomancer_vizier_bountiful_gifts"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your critical strike chance by 3%.' Doubled for the two ranks and routed to the spell side, which is every ability this spec casts. PERCENT, unlike the conversion above it which is a fraction."
     },
     {
@@ -58,16 +54,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_venomancer_shadras_prayer_healing": 0.04,
         "ability_venomancer_green_salve_healing": 0.04,
         "ability_venomancer_alkahest_healing": 0.04
       },
-      "connected_to": [
-        "venomancer_vizier_advisors_perfidy"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the healing of Shadra's Prayer, Green Salve, and Alkahest by 10%.' Doubled for the two ranks. All three abilities exist in Frontier - CoA names this trio together repeatedly, so they are kept as a group."
     },
     {
@@ -78,16 +72,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_venomancer_serpents_fang_healing": 0.04,
         "ability_venomancer_mending_mist_healing": 0.04,
         "ability_venomancer_shadras_balm_healing": 0.04
       },
-      "connected_to": [
-        "venomancer_vizier_venom_glands"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the bonus healing scaling of Serpent's Fang, Mending Mist, and Shadra's Balm by 10%.' Doubled for the two ranks. There is no key for how much an ability scales with healing power - the coefficients live on the abilities - so it is expressed as healing. CoA's second trio, kept as a group."
     },
     {
@@ -98,14 +90,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "healing_power_pct": 3
       },
-      "connected_to": [
-        "venomancer_vizier_fangbinder"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your healing done by 15% on allies below 35% health or if they are Poisoned.' NEITHER CONDITION CAN BE READ - no effect key reads a target's health percentage, and none reads whether a target carries a debuff - so CoA's 15% applies always. healing_power_pct takes percentage POINTS (character.py:1295), unlike max_mana_pct which is raw."
     },
     {
@@ -116,13 +106,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {
         "ability_venomancer_serpents_fang_healing": 0.09
       },
       "connected_to": [
-        "venomancer_vizier_mycelial_healing"
+        "venomancer_vizier_spiritual_healing"
       ],
       "_source": "CoA verbatim: 'Increases the healing of Serpent's Fang by 50% and Serpent's Fang can no longer miss.' The healing half ports exactly. 'Can no longer miss' has no key - there is no per-ability hit guarantee, only the attacker's hit_rating - so it is dropped. Serpent's Fang is the spec's attack-that-heals, which is why a healer tree keeps buffing it."
     },
@@ -134,11 +124,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_soothing_venoms"
+        "venomancer_vizier_fang_blessing"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -172,7 +162,7 @@
         "ability_venomancer_shadras_prayer_healing": 0.09
       },
       "connected_to": [
-        "venomancer_vizier_the_antidote"
+        "venomancer_vizier_bountiful_gifts"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical healing of Shadra's Prayer by 25%.' Doubled for the two ranks. ability_*_crit_damage is the key that scales a critical heal as well as a critical hit - there is no separate crit_healing key - and it is a FRACTION."
     },
@@ -190,7 +180,7 @@
         "ability_venomancer_rejuvenating_venom_duration": 1
       },
       "connected_to": [
-        "venomancer_vizier_ritualistic"
+        "venomancer_vizier_advisors_perfidy"
       ],
       "_source": "CoA verbatim: 'Increases the duration of Rejuvenating Venom by 2 sec and increases its tick rate by -30%.' 2 sec is a turn. Tick rate has no meaning per-turn, so that 30% becomes healing - what a faster tick delivers. The small integer duration keeps this node out of the rank policy's reach."
     },
@@ -202,11 +192,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_alkahest_mastery"
+        "venomancer_vizier_venom_glands"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -231,14 +221,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_alkahest_healing": 0.07,
         "ability_venomancer_alkahest_cooldown_pct": 0.08
       },
       "connected_to": [
-        "venomancer_vizier_good_venom"
+        "venomancer_vizier_fangbinder"
       ],
       "_source": "CoA verbatim: 'Bless an ally with Shadra's grace, healing them and extending the duration of Shadra's Prayer on them by 9 sec. 2 Charges, 12 sec recharge.' Frontier HAS Alkahest, so this is not its unlock - the shipped tree's unlock node for it did nothing, since Alkahest is not requires_talent. THERE IS NO CHARGE SYSTEM, so the two charges become a shorter cooldown, and the duration extension on another effect has no payload. POSITIVE on a _cooldown_pct reduces."
     },
@@ -250,11 +240,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_worship"
+        "venomancer_vizier_mycelial_healing"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -278,11 +268,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_shadras_presence"
+        "venomancer_vizier_mycelial_healing"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -316,7 +306,7 @@
         "healing_taken_pct": 0.01
       },
       "connected_to": [
-        "venomancer_vizier_melioration"
+        "venomancer_vizier_the_antidote"
       ],
       "_source": "CoA verbatim: 'Allies within 100 yds receive 6% more healing. Does not stack with similar effects. In addition, your Antivenom now dispels 1 additional effect.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - so the 6% lands on the Venomancer and the description says 'you'. No key changes how many effects a dispel removes. AS A TALENT EFFECT healing_taken_pct is a FRACTION, so 6% is 0.06; inside a status effect the same key is percentage POINTS, which is the flip that briefly shipped 1000% on Bloodmage Eternal."
     },
@@ -328,11 +318,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_lifemender"
+        "venomancer_vizier_alkahest_mastery"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -359,7 +349,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_venomcult_scrolls"
+        "venomancer_vizier_worship"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -383,13 +373,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_green_salve_healing": 0.04
       },
       "connected_to": [
-        "venomancer_vizier_widows_watch"
+        "venomancer_vizier_shadras_presence"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Green Salve by -2 sec and increases the healing done at the end of the duration by 50%.' The 50% ports; there is no key for healing 'at the end of the duration' specifically, so it applies to the ability's healing. 2 sec is expressed as 20% against its own cooldown. CoA's Book of Shadra ('doubles the duration, cooldown and healing of Green Salve, and it now seeks another ally every 6 sec') needs a periodic retarget and is not built."
     },
@@ -401,13 +391,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_mending_mist_healing": 0.07
       },
       "connected_to": [
-        "venomancer_vizier_sage"
+        "venomancer_vizier_mycosis_unlock"
       ],
       "_source": "CoA verbatim: 'Allies affected by Shadra's Balm now have a 20% increased chance to resist poison and curse effects.' THERE IS NO RESIST-CHANCE KEY for a debuff school - the only duration-reduction key is stun_duration_reduction_pct, read solely against is_stun effects - so nothing of this talent is buildable as written. Re-pointed at Mending Mist, the spec's party heal (target_type 'party', so it genuinely reaches every ally), keeping the node in the raid-support half of the tree."
     },
@@ -419,11 +409,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_toxic_communion"
+        "venomancer_vizier_melioration"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -447,14 +437,14 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_shadras_balm_duration": 1,
         "ability_venomancer_mending_mist_duration": 1
       },
       "connected_to": [
-        "venomancer_vizier_venom_fanatic"
+        "venomancer_vizier_melioration"
       ],
       "_source": "CoA verbatim: 'Extend the duration of Shadra's Balm and Mending Mist by 15 sec on all allies within 30 yds.' No payload extends a live effect, so it is built as a flat duration bonus on both abilities - which, because Mending Mist is target_type 'party', does reach every ally. 15 sec would be 5 turns; held to 1 so one node is not worth more than the rest of the tier combined. The small integers keep this node out of the rank policy."
     },
@@ -466,11 +456,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_sublime_extraction"
+        "venomancer_vizier_lifemender"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -495,11 +485,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_occultist"
+        "venomancer_vizier_lifemender"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -522,11 +512,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_mycelial_replenishment"
+        "venomancer_vizier_toxic_communion"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -550,13 +540,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_vizier_form_ability"
       },
       "connected_to": [
-        "venomancer_vizier_mycelial_replenishment"
+        "venomancer_vizier_sage"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$bc'. LOAD-BEARING UNLOCK, and newly so: Kyle's call on 5 Nov 2026 was that the healing and DPS forms should be level-40 talents 'like Tree of life or moonkin', while Spider Form and Beetle Form stay 'learnt via level up' like Bear and Cat. So venomancer_vizier_form_ability now carries requires_talent at level_req 40, and without this node it is unobtainable forever. Placed at tier 5, which opens at 25 points and so is reachable at level 40; tier 6 needs 30. This is the Tree of Life of the pair - a healer's dedicated form, taken deep in the healing tree rather than handed to every Venomancer at level 40 as it was before."
     },
@@ -568,11 +558,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_vizier_serpent_lords_ritual"
+        "venomancer_vizier_venom_fanatic"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -605,13 +595,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "damage_taken_pct": -0.04
       },
       "connected_to": [
-        "venomancer_vizier_serpent_lords_ritual"
+        "venomancer_vizier_virulent_insight"
       ],
       "_source": "CoA verbatim: 'Envelop an ally in Shadra's grace, reducing all damage taken by -20% and causing direct damage taken to restore 3% maximum health for 15 seconds.' FRONTIER HAS NO SHADRA'S AID ABILITY - the only Vizier ability CoA names that does not exist - so this cannot be its unlock, and a talent cannot apply a buff to an ally. The mitigation lands on the Venomancer at a reduced 15%, which is the spec's only defensive node. BARE damage_taken_pct IS READ RAW, so 15% is -0.15 - authoring -15.0 would be a 1500% reduction, the immortality bug from Boltslinger's Evasive. CoA's Mycelial Synchronization ('casting Shadra's Aid on an ally also casts it on yourself') is moot once the ability does not exist.",
       "_classic_cap": "28 Nov 2026: damage_taken_pct -0.05 per point capped to the classic maximum total 0.12 (tools/talent_classic_caps.py)"
@@ -629,7 +619,9 @@
       "effects": {
         "ability_venomancer_mending_mist_healing": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_vizier_unity_unlock"
+      ],
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 20,
@@ -656,7 +648,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -712,7 +704,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_venoxis_fang"
@@ -731,7 +723,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_web_wrap"
@@ -750,7 +742,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_unity"

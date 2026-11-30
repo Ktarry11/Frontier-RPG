@@ -26,9 +26,7 @@
       "effects": {
         "crit_damage_spell": 0.2
       },
-      "connected_to": [
-        "stormbringer_lightning_electric_energy"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 20 passive: 'Increases the critical damage of your spells by 150%.' Priced at 60% rather than 150%: CoA's figure sits on top of a different crit-damage baseline, and 150% here would make a single Electrocute crit the whole rotation. crit_damage_spell is a FRACTION."
     },
     {
@@ -46,9 +44,7 @@
         "ability_stormbringer_conjure_storm_damage": 0.04,
         "ability_stormbringer_arm_of_thorim_damage": 0.04
       },
-      "connected_to": [
-        "stormbringer_lightning_wicked_storms"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of your Shock, Call Lightning, and Arm of Thorim by 20%.' Frontier has no Call Lightning; Conjure Storm is its enemy_aoe nature nuke and stands in, which is the same slot in the rotation. CoA names this trio together in three separate talents, so they are kept as a group."
     },
     {
@@ -64,9 +60,7 @@
       "effects": {
         "spell_damage": 0.03
       },
-      "connected_to": [
-        "stormbringer_lightning_tome_of_lightning"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Nature damage dealt by 5%.' THERE IS NO PER-SCHOOL DAMAGE KEY - nature_damage, shadow_damage and magic_damage are read by nothing - so it lands on spell_damage. Doubled to 10% because the spec deals almost nothing but nature, making the broader key nearly equivalent rather than a windfall. FRACTION."
     },
     {
@@ -77,14 +71,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "crit_chance_spell": 1
       },
-      "connected_to": [
-        "stormbringer_lightning_titanic_thunderbolt"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your critical strike chance by 2% and reduces the duration of interrupt and silence effects against you by -20%.' SILENCE AND INTERRUPT HAVE NO KEYS - the only duration-reduction key that exists is stun_duration_reduction_pct, read solely against effects flagged is_stun - so that half is dropped rather than quietly re-pointed at stuns, which are a different thing. The crit is doubled to 4% to carry the node alone. PERCENT."
     },
     {
@@ -95,16 +87,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_stormbringer_shock_crit": 2,
         "ability_stormbringer_conjure_storm_crit": 2,
         "ability_stormbringer_arm_of_thorim_crit": 2
       },
-      "connected_to": [
-        "stormbringer_lightning_invoking_storms"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Shock, Conjure Storm, and Eye of the Storm by 4%.' Doubled for the two ranks. Frontier has no Eye of the Storm; Arm of Thorim takes its place to keep CoA's trio intact. ability_*_crit is a PERCENT."
     },
     {
@@ -115,7 +105,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "ability_stormbringer_shock_damage": 0.05,
@@ -123,7 +113,7 @@
         "ability_stormbringer_arm_of_thorim_damage": 0.05
       },
       "connected_to": [
-        "stormbringer_lightning_voltaic_bursts"
+        "stormbringer_lightning_thunderous"
       ],
       "_source": "CoA over 2 ranks: 'Increases the spell power scaling of Shock, Call Lightning, and Arm of Thorim by 15%.' Doubled for the two ranks. There is no key for how much an ability scales with spell power - the coefficients live on the abilities - so it is expressed as damage, which is what the scaling buys. Deliberately stacks with Electric Energy at tier 0, as CoA's two do."
     },
@@ -135,13 +125,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_stormbringer_arm_of_thorim_damage": 0.07
       },
       "connected_to": [
-        "stormbringer_lightning_voltaic_bursts"
+        "stormbringer_lightning_electric_energy"
       ],
       "_source": "CoA verbatim: 'Increases the damage of your Arm of Thorim by an additional 1% per Static depleted.' NOTHING READS A LIVE RESOURCE AMOUNT - no effect key asks how much Static you hold or spent - so the per-Static scaling cannot exist. Arm of Thorim depletes ALL Static in CoA, and a realistic bank at cast time is around 40, so 40% is the flat equivalent of CoA's ceiling rather than an invention. This is the same wall that flattened the Witch Doctor's Soul Feeder and Spirit Hunting."
     },
@@ -153,13 +143,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "stormbringer_lightning_jolt"
+        "stormbringer_lightning_wicked_storms"
       ],
       "_source": "CoA verbatim: 'Increases the periodic damage of Shock by 50%.' There is no key for one ability's periodic damage as distinct from its direct damage, so CoA's 50% is applied to the spec's dots generally via dot_damage - which also reaches Volt, the spec's real dot and Static engine. Broader than CoA's, stated rather than hidden.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.17 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -172,14 +162,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "ability_stormbringer_electrocute_damage": 0.04,
         "ability_stormbringer_electrocute_crit": 4.0
       },
       "connected_to": [
-        "stormbringer_lightning_never_strikes_twice"
+        "stormbringer_lightning_wicked_storms"
       ],
       "_source": "CoA over 2 ranks: 'Increases the damage and critical strike chance of Electrocute by 10%.' Doubled for the two ranks. Note the two keys take different units in the same block: ability_*_damage is a FRACTION, ability_*_crit a PERCENT."
     },
@@ -191,11 +181,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_critical_circuit"
+        "stormbringer_lightning_tome_of_lightning"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -216,11 +206,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_sparks"
+        "stormbringer_lightning_invoking_storms"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -241,11 +231,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_dark_skies"
+        "stormbringer_lightning_superconductor"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -277,11 +267,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_titanstorm"
+        "stormbringer_lightning_voltaic_bursts"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -306,11 +296,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_stormy_days"
+        "stormbringer_lightning_jolt"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -338,11 +328,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_fulmination"
+        "stormbringer_lightning_critical_circuit"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -368,13 +358,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_stormbringer_arm_of_thorim_crit": 6.0
       },
       "connected_to": [
-        "stormbringer_lightning_thorims_gift"
+        "stormbringer_lightning_improved_forked_lightning"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Call Lightning and Arm of Thorim by 15% against targets affected by your Volt.' Doubled for the two ranks. The Volt condition cannot be read - no effect key asks whether a target carries a debuff - and Volt is on everything in this rotation anyway, so it was nearly always true. Call Lightning does not exist here."
     },
@@ -386,11 +376,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_lightning_rod"
+        "stormbringer_lightning_dark_skies"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -419,13 +409,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_stormbringer_conjure_storm_damage": 0.05
       },
       "connected_to": [
-        "stormbringer_lightning_lightning_rod"
+        "stormbringer_lightning_volt_unlock"
       ],
       "_source": "CoA verbatim: 'Increases the tick rate of Conjure Storm by -25%.' A faster tick has no meaning when ticks are per-turn, so it is rerouted to damage, which is what a faster tick delivers - more damage in the same window."
     },
@@ -437,11 +427,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_crackling_devastation"
+        "stormbringer_lightning_titanstorm"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -462,11 +452,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_crackling_devastation"
+        "stormbringer_lightning_titanstorm"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -492,13 +482,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_stormbringer_electrocute_crit_damage": 0.1
       },
       "connected_to": [
-        "stormbringer_lightning_thundershocker"
+        "stormbringer_lightning_fulmination"
       ],
       "_source": "CoA verbatim: 'Increases the critical damage of Electrocute by 30%.' Ports exactly. ability_*_crit_damage is a FRACTION."
     },
@@ -514,7 +504,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_electrical_charge"
+        "stormbringer_lightning_thorims_gift"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -542,11 +532,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "stormbringer_lightning_lord_of_lightning"
+        "stormbringer_lightning_lightning_rod"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -580,7 +570,7 @@
         "unlock_ability": "stormbringer_ride_the_lightning"
       },
       "connected_to": [
-        "stormbringer_lightning_lord_of_lightning"
+        "stormbringer_lightning_crackling_devastation"
       ],
       "_source": "CoA verbatim: 'Infuse yourself with lightning and blink forward a long distance, dealing Nature damage to all enemies in your path.' THIS UNLOCK NODE IS LOAD-BEARING AND PRESERVED: stormbringer_ride_the_lightning is one of only six Stormbringer abilities with requires_talent set, so without this node it is unobtainable forever. Dropping gated unlock nodes is how I stranded nine abilities earlier in this audit, which is why tools/qa_abilities_obtainable.py exists. The blink is positional and lives on the ability as an enemy_aoe hit; the talent only grants it."
     },
@@ -598,7 +588,7 @@
         "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "stormbringer_lightning_lord_of_lightning"
+        "stormbringer_lightning_crackling_devastation"
       ],
       "_source": "CoA verbatim: 'While Lightning Cage is active your Magic Damage taken is now reduced by -25% and you are unable to be hit by ranged attacks.' Frontier has no Lightning Cage, so the gate has nothing to read, and ranged immunity has no key. The mitigation is granted permanently at CoA's own 25% - the spec's only defensive node, which a pure caster wants. AS A TALENT EFFECT magic_damage_taken_pct is a FRACTION where NEGATIVE reduces; inside a status effect the same key is divided by 100 and positive INCREASES damage taken.",
       "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.08 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
@@ -611,14 +601,16 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_stormbringer_forked_lightning_damage": 0.16,
         "ability_stormbringer_conjure_storm_damage": 0.16,
         "ability_stormbringer_electrocute_damage": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "stormbringer_lightning_ride_the_lightning"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -680,7 +672,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "stormbringer_forked_lightning"
@@ -699,7 +691,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "stormbringer_volt"

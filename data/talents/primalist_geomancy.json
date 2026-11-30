@@ -21,13 +21,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_geomancy_one_with_the_earth",
-        "primalist_geomancy_blessing_of_therazane"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -61,14 +58,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "armor_from_intellect_pct": 0.5
       },
-      "connected_to": [
-        "primalist_geomancy_one_with_the_earth"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Armor by 200% of your Intellect.' Split across CoA's 2 ranks, so a full investment is the 200% CoA states. This conversion is live: 'armor' is in STAT_CONVERSION_TARGETS and 'intellect' in STAT_CONVERSION_SOURCES. Fraction, so 1.00 per rank. Was armor_pct 3.0.",
       "_classic_cap": "28 Nov 2026: armor_from_intellect_pct 0.67 per point capped to the classic maximum total 1.5 (tools/talent_classic_caps.py)"
     },
@@ -80,12 +75,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_geomancy_seismic_tremor"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -108,14 +101,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "haste": 2
       },
-      "connected_to": [
-        "primalist_geomancy_volcanic_blast"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the spell haste of all party and raid members by 3%. Does not stack with similar effects. In addition, increases your spell haste by 5%.' A talent effect applies to its own character only - there is no party-aura mechanism - so the raid-wide half is dropped and the description says 'your' rather than promising the party a buff it will not get. Haste here means acting more often on the turn meter, not casting faster."
     },
     {
@@ -133,7 +124,7 @@
         "ability_primalist_geode_barrage_damage": 0.04
       },
       "connected_to": [
-        "primalist_geomancy_rockslide"
+        "primalist_geomancy_earthshaping"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -161,7 +152,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_cataclysm"
+        "primalist_geomancy_stoneskin"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -199,7 +190,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_cataclysm"
+        "primalist_geomancy_stoneskin"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -228,7 +219,7 @@
         "unlock_ability": "primalist_magma_fissure"
       },
       "connected_to": [
-        "primalist_geomancy_volcanic_blast"
+        "primalist_geomancy_trembling_rage"
       ],
       "_source": "CoA: 'Stomp the ground and unleash a wave of earth and stone in a 20 yd line that knocks all enemies to the side and deals Fire damage, piercing absorption effects. Your next spell within 6 seconds is instant cast.' The line, the knockback and the instant-cast rider are all gone - no positioning, no cast times. Kept from the previous tree."
     },
@@ -246,7 +237,7 @@
         "ability_primalist_seismic_tremor_duration": 1
       },
       "connected_to": [
-        "primalist_geomancy_geomolding"
+        "primalist_geomancy_molten_fervor"
       ],
       "_source": "CoA: 'Increases the duration of Seismic Tremor by 5 sec and its tick rate by -10%.' 5 sec is under 2 turns, rounded up to 2 since 1 would be a smaller buff than CoA's. The tick-rate half is dropped: ticks are per-turn here, so there is no sub-turn rate to speed up."
     },
@@ -258,11 +249,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_therazanes_might"
+        "primalist_geomancy_one_with_the_earth"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -289,11 +280,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_therazanes_might"
+        "primalist_geomancy_blessing_of_therazane"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -314,13 +305,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "primalist_quake"
       },
       "connected_to": [
-        "primalist_geomancy_stone_tosser"
+        "primalist_geomancy_magma_fissure"
       ],
       "_source": "Kept from the previous tree."
     },
@@ -332,11 +323,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_geomolding"
+        "primalist_geomancy_everlasting_rage"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -358,13 +349,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_primalist_terrasurge_crit": 8.0
       },
       "connected_to": [
-        "primalist_geomancy_golem_form"
+        "primalist_geomancy_cataclysm"
       ],
       "_source": "CoA: 'Your Terrasurge will now always critically strike against targets affected by your Seismic Tremor.' The condition is what balances it and no effect key reads whether the target carries a specific DoT, so this is a large crit bonus rather than an unconditional ability_*_crit of 100.0 - which is what the literal reading would be and would be a permanent guaranteed crit on the spec's hardest hit. ability_*_crit is a PERCENT. Was ability_primalist_geode_barrage_damage +3%."
     },
@@ -376,13 +367,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "spell_power_from_intellect_pct": 0.06
       },
       "connected_to": [
-        "primalist_geomancy_golem_form"
+        "primalist_geomancy_rockslide"
       ],
       "_source": "CoA: 'Increases spell bonus damage scaling of Geode Barrage, Stoneshard, and Seismic Crash by 25%.' There is no key for 'how much an ability scales with spell power' - the scaling coefficients live on the abilities themselves - so this is built as the spell power those abilities consume, which raises them all by the same mechanism. Also carries CoA's Crushing the Earth ('spell power equal to 50% of your armor penetration rating'), which is not buildable: armor_penetration is not in STAT_CONVERSION_SOURCES, and an unknown pairing is skipped in silence.",
       "_classic_cap": "28 Nov 2026: spell_power_from_intellect_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -395,11 +386,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_quake"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -430,13 +421,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_primalist_magma_fissure_damage": 0.04
       },
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_volcanic_blast"
       ],
       "_source": "CoA: 'Reduces the cooldown of Eruption by 15 sec and causes Magma Geodes to deal 30% more damage to enemies above 75% health.' Frontier has no Eruption ability, so that half is dropped, and Magma Geodes are routed to Magma Fissure, the Fire area spell we do have. The above-75%-health CONDITION is dropped too: there is no high-health damage key - low_health_healing_pct is the only recipient-health conditional in the engine and it is heal-side - and the first draft invented high_health_damage_threshold_pct, which the audit correctly called dead. Repriced 30% -> 20% because it now applies unconditionally."
     },
@@ -448,13 +439,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_golem_form"
       },
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_therazanes_might"
       ],
       "_source": "CoA: '15% of base mana, 2 min cooldown. Transform into a being made of stone and earth for 20 sec, increasing your haste by 20% and your Armor by 50%, and allowing you to cast damaging spells while moving.' The casting-while-moving clause is meaningless here. Kept from the previous tree, where this unlock was confusingly named Cave Dweller."
     },
@@ -466,13 +457,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "max_mana_pct": 0.02
       },
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_stone_tosser"
       ],
       "_source": "CoA has TWO talents named Cave Dweller. This is the second: 'Increases your maximum Rage by 15 and reduces spell pushback suffered from damaging attacks by 50%.' Pushback does not exist - no cast bars - so that half is dropped. The FIRST Cave Dweller ('armor penetration rating equal to 50% of your Intellect') is not built at all: armor_penetration is not in STAT_CONVERSION_TARGETS, so the pairing would be skipped in silence. The Rage half is not buildable either, which is why this node grants mana instead: max_rage is a hardcoded 100 in Character.__init__ and no code reads a talent bonus into it, so 'rage_max' was a dead key and 'increases your maximum Rage' is not something a talent can do here. Rerouted to mana headroom, which is live and serves the same purpose for a spec whose damage spells are all mana-costed."
     },
@@ -484,11 +475,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_stone_tosser"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -519,13 +510,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "ability_primalist_seismic_tremor_damage": 0.2
       },
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_golem_form"
       ],
       "_source": "CoA: 'Damage is dealt slowly at first, and builds up over time. Damage dealt generates 1 Rage. Generates 2 stacks of Earthshaping.' Kept from the previous tree. Three nodes here modify it (Trembling Rage, Everlasting Rage, Geomolding), which is an argument for moving it earlier - left at tier 5 because it is a capstone-adjacent ability in CoA too and the modifiers are all spread across tiers 0-3 where they can be banked first.",
       "_tuning": [
@@ -540,13 +531,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "dot_damage": 0.03
       },
       "connected_to": [
-        "primalist_geomancy_heavy_earth"
+        "primalist_geomancy_rock_shower_unlock"
       ],
       "_source": "CoA: 'Level 50 Passive. Allows the periodic damage dealt by Seismic Tremor, Seismic Crash, and Earthquake to critically strike.' Whether DoT ticks can crit is an engine-wide rule, not a per-character bonus, so it is not a talent effect at all. Rebuilt as DoT damage, which is the same intent - make this spec's periodic damage matter - through a key that is live. dot_damage is unconditionally live, unlike the flavour-specific bleed_dot_damage, which resolves for no ability in the game."
     },
@@ -563,7 +554,9 @@
       "effects": {
         "ability_primalist_terrasurge_damage": 0.32
       },
-      "connected_to": [],
+      "connected_to": [
+        "primalist_geomancy_seismic_tremor"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -593,7 +586,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_mountain_fury"
@@ -612,7 +605,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_rock_shower"

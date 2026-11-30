@@ -26,9 +26,7 @@
       "effects": {
         "spirit_pct": 5.0
       },
-      "connected_to": [
-        "chronomancer_artificer_wand_master"
-      ],
+      "connected_to": [],
       "_source": "CoA over 3 ranks: 'Increases your Spirit by 8%.' Three ranks at 8% is 24%, authored as the ceiling at one rank so talent_ranks.spread() divides it back into three - the opposite of hand-authoring max_points=3, which leaves the ceiling as the PER-RANK value and triples it in play. That bug shipped on Guardian Vanguard's Iron Guardian (promised 15% Stamina, delivered 45%) and on all four Gladiator Training nodes, and only a live character reading the stat back caught it. Spirit is this spec's whole stat: CoA converts it into ranged attack power, spell damage and hit. spirit_pct is PERCENTAGE POINTS (character.py:1265 divides by 100).",
       "_classic_cap": "28 Nov 2026: spirit_pct 8 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
@@ -46,10 +44,7 @@
         "ability_chronomancer_wand_of_time_damage": 0.04,
         "ability_chronomancer_artificers_wand_damage": 0.04
       },
-      "connected_to": [
-        "chronomancer_artificer_wand_expert",
-        "chronomancer_artificer_hyperwand"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Wand of Time and Artificer's Wand by 10%.' PORTS EXACTLY, both abilities, doubled for the two ranks. Was a pure scalar on our side. Per-ability damage keys are FRACTIONS."
     },
     {
@@ -65,9 +60,7 @@
       "effects": {
         "ranged_ap_from_spirit_pct": 0.33
       },
-      "connected_to": [
-        "chronomancer_artificer_artificers_wand"
-      ],
+      "connected_to": [],
       "_source": "CoA level 20 passive: 'Increases your ranged attack power by 100% of your Spirit and your hit rating by 5% of your Spirit.' The first half PORTS EXACTLY - ranged_ap is in STAT_CONVERSION_TARGETS and spirit in STAT_CONVERSION_SOURCES. The second half is DROPPED: hit_rating is NOT a valid conversion target, which has now cost seven nodes half their text across six classes and is the single most-repeated mistake in this audit. Paired with Artificer's Empowerment this is the spec's engine - Spirit becomes ranged damage. Was a pure scalar on our side. A FRACTION."
     },
     {
@@ -84,9 +77,7 @@
         "ability_chronomancer_shatter_echo_damage": 0.05,
         "crit_damage_pct": 0.05
       },
-      "connected_to": [
-        "chronomancer_artificer_temporal_convergence"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage and critical damage of your Shatter Echo by 30%.' The damage half is per-ability and exact. There is no per-ability critical-damage key paired with a per-ability damage key (crit_damage is global or by school), so the crit half becomes crit_damage_pct at a lower value, since it now applies to everything. crit_damage_pct is read at abilities.py:1438 and is a FRACTION. Was a pure scalar on our side."
     },
     {
@@ -100,9 +91,7 @@
       "hex_x": 4,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "chronomancer_artificer_erode_armaments"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_taken",
         "chance": 33,
@@ -119,14 +108,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "chronomancer_artificers_wand"
       },
       "connected_to": [
-        "chronomancer_artificer_discovery",
-        "chronomancer_artificer_shatter_echo"
+        "chronomancer_artificer_artificers_empowerment"
       ],
       "_source": "CoA: 'Transforms your Unmake into Artificer's Wand. Focus to unleash 2 wand attacks dealing Ranged Weapon damage plus 5 over 1 seconds. Generates 1 Echo Fragment.' LOAD-BEARING UNLOCK - chronomancer_artificers_wand carries requires_talent and this is its only unlock node. CoA scales this off ECHO FRAGMENTS, which are not a resource this engine has: Chronomancer is (ResourceType.MANA, None) at abilities.py:151 and no Chronomancer ability carries a `generates` block, so there is nothing to count. Flattened to the unconditional version at roughly what CoA's typical Fragment count comes to. Same call as Venomancer Stalking's Brood Marks; the lesson both times is to check the resource before porting the talent, since Templar's Combo and Knight of Xoroth's Deathfire ARE real and did port. The ability replacing Unmake is also not a mechanism here (nothing swaps one ability for another), so both simply coexist."
     },
@@ -138,11 +126,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_elder_wand"
+        "chronomancer_artificer_wand_expert"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -162,13 +150,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_shatter_echo"
       },
       "connected_to": [
-        "chronomancer_artificer_magic_sensitivity"
+        "chronomancer_artificer_artificers_wand"
       ],
       "_source": "CoA: 'Launch a distorted echo from your wand at an enemy, dealing 90% Ranged Weapon damage plus Arcane damage. Damage increased by 40% for each Echo Fragment consumed.' LOAD-BEARING UNLOCK. CoA scales this off ECHO FRAGMENTS, which are not a resource this engine has: Chronomancer is (ResourceType.MANA, None) at abilities.py:151 and no Chronomancer ability carries a `generates` block, so there is nothing to count. Flattened to the unconditional version at roughly what CoA's typical Fragment count comes to. Same call as Venomancer Stalking's Brood Marks; the lesson both times is to check the resource before porting the talent, since Templar's Combo and Knight of Xoroth's Deathfire ARE real and did port. The Fragment scaling is absorbed into Hyperwand's flat +30% instead, so the ability still hits hard for a talented Artificer."
     },
@@ -180,11 +168,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_elder_wand"
+        "chronomancer_artificer_temporal_convergence"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -212,7 +200,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_magic_sensitivity"
+        "chronomancer_artificer_melt_reality_unlock"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -240,13 +228,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "chronomancer_crystal_cannon"
       },
       "connected_to": [
-        "chronomancer_artificer_wand_mastery"
+        "chronomancer_artificer_shatter_echo"
       ],
       "_source": "CoA level 30 passive: 'Casting Discordance now unleashes the Crystal Cannon, launching 2 quick lesser Wand attacks at the enemy over 1 sec, scaling with Spirit.' LOAD-BEARING UNLOCK. CoA has it fire automatically off Discordance, which needs a per-ability trigger that does not exist; Wand Mastery at tier 5 gives it a real proc instead, so the ability does end up firing on its own for a player who takes both. CoA's Splitting Time ('Crystal Cannon strikes 2 additional nearby enemies') is not built - nothing adds targets to an ability."
     },
@@ -258,11 +246,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_singularity_core"
+        "chronomancer_artificer_shatter_echo"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -290,11 +278,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_flux_emitter"
+        "chronomancer_artificer_discovery"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -323,13 +311,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "chronomancer_singularity_core"
       },
       "connected_to": [
-        "chronomancer_artificer_resonance"
+        "chronomancer_artificer_magic_sensitivity"
       ],
       "_source": "CoA: 'Empower your Wand attacks to deal an additional 50% Ranged Weapon Damage plus additional Arcane damage for 3 sec plus 5 sec per Echo Fragment. Can only have 1 Continuum spell active at a time.' LOAD-BEARING UNLOCK. CoA scales this off ECHO FRAGMENTS, which are not a resource this engine has: Chronomancer is (ResourceType.MANA, None) at abilities.py:151 and no Chronomancer ability carries a `generates` block, so there is nothing to count. Flattened to the unconditional version at roughly what CoA's typical Fragment count comes to. Same call as Venomancer Stalking's Brood Marks; the lesson both times is to check the resource before porting the talent, since Templar's Combo and Knight of Xoroth's Deathfire ARE real and did port. THE EXCLUSIVITY IS REAL THOUGH, and it was added to the ability on 6 Nov 2026: exclusive_group 'chronomancer_continuum' on both this and Flux Emitter means casting either drops the other, which is CoA's rule verbatim. The same commit fixed the ability's buff_scope from 'raid' (30 real minutes, turn duration ignored) to 'combat', and gave it a 5-turn cooldown; before that both Continuum spells were simply permanent. CoA's Pulse Driver and Conduction Burst both read 'while a Continuum spell is active', which nothing can do, so neither is built."
     },
@@ -347,7 +335,7 @@
         "unlock_ability": "chronomancer_flux_emitter"
       },
       "connected_to": [
-        "chronomancer_artificer_paradox_cannon"
+        "chronomancer_artificer_elder_wand"
       ],
       "_source": "CoA: 'Empower Wand attacks to affect up to 2 additional nearby enemies for 3 sec plus 5 sec per Echo Fragment. Affected attacks deal less damage per additional enemy hit. Can only have 1 Continuum spell active at a time.' LOAD-BEARING UNLOCK. Shares exclusive_group 'chronomancer_continuum' with Singularity Core, so the two genuinely compete - the choice CoA built the spec around. The additional-targets half lives on the ability's own effects; a talent cannot add targets. Sporadic Incantations ('strikes 1 additional enemy') and Cheating Time ('extends the duration of Flux Emitter by 4 sec') are both unbuildable - the second because no payload extends a LIVE effect's duration."
     },
@@ -359,14 +347,14 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "crit_chance_physical": 1,
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "chronomancer_artificer_wand_mastery"
+        "chronomancer_artificer_crystal_cannon"
       ],
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'"
     },
@@ -378,11 +366,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_reverse_engineering"
+        "chronomancer_artificer_singularity_core"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -406,7 +394,7 @@
         "unlock_ability": "chronomancer_paradox_cannon"
       },
       "connected_to": [
-        "chronomancer_artificer_reverse_engineering"
+        "chronomancer_artificer_flux_emitter"
       ],
       "_source": "CoA: 'Generate 1 Echo Fragment every 2.5 sec for 5 sec, plus an additional 5 sec per Echo Fragment consumed. Can only have 1 Continuum spell active at a time.' LOAD-BEARING UNLOCK. CoA scales this off ECHO FRAGMENTS, which are not a resource this engine has: Chronomancer is (ResourceType.MANA, None) at abilities.py:151 and no Chronomancer ability carries a `generates` block, so there is nothing to count. Flattened to the unconditional version at roughly what CoA's typical Fragment count comes to. Same call as Venomancer Stalking's Brood Marks; the lesson both times is to check the resource before porting the talent, since Templar's Combo and Knight of Xoroth's Deathfire ARE real and did port. Our version is already authored as restore_resource on mana, which is the honest translation of a resource generator when the resource it generates does not exist. It applies no status effect, so exclusive_group cannot reach it and it does not compete with the other two Continuum spells - half of CoA's rule, and the half that could not be built."
     },
@@ -422,7 +410,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "chronomancer_artificer_reverse_engineering"
+        "chronomancer_artificer_singularity_core"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -451,7 +439,7 @@
         "ability_chronomancer_unstable_chronoglass_cooldown_pct": 0.17
       },
       "connected_to": [
-        "chronomancer_artificer_reverse_engineering"
+        "chronomancer_artificer_concentrated_fate"
       ],
       "_source": "CoA: 'Reduces the cooldown of Unstable Chronoglass by 30 sec.' Its 1-minute cooldown halved is CoA's 30 seconds exactly, so this is a faithful port expressed as a percentage because the key is proportional. Collapse added so the node is not a one-ability pick on a 10-turn cooldown. *_cooldown_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION - the opposite sign convention from most of this file. talented_cooldown floors at 1 turn, so this cannot delete a cooldown outright."
     },
@@ -463,14 +451,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "ability_chronomancer_shatter_echo_damage": 0.05,
         "ability_chronomancer_crystal_cannon_damage": 0.04
       },
       "connected_to": [
-        "chronomancer_artificer_elder_wand"
+        "chronomancer_artificer_erode_armaments"
       ],
       "_source": "CoA: 'Your Shatter Echo now deals 20% additional damage while a Continuum spell is active.' The conditional cannot be built - nothing reads whether another effect is live, which also killed Pulse Driver and Chaos Fusion - so rather than ship a condition that silently never fires it becomes unconditional at 25%, stacking with Hyperwand's 30%. Extended to Crystal Cannon so the node pairs with Wand Mastery, and because CoA's Splitting Time ('Crystal Cannon strikes 2 additional nearby enemies') cannot be built either - nothing adds targets to an ability - so its intent lands here as damage instead. Both FRACTIONS."
     },
@@ -489,7 +477,7 @@
         "ranged_ap_from_spirit_pct": 0.05
       },
       "connected_to": [
-        "chronomancer_artificer_resonance"
+        "chronomancer_artificer_conduction_burst"
       ],
       "_source": "CoA: 'Increases the effectiveness of your Echo Fragments by 20%.' CoA scales this off ECHO FRAGMENTS, which are not a resource this engine has: Chronomancer is (ResourceType.MANA, None) at abilities.py:151 and no Chronomancer ability carries a `generates` block, so there is nothing to count. Flattened to the unconditional version at roughly what CoA's typical Fragment count comes to. Same call as Venomancer Stalking's Brood Marks; the lesson both times is to check the resource before porting the talent, since Templar's Combo and Knight of Xoroth's Deathfire ARE real and did port. With nothing to be 20% more effective, the node is rebuilt along the tree's actual spine - Spirit into ranged damage - stacking with Wand Expert's 100% and the capstone's 10%. Was a pure scalar on our side. spell_damage is a FRACTION; the conversion key is a fraction too, and both read raw."
     },
@@ -501,14 +489,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "stun_duration_reduction_pct": 0.1,
         "max_health_pct": 0.02
       },
       "connected_to": [
-        "chronomancer_artificer_wand_mastery"
+        "chronomancer_artificer_intuition"
       ],
       "_source": "CoA: 'Reduces the duration of harmful magic effects on you by -30%.' THE GENERAL VERSION DOES NOT EXIST: the only duration-reduction key the engine reads is stun_duration_reduction_pct, and status_effects.py:699 checks it SOLELY against effects flagged is_stun. So the description promises stuns and only stuns - the same correction Witch Doctor Brewing's Spice: Peacebloom needed after it invented `cc_duration_taken_pct`, which was caught by the audit. Roots and snares have no mechanic to shorten at all. The health is added so the node is worth a point on a class that is not stunned every fight. BOTH KEYS ARE FRACTIONS, and I authored the first as 30.0 on the assumption it was percentage points - audit_talents caught it as '1000%' and it was right. So stun_duration_reduction_pct joins crit_damage_*, all_damage and the *_cost_pct family as a fraction, against the crit_chance_*/haste/hit_rating family, which are points. There is no rule to infer it from the name; the audit is the only reliable check. max_health_pct is a fraction as a TALENT effect too, though it becomes percentage points inside a status effect."
     },
@@ -525,7 +513,9 @@
       "effects": {
         "ranged_ap_from_spirit_pct": 0.1
       },
-      "connected_to": [],
+      "connected_to": [
+        "chronomancer_artificer_resonance"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 25,

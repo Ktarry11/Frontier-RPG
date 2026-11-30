@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "ability_barbarian_keg_smash_damage": 0.04,
         "aoe_damage": 0.05
       },
-      "connected_to": [
-        "barbarian_ancestry_drinking_frenzy"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Keg Smash by 10% and its range by 3 yds.' The damage ports (doubled); range is not a mechanic here. Replaced with aoe_damage, which IS live and is read at abilities.py:1600 only when target_type is enemy_aoe - so it is genuinely scoped to area attacks, and Keg Smash is one of five this spec has. Both FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -40,16 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "hit_rating": 1.0,
         "pet_damage": 0.03
       },
-      "connected_to": [
-        "barbarian_ancestry_uniting_voice",
-        "barbarian_ancestry_frost_giants_fury"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Your melee attacks now have a 15% chance to grant a stack of Fill Level. In addition, your chance to hit is increased by 5%.' The hit chance ports verbatim. CoA scales this off FILL LEVEL, the Tankard's stack mechanic. Barbarian is (ResourceType.ENERGY, None) with no secondary pool, and nothing reads a stack count anyway, so there is nothing to count. Seven Ancestry talents depend on it; each is flattened to its unconditional form. Same situation as Chronomancer's Echo Fragments and Venomancer's Brood Marks - and the reason CHECK THE RESOURCE FIRST is a standing rule, since Templar's Combo, Reaper's Souls and Ranger's Focus all turned out to be real. Replaced with pet damage, which is the tree's other theme. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS - it is only invalid as a CONVERSION target, which with stamina has cost ten nodes half their text across eight classes. pet_damage is a FRACTION. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
@@ -61,16 +56,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -6,
       "effects": {
         "ability_barbarian_ancestral_roar_cooldown_pct": 0.12,
         "ability_barbarian_warband_cooldown_pct": 0.12,
         "ability_barbarian_ancestral_roar_healing": 0.04
       },
-      "connected_to": [
-        "barbarian_ancestry_ancestral_wisdom"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Casting Ancestral Roar now increases haste of party and raid members by 5% for 20 sec. Does not stack with similar effects. Critical strikes extend the duration of the buff by 1 sec.' THE PARTY HASTE IS REAL BUT NOT FROM A TALENT - a talent effect can never reach an ally. barbarian_ancestral_fury and barbarian_warband already carry party haste and healing as target_type 'party' ABILITIES (abilities.py:2064 resolves 'party' to all living allies), so this talent does what a talent can: make them available more often. The extend-on-crit clause cannot be built either - no payload extends a LIVE effect's duration. Ancestral Roar is effect_type heal, so its buff takes ability_<id>_HEALING; _damage on a heal does nothing while passing every check. Was a pure scalar on our side."
     },
     {
@@ -81,15 +74,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "frost_spell_damage": 0.02,
         "haste": 3
       },
-      "connected_to": [
-        "barbarian_ancestry_icebound_ancestry"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Casting Breath of the North now grants you 10% melee attack speed, plus an additional 20% when using a two-handed weapon, for 8 sec.' The haste ports as a passive: there is no per-ability proc trigger, and the two-handed clause cannot be built because nothing reads weapon type (which also cost Thane's Grip, Thane's Guard and eleven Felsworn Slayer talents their conditions). Folded in CoA's Ancestor's Fury ('Unbridled Rage now also increases your Frost damage by 10%'), whose trigger fails the same way. frost_spell_damage IS LIVE - built via an f-string at abilities.py:1371 inside _school_damage_bonus and resolved against the ability's real school, so a literal grep cannot see it; this spec has three frost abilities (Hodir's Wrath, Breath of the North, Frozen Tankard). A FRACTION; haste is PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: frost_spell_damage 0.04 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
@@ -101,7 +92,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_barbarian_ancestral_fury_potency": 0.12,
@@ -110,8 +101,7 @@
         "ability_barbarian_clanlords_totem_cooldown_pct": 0.12
       },
       "connected_to": [
-        "barbarian_ancestry_cold_brew",
-        "barbarian_ancestry_the_spins"
+        "barbarian_ancestry_drinking_frenzy"
       ],
       "_source": "CoA: 'Increases chance to hit with all spells and attacks by 1% for you and party and raid members. Does not stack with similar effects.' A TALENT EFFECT CAN NEVER REACH AN ALLY, and unlike Guardian, Reaper, Necromancer and Felsworn there was nothing to convert here - all eight of Barbarian's aura abilities were ALREADY target_type 'party'. So rather than build a selfish shadow of CoA's aura, this node makes four of those real auras available far more often, which is a thing only a talent can do. That is the same solution Ranger Farstrider's Blow the Horns! uses, and it makes the tree MORE faithful than forcing aura effects into talent slots would. FRACTIONS where POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn."
     },
@@ -123,7 +113,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "ability_barbarian_breath_of_the_north_crit": 3.0,
@@ -131,7 +121,7 @@
         "ability_barbarian_frozen_tankard_crit": 3.0
       },
       "connected_to": [
-        "barbarian_ancestry_the_spins"
+        "barbarian_ancestry_frost_giants_fury"
       ],
       "_source": "CoA: 'Increases the critical strike chance of Breath of the North by 10%. In addition, your attacks now ignore Armor against Frozen targets.' The crit ports (raised to 15%) and is extended to the spec's other two frost abilities. The armour clause fails twice: nothing reads a target's debuffs, so 'against Frozen targets' is unreachable, and armor_penetration is FLAT rather than proportional so 'ignore Armor' has no all-or-nothing form. CoA's Hodir's Revenge gates on Frozen the same way. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
@@ -143,11 +133,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "barbarian_ancestry_liquid_courage"
+        "barbarian_ancestry_ice_cold_bubbles"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -175,7 +165,7 @@
         "pet_health": 0.05
       },
       "connected_to": [
-        "barbarian_ancestry_blind_stupor"
+        "barbarian_ancestry_ancestral_wisdom"
       ],
       "_source": "CoA: 'Casting Keg Smash now causes your Honored Ancestor to perform an Ancestral Whirl attack upon nearby enemies.' Barbarian genuinely summons - barbarian_ancestors_call is a real summon_pet ability - so pet_damage/pet_health/pet_armor are legal keys here, which tools/qa_pet_keys.py exists to police after Witch Doctor Shadow Hunting shipped three on a class that summons nothing. But PETS NEVER FIRE PROCS (no fire_proc_trigger anywhere in entities/pet.py), nothing reads a live pet count, and no proc can apply an effect to a pet, so the Honored Ancestor's own behaviour cannot be changed - only its scaling. So an ancestor that mimics your abilities cannot be built, and the node becomes flat pet scaling - the same intent (your ancestor matters more) through the only keys that reach it. Folded in CoA's Drunken Frenzy ('Unbridled Rage now increases your Honored Ancestor's Physical damage by 15%') and Ale of The God-King's empowerment, both of which fail the same way. Both FRACTIONS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: pet_health 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -188,14 +178,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "damage_taken_pct": -0.02,
         "max_health_pct": 0.03
       },
       "connected_to": [
-        "barbarian_ancestry_frostbite"
+        "barbarian_ancestry_cold_brew"
       ],
       "_source": "CoA: 'Each Fill Level stack now reduces your damage taken by -2%.' CoA scales this off FILL LEVEL, the Tankard's stack mechanic. Barbarian is (ResourceType.ENERGY, None) with no secondary pool, and nothing reads a stack count anyway, so there is nothing to count. Seven Ancestry talents depend on it; each is flattened to its unconditional form. Same situation as Chronomancer's Echo Fragments and Venomancer's Brood Marks - and the reason CHECK THE RESOURCE FIRST is a standing rule, since Templar's Combo, Reaper's Souls and Ranger's Focus all turned out to be real. Built as the flat mitigation CoA's typical three stacks would give, plus health so the node is worth a point on a support spec. BOTH KEYS ARE FRACTIONS AS TALENT EFFECTS: damage_taken_pct is read RAW (character.py:2696), so -0.06 is -6%, and max_health_pct is a fraction here but PERCENTAGE POINTS inside a status effect - the same key, two conventions, depending on where it is written. Was a pure scalar on our side."
     },
@@ -207,11 +197,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "barbarian_ancestry_frostbite"
+        "barbarian_ancestry_cold_brew"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -239,12 +229,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "barbarian_ancestry_ramhorn_rage",
-        "barbarian_ancestry_unified_rage"
+        "barbarian_ancestry_blind_stupor"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -271,14 +260,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "ability_barbarian_unbridled_rage_cooldown_pct": 0.12,
         "physical_damage": 0.02
       },
       "connected_to": [
-        "barbarian_ancestry_war_cry"
+        "barbarian_ancestry_ancestral_combat"
       ],
       "_source": "CoA: 'Your Unbridled Rage now increases your chance to trigger Ancestral Combat by 25%.' Ancestral Combat is a self-buff in our data rather than a proc, so there is no trigger chance to raise - and nothing reads whether Unbridled Rage is active anyway. Rebuilt as cooldown reductions on both named abilities plus a small global. Folded in CoA's Improved Ancestral Combat ('reduces the Energy cost by -10 and allows it to trigger 3 additional times'), whose second clause needs a use counter: nothing counts how many times an effect has fired. FRACTIONS where POSITIVE MEANS A REDUCTION, beside a fraction that adds - the two sign conventions sit in one dict. Was a pure scalar on our side."
     },
@@ -290,7 +279,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_ramhorn_rage_cooldown_pct": 0.13,
@@ -300,7 +289,7 @@
         "unlock_ability": "barbarian_ramhorn_rage"
       },
       "connected_to": [
-        "barbarian_ancestry_ancestral_spirit"
+        "barbarian_ancestry_the_finest_ale"
       ],
       "_source": "CoA: 'Enrage party and raid members within 8 yds for 3 sec, regenerating 2% of their maximum health every 1.5 sec. Melee auto attacks extend the duration of this effect by 2 sec, up to a maximum of 15 sec. This ability empties your Tankard.' Both abilities already exist as target_type 'party' HOTs, so THE PARTY HEALING IS REAL - it just cannot come from a talent. The extend-on-auto-attack clause cannot be built (no payload extends a LIVE effect's duration) and CoA scales this off FILL LEVEL, the Tankard's stack mechanic. Barbarian is (ResourceType.ENERGY, None) with no secondary pool, and nothing reads a stack count anyway, so there is nothing to count. Seven Ancestry talents depend on it; each is flattened to its unconditional form. Same situation as Chronomancer's Echo Fragments and Venomancer's Brood Marks - and the reason CHECK THE RESOURCE FIRST is a standing rule, since Templar's Combo, Reaper's Souls and Ranger's Focus all turned out to be real. So this talent makes two real party heal-over-times stronger and far more frequent. BOTH TAKE ability_<id>_HEALING, not _damage: they are HOTs, and _damage on a heal passes every check while doing nothing."
     },
@@ -312,7 +301,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_war_cry_cooldown_pct": 0.13,
@@ -320,7 +309,7 @@
         "attack_power_pct": 3
       },
       "connected_to": [
-        "barbarian_ancestry_ancestral_spirit"
+        "barbarian_ancestry_frostbite"
       ],
       "_source": "CoA: 'Unleash a blood curdling war cry, increasing melee and ranged attack speed by 20%, and attack power by 150 of party and raid members within 25 yds for 20 sec. Allies cannot benefit from this spell again for 5 min.' Both abilities exist as target_type 'party' buffs, so the party effect is real and this talent shortens their cooldowns. The 5-minute exhaustion lockout has no mechanism - nothing prevents a buff being reapplied to the same target - which also cost Ranger's Frenzy and Command Aura their drawbacks, so this is a case where losing CoA's restriction is a straight gain and is flagged rather than pocketed quietly. attack_power_pct is PERCENTAGE POINTS, which audit_talents caught me authoring as a fraction on Ranger Brigand tonight."
     },
@@ -332,7 +321,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "armor_pct": 3,
@@ -340,7 +329,7 @@
         "ability_barbarian_frozen_blades_potency": 0.1
       },
       "connected_to": [
-        "barbarian_ancestry_ancestral_spirit"
+        "barbarian_ancestry_unified_rage"
       ],
       "_source": "CoA: 'You now emanate an aura around you, increasing the Armor of party and raid members by 390. Does not stack with similar effects.' A talent effect can never reach an ally, and there is no Barbarian 'Crystal Enhancements' ABILITY to convert - but clanlords_totem and frozen_blades ARE party abilities, so the node takes CoA's armour selfishly and makes those two available more often. KEPT UNDER THE CAP DELIBERATELY: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. armor_pct is PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: armor_pct 6 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
@@ -353,7 +342,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "frost_spell_damage": 0.02,
@@ -373,7 +362,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -395,7 +384,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -417,7 +406,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_barbarian_savage_revelry_healing": 0.06,
@@ -436,13 +425,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "all_ability_cost_pct": 0.1,
         "pet_damage": 0.14
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_ancestry_drunken_frenzy_unlock"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 100,
@@ -463,7 +454,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "barbarian_ancestral_roar"
@@ -482,7 +473,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "barbarian_hodirs_wrath"
@@ -501,7 +492,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "barbarian_breath_of_the_north"
@@ -520,7 +511,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "barbarian_frozen_tankard"
@@ -539,7 +530,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 11,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "barbarian_ancestors_call"
@@ -558,7 +549,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "barbarian_splash_zone"
@@ -577,7 +568,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_clanlords_totem"
@@ -596,7 +587,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_drunken_frenzy"

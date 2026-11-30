@@ -26,9 +26,7 @@
       "effects": {
         "ranged_ap_from_intellect_pct": 0.19
       },
-      "connected_to": [
-        "starcaller_sentinel_explosive_moonlight"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Sentinel - Level 15 Passive. Ranged AP + hit rating from Intellect.' 15 Nov 2026 class pass: was 0.02 a rank (10% of Intellect for 5 points) while the key is a raw multiplier - Careful Aim and Shadowhunting give 33% a rank; now 10% a rank, 50% for 5 points. 17 Nov 2026 (Kyle: \"fix up Keen Sight now\"): 20% a rank, 100% for 5 points, the same total as every other tree's Intellect-to-attack-power talent (Careful Aim, Sen'jin's Apprentice, Arbalist, Malice, Burning Power, Mental Dexterity: 33% a rank over 3)",
       "_classic_cap": "28 Nov 2026: ranged_ap_from_intellect_pct 0.2 per point capped to the classic maximum total 0.99 (tools/talent_classic_caps.py)"
     },
@@ -45,9 +43,7 @@
       "effects": {
         "haste_from_intellect_pct": 0.02
       },
-      "connected_to": [
-        "starcaller_sentinel_true_aim"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_sentinel_eye_of_elune",
@@ -63,9 +59,7 @@
         "crit_chance_physical": 1.0,
         "crit_chance_spell": 1.0
       },
-      "connected_to": [
-        "starcaller_sentinel_starfury"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_sentinel_lunar_focus",
@@ -80,9 +74,7 @@
       "effects": {
         "hit_rating": 1.0
       },
-      "connected_to": [
-        "starcaller_sentinel_astral_quickness"
-      ],
+      "connected_to": [],
       "_classic_cap": "28 Nov 2026: hit_rating 2.0 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
     {
@@ -190,12 +182,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "starcaller_sentinel_explosive_moonlight",
-        "starcaller_sentinel_aspect_of_the_cosmos"
+        "starcaller_sentinel_explosive_moonlight"
       ],
       "_source": "CoA handoff doc: 'Huntress Shots strike extra enemies + explode for Arcane damage; Starcall damage reduces this ability's cooldown.'",
       "proc": {
@@ -216,7 +207,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_aspect_of_the_cosmos"
@@ -234,7 +225,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "ability_starcaller_starfire_shot_damage": 0.03,
@@ -242,8 +233,7 @@
         "ability_starcaller_trueshot_damage": 0.03
       },
       "connected_to": [
-        "starcaller_sentinel_arrows_in_the_night",
-        "starcaller_sentinel_celestial_shot"
+        "starcaller_sentinel_arrows_in_the_night"
       ]
     },
     {
@@ -254,11 +244,10 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "starcaller_sentinel_lunar_splinters",
         "starcaller_sentinel_aspect_of_the_cosmos"
       ],
       "_source": "CoA tooltip confirmed: 'Level 40 Passive. Boosts Scattered Star consumption effectiveness.'",
@@ -280,7 +269,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -310,11 +299,11 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "starcaller_sentinel_lo_sho_amplification"
+        "starcaller_sentinel_starcall_unlock"
       ],
       "_source": "CoA handoff doc: 'Huntress Shot/Starcall apply extra Scattered Star stack; boosts ability range to 50 yds.'",
       "proc": {
@@ -347,7 +336,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -373,7 +362,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -410,14 +399,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_starcaller_huntress_shot_damage": 0.1
       },
       "connected_to": [
-        "starcaller_sentinel_arrows_in_the_night",
-        "starcaller_sentinel_aspect_of_the_cosmos"
+        "starcaller_sentinel_true_aim"
       ],
       "_source": "CoA handoff doc confirmed as Sentinel's real mobility/repositioning tool: 'Mount: +movement speed, slow immunity, cast offensive spells while moving/without dismounting.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -430,14 +418,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_starlight"
       },
       "connected_to": [
-        "starcaller_sentinel_lunar_splinters",
-        "starcaller_sentinel_celestial_shot"
+        "starcaller_sentinel_huntress_saber"
       ],
       "_source": "CoA handoff doc: 'Beam: repeating Arcane damage + slows enemies passing through.'"
     },
@@ -449,13 +436,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_rain_of_comets"
       },
       "connected_to": [
-        "starcaller_sentinel_star_guided_arrows"
+        "starcaller_sentinel_drawstring_of_elune"
       ],
       "_source": "CoA handoff doc: 'Repeating AoE Arcane damage at target area.'"
     },
@@ -467,13 +454,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_starcaller_starcall_damage": 0.03
       },
       "connected_to": [
-        "starcaller_sentinel_lo_sho_amplification"
+        "starcaller_sentinel_starlight"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -485,7 +472,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_moonflow"
@@ -504,7 +491,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_starcall"

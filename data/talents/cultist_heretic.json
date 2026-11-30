@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "ability_cultist_eldritch_mending_healing": 0.02
       },
-      "connected_to": [
-        "cultist_heretic_abyssal_guard"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Level 20 Passive. Boosts Eldritch Mending + Gaze of C'Thun healing; guaranteed hit, can't be parried/dodged.'"
     },
     {
@@ -44,9 +42,7 @@
       "effects": {
         "healing_power_from_weapon_pct": 0.01
       },
-      "connected_to": [
-        "cultist_heretic_devour_curse"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Healing power from main-hand weapon damage.' Confirms melee-weapon-gated healing, the class's signature no-retail-analog trait."
     },
     {
@@ -62,9 +58,7 @@
       "effects": {
         "max_mana_pct": 0.02
       },
-      "connected_to": [
-        "cultist_heretic_greater_void_blessing"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_heretic_as_the_prophecy_foretold",
@@ -74,12 +68,10 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "cultist_heretic_herald_of_the_depths"
-      ],
+      "connected_to": [],
       "_source": "WAS an invented node called 'Sanity': 45 Mana on EVERY heal cast, 100% chance, no internal cooldown, one point. No talent of that name exists anywhere in CoA's Cultist data, and the effect is a closed loop - the cast pays for itself - which is why Heretic measured ~3000x the healing-per-resource of every other healer in the game and never ran dry while Shaman Restoration runs out in 12 turns and Resto Druid in 7. Ritual of Awakening healed 2232 for a net 8 Mana.\n\nCoA funds this spec's mana from MELEE DAMAGE, not from healing, in two places: Sanity Tap (an ability - spend 20 Insanity for 20% of your MISSING mana, self-limiting and worth nothing at full mana) and this talent, 'Melee critical strikes now refresh a charge of Blade of the Empire and restore 3% of your base mana.' Gating the refund on crits with a one-turn cooldown ties sustain to melee uptime, which is the design.\n\nNOT FULLY FAITHFUL: grant_resource takes a flat amount with optional scale_talent_key scaling, so 'percentage of base mana' is not expressible - 55 is ~3% of a level 60 Cultist's base pool, so it is right at 60 and generous at low level. The Blade of the Empire charge refresh has no proc shape either.",
       "proc": {
         "trigger": "on_crit",
@@ -205,14 +197,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_malevolence"
       },
       "connected_to": [
-        "cultist_heretic_devour_curse",
-        "cultist_heretic_blade_of_yoggsaron"
+        "cultist_heretic_devour_curse"
       ],
       "_source": "Confirmed screenshot: Lvl 18, Generates 10 Insanity, '56 Shadow damage and applying Black Blood to 5 nearby allies, healing them for 40, repeating every 3 sec for 12 sec.' Heretic's real main-throughput ability."
     },
@@ -224,7 +215,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_void_shield"
@@ -242,12 +233,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_heretic_malevolence",
-        "cultist_heretic_forbidden_ritual"
+        "cultist_heretic_malevolence"
       ],
       "_source": "CoA handoff doc confirmed as a core Strength: 'Blade of the Empire damage heals lowest-health ally (% of damage + flat bonus).' Turns the class-wide melee generator into a real heal for this spec.",
       "proc": {
@@ -271,14 +261,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_forbidden_ritual"
       },
       "connected_to": [
-        "cultist_heretic_void_shield",
-        "cultist_heretic_blade_of_yoggsaron"
+        "cultist_heretic_void_shield"
       ],
       "_source": "Confirmed screenshot: Lvl 24, 'Chant a forbidden ritual that places a shield on all nearby party and raid members that absorbs 308 damage for 10 sec.'"
     },
@@ -290,7 +279,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_abyssal_covenant"
@@ -308,7 +297,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_dark_veil"
@@ -326,7 +315,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "cultist_void_embrace"
@@ -344,13 +333,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "ability_cultist_dark_infusion_cooldown": 1
       },
       "connected_to": [
-        "cultist_heretic_abyssal_covenant"
+        "cultist_heretic_grace_of_the_deep"
       ],
       "_source": "Confirmed screenshot (class-wide entry, also referenced as a spec-relevant pre-shield tool): 3 charges, 30 sec recharge, pre-heal spreading to the two lowest-health allies.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -363,13 +352,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_entropic_host"
       },
       "connected_to": [
-        "cultist_heretic_forbidden_ritual"
+        "cultist_heretic_dark_matter"
       ],
       "_source": "CoA handoff doc: 'Repeating HoT; at expiry jumps to another ally; after 2 jumps, target can't be affected again.'"
     },
@@ -381,14 +370,13 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "ability_cultist_satiate_cooldown_pct": 0.05
       },
       "connected_to": [
-        "cultist_heretic_malevolence",
-        "cultist_heretic_void_shield"
+        "cultist_heretic_ritual_of_awakening"
       ],
       "_source": "CoA handoff doc: 'Satiate channel heals nearby allies periodically.'",
       "proc": {
@@ -409,13 +397,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_isolate"
       },
       "connected_to": [
-        "cultist_heretic_dark_veil"
+        "cultist_heretic_dark_infusion_talent"
       ],
       "_source": "CoA handoff doc confirmed as real threat-drop utility, called out for never using on the tank: 'Reduces threat, causes enemies to stop attacking target + cancels current casts on them.'"
     },
@@ -433,7 +421,7 @@
         "unlock_ability": "cultist_ritual_of_awakening"
       },
       "connected_to": [
-        "cultist_heretic_devour_curse"
+        "cultist_heretic_shadow_training"
       ],
       "_source": "CoA handoff doc: 'Battle-rez. Out of combat.'"
     },
@@ -445,14 +433,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_protection_from_light"
       },
       "connected_to": [
-        "cultist_heretic_void_shield",
-        "cultist_heretic_malevolence"
+        "cultist_heretic_greater_void_blessing"
       ],
       "_source": "CoA handoff doc: 'Reduces Holy+Fire damage taken for an ally; periodic heal while active.'"
     },
@@ -464,13 +451,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "ability_cultist_eldritch_shock_cooldown_pct": 0.33
       },
       "connected_to": [
-        "cultist_heretic_blade_of_yoggsaron"
+        "cultist_heretic_protection_from_light"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -493,13 +480,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "haste": 1.0
       },
       "connected_to": [
-        "cultist_heretic_abyssal_covenant"
+        "cultist_heretic_entropic_host"
       ],
       "_source": "CoA handoff doc: 'Ally weapon defiled: boosts haste + steal-health-on-damage chance (heals for half stolen).'",
       "proc": {
@@ -517,13 +504,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_summon_mindbender"
       },
       "connected_to": [
-        "cultist_heretic_dark_veil"
+        "cultist_heretic_instill_despair"
       ],
       "_source": "CoA handoff doc: 'Summons a minion that periodically heals nearby allies.'"
     },
@@ -535,14 +522,13 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_cultist_malevolence_healing": 0.02
       },
       "connected_to": [
-        "cultist_heretic_malevolence",
-        "cultist_heretic_void_shield"
+        "cultist_heretic_faith_unbroken"
       ]
     },
     {
@@ -559,8 +545,7 @@
         "healing_spell_cost_pct": 0.01
       },
       "connected_to": [
-        "cultist_heretic_greater_void_blessing",
-        "cultist_heretic_devour_curse"
+        "cultist_heretic_well_educated"
       ]
     },
     {
@@ -571,14 +556,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "low_health_healing_pct": 0.02
       },
       "connected_to": [
-        "cultist_heretic_blade_of_yoggsaron",
-        "cultist_heretic_forbidden_ritual"
+        "cultist_heretic_hymn_of_hope"
       ]
     },
     {
@@ -626,7 +610,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_instill_despair"

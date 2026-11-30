@@ -27,9 +27,7 @@
         "all_stats_pct": 2.0,
         "hit_rating": 1
       },
-      "connected_to": [
-        "venomancer_fortitude_enchanted_chitin"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases all primary attributes by 15% while in Beetle Form. In addition, increases your hit rating by 3% of all primary attributes.' all_stats_pct is live and takes percentage POINTS, so CoA's 15% ports. THE BEETLE FORM GATE IS DROPPED: require_form works on a proc payload and on an ability, but not as a condition on a flat effects block - so a form-gated stat bonus cannot be expressed. The hit CONVERSION cannot be built either (hit_rating is not a conversion target, the fifth time in this audit), so it is a flat 3%.",
       "_classic_cap": "28 Nov 2026: all_stats_pct 5 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
@@ -46,9 +44,7 @@
       "effects": {
         "armor_pct": 3
       },
-      "connected_to": [
-        "venomancer_fortitude_reinforced_exoskeleton"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Armor contribution from mail by 25%.' Doubled for the two ranks. No key reads armour by item class, so it applies to all armour - the Venomancer wears mail anyway. This is the talent behind Kyle's canon that Beetle Form multiplies armour from mail to compensate for a shieldless tank; the multiplication lives here rather than on the form, since a form cannot gate a flat effect (see Magic Shell). armor_pct takes percentage POINTS.",
       "_classic_cap": "28 Nov 2026: armor_pct 17 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
@@ -66,9 +62,7 @@
         "max_health_pct": 0.02,
         "dodge": 2
       },
-      "connected_to": [
-        "venomancer_fortitude_hardened_carapace"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your maximum health and your dodge chance by 3%.' Doubled for the two ranks. TWO UNITS IN ONE BLOCK: AS A TALENT EFFECT max_health_pct is a FRACTION, so 6% is 0.06 - authoring 6.0 would be 600%, which is what shipped briefly on Bloodmage Eternal - while `dodge` is a PERCENT rolled against 0-100. Dodge also passes through _diminish()."
     },
     {
@@ -79,14 +73,12 @@
       "tier": 0,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "armor_pct": 2.0
       },
-      "connected_to": [
-        "venomancer_fortitude_agitation"
-      ],
+      "connected_to": [],
       "_source": "Kept from the shipped tree, which had this at 4 ranks of 3% armor_pct. Authored at the PER-RANK 3.0 with its own 4 ranks, so get_effective_effects() multiplies by points spent to reach 12% - the description states the ceiling. CoA's own near-duplicate exoskeleton passives (Empowered, Regrow, Reconstructive) were consolidated into this and Reinforced Exoskeleton by the Sept 2026 pass, per Kyle's bloat direction, and that consolidation is kept rather than re-expanded.",
       "_classic_cap": "28 Nov 2026: armor_pct 3.0 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
     },
@@ -98,12 +90,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "venomancer_fortitude_exposed_flesh"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_avoid",
         "chance": 33,
@@ -123,11 +113,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_barbed_stinger"
+        "venomancer_fortitude_magic_shell"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -162,13 +152,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "venomancer_barbed_stinger"
       },
       "connected_to": [
-        "venomancer_fortitude_vile_fury"
+        "venomancer_fortitude_enchanted_chitin"
       ],
       "_source": "CoA verbatim: 'Clears Exposed Flesh stacks and flings a Barbed Stinger into an enemy for 10 sec, plus an additional 1 sec per cleared stack. Recasting this ability on the same target will rip the stinger out, pulling them to you and dealing Nature damage, scaling based on how long the stinger was left in them.' THE ONLY LOAD-BEARING UNLOCK IN THE WHOLE CLASS: venomancer_barbed_stinger is the single Venomancer ability carrying requires_talent, so without this node it is unobtainable forever. main() asserts it. The stack-clearing, the pull and the duration-scaled rip all live on the ability's own behaviour or not at all; the talent only grants it."
     },
@@ -180,7 +170,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_venomancer_hivebreak_cost_pct": 0.07,
@@ -188,7 +178,7 @@
         "hit_rating": 1
       },
       "connected_to": [
-        "venomancer_fortitude_resilient_shell"
+        "venomancer_fortitude_reinforced_exoskeleton"
       ],
       "_source": "CoA over 2 ranks: 'Reduces the Rage cost of Hivebreak and Carapace Crash by -3 and increases your chance to hit by 2%.' Doubled for the two ranks. A flat 3 Rage is expressed as a percentage because costs differ per ability and rank. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -200,13 +190,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "physical_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "venomancer_fortitude_alacrity"
+        "venomancer_fortitude_reinforced_exoskeleton"
       ],
       "_source": "Kept from the shipped tree at 3 ranks of -0.02. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces, so -0.02 per rank reaches -6% at full investment. The SAME KEY inside Exposed Flesh's status effect above is divided by 100 and positive increases - both polarities of one key, two nodes apart, which is why the convention block at the top of this file spells it out."
     },
@@ -218,11 +208,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_adrenal_carapace"
+        "venomancer_fortitude_hardened_carapace"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -253,13 +243,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "exposed_flesh_rage_pct": 0.07
       },
       "connected_to": [
-        "venomancer_fortitude_cunning"
+        "venomancer_fortitude_exposed_flesh"
       ],
       "_source": "PRESERVED from the shipped tree. `exposed_flesh_rage_pct` is NOT an engine key - it greps as dead - because it is read DYNAMICALLY BY NAME through get_talent_effect, from Exposed Flesh's own grant_resource.scale_talent_key (status_effects.py:1351). So one talent scales another talent's resource grant, read live on every proc, which means spending or unspending points here takes effect on the very next hit with no re-sync. It is the cleanest pattern in the class and trivially broken by 'cleaning up' either half - deleting this node would leave Exposed Flesh reading a key nothing grants, and deleting the scale_talent_key would leave this node dead. Authored at 0.1 over CoA's 2 ranks, which the rank policy then spreads across 3 as 0.0667 - so it still reaches the 20% ceiling the description states, verified at runtime. Writing max_points=2 does NOT keep it at 2 ranks: spread() rescales anything under 3 that it can divide, so the per-rank value shown in this file is not the shipped one. Only nodes already at 3+ ranks, or carrying small integers, are left alone."
     },
@@ -271,14 +261,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_chitin_rush_crit": 4.0,
         "ability_venomancer_chitin_rush_crit_damage": 0.03
       },
       "connected_to": [
-        "venomancer_fortitude_natural_weapons"
+        "venomancer_fortitude_barbed_stinger"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Chitin Rush by 20% and its critical damage by 10%.' Ports exactly. The shipped tree had Cunning as 5 ranks of flat armor_pct, which is not what CoA's talent does. Note the units differ in one block: ability_*_crit is a PERCENT, ability_*_crit_damage a FRACTION."
     },
@@ -290,7 +280,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_venomancer_hivebreak_crit": 2.0,
@@ -298,7 +288,7 @@
         "ability_venomancer_chitin_rush_crit": 2.0
       },
       "connected_to": [
-        "venomancer_fortitude_chitinous_surge"
+        "venomancer_fortitude_vile_fury"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of all Beetle Form abilities by 10%.' No key names a form's abilities as a group, so the three Rage-spending Beetle strikes are written out. CoA's 10% kept."
     },
@@ -310,11 +300,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_chitinous_surge"
+        "venomancer_fortitude_resilient_shell"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -345,13 +335,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "stun_duration_reduction_pct": 0.05
       },
       "connected_to": [
-        "venomancer_fortitude_drown_in_poison"
+        "venomancer_fortitude_adrenal_carapace"
       ],
       "_source": "PRESERVED from the shipped tree at 3 ranks of 0.05. stun_duration_reduction_pct is a real tank key, read against effects flagged is_stun (status_effects.py:699) and floored so a stun can be shortened but never negated - cc_immune is what does that. A FRACTION where POSITIVE reduces."
     },
@@ -363,14 +353,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "ability_venomancer_venomtip_poison_damage": 0.05,
         "ability_venomancer_expulsion_damage": 0.04
       },
       "connected_to": [
-        "venomancer_fortitude_wicked_poison"
+        "venomancer_fortitude_cunning"
       ],
       "_source": "CoA verbatim for both halves: 'Increases the damage of Venomtip Poison by 30%' and, from Potent Expulsion, 'Increases the damage dealt by Expulsion by 20%.' Both abilities exist in Frontier and both had DEAD UNLOCK NODES in the shipped tree - neither is requires_talent, so those nodes granted abilities the character already had. Merged into one node with real numbers."
     },
@@ -382,11 +372,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_slimy"
+        "venomancer_fortitude_natural_weapons"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -417,11 +407,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_unbreakable"
+        "venomancer_fortitude_staggering_blow"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -447,14 +437,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "low_health_damage_reduction_pct": 0.02,
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
-        "venomancer_fortitude_beetle_endurance"
+        "venomancer_fortitude_stubborn_exoskeleton"
       ],
       "_source": "PRESERVED from the shipped tree. BOTH KEYS ARE REAL - low_health_damage_reduction_pct is read in entities/character.py and low_health_threshold_pct in entities/talent_node.py - which makes this one of very few conditional effects in the whole project that genuinely works. Health-threshold conditions are otherwise unbuildable (see Stalking's Virulent Opening and Black Widow, Venom's Venom Saturation), so this pair is worth knowing about. The reduction is per-rank and the threshold is not, so the threshold must stay a flat 0.35 rather than being spread - which is why this node is authored at its own 3 ranks instead of going through the rank policy."
     },
@@ -466,13 +456,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "max_health_pct": 0.02
       },
       "connected_to": [
-        "venomancer_fortitude_charmed_plating"
+        "venomancer_fortitude_drown_in_poison"
       ],
       "_source": "PRESERVED from the shipped tree at 3 ranks of 0.02. AS A TALENT EFFECT max_health_pct is a FRACTION, so 0.02 per rank reaches 6% at full investment. Inside a status effect the same key takes percentage POINTS - the flip that put 0.05% instead of 5% on Witch Hunter's Black Knight earlier in this audit."
     },
@@ -484,14 +474,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "damage_taken_pct": -0.01,
         "magic_damage_taken_pct": -0.01
       },
       "connected_to": [
-        "venomancer_fortitude_chitinous_surge"
+        "venomancer_fortitude_wicked_poison"
       ],
       "_source": "CoA verbatim: 'Reduces damage taken by all party and raid members by -3%. Does not stack with similar effects. In addition, reduces your chance to be hit by spells by -2%.' A TALENT CANNOT REACH AN ALLY, so the 3% lands on the Venomancer and the description says 'you'. There is no recipient-side 'chance to be hit' key - hit lives on the attacker - so that half becomes magic damage taken, the live equivalent. BARE damage_taken_pct IS READ RAW so 3% is -0.03, while magic_damage_taken_pct as a TALENT effect is also a fraction where negative reduces."
     },
@@ -503,14 +493,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "ability_venomancer_chitin_rush_cooldown_pct": 0.08,
         "ability_venomancer_chitin_rush_damage": 0.03
       },
       "connected_to": [
-        "venomancer_fortitude_unyielding_will"
+        "venomancer_fortitude_slimy"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Chitin Rush by -3 sec and increases its damage by 15%.' The damage half ports exactly; 3 sec is expressed as 25% against the ability's own cooldown. CoA's Empowered Exoskeleton ('removes the Rage cost of Chitin Rush and increases its range') is folded in here minus the range, which means nothing. POSITIVE on a _cooldown_pct reduces."
     },
@@ -522,13 +512,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "death_threat_retention_pct": 0.03
       },
       "connected_to": [
-        "venomancer_fortitude_carapace_regeneration"
+        "venomancer_fortitude_unbreakable"
       ],
       "_source": "PRESERVED from the shipped tree at 2 ranks of 0.05. death_threat_retention_pct is read in combat/combat_engine.py and is a genuinely unusual tank key - it keeps a share of accumulated threat through a death, so a resurrected tank is not starting from zero against a boss. No CoA equivalent, retained rather than discarded for fidelity."
     },
@@ -544,7 +534,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_charm_of_warding"
+        "venomancer_fortitude_charmed_plating"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -572,11 +562,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "venomancer_fortitude_spider_lord"
+        "venomancer_fortitude_corrosion_unlock"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -594,14 +584,16 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_venomancer_hivebreak_damage": 0.16,
         "ability_venomancer_carapace_crash_damage": 0.16,
         "ability_venomancer_chitin_rush_damage": 0.16
       },
-      "connected_to": [],
+      "connected_to": [
+        "venomancer_fortitude_carapace_regeneration"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -622,7 +614,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "venomancer_carapace_crash"
@@ -641,7 +633,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "venomancer_harden"
@@ -660,7 +652,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "venomancer_corrosion"
@@ -679,7 +671,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "venomancer_toxic_sludge"
@@ -698,7 +690,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "damage_taken_pct": -0.02
@@ -716,7 +708,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "crit_chance_physical": 1.0

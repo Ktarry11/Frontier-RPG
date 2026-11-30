@@ -26,9 +26,7 @@
       "effects": {
         "spell_damage_from_ap_pct": 0.1
       },
-      "connected_to": [
-        "templar_zealot_solemn_soldier"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 20 passive: 'Increases your Holy spell damage by 30% of your attack power.' PORTS EXACTLY - spell_damage is in STAT_CONVERSION_TARGETS and attack_power is in STAT_CONVERSION_SOURCES (as `ap`), so a melee Templar turning attack power into spell damage is real. The Holy scoping is dropped: there is no per-school damage key, and this spec's spell damage is all Holy anyway. A FRACTION."
     },
     {
@@ -45,9 +43,7 @@
         "haste": 3,
         "expertise": 3
       },
-      "connected_to": [
-        "templar_zealot_martial_paladin"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your melee haste by 5% and expertise by 5.' Doubled for the two ranks. BOTH HALVES PORT, which they would not have earlier today: `expertise` was read by no engine code for most of this audit - it reduces a target's dodge and parry, and monsters had neither - so Guardian's Stalwart and Gladiator's Double Duty both had to drop it. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids), which made expertise a real stat, and the two Guardian nodes were restored. It is in PERCENTAGE POINTS and subtracts from the target's dodge AND parry independently."
     },
     {
@@ -65,9 +61,7 @@
         "spell_hit_rating": 1,
         "hit_rating": 1.0
       },
-      "connected_to": [
-        "templar_zealot_bursting_impact"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Agility by 5% and your chance to hit by 3%.' Doubled for the two ranks. agility_pct takes percentage POINTS and hit_rating is a PERCENT - the two happen to read the same way here. Note hit and expertise are NOT duplicates: hit beats the attacker-side roll, expertise strips the target's avoidance, and they are separate checks.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
@@ -82,14 +76,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "physical_damage": 0.05
       },
-      "connected_to": [
-        "templar_zealot_radiance"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your off-hand weapon damage by 25%.' THERE IS NO OFF-HAND DAMAGE KEY - the engine does not model main and off hand separately for talent purposes - so it lands on physical damage generally. Broader than CoA's, stated rather than hidden; CoA's version only pays a dual-wielding Templar, and this one pays any.",
       "_classic_cap": "28 Nov 2026: physical_damage 0.08 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -101,14 +93,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_templar_vindication_damage": 0.04
       },
-      "connected_to": [
-        "templar_zealot_combat_training"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Reduces the Energy cost of Vindication by -5.' CoA's Templar spends Energy; Frontier's spends COMBO, which is a real primary resource with six abilities generating 20 each - so there IS a cost to reduce. A flat 5 is expressed as a percentage because costs differ per rank. POSITIVE reduces."
     },
     {
@@ -119,13 +109,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "ability_templar_vindication_damage": 0.04
       },
       "connected_to": [
-        "templar_zealot_zealotry"
+        "templar_zealot_calm_combatant"
       ],
       "_source": "CoA verbatim: 'Increases the effectiveness of Oaths by 20%.' AN OATH IS NOT A THING HERE - CoA's Vindication 'grants an Oath', Oaths give damaging abilities a 10% chance to trigger Zealotry, and nothing in this engine holds that kind of stacking charge that other abilities read. Re-pointed at Vindication, the ability that granted the Oath, which is the nearest live thing."
     },
@@ -137,11 +127,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_zealot_blade_sermon"
+        "templar_zealot_solemn_soldier"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -168,13 +158,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "templar_zealot_priest_training"
+        "templar_zealot_martial_paladin"
       ],
       "_source": "CoA over 2 ranks: 'Increases the Weapon Damage dealt by Zealotry by 10%.' Zealotry is a PROC PAYLOAD here, not an ability, so there is no ability_*_damage key for it - and no key scales a proc's damage_flat. Doubled for the two ranks and applied as all_damage, which does reach the proc's payload through the normal damage path."
     },
@@ -186,11 +176,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_zealot_chakra_of_power"
+        "templar_zealot_martial_paladin"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -216,11 +206,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_zealot_upheave"
+        "templar_zealot_bursting_impact"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -241,13 +231,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "ability_templar_righteous_upheaval_crit_damage": 0.07
       },
       "connected_to": [
-        "templar_zealot_battle_hardened"
+        "templar_zealot_combat_training"
       ],
       "_source": "CoA verbatim: 'Increases the critical damage of Righteous Upheaval by 20%.' Ports exactly. ability_*_crit_damage is a FRACTION, unlike ability_*_crit which is a PERCENT."
     },
@@ -259,13 +249,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "ability_templar_righteous_upheaval_cooldown_pct": 0.08
       },
       "connected_to": [
-        "templar_zealot_holy_upheaval"
+        "templar_zealot_zealotry"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Righteous Upheaval by 5 sec.' Expressed as a percentage against the ability's own 20-second cooldown. POSITIVE reduces."
     },
@@ -277,13 +267,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_templar_righteous_upheaval_damage": 0.09
       },
       "connected_to": [
-        "templar_zealot_deliverance"
+        "templar_zealot_blade_sermon"
       ],
       "_source": "CoA's level 30 passive: 'Increases the effectiveness Righteous Upheaval gains per trigger of Zealotry by 100%.' THIS IS THE NODE THAT MOST WANTS THE OATH CHAIN AND CANNOT HAVE IT. CoA's Righteous Upheaval is 'increased by 3% for each time you triggered Zealotry during your Oath Chain', and nothing counts how many times a proc fired during a window - no key reads a proc's history, and no effect holds a tally other abilities can read. Doubling that scaling therefore has nothing to double. Granted as flat damage at roughly what a good chain would have reached."
     },
@@ -295,11 +285,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "templar_zealot_iron_penance"
+        "templar_zealot_priest_training"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -322,11 +312,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "templar_zealot_condemnation"
+        "templar_zealot_upheave"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -362,13 +352,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_templar_condemn_crit": 2.0
       },
       "connected_to": [
-        "templar_zealot_one_punch_man"
+        "templar_zealot_holy_upheaval"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance gained through Condemn by 3%.' CoA's Condemn grants crit as a buff; nothing here reads that, so the crit is applied to Condemn itself. Raised to 10% since it now only affects one ability rather than everything after it."
     },
@@ -380,14 +370,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_templar_righteous_upheaval_damage": 0.04,
         "ability_templar_titanstrike_damage": 0.04
       },
       "connected_to": [
-        "templar_zealot_libram_of_zeal"
+        "templar_zealot_deliverance"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Oath Breakers and Titanstrike by 20%.' CoA's 'Oath Breakers' is its term for the finishers; Righteous Upheaval is the one Frontier has, and Titanstrike exists by name. CoA's 20% kept."
     },
@@ -399,13 +389,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_templar_chastise_damage": 0.05
       },
       "connected_to": [
-        "templar_zealot_libram_of_zeal"
+        "templar_zealot_righteous_upheaval_unlock"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Chastise by 25% on enemies above 75% health or affected by Tranquil Circle.' NEITHER CONDITION CAN BE READ - no effect key reads a target's health percentage or its debuffs - so CoA's 25% applies always. Chastise exists in Frontier."
     },
@@ -417,14 +407,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_templar_libram_of_zeal_potency": 0.13,
         "ability_templar_libram_of_zeal_cooldown_pct": 0.08
       },
       "connected_to": [
-        "templar_zealot_chakra_of_light"
+        "templar_zealot_iron_penance"
       ],
       "_source": "CoA verbatim: 'Read from your Libram of Mortal Abdication, increasing your melee haste by 20% and causes your damaging abilities to reduce the cooldown of Righteous Upheaval by 2 sec for 20 sec. Only 1 Libram spell can be active at a time.' Frontier HAS Libram of Zeal as an ability and it is NOT gated, so this is not its unlock. The 'only 1 Libram active' rule has no exclusive-group mechanism available to a talent, and the cooldown-feeding rider would need a second proc. Built as damage and cooldown on the ability itself."
     },
@@ -446,7 +436,7 @@
         "ability_templar_testament_of_strength_cooldown_pct": 0.1
       },
       "connected_to": [
-        "templar_zealot_lights_guidance"
+        "templar_zealot_condemnation"
       ],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Testaments by 30 sec and Oath Breakers now heal allies around the target.' All five Testaments are written out because no key names a group - Fortitude, Will, Faith, Hope and Strength. The ally-healing half is dropped: a talent cannot make an ability heal allies it does not already heal. 30 sec is expressed as 30% of their own cooldowns."
     },
@@ -464,7 +454,7 @@
         "ability_templar_benediction_healing": 0.09
       },
       "connected_to": [
-        "templar_zealot_heavens_finest"
+        "templar_zealot_one_punch_man"
       ],
       "_source": "CoA verbatim for both halves: 'Healing with Benediction now causes your next Benediction to heal for 25% more for 30 seconds' and, from Holy Light, 'Your Benediction now has a 1.5 sec cast time, but now heals for 100% more.' Nothing empowers a named next cast, and there are no cast times to trade away. The two are merged into one flat 50% - between CoA's 25% stacking and its 100% with a cast-time penalty that cannot be charged."
     },
@@ -476,11 +466,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "templar_zealot_force_of_golganneth"
+        "templar_zealot_pious_sweep"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -509,14 +499,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "ability_templar_force_of_golganneth_damage": 0.09,
         "ability_templar_temple_guardian_healing": 0.09
       },
       "connected_to": [
-        "templar_zealot_divine_fury"
+        "templar_zealot_libram_of_zeal"
       ],
       "_source": "CoA verbatim: 'Explode with holy power, dealing Holy damage and triggering Zealotry every 0.5 sec to nearby enemies for 5 sec. While active, your Temple Guardian spell has its Energy cost reduced by 50%.' Frontier HAS Force of Golganneth and it is not gated. The repeated Zealotry triggers need a periodic trigger, which does not exist, and the 'while active' gate has no key - so the cost reduction is permanent at CoA's own 50%. Temple Guardian is target_type 'party', so making it cheaper is real party value."
     },
@@ -535,7 +525,7 @@
         "crit_damage_physical": 0.07
       },
       "connected_to": [
-        "templar_zealot_norgannons_wrath"
+        "templar_zealot_chakra_of_light"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$64' - the Builder payload never expands it - so there is no verbatim text and this is NOT a faithful copy. Frontier HAS Divine Fury as an ability and it is not gated, so this cannot be its unlock either. Named from CoA's own title and built as crit, which every node around it feeds. Flagged so a later pass can correct it. TWO UNITS IN ONE BLOCK: crit_chance_physical is a PERCENT, crit_damage_physical a FRACTION.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)",
@@ -549,13 +539,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "templar_norgannons_wrath",
         "all_damage": 0.08
       },
-      "connected_to": [],
+      "connected_to": [
+        "templar_zealot_divine_fury"
+      ],
       "_source": "LOAD-BEARING UNLOCK: templar_norgannons_wrath carries requires_talent, so without this node it is unobtainable forever. Templar has exactly three gated abilities, one per tree - this one, Oathkeeper's Tome of Light and Crusader's Righteous Tempest - and main() asserts this one. The all_damage is added because a capstone granting only an ability is thin, and because all_damage is the one key that reaches Zealotry's proc payload (see Blade Sermon), so the capstone really does make the holy fire hit harder rather than just claiming to."
     },
     {
@@ -566,7 +558,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "templar_vindication"
@@ -585,7 +577,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "templar_righteous_upheaval"

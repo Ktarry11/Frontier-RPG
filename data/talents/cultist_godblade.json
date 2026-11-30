@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_strength_pct": 0.02
       },
-      "connected_to": [
-        "cultist_godblade_voidforged_edge"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Level 40 Passive - Shadow spell damage + spell hit from Strength.'"
     },
     {
@@ -44,9 +42,7 @@
       "effects": {
         "parry_from_intellect_pct": 0.02
       },
-      "connected_to": [
-        "cultist_godblade_adaptive_combatant"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_godblade_nzoths_rage",
@@ -59,9 +55,7 @@
       "hex_x": 1,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "cultist_godblade_voidforged_edge_2"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Passively generates 10 Insanity/sec in combat.' Reduced here to 2/sec to avoid trivializing the class-wide Blade of the Empire generator's role.",
       "proc": {
         "trigger": "on_cast",
@@ -81,14 +75,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.02
       },
-      "connected_to": [
-        "cultist_godblade_hysterical_momentum"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "cultist_godblade_voidforged_edge",
@@ -216,14 +208,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "ability_cultist_netherstrike_damage": 0.1
       },
       "connected_to": [
-        "cultist_godblade_voidforged_edge",
-        "cultist_godblade_shadow_of_the_void"
+        "cultist_godblade_voidforged_edge"
       ],
       "_source": "This talent-tree copy of Netherstrike exists so Godblade's tier gating works correctly; the class-wide version (cultist_netherstrike, confirmed Lvl 20 via screenshot) is the same real ability.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -254,12 +245,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "cultist_godblade_netherstrike",
-        "cultist_godblade_touch_of_the_void"
+        "cultist_godblade_netherstrike"
       ],
       "_source": "CoA handoff doc confirmed as Godblade's core identity mechanic: 'Level 20 Passive. Above 40 Insanity, melee attacks/abilities trigger Shadow of the Void.' Once in the pocket, damage snowballs - the whole spec is built around holding this threshold.",
       "proc": {
@@ -296,7 +286,7 @@
         "ability_cultist_wrath_of_the_black_empire_damage": 0.02
       },
       "connected_to": [
-        "cultist_godblade_shadow_of_the_void"
+        "cultist_godblade_rift"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -325,14 +315,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "cultist_empires_grasp"
       },
       "connected_to": [
-        "cultist_godblade_touch_of_the_void",
-        "cultist_godblade_voidborne"
+        "cultist_godblade_touch_of_the_void"
       ],
       "_source": "CoA handoff doc: 'Teleports an enemy to you + slows.' Real gap-closer/pull tool, called out repeatedly as answering the spec's biggest weakness (kiting)."
     },
@@ -350,8 +339,7 @@
         "unlock_ability": "cultist_voidborne"
       },
       "connected_to": [
-        "cultist_godblade_empires_grasp",
-        "cultist_godblade_shadow_of_the_void_capstone"
+        "cultist_godblade_empires_grasp"
       ],
       "_source": "CoA handoff doc confirmed: 'Boosts damage dealt + crit chance, stun immunity; generates 1 Insanity/sec.' Godblade's real burst-and-survival cooldown - 'damage, crit, and stun immunity in one button.'"
     },
@@ -363,7 +351,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "crit_damage_pct": 0.15
@@ -408,14 +396,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_entropic_strike"
       },
       "connected_to": [
-        "cultist_godblade_netherstrike",
-        "cultist_godblade_rift"
+        "cultist_godblade_voidforged_edge"
       ],
       "_source": "CoA handoff doc: 'Weapon damage + applies Seething Void + generates 2 Void Runes.'"
     },
@@ -486,11 +473,11 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "cultist_godblade_rift"
+        "cultist_godblade_broken_mind"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -520,13 +507,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_cultist_netherstrike_cooldown_pct": 0.4
       },
       "connected_to": [
-        "cultist_godblade_empires_grasp"
+        "cultist_godblade_seething_void"
       ],
       "_source": "CoA handoff doc: 'Netherstrike also purges a magic buff and, via Voidseeker, resets to become an any-health execute.'",
       "proc": {
@@ -547,13 +534,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "cultist_tentacle_of_nzoth"
       },
       "connected_to": [
-        "cultist_godblade_voidborne"
+        "cultist_godblade_voidseeker"
       ],
       "_source": "CoA handoff doc: 'Ground summon: silences + repeats damage on target; re-targets if target flees range.' Real caster-lockdown tool."
     },
@@ -571,7 +558,7 @@
         "ability_cultist_hammer_of_twilight_damage": 0.12
       },
       "connected_to": [
-        "cultist_godblade_tentacle_of_nzoth"
+        "cultist_godblade_twilights_call"
       ],
       "_source": "CoA handoff doc: 'Ground summon: boosts nearby Tentacle damage + ally movement speed.' Sustained-fight support tool.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -590,7 +577,7 @@
         "stun_duration_reduction_pct": 0.05
       },
       "connected_to": [
-        "cultist_godblade_dreadfall"
+        "cultist_godblade_voidguard"
       ]
     },
     {
@@ -601,13 +588,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "cultist_summon_faceless_destroyer"
       },
       "connected_to": [
-        "cultist_godblade_touch_of_the_void"
+        "cultist_godblade_netherstrike_unlock"
       ],
       "_source": "CoA handoff doc: 'Summons an ally-fighting destroyer for a duration.' Real pet-summon burst tool."
     },
@@ -625,7 +612,7 @@
         "ability_cultist_empires_grasp_duration": 1
       },
       "connected_to": [
-        "cultist_godblade_empires_grasp"
+        "cultist_godblade_touch_of_the_void"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -661,7 +648,7 @@
         "ability_cultist_gaze_of_cthun_cooldown_pct": 0.1
       },
       "connected_to": [
-        "cultist_godblade_tentacle_of_nzoth"
+        "cultist_godblade_cosmic_horror"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -687,13 +674,13 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "aoe_damage": 0.2
       },
       "connected_to": [
-        "cultist_godblade_shadow_of_the_void_capstone"
+        "cultist_godblade_tentacle_of_nzoth"
       ],
       "_source": "CoA handoff doc: 'AoE Shadow damage from nearby Crusher Tentacles (scales with Intellect); knocks enemies airborne.'",
       "proc": {
@@ -711,7 +698,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_horrifying_presence"
@@ -730,7 +717,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "cultist_netherstrike"

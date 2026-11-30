@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "parry_from_agility_pct": 0.07,
         "dodge_from_intellect_pct": 0.07
       },
-      "connected_to": [
-        "templar_oathkeeper_paragon"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 20 passive, verbatim: 'Increases your parry rating by 20% of Agility and your dodge rating by 20% of Intellect.' PORTS WHOLE, and it is the most unusual conversion node in this audit: parry AND dodge are both in STAT_CONVERSION_TARGETS, and agility and intellect are both in STAT_CONVERSION_SOURCES, so CoA's cross-pairing works exactly as written. A tank that gears Intellect for dodge is a real build here. Both are FRACTIONS. Note dodge then passes through _diminish() while parry does not, so the Intellect half is worth slightly less per point."
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "stamina_pct": 3,
         "agility_pct": 3
       },
-      "connected_to": [
-        "templar_oathkeeper_bells_of_light"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Stamina by 10, plus an additional amount equal to 10% of your Agility.' A FLAT 10 Stamina is meaningless at level 60 scale, and stamina_from_agility_pct is NOT a legal conversion - stamina is not in STAT_CONVERSION_TARGETS, which cost Witch Hunter's Black Knight the same half earlier in this audit. Built as percentage Stamina plus the Agility that Graceful Fighter above converts into parry. Both keys take percentage POINTS."
     },
     {
@@ -59,16 +55,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "agility_pct": 2,
         "intellect_pct": 2,
         "hit_rating": 1.0
       },
-      "connected_to": [
-        "templar_oathkeeper_graceful_oath"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Agility, Intellect, and hit chance by 3%.' Doubled for the two ranks. All three port, and both stats feed Graceful Fighter - Agility into parry, Intellect into dodge - which is why a Templar tank wants a caster stat at all. agility_pct and intellect_pct take POINTS; hit_rating is a PERCENT.",
       "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
@@ -80,14 +74,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "physical_damage_taken_pct": -0.02
       },
-      "connected_to": [
-        "templar_oathkeeper_grace_of_amanthul"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Critical strikes now remove 1 sec from the duration of Oathkeeper when used. Oathkeeper: 40% of damage taken is now delayed and dealt to you over 8 seconds.' OATHKEEPER CANNOT BE BUILT: nothing defers incoming damage - take_damage applies it immediately and there is no accumulator to hold a deferred pool - so there is no duration to shorten either. This is the same wall that took the Witch Doctor's Puppeteer's Threads and Brewing's Base: Beast Blood, which is the identical 'damage taken becomes damage over time' idea. Re-pointed at straight physical mitigation, which is what delaying 40% of a hit buys a tank. AS A TALENT EFFECT physical_damage_taken_pct is a FRACTION where NEGATIVE reduces.",
       "_classic_cap": "28 Nov 2026: physical_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
@@ -99,15 +91,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_templar_righteous_lunge_damage": 0.04,
         "ability_templar_sacred_swing_damage": 0.04
       },
-      "connected_to": [
-        "templar_oathkeeper_staffguard"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Reduces the Energy cost of Righteous Lunge by -5 and Sacred Swing by -10.' CoA's Templar spends Energy; Frontier's spends COMBO, a real primary pool with six generators (see the Zealot builder), so there is a genuine cost to cut. The two different flat amounts become one percentage, since costs differ per rank anyway. POSITIVE reduces."
     },
     {
@@ -122,7 +112,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_sacred_resistance"
+        "templar_oathkeeper_graceful_fighter"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -155,7 +145,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_conviction"
+        "templar_oathkeeper_paragon"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -190,7 +180,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_holy_warstaff"
+        "templar_oathkeeper_bells_of_light"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -227,7 +217,7 @@
         "ability_templar_reckoning_damage": 0.04
       },
       "connected_to": [
-        "templar_oathkeeper_parry_dance"
+        "templar_oathkeeper_graceful_oath"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Reckoning by 20%.' Ports exactly. CoA gates Reckoning on two-handed weapons; requires_weapon does not exist as a talent condition, so the weapon requirement lives on the ability or not at all - the same limit that made Guardian Gladiator's four Training nodes unconditional."
     },
@@ -243,7 +233,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_disciplined_mind"
+        "templar_oathkeeper_grace_of_amanthul"
       ],
       "proc": {
         "trigger": "on_parry",
@@ -277,7 +267,7 @@
         "ability_templar_benediction_healing": 0.05
       },
       "connected_to": [
-        "templar_oathkeeper_justicar_of_the_light"
+        "templar_oathkeeper_staffguard"
       ],
       "_source": "CoA over 2 ranks: 'Increases the healing of Benediction by 15% and causes it to dispel 1 poison and disease effect.' Doubled for the two ranks. No key adds a dispel to an ability - dispelling is an effect_type, not a rider - so that half is dropped."
     },
@@ -295,7 +285,7 @@
         "ability_templar_benediction_cooldown_pct": 0.17
       },
       "connected_to": [
-        "templar_oathkeeper_guardian_of_the_light"
+        "templar_oathkeeper_sacred_resistance"
       ],
       "_source": "CoA verbatim: 'Removes the cooldown from Benediction, but increases its Energy cost by 10.' A FULL COOLDOWN REMOVAL is expressible (1.0) but would make the tank's self-heal spammable, and NO KEY ADDS A COST - _cost_pct is positive-reduces, so CoA's downside cannot be charged in either direction. Priced at half the cooldown with no penalty, which is the honest middle."
     },
@@ -307,13 +297,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_templar_temple_guardian_healing": 0.09
       },
       "connected_to": [
-        "templar_oathkeeper_way_of_the_monk"
+        "templar_oathkeeper_holy_warstaff"
       ],
       "_source": "CoA verbatim: 'Casting Benediction now reduces the cost of your next Temple Guardian by -50% for 6 seconds.' Nothing discounts a named next cast, so the 50% is permanent. Temple Guardian is target_type 'party', so making it cheaper is real party value - the same reasoning as Zealot's Force of Golganneth node."
     },
@@ -325,11 +315,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_fortified_body"
+        "templar_oathkeeper_parry_dance"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -368,7 +358,7 @@
         "healing_taken_pct": 0.01
       },
       "connected_to": [
-        "templar_oathkeeper_call_of_the_monastery"
+        "templar_oathkeeper_disciplined_mind"
       ],
       "_source": "CoA verbatim: 'Allies within 40 yds receive 6% more healing. Does not stack with similar effects. Additionally, increases your maximum health by 6%.' A TALENT CANNOT REACH AN ALLY, so the healing-received half lands on the Templar too and the description says 'you'. BOTH KEYS ARE FRACTIONS AS TALENT EFFECTS - max_health_pct and healing_taken_pct each flip to percentage POINTS inside a status effect, which is exactly the pair that shipped 600% and 1000% on earlier trees before being caught."
     },
@@ -386,7 +376,7 @@
         "attack_power_pct": 3
       },
       "connected_to": [
-        "templar_oathkeeper_faith_guard"
+        "templar_oathkeeper_justicar_of_the_light"
       ],
       "_source": "CoA verbatim: 'Increases the attack power of all party and raid members 5%. Does not stack with similar effects. In addition, increases your attack power by 5%.' A talent cannot reach an ally, so CoA's two 5% halves land on the Templar as a single 10%. attack_power_pct takes percentage POINTS."
     },
@@ -398,14 +388,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "ability_templar_chastise_damage": 0.05,
         "threat_generation_pct": 0.07
       },
       "connected_to": [
-        "templar_oathkeeper_disciplined_blows"
+        "templar_oathkeeper_guardian_of_the_light"
       ],
       "_source": "CoA verbatim: 'While a Libram is active, your Chastise will now unleash a line of holy power, dealing High Threat Holy damage.' The 'while a Libram is active' gate has no key - nothing reads whether a buff is up - and a line is positional. Built as damage plus threat on Chastise, which is what High Threat means for a tank. threat_generation_pct is a FRACTION where POSITIVE increases, the opposite polarity to the _cost_pct keys."
     },
@@ -417,11 +407,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_absolution"
+        "templar_oathkeeper_way_of_the_monk"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -440,14 +430,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "threat_generation_pct": 0.1,
         "armor_pct": 3
       },
       "connected_to": [
-        "templar_oathkeeper_holy_books"
+        "templar_oathkeeper_fortified_body"
       ],
       "_source": "CoA verbatim: 'Taunt all enemies within 8 yds for 4 sec and increase your movement speed by 50% for 4 sec.' Frontier HAS Absolution as an ability and it is not gated, so this is not its unlock. An AoE taunt is the ability's own business and movement speed is positional, so the talent is built as the threat and survivability a taunt node should carry for a tank."
     },
@@ -459,13 +449,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "damage_taken_pct": -0.02
       },
       "connected_to": [
-        "templar_oathkeeper_duty_calls"
+        "templar_oathkeeper_call_of_the_monastery"
       ],
       "_source": "CoA's level 30 passive: 'Using a Libram now removes 70% of the delayed damage from Oathkeeper.' OATHKEEPER'S DELAYED DAMAGE DOES NOT EXIST (see Sacred Oath at tier 0 - nothing defers incoming damage), so there is no pool to clear. Re-pointed at flat mitigation, which is what clearing 70% of a deferred hit amounted to. BARE damage_taken_pct IS READ RAW, so 7% is -0.07 - authoring -7.0 would be a 700% reduction, the immortality bug from Boltslinger's Evasive."
     },
@@ -477,11 +467,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "templar_oathkeeper_barrier_of_light"
+        "templar_oathkeeper_disciplined_blows"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -517,14 +507,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "healing_taken_pct": 0.04,
         "ability_templar_barrier_of_light_cooldown_pct": 0.1
       },
       "connected_to": [
-        "templar_oathkeeper_sacred_swing_mastery"
+        "templar_oathkeeper_absolution"
       ],
       "_source": "CoA verbatim: 'Emit saving light, increasing the healing received by nearby party and raid members by 40% for 15 sec. For the duration, threat generated by your allies is redirected to you.' Frontier HAS Barrier of Light as a target_type 'party' ability and it is not gated, so this is not its unlock - and because the ABILITY is party-targeted, its own healing bonus does reach allies. The talent's own 20% lands on the Templar (a talent cannot reach an ally) at half CoA's figure. Threat redirection has no mechanism. AS A TALENT EFFECT healing_taken_pct is a FRACTION."
     },
@@ -536,14 +526,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_templar_sacred_swing_damage": 0.07,
         "threat_generation_pct": 0.05
       },
       "connected_to": [
-        "templar_oathkeeper_tome_of_light"
+        "templar_oathkeeper_absolution"
       ],
       "_source": "CoA verbatim: 'Swing at enemies in front of you, dealing 125% High Threat Weapon Damage, slowing their attack and movement speed by 20% for 10 sec. Only usable after avoiding an attack.' Frontier HAS Sacred Swing and it is not gated. The 'only usable after avoiding an attack' condition lives on the ability, not here - no talent key gates usability - and attack speed has no key. Built as damage plus the High Threat the tooltip names."
     },
@@ -555,14 +545,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "dodge": 1,
         "parry": 1
       },
       "connected_to": [
-        "templar_oathkeeper_tome_of_light"
+        "templar_oathkeeper_holy_books"
       ],
       "_source": "CoA's Parry Dance and Graceful Fighter both point at avoidance, and this node carries the flat version neither does. NOT a direct port of a single CoA talent - built from the spec's avoidance theme so tier 5 has a defensive stat node rather than a third damage line, and flagged as such. Both keys are PERCENT and both now matter MORE than they did this morning: creature avoidance went in today, which means expertise exists, which means avoidance is a two-sided stat rather than player-only."
     },
@@ -580,7 +570,9 @@
         "unlock_ability": "templar_tome_of_light",
         "damage_taken_pct": -0.08
       },
-      "connected_to": [],
+      "connected_to": [
+        "templar_oathkeeper_sacred_swing_mastery"
+      ],
       "_source": "LOAD-BEARING UNLOCK: templar_tome_of_light carries requires_talent, so without this node it is unobtainable forever. Templar has exactly three gated abilities, one per tree - Zealot's Norgannon's Wrath, Crusader's Righteous Tempest and this - and main() asserts this one. The mitigation is added because a capstone granting only an ability is thin, and a tank capstone should be defensive. BARE damage_taken_pct IS READ RAW, so 8% is -0.08; it stacks with Holy Books at tier 4 for 15% on a full Oathkeeper build."
     },
     {
@@ -591,7 +583,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "armor_pct": 3.0

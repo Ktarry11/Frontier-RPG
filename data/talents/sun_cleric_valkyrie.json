@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ap_from_strength_pct": 0.02
       },
-      "connected_to": [
-        "sun_cleric_valkyrie_valkyrie_15"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Level 20 Passive. AP + spell hit rating from Strength.'"
     },
     {
@@ -39,15 +37,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "dodge": 1.0,
         "stun_duration_reduction_pct": 0.05
       },
-      "connected_to": [
-        "sun_cleric_valkyrie_valkyrs_grip"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "sun_cleric_valkyrie_solar_crusader",
@@ -57,14 +53,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_sun_cleric_dawn_cooldown_pct": 0.04
       },
-      "connected_to": [
-        "sun_cleric_valkyrie_champion_of_the_sun"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Dawn's damage + healing.'",
       "proc": {
         "trigger": "on_cast",
@@ -87,7 +81,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "attack_power_pct": 3.0,
@@ -95,8 +89,7 @@
         "hit_rating": 3.0
       },
       "connected_to": [
-        "sun_cleric_valkyrie_angelic",
-        "sun_cleric_valkyrie_glorious_execution"
+        "sun_cleric_valkyrie_angelic"
       ],
       "_source": "CoA handoff doc confirmed, per Kyle's direction: 'Enables dual-wield or two-hand mace/sword/polearm in each hand; boosts hit chance.' Valkyrie's signature two-hander dual-wield mechanic.",
       "_tuning": [
@@ -111,14 +104,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "sun_cleric_vow_of_the_valkyr"
       },
       "connected_to": [
-        "sun_cleric_valkyrie_valorous_champion",
-        "sun_cleric_valkyrie_glorious_execution"
+        "sun_cleric_valkyrie_valorous_champion"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 15 Passive. Transforms Vow of Radiance into Vow of the Valkyr.'"
     },
@@ -130,7 +122,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "sun_cleric_champion_of_the_sun"
@@ -148,15 +140,14 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_glorious_execution"
       },
       "connected_to": [
         "sun_cleric_valkyrie_valkyrs_grip",
-        "sun_cleric_valkyrie_valkyrie_15",
-        "sun_cleric_valkyrie_sunsworn"
+        "sun_cleric_valkyrie_valkyrie_15"
       ],
       "_source": "Confirmed screenshot: 'Strike with both weapons dealing Weapon Damage plus 13 Physical damage and regenerate mana equal to 5% of the damage dealt.'"
     },
@@ -168,7 +159,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "physical_damage": 0.03
@@ -195,7 +186,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "ability_sun_cleric_valkyrs_calling_damage": 0.14
@@ -226,7 +217,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -257,7 +248,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_valkyrs_calling"
@@ -275,13 +266,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_judgement_day"
       },
       "connected_to": [
-        "sun_cleric_valkyrie_sunsworn"
+        "sun_cleric_valkyrie_champion_of_the_sun"
       ],
       "_source": "Confirmed screenshot (class-wide entry): AoE disorient with damage-taken bonus. Valkyrie's real Repentance-into-finisher setup."
     },
@@ -299,8 +290,7 @@
         "unlock_ability": "sun_cleric_march_of_the_valkyr"
       },
       "connected_to": [
-        "sun_cleric_valkyrie_judgement_day",
-        "sun_cleric_valkyrie_pendant_of_the_sun"
+        "sun_cleric_valkyrie_judgement_day"
       ],
       "_source": "CoA handoff doc: 'Party/raid damage buff (no stacking with similar); boosts your parry chance.'"
     },
@@ -312,7 +302,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -336,7 +326,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -365,7 +355,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
@@ -397,7 +387,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "strength_pct": 2.0,
@@ -416,14 +406,13 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_sun_cleric_justice_damage": 0.02
       },
       "connected_to": [
-        "sun_cleric_valkyrie_glorious_execution",
-        "sun_cleric_valkyrie_judgement_day"
+        "sun_cleric_valkyrie_valkyrs_grip"
       ],
       "_source": "CoA handoff doc: 'Boosts Sunflare/Justice damage.'"
     },
@@ -435,14 +424,14 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_sun_cleric_justice_cooldown_pct": 0.04,
         "ability_sun_cleric_glorious_execution_cooldown_pct": 0.04
       },
       "connected_to": [
-        "sun_cleric_valkyrie_sunsworn"
+        "sun_cleric_valkyrie_glorious_execution"
       ],
       "_source": "CoA handoff doc: 'Reduces Justice/Glorious Execution cooldown.'"
     },
@@ -454,11 +443,11 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_valkyrie_sun_gift"
+        "sun_cleric_valkyrie_path_to_glory"
       ],
       "_source": "CoA handoff doc: 'Glorious Execution chance to strike an extra time.'",
       "proc": {
@@ -479,11 +468,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "sun_cleric_valkyrie_divine_retribution"
+        "sun_cleric_valkyrie_sun_gift"
       ],
       "_source": "CoA handoff doc: 'Parrying restores health + boosts next parry chance.'",
       "proc": {
@@ -511,13 +500,13 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "ability_sun_cleric_glorious_execution_damage": 0.14
       },
       "connected_to": [
-        "sun_cleric_valkyrie_holy_giant"
+        "sun_cleric_valkyrie_light_of_the_sun"
       ],
       "_source": "CoA handoff doc: 'Glorious Execution ignores target's armor while Vow of the Valkyr active.'"
     },
@@ -529,16 +518,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "strength_pct": 2.0,
         "max_mana_pct": 0.02
       },
-      "connected_to": [
-        "sun_cleric_valkyrie_valkyrs_grip",
-        "sun_cleric_valkyrie_valorous_champion"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Strength + max mana + expertise.'"
     },
     {
@@ -549,13 +535,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_sun_cleric_justice_damage": 0.08
       },
       "connected_to": [
-        "sun_cleric_valkyrie_judgement_day"
+        "sun_cleric_valkyrie_valkyrie_15"
       ],
       "_source": "CoA handoff doc: 'Summons a controllable scrying orb.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -568,13 +554,13 @@
       "tier": 6,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "low_health_damage_reduction_pct": 0.03
       },
       "connected_to": [
-        "sun_cleric_valkyrie_holy_giant"
+        "sun_cleric_valkyrie_cleric_radiance_unlock"
       ],
       "_source": "CoA handoff doc: 'Reduces damage that would drop you below 35% health, and damage taken below it.'"
     },
@@ -586,14 +572,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "haste": 1.0
       },
       "connected_to": [
-        "sun_cleric_valkyrie_its_always_sunny",
-        "sun_cleric_valkyrie_pendant_of_the_sun"
+        "sun_cleric_valkyrie_march_of_the_valkyr"
       ],
       "_source": "CoA handoff doc: 'Sunsworn also boosts melee attack speed per stack.'",
       "proc": {
@@ -639,7 +624,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "sun_cleric_solar_prayer"
@@ -658,7 +643,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "sun_cleric_radiance"
@@ -677,7 +662,7 @@
       "tier": 6,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 6,
       "effects": {
         "all_damage": 0.02

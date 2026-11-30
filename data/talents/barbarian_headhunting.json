@@ -30,9 +30,7 @@
         "ability_barbarian_javelin_toss_damage": 0.05,
         "hit_rating": 1.0
       },
-      "connected_to": [
-        "barbarian_headhunting_gruesome"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage of Spears by 15% and your hit chance by 3%.' PORTS EXACTLY, doubled. 'SPEARS' IS A CoA ABILITY CATEGORY AND THE ENGINE HAS NO SUCH CONCEPT - there is no ability-group key - so all five spear abilities are written out individually. That matters: a single ability_barbarian_spears_* key would have been silent dead data, since the lookup is ability_<exact id>_damage. hit_rating is live as a FLAT bonus in PERCENTAGE POINTS; it is only invalid as a CONVERSION target. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: hit_rating 2 per point capped to the classic maximum total 5 (tools/talent_classic_caps.py)"
     },
@@ -51,10 +49,7 @@
         "ability_barbarian_gutspiller_damage": 0.04,
         "ability_barbarian_berserker_axe_damage": 0.04
       },
-      "connected_to": [
-        "barbarian_headhunting_puncture_wounds",
-        "barbarian_headhunting_spear_thrower"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Throw Weapon, Gutspiller, and Guts Spilled by 10%.' Doubled for the two ranks. Guts Spilled is a SUB-EFFECT of Gutspiller in CoA (its every-6-seconds bleed-out) with no separate ability id here, so it has no handle of its own - Berserker Axe takes its place as the spec's third throw. CoA's Payback ('increases the damage dealt by your Guts Spilled by 75%') fails the same way and is folded in as part of this 20%. All FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -65,14 +60,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "armor_penetration": 40
       },
-      "connected_to": [
-        "barbarian_headhunting_furious_berserker"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Your Gutspiller now allows your abilities to ignore 10% of the enemy's Armor.' The conditional ('while Gutspiller is on the target') cannot be built - nothing reads a target's debuffs - and armor_penetration is FLAT rather than proportional, so '10% of the enemy's Armor' has no expressible form: there is no armor_pen_pct key and inventing one would have been silent. Built as a flat 120 rating, unconditional. Folded in CoA's Hunting for Sport ('while Unbridled Rage is active, your attacks now ignore 20% of the target's Armor'), which fails on both halves for the same reasons plus a third: nothing reads whether another effect is live. armor_penetration IS live (monster.py:659, via _pen_flat). A FLAT RATING. Was a pure scalar on our side."
     },
     {
@@ -83,12 +76,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "barbarian_headhunting_frothing_savage"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 12,
@@ -116,11 +107,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_deep_fury"
+        "barbarian_headhunting_strong_arm"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -152,7 +143,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_furious_berserker"
+        "barbarian_headhunting_gruesome"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -172,12 +163,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_frothing_savage",
-        "barbarian_headhunting_deep_fury"
+        "barbarian_headhunting_puncture_wounds"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -199,7 +189,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_barbarian_headhunters_spear_crit": 3,
@@ -207,7 +197,7 @@
         "ability_barbarian_berserker_axe_crit": 3
       },
       "connected_to": [
-        "barbarian_headhunting_payback"
+        "barbarian_headhunting_spear_thrower"
       ],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Spears and Berserker Axe by 8% against bleeding targets.' The crit ports (doubled) but THE CONDITION DOES NOT: nothing reads whether a target is bleeding, or carries any other debuff, which also cost Ranger's Serrations and Corrosive Poison and Necromancer's Fiend their conditionals. Kept unconditional rather than shipping something that silently never fires. Written per ability because 'Spears' is a CoA category with no engine equivalent. Per-ability crit keys are PERCENTAGE POINTS. Was a pure scalar on our side."
     },
@@ -219,11 +209,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_payback"
+        "barbarian_headhunting_furious_berserker"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -247,7 +237,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_barbarian_gutspiller_damage": 0.07,
@@ -255,7 +245,7 @@
         "dot_damage": 0.05
       },
       "connected_to": [
-        "barbarian_headhunting_no_survivors"
+        "barbarian_headhunting_frothing_savage"
       ],
       "_source": "CoA: 'Increases the damage dealt by your Guts Spilled by 75%.' Guts Spilled is a SUB-EFFECT of Gutspiller with no ability id of its own, so the buff lands on the parent dot and on Impaling Spear, the spec's other dot, with dot_damage covering the periodic half globally. dot_damage is the global periodic key (abilities.py:1601) and reaches Storm of Steel too. 75% split across two abilities plus a global rather than stacked on one. All FRACTIONS. Was a pure scalar on our side."
     },
@@ -275,8 +265,7 @@
         "ability_barbarian_impaling_spear_duration": 2
       },
       "connected_to": [
-        "barbarian_headhunting_raging_spirit",
-        "barbarian_headhunting_power_tosser"
+        "barbarian_headhunting_payback"
       ],
       "_source": "CoA: 'Increases the duration of Axe Twirling, Maiming Spear, and Barbed Spear by 5 sec.' 5 sec -> 2 turns. Barbed Spear is a ranged_damage ability with no duration and Axe Twirling is a self-buff, so Gutspiller and Impaling Spear - the spec's two dots - take their place, where the extension is worth far more: +2 TURNS ON A DOT ADDS TICKS AT FULL PER-TURN VALUE, because abilities.py:2777 derives per_turn from the ability's OWN base duration rather than the talented one. Both go 3 -> 5 turns and their totals rise by two thirds. Maiming Spear keeps its extension as a debuff. SMALL INTEGERS IN TURNS, so talent_ranks.spread() refuses to rank this node - correct, since a third of a turn per rank reads as nothing. Was a pure scalar on our side."
     },
@@ -288,11 +277,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "barbarian_headhunting_power_tosser"
+        "barbarian_headhunting_drunken_brawler"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -310,14 +299,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "all_ability_cost_pct": 0.03,
         "ranged_ap_from_agility_pct": 0.07
       },
       "connected_to": [
-        "barbarian_headhunting_gurubashi_technique"
+        "barbarian_headhunting_spite"
       ],
       "_source": "CoA: 'Casting Unbridled Rage now grants you 30 Energy and it now also removes the Energy cost of your Spirit spells while active.' The grant needs a per-ability proc trigger and the cost waiver needs both an active-effect read and a 'Spirit spells' category, none of which exist - and nothing waives a cost outright. So it becomes a flat cost reduction, which is the reliable version of the same intent. Folded in CoA's Power Tosser ('damage dealt by Throw Weapon now scales with your Agility') as a real conversion: ranged_ap is in STAT_CONVERSION_TARGETS and agility in SOURCES, a legal pair that reaches every ranged ability rather than one. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION; the conversion key is a fraction too.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -330,14 +319,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ranged_ap_from_agility_pct": 0.08,
         "crit_damage_pct": 0.08
       },
       "connected_to": [
-        "barbarian_headhunting_gurubashi_technique"
+        "barbarian_headhunting_spite"
       ],
       "_source": "CoA level 50 passive: 'Damage dealt by Throw Weapon now scales with your Agility.' Built as the conversion rather than a per-ability scaling coefficient, which no key reaches - the ability keys are _damage, _healing, _crit, _crit_damage, _cost, _cooldown, _duration and _potency, and none touch how an ability scales off a stat. Stacks with Raging Spirit to 45% of Agility as ranged attack power, which is this spec's whole stat identity. crit_damage_pct is read at abilities.py:1438 and is a FRACTION, as is the conversion key."
     },
@@ -349,13 +338,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0
       },
       "connected_to": [
-        "barbarian_headhunting_gurubashi_technique"
+        "barbarian_headhunting_no_survivors"
       ],
       "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA and there is no above-health conditional of any kind - only the below-health low_health_damage_pct added 6 Nov 2026 - so the condition is dropped and 25% cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. Brutality carries a node of the same name and CoA's own data has it twice, which is why the values differ: each is priced for its own tree. crit_chance_physical is PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -368,7 +357,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "ability_barbarian_axe_twirling_cooldown_pct": 0.13,
@@ -387,7 +376,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "crit_chance_physical": 2,
@@ -406,7 +395,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_barbarian_ancestral_roar_healing": 0.05,
@@ -425,7 +414,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "ability_barbarian_javelin_toss_damage": 0.06
@@ -448,7 +437,9 @@
       "effects": {
         "dot_damage": 0.15
       },
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_headhunting_power_tosser"
+      ],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 25,
@@ -466,7 +457,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "barbarian_gutspiller"
@@ -485,7 +476,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "barbarian_berserker_axe"
@@ -504,7 +495,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_ancestral_keg"
@@ -523,7 +514,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "crit_chance_physical": 1.0

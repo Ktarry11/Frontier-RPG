@@ -144,6 +144,9 @@ def main():
     # Hand-crafted trinkets and relics at 30+ do something sound (Kyle, 30 Nov 2026; tools/qa_item_effects.py).
     from qa_item_effects import findings as item_effect_findings
     bad += item_effect_findings()
+    # Talent trees are waterfalls, no zig-zags (Kyle, 30 Nov 2026; tools/qa_talent_layout.py).
+    from qa_talent_layout import findings as talent_layout_findings
+    bad += talent_layout_findings()
     print(f"{len(done)} zones through the overhaul: {', '.join(sorted(done))}")
     if voiced:
         print(f"{len(voiced)} held to the plain-voice bar: {', '.join(voiced)}")

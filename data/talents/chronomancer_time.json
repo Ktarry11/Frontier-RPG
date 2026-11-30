@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "healing_power_from_spirit_pct": 0.04
       },
-      "connected_to": [
-        "chronomancer_time_patient_mending"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your healing power by 25% of your Spirit.' PORTS EXACTLY - healing_power is in STAT_CONVERSION_TARGETS and spirit in STAT_CONVERSION_SOURCES. Was a pure scalar on our side. A FRACTION."
     },
     {
@@ -39,15 +37,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "hot_duration_pct": 0.07
       },
-      "connected_to": [
-        "chronomancer_time_time_wizard",
-        "chronomancer_time_timeless"
-      ],
+      "connected_to": [],
       "_source": "Stands in for CoA's shared-tree Eternal ('Increases the duration of your Accelerated Recovery by 6 sec and Decomposition by 3 sec') as this tree's entry point, because duration is what the spec is about and because hot_duration_pct did not exist until 6 Nov 2026. It is the healing companion to dot_duration_pct, and it only became worth authoring once the HoT branch stopped dividing the total by the talented duration - before that fix this node would have made a healer strictly worse. Per-turn healing now derives from the ability's own base duration, so +20% duration is +20% total healing at full per-tick value. A FRACTION."
     },
     {
@@ -58,16 +53,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "ability_chronomancer_reverse_wound_crit": 2,
         "ability_chronomancer_epoch_crit": 2,
         "ability_chronomancer_correct_the_mistake_crit": 2
       },
-      "connected_to": [
-        "chronomancer_time_fabric_of_time"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of your Reverse Wound, Epoch, and Correct the Mistake by 8%.' PORTS EXACTLY, all three abilities, using per-ability crit keys rather than a global so the node stays the one CoA wrote. Per-ability crit keys are in PERCENTAGE POINTS. Was a pure scalar on our side. NOTE for anyone reading this later: heals CAN crit, but HoTs cannot - 'heals and DoTs never roll crit' in the palette notes refers to periodic ticks, so these three (two direct heals and a party heal) are the right targets and Accelerated Recovery would not have been."
     },
     {
@@ -78,14 +71,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "heal_cost_pct": 0.03
       },
-      "connected_to": [
-        "chronomancer_time_keep_accelerating"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'While Endless Sands is active, the mana costs of your spells and abilities is reduced by -3% per stack.' Both conditions fail - nothing reads whether another effect is active, and nothing reads a stack count - so this becomes the unconditional version at a flat 10%. heal_cost_pct is live (abilities.py:1226), is a FRACTION, and POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
     {
@@ -96,14 +87,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_chronomancer_epoch_healing": 0.04
       },
-      "connected_to": [
-        "chronomancer_time_cadence_of_time"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Each stack of Sands of Time now also increases the healing of your Epoch by 10%.' The per-stack scaling is unbuildable (nothing reads a stack count), so it lands as a flat 20% on the same ability - which is what CoA's two stacks amount to. Was a pure scalar on our side. A FRACTION."
     },
     {
@@ -114,14 +103,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "chronomancer_fabric_of_time"
       },
       "connected_to": [
-        "chronomancer_time_aeon_of_protection",
-        "chronomancer_time_aeon_of_renewal"
+        "chronomancer_time_sands_of_life"
       ],
       "_source": "CoA: 'Alter the fabric of time, healing an ally. Your next Aeon used within 8 sec will trigger with no cooldown or cost.' LOAD-BEARING UNLOCK - chronomancer_fabric_of_time carries requires_talent and this is its only unlock node; dropping it makes the ability unobtainable forever. The 'next Aeon is free' clause lives on the ability, not here; nothing waives a resource cost from a talent."
     },
@@ -133,11 +121,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_cadence_of_time"
+        "chronomancer_time_time_wizard"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -155,13 +143,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_aeon_of_protection"
       },
       "connected_to": [
-        "chronomancer_time_shield_of_the_ages"
+        "chronomancer_time_fabric_of_time"
       ],
       "_source": "CoA: 'Increases Epoch's cast time by 15%, healing done by 15%, and causes it to apply a damage absorption shield equal to 30% of the amount healed for 8 sec. Shares a cooldown with other Aeon spells.' LOAD-BEARING UNLOCK. There is no shared-cooldown mechanism and no cast times, but the ability already exists in our data carrying its own effects, so this node is the unlock and nothing else - which is the right shape for a mode-switch talent anyway."
     },
@@ -173,13 +161,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_aeon_of_renewal"
       },
       "connected_to": [
-        "chronomancer_time_time_beacon"
+        "chronomancer_time_keep_accelerating"
       ],
       "_source": "CoA: 'Reduces Epoch's healing by 30%, but causes it to heal for an additional 50% of the amount healed over 3 sec. Healing done by this ability cannot critically hit.' LOAD-BEARING UNLOCK. The cannot-crit clause is free here: HoT ticks never roll crit in this engine regardless, so CoA's own restriction is already the behaviour."
     },
@@ -191,11 +179,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_aeon_of_oblivion"
+        "chronomancer_time_keep_accelerating"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -224,11 +212,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_aeon_of_oblivion"
+        "chronomancer_time_overcorrection"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -251,13 +239,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_chronomancer_accelerated_recovery_duration": 3
       },
       "connected_to": [
-        "chronomancer_time_orderly_protector"
+        "chronomancer_time_aeon_of_renewal"
       ],
       "_source": "CoA over 2 ranks: 'Increases the duration of effects applied by your Aeons by 4 sec.' The Aeon scoping cannot be built (nothing reads which Aeon is active, and the Aeons' effects live on their own abilities), so it is pointed at the spec's actual HoT. 4 sec -> 3 turns, close enough at ~3 sec per turn given Accelerated Recovery runs 7. THIS NODE WOULD HAVE BEEN A TRAP BEFORE 6 Nov 2026: the HoT branch divided its fixed total by the talented duration, so +3 turns meant the same healing spread thinner - Accelerated Recovery measured 7 turns x 29 (203 total) unmodified and 11 x 18 (198) with a +4 talent. Now per-turn derives from the base duration and this is +3 ticks at full value. A SMALL INTEGER IN TURNS, so talent_ranks.spread() refuses to rank it - which is correct; a per-rank duration of one turn is the smallest unit there is."
     },
@@ -269,13 +257,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "chronomancer_aeon_of_oblivion"
       },
       "connected_to": [
-        "chronomancer_time_shimmering_shard"
+        "chronomancer_time_cadence_of_time"
       ],
       "_source": "CoA: 'Increases Epoch's mana cost by 30%, critical strike chance by 10%, and healing done by 15%. In addition, healing with Epoch now increases the target's damage dealt by 3% for 15 sec.' LOAD-BEARING UNLOCK. CoA puts this effect ON THE HEALED ALLY, which no talent can do. on_heal_cast passes the CASTER, not the recipient (recorded in the project's talent palette notes and verified), and the only payload that reaches an ally at all is a smart heal, which heals the worst-off ally but cannot buff them. Turned around to the caster side so the node does something real; the tooltip states the caster-side version rather than promising an ally buff that never lands. In this case the ally-damage clause is simply dropped rather than turned around, because a healer buffing their own damage is not what the Aeon is for; the ability's own stat changes carry the node."
     },
@@ -287,11 +275,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_chronicler"
+        "chronomancer_time_aeon_of_protection"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -321,11 +309,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_cycling_aeons"
+        "chronomancer_time_time_beacon"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -345,14 +333,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "hot_duration_pct": 0.08,
         "healing_power_pct": 3
       },
       "connected_to": [
-        "chronomancer_time_timeline_tether"
+        "chronomancer_time_shield_of_the_ages"
       ],
       "_source": "CoA: 'Casting Fortify Timeline now extends the duration of Accelerated Recovery on all targets within 40 yds by an additional 10 sec.' There is no positioning and no per-ability proc trigger, and extending an effect already on OTHER targets is impossible (no payload extends a live effect's duration), so this becomes the global version. Stacks additively with Patient Mending for 45% longer HoTs on a healer who takes both. MIXED UNITS ON PURPOSE AND BOTH CORRECT: hot_duration_pct is a FRACTION (0.25 = +25%) while healing_power_pct is PERCENTAGE POINTS (15 = +15%), because character.py:1295 divides the latter by 100 and abilities.py reads the former raw. Asserted in main()."
     },
@@ -364,11 +352,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_timeline_tether"
+        "chronomancer_time_aeon_of_oblivion"
       ],
       "proc": {
         "trigger": "on_cast",
@@ -398,7 +386,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "ability_chronomancer_aeon_of_protection_cooldown_pct": 0.13,
@@ -406,7 +394,7 @@
         "ability_chronomancer_aeon_of_oblivion_cooldown_pct": 0.13
       },
       "connected_to": [
-        "chronomancer_time_the_vast_infinite"
+        "chronomancer_time_orderly_protector"
       ],
       "_source": "CoA: 'Reduces the cooldown of your Aeons by -50%.' Built literally, one key per Aeon, because there is no ability-group concept to address all three at once. 50% -> 40% because these are mode switches and a Chronomancer flipping Aeon every other turn is not the rotation CoA describes. *_cooldown_pct keys are FRACTIONS and POSITIVE MEANS A REDUCTION, which is the opposite sign convention from most of the file and has caught this project before. talented_cooldown floors at 1 turn, so stacked reductions cannot make these spammable."
     },
@@ -418,11 +406,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_the_vast_infinite"
+        "chronomancer_time_chronicler"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -445,14 +433,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "healing_power_pct": 2,
         "ability_chronomancer_reverse_wound_healing": 0.04
       },
       "connected_to": [
-        "chronomancer_time_the_vast_infinite"
+        "chronomancer_time_shimmering_shard"
       ],
       "_source": "CoA: 'Healing done by Fortify Timeline now applies Mark of Order. Mark of Order increases the healing of your next Reverse Wound on the target by 10% for 20 sec. Every 1 sec for the duration, they gain an additional stack, up to 5.' CoA puts this effect ON THE HEALED ALLY, which no talent can do. on_heal_cast passes the CASTER, not the recipient (recorded in the project's talent palette notes and verified), and the only payload that reaches an ally at all is a smart heal, which heals the worst-off ally but cannot buff them. Turned around to the caster side so the node does something real; the tooltip states the caster-side version rather than promising an ally buff that never lands. The per-second stack accrual is separately impossible - there is no periodic or tick trigger of any kind. Turned around to a flat caster-side pair that produces the same outcome in play (Reverse Wound lands harder), at roughly what CoA's five stacks come to. Was a pure scalar on our side. healing_power_pct is PERCENTAGE POINTS, the ability key is a FRACTION."
     },
@@ -464,11 +452,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "chronomancer_time_cadence_of_time"
+        "chronomancer_time_carbon_dating"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -494,14 +482,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "damage_taken_pct": -0.02,
         "max_health_pct": 0.02
       },
       "connected_to": [
-        "chronomancer_time_cycling_aeons"
+        "chronomancer_time_shield_of_the_ages"
       ],
       "_source": "CoA: 'Your Time Out! no longer breaks on damage, but now only reduces damage taken by 15%.' Time Out! is a channel and nothing controls whether an effect breaks on damage, so the node is rebuilt as the passive survivability a healer actually needs, at the mitigation CoA's own clause names. Folded in CoA's Nozdormu's Gaze, which also modifies Time Out! and is unbuildable for the same reason. CAREFUL, TWO CONVENTIONS IN ONE DICT AND BOTH DELIBERATE: as a TALENT effect damage_taken_pct is read RAW (character.py:2696, so -0.06 is -6%) and max_health_pct is a FRACTION too - but inside a STATUS EFFECT max_health_pct becomes percentage points and damage_taken_pct stays raw, so the pair flips apart depending on where it is written. These are talent effects, so both are fractions."
     },
@@ -513,13 +501,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "hot_duration_pct": 0.35,
         "healing_power_pct": 11
       },
-      "connected_to": [],
+      "connected_to": [
+        "chronomancer_time_cycling_aeons"
+      ],
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 40,
@@ -536,7 +526,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -573,7 +563,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "spirit_pct": 2.0
@@ -591,7 +581,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "healing_done": 0.02

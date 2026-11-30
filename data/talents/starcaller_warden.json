@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "crit_from_intellect_pct": 0.02
       },
-      "connected_to": [
-        "starcaller_warden_celestial_glaives"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Level 20 Passive. Crit rating + expertise from Intellect.'"
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 2
       },
-      "connected_to": [
-        "starcaller_warden_vigil_of_the_watchers"
-      ],
+      "connected_to": [],
       "_classic_cap": "28 Nov 2026: attack_power_pct 3.0 per point capped to the classic maximum total 12 (tools/talent_classic_caps.py)"
     },
     {
@@ -57,14 +53,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "haste": 1.0
       },
-      "connected_to": [
-        "starcaller_warden_warden_training"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_warden_arcane_focus",
@@ -74,14 +68,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "max_mana_pct": 0.02
       },
-      "connected_to": [
-        "starcaller_warden_magic_mark"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_warden_celestial_glaives",
@@ -148,7 +140,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -218,14 +210,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_sentinel_glaive"
       },
       "connected_to": [
-        "starcaller_warden_celestial_glaives",
-        "starcaller_warden_shadowsongs_mandate"
+        "starcaller_warden_celestial_glaives"
       ],
       "_source": "CoA handoff doc confirmed: 'Thrown weapon + Arcane damage, scales with max mana; boosts target's resource costs.' Real gap-closer/poke tool."
     },
@@ -237,7 +228,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_astral_blade"
@@ -255,14 +246,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_shadowsongs_mandate"
       },
       "connected_to": [
-        "starcaller_warden_sentinel_glaive",
-        "starcaller_warden_rally_the_sentinels"
+        "starcaller_warden_sentinel_glaive"
       ],
       "_source": "CoA handoff doc confirmed as this spec's real burst-window mechanic: 'Boosts crit chance + movement speed; damaging crits chance to trigger Warden's Blade.'",
       "proc": {
@@ -280,11 +270,10 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "starcaller_warden_shadowsongs_mandate",
         "starcaller_warden_astral_blade"
       ],
       "_source": "CoA handoff doc: 'Sentinel Glaive restores mana + applies a Scattered Star.' A key mana-sustain lever for this spec's heavy Astral Blade/Starsunder drains.",
@@ -313,7 +302,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "ability_starcaller_astral_blade_damage": 0.1
@@ -332,13 +321,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_halt"
       },
       "connected_to": [
-        "starcaller_warden_bonds_of_justice"
+        "starcaller_warden_unwavering_focus"
       ],
       "_source": "CoA handoff doc confirmed as Warden's real interrupt: 'Interrupts + school-locks an enemy's current cast.' Handoff describes it as a teleport-and-silence, real AoE-lockout when landed on a cluster."
     },
@@ -350,7 +339,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_starcaller_sentinel_glaive_damage": 0.12
@@ -369,7 +358,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "starcaller_avatar_of_vengeance"
@@ -387,12 +376,11 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "starcaller_warden_shadowsongs_mandate",
-        "starcaller_warden_rally_the_sentinels"
+        "starcaller_warden_precision_of_the_watchers"
       ],
       "_source": "CoA handoff doc confirmed: 'Astral Blade on cooldown (Infused Blades can reset/refund it).' Real burst-sustain lever mentioned throughout the rotation writeup.",
       "proc": {
@@ -417,12 +405,11 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "starcaller_warden_sentinel_glaive",
-        "starcaller_warden_astral_blade"
+        "starcaller_warden_warden_training"
       ],
       "_source": "CoA handoff doc: 'Scattered Star damage chance to free the next Astral Blade.'",
       "proc": {
@@ -451,7 +438,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_vigil_of_the_moon"
@@ -469,7 +456,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_starcaller_sentinel_glaive_damage": 0.02
@@ -487,15 +474,14 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "crit_damage_physical": 0.04,
         "crit_damage_spell": 0.04
       },
       "connected_to": [
-        "starcaller_warden_sentinel_glaive",
-        "starcaller_warden_astral_blade"
+        "starcaller_warden_vigil_of_the_watchers"
       ]
     },
     {
@@ -506,15 +492,14 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_starcaller_astral_blade_cost_pct": 0.02,
         "ability_starcaller_starsunder_cost_pct": 0.02
       },
       "connected_to": [
-        "starcaller_warden_shadowsongs_mandate",
-        "starcaller_warden_rally_the_sentinels"
+        "starcaller_warden_stellar_amplification"
       ]
     },
     {
@@ -525,7 +510,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_starsweep"
@@ -544,7 +529,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_moonblade"

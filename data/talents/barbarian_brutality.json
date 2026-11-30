@@ -27,9 +27,7 @@
         "ability_barbarian_smash_damage": 0.05,
         "expertise": 3
       },
-      "connected_to": [
-        "barbarian_brutality_reckless_movements"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Smash by 15% and your expertise by 5.' PORTS EXACTLY, doubled - and the second half would have been dead a day earlier. `expertise` was read by NO engine code for most of this audit, because it reduces a target's dodge and parry and monsters had neither, which cost Guardian's Stalwart and Gladiator's Double Duty their text outright. Kyle had creature avoidance added on 5 Nov 2026 and it became a real stat. It is in PERCENTAGE POINTS and subtracts from dodge AND parry independently; the ability key is a FRACTION. Was a pure scalar on our side."
     },
     {
@@ -46,10 +44,7 @@
         "ability_barbarian_ancestral_strike_damage": 0.04,
         "ability_barbarian_barbaric_whirl_damage": 0.04
       },
-      "connected_to": [
-        "barbarian_brutality_bloody_fighter",
-        "barbarian_brutality_relentless"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage of Ancestral Strike and Barbaric Whirl by 20%.' PORTS VERBATIM, both abilities - one of the few CoA talents in this tree needing no translation at all. Ancestral Strike is the spec's zero-cooldown filler, so three nodes here point at it. Both FRACTIONS. Was a pure scalar on our side."
     },
     {
@@ -60,15 +55,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_barbarian_brutal_swing_crit": 2.0,
         "ability_barbarian_smash_crit": 2.0
       },
-      "connected_to": [
-        "barbarian_brutality_crusher"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Brutal Swing and Smash by 5%.' PORTS EXACTLY, doubled. This tree keys off crits six times (Relentless, Headlopper, Anger Issues, Sustaining Swings, Spiked Weapons, the capstone), so crit chance is its real currency. Per-ability crit keys are PERCENTAGE POINTS, unlike the damage keys above, which are fractions. Was a pure scalar on our side."
     },
     {
@@ -79,14 +72,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.03
       },
-      "connected_to": [
-        "barbarian_brutality_thirst_for_battle"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Reduces the Energy cost of your spells and abilities by 10%.' PORTS VERBATIM (raised to 15%) - CoA's Energy IS our energy, since Barbarian is (ResourceType.ENERGY, None) with no second currency, which makes this one of the cleanest resource ports in the whole audit. all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION; it flips to percentage POINTS inside a status effect, which caught me on Ranger Farstrider tonight. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
@@ -98,11 +89,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_headlopper"
+        "barbarian_brutality_reckless_movements"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -127,7 +118,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_spiked_weapons"
+        "barbarian_brutality_bloody_fighter"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -152,8 +143,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_horde_breaker",
-        "barbarian_brutality_anger_issues"
+        "barbarian_brutality_relentless"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -180,7 +170,7 @@
         "armor_penetration": 33
       },
       "connected_to": [
-        "barbarian_brutality_overkill"
+        "barbarian_brutality_thirst_for_battle"
       ],
       "_source": "CoA: 'Increases the critical damage of Crush, Brutal Swing, and Decapitate by 20%.' CoA's 20% is kept but widened to a global, because this tree crits six different ways and three per-ability crit-damage keys would be narrower than CoA intends. Folded in CoA's Battering Ram ('while wielding a two-handed weapon, you bypass 10% of enemy armor'), whose weapon-type gate cannot be built - nothing reads weapon type - and whose '10% of armor' has no proportional form, since armor_penetration is FLAT. crit_damage_* keys are FRACTIONS; armor_penetration is a flat rating, which is why they look mismatched here. Was a pure scalar on our side."
     },
@@ -192,11 +182,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_ancestral_trauma"
+        "barbarian_brutality_storm_of_steel"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -223,11 +213,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_anger_issues"
+        "barbarian_brutality_storm_of_steel"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -256,12 +246,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "barbarian_brutality_overkill",
-        "barbarian_brutality_ogres_strength"
+        "barbarian_brutality_horde_breaker"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -285,13 +274,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "attack_power_from_strength_pct": 0.08
       },
       "connected_to": [
-        "barbarian_brutality_ogres_strength"
+        "barbarian_brutality_headlopper"
       ],
       "_source": "CoA level 50 passive: 'Damage dealt by Ancestral Strike and Crush now scales with your Strength.' A per-ability stat SCALING coefficient is not something any key reaches - the ability keys are _damage, _healing, _crit, _crit_damage, _cost, _cooldown, _duration and _potency, and none touch how an ability scales off a stat. Rebuilt as a real global conversion: attack_power is in STAT_CONVERSION_TARGETS and strength in SOURCES, a legal pair, so a Barbarian's Strength genuinely becomes attack power and reaches every ability rather than two. Folded in CoA's Body Builder, whose 'when your Strength is lower than your Agility' clause cannot be built: nothing compares two of the caster's own stats. A FRACTION."
     },
@@ -303,7 +292,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_decapitate_crit": 6.0,
@@ -312,7 +301,7 @@
         "low_health_threshold_pct": 0.35
       },
       "connected_to": [
-        "barbarian_brutality_sustaining_swings"
+        "barbarian_brutality_anger_issues"
       ],
       "_source": "CoA: 'Increases the critical strike chance of Decapitate and Headhunter's Spear by 30% against targets below 20% health.' The crit chance ports verbatim at CoA's 30% on both abilities, unconditional - there is no conditional CRIT key, only conditional damage - with the conditional half added as low_health_damage_pct, the key introduced 6 Nov 2026 for the 48 CoA talents across 18 of the 21 classes worded this way. THIS IS THE ONE NODE IN ALL OF BARBARIAN THAT SETS low_health_threshold_pct, at 0.35 to match the execute_threshold_pct added to barbarian_decapitate the same day (CoA: 'Only usable on enemies below 35% health'), so the class's execute window and its execute ability's own gate agree. That key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees - Headhunting and Ancestry inherit it, and a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one and tools/qa_summing_thresholds.py enforces it class-wide. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.08 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -325,13 +314,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "strength_pct": 6.0
       },
       "connected_to": [
-        "barbarian_brutality_sustaining_swings"
+        "barbarian_brutality_ancestral_trauma"
       ],
       "_source": "CoA level 40 passive: 'Increases your Strength by 25%.' PORTS VERBATIM, which for a node this large is worth noting. strength_pct is PERCENTAGE POINTS (character.py:1262 divides by 100), so 25 is 25% - and it compounds with Ancestral Trauma one tier below, which converts that Strength into attack power, so the two nodes are deliberately adjacent. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: strength_pct 8 per point capped to the classic maximum total 20 (tools/talent_classic_caps.py)"
@@ -344,13 +333,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_barbarian_barbaric_whirl_damage": 0.05
       },
       "connected_to": [
-        "barbarian_brutality_sustaining_swings"
+        "barbarian_brutality_skullseeker"
       ],
       "_source": "CoA: 'Increases the damage of Whirling Advance by 300% on enemies above 80% health.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped, with the value kept unconditional and the gain flagged rather than pocketed quietly. CoA's 300% is cut to 60% precisely because it is now unconditional - a 300% unconditional damage increase on an AoE would dwarf everything else in the tree, where CoA's version only applies to opening hits. Extended to Barbaric Whirl, which CoA's Steelslinger also buffs ('increases its damage dealt by 100% on enemies below 35% health') and which fails the same way in the other direction - Overkill already owns the class's below-health threshold, so a second conditional node here would have had to share it. Both FRACTIONS. Was a pure scalar on our side."
     },
@@ -381,7 +370,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_barbarian_storm_of_steel_damage": 0.22,
@@ -400,14 +389,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_barbarian_unbridled_rage_potency": 0.1,
         "aoe_damage": 0.07
       },
       "connected_to": [
-        "barbarian_brutality_horde_breaker"
+        "barbarian_brutality_crusher"
       ],
       "_source": "CoA: 'Casting Unbridled Rage now causes you to begin swinging your weapon around you dealing Physical damage to up to 5 nearby enemies over 5 seconds.' A follow-up AoE that starts when a buff is cast needs a per-ability proc trigger, which does not exist, so the node becomes flat damage on Unbridled Rage plus aoe_damage. aoe_damage is read at abilities.py:1600 ONLY when target_type is enemy_aoe, so it is genuinely scoped to area attacks rather than a stealth global - this spec has five (Whirling Advance, Barbaric Whirl, Brutal Swing, Crush, Keg Smash). Folded in CoA's Utter Devastation, whose consumable guaranteed crit has no mechanism. Both FRACTIONS. Was a pure scalar on our side."
     },
@@ -419,14 +408,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "crit_chance_physical": 2.0,
         "physical_damage": 0.02
       },
       "connected_to": [
-        "barbarian_brutality_anger_issues"
+        "barbarian_brutality_maximum_carnage"
       ],
       "_source": "CoA: 'Increases your critical strike chance against enemies above 80% health by 25%.' CoA gates this on the target being ABOVE 80% health. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. Dropped, with the value kept unconditional and the gain flagged rather than pocketed quietly. CoA's 25% is cut to 8% precisely because it is now unconditional and permanent where CoA's applies only to opening hits. The physical damage is added so the node is not a bare crit scalar. crit_chance_physical is PERCENTAGE POINTS; physical_damage is a FRACTION - two conventions in one dict, which is this project's default state. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -442,7 +431,9 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "barbarian_brutality_whirling_assault"
+      ],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 25,
@@ -498,7 +489,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "barbarian_onslaught"
@@ -517,7 +508,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "barbarian_savage_strike"
@@ -536,7 +527,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_hullbreaker"
@@ -555,7 +546,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "barbarian_outrage"
@@ -574,7 +565,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "barbarian_storm_of_steel"

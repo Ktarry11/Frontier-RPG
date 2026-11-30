@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_spirit_pct": 0.13
       },
-      "connected_to": [
-        "chronomancer_infinite_temporal_decay"
-      ],
+      "connected_to": [],
       "_source": "CoA level 20 passive: 'Increases your spell damage by 40% of your Spirit and your spell hit rating by 3% of your Spirit.' The first half PORTS EXACTLY - spell_damage is in STAT_CONVERSION_TARGETS and spirit in STAT_CONVERSION_SOURCES. The second half is DROPPED, both ways: hit_rating is not a valid conversion target, and hit_chance_spell is set once in Character.__init__ (line 147) and never fed from bonuses, so a talent writing it is silent. Was a pure scalar on our side. A FRACTION."
     },
     {
@@ -39,15 +37,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "dot_damage": 0.04
       },
-      "connected_to": [
-        "chronomancer_infinite_warpstriker",
-        "chronomancer_infinite_deconstruction"
-      ],
+      "connected_to": [],
       "_source": "Not a single CoA talent - the tree needs an entry point for the dot identity Kyle asked for, and dot_damage is the only global periodic key the engine reads (abilities.py:1601). Stands in for CoA's Infinite Horizon clause 'your Unmake and Timerend gain an additional 20% bonus spell scaling', which cannot be built as written (there is no per-ability spell-scaling key, only flat damage). A FRACTION."
     },
     {
@@ -58,14 +53,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.02
       },
-      "connected_to": [
-        "chronomancer_infinite_anomaly_spikes"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Reduces the cost of your spells by -5% and the chance for your spells to be dispelled by 10%.' The cost half ports; all_ability_cost_pct is a FRACTION and POSITIVE MEANS A REDUCTION. The dispel-resistance half has no key and is dropped. Was a pure scalar on our side too, but of the wrong kind - this is at least the scalar CoA wrote."
     },
     {
@@ -76,14 +69,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_chronomancer_unmake_crit": 1.0
       },
-      "connected_to": [
-        "chronomancer_infinite_mind_melt"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Unmake by 5%.' Ports exactly. Per-ability crit keys are in PERCENTAGE POINTS. Was a pure scalar on our side."
     },
     {
@@ -94,14 +85,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "arcane_spell_damage": 0.02
       },
-      "connected_to": [
-        "chronomancer_infinite_chromatic_shard_mastery"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your magic damage dealt by 3% and damage dealt by Chromatic Shard now increases the target's spell damage taken by 10% for 30 seconds.' THE MAGIC SCOPING NOW PORTS, corrected 6 Nov 2026: arcane_spell_damage is live, read via an f-string at abilities.py:1371 inside _school_damage_bonus and resolved against the school the ability actually deals. I had written this node as all_damage after grepping for the literal key and concluding it was dead - a grep cannot see a dynamically built key, and measuring it live gave a ratio of exactly 1.500. Chronomancer's whole kit is Arcane/Chromatic, so the scoped key reaches essentially everything this class casts while still being the honest translation of 'magic damage dealt'; doubled to 6% since it is now narrower than all_damage. The Chromatic Shard debuff half moves to its own node (Chromatic Shard Mastery) where it can carry a real proc. A FRACTION."
     },
     {
@@ -112,13 +101,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "chronomancer_anomaly_spike"
       },
       "connected_to": [
-        "chronomancer_infinite_erosion"
+        "chronomancer_infinite_gift_of_the_infinite_dragonflight"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -136,13 +125,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "ability_chronomancer_chromatic_shard_damage": 0.04
       },
       "connected_to": [
-        "chronomancer_infinite_hourglass_of_eternity"
+        "chronomancer_infinite_warpstriker"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -170,14 +159,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_chronomancer_anomaly_spike_damage": 0.04,
         "dot_damage": 0.03
       },
       "connected_to": [
-        "chronomancer_infinite_distorted_time"
+        "chronomancer_infinite_warpstriker"
       ],
       "_source": "CoA's Erasion: 'Increases the chance to trigger Anomaly Spikes by 5% and their damage by 20%.' The damage half ports exactly. The trigger-chance half cannot: the chance lives on Anomaly Spikes' own proc dict and no effect key edits another node's proc chance. Replaced with dot_damage, which keeps the node about the same loop. Renamed from CoA's 'Erasion' only in that our data already had no such node - the name is CoA's. Both FRACTIONS."
     },
@@ -189,11 +178,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_infinite_crown_of_power"
+        "chronomancer_infinite_anomaly_spikes"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -222,11 +211,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "chronomancer_infinite_infinity_crash"
+        "chronomancer_infinite_erosion"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -254,13 +243,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "dot_duration_pct": 0.07
       },
       "connected_to": [
-        "chronomancer_infinite_magic_erosion"
+        "chronomancer_infinite_anomaly_spikes"
       ],
       "_source": "CoA: 'Reduces the cooldown of Timerend by -2 sec and increases the duration of Decomposition by 3 sec.' Generalised to every dot because dot_duration_pct is live (abilities.py:2766, a FRACTION) and is the one key that makes the spec's whole point pay off: abilities.py:2777 derives per-turn damage from the ability's OWN base duration, not the talented one, so an extension adds TICKS at full value rather than thinning the same total. This is a straight damage increase, and it is the mechanism Kyle's 'Chronomancer is a lot of DoTs' instruction actually wants - unlike editing a base duration, where per_turn = total/base_duration and the total has to move too. The Timerend cooldown half is dropped: our Timerend has no cooldown to reduce. Was a pure scalar on our side."
     },
@@ -272,13 +261,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "chronomancer_destabilize_time"
       },
       "connected_to": [
-        "chronomancer_infinite_black_hole"
+        "chronomancer_infinite_distorted_time"
       ],
       "_source": "CoA: 'Reduces enemy casting speed by -10% for 20 seconds, increasing by -10% every time they cast. Gaining stacks does not extend the duration.' LOAD-BEARING UNLOCK - chronomancer_destabilize_time carries requires_talent and this is its only unlock node. The talent itself is the unlock and nothing more: there is no caster-side speed debuff key (that gap has now cost nodes on four classes), and nothing escalates a debuff when the TARGET acts. The ability already exists in our data as a debuff and is left as authored."
     },
@@ -290,13 +279,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_chronomancer_decomposition_damage": 0.03
       },
       "connected_to": [
-        "chronomancer_infinite_null_orbs"
+        "chronomancer_infinite_hourglass_of_eternity"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -324,13 +313,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "chronomancer_infinite_chaotic_time"
+        "chronomancer_infinite_clasp_of_infinity_unlock"
       ],
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'"
     },
@@ -342,13 +331,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_chronomancer_melt_reality_damage": 0.05
       },
       "connected_to": [
-        "chronomancer_infinite_incarnation_of_chaos"
+        "chronomancer_infinite_time_out_unlock"
       ],
       "_source": "CoA: 'Increases the tick rate of Melt Reality by 25%.' Tick rate has no meaning in a turn-based engine - a dot ticks once per turn, full stop - and raising its duration instead would stretch a 10-turn dot past most fights. Repriced as damage, which is what a faster tick rate amounts to in CoA. Melt Reality is the spec's long dot: 'every 3 sec for 30 sec' is exactly 10 turns here. Was a pure scalar on our side. A FRACTION."
     },
@@ -360,13 +349,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "chronomancer_infinite_timelost_power"
+        "chronomancer_infinite_destabilize_time"
       ],
       "_source": "CoA: 'Increases the damage of Chromatic Shard, Melt Reality and Unmake by 15% against slowed enemies.' The conditional is dropped: nothing reads whether a target is slowed (no payload or effect key inspects a target's debuffs), and a condition that silently never fires is worse than no condition. Kept at 15% against the spec's dots instead, which covers Melt Reality and Decomposition. Was a pure scalar on our side. A FRACTION."
     },
@@ -378,11 +367,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "chronomancer_infinite_eternity"
+        "chronomancer_infinite_destabilize_time"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -410,13 +399,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "chronomancer_incarnation_of_chaos"
       },
       "connected_to": [
-        "chronomancer_infinite_chaotic_time"
+        "chronomancer_infinite_magic_erosion"
       ],
       "_source": "CoA: 'Transform into an Incarnate of Chaos, instantly resetting the cooldown of Chromatic Shard and causing your next cast to not incur a cooldown. In addition, your damage dealt is increased by 15% for 15 seconds.' LOAD-BEARING UNLOCK - chronomancer_incarnation_of_chaos carries requires_talent and this is its only unlock node. The ability itself already carries the damage buff; the cooldown-reset clauses live on the ability, not here. CoA's Chaos Fusion and Pure Chaos both key off this being active - Chaos Fusion is a movement mechanic (inert: no positioning) and Pure Chaos locks the player out of all spells but one on a 1-second repeat (no mechanic locks an ability set, and no proc repeats on a timer), so neither is built."
     },
@@ -428,11 +417,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "chronomancer_infinite_end_of_time"
+        "chronomancer_infinite_crown_of_power"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -462,7 +451,7 @@
         "spell_damage": 0.01
       },
       "connected_to": [
-        "chronomancer_infinite_infinite_horizon"
+        "chronomancer_infinite_incarnation_of_chaos"
       ],
       "_source": "CoA: 'Your Discordance now strikes 3 additional enemies.' Nothing adds targets to an ability - no effect key and no proc payload touches an ability's target count - so the node is repriced as damage on the same ability plus a small global, which is what three extra targets amounts to on a spec that casts Discordance as filler. Was a pure scalar on our side. Both FRACTIONS."
     },
@@ -480,7 +469,7 @@
         "all_damage": 0.01
       },
       "connected_to": [
-        "chronomancer_infinite_infinite_keeper"
+        "chronomancer_infinite_chaotic_time"
       ],
       "_source": "CoA: 'Your Clasp of Infinity now increases your damage dealt to the target by 15%.' The conditional cannot be built - nothing reads a target's debuffs, so 'to the target' and 'while rooted' are both unreachable - so it lands as a flat 5% all_damage, priced down from 15% because it is now unconditional. The description keeps the flavour sentence but states the real mechanic second, so the tooltip does not promise a condition the engine will not honour. A FRACTION."
     },
@@ -492,14 +481,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "dot_damage": 0.05,
         "crit_chance_spell": 1
       },
       "connected_to": [
-        "chronomancer_infinite_infinite_keeper"
+        "chronomancer_infinite_timerend_unlock"
       ],
       "_source": "CoA has TWO talents called End of Time in this tree. The tier-5 one: 'Mind Melt now also increases the target's periodic damage taken from you by 6% per stack.' Per-stack scaling is unbuildable - nothing reads a stack count anywhere in the engine - and there is no periodic-specific damage-taken key either, so both halves fail. Repriced to the caster side as dot_damage plus crit, which keeps the node a dot payoff. (The other End of Time, 'at the end of Clasp of Infinity you launch an Anomaly Spike at affected enemies', needs an on-expiry trigger, which does not exist.) dot_damage is a FRACTION; crit_chance_spell is PERCENTAGE POINTS. The two sit in the same dict and read opposite ways.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.06 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -512,13 +501,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.03
       },
       "connected_to": [
-        "chronomancer_infinite_infinite_keeper"
+        "chronomancer_infinite_black_hole"
       ],
       "_source": "CoA: 'Increases the all damage dealt by party and raid members by 3%. Does not stack with similar effects. In addition, your Unmake and Timerend gain an additional 20% bonus spell scaling.' THE PARTY HALF CANNOT BE BUILT FROM A TALENT - a talent effect never reaches an ally; only a party-targeted ABILITY does (abilities.py:2064 resolves target_type 'party' to all living allies). Guardian's auras were converted to party abilities for exactly this reason, but Chronomancer has no aura ability to hang this on, so it stays selfish and the description does not claim otherwise. The spell-scaling half has no key (only flat damage keys exist). A FRACTION."
     },
@@ -530,12 +519,14 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "dot_damage": 0.15
       },
-      "connected_to": [],
+      "connected_to": [
+        "chronomancer_infinite_timelost_power"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 40,
@@ -553,7 +544,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_time_out"
@@ -572,7 +563,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "chronomancer_clasp_of_infinity"
@@ -591,7 +582,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "chronomancer_gravity_bomb"
@@ -629,7 +620,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "chronomancer_timerend"

@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_ap_pct": 0.03
       },
-      "connected_to": [
-        "runemaster_engravement_elementalist"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_engravement_engraved_and_ready",
@@ -41,9 +39,7 @@
       "hex_x": -1,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "runemaster_engravement_fists_of_power"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 5,
@@ -68,9 +64,7 @@
         "haste": 1.0,
         "crit_chance_physical": 1.0
       },
-      "connected_to": [
-        "runemaster_engravement_focusing_crystals"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_engravement_engravement_15",
@@ -80,15 +74,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_runemaster_runic_tattoos_earth_cost_pct": 0.03,
         "ability_runemaster_runic_tattoos_water_cost_pct": 0.03
       },
-      "connected_to": [
-        "runemaster_engravement_leystone_springs"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Engravement Level 15 Passive - Reduces Runic Tattoo mana cost; boosts Runic Tattoos: Water's mana restore.'"
     },
     {
@@ -190,8 +182,7 @@
         "unlock_ability": "runemaster_fist_of_the_ancients"
       },
       "connected_to": [
-        "runemaster_engravement_elementalist",
-        "runemaster_engravement_runic_brand"
+        "runemaster_engravement_elementalist"
       ],
       "_source": "CoA tooltip confirmed: Lvl 24, 'Smash an enemy and 1 nearby enemy with your rune-engraved fists, dealing 74 Elemental Damage and triggering your Weapon Engraving.'"
     },
@@ -203,7 +194,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "runemaster_runic_brand"
@@ -221,7 +212,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -252,12 +243,11 @@
       "tier": 4,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_elemental_carvings",
-        "runemaster_engravement_leyline_disturbance"
+        "runemaster_engravement_elemental_carvings"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -278,14 +268,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_leyline_disturbance"
       },
       "connected_to": [
-        "runemaster_engravement_power_overwhelming",
-        "runemaster_engravement_guarding_rune"
+        "runemaster_engravement_steam_conjurer"
       ]
     },
     {
@@ -296,14 +285,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "runemaster_guarding_rune"
       },
       "connected_to": [
-        "runemaster_engravement_leyline_disturbance",
-        "runemaster_engravement_zenith"
+        "runemaster_engravement_leyline_disturbance"
       ]
     },
     {
@@ -314,7 +302,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "runemaster_zenith"
@@ -332,13 +320,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_runemaster_fist_of_the_ancients_cooldown": 1
       },
       "connected_to": [
-        "runemaster_engravement_elemental_carvings"
+        "runemaster_engravement_runic_brand"
       ],
       "_source": "CoA handoff doc: 'Runic Tempest - Resets Fist of the Ancients cooldown; enables Runeshroud-required abilities + castable while moving.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -355,8 +343,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_fist_of_the_ancients",
-        "runemaster_engravement_runic_brand"
+        "runemaster_engravement_granite_resolve"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -386,13 +373,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "haste": 2.0
       },
       "connected_to": [
-        "runemaster_engravement_elemental_carvings"
+        "runemaster_engravement_fist_of_the_ancients"
       ],
       "_source": "CoA handoff doc: 'Party/raid spell haste buff (no stacking with similar); boosts Glyphic spell range.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -405,7 +392,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "ability_runemaster_runic_brand_damage": 0.27
@@ -435,11 +422,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_leyline_disturbance"
+        "runemaster_engravement_leyline_disturbance_boost"
       ],
       "_source": "CoA Engravement tooltip, 8 TE gate: 'Damage dealt by Weapon Engraving: Air and Weapon Engraving: Earth now have a 10% chance to increase the melee attack speed of your next 10 attacks within 10 seconds by 10%.' Weapon Engravings are self-buff imbues in this build with no damage event of their own, so their damage is modelled on the weapon swing that carries them - the same convention Steam Conjurer in this tree already uses for 'Damage dealt by Weapon Engraving: Earth'. REPLACES a node that was named Swift Etching and filtered on runemaster_hurricane: Hurricane is granted only by the Riftblade tree's Hurricane node (character.py treats any unlock_ability target as talent-gated), so an Engravement build could never fire it - and CoA's Swift Etching is a Riftblade talent in the first place, where Frontier already has it.",
       "proc": {
@@ -466,12 +453,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_leyborn",
-        "runemaster_engravement_leyline_disturbance_boost"
+        "runemaster_engravement_rune_of_the_elder_magus"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -502,7 +488,7 @@
         "ability_runemaster_guarding_rune_cooldown_pct": 0.2
       },
       "connected_to": [
-        "runemaster_engravement_guarding_rune"
+        "runemaster_engravement_leyborn"
       ],
       "_source": "CoA handoff doc: 'Ground rune: dispels harmful magic from allies, purges beneficial magic from enemies in radius.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -521,7 +507,7 @@
         "crit_damage_spell": 0.2
       },
       "connected_to": [
-        "runemaster_engravement_runic_tempest"
+        "runemaster_engravement_fists_of_power"
       ],
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'"
     },
@@ -533,13 +519,13 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "arcane_fire_frost_nature_damage_pct": 0.04
       },
       "connected_to": [
-        "runemaster_engravement_zenith"
+        "runemaster_engravement_guarding_rune"
       ],
       "_source": "CoA handoff doc, called out as a group DPS cooldown to save for the kill in Engravement's dungeon writeup: 'Ground zone: allies get Magic damage + crit chance boost.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -552,13 +538,13 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 6,
       "effects": {
         "ability_runemaster_zenith_duration": 2
       },
       "connected_to": [
-        "runemaster_engravement_power_engraving"
+        "runemaster_engravement_ley_power"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -570,12 +556,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_resonance_rune",
-        "runemaster_engravement_power_engraving"
+        "runemaster_engravement_resonance_rune"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -606,8 +591,7 @@
         "unlock_ability": "runemaster_granite_resolve"
       },
       "connected_to": [
-        "runemaster_engravement_fists_of_power",
-        "runemaster_engravement_focusing_crystals"
+        "runemaster_engravement_ley_focus"
       ],
       "_source": "CoA handoff doc: 'Reduces Physical damage taken. Usable while stunned.' Real on-demand physical mitigation cooldown."
     },
@@ -619,13 +603,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "runemaster_ley_power"
       },
       "connected_to": [
-        "runemaster_engravement_protective_warding"
+        "runemaster_engravement_alteration_unlock"
       ],
       "_source": "CoA handoff doc, called out as a Strength: 'Ley Power ramps damage per nearby enemy... being outnumbered is the shape this spec wants.'"
     },
@@ -641,7 +625,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "runemaster_engravement_elementalist"
+        "runemaster_engravement_primordial_strength"
       ],
       "proc": {
         "trigger": "on_damage_cast",
