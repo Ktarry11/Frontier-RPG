@@ -93,6 +93,10 @@ def _row_land(enc, key, power, school="physical"):
 class RottenPlanks(BossRule):
     NORMAL = {"every": 7, "turns": 1, "fall": 0.04}
     HEROIC = {"every": 5, "turns": 2, "fall": 0.07}
+    ATLAS_NAME = 'Rotten Planks'
+    ATLAS = (
+        ('Rotten Planks', 'Every {v:every} boss turns a plank creaks under a party member. 1 turn later it gives: unless braced or shielded they drop into the bilge, out of the fight for {turns:turns}, taking {dmg:fall} Physical damage every turn.'),
+    )
 
     def boss_turn(self):
         due = self.tele_due("plank")
@@ -122,6 +126,10 @@ class BosunGrellTarpot(Encounter):
     OWNS = ("Everybody On Deck", "Grell's Curse")
     NORMAL = {"per": 10, "curse": 0.025, "curse_every": 5, "kit_damage": 0.8}
     HEROIC = {"per": 15, "curse": 0.04, "curse_every": 5, "kit_damage": 0.65}
+    ATLAS = (
+        ('Everybody On Deck', 'Each Southsea Swabbie alive increases the damage {boss} deals by {pctp:per}.'),
+        ("Grell's Curse", 'Curse. Every {v:curse_every} turns, curses two party members: {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
+    )
 
     def boss_turn(self):
         if self.v("curse") and self.every(self.v("curse_every"), 3):
@@ -156,6 +164,10 @@ class SailmakerOonaFlay(Encounter):
     OWNS = ("Stitched to the Deck", "Cut Canvas")
     NORMAL = {"every": 5, "turns": 1, "count": 1, "canvas": 0.1, "kit_damage": 0.85}
     HEROIC = {"every": 5, "turns": 1, "count": 2, "canvas": 0.2, "kit_damage": 0.65}
+    ATLAS = (
+        ('Stitched to the Deck', 'Magic. Every {v:every} turns, stitches party members to the deck for {turns:turns}, {v:count} at a time.'),
+        ('Cut Canvas', "As they're stitched, deals {dmg:canvas} Physical damage to that row.", {'when': 'canvas'}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -166,6 +178,7 @@ class SailmakerOonaFlay(Encounter):
             if self.v("canvas") and picked:
                 row = _row_of(picked[0])
                 self.hit_all(self.v("canvas"), pool=[a for a in self.allies() if _row_of(a) == row])
+                self._atlas("Cut Canvas")
             warn(self.engine, "stitched", "Stitched to the Deck: a magic dispel frees them", self.v("turns"))
             self.say(f"{self.boss.name}'s needle flashes, stitching to the deck.")
             return True
@@ -186,6 +199,10 @@ class PowderMasterJussWick(Encounter):
     OWNS = ("The Whole Hulk Goes Up", "Slow Match")
     NORMAL = {"every": 5, "hulk": 0.2, "match": 0.03, "kit_damage": 0.8}
     HEROIC = {"every": 5, "hulk": 0.5, "match": 0.06, "kit_damage": 0.7}
+    ATLAS = (
+        ('The Whole Hulk Goes Up', 'Every {v:every} turns, a 3-turn cast. Deals {dmg:hulk} Fire damage to every party member.'),
+        ('Slow Match', 'As he starts, lights a fuse on a party member: {dmg:match} Fire damage every turn for 3 turns.', {'when': 'match'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -218,6 +235,10 @@ class QuartermasterNaddKell(Encounter):
     OWNS = ("Everything Is Logged", "Court's Decision", "The Share-Out")
     NORMAL = {"every": 6, "turns": 3, "share": 0.25, "court": 0.35, "court_every": 5}
     HEROIC = {"every": 5, "turns": 3, "share": 0.35, "court": 0.75, "court_every": 4}
+    ATLAS = (
+        ('Everything Is Logged', 'Every {v:every} turns he logs every hit he takes for {turns:turns}, then pays {pct:share} of it back, split evenly across the party.'),
+        ("Court's Decision", 'Every {v:court_every} turns, marks a party member other than the tank and strikes 1 turn later for {dmg:court} Physical damage.', {'when': 'court'}),
+    )
 
     def start(self):
         self.logging, self.logged, self.last_hp = 0, 0, self.boss.current_health
@@ -273,6 +294,11 @@ class CaptainArdessaRake(Encounter):
     OWNS = ("Board Them", "Twenty Years at Anchor")
     NORMAL = {"every": 4, "board": 0.3, "anchor": 3, "cap": 6, "kit_damage": 0.8}
     HEROIC = {"every": 4, "board": 0.5, "anchor": 7, "cap": 6, "kit_damage": 0.75}
+    ATLAS = (
+        ('Board Them', 'Every {v:every} turns, marks a party member other than the tank and crashes into them 1 turn later for {dmg:board} Physical damage.'),
+        ('Rats from the Bilge', 'From 60% health: her Hulk Rats go after a party member in the back row (the healer, on heroic) until taunted.', {'seen': ('rats come up',)}),
+        ('Twenty Years at Anchor', 'From 25% health: deals {pctp:anchor} more damage every turn, up to {v:cap} times.'),
+    )
 
     def start(self):
         self.years = 0
@@ -332,6 +358,10 @@ class CaptainArdessaRake(Encounter):
 class Firedamp(BossRule):
     NORMAL = {"every": 5, "turns": 2, "boom": 0.15}
     HEROIC = {"every": 5, "turns": 2, "boom": 0.35}
+    ATLAS_NAME = 'Firedamp'
+    ATLAS = (
+        ('Firedamp', 'Every {v:every} boss turns firedamp pools in the tunnel for {turns:turns}. Any fire spell cast while it hangs there sets it off: {dmg:boom} Fire damage to every party member.'),
+    )
 
     def start(self):
         self.gas = 0
@@ -365,6 +395,10 @@ class PitbossGrebbleVask(Encounter):
     OWNS = ("Eleven Months of This", "THE WAGE BILL")
     NORMAL = {"every": 4, "blow": 0.4, "row": True}
     HEROIC = {"every": 4, "blow": 1.0, "row": True}
+    ATLAS = (
+        ('Eleven Months of This', 'Every {v:every} turns, marks the tank and brings the hammer down 2 turns later for {dmg:blow} Physical damage.'),
+        ('THE WAGE BILL', "The rest of the tank's row takes 40% of the blow too.", {'when': 'row'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("months")
@@ -395,6 +429,10 @@ class TheSump(Encounter):
     OWNS = ("Silt and Standing Water", "What the Pumps Could Not Hold")
     NORMAL = {"every": 3, "silt": 0.025, "cap": 3, "count": 1, "pumps": 0.2, "pumps_every": 7}
     HEROIC = {"every": 3, "silt": 0.04, "cap": 3, "count": 2, "pumps": 0.4, "pumps_every": 6}
+    ATLAS = (
+        ('Silt and Standing Water', 'Magic. Every {v:every} turns, stacks on party members ({v:count} at a time): {dmg:silt} Frost damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.'),
+        ('What the Pumps Could Not Hold', 'Every {v:pumps_every} turns, a 2-turn cast. Deals {dmg:pumps} Frost damage to every party member.', {'when': 'pumps'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -434,6 +472,11 @@ class Glassmaw(Encounter):
     OWNS = ("Cut on Every Edge", "Swallow the Light")
     NORMAL = {"every": 3, "cut": 0.035, "cap": 5, "swallow": 0.25, "swallow_every": 4, "edge": 6}
     HEROIC = {"every": 3, "cut": 0.055, "cap": 5, "swallow": 0.55, "swallow_every": 3, "edge": 10}
+    ATLAS = (
+        ('Cut on Every Edge', 'Bleed. Every {v:every} turns, stacks on the tank: {dmg:cut} Physical damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.'),
+        ('Swallow the Light', 'From 60% health: a 2-turn cast every {v:swallow_every} turns. Deals {dmg:swallow} Shadow damage to every party member. Two Lattice Hounds join the fight as the phase begins.'),
+        ('Every Edge', 'From 25% health: deals {pctp:edge} more damage every turn, without limit.'),
+    )
 
     def start(self):
         self.edges = 0
@@ -487,6 +530,10 @@ class Glassmaw(Encounter):
 class TheDraw(BossRule):
     NORMAL = {"every": 6, "draw": 0.25}
     HEROIC = {"every": 5, "draw": 0.3}
+    ATLAS_NAME = 'The Draw'
+    ATLAS = (
+        ('The Draw', 'Every {v:every} boss turns, a 2-turn cast at the boss. When it lands, every spellcaster in the party loses {pct:draw} of their mana.'),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -517,6 +564,10 @@ class Resonance(Encounter):
     OWNS = ("Standing Wave", "Resonance's Hex")
     NORMAL = {"every": 4, "wave": 0.25, "hex": 0.025, "hex_every": 6}
     HEROIC = {"every": 4, "wave": 0.45, "hex": 0.04, "hex_every": 5, "kit_damage": 0.75}
+    ATLAS = (
+        ('Standing Wave', 'Every {v:every} turns, marks one row and breaks a wave over it 2 turns later for {dmg:wave} Arcane damage to each party member in it.'),
+        ("Resonance's Hex", 'Curse. Every {v:hex_every} turns, hexes a party member: {dmg:hex} Arcane damage every turn for 5 turns.', {'when': 'hex'}),
+    )
 
     def boss_turn(self):
         if _row_land(self, "wave", self.v("wave"), "arcane"):
@@ -542,6 +593,10 @@ class TheSiphon(Encounter):
     OWNS = ("Running Dry", "Siphon's Ward")
     NORMAL = {"every": 5, "ward": 0.05}
     HEROIC = {"every": 4, "ward": 0.1}
+    ATLAS = (
+        ('Running Dry', 'Every {v:every} turns, a 2-turn cast at the healer. When it lands, their mana is gone.'),
+        ("Siphon's Ward", 'As it starts, shields {boss} for {hp:ward} for 3 turns.', {'when': 'ward'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -577,6 +632,9 @@ class TheStandingWave(Encounter):
     OWNS = ("Held Upright", "Killing Chill")
     NORMAL = {"every": 6, "turns": 2, "free": 0.05, "chill": 0.02}
     HEROIC = {"every": 5, "turns": 3, "free": 0.09, "chill": 0.1}
+    ATLAS = (
+        ('Held Upright', 'Every {v:every} turns, holds a party member other than the tank in the water: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:chill} Frost damage to them every turn while held.'),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -594,6 +652,11 @@ class TheThirst(Encounter):
     OWNS = ("Thirst", "The Table Tips", "Three Years of Drinking")
     NORMAL = {"drink_every": 4, "drink": 0.3, "tips": 0.3, "tips_every": 3, "years": 6}
     HEROIC = {"drink_every": 3, "drink": 0.6, "tips": 0.65, "tips_every": 3, "years": 10}
+    ATLAS = (
+        ('Thirst', 'Every {v:drink_every} turns, drinks from the most wounded party member: {dmg:drink} Arcane damage, and heals {boss} for the damage dealt.'),
+        ('The Table Tips', 'From 60% health, every {v:tips_every} turns: marks one row and tips the table 2 turns later for {dmg:tips} Physical damage to each party member in it.'),
+        ('Three Years of Drinking', 'From 25% health: deals {pctp:years} more damage every turn, without limit.'),
+    )
 
     def start(self):
         self.years = 0
@@ -634,6 +697,10 @@ class TheThirst(Encounter):
 class Broadsides(BossRule):
     NORMAL = {"every": 6, "broadside": 0.15}
     HEROIC = {"every": 6, "broadside": 0.3}
+    ATLAS_NAME = 'Broadsides'
+    ATLAS = (
+        ('Broadsides', 'Every {v:every} boss turns the guns run out. 2 turns later the broadside goes off: {dmg:broadside} Fire damage to every party member.'),
+    )
 
     def boss_turn(self):
         if self.tele_due("broadside"):
@@ -655,6 +722,10 @@ class MastmasterCorbinAke(Encounter):
     OWNS = ("Let Fall the Yard", "Tangled in the Sheets")
     NORMAL = {"every": 4, "yard": 0.3, "tangle": True, "tangle_every": 7}
     HEROIC = {"every": 4, "yard": 0.4, "tangle": True, "tangle_every": 6, "kit_damage": 0.75}
+    ATLAS = (
+        ('Let Fall the Yard', 'Every {v:every} turns, marks one row and drops a spar on it 1 turn later for {dmg:yard} Physical damage to each party member in it.'),
+        ('Tangled in the Sheets', 'Magic. Every {v:tangle_every} turns, tangles a party member in the rigging for 1 turn.', {'when': 'tangle'}),
+    )
 
     def boss_turn(self):
         if _row_land(self, "yard", self.v("yard")):
@@ -679,6 +750,10 @@ class PowdermasterJunoFelk(Encounter):
     OWNS = ("The Whole Magazine",)
     NORMAL = {"every": 5, "mag": 0.22, "per": 8}
     HEROIC = {"every": 5, "mag": 0.4, "per": 12, "kit_damage": 0.85}
+    ATLAS = (
+        ('The Whole Magazine', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:mag} Fire damage to every party member.'),
+        ('Deckmasters', 'Each Bloodsail Deckmaster alive increases the damage {boss} deals by {pctp:per}.', {'when': 'per'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -714,6 +789,10 @@ class KeelwardenOrsoBrann(Encounter):
     OWNS = ("Against the Bulkhead", "Set Against the Door")
     NORMAL = {"every": 4, "slam": 0.4, "pin": True, "pin_every": 7, "free": 0.05}
     HEROIC = {"every": 4, "slam": 0.85, "pin": True, "pin_every": 6, "free": 0.08}
+    ATLAS = (
+        ('Against the Bulkhead', 'Every {v:every} turns, marks the tank and slams them into the bulkhead 2 turns later for {dmg:slam} Physical damage, stunning them for 1 turn.'),
+        ('Set Against the Door', 'Every {v:pin_every} turns, pins a party member other than the tank: out of the fight for 2 turns, or until {boss} takes {hp:free} damage.', {'when': 'pin'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("bulkhead")
@@ -748,6 +827,10 @@ class FleetCaptainOrinDace(Encounter):
     OWNS = ("Run Him Through", "Opened Up")
     NORMAL = {"every": 4, "thrust": 0.35, "open": 0.04}
     HEROIC = {"every": 4, "thrust": 0.75, "open": 0.07}
+    ATLAS = (
+        ('Run Him Through', 'Every {v:every} turns, marks the most wounded party member and runs them through 1 turn later for {dmg:thrust} Physical damage.'),
+        ('Opened Up', 'The thrust leaves them bleeding for {dmg:open} Physical damage every turn for 4 turns.', {'when': 'open'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("thrust")
@@ -777,6 +860,11 @@ class AdmiralHedessaCrane(Encounter):
     OWNS = ("Still the Blood", "The Cold Off the Water", "The Fleet Does Not Strike")
     NORMAL = {"every": 5, "freeze": 1, "count": 1, "cold": 0.012, "cold_cap": 5, "ward": 0.05, "ward_every": 4, "fleet": 25}
     HEROIC = {"every": 5, "freeze": 1, "count": 1, "cold": 0.022, "cold_cap": 5, "ward": 0.08, "ward_every": 4, "fleet": 35, "kit_damage": 0.9}
+    ATLAS = (
+        ('Still the Blood', 'Magic. Every {v:every} turns, freezes party members for {turns:freeze}, {v:count} at a time.'),
+        ('The Cold Off the Water', 'From 60% health: deals Frost damage to every party member every boss turn, starting at {dmg:cold} and rising by that much each turn, up to {v:cold_cap} times as much.', {'seen': ('cold comes up off the water',)}),
+        ('The Fleet Does Not Strike', 'From 25% health: deals {pctp:fleet} more damage for the rest of the fight, and every {v:ward_every} turns shields {boss} for {hp:ward}.'),
+    )
 
     def start(self):
         self.cold = 0

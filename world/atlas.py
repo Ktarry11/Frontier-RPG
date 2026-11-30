@@ -328,6 +328,32 @@ def drop_info(boss, diff):
     return out
 
 
+def drop_item(boss, diff, name):
+    """The item `boss` drops as `name` on `diff`, built the way the drop is (heroic: rebuilt at the heroic level), for
+    the Atlas's hover card (Kyle, 30 Nov 2026: "allow players to hover over the items to see stats"). None for a token
+    or anything else that isn't gear."""
+    try:
+        from entities.boss_loot import _load_boss_loot_tables, _item_from_def, _heroic as _rebuild
+        from world.heroic import ITEM_LEVEL
+        for d in _load_boss_loot_tables().get(boss, []):
+            if d.get("name") == name:
+                return _item_from_def(_rebuild(d, ITEM_LEVEL if diff == "heroic" else None))
+        from entities.epic_drops import _pool, _item
+        for d in _pool().get("dungeon", []):
+            if d.get("boss") == boss and d.get("name") == name:
+                return _item(d)
+        if diff == "heroic":
+            from world.heroic import rewards
+            from world.vendor_stock import make_unique
+            iid = (rewards().get("heroic_only") or {}).get(boss)
+            it = make_unique(iid) if iid else None
+            if it is not None and it.name == name:
+                return it
+    except Exception as exc:
+        print(f"WARNING: atlas couldn't build {name}: {exc}")
+    return None
+
+
 #: names the Atlas shows for a run whose zone name reads oddly on its own (Kyle can rename these)
 DISPLAY = {"The Galleon's Weather Deck": "The Galleon"}
 

@@ -185,6 +185,14 @@ class Encounter:
         names = tuple(self.ATLAS_NAMES) or tuple(getattr(self, "OWNS", ()) or ())
         return names + tuple(e[0] for e in self.ATLAS if e[0] not in names)
 
+    def atlas_aliases(self):
+        """{text the script shows: the Atlas name it means}, for a mechanic whose lines don't carry its own name."""
+        out = {}
+        for e in self.ATLAS:
+            for a in (e[2] if len(e) > 2 else {}).get("seen", ()):
+                out[a] = e[0]
+        return out
+
     def atlas_entries(self):
         import re
         out = []
@@ -196,7 +204,10 @@ class Encounter:
 
             def fill(m):
                 kind, key = m.group(1), m.group(2)
-                val = self.v(key) if kind not in ("boss",) else None
+                try:
+                    val = float(key)                       # a number written straight into the script
+                except ValueError:
+                    val = self.v(key)
                 if kind == "dmg":
                     return f"{int(round(self.set_damage(val))):,}"
                 if kind == "v":
@@ -210,7 +221,7 @@ class Encounter:
                 if kind == "hp":
                     return f"{int(self.boss.max_health * val):,}"
                 return m.group(0)
-            text = re.sub(r"\{(dmg|v|pct|pctp|turns|hp):(\w+)\}", fill, tmpl).replace("{boss}", self.boss.name)
+            text = re.sub(r"\{(dmg|v|pct|pctp|turns|hp):([\w.]+)\}", fill, tmpl).replace("{boss}", self.boss.name)
             out.append((name, text))
         return out
 
@@ -239,6 +250,10 @@ class Encounter:
             seen = self.__dict__.setdefault("_atlas_seen", set())
             for n in self.atlas_names():
                 if n not in seen and n.lower() in low:
+                    seen.add(n)
+                    atlas.on_mechanic(self.engine, self.boss, n)
+            for frag, n in self.atlas_aliases().items():
+                if n not in seen and frag.lower() in low:
                     seen.add(n)
                     atlas.on_mechanic(self.engine, self.boss, n)
         except Exception:
