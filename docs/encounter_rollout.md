@@ -44,7 +44,9 @@ and the run has one finale. A wing is its own dungeon with its own last boss.
 - Stratholme is two dungeons (Kyle confirmed, and the portals agree): living Stratholme through the Main Gate
   (finale Dathrohan), and dead Stratholme through the service gate, the Service Entrance with Slaughter Square as its
   floor (finale Rivendare).
-- To confirm from the portals (treated as floors until checked): Scholomance's Lower Halls, Hearthglen's Mardenholde
+- Checked in the portals (batch 4): Scholomance's Lower Halls is a floor (only reached down the Laboratory stair; the
+  way out past Gandling only goes home). One rule, one finale (Gandling).
+- To confirm from the portals (treated as floors until checked): Hearthglen's Mardenholde
   Keep, the Drowned Palace's Queen's Vault, the Ascendant Spire's Command Spire, the Exclusion Zone's Reactor Hall and
   the Foot.
 - Checked in the portals (batch 3): the Bloodsail Raider and the Raider's Hold are one dungeon (in by the north plank
@@ -70,7 +72,7 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 | 1 | 7-25 | Sunken Grotto of the Deep, The Hanging Deep, Ragefire Chasm, Wailing Caverns, Widow's Lair, Shadowpine Altar, Shadowfang Keep, Ambermill Tower | Done 29 Nov; normal and heroic on target |
 | 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Done 29 Nov; normal and heroic on target, outliers noted |
 | 3 | 30-53 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Done 29 Nov; normal and heroic on target, outliers noted |
-| 4 | 51-58 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (both halls) | Not started |
+| 4 | 52-60 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (and the Lower Halls) | Done 29 Nov; normal and heroic on target, outliers noted |
 | 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
 
 Each batch: design, build, `qa_endgame` coverage, sim (careless vs smart, normal and heroic), this ledger, commit, push.
@@ -365,6 +367,101 @@ the Thirst and Admiral Crane.
   batch 2), heroic Azshir and Oona Flay (0-1 of 5, fine with scripts off: next to look at), Ake and Crane (2 of 5), and
   normal careless in the Lashings (Grell, Wick, Ardessa about 2 of 5: their kits at 46-49 are heavy for a careless
   party even with scripts off; smart wins 5 of 5).
+
+### Batch 4 (levels 52-60): 7 dungeons (6 runs), 53 bosses, landed 29 Nov 2026
+
+File: `combat/encounters/batch4.py`. The rules are written out in full; the bosses are built from
+`combat/encounters/patterns.py` (new). Batch 3's 52 hand-written bosses were nearly all one of ten shapes (a warned
+heavy blow, a cast to interrupt, a stacking debuff to cleanse, a removal, a hold, a row hit, adds that drive the boss, a
+damage window, a ramp, a phase summon), so each shape lives in one place with the batch 3 lessons built in: holds spare
+the healer on normal, every ramp has a cap, a cast belongs to its owner, and an "adds" mechanic never claims the kit
+ability that summons them. A boss is a few `M(...)` lines with (normal, heroic) numbers; `heroic=True` is the twist,
+`phase=2/3` starts at 60%/25%. Tuning a boss means editing its line or its `KIT` pair.
+
+| Dungeon | Rule (boss fights) | What it teaches |
+|---|---|---|
+| Khaz Varun (52-54) | Forge-Quench: a ward on the boss every few turns; unbroken after two turns it bursts as fire | bursting on time |
+| Jaedenar (53-55) | Doom: a curse; three turns later it lands as a heavy hit (heroic: an imp comes through) | curse removal on a clock |
+| The Royal Hive (54-56) | The Swarm Rises: swarmers nibble the whole party each boss turn (never more than four alive) | area damage |
+| The Emberdeep (55-58) | Living Flame: a magma elemental drives the boss; it bursts on the front row when it dies | kill it, then brace |
+| The Rotroot Deeps (55-58) | The Rot Spreads: stacking disease that cuts the healing its carrier takes | curing disease |
+| Scholomance (57-60) | Taking Notes: a student takes notes; two turns later the boss has learned the lesson (stacks) | interrupting or killing an add |
+
+Finales with three phases: Thane Morrun, Zar'gothrax, Hive-Mother Ahn'thera (her consort guards her, so he comes before),
+the Caldera, Xavras and Darkmaster Gandling.
+
+| Dungeon | Boss | Normal careless | Normal smart | Heroic careless | Heroic smart |
+|---|---|---|---|---|---|
+| Khaz Varun | Gatewarden Hrun | 5/5, 0.0 | 5/5, 0.0 | 5/5, 0.8 | 5/5, 0.0 |
+| Khaz Varun | The Crusher | 5/5, 0.4 | 5/5, 0.0 | 5/5, 0.6 | 5/5, 0.2 |
+| Khaz Varun | Smelter-Master Vaud | 5/5, 1.2 | 4/5, 1.6 | 0/5, 5.0 | 2/5, 3.6 |
+| Khaz Varun | Powderkeg Nix | 5/5, 0.4 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.2 |
+| Khaz Varun | Overseer Grall | 5/5, 0.2 | 5/5, 0.0 | 5/5, 0.6 | 5/5, 0.2 |
+| Khaz Varun | Forge-Lord Darrok | 5/5, 0.6 | 5/5, 0.0 | 2/5, 3.4 | 1/5, 4.4 |
+| Khaz Varun | The Iron Mask | 5/5, 0.0 | 5/5, 0.4 | 5/5, 0.2 | 5/5, 0.2 |
+| Khaz Varun | The Ashwretch Brood | 5/5, 0.2 | 5/5, 0.0 | 1/5, 4.6 | 3/5, 2.6 |
+| Khaz Varun | The Rock-Borer Queen | 5/5, 0.0 | 5/5, 0.0 | 2/5, 3.2 | 4/5, 1.4 |
+| Khaz Varun | Flamespeaker Maud | 4/5, 1.6 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.6 |
+| Khaz Varun | The Shadow of the Forge | 5/5, 0.2 | 5/5, 0.6 | 0/5, 5.0 | 0/5, 5.0 |
+| Khaz Varun | Thane Morrun the Unmade | 5/5, 0.0 | 5/5, 0.0 | 2/5, 3.6 | 5/5, 0.0 |
+| Jaedenar | Vor'alith the Turncloak | 5/5, 0.4 | 5/5, 0.0 | 5/5, 0.6 | 5/5, 0.4 |
+| Jaedenar | Hold-Warden Gorvash | 4/5, 1.8 | 5/5, 0.0 | 0/5, 5.0 | 5/5, 0.0 |
+| Jaedenar | Inquisitor Xel'thas | 5/5, 0.2 | 5/5, 0.0 | 3/5, 3.6 | 4/5, 1.4 |
+| Jaedenar | The Duskwhisper Sisters | 5/5, 0.8 | 5/5, 0.2 | 0/5, 5.0 | 3/5, 2.6 |
+| Jaedenar | Zeth'rak the Pactbound | 5/5, 1.2 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.6 |
+| Jaedenar | Master Summoner Kaz'reth | 3/6, 3.7 | 5/6, 1.7 | 0/5, 5.0 | 0/5, 5.0 |
+| Jaedenar | The Entropic Horror | 5/5, 0.0 | 5/5, 0.0 | 5/5, 1.2 | 5/5, 0.4 |
+| Jaedenar | Doomlord Kazrak | 4/5, 1.6 | 5/5, 0.0 | 0/5, 5.0 | 2/5, 3.2 |
+| Jaedenar | Grimbark the Chained | 5/5, 0.2 | 5/5, 0.0 | 4/5, 1.6 | 5/5, 0.0 |
+| Jaedenar | Zar'gothrax the Unbound | 1/6, 4.7 | 6/6, 0.0 | 0/5, 5.0 | 3/5, 2.0 |
+| The Royal Hive | Hive-Warden Kasz'ar | 5/5, 0.4 | 5/5, 0.6 | 5/5, 0.6 | 4/5, 1.2 |
+| The Royal Hive | The Brood Nurse | 5/6, 1.8 | 2/6, 3.7 | 1/5, 4.2 | 0/5, 5.0 |
+| The Royal Hive | Resin-Mother Vex'ith | 5/5, 0.4 | 5/5, 0.0 | 0/5, 5.0 | 1/5, 4.0 |
+| The Royal Hive | Tunnel-King Ruzzak | 5/5, 0.6 | 5/5, 0.0 | 5/5, 0.6 | 5/5, 0.0 |
+| The Royal Hive | Hive-Mother Ahn'thera | 5/5, 0.0 | 4/5, 1.4 | 5/5, 0.6 | 5/5, 1.2 |
+| The Royal Hive | Royal Consort Zhir'ak | 5/5, 1.0 | 5/5, 0.0 | 4/5, 1.4 | 5/5, 0.0 |
+| The Emberdeep | Pack-Alpha Cinderhound | 5/5, 0.8 | 5/5, 1.4 | 0/5, 5.0 | 3/5, 3.2 |
+| The Emberdeep | Thrass, the Geyser Spirit | 5/5, 0.8 | 4/5, 2.2 | 1/5, 4.0 | 5/5, 1.4 |
+| The Emberdeep | Basalt Guardian Vok | 5/5, 0.0 | 5/5, 0.0 | 4/5, 1.2 | 5/5, 0.0 |
+| The Emberdeep | The Molten Serpent | 4/5, 1.4 | 5/5, 0.0 | 0/5, 5.0 | 3/5, 2.0 |
+| The Emberdeep | Flame Oracle Ysmel | 5/5, 1.0 | 5/5, 0.4 | 0/5, 5.0 | 5/5, 1.2 |
+| The Emberdeep | The Mountain's Heart | 5/5, 0.2 | 5/5, 0.0 | 2/5, 3.8 | 5/5, 0.0 |
+| The Emberdeep | The Caldera | 5/5, 0.2 | 5/5, 0.0 | 0/5, 5.0 | 5/5, 0.2 |
+| The Rotroot Deeps | Old Mossjaw | 5/5, 0.6 | 5/5, 0.4 | 4/5, 1.2 | 5/5, 0.0 |
+| The Rotroot Deeps | Mother Sporeheart | 5/5, 0.6 | 5/5, 0.2 | 0/5, 5.0 | 3/5, 3.0 |
+| The Rotroot Deeps | Rotwarden Kaz'thul | 5/5, 0.2 | 5/5, 0.4 | 3/5, 2.6 | 0/5, 5.0 |
+| The Rotroot Deeps | Thornblight | 5/5, 0.0 | 5/5, 0.0 | 5/5, 0.4 | 3/5, 2.6 |
+| The Rotroot Deeps | Xavras the Gloomtender | 4/5, 1.8 | 5/5, 0.6 | 0/5, 5.0 | 3/5, 3.0 |
+| Scholomance | Kirtonos the Herald | 5/5, 0.4 | 5/5, 0.2 | 2/5, 3.6 | 4/5, 1.2 |
+| Scholomance | Jandice Barov | 3/5, 2.8 | 5/5, 0.2 | 0/5, 5.0 | 2/5, 3.4 |
+| Scholomance | Rattlegore | 5/5, 0.6 | 5/5, 0.0 | 5/5, 1.2 | 5/5, 0.4 |
+| Scholomance | Marduk Blackpool | 5/5, 0.2 | 5/5, 0.0 | 2/5, 3.6 | 5/5, 0.0 |
+| Scholomance | Vectus | 5/5, 0.2 | 5/5, 0.6 | 0/5, 5.0 | 4/5, 2.2 |
+| Scholomance | Ras Frostwhisper | 5/5, 0.2 | 5/5, 0.2 | 0/5, 5.0 | 1/5, 4.0 |
+| Scholomance: Lower Halls | Instructor Malicia | 5/5, 1.4 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.0 |
+| Scholomance: Lower Halls | Doctor Theolen Krastinov | 5/5, 0.2 | 5/5, 0.0 | 5/5, 1.2 | 5/5, 0.2 |
+| Scholomance: Lower Halls | Lorekeeper Polkelt | 5/5, 0.0 | 5/5, 0.0 | 1/5, 4.8 | 5/5, 0.6 |
+| Scholomance: Lower Halls | The Ravenian | 5/5, 0.6 | 5/5, 0.2 | 5/5, 0.2 | 5/5, 0.0 |
+| Scholomance: Lower Halls | Lord Alexei Barov | 5/5, 0.4 | 5/5, 0.0 | 1/5, 4.4 | 5/5, 0.0 |
+| Scholomance: Lower Halls | Lady Illucia Barov | 5/5, 0.0 | 5/5, 0.2 | 1/5, 4.2 | 0/5, 5.0 |
+| Scholomance: Lower Halls | Darkmaster Gandling | 5/5, 1.2 | 5/5, 0.0 | 0/5, 5.0 | 4/5, 1.0 |
+
+**Totals:** normal careless 94% (0.8 deaths a fight), smart 97%; heroic careless 40%, smart 73% (target about 75%).
+
+**Tuning notes:**
+- At 52-60 the kits already carry the difficulty. With every script off, a careless party won 63% on normal and a
+  smart one 74% on heroic. So each script takes its share out of the kit: a batch baseline of 0.75 kit damage on normal
+  and 1.0 on heroic (class `B4`), deeper cuts for kit walls (Zar'gothrax 0.5 on normal, Xavras 0.55 and the Shadow of
+  the Forge 0.5 on heroic), and 1.4x heroic for the eight bosses no one ever died to (Hrun, the Crusher, the Iron Mask,
+  Kasz'ar, Mossjaw, Ruzzak, Zhir'ak, the Ravenian).
+- First pass: normal smart 76%, heroic smart 58%. The swarm had no cap, so a party without area damage piled up
+  swarmers forever (the uncapped-ramp mistake from batch 3); now four at most.
+- Known outliers: normal careless Zar'gothrax (1 of 6, a kit wall even at 0.5) and Kaz'reth (3 of 6); normal smart the
+  Brood Nurse (2 of 6 while careless wins 5: the sim's smart party, not the fight; it doesn't chase her larvae any more
+  and still loses, so her fight is worth a playtest look); heroic the Shadow of the Forge, Kaz'reth, the Brood Nurse,
+  Lady Illucia, Rotwarden Kaz'thul, Resin-Mother, Ras Frostwhisper and Darrok (0-1 of 5; the first three are kit walls
+  with scripts off).
+- `qa_endgame`'s gentle wind-up check now picks an unscripted level-58 boss (the scripted ones replace the generic tricks).
 
 ## Feedback
 

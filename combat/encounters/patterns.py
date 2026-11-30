@@ -1,0 +1,334 @@
+"""
+Encounter patterns (batch 4 on, docs/encounter_rollout.md). Batch 3 wrote 52 bosses by hand and most of them were
+one of ten shapes: a warned heavy blow, a cast to interrupt, a stacking debuff to cleanse, a removal, a hold, a row
+hit, adds that drive the boss, a damage window, a ramp, a phase summon. Each shape lives here once, with the batch 3
+lessons built in (holds spare the healer on normal, every ramp has a cap, a cast belongs to the script that started
+it), and a boss is a list of them:
+
+    @boss("The Crusher")
+    class TheCrusher(Patterned):
+        MECHS = [M("blow", "Piston Fall", at="tank", turns=2, power=(0.45, 0.9), every=(4, 4))]
+
+Every number is a (normal, heroic) pair; a mechanic with heroic=True only runs on heroic (the heroic twist).
+PHASES = (0.6, 0.25) gives a three-phase finale: a mechanic with phase=2 starts at 60%, phase=3 at 25%.
+"""
+import random
+
+from combat.encounters.base import Encounter, braced, healer_of, is_spell, tank_of, warn, unwarn
+
+
+def _pair(x, heroic):
+    if isinstance(x, (tuple, list)) and len(x) == 2:
+        return x[1] if heroic else x[0]
+    return x
+
+
+class M:
+    """One mechanic. kind: blow, cast, stack, remove, hold, row, adds, wall, ramp, summon, drain."""
+
+    def __init__(self, kind, name, every=(5, 4), first=2, phase=1, heroic=False, **kw):
+        self.kind, self.name, self.every, self.first, self.phase, self.heroic, self.kw = \
+            kind, name, every, first, phase, heroic, kw
+        self.key = name.lower().replace(" ", "_").replace("'", "")[:24]
+
+
+def _casters(enc):
+    return [a for a in enc.allies() if sum(1 for ab in (getattr(a, "abilities", None) or []) if is_spell(ab)) >= 3]
+
+
+def _row(a):
+    from combat import rows
+    return rows.row_of(a)
+
+
+class Patterned(Encounter):
+    MECHS = []
+    PHASES = ()                       # (0.6, 0.25) for three phases, (0.5,) for two
+    PHASE_LINES = ()                  # what's said as each phase starts
+    KIT = (1.0, 1.0)                  # kit_damage (normal, heroic)
+
+    def __init__(self, engine, boss):
+        # an "adds" mechanic is named after the kit ability that summons them: the kit keeps it, or nothing comes
+        self.OWNS = tuple(m.name for m in self.MECHS if m.kind != "adds")
+        super().__init__(engine, boss)
+
+    def v(self, key):
+        if key == "kit_damage":
+            return _pair(self.KIT, self.heroic)
+        return super().v(key)
+
+    def start(self):
+        self.st = {m.key: 0 for m in self.MECHS}      # per-mechanic state (stacks, window turns left)
+        self.ramp = 0
+
+    # ---------------------------------------------------------------- helpers
+    def p(self, m, k, default=None):
+        return _pair(m.kw.get(k, default), self.heroic)
+
+    def live(self, m):
+        return (not m.heroic or self.heroic) and self.phase >= m.phase
+
+    def due(self, m):
+        return self.every(_pair(m.every, self.heroic), m.first)
+
+    def target(self, how):
+        pool = self.allies()
+        if not pool:
+            return None
+        tank = tank_of(self.engine)
+        if how == "tank":
+            return tank or self.pick()
+        if how == "healer":
+            return healer_of(self.engine, pool) or self.pick()
+        if how == "lowest":
+            return min(pool, key=lambda a: a.current_health / max(1, a.health))
+        if how == "back":
+            back = [a for a in pool if _row(a) == "back"]
+            return random.choice(back) if back else self.pick()
+        return self.pick(exclude=(tank,) if tank else ())
+
+    def some(self, n):
+        pool = self.allies()
+        if not self.heroic:
+            h = healer_of(self.engine, pool)
+            pool = [a for a in pool if a is not h] or pool
+        return random.sample(pool, min(n, len(pool)))
+
+    def strike(self, t, power, school="physical"):
+        return self.hit(t, self.set_damage(power) // (2 if braced(t) else 1), school)
+
+    # ---------------------------------------------------------------- the fight
+    def boss_turn(self):
+        for i, line in enumerate(self.PHASES):
+            if self.crossed(line, f"p{i + 2}"):
+                self.phase = i + 2
+                if i < len(self.PHASE_LINES):
+                    self.say(self.PHASE_LINES[i])
+        # a held cast lands first
+        held = self.gathered()
+        if held:
+            m = next((m for m in self.MECHS if m.key == held.get("mech")), None)
+            if m is not None:
+                self._land_cast(m, held)
+            return True
+        # telegraphs land
+        for m in self.MECHS:
+            if m.kind in ("blow", "row") and self.telegraphed(m.key) and self.tele_due_once(m):
+                return True
+        # per-turn upkeep
+        for m in self.MECHS:
+            if self.live(m):
+                self._upkeep(m)
+        # start something new (first live mechanic that's due)
+        for m in self.MECHS:
+            if self.live(m) and m.kind not in ("adds", "ramp") and self.due(m) and self._begin(m):
+                return True
+        return False
+
+    def tele_due_once(self, m):
+        due = self.tele_due(m.key)
+        if not due:
+            return False
+        if m.kind == "blow":
+            t = due["target"]
+            if t.is_alive() and t in self.allies():
+                b = braced(t)
+                dealt = self.strike(t, self.p(m, "power"), m.kw.get("school", "physical"))
+                if self.p(m, "splash", 0):
+                    for a in [a for a in self.allies() if a is not t and _row(a) == _row(t)]:
+                        self.strike(a, self.p(m, "splash"), m.kw.get("school", "physical"))
+                if not b and self.p(m, "open", 0):
+                    self.effect_on(t, f"enc_{m.key}_open", m.kw.get("open_label", "Opened Up"), 3,
+                                   stat_mods={"damage_taken_pct": self.p(m, "open")})
+                if not b and m.kw.get("stun"):
+                    self.effect_on(t, f"enc_{m.key}_stun", m.name, 1, is_stun=True)
+                self.say(f"{m.name} lands on {t.name} ({dealt})" + (", but they were ready." if b else "!"))
+        else:
+            self.hit_all(self.p(m, "power"), m.kw.get("school", "physical"), braced_halves=True,
+                         pool=[a for a in self.allies() if _row(a) == due["row"]])
+            self.say(f"{m.name} hits the {due['row']} row!")
+        return True
+
+    def _begin(self, m):
+        k = m.kind
+        if k == "blow":
+            if self.telegraphed(m.key):
+                return False
+            t = self.target(m.kw.get("at", "tank"))
+            if t is None:
+                return False
+            turns = self.p(m, "turns", 1)
+            self.telegraph(m.key, t, turns, f"{m.name} at {t.name}: " + m.kw.get("answer", "brace or shield them"))
+            return False
+        if k == "row":
+            if self.telegraphed(m.key):
+                return False
+            row = random.choice(["front", "back"])
+            self.telegraph(m.key, None, self.p(m, "turns", 2), f"{m.name} on the {row} row: brace")
+            self.__dict__["_tele"][m.key]["row"] = row
+            return False
+        if k == "cast":
+            if self.casting():
+                return False
+            t = self.target(m.kw["at"]) if m.kw.get("at") else None
+            self.gather(m.name, window=self.p(m, "window", 2), mech=m.key, who=t)
+            if self.p(m, "shield", 0):
+                self.effect_on(self.boss, f"enc_{m.key}_shield", m.kw.get("shield_label", "Warded"), 3, kind="buff",
+                               absorb=int(self.boss.max_health * self.p(m, "shield")))
+            warn(self.engine, m.key, f"{m.name}" + (f" at {t.name}" if t else "") + ": interrupt it",
+                 self.p(m, "window", 2), t)
+            return True
+        if k == "stack":
+            t = self.target(m.kw.get("at", "tank"))
+            if t is None:
+                return False
+            n = self.stack_on(t, f"enc_{m.key}", m.name, self.p(m, "cap", 4), self.p(m, "lasts", 8),
+                              power=self.p(m, "power", 0), school=m.kw.get("school", "physical"),
+                              dispel=m.kw.get("dispel"), stat=m.kw.get("stat"), per_stat=self.p(m, "per", 0))
+            warn(self.engine, m.key, f"{m.name} x{n} on {t.name}: " + m.kw.get("answer", "cleanse it"), None, t)
+            return False
+        if k == "remove":
+            if self.removed:
+                return False
+            t = self.target(m.kw.get("at", "other"))
+            if t is None:
+                return False
+            need = int(self.boss.max_health * self.p(m, "free", 0.06))
+            turns = self.p(m, "turns", 2)
+            self.remove(t, turns, m.name, f"enc_{m.key}", dot=self.set_damage(self.p(m, "dot", 0)),
+                        school=m.kw.get("school", "physical"), free_damage=need,
+                        freed=f"{t.name} breaks free!", on_return=lambda a, k=m.key: unwarn(self.engine, k))
+            warn(self.engine, m.key, f"{m.name} on {t.name}: deal {need} damage to free them", turns, t)
+            self.say(f"{m.name}: {t.name} is taken out of the fight.")
+            return True
+        if k == "hold":
+            got = self.some(self.p(m, "count", 1))
+            for t in got:
+                self.effect_on(t, f"enc_{m.key}", m.name, self.p(m, "turns", 1), is_stun=True, dispel="magic")
+            if self.p(m, "power", 0) and got:
+                self.hit_all(self.p(m, "power"), m.kw.get("school", "physical"),
+                             pool=[a for a in self.allies() if _row(a) == _row(got[0])])
+            warn(self.engine, m.key, f"{m.name}: a magic dispel frees them", self.p(m, "turns", 1))
+            self.say(f"{m.name}!")
+            return True
+        if k == "wall":
+            if self.st[m.key]:
+                return False
+            self.st[m.key] = self.p(m, "turns", 2)
+            mods = {m.kw.get("stat", "damage_taken_pct"): self.p(m, "power")}
+            self.effect_on(self.boss, f"enc_{m.key}", m.name, 99, stat_mods=mods, kind="buff")
+            warn(self.engine, m.key, f"{m.name}: " + m.kw.get("answer", "hold your burst"), self.st[m.key])
+            self.say(f"{self.boss.name}: {m.name}.")
+            return True
+        if k == "summon":
+            if self.st[m.key]:
+                return False
+            self.st[m.key] = 1
+            self.summon(m.kw["creature"], self.p(m, "count", 2), role=m.key, hp=self.p(m, "hp", 0.05),
+                        damage=self.p(m, "damage", 0.5), row="front")
+            warn(self.engine, m.key, f"{m.name}: kill them")
+            self.say(f"{m.name}!")
+            return True
+        if k == "drain":
+            t = self.target(m.kw.get("at", "lowest"))
+            if t is None:
+                return False
+            dealt = self.strike(t, self.p(m, "power"), m.kw.get("school", "shadow"))
+            self.boss.heal(dealt)
+            self.say(f"{m.name}: {self.boss.name} drinks from {t.name} ({dealt}).")
+            return True
+        return False
+
+    def _upkeep(self, m):
+        k = m.kind
+        if k == "wall" and self.st[m.key]:
+            self.st[m.key] -= 1
+            if not self.st[m.key]:
+                self._strip(self.boss, f"enc_{m.key}")
+                unwarn(self.engine, m.key)
+        elif k == "ramp":
+            self.ramp = min(self.p(m, "cap", 6), self.ramp + 1)
+            self.effect_on(self.boss, f"enc_{m.key}", f"{m.name} x{self.ramp}", 99,
+                           stat_mods={"damage_dealt_pct": self.ramp * self.p(m, "per", 6)}, kind="buff")
+            warn(self.engine, m.key, f"{m.name}: harder every turn ({self.ramp})")
+        elif k == "adds":
+            pass                                            # handled in tick, so it tracks adds dying mid-round
+
+    def _land_cast(self, m, held):
+        unwarn(self.engine, m.key)
+        effect = m.kw.get("effect", "aoe")
+        if effect == "aoe":
+            self.hit_all(self.p(m, "power"), m.kw.get("school", "shadow"))
+            self.say(f"{m.name} washes over the party!")
+        elif effect == "heal":
+            amt = int(self.boss.max_health * self.p(m, "power"))
+            self.boss.heal(amt)
+            self.say(f"{m.name}: {self.boss.name} recovers (+{amt}).")
+        elif effect == "silence":
+            for a in _casters(self):
+                self.effect_on(a, f"enc_{m.key}", m.name, self.p(m, "turns", 2), stat_mods={"silenced": 1})
+            self.say(f"{m.name}: every caster loses their voice.")
+        elif effect == "hit":
+            t = held.get("who")
+            if t is not None and t.is_alive() and t in self.allies():
+                dealt = self.strike(t, self.p(m, "power"), m.kw.get("school", "shadow"))
+                self.say(f"{m.name} lands on {t.name} ({dealt})!")
+        elif effect == "sleep":
+            for a in self.some(self.p(m, "count", 2)):
+                self.effect_on(a, f"enc_{m.key}", m.name, self.p(m, "turns", 1), is_stun=True, dispel="magic")
+            self.say(f"{m.name} takes hold.")
+        elif effect == "mana":
+            for a in _casters(self):
+                a.current_mana = max(0, a.current_mana - int(getattr(a, "mana", 0) * self.p(m, "power")))
+            self.say(f"{m.name}: every caster's mana drains away.")
+
+    def tick(self, actor):
+        if not self.casting():
+            for m in self.MECHS:
+                if m.kind == "cast":
+                    unwarn(self.engine, m.key)
+        for m in self.MECHS:
+            if m.kind == "adds" and self.live(m):
+                adds = self.kit_adds(*m.kw["creatures"])
+                eid = f"enc_{m.key}"
+                if adds and self.boss.is_alive():
+                    if m.kw.get("guard"):
+                        mods = {"damage_taken_pct": max(-0.6, len(adds) * self.p(m, "guard"))}
+                    else:
+                        mods = {"damage_dealt_pct": len(adds) * self.p(m, "per", 10)}
+                    self.effect_on(self.boss, eid, m.name, 99, stat_mods=mods, kind="buff")
+                    warn(self.engine, m.key, f"{m.name}: kill the adds")
+                elif self.effect(self.boss, eid):
+                    self._strip(self.boss, eid)
+                    unwarn(self.engine, m.key)
+            elif m.kind in ("stack", "hold") and not any(self.effect(a, f"enc_{m.key}")
+                                                         for a in getattr(self.engine, "allies", [])):
+                unwarn(self.engine, m.key)
+            elif m.kind == "summon" and self.st.get(m.key) and not self.adds(m.key):
+                unwarn(self.engine, m.key)
+
+    def hint(self, out):
+        if self.casting():
+            out["interrupt"].append(self.boss)
+        for m in self.MECHS:
+            if m.kind in ("blow",):
+                s = self.telegraphed(m.key)
+                if s:
+                    out["defend"].append(s["target"])
+            elif m.kind == "row":
+                s = self.telegraphed(m.key)
+                if s and s.get("row"):
+                    out["defend"] += [a for a in self.allies() if _row(a) == s["row"]]
+            elif m.kind in ("stack", "hold") and (m.kind == "hold" or m.kw.get("dispel") or m.kw.get("cure")):
+                d = "magic" if m.kind == "hold" else (m.kw.get("dispel") or m.kw.get("cure"))
+                for a in self.allies():
+                    if self.effect(a, f"enc_{m.key}"):
+                        out["dispel"].append((a, d))
+            elif m.kind == "adds" and self.live(m) and m.kw.get("focus", True):
+                # focus=False: the kit keeps calling more, and the sim's smart party chased them all fight
+                # (the Brood Nurse and Kaz'reth: smart lost where careless won). A player can still choose to.
+                out["focus"] += self.kit_adds(*m.kw["creatures"])
+            elif m.kind == "summon":
+                out["focus"] += self.adds(m.key)
+            elif m.kind == "wall" and self.st.get(m.key):
+                out["hold"] = out.get("hold") or "burst"
