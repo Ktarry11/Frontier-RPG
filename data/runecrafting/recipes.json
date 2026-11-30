@@ -4471,6 +4471,86 @@
         330
       ],
       "source": "drop"
+    },
+    "rune_x29r_hexbreaker_15": {
+      "name": "Crude Hexbreaker Rune",
+      "inputs": {
+        "rune_ink_strange": 1,
+        "gem_shadowgem": 1
+      },
+      "skill_required": 70,
+      "skill_range": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "rune_x29_hexbreaker_15"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "rune_x29r_hexbreaker_30": {
+      "name": "Sturdy Hexbreaker Rune",
+      "inputs": {
+        "rune_ink_soul": 1,
+        "gem_jade": 1
+      },
+      "skill_required": 145,
+      "skill_range": [
+        145,
+        155,
+        165,
+        175
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "rune_x29_hexbreaker_30"
+      },
+      "source": "drop",
+      "count": 2
+    },
+    "rune_x29r_hexbreaker_45": {
+      "name": "Fine Hexbreaker Rune",
+      "inputs": {
+        "rune_ink_dream": 1,
+        "gem_fire_opal": 1
+      },
+      "skill_required": 220,
+      "skill_range": [
+        220,
+        230,
+        240,
+        250
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "rune_x29_hexbreaker_45"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "rune_x29r_hexbreaker_58": {
+      "name": "Masterwork Hexbreaker Rune",
+      "inputs": {
+        "rune_ink_illusion": 1,
+        "gem_cinder_agate": 1
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "rune_x29_hexbreaker_58"
+      },
+      "source": "drop",
+      "count": 2
     }
   }
 }

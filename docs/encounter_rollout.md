@@ -252,8 +252,10 @@ helpers `hit_all`, `stack_on`, `fixate`.
 - Known outliers: heroic Houndmaster Sable (his kit's bandits, at heroic strength since the summon fix, were already
   hard before the script: smart 2 of 4; now about 1 of 5 with kit damage cut to 0.75), and Plagueweaver Vex, Charlga
   and the Felguard Overseer (smart does worse than careless on the Overseer: the sim policy issue noted in batch 1).
-- Open question to Kyle: how a group without a given cleanse handles cleanse-heavy heroics (proposed: crafted cure
-  consumables, one per school).
+- A group without a given cleanse: answered by the 29 Nov crafting expansion (`docs/crafting_ah_expansion.md`). Each
+  trade makes the paid backup for one kind of answer (Anti-Venom, Poultices, Hexbreaker Runes, Unbinding Dust,
+  Tourniquets, Barrier Generators, Battle Braces, Waking Stones, Warding Charms and dishes), and the auction house
+  stocks far more of them. Kyle: "we cant just have alchemy fix everything too...thats a copout".
 
 ## Feedback
 

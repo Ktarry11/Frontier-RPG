@@ -114,6 +114,82 @@ def _dispels(char, school):
     return out
 
 
+def _best_of(pred, level):
+    """The highest-level consumable at or under `level` that pred() accepts (cached by pred's name)."""
+    key = (getattr(pred, "__name__", str(pred)), level)
+    if key in _POTIONS:
+        return _POTIONS[key]
+    from entities.consumable_manager import get_consumable_manager
+    cm = get_consumable_manager()
+    best = None
+    for cid in cm.get_all_consumable_ids():
+        c = cm.get_consumable(cid)
+        if c is None or (getattr(c, "required_level", 0) or 0) > level or not pred(cid, c, cm):
+            continue
+        if best is None or (getattr(c, "required_level", 0) or 0) > (getattr(best, "required_level", 0) or 0):
+            best = c
+    _POTIONS[key] = best
+    return best
+
+
+def _cure_for(school, level):
+    def cure(cid, c, cm, school=school):
+        return c.consumable_type == "cure" and (cm.consumables_db.get(cid) or {}).get("cleanse") == [school]
+    cure.__name__ = f"cure_{school}"
+    return _best_of(cure, level)
+
+
+def _shield_potion(cid, c, cm):
+    spec = (cm.consumables_db.get(cid) or {}).get("apply_effect") or {}
+    return c.consumable_type == "status_potion" and (spec.get("absorb") or
+                                                      (spec.get("stat_mods") or {}).get("damage_taken_pct", 0) < 0)
+
+
+def _stagger_bomb(cid, c, cm):
+    spec = (cm.consumables_db.get(cid) or {}).get("apply_effect_targets") or {}
+    return c.consumable_type == "explosive" and bool(spec.get("is_stun"))
+
+
+def _prepared_move(actor, engine, chars, H, ints):
+    """What a party that came prepared uses from its bags. Returns None, "free" (a potion, no turn) or "turn" (a bomb).
+
+    - a cure, when something on this member is of a school nobody in the party can cleanse;
+    - a shielding potion or Steadfastness, when a mechanic says this member must brace and they have no shield up;
+    - a stagger bomb, when a cast must be broken and this member has no interrupt of their own."""
+    from combat.encounters.base import braced
+    living = [c for c in chars if c.is_alive()]
+    from combat.status_effects import EffectType
+    for e in list(getattr(actor, "active_effects", []) or []):
+        school = getattr(e, "dispel_type", None)
+        if school is None and e.effect_type == EffectType.DOT and \
+                str(getattr(e, "damage_school", "physical") or "physical") == "physical" and getattr(e, "potency", 0):
+            school = "bleed"          # a leatherworker's tourniquet; no class cleanses a bleed
+        if school in ("poison", "curse", "disease", "magic", "bleed") \
+                and e.effect_type in (EffectType.DEBUFF, EffectType.DOT) \
+                and (school == "bleed" or not any(_dispels(c, school) for c in living)):
+            cure = _cure_for(school, actor.level)
+            if cure is not None:
+                cure.quantity = 5
+                actor.consumable_cooldown = 0
+                if cure.use(actor, engine.combat_log):
+                    return "free"
+    if actor in (H.get("defend") or []) and not braced(actor):
+        pot = _best_of(_shield_potion, actor.level)
+        if pot is not None:
+            pot.quantity = 5
+            actor.consumable_cooldown = 0
+            if pot.use(actor, engine.combat_log):
+                return "free"
+    if H.get("interrupt") and not ints:
+        bomb = _best_of(_stagger_bomb, actor.level)
+        if bomb is not None:
+            bomb.quantity = 5
+            actor.consumable_cooldown = 0
+            if bomb.use(actor, engine.combat_log, enemies=engine.living_enemies()):
+                return "turn"
+    return None
+
+
 def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=None):
     """The smart player's extras before its ordinary turn. True if it spent the turn."""
     from combat.windup import winding
@@ -174,6 +250,13 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
     except Exception:                                               # noqa: BLE001
         H = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
     actor._sim_hint = H
+    # A PREPARED PARTY (29 Nov 2026 crafting expansion): consumables cover what the line-up can't
+    if CONSUMABLES and turns - potion_turn.get(id(actor), -99) >= POTION_EVERY:
+        used = _prepared_move(actor, engine, chars, H, ints)
+        if used:
+            potion_turn[id(actor)] = turns
+            if used == "turn":
+                return True
     # a mechanic that wants the tank to taunt (Sable's pack, a rampage, Grevan's shove)
     tf = H.get("taunt")
     if tf is not None and tf.is_alive() and getattr(actor, "_sim_role", None) == "tank":

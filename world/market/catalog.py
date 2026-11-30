@@ -58,7 +58,8 @@ WEAPON_SUBS = [
 ]
 ARMOR_SUBS = ["Cloth", "Leather", "Mail", "Plate", "Shields", "Held in Off-hand", "Cloaks", "Neck and Rings",
               "Trinkets"]
-CONSUMABLE_SUBS = ["Potions", "Elixirs", "Food and Drink", "Explosives", "Gadgets", "Ammunition", "Other"]
+CONSUMABLE_SUBS = ["Potions", "Elixirs", "Cures", "Field Gear", "Food and Drink", "Explosives", "Gadgets", "Ammunition",
+                   "Other"]
 TRADE_SUBS = ["Cloth", "Leather", "Metal and Stone", "Herbs", "Wood", "Cooking", "Elemental", "Creature Parts",
               "Parts", "Other"]
 ENHANCE_SUBS = ["Enchants", "Enchanting Materials", "Gems", "Runes and Inks", "Upgrade Kits"]
@@ -98,8 +99,11 @@ MATERIAL_SUB = {
 CONSUMABLE_SUB = {
     "health_potion": "Potions", "mana_potion": "Potions", "status_potion": "Potions", "revive": "Potions",
     "elixir": "Elixirs", "food": "Food and Drink", "drink": "Food and Drink", "meal": "Food and Drink",
-    "explosive": "Explosives", "gadget": "Gadgets", "ammo": "Ammunition", "lure": "Other",
+    "explosive": "Explosives", "gadget": "Gadgets", "ammo": "Ammunition", "lure": "Other", "cure": "Cures",
 }
+#: the 29 Nov 2026 crafting expansion's non-alchemy status items (barrier generators, battle braces, waking stones,
+#: warding charms) are kit, not potions
+FIELD_GEAR_PREFIXES = ("engi_x29_", "blac_x29_", "jewe_x29_", "wood_x29_")
 #: Material rarity for the rarity filter and the colour of the name (materials carry none of their own).
 MATERIAL_RARITY = {"cut_gem": "uncommon", "gem": "uncommon", "enchant_scroll": "uncommon", "rune": "uncommon",
                    "upgrade_kit": "uncommon", "rod": "rare"}
@@ -525,6 +529,8 @@ def category_of(good):
     if k == G.MATERIAL:
         return MATERIAL_SUB.get(d.get("material_type"), ("Trade Goods", "Other"))
     if k == G.CONSUMABLE:
+        if str(d.get("consumable_id", "")).startswith(FIELD_GEAR_PREFIXES):
+            return "Consumables", "Field Gear"
         return "Consumables", CONSUMABLE_SUB.get(d.get("consumable_type"), "Other")
     if k == G.LOOT:
         return "Miscellaneous", ""

@@ -4352,6 +4352,284 @@
             "consumable_id": "alch_x16_arcane_protection_55"
           },
           "source": "drop"
+        },
+        "alch_x29r_antivenom_15": {
+          "name": "Weak Anti-Venom",
+          "inputs": {
+            "herb_briarthorn": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 70,
+          "skill_range": [
+            70,
+            80,
+            90,
+            100
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_antivenom_15"
+          },
+          "source": "trainer",
+          "count": 2
+        },
+        "alch_x29r_antivenom_30": {
+          "name": "Anti-Venom",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_briarthorn": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_antivenom_30"
+          },
+          "source": "drop",
+          "count": 2
+        },
+        "alch_x29r_antivenom_45": {
+          "name": "Strong Anti-Venom",
+          "inputs": {
+            "herb_purple_lotus": 2,
+            "herb_briarthorn": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 220,
+          "skill_range": [
+            220,
+            230,
+            240,
+            250
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_antivenom_45"
+          },
+          "source": "trainer",
+          "count": 2
+        },
+        "alch_x29r_antivenom_58": {
+          "name": "Potent Anti-Venom",
+          "inputs": {
+            "herb_dreamfoil": 2,
+            "herb_briarthorn": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_antivenom_58"
+          },
+          "source": "drop",
+          "count": 2
+        },
+        "alch_x29r_fire_protection_20": {
+          "name": "Minor Fire Protection Potion",
+          "inputs": {
+            "herb_stranglekelp": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_fire_protection_20"
+          },
+          "source": "trainer"
+        },
+        "alch_x29r_fire_protection_30": {
+          "name": "Lesser Fire Protection Potion",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_stranglekelp": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_fire_protection_30"
+          },
+          "source": "drop"
+        },
+        "alch_x29r_frost_protection_20": {
+          "name": "Minor Frost Protection Potion",
+          "inputs": {
+            "herb_stranglekelp": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_frost_protection_20"
+          },
+          "source": "trainer"
+        },
+        "alch_x29r_frost_protection_30": {
+          "name": "Lesser Frost Protection Potion",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_stranglekelp": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_frost_protection_30"
+          },
+          "source": "drop"
+        },
+        "alch_x29r_nature_protection_20": {
+          "name": "Minor Nature Protection Potion",
+          "inputs": {
+            "herb_stranglekelp": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_nature_protection_20"
+          },
+          "source": "trainer"
+        },
+        "alch_x29r_nature_protection_30": {
+          "name": "Lesser Nature Protection Potion",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_stranglekelp": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_nature_protection_30"
+          },
+          "source": "drop"
+        },
+        "alch_x29r_shadow_protection_20": {
+          "name": "Minor Shadow Protection Potion",
+          "inputs": {
+            "herb_stranglekelp": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_shadow_protection_20"
+          },
+          "source": "trainer"
+        },
+        "alch_x29r_shadow_protection_30": {
+          "name": "Lesser Shadow Protection Potion",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_stranglekelp": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_shadow_protection_30"
+          },
+          "source": "drop"
+        },
+        "alch_x29r_arcane_protection_20": {
+          "name": "Minor Arcane Protection Potion",
+          "inputs": {
+            "herb_stranglekelp": 3,
+            "vial_empty": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_arcane_protection_20"
+          },
+          "source": "trainer"
+        },
+        "alch_x29r_arcane_protection_30": {
+          "name": "Lesser Arcane Protection Potion",
+          "inputs": {
+            "herb_kingsblood": 2,
+            "herb_stranglekelp": 1,
+            "vial_leaded": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "alch_x29_arcane_protection_30"
+          },
+          "source": "drop"
         }
       }
     },
@@ -13873,6 +14151,90 @@
           ],
           "source": "vendor",
           "faction": "aetherians"
+        },
+        "tail_x29r_poultice_15": {
+          "name": "Cotton Poultice",
+          "inputs": {
+            "cloth_cotton": 2,
+            "herb_briarthorn": 1,
+            "thread_coarse": 1
+          },
+          "skill_required": 70,
+          "skill_range": [
+            70,
+            80,
+            90,
+            100
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "tail_x29_poultice_15"
+          },
+          "source": "trainer",
+          "count": 2
+        },
+        "tail_x29r_poultice_30": {
+          "name": "Silk Poultice",
+          "inputs": {
+            "cloth_silk": 2,
+            "herb_kingsblood": 1,
+            "thread_coarse": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "tail_x29_poultice_30"
+          },
+          "source": "drop",
+          "count": 2
+        },
+        "tail_x29r_poultice_45": {
+          "name": "Dusk Velvet Poultice",
+          "inputs": {
+            "cloth_dusk_velvet": 2,
+            "herb_purple_lotus": 1,
+            "thread_coarse": 1
+          },
+          "skill_required": 220,
+          "skill_range": [
+            220,
+            230,
+            240,
+            250
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "tail_x29_poultice_45"
+          },
+          "source": "trainer",
+          "count": 2
+        },
+        "tail_x29r_poultice_58": {
+          "name": "Frostweave Poultice",
+          "inputs": {
+            "cloth_frostweave": 2,
+            "herb_dreamfoil": 1,
+            "thread_coarse": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "tail_x29_poultice_58"
+          },
+          "source": "drop",
+          "count": 2
         }
       }
     },
@@ -27984,6 +28346,196 @@
               "block_value": 0
             }
           }
+        },
+        "wood_x29r_fire_charm_30": {
+          "name": "Emberward Charm",
+          "inputs": {
+            "plank_marshwillow": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_fire_charm_30"
+          },
+          "source": "trainer"
+        },
+        "wood_x29r_fire_charm_50": {
+          "name": "Greater Emberward Charm",
+          "inputs": {
+            "plank_thornveil": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_fire_charm_50"
+          },
+          "source": "drop"
+        },
+        "wood_x29r_frost_charm_30": {
+          "name": "Frostward Charm",
+          "inputs": {
+            "plank_marshwillow": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_frost_charm_30"
+          },
+          "source": "trainer"
+        },
+        "wood_x29r_frost_charm_50": {
+          "name": "Greater Frostward Charm",
+          "inputs": {
+            "plank_thornveil": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_frost_charm_50"
+          },
+          "source": "drop"
+        },
+        "wood_x29r_nature_charm_30": {
+          "name": "Thornward Charm",
+          "inputs": {
+            "plank_marshwillow": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_nature_charm_30"
+          },
+          "source": "trainer"
+        },
+        "wood_x29r_nature_charm_50": {
+          "name": "Greater Thornward Charm",
+          "inputs": {
+            "plank_thornveil": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_nature_charm_50"
+          },
+          "source": "drop"
+        },
+        "wood_x29r_shadow_charm_30": {
+          "name": "Duskward Charm",
+          "inputs": {
+            "plank_marshwillow": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_shadow_charm_30"
+          },
+          "source": "trainer"
+        },
+        "wood_x29r_shadow_charm_50": {
+          "name": "Greater Duskward Charm",
+          "inputs": {
+            "plank_thornveil": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_shadow_charm_50"
+          },
+          "source": "drop"
+        },
+        "wood_x29r_arcane_charm_30": {
+          "name": "Spellward Charm",
+          "inputs": {
+            "plank_marshwillow": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 145,
+          "skill_range": [
+            145,
+            155,
+            165,
+            175
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_arcane_charm_30"
+          },
+          "source": "trainer"
+        },
+        "wood_x29r_arcane_charm_50": {
+          "name": "Greater Spellward Charm",
+          "inputs": {
+            "plank_thornveil": 2,
+            "fiber_tough": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "wood_x29_arcane_charm_50"
+          },
+          "source": "drop"
         }
       }
     },
@@ -35820,6 +36372,86 @@
               "block_value": 0
             }
           }
+        },
+        "engi_x29r_barrier_20": {
+          "name": "Pocket Barrier Generator",
+          "inputs": {
+            "bar_bronze": 1,
+            "part_iron_casing": 1,
+            "crystal_azure": 1
+          },
+          "skill_required": 95,
+          "skill_range": [
+            95,
+            105,
+            115,
+            125
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "engi_x29_barrier_20"
+          },
+          "source": "trainer"
+        },
+        "engi_x29r_barrier_35": {
+          "name": "Field Barrier Generator",
+          "inputs": {
+            "bar_steel": 1,
+            "part_void_regulator": 1,
+            "crystal_emberglass": 1
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "engi_x29_barrier_35"
+          },
+          "source": "drop"
+        },
+        "engi_x29r_barrier_50": {
+          "name": "Reinforced Barrier Generator",
+          "inputs": {
+            "bar_thorium": 1,
+            "part_void_regulator": 1,
+            "crystal_tideglass": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "engi_x29_barrier_50"
+          },
+          "source": "trainer"
+        },
+        "engi_x29r_barrier_60": {
+          "name": "Overcharged Barrier Generator",
+          "inputs": {
+            "bar_arcanite": 1,
+            "part_void_regulator": 1,
+            "crystal_voidglass": 1
+          },
+          "skill_required": 295,
+          "skill_range": [
+            295,
+            305,
+            315,
+            325
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "engi_x29_barrier_60"
+          },
+          "source": "drop"
         }
       }
     },
@@ -39493,6 +40125,204 @@
             "consumable_id": "drink_cooked_x16_infusion_59"
           },
           "source": "trainer"
+        },
+        "cook_x29_fire_35": {
+          "name": "Smoldering Chili",
+          "inputs": {
+            "meat_prime": 2,
+            "cook_spice": 2
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_fire_35"
+          },
+          "source": "trainer"
+        },
+        "cook_x29_fire_55": {
+          "name": "Hearty Smoldering Chili",
+          "inputs": {
+            "meat_select": 2,
+            "cook_spice": 2
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_fire_55"
+          },
+          "source": "drop"
+        },
+        "cook_x29_frost_35": {
+          "name": "Thawing Broth",
+          "inputs": {
+            "meat_prime": 1,
+            "cook_stock": 1,
+            "cook_roots": 1
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_frost_35"
+          },
+          "source": "trainer"
+        },
+        "cook_x29_frost_55": {
+          "name": "Hearty Thawing Broth",
+          "inputs": {
+            "meat_select": 1,
+            "cook_stock": 1,
+            "cook_roots": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_frost_55"
+          },
+          "source": "drop"
+        },
+        "cook_x29_nature_35": {
+          "name": "Bitterleaf Stew",
+          "inputs": {
+            "herb_goldthorn": 1,
+            "cook_roots": 1,
+            "cook_water": 1
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_nature_35"
+          },
+          "source": "trainer"
+        },
+        "cook_x29_nature_55": {
+          "name": "Hearty Bitterleaf Stew",
+          "inputs": {
+            "herb_dreamfoil": 1,
+            "cook_roots": 1,
+            "cook_water": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_nature_55"
+          },
+          "source": "drop"
+        },
+        "cook_x29_shadow_35": {
+          "name": "Blackbread Trencher",
+          "inputs": {
+            "cook_bread": 1,
+            "meat_prime": 1,
+            "cook_mushroom": 1
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_shadow_35"
+          },
+          "source": "trainer"
+        },
+        "cook_x29_shadow_55": {
+          "name": "Hearty Blackbread Trencher",
+          "inputs": {
+            "cook_bread": 1,
+            "meat_select": 1,
+            "cook_mushroom": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_shadow_55"
+          },
+          "source": "drop"
+        },
+        "cook_x29_arcane_35": {
+          "name": "Spellward Pie",
+          "inputs": {
+            "fish_greater_sagefish": 1,
+            "cook_flour": 1,
+            "cook_cheese": 1
+          },
+          "skill_required": 170,
+          "skill_range": [
+            170,
+            180,
+            190,
+            200
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_arcane_35"
+          },
+          "source": "trainer"
+        },
+        "cook_x29_arcane_55": {
+          "name": "Hearty Spellward Pie",
+          "inputs": {
+            "fish_darkclaw_lobster": 1,
+            "cook_flour": 1,
+            "cook_cheese": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_cooked_x29_arcane_55"
+          },
+          "source": "drop"
         }
       }
     }
