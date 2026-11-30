@@ -1668,6 +1668,8 @@ _RULES = [
     (r"^borrik the unhoused$", "dark_iron_warlord"),
     (r"^sootwing$", "dragon_whelp"),
     (r"^the barge-eater$", "crab_giant"),
+    (r"^old ironshell$", "crab_giant"),                 # the Sunken Grotto's crab (was Giant Crab)
+    (r"^ves'thalla the shrinekeeper$", "naga_myrmidon"),  # the Sunken Grotto's naga (was Naga Shrine Guardian)
     (r"^wreck-captain vess'ira$", "naga_warrior"),
     (r"^old scoria$", "elemental_fire"),
     (r"gate-squatter ashpreacher", "dark_iron_slagcaller"),
@@ -2024,8 +2026,8 @@ SPARE = {
                      "reaches this variant. Kept, not deleted - the next brute-shaped demon "
                      "takes it.",
     "wraith_pale": "fourth wraith; 11 wraith creatures spread over 3 looks.",
-    "mountain_giant_granite": "NOTHING IN THE GAME IS A MOUNTAIN GIANT - the only 'giant' names "
-                              "are Giant Crab and Giant Spider, where giant is an adjective. Held "
+    "mountain_giant_granite": "NOTHING IN THE GAME IS A MOUNTAIN GIANT - the only 'giant' name "
+                              "is Giant Spider, where giant is an adjective. Held "
                               "for Feralas and Azshara, which are giant country.",
     "mountain_giant_sandstone": "see mountain_giant_granite.",
     "skeleton_marksman": "second skeleton archer; the game has one archer creature, the sheet "

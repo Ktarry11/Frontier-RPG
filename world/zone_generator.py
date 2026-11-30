@@ -2837,12 +2837,12 @@ class ZoneGenerator:
         # exact boss (x, y, boss_name) rather than left for
         # CaveSpawnManager's random pool, since the landmark in each room
         # only makes sense with one specific boss - the crab statue room
-        # must be the Giant Crab, the shipwreck must be the Undead Pirate
+        # must be the Old Ironshell, the shipwreck must be the Undead Pirate
         # Captain, never swapped between visits.
         cave.boss_positions = [
-            (miniboss_pos[0], miniboss_pos[1], "Giant Crab"),
-            (pirate_pos[0], pirate_pos[1], "Undead Pirate Captain"),
-            (boss_pos[0], boss_pos[1], "Naga Shrine Guardian"),
+            (miniboss_pos[0], miniboss_pos[1], "Old Ironshell"),
+            (pirate_pos[0], pirate_pos[1], "Captain Silas Blackwake"),
+            (boss_pos[0], boss_pos[1], "Ves'thalla the Shrinekeeper"),
         ]
 
         # Entrance/exit portal.

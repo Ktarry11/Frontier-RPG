@@ -240,7 +240,7 @@ HEROIC_ONLY = {
                           "Spun from the Matriarch's own silk, which is stronger than anything a loom makes.", None),
     "Bazzalan": ("hb_bazzalans_burning_knuckles", "Bazzalan's Burning Knuckles", "main_hand", "weapon",
                  "fist_weapon", "agi_physical", "They're still warm. They're always warm.", None),
-    "Giant Crab": ("hb_grotto_pearl_ring", "Grotto Pearl Ring", "ring", "armor", None, "int_caster",
+    "Old Ironshell": ("hb_grotto_pearl_ring", "Grotto Pearl Ring", "ring", "armor", None, "int_caster",
                    "A black pearl the size of a thumbnail, found inside the crab. Nobody asks how it got there.",
                    None),
     "The Underjaw": ("hb_underjaw_chain_belt", "Underjaw Chain Belt", "waist", "armor", "mail", "agi_physical",

@@ -104,9 +104,9 @@ consumables and enchants (h66_full). Wins / fights, then deaths per fight.
 
 | Dungeon | Boss | Normal careless | Normal smart | Heroic careless | Heroic smart |
 |---|---|---|---|---|---|
-| Sunken Grotto of the Deep | Giant Crab | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.5 | 4/4, 0.0 |
-| Sunken Grotto of the Deep | Undead Pirate Captain | 4/4, 0.0 | 4/4, 0.0 | 3/5, 3.6 | 2/5, 3.4 |
-| Sunken Grotto of the Deep | Naga Shrine Guardian | 3/4, 1.5 | 4/4, 0.0 | 0/4, 5.0 | 4/4, 0.2 |
+| Sunken Grotto of the Deep | Old Ironshell | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.5 | 4/4, 0.0 |
+| Sunken Grotto of the Deep | Captain Silas Blackwake | 4/4, 0.0 | 4/4, 0.0 | 3/5, 3.6 | 2/5, 3.4 |
+| Sunken Grotto of the Deep | Ves'thalla the Shrinekeeper | 3/4, 1.5 | 4/4, 0.0 | 0/4, 5.0 | 4/4, 0.2 |
 | The Hanging Deep | Foreman Corvin Ash | 4/4, 1.8 | 3/4, 2.0 | 4/4, 1.2 | 4/4, 0.8 |
 | The Hanging Deep | Old Galewing | 4/4, 2.2 | 4/4, 0.2 | 3/4, 2.5 | 4/4, 0.0 |
 | The Hanging Deep | The Anchor-Warden | 4/4, 1.2 | 4/4, 0.8 | 3/4, 1.5 | 4/4, 0.0 |

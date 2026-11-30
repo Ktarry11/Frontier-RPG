@@ -4,11 +4,11 @@ Sunken Grotto of the Deep (7-12): the first dungeon most players see. docs/encou
 The rule: the tide. Every few boss turns the tide comes in and the grotto's dead and naga hit harder while it's high.
 Under level 20 a normal boss gets one mechanic and no phases (Kyle, 29 Nov 2026); the heroic (level 60) adds a twist.
 
-  Giant Crab            Shell Up: withdraws into its shell and shrugs off most damage for two turns. Heroic: comes out
+  Old Ironshell            Shell Up: withdraws into its shell and shrugs off most damage for two turns. Heroic: comes out
                         with a Pincer Crush on the tank (a defensive timed to the shell dropping).
-  Undead Pirate Captain Black Spot: marks someone, then cuts them down two turns later. A shield or a defensive cooldown
+  Captain Silas Blackwake Black Spot: marks someone, then cuts them down two turns later. A shield or a defensive cooldown
                         blunts it. Heroic: an unblunted spot passes to someone new, and at half health he calls his crew.
-  Naga Shrine Guardian  Coralspeaker: calls a naga who heals her every turn while it lives (kill it). Heroic, from
+  Ves'thalla the Shrinekeeper  Coralspeaker: calls a naga who heals her every turn while it lives (kill it). Heroic, from
                         half health: Shrine Curse, a gathered curse on the whole party (interrupt it).
 """
 from combat.encounters import boss, rule
@@ -49,7 +49,7 @@ class TheTide(BossRule):
         return False
 
 
-@boss("Giant Crab")
+@boss("Old Ironshell")
 class GiantCrab(Encounter):
     OWNS = ('Shell Harden',)
     NORMAL = {"every": 5, "turns": 2, "shell": -0.75, "crush": 0}
@@ -100,7 +100,7 @@ class GiantCrab(Encounter):
                     out["defend"].append(t)
 
 
-@boss("Undead Pirate Captain")
+@boss("Captain Silas Blackwake")
 class UndeadPirateCaptain(Encounter):
     OWNS = ('Cursed Blade',)
     NORMAL = {"every": 5, "fuse": 2, "cut": 0.3, "passes": False}
@@ -145,7 +145,7 @@ class UndeadPirateCaptain(Encounter):
         out["focus"] += self.adds("crew")
 
 
-@boss("Naga Shrine Guardian")
+@boss("Ves'thalla the Shrinekeeper")
 class NagaShrineGuardian(Encounter):
     OWNS = ('Shrine Curse',)
     NORMAL = {"every": 6, "heal": 0.03, "speaker_hp": 0.08, "curse": 0}
