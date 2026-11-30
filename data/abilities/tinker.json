@@ -1899,6 +1899,7 @@
     },
     {
       "ability_id": "tinker_blasting_charge",
+      "icon_id": "tinker_makeshift_dynamite",
       "name": "Blasting Charge",
       "resource_type": "mana",
       "cooldown": 3,
@@ -1948,7 +1949,6 @@
       ],
       "damage_school": "fire",
       "cast_speed": "short",
-      "icon_id": null,
       "specs": [
         "tinker_demolition"
       ],
@@ -1990,7 +1990,6 @@
       ],
       "buff_scope": "combat",
       "is_instant": true,
-      "icon_id": null,
       "specs": [
         "tinker_demolition"
       ],
@@ -2128,6 +2127,7 @@
     },
     {
       "ability_id": "tinker_air_strike",
+      "icon_id": "tinker_demolition_drone_striker",
       "name": "Air Strike",
       "resource_type": "mana",
       "cooldown": 6,
@@ -2164,12 +2164,12 @@
       ],
       "damage_school": "fire",
       "cast_speed": "long",
-      "icon_id": null,
       "_source": "27 Nov 2026, Kyle: 'move to tinkerer next. Same idea'. A CoA Tinker spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: role, spec and cooldown kept, numbers on our rank line, movement and placement left out.",
       "_resized": "27 Nov 2026: resized against the class's own spells on the authored rank line (Shock is 58 at level 1); first pass had Megawatt Missile at 5x Shock and the Maelstrom out-damaging Frost Mage two to one."
     },
     {
       "ability_id": "tinker_kinetic_shield",
+      "icon_id": "tinker_build_shield_beacon",
       "name": "Kinetic Shield",
       "resource_type": "mana",
       "cooldown": 15,
@@ -2190,7 +2190,6 @@
       ],
       "buff_scope": "combat",
       "is_instant": true,
-      "icon_id": null,
       "_source": "27 Nov 2026, Kyle: 'move to tinkerer next. Same idea'. A CoA Tinker spell from the live tooltips (coa-preservation-data), shaped for our turn-based scale: role, spec and cooldown kept, numbers on our rank line, movement and placement left out."
     }
   ]
