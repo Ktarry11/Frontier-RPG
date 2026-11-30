@@ -49,9 +49,9 @@ COARSE = 6.0
 #: up by the same share, about 5.8%, which keeps every category's slice of the mix as it was.
 MARKETS = {
     "horde": {"name": "Horde Auction House", "cut": 0.05, "deposit": 0.15, "gear_traffic": 1.0, "odd": 1.0,
-              "target": 13750},
+              "target": 20000},
     "goblin": {"name": "Steamwheedle Auction House", "cut": 0.15, "deposit": 0.25, "gear_traffic": 1.2,
-               "odd": 1.5, "target": 9000},
+               "odd": 1.5, "target": 13000},
 }
 #: which book an auctioneer opens
 AUCTIONEER_MARKET = {
@@ -118,7 +118,11 @@ MEME_CHANCE = {"fat_finger": LETTER_MAX, "sniped_you": LETTER_MAX, "undercut_smu
 #: recruit_sold isn't a stranger: it's one of your own recruits telling you their listing sold
 
 #: listing mix for a fresh NPC listing: (share, what)
-MIX = [(0.44, "material"), (0.12, "consumable"), (0.08, "crafted"), (0.20, "proc"), (0.06, "dungeon"),
+#: Kyle, 29 Nov 2026: "a massively expanded auction house too that sells more consumeables and also crafting
+#: materials", then "dont worry too much about holding back bro". Both books went up about 45% (13,750 and 9,000 to
+#: 20,000 and 13,000) and the mix leans into what a group buys to prepare: consumables 12% to 20%, materials 44% to
+#: 46%, random gear 20% to 12%. Measured (tools/qa_auction_house.py, /tmp-style fill): see docs/crafting_ah_expansion.md.
+MIX = [(0.46, "material"), (0.20, "consumable"), (0.08, "crafted"), (0.12, "proc"), (0.06, "dungeon"),
        (0.035, "recipe"), (0.01, "bag"), (0.004, "epic"), (0.031, "meme")]
 PROC_RARITY = [("uncommon", 0.66), ("rare", 0.22), ("common", 0.08), ("poor", 0.02), ("epic", 0.02)]
 

@@ -157,6 +157,13 @@ class Consumable:
             return int(round(self.effect_value * world_scale(self.required_level or 1)))
         return int(self.effect_value or 0)
 
+    def _verb(self):
+        """What the log says you did with it: a potion or elixir is drunk; a rune, a dust, a charm, a brace or a
+        gadget (the 29 Nov 2026 crafting expansion) is used."""
+        n = self.name.lower()
+        return "Drank" if any(w in n for w in ("potion", "elixir", "draught", "tonic", "anti-venom", "flask")) \
+            else "Used"
+
     def use(self, character, combat_log=None, enemies=None):
         """
         Apply consumable effect to character. Returns True if successful.
@@ -302,6 +309,30 @@ class Consumable:
                 return False
             log_msg = f"Used {self.name}: {'; '.join(parts)}"
 
+        elif self.consumable_type == "cure":
+            # A cure (tools/build_crafting_expansion_nov29.py): every effect of its school(s) comes off the drinker.
+            # Kyle, 29 Nov 2026, on a group without a given cleanse in a dungeon built around one: "if we ramp up
+            # crafting it could work?" Every encounter mechanic tags its effect with a dispel school, so a cure answers
+            # all of them without knowing any of them. Read from the data file when drunk, so saves carry nothing new.
+            from entities.consumable_manager import get_consumable_manager
+            schools = set((get_consumable_manager().consumables_db.get(self.consumable_id) or {}).get("cleanse") or [])
+            from combat.status_effects import EffectType
+
+            def cured(e):
+                if getattr(e, "dispel_type", None) in schools:
+                    return True
+                # "bleed" (a leatherworker's tourniquet): physical damage over time, which no dispel touches
+                return ("bleed" in schools and getattr(e, "effect_type", None) == EffectType.DOT
+                        and str(getattr(e, "damage_school", "physical") or "physical") == "physical")
+            gone = [e for e in list(getattr(character, "active_effects", []) or []) if cured(e)]
+            for e in gone:
+                if hasattr(character, "_discard_effect"):
+                    character._discard_effect(e)
+                else:
+                    character.active_effects.remove(e)
+            names = ", ".join(sorted({e.name for e in gone})) or "nothing to cure"
+            log_msg = f"{self._verb()} {self.name}: {names}"
+
         elif self.consumable_type == "status_potion":
             # A potion that puts a status effect on the drinker for a few turns: Free Action (can't be
             # stunned), Invulnerability (90% less physical damage). The effect lives in the data file
@@ -317,7 +348,7 @@ class Consumable:
             spec.setdefault("real_time_seconds", None)
             spec.setdefault("source_name", self.name)
             character.apply_status_effect(StatusEffect(**spec))
-            log_msg = f"Drank {self.name}: {spec.get('name', self.name)} for {spec.get('duration', 1)} turns"
+            log_msg = f"{self._verb()} {self.name}: {spec.get('name', self.name)} for {spec.get('duration', 1)} turns"
 
         else:
             return False

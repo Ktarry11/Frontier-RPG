@@ -6850,6 +6850,63 @@
         }
       },
       "tool": "jewelers_kit"
+    },
+    "jewe_x29r_waking_20": {
+      "name": "Dull Waking Stone",
+      "inputs": {
+        "gem_carnelian": 2
+      },
+      "skill_required": 95,
+      "skill_range": [
+        95,
+        105,
+        115,
+        125
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "jewe_x29_waking_20"
+      },
+      "source": "trainer",
+      "tool": "jewelers_kit"
+    },
+    "jewe_x29r_waking_40": {
+      "name": "Clear Waking Stone",
+      "inputs": {
+        "gem_aquamarine": 2
+      },
+      "skill_required": 195,
+      "skill_range": [
+        195,
+        205,
+        215,
+        225
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "jewe_x29_waking_40"
+      },
+      "source": "drop",
+      "tool": "jewelers_kit"
+    },
+    "jewe_x29r_waking_58": {
+      "name": "Flawless Waking Stone",
+      "inputs": {
+        "gem_cinder_agate": 2
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "jewe_x29_waking_58"
+      },
+      "source": "trainer",
+      "tool": "jewelers_kit"
     }
   }
 }

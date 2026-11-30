@@ -12948,6 +12948,86 @@
       ],
       "source": "vendor",
       "faction": "highbough_tribes"
+    },
+    "leat_x29r_tourniquet_15": {
+      "name": "Crude Tourniquet",
+      "inputs": {
+        "leather_scrap": 2,
+        "thread_coarse": 1
+      },
+      "skill_required": 70,
+      "skill_range": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "leat_x29_tourniquet_15"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "leat_x29r_tourniquet_30": {
+      "name": "Sturdy Tourniquet",
+      "inputs": {
+        "leather_medium": 2,
+        "thread_coarse": 1
+      },
+      "skill_required": 145,
+      "skill_range": [
+        145,
+        155,
+        165,
+        175
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "leat_x29_tourniquet_30"
+      },
+      "source": "drop",
+      "count": 2
+    },
+    "leat_x29r_tourniquet_45": {
+      "name": "Fine Tourniquet",
+      "inputs": {
+        "leather_thick": 2,
+        "thread_coarse": 1
+      },
+      "skill_required": 220,
+      "skill_range": [
+        220,
+        230,
+        240,
+        250
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "leat_x29_tourniquet_45"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "leat_x29r_tourniquet_58": {
+      "name": "Masterwork Tourniquet",
+      "inputs": {
+        "leather_pristine": 2,
+        "thread_coarse": 1
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "leat_x29_tourniquet_58"
+      },
+      "source": "drop",
+      "count": 2
     }
   }
 }
