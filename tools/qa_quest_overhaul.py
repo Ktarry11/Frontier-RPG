@@ -129,6 +129,9 @@ def main():
     # The interactive party: voices, moods, crews, talks, arguments, shades of grey, arcs, saves.
     from qa_group_dynamics import findings as group_dynamics_findings
     bad += group_dynamics_findings()
+    # The Dungeon Atlas: every boss filed, hidden stays hidden, exact numbers, a fresh ability file (tools/qa_atlas.py).
+    from qa_atlas import findings as atlas_findings
+    bad += atlas_findings()
     print(f"{len(done)} zones through the overhaul: {', '.join(sorted(done))}")
     if voiced:
         print(f"{len(voiced)} held to the plain-voice bar: {', '.join(voiced)}")

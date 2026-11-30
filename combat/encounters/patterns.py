@@ -55,6 +55,9 @@ class Patterned(Encounter):
         self.OWNS = tuple(m.name for m in self.MECHS if m.kind not in ("adds", "fixate"))
         super().__init__(engine, boss)
 
+    def atlas_names(self):
+        return tuple(m.name for m in self.MECHS)
+
     def v(self, key):
         if key == "kit_damage":
             return _pair(self.KIT, self.heroic)
