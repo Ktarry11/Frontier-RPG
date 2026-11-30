@@ -21,16 +21,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "ability_tinker_scrap_shot_damage": 0.05,
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "tinker_demolition_bomb_builder"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of Scrap Shot by 15% and increases your chance to hit by 2%.'",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -44,15 +42,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "fire_spell_power": 0.02,
         "pet_damage": 0.01
       },
-      "connected_to": [
-        "tinker_demolition_war_crimes"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your and your summons Fire Damage dealt by 5%.'"
     },
     {
@@ -63,15 +59,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -6,
       "effects": {
         "ability_tinker_bomb_toss_crit": 2.0,
         "ability_tinker_rocket_launcher_crit_damage": 0.03
       },
-      "connected_to": [
-        "tinker_demolition_war_crimes"
-      ],
+      "connected_to": [],
       "_source": "CoA has TWO near-identical nodes here - Boom Hour ('crit chance of Bomb Toss and Firepot Drone by 10%') and Buster Scope ('critical damage of Rocket Launcher by 10%'). With ~22 picks in a turn-based tree, two separate crit passives is one decision wearing two hats, so they are merged. Firepot Drone has no ability here."
     },
     {
@@ -82,12 +76,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "tinker_demolition_sparked_and_ready"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 33,
@@ -108,14 +100,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "armor_penetration_pct": 5.0
       },
-      "connected_to": [
-        "tinker_demolition_sparked_and_ready"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Your Scrap Shot now ignores 25% of the target's Armor when damaging Burning targets.' The burning condition is not expressible - there is no per-ability conditional armor pen - so it applies flat, which is a real buff over CoA and is said so here rather than hidden.",
       "_classic_cap": "28 Nov 2026: armor_penetration_pct 8 per point capped to the classic maximum total 15 (tools/talent_classic_caps.py)"
     },
@@ -127,11 +117,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_drone_striker"
+        "tinker_demolition_bomb_toss"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -163,11 +153,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_aftermath"
+        "tinker_demolition_incendiary_bullets"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -187,13 +177,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_tinker_sticky_bomb_damage": 0.03
       },
       "connected_to": [
-        "tinker_demolition_target_acquired"
+        "tinker_demolition_bomb_builder"
       ],
       "_source": "CoA verbatim. Was already a scalar in CoA, so it stays one. SPLIT from 1 rank of 15% into 3 ranks of 5% - the same ceiling, not a buff. The tree needed more points in its lower tiers to make its own top tiers reachable at all: tier_requirements gate tier 5 at 25 points and tier 6 at 30, and the rebuilt tree held 27 points in total with 24 below tier 5, so both tiers were dead. See tools/qa_talent_tiers_reachable.py."
     },
@@ -209,7 +199,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_target_acquired"
+        "tinker_demolition_explosives_expert"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -240,11 +230,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_grenadier"
+        "tinker_demolition_war_crimes"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -276,11 +266,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_bombastic"
+        "tinker_demolition_i_need_more_explosions"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -311,14 +301,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_tinker_sticky_bomb_damage": 0.05,
         "ability_tinker_spider_bomb_damage": 0.05
       },
       "connected_to": [
-        "tinker_demolition_bombastic"
+        "tinker_demolition_i_need_more_explosions"
       ],
       "_source": "CoA: '...30% increased damage when it strikes only 1 target.' There is no single-target conditional on an ability's damage here, so it applies always. Stated plainly: this is stronger than CoA's."
     },
@@ -330,13 +320,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "ability_tinker_spider_bomb_damage": 0.18
       },
       "connected_to": [
-        "tinker_demolition_rocket_engineering"
+        "tinker_demolition_rocket_launcher"
       ],
       "_source": "CoA: 'Build: Spider Bomb now creates an additional Spider Bomb.' Two bombs is twice the damage, and doubling the ability is a far simpler truth than modelling a second summon."
     },
@@ -348,11 +338,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_rockadier"
+        "tinker_demolition_drone_striker"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -382,7 +372,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_gazlowes_wisdom"
+        "tinker_demolition_aftermath"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -409,7 +399,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_surprise_launch"
+        "tinker_demolition_target_acquired"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -438,13 +428,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_tinker_rocket_launcher_crit": 20.0
       },
       "connected_to": [
-        "tinker_demolition_bomb_squad"
+        "tinker_demolition_bombastic"
       ],
       "_source": "CoA: 'When Rocket Launcher is used on enemies affected by Sticky Bomb it is now guaranteed to critically strike.' The condition cannot be expressed, so this is a flat guaranteed crit on one ability - powerful, and deliberately placed at tier 4 behind two napalm nodes to keep the fantasy intact even though the engine will not enforce it."
     },
@@ -456,14 +446,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "ability_tinker_sticky_bomb_damage": 0.04,
         "aoe_damage": 0.05
       },
       "connected_to": [
-        "tinker_demolition_bomb_squad"
+        "tinker_demolition_grenadier"
       ],
       "_source": "CoA: 'You now spawn 2 Shrapnel Mines under your target when Sticky Bomb explodes.' Ground-placed mines and Remote Detonation do not exist here; the shrapnel is expressed as the splash it represents. Replaces a pure-scalar node of the same name."
     },
@@ -475,13 +465,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "attack_power_pct": 2
       },
       "connected_to": [
-        "tinker_demolition_rockadier"
+        "tinker_demolition_rocket_engineering"
       ],
       "_source": "CoA: 'Increases the attack power of all party and raid members 5%. Does not stack with similar effects. In addition, increases your ranged attack power by 3%.' Party-wide auras are not modelled, so only the self half is live - the description keeps the party wording because that is the talent's identity, and it is the one place here where flavour text outruns the mechanic."
     },
@@ -493,13 +483,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "spell_power_from_agility_pct": 0.17
       },
       "connected_to": [
-        "tinker_demolition_rockadier"
+        "tinker_demolition_gazlowes_wisdom"
       ],
       "_source": "CoA verbatim: 'Level 40 Passive. Increases your Fire spell power by 50% of Agility.' A stat conversion, which this engine handles natively through <target>_from_<source>_pct - but only for the targets in STAT_CONVERSION_TARGETS, and there is no per-school spell power in this engine, only spell_power. So the SCHOOL half is dropped rather than faked: an unknown pairing is skipped silently by character.py, which is the Clarity of the Heavens bug recorded in that dict's own comment. The value is a FRACTION (gained = source * pct), so 0.50, not 50.0 - as written it was a 5000% conversion."
     },
@@ -511,11 +501,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "tinker_demolition_rockadier"
+        "tinker_demolition_surprise_launch"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -535,13 +525,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_tinker_scrap_shot_damage": 0.45,
         "ability_tinker_rocket_launcher_damage": 0.45
       },
-      "connected_to": [],
+      "connected_to": [
+        "tinker_demolition_rocket_pack"
+      ],
       "_source": "CoA: 'Empowers the next 6 Scrap Shots or Rocket Launchers within 30 sec to deal additional Fire damage equal to 100% of the damage dealt to up to 10 enemies around the target.' A 3-minute cooldown window is not a talent shape this tree supports, so the capstone grants the empowerment permanently at the cost of being the last pick. Replaces a pure-scalar node of the same name. The splash half is DROPPED, not approximated: aoe_damage was on this node and did nothing for it, because neither tinker_scrap_shot nor tinker_rocket_launcher is is_aoe - aoe_damage would have buffed other abilities entirely, while the prose promised a splash that never happened. 'Nearby enemies' is also positional language in an engine with no positions.",
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): 54% -> 45%: Scrap Shot took +69% from this tree, now +60%"
@@ -556,14 +548,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -6,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "unlock_ability": "tinker_bomb_toss"
       },
-      "connected_to": [
-        "tinker_demolition_war_crimes"
-      ],
+      "connected_to": [],
       "_source": "Placed at tier 0 and wired into War Crimes on purpose: War Crimes procs Napalm off Bomb Toss, so the ability has to be learnable before the node that cashes it in. Was tier 1."
     },
     {
@@ -580,7 +570,7 @@
         "unlock_ability": "tinker_rocket_launcher"
       },
       "connected_to": [
-        "tinker_demolition_rocket_engineering"
+        "tinker_demolition_tank_buster"
       ],
       "_source": "Also unlocked by the old Invention tree, which is wrong for a healer spec - it is a fire damage ability and Demolition is the ranged DPS tree, so it lives here only."
     },
@@ -592,13 +582,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "tinker_spider_bomb"
       },
       "connected_to": [
-        "tinker_demolition_the_big_guns"
+        "tinker_demolition_duobombers"
       ],
       "_source": "Duobombers doubles this ability's damage, so it has to be learnable in the same tree. Same tier as before."
     },
@@ -610,13 +600,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "tinker_hyperblast_barrage"
       },
       "connected_to": [
-        "tinker_demolition_rocket_pack"
+        "tinker_demolition_spider_bomb"
       ],
       "_source": "Moved from tier 6 to tier 4 deliberately. Rocket Pack sits at tier 5 and its whole effect is resetting this ability's cooldown; with the unlock at tier 6 you could take the reset two tiers before you could take the thing being reset."
     },
@@ -628,7 +618,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "tinker_rockadier"

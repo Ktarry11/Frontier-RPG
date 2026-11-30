@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "all_ability_cost_pct": 0.03
       },
-      "connected_to": [
-        "ranger_farstrider_blow_the_horns"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Focus regeneration by 15%.' FOCUS REGENERATION HAS NO KEY - energy_regen, energy_regen_pct and resource_regen_pct are all authored by talents elsewhere in this project and read by nothing. Repriced as a cost reduction, which reaches the same place through a key that works. CoA's Focus is our archery_points, Ranger's primary pool. all_ability_cost_pct is a FRACTION where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: all_ability_cost_pct 0.04 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
@@ -40,17 +38,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "ability_ranger_horn_of_war_cooldown_pct": 0.12,
         "ability_ranger_horn_of_alacrity_cooldown_pct": 0.12,
         "ability_ranger_battle_screech_cooldown_pct": 0.12
       },
-      "connected_to": [
-        "ranger_farstrider_scavenger",
-        "ranger_farstrider_falcon_charmer"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Horn spells by -25%.' PORTS EXACTLY and is the clearest example of why this tree works: Horn of War, Horn of Alacrity and Battle Screech are already target_type 'party' ABILITIES in our data (abilities.py:2064 resolves 'party' to all living allies), so the talent modifies a real party aura instead of trying to BE one - which a talent effect can never do. CoA's own Blow the Horns! exists for exactly that purpose. Raised to 35% since the shared-cooldown clause ('All Ranger's Horn spells share a cooldown') has no mechanism and the three run independently. FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
     {
@@ -61,16 +56,14 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -6,
       "effects": {
         "ability_ranger_battle_screech_duration": 2,
         "ability_ranger_horn_of_war_duration": 2,
         "ability_ranger_snapseed_cooldown_pct": 0.3
       },
-      "connected_to": [
-        "ranger_farstrider_quel_dorei_poison"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the duration of Battle Screech and reduces the cooldown of Snapseed by 5 sec.' PORTS EXACTLY, with Horn of War added so the node covers both aura families. The durations land on real party abilities - Battle Screech runs 4 turns and goes to 6. talented_duration reads ability_<id>_duration and POSITIVE EXTENDS; it went unread long enough that Tinker's Fuel Injection on Mechsuit Form did nothing at all. SMALL INTEGERS IN TURNS, so spread() refuses to rank this node. Was a pure scalar on our side."
     },
     {
@@ -81,15 +74,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "pet_damage": 0.03,
         "pet_health": 0.05
       },
-      "connected_to": [
-        "ranger_farstrider_survivalist"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the duration of War Falcons by 3 sec.' A summoned pet in this engine has no duration field to extend - ranger_summon_war_falcon is effect_type summon_pet with duration 0, and the pet persists until it dies - so CoA's clause has nothing to act on. Rebuilt as pet scaling, which is the same intent (your falcons matter more) through the only keys that reach them. THESE KEYS ARE LEGAL HERE because Ranger really does summon; tools/qa_pet_keys.py exists because Witch Doctor Shadow Hunting shipped three of them on a class that summons nothing. Both FRACTIONS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: pet_health 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -101,14 +92,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "ability_ranger_survival_potion_cooldown_pct": 0.1,
         "ability_ranger_survival_potion_healing": 0.04
       },
       "connected_to": [
-        "ranger_farstrider_gutpiercer"
+        "ranger_farstrider_scavenger"
       ],
       "_source": "CoA: 'Reduces the cooldown of Survival Potion by -25%.' PORTS EXACTLY (raised to 30%), with the healing half added so the node is worth a point on a support spec. Survival Potion is effect_type heal, so it takes ability_<id>_HEALING - the key that went unread while 18 talents across four classes authored it, because only _damage was ever looked up. Using _damage on a heal passes every check and does nothing. Was a pure scalar on our side."
     },
@@ -120,11 +111,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_forest_fighter"
+        "ranger_farstrider_cunning"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -151,11 +142,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_war_falconer"
+        "ranger_farstrider_survivalist"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -184,14 +175,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_ranger_woodland_arrow_cooldown_pct": 0.12,
         "ability_ranger_emerald_arrow_cooldown_pct": 0.12
       },
       "connected_to": [
-        "ranger_farstrider_venom_coated_seeds"
+        "ranger_farstrider_windrunners_reach"
       ],
       "_source": "CoA: 'Your Skullpiercers or Emerald Arrows used with 5 stacks of Advantage now reduce the cooldown of Woodland Arrow by 5 sec.' The Advantage gate cannot be built (nothing reads a stack count) and there is no per-ability proc trigger, so the conditional cooldown reduction becomes a flat one on both arrows. Folded in CoA's War Falconer, which reduces Falcon's Call - an ability we do not have the positioning for. FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
@@ -203,14 +194,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "pet_damage": 0.04,
         "pet_armor": 0.08
       },
       "connected_to": [
-        "ranger_farstrider_plumes_of_war"
+        "ranger_farstrider_forest_fighter"
       ],
       "_source": "CoA: 'Reduces the cooldowns of Falcon's Call by -30 sec.' Falcon's Call is a targeted ground slow that summons a falcon per enemy caught - entirely positional, and nothing scales how many pets an ability summons - so the ability is not something a talent can usefully modify here. Rebuilt as pet scaling, stacking with Falcon Charmer to 55% pet damage. Folded in CoA's Aerial Assault and Dragonhawk Tamer, both of which add summons or targets: Reaper and Ranger both genuinely summon, so pet_damage/pet_health/pet_armor are legal keys here - but PETS NEVER FIRE PROCS (no fire_proc_trigger anywhere in entities/pet.py), nothing reads a live pet count, and no proc can apply an effect to a pet. Nine Farstrider talents depend on one of those three and are dropped. Both FRACTIONS."
     },
@@ -222,11 +213,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_forest_herald"
+        "ranger_farstrider_forest_fighter"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -261,7 +252,7 @@
         "ability_ranger_emerald_arrow_crit": 3.0
       },
       "connected_to": [
-        "ranger_farstrider_thalassian_brand"
+        "ranger_farstrider_whipvine_arrow_unlock"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -294,7 +285,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_thalassian_brand"
+        "ranger_farstrider_war_falconer"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -312,14 +303,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "ability_ranger_thalassian_brand_damage": 0.22,
         "ability_ranger_thalassian_brand_duration": 2
       },
       "connected_to": [
-        "ranger_farstrider_command_of_the_farstrider"
+        "ranger_farstrider_forest_herald"
       ],
       "_source": "CoA: 'Mark an enemy for total destruction, increasing your allies ranged attack power against the target by 300+ and dealing 1115 Nature damage every 3 sec for 15 sec.' The ability already exists as a 4-turn dot. The ALLY half cannot be built - a talent effect never reaches an ally, and this is a per-target ally buff, which not even a party ABILITY could express - so the node boosts the dot instead. THE DURATION IS A REAL DAMAGE INCREASE: per-turn damage derives from the ability's OWN base duration (abilities.py:2777), so +2 turns is +2 full-value ticks, taking it 4 -> 6. SMALL INTEGER IN TURNS, so spread() refuses to rank this node."
     },
@@ -331,14 +322,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "damage_taken_pct": -0.02,
         "max_health_pct": 0.02
       },
       "connected_to": [
-        "ranger_farstrider_command_of_the_farstrider"
+        "ranger_farstrider_plumes_of_war"
       ],
       "_source": "CoA: 'Reduces all damage taken by 2% for each War Falcon or Dragonhawk you have active.' NOTHING READS A LIVE PET COUNT, so the per-pet scaling cannot exist - Reaper and Ranger both genuinely summon, so pet_damage/pet_health/pet_armor are legal keys here - but PETS NEVER FIRE PROCS (no fire_proc_trigger anywhere in entities/pet.py), nothing reads a live pet count, and no proc can apply an effect to a pet. Nine Farstrider talents depend on one of those three and are dropped. Built as the flat mitigation CoA's typical two pets would give. Folded in CoA's Guidance, which scales damage dealt off the same unreadable count. BOTH KEYS ARE FRACTIONS AS TALENT EFFECTS: damage_taken_pct is read RAW (character.py:2696) so -0.05 is -5%, and max_health_pct is a fraction here but PERCENTAGE POINTS inside a status effect. Was a pure scalar on our side."
     },
@@ -350,7 +341,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "crit_chance_physical": 1,
@@ -369,7 +360,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_ranger_skullpiercer_damage": 0.05,
@@ -388,13 +379,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "ranger_farstrider_venom_coated_seeds"
+        "ranger_farstrider_forest_fighter"
       ],
       "_source": "CoA: 'Increases the tick rate of Toxic Dart and Emerald Arrows by -20%.' TICK RATE HAS NO MEANING IN A TURN-BASED ENGINE - a dot ticks exactly once per turn, full stop - so the clause has nothing to act on. Repriced as dot_damage, which is what a faster tick rate amounts to, and widened to every periodic effect because this tree applies three of them (Quel'dorei Poison, Toxic Dart, Thalassian Brand). Chronomancer's Crown of Power and Brigand's Lacerations needed the same treatment. A FRACTION. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -407,11 +398,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_plumes_of_war"
+        "ranger_farstrider_javelin_toss_unlock"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -440,11 +431,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_forest_herald"
+        "ranger_farstrider_razorquills"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -465,11 +456,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "ranger_farstrider_wingman"
+        "ranger_farstrider_phoenix_plumes"
       ],
       "proc": {
         "trigger": "on_kill",
@@ -487,7 +478,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_ranger_horn_of_war_cooldown_pct": 0.3,
@@ -497,7 +488,9 @@
         "ability_ranger_command_aura_cooldown_pct": 0.3,
         "pet_damage": 0.1
       },
-      "connected_to": [],
+      "connected_to": [
+        "ranger_farstrider_thalassian_brand"
+      ],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 25,
@@ -514,7 +507,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "ranger_woodland_arrow"
@@ -533,7 +526,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "ranger_whipvine_arrow"
@@ -552,7 +545,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "ranger_falconstrike"
@@ -571,7 +564,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "ranger_battle_screech"
@@ -590,7 +583,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "ranger_javelin_toss"
@@ -609,7 +602,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "ranger_horn_of_perseverance"

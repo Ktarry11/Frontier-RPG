@@ -27,9 +27,7 @@
         "dodge": 2.0,
         "parry": 2.0
       },
-      "connected_to": [
-        "felsworn_tyrant_infernal_constitution"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your dodge and parry chance by 4%.' PORTS EXACTLY, doubled - and it would have been nearly inert a day earlier. Kyle had creature avoidance added on 5 Nov 2026 (dodge on every template, parry on humanoids only), which is what makes both stats and this whole tree's avoidance triggers worth having. NOTE `dodge` AND `parry` ARE THE LIVE KEYS: dodge_chance, parry_chance and block_chance are all dead data that several talents in this project author. Both in PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: dodge 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
     },
@@ -47,10 +45,7 @@
         "max_health_pct": 0.03,
         "armor_pct": 3
       },
-      "connected_to": [
-        "felsworn_tyrant_hulking_demon",
-        "felsworn_tyrant_burning_legionnaire"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your maximum health by 10% and increases your off-hand weapon damage by 30%.' The health ports. THE OFF-HAND HALF CANNOT: the engine's weapon damage roll does not separate hands, and there is no off-hand damage key - which also cost Slayer's Slice & Dice and Trueshot Lodge Training their text. Replaced with armour, which a tank wants more than off-hand damage anyway. KEPT UNDER THE CAP DELIBERATELY: check_talent_balance enforces an armor_pct ceiling of 60 and Venomancer Fortitude currently breaches it at 62 from two stacking nodes, so this tree carries exactly one armour node. max_health_pct as a talent effect is a FRACTION; armor_pct is PERCENTAGE POINTS. Was a pure scalar on our side.",
       "_classic_cap": "28 Nov 2026: max_health_pct 0.04 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
     },
@@ -62,14 +57,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "attack_power_from_stamina_pct": 0.1
       },
-      "connected_to": [
-        "felsworn_tyrant_illidari_training"
-      ],
+      "connected_to": [],
       "_source": "CoA level 20 passive: 'Increases your attack power by 30% of your Stamina and your hit rating by 6% of your Agility.' The first half PORTS EXACTLY - attack_power is in STAT_CONVERSION_TARGETS and stamina is in STAT_CONVERSION_SOURCES, a legal pair, and it is the node that lets a Tyrant stack Stamina and still hit hard. The second half is DROPPED: hit_rating is NOT a valid conversion target, which with stamina-as-a-target has now cost ten nodes half their text across eight classes and is the most-repeated mistake in this audit. Note the asymmetry - stamina is a valid SOURCE but not a valid TARGET. A FRACTION. Was a pure scalar on our side."
     },
     {
@@ -80,16 +73,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "ability_felsworn_twin_slice_damage": 0.05,
         "ability_felsworn_sunder_cost_pct": 0.08,
         "ability_felsworn_felrend_damage": 0.05
       },
-      "connected_to": [
-        "felsworn_tyrant_outland_slaver"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Reduces the Energy cost of Twin Slice and Sunder by -10.' CoA's Energy is our felfury - the single primary pool - so this is a real cost reduction, extended to Felrend, which CoA's Outland Slaver also discounts. Twin Slice and Felrend each generate 20 felfury, so cheapening them compounds with Vengeance below. *_cost_pct keys are FRACTIONS where POSITIVE MEANS A REDUCTION. Was a pure scalar on our side."
     },
     {
@@ -100,12 +91,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_vengeance",
-        "felsworn_tyrant_betrayer"
+        "felsworn_tyrant_infernal_constitution"
       ],
       "proc": {
         "trigger": "on_dodge",
@@ -133,7 +123,7 @@
         "ability_felsworn_fel_fireball_damage": 0.05
       },
       "connected_to": [
-        "felsworn_tyrant_unholy_endurance"
+        "felsworn_tyrant_hulking_demon"
       ],
       "_source": "CoA over 2 ranks: 'Reduces the cost of your Felrend and Fel Fireball by 3 and increases their damage dealt by 15%.' The damage half ports exactly, doubled for the two ranks. The cost half is already covered by Burning Legionnaire above, so it is not duplicated here - stacking two cost reductions on Felrend would reach 50% off a 20-felfury generator, which on a tank that also gains felfury from dodging would be close to free. Both FRACTIONS."
     },
@@ -145,11 +135,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_demonic_fortitude"
+        "felsworn_tyrant_pure_hatred"
       ],
       "proc": {
         "trigger": "on_weapon_swing",
@@ -170,11 +160,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_demonic_fortitude"
+        "felsworn_tyrant_illidari_training"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -193,11 +183,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_expose"
+        "felsworn_tyrant_vengeance"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -218,14 +208,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {
         "ability_felsworn_carve_damage": 0.04,
         "threat_generation_pct": 0.08
       },
       "connected_to": [
-        "felsworn_tyrant_expose"
+        "felsworn_tyrant_doomscarring"
       ],
       "_source": "CoA: 'Increases the damage and threat generated from Carve by 15%.' BOTH HALVES BUILD, the threat as a global rather than per-ability: threat_generation_pct is live, a FRACTION, and POSITIVE INCREASES threat - which is what a tank wants and is the opposite sign convention from the *_cost_pct and *_cooldown_pct families in this same file, where positive means a reduction. CoA scales this off HOW LONG CARVE WAS CHANNELLED. There is no channelling in this engine at all - our Carve is a 2-turn cooldown AoE strike - so nothing can scale off channel duration. Five Tyrant talents depend on it. so Carve is a plain 2-turn-cooldown AoE strike here. Was a pure scalar on our side."
     },
@@ -237,11 +227,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_vengeance_is_mine"
+        "felsworn_tyrant_demonic_fortitude"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -269,7 +259,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "ability_felsworn_tyrants_gaze_damage": 0.07,
@@ -279,7 +269,7 @@
         "unlock_ability": "felsworn_tyrants_gaze"
       },
       "connected_to": [
-        "felsworn_tyrant_vengeance_is_mine"
+        "felsworn_tyrant_demonic_fortitude"
       ],
       "_source": "CoA: 'Set your fiery gaze upon an enemy, dealing Shadowflame Damage. Damaging an enemy in this way heals you and generates 1 Felfury. Only usable on enemies below 35% health.' THE EXECUTE GATE IS ALREADY REAL: felsworn_tyrants_gaze carries execute_threshold_pct 35, matching CoA exactly, enforced at abilities.py:1691. It is effect_type damage_and_heal, so it needs BOTH ability_<id>_damage AND ability_<id>_healing - authoring only _damage would buff the hit and leave the self-heal untouched, which is the mistake that left 18 talents across four classes silently doing nothing before _healing was accepted. THIS IS THE ONE NODE IN ALL OF FELSWORN THAT SETS low_health_threshold_pct, deliberately at CoA's 35% so the class's execute window matches this ability's own gate: that key SUMS across talents, is UNSCALED so rank does not divide it, and a character can spend in several trees of their class. Slayer and Infernal inherit it; a second setter would give 70%. Tinker once shipped two summing to 0.8. main() asserts exactly one, and tools/qa_summing_thresholds.py enforces it class-wide.",
       "_classic_cap": "28 Nov 2026: low_health_damage_pct 0.07 per point capped to the classic maximum total 0.2 (tools/talent_classic_caps.py)"
@@ -296,7 +286,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "felsworn_tyrant_fel_monstrosity"
+        "felsworn_tyrant_tyrants_gaze"
       ],
       "proc": {
         "trigger": "on_avoid",
@@ -336,7 +326,7 @@
         "ability_felsworn_demonic_will_cooldown_pct": 0.12
       },
       "connected_to": [
-        "felsworn_tyrant_fel_monstrosity"
+        "felsworn_tyrant_dark_lord"
       ],
       "_source": "CoA: 'Casting Felfury spenders now reduces the cooldown of Burning Hatred, Hateforged Barrier, and Demonic Will by -1 sec.' The proc form cannot be built - there is no per-ability proc trigger and no 'Felfury spender' category - so it becomes a flat reduction on all three, exactly the abilities CoA names. Folded in CoA's Mannoroth's Rage, which reduces Burning Hatred's cooldown by 60 sec. ALL THREE OF THESE WERE AMONG THE NINE FELSWORN BUFFS whose turn duration was never read until 6 Nov 2026 - they inherited the 'raid' default, meaning 30 real minutes - so before that fix this node would have been shortening the cooldown on effects that never expired. FRACTIONS where POSITIVE MEANS A REDUCTION; talented_cooldown floors at 1 turn."
     },
@@ -348,7 +338,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "stamina_pct": 2,
@@ -357,7 +347,7 @@
         "ability_felsworn_infernal_whipcrack_cooldown_pct": 0.12
       },
       "connected_to": [
-        "felsworn_tyrant_fel_monstrosity"
+        "felsworn_tyrant_expose"
       ],
       "_source": "CoA: 'Grant 10% increased melee and ranged haste to party and raid members within 100 yds. Does not stack with similar effects. In addition, your Stamina and attack power is increased by 4%.' THE SELFISH HALF PORTS (raised to 6%); THE PARTY HALF IS REAL BUT NOT FROM HERE, because a talent effect can never reach an ally. Both felsworn_eye_of_the_tyrant and felsworn_infernal_whipcrack were converted from target_type 'self' to 'party' on 6 Nov 2026 - the same call Kyle made for Guardian's four auras on 5 Nov and that was applied to Reaper's two and Necromancer's three today - so the aura is live and this talent does what a talent can: make both available far more often. Folded in CoA's Taskmaster's Army, which reduces Infernal Whipcrack's cooldown. BOTH PERCENTAGE-STAT KEYS ARE POINTS: stamina_pct and attack_power_pct both divide by 100, and audit_talents caught me authoring attack_power_pct as a fraction on Ranger Brigand tonight."
     },
@@ -389,7 +379,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
@@ -428,7 +418,7 @@
         "ability_felsworn_fel_fireball_crit": 2.0
       },
       "connected_to": [
-        "felsworn_tyrant_unholy_endurance"
+        "felsworn_tyrant_burning_hatred_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -456,14 +446,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "damage_taken_pct": -0.02,
         "all_damage": 0.01
       },
       "connected_to": [
-        "felsworn_tyrant_tyrants_gaze"
+        "felsworn_tyrant_unholy_endurance"
       ],
       "_source": "CoA: 'While above 75% health, your damage taken is reduced by -5% and damage dealt is increased by 5%.' Both values port; the condition does not. high_health_damage_threshold_pct is DEAD DATA - authored somewhere in this project and read by nothing - and there is no above-health conditional of any kind, only the below-health low_health_damage_pct added 6 Nov 2026. A tank node gated on being healthy is also the least useful shape of that conditional, so making it unconditional loses little of CoA's intent. BOTH FRACTIONS as talent effects; damage_taken_pct is read RAW (character.py:2696), so -0.05 is -5%. Was a pure scalar on our side."
     },
@@ -475,7 +465,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "ability_felsworn_tyrannical_resolve_cooldown_pct": 0.13,
@@ -501,7 +491,9 @@
         "stamina_pct": 10.0,
         "damage_taken_pct": -0.08
       },
-      "connected_to": [],
+      "connected_to": [
+        "felsworn_tyrant_vengeance_is_mine"
+      ],
       "proc": {
         "trigger": "on_avoid",
         "chance": 100,
@@ -538,7 +530,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "felsworn_whispers_of_the_pit"
@@ -557,7 +549,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "felsworn_burning_hatred"
@@ -576,13 +568,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "felsworn_infernal_whipcrack"
       },
       "connected_to": [
-        "felsworn_tyrant_tyrants_gaze"
+        "felsworn_tyrant_fel_daze"
       ],
       "_source": "28 Nov 2026, tools/coa_talent_unlocks.py: a Talent node in the CoA client's spec tree (github.com/Bharph/coa-preservation-data), so a talent unlock here.",
       "icon_id": "felsworn_infernal_whipcrack"

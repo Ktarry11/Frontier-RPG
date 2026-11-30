@@ -21,12 +21,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "witch_hunter_inquisition_purifiers_edge_training"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -57,14 +55,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "fire_spell_damage": 0.03
       },
-      "connected_to": [
-        "witch_hunter_inquisition_purifiers_edge_training"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim over 2 ranks: 'Increases your Fire damage dealt by 5%.' Authored as the full-investment ceiling at one rank and left to the rank policy. fire_spell_damage is a <school>_spell_damage key the engine builds by interpolation, so it is live."
     },
     {
@@ -75,14 +71,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "agility_pct": 2
       },
-      "connected_to": [
-        "witch_hunter_inquisition_malice"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim. agility_pct takes percentage POINTS - the previous tree had 2.0 per rank over 5 ranks, which is 10% and overshot CoA."
     },
     {
@@ -93,16 +87,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "attack_power_pct": 3,
         "hit_rating": 1.0,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "witch_hunter_inquisition_malice"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your off-hand Weapon Damage by 20% and increases your chance to hit by 3%.' Off-hand damage is not a separate source in this engine - there is no off-hand key at all - so that half becomes attack power, which is what a dual-wielder gets out of it. Hit is CoA's, doubled for the 2 ranks.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -117,14 +109,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1
       },
-      "connected_to": [
-        "witch_hunter_inquisition_holy_frenzy"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your expertise by 10.' 'expertise' is read by no engine code, so authoring it would have been a dead key - the same finding as Primalist's Raptor Talons and Mountain King's Tilling the Earth. Rerouted to crit, which is the melee stat this tier is otherwise missing."
     },
     {
@@ -135,11 +125,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_dawn"
+        "witch_hunter_inquisition_flames_of_sin"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -184,14 +174,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "spell_power_from_agility_pct": 0.17,
         "attack_power_from_intellect_pct": 0.33
       },
       "connected_to": [
-        "witch_hunter_inquisition_dusk"
+        "witch_hunter_inquisition_sermon_of_flame"
       ],
       "_source": "CoA verbatim: 'Level 30 Passive. Increases your Fire spell damage by 50% of your Agility and your attack power by 100% of your Intellect.' Both pairings are live. The SCHOOL half is dropped rather than faked: there is no per-school spell power in this engine, only spell_power, and fire_spell_power is not in STAT_CONVERSION_TARGETS - the same thing Tinker's Bomb Squad ran into. Previous tree had 0.03 per rank over 3 ranks, i.e. 9% against CoA's 50%."
     },
@@ -203,13 +193,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "haste": 5
       },
       "connected_to": [
-        "witch_hunter_inquisition_interrogator"
+        "witch_hunter_inquisition_sermon_of_flame"
       ],
       "_source": "CoA verbatim: 'Increases your melee haste by 15%.'"
     },
@@ -228,7 +218,7 @@
         "ability_witch_hunter_dusk_blade_damage": 0.03
       },
       "connected_to": [
-        "witch_hunter_inquisition_interrogator"
+        "witch_hunter_inquisition_brooding_hatred"
       ],
       "_source": "CoA verbatim, and already a scalar in CoA, so it stays one. These are the two abilities Dawn and Dusk pay off into."
     },
@@ -246,7 +236,7 @@
         "ability_witch_hunter_purifiers_edge_cost_pct": 0.05
       },
       "connected_to": [
-        "witch_hunter_inquisition_scarlet_inquisitor"
+        "witch_hunter_inquisition_brooding_hatred"
       ],
       "_source": "CoA: 'Hunt now generates an additional 15 Rage and the mana cost is reduced by -15%.' Rage -> Focus, and CoA's base Hunt already generates 20, so the total it describes is 35 - built as the full 35 on this node, since Frontier's Hunt has no generation of its own to add to. on_cast rather than on_damage_cast: Hunt is a charge that slows, and filtering a damage trigger to it would have been a proc that never fired. Also carries CoA's Evil Never Sleeps, which extends Hunt's slow - movement does not exist.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -259,11 +249,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_fiery_judgement_mastery"
+        "witch_hunter_inquisition_purifiers_edge_training"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -298,11 +288,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_fiery_judgement_mastery"
+        "witch_hunter_inquisition_malice"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -336,11 +326,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_cinder_and_ashes"
+        "witch_hunter_inquisition_holy_frenzy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -369,14 +359,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_purifiers_edge_damage": 0.05,
         "ability_witch_hunter_fiery_judgement_damage": 0.05
       },
       "connected_to": [
-        "witch_hunter_inquisition_sinner"
+        "witch_hunter_inquisition_holy_frenzy"
       ],
       "_source": "CoA: 'Increases the spell power scaling of Purifier's Edge and Fiery Judgement by 25%.' There is no key for how much an ability scales with spell power - the coefficients live on the abilities themselves - so this is expressed as damage, which is what the scaling buys."
     },
@@ -388,7 +378,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_inquisitors_trap_cost_pct": 0.17,
@@ -396,7 +386,7 @@
         "ability_witch_hunter_shadow_brand_cost_pct": 0.17
       },
       "connected_to": [
-        "witch_hunter_inquisition_sinner"
+        "witch_hunter_inquisition_protector_of_darkshire"
       ],
       "_source": "CoA verbatim but for the resource: 'Reduces the mana cost of your Traps and Brands by -50%.' Written out per ability, since there is no key for a named group. POSITIVE reduces."
     },
@@ -408,13 +398,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_hunter_fiery_judgement"
       },
       "connected_to": [
-        "witch_hunter_inquisition_burned_alive"
+        "witch_hunter_inquisition_dawn"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -451,13 +441,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_torchlight_damage": 0.18
       },
       "connected_to": [
-        "witch_hunter_inquisition_burned_alive"
+        "witch_hunter_inquisition_dusk"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Torchlight by 100%.' A doubling is a big scalar, and it is CoA's own number - Torchlight is cheap and its base damage is small. Previous tree had this at 0.1 per rank over 3 ranks."
     },
@@ -469,13 +459,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_inquisition_torch_the_wicked"
+        "witch_hunter_inquisition_interrogator"
       ],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Burrow Bolt by -5 sec.' Expressed as a percentage because cooldowns are counted in turns here. The previous tree used the FLAT _cooldown key at 1 per rank, which is a different and much larger thing on a short-cooldown ability.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -488,11 +478,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_torch_the_wicked"
+        "witch_hunter_inquisition_cinder_and_ashes"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -513,13 +503,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "armor_penetration_pct": 5
       },
       "connected_to": [
-        "witch_hunter_inquisition_heartstopper"
+        "witch_hunter_inquisition_scarlet_inquisitor"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -551,14 +541,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "crit_chance_physical": 2.0,
         "crit_damage_physical": 0.05
       },
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_fiery_judgement_mastery"
       ],
       "_source": "CoA: 'Increases your critical strike chance by 25% on enemies below 20% health.' A recipient-health condition on CRIT, and the engine's only recipient-health key is low_health_healing_pct, which is heal-side. So 25%-when-nearly-dead becomes 8% always plus crit damage - a smaller number that applies through the whole fight rather than a large one in its last seconds. Also carries CoA's Evil Doers Beware ('Stake is guaranteed to critically strike enemies above 75% health'), unbuildable for the same reason.",
       "_classic_cap": "28 Nov 2026: crit_chance_physical 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -571,11 +561,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_duskwood_renegade"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -610,14 +600,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "haste": 3,
         "all_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_inquisition_lightbringer"
+        "witch_hunter_inquisition_stake_training"
       ],
       "_source": "CoA: 'Increases melee and ranged haste of party and raid members within 100 yds by 10%. Does not stack with similar effects. In addition, increases your damage dealt against Undead and Demons by 10%.' The raid aura has no mechanism and the creature-type condition has no key, so both halves land on the Witch Hunter unconditionally and the description says 'your'."
     },
@@ -629,13 +619,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "ability_witch_hunter_stake_crit": 6.0
       },
       "connected_to": [
-        "witch_hunter_inquisition_lightbringer"
+        "witch_hunter_inquisition_hunter_flourish_unlock"
       ],
       "_source": "CoA: 'Level 40 Passive. Casting Purifier's Edge or Fiery Judgement now has a 30% chance to allow the use of Stake within 8 seconds regardless of the target's health percentage.' Nothing lifts an ability's own usability gate from a buff, so the unlocking half is not buildable. Rebuilt as making Stake hit harder when you do get to use it. ability_*_crit is a PERCENT."
     },
@@ -647,13 +637,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_purifiers_edge_cost_pct": 0.13
       },
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_burned_alive"
       ],
       "_source": "CoA: 'Damage dealt by Dusk Blade now has a 15% chance to reduce the mana cost of your next Purifier's Edge by -100%. This effect has a 25% chance to not be consumed.' A chance at a free cast needs an ability cost key reachable from a status effect, and cost keys are read only through get_talent_effects(). Flattened into a permanent discount instead - 15% of 100% off, with a chance to persist, averages out near this - which is the honest version of the same saving."
     },
@@ -665,14 +655,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "all_damage": 0.02,
         "haste": 3
       },
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_burned_alive"
       ],
       "_source": "CoA: 'Increases the amount of stacks of Dawn and Dusk by 10. In addition, reaching 20 stacks with both buffs will consume them to grant you 20% increased damage, melee haste, movement speed, and critical strike chance for 6 seconds.' Nothing reads another effect's stack count, so neither raising a sibling node's max_stacks nor detecting 20-and-20 is buildable - the same limit Geomancy's Earthshaping payoffs and Mountain King's Call of the Mountain hit. The payout is granted permanently at half CoA's value, since CoA's is a burst you have to earn twice over."
     },
@@ -684,11 +674,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_torch_the_wicked"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -712,14 +702,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "fire_spell_damage": 0.03,
         "crit_damage_physical": 0.03
       },
       "connected_to": [
-        "witch_hunter_inquisition_purity_and_wickedness"
+        "witch_hunter_inquisition_torch_the_wicked"
       ],
       "_source": "CoA: '2 min cooldown. Drink a fiery tonic, increasing your Fire damage dealt by 20% and your critical damage by 10% for 15 sec.' Frontier HAS a witch_hunter_pyro_tonic ability, so this node is not its unlock - no Witch Hunter ability carries requires_talent, so the whole class is learned by level. Built as the passive version of the same two numbers, since a 2-minute cooldown is not a shape this tree has.",
       "_classic_cap": "28 Nov 2026: fire_spell_damage 0.07 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -735,7 +725,9 @@
       "hex_x": 0,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "witch_hunter_inquisition_pyro_tonic"
+      ],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 100,
@@ -781,7 +773,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_gaze_of_the_black_knight"
@@ -800,7 +792,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_hunter_purifiers_edge"
@@ -819,7 +811,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_hunter_flourish"
@@ -838,7 +830,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_impale"
@@ -857,7 +849,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 9,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_burrow_bolt"
@@ -876,7 +868,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "armor_pct": 2.0

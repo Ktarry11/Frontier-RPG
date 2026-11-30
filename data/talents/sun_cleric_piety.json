@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "crit_chance_from_intellect_pct": 0.02
       },
-      "connected_to": [
-        "sun_cleric_piety_struck_by_the_sun"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Piety - Level 15 Passive. Crit chance from Intellect; boosts hit chance.'"
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "fire_crit_damage_pct": 0.04
       },
-      "connected_to": [
-        "sun_cleric_piety_dawnsear"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Fire spell crit damage.' Kept as the tree's single crit-damage node after 'Scalding Light' at tier 1 was found carrying the identical effect; that slot now holds Wrath of God. Crit damage is a real Piety mechanic in the sidekick data - Piety's level-40 free passive 'Pious' reads 'Increases your critical damage dealt by 150% and your critical strikes grant allies Replenishment' - but the NAME 'Cleanser of Sins' appears nowhere in CoA's sun-cleric trees and is Frontier's own."
     },
     {
@@ -57,15 +53,14 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_sun_cleric_dawnsear_crit": 1,
         "ability_sun_cleric_sunflare_crit": 1
       },
       "connected_to": [
-        "sun_cleric_piety_grace_l",
-        "sun_cleric_piety_dawnsear"
+        "sun_cleric_piety_grace_l"
       ],
       "_source": "Replaces 'Scalding Light', which carried the identical effect (fire_crit_damage_pct 0.04 x 5) to the tier-0 node below it, had no _source note, and does not exist in CoA - two nodes, ten points, one effect. Filled from a real CoA Piety node Frontier skipped. Sidekick tooltip, Piety 'Wrath of God' (1 TE, 2 ranks): 'Increases the critical strike chance of Sunflare and Dawnsear by 3% and reduces spell pushback suffered from damaging attacks by 50%. (up to 2 ranks)'. Frontier has no spell-pushback mechanic, so only the crit-chance half is modelled; spread over Frontier's 5 ranks at 1% each (5% at full, against CoA's 6% over 2) and kept on the Sunset/Fire branch where both named nukes live. Pairs with Cleanser of Sins below it: that node scales crit DAMAGE, this one crit CHANCE."
     },
@@ -77,14 +72,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_dawnsear"
       },
       "connected_to": [
-        "sun_cleric_piety_wrath_of_god",
-        "sun_cleric_piety_sunrise_and_sunset"
+        "sun_cleric_piety_wrath_of_god"
       ],
       "_source": "CoA handoff doc confirmed: 'Fire damage nuke.' Piety's Sunset-side primary nuke, paired with Sunflare's Sunrise-side Holy version."
     },
@@ -96,12 +90,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "sun_cleric_piety_dawnsear",
-        "sun_cleric_piety_rapture"
+        "sun_cleric_piety_dawnsear"
       ],
       "_source": "CoA handoff doc: 'Damaging crits set a periodic Fire DoT (can crit).'",
       "proc": {
@@ -128,14 +121,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_sun_cleric_rapture_cooldown_pct": 0.04
       },
       "connected_to": [
-        "sun_cleric_piety_burning_light",
-        "sun_cleric_piety_rapture"
+        "sun_cleric_piety_burning_light"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -163,7 +155,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "sun_cleric_rapture"
@@ -181,7 +173,7 @@
       "tier": 6,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "ability_sun_cleric_rapture_damage": 0.03
@@ -199,15 +191,14 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "spell_power_from_intellect_pct": 0.02,
         "holy_fire_spell_damage": 0.01
       },
       "connected_to": [
-        "sun_cleric_piety_piety_15",
-        "sun_cleric_piety_sunrise_and_sunset"
+        "sun_cleric_piety_piety_15"
       ],
       "_source": "CoA handoff doc: 'Boosts Holy+Fire spell damage + spell hit from Intellect.'"
     },
@@ -219,12 +210,11 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
         "sun_cleric_piety_struck_by_the_sun",
-        "sun_cleric_piety_dawnsear",
         "sun_cleric_piety_grace_r"
       ],
       "_source": "CoA tooltip confirmed: 'Level 10 Passive. After Dawn, Holy casts grant Sunrise, Fire casts grant Sunset; entering one locks out the other until the next cycle.' Piety's real Eclipse-lock identity mechanic, sitting at the center of the tree since both branches key off it. Filter corrected: it listed sun_cleric_justicars_wrath, which only the Seraphim tree unlocks, so a Piety cleric could never trigger Sunrise from it, and sun_cleric_dawnsear, which is Fire in Frontier and so belongs to Sunset by this spec's own school lock (it moved to Duality of Light). Sunrise now keys off the Holy casts a Piety cleric really makes: the sidekick's Piety page calls Sunflare a primary nuke ('Dawnsear and Sunflare are your primary nukes', with 'only Holy or only Fire benefits active at once'), and Glare and Sunslam are the class's other baseline Holy hits.",
@@ -259,7 +249,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -297,7 +287,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -328,7 +318,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -352,7 +342,7 @@
       "tier": 6,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "haste": 3.0
@@ -370,14 +360,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_sun_cleric_sunflare_damage": 0.02
       },
-      "connected_to": [
-        "sun_cleric_piety_hidden2"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Boosts Dawnsear/Sunflare spell damage bonus.'"
     },
     {
@@ -388,12 +376,11 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "sun_cleric_piety_grace_r",
-        "sun_cleric_piety_radiant_flame"
+        "sun_cleric_piety_grace_r"
       ],
       "_source": "CoA handoff doc: 'Piety Sun Cleric Passive Hidden2 - Radiant Flame/Solar Wrath generate 1 Solar Power.'",
       "proc": {
@@ -417,14 +404,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_radiant_flame"
       },
       "connected_to": [
-        "sun_cleric_piety_hidden2",
-        "sun_cleric_piety_sunrise_and_sunset"
+        "sun_cleric_piety_hidden2"
       ],
       "_source": "CoA handoff doc confirmed: 'Repeating Holyflame damage.' Piety's sustained-damage channel."
     },
@@ -436,7 +422,7 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
@@ -469,7 +455,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "ability_sun_cleric_radiant_flame_damage": 0.03,
@@ -488,7 +474,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -524,7 +510,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 6,
       "effects": {
         "ability_sun_cleric_rapture_damage": 0.12
@@ -543,7 +529,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "sun_cleric_flash"
@@ -562,7 +548,7 @@
       "tier": 6,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 6,
       "effects": {
         "crit_damage_spell": 0.05

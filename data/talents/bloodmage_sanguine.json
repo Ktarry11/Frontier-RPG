@@ -21,16 +21,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "shadow_spell_damage": 0.03,
         "spell_hit_rating": 1,
         "hit_rating": 1.0
       },
-      "connected_to": [
-        "bloodmage_sanguine_swarm_of_flies"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Shadow damage dealt by 4% and increases your hit chance by 3%.' Authored as the full-investment ceiling at one rank and left to the rank policy.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit AND weapon hit - this class attacks mostly through spell-type strikes but still swings its weapons"
@@ -45,15 +43,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "spell_power_from_stamina_pct": 0.04,
         "spell_power_from_spirit_pct": 0.08
       },
-      "connected_to": [
-        "bloodmage_sanguine_swarm_of_flies"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 20 Passive. Increases your spell damage by 25% of your Stamina and Spirit.' Both pairings are live - spell_power is in STAT_CONVERSION_TARGETS, stamina and spirit are sources. This is what makes a Bloodmage want Stamina on a caster: the class pays for spells with health, so toughness IS damage.",
       "_classic_cap": "28 Nov 2026: spell_power_from_stamina_pct 0.08 per point capped to the classic maximum total 0.12 (tools/talent_classic_caps.py)"
     },
@@ -65,14 +61,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "haste": 2
       },
-      "connected_to": [
-        "bloodmage_sanguine_the_cup_runneth_over"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your spell haste by 3% and increases the range of your Sanguine spells and Bloodbolt by 5 yds.' Range means nothing here."
     },
     {
@@ -83,15 +77,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_bloodmage_valanars_vengeance_damage": 0.05,
         "ability_bloodmage_taldarams_torment_damage": 0.05
       },
-      "connected_to": [
-        "bloodmage_sanguine_the_cup_runneth_over"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the damage of Valanar's Vengeance and Taldaram's Torment by 15%.' Already a scalar in CoA."
     },
     {
@@ -102,14 +94,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_bloodmage_bloodbolt_damage": 0.07
       },
-      "connected_to": [
-        "bloodmage_sanguine_hematoma"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Each point of Rage now increases the damage of Bloodbolt by 1%, but its Rage cost is increased by 10.' Scaling off the live Rage total is not reachable - get_talent_effects() has no access to a resource amount - so this is a flat bonus at roughly what 40 banked Rage would have given. THE DRAWBACK IS DROPPED: a cost INCREASE has to be written as a negative _cost, which is indistinguishable from the sign error the audit flags, so this node is strictly better than CoA's. Flagged rather than pocketed quietly."
     },
     {
@@ -120,11 +110,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_twisted_magic"
+        "bloodmage_sanguine_atheranns_wickedness"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -153,11 +143,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_twisted_magic"
+        "bloodmage_sanguine_cunning_of_atherann"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -180,7 +170,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "ability_bloodmage_bloodmoon_blast_damage": 0.04,
@@ -188,7 +178,7 @@
         "ability_bloodmage_bloodbolt_damage": 0.04
       },
       "connected_to": [
-        "bloodmage_sanguine_bloodsores"
+        "bloodmage_sanguine_cunning_of_atherann"
       ],
       "_source": "CoA: 'Increases the spell power scaling of Bloodmoon Blast, Taldaram's Torment and Bloodbolt by 20%.' There is no key for how much an ability scales with spell power - the coefficients live on the abilities - so it is expressed as damage, which is what the scaling buys."
     },
@@ -200,11 +190,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_bloodsores"
+        "bloodmage_sanguine_darkfallens_embrace"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -239,13 +229,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_bloodmage_bloodbolt_crit": 5.0
       },
       "connected_to": [
-        "bloodmage_sanguine_enthraller"
+        "bloodmage_sanguine_blood_banquet"
       ],
       "_source": "CoA: 'Your Bloodbolt is now guaranteed to critically strike on enemies affected by Taldaram's Torment.' No effect key reads whether the target carries a debuff, so the condition is dropped - and shipped as a large bonus rather than an unconditional ability_*_crit of 100.0, which is what the literal reading would be and would be a permanent guaranteed crit on the filler."
     },
@@ -257,11 +247,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_lifedrinker"
+        "bloodmage_sanguine_swarm_of_flies"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -289,13 +279,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_vampiric_fang_damage": 0.05
       },
       "connected_to": [
-        "bloodmage_sanguine_malediction"
+        "bloodmage_sanguine_hematoma"
       ],
       "_source": "CoA verbatim. Vampiric Fang is the Thirst dump, so this and Dominion of Blood below are the two nodes that make spending Vitality worth banking it."
     },
@@ -307,13 +297,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_vampiric_fang_healing": 0.09
       },
       "connected_to": [
-        "bloodmage_sanguine_malediction"
+        "bloodmage_sanguine_the_cup_runneth_over"
       ],
       "_source": "CoA verbatim: 'Your Vampiric Fang now heals you for an additional 50% of the damage dealt.' ability_*_healing is the key a heal reads - abilities.py accepts both _healing and _damage on a heal, but _healing is the name that belongs there, and for a long time only _damage was looked up, which silently broke every talent authored the correct way. Was healing_done +3%, which raises every heal in the spec rather than this one."
     },
@@ -325,11 +315,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_agonizing_pain"
+        "bloodmage_sanguine_blood_parasites"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -362,14 +352,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_bloodmage_valanars_vengeance_crit": 2.0,
         "ability_bloodmage_keleseths_calamity_crit": 2.0
       },
       "connected_to": [
-        "bloodmage_sanguine_agonizing_pain"
+        "bloodmage_sanguine_blood_princes_command"
       ],
       "_source": "CoA verbatim. ability_*_crit is a PERCENT - the previous tree had 2.0 per rank over 5 ranks, which is CoA's number by a different route but spread so thin that no single point mattered."
     },
@@ -381,13 +371,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_malediction"
       },
       "connected_to": [
-        "bloodmage_sanguine_cardiac_arrest"
+        "bloodmage_sanguine_twisted_magic"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -419,11 +409,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_cardiac_arrest"
+        "bloodmage_sanguine_lifedrinker"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -456,7 +446,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_blood_craving"
+        "bloodmage_sanguine_bloodsores"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -480,11 +470,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_blood_craving"
+        "bloodmage_sanguine_bloodthorns_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -516,13 +506,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "bloodmage_blood_craving"
       },
       "connected_to": [
-        "bloodmage_sanguine_fearmonger"
+        "bloodmage_sanguine_malediction"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -549,13 +539,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "bloodmage_sanguine_cursed_ground"
+        "bloodmage_sanguine_agonizing_pain"
       ],
       "_source": "CoA: 'Increases the tick rate and cost of Taldaram's Torment by 30%.' Ticks are per-turn here, so there is no sub-turn rate to raise - a faster tick rate in real time is simply more damage, which is what this grants. The cost increase is dropped for the sign reason recorded on Night Feast.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -568,13 +558,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "haste": 1
       },
       "connected_to": [
-        "bloodmage_sanguine_cursed_ground"
+        "bloodmage_sanguine_gorge_unlock"
       ],
       "_source": "CoA: 'Increases spell haste of all party and raid members by 3%. Does not stack with similar effects. In addition, increases your spell haste by 3%.' A talent effect applies to its own character and there is no aura mechanism, so the description says 'your' rather than promising the party a buff it will not receive."
     },
@@ -586,11 +576,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "bloodmage_sanguine_torture"
+        "bloodmage_sanguine_cardiac_arrest"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -624,13 +614,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "ability_bloodmage_vampiric_fang_healing": 0.09
       },
       "connected_to": [
-        "bloodmage_sanguine_crimson_terror"
+        "bloodmage_sanguine_blood_craving"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -653,13 +643,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "crit_chance_spell": 2.0
       },
       "connected_to": [
-        "bloodmage_sanguine_crimson_terror"
+        "bloodmage_sanguine_fearmonger"
       ],
       "_source": "CoA: 'Level 40 Passive. Each stack of Thirst now increases your critical strike chance by 1%.' Thirst caps at 10 stacks, so a full bank is 10% - granted flat, because nothing reads a live resource amount into a stat. This is the clearest of the six: CoA's version rewards holding Thirst and this one does not care, which removes a real decision from the rotation. Noted rather than papered over.",
       "_classic_cap": "28 Nov 2026: crit_chance_spell 3 per point capped to the classic maximum total 6 (tools/talent_classic_caps.py)"
@@ -672,13 +662,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.03
       },
       "connected_to": [
-        "bloodmage_sanguine_crimson_terror"
+        "bloodmage_sanguine_dark_presence"
       ],
       "_source": "CoA over 2 ranks: 'Grants your Bloodsore a 15% chance to provide its benefits without being consumed.' Bloodsores in this tree are a self buff that is never consumed in the first place (see that node - the consume needed a target debuff naming two abilities), so there is nothing for this to not-consume. Rebuilt as flat spell damage, which is what a non-consumed Bloodsore was worth."
     },
@@ -690,13 +680,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "ability_bloodmage_keleseths_calamity_damage": 0.06
       },
       "connected_to": [
-        "bloodmage_sanguine_crimson_terror"
+        "bloodmage_sanguine_cursed_ground"
       ],
       "_source": "CoA: 'Increases the damage dealt by your Animated Blood by 35%.' ANIMATED BLOOD DOES NOT EXIST in Frontier - three CoA talents name it and the class has no such ability, so there is nothing to scale and ability_bloodmage_animated_blood_damage would have been a key naming no real ability, which audit_talents now catches. CoA's number re-pointed at Keleseth's Calamity, the other area nuke this tree already modifies."
     },
@@ -713,7 +703,9 @@
       "effects": {
         "spell_power_from_spirit_pct": 0.3
       },
-      "connected_to": [],
+      "connected_to": [
+        "bloodmage_sanguine_reckless_abandon"
+      ],
       "proc": {
         "trigger": "on_crit",
         "chance": 100,
@@ -733,7 +725,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "bloodmage_atheranns_anguish"
@@ -752,7 +744,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "bloodmage_vampiric_fang"
@@ -771,7 +763,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "bloodmage_gorge"
@@ -790,7 +782,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "bloodmage_bloodthorns"

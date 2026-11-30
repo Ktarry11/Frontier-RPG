@@ -24,9 +24,7 @@
       "hex_x": -5,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_grovekeeper_battleweaver"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -49,9 +47,7 @@
       "hex_x": -3,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "primalist_grovekeeper_battleweaver"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_weapon_swing",
         "chance": 7,
@@ -77,9 +73,7 @@
         "all_damage": 0.01,
         "healing_done": 0.01
       },
-      "connected_to": [
-        "primalist_grovekeeper_power_hammer"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your damage and healing done by 4%.' Split over CoA's 2 ranks. One of the few genuinely scalar talents in this tree, and it is the right one to keep scalar because it is the only node that touches both halves of the spec at once. Both keys are FRACTIONS as talent effects."
     },
     {
@@ -90,15 +84,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "strength_pct": 2,
         "hit_rating": 1
       },
-      "connected_to": [
-        "primalist_grovekeeper_verdant_warrior"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Strength by 5% and your hit chance by 3%.' Split over CoA's 2 ranks. Was 3.0/2 per rank, which overshot CoA at full ranks. strength_pct takes percentage POINTS. Also carries CoA's Grovekeeper's Presence ('+1% hit for you AND party and raid members'), whose raid half has no mechanism."
     },
     {
@@ -109,14 +101,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "unlock_ability": "primalist_grove_tender"
       },
-      "connected_to": [
-        "primalist_grovekeeper_natures_blessing"
-      ],
+      "connected_to": [],
       "_source": "Kept from the previous tree. CoA's own Grove Tender talent ('while inside your Bramblepatch your Seismic abilities have 80% reduced cooldown') is not buildable - Bramblepatch does not exist as an ability here - so this node stays what it is, the unlock for the hot."
     },
     {
@@ -131,7 +121,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_earths_guidance"
+        "primalist_grovekeeper_hammer_of_life"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -164,7 +154,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_crashing_out"
+        "primalist_grovekeeper_natures_fury"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -191,7 +181,7 @@
         "ability_primalist_hand_of_the_earthmother_cost_pct": 0.08
       },
       "connected_to": [
-        "primalist_grovekeeper_resilient_roots"
+        "primalist_grovekeeper_tranquil_mind"
       ],
       "_source": "CoA: 'Reduces the Rage cost of Hand of the Earthmother by -5.' Expressed as a percentage rather than a flat 5, because a flat number set against one ability's cost goes stale the moment that cost is retuned. POSITIVE is the reduction direction. Also carries CoA's Primal Power ('casting Seismic Wave makes your next Hand of the Earthmother cost 50% less within 8 sec'), which is not buildable: a 'next cast is cheaper' window has to reach an ability cost key from a status effect, and cost keys are read only through get_talent_effects()."
     },
@@ -203,13 +193,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "ability_primalist_wildclaw_damage": 0.03
       },
       "connected_to": [
-        "primalist_grovekeeper_elemental_cascade"
+        "primalist_grovekeeper_ancient_power"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Wildclaw by 15%.' Split over CoA's 2 ranks. Wildclaw is this spec's Rage-costed attack and what Elemental Cascade keys off, so it wants a damage node feeding it."
     },
@@ -221,13 +211,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "primalist_blessing_of_neptulon"
       },
       "connected_to": [
-        "primalist_grovekeeper_natures_blessing"
+        "primalist_grovekeeper_grove_training"
       ],
       "_source": "Kept from the previous tree. CoA's own Blessing of Neptulon talent ('your Hand of the Earthmother now bounces to 1 ally near the primary target') is not buildable - there is no key that adds targets to an ability - so this node stays the unlock for the party hot."
     },
@@ -246,7 +236,7 @@
         "ability_primalist_seismic_wave_healing": 0.2
       },
       "connected_to": [
-        "primalist_grovekeeper_earths_guidance"
+        "primalist_grovekeeper_battleweaver"
       ],
       "_source": "CoA: 'Create a seismic wave of healing water around you, healing up to 8 allies and dealing Nature damage to enemies in a 25 yd radius.' The ability is damage_and_heal, which is this spec in one cast. Kept from the previous tree.",
       "_tuning": [
@@ -261,11 +251,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_crashing_out"
+        "primalist_grovekeeper_hand_of_a_god"
       ],
       "proc": {
         "trigger": "on_damage_or_heal_cast",
@@ -295,13 +285,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "heal_cost_pct": 0.04
       },
       "connected_to": [
-        "primalist_grovekeeper_infusion_of_neptulon"
+        "primalist_grovekeeper_hand_of_a_god"
       ],
       "_source": "Not a CoA node - kept from the previous tree at 2% -> 4%. A support that heals on mana while fighting on Rage needs a mana efficiency pick, and this tier is otherwise all procs. heal_cost_pct is the alias of healing_spell_cost_pct and positive is the reduction direction."
     },
@@ -313,11 +303,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_sacred_grove"
+        "primalist_grovekeeper_eternally_chosen"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -345,13 +335,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.05
       },
       "connected_to": [
-        "primalist_grovekeeper_thorns"
+        "primalist_grovekeeper_seismic_wave"
       ],
       "_source": "CoA verbatim: 'Increases the damage of Seismic Crash by 30%.' Already a scalar in CoA, so it stays one. Also carries CoA's Tears of the Earthmother ('increases the amount of targets hit by Seismic Spike by 4'), which has no key - target counts are a property of the ability, not a talent bonus - and names an ability Frontier does not have."
     },
@@ -363,11 +353,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_infusion_of_neptulon"
+        "primalist_grovekeeper_earths_guidance"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -388,13 +378,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "primalist_sacred_grove"
       },
       "connected_to": [
-        "primalist_grovekeeper_ring_of_life"
+        "primalist_grovekeeper_resilient_roots"
       ],
       "_source": "CoA: 'Create a Sacred Grove for 16 sec, instantly healing all nearby party and raid members. While active, up to 12 allies in the grove receive 25% increased healing, and regain 3% of their missing health, Rage, and mana every 2 sec.' The ability itself is a party hot, which covers the healing; the increased-healing aura and the resource regeneration have no mechanism. Kept from the previous tree, where this unlock was confusingly named Ring of Life."
     },
@@ -406,11 +396,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_ring_of_life"
+        "primalist_grovekeeper_natures_blessing"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -445,11 +435,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_running_on_instinct"
+        "primalist_grovekeeper_crashing_out"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -482,11 +472,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_running_on_instinct"
+        "primalist_grovekeeper_crashing_out"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -512,14 +502,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "magic_damage_taken_pct": -0.02,
         "healing_done": 0.01
       },
       "connected_to": [
-        "primalist_grovekeeper_ancient_of_lore"
+        "primalist_grovekeeper_elemental_cascade"
       ],
       "_source": "CoA verbatim: 'Allies within 40 yds receive 6% increased healing. Does not stack with similar effects. In addition, your Magic damage taken is reduced by 10%.' The aura half has no mechanism, so the 6% applies to the Grovekeeper's own healing done and the description says 'your'. NEGATIVE reduces for magic_damage_taken_pct as a TALENT effect - the opposite sign to the same key inside a status effect, which Douse above uses positively to INCREASE damage taken. Both are correct; the key simply means different directions in the two places.",
       "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.03 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
@@ -532,11 +522,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_ancient_of_lore"
+        "primalist_grovekeeper_sacred_grove"
       ],
       "proc": {
         "trigger": "on_heal_cast",
@@ -564,11 +554,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "primalist_grovekeeper_earthmothers_warden"
+        "primalist_grovekeeper_infusion_of_neptulon"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -599,13 +589,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "low_mana_healing_pct": 0.02
       },
       "connected_to": [
-        "primalist_grovekeeper_earthmothers_warden"
+        "primalist_grovekeeper_ring_of_life"
       ],
       "_source": "Not a CoA node - kept from the previous tree at 2% -> 6% over 2 ranks instead of 4. low_mana_healing_pct is the 'desperate' half of a real conditional the engine reads off the caster's own mana against low_health_threshold_pct's 35% default, and it matters for a spec that spends mana healing while spending Rage fighting."
     },
@@ -617,7 +607,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "ability_primalist_seismic_crash_damage": 0.05,
@@ -625,7 +615,7 @@
         "ability_primalist_seismic_wave_damage": 0.05
       },
       "connected_to": [
-        "primalist_grovekeeper_aftershock"
+        "primalist_grovekeeper_vitality_surge"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of your Seismic abilities by -2 sec.' Expressed as a percentage because cooldowns are counted in turns here. POSITIVE is the reduction direction - authored negative this would make the spec's rotation SLOWER while its tooltip promised faster, which is the mistake eight talents in this project have already made and which the audit now flags. Written out per ability because there is no key for a named group."
     },
@@ -637,10 +627,12 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "primalist_grovekeeper_ancient_of_lore"
+      ],
       "proc": {
         "trigger": "on_damage_or_heal_cast",
         "chance": 100,
@@ -665,7 +657,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -683,7 +675,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "primalist_primal_pulse"
@@ -702,7 +694,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "primalist_earthmothers_binding"

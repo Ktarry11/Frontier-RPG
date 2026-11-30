@@ -26,9 +26,7 @@
       "effects": {
         "ranged_ap_from_agility_pct": 0.03
       },
-      "connected_to": [
-        "witch_hunter_boltslinger_bane_of_witches"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases your ranged attack power by 10% and the range of your ranged abilities by 5 yds.' Range means nothing in an engine with no positioning. There is no flat ranged_ap_pct key, so the 10% is expressed as the conversion this engine does support - ranged_ap is in STAT_CONVERSION_TARGETS and agility is the stat a crossbow spec stacks."
     },
     {
@@ -44,9 +42,7 @@
       "effects": {
         "haste": 3
       },
-      "connected_to": [
-        "witch_hunter_boltslinger_bane_of_witches"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your ranged haste by 8%.' There is no separate ranged haste pool here, and haste on a turn meter means acting more often rather than drawing faster."
     },
     {
@@ -65,9 +61,7 @@
         "hit_rating": 1,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "witch_hunter_boltslinger_one_shot"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim but for the resource: 'Reduces the Rage cost of Witchbane and Shadowblast by -10% and increases your chance to hit by 2%.' Rage -> Focus. POSITIVE is the reduction direction for _cost_pct, which is the opposite of how CoA writes it ('-10%') and the mistake eight talents in this project have already made.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -81,14 +75,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "crit_damage_physical": 0.1
       },
-      "connected_to": [
-        "witch_hunter_boltslinger_one_shot"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases your Physical ranged critical damage by 15%.' crit_damage_physical is a FRACTION, unlike the crit CHANCE keys beside it which are percents."
     },
     {
@@ -99,14 +91,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "attack_power_from_intellect_pct": 0.33
       },
-      "connected_to": [
-        "witch_hunter_boltslinger_kingdom_hearts"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 30 Passive. Increases your attack power by 100% of your Intellect.' A live conversion - attack_power is in STAT_CONVERSION_TARGETS, intellect in STAT_CONVERSION_SOURCES - and a genuinely odd one, which is the point: it is what makes a Witch Hunter want Intellect on a physical kit."
     },
     {
@@ -117,11 +107,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_strafing_shot"
+        "witch_hunter_boltslinger_mechanized_crossbows"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -152,13 +142,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_crit": 4.0
       },
       "connected_to": [
-        "witch_hunter_boltslinger_silver_bolts"
+        "witch_hunter_boltslinger_rapid_reload"
       ],
       "_source": "CoA verbatim. ability_*_crit is a PERCENT. Was 4.0 per rank over 3 ranks, which is 12 against CoA's 20."
     },
@@ -170,14 +160,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_witch_hunter_shadowblast_damage": 0.04,
         "ability_witch_hunter_witchbane_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_boltslinger_silver_bolts"
+        "witch_hunter_boltslinger_my_trusty_arbalest"
       ],
       "_source": "CoA verbatim, and already a scalar in CoA, so it stays one."
     },
@@ -189,11 +179,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_witching_bolt"
+        "witch_hunter_boltslinger_heartless"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -217,11 +207,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_witching_bolt"
+        "witch_hunter_boltslinger_arbalist"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -245,11 +235,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_arbalest_mastery"
+        "witch_hunter_boltslinger_bane_of_witches"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -278,14 +268,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_heartseeking_bolt_damage": 0.03,
         "ability_witch_hunter_damnation_damage": 0.03
       },
       "connected_to": [
-        "witch_hunter_boltslinger_relentless"
+        "witch_hunter_boltslinger_one_shot"
       ],
       "_source": "CoA: 'Damage dealt by Heartseeking Bolt and Damnation is increased by 15%, doubled against Undead or Demons or enemies affected by Shadow Trap.' The doubling is dropped: no effect key reads the target's creature type, and none reads whether it carries a specific debuff. CoA's base 15% kept rather than splitting the difference, since the condition is what the doubling was priced for."
     },
@@ -297,13 +287,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_tormentor_crit": 3.0
       },
       "connected_to": [
-        "witch_hunter_boltslinger_relentless"
+        "witch_hunter_boltslinger_crossbow_expert"
       ],
       "_source": "CoA: 'Level 50 Passive. Your Tormentor can now critically strike.' Whether a DoT's ticks can crit is an engine-wide rule rather than a per-character bonus, so there is nothing for a talent effect to set. Rebuilt as crit chance on the ability, which is the same intent - make Tormentor's damage swing - through a key that is live."
     },
@@ -315,13 +305,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_witch_hunter_damnation_crit": 3.0
       },
       "connected_to": [
-        "witch_hunter_boltslinger_resourceful_pursuit"
+        "witch_hunter_boltslinger_crossbow_expert"
       ],
       "_source": "CoA: 'Increases the critical strike chance of Damnation against Undead and Demons by 25%.' The creature-type condition has no key, so it is dropped and 25% is cut to 15% for applying always. Pairs deliberately with Neverending Pursuit at tier 1: more Damnation crits is more Focus back."
     },
@@ -333,14 +323,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "spell_damage": 0.02,
         "armor_penetration_pct": 3
       },
       "connected_to": [
-        "witch_hunter_boltslinger_resourceful_pursuit"
+        "witch_hunter_boltslinger_kingdom_hearts"
       ],
       "_source": "CoA verbatim: 'Increases your Magic damage dealt by 5% and your Armor penetration by 10%.' armor_penetration_pct takes percentage POINTS while spell_damage beside it is a fraction, which is exactly the kind of pairing that ships at 100x or 1/100th if taken on trust."
     },
@@ -352,11 +342,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_heavy_crossbows"
+        "witch_hunter_boltslinger_strafing_shot"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -387,13 +377,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_witchbane_damage": 0.04
       },
       "connected_to": [
-        "witch_hunter_boltslinger_heavy_crossbows"
+        "witch_hunter_boltslinger_silver_bolts"
       ],
       "_source": "CoA: 'Allows Witchbane to hit an additional nearby enemy.' No key adds a target to an ability - it is enemy_aoe or it is not, and witch_hunter_witchbane is a single-target dot - so this is repriced as damage rather than authored as an aoe_damage bonus that would apply to nothing. Was aoe_damage +6% per rank, which did precisely that: Witchbane is not enemy_aoe, so it scaled other abilities entirely."
     },
@@ -405,14 +395,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_tormentor_cost_pct": 0.07,
         "ability_witch_hunter_damnation_cost_pct": 0.07
       },
       "connected_to": [
-        "witch_hunter_boltslinger_bringing_the_law"
+        "witch_hunter_boltslinger_tormenting_the_tormented"
       ],
       "_source": "CoA verbatim but for the resource: 'Reduces the Rage cost of Tormentor and Damnation by -20%.' The previous tree used the FLAT _cost keys (3 Focus), which is a different and much smaller thing on a 100-point pool."
     },
@@ -424,13 +414,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {
         "ability_witch_hunter_shadowblast_crit": 2.0
       },
       "connected_to": [
-        "witch_hunter_boltslinger_evasive"
+        "witch_hunter_boltslinger_witching_bolt"
       ],
       "_source": "CoA verbatim. Shadowblast is the filler shot, so crit on it feeds Strafing Shot's splash at tier 2."
     },
@@ -442,11 +432,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_evasive"
+        "witch_hunter_boltslinger_enchanted_bolts"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -481,11 +471,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_hunter_boltslinger_contract_killing"
+        "witch_hunter_boltslinger_arbalest_mastery"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -516,13 +506,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "ability_witch_hunter_vault_cooldown": 0.34
       },
       "connected_to": [
-        "witch_hunter_boltslinger_contract_killing"
+        "witch_hunter_boltslinger_relentless"
       ],
       "_source": "CoA verbatim but for the resource: 'Your Daring Escape now resets the cooldown of Vault and generates 10 Rage.' Rage -> Focus. on_cast rather than on_damage_cast, because Daring Escape is a self buff and deals no damage - filtering a damage trigger to it would have been a proc that never fired, which is the quiet way this kind of node dies.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -535,14 +525,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "haste": 2,
         "dodge": 2
       },
       "connected_to": [
-        "witch_hunter_boltslinger_dead_and_gone"
+        "witch_hunter_boltslinger_resourceful_pursuit"
       ],
       "_source": "CoA: 'While Twilight Frenzy is active, your movement speed is now increased by 40%.' Movement speed does not exist and there is no 'while X is active' gate for an effect key, so nothing of this talent survives as written. Kept as the thing a spinning crossbowman should get - speed and evasion - rather than dropped, because the tier needs a plain pick among four procs."
     },
@@ -554,13 +544,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "dot_damage": 0.03
       },
       "connected_to": [
-        "witch_hunter_boltslinger_dead_and_gone"
+        "witch_hunter_boltslinger_bringing_the_law"
       ],
       "_source": "Not a CoA node by this name - it carries CoA's Rapid ('your Witchbane now deals its full damage over 1 second shorter period'), which is not buildable: Witchbane is a dot and its ticks are per-turn, so there is no sub-turn period to compress. Rebuilt as DoT damage, which is what compressing a DoT's duration actually buys you. Renamed rather than kept as 'Rapid' so the tooltip is not promising a timing change it cannot make."
     },
@@ -572,13 +562,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "witch_hunter_boltslinger_bounty_hunter"
+        "witch_hunter_boltslinger_evasive"
       ],
       "_source": "CoA: 'Increases damage dealt against enemies above 75% health and below 35% health by 15%.' Both windows are recipient-health conditions on DAMAGE, and the only recipient-health key in the engine is low_health_healing_pct, which is heal-side. So the condition is dropped and 15% cut to 10% for applying to everything - CoA's version misses the middle of a health bar entirely, which is most of a boss fight."
     },
@@ -590,13 +580,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_darkslayer_damage": 0.09
       },
       "connected_to": [
-        "witch_hunter_boltslinger_bounty_hunter"
+        "witch_hunter_boltslinger_escape_artist"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -618,14 +608,14 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "ability_witch_hunter_pavise_duration": 1,
         "ability_witch_hunter_pavise_cooldown_pct": 0.15
       },
       "connected_to": [
-        "witch_hunter_boltslinger_bounty_hunter"
+        "witch_hunter_boltslinger_crossbow_frenzy"
       ],
       "_source": "CoA: 'Your Bolt and Dash now affects an additional use of a Heartseeking Bolt. Your Pavise now lasts 2 additional sec and has a -30 sec reduced cooldown.' The Bolt and Dash half needs a charge counter, which does not exist. The Pavise half ports, with the cooldown as a percentage because cooldowns are counted in turns. Positive is the reduction direction."
     },
@@ -637,13 +627,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 1
       },
       "connected_to": [
-        "witch_hunter_boltslinger_bounty_hunter"
+        "witch_hunter_boltslinger_witchbane_mastery"
       ],
       "_source": "CoA: 'Increases critical strike chance of all party and raid members by 3%. Does not stack with similar effects. In addition, increases your critical strike chance by 3%.' The raid half has no mechanism - a talent effect applies to its own character - so the description says 'your' rather than promising the party a buff it will not get. crit_chance_physical is a PERCENT."
     },
@@ -655,10 +645,12 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {},
-      "connected_to": [],
+      "connected_to": [
+        "witch_hunter_boltslinger_dead_and_gone"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -689,7 +681,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_hunter_witching_shroud"
@@ -708,7 +700,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_hunter_heartseeking_bolt"
@@ -727,7 +719,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_rearmament"
@@ -746,7 +738,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_hunter_collect_bounty"
@@ -765,7 +757,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_hunter_grimshade_arbalest"

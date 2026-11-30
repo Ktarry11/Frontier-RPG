@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "healing_power_from_intellect_pct": 0.01
       },
-      "connected_to": [
-        "starcaller_moon_priest_astral_knowledge"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Moon Priest - Level 15 Passive. Healing spell power + hit rating from Intellect.'"
     },
     {
@@ -44,9 +42,7 @@
       "effects": {
         "healing_power_pct": 1
       },
-      "connected_to": [
-        "starcaller_moon_priest_teachings_of_elune"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_moon_priest_flow_of_waters",
@@ -56,14 +52,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "unlock_ability": "starcaller_flow_of_waters"
       },
-      "connected_to": [
-        "starcaller_moon_priest_moon_gazing"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Party/raid + self crit chance buff (no stacking with similar).'"
     },
     {
@@ -74,7 +68,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "intellect": 3
@@ -92,7 +86,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "ability_starcaller_hand_of_elune_healing": 0.02,
@@ -110,7 +104,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -143,7 +137,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_prayer_of_elune"
@@ -161,7 +155,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_aspect_of_the_goddess"
@@ -179,12 +173,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_priest_prayer_of_elune",
-        "starcaller_moon_priest_rapid_cycle"
+        "starcaller_moon_priest_prayer_of_elune"
       ],
       "_source": "CoA handoff doc: 'Healing applies stacking Moonwater to target.' Part of the interlocking stack system alongside Lunar Phase and Scattered Star.",
       "proc": {
@@ -213,14 +206,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "haste": 1.0
       },
       "connected_to": [
-        "starcaller_moon_priest_aspect_of_the_goddess",
-        "starcaller_moon_priest_rippling_moonwater"
+        "starcaller_moon_priest_aspect_of_the_goddess"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -244,7 +236,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -269,7 +261,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
@@ -305,7 +297,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_moonlit_slumber"
@@ -323,7 +315,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {
         "ability_starcaller_moonwell_splash_healing": 0.1
@@ -342,7 +334,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "starcaller_celestial_form"
@@ -361,14 +353,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_celestial_awakening"
       },
       "connected_to": [
-        "starcaller_moon_priest_prayer_of_elune",
-        "starcaller_moon_priest_aspect_of_the_goddess"
+        "starcaller_moon_priest_gentle_waters"
       ],
       "_source": "CoA handoff doc: 'Battle-rez with health + mana + boosted mana regen. Out of combat.'"
     },
@@ -380,14 +371,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_moonwater_blessing"
       },
       "connected_to": [
-        "starcaller_moon_priest_rippling_moonwater",
-        "starcaller_moon_priest_rapid_cycle"
+        "starcaller_moon_priest_celestial_awakening"
       ],
       "_source": "CoA handoff doc: 'Heal + boosts target's Armor + reduces their costs; scales with Lunar Phase stacks.'"
     },
@@ -399,14 +389,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_stellar_convergence"
       },
       "connected_to": [
-        "starcaller_moon_priest_moonlit_slumber",
-        "starcaller_moon_priest_cosmic_shift"
+        "starcaller_moon_priest_lunar_resplendence"
       ],
       "_source": "CoA handoff doc: 'Applies Eclipsing Arrows to party/raid.' Cross-spec synergy with Sentinel's Eclipsing Arrows mechanic."
     },
@@ -418,14 +407,13 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "low_health_healing_pct": 0.02
       },
       "connected_to": [
-        "starcaller_moon_priest_moon_priest_10",
-        "starcaller_moon_priest_cycle_of_the_moon"
+        "starcaller_moon_priest_flowing_grace"
       ]
     },
     {
@@ -436,14 +424,13 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "ability_starcaller_moonwell_splash_healing": 0.02
       },
       "connected_to": [
-        "starcaller_moon_priest_astral_knowledge",
-        "starcaller_moon_priest_teachings_of_elune"
+        "starcaller_moon_priest_moon_touch"
       ]
     },
     {
@@ -454,14 +441,13 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {
         "healing_spell_cost_pct": 0.01
       },
       "connected_to": [
-        "starcaller_moon_priest_prayer_of_elune",
-        "starcaller_moon_priest_aspect_of_the_goddess"
+        "starcaller_moon_priest_astral_knowledge"
       ]
     },
     {
@@ -472,14 +458,13 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_starcaller_prayer_of_elune_healing": 0.02
       },
       "connected_to": [
-        "starcaller_moon_priest_rippling_moonwater",
-        "starcaller_moon_priest_rapid_cycle"
+        "starcaller_moon_priest_blessed_starlight"
       ]
     },
     {
@@ -490,7 +475,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -508,7 +493,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_tide_lash"
@@ -527,7 +512,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_aegis_of_neptulon"
@@ -546,7 +531,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "starcaller_pond"

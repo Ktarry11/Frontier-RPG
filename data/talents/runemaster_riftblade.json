@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "spell_damage_from_agility_pct": 0.02
       },
-      "connected_to": [
-        "runemaster_riftblade_frost_spectre"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_tempo",
@@ -38,14 +36,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "ability_runemaster_runeblade_damage": 0.02
       },
-      "connected_to": [
-        "runemaster_riftblade_augurs_shield"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_swift_etching",
@@ -55,15 +51,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "haste": 1.0,
         "crit_chance_physical": 1.0
       },
-      "connected_to": [
-        "runemaster_riftblade_frost_blade"
-      ],
+      "connected_to": [],
       "_source": "CoA Riftblade tooltip: 'After Hurricane ends, your melee attack speed is increased by 15% and critical strike chance by 10% for 10 seconds.' The sidekick solo rotation names it directly - 'Keep Hurricane rolling for its multi-strike and the Swift Etching haste/crit window after it ends' - so this is Riftblade's node and Riftblade's trigger. The node previously carried only the flat stat half, which is why a copy of the Hurricane window had been authored in the Engravement tree, where Hurricane is unobtainable. The flat half is kept so the node is never dead before Hurricane is taken, and the window is the real mechanic on top. Hurricane runs a 6-turn cooldown, so a 2-turn window is roughly CoA's uptime.",
       "proc": {
         "trigger": "on_damage_cast",
@@ -93,14 +87,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "max_mana_pct": 0.02
       },
-      "connected_to": [
-        "runemaster_riftblade_fire_blade"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_frost_spectre",
@@ -110,7 +102,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {
         "ability_runemaster_smolder_crit": 2,
@@ -129,7 +121,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "runemaster_augurs_shield"
@@ -146,7 +138,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "runemaster_frost_blade"
@@ -163,7 +155,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "runemaster_fire_blade"
@@ -180,14 +172,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "runemaster_smolder"
       },
       "connected_to": [
-        "runemaster_riftblade_frost_spectre",
-        "runemaster_riftblade_fracture"
+        "runemaster_riftblade_frost_spectre"
       ],
       "_source": "CoA tooltip confirmed: Lvl 18, Riftblade(1), '140% Weapon Damage plus 37 Fire Damage.'"
     },
@@ -199,7 +190,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "runemaster_fracture"
@@ -217,14 +208,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_hoarfrost"
       },
       "connected_to": [
-        "runemaster_riftblade_smolder",
-        "runemaster_riftblade_echo_rune"
+        "runemaster_riftblade_smolder"
       ],
       "_source": "CoA tooltip confirmed: Lvl 24, Riftblade(1), '42 Frost Damage to up to 3 nearby enemies, plus an additional 42 every 3 sec for 21 sec. Enemies hit by the initial strike are frozen in place for 3 sec.'"
     },
@@ -236,7 +226,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_hurricane"
@@ -254,14 +244,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "ability_runemaster_augurs_shield_cooldown_pct": 0.2
       },
       "connected_to": [
-        "runemaster_riftblade_hoarfrost",
-        "runemaster_riftblade_genesis"
+        "runemaster_riftblade_hoarfrost"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -273,14 +262,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_genesis"
       },
       "connected_to": [
-        "runemaster_riftblade_hurricane",
-        "runemaster_riftblade_turbulence"
+        "runemaster_riftblade_hurricane"
       ]
     },
     {
@@ -291,14 +279,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": 4,
       "effects": {
         "ability_runemaster_hurricane_damage": 0.15
       },
       "connected_to": [
-        "runemaster_riftblade_genesis",
-        "runemaster_riftblade_primordial_fury"
+        "runemaster_riftblade_genesis"
       ],
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -310,7 +297,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "runemaster_primordial_fury"
@@ -332,8 +319,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_smolder",
-        "runemaster_riftblade_fracture"
+        "runemaster_riftblade_aspect_of_the_rune_knight"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -362,12 +348,11 @@
       "tier": 3,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_hoarfrost",
-        "runemaster_riftblade_hurricane"
+        "runemaster_riftblade_magebreaker"
       ],
       "_source": "CoA handoff doc: 'every third Runeblade restores resources + hits harder via Runic Omen/Surging Slash.' This spec's core resource-return identity.",
       "proc": {
@@ -392,12 +377,11 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_echo_rune",
-        "runemaster_riftblade_genesis"
+        "runemaster_riftblade_spellfire_runes"
       ],
       "_source": "CoA handoff doc: 'Smolder wraps you in wind: next 3 Runeblades strike an extra time (Nature damage, % of damage dealt).'",
       "proc": {
@@ -434,12 +418,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_hoarfrost",
-        "runemaster_riftblade_runic_omen"
+        "runemaster_riftblade_smolder"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -463,8 +446,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_runic_omen",
-        "runemaster_riftblade_turbulence"
+        "runemaster_riftblade_runic_omen"
       ],
       "_source": "CoA handoff doc confirmed: 'Every 3rd Runeblade transforms next Runeblade into Surging Slash.'",
       "proc": {
@@ -494,13 +476,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "max_mana_pct": 0.04
       },
       "connected_to": [
-        "runemaster_riftblade_augurs_shield"
+        "runemaster_riftblade_runecarve"
       ],
       "_source": "CoA handoff doc: 'Reduces damage taken; boosts max mana. One Aspect active.'",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -513,13 +495,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "crit_chance_physical": 2.0
       },
       "connected_to": [
-        "runemaster_riftblade_surging_slash"
+        "runemaster_riftblade_elder_magi_rune_unlock"
       ],
       "_source": "CoA handoff doc, Riftblade Strengths writeup: 'Turbulence's AoE zone pays for being surrounded' - Ley Power is the same shared mechanic seen in Engravement.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
@@ -532,13 +514,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {
         "arcane_fire_frost_nature_damage_pct": 0.03
       },
       "connected_to": [
-        "runemaster_riftblade_fracture"
+        "runemaster_riftblade_frost_spectre_bonus"
       ]
     },
     {
@@ -549,7 +531,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {
         "ability_runemaster_hoarfrost_damage": 0.1
@@ -568,12 +550,11 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 6,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
-        "runemaster_riftblade_ley_power",
-        "runemaster_riftblade_primordial_fury"
+        "runemaster_riftblade_ley_power"
       ],
       "_source": "CoA Riftblade tooltip, 23 TE - the tree's own top gate: 'Casting Smolder now reduces the cooldown of Primordial Fury by -10 sec and Zenith by -5 sec.' REPLACES Prismatic Knight, which has no counterpart anywhere in CoA's Runemaster data (class tree or any of the three spec trees) and contradicted the spec page's stated weakness that Riftblade has no passive mitigation. CoA's six 23-TE Riftblade nodes are Turbulence, Fracture, Genesis, Spellfire Runes, Waveforged and Elemental Inscription; the first four already sit lower in this tree and Waveforged keys off Runeshroud, which this engine does not model, so Elemental Inscription is the one real top-gate node that was both missing and expressible. The Zenith half is deliberately dropped: Zenith is granted only by the Engravement tree here, so naming it would rebuild the same cross-tree dead filter this pass removed. The Rune is the Frontier stand-in for the second cooldown it cut in CoA.",
       "proc": {
@@ -603,13 +584,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 6,
       "hex_y": -4,
       "effects": {
         "fire_frost_damage_pct": 0.05
       },
       "connected_to": [
-        "runemaster_riftblade_fire_blade"
+        "runemaster_riftblade_augurs_shield_passive"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -638,13 +619,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "runemaster_ice_rune"
       },
       "connected_to": [
-        "runemaster_riftblade_hurricane"
+        "runemaster_riftblade_elder_magi_rune"
       ],
       "_source": "Confirmed screenshot: Lvl 12, 'Requires Frozen Target. Unleash a frost rune at an enemy, stunning them for 4 sec. Affected enemies are considered Frozen.'"
     },
@@ -656,14 +637,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1.0
       },
-      "connected_to": [
-        "runemaster_riftblade_tempo"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Clears active Sigils. Doesn't break Runeshroud.' Utility reset tool.",
       "_refined": "14 Nov 2026 spellbook refine (tools/refine_class_kits.py)"
     },
@@ -675,14 +654,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_runic_power"
       },
       "connected_to": [
-        "runemaster_riftblade_echo_rune",
-        "runemaster_riftblade_genesis"
+        "runemaster_riftblade_runic_omen"
       ],
       "_source": "CoA handoff doc: 'Party/raid damage buff (no stacking with similar); crits boost target's crit-taken chance.'"
     },
@@ -694,14 +672,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "spell_power_from_intellect_pct": 0.03
       },
-      "connected_to": [
-        "runemaster_riftblade_swift_etching"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "runemaster_riftblade_rift_resonance",
@@ -711,7 +687,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -748,7 +724,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_prismatic_blade"
@@ -767,7 +743,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "runemaster_elder_magi_rune"

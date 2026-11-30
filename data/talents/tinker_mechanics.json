@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "all_damage": 0.01,
         "pet_damage": 0.01
       },
-      "connected_to": [
-        "tinker_mechanics_mechanical_synergy"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the damage dealt by you and your summons by 4%.' 2 ranks, kept as stated - one of the few CoA Mechanics talents that genuinely is a flat number."
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1,
         "pet_damage": 0.01
       },
-      "connected_to": [
-        "tinker_mechanics_junker"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Increases the critical strike and hit chance of you and your summons by 4%.' Pets have no crit key in this engine (pet_damage/pet_health/pet_armor only), so the pet half is expressed as damage; hit is dropped rather than faked."
     },
     {
@@ -59,14 +55,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "crit_chance_physical": 1
       },
-      "connected_to": [
-        "tinker_mechanics_combat_crafter"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_crit",
         "chance": 17,
@@ -87,12 +81,10 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "tinker_mechanics_sprocket_loaded"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 33,
@@ -123,16 +115,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_tinker_build_sentry_turret_cost_pct": 0.1,
         "ability_tinker_build_rusthound_cost_pct": 0.1,
         "ability_tinker_build_battle_turret_x13_cost_pct": 0.1
       },
-      "connected_to": [
-        "tinker_mechanics_mechanical_synergy"
-      ],
+      "connected_to": [],
       "_source": "CoA: 'Reduces the cast time of Build abilities by -50%.' There are no cast times in a turn-based engine, so the saving is repriced as mana - the resource a Build actually competes for here. POSITIVE is a reduction for _cost_pct in this engine; writing -0.30 (the intuitive sign) made Builds 30% MORE expensive, which audit_talents caught. Targets only Build abilities that exist: there is no tinker_build_scrapmaw despite the CoA talent naming one."
     },
     {
@@ -151,7 +141,7 @@
         "ability_tinker_mechsuit_combustion_damage": 0.05
       },
       "connected_to": [
-        "tinker_mechanics_arclight_adept"
+        "tinker_mechanics_fine_tuned"
       ],
       "_source": "CoA: 'Increases the damage of Sticky Bomb Explosion and Mechsuit abilities by 15%.'",
       "_tuning": [
@@ -170,7 +160,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_defensive_utility"
+        "tinker_mechanics_cogmaster"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -198,7 +188,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_engine_augmentation"
+        "tinker_mechanics_cogmaster"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -228,7 +218,7 @@
         "ability_tinker_mechsuit_combustion_crit_damage": 0.05
       },
       "connected_to": [
-        "tinker_mechanics_turbo_guns"
+        "tinker_mechanics_junker"
       ],
       "_source": "CoA: 'Increases the critical damage of your Mechsuit abilities by 15%.' The shipped version read '+4% Spanner Smash damage per rank', which is neither the right ability nor the right mechanic."
     },
@@ -246,7 +236,7 @@
         "armor_pct": 3
       },
       "connected_to": [
-        "tinker_mechanics_augmechtation"
+        "tinker_mechanics_slam_the_cogs"
       ],
       "_source": "CoA: 'Your Mechsuit will now increase your armor by an additional 50%.' Ideally gated on the Mechsuit being up; armor_pct has no conditional form, so it is granted flat and the 50% is left as CoA states it rather than being quietly halved to compensate.",
       "_classic_cap": "28 Nov 2026: armor_pct 17 per point capped to the classic maximum total 10 (tools/talent_classic_caps.py)"
@@ -259,13 +249,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "ability_tinker_mechsuit_combustion_damage": 0.03
       },
       "connected_to": [
-        "tinker_mechanics_overload"
+        "tinker_mechanics_makeshift_dynamite"
       ],
       "_source": "CoA: 'Reduces the cast time of your Mechsuit: Combustion by 0.25 sec and its damage is increased by 20%.' Cast time is meaningless here, so only the damage half ports. SPLIT from 1 rank of 20% into 2 ranks of 10% - the same ceiling, not a buff. The rebuilt tree held 29 points with only 28 below tier 6, against a gate of 30, so its capstone was unreachable at any level. See tools/qa_talent_tiers_reachable.py. MOVED TO TIER 2 (Kyle, 24 Nov 2026: \"We need to move around mech suit ability for tinkerer. Currently Tier 3 which is late. Lets do Tier 2.\"): it swapped places with Turbo Guns, which took its tier 3 spot. The suit's first rank came down from level 24 to 18, the level Makeshift Dynamite (the only source of the Scrap it costs, also tier 2) arrives.",
       "_tuning": [
@@ -280,14 +270,14 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "ability_tinker_mechsuit_combustion_crit_damage": 0.05,
         "ability_tinker_mechsuit_combustion_damage": 0.02
       },
       "connected_to": [
-        "tinker_mechanics_overload"
+        "tinker_mechanics_sprocket_loaded"
       ],
       "_source": "CoA: 'Your Mechsuit: Combustion now has 10% increased critical strike chance and 15% increased critical damage.' There is no per-ability crit CHANCE key in this engine - only per-ability crit damage - so the chance half is repriced as flat damage rather than written as a key nothing reads."
     },
@@ -299,11 +289,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_flame_jets"
+        "tinker_mechanics_mechanical_synergy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -325,13 +315,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "tinker_mechanics_augmechtation"
+        "tinker_mechanics_defensive_utility"
       ],
       "_source": "CoA: 'While Piercing Augmentation or Aether Augmentation is active, your ranged haste is increased by 10%.' Haste here makes you act more often on the turn meter rather than cast faster, which is the correct translation of the intent."
     },
@@ -343,13 +333,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "ability_tinker_sticky_bomb_cooldown_pct": 0.12
       },
       "connected_to": [
-        "tinker_mechanics_arclight_core"
+        "tinker_mechanics_augmentor"
       ],
       "_source": "CoA: 'Increases the detonation speed of Sticky Bomb by -1 sec and reduces its cooldown by -2 sec.' Detonation delay does not exist here; the cooldown cut is expressed as a percentage because this engine counts cooldowns in turns, not seconds. Positive is a reduction here, same trap as Master Builder."
     },
@@ -365,7 +355,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_overload"
+        "tinker_mechanics_flak_guns"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -400,7 +390,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_turbo_upgrade"
+        "tinker_mechanics_flak_guns"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -429,11 +419,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_junkyard_loiter"
+        "tinker_mechanics_bombs_bombs"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -456,13 +446,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "tinker_mechanics_haywired_state"
+        "tinker_mechanics_bombs_bombs"
       ],
       "_source": "CoA: 'Your Mechsuit now increases your damage by an additional 10% while active.' Same conditional gap as Defensive Utility - granted flat, stated honestly."
     },
@@ -474,13 +464,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "pet_health": 0.01
       },
       "connected_to": [
-        "tinker_mechanics_junkyard_loiter"
+        "tinker_mechanics_flame_jets"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -498,11 +488,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_turbo_upgrade"
+        "tinker_mechanics_nano_repair_tech"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -524,11 +514,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "tinker_mechanics_turbo_upgrade"
+        "tinker_mechanics_augmechtation"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -560,14 +550,16 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "ability_tinker_mechsuit_laser_beam_damage": 0.4,
         "ability_tinker_mechsuit_combustion_damage": 0.4,
         "ability_tinker_mechsuit_form_duration": 1.0
       },
-      "connected_to": [],
+      "connected_to": [
+        "tinker_mechanics_junkyard_loiter"
+      ],
       "_source": "CoA: 'Level 40 Passive. Increases the effectiveness of your Mechsuit by 100%.' CoA does not say what 'effectiveness' covers; read here as the two Mechsuit abilities' damage and the form's own duration, which is the reading that makes it a capstone rather than a stat stick.",
       "_tuning": [
         "15 Nov 2026, class pass (Kyle: 'edit some of them hand by hand but DONT lose the cool CoA identity'): 54% -> 40%: Mechsuit Combustion took +87% from this tree, now +70% (Laser Beam +55%). The description's '54% duration' was +1 turn in the data"
@@ -581,13 +573,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "tinker_makeshift_dynamite"
       },
       "connected_to": [
-        "tinker_mechanics_bombs_bombs"
+        "tinker_mechanics_build_shield_beacon_unlock"
       ],
       "_source": "Same tier as before the rebuild."
     },
@@ -599,13 +591,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "tinker_mechsuit_form"
       },
       "connected_to": [
-        "tinker_mechanics_mechsuit_laser_beam"
+        "tinker_mechanics_arclight_adept"
       ],
       "_source": "The gateway for the whole mechsuit kit: the two abilities below require the form, and several nodes in this tree carry require_mechsuit. Same tier as before the rebuild. MOVED TO TIER 2 (Kyle, 24 Nov 2026: \"We need to move around mech suit ability for tinkerer. Currently Tier 3 which is late. Lets do Tier 2.\"): it swapped places with Turbo Guns, which took its tier 3 spot. The suit's first rank came down from level 24 to 18, the level Makeshift Dynamite (the only source of the Scrap it costs, also tier 2) arrives."
     },
@@ -617,13 +609,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "tinker_mechsuit_laser_beam"
       },
       "connected_to": [
-        "tinker_mechanics_mechsuit_combustion"
+        "tinker_mechanics_arclight_core"
       ],
       "_source": "Requires the Mechsuit form, so it hangs off Build: Mechsuit rather than sitting loose in the tree."
     },
@@ -635,12 +627,14 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "tinker_mechsuit_combustion"
       },
-      "connected_to": [],
+      "connected_to": [
+        "tinker_mechanics_curb_stomp"
+      ],
       "_source": "The suit's area attack and the deepest of the three, so it is the last of the kit you can reach. Was tier 4."
     },
     {
@@ -651,7 +645,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "tinker_curb_stomp"

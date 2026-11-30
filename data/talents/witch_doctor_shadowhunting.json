@@ -28,9 +28,7 @@
         "ranged_ap_from_agility_pct": 0.08,
         "spell_power_from_agility_pct": 0.08
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_loas_strength"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Level 40 Passive. Increases your ranged attack power by 100% of your Intellect and your ranged attack power and spell power by 25% of your Agility.' PORTS WHOLE - all three conversions are legal: ranged_ap and spell_power are both in STAT_CONVERSION_TARGETS, intellect and agility both in STAT_CONVERSION_SOURCES. This is what makes the spec coherent - a bow user who gears Intellect. All FRACTIONS."
     },
     {
@@ -47,9 +45,7 @@
         "agility_pct": 2,
         "all_damage": 0.01
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_village_wisdom"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Agility and your Nature and Shadow damage dealt by 3%.' Doubled for the two ranks and authored as the full-investment ceiling. THERE IS NO PER-SCHOOL DAMAGE KEY - nature_damage, shadow_damage and magic_damage are read by nothing, and ranged_damage is an ability effect type, not a bonus - so it lands on all_damage. That is broader than CoA's, which is noted rather than hidden; this spec deals almost nothing outside those two schools anyway. agility_pct takes percentage POINTS, all_damage a FRACTION."
     },
     {
@@ -67,9 +63,7 @@
         "ability_witch_doctor_reclamation_damage": 0.03,
         "spell_hit_rating": 1
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_improved_malefic_arrow"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim. Both halves live and Reclamation is a real Frontier ability - the spec's Spirit-collecting shot. hit_rating is a PERCENT; note it works as a flat stat here even though it is NOT a valid conversion target, which is what killed the spell-hit half of Voodoo Power on the DPS tree.",
       "_tuning": [
         "15 Nov 2026 (Kyle: 'We need to have spell hit, physical hit'): counts for spell hit too - this tree swings and casts (its spec deals both)"
@@ -84,14 +78,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_witch_doctor_malefic_arrow_cooldown_pct": 0.07
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_shadow_enchantments"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Reduces the cooldown of Malefic Arrow by -2 sec.' Expressed as a percentage because a flat second is below a turn; 20% is the two ranks' worth against the ability's own cooldown. POSITIVE reduces, so CoA's minus sign is dropped - authoring -0.20 would have LENGTHENED the cooldown."
     },
     {
@@ -102,7 +94,7 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "ability_witch_doctor_shrinking_jinx_duration": 1,
@@ -110,9 +102,7 @@
         "ability_witch_doctor_malignant_jinx_duration": 1,
         "ability_witch_doctor_hex_of_malice_damage": 0.27
       },
-      "connected_to": [
-        "witch_doctor_shadowhunting_hex_of_death"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the duration and effectiveness of your Jinxes by 25%.' All three Jinxes written out because no key names a group. 'Effectiveness' has no key for a Jinx - they are control, not damage - so the 25% over two ranks is paid on Hex of Malice, the curse this spec actually scales. The small integer durations keep this node out of the rank policy's reach."
     },
     {
@@ -123,13 +113,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_malefic_arrow_damage": 0.05
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_spirit_hunting"
+        "witch_doctor_shadowhunting_senjins_apprentice"
       ],
       "_source": "CoA verbatim: 'Increases the damage dealt by Malefic Arrow by 5% for each active Spirit on you.' NOTHING READS ANOTHER EFFECT'S STACK COUNT - the same wall as Voodoo's Loa Spirits and Soul Marionette, Geomancy's Earthshaping and Bloodmage's Thirst. Five Spirits at 5% is 25%, granted flat, which loses the build-up but lands on the same ceiling a Spirit-capped Witch Doctor would have had."
     },
@@ -141,11 +131,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_spirit_hunting"
+        "witch_doctor_shadowhunting_loas_strength"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -170,13 +160,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_witch_doctor_spirit_glaive_damage": 0.04
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_eye_of_kimbul"
+        "witch_doctor_shadowhunting_village_wisdom"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$42' - the Builder payload never expands it, so there is no verbatim text to port and this is NOT a faithful copy. Named for Spirit Glaive and built as its damage, which is what every other Glaive talent in the tree does. Flagged so a later pass can correct it if the real text surfaces. Same situation as Brewing's Mixologist ('$40') and Spirit Volley ('$44') below."
     },
@@ -188,11 +178,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_eye_of_kimbul"
+        "witch_doctor_shadowhunting_improved_malefic_arrow"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -221,11 +211,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_darkspear_traditionalist"
+        "witch_doctor_shadowhunting_shadow_enchantments"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -256,11 +246,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_godslayer"
+        "witch_doctor_shadowhunting_soul_feeder"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -292,13 +282,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "haste": 3
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_dambalas_lethality"
+        "witch_doctor_shadowhunting_spiritual_devotee"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -330,11 +320,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_bwonsamdis_edge"
+        "witch_doctor_shadowhunting_umbral_glaive"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -362,13 +352,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "ability_witch_doctor_shadowflare_damage": 0.09
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_bwonsamdis_edge"
+        "witch_doctor_shadowhunting_serpents_guile"
       ],
       "_source": "CoA verbatim: 'After using Spirit Eclipse, the damage of your next Shadowflare within 15 seconds is increased by 50%.' No payload discounts or empowers a later specific cast, and nothing reads whether a buff is up, so the condition is dropped and CoA's 50% is permanent. Stronger than CoA's, stated rather than hidden."
     },
@@ -380,11 +370,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_the_true_spirit"
+        "witch_doctor_shadowhunting_spirit_hunting"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -409,13 +399,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "ability_witch_doctor_spirit_eclipse_damage": 0.07
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_the_true_spirit"
+        "witch_doctor_shadowhunting_darkspear_traditionalist"
       ],
       "_source": "CoA verbatim: 'Your Spirit Eclipse now deals 40% increased damage when it explodes on impact.' The on-impact explosion is not a separable component here - Spirit Eclipse is one enemy_aoe ability - so the 40% applies to the whole thing."
     },
@@ -427,14 +417,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_witch_doctor_spirit_glaive_damage": 0.05,
         "ability_witch_doctor_spirit_eclipse_damage": 0.05
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_residual_energy"
+        "witch_doctor_shadowhunting_eye_of_kimbul"
       ],
       "_source": "CoA verbatim: 'Summoning a Serpent Ward or Spirit now increases the damage of your next Spirit Glaive or Spirit Eclipse by 6% for 10 sec, stacking 5 times.' Two walls at once: no trigger fires on a summon, and nothing empowers a 'next' specific cast. Five stacks of 6% is 30%, granted flat to both spenders - the same ceiling, without the ramp."
     },
@@ -446,11 +436,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_berserking"
+        "witch_doctor_shadowhunting_dambalas_lethality"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -475,14 +465,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "spell_damage": 0.03,
         "ability_witch_doctor_spirit_glaive_cooldown_pct": 0.07
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_a_price_to_pay"
+        "witch_doctor_shadowhunting_godslayer"
       ],
       "_source": "CoA verbatim: 'At the end of Shadow Avatar's duration you become a Lesser Shadow Avatar. Increases magic damage dealt by 10% and reduces the cooldown of Spirit Glaive by 20% every 1 sec. Lasts for 8 seconds.' Three walls: no on-expiry trigger, no periodic trigger for the per-second drain, and no magic_damage key - spell_damage is the live equivalent. Both halves granted permanently at CoA's own numbers, read once rather than once a second. POSITIVE on a _cooldown_pct reduces."
     },
@@ -494,11 +484,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_a_price_to_pay"
+        "witch_doctor_shadowhunting_bwonsamdis_edge"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -530,14 +520,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "attack_power_pct": 2,
         "spirit_pct": 3
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_voodoo_hunger"
+        "witch_doctor_shadowhunting_the_true_spirit"
       ],
       "_source": "CoA verbatim: 'Increases the attack power of party and raid members by 5%. Does not stack with similar effects. In addition, health and mana restoration provided by your Spirits now occurs -50% more often.' The aura has no mechanism, so the 5% lands on the Witch Doctor. The Spirit regeneration half cannot be made more frequent - the regeneration itself is not built (no per-turn key), so 'more often' has nothing to act on - and is paid as Spirit instead, which every Witch Doctor spec scales. Both keys take percentage POINTS."
     },
@@ -549,11 +539,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_voodoo_hunger"
+        "witch_doctor_shadowhunting_the_true_spirit"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -574,11 +564,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_bwonsamdis_gift"
+        "witch_doctor_shadowhunting_residual_energy"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -616,7 +606,7 @@
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "witch_doctor_shadowhunting_bwonsamdis_gift"
+        "witch_doctor_shadowhunting_strength_of_da_loa"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -648,14 +638,14 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": 4,
       "effects": {
         "ability_witch_doctor_call_of_sseratus_damage": 0.07,
         "dot_damage": 0.05
       },
       "connected_to": [
-        "witch_doctor_shadowhunting_bwonsamdis_gift"
+        "witch_doctor_shadowhunting_doctor_rage_of_bethekk_unlock"
       ],
       "_source": "CoA verbatim: 'Increases the cooldown of Call of Sseratus by 5 sec, but increases the amount of Serpent Wards summoned by it by 2.' Two more Wards cannot be bought: no key changes how many targets or summons an ability has, and the Witch Doctor has no pets regardless (see Voodoo Fire). Without the upside the downside should not be charged either, so the longer cooldown is dropped too. Rerouted to the damage of the same ability plus the spec's dots, which is what two more pulsing Wards would have delivered. CoA's trade-off is lost, stated rather than hidden."
     },
@@ -667,13 +657,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "haste": 15.0,
         "ability_witch_doctor_reclamation_damage": 0.32
       },
-      "connected_to": [],
+      "connected_to": [
+        "witch_doctor_shadowhunting_voodoo_hunger"
+      ],
       "proc": {
         "trigger": "on_damage_cast",
         "chance": 100,
@@ -699,7 +691,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "witch_doctor_spirit_glaive"
@@ -718,7 +710,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "witch_doctor_spirit_eclipse"
@@ -737,7 +729,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_rage_of_bethekk"
@@ -756,7 +748,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "witch_doctor_hexing_strike"
@@ -775,7 +767,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 7,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "witch_doctor_strike_a_deal"

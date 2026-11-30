@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -5,
+      "hex_x": -6,
       "hex_y": -6,
       "effects": {
         "intellect_pct": 2,
         "crit_chance_spell": 2
       },
-      "connected_to": [
-        "pyromancer_draconic_timed_attacks"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your Intellect and critical strike chance by 3%.' Doubled for the two ranks and authored as the full-investment ceiling. Both keys happen to take the same unit here - intellect_pct is percentage POINTS and crit_chance_spell is a PERCENT - which is not true of most pairs in this project."
     },
     {
@@ -40,14 +38,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "haste": 3
       },
-      "connected_to": [
-        "pyromancer_draconic_alexstraszas_gift"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases your spell haste by 4%.' Doubled for the two ranks. PERCENT."
     },
     {
@@ -58,16 +54,14 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": -6,
       "effects": {
         "ability_pyromancer_explode_damage": 0.03,
         "ability_pyromancer_flames_of_neltharion_damage": 0.03,
         "ability_pyromancer_lava_shard_damage": 0.03
       },
-      "connected_to": [
-        "pyromancer_draconic_searing_flames"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage and healing of your Ember spenders by 15%.' Embers do not exist (see the Incineration builder - Pyromancer's resource is MANA with no secondary), so 'Ember spenders' is read as the three big direct nukes Frontier has. The healing half is dropped: none of those three heal, so ability_*_healing on them would be dead data."
     },
     {
@@ -78,14 +72,12 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {
         "ability_pyromancer_lava_shard_damage": 0.05
       },
-      "connected_to": [
-        "pyromancer_draconic_agonizing_burns"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the spell bonus scaling of Lava Shard by 30%.' There is no key for how much an ability scales with spell power - the coefficients live on the ability - so it is expressed as damage."
     },
     {
@@ -96,14 +88,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 6,
       "hex_y": -6,
       "effects": {
         "ability_pyromancer_blaze_duration": 1
       },
-      "connected_to": [
-        "pyromancer_draconic_aspect_of_time"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the duration of Blaze by 20% and allows it to benefit from your spell haste.' The second half is a non-issue: haste already applies to everything here, so there is nothing to switch on - the same shape as Venomancer Vizier's 'can no longer miss'. 20% of Blaze's duration rounds to a turn. The small integer keeps this node out of the rank policy's reach."
     },
     {
@@ -114,11 +104,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_aspects_blessing"
+        "pyromancer_draconic_critical_pressure"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -140,14 +130,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_echo_of_nozdormu_crit": 5.0,
         "ability_pyromancer_flames_of_neltharion_crit": 5.0
       },
       "connected_to": [
-        "pyromancer_draconic_cinderstorm"
+        "pyromancer_draconic_timed_attacks"
       ],
       "_source": "CoA verbatim: 'Your next Echo of Nozdormu or Flames of Neltharion is guaranteed to critically strike and triggers Aspect of Time, casting an additional time for 30% of the damage dealt. Lasts 15 sec.' A GUARANTEED CRIT HAS NO KEY - crit at 100 would be a permanent stat, not a one-shot - and nothing empowers a named next cast. Frontier HAS Aspect's Blessing as an ability, so this is not its unlock; the talent is built as flat crit on exactly CoA's two abilities, priced at 25% rather than 100% because it applies always. CoA's Flames of Fate node, which trades Aspect's Blessing cooldown for extra casts, needs the same charge counter and is not built."
     },
@@ -159,14 +149,14 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_firefall_crit": 2.0,
         "threat_generation_pct": -0.08
       },
       "connected_to": [
-        "pyromancer_draconic_overwhelming_flames"
+        "pyromancer_draconic_timed_attacks"
       ],
       "_source": "CoA verbatim: 'Reduces all threat generated by Firefall by -25% and increases its critical strike chance by 10%.' Both halves live, though the threat reduction cannot be scoped to one ability - threat_generation_pct is a character-wide FRACTION where NEGATIVE reduces - so it applies to everything. Broader than CoA's, stated rather than hidden."
     },
@@ -182,7 +172,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_mad_aspects_scepter"
+        "pyromancer_draconic_searing_flames"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -211,7 +201,7 @@
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_mad_aspects_scepter"
+        "pyromancer_draconic_searing_flames"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -232,13 +222,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": -2,
       "effects": {
         "ability_pyromancer_destroyers_maw_damage": 0.07
       },
       "connected_to": [
-        "pyromancer_draconic_flames_of_the_aspects"
+        "pyromancer_draconic_aspect_of_time"
       ],
       "_source": "CoA over 2 ranks: 'Increases the damage of Destroyer's Maw by 20%.' Doubled for the two ranks. Destroyer's Maw exists in Frontier; CoA's version deals damage 'that cannot be resisted', which has no key - resistance is applied in take_damage with no per-ability bypass - so that rider is dropped."
     },
@@ -254,7 +244,7 @@
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_lifebringers_blessing"
+        "pyromancer_draconic_cinderstorm"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -285,11 +275,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_draconic_tempest"
+        "pyromancer_draconic_overwhelming_flames"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -313,11 +303,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 6,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_flames_of_execution"
+        "pyromancer_draconic_dragons_wrath_unlock"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -348,13 +338,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -6,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_blaze_damage": 0.05
       },
       "connected_to": [
-        "pyromancer_draconic_perpetual_burning"
+        "pyromancer_draconic_mad_aspects_scepter"
       ],
       "_source": "CoA verbatim: 'Damage dealt by Blaze is increased by 25% on enemies below 35% of their maximum health.' NO EFFECT KEY READS A TARGET'S HEALTH PERCENTAGE - high_health_damage_threshold_pct is dead, and the working low_health pair on Venomancer Fortitude is about the CARRIER's own health, not a target's - so the condition is dropped and CoA's 25% applies always."
     },
@@ -366,14 +356,14 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -4,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_blaze_duration": 1,
         "dot_damage": 0.15
       },
       "connected_to": [
-        "pyromancer_draconic_molten_fury"
+        "pyromancer_draconic_mad_aspects_scepter"
       ],
       "_source": "CoA verbatim: 'The duration of Blaze is now increased by 1 sec for each Ember you have when you cast it.' Embers do not exist and nothing reads a live resource amount, so the per-Ember scaling cannot be built. Granted as a flat turn, stacking with Agonizing Burns at tier 0, plus dot damage to carry the node. Small integer, so outside the rank policy."
     },
@@ -385,14 +375,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_eruption_potency": 0.05,
         "ability_pyromancer_eruption_cooldown_pct": 0.13
       },
       "connected_to": [
-        "pyromancer_draconic_expediting_power"
+        "pyromancer_draconic_flames_of_the_aspects"
       ],
       "_source": "CoA verbatim: 'Increases the damage and healing provided by Eruption by 15%, but reduces its duration by 50%.' The 15% ports. The duration downside is NOT built - no key reduces an ability's duration, only increases it - so this node is strictly stronger than CoA's, stated rather than hidden. CoA's Blackrock Mountaineer ('reduces the cooldown of Eruption by -30 sec') is folded in as the 40%, since two nodes for one ability's cooldown would be padding."
     },
@@ -408,7 +398,7 @@
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_echo_of_nozdormu"
+        "pyromancer_draconic_lifebringers_blessing"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -434,13 +424,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_echo_of_nozdormu"
       },
       "connected_to": [
-        "pyromancer_draconic_draconic_invocation"
+        "pyromancer_draconic_flames_of_execution"
       ],
       "_source": "CoA verbatim: 'Transforms your Explode into Echo of Nozdormu. Obliterate an enemy, dealing Chromatic Damage and reducing all spell and ability cooldowns by 5%.' LOAD-BEARING UNLOCK: pyromancer_echo_of_nozdormu carries requires_talent, so without this node it is unobtainable forever - and five other nodes in this tree name it. Nothing transforms one ability into another, so it is granted alongside Explode rather than replacing it. Kept at tier 4 exactly where the shipped tree had it, preserving Pyromancer's 4/5/6 pattern."
     },
@@ -452,14 +442,14 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {
         "all_damage": 0.01,
         "unlock_ability": "pyromancer_draconic_invocation"
       },
       "connected_to": [
-        "pyromancer_draconic_fire_and_brimstone"
+        "pyromancer_draconic_perpetual_burning"
       ],
       "_source": "CoA verbatim: 'Invoke all of the Dragon Aspects, instantly generating 5 Embers.' EMBERS DO NOT EXIST - there is no secondary resource to generate - so the entire ability is inert as a concept here. Frontier HAS Draconic Invocation as an ability and it is NOT gated, so this node cannot be its unlock either. Rebuilt as flat damage, which is what five Embers would have been spent on. NOT a faithful copy and flagged as such."
     },
@@ -471,11 +461,11 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_ascender"
+        "pyromancer_draconic_molten_fury"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -508,13 +498,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "ability_pyromancer_dragon_leap_cooldown_pct": 0.1
       },
       "connected_to": [
-        "pyromancer_draconic_inner_flame"
+        "pyromancer_draconic_molten_fury"
       ],
       "_source": "CoA verbatim: 'Reduces the cooldown of Dragon Leap by -5 sec.' Expressed as a percentage against the ability's own cooldown. POSITIVE reduces, so CoA's minus sign is dropped."
     },
@@ -526,13 +516,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -6,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "pyromancer_inner_flame"
       },
       "connected_to": [
-        "pyromancer_draconic_earthwarder"
+        "pyromancer_draconic_echo_of_nozdormu"
       ],
       "_source": "LOAD-BEARING UNLOCK: pyromancer_inner_flame carries requires_talent, so without this node it is unobtainable forever. It is also target_type 'party', so it genuinely reaches every living ally - one of only six party-targeted Pyromancer abilities. Kept at tier 5 where the shipped tree had it."
     },
@@ -544,11 +534,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "pyromancer_draconic_draconic_aspect"
+        "pyromancer_draconic_ascender"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -567,13 +557,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 6,
       "hex_y": 4,
       "effects": {
         "spell_damage": 0.03
       },
       "connected_to": [
-        "pyromancer_draconic_death_from_above"
+        "pyromancer_draconic_burning_brand_unlock"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$8e' - the Builder payload never expands it - so there is no verbatim text and this is NOT a faithful copy. Frontier HAS Draconic Aspect as an ability and it is not gated, so this cannot be its unlock. Named from CoA's own title and built as flat spell damage. Flagged so a later pass can correct it, the same situation as Incineration's Magmatic ('$8a').",
       "_classic_cap": "28 Nov 2026: spell_damage 0.05 per point capped to the classic maximum total 0.1 (tools/talent_classic_caps.py)"
@@ -593,7 +583,9 @@
         "ability_pyromancer_echo_of_nozdormu_damage": 0.19,
         "ability_pyromancer_flames_of_neltharion_damage": 0.19
       },
-      "connected_to": [],
+      "connected_to": [
+        "pyromancer_draconic_earthwarder"
+      ],
       "_source": "LOAD-BEARING UNLOCK: pyromancer_death_from_above carries requires_talent, so without this node it is unobtainable forever. Kept at tier 6, completing Pyromancer's 4/5/6 gated-ability pattern across all three trees. The damage on the two Aspect nukes is added because a capstone that only grants an ability is thin, and it pays off Aspect of Time at tier 1 - the bigger the nuke, the bigger its echo, since bonus_pct is a share of the hit. Same shape as Incineration's Pyroclasm capstone."
     },
     {
@@ -604,7 +596,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "crit_damage_spell": 0.2
@@ -660,7 +652,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_dragonfire"
@@ -679,7 +671,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 8,
+      "hex_x": 6,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_burning_brand"

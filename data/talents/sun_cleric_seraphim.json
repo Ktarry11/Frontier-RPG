@@ -21,15 +21,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -6,
       "effects": {
         "armor_from_str_int_pct": 0.02,
         "stamina_pct": 2.0
       },
-      "connected_to": [
-        "sun_cleric_seraphim_seraphim_20"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Level 20 Passive. Armor from Strength+Intellect; boosts total Stamina.'"
     },
     {
@@ -40,15 +38,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -6,
       "effects": {
         "armor_from_spirit_pct": 0.02,
         "magic_damage_taken_pct": -0.01
       },
-      "connected_to": [
-        "sun_cleric_seraphim_gavel_of_light"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Armor contribution from Spirit; boosts block value; reduces Magic damage taken.'",
       "_classic_cap": "28 Nov 2026: magic_damage_taken_pct -0.02 per point capped to the classic maximum total 0.06 (tools/talent_classic_caps.py)"
     },
@@ -60,14 +56,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "spell_power_from_strength_pct": 0.03
       },
-      "connected_to": [
-        "sun_cleric_seraphim_justicars_wrath"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'Level 30 Passive. Spell power from Strength.'"
     },
     {
@@ -78,14 +72,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "sun_cleric_gavel_of_light"
       },
       "connected_to": [
-        "sun_cleric_seraphim_battle_priest",
-        "sun_cleric_seraphim_bulwark_of_the_sun"
+        "sun_cleric_seraphim_battle_priest"
       ],
       "_source": "Confirmed screenshot: 'Smash an enemy for 100% Weapon Damage plus 12 and heal yourself equal to 50% of the damage dealt. Shares a cooldown with other Gavels.' Seraphim's real self-sustain generator."
     },
@@ -97,15 +90,14 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {
         "block_value_pct": 0.04,
         "block": 3.0
       },
       "connected_to": [
-        "sun_cleric_seraphim_gavel_of_light",
-        "sun_cleric_seraphim_seraphic_bulwark"
+        "sun_cleric_seraphim_gavel_of_light"
       ],
       "_source": "CoA handoff doc: 'Boosts block value; teaches Sun Shield.'"
     },
@@ -117,14 +109,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "sun_cleric_seraphic_bulwark"
       },
       "connected_to": [
-        "sun_cleric_seraphim_bulwark_of_the_sun",
-        "sun_cleric_seraphim_clarity_of_the_heavens"
+        "sun_cleric_seraphim_bulwark_of_the_sun"
       ],
       "_source": "CoA handoff doc confirmed: '2 charges, 25-sec recharge. Boosts block value for a number of blocks or duration.' Seraphim's real burst-mitigation cooldown."
     },
@@ -136,7 +127,7 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "block_value_from_intellect_pct": 0.03
@@ -154,7 +145,7 @@
       "tier": 5,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "spell_damage_taken_pct": -0.01
@@ -172,7 +163,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -5,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_scroll_of_hope"
@@ -190,14 +181,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "sun_cleric_justicars_wrath"
       },
       "connected_to": [
-        "sun_cleric_seraphim_holy_strength",
-        "sun_cleric_seraphim_adjudicator"
+        "sun_cleric_seraphim_holy_strength"
       ],
       "_source": "CoA handoff doc confirmed: 'High-threat Holy damage + boosts target's spell damage taken.' Seraphim's core threat generator."
     },
@@ -209,12 +199,11 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_seraphim_justicars_wrath",
-        "sun_cleric_seraphim_angelic_presence"
+        "sun_cleric_seraphim_justicars_wrath"
       ],
       "_source": "CoA handoff doc confirmed: 'Justicar's Wrath deals bonus damage to target+nearby, heals you (10% of damage dealt).' Seraphim's real self-sustain engine.",
       "proc": {
@@ -237,12 +226,11 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "sun_cleric_seraphim_adjudicator",
-        "sun_cleric_seraphim_the_chosen"
+        "sun_cleric_seraphim_adjudicator"
       ],
       "_source": "CoA tooltip confirmed: 'Level 10 Passive. Avoiding an attack chance to grant a buff.'",
       "proc": {
@@ -271,12 +259,11 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_seraphim_angelic_presence",
-        "sun_cleric_seraphim_bastion_of_hope"
+        "sun_cleric_seraphim_angelic_presence"
       ],
       "_source": "CoA handoff doc confirmed: 'Illumination shields you (% of amount healed).' Real Discipline-Atonement-flavored self-shield off self-healing.",
       "proc": {
@@ -302,7 +289,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -339,7 +326,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": 5,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_hammer_of_kings"
@@ -357,15 +344,14 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {
         "ability_sun_cleric_gavel_of_light_cooldown_pct": 0.04,
         "ability_sun_cleric_dawnbreak_talent_cooldown_pct": 0.04
       },
       "connected_to": [
-        "sun_cleric_seraphim_sun_touched_armor",
-        "sun_cleric_seraphim_dawnbreak"
+        "sun_cleric_seraphim_sun_touched_armor"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 20 Passive. Reduces Gavel of Light/Horusath Blast/Dawnbreak cooldowns.' Partially fixed during DPS niche audit (Oct 2026): the embedded ability_id was missing Dawnbreak's real id suffix - the actual ability is sun_cleric_dawnbreak_talent, not sun_cleric_dawnbreak. Retargeted the reference, but the key's own suffix (_cooldown_pct) is not one of the engine's real per-ability talent suffixes (only _cost/_cooldown/_damage/_potency are read anywhere in Ability, see combat/abilities.py) - a percentage-based cooldown reduction isn't supported at all today, only a flat-turns _cooldown is. This talent also mentions Gavel of Light and Horusath Blast, which this same key can't cover even by name (one key, three abilities) - a real gap beyond this one reference fix, flagged rather than silently built out."
     },
@@ -377,14 +363,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "sun_cleric_dawnbreak_talent"
       },
       "connected_to": [
-        "sun_cleric_seraphim_seraphim_20",
-        "sun_cleric_seraphim_sol_invictus"
+        "sun_cleric_seraphim_seraphim_20"
       ],
       "_source": "Confirmed screenshot (class-wide entry, but functionally Seraphim's real AoE identity per the handoff doc): 'Radiate holy light from your shield on enemies in front of you, dealing Holyfire Damage, scaling with your block value.'"
     },
@@ -396,14 +381,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "threat_generation_pct": 0.2
       },
       "connected_to": [
-        "sun_cleric_seraphim_dawnbreak",
-        "sun_cleric_seraphim_devoted"
+        "sun_cleric_seraphim_dawnbreak"
       ],
       "_source": "Confirmed screenshot: 'Your devotion to the sun knows no bounds, increasing your threat generated by 85% plus an additional 90% from Holy and Fire spells and abilities.'"
     },
@@ -415,12 +399,11 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "sun_cleric_seraphim_sol_invictus",
-        "sun_cleric_seraphim_solar_eclipse"
+        "sun_cleric_seraphim_sol_invictus"
       ],
       "_source": "CoA handoff doc confirmed: 'Level 50 Passive. Dawnbreak/Gavel of Light strike 2 extra nearby enemies.'",
       "proc": {
@@ -441,7 +424,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -475,7 +458,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": -3,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "sun_cleric_solar_nova"
@@ -493,7 +476,7 @@
       "tier": 2,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "shield_armor_pct": 0.04
@@ -531,8 +514,7 @@
         "spell_damage_taken_pct": -0.01
       },
       "connected_to": [
-        "sun_cleric_seraphim_sol_invictus",
-        "sun_cleric_seraphim_angelic_presence"
+        "sun_cleric_seraphim_shining_shield"
       ],
       "_source": "CoA handoff doc: 'Reduces spell damage taken (extra above 80% health).' MAGNITUDE CUT 2026-10-29 (Kyle's call: \"bring Seraphim down to the field\"). Seraphim measured 40% magic reduction against a field of 0-14%, the next best being Protection Paladin at 14, and led three tank axes at once. The MECHANIC is correct and stays - CoA names Gleaming Armor and Stand Against Darkness as this spec's passive spell mitigation and calls it a block-and-mitigate chassis that wins on attrition - so only the numbers moved. These two talents were also byte-identical to each other at -0.03 per rank, 15% each, which is where most of the 40 came from. Now 5% each, and with Battle Priest's unchanged 10% the spec sits at 20%: still the magic tank by a clear margin over Paladin's 14, no longer by 3x."
     },
@@ -544,15 +526,14 @@
       "tier": 4,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_sun_cleric_gavel_of_light_crit": 1,
         "ability_sun_cleric_justicars_wrath_crit": 1
       },
       "connected_to": [
-        "sun_cleric_seraphim_devoted",
-        "sun_cleric_seraphim_the_chosen"
+        "sun_cleric_seraphim_cleric_sunslam_unlock"
       ],
       "_source": "CoA handoff doc: 'Boosts Gavels/Dawnbreak crit chance.'",
       "proc": {
@@ -573,12 +554,11 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "sun_cleric_seraphim_solar_eclipse",
-        "sun_cleric_seraphim_bastion_of_hope"
+        "sun_cleric_seraphim_sun_warriors_guidance"
       ],
       "_source": "CoA handoff doc: 'Direct magic damage taken chance to restore health periodically.'",
       "proc": {
@@ -596,7 +576,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "sun_cleric_injunction"
@@ -615,7 +595,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "sun_cleric_sunslam"
@@ -634,7 +614,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "sun_cleric_solar_prayer"
@@ -653,7 +633,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 3,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "sun_cleric_celestial_protection"
@@ -672,7 +652,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "sun_cleric_radiance"

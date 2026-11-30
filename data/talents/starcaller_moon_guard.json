@@ -21,14 +21,12 @@
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -6,
       "effects": {
         "spell_power_from_strength_pct": 0.5
       },
-      "connected_to": [
-        "starcaller_moon_guard_crystal_shield"
-      ],
+      "connected_to": [],
       "_source": "CoA tooltip confirmed: 'Level 10 Passive. Grants Intellect equal to Strength.'"
     },
     {
@@ -39,14 +37,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": -6,
       "effects": {
         "ap_from_agility_pct": 0.03
       },
-      "connected_to": [
-        "starcaller_moon_guard_endless_sky"
-      ],
+      "connected_to": [],
       "_source": "CoA handoff doc: 'AP from Agility.'"
     },
     {
@@ -57,12 +53,10 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 2,
       "hex_y": -6,
       "effects": {},
-      "connected_to": [
-        "starcaller_moon_guard_moonflares"
-      ],
+      "connected_to": [],
       "proc": {
         "trigger": "on_cast",
         "chance": 20,
@@ -84,15 +78,13 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -6,
       "effects": {
         "stamina_pct": 2.0,
         "max_mana_pct": 0.02
       },
-      "connected_to": [
-        "starcaller_moon_guard_virtue"
-      ]
+      "connected_to": []
     },
     {
       "talent_id": "starcaller_moon_guard_crystal_shield",
@@ -102,7 +94,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -4,
       "hex_y": -4,
       "effects": {
         "stamina_pct": 2.0,
@@ -121,7 +113,7 @@
       "tier": 1,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 2,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -144,13 +136,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "starcaller_starburst"
       },
       "connected_to": [
-        "starcaller_moon_guard_chosen_of_the_moon"
+        "starcaller_moon_guard_virtue"
       ],
       "_source": "CoA handoff doc confirmed as Moon Guard's real AoE builder: 'Smashes up to 8 enemies for Arcane damage (scaling with block value + max mana), reduces attack speed; consuming a star reduces cooldown.'"
     },
@@ -162,7 +154,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 4,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
@@ -195,14 +187,13 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": 0,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "starcaller_chosen_of_the_moon"
       },
       "connected_to": [
-        "starcaller_moon_guard_starburst",
-        "starcaller_moon_guard_moonlit_bulwark"
+        "starcaller_moon_guard_starburst"
       ],
       "_source": "CoA handoff doc confirmed: 'Reduces physical damage taken + AoE taunt.' Real named strength - flat physical reduction plus a real AoE taunt in one button."
     },
@@ -233,14 +224,13 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -2,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "starcaller_moonlit_bulwark"
       },
       "connected_to": [
-        "starcaller_moon_guard_chosen_of_the_moon",
-        "starcaller_moon_guard_astral_reconstitution"
+        "starcaller_moon_guard_chosen_of_the_moon"
       ],
       "_source": "CoA handoff doc confirmed: 'Shields for an amount equal to max mana. Usable while stunned.' Analogous to Ardent Defender/Guardian of Ancient Kings per the handoff's retail comparison."
     },
@@ -252,12 +242,11 @@
       "tier": 3,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_moonlit_bulwark",
-        "starcaller_moon_guard_guarded_by_the_moon"
+        "starcaller_moon_guard_starsweep_unlock"
       ],
       "proc": {
         "trigger": "on_damage_taken",
@@ -281,14 +270,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0,
       "hex_y": 2,
       "effects": {
         "threat_generation_pct": 0.2
       },
       "connected_to": [
-        "starcaller_moon_guard_astral_reconstitution",
-        "starcaller_moon_guard_vengeance_of_elune"
+        "starcaller_moon_guard_astral_reconstitution"
       ],
       "_source": "CoA tooltip confirmed: 'Level 20 Passive. Consuming a Scattered Star boosts block chance (stacking).'",
       "proc": {
@@ -320,13 +308,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_vengeance_of_elune"
       },
       "connected_to": [
-        "starcaller_moon_guard_guarded_by_the_moon"
+        "starcaller_moon_guard_moonlit_bulwark"
       ],
       "_source": "CoA handoff doc confirmed: 'AoE Arcane damage (scales with AP + Intellect), unavoidable; only after parrying.' Real parry-punish payoff button."
     },
@@ -338,7 +326,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
@@ -371,7 +359,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": 6,
       "effects": {
         "damage_taken_pct": -0.12,
@@ -390,12 +378,11 @@
       "tier": 2,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -2,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_chosen_of_the_moon",
-        "starcaller_moon_guard_blanket_of_stars"
+        "starcaller_moon_guard_crystal_shield"
       ],
       "proc": {
         "trigger": "on_block",
@@ -428,8 +415,7 @@
         "unlock_ability": "starcaller_shrouded_stars"
       },
       "connected_to": [
-        "starcaller_moon_guard_moonlit_bulwark",
-        "starcaller_moon_guard_astral_reconstitution"
+        "starcaller_moon_guard_chosen_of_the_moon"
       ],
       "_source": "CoA handoff doc: 'Party/raid damage reduction (no stacking with similar).'"
     },
@@ -441,12 +427,11 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -4,
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_guarded_by_the_moon",
-        "starcaller_moon_guard_vengeance_of_elune"
+        "starcaller_moon_guard_moonlit_bulwark"
       ],
       "_source": "CoA handoff doc confirmed: 'parrying refunds Energy + hits back (Dancing in the Moonlight).'",
       "proc": {
@@ -467,11 +452,11 @@
       "tier": 5,
       "max_points": 4,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 4,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_asteroid_belt"
+        "starcaller_moon_guard_dancing_in_the_moonlight"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -499,11 +484,11 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -4,
       "hex_y": 6,
       "effects": {},
       "connected_to": [
-        "starcaller_moon_guard_coalesced_resilience"
+        "starcaller_moon_guard_star_pupil"
       ],
       "_source": "CoA handoff doc confirmed as a real burst payoff: 'Every 10th Scattered Star consumed launches a comet.' Called out in the rotation writeup: 'the spender IS your burst too.'",
       "proc": {
@@ -521,13 +506,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 4,
       "hex_y": 4,
       "effects": {
         "healing_done": 0.02
       },
       "connected_to": [
-        "starcaller_moon_guard_star_pupil"
+        "starcaller_moon_guard_blanket_of_stars_unlock"
       ],
       "_source": "CoA handoff doc: 'Boosts healing done + received, doubled below 20% health.' Called out as one of Moon Guard's only real heal-facing tools alongside Touch of Moonlight.",
       "proc": {
@@ -564,7 +549,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 2,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_moonblade"
@@ -583,7 +568,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "starcaller_blanket_of_stars"

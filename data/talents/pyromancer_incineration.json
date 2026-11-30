@@ -26,9 +26,7 @@
       "effects": {
         "crit_chance_spell_from_intellect_pct": 0.05
       },
-      "connected_to": [
-        "pyromancer_incineration_magnitude_10"
-      ],
+      "connected_to": [],
       "_source": "CoA's level 30 passive: 'Allows your periodic effects to critically strike and increases your spell critical strike rating by 15% of your Intellect.' The conversion PORTS EXACTLY - crit_chance_spell is in STAT_CONVERSION_TARGETS and intellect in STAT_CONVERSION_SOURCES. The first half is dropped: there is no per-ability or per-effect 'can crit' flag, because everything can crit here already - the same non-issue as Venomancer Vizier's Fangbinder."
     },
     {
@@ -44,9 +42,7 @@
       "effects": {
         "ability_pyromancer_flare_bolt_crit": 2.0
       },
-      "connected_to": [
-        "pyromancer_incineration_searing_power"
-      ],
+      "connected_to": [],
       "_source": "CoA over 2 ranks: 'Increases the critical strike chance of Flare Bolt by 5%.' Doubled for the two ranks. Flare Bolt is the spec's filler nuke. ability_*_crit is a PERCENT."
     },
     {
@@ -62,9 +58,7 @@
       "effects": {
         "ability_pyromancer_flare_bolt_damage": 0.04
       },
-      "connected_to": [
-        "pyromancer_incineration_embrace_the_fire"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the spell power scaling of Flare Bolt by 20%.' There is no key for how much an ability scales with spell power - the coefficients live on the ability - so it is expressed as damage, which is what the scaling buys."
     },
     {
@@ -75,15 +69,13 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 3,
       "hex_y": -6,
       "effects": {
         "ability_pyromancer_ignite_damage": 0.04,
         "ability_pyromancer_blaze_damage": 0.04
       },
-      "connected_to": [
-        "pyromancer_incineration_arsonist"
-      ],
+      "connected_to": [],
       "_source": "CoA verbatim: 'Increases the damage of Blaze and Ignite by 20%.' Both abilities exist in Frontier and are the spec's two dots - what CoA calls its 'Pyromancer periodic effects', which three other talents try to count."
     },
     {
@@ -94,14 +86,12 @@
       "tier": 0,
       "max_points": 5,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 5,
       "hex_y": -6,
       "effects": {
         "crit_damage_spell": 0.2
       },
-      "connected_to": [
-        "pyromancer_incineration_cataclysmic_power"
-      ],
+      "connected_to": [],
       "_source": "Standardised 6 Nov: every caster tree carries one 5-point spell-crit-damage talent worth +100% at full rank, matching priest_shadow's Shadow Power and shaman_elemental's Elemental Fury (both WoW-accurate). Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.'"
     },
     {
@@ -112,13 +102,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_flare_bolt_damage": 0.05
       },
       "connected_to": [
-        "pyromancer_incineration_combustion"
+        "pyromancer_incineration_lighting_the_fuse"
       ],
       "_source": "CoA over 3 ranks: 'Increases the damage of Flare Bolt by 3% for each periodic effect you have on the target.' NOTHING COUNTS EFFECTS ON A TARGET - no effect key reads a target's debuffs at all - so the per-dot scaling cannot exist. This spec maintains three periodic effects in practice (Ignite, Blaze and whichever Scorch is up), so 3% x 3 dots is 9% per rank, reaching 27% at full investment. Authored at the PER-RANK value with CoA's own 3 ranks, so the policy skips it and get_effective_effects() multiplies by points spent."
     },
@@ -130,13 +120,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -4,
       "effects": {
         "ability_pyromancer_explode_damage": 0.08
       },
       "connected_to": [
-        "pyromancer_incineration_scorched"
+        "pyromancer_incineration_magnitude_10"
       ],
       "_source": "CoA verbatim: 'Damage dealt by Explode is now increased by 15% for each of your Pyromancer periodic effects on the target.' Same wall as Cataclysmic Power - nothing counts effects on a target - so 15% x 3 realistic dots is 45%, flat. Explode is the spec's detonator and the whole point of stacking dots, so this is the node that most wants the real mechanic and cannot have it."
     },
@@ -148,11 +138,11 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -4,
       "effects": {},
       "connected_to": [
-        "pyromancer_incineration_melting_point"
+        "pyromancer_incineration_searing_power"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -178,13 +168,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -4,
       "effects": {
         "crit_chance_spell": 1
       },
       "connected_to": [
-        "pyromancer_incineration_explosive"
+        "pyromancer_incineration_searing_power"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -212,13 +202,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -4,
       "effects": {
         "dot_damage": 0.05
       },
       "connected_to": [
-        "pyromancer_incineration_wreath_of_flames"
+        "pyromancer_incineration_embrace_the_fire"
       ],
       "_source": "CoA over 2 ranks: 'Increases the tick rate of Blaze and Ignite by 10%.' A faster tick has no meaning when ticks are per-turn, so the doubled 20% becomes dot damage - what a faster tick delivers.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.07 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
@@ -231,11 +221,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "pyromancer_incineration_flames_of_focus"
+        "pyromancer_incineration_cataclysmic_power"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -263,13 +253,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": -2,
       "effects": {
         "haste": 2
       },
       "connected_to": [
-        "pyromancer_incineration_to_ashes"
+        "pyromancer_incineration_combustion"
       ],
       "_source": "CoA verbatim: 'Adds 1 additional stack to Flamecasting and increases its duration by 5 sec.' NO KEY MODIFIES ANOTHER EFFECT'S max_stacks OR DURATION - the same wall that took Venomancer Fortitude's Beetle Poison - so neither half is buildable. Granted as flat haste, which is what a sixth Flamecasting stack would have been worth."
     },
@@ -281,11 +271,11 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": -2,
       "effects": {},
       "connected_to": [
-        "pyromancer_incineration_pyromaniac"
+        "pyromancer_incineration_scorched"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -307,7 +297,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": -2,
       "effects": {
         "ability_pyromancer_explode_crit": 1.0,
@@ -315,7 +305,7 @@
         "ability_pyromancer_lava_shard_crit": 1.0
       },
       "connected_to": [
-        "pyromancer_incineration_pyromantic_accelerants"
+        "pyromancer_incineration_melting_point"
       ],
       "_source": "CoA verbatim: 'Increases the critical strike chance of Ember spenders by 5%.' Embers do not exist, so CoA's 'Ember spenders' is read as the three big direct nukes Frontier has - Explode, Flames of Neltharion and Lava Shard - which are what the term covers in CoA's own tooltips. CoA's 5% kept."
     },
@@ -327,14 +317,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -4,
+      "hex_x": -5,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_flames_of_neltharion_damage": 0.03,
         "ability_pyromancer_explode_damage": 0.03
       },
       "connected_to": [
-        "pyromancer_incineration_fiery_passion"
+        "pyromancer_incineration_wreath_of_flames"
       ],
       "_source": "CoA verbatim: 'Your Flames of Neltharion and Explode now deal 15% increased damage to Burning targets.' No effect key reads whether a target carries a debuff, and this spec keeps everything Burning anyway, so the condition was nearly always true. CoA's 15% kept and applies always."
     },
@@ -346,13 +336,13 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -2,
+      "hex_x": -3,
       "hex_y": 0,
       "effects": {
         "haste": 2
       },
       "connected_to": [
-        "pyromancer_incineration_rapid_incineration"
+        "pyromancer_incineration_flames_of_focus"
       ],
       "_source": "CoA verbatim: 'Increases the spell haste of all party and raid members by 3%. Does not stack with similar effects. In addition, your spell haste is increased by 3%.' A TALENT CANNOT REACH AN ALLY - get_talent_effects() reads only the character's own trees - so the party half lands on the Pyromancer too, giving CoA's two 3% halves as a single 6%. The description says 'your' rather than promising a raid buff the engine will not deliver."
     },
@@ -364,14 +354,14 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 0,
       "effects": {
         "ability_pyromancer_lava_shard_cooldown_pct": 0.07,
         "ability_pyromancer_pillar_of_flame_cooldown_pct": 0.07
       },
       "connected_to": [
-        "pyromancer_incineration_sizzle"
+        "pyromancer_incineration_to_ashes"
       ],
       "_source": "CoA verbatim: 'Consuming Embers now reduces the cooldown of Lava Shard and Pillar of Flame by 10%.' Embers do not exist, so the trigger condition goes and the reduction is permanent, doubled to 20% since it no longer needs a spender to fire. POSITIVE reduces. Pillar of Flame is unlocked at tier 4 below, so this node is worth taking after it."
     },
@@ -383,11 +373,11 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 2,
+      "hex_x": 1,
       "hex_y": 0,
       "effects": {},
       "connected_to": [
-        "pyromancer_incineration_pillar_of_flame"
+        "pyromancer_incineration_pyromaniac"
       ],
       "proc": {
         "trigger": "on_damage_cast",
@@ -409,13 +399,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_pillar_of_flame"
       },
       "connected_to": [
-        "pyromancer_incineration_incinerator"
+        "pyromancer_incineration_pyromantic_accelerants"
       ],
       "_source": "CoA verbatim: 'Generates 20 Heat Per Target. Create a pillar of lava beneath an enemy, dealing Fire damage. Deals an additional Fire damage to enemies near the primary target.' LOAD-BEARING UNLOCK: pyromancer_pillar_of_flame carries requires_talent, so without this node it is unobtainable forever. Kept at tier 4 exactly where the shipped tree had it - Pyromancer's three trees each own three gated abilities at tiers 4, 5 and 6, the best-structured arrangement in this audit, and moving one would break that pattern and every existing build."
     },
@@ -427,13 +417,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 2,
       "effects": {
         "spell_penetration": 10
       },
       "connected_to": [
-        "pyromancer_incineration_roasted_alive"
+        "pyromancer_incineration_fiery_passion"
       ],
       "_source": "CoA's level 40 passive: 'Increases your spell penetration by 30, scaling with your level.' PORTS AS WRITTEN, minus the level scaling (no key scales a flat rating by level). `spell_penetration` is fed from bonuses into a real character attribute (character.py:1382) and read attacker-side by BOTH Character.take_damage and Monster.take_damage, so it genuinely works today against magic resistance - and it becomes a much stronger node whenever per-school creature resistances get authored, which is currently shelved. A FLAT RATING, not a percentage."
     },
@@ -445,13 +435,13 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 2,
       "effects": {
         "ability_pyromancer_fired_up_cooldown_pct": 0.08
       },
       "connected_to": [
-        "pyromancer_incineration_flamespiller"
+        "pyromancer_incineration_rapid_incineration"
       ],
       "_source": "CoA verbatim: 'Increases the chance to trigger Fired Up by 20%.' Fired Up is an ABILITY with a cooldown here, not a proc, so there is no trigger chance to increase. Rerouted to its cooldown, which is the same outcome - Fired Up available more often. POSITIVE reduces."
     },
@@ -467,7 +457,7 @@
       "hex_y": 2,
       "effects": {},
       "connected_to": [
-        "pyromancer_incineration_fired_up"
+        "pyromancer_incineration_wildfire_unlock"
       ],
       "proc": {
         "trigger": "on_crit",
@@ -490,13 +480,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -5,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "pyromancer_fired_up"
       },
       "connected_to": [
-        "pyromancer_incineration_residual_power"
+        "pyromancer_incineration_pillar_of_flame"
       ],
       "_source": "CoA verbatim: 'Your Ember spenders are now instant and have a 30% chance to refund their cost and increases your chance to critically strike by 30% for 15 sec.' LOAD-BEARING UNLOCK: pyromancer_fired_up carries requires_talent. The instant-cast and cost-refund halves live on the ability or not at all; the talent only grants it. Kept at tier 5 where the shipped tree had it."
     },
@@ -508,7 +498,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -3,
       "hex_y": 4,
       "effects": {
         "ability_pyromancer_explode_cost_pct": 0.07,
@@ -516,7 +506,7 @@
         "ability_pyromancer_lava_shard_cost_pct": 0.07
       },
       "connected_to": [
-        "pyromancer_incineration_magmatic"
+        "pyromancer_incineration_incinerator"
       ],
       "_source": "CoA verbatim: 'Each active Ember now reduces the cast time of Explode by -8%.' Embers do not exist and there are no cast times, so nothing of this talent survives as written. Rerouted to the cost of the three spenders, which is what cheaper, faster Ember spending bought."
     },
@@ -528,13 +518,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": -1,
       "hex_y": 4,
       "effects": {
         "all_damage": 0.02
       },
       "connected_to": [
-        "pyromancer_incineration_pyroclasm"
+        "pyromancer_incineration_roasted_alive"
       ],
       "_source": "CoA's own description for this node is the unresolved token '$8a' - the Builder payload never expands it - so there is no verbatim text to port and this is NOT a faithful copy. Named from CoA's own title and built as flat damage. Flagged so a later pass can correct it if the real text surfaces; the same situation as Brewing's Mixologist ('$40'), Lightning's Umbral Glaive ('$42'), Wind's Tempest Calling ('$4c') and Venom's Rot Lich ('$b2')."
     },
@@ -546,13 +536,15 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 0,
+      "hex_x": -1,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "pyromancer_pyroclasm",
         "dot_damage": 0.15
       },
-      "connected_to": [],
+      "connected_to": [
+        "pyromancer_incineration_magmatic"
+      ],
       "_source": "LOAD-BEARING UNLOCK: pyromancer_pyroclasm carries requires_talent, so without this node it is unobtainable forever. Kept at tier 6 as the shipped tree had it, completing Pyromancer's 4/5/6 gated-ability pattern. The dot damage is added because a capstone that only grants an ability is thin - the ability carries its own tooltip, and this way the node also pays off every dot the tree has been stacking. A capstone granting an ability AND a real effect is the shape used on Lightning's Ride the Lightning too.",
       "_classic_cap": "28 Nov 2026: dot_damage 0.3 per point capped to the classic maximum total 0.15 (tools/talent_classic_caps.py)"
     },
@@ -564,7 +556,7 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 6,
+      "hex_x": 5,
       "hex_y": -4,
       "effects": {
         "unlock_ability": "pyromancer_explode"
@@ -583,7 +575,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "pyromancer_firefall"
@@ -602,7 +594,7 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 1,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "pyromancer_firebomb"
@@ -640,7 +632,7 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 5,
+      "hex_x": 1,
       "hex_y": 4,
       "effects": {
         "unlock_ability": "pyromancer_flames_of_the_firelord"
@@ -659,7 +651,7 @@
       "tier": 3,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 4,
+      "hex_x": 3,
       "hex_y": 0,
       "effects": {
         "unlock_ability": "pyromancer_wildfire"

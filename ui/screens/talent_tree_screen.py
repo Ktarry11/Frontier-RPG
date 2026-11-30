@@ -230,27 +230,24 @@ class TalentTreeScreen:
         trees can be laid out with as much breathing room as the screen
         allows.
         """
-        best = None
-        best_dist_sq = self.hex_radius * self.hex_radius
+        half = self._node_half()
         for node in tree.nodes.values():
             nx, ny = self._hex_to_screen(node.hex_x, node.hex_y)
-            dist_sq = (mouse_x - nx) ** 2 + (mouse_y - ny) ** 2
-            if dist_sq <= best_dist_sq:
-                best_dist_sq = dist_sq
-                best = node
-        return best
+            if abs(mouse_x - nx) <= half and abs(mouse_y - ny) <= half:
+                return node
+        return None
     
+    def _node_half(self):
+        """Half the side of a talent's square (Kyle, 30 Nov 2026: "rather than having odd shaped diamond we can do
+        squares"). The hexes were squashed into diamonds by the separate x and y spacings."""
+        return max(16, int(self.hex_radius * 0.9))
+
     def _draw_hex(self, surface, center_x, center_y, radius, color, border_color, border_width=2):
-        """Draw a single hexagon."""
-        points = []
-        for i in range(6):
-            angle = pi / 3 * i  # 60 degrees
-            px = center_x + radius * cos(angle)
-            py = center_y + radius * sin(angle)
-            points.append((px, py))
-        
-        pygame.draw.polygon(surface, color, points)
-        pygame.draw.polygon(surface, border_color, points, border_width)
+        """Draw a talent's square (the name is kept for every caller)."""
+        half = self._node_half()
+        rect = pygame.Rect(int(center_x - half), int(center_y - half), half * 2, half * 2)
+        pygame.draw.rect(surface, color, rect, border_radius=5)
+        pygame.draw.rect(surface, border_color, rect, border_width, border_radius=5)
     
     def _get_node_color(self, node, tree, available_points):
         """Determine hex color based on node state."""
