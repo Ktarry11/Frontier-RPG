@@ -7,6 +7,30 @@ from enum import Enum
 from math import sqrt, cos, sin, pi
 
 
+
+_TALENT_ICON_IDS = None
+
+
+def _talent_icon_id(talent_id):
+    """The art a talent names in its data (`icon_id`), else None (the helper then uses talent_id). Read from
+    data/talents/*.json rather than the node, because a tree rebuilt from a save doesn't carry icon_id. Kyle,
+    29 Nov 2026: "Bro we are missing a shit load of icons": 250 talents across 68 trees had art filed under their
+    icon_id, and this screen only ever asked for talent_id, so they drew as blue squares."""
+    global _TALENT_ICON_IDS
+    if _TALENT_ICON_IDS is None:
+        import glob as _glob
+        import json as _json
+        _TALENT_ICON_IDS = {}
+        for path in _glob.glob("data/talents/*.json"):
+            try:
+                nodes = _json.load(open(path, encoding="utf-8")).get("nodes", [])
+            except (OSError, ValueError):
+                continue
+            for n in (nodes if isinstance(nodes, list) else nodes.values()):
+                if n.get("icon_id"):
+                    _TALENT_ICON_IDS[n["talent_id"]] = n["icon_id"]
+    return _TALENT_ICON_IDS.get(talent_id)
+
 class TalentTreeScreen:
     """Display a talent tree with hex grid rendering and point spending."""
     
@@ -531,7 +555,8 @@ class TalentTreeScreen:
             if icon_helper is not None:
                 icon_size = max(16, int(self.hex_radius * 1.3))
                 icon_surface = icon_helper.get_ability_icon_surface(
-                    {"ability_id": node.talent_id, "effect_type": "buff"},
+                    {"ability_id": node.talent_id, "icon_id": _talent_icon_id(node.talent_id),
+                     "effect_type": "buff"},
                     size=icon_size,
                 )
                 if icon_surface:
