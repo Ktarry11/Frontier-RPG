@@ -57,6 +57,28 @@ def is_removed(c):
     return hasattr(c, "get_status_stat_mod") and (c.get_status_stat_mod(REMOVED) or 0) > 0
 
 
+
+_PUNISH = None
+
+
+def normal_punish(level):
+    """How hard a normal-mode mechanic lands at this level (data/balance/encounter_normal.json). Ignoring mechanics
+    on normal should cost: careless about 80% from level 20, 70% at 40, 60-70% at 50 (Kyle, 30 Nov 2026)."""
+    global _PUNISH
+    if _PUNISH is None:
+        import json
+        try:
+            import os
+            path = os.path.join(os.path.dirname(__file__), "..", "..", "data", "balance", "encounter_normal.json")
+            _PUNISH = json.load(open(path, encoding="utf-8"))["punish_by_level"]
+        except (OSError, ValueError, KeyError):
+            _PUNISH = [[0, 1.0]]
+    mult = 1.0
+    for lv, m in _PUNISH:
+        if level >= lv:
+            mult = m
+    return mult
+
 class Encounter:
     NORMAL = {}
     HEROIC = {}
@@ -155,6 +177,8 @@ class Encounter:
 
     def set_damage(self, power):
         from combat.windup import set_damage
+        if not self.heroic:
+            power *= normal_punish(getattr(self.boss, "level", 1))
         return set_damage(self.boss, power)
 
     def hit(self, ally, amount, school="physical"):

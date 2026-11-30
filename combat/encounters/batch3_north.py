@@ -120,7 +120,7 @@ class RottenPlanks(BossRule):
 @boss("Bosun Grell Tarpot")
 class BosunGrellTarpot(Encounter):
     OWNS = ("Everybody On Deck", "Grell's Curse")
-    NORMAL = {"per": 10, "curse": 0, "kit_damage": 0.8}
+    NORMAL = {"per": 10, "curse": 0.025, "curse_every": 5, "kit_damage": 0.8}
     HEROIC = {"per": 15, "curse": 0.04, "curse_every": 5, "kit_damage": 0.65}
 
     def boss_turn(self):
@@ -154,7 +154,7 @@ class BosunGrellTarpot(Encounter):
 @boss("Sailmaker Oona Flay")
 class SailmakerOonaFlay(Encounter):
     OWNS = ("Stitched to the Deck", "Cut Canvas")
-    NORMAL = {"every": 5, "turns": 1, "count": 1, "canvas": 0, "kit_damage": 0.85}
+    NORMAL = {"every": 5, "turns": 1, "count": 1, "canvas": 0.1, "kit_damage": 0.85}
     HEROIC = {"every": 5, "turns": 1, "count": 2, "canvas": 0.2, "kit_damage": 0.65}
 
     def boss_turn(self):
@@ -184,7 +184,7 @@ class SailmakerOonaFlay(Encounter):
 @boss("Powder-Master Juss Wick")
 class PowderMasterJussWick(Encounter):
     OWNS = ("The Whole Hulk Goes Up", "Slow Match")
-    NORMAL = {"every": 5, "hulk": 0.2, "match": 0, "kit_damage": 0.8}
+    NORMAL = {"every": 5, "hulk": 0.2, "match": 0.03, "kit_damage": 0.8}
     HEROIC = {"every": 5, "hulk": 0.5, "match": 0.06, "kit_damage": 0.7}
 
     def boss_turn(self):
@@ -216,7 +216,7 @@ class PowderMasterJussWick(Encounter):
 @boss("Quartermaster Nadd Kell")
 class QuartermasterNaddKell(Encounter):
     OWNS = ("Everything Is Logged", "Court's Decision", "The Share-Out")
-    NORMAL = {"every": 6, "turns": 3, "share": 0.25, "court": 0}
+    NORMAL = {"every": 6, "turns": 3, "share": 0.25, "court": 0.35, "court_every": 5}
     HEROIC = {"every": 5, "turns": 3, "share": 0.35, "court": 0.75, "court_every": 4}
 
     def start(self):
@@ -363,7 +363,7 @@ class Firedamp(BossRule):
 @boss("Pitboss Grebble Vask")
 class PitbossGrebbleVask(Encounter):
     OWNS = ("Eleven Months of This", "THE WAGE BILL")
-    NORMAL = {"every": 4, "blow": 0.4, "row": False}
+    NORMAL = {"every": 4, "blow": 0.4, "row": True}
     HEROIC = {"every": 4, "blow": 1.0, "row": True}
 
     def boss_turn(self):
@@ -393,7 +393,7 @@ class PitbossGrebbleVask(Encounter):
 @boss("The Sump")
 class TheSump(Encounter):
     OWNS = ("Silt and Standing Water", "What the Pumps Could Not Hold")
-    NORMAL = {"every": 3, "silt": 0.025, "cap": 3, "count": 1, "pumps": 0}
+    NORMAL = {"every": 3, "silt": 0.025, "cap": 3, "count": 1, "pumps": 0.2, "pumps_every": 7}
     HEROIC = {"every": 3, "silt": 0.04, "cap": 3, "count": 2, "pumps": 0.4, "pumps_every": 6}
 
     def boss_turn(self):
@@ -515,7 +515,7 @@ class TheDraw(BossRule):
 @boss("Resonance")
 class Resonance(Encounter):
     OWNS = ("Standing Wave", "Resonance's Hex")
-    NORMAL = {"every": 4, "wave": 0.25, "hex": 0}
+    NORMAL = {"every": 4, "wave": 0.25, "hex": 0.025, "hex_every": 6}
     HEROIC = {"every": 4, "wave": 0.45, "hex": 0.04, "hex_every": 5, "kit_damage": 0.75}
 
     def boss_turn(self):
@@ -540,7 +540,7 @@ class Resonance(Encounter):
 @boss("The Siphon")
 class TheSiphon(Encounter):
     OWNS = ("Running Dry", "Siphon's Ward")
-    NORMAL = {"every": 5, "ward": 0}
+    NORMAL = {"every": 5, "ward": 0.05}
     HEROIC = {"every": 4, "ward": 0.1}
 
     def boss_turn(self):
@@ -653,7 +653,7 @@ class Broadsides(BossRule):
 @boss("Mastmaster Corbin Ake")
 class MastmasterCorbinAke(Encounter):
     OWNS = ("Let Fall the Yard", "Tangled in the Sheets")
-    NORMAL = {"every": 4, "yard": 0.3, "tangle": False}
+    NORMAL = {"every": 4, "yard": 0.3, "tangle": True, "tangle_every": 7}
     HEROIC = {"every": 4, "yard": 0.4, "tangle": True, "tangle_every": 6, "kit_damage": 0.75}
 
     def boss_turn(self):
@@ -677,7 +677,7 @@ class MastmasterCorbinAke(Encounter):
 @boss("Powdermaster Juno Felk")
 class PowdermasterJunoFelk(Encounter):
     OWNS = ("The Whole Magazine",)
-    NORMAL = {"every": 5, "mag": 0.22, "per": 0}
+    NORMAL = {"every": 5, "mag": 0.22, "per": 8}
     HEROIC = {"every": 5, "mag": 0.4, "per": 12, "kit_damage": 0.85}
 
     def boss_turn(self):
@@ -712,7 +712,7 @@ class PowdermasterJunoFelk(Encounter):
 @boss("Keelwarden Orso Brann")
 class KeelwardenOrsoBrann(Encounter):
     OWNS = ("Against the Bulkhead", "Set Against the Door")
-    NORMAL = {"every": 4, "slam": 0.4, "pin": False}
+    NORMAL = {"every": 4, "slam": 0.4, "pin": True, "pin_every": 7, "free": 0.05}
     HEROIC = {"every": 4, "slam": 0.85, "pin": True, "pin_every": 6, "free": 0.08}
 
     def boss_turn(self):
@@ -746,7 +746,7 @@ class KeelwardenOrsoBrann(Encounter):
 @boss("Fleet-Captain Orin Dace")
 class FleetCaptainOrinDace(Encounter):
     OWNS = ("Run Him Through", "Opened Up")
-    NORMAL = {"every": 4, "thrust": 0.35, "open": 0}
+    NORMAL = {"every": 4, "thrust": 0.35, "open": 0.04}
     HEROIC = {"every": 4, "thrust": 0.75, "open": 0.07}
 
     def boss_turn(self):

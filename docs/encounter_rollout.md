@@ -46,9 +46,9 @@ and the run has one finale. A wing is its own dungeon with its own last boss.
   floor (finale Rivendare).
 - Checked in the portals (batch 4): Scholomance's Lower Halls is a floor (only reached down the Laboratory stair; the
   way out past Gandling only goes home). One rule, one finale (Gandling).
-- To confirm from the portals (treated as floors until checked): Hearthglen's Mardenholde
-  Keep, the Drowned Palace's Queen's Vault, the Ascendant Spire's Command Spire, the Exclusion Zone's Reactor Hall and
-  the Foot.
+- Checked in the portals (batch 5): Hearthglen's Mardenholde Keep, the Drowned Palace's Queen's Vault, the Ascendant
+  Spire's Command Spire, and the Exclusion Zone's Reactor Hall and the Foot are all floors (each only reached from
+  inside its dungeon). Every dungeon's parts are now settled.
 - Checked in the portals (batch 3): the Bloodsail Raider and the Raider's Hold are one dungeon (in by the north plank
   off the Crossing; the Hold is down the bow hatch), and the galleon is one dungeon (in up the Anchorage ramp; the Hold
   is down the forward hatch, the Captain's Cabin aft). The doors past their last bosses only take you home.
@@ -73,7 +73,7 @@ Playtest notes go in the "Feedback" section at the bottom, with what was changed
 | 2 | 24-34 | Blackfathom Deeps, Razorfen Kraul, Durnholde Keep, Grom's Rest, Plague Depths, The Eldest Sequoia (and the Crown), Stromgarde Keep | Done 29 Nov; normal and heroic on target, outliers noted |
 | 3 | 30-53 | Scarlet Monastery (four wings), Gurbashi Arena, The Deep Bloom, The Bloodsail Raider and the Raider's Hold, The Lashings, The Mother Vein, the Galleon (three decks), The Cistern | Done 29 Nov; normal and heroic on target, outliers noted |
 | 4 | 52-60 | Khaz Varun, Jaedenar, The Royal Hive, The Emberdeep, The Rotroot Deeps, Scholomance (and the Lower Halls) | Done 29 Nov; normal and heroic on target, outliers noted |
-| 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (both wings), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Not started |
+| 5 | 57-60 | Stratholme (living and dead), The Exclusion Zone (three parts), Hearthglen (and Mardenholde Keep), The Drowned Palace (and the Vault), The Ascendant Spire (and the Command Spire) | Done 30 Nov; every dungeon boss in the game is now scripted |
 
 Each batch: design, build, `qa_endgame` coverage, sim (careless vs smart, normal and heroic), this ledger, commit, push.
 
@@ -462,6 +462,106 @@ the Caldera, Xavras and Darkmaster Gandling.
   Lady Illucia, Rotwarden Kaz'thul, Resin-Mother, Ras Frostwhisper and Darrok (0-1 of 5; the first three are kit walls
   with scripts off).
 - `qa_endgame`'s gentle wind-up check now picks an unscripted level-58 boss (the scripted ones replace the generic tricks).
+
+### Batch 5 (levels 57-60): six runs, 46 bosses, landed 30 Nov 2026
+
+File: `combat/encounters/batch5.py`. Kyle, 30 Nov 2026: "At higher level Dungeons we don't need a single trick either.
+Not every boss needs to be identical", "No longer teaching", "Can do that from 40+". So these fights test
+combinations: two mechanics a boss on normal, a third on heroic, finales with four or more over three phases, and a mix
+of shapes. `patterns.py` gained five: **reflect** (spells cast at the boss come back for a window), **soak** (one big
+hit shared by the party; every defensive used shrinks it), **fixate** (the kit's adds lock on the healer until
+taunted), **spread** (a debuff that jumps to someone new each boss turn until cleansed), **timer** (a soft enrage).
+
+| Run | Rule (boss fights) |
+|---|---|
+| Stratholme (living, Main Gate; finale Dathrohan) | The Crimson Watch: a rifleman on the wall shoots whoever's lowest every boss turn until he's dead |
+| Stratholme (dead: Service Entrance and Slaughter Square; finale Rivendare) | The Plague of the City: a disease spreading to one more person every boss turn (three at most) until cured |
+| Hearthglen and Mardenholde Keep (finale Victor Hale; boss scripts only) | Brand of the Heretic: they take more; still branded three turns later, their whole row goes to the pyre |
+| The Drowned Palace and the Queen's Vault (finale the Echo of the Queen) | The Tide: high tide, two turns: the naga hit harder and healing is weaker (heroic: someone pulled under) |
+| The Ascendant Spire and the Command Spire (finale Exarch Lucan Thessaly) | Lattice Wards: spells cast at the warded boss come back |
+| The Exclusion Zone, the Reactor Hall and the Foot (finale the Wound's Heart) | Exposure: a stack on everyone each boss turn (five at most); a magic dispel clears one person (heroic: at five, a lost turn) |
+
+Every dungeon boss in the game is now scripted, so `qa_endgame` borrows bosses (takes their script off for sections
+1-7, puts it back for 8) to keep checking the generic tricks any unscripted boss falls back to.
+
+| Dungeon | Boss | Normal careless | Normal smart | Heroic careless | Heroic smart |
+|---|---|---|---|---|---|
+| Stratholme | Skul | 4/4, 0.5 | 4/4, 0.0 | 0/4, 5.0 | 0/4, 5.0 |
+| Stratholme | Hearthsinger Forresten | 4/4, 0.2 | 4/4, 0.0 | 1/4, 4.2 | 4/4, 0.0 |
+| Stratholme | The Unforgiven | 0/4, 5.0 | 4/4, 0.0 | 0/4, 5.0 | 0/4, 5.0 |
+| Stratholme | Timmy the Cruel | 4/4, 0.5 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Stratholme | Cannon Master Willey | 0/4, 5.0 | 2/4, 3.2 | 0/4, 5.0 | 0/4, 5.0 |
+| Stratholme | Archivist Galford | 2/4, 3.8 | 4/4, 0.2 | 0/4, 5.0 | 4/4, 0.0 |
+| Stratholme | Grand Crusader Dathrohan | 3/4, 2.0 | 4/4, 0.5 | 1/4, 3.8 | 4/4, 0.2 |
+| Stratholme: Service Entrance | Magistrate Barthilas | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.8 | 4/4, 0.2 |
+| Stratholme: Service Entrance | Stonespine | 4/4, 0.2 | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.0 |
+| Stratholme: Service Entrance | Nerub'enkan | 3/4, 1.2 | 3/4, 2.0 | 1/4, 4.5 | 2/4, 2.5 |
+| Stratholme: Service Entrance | Baroness Anastari | 4/4, 0.2 | 4/4, 0.0 | 1/4, 4.0 | 3/4, 1.5 |
+| Stratholme: Service Entrance | Maleki the Pallid | 4/4, 0.2 | 4/4, 0.2 | 3/4, 2.2 | 4/4, 0.0 |
+| Stratholme: Slaughter Square | Ramstein the Gorger | 3/4, 2.5 | 3/4, 1.2 | 2/4, 3.8 | 4/4, 0.5 |
+| Stratholme: Slaughter Square | Baron Rivendare | 1/4, 3.8 | 0/4, 5.0 | 0/4, 5.0 | 2/4, 2.5 |
+| Hearthglen | High Protector Tarsen | 3/4, 2.2 | 4/4, 1.2 | 3/4, 1.5 | 2/4, 2.5 |
+| Hearthglen | Huntsman Radley | 4/4, 0.0 | 4/4, 0.0 | 3/4, 1.5 | 4/4, 0.2 |
+| Hearthglen | Chirurgeon Maeve Ostrowski | 3/4, 1.5 | 4/4, 0.8 | 1/4, 3.8 | 3/4, 2.8 |
+| Hearthglen | High Clerist Hendrick | 4/4, 0.5 | 4/4, 0.2 | 4/4, 0.0 | 4/4, 0.0 |
+| Hearthglen | High Protector Lorik | 3/4, 2.0 | 2/4, 2.5 | 1/4, 4.0 | 2/4, 3.2 |
+| Hearthglen: Mardenholde Keep | Scarlet Commander Marjhan | 3/4, 3.2 | 3/4, 2.5 | 0/4, 5.0 | 3/4, 1.5 |
+| Hearthglen: Mardenholde Keep | Armsmaster Grell | 4/4, 0.8 | 4/4, 0.5 | 4/4, 0.2 | 4/4, 0.2 |
+| Hearthglen: Mardenholde Keep | Drillmaster Osric Pell | 4/4, 0.8 | 4/4, 0.2 | 4/4, 0.8 | 3/4, 1.5 |
+| Hearthglen: Mardenholde Keep | High General Abbendis | 4/4, 0.5 | 4/4, 0.2 | 0/4, 5.0 | 3/4, 1.5 |
+| Hearthglen: Mardenholde Keep | Grand Crusader Victor Hale | 0/4, 5.0 | 1/4, 4.5 | 0/4, 5.0 | 3/4, 2.5 |
+| The Drowned Palace | Lady Ssiriss | 2/4, 3.5 | 4/4, 0.2 | 0/4, 5.0 | 3/4, 2.2 |
+| The Drowned Palace | The Drowned Chamberlain | 4/4, 0.0 | 4/4, 0.5 | 0/4, 5.0 | 0/4, 5.0 |
+| The Drowned Palace | Tidelord Vashj'ren | 1/4, 3.8 | 0/4, 5.0 | 1/4, 4.2 | 0/4, 5.0 |
+| The Drowned Palace: The Queen's Vault | The Moonguard Revenant | 4/4, 0.5 | 4/4, 0.5 | 4/4, 0.0 | 4/4, 0.0 |
+| The Drowned Palace: The Queen's Vault | Magistrix Elaria the Undying | 4/4, 0.5 | 4/4, 0.0 | 2/4, 3.2 | 2/4, 2.8 |
+| The Drowned Palace: The Queen's Vault | Echo of the Queen | 2/4, 4.0 | 3/4, 1.8 | 0/4, 5.0 | 2/4, 2.5 |
+| The Ascendant Spire | Drillmaster Kaine Vorr | 2/4, 2.8 | 4/4, 0.2 | 1/4, 4.0 | 4/4, 0.0 |
+| The Ascendant Spire | Lance-Commander Aris Thane | 0/4, 5.0 | 0/4, 5.0 | 0/4, 5.0 | 2/4, 2.5 |
+| The Ascendant Spire | The Storm Choir | 4/4, 2.8 | 4/4, 1.0 | 0/4, 5.0 | 2/4, 3.0 |
+| The Ascendant Spire | Archivist-Censor Mallen Roe | 3/4, 2.5 | 4/4, 0.5 | 0/4, 5.0 | 2/4, 3.8 |
+| The Ascendant Spire | High Inquisitor Seren Vash | 4/4, 2.0 | 4/4, 0.0 | 2/4, 3.5 | 4/4, 0.0 |
+| The Ascendant Spire: The Command Spire | The Aegis Engine | 0/4, 5.0 | 4/4, 0.2 | 0/4, 5.0 | 3/4, 2.0 |
+| The Ascendant Spire: The Command Spire | Warmarshal Dravin Kell | 0/4, 5.0 | 1/4, 4.5 | 1/4, 4.8 | 2/4, 3.5 |
+| The Ascendant Spire: The Command Spire | Ascendant Guard Corvo | 4/4, 0.0 | 4/4, 0.0 | 4/4, 0.5 | 4/4, 0.0 |
+| The Ascendant Spire: The Command Spire | Ascendant Guard Lysse | 4/4, 0.2 | 4/4, 0.0 | 3/4, 3.0 | 4/4, 0.2 |
+| The Ascendant Spire: The Command Spire | Exarch Lucan Thessaly | 1/4, 4.0 | 3/4, 2.0 | 0/4, 5.0 | 3/4, 1.2 |
+| The Exclusion Zone | Gristlemaw | 2/4, 3.2 | 1/4, 4.8 | 1/4, 4.5 | 4/4, 0.5 |
+| The Exclusion Zone | Broodmother Vexis | 2/4, 3.5 | 1/4, 4.0 | 0/4, 5.0 | 0/4, 5.0 |
+| The Exclusion Zone | Archivist Nine | 4/4, 1.5 | 4/4, 0.0 | 1/4, 4.8 | 3/4, 2.0 |
+| The Exclusion Zone: The Reactor Hall | The Glow-Eater | 4/4, 0.0 | 4/4, 0.0 | 1/4, 4.2 | 4/4, 0.5 |
+| The Exclusion Zone: The Reactor Hall | The Stopped Man | 4/4, 2.0 | 0/4, 5.0 | 0/4, 5.0 | 0/4, 5.0 |
+| The Exclusion Zone: The Foot | The Wound's Heart | 0/4, 5.0 | 0/4, 5.0 | 0/4, 5.0 | 0/4, 5.0 |
+
+**Totals:** normal careless 69%, smart 78% (after the normal retune below); heroic careless 34%, smart 66%. Heroic
+first pass was 57%: the soaks at 2.2-2.4 and uncapped heroic timers were the walls (soaks now 30% lighter on heroic,
+timers five stacks of 8%). Kyle, 30 Nov: "We don't need to change heroics. Just normals." So heroic here stays a little
+under batches 3-4 (73-78%); the heroic outliers are the Unforgiven, Vexis, the Chamberlain, the Stopped Man, Victor
+Hale, Elaria, the Storm Choir and the Wound's Heart.
+
+## Normal retune (30 Nov 2026)
+
+Kyle: "keep heroic as it is but swap up normal careless so it's around 80% after lvl 20...then 70% if careless for 40+
+and 60-70% at 50+", "We don't need to change heroics. Just normals."
+
+- **The lever:** `data/balance/encounter_normal.json`, read by `Encounter.set_damage` (`combat/encounters/base.py`).
+  On normal, every set-damage hit a script deals (warned blows, row hits, casts that land, soaks, and the damage over
+  time it applies) is multiplied by the band for the boss's level: under 20 x1.0, 20-39 x1.8, 40-49 x1.3, 50+ x1.55.
+  A party that answers the mechanic mostly doesn't feel it; a careless one does. Heroic never reads it.
+- **40+ variety (Kyle: "Can do that from 40+"):** batch 4's heroic twists now run on normal too, at their normal
+  numbers (two mechanics a boss), and batch 3's 40+ bosses (the Bloodsail Raider, the Lashings, the Mother Vein, the
+  Cistern, the galleon) got normal values for theirs. That's why 40-49 needs a lower multiplier than 20-39.
+- **Result (every scripted boss, normal, 4 fights each a policy):**
+
+| Level | Careless | Target | Smart |
+|---|---|---|---|
+| Under 20 | 90% | unchanged | 97% |
+| 20-39 | 82% | about 80% | 90% |
+| 40-49 | 69% | about 70% | 95% |
+| 50+ | 67% | 60-70% | 82% |
+
+  The per-boss tables in the batch sections above were measured before this retune; their normal columns now read
+  harder by about these margins.
 
 ## Feedback
 
