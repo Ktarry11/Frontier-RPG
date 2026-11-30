@@ -32,6 +32,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_o
 class ThingsInTheWater(BossRule):
     NORMAL = {"every": 5, "hp": 0.05, "damage": 0.9}
     HEROIC = {"every": 5, "hp": 0.05, "damage": 0.8}
+    ATLAS_NAME = 'Things in the Water'
+    ATLAS = (
+        ('Things in the Water', "Every {v:every} boss turns, after a 1-turn warning, a Murloc Hydra heaves out of the water behind the party and goes for the healer. On heroic, Aku'mai calls them twice as often.", {'seen': ('hydra heaves',)}),
+    )
 
     def _every(self):
         n = self.v("every")
@@ -65,6 +69,10 @@ class Ghamoora(Encounter):
     OWNS = ("Aqua Shell", "Trample")
     NORMAL = {"every": 5, "shell": 0.1, "trample": 20, "stomp": 0}
     HEROIC = {"every": 5, "shell": 0.12, "trample": 35, "stomp": 1.1, "stomp_every": 4}
+    ATLAS = (
+        ('Aqua Shell', 'Every {v:every} turns, pulls up a shell of {hp:shell}. While it holds, {boss} deals {pctp:trample} more damage.'),
+        ('Trample', 'Every {v:stomp_every} turns, lowers its head at the tank and tramples them 2 turns later for {dmg:stomp} Physical damage.', {'when': 'stomp'}),
+    )
 
     def _shelled(self):
         e = self.effect(self.boss, "enc_aqua")
@@ -111,6 +119,10 @@ class LadySarevess(Encounter):
     OWNS = ("Forked Lightning", "Tidal Ward")
     NORMAL = {"every": 4, "fork": 0.364, "ward": 0}
     HEROIC = {"every": 4, "fork": 0.45, "ward": -0.25}
+    ATLAS = (
+        ('Forked Lightning', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:fork} Nature damage to three party members.'),
+        ('Tidal Ward', 'Each Naga Warrior alive reduces the damage {boss} takes by {pct:ward}.', {'when': 'ward'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -148,6 +160,10 @@ class Gelihast(Encounter):
     OWNS = ("Fishing Net",)
     NORMAL = {"every": 5, "turns": 2, "free": 0.06, "sting": 0}
     HEROIC = {"every": 4, "turns": 3, "free": 0.1, "sting": 0.1}
+    ATLAS = (
+        ('Fishing Net', 'Every {v:every} turns, nets a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage.'),
+        ('Stinging Net', 'The net stings while it holds: {dmg:sting} Nature damage every turn.', {'when': 'sting', 'seen': ('Fishing Net',)}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -170,6 +186,10 @@ class LorgusJett(Encounter):
     OWNS = ("Lorgus' Venom", "Lightning Shield")
     NORMAL = {"every": 4, "venom": 0.027, "cap": 4, "shield": 0}
     HEROIC = {"every": 4, "venom": 0.025, "cap": 4, "shield": 0.06}
+    ATLAS = (
+        ("Lorgus' Venom", 'Every {v:every} turns, sprays the whole party: {dmg:venom} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 6 turns.'),
+        ('Lightning Shield', 'Anyone who hits him with a weapon takes {dmg:shield} Nature damage.', {'when': 'shield'}),
+    )
 
     def start(self):
         if self.v("shield"):
@@ -208,6 +228,10 @@ class OldSerrakis(Encounter):
     OWNS = ("Thundercrack", "Skull Crack")
     NORMAL = {"every": 4, "crack": 0.364, "skull": 0}
     HEROIC = {"every": 4, "crack": 0.4, "skull": 0.9}
+    ATLAS = (
+        ('Thundercrack', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:crack} Physical damage to every party member.'),
+        ('Skull Crack', 'Each Thundercrack also cracks one party member across the skull for {dmg:skull} Physical damage.', {'when': 'skull', 'seen': ('across the skull',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("crack")
@@ -234,6 +258,10 @@ class TwilightLordKelris(Encounter):
     OWNS = ("Mind Sleep", "Twilight's Curse")
     NORMAL = {"every": 4, "sleep": 2, "curse": 0}
     HEROIC = {"every": 4, "sleep": 2, "curse": 0.04, "curse_every": 5}
+    ATLAS = (
+        ('Mind Sleep', 'Every {v:every} turns, a 2-turn cast at the healer. Magic: asleep for {turns:sleep}.'),
+        ("Twilight's Curse", 'Curse. Every {v:curse_every} turns, curses two party members for {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -278,6 +306,11 @@ class Akumai(Encounter):
     OWNS = ("Poison Cloud", "Frenzied Rage", "Ground Slam")
     NORMAL = {"cloud_every": 4, "cloud": 0.055, "rage": 30, "slam": 0.218, "slam_every": 3}
     HEROIC = {"cloud_every": 4, "cloud": 0.05, "rage": 45, "slam": 0.3, "slam_every": 3}
+    ATLAS = (
+        ('Poison Cloud', 'Poison. Every {v:cloud_every} turns, breathes over the party: {dmg:cloud} Nature damage every turn for 4 turns.'),
+        ('Frenzied Rage', 'At 60% health: deals {pctp:rage} more damage for the rest of the fight.'),
+        ('Ground Slam', 'Below 25% health, every {v:slam_every} turns: deals {dmg:slam} Physical damage to every party member.'),
+    )
 
     def boss_turn(self):
         if self.crossed(0.6, "rage"):

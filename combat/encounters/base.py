@@ -186,11 +186,12 @@ class Encounter:
         return names + tuple(e[0] for e in self.ATLAS if e[0] not in names)
 
     def atlas_aliases(self):
-        """{text the script shows: the Atlas name it means}, for a mechanic whose lines don't carry its own name."""
+        """{text the script shows: the Atlas names it means}, for a mechanic whose lines don't carry its own name. One
+        line can show two entries at once (a heroic twist riding on the normal mechanic), so each text keeps a list."""
         out = {}
         for e in self.ATLAS:
             for a in (e[2] if len(e) > 2 else {}).get("seen", ()):
-                out[a] = e[0]
+                out.setdefault(a, []).append(e[0])
         return out
 
     def atlas_entries(self):
@@ -252,10 +253,13 @@ class Encounter:
                 if n not in seen and n.lower() in low:
                     seen.add(n)
                     atlas.on_mechanic(self.engine, self.boss, n)
-            for frag, n in self.atlas_aliases().items():
-                if n not in seen and frag.lower() in low:
-                    seen.add(n)
-                    atlas.on_mechanic(self.engine, self.boss, n)
+            for frag, names in self.atlas_aliases().items():
+                if frag.lower() not in low:
+                    continue
+                for n in names:
+                    if n not in seen:
+                        seen.add(n)
+                        atlas.on_mechanic(self.engine, self.boss, n)
         except Exception:
             pass
 

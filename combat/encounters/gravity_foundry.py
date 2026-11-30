@@ -16,6 +16,10 @@ from combat.encounters.base import (Encounter, is_offensive, is_spell, shielded,
 class GravityEngines(Encounter):
     NORMAL = {"every": 4, "haste": 12, "heavy": 0.12}
     HEROIC = {"every": 4, "haste": 15, "heavy": 0.18}
+    ATLAS_NAME = 'The Gravity Engines'
+    ATLAS = (
+        ('The Gravity Engines', 'Every {v:every} turns the engines switch. Heavy: everyone in the fight loses {v:haste} haste and takes {pct:heavy} more damage. Light: everyone gains {v:haste} haste.', {'seen': ('gravity engines',)}),
+    )
 
     def __init__(self, engine, monster):
         super().__init__(engine, monster)
@@ -77,6 +81,10 @@ class GravityEngines(Encounter):
 class BrannocTeal(Encounter):
     NORMAL = {"every": 5, "turns": 3, "hound_hp": 0.05}
     HEROIC = {"every": 3, "turns": 3, "hound_hp": 0.06}
+    ATLAS = (
+        ('Hound, Take Them', 'Every {v:every} turns, his Intake Hound fixes on a party member for {turns:turns} and hits harder while it hunts.', {'seen': ('Hound, take them',)}),
+        ('Lock It Down', 'At 30% health, two Foundry Guards come running.', {'seen': ('Lock it down',)}),
+    )
 
     def start(self):
         self.fix, self.fix_left = None, 0
@@ -126,6 +134,10 @@ class BrannocTeal(Encounter):
 class SlagColossus(Encounter):
     NORMAL = {"every": 5, "pour": 0.045, "pour_turns": 3}
     HEROIC = {"every": 4, "pour": 0.07, "pour_turns": 3}
+    ATLAS = (
+        ('Pour Over', 'Every {v:every} turns, pours molten slag across the floor: {dmg:pour} Fire damage to every party member every turn for {turns:pour_turns}.', {'seen': ('Pours Over',)}),
+        ('Breaks Open', 'At 30% health, two Slag Elementals lurch free, and {boss} deals 30% less damage.', {'seen': ('Breaks Open',)}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.3, "breaks"):
@@ -207,17 +219,29 @@ class _Pourmaster(Encounter):
 @boss("Pourmaster Ilka")
 class PourmasterIlka(_Pourmaster):
     MARK, LABEL, SIBLING, CRY = "molten", "Molten", "Pourmaster Dov", "For My Brother"
+    ATLAS = (
+        ('Molten', 'Magic. Every {v:every} turns, marks a party member Molten for {turns:mark_turns}. Anyone carrying Molten and Quenched at once takes {dmg:shock} Fire damage from Thermal Shock.', {'seen': ('Molten',)}),
+        ('For My Brother', 'If Pourmaster Dov falls first, {boss} deals {pctp:grief} more damage for the rest of the fight.', {'seen': ('For My Brother',)}),
+    )
 
 
 @boss("Pourmaster Dov")
 class PourmasterDov(_Pourmaster):
     MARK, LABEL, SIBLING, CRY = "quenched", "Quenched", "Pourmaster Ilka", "For My Sister"
+    ATLAS = (
+        ('Quenched', 'Magic. Every {v:every} turns, marks a party member Quenched for {turns:mark_turns}. Anyone carrying Quenched and Molten at once takes {dmg:shock} Fire damage from Thermal Shock.', {'seen': ('Quenched',)}),
+        ('For My Sister', 'If Pourmaster Ilka falls first, {boss} deals {pctp:grief} more damage for the rest of the fight.', {'seen': ('For My Sister',)}),
+    )
 
 
 @boss("Prototype Nine")
 class PrototypeNine(Encounter):
     NORMAL = {"every": 6, "reflect": 0.25, "open": 0.35}
     HEROIC = {"every": 5, "reflect": 0.45, "open": 0.5}
+    ATLAS = (
+        ('Reflecting Shield', 'Every {v:every} turns, raises its shield for 2 turns: any spell cast at it comes back on the caster for {dmg:reflect} Arcane damage.'),
+        ('Arm Open', 'When the shield drops, it takes {pct:open} more damage for 1 turn.', {'seen': ('shield arm drops',)}),
+    )
 
     def start(self):
         self.shield, self.open = 0, 0
@@ -260,6 +284,11 @@ class PrototypeNine(Encounter):
 class CassorVane(Encounter):
     NORMAL = {"weight": 4, "crush": 0.5, "frame": 5, "build": 3, "falls": 0.04}
     HEROIC = {"weight": 4, "crush": 0.5, "frame": 5, "build": 4, "falls": 0.04}
+    ATLAS = (
+        ('Doubled Weight', 'Magic. Every {v:weight} turns, lays weight on a party member other than the tank, heavier each turn. At three it crushes them for {dmg:crush} Physical damage.', {'seen': ('Doubled Weight',)}),
+        ('Bring Me a Frame', 'Below 60% health, every {v:frame} turns: a Proving Frame clatters into place. If it still stands {turns:build} later, it walks as an Assembly Construct.', {'seen': ('Proving Frame',)}),
+        ('Everything Falls', 'Below 25% health: the ceiling comes down on every party member every turn, Physical damage {dmg:falls} more each turn than the last.', {'seen': ('Everything falls',)}),
+    )
 
     def start(self):
         self.weighted, self.stacks, self.fall = None, 0, 0
@@ -327,6 +356,10 @@ class CassorVane(Encounter):
 class DessaMarn(Encounter):
     NORMAL = {"every": 5, "late": 3, "fuse": 2, "blast": 0.25, "kit_damage": 0.7}
     HEROIC = {"every": 4, "late": 2, "fuse": 2, "blast": 0.4, "kit_damage": 0.6}
+    ATLAS = (
+        ('Satchel Charge', 'Magic. Every {v:every} turns, sticks a charge on a party member. {turns:fuse} later it blows on their whole row for {dmg:blast} Fire damage. Below 35% health she hands one out every {v:late} turns.', {'seen': ('Satchel Charge',)}),
+        ('Gantry Bomber', 'Her little bomber hangs back in the back row for the whole fight.', {'seen': ('bomber lifts off',)}),
+    )
 
     def start(self):
         self.carrier, self.fuse = None, 0
@@ -383,6 +416,10 @@ class DessaMarn(Encounter):
 class IselleVarr(Encounter):
     NORMAL = {"every": 5, "late": 4, "turns": 2, "drop": 0.35, "free": 0.05}
     HEROIC = {"every": 4, "late": 3, "turns": 2, "drop": 0.5, "free": 0.06}
+    ATLAS = (
+        ('Pinned to the Ceiling', 'Every {v:every} turns, pins a party member to the ceiling: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage. If they ride it out, they fall for {dmg:drop} Physical damage.', {'seen': ('pins',)}),
+        ('Weightless', 'Below 35% health, pins someone every {v:late} turns.', {'seen': ('goes Weightless',)}),
+    )
 
     def boss_turn(self):
         if self.crossed(0.35, "weightless"):
@@ -426,6 +463,10 @@ class IselleVarr(Encounter):
 class Coreless(Encounter):
     NORMAL = {"rise": 6, "per_ring": 5, "meltdown": 0.6, "ring_hp": 0.05}
     HEROIC = {"rise": 5, "per_ring": 5, "meltdown": 0.7, "ring_hp": 0.05}
+    ATLAS = (
+        ('Containment Rings', 'Three Keel Sentinels hold it. Its Overload climbs {v:rise} each turn, plus {v:per_ring} for every ring broken.', {'seen': ('Containment Rings',)}),
+        ('Core Meltdown', 'At 100 Overload: deals {dmg:meltdown} Arcane damage to every party member, then drops back to 30.', {'seen': ('CORE MELTDOWN',)}),
+    )
 
     def start(self):
         self.overload = 0
@@ -458,6 +499,11 @@ class Coreless(Encounter):
 class Warheart(Encounter):
     NORMAL = {"broadside": 0.06, "burn": 0.08, "ram_every": 4, "ram": 0.3, "crew_hp": 0.05}
     HEROIC = {"broadside": 0.09, "burn": 0.2, "ram_every": 3, "ram": 0.55, "crew_hp": 0.06}
+    ATLAS = (
+        ('Broadside', 'Each Keelworks Marine alive fires a deck gun every boss turn: {dmg:broadside} Fire damage to a party member.', {'seen': ('Broadside',)}),
+        ('Full Burn', 'Below 60% health: a 1-turn cast, over and over. Each one that lands deals {dmg:burn} Fire damage to every party member.', {'seen': ('Full Burn',)}),
+        ('Ram', "Below 25% health, every {v:ram_every} turns: a 2-turn cast that can't be stopped. Deals {dmg:ram} Physical damage to every party member.", {'seen': ('RAMS',)}),
+    )
 
     def start(self):
         self.summon("Keelworks Marine", 2, role="crew", hp=self.v("crew_hp"), damage=0.5)

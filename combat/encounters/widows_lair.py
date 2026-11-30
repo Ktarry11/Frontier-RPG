@@ -27,6 +27,10 @@ from combat.encounters.base import BossRule, Encounter, braced, healer_of, shiel
 class LairVenom(BossRule):
     NORMAL = {"every": 4, "venom": 0.02, "turns": 6, "cap": 4}
     HEROIC = {"every": 4, "venom": 0.025, "turns": 8, "cap": 4}
+    ATLAS_NAME = 'Lair Venom'
+    ATLAS = (
+        ('Lair Venom', "Poison. Every {v:every} boss turns, the boss's bite stacks venom on the tank: {dmg:venom} Nature damage every turn per stack, up to {v:cap} stacks. Lasts {turns:turns}."),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -60,6 +64,10 @@ class BroodmotherSilka(Encounter):
     OWNS = ('Web Wrap',)
     NORMAL = {"every": 5, "count": 2, "hp": 0.03, "per": 10, "wrap": False}
     HEROIC = {"every": 5, "count": 2, "hp": 0.025, "per": 12, "wrap": True, "wrap_every": 5, "free": 0.07}
+    ATLAS = (
+        ('Brood Call', 'Every {v:every} turns, calls {v:count} Lair Hatchlings. Each one alive increases the damage {boss} deals by {pctp:per}.'),
+        ('Web Wrap', 'Below 50% health, every {v:wrap_every} turns: wraps a party member in silk, out of the fight for 3 turns or until {boss} takes {hp:free} damage.', {'when': 'wrap', 'seen': ('Web Wrapped',)}),
+    )
 
     def boss_turn(self):
         if self.v("wrap") and self.hp() <= 0.5 and not self.removed and self.every(self.v("wrap_every"), 1):
@@ -97,6 +105,10 @@ class WeaverSkitter(Encounter):
     OWNS = ('Entangling Silk', "Weaver's Curse")
     NORMAL = {"every": 5, "silence": 2, "curse": 0}
     HEROIC = {"every": 5, "silence": 1, "curse": 0.03, "curse_every": 5, "kit_damage": 0.9}
+    ATLAS = (
+        ('Entangling Silk', 'Every {v:every} turns, spins silk at a party member. 1 turn later it binds their hands: no spells for {turns:silence}.'),
+        ("Weaver's Curse", 'Curse. Every {v:curse_every} turns, curses two party members for {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
+    )
 
     def _caster(self):
         from combat.encounters.base import is_spell
@@ -146,9 +158,15 @@ class WeaverSkitter(Encounter):
 @boss("Matriarch Velaxis")
 class MatriarchVelaxis(Encounter):
     OWNS = ('Necrotic Venom', 'Brood Call')
-    NORMAL = {"every": 5, "fuse": 2, "kiss": 0.08, "kiss_turns": 4, "phases": False}
+    NORMAL = {"every": 5, "fuse": 2, "kiss": 0.08, "kiss_turns": 4, "phases": False, "late_brood": True}
     HEROIC = {"every": 4, "fuse": 2, "kiss": 0.16, "kiss_turns": 4, "phases": True, "guard_hp": 0.06,
               "guarded": -0.8, "necro": 0.12, "necro_every": 3}
+    ATLAS = (
+        ("Widow's Kiss", 'Every {v:every} turns, fixes her eyes on a party member and bites {turns:fuse} later. Poison: {dmg:kiss} Nature damage every turn for {turns:kiss_turns}.', {'seen': ("Widow's Kiss",)}),
+        ('Brood Call', 'At 30% health, two Lair Hatchlings answer her.', {'when': 'late_brood', 'seen': ('two hatchlings answer',)}),
+        ('Brood Wardens', 'At 60% health, two Brood Wardens close around her. While they stand, she takes {pct:guarded} less damage.', {'when': 'phases', 'seen': ('Brood Wardens',)}),
+        ('Necrotic Venom', 'From 25% health, every {v:necro_every} turns: deals {dmg:necro} Shadow damage to every party member.', {'when': 'phases'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("kiss")
@@ -160,7 +178,7 @@ class MatriarchVelaxis(Encounter):
                 warn(self.engine, "kissed", f"Widow's Kiss on {t.name}: cure the poison", None, t)
                 self.say(f"{self.boss.name} sinks her fangs into {t.name}: Widow's Kiss. Cure the poison, fast.")
             return True
-        if not self.heroic and self.crossed(0.3, "late_brood"):
+        if self.v("late_brood") and self.crossed(0.3, "late_brood"):
             self.summon("Lair Hatchling", 2, role="hatchling", hp=0.03, damage=0.4)
             self.say(f"{self.boss.name} shrieks, and two hatchlings answer.")
         if self.v("phases"):

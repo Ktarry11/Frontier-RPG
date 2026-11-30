@@ -31,6 +31,10 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_i
 class FallingTimber(BossRule):
     NORMAL = {"every": 4, "timber": 0.28}
     HEROIC = {"every": 4, "timber": 0.4}
+    ATLAS_NAME = 'Falling Timber'
+    ATLAS = (
+        ('Falling Timber', 'Every {v:every} boss turns, a saw screams somewhere above. 1 turn later a branch comes down on a row for {dmg:timber} Physical damage. On heroic, it falls twice as often around The Eldest.', {'seen': ('branch the size', 'saw screams')}),
+    )
 
     def _every(self):
         n = self.v("every")
@@ -62,6 +66,10 @@ class RigbossGazzle(Encounter):
     OWNS = ("Hazard Pay", "Cut the Rope")
     NORMAL = {"per": 15, "rope": 0}
     HEROIC = {"per": 25, "rope": 0.4, "rope_every": 5}
+    ATLAS = (
+        ('Hazard Pay', 'Each Venture Co. Trunk Rigger alive increases the damage {boss} deals by {pctp:per}.', {'seen': ('Hazard Pay',)}),
+        ('Cut the Rope', 'Every {v:rope_every} turns, after a 2-turn warning, a pulley block swings through a row for {dmg:rope} Physical damage.', {'when': 'rope'}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("rope")
@@ -96,6 +104,10 @@ class HeartrotQueen(Encounter):
     OWNS = ("Heartrot", "Egg-Sac Bursts")
     NORMAL = {"every": 3, "rot": 0.046, "cap": 4, "burst": 0}
     HEROIC = {"every": 3, "rot": 0.05, "cap": 4, "burst": 0.15}
+    ATLAS = (
+        ('Heartrot', 'Every {v:every} turns, stacks on the tank: {dmg:rot} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.', {'seen': ('Heartrot',)}),
+        ('Egg-Sac Bursts', 'Each Heartrot Borer that hatches bites every party member for {dmg:burst} Physical damage.', {'when': 'burst', 'seen': ('egg sac bursts',)}),
+    )
 
     def start(self):
         self.seen = set()
@@ -131,6 +143,10 @@ class Ambermaw(Encounter):
     OWNS = ("Engulf", "Hardening Amber")
     NORMAL = {"every": 5, "turns": 2, "free": 0.07, "sap": 0.073, "harden": 0}
     HEROIC = {"every": 5, "turns": 3, "free": 0.1, "sap": 0.1, "harden": -0.5}
+    ATLAS = (
+        ('Engulf', 'Every {v:every} turns, engulfs a party member other than the tank in amber: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:sap} Nature damage every turn inside.'),
+        ('Hardening Amber', 'While someone is engulfed, {boss} takes {pct:harden} less damage.', {'when': 'harden', 'seen': ('engulfs',)}),
+    )
 
     def boss_turn(self):
         if not self.removed and self.every(self.v("every"), 3):
@@ -161,6 +177,10 @@ class OldTalonwing(Encounter):
     OWNS = ("Storm Dive", "Pinned to the Branch")
     NORMAL = {"every": 3, "dive": 0.546, "pin": False}
     HEROIC = {"every": 4, "dive": 0.65, "pin": True}
+    ATLAS = (
+        ('Storm Dive', 'Every {v:every} turns, wheels over a party member other than the tank and dives 1 turn later for {dmg:dive} Nature damage.', {'seen': ('storm-dives', 'wheels over')}),
+        ('Pinned to the Branch', 'An unbraced dive pins its target: stunned for 1 turn.', {'when': 'pin', 'seen': ('storm-dives',)}),
+    )
 
     def boss_turn(self):
         due = self.tele_due("dive")
@@ -191,6 +211,10 @@ class TopperKezzik(Encounter):
     OWNS = ("Overdrive", "Plating Up")
     NORMAL = {"per": 8, "cap": 8, "plating": 0}
     HEROIC = {"per": 12, "cap": 8, "plating": 0.08}
+    ATLAS = (
+        ('Overdrive', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt jams the saw and resets it.', {'seen': ('Overdrive',)}),
+        ('Plating Up', 'Every 5 turns, bolts on another plate: a shield of {hp:plating}.', {'when': 'plating'}),
+    )
 
     def start(self):
         self.drive = 0
@@ -225,6 +249,11 @@ class TheEldest(Encounter):
     OWNS = ("Rooted", "The Weight of a Thousand Years")
     NORMAL = {"root_every": 4, "per_warden": -0.25, "weight": 0.036}
     HEROIC = {"root_every": 4, "per_warden": -0.3, "weight": 0.045}
+    ATLAS = (
+        ('Rooted', 'Magic. Every {v:root_every} turns, roots close over the feet of a party member other than the tank: stunned for 2 turns.', {'seen': ('Roots close',)}),
+        ('Wardens of the Eldest', "Below 60% health, each Eldest's Warden alive reduces the damage {boss} takes by {pct:per_warden}.", {'seen': ('wardens step out',)}),
+        ('The Weight of a Thousand Years', 'Below 25% health: deals Nature damage to every party member every turn, {dmg:weight} more each turn than the last.'),
+    )
 
     def start(self):
         self.weight = 0

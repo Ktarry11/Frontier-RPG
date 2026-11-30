@@ -13,6 +13,10 @@ from combat.encounters.base import Encounter, is_interrupt, tank_of, warn, unwar
 class HiveWakes(Encounter):
     NORMAL = {"every": 6, "count": 1, "per_larva": 6, "larva_hp": 0.025, "larva_damage": 0.5}
     HEROIC = {"every": 4, "count": 2, "per_larva": 10, "larva_hp": 0.03, "larva_damage": 0.6}
+    ATLAS_NAME = 'The Hive Wakes'
+    ATLAS = (
+        ('The Hive Wakes', 'Every {v:every} boss turns, the wall splits and {v:count} Gorged Larva spill out. Each one alive increases the damage the boss deals by {pctp:per_larva}.', {'seen': ('larva',)}),
+    )
 
     def __init__(self, engine, monster):
         super().__init__(engine, monster)
@@ -58,6 +62,10 @@ class HiveWakes(Encounter):
 class CarapaceWarden(Encounter):
     NORMAL = {"every": 3, "cut": 60, "soft": 25}
     HEROIC = {"every": 3, "cut": 75, "soft": 40}
+    ATLAS = (
+        ('Hardened Shell', 'Starts hardened: takes {pctp:cut} less Physical damage.', {'seen': ('shell hardens',)}),
+        ('Molting', 'Every {v:every} turns it switches. Molting, it takes {pctp:cut} less magic damage and {pctp:soft} more Physical damage.', {'seen': ('molts',)}),
+    )
 
     def start(self):
         self.form = None
@@ -93,6 +101,10 @@ class CarapaceWarden(Encounter):
 class Broodkeeper(Encounter):
     NORMAL = {"every": 5, "heal": 0.12, "tender_heal": 0.02, "tender_hp": 0.05}
     HEROIC = {"every": 4, "heal": 0.12, "tender_heal": 0.02, "tender_hp": 0.06}
+    ATLAS = (
+        ('Brood Mending', 'Every {v:every} turns, a 2-turn cast. Heals {boss} for {hp:heal}.'),
+        ('Brood Tenders', 'At 66% health, two Brood Tenders arrive. Each one alive heals {boss} for {hp:tender_heal} every turn.', {'seen': ('Brood Tenders',)}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -128,6 +140,9 @@ class Broodkeeper(Encounter):
 class LarvalBroodguard(Encounter):
     NORMAL = {"every": 4, "count": 2, "cut": 50, "hp": 0.025}
     HEROIC = {"every": 3, "count": 3, "cut": 65, "hp": 0.025}
+    ATLAS = (
+        ('Larval Screen', 'Hides behind {v:count} Gorged Larva: takes {pctp:cut} less damage while any of them live. The screen returns after it has stood bare for {v:every} of its turns.', {'seen': ('writhing screen',)}),
+    )
 
     def start(self):
         self.exposed = 0
@@ -168,6 +183,11 @@ class LarvalBroodguard(Encounter):
 class BroodspiralQueen(Encounter):
     NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6}
     HEROIC = {"screech": 5, "screech_dmg": 0.15, "guard_hp": 0.07, "guard_cut": 0.75, "frenzy": 8}
+    ATLAS = (
+        ('Hivemind Screech', 'Above 60% health, every {v:screech} turns: deals {dmg:screech_dmg} Nature damage to every party member and silences them for 1 turn.'),
+        ('Royal Guardians', 'At 60% health, two Silithid Guardians close over her. While any stand, she takes {pct:guard_cut} less damage.', {'seen': ('Royal Guardians',)}),
+        ('Brood Frenzy', 'Below 25% health: deals {pctp:frenzy} more damage for every boss turn.'),
+    )
 
     def start(self):
         self.frenzy = 0
@@ -224,6 +244,9 @@ class BroodspiralQueen(Encounter):
 class MotherAmberwing(Encounter):
     NORMAL = {"every": 4, "turns": 2}
     HEROIC = {"every": 5, "turns": 1, "kit_damage": 0.8}
+    ATLAS = (
+        ('Sticky Web', 'Poison. Every {v:every} turns, wraps a party member other than the tank: stunned for {turns:turns}.'),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 2):
@@ -247,6 +270,9 @@ class MotherAmberwing(Encounter):
 class GnashHollowMaw(Encounter):
     NORMAL = {"every": 5, "turns": 3, "acid": 0.06, "free": 0.08, "digest": 0.25}
     HEROIC = {"every": 3, "turns": 3, "acid": 0.14, "free": 0.16, "digest": 0.75}
+    ATLAS = (
+        ('Swallow Whole', "Every {v:every} turns, swallows a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:acid} Nature damage every turn inside. If nobody gets them out, they're retched up for {dmg:digest} Nature damage.", {'seen': ('swallows',)}),
+    )
 
     def boss_turn(self):
         if self.every(self.v("every"), 3) and not self.removed:
@@ -293,6 +319,9 @@ GnashHollowMaw.after_turn = _gnash_after
 class ChitterlordSkrix(Encounter):
     NORMAL = {"per_stack": 0.02}
     HEROIC = {"per_stack": 0.015}
+    ATLAS = (
+        ('The Swarm', 'A cloud of chitterers grows around him every boss turn: {dmg:per_stack} Nature damage to every party member each turn per stack. An interrupt scatters it.', {'seen': ('cloud of chitterers', 'The Swarm')}),
+    )
 
     def start(self):
         self.stacks = 0

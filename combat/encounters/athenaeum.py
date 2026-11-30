@@ -78,6 +78,10 @@ def clear_lessons_outside(engine):
 class Proctor(Encounter):
     NORMAL = {"every": 4, "pen": 0.25, "time": 0.07}
     HEROIC = {"every": 3, "pen": 0.6, "time": 0.11}
+    ATLAS = (
+        ('Pens Down', 'Every {v:every} turns, calls pens down until its next turn: anyone who attacks takes {dmg:pen} Arcane damage from the Red Pen.', {'seen': ('Pens down',)}),
+        ('Time Is Up', 'Below 30% health: deals {dmg:time} Arcane damage to every party member every turn.'),
+    )
 
     def start(self):
         self.pens = False
@@ -123,6 +127,9 @@ class Proctor(Encounter):
 class AstronomerVenn(Encounter):
     NORMAL = {"every": 5, "count": 1, "fuse": 3, "blast": 0.2, "hp": 0.03}
     HEROIC = {"every": 4, "count": 1, "fuse": 3, "blast": 0.45, "hp": 0.025}
+    ATLAS = (
+        ('Fallen Starlight', 'Every {v:every} turns, calls {v:count} star down from the dome. If it still burns {turns:fuse} later, it detonates for {dmg:blast} Fire damage on every party member.', {'seen': ('star',)}),
+    )
 
     def boss_turn(self):
         for s in self.adds("star"):
@@ -160,6 +167,10 @@ class AstronomerVenn(Encounter):
 class KeeperOfTheIndex(Encounter):
     NORMAL = {"every": 6, "turns": 2, "books": 1, "overdue": 0.5}
     HEROIC = {"every": 5, "turns": 2, "books": 2, "overdue": 0.9}
+    ATLAS = (
+        ('Filed Away', 'Every {v:every} turns, files a party member other than the tank into the Index for {turns:turns}, and {v:books} Loose Bookswarm come off the shelves.', {'seen': ('files',)}),
+        ('Overdue', "A 2-turn cast while they're filed. If it lands, they take {dmg:overdue} Arcane damage when they're shelved."),
+    )
 
     def start(self):
         self.overdue_on = None
@@ -202,6 +213,9 @@ class KeeperOfTheIndex(Encounter):
 class Masterwork(Encounter):
     NORMAL = {"every": 6, "heal": 0.015, "armour": 0.25, "fury": 25, "hp": 0.07}
     HEROIC = {"every": 5, "heal": 0.025, "armour": 0.35, "fury": 35, "hp": 0.08}
+    ATLAS = (
+        ('Assistants', 'Every {v:every} turns, builds an assistant, in turn: a Welder that repairs it for {hp:heal} every turn, a Calibrator that makes it deal {pctp:fury} more damage, and a Riveter that makes it take {pct:armour} less damage. Up to three at once.', {'seen': ('builds an assistant',)}),
+    )
     BUILDS = (("welder", "Artifice Apprentice", "a Welder: it repairs the Masterwork every turn"),
               ("calibrator", "Waking Rune Golem", "a Calibrator: it makes the Masterwork hit harder"),
               ("riveter", "Spark-Arm Prototype", "a Riveter: it armours the Masterwork"))
@@ -247,6 +261,11 @@ class Masterwork(Encounter):
 class DeanVey(Encounter):
     NORMAL = {"tongue": 5, "tongue_dmg": 0.1, "fellow_cut": 0.15, "fellow_hp": 0.06, "dismiss": 4, "turns": 2}
     HEROIC = {"tongue": 4, "tongue_dmg": 0.12, "fellow_cut": 0.15, "fellow_hp": 0.05, "dismiss": 4, "turns": 2, "kit_damage": 0.85}
+    ATLAS = (
+        ('Hold Your Tongue', 'Above 60% health, every {v:tongue} turns: deals {dmg:tongue_dmg} Shadow damage to every caster and silences them for 1 turn.', {'seen': ('Hold your tongue',)}),
+        ('The Fellows Stayed', "At 60% health, three Fellow's Revenants rise. Each one alive reduces the damage {boss} takes by {pct:fellow_cut}."),
+        ('Dismissed', 'Below 25% health, every {v:dismiss} turns: throws a party member out of the court for {turns:turns}.', {'seen': ('dismissed',)}),
+    )
 
     def start(self):
         self.say(f"{self.boss.name} raises a hand. \"Sit down. All of you.\"")
@@ -303,6 +322,11 @@ class DeanVey(Encounter):
 class FoundingSpecimen(Encounter):
     NORMAL = {"cases": 5, "feed": 0.12, "hp": 0.03}
     HEROIC = {"cases": 4, "feed": 0.2, "hp": 0.03}
+    ATLAS = (
+        ('Burst Cases', 'Every {v:cases} turns, two Sealed Specimens crawl out of the broken glass.'),
+        ('Feed on the Cases', 'A 2-turn cast. Eats every Sealed Specimen left and heals {hp:feed} for each one.', {'seen': ('feeds on', 'reaches for its cases')}),
+        ('Divided', 'At 25% health, tears itself in two. Both halves have to die, and each deals 35% less damage.', {'seen': ('tears itself in two',)}),
+    )
 
     def boss_turn(self):
         held = self.gathered()
@@ -343,6 +367,10 @@ class FoundingSpecimen(Encounter):
 class BreachQueen(Encounter):
     NORMAL = {"every": 5, "late": 4, "turns": 3, "under": 0.04, "free": 0.05}
     HEROIC = {"every": 3, "late": 3, "turns": 3, "under": 0.15, "free": 0.2}
+    ATLAS = (
+        ('Dragged Under', 'Every {v:every} turns, the floor gives under a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:under} Physical damage every turn. Two Breach Gnawers climb out of the hole.'),
+        ('The Floor Goes', 'Below 25% health, drags someone under every {v:late} turns.'),
+    )
 
     def boss_turn(self):
         if self.crossed(0.25, "floorgoes"):
@@ -371,6 +399,10 @@ class BreachQueen(Encounter):
 class DownwardLens(Encounter):
     NORMAL = {"base": 0.1, "grow": 1.3, "look": 0.1, "look_every": 4}
     HEROIC = {"base": 0.16, "grow": 1.5, "look": 0.15, "look_every": 3}
+    ATLAS = (
+        ('Held in Focus', 'The beam fixes on a party member other than the tank and burns them every turn: {dmg:base} Arcane damage, multiplied by {v:grow} each turn it stays on them.', {'seen': ('beam swings',)}),
+        ('Something Looks Back Up', 'Below 25% health, every {v:look_every} turns: deals {dmg:look} Shadow damage to every party member.'),
+    )
 
     def start(self):
         self.target, self.stacks = None, 0
@@ -427,6 +459,11 @@ class DownwardLens(Encounter):
 class ArchmagisterSolenne(Encounter):
     NORMAL = {"crush_at": 6, "crush": 0.6, "warden_cut": 0.3, "warden_hp": 0.08, "fall": 0.04}
     HEROIC = {"crush_at": 6, "crush": 0.6, "warden_cut": 0.25, "warden_hp": 0.1, "fall": 0.04}
+    ATLAS = (
+        ("The Founders' Seal", 'Magic. Lays the Seal on a party member. It grows heavier every turn, and at weight {v:crush_at} it crushes them for {dmg:crush} Arcane damage and moves on.'),
+        ('Wardens, Hold', "At 60% health, two Founder's Wardens take their places at her side. Each one alive reduces the damage {boss} takes by {pct:warden_cut}.", {'seen': ('Wardens, hold',)}),
+        ('She Lets Go', 'At 25% health, the Seal breaks. From then on its weight falls on every party member every turn: Arcane damage, {dmg:fall} more each turn than the last.', {'seen': ('Lets Go',)}),
+    )
 
     def start(self):
         self.carrier, self.weight, self.fall = None, 0, 0

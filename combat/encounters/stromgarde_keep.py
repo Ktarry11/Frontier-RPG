@@ -30,6 +30,10 @@ from combat.status_effects import EffectType, is_displayable_buff
 class OldWards(BossRule):
     NORMAL = {"every": 4, "feedback": 0.25}
     HEROIC = {"every": 4, "feedback": 0.4}
+    ATLAS_NAME = 'The Old Wards'
+    ATLAS = (
+        ('The Old Wards', 'Every {v:every} boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for {dmg:feedback} Arcane damage. On heroic, they flare twice as often around the Vault-Thing.', {'seen': ('wards in the walls flare',)}),
+    )
 
     def start(self):
         self.flaring = False
@@ -67,6 +71,10 @@ class GrevanGatekeeper(Encounter):
     OWNS = ("Shove Back", "Barred Way")
     NORMAL = {"every": 5, "barred": 0}
     HEROIC = {"every": 5, "barred": -0.5}
+    ATLAS = (
+        ('Shove Back', 'Every {v:every} turns, shoves the tank into the back row and turns on the rest of the party until taunted.', {'seen': ('shoves',)}),
+        ('Barred Way', 'While the tank is shoved back, {boss} takes {pct:barred} less damage.', {'when': 'barred', 'seen': ('shoves',)}),
+    )
 
     def start(self):
         self.shoved = None
@@ -113,6 +121,10 @@ class SisterMollis(Encounter):
     OWNS = ("False Absolution", "Silence the Choir")
     NORMAL = {"every": 4, "heal": 0.1, "silence": False}
     HEROIC = {"every": 4, "heal": 0.12, "silence": False, "kit_damage": 0.9}
+    ATLAS = (
+        ('False Absolution', 'Every {v:every} turns, a 2-turn cast. Heals {boss} for {hp:heal}.'),
+        ('Silence the Choir', 'Silences every caster for 1 turn.', {'when': 'silence'}),
+    )
 
     def boss_turn(self):
         if self.gathered():
@@ -150,6 +162,10 @@ class LordFalconcrest(Encounter):
     OWNS = ("Executioner's Cut", "Last Son of Alterac")
     NORMAL = {"every": 3, "cut": 0.546, "last": 0}
     HEROIC = {"every": 4, "cut": 0.7, "last": 45}
+    ATLAS = (
+        ("Executioner's Cut", 'Every {v:every} turns, measures the weakest party member and cuts 1 turn later for {dmg:cut} Physical damage.', {'seen': ("Executioner's Cut",)}),
+        ('Last Son of Alterac', 'At 30% health: deals {pctp:last} more damage for the rest of the fight.', {'when': 'last', 'seen': ('last son of Alterac',)}),
+    )
 
     def boss_turn(self):
         if self.v("last") and self.crossed(0.3, "last"):
@@ -183,6 +199,11 @@ class TheVaultThing(Encounter):
     OWNS = ("Grasp From Below", "Reclaim", "Arcane Storm")
     NORMAL = {"grasp_every": 5, "turns": 2, "free": 0.06, "reclaim": 0.03, "storm": 0.455, "storm_every": 3}
     HEROIC = {"grasp_every": 5, "turns": 3, "free": 0.09, "reclaim": 0.03, "storm": 0.45, "storm_every": 3}
+    ATLAS = (
+        ('Grasp From Below', 'Every {v:grasp_every} turns, drags a party member down into the vault floor: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage.', {'seen': ('reaches up out of the vault',)}),
+        ('Reclaim', 'Below 60% health, every turn: takes a beneficial effect off a party member and heals for {hp:reclaim}.', {'seen': ('Reclaim',)}),
+        ('Arcane Storm', 'Below 25% health, every {v:storm_every} turns: a 2-turn cast. Deals {dmg:storm} Arcane damage to every party member.'),
+    )
 
     def boss_turn(self):
         if self.gathered():
