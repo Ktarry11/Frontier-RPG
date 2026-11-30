@@ -61,6 +61,8 @@ class CombatScreen(BaseScreen):
         self.totem_positions = {}
         self._totem_picker = None
         self._init_totem_positions()
+        # Main Hand or Off Hand, asked when a dual-wielder casts an imbue (ui/hand_picker.py)
+        self._hand_picker = None
         self.action_positions = {}  # Attack/Pass/Flee - always available, every class
         self._init_action_positions()
 
@@ -451,6 +453,26 @@ class CombatScreen(BaseScreen):
         if self.combat_engine is None or not hasattr(self.combat_engine, 'is_active'):
             self._init_combat()
         
+        # The weapon question, while it's open, owns the input.
+        if self._hand_picker is not None:
+            picker = self._hand_picker
+            if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+                self._hand_picker = None
+                return
+            if event.type == pygame.MOUSEMOTION:
+                self.mouse_pos = event.pos
+                return
+            if event.type == pygame.MOUSEBUTTONDOWN:
+                answer = picker.click(event.pos)
+                if answer in ("main", "off"):
+                    self._hand_picker = None
+                    from ui.hand_picker import cast_on_hand
+                    cast_on_hand(picker.ability, answer,
+                                 lambda: self._execute_ability(picker.actor, picker.ability.ability_id, picker.actor))
+                elif answer == "cancel":
+                    self._hand_picker = None
+            return
+
         # Targeting mode takes precedence - mouse clicks and ESC apply to targeting
         if self.targeting_mode:
             if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -809,6 +831,11 @@ class CombatScreen(BaseScreen):
 
     def _enter_targeting_mode(self, ability_id, slot_index, ability, actor):
         """Switch to manual targeting mode for this ability."""
+        # A dual-wielder's imbue asks which weapon first (ui/hand_picker.py).
+        from ui.hand_picker import needs_hand_pick, HandPicker
+        if needs_hand_pick(actor, ability):
+            self._hand_picker = HandPicker(actor, ability, SCREEN_WIDTH, SCREEN_HEIGHT)
+            return
         # Determine which combatants are valid targets based on target_type
         target_type = getattr(ability, "target_type", "enemy")
         
@@ -2202,7 +2229,9 @@ class CombatScreen(BaseScreen):
         # uses, so the wording/numbers match wherever it's shown. Only
         # drawn while not in targeting mode (that mode's own hover/click
         # UI already owns the screen at that point).
-        if self.hovered_ability is not None and not self.targeting_mode:
+        if self._hand_picker is not None:
+            self._hand_picker.render(screen, self.renderer, getattr(self, "mouse_pos", None))
+        elif self.hovered_ability is not None and not self.targeting_mode:
             self._render_ability_tooltip(screen, self.hovered_ability, self.mouse_pos)
         elif self.combat_engine.is_active:
             self._draw_effect_hover(screen)

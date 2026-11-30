@@ -194,6 +194,12 @@ class CastScreen(BaseScreen):
     def _pick_ability(self, ability):
         actor = self.selected_caster
         target_type = getattr(ability, "target_type", "ally")
+        # A dual-wielder's imbue asks which weapon first (ui/hand_picker.py).
+        from ui.hand_picker import needs_hand_pick, HandPicker
+        if needs_hand_pick(actor, ability):
+            from config import SCREEN_WIDTH, SCREEN_HEIGHT
+            self._hand_picker = HandPicker(actor, ability, SCREEN_WIDTH, SCREEN_HEIGHT)
+            return
 
         if target_type == "self":
             self._cast(actor, ability, actor)
@@ -238,6 +244,23 @@ class CastScreen(BaseScreen):
     # ------------------------------------------------------------------
 
     def handle_event(self, event):
+        picker = getattr(self, "_hand_picker", None)
+        if picker is not None:
+            if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+                self._hand_picker = None
+                return
+            if event.type == pygame.MOUSEMOTION:
+                self.mouse_pos = event.pos
+                return
+            if event.type == pygame.MOUSEBUTTONDOWN:
+                answer = picker.click(event.pos)
+                if answer in ("main", "off"):
+                    self._hand_picker = None
+                    from ui.hand_picker import cast_on_hand
+                    cast_on_hand(picker.ability, answer, lambda: self._cast(picker.actor, picker.ability, picker.actor))
+                elif answer == "cancel":
+                    self._hand_picker = None
+            return
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             if self.picking_target:
                 self.picking_target = False
@@ -337,7 +360,9 @@ class CastScreen(BaseScreen):
         self.renderer.draw_button(screen, close_rect, "Close (Esc)")
         self._roster_rects.append((close_rect, self._close))
 
-        if self.hovered_ability is not None and not self.picking_target:
+        if getattr(self, "_hand_picker", None) is not None:
+            self._hand_picker.render(screen, self.renderer, getattr(self, "mouse_pos", None))
+        elif self.hovered_ability is not None and not self.picking_target:
             self._render_tooltip(screen, self.hovered_ability, self.mouse_pos)
         elif not self.picking_target:
             # A BUFF'S TOOLTIP (Kyle, 23 Nov 2026: "also let us hover over them to see remaining duration"): the same
