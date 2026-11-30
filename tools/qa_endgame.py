@@ -74,8 +74,18 @@ def main():
     # 1 and 2: the wind-up, released and broken (on a boss whose trick is the wind-up)
     import combat.boss_tricks as BT
     import combat.encounters as _ENC
-    # a scripted boss (combat/encounters/) drops the generic tricks, so test them on one that isn't scripted
-    BOSS = next(b for b, e in BT.assignments().items() if e.get("tricks") == ["windup"] and not _ENC.scripted(b))
+    # A scripted boss (combat/encounters/) drops the generic tricks. Since batch 5 every dungeon boss is scripted, so
+    # sections 1-7 borrow one and take its script off (put back before section 8). The tricks are still what any
+    # boss without a script falls back to.
+    _ENC._load()
+    _borrowed = {}
+
+    def _generic(b):
+        if b in _ENC.BOSSES:
+            _borrowed[b] = _ENC.BOSSES.pop(b)
+        return True
+
+    BOSS = next(b for b, e in BT.assignments().items() if e.get("tricks") == ["windup"] and _generic(b))
     chars, foe, eng = party_vs(BOSS)
     cfg = (D.table().get("heroic") or {}).get("windup") or {}
     if not cfg:
@@ -200,7 +210,7 @@ def main():
     # 5: the crush (combat/boss_tricks.py): raised over its target, not broken by a kick, lands on that one only
     import combat.boss_tricks as BT
     tricks = BT.assignments()
-    crusher = next((b for b, e in tricks.items() if e.get("tricks") == ["crush"] and not _ENC.scripted(b)), None)
+    crusher = next((b for b, e in tricks.items() if e.get("tricks") == ["crush"] and _generic(b)), None)
     if crusher is None:
         bad.append("no heroic boss runs the crush (rerun tools/build_heroic_tricks.py)")
     else:
@@ -235,7 +245,7 @@ def main():
     # 6: an affliction lands in its school, grows when it lands again, and a dispel of that school removes it
     for school in ("curse", "magic", "disease"):
         boss = next((b for b, e in tricks.items() if e.get("dispel") == school and e.get("tricks") == ["affliction"]
-                     and not _ENC.scripted(b)),
+                     and _generic(b)),
                     None)
         if boss is None:
             continue
@@ -274,7 +284,7 @@ def main():
 
     # 7: the normal dungeon ramp: on a normal dungeon's monsters only, never a heroic, gentle wind-up from 45
     from combat.encounters import scripted as _scripted
-    nb = next((b for d, b, lv in E.dungeon_bosses(cm) if lv >= 58 and not _scripted(b)), None)   # a script replaces it
+    nb = next((b for d, b, lv in E.dungeon_bosses(cm) if lv >= 58 and _generic(b)), None)   # borrowed: a script replaces it
     norm = E.spawn(cm, nb, 60, False)
     norm.spawn_zone = next(d for d, b, lv in E.dungeon_bosses(cm) if b == nb)
     if not D.in_normal_dungeon(norm) or D.dungeon_ramp(norm, "health") <= 1.0:
@@ -298,6 +308,7 @@ def main():
     if openm is not None and D.in_normal_dungeon(openm):
         bad.append("an open-world creature counts as a dungeon one")
 
+    _ENC.BOSSES.update(_borrowed)          # the bosses borrowed for the generic-trick checks get their scripts back
     # 8: the encounter system (combat/encounters/): the pilot dungeons' scripted bosses
     import combat.encounters as ENC
     from combat.encounters.base import REMOVED

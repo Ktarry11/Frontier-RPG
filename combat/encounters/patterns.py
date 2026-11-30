@@ -14,7 +14,7 @@ PHASES = (0.6, 0.25) gives a three-phase finale: a mechanic with phase=2 starts 
 """
 import random
 
-from combat.encounters.base import Encounter, braced, healer_of, is_spell, tank_of, warn, unwarn
+from combat.encounters.base import Encounter, braced, healer_of, is_offensive, is_spell, is_taunt, tank_of, warn, unwarn
 
 
 def _pair(x, heroic):
@@ -24,7 +24,10 @@ def _pair(x, heroic):
 
 
 class M:
-    """One mechanic. kind: blow, cast, stack, remove, hold, row, adds, wall, ramp, summon, drain."""
+    """One mechanic. kind: blow, cast, stack, remove, hold, row, adds, wall, ramp, summon, drain, and (batch 5)
+    reflect (spells cast at the boss come back for a window), soak (one big hit shared across the party; everyone
+    braced shrinks it), fixate (the kit's adds lock on the healer until taunted), spread (a debuff that jumps to
+    someone new each boss turn until cleansed), timer (a soft enrage: after N boss turns, harder every turn)."""
 
     def __init__(self, kind, name, every=(5, 4), first=2, phase=1, heroic=False, **kw):
         self.kind, self.name, self.every, self.first, self.phase, self.heroic, self.kw = \
@@ -49,7 +52,7 @@ class Patterned(Encounter):
 
     def __init__(self, engine, boss):
         # an "adds" mechanic is named after the kit ability that summons them: the kit keeps it, or nothing comes
-        self.OWNS = tuple(m.name for m in self.MECHS if m.kind != "adds")
+        self.OWNS = tuple(m.name for m in self.MECHS if m.kind not in ("adds", "fixate"))
         super().__init__(engine, boss)
 
     def v(self, key):
@@ -60,6 +63,8 @@ class Patterned(Encounter):
     def start(self):
         self.st = {m.key: 0 for m in self.MECHS}      # per-mechanic state (stacks, window turns left)
         self.ramp = 0
+        self.turns = 0
+        self.carrier = {}                             # spread: mechanic key -> who carries it now
 
     # ---------------------------------------------------------------- helpers
     def p(self, m, k, default=None):
@@ -113,7 +118,7 @@ class Patterned(Encounter):
             return True
         # telegraphs land
         for m in self.MECHS:
-            if m.kind in ("blow", "row") and self.telegraphed(m.key) and self.tele_due_once(m):
+            if m.kind in ("blow", "row", "soak") and self.telegraphed(m.key) and self.tele_due_once(m):
                 return True
         # per-turn upkeep
         for m in self.MECHS:
@@ -121,7 +126,7 @@ class Patterned(Encounter):
                 self._upkeep(m)
         # start something new (first live mechanic that's due)
         for m in self.MECHS:
-            if self.live(m) and m.kind not in ("adds", "ramp") and self.due(m) and self._begin(m):
+            if self.live(m) and m.kind not in ("adds", "ramp", "timer") and self.due(m) and self._begin(m):
                 return True
         return False
 
@@ -129,6 +134,16 @@ class Patterned(Encounter):
         due = self.tele_due(m.key)
         if not due:
             return False
+        if m.kind == "soak":
+            pool = self.allies()
+            if pool:
+                ready = sum(1 for a in pool if braced(a))
+                total = self.set_damage(self.p(m, "power")) * (1 - 0.5 * ready / len(pool))
+                each = int(total / len(pool))
+                for a in pool:
+                    self.hit(a, each, m.kw.get("school", "physical"))
+                self.say(f"{m.name} lands across the whole party, {each} each ({ready} of {len(pool)} ready).")
+            return True
         if m.kind == "blow":
             t = due["target"]
             if t.is_alive() and t in self.allies():
@@ -229,6 +244,41 @@ class Patterned(Encounter):
             warn(self.engine, m.key, f"{m.name}: kill them")
             self.say(f"{m.name}!")
             return True
+        if k == "soak":
+            if self.telegraphed(m.key):
+                return False
+            self.telegraph(m.key, None, self.p(m, "turns", 2),
+                           f"{m.name}: shared by everyone, every defensive you use makes it smaller")
+            return False
+        if k == "reflect":
+            if self.st[m.key]:
+                return False
+            self.st[m.key] = self.p(m, "turns", 2)
+            self.effect_on(self.boss, f"enc_{m.key}", m.name, 99, kind="buff")
+            warn(self.engine, m.key, f"{m.name}: spells cast at {self.boss.name} come back, casters hold",
+                 self.st[m.key])
+            self.say(f"{self.boss.name}: {m.name}. Spells will come straight back.")
+            return True
+        if k == "fixate":
+            adds = self.kit_adds(*m.kw["creatures"])
+            h = healer_of(self.engine, self.allies())
+            if not adds or h is None:
+                return False
+            for a in adds:
+                self.fixate(a, h)
+            self.st[m.key] = 1
+            warn(self.engine, m.key, f"{m.name}: they're on {h.name}, taunt them off", None, h)
+            self.say(f"{m.name}! They go for {h.name}.")
+            return False
+        if k == "spread":
+            if self.carrier.get(m.key) is not None:
+                return False
+            t = self.target(m.kw.get("at", "other"))
+            if t is None:
+                return False
+            self.carrier[m.key] = t
+            self._infect(m, t)
+            return False
         if k == "drain":
             t = self.target(m.kw.get("at", "lowest"))
             if t is None:
@@ -253,6 +303,52 @@ class Patterned(Encounter):
             warn(self.engine, m.key, f"{m.name}: harder every turn ({self.ramp})")
         elif k == "adds":
             pass                                            # handled in tick, so it tracks adds dying mid-round
+        elif k == "reflect" and self.st[m.key]:
+            self.st[m.key] -= 1
+            if not self.st[m.key]:
+                self._strip(self.boss, f"enc_{m.key}")
+                unwarn(self.engine, m.key)
+        elif k == "timer":
+            self.turns += 1
+            if self.turns > self.p(m, "after", 14):
+                n = self.st[m.key] = min(self.p(m, "cap", 8), self.st[m.key] + 1)
+                self.effect_on(self.boss, f"enc_{m.key}", f"{m.name} x{n}", 99,
+                               stat_mods={"damage_dealt_pct": n * self.p(m, "per", 10)}, kind="buff")
+                warn(self.engine, m.key, f"{m.name}: finish it, harder every turn ({n})")
+        elif k == "spread":
+            t = self.carrier.get(m.key)
+            if t is not None:
+                if not t.is_alive() or not self.effect(t, f"enc_{m.key}"):
+                    self.carrier[m.key] = None
+                    unwarn(self.engine, m.key)
+                else:
+                    others = [a for a in self.allies() if a is not t and not self.effect(a, f"enc_{m.key}")]
+                    if others:
+                        nxt = random.choice(others)
+                        self._strip(t, f"enc_{m.key}")
+                        self.carrier[m.key] = nxt
+                        self._infect(m, nxt)
+                        self.say(f"{m.name} jumps from {t.name} to {nxt.name}.")
+
+    def _infect(self, m, t):
+        d = m.kw.get("dispel", "magic")
+        self.effect_on(t, f"enc_{m.key}", m.name, 99, kind="dot", potency=self.set_damage(self.p(m, "power", 0.04)),
+                       school=m.kw.get("school", "shadow"), dispel=d)
+        warn(self.engine, m.key, f"{m.name} on {t.name}: cleanse it ({d}) before it jumps", None, t)
+
+    def on_ability(self, actor, ability, target, ok):
+        if not ok:
+            return
+        for m in self.MECHS:
+            if m.kind == "reflect" and self.st.get(m.key) and is_spell(ability) and is_offensive(ability):
+                targets = target if isinstance(target, (list, tuple)) else [target]
+                if self.boss in targets and actor in self.allies():
+                    dealt = self.hit(actor, self.set_damage(self.p(m, "power", 0.15)), "arcane")
+                    self.say(f"{m.name} throws {actor.name}'s spell back at them ({dealt}).")
+            elif m.kind == "fixate" and self.st.get(m.key) and is_taunt(ability):
+                if not self.kit_adds(*m.kw["creatures"]) or target in self.kit_adds(*m.kw["creatures"]):
+                    self.st[m.key] = 0
+                    unwarn(self.engine, m.key)
 
     def _land_cast(self, m, held):
         unwarn(self.engine, m.key)
@@ -332,3 +428,15 @@ class Patterned(Encounter):
                 out["focus"] += self.adds(m.key)
             elif m.kind == "wall" and self.st.get(m.key):
                 out["hold"] = out.get("hold") or "burst"
+            elif m.kind == "reflect" and self.st.get(m.key):
+                out["hold"] = "spells"
+            elif m.kind == "soak" and self.telegraphed(m.key):
+                out["defend"] += self.allies()
+            elif m.kind == "fixate" and self.st.get(m.key):
+                adds = self.kit_adds(*m.kw["creatures"])
+                if adds:
+                    out["taunt"] = adds[0]
+            elif m.kind == "spread":
+                t = self.carrier.get(m.key)
+                if t is not None:
+                    out["dispel"].append((t, m.kw.get("dispel", "magic")))
