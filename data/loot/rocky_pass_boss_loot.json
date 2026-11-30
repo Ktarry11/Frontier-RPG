@@ -12,11 +12,10 @@
       "stat_template": "int_caster",
       "primary_stats": {
         "intellect": 13,
-        "stamina": 17
+        "stamina": 20
       },
       "secondary_stats": {
-        "mp5": 3,
-        "healing_power": 5
+        "mp5": 3
       },
       "armor_value": 14,
       "weapon_damage_min": 36,
@@ -49,12 +48,10 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 11,
+        "strength": 12,
         "agility": 11
       },
-      "secondary_stats": {
-        "attack_power": 3
-      },
+      "secondary_stats": {},
       "armor_value": 73,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -160,13 +157,11 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 8,
+        "strength": 10,
         "agility": 8,
         "stamina": 8
       },
-      "secondary_stats": {
-        "attack_power": 4
-      },
+      "secondary_stats": {},
       "armor_value": 9,
       "weapon_damage_min": 68,
       "weapon_damage_max": 92,
@@ -198,12 +193,10 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "stamina": 12,
+        "stamina": 13,
         "spirit": 12
       },
-      "secondary_stats": {
-        "spell_power": 2
-      },
+      "secondary_stats": {},
       "armor_value": 70,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -235,11 +228,10 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 13
+        "stamina": 15
       },
       "secondary_stats": {
-        "parry_rating": 6,
-        "attack_power": 4
+        "parry_rating": 6
       },
       "armor_value": 100,
       "weapon_damage_min": 0,
@@ -311,11 +303,10 @@
       "weapon_type": "axe_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 11
+        "strength": 13
       },
       "secondary_stats": {
-        "hit_rating": 10,
-        "attack_power": 4
+        "hit_rating": 10
       },
       "armor_value": 0,
       "weapon_damage_min": 94,
@@ -491,12 +482,10 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 15,
+        "agility": 18,
         "spirit": 15
       },
-      "secondary_stats": {
-        "attack_power": 5
-      },
+      "secondary_stats": {},
       "armor_value": 94,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -528,12 +517,10 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 11,
+        "agility": 12,
         "spirit": 11
       },
-      "secondary_stats": {
-        "healing_power": 3
-      },
+      "secondary_stats": {},
       "armor_value": 75,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -566,11 +553,9 @@
       "stat_template": "spi_healer",
       "primary_stats": {
         "intellect": 6,
-        "stamina": 8
+        "stamina": 10
       },
-      "secondary_stats": {
-        "healing_power": 3
-      },
+      "secondary_stats": {},
       "armor_value": 37,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,

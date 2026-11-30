@@ -112,6 +112,7 @@ def roll_epic(enemy, player_level=None, zone=None, rng=random):
         pool = boss_pool(enemy.name)
         return _item(rng.choice(pool)) if pool else None
 
+    # Dungeon trash rolls the world epic too (Kyle, 30 Nov 2026: "we can keep the 1/400 drop in dungeons too").
     if rng.random() >= WORLD_CHANCE:
         return None
     low, high = zone_band(zone) or (level, level)

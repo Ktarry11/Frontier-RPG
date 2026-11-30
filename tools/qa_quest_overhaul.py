@@ -132,6 +132,12 @@ def main():
     # The Dungeon Atlas: every boss filed, hidden stays hidden, exact numbers, a fresh ability file (tools/qa_atlas.py).
     from qa_atlas import findings as atlas_findings
     bad += atlas_findings()
+    # No drip stats on hand-authored gear (Kyle, 30 Nov 2026; tools/drip_stats.py).
+    from qa_drip_stats import findings as drip_findings
+    bad += drip_findings()
+    # The Valley of Trials arrival lines stay in the Valley (Kyle, 30 Nov 2026; tools/qa_reward_flavor.py).
+    from qa_reward_flavor import findings as flavor_findings
+    bad += flavor_findings()
     print(f"{len(done)} zones through the overhaul: {', '.join(sorted(done))}")
     if voiced:
         print(f"{len(voiced)} held to the plain-voice bar: {', '.join(voiced)}")
