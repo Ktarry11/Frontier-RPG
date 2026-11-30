@@ -18,8 +18,9 @@ spells (ability_filter), across every class that can wear them: an idol for Drui
 Clerics and Templars, a totem for Shamans and Primalists. Nothing hands out a sliver of a stat: every buff is sized
 off the item level (tools/qa_item_effects.py).
 
-Flat heals and strikes are authored on the old line and grow with the wearer's level through combat/world_curve.py,
-so a description quotes them at the item's own level.
+Flat heals and strikes are authored on the old line and grow with the wearer's level through combat/world_curve.py.
+A description quotes the base number and says "a chance"; the tooltip (combat/proc_text.py) puts in the real number,
+the percentage and the cooldown, for every item, so nothing written here can drift from what the proc does.
 """
 import json
 import sys
@@ -55,12 +56,18 @@ TOTEM_HEAL = ["shaman_healing_wave", "shaman_lesser_healing_wave", "shaman_chain
 TOTEM_STRIKE = ["shaman_stormstrike", "primalist_wildclaw", "primalist_seismic_crash", "primalist_totemic_smash",
                 "primalist_raptor_talons", "primalist_wildaxe"]
 SPELLS = {"DRUID_NUKES": "Wrath and Starfire", "DRUID_DOTS": "Moonfire and Insect Swarm",
-          "DRUID_HOTS": "Rejuvenation, Regrowth and Wild Growth", "DRUID_CAT": "your cat attacks (Shred, Claw, Rake, Mangle, Ferocious Bite)",
-          "DRUID_BEAR": "Maul and Mangle", "LIB_HEAL": "your heals (Holy Light, Flash of Light, Illumination, Benediction and the like)",
-          "LIB_STRIKE": "your weapon strikes (Crusader Strike, Justice, Righteous Lunge and the like)",
-          "LIB_TANK": "your threat spells (Avenger's Shield, Consecration, Sunslam and the like)",
-          "TOTEM_NUKE": "your lightning and earth nukes (Lightning Bolt, Lava Burst, Quake and the like)", "TOTEM_SHOCK": "your Shocks and Primal Rush",
-          "TOTEM_HEAL": "your healing waves (Healing Wave, Chain Heal, Riptide, Primal Pulse and the like)", "TOTEM_STRIKE": "Stormstrike and your primal strikes"}
+          "DRUID_HOTS": "Rejuvenation, Regrowth and Wild Growth",
+          "DRUID_CAT": "Shred, Claw, Rake, Mangle and Ferocious Bite", "DRUID_BEAR": "Maul and Mangle",
+          "LIB_HEAL": "Holy Light, Flash of Light, Holy Shock, Illumination, Shine, Daybreak, Benediction, Testament of "
+                      "Faith and Mend Ward",
+          "LIB_STRIKE": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and "
+                        "Sacred Swing",
+          "LIB_TANK": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave",
+          "TOTEM_NUKE": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush",
+          "TOTEM_SHOCK": "Earth Shock, Flame Shock, Frost Shock and Primal Rush",
+          "TOTEM_HEAL": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse "
+                        "and Grove Tender",
+          "TOTEM_STRIKE": "Stormstrike, Wildclaw, Seismic Crash, Totemic Smash, Raptor Talons and Wildaxe"}
 GROUPS = {k: v for k, v in globals().items() if k in SPELLS}
 
 
@@ -83,7 +90,7 @@ def effect(kind, il, m, nm, arg=None):
     eid = "item_" + slug(nm)
     n = lambda x: int(round(x * il * m))            # noqa: E731
     flat = lambda x: int(round(x * il * m))          # noqa: E731
-    at = lambda v: int(round(v * world_scale(il)))   # noqa: E731
+    at = lambda v: v                                   # noqa: E731  base: the tooltip scales it
     P = lambda trig, ch, icd, **kw: {"trigger": trig, "chance": ch, "icd": icd, **kw}   # noqa: E731
     U = lambda cd, **kw: {"use": {"is_instant": True, "cooldown": cd, **kw}}            # noqa: E731
     if kind == "sp_proc":
