@@ -141,6 +141,9 @@ def main():
     # A proc suits the player its item's stats are for (Kyle, 30 Nov 2026; tools/qa_proc_fit.py).
     from qa_proc_fit import findings as proc_fit_findings
     bad += proc_fit_findings()
+    # Hand-crafted trinkets and relics at 30+ do something sound (Kyle, 30 Nov 2026; tools/qa_item_effects.py).
+    from qa_item_effects import findings as item_effect_findings
+    bad += item_effect_findings()
     print(f"{len(done)} zones through the overhaul: {', '.join(sorted(done))}")
     if voiced:
         print(f"{len(voiced)} held to the plain-voice bar: {', '.join(voiced)}")

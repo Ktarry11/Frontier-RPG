@@ -61,6 +61,28 @@ def _saved_price(data):
             return None
     return price
 
+_ITEM_EFFECTS = None
+
+
+def item_effect(name, slot):
+    """The table effect for a hand-crafted trinket or relic of this name and slot, or None."""
+    global _ITEM_EFFECTS
+    if _ITEM_EFFECTS is None:
+        import json
+        import os
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "items",
+                            "item_effects.json")
+        try:
+            with open(path, encoding="utf-8") as fh:
+                _ITEM_EFFECTS = json.load(fh).get("effects", {})
+        except (OSError, ValueError):
+            _ITEM_EFFECTS = {}
+    fx = _ITEM_EFFECTS.get(name)
+    if not fx or (fx.get("slot") and slot and fx["slot"] != slot):
+        return None
+    return fx
+
+
 class Item:
     """A single equippable item instance."""
 
@@ -163,6 +185,13 @@ class Item:
         # that Character._sync_item_uses puts in the wearer's ability book while the item is equipped. None for
         # every ordinary item.
         self.use = dict(use) if use else None
+        # The hand-crafted trinkets and relics take their effect from data/items/item_effects.json when they carry
+        # none of their own (tools/build_item_effects.py says why it isn't written into the item files).
+        if self.proc is None and self.use is None:
+            fx = item_effect(name, slot)
+            if fx:
+                self.proc = dict(fx["proc"]) if fx.get("proc") else None
+                self.use = dict(fx["use"]) if fx.get("use") else None
 
         self.set_id = set_id
         # WHICH SPEC'S VERSION of a set piece this is ("enhancement", "elemental"...). One set
