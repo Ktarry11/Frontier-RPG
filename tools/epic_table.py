@@ -824,6 +824,12 @@ DUNGEON = [
 # onto the item curve at epic budget, so only the proportions matter here.
 # ---------------------------------------------------------------------------------------------------------------
 MIX = {
+    # Stats that match the proc (Kyle, 30 Nov 2026: a spell power trinket with a healing proc, or healing power with a
+    # damage proc, is "interesting... we should be careful of these"). tools/qa_proc_fit.py holds the line.
+    "Heart of the Last Winter": {"intellect": 13, "stamina": 10, "spell_power": 30},              # damage caster
+    "The Borrowed Hour": {"intellect": 12, "spirit": 10, "healing_power": 40},                    # healer
+    "Heart of the Firmament": {"intellect": 15, "spirit": 12, "healing_power": 32},               # healer
+    "The Long Watch": {"stamina": 22, "strength": 12, "defense_rating": 14},                      # tank
     "Idol of the Thornmother": {"spirit": 12, "intellect": 8, "healing_power": 14},                 # Resto Druid
     "Totem of the Rolling Thunder": {"intellect": 8, "stamina": 5, "nature_spell_power": 16},      # Shaman
     "Libram of the Steadfast Oath": {"strength": 8, "intellect": 6, "stamina": 8, "block_value": 6},  # Paladin

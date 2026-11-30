@@ -114,8 +114,8 @@ PROCS = {
         "trigger": "on_heal_cast", "chance": 10, "icd": 5,
         "apply_effect": {"effect_id": "queens_regard_favour", "name": "The Queen's Favour",
                          "effect_type": "buff", "duration": 3,
-                         "stat_mods": {"healing_power": 66, "haste": 4}, "on_target": False},
-        "describe": "Your healing spells have a chance to grant 66 healing power and 4 haste for 3 turns.",
+                         "stat_mods": {"healing_power": 80}, "on_target": False},
+        "describe": "Your healing spells have a chance to grant 80 healing power for 3 turns.",
     },
     "Serpent's Second Skin": {
         "trigger": "on_damage_taken", "chance": 12, "icd": 4, "heal_flat": 220,
@@ -365,6 +365,9 @@ def main():
             item_id = "epic_" + name.lower().replace("'", "").replace(" ", "_").replace(",", "")
             if item_id in have:
                 d = dict(have[item_id])
+                if name in MIX:                       # the authored mix always wins, so a fix to it lands
+                    apply_mix(d, MIX[name])
+                    fit_to_curve(d)
                 r = budget_ratio(d)
                 if r and not 0.65 <= r <= 1.45:      # off the curve: back onto it, mix kept
                     fit_to_curve(d)
