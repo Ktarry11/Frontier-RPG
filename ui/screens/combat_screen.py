@@ -1719,29 +1719,32 @@ class CombatScreen(BaseScreen):
                 self._draw_buff_icons_mini(screen, member, (tx, ty))
 
     def _draw_encounter_warnings(self, screen, top):
-        """A banner per live encounter warning (engine.encounter_warnings, set by combat/encounters/base.warn):
-        Kyle, 29 Nov 2026, "an indication something is happening or about to is important". Returns the new bottom."""
+        """One quiet line under the enemy row for what's coming (engine.encounter_warnings, set by
+        combat/encounters/base.warn). Kyle, 29 Nov 2026: "an indication something is happening or about to is
+        important", then "we dont need massive warnings though? feels overkill". So: small amber text, no boxes, timed
+        ones first with the turns left. Standing states that already show as chips on the enemy (Heavy Gravity, Hardened
+        Shell) are marked quiet and stay off, and whoever a warning is aimed at gets the "! n" tag on their card.
+        Returns the new bottom."""
         warnings = getattr(self.combat_engine, "encounter_warnings", None) or {}
-        if not warnings:
+        live = [w for w in warnings.values() if not w.get("quiet")]
+        live.sort(key=lambda w: w.get("turns") is None)
+        live = live[:3]
+        if not live:
             return top
-        import pygame
-        font = self.renderer._get_font(None, 16)
-        y = top + 6
-        width = min(760, SCREEN_WIDTH - 80 - self.TIMELINE_W)
-        x = 40 + (SCREEN_WIDTH - 80 - self.TIMELINE_W - width) // 2
-        for w in list(warnings.values())[:4]:
-            text = w.get("text", "")
-            turns = w.get("turns")
-            if turns is not None:
-                text = f"{text}  [{turns}]"
-            panel = pygame.Surface((width, 26), pygame.SRCALPHA)
-            panel.fill((70, 30, 10, 200))
-            screen.blit(panel, (x, y))
-            pygame.draw.rect(screen, (255, 170, 40), (x, y, width, 26), 2)
-            surf = font.render("!  " + text, True, (255, 225, 150))
-            screen.blit(surf, (x + 10, y + (26 - surf.get_height()) // 2))
-            y += 30
-        return y
+        font = self.renderer._get_font(None, 14)
+
+        def line(ws):
+            return "   |   ".join(w.get("text", "") + (f" ({w['turns']})" if w.get("turns") is not None else "")
+                                  for w in ws)
+        text = line(live)
+        avail = SCREEN_WIDTH - 80 - self.TIMELINE_W
+        while font.size(text)[0] > avail and len(live) > 1:
+            live = live[:-1]
+            text = line(live)
+        surf = font.render(text, True, (240, 185, 90))
+        x = 40 + (avail - surf.get_width()) // 2
+        screen.blit(surf, (x, top + 4))
+        return top + 4 + surf.get_height() + 2
 
     def render(self, screen):
         """Draw combat screen with redesigned layout."""

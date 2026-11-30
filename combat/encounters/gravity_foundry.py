@@ -39,10 +39,10 @@ class GravityEngines(Encounter):
                                kind="buff")
         if state == "heavy":
             self.say("The gravity engines groan to HEAVY: everyone slows, and every blow lands harder.")
-            warn(self.engine, "gravity", "HEAVY gravity: slower, every hit lands harder")
+            warn(self.engine, "gravity", "HEAVY gravity: slower, every hit lands harder", quiet=True)
         else:
             self.say("The gravity engines lift to LIGHT: everyone moves quicker.")
-            warn(self.engine, "gravity", "LIGHT gravity: everyone quicker")
+            warn(self.engine, "gravity", "LIGHT gravity: everyone quicker", quiet=True)
 
     def monster_turn(self, monster):
         # the cycle runs on the first enemy's turns, so trash pulls feel it too
@@ -185,7 +185,7 @@ class _Pourmaster(Encounter):
             self.effect_on(self.boss, "enc_grief", self.CRY, 99, stat_mods={"damage_dealt_pct": self.v("grief")},
                            kind="buff")
             self.say(f"\"{self.CRY}!\" {self.boss.name} hits much harder now.")
-            warn(self.engine, "grief", f"{self.boss.name} grieves: much harder hits")
+            warn(self.engine, "grief", f"{self.boss.name} grieves: much harder hits", quiet=True)
         marked = [a.name for a in self.allies() if self.effect(a, "enc_molten") or self.effect(a, "enc_quenched")]
         if marked:
             warn(self.engine, "marks", "Molten/Quenched: never let one person carry both")
@@ -357,7 +357,7 @@ class DessaMarn(Encounter):
                 self.carrier = None
                 unwarn(self.engine, "satchel")
             else:
-                warn(self.engine, "satchel", f"Satchel Charge on {self.carrier.name}: {self.fuse}", self.fuse,
+                warn(self.engine, "satchel", f"Satchel Charge on {self.carrier.name}", self.fuse,
                      self.carrier)
         n = self.v("late") if self.phase == 2 else self.v("every")
         if self.carrier is None and self.every(n, 2):
@@ -367,7 +367,7 @@ class DessaMarn(Encounter):
                 self.effect_on(self.carrier, "enc_satchel", "Satchel Charge", 99, dispel="magic")
                 self.say(f"{self.boss.name} sticks a Satchel Charge on {self.carrier.name}! It blows on their row in "
                          f"{self.fuse} turns: a shield or a defensive cooldown smothers it, a magic dispel pulls it off.")
-                warn(self.engine, "satchel", f"Satchel Charge on {self.carrier.name}: {self.fuse}", self.fuse,
+                warn(self.engine, "satchel", f"Satchel Charge on {self.carrier.name}", self.fuse,
                      self.carrier)
                 return True
         return False

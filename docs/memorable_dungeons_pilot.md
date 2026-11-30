@@ -91,10 +91,12 @@ Barrier), a dispel of the right school, an interrupt or stun, a taunt, crowd con
 
 ## Warnings
 
-Kyle: "an indication something is happening or about to is important." Every mechanic announces itself in the log and as
-an amber banner under the enemy row ("!  Satchel Charge on Kael: 2  [2]"), with the turns left. When it's aimed at one
-party member, that member's card gets an amber frame and a "! 2" tag. Standing states (Heavy Gravity, Hardened Shell)
-show as chips with no timer; an encounter's own tuning (a twin's halved kit, an add's damage) is hidden.
+Kyle: "an indication something is happening or about to is important", then "we dont need massive warnings though?
+feels overkill". Every mechanic announces itself in the log, plus one quiet line of amber text under the enemy row
+("Satchel Charge on Kael (2)"), countdowns first, at most three. When it's aimed at one party member, that member's card
+gets an amber frame and a "! 2" tag. Standing states (Heavy Gravity, Hardened Shell, a grieving twin) show only as chips
+on the enemy, with no timer (`warn(..., quiet=True)`); an encounter's own tuning (a twin's halved kit, an add's damage)
+is hidden.
 
 ## How hard is ignoring it
 
