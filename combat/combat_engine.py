@@ -163,6 +163,13 @@ class CombatEngine:
         #: each enemy's current target, for sticky aggro (see threat_weighted_target)
         self._aggro = {}
         self._seed_pull_threat()
+        # ENCOUNTER SCRIPTS (combat/encounters): a dungeon's rule and its bosses' signatures
+        try:
+            from combat import encounters as _enc
+            _enc.attach(self)
+        except Exception as _e:                                    # noqa: BLE001
+            self._encounters = []
+            self.combat_log.append(f"(encounter script failed to start: {type(_e).__name__}: {_e})")
 
     # ------------------------------------------------------------------
     # Combatant queries
@@ -173,6 +180,13 @@ class CombatEngine:
         targeting purposes (buffs/heals can reach them, enemy_aoe never
         does), even though they're excluded from self.allies/party.members
         itself (see the pets-are-not-party-members note in __init__)."""
+        # A party member taken out of the fight by an encounter (swallowed, filed away, pinned to the ceiling,
+        # combat/encounters/base.remove) can't be targeted, healed or hit until they're back.
+        from combat.encounters.base import is_removed
+        return [a for a in self.allies + self.pets if a.is_alive() and not is_removed(a)]
+
+    def alive_allies(self):
+        """Every living ally, removed or not: what decides a wipe."""
         return [a for a in self.allies + self.pets if a.is_alive()]
 
     def living_enemies(self):
@@ -559,8 +573,12 @@ class CombatEngine:
                 if self.is_ally(actor):
                     self.announce_intents()
                 if getattr(actor, "is_stunned", False):
-                    self.combat_log.append(
-                        f"{actor.name} is stunned and loses the turn!")
+                    from combat.encounters.base import is_removed
+                    if is_removed(actor):
+                        self.combat_log.append(f"{actor.name} is out of the fight and can't act.")
+                    else:
+                        self.combat_log.append(
+                            f"{actor.name} is stunned and loses the turn!")
                     actor.turn_meter = 0.0
                     self._end_turn(actor)
                     # Leave combat_phase alone: clearing current_actor is
@@ -576,6 +594,26 @@ class CombatEngine:
         self._check_combat_end()
 
     def execute_ability(self, actor, ability_id, target):
+        """Every ally ability goes through here: refuses a target an encounter has taken out of the fight, runs the
+        cast, then tells the encounter scripts what was done (combat/encounters)."""
+        from combat.encounters.base import is_removed
+        if target is not None and not isinstance(target, (list, tuple)) and self.is_ally(target) \
+                and is_removed(target) and target is not actor:
+            return False, f"{target.name} is out of reach."
+        if isinstance(target, (list, tuple)):
+            target = [t for t in target if not (self.is_ally(t) and is_removed(t))] or target
+        result = self._execute_ability_core(actor, ability_id, target)
+        if self.is_ally(actor):
+            try:
+                from combat import encounters as _enc
+                book = getattr(actor, "ability_book", None)
+                ab = book.get_ability(ability_id) if book is not None and hasattr(book, "get_ability") else None
+                _enc.on_ability(self, actor, ab, target, bool(result and result[0]))
+            except Exception as _e:                                # noqa: BLE001
+                self.combat_log.append(f"(encounter script error: {type(_e).__name__}: {_e})")
+        return result
+
+    def _execute_ability_core(self, actor, ability_id, target):
         """Execute a PLAYER ability (Character only - uses ability_book)."""
         ability = actor.ability_book.get_ability(ability_id)
         if not ability:
@@ -961,6 +999,11 @@ class CombatEngine:
             self._end_turn(enemy)
             return
 
+        # AN ENCOUNTER SCRIPT (combat/encounters) first: a boss's signature, or a dungeon's rule
+        from combat import encounters as _enc
+        if _enc.monster_turn(self, enemy):
+            self._end_turn(enemy)
+            return
         # A BOSS'S TRICK (combat/boss_tricks.py): a wind-up, a raised crush or an affliction
         from combat.boss_tricks import monster_turn
         if monster_turn(self, enemy):
@@ -1087,6 +1130,12 @@ class CombatEngine:
                 self.gain_threat(actor, enemy, amount * self._posture_mult(actor))
             log_entry = f"{actor.name} braces and roars a challenge at every enemy!"
         self.combat_log.append(log_entry)
+        actor._defended_at = getattr(self, "_turn_counter", 0)
+        try:
+            from combat import encounters as _enc
+            _enc.on_ability(self, actor, "defend", None, True)
+        except Exception:                                          # noqa: BLE001
+            pass
         self._end_turn(actor)
 
     def execute_flee(self, actor):
@@ -1149,6 +1198,11 @@ class CombatEngine:
         if self.is_ally(actor):
             from combat.windup import ally_turn_ended
             ally_turn_ended(self)
+        try:
+            from combat import encounters as _enc
+            _enc.after_turn(self, actor)
+        except Exception as _e:                                    # noqa: BLE001
+            self.combat_log.append(f"(encounter script error: {type(_e).__name__}: {_e})")
         for e in self.enemies:
             note = getattr(e, "_windup_note", None)
             if note:
@@ -1222,9 +1276,14 @@ class CombatEngine:
         self._note_downs()
         if not self.living_enemies():
             self._resolve_victory()
-        elif not self.living_allies():
+        elif not self.alive_allies():
             self.is_active = False
             self.victory = False
+            try:
+                from combat import encounters as _enc
+                _enc.end(self, False)
+            except Exception:                                      # noqa: BLE001
+                pass
             self.combat_log.append("Defeat! The party has been wiped out!")
             try:
                 from world.bond_manager import get_bond_manager
@@ -1259,6 +1318,11 @@ class CombatEngine:
         """Award XP, loot and currency once every enemy is down."""
         self.is_active = False
         self.victory = True
+        try:
+            from combat import encounters as _enc
+            _enc.end(self, True)
+        except Exception:                                          # noqa: BLE001
+            pass
 
         # Clear lingering DoTs/HoTs/buffs on the whole party so nothing leaks
         # into the next fight (a Rejuvenation ticking through the overworld,

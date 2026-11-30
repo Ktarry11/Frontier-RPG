@@ -1,0 +1,367 @@
+"""
+The building blocks every encounter script shares (combat/encounters/__init__.py).
+
+A script gets its engine and its monster, reads monster._heroic for heroic numbers (NORMAL / HEROIC class dicts), and
+uses these helpers rather than reaching into the engine:
+
+    say(text)                      the combat log
+    v(key)                         this mode's number
+    summon(name, count, role, hp)  adds, sized as a share of the boss's health, tagged with a role the script reads
+    remove(ally, turns, label)     take a party member out of the fight: no turns, can't be targeted, healed or hit;
+                                   optional damage each turn while out, and freed early once the party has dealt
+                                   enough damage to the boss
+    effect_on(target, ...)         a status effect on anyone (marks, buffs on the boss, stacks)
+    set_damage(power)              power x T(L), the heavy-hit size (combat/windup.set_damage)
+    hp()                           the boss's health fraction
+
+Counting: self.turns is the boss's own turns (monster_turn calls on it); phases are crossings of hp() lines.
+"""
+import json
+from functools import lru_cache
+from pathlib import Path
+
+from combat.status_effects import StatusEffect, EffectType
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+REMOVED = "removed_from_fight"
+
+
+@lru_cache(maxsize=1)
+def _boss_dungeons():
+    from world.zone_classification import DUNGEONS
+    try:
+        enc = json.loads((ROOT / "data/creatures/encounters.json").read_text(encoding="utf-8"))
+        cre = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+    except (OSError, ValueError):
+        return {}
+    names, out = set(DUNGEONS), {}
+
+    def walk(node, key):
+        if isinstance(node, dict):
+            nm = node.get("name") or key
+            if isinstance(node.get("creatures"), dict) and nm in names:
+                for c in node["creatures"]:
+                    if (cre.get(c) or {}).get("is_boss"):
+                        out.setdefault(c, nm)
+            for k, v in node.items():
+                walk(v, k)
+    walk(enc, None)
+    return out
+
+
+def boss_dungeon(name):
+    return _boss_dungeons().get(name)
+
+
+def is_removed(c):
+    return hasattr(c, "get_status_stat_mod") and (c.get_status_stat_mod(REMOVED) or 0) > 0
+
+
+class Encounter:
+    NORMAL = {}
+    HEROIC = {}
+
+    def __init__(self, engine, monster):
+        self.engine = engine
+        self.boss = monster
+        self.heroic = bool(getattr(monster, "_heroic", False))
+        self.turns = 0
+        self.phase = 1
+        self.removed = {}          # ally -> {"label", "free_at", "on_return"}
+
+    def scale_kit(self):
+        """kit_health / kit_damage in NORMAL/HEROIC: scale the boss's own health and kit damage for this fight (a twin
+        carries half a boss each; a kit heavy on area damage the calibrator under-counts comes down). Run by attach()
+        before start()."""
+        h, d = self.v("kit_health"), self.v("kit_damage")
+        if h and abs(h - 1.0) > 1e-9:
+            self.boss.max_health = max(1, int(self.boss.max_health * h))
+            self.boss.current_health = min(self.boss.current_health, self.boss.max_health)
+        if d and abs(d - 1.0) > 1e-9:
+            self.effect_on(self.boss, "enc_kit_scale", "Fight Tuning", 999,
+                           stat_mods={"damage_dealt_pct": (d - 1.0) * 100}, kind="buff")
+
+    # ---------------------------------------------------------------- hooks (override)
+    def start(self):
+        pass
+
+    def boss_turn(self):
+        """The boss's turn, after self.turns has counted it. True if the script used the turn."""
+        return False
+
+    def on_ability(self, actor, ability, target, ok):
+        pass
+
+    def tick(self, actor):
+        """After every turn, anyone's."""
+
+    def end(self, victory):
+        pass
+
+    def hint(self, out):
+        pass
+
+    # ---------------------------------------------------------------- engine plumbing (call super)
+    def monster_turn(self, monster):
+        if monster is not self.boss or not self.boss.is_alive():
+            return False
+        self.turns += 1
+        return bool(self.boss_turn())
+
+    def after_turn(self, actor):
+        for ally, info in list(self.removed.items()):
+            if not ally.is_alive():
+                self.removed.pop(ally, None)
+                continue
+            still = is_removed(ally)
+            if still and info.get("free_at") is not None and self.boss.current_health <= info["free_at"]:
+                self._strip(ally, info["eid"])
+                still = False
+                self.say(info.get("freed", f"{ally.name} is free!"))
+            if not still:
+                self.removed.pop(ally, None)
+                cb = info.get("on_return")
+                if cb:
+                    cb(ally)
+        self.tick(actor)
+
+    # ---------------------------------------------------------------- helpers
+    def v(self, key):
+        table = self.HEROIC if self.heroic else self.NORMAL
+        return table.get(key, self.NORMAL.get(key))
+
+    def say(self, text):
+        self.engine.combat_log.append(text)
+
+    def hp(self, who=None):
+        m = who or self.boss
+        return m.current_health / max(1, m.max_health)
+
+    def allies(self):
+        """Party members in the fight right now (not removed), living."""
+        return [a for a in self.engine.living_allies() if a in getattr(self.engine, "allies", [])]
+
+    def set_damage(self, power):
+        from combat.windup import set_damage
+        return set_damage(self.boss, power)
+
+    def hit(self, ally, amount, school="physical"):
+        before = ally.current_health
+        ally.take_damage(int(amount), school, attacker=self.boss)
+        dealt = int(before - max(0, ally.current_health))
+        if not ally.is_alive():
+            self.say(f"{ally.name} has fallen!")
+        return dealt
+
+    def effect_on(self, target, eid, name, duration, stat_mods=None, kind="debuff", potency=0, school="physical",
+                  dispel=None, is_stun=False, absorb=0):
+        etype = {"debuff": EffectType.DEBUFF, "buff": EffectType.BUFF, "dot": EffectType.DOT}[kind]
+        old = self.effect(target, eid)
+        if old is not None:
+            self._strip(target, eid)
+        e = StatusEffect(effect_id=eid, name=name, effect_type=etype, duration=int(duration), potency=int(potency),
+                         damage_school=school, stat_mods=dict(stat_mods or {}), dispel_type=dispel,
+                         source_name=self.boss.name, is_stun=is_stun, absorb=int(absorb),
+                         # TURN-BASED, always: a buff or debuff left at the default gets a 30-minute real-time
+                         # duration (the raid-buff convention) and never counts down in a fight - the first
+                         # Hivemind Screech silenced a priest for good
+                         real_time_seconds=None)
+        target.apply_status_effect(e)
+        return self.effect(target, eid)
+
+    @staticmethod
+    def effect(target, eid):
+        return next((e for e in getattr(target, "active_effects", []) or [] if getattr(e, "effect_id", None) == eid),
+                    None)
+
+    @staticmethod
+    def _strip(target, eid):
+        for e in list(getattr(target, "active_effects", []) or []):
+            if getattr(e, "effect_id", None) == eid:
+                if hasattr(target, "_discard_effect"):
+                    target._discard_effect(e)
+                else:
+                    target.active_effects.remove(e)
+
+    def remove(self, ally, turns, label, eid, dot=0, school="physical", free_damage=None, freed=None,
+               on_return=None):
+        """Take `ally` out of the fight for `turns` of their turns. free_damage: the party frees them early by
+        dealing that much damage to the boss."""
+        self.effect_on(ally, eid, label, turns, stat_mods={REMOVED: 1}, is_stun=True)
+        if dot:
+            self.effect_on(ally, eid + "_dot", label, turns, kind="dot", potency=dot, school=school)
+        free_at = None if free_damage is None else self.boss.current_health - int(free_damage)
+        self.removed[ally] = {"eid": eid, "free_at": free_at, "freed": freed, "on_return": on_return}
+        aggro = getattr(self.engine, "_aggro", {})
+        for enemy, target in list(aggro.items()):
+            if target is ally:
+                aggro.pop(enemy, None)
+
+    def summon(self, creature, count=1, role=None, hp=0.1, level=None, damage=1.0, row=None):
+        """Bring `count` adds into the fight. hp: each add's health as a share of the boss's max health."""
+        from entities.monster import Monster
+        cm = getattr(Monster, "_creature_manager", None)
+        if cm is None:
+            from world.creature_manager import CreatureManager
+            cm = Monster._creature_manager = CreatureManager()
+        made = []
+        for _ in range(count):
+            try:
+                m = cm.spawn_creature(creature, level=level or self.boss.level)
+            except Exception:                                       # noqa: BLE001
+                m = None
+            if m is None:
+                continue
+            m.is_boss = False
+            m._heroic = self.heroic
+            m.spawn_zone = getattr(self.boss, "spawn_zone", None)
+            m.location_type = getattr(self.boss, "location_type", None)
+            m.max_health = m.current_health = max(1, int(self.boss.max_health * hp))
+            m._difficulty_health = None
+            m._enc_role = role
+            m._enc_owner = self
+            if damage != 1.0:
+                self.effect_on(m, "enc_add_damage", "Add", 999, stat_mods={"damage_dealt_pct": (damage - 1.0) * 100},
+                               kind="buff")
+            if row:
+                m.row = row
+            made.append(m)
+        if made:
+            self.engine.summon_enemies(self.boss, made)
+        return made
+
+    def adds(self, role=None):
+        return [e for e in self.engine.living_enemies()
+                if getattr(e, "_enc_owner", None) is self and (role is None or getattr(e, "_enc_role", None) == role)]
+
+    def clear_adds(self, note=None):
+        for e in self.adds():
+            e.current_health = 0
+        if note:
+            self.say(note)
+
+    def every(self, n, first=None):
+        """True on the boss turns this cycle fires: first, first+n, first+2n..."""
+        first = n if first is None else first
+        return self.turns >= first and (self.turns - first) % max(1, n) == 0
+
+    def crossed(self, line, key):
+        """True once, the first time the boss's health is at or under `line` (a fraction)."""
+        flag = f"_crossed_{key}"
+        if not getattr(self, flag, False) and self.hp() <= line:
+            setattr(self, flag, True)
+            return True
+        return False
+
+    def windup_lands(self, key):
+        """A gathered cast (held in self.<key>) lands this turn if it wasn't interrupted. Pair with gather()."""
+        held = getattr(self, key, None)
+        return held
+
+    def pick(self, pool=None, exclude=()):
+        import random
+        pool = [a for a in (pool or self.allies()) if a not in exclude]
+        return random.choice(pool) if pool else None
+
+    # ---------------------------------------------------------------- interruptible casts
+    def gather(self, name, window=2, interruptible=True, **data):
+        """Start a cast the party can see coming (foresight shows it). With interruptible, any stun, silence or kick
+        breaks it (combat/windup.py). Land it with gathered() on a later boss turn."""
+        self.boss._windup = dict(data, name=name, window=int(window), kind="windup" if interruptible else "cast",
+                                 script=True)
+        how = "Interrupt it!" if interruptible else "Get ready!"
+        self.say(f"{self.boss.name} begins {name}! {how}")
+
+    def gathered(self):
+        """The held cast if it's ready to land this turn (and clears it); None if there's none, it was interrupted,
+        or the party's window hasn't passed yet (the boss fights on meanwhile)."""
+        held = getattr(self.boss, "_windup", None)
+        if not held or not held.get("script"):
+            return None
+        if held.get("window", 0) > 0:
+            return None
+        self.boss._windup = None
+        return held
+
+    def casting(self):
+        held = getattr(self.boss, "_windup", None)
+        return held if held and held.get("script") else None
+
+
+# -------------------------------------------------------------------- what an ability is, for scripts that care
+OFFENSIVE = {"damage", "spell_damage", "spell_dot", "dot", "ranged_damage", "damage_and_heal",
+             "damage_and_restore_mana", "debuff", "stun"}
+
+
+def is_offensive(ability):
+    return ability is not None and getattr(ability, "effect_type", "") in OFFENSIVE
+
+
+def is_spell(ability):
+    """Paid in mana: what a silence stops and a reflecting shield sends back."""
+    return getattr(getattr(ability, "resource_type", None), "value", None) == "mana"
+
+
+def is_interrupt(ability):
+    mods = getattr(ability, "stat_mods", None) or {}
+    return bool(getattr(ability, "is_stun", False) or mods.get("silenced") or mods.get("hit_chance_spell", 0) <= -50)
+
+
+def is_taunt(ability):
+    return bool((getattr(ability, "stat_mods", None) or {}).get("taunt"))
+
+
+def tank_of(engine):
+    """The party's tank: whoever a boss is on, or whoever's in a tank posture."""
+    from combat.tank_stance import posture_threat_pct
+    for a in getattr(engine, "allies", []):
+        if a.is_alive() and posture_threat_pct(a):
+            return a
+    return None
+
+
+# -------------------------------------------------------------------- warnings the combat screen shows
+def warn(engine, key, text, turns=None, target=None):
+    """Put a warning on the combat screen (ui/screens/combat_screen.py draws engine.encounter_warnings): what's coming,
+    who it's aimed at and how many turns are left. Cleared with unwarn()."""
+    w = getattr(engine, "encounter_warnings", None)
+    if w is None:
+        w = engine.encounter_warnings = {}
+    w[key] = {"text": text, "turns": turns, "target": target}
+
+
+def unwarn(engine, key):
+    w = getattr(engine, "encounter_warnings", None) or {}
+    w.pop(key, None)
+
+
+def is_defensive(ability):
+    """A defensive cooldown or a shield: Shield Wall, Evasion, Barkskin, Power Word: Shield, Ice Barrier and the rest.
+    The answer a mechanic asks for when it says 'brace' (Kyle, 29 Nov 2026: no generic Defend button as the answer)."""
+    if ability is None or isinstance(ability, str):
+        return False
+    if getattr(ability, "effect_type", "") in ("absorb", "shield"):
+        return True
+    if getattr(ability, "absorb_pct_max_health", 0) or getattr(ability, "absorb", 0):
+        return True
+    mods = getattr(ability, "stat_mods", None) or {}
+    return (mods.get("damage_taken_pct", 0) < 0 or mods.get("physical_damage_taken_pct", 0) < 0
+            or mods.get("magic_damage_taken_pct", 0) < 0 or mods.get("dodge", 0) >= 20 or mods.get("parry", 0) >= 20
+            or mods.get("cc_immune", 0) > 0 or mods.get("immune", 0) > 0)
+
+
+def shielded(ally):
+    """Carrying an absorb shield right now."""
+    return any(getattr(e, "absorb", 0) > 0 for e in getattr(ally, "active_effects", []) or [])
+
+
+def braced(ally):
+    """Under a defensive cooldown or a shield right now."""
+    if shielded(ally):
+        return True
+    for e in getattr(ally, "active_effects", []) or []:
+        mods = getattr(e, "stat_mods", None) or {}
+        if (mods.get("damage_taken_pct", 0) < 0 or mods.get("physical_damage_taken_pct", 0) < 0
+                or mods.get("magic_damage_taken_pct", 0) < 0 or mods.get("dodge", 0) >= 20):
+            return True
+    return False

@@ -167,6 +167,39 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
         for e in getattr(c, "active_effects", []):
             if str(getattr(e, "effect_id", "")).startswith("heroic_affliction_"):
                 hit.append((getattr(e, "potency", 0), c, e.dispel_type))
+    # ENCOUNTER SCRIPTS (combat/encounters): what this fight's mechanics ask for right now
+    try:
+        from combat import encounters as _enc
+        H = _enc.hints(engine)
+    except Exception:                                               # noqa: BLE001
+        H = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
+    actor._sim_hint = H
+    for foe in H.get("interrupt", []):
+        if foe.is_alive():
+            for a in ints:
+                if engine.execute_ability(actor, a.ability_id, foe)[0]:
+                    return True
+    for ally in H.get("defend", []):
+        if not ally.is_alive():
+            continue
+        from combat.encounters.base import braced
+        if braced(ally):
+            continue
+        if ally is actor:
+            for d in defensives:
+                if (getattr(d, "stat_mods", None) or {}).get("damage_taken_pct", 0) > 0:
+                    continue
+                if engine.execute_ability(actor, d.ability_id, actor)[0]:
+                    return True
+        for h in heals:
+            if getattr(h, "effect_type", "") in ("absorb", "shield") or getattr(h, "absorb_pct_max_health", 0):
+                if engine.execute_ability(actor, h.ability_id, ally)[0]:
+                    return True
+    for ally, school in H.get("dispel", []):
+        if ally.is_alive():
+            for a in _dispels(actor, school):
+                if engine.execute_ability(actor, a.ability_id, ally)[0]:
+                    return True
     # the healer cleanses only while nobody is in danger: a dispel that costs the heal someone needed loses the fight
     if getattr(actor, "_sim_role", None) == "healer" and any(
             c.is_alive() and c.current_health < c.health * 0.5 for c in chars):
@@ -398,8 +431,13 @@ def fight(chars, roles, enemies):
             continue
         turns += 1
         heals, attacks, defensives = plans[id(actor)]
-        living = [c for c in chars if c.current_health > 0]
+        from combat.encounters.base import is_removed as _removed
+        living = [c for c in chars if c.current_health > 0 and not _removed(c)]
         if not living:
+            if any(c.current_health > 0 for c in chars):
+                with quiet():
+                    engine.execute_defend(actor)
+                continue
             break
         hurt = min(living, key=lambda c: c.current_health / max(1, c.health))
         healer = roles[id(actor)] == "healer"
@@ -433,6 +471,22 @@ def fight(chars, roles, enemies):
                 foes = engine.living_enemies() if hasattr(engine, "living_enemies") else \
                     [e for e in enemies if e.is_alive()]
                 foes = sorted(foes, key=lambda e: not getattr(e, "is_boss", False))
+                hint = getattr(actor, "_sim_hint", None) if POLICY == "smart" else None
+                if hint:
+                    focus = [f for f in hint.get("focus", []) if f in foes]
+                    foes = focus + [f for f in foes if f not in focus]
+                    if hint.get("hold") == "attack":
+                        # told to stop: top someone up if there's a heal, else hold the turn
+                        for h in heals:
+                            if engine.execute_ability(actor, h.ability_id, hurt)[0]:
+                                acted = True
+                                break
+                        if not acted:
+                            engine.execute_defend(actor)
+                        continue
+                    if hint.get("hold") == "spells":
+                        from combat.encounters.base import is_spell as _is_spell
+                        attacks = [a for a in attacks if not _is_spell(a)]
                 if not foes:
                     break
                 live = {getattr(fx, "effect_id", None) for fx in foes[0]._effects()} if hasattr(foes[0], "_effects") else set()

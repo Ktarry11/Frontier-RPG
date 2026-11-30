@@ -1160,8 +1160,16 @@ class CombatScreen(BaseScreen):
         # shown, and each chip is registered so hovering it says what it does.
         from combat.form_buff import shown_effects
         live = shown_effects(combatant, include_over_time=True)
-        effects = [(e.name, ("" if getattr(e, "is_posture", False) else (getattr(e, "absorb", 0) or e.duration)),
-                    e.effect_type, e) for e in live]
+        def _turns(e):
+            if getattr(e, "is_posture", False):
+                return ""
+            if getattr(e, "absorb", 0):
+                return e.absorb
+            # an encounter state that lasts until something changes it (Hardened Shell, Heavy Gravity): no timer
+            if str(getattr(e, "effect_id", "")).startswith("enc_") and e.duration >= 99:
+                return ""
+            return e.duration
+        effects = [(e.name, _turns(e), e.effect_type, e) for e in live]
         if not effects:
             return 0
 
@@ -1593,6 +1601,20 @@ class CombatScreen(BaseScreen):
             pygame.draw.rect(screen, fill, card_rect)
             pygame.draw.rect(screen, border_color, card_rect, 3 if is_acting else 2)
             self._card_hits.append((card_rect, member))
+            # an encounter warning aimed at this member (Satchel Charge on Kael): amber frame and a "!" tag, so the
+            # player sees who it's on without reading the banner
+            _warned = [w for w in (getattr(getattr(self, "combat_engine", None), "encounter_warnings", None)
+                                   or {}).values() if w.get("target") is member]
+            if _warned and member.is_alive():
+                pygame.draw.rect(screen, (240, 170, 60), card_rect.inflate(6, 6), 2)
+                t = _warned[0].get("turns")
+                tag = f"! {t}" if t is not None else "!"
+                tw = self.renderer.font_small.size(tag)[0] + 10
+                tag_rect = pygame.Rect(card_rect.right - tw - 4, card_rect.y - 10, tw, 18)
+                pygame.draw.rect(screen, (60, 32, 10), tag_rect)
+                pygame.draw.rect(screen, (240, 170, 60), tag_rect, 1)
+                self.renderer.draw_text(screen, tag, (tag_rect.centerx, tag_rect.y + 1), color=(255, 215, 140),
+                                        size="small", center=True)
 
             tx = card_rect.x + 8
             ty = card_rect.y + 6
@@ -1696,6 +1718,31 @@ class CombatScreen(BaseScreen):
             else:
                 self._draw_buff_icons_mini(screen, member, (tx, ty))
 
+    def _draw_encounter_warnings(self, screen, top):
+        """A banner per live encounter warning (engine.encounter_warnings, set by combat/encounters/base.warn):
+        Kyle, 29 Nov 2026, "an indication something is happening or about to is important". Returns the new bottom."""
+        warnings = getattr(self.combat_engine, "encounter_warnings", None) or {}
+        if not warnings:
+            return top
+        import pygame
+        font = self.renderer._get_font(None, 16)
+        y = top + 6
+        width = min(760, SCREEN_WIDTH - 80 - self.TIMELINE_W)
+        x = 40 + (SCREEN_WIDTH - 80 - self.TIMELINE_W - width) // 2
+        for w in list(warnings.values())[:4]:
+            text = w.get("text", "")
+            turns = w.get("turns")
+            if turns is not None:
+                text = f"{text}  [{turns}]"
+            panel = pygame.Surface((width, 26), pygame.SRCALPHA)
+            panel.fill((70, 30, 10, 200))
+            screen.blit(panel, (x, y))
+            pygame.draw.rect(screen, (255, 170, 40), (x, y, width, 26), 2)
+            surf = font.render("!  " + text, True, (255, 225, 150))
+            screen.blit(surf, (x + 10, y + (26 - surf.get_height()) // 2))
+            y += 30
+        return y
+
     def render(self, screen):
         """Draw combat screen with redesigned layout."""
         self._effect_hits = []
@@ -1731,6 +1778,8 @@ class CombatScreen(BaseScreen):
         # stacked in a right-side column, matching the reference layout
         # (name plate + bar above each foe, left to right).
         enemy_strip_bottom = self._draw_enemy_strip(screen)
+        # ===== ENCOUNTER WARNINGS (combat/encounters): what's coming, at whom, and in how many turns =====
+        enemy_strip_bottom = self._draw_encounter_warnings(screen, enemy_strip_bottom)
 
         # ===== CENTER: COMBAT LOG =====
         # Use the actual available width between the two side panels instead

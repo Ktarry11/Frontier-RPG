@@ -41,21 +41,33 @@ never ate a meal, a Druid buffed itself out of Bear Form, and Recklessness was u
 
    | Trick | Who | What it asks | Bosses |
    |---|---|---|---|
-   | **Wind-up** | the casters | Gathers its hardest spell (announced), lets it go on the whole party for half of each one's health. A stun, silence or kick breaks it, though the boss shrugs off the stun itself. | 116 |
-   | **Crush** | the bruisers | Raises its hardest hit over whoever it's fighting, brings it down for 90% of that one's health, through armour. Nothing interrupts it: brace (a defensive), top them up and shield them, or let dodge and block save you. | 85 |
-   | **Affliction** | the ones that already lay curses, poisons, diseases or hexes | Marks two of the party with a damage-over-time of its own school, 5% of health a turn, growing x1.4 if it lands again. Dispel it, which means bringing someone who can. | 68 |
+   | **Wind-up** | the casters | Gathers its hardest spell (announced), lets it go on the whole party for set damage: 0.4 x T(L), where T(L) is a geared same-level tank's health. Normal mitigation applies, so stamina, armour and resistance all help. A stun, silence or kick breaks it, though the boss shrugs off the stun itself. | 116 |
+   | **Crush** | the bruisers | Raises its hardest hit over whoever it's fighting, brings it down for 1.0 x T(L) on that one, through normal mitigation. Nothing interrupts it: brace (a defensive), top them up and shield them, or let dodge and block save you. | 85 |
+   | **Affliction** | the ones that already lay curses, poisons, diseases or hexes | Marks two of the party with a damage-over-time of its own school, 0.05 x T(L) a turn, growing x1.4 if it lands again. Dispel it, which means bringing someone who can. | 68 |
    | **Two tricks** | a run's last bosses (the T0 token drops) | Its own trick and a second, the second coming round less often. | 9 |
 
    Party turns always pass before a wind-up or crush can land. Numbers: `monster_difficulty.json` heroic -> windup /
    crush / affliction.
 4. **The normal dungeon ramp** (`monster_difficulty.json` dungeon_ramp, `world/difficulty.dungeon_ramp`): a normal
    dungeon's bosses and trash get harder as its level climbs, starting where the 10-25 band fades (28) and reaching
-   x3.0 health / x2.7 damage on bosses at 60. From level 45 its bosses carry a gentle wind-up (a share of each one's
-   health growing from 15% to 30%), so a heroic isn't the first place a party meets one.
+   x3.0 health / x2.7 damage on bosses at 60. From level 45 its bosses carry a gentle wind-up (set damage growing from 0.12 to 0.25 x T(L)), so a heroic isn't the first place a party meets one.
    `tools/calibrate_boss_damage.py` measures with the ramp off, so rerunning it doesn't fit the ramp back out.
 5. **A taunt for every tank** (`tools/add_tank_taunts.py`), and **a taunt takes the top of the table**.
+6. **Set damage, not percentages** (Kyle, 29 Nov 2026: "heavy hits are better as set damage, not percentages....
+   otherwise gear is pointless", and "each tank is different bro. They have to be."). Every heavy hit is
+   power x T(L) (`combat/windup.set_damage`, T from `combat/heal_formula.tank`), taken through normal mitigation.
+   The armour bypass is gone. A better-geared party takes a smaller share; a plate tank takes less than a cloth healer.
+7. **159 more bosses measured** (`tools/calibrate_boss_damage.py --missing`): the Gravity Foundry, the Ascendant Spire,
+   the Hanging Deep, the Meridian Athenaeum and the rest that had no damage factor. No old factor changed;
+   `heroic_bosses.json` was refitted after.
+8. **Scripted encounters** for the pilot dungeons (the Broodspiral, the Meridian Athenaeum, the Gravity Foundry):
+   `combat/encounters/`, design and results in `docs/memorable_dungeons_pilot.md`. A scripted boss loses the generic
+   tricks above. The other dungeons follow in regional batches once Kyle has played the pilot.
 
 ## Where it landed
+
+The tables below were measured before the switch to set damage (item 6) and the 159-boss calibration (item 7); the
+pilot dungeons' own results are in `docs/memorable_dungeons_pilot.md`. Rerun before reading them as current.
 
 ### Heroic bosses (80 at random, party at 60)
 

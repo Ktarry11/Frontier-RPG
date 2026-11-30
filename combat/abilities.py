@@ -2786,6 +2786,13 @@ class Ability:
         if not getattr(self, "is_learned", True):
             return False, f"{self.name} has not been learned yet."
 
+        # SILENCED PLAYERS (29 Nov 2026, combat/encounters): a silence stops spells (anything paid in mana); a
+        # weapon, rage or energy still works. Monsters have their own silence rule in Monster.choose_action.
+        if (in_combat and not getattr(caster, "is_monster", False) and hasattr(caster, "get_status_stat_mod")
+                and (caster.get_status_stat_mod("silenced") or 0) > 0
+                and getattr(getattr(self, "resource_type", None), "value", None) == "mana"):
+            return False, f"{caster.name} is silenced and can't cast {self.name}."
+
         # Check cooldown - still respected out of combat (a heal cast mid-
         # fight and still ticking down shouldn't be free to spam the second
         # you step out of combat), just never SET by an out-of-combat cast.
@@ -2828,7 +2835,8 @@ class Ability:
             # EXCEPT WHILE IT'S WINDING UP (combat/windup.py, 29 Nov 2026): Kick, Pummel, Gouge, Hammer of Justice and
             # the rest are exactly what breaks a boss's gathered cast. It still shrugs off the stun itself.
             if (self.is_stun and getattr(target, "is_boss", False)
-                    and self.effect_type in ("debuff", "stun") and not _winding(target)):
+                    and self.effect_type in ("debuff", "stun") and not _winding(target)
+                    and not getattr(target, "_interruptible", False)):
                 return False, f"{getattr(target, 'name', 'The boss')} is immune to stuns."
 
         # Execute-style HP gate (Warrior Execute's real 20%, Stormbringer
