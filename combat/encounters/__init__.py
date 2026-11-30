@@ -42,7 +42,9 @@ def rule(*dungeons):
 
 def _load():
     # importing the dungeon modules registers their scripts
-    from combat.encounters import broodspiral, athenaeum, gravity_foundry  # noqa: F401
+    from combat.encounters import broodspiral, athenaeum, gravity_foundry  # noqa: F401  (the pilot)
+    from combat.encounters import (sunken_grotto, hanging_deep, ragefire, widows_lair, wailing_caverns,  # noqa: F401
+                                   shadowpine_altar, shadowfang_keep, ambermill_tower)  # (batch 1)
 
 
 def scripted(name):
@@ -89,6 +91,7 @@ def attach(engine):
             scripts.append(RULES[d](engine, e))
     engine._encounters = scripts
     for s in scripts:
+        s.claim_kit()
         s.scale_kit()
         s.start()
 
@@ -122,8 +125,9 @@ def end(engine, victory):
 def hints(engine):
     """What the scripts want a careful party to do right now (for the sim and, later, the UI): a dict of
     {"focus": [enemies to kill first], "hold": "attack"|"spells"|None, "defend": [allies who should defend],
-     "dispel": [(ally, school)], "interrupt": [enemies]}."""
-    out = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
+     "dispel": [(ally, school)], "interrupt": [enemies], "hold_for": [allies who must not attack the boss now],
+     "dot": an enemy that needs a damage-over-time kept on it}."""
+    out = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": [], "hold_for": [], "dot": None}
     for s in _scripts(engine):
         s.hint(out)
     return out

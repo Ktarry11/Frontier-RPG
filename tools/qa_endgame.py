@@ -73,7 +73,9 @@ def main():
 
     # 1 and 2: the wind-up, released and broken (on a boss whose trick is the wind-up)
     import combat.boss_tricks as BT
-    BOSS = next(b for b, e in BT.assignments().items() if e.get("tricks") == ["windup"])
+    import combat.encounters as _ENC
+    # a scripted boss (combat/encounters/) drops the generic tricks, so test them on one that isn't scripted
+    BOSS = next(b for b, e in BT.assignments().items() if e.get("tricks") == ["windup"] and not _ENC.scripted(b))
     chars, foe, eng = party_vs(BOSS)
     cfg = (D.table().get("heroic") or {}).get("windup") or {}
     if not cfg:
@@ -198,7 +200,7 @@ def main():
     # 5: the crush (combat/boss_tricks.py): raised over its target, not broken by a kick, lands on that one only
     import combat.boss_tricks as BT
     tricks = BT.assignments()
-    crusher = next((b for b, e in tricks.items() if e.get("tricks") == ["crush"]), None)
+    crusher = next((b for b, e in tricks.items() if e.get("tricks") == ["crush"] and not _ENC.scripted(b)), None)
     if crusher is None:
         bad.append("no heroic boss runs the crush (rerun tools/build_heroic_tricks.py)")
     else:
@@ -232,7 +234,8 @@ def main():
 
     # 6: an affliction lands in its school, grows when it lands again, and a dispel of that school removes it
     for school in ("curse", "magic", "disease"):
-        boss = next((b for b, e in tricks.items() if e.get("dispel") == school and e.get("tricks") == ["affliction"]),
+        boss = next((b for b, e in tricks.items() if e.get("dispel") == school and e.get("tricks") == ["affliction"]
+                     and not _ENC.scripted(b)),
                     None)
         if boss is None:
             continue
@@ -422,6 +425,30 @@ def main():
             CombatEngine(chars[0], out, party=party, enemies=[out])
         if party.athenaeum_lessons:
             bad.append("the lessons followed the party out of the Athenaeum")
+
+    # 8f: every scripted boss, normal and heroic, fights eight turns of the real engine without an error
+    ENC._load()
+    from combat.encounters.base import boss_dungeon
+    crashed = []
+    for name in sorted(ENC.BOSSES):
+        for heroic in (False, True):
+            try:
+                zone = boss_dungeon(name) or ""
+                chars, foes, eng, _ = scripted_fight([name], zone, heroic=heroic)
+                foe = foes[0]
+                for _ in range(8):
+                    for actor in [foe] + [c for c in chars if c.is_alive()]:
+                        if not foe.is_alive():
+                            break
+                        eng.current_actor = actor
+                        with quiet():
+                            if actor is foe:
+                                eng.execute_monster_action()
+                            eng._end_turn(actor)
+            except Exception as ex:                                  # noqa: BLE001
+                crashed.append(f"{name} ({'heroic' if heroic else 'normal'}): {type(ex).__name__}: {ex}")
+    for c in crashed:
+        bad.append(f"encounter script crashed: {c}")
 
     # 4: the heroic rows
     t = D.table().get("heroic") or {}
