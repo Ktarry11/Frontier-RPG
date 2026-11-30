@@ -22,9 +22,33 @@ SPELL = {"spell_power", "fire_spell_power", "frost_spell_power", "shadow_spell_p
 PHYS = {"strength", "agility", "attack_power"}
 
 
+def _triggers():
+    sys.path.insert(0, str(ROOT))
+    from combat.status_effects import ProcTrigger
+    return {v for k, v in vars(ProcTrigger).items() if k.isupper() and isinstance(v, str)}
+
+
+TRIGGERS = _triggers()
+
+
+def gives_check(stats, gives):
+    """What a proc or an on-use hands out can't belong to another kind of player: a healer's item never gives spell
+    or attack power, a damage caster's never healing or attack power, a physical item never spell or healing power."""
+    has = {k for k, v in stats.items() if isinstance(v, (int, float)) and v > 0}
+    if "healing_power" in has and gives & (SPELL | PHYS):
+        return "hands a healer's item damage power"
+    if has & SPELL and "healing_power" not in has and gives & ({"healing_power"} | PHYS):
+        return "hands a caster's item healing or physical power"
+    if has & PHYS and not has & (SPELL | {"healing_power", "intellect"}) and gives & (SPELL | {"healing_power"}):
+        return "hands a physical item spell or healing power"
+    return None
+
+
 def check(stats, proc):
     """A problem string, or None."""
     trig = proc.get("trigger")
+    if trig not in TRIGGERS:
+        return f"a proc on '{trig}', which nothing fires"
     has = {k for k, v in stats.items() if isinstance(v, (int, float)) and v > 0}
     ae = proc.get("apply_effect") or {}
     ae = ae if isinstance(ae, list) else [ae]
@@ -39,11 +63,15 @@ def check(stats, proc):
             return "a spell damage proc on an item without caster stats"
         if "healing_power" in gives:
             return "a spell damage proc that hands out healing power"
-    elif trig in ("on_weapon_swing", "on_crit", "on_kill") and not proc.get("ability_filter"):
+    elif trig in ("on_weapon_swing", "on_kill") and not proc.get("ability_filter"):
         if "healing_power" in has or not has & PHYS:
             return "a weapon proc on an item without physical stats"
         if gives & ({"healing_power"} | SPELL):
             return "a weapon proc that hands out spell or healing power"
+    # on_crit fires for spell crits too, and on_cast for anything: only what they hand out is checked.
+    g = gives_check(stats, gives)
+    if g:
+        return "a proc that " + g
     return None
 
 

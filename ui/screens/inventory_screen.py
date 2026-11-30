@@ -1781,6 +1781,13 @@ class InventoryScreen(BaseScreen):
                     f"Equip: {_proc_text(proc, getattr(_subj, 'level', None))}", 300 - 20):
                 green_lines.add(len(lines))
                 lines.append(wrapped)
+        # AN ON-USE: what the button does (its own text already opens with "Use:").
+        use = getattr(item, "use", None)
+        if use and use.get("describe"):
+            text = use["describe"] if use["describe"].startswith("Use:") else f"Use: {use['describe']}"
+            for wrapped in self.renderer.wrap_text(text, 300 - 20):
+                green_lines.add(len(lines))
+                lines.append(wrapped)
         # THE SET IT BELONGS TO: every piece (the ones worn lit), then each bonus (the ones
         # earned lit). Counted against whoever the card is being read for.
         set_colors = {}

@@ -1355,12 +1355,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 36,
-            "haste": 4
+            "spell_power": 44
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to grant 36 spell power and 4 haste for 3 turns."
+        "describe": "Your damaging spells have a chance to grant 44 spell power for 3 turns."
       }
     }
   ],
@@ -1697,11 +1696,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "dodge_rating": 6
+            "dodge_rating": 60
           },
           "on_target": false
         },
-        "describe": "When you are hit, you have a chance to gain 6 dodge for 3 turns."
+        "describe": "When you are hit, you have a chance to gain 6% dodge for 3 turns."
       }
     },
     {
