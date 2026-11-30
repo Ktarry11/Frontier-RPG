@@ -4181,10 +4181,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "intellect": 9,
+        "spirit": 7
       },
       "secondary_stats": {
-        "spell_power": 37
+        "healing_power": 30
       },
       "armor_value": 8,
       "weapon_damage_min": 0,
@@ -4223,7 +4224,8 @@
         },
         "describe": "Your healing spells have a chance to grant 60 healing power for 3 turns."
       },
-      "power_scale": 3
+      "power_scale": 3,
+      "class_leaning": true
     },
     {
       "item_id": "epic_ridgerunner_boots",
@@ -5101,9 +5103,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 41
+        "stamina": 20,
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 12
+      },
       "armor_value": 0,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -5142,7 +5147,8 @@
         },
         "describe": "When you are hit, you have a chance to gain 500 armour and 30 block rating for 3 turns."
       },
-      "power_scale": 3
+      "power_scale": 3,
+      "class_leaning": true
     },
     {
       "item_id": "epic_the_mountains_signet",
@@ -5810,11 +5816,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 16,
-        "intellect": 13
+        "intellect": 12,
+        "stamina": 9
       },
       "secondary_stats": {
-        "healing_power": 22
+        "spell_power": 28
       },
       "armor_value": 9,
       "weapon_damage_min": 0,
@@ -5854,7 +5860,8 @@
         },
         "describe": "Your damaging spells have a chance to grant 45 spell power for 3 turns."
       },
-      "power_scale": 3
+      "power_scale": 3,
+      "class_leaning": true
     },
     {
       "item_id": "epic_dawnbreaker",
@@ -12795,11 +12802,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 13
+        "intellect": 13,
+        "spirit": 10
       },
       "secondary_stats": {
-        "spell_power": 17
+        "healing_power": 28
       },
       "armor_value": 9,
       "weapon_damage_min": 0,
@@ -12832,7 +12839,8 @@
         "icd": 5,
         "splash_heal": 0.25,
         "describe": "Your heals have a chance to also heal up to three other allies for a quarter as much."
-      }
+      },
+      "class_leaning": true
     },
     {
       "item_id": "epic_mace_of_the_moonlit_shore",
@@ -14304,12 +14312,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "healing_power": 66,
-            "haste": 4
+            "healing_power": 80
           },
           "on_target": false
         },
-        "describe": "Your healing spells have a chance to grant 66 healing power and 4 haste for 3 turns."
+        "describe": "Your healing spells have a chance to grant 80 healing power for 3 turns."
       },
       "power_scale": 3,
       "boss": "Hive-Mother Ahn'thera"
