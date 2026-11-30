@@ -402,6 +402,21 @@ class MonsterAbility:
                 break
         if not made:
             return False, f"{self.name} fizzles"
+        # A summon fights where its caller fights: same heroic run, same dungeon, same difficulty rows. Built bare,
+        # a heroic Bazzalan's shamans came out as open-world level-58 casters hitting for 49 beside a boss hitting for
+        # 4,000 (Kyle, 29 Nov 2026: "why is the ragefire shaman in a heroic gaining +14 attack power, hitting for
+        # 49....when the boss is doing like 4k/turn? Lol"). The same gap left every normal dungeon's summons outside
+        # the dungeon ramp.
+        from world.difficulty import apply_health
+        for m in made:
+            m._heroic = bool(getattr(caster, "_heroic", False))
+            m.spawn_zone = getattr(caster, "spawn_zone", None)
+            m.location_type = getattr(caster, "location_type", None)
+            m.summoned_by = getattr(m, "summoned_by", None) or caster.name
+            try:
+                apply_health(m)
+            except Exception:                                       # noqa: BLE001
+                pass
 
         self._summons_cast = used + 1
         self._summoned = [m for m in getattr(self, "_summoned", []) if m.is_alive()] + made

@@ -60,6 +60,10 @@ def is_removed(c):
 class Encounter:
     NORMAL = {}
     HEROIC = {}
+    #: Kit abilities this script performs itself (its signature is named after them). attach() takes them out of the
+    #: boss's own rotation, so the mechanic happens once, the scripted way, warned and answerable, instead of twice:
+    #: Lord Cobrahn's kit already cast Serpent Form and Poison Cloud as plain hits, and the script cast them again.
+    OWNS = ()
 
     def __init__(self, engine, monster):
         self.engine = engine
@@ -68,6 +72,14 @@ class Encounter:
         self.turns = 0
         self.phase = 1
         self.removed = {}          # ally -> {"label", "free_at", "on_return"}
+
+    def claim_kit(self):
+        """Take the kit abilities this script OWNS out of the boss's rotation (attach() runs it before start())."""
+        if not self.OWNS:
+            return
+        keep = [ab for ab in getattr(self.boss, "abilities", []) if getattr(ab, "name", None) not in self.OWNS]
+        if keep:
+            self.boss.abilities = keep
 
     def scale_kit(self):
         """kit_health / kit_damage in NORMAL/HEROIC: scale the boss's own health and kit damage for this fight (a twin
@@ -230,6 +242,11 @@ class Encounter:
             self.engine.summon_enemies(self.boss, made)
         return made
 
+    def kit_adds(self, *names):
+        """Living enemies the boss's OWN kit summoned (its "Lads, Over Here", "Call the Shamans"), by creature name.
+        A script that hangs a mechanic on these doesn't summon a second set of its own."""
+        return [e for e in self.engine.living_enemies() if e is not self.boss and getattr(e, "name", None) in names]
+
     def adds(self, role=None):
         return [e for e in self.engine.living_enemies()
                 if getattr(e, "_enc_owner", None) is self and (role is None or getattr(e, "_enc_role", None) == role)]
@@ -288,6 +305,63 @@ class Encounter:
         return held if held and held.get("script") else None
 
 
+    # ---------------------------------------------------------------- telegraphs (encounter rollout, 29 Nov 2026)
+    def telegraph(self, key, target, turns, text):
+        """Mark something that lands in `turns` boss turns, aimed at `target` (or None for everyone). Shown on the
+        warning line with its countdown and the "! n" tag on the target's card. Count it down with tele_due()."""
+        tele = self.__dict__.setdefault("_tele", {})
+        tele[key] = {"target": target, "left": int(turns), "text": text}
+        warn(self.engine, key, text, int(turns), target)
+
+    def tele_due(self, key):
+        """Call once per boss turn. Counts the telegraph down; returns its entry the turn it lands (and clears it),
+        else None. The entry's target may have died or been removed meanwhile: check before hitting."""
+        tele = self.__dict__.get("_tele", {})
+        t = tele.get(key)
+        if not t:
+            return None
+        t["left"] -= 1
+        if t["left"] <= 0:
+            tele.pop(key, None)
+            unwarn(self.engine, key)
+            return t
+        warn(self.engine, key, t["text"], t["left"], t["target"])
+        return None
+
+    def tele_cancel(self, key, note=None):
+        if self.__dict__.get("_tele", {}).pop(key, None) is not None:
+            unwarn(self.engine, key)
+            if note:
+                self.say(note)
+
+    def telegraphed(self, key):
+        return self.__dict__.get("_tele", {}).get(key)
+
+
+class BossRule(Encounter):
+    """A dungeon rule that runs only in that dungeon's boss fights, on the boss's turns. SKIP: bosses it leaves alone
+    (one whose own script already does the rule's job)."""
+    SKIP = ()
+
+    def __init__(self, engine, monster):
+        super().__init__(engine, monster)
+        self.boss = next((e for e in engine.enemies if getattr(e, "is_boss", False)), None) or monster
+        self.active = bool(getattr(self.boss, "is_boss", False)) and self.boss.name not in self.SKIP
+
+    def monster_turn(self, monster):
+        return super().monster_turn(monster) if self.active else False
+
+    def after_turn(self, actor):
+        if self.active:
+            super().after_turn(actor)
+
+    def due_next(self, n, first=None):
+        """True on the boss turn just before every(n, first) fires: the turn to warn."""
+        first = n if first is None else first
+        t = self.turns + 1
+        return t >= first and (t - first) % max(1, n) == 0
+
+
 # -------------------------------------------------------------------- what an ability is, for scripts that care
 OFFENSIVE = {"damage", "spell_damage", "spell_dot", "dot", "ranged_damage", "damage_and_heal",
              "damage_and_restore_mana", "debuff", "stun"}
@@ -318,6 +392,22 @@ def tank_of(engine):
         if a.is_alive() and posture_threat_pct(a):
             return a
     return None
+
+
+def healer_of(engine, pool=None):
+    """The party's healer: whoever carries the most healing abilities (at least two), or None. The game has no role
+    field; a sim character's _sim_role wins when set."""
+    pool = [a for a in (pool if pool is not None else getattr(engine, "allies", [])) if a.is_alive()]
+    for a in pool:
+        if getattr(a, "_sim_role", None) == "healer":
+            return a
+    best, n_best = None, 1
+    for a in pool:
+        n = sum(1 for ab in (getattr(a, "abilities", None) or [])
+                if getattr(ab, "effect_type", "") in ("heal", "hot", "heal_over_time", "group_heal"))
+        if n > n_best:
+            best, n_best = a, n
+    return best
 
 
 # -------------------------------------------------------------------- warnings the combat screen shows

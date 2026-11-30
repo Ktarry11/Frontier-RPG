@@ -3842,6 +3842,12 @@ class Character(StatusEffectMixin):
         block stats regardless of class, same as every other avoidance
         stat already being class-agnostic here.
         """
+        # An attacker passed without its level is still that level. Left as None, the mitigation formulas read level 1
+        # and armour hit its 75% cap against anything: every encounter script's set-damage hit, the heroic wind-up
+        # release and the crush pass `attacker=` alone, and a cloth priest's 1,000 armour stopped 75% of a level-60
+        # boss's physical blow instead of 19% (29 Nov 2026).
+        if attacker_level is None and attacker is not None:
+            attacker_level = getattr(attacker, "level", None)
         # harmless_to_source (Silas Vance, The Retainer: "that enemy cannot damage Silas at
         # all, including with area attacks"): a debuff ON THE ATTACKER that names who put it
         # there. Checked first, so nothing - shields, avoidance, procs - is spent on a hit

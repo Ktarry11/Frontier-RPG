@@ -475,7 +475,10 @@ def fight(chars, roles, enemies):
                 if hint:
                     focus = [f for f in hint.get("focus", []) if f in foes]
                     foes = focus + [f for f in foes if f not in focus]
-                    if hint.get("hold") == "attack":
+                    if hint.get("dot") is not None and hint["dot"] in foes:
+                        # Everliving (Verdan): a damage-over-time must stay on it, so dots go first
+                        attacks = sorted(attacks, key=lambda a: a.effect_type not in ("dot", "spell_dot"))
+                    if hint.get("hold") == "attack" or actor in (hint.get("hold_for") or []):
                         # told to stop: top someone up if there's a heal, else hold the turn
                         for h in heals:
                             if engine.execute_ability(actor, h.ability_id, hurt)[0]:
