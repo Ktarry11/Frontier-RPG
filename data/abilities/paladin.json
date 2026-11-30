@@ -289,52 +289,55 @@
         "attack_power": 40,
         "strength": 3
       },
-      "description": "Blesses you with might, increasing Attack Power and Strength.",
+      "description": "Blesses one ally with might, increasing their Attack Power and Strength. Each Paladin can keep one blessing on a person; a new one replaces it.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 4,
-          "cost": 52,
+          "cost": 18,
           "effect_value": 33
         },
         {
-          "cost": 52,
+          "cost": 18,
           "rank": 2,
           "level_req": 14,
           "effect_value": 46
         },
         {
-          "cost": 52,
+          "cost": 18,
           "rank": 3,
           "level_req": 24,
           "effect_value": 60
         },
         {
-          "cost": 52,
+          "cost": 18,
           "rank": 4,
           "level_req": 34,
           "effect_value": 73
         },
         {
-          "cost": 52,
+          "cost": 18,
           "rank": 5,
           "level_req": 44,
           "effect_value": 87
         },
         {
-          "cost": 52,
+          "cost": 18,
           "rank": 6,
           "level_req": 54,
           "effect_value": 100
         }
       ],
-      "target_type": "party",
+      "target_type": "ally",
       "icon_id": null,
       "buff_scope": "raid",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "30 Nov 2026: one blessing per Paladin per person, single-target, a third of the old cost (Kyle: \"If paladins have to chose then make them cheaper\")"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "exclusive_group": "paladin_blessing",
+      "exclusive_per_caster": true
     },
     {
       "ability_id": "paladin_hammer_of_justice",
@@ -720,47 +723,50 @@
       "stat_mods": {
         "mp5": 4
       },
-      "description": "Increases your party's mana per turn for thirty minutes.",
+      "description": "Blesses one ally with wisdom, increasing their mana per turn. Each Paladin can keep one blessing on a person; a new one replaces it.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 14,
-          "cost": 45,
+          "cost": 15,
           "effect_value": 100
         },
         {
-          "cost": 45,
+          "cost": 15,
           "rank": 2,
           "level_req": 24,
           "effect_value": 100
         },
         {
-          "cost": 45,
+          "cost": 15,
           "rank": 3,
           "level_req": 34,
           "effect_value": 100
         },
         {
-          "cost": 45,
+          "cost": 15,
           "rank": 4,
           "level_req": 44,
           "effect_value": 100
         },
         {
-          "cost": 45,
+          "cost": 15,
           "rank": 5,
           "level_req": 54,
           "effect_value": 100
         }
       ],
-      "target_type": "party",
+      "target_type": "ally",
       "buff_scope": "raid",
       "is_instant": true,
       "icon_id": null,
       "_tuning": [
-        "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
+        "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)",
+        "30 Nov 2026: one blessing per Paladin per person, single-target, a third of the old cost (Kyle: \"If paladins have to chose then make them cheaper\")"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "exclusive_group": "paladin_blessing",
+      "exclusive_per_caster": true
     },
     {
       "ability_id": "paladin_blessing_of_kings",
@@ -776,47 +782,50 @@
         "stamina": 3,
         "spirit": 3
       },
-      "description": "Increases all primary stats for the target.",
+      "description": "Blesses one ally with the might of kings, increasing all their primary stats. Each Paladin can keep one blessing on a person; a new one replaces it.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 20,
-          "cost": 60,
+          "cost": 20,
           "effect_value": 100
         },
         {
-          "cost": 60,
+          "cost": 20,
           "rank": 2,
           "level_req": 30,
           "effect_value": 100
         },
         {
-          "cost": 60,
+          "cost": 20,
           "rank": 3,
           "level_req": 40,
           "effect_value": 100
         },
         {
-          "cost": 60,
+          "cost": 20,
           "rank": 4,
           "level_req": 50,
           "effect_value": 100
         },
         {
-          "cost": 60,
+          "cost": 20,
           "rank": 5,
           "level_req": 58,
           "effect_value": 100
         }
       ],
-      "target_type": "party",
+      "target_type": "ally",
       "buff_scope": "raid",
       "is_instant": true,
       "icon_id": null,
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "30 Nov 2026: one blessing per Paladin per person, single-target, a third of the old cost (Kyle: \"If paladins have to chose then make them cheaper\")"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "exclusive_group": "paladin_blessing",
+      "exclusive_per_caster": true
     },
     {
       "ability_id": "paladin_exorcism",
