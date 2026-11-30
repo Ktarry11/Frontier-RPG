@@ -13412,6 +13412,63 @@
       ],
       "source": "vendor",
       "faction": "aetherians"
+    },
+    "blac_x29r_brace_25": {
+      "name": "Iron Battle Brace",
+      "inputs": {
+        "bar_bronze": 3,
+        "flux_weak": 1
+      },
+      "skill_required": 120,
+      "skill_range": [
+        120,
+        130,
+        140,
+        150
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "blac_x29_brace_25"
+      },
+      "source": "trainer"
+    },
+    "blac_x29r_brace_40": {
+      "name": "Mithril Battle Brace",
+      "inputs": {
+        "bar_mithril": 3,
+        "flux_weak": 1
+      },
+      "skill_required": 195,
+      "skill_range": [
+        195,
+        205,
+        215,
+        225
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "blac_x29_brace_40"
+      },
+      "source": "drop"
+    },
+    "blac_x29r_brace_55": {
+      "name": "Thorium Battle Brace",
+      "inputs": {
+        "bar_thorium": 3,
+        "flux_weak": 1
+      },
+      "skill_required": 270,
+      "skill_range": [
+        270,
+        280,
+        290,
+        300
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "blac_x29_brace_55"
+      },
+      "source": "trainer"
     }
   }
 }

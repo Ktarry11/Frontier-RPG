@@ -4934,6 +4934,86 @@
       "sold_by": [
         "secret_sands_cinder"
       ]
+    },
+    "ench_x29r_unbinding_15": {
+      "name": "Faint Unbinding Dust",
+      "inputs": {
+        "strange_dust": 2,
+        "greater_magic_essence": 1
+      },
+      "skill_required": 70,
+      "skill_range": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "ench_x29_unbinding_15"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "ench_x29r_unbinding_30": {
+      "name": "Glowing Unbinding Dust",
+      "inputs": {
+        "soul_dust": 2,
+        "lesser_mystic_essence": 1
+      },
+      "skill_required": 145,
+      "skill_range": [
+        145,
+        155,
+        165,
+        175
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "ench_x29_unbinding_30"
+      },
+      "source": "drop",
+      "count": 2
+    },
+    "ench_x29r_unbinding_45": {
+      "name": "Radiant Unbinding Dust",
+      "inputs": {
+        "dream_dust": 2,
+        "greater_nether_essence": 1
+      },
+      "skill_required": 220,
+      "skill_range": [
+        220,
+        230,
+        240,
+        250
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "ench_x29_unbinding_45"
+      },
+      "source": "trainer",
+      "count": 2
+    },
+    "ench_x29r_unbinding_58": {
+      "name": "Brilliant Unbinding Dust",
+      "inputs": {
+        "illusion_dust": 2,
+        "greater_eternal_essence": 1
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "ench_x29_unbinding_58"
+      },
+      "source": "drop",
+      "count": 2
     }
   }
 }

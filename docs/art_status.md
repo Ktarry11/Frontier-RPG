@@ -9,6 +9,7 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 | Sheet | What | Where | Notes |
 |---|---|---|---|
+| **CX1, CX2** | 18 icons: the 29 Nov crafting expansion (8 trade kits, 5 warding charms, 5 warding dishes) | `crafting_nov29_icon_prompts.md` | Written 29 Nov; items use borrowed icons until then |
 | *optional* | Two keepsake re-rolls: Esteban's radiation badge (came back a sheriff's star), Emre's first lock pick (came back a pickaxe) | `keepsake` docs | Only if wanted |
 
 ## Delivered and in the game
