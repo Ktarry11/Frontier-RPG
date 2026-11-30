@@ -1,0 +1,4 @@
+{
+  "_note": "Normal-mode punishment for encounter mechanics (combat/encounters/base.py, Encounter.set_damage). Kyle, 30 Nov 2026: \"keep heroic as it is but swap up normal careless so it's around 80% after lvl 20...then 70% if careless for 40+ and 60-70% at 50+\". Every set-damage hit a script deals on normal (warned blows, row hits, casts that land, soaks, the damage over time it applies) is multiplied by the band for the boss's level. A party that answers the mechanic (braces, interrupts, cleanses) mostly doesn't feel it; a careless one does. Heroic is untouched. Bands are [from level, multiplier], highest matching wins.",
+  "punish_by_level": [[0, 1.0], [20, 1.8], [40, 1.3], [50, 1.55]]
+}

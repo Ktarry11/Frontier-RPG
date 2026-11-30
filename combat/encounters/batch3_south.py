@@ -495,7 +495,7 @@ class BosunHarlGreave(Encounter):
 @boss("Topman Yanni Sear")
 class TopmanYanniSear(Encounter):
     OWNS = ("Drop from the Rigging", "Cut the Lines")
-    NORMAL = {"every": 4, "drop": 0.35, "lines": 0}
+    NORMAL = {"every": 4, "drop": 0.35, "lines": 0.1}
     HEROIC = {"every": 4, "drop": 0.6, "lines": 0.15}
 
     def boss_turn(self):
@@ -523,7 +523,7 @@ class TopmanYanniSear(Encounter):
 @boss("First Mate Oskar Vane")
 class FirstMateOskarVane(Encounter):
     OWNS = ("Clear the Hatchway", "No One Passes")
-    NORMAL = {"every": 4, "sweep": 0.3, "shove": False}
+    NORMAL = {"every": 4, "sweep": 0.3, "shove": True}
     HEROIC = {"every": 4, "sweep": 0.6, "shove": True}
 
     def start(self):
