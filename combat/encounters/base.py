@@ -321,13 +321,14 @@ def tank_of(engine):
 
 
 # -------------------------------------------------------------------- warnings the combat screen shows
-def warn(engine, key, text, turns=None, target=None):
+def warn(engine, key, text, turns=None, target=None, quiet=False):
     """Put a warning on the combat screen (ui/screens/combat_screen.py draws engine.encounter_warnings): what's coming,
-    who it's aimed at and how many turns are left. Cleared with unwarn()."""
+    who it's aimed at and how many turns are left. Cleared with unwarn(). quiet: a standing state that already shows as
+    a chip on the enemy (Heavy Gravity, Hardened Shell), so it stays off the warning line."""
     w = getattr(engine, "encounter_warnings", None)
     if w is None:
         w = engine.encounter_warnings = {}
-    w[key] = {"text": text, "turns": turns, "target": target}
+    w[key] = {"text": text, "turns": turns, "target": target, "quiet": quiet}
 
 
 def unwarn(engine, key):
