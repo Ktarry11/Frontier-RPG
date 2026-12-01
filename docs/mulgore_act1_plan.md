@@ -65,3 +65,15 @@ say Halyna's right. Nobody settles it in Act 1.
   stay done.
 - **The scripted fight** (built now): a fixed spot, fixed waves, back to back, won once. Lose or flee and it waits for
   you. It's what Hold the Wall, Readings at the Lip and, later, Hesk use.
+
+## Built (1 Dec 2026)
+All 22 are in the game: `tools/mulgore_quests.py` (text), `world/quest_dialogue_mulgore.py` (the seven sit-downs and
+the council), `tools/build_mulgore_quests.py` (checks and writes `data/quests/mulgore_act1.json`). Changes from the plan
+above, made while building:
+- *The Line* is given by Drum-Keeper Rohan at Camp Taurajo, because Longtread there already gives four quests.
+- *Readings at the Lip* is given by Halyna and handed in to Sasha at his post, where the fight happens.
+- *Hold the Wall*'s third wave is a Bramble Horror and two Fleshweaver Mystics, since Trask dies in the quest before it
+  and Hesk is kept for his own fight.
+- Both fights were sized with `tools/sim_endgame`: three Riftlit Scavengers at once wiped an item level 66 party, so
+  the lip is two waves of two; the wall costs an item level 66 party about two deaths over its three waves.
+- Hold the Wall pays Thunder Bluff the quest cap (250). Gear rewards wait for the loot pass.
