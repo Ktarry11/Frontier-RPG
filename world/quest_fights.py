@@ -56,8 +56,10 @@ class QuestFightRunner:
         """A step at (x, y) in zone_name: the fight id it starts, or None."""
         if self.active:
             return None
+        from world.zone_keys import zone_key
+        here = zone_key(zone_name or "")
         for fid, f in fights().items():
-            if f.get("zone") != zone_name:
+            if zone_key(f.get("zone") or "") != here:
                 continue
             ax, ay = f["at"]
             r = float(f.get("radius", 2))
