@@ -96,6 +96,21 @@ def kind_of(monster):
     return "cave" if getattr(monster, "location_type", None) == "cave" else "open"
 
 
+_TUNES = None
+
+
+def creature_tune(name, what):
+    """A creature's own hand-fitted factor from creatures.json ("tune"), 1.0 for any creature without one."""
+    global _TUNES
+    if _TUNES is None:
+        try:
+            data = json.loads((_PATH.parent.parent / "creatures" / "creatures.json").read_text(encoding="utf-8"))
+            _TUNES = {n: d["tune"] for n, d in (data.get("creatures") or {}).items() if d.get("tune")}
+        except (OSError, ValueError):
+            _TUNES = {}
+    return float((_TUNES.get(name) or {}).get(what, 1.0))
+
+
 _BOSS_DAMAGE = None
 BOSS_DAMAGE_KINDS = ("boss", "tuned_boss", "field_boss", "rare")
 
@@ -267,6 +282,9 @@ def factor(monster, what):
         lo, hi = int(late.get("from_level", 30)), int(late.get("full_level", 50))
         k = min(1.0, max(0.0, (lv - lo) / max(1, hi - lo)))
         f *= 1.0 + (float(late[what]) - 1.0) * k
+    # ONE CREATURE'S OWN FIT (Kyle, 30 Nov 2026, on Mulgore: "We won't use a flat multiplier... each mob will be hand
+    # crafted"): creatures.json "tune" {"health", "damage"}, fitted per creature with tools/sim_mulgore.py.
+    f *= creature_tune(getattr(monster, "name", None), what)
     # THE PLAYER'S OWN SETTING (world/player_difficulty.py; Kyle, 25 Nov 2026: "A way for my friend, or myself, to test
     # some things out"): last, on top of everything the game itself does, 1x unless they changed it in the Difficulty menu.
     from world.player_difficulty import multiplier as _player

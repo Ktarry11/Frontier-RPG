@@ -25833,6 +25833,357 @@
       "ability_kit": "hidden_lady_imelda_delacorte_who_planted_it",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "Gorehide Brute": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_gorehide_brute",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 10.6
+      }
+    },
+    "Thornspitter": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_thornspitter",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 9.72
+      }
+    },
+    "Fleshweaver Mystic": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_fleshweaver_mystic",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 5.78
+      }
+    },
+    "Bristleback Gorger": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_bristleback_gorger",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 8.18
+      }
+    },
+    "Bramblesow": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_bramblesow",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 6.3
+      }
+    },
+    "Gorefield Broodling": {
+      "template": "vermin_swarm",
+      "level_range": [
+        59,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_gorefield_broodling",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.07
+      }
+    },
+    "Gorefather Trask": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "qg_gorefather_trask",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 12.07
+      }
+    },
+    "Splithorn Kodo": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_splithorn_kodo",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 10.15
+      }
+    },
+    "Hollowed Plainstrider": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_hollowed_plainstrider",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 7.18
+      }
+    },
+    "Thornback Prairie Wolf": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_thornback_wolf",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 11.07
+      }
+    },
+    "Bramble War-Boar": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_bramble_war_boar",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 10.15
+      }
+    },
+    "Gorefield Carrion Hog": {
+      "template": "beast_basic",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_carrion_hog",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 10.15
+      }
+    },
+    "Brambleblade Ravager": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_brambleblade_ravager",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.61
+      }
+    },
+    "Ravine Thornguard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_ravine_thornguard",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.07
+      }
+    },
+    "Bramble Horror": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_bramble_horror",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 11.07
+      }
+    },
+    "Broodmother Vashka": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "qg_broodmother_vashka",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 5.78
+      }
+    },
+    "Chieftain Hesk Thornmaw": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "qg_hesk_thornmaw",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 3.0
+    },
+    "Unrested Brave": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_unrested_brave",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 8.54
+      }
+    },
+    "Wrapped Seer": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_wrapped_seer",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 4.86
+      }
+    },
+    "Boneknit Kodo": {
+      "template": "undead_beast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_boneknit_kodo",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 8.18
+      }
+    },
+    "The Torn Elder": {
+      "template": "undead_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "qg_torn_elder",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 5.54
+      }
+    },
+    "Palemane Husk": {
+      "template": "undead_basic",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_palemane_husk",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 9.72
+      }
+    },
+    "Palemane Howler": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_palemane_howler",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 7.83
+      }
+    },
+    "Old Palemane": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "qg_old_palemane",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 13.75
+      }
+    },
+    "Riftlit Scavenger": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "qg_riftlit_scavenger",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 4.86
+      }
     }
   }
 }

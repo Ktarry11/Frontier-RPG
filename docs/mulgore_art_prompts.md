@@ -274,3 +274,78 @@ Setting: MULGORE, the tauren's grassland homeland, corrupted by a long unnatural
 | 1 | mu_brambleblade_mouth | mu_great_bramble | mu_red_rocks_spire |
 | 2 | mu_torn_burial_ground | mu_palemane_rock | mu_rising_kodo |
 | 3 | mu_chasm_lip | mu_floating_island | mu_braves_last_stand |
+
+---
+
+# The quillboar ground's creatures (sheets MG9 and MG10)
+
+Kyle, 1 Dec 2026: "Warped and mutilated, likely about 24 unique creatures." Twelve to a sheet, for the detail. The
+roster (the stats are hand crafted per creature for item level 66, `docs/mulgore_brief.md`):
+
+| Where | Regulars | Rare or boss |
+|---|---|---|
+| The Gorefields | Gorehide Brute, Thornspitter, Fleshweaver Mystic, Bristleback Gorger, Bramblesow, Gorefield Broodling | Gorefather Trask (rare) |
+| The plains | Splithorn Kodo, Hollowed Plainstrider, Thornback Prairie Wolf, Bramble War-Boar, Gorefield Carrion Hog | |
+| Brambleblade Ravine | Brambleblade Ravager, Ravine Thornguard, Bramble Horror | Broodmother Vashka (rare), Chieftain Hesk Thornmaw (boss) |
+| Red Rocks | Unrested Brave, Wrapped Seer, Boneknit Kodo | The Torn Elder (rare) |
+| Palemane Rock | Palemane Husk, Palemane Howler | Old Palemane (rare) |
+| The Torn Edge | Riftlit Scavenger | |
+
+The Riftlit Scavenger is a quillboar changed by the chasm's light. Nothing comes up out of the chasm here: what's down
+there stays unnamed.
+
+**Filter-safe, as the ground was:** twisted, grotesque, overgrown, bone spurs and crimson growth, never blood, gore or
+wounds. **References to attach (at most three):** `assets/creatures/quilboar_1.png`, `assets/creatures/fb_risen_brave.png`,
+`assets/creatures/fb_butcher_of_the_bluff.png`.
+
+| Sheet | What | Image | Grid (cell) | Key |
+|---|---|---|---|---|
+| MG9 | 12 creatures: the Gorefields' quillboar and the plains' wildlife |
+| MG11 | 1 creature: Old Palemane | 1024x1024 | 1 | magenta | 2048x1536 | 4 x 3 (512 x 512) | magenta |
+| MG10 | 12 creatures: the ravine, Red Rocks, Palemane Rock and the Torn Edge | 2048x1536 | 4 x 3 (512 x 512) | magenta |
+
+Slicing: `PYTHONPATH=. python3 tools/asset_pipeline/slice_creature_sheet.py SHEET.png mulgore_mg9` (and `mulgore_mg10`);
+the draw order is `creature_sprites.SHEETS`.
+
+## SHEET MG9: 12 creatures, the Gorefields and the plains (MAGENTA KEY)
+
+```
+Generate ONE sprite sheet image, 2048x1536, a 4 columns x 3 rows grid = 12 separate creature sprites, each cell 512x512. Flat pure #FF00FF magenta background everywhere. Each sprite is ONE single creature, centred in its own cell with a wide margin, not touching its neighbours or the image edge. These are enemies seen from a slight 3/4 top-down angle in a ready, alert or aggressive stance, never calm portraits, all drawn at the SAME cell height whatever their real size. No ground shadow, no ground plane, no text, no labels, no grid lines, and no magenta or pink anywhere in the art: the corruption is deep crimson, purple-red and bruise colours, never magenta. Painterly semi-realistic, World of Warcraft Classic art style, richly detailed, matching the attached references. Each must read as a clearly DIFFERENT creature. Dark fantasy: grotesque and unsettling supernatural corruption, never cartoonish.
+
+Setting: MULGORE, the tauren's grassland homeland, corrupted by a long unnatural eclipse. The QUILLBOAR are savage boar-people, hunched and tusked, with coarse bristled hides and quills down their backs, who live in bramble thickets. The eclipse has twisted them: crimson organic growth spreading through their hides like coral, bone-like spurs and thorns pushing out along their spines and shoulders, limbs grown lopsided and swollen, tusks grown long and cracked, eyes glowing a dull red. The wildlife of the plains is changing the same way.
+
+Creatures, row by row, left to right:
+Row 1, THE GOREFIELDS QUILLBOAR: 1 a GOREHIDE BRUTE, a huge hunched quillboar warrior, one shoulder swollen into a mass of crimson growth and bone spurs, a crude bramble-wrapped club, roaring. 2 a THORNSPITTER, a lean quillboar whose jaw has split and grown into a bony thorn launcher, quills bristling, crouched and aiming, a quiver of bone quills. 3 a FLESHWEAVER MYSTIC, a quillboar mystic draped in a mantle of living crimson growth, a staff topped with a pulsing crimson pod, one clawed hand glowing dark red, boar skulls on cords. 4 a BRISTLEBACK GORGER, an enormous bloated quillboar, its belly swollen and split by crimson growth, tusks like scythes, drool, lumbering forward.
+Row 2, MORE QUILLBOAR: 5 a BRAMBLESOW, a heavy female quillboar with a cluster of glossy crimson pods growing from her back like a brood, bramble thorns through her hide, protective and furious. 6 a GOREFIELD BROODLING, a small young quillboar, wrong and lopsided, oversized tusks, bone spurs on its back, crimson growth on one side of its face, squealing. 7 GOREFATHER TRASK, a towering elder quillboar war-chief, tusks cracked and banded with bone, a crown of boar skulls and thorns, a mantle of crimson brambles fused to his shoulders, a huge bone axe (a named rare, grander than the others). 8 a SPLITHORN KODO, a great grey kodo beast whose horns have split and grown into a branching crown of bone, crimson growth bursting through the hide on its flank, bellowing.
+Row 3, THE PLAINS' WILDLIFE: 9 a HOLLOWED PLAINSTRIDER, a tall flightless plains bird, its ribs showing through its feathers and grown over with crimson growth, a hooked beak, long legs mid-stride. 10 a THORNBACK PRAIRIE WOLF, a lean prairie wolf with a ridge of bone-like thorns down its spine, patches of its coat replaced by crimson growth, snarling. 11 a BRAMBLE WAR-BOAR, a quillboar's armoured war-boar, bramble barding grown into its hide, tusks fitted with bone spikes, a crimson growth over one eye, charging. 12 a GOREFIELD CARRION HOG, a scavenging wild boar with a long scarred snout, matted bristles, crimson growth spreading along its back, rooting and snapping.
+```
+
+Slices (`mulgore_mg9`, reading order): `qg_gorehide_brute`, `qg_thornspitter`, `qg_fleshweaver_mystic`, `qg_bristleback_gorger`, `qg_bramblesow`, `qg_gorefield_broodling`, `qg_rare_gorefather_trask`, `qg_splithorn_kodo`, `qg_hollowed_plainstrider`, `qg_thornback_wolf`, `qg_bramble_war_boar`, `qg_carrion_hog`.
+
+Delivered 1 Dec 2026 as written here (Kyle drew it before Old Palemane was moved onto it, so he has his own MG11).
+
+## SHEET MG10: 12 creatures, the ravine, Red Rocks, Palemane Rock and the Torn Edge (MAGENTA KEY)
+
+```
+Generate ONE sprite sheet image, 2048x1536, a 4 columns x 3 rows grid = 12 separate creature sprites, each cell 512x512. Flat pure #FF00FF magenta background everywhere. Each sprite is ONE single creature, centred in its own cell with a wide margin, not touching its neighbours or the image edge. These are enemies seen from a slight 3/4 top-down angle in a ready, alert or aggressive stance, never calm portraits, all drawn at the SAME cell height whatever their real size. No ground shadow, no ground plane, no text, no labels, no grid lines, and no magenta or pink anywhere in the art: the corruption is deep crimson, purple-red and bruise colours, never magenta; the chasm's light is violet. Painterly semi-realistic, World of Warcraft Classic art style, richly detailed, matching the attached references. Each must read as a clearly DIFFERENT creature. Dark fantasy: grotesque and unsettling supernatural corruption, never cartoonish.
+
+Setting: MULGORE, the tauren's grassland homeland, corrupted by a long unnatural eclipse. The QUILLBOAR are savage boar-people with tusks, bristles and quills; in BRAMBLEBLADE RAVINE their brambles have grown into crimson growth and bone-thorn, and they have grown into them. At RED ROCKS, the tauren's sacred burial ground, the dead have risen: TAUREN are huge horned bull-people, and these are their dead, in torn hide burial wrappings with feathers and beads, old bone held together by crimson tendrils, eyes glowing dull red. PALEMANE ROCK was a GNOLL camp (gnolls are lanky hyena-headed people with spotted fur); bone-thorn brambles have grown through them and they still move. At the TORN EDGE a chasm where two worlds tore into each other glows violet from far below.
+
+Creatures, row by row, left to right:
+Row 1, BRAMBLEBLADE RAVINE: 1 a BRAMBLEBLADE RAVAGER, a broad quillboar in armour of woven bramble and bone plates, a heavy crude cleaver of stone and bone in each hand, thorns grown through its forearms. 2 a RAVINE THORNGUARD, a quillboar guard behind a huge shield of fused bramble and bone-thorn, a bone spear, crimson growth creeping up its legs. 3 a BRAMBLE HORROR, a walking knot of crimson brambles and bone-thorns in the rough shape of a quillboar, a hollow where the face should be, thorned arms dragging. 4 BROODMOTHER VASHKA, a massive female quillboar, her back a hump of glossy crimson pods and bramble, bone-thorn crown, a staff of twisted bramble, commanding (a named rare).
+Row 2, THE CHIEFTAIN AND RED ROCKS: 5 CHIEFTAIN HESK THORNMAW, the ravine's chieftain, an enormous quillboar half grown into a great crimson bramble, thorns as long as spears bursting from his back and shoulders, tusks like broken sabres, a throne of bramble roots still trailing from his legs, roaring (a boss, the grandest on the sheet). 6 an UNRESTED BRAVE, a risen tauren warrior in torn burial wrappings, horns cracked, old bone and dried hide held together by crimson tendrils, a broken tauren war-axe, feathers and beads hanging. 7 a WRAPPED SEER, a risen tauren shaman bent in a burial shroud, a carved spirit totem in one hand glowing dull red, beads and feathers, crimson tendrils trailing from under the wrappings. 8 a BONEKNIT KODO, a risen kodo beast of old bleached bone, its skeleton knitted together by crimson tendrils and patches of dried hide, empty eye sockets glowing red, horns huge.
+Row 3, RED ROCKS, PALEMANE ROCK AND THE TORN EDGE: 9 THE TORN ELDER, a towering ancient risen tauren chieftain in a ceremonial burial mantle of hides, feathers and beads, a great carved horned headdress, a staff of totem wood, crimson tendrils pouring from his sleeves, regal and terrible (a named rare). 10 a PALEMANE HUSK, a lanky gnoll with spotted fur, bone-thorn brambles grown right through its body and out of its back, head lolling, still shambling forward with a rusted blade. 11 a PALEMANE HOWLER, a gnoll whose mane has grown into a ridge of bone-thorns, jaw stretched wide in a howl, bramble wrapped round its arms, crouched. 12 a RIFTLIT SCAVENGER, a lean quillboar changed by violet light from the chasm, dark violet crystal shards growing from its back and tusks, its eyes and veins glowing faintly violet, carrying a sack of strange stones.
+```
+
+Slices (`mulgore_mg10`, reading order): `qg_brambleblade_ravager`, `qg_ravine_thornguard`, `qg_bramble_horror`, `qg_rare_broodmother_vashka`, `qg_boss_hesk_thornmaw`, `qg_unrested_brave`, `qg_wrapped_seer`, `qg_boneknit_kodo`, `qg_rare_torn_elder`, `qg_palemane_husk`, `qg_palemane_howler`, `qg_riftlit_scavenger`.
+
+## SHEET MG11: Old Palemane (MAGENTA KEY)
+
+```
+Generate ONE image, 1024x1024, a single creature sprite centred with a wide margin, on a flat pure #FF00FF magenta background everywhere. The creature is an enemy seen from a slight 3/4 top-down angle in an aggressive stance, never a calm portrait. No ground shadow, no ground plane, no text, no labels, and no magenta or pink anywhere in the art: the corruption is deep crimson, purple-red and bruise colours, never magenta. Painterly semi-realistic, World of Warcraft Classic art style, richly detailed, matching the attached references. Dark fantasy: grotesque and unsettling supernatural corruption, never cartoonish.
+
+OLD PALEMANE, a huge old gnoll chieftain (gnolls are lanky hyena-headed people with spotted fur), grey-muzzled and scarred, his grey mane grown into a crown of bone-thorns, crimson bramble growing through his hide armour and out of his shoulders, a great notched cleaver in one hand, a necklace of tusks and a ragged chieftain's cloak, still standing tall and snarling. He was the chief of the gnolls at Palemane Rock before the brambles took them.
+```
+
+References: `assets/creatures/qg_palemane_howler.png`, `assets/creatures/qg_palemane_husk.png`. Slice: `qg_rare_old_palemane`
+(`mulgore_mg11`); until then he borrows his howler's sprite.
