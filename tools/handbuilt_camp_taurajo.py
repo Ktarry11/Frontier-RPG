@@ -11,6 +11,9 @@ harbour; this one reads as a camp, not a town.)
 HARD CONTRACTS (world/portal_manager.py)
   portals  (32,2) -> Central Barrens (150,296)   arrival (32,0)
            (32,53) -> Southern Barrens (130,2)   arrival (32,51)
+           (1,25) -> Eclipsed Taurajo (60,28)    arrival (3,25): the walk west into Mulgore, level 60
+                     (docs/mulgore_brief.md, Kyle 30 Nov 2026: "You just 'walk' so canonically its the same zone, but for
+                     the sake of the map, we just take a zone transition on the west side of camp T")
   NPC ids  referenced by data/quests/*.json; positions below are written back by tools/sync_barrens_town_npcs.py
 """
 import math
@@ -27,14 +30,16 @@ DESC = "A tauren hunting camp of hide tents and drying racks, guarding the south
 REGION = "The Barrens"
 W, H = 64, 56
 BAKED_DIR = "assets/tiles/camp_taurajo/baked"
-PORTALS = {(32, 2): "Central Barrens", (32, 53): "Southern Barrens"}
-ARRIVALS = [(32, 0), (32, 51)]
+PORTALS = {(32, 2): "Central Barrens", (32, 53): "Southern Barrens", (1, 25): "Eclipsed Taurajo"}
+ARRIVALS = [(32, 0), (32, 51), (3, 25)]
 START = (32, 10)
 
 ROADS = {
     "trail_n": ([(32, 1), (34, 9), (31, 17), (30, 24)], 3.2),
     "trail_s": ([(33, 35), (35, 42), (32, 48), (32, 54)], 3.2),
     "west":   ([(25, 29), (18, 28), (12, 28)], 2.0),
+    # out to the west edge between the carver's and the tannery: the way into Mulgore
+    "mulgore": ([(13, 27), (9, 25), (4, 25), (0, 25)], 1.8),
     "east":   ([(39, 29), (46, 28), (52, 28)], 2.0),
     "sw":     ([(27, 33), (22, 39), (19, 45)], 1.9),
     "se":     ([(37, 33), (41, 40), (44, 46)], 1.9),
@@ -48,7 +53,7 @@ road_dist = _RS.dist
 
 RIDGES = [([(46, 50), (52, 47), (58, 46), (61, 42)], 2.2),     # windbreak behind the corral
           ([(48, 6), (54, 8), (60, 12)], 2.0)]                 # north-east shoulder
-GAPS = [(32, 3, 6, 5), (32, 52, 6, 5)]
+GAPS = [(32, 3, 6, 5), (32, 52, 6, 5), (2, 25, 4, 4)]
 POND = (16, 43, 5.5, 3.6, 0, 0.9)
 
 _RIDGE_TREES = {}

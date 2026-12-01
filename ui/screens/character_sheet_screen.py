@@ -120,6 +120,12 @@ class CharacterSheetScreen(BaseScreen):
             if self.prestige_button.collidepoint(mouse_pos):
                 if player.prestige():
                     print(f"Prestige! Now level {player.prestige_level}, back to level 1")
+                    # back at 1 inside a level-gated zone (Mulgore is 60): put outside its front door
+                    from world.zone_gates import refusal, fallback_for
+                    zm = self.state_manager._live_zone_manager()
+                    here = zm.current_zone.name if zm and zm.current_zone else None
+                    if here and refusal(here, player) and fallback_for(here):
+                        zm.transition_to_zone(*fallback_for(here), via_portal=False)
                 return
 
     def render(self, screen):

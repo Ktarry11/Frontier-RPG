@@ -478,7 +478,12 @@ class OverworldScreen(BaseScreen):
                     dest = self.zone_manager.portal_destination()
                     from world import heroic
                     here = self.zone_manager.current_zone.name if self.zone_manager.current_zone else None
-                    if dest and heroic.offers_choice(dest[0], here, self.state_manager.player):
+                    from world.zone_gates import refusal as _gate
+                    turned_away = _gate(dest[0], self.state_manager.player) if dest else None
+                    if turned_away:
+                        # a level-gated zone (world/zone_gates.py): the walk west into Mulgore needs 60
+                        self._notify(turned_away, (240, 170, 120), duration=4.0)
+                    elif dest and heroic.offers_choice(dest[0], here, self.state_manager.player):
                         self.heroic_door = dest
                     else:
                         self.zone_manager.try_use_portal()
@@ -609,6 +614,10 @@ class OverworldScreen(BaseScreen):
         from world.travel_manager import get_travel_manager
         travel = get_travel_manager()
         reason = travel.hearth_block_reason()
+        if not reason and getattr(travel, "bind", None):
+            # a bind in a level-gated zone, after prestige (world/zone_gates.py); checked before the cooldown is spent
+            from world.zone_gates import refusal
+            reason = refusal(travel.bind.get("zone"), self.state_manager.player)
         if reason:
             self._notify(reason, (240, 140, 140))
             return
@@ -629,6 +638,9 @@ class OverworldScreen(BaseScreen):
         from world.travel_manager import get_travel_manager
         travel = get_travel_manager()
         reason = travel.second_hearth_block_reason()
+        if not reason and getattr(travel, "bind2", None):
+            from world.zone_gates import refusal
+            reason = refusal(travel.bind2.get("zone"), self.state_manager.player)
         if reason:
             return False, reason
         bind = travel.use_second_hearth()
@@ -2216,6 +2228,11 @@ class OverworldScreen(BaseScreen):
         (via_portal=False), and it goes through transition_to_zone's own nearest-walkable net."""
         self.teleport_menu_open = False
         self._cast = None
+        from world.zone_gates import refusal
+        turned_away = refusal(dest["zone"], self.state_manager.player)
+        if turned_away:
+            self._notify(turned_away, (240, 170, 120), duration=4.0)
+            return
         self.zone_manager.transition_to_zone(dest["zone"], dest["x"], dest["y"], via_portal=False)
         self._notify(f"Teleported to {dest['label']}.", (140, 210, 230))
 

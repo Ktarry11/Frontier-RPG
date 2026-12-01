@@ -190,7 +190,12 @@ SIDE = {
     "ent_gate_sand_pylons": "sand_pylons", "ent_gate_sandstone": "sand_pylons",
     "ent_gate_tollgate": "tollgate", "ent_gate_logs": "logs",
     "ent_town_charred_gate": "charred", "ent_gate_bamboo": "bamboo",
+    "ent_gate_mulgore_waystone": "mulgore_waystone",
 }
+
+#: THE LINE round Eclipsed Taurajo (docs/mulgore_brief.md; sheet MW1): every road into or out of it is the eclipse's
+#: edge, and gets the bloodied waystones whatever the town tables say ("Taurajo" would otherwise give Camp T's totems).
+LINE = (r"^Eclipsed Taurajo$", "ent_gate_mulgore_waystone")
 SIZES_POST = [(2, 4), (2, 3)]
 
 #: Caelora's skiff links: the two ends are landings (DOCK), not a road gate.
@@ -259,6 +264,8 @@ def choose(src, dest, src_cave, dest_cave, boat, src_town, dest_town, src_region
     going_up: a link between two dungeon maps that leads back TOWARD the surface (hold to
     deck). It is a way out and is drawn as one, not as a door leading deeper.
     """
+    if not (src_cave or dest_cave or boat) and any(re.search(LINE[0], z) for z in (src, dest)):
+        return LINE[1]
     if src_cave and (not dest_cave or going_up):
         looks = _first(OUT_OF, src)
     elif dest_cave:
