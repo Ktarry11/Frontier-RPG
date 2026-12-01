@@ -31,7 +31,7 @@ MAPS = {"camp": ET, "ground": QG}
 
 SERVICES = {"et_innkeeper": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
-#: trainers stand together round the herb hut, in the pairs the rest of the game uses; runecrafting stays parked.
+#: trainers stand together round the herb hut, in the pairs the rest of the game uses.
 CLASS_TRAINERS = ()
 TRAINERS = {
     "pt_et_herbs": ["herbalism", "alchemy"],
@@ -39,7 +39,7 @@ TRAINERS = {
     "pt_et_wood": ["woodcutting", "woodworking"],
     "pt_et_hide": ["skinning", "leatherworking", "tailoring"],
     "pt_et_engineer": ["engineering"],
-    "pt_et_enchant": ["enchanting"],
+    "pt_et_enchant": ["enchanting", "runecrafting"],
     "pt_et_cook": ["cooking", "fishing"],
 }
 #: people this script once made and has since taken out (removed from the data on every run)
@@ -140,8 +140,9 @@ AMBIENT = {
                        "I teach engineering. The Aetherians build siege engines and I build everything they forget, like "
                        "the bits that stop it shaking itself apart. Pull up a crate and I'll teach you."),
     "pt_et_enchant": ("camp", "Enchanter Lirael Dawnmere", "blood_elf", F, 5, "down",
-                      "I teach enchanting. The Conclave lent me to the camp while the Grand Magister builds her door. Magic "
-                      "behaves strangely under the eclipse, which makes this the most interesting place I've worked."),
+                      "I teach enchanting and runecrafting. The Conclave lent me to the camp while the Grand "
+                      "Magister builds her door. Magic behaves strangely under the eclipse, which makes this the most "
+                      "interesting place I've worked."),
     "pt_et_cook": ("camp", "Cook Bear-Eats-Twice", "tauren", M, 9, "down",
                    "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
                    "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
