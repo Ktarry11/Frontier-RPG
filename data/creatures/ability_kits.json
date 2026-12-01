@@ -114509,6 +114509,859 @@
         "mana_cost": 12,
         "school": "magic"
       }
+    ],
+    "qg_gorehide_brute": [
+      {
+        "name": "Bramble Club",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gore Swing",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Hardened Growth",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 260,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      }
+    ],
+    "qg_thornspitter": [
+      {
+        "name": "Bone Quill",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Quill Volley",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Barbed Quill",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "qg_fleshweaver_mystic": [
+      {
+        "name": "Crimson Bolt",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Spore Rot",
+        "kind": "dot",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      },
+      {
+        "name": "Mend the Growth",
+        "kind": "heal",
+        "amount": 330,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "qg_bristleback_gorger": [
+      {
+        "name": "Gorge",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Trample",
+        "kind": "damage",
+        "amount": 180,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Devour",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "lifesteal": 0.3
+      },
+      {
+        "name": "Bloated Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 20
+        }
+      }
+    ],
+    "qg_bramblesow": [
+      {
+        "name": "Tusk Rake",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Burst the Brood",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Gorefield Broodling",
+          "template": "vermin_swarm",
+          "kit": "qg_gorefield_broodling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Sow's Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 14
+        }
+      }
+    ],
+    "qg_gorefield_broodling": [
+      {
+        "name": "Nip",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spore Burst",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      }
+    ],
+    "qg_gorefather_trask": [
+      {
+        "name": "Bone Axe",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cleave the Line",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Skull-Crown Roar",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 18
+        }
+      },
+      {
+        "name": "Gorefather's Rage",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "qg_splithorn_kodo": [
+      {
+        "name": "Horn Crown",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stampede",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Thick Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 260
+        }
+      }
+    ],
+    "qg_hollowed_plainstrider": [
+      {
+        "name": "Hooked Peck",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hollow Shriek",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "is_aoe": true,
+        "stat_mods": {
+          "armor": -180
+        }
+      }
+    ],
+    "qg_thornback_wolf": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thorn Rake",
+        "kind": "dot",
+        "amount": 58,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Pack Howl",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 12
+        }
+      }
+    ],
+    "qg_bramble_war_boar": [
+      {
+        "name": "Tusk",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Barded Charge",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bramble Barding",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 200,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      }
+    ],
+    "qg_carrion_hog": [
+      {
+        "name": "Root and Snap",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rotting Bite",
+        "kind": "dot",
+        "amount": 56,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      }
+    ],
+    "qg_brambleblade_ravager": [
+      {
+        "name": "Twin Cleavers",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hack",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 12
+          }
+        }
+      },
+      {
+        "name": "Thorned Edge",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "qg_ravine_thornguard": [
+      {
+        "name": "Bone Spear",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shield of Thorns",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 240,
+        "stat_mods": {
+          "armor": 200
+        },
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Spear Thrust",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "qg_bramble_horror": [
+      {
+        "name": "Thorned Lash",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grasping Brambles",
+        "kind": "damage",
+        "amount": 185,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Regrow",
+        "kind": "heal",
+        "amount": 300,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "self_only": true,
+        "hp_below": 0.5
+      }
+    ],
+    "qg_broodmother_vashka": [
+      {
+        "name": "Crimson Lance",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Brood Hex",
+        "kind": "dot",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Wake the Brood",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Gorefield Broodling",
+          "template": "vermin_swarm",
+          "kit": "qg_gorefield_broodling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Mother's Mending",
+        "kind": "heal",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "qg_hesk_thornmaw": [
+      {
+        "name": "Sabre Tusks",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thorn Eruption",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Throne Roots",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "is_aoe": true,
+        "stat_mods": {
+          "agility": -35,
+          "dodge": -5
+        }
+      },
+      {
+        "name": "Call the Thornguard",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Ravine Thornguard",
+          "template": "humanoid_warrior",
+          "kit": "qg_ravine_thornguard",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Bramble Takes Him",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
+    ],
+    "qg_unrested_brave": [
+      {
+        "name": "Grave Axe",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "War Stomp",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Won't Lie Down",
+        "kind": "heal",
+        "amount": 280,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "self_only": true,
+        "hp_below": 0.3
+      }
+    ],
+    "qg_wrapped_seer": [
+      {
+        "name": "Spirit Bolt",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Ancestors' Curse",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Mend the Dead",
+        "kind": "heal",
+        "amount": 320,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "qg_boneknit_kodo": [
+      {
+        "name": "Bone Horns",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grave Stomp",
+        "kind": "damage",
+        "amount": 185,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Knit Back",
+        "kind": "heal",
+        "amount": 360,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "self_only": true,
+        "hp_below": 0.5
+      }
+    ],
+    "qg_torn_elder": [
+      {
+        "name": "Elder's Wrath",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Ancestors' Grief",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "is_aoe": true,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Call the Unrested",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Unrested Brave",
+          "template": "undead_warrior",
+          "kit": "qg_unrested_brave",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      }
+    ],
+    "qg_palemane_husk": [
+      {
+        "name": "Rusted Blade",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thorn Burst",
+        "kind": "dot",
+        "amount": 58,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "qg_palemane_howler": [
+      {
+        "name": "Maul",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thorn Howl",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "is_aoe": true,
+        "stat_mods": {
+          "attack_power": -14
+        }
+      },
+      {
+        "name": "Bramble Claws",
+        "kind": "dot",
+        "amount": 56,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "qg_old_palemane": [
+      {
+        "name": "Chief's Cleaver",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cleaver Sweep",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bramble Crown",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 320,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Rally the Husks",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "is_aoe": true,
+        "stat_mods": {
+          "attack_power": -16
+        }
+      },
+      {
+        "name": "The Rock Remembers",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 22
+        }
+      }
+    ],
+    "qg_riftlit_scavenger": [
+      {
+        "name": "Rift Shard",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Violet Flare",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Crystal Skin",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 220,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      }
     ]
   }
 }
