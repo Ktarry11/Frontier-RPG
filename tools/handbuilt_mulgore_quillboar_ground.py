@@ -288,6 +288,10 @@ def dress(L):
     # Hakan's totem (Act 1): the braves' war totem the quillboar defiled. The cleansed one (mu_hakan_totem_raised)
     # replaces it once the quest is done.
     M("mu_hakan_totem_defiled", 194, 102, 6, solid="core", nudge=2)
+    for lm in L.z.landmarks:                 # cleansed by The Braves' Totem (ui/tilemap_renderer._landmark_key)
+        if lm["sprite_key"].endswith("mu_hakan_totem_defiled.png"):
+            lm["after_quest"] = "mq_the_braves_totem"
+            lm["after_sprite"] = MU + "mu_hakan_totem_raised.png"
     M("mu_slashed_drum", 200, 106, 3, solid="core", nudge=3)
     # Sasha's readings (Act 1): the Liquidators' post on the chasm's lip, and what the rip left there
     K("mw_rift_instruments", 205, 46, 3, solid="core", nudge=3)

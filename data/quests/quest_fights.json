@@ -1,4 +1,65 @@
 {
   "_about": "Scripted quest fights (world/quest_fights.py): fight id -> zone, at, radius, waves, level, intro, between, won, objective, where.",
-  "fights": {}
+  "fights": {
+    "mq_readings_at_the_lip": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        203,
+        52
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Riftlit Scavenger",
+          "Hollowed Plainstrider"
+        ],
+        [
+          "Riftlit Scavenger",
+          "Riftlit Scavenger"
+        ]
+      ],
+      "intro": "Sasha's needles start to jump, and Riftlit Scavengers come climbing over the lip toward his instruments.",
+      "between": [
+        "Sasha shouts that the first reading's done. Two more are coming up over the lip, and they're coming together."
+      ],
+      "won": "The needles settle, and Sasha has both his readings.",
+      "objective": "mq_readings_at_the_lip",
+      "where": "Sasha's post on the chasm's lip"
+    },
+    "mq_hold_the_wall": {
+      "zone": "Eclipsed Taurajo",
+      "at": [
+        7,
+        28
+      ],
+      "radius": 2,
+      "level": 61,
+      "waves": [
+        [
+          "Gorehide Brute",
+          "Thornspitter",
+          "Thornspitter"
+        ],
+        [
+          "Unrested Brave",
+          "Unrested Brave",
+          "Boneknit Kodo"
+        ],
+        [
+          "Bramble Horror",
+          "Fleshweaver Mystic",
+          "Fleshweaver Mystic"
+        ]
+      ],
+      "intro": "Gorehide Brutes come out of the dark at the west gate, and the thornspitters are already in the grass behind them.",
+      "between": [
+        "The quillboar break, and behind them the dead of Red Rocks walk out of the dark in a line, slow and quiet.",
+        "The Fleshweaver Mystics come last, singing, and the Bramble Horror they've grown lurches up to the gate between them."
+      ],
+      "won": "The last of them falls at the gate, and the whole wall roars. Elder Longtread is waiting for you.",
+      "objective": "mq_hold_the_wall",
+      "where": "the west gate of Eclipsed Taurajo"
+    }
+  }
 }
