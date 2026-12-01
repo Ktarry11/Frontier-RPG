@@ -180,6 +180,14 @@ SHEETS = {
     'caelora_cs24': ['sc_loose_shardling', 'sc_ledge_elemental', 'sc_woken_cutting', 'sc_spoil_elemental', 'sc_heap_dust_devil', 'sc_slagged_golem', 'sc_splitstone_scab', 'sc_cart_robber', 'sc_splitstone_bruiser', 'sc_splitstone_lookout', 'sc_runaway_golem', 'sc_splitstone_tunneler', 'sc_lamp_man', 'sc_flooded_shardling', 'sc_splitstone_sentry', 'sc_turned_cutter', 'sc_saw_construct', 'sc_splitstone_cutter', 'sc_splitstone_fence', 'sc_splitstone_enforcer', 'sc_bound_golem', 'sc_brightvein_burrower', 'sc_dulled_elemental', 'sc_fallen_anchor_stone', 'sc_shard_wraith', 'sc_splitstone_wrecker', 'sc_geode_guardian', 'sc_greying_shardling', 'sc_rare_old_glint', 'sc_rare_spoil_king', 'sc_rare_sefton_marrow', 'sc_rare_two_ton_brisca', 'sc_rare_dullmaw', 'sc_rare_falling_stone', 'sc_boss_crowbar_dunn', 'sc_boss_seam_eater'],  # the Shardcut (docs/caelora_shardcut_art_prompts.md)
     'caelora_cs25': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane'],  # the Crownlands (docs/caelora_crownlands_art_prompts.md)
     'caelora_cs26': ['sa_flamingo', 'sa_salt_walker', 'sa_boss_mallku', 'sa_boss_salt_memory'],  # the 1-24 sky's frontier (docs/caelora_hidden_art_prompts.md)
+    # ---- MULGORE, the quillboar ground (docs/mulgore_art_prompts.md MG9 and MG10, 1 Dec 2026: "Warped and mutilated")
+    'mulgore_mg9': ['qg_gorehide_brute', 'qg_thornspitter', 'qg_fleshweaver_mystic', 'qg_bristleback_gorger',
+                    'qg_bramblesow', 'qg_gorefield_broodling', 'qg_rare_gorefather_trask', 'qg_splithorn_kodo',
+                    'qg_hollowed_plainstrider', 'qg_thornback_wolf', 'qg_bramble_war_boar', 'qg_carrion_hog'],
+    'mulgore_mg10': ['qg_brambleblade_ravager', 'qg_ravine_thornguard', 'qg_bramble_horror', 'qg_rare_broodmother_vashka',
+                     'qg_boss_hesk_thornmaw', 'qg_unrested_brave', 'qg_wrapped_seer', 'qg_boneknit_kodo',
+                     'qg_rare_torn_elder', 'qg_palemane_husk', 'qg_palemane_howler', 'qg_riftlit_scavenger'],
+    'mulgore_mg11': ['qg_rare_old_palemane'],
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/caelora_crownlands_art_prompts.md)
 }
 
@@ -264,6 +272,32 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
+    # MULGORE, THE QUILLBOAR GROUND (tools/build_mulgore_creatures.py; docs/mulgore_art_prompts.md MG9 to MG11).
+    (r"^gorehide\ brute$", "qg_gorehide_brute"),
+    (r"^thornspitter$", "qg_thornspitter"),
+    (r"^fleshweaver\ mystic$", "qg_fleshweaver_mystic"),
+    (r"^bristleback\ gorger$", "qg_bristleback_gorger"),
+    (r"^bramblesow$", "qg_bramblesow"),
+    (r"^gorefield\ broodling$", "qg_gorefield_broodling"),
+    (r"^gorefather\ trask$", "qg_rare_gorefather_trask"),
+    (r"^splithorn\ kodo$", "qg_splithorn_kodo"),
+    (r"^hollowed\ plainstrider$", "qg_hollowed_plainstrider"),
+    (r"^thornback\ prairie\ wolf$", "qg_thornback_wolf"),
+    (r"^bramble\ war\-boar$", "qg_bramble_war_boar"),
+    (r"^gorefield\ carrion\ hog$", "qg_carrion_hog"),
+    (r"^brambleblade\ ravager$", "qg_brambleblade_ravager"),
+    (r"^ravine\ thornguard$", "qg_ravine_thornguard"),
+    (r"^bramble\ horror$", "qg_bramble_horror"),
+    (r"^broodmother\ vashka$", "qg_rare_broodmother_vashka"),
+    (r"^chieftain\ hesk\ thornmaw$", "qg_boss_hesk_thornmaw"),
+    (r"^unrested\ brave$", "qg_unrested_brave"),
+    (r"^wrapped\ seer$", "qg_wrapped_seer"),
+    (r"^boneknit\ kodo$", "qg_boneknit_kodo"),
+    (r"^the\ torn\ elder$", "qg_rare_torn_elder"),
+    (r"^palemane\ husk$", "qg_palemane_husk"),
+    (r"^palemane\ howler$", "qg_palemane_howler"),
+    (r"^old\ palemane$", "qg_rare_old_palemane"),
+    (r"^riftlit\ scavenger$", "qg_riftlit_scavenger"),
     # AZSHARA'S CAVES (tools/build_azshara_caves_content.py): exact names, each to Kyle's Azshara creature sheet.
     # Haldarr borrows Felwood's satyr lord and Hetaera a sea serpent until they have their own art.
     (r"^haldarr\ cursed$", "az_satyr_cursed"),
