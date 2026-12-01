@@ -30,8 +30,20 @@ M, F = "male", "female"
 MAPS = {"camp": ET, "ground": QG}
 
 SERVICES = {"et_innkeeper": ["inn"]}
-CLASS_TRAINERS = ("ct_eclipsed",)
-TRAINERS = {"pt_et_herbs": ["herbalism", "alchemy"], "pt_et_smith": ["mining", "blacksmithing"]}
+#: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
+#: trainers stand together round the herb hut, in the pairs the rest of the game uses; runecrafting stays parked.
+CLASS_TRAINERS = ()
+TRAINERS = {
+    "pt_et_herbs": ["herbalism", "alchemy"],
+    "pt_et_smith": ["mining", "blacksmithing", "jewelcrafting"],
+    "pt_et_wood": ["woodcutting", "woodworking"],
+    "pt_et_hide": ["skinning", "leatherworking", "tailoring"],
+    "pt_et_engineer": ["engineering"],
+    "pt_et_enchant": ["enchanting"],
+    "pt_et_cook": ["cooking", "fishing"],
+}
+#: people this script once made and has since taken out (removed from the data on every run)
+REMOVED = ("ct_eclipsed",)
 
 #: npc_id -> the original whose art the copy draws (assets/npcs/leaders/<id>/)
 ART_OF = {
@@ -112,15 +124,27 @@ AMBIENT = {
     "et_banker": ("camp", "MerchantTusk", "troll", M, 3, "down",
                   "Dere is only one bank, mon, and dere is only one me. Do not ask how dat works. Hand me ya things "
                   "and go be a hero."),
-    "ct_eclipsed": ("camp", "Trainer Elsu Stormhorn", "tauren", M, 6, "down",
-                    "Whatever you are, I'll teach you the next of it. The bluffs won't wait for anyone to finish "
-                    "learning, so let's use the time we've got."),
     "pt_et_herbs": ("camp", "Herbalist Kanti Bloodroot", "tauren", F, 11, "down",
                     "Herbs and alchemy. The plains out there grow things that weren't there before the eclipse, and a "
                     "few of them will save your life if you know which ones to boil."),
     "pt_et_smith": ("camp", "Smith Hosa Anvilhoof", "tauren", M, 4, "down",
-                    "Mining and smithing. I rebuilt this forge from what we carried out of Taurajo, and it still rings "
-                    "true. Bring me ore and I'll show you what to make of it."),
+                    "Mining, smithing and the setting of stones. I rebuilt this forge from what we carried out of "
+                    "Taurajo, and it still rings true. Bring me ore and I'll show you what to make of it."),
+    "pt_et_wood": ("camp", "Woodwright Takoda Ashbark", "tauren", M, 3, "down",
+                   "Woodcutting and woodworking. Every stake in that wall came through my hands, and the trees out "
+                   "there bleed when you cut them now. I'll teach you to cut them anyway."),
+    "pt_et_hide": ("camp", "Hidewright Ayasha Greymane", "tauren", F, 7, "down",
+                   "Skinning, leather and cloth. Half the camp is wearing something I stitched, and the other half "
+                   "will be soon. What comes off the plains needs cleaning twice before it's fit to wear."),
+    "pt_et_engineer": ("camp", "Grizzle Sparkwhistle", "goblin", M, 4, "down",
+                       "I teach engineering. The Aetherians build siege engines and I build everything they forget, like "
+                       "the bits that stop it shaking itself apart. Pull up a crate and I'll teach you."),
+    "pt_et_enchant": ("camp", "Enchanter Lirael Dawnmere", "blood_elf", F, 5, "down",
+                      "I teach enchanting. The Conclave lent me to the camp while the Grand Magister builds her door. Magic "
+                      "behaves strangely under the eclipse, which makes this the most interesting place I've worked."),
+    "pt_et_cook": ("camp", "Cook Bear-Eats-Twice", "tauren", M, 9, "down",
+                   "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
+                   "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
 }
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Wahanka")
 
@@ -198,6 +222,7 @@ def main():
     else:
         ad["npcs"].append(box)
         made += 1
+    ad["npcs"] = [r for r in ad["npcs"] if r.get("npc_id") not in REMOVED]
     save("data/npcs/vendors.json", vd)
     save("data/npcs/ambient_npcs.json", ad)
 
@@ -208,6 +233,9 @@ def main():
     tr = load("data/training/trainers.json")
     for ct in CLASS_TRAINERS:
         tr["class_trainers"].setdefault(ct, "*")
+    for gone in REMOVED:
+        tr["class_trainers"].pop(gone, None)
+        tr["profession_trainers"].pop(gone, None)
     for k, v in TRAINERS.items():
         tr["profession_trainers"][k] = list(v)
     (ROOT / "data/training/trainers.json").write_text(json.dumps(tr, indent=2) + "\n", encoding="utf-8")

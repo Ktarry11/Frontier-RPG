@@ -136,7 +136,11 @@ NPC_POSITIONS = {
     "et_gate_sergeant": (9, 28),
     # the services
     "et_innkeeper": (36, 31), "mailbox_et_innkeeper": (36, 33), "et_banker": (40, 27),
-    "et_quartermaster": (9, 39), "ct_eclipsed": (38, 26), "pt_et_herbs": (24, 48), "pt_et_smith": (11, 23),
+    "et_quartermaster": (9, 39),
+    # the profession trainers together round the herb hut (Kyle, 1 Dec 2026: "we can have most of them clumped"),
+    # the cook at the inn's fire. No class trainer: everyone here is already level 60.
+    "pt_et_herbs": (24, 48), "pt_et_smith": (18, 47), "pt_et_wood": (21, 46), "pt_et_hide": (27, 47),
+    "pt_et_engineer": (19, 50), "pt_et_enchant": (22, 50), "pt_et_cook": (32, 33),
 }
 CHESTS = []
 

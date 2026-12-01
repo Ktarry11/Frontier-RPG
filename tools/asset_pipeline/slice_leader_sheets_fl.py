@@ -25,7 +25,11 @@ SHEETS = {
     "FL2": ["ce_keeper", "ff_last_magistrate", "ff_long_memory", "ce_golem_scholar",
             "af_old_warden", "af_keel_engineer", "ab_lancer_deserter", "ab_wreck_surgeon",
             "sc_warleader", "sc_envoy", "ce_tether_lead", "af_tilt_lead"],
+    # Mulgore's five allies and the gate sergeant (docs/mulgore_warcamp_art_prompts.md MW2, 1 Dec 2026), 2 x 3
+    "MW2": ["et_hakan", "et_ottavin", "et_bertrand", "et_danny", "qg_sasha", "et_gate_sergeant"],
 }
+#: rows x columns per sheet (FL1 and FL2 are 3 x 4)
+GRID = {"MW2": (2, 3)}
 ROWS, COLS = 3, 4
 
 
@@ -79,6 +83,8 @@ def extract(sheet, n):
 
 
 def main(which, sheet, out="assets/npcs/leaders"):
+    global ROWS, COLS
+    ROWS, COLS = GRID.get(which, (3, 4))
     ids = SHEETS[which]
     crops = extract(sheet, len(ids))
     cw = max(c.width for c in crops) + 8
