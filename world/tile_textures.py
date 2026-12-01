@@ -477,6 +477,7 @@ ZONE_BIOME = {
     "Southern Barrens": "savanna",
     "Crossroads": "savanna",
     "Camp Taurajo": "savanna",
+    "Eclipsed Taurajo": "savanna",          # Camp T's ground, graded dark red by its own bake
 }
 
 # Dungeons key off a separate lookup since they're generated via

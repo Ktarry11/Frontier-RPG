@@ -267,6 +267,23 @@ for _p, _maps, _towns in (
     for _n in _towns:
         ZONES[_n] = _town(_p)
 ZONES["Moonglade"] = MOONGLADE
+
+# MULGORE UNDER THE ECLIPSE (docs/mulgore_brief.md, 30 Nov 2026). A stand-in until an eclipse layer is drawn: Kyle wants
+# it dark, epic and Final Fantasy-like, so this is the one place a town is allowed to go properly dark. A night shade
+# over a haunted vignette, ash drifting down, the ground lit from below in ember red, and the war camp's fires and
+# braziers the only warm light. It is not passed through _town(): the eclipse is the point of the place.
+ECLIPSE_GLOWS = [
+    (("eclipse_brazier", "risen_pyre"), (235, 70, 45), 3.0, 0.55),
+    (("sunreach_portal_lit",), (200, 235, 110), 3.2, 0.5),
+]
+ECLIPSE = {
+    "shade": [{"layer": "shade_night", "strength": 0.26},
+              {"layer": "shade_haunted", "strength": 0.2}],
+    "weather": [{"layer": "wx_ashfall", "strength": 0.12, "floor": 0.1, "tile": 16, "speed": (-2, 6)}],
+    "glows": {"strength": 0.9, "kinds": ECLIPSE_GLOWS},
+    "light": {"layer": "light_ember_underglow", "strength": 0.18, "breathe": 0.14},
+}
+ZONES["Eclipsed Taurajo"] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

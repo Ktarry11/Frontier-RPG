@@ -230,6 +230,15 @@ _set("caelora_gates", 6, 6, "assets/tiles/cave_entrances", """
     ent_door_kharad_vault ent_door_ae_stair_down ent_door_foundry ent_door_engine_hatch ent_door_forge_flue ent_door_wellstone
     ent_exit_kharad_stair ent_exit_ae_stair_up ent_exit_foundry ent_exit_engine_hatch ent_exit_forge_flue ent_exit_wellstone""")
 
+#: MULGORE'S WAR CAMP (claude/mulgore_warcamp_art_prompts.md, sheet MW1, 30 Nov 2026): Eclipsed Taurajo's
+#: delegation tents, its wall and gates, the five allies' kit, the dead and the Sunreach portal. Buildings and props
+#: go to assets/buildings/; the two ent_ road gates go to the gate art (see _dest).
+_set("mulgore_warcamp", 6, 4, "assets/buildings", """
+    mw_liquidator_tent mw_pale_flame_tent mw_wakened_tent mw_argent_tent mw_emerald_tent mw_braves_war_tent
+    ent_gate_mulgore_eclipse ent_gate_mulgore_waystone mw_palisade_platform mw_palisade_tower mw_palisade_breach mw_log_barricade
+    mw_siege_engine_frame mw_engineer_bench mw_rift_instruments mw_sandbag_wall mw_argent_altar mw_letter_bedroll
+    mw_shrouded_bier mw_mourning_totem mw_eclipse_brazier mw_risen_pyre mw_sunreach_portal_unlit mw_sunreach_portal_lit""")
+
 #: FELWOOD (claude/felwood_art_prompts.md, sheets 1 and 2). The creatures cut to a staging folder and are
 #: filed into assets/creatures/ by tools/file_felwood_art.py; the buildings and props likewise, split
 #: between assets/buildings/ and assets/tiles/felwood/props/.
@@ -532,6 +541,61 @@ DROP_BEAM = {"sk_lighthouse": (0.38, 0.19)}
 #: Drawn as squares filling their cells (no magenta round them), so two neighbours touch and weld into one blob: cut
 #: these on their cell's arithmetic bounds instead (SK3's two waterfalls).
 CELL_CUT = {"sk_edge_falls", "sk_cascade"}
+#: Mixed sheets: an `ent_` road gate cut from a buildings sheet still belongs with the other gate art, where
+#: world/exit_frames.py looks for it (Mulgore's war-camp sheet MW1 carries two, 30 Nov 2026).
+GATE_DIR = "assets/tiles/cave_entrances"
+MIXED_GATE_SETS = {"mulgore_warcamp"}
+
+
+#: Sheets whose props came with a ground shadow tinted violet by the magenta key (MW1, 30 Nov 2026). The shadow is
+#: taken off the bottom quarter of each sprite; the props whose purple is meant (cloth, smoke) are left alone.
+GROUND_SHADOW_FIX = {"mulgore_warcamp": {"mw_emerald_tent", "mw_risen_pyre", "mw_eclipse_brazier"}}
+
+
+def _strip_violet_shadow(which, out_dir):
+    keep = GROUND_SHADOW_FIX[which]
+    for name in SETS[which][3]:
+        if name in keep:
+            continue
+        path = _dest(which, out_dir, name)
+        im = Image.open(path).convert("RGBA")
+        a = np.asarray(im).astype(np.int32)
+        hsv = np.asarray(im.convert("RGB").convert("HSV")).astype(np.int32)
+        hue = hsv[..., 0] * 360 // 255
+        sat = hsv[..., 1]
+        rows = np.arange(a.shape[0])[:, None] >= int(a.shape[0] * 0.75)
+        violet = rows & (a[..., 3] > 0) & (hue >= 265) & (hue <= 335) & (sat > 60)
+        if violet.any():
+            a[violet, 3] = 0
+            Image.fromarray(a.astype(np.uint8), "RGBA").save(path)
+
+
+def _split_waystones():
+    """MW1's waystone gate faces the camera, and every road it stands on runs east-west (world/exit_frames.SIDE). Its
+    two stones are separate, so each is cut out as a side post: A the west stone, B the east one, with whatever comes
+    loose at the cut (the rope's middle, its skulls) dropped."""
+    from scipy import ndimage
+    d = ROOT / GATE_DIR
+    a = np.asarray(Image.open(d / "ent_gate_mulgore_waystone.png").convert("RGBA")).copy()
+    cols = (a[..., 3] > 24).sum(0)
+    w = a.shape[1]
+    gap = [x for x in range(w // 3, 2 * w // 3) if cols[x] <= 12]       # the rope alone, between the stones
+    for name, (x0, x1) in (("a", (0, min(gap) - 1)), ("b", (max(gap) + 1, w - 1))):
+        p = a[:, x0:x1 + 1].copy()
+        lab, n = ndimage.label(p[..., 3] > 24)
+        sizes = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
+        p[lab != 1 + int(np.argmax(sizes))] = 0
+        ys, xs = np.where(p[..., 3] > 24)
+        Image.fromarray(p[ys.min():ys.max() + 1, xs.min():xs.max() + 1], "RGBA").save(
+            d / f"ent_side_mulgore_waystone_{name}.png")
+
+
+def _dest(which, out_dir, name):
+    if which in MIXED_GATE_SETS and name.startswith("ent_"):
+        d = ROOT / GATE_DIR
+        d.mkdir(parents=True, exist_ok=True)
+        return d / f"{name}.png"
+    return out_dir / f"{name}.png"
 
 
 def _soft_key(rgb, alpha):
@@ -592,7 +656,7 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
             ys, xs = np.where(cut[..., 3] > 24)
             cut = cut[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
             img = Image.fromarray(cut.astype(np.uint8), "RGBA")
-            img.save(out_dir / f"{name}.png")
+            img.save(_dest(which, out_dir, name))
             written.append((name, img.size))
             continue
         blobs = cells.get((r, c))
@@ -618,7 +682,7 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
         if _settles(name):
             cut = _settle_into_ground(cut)
         img = Image.fromarray(cut.astype(np.uint8), "RGBA")
-        img.save(out_dir / f"{name}.png")
+        img.save(_dest(which, out_dir, name))
         written.append((name, img.size))
         n_extra = len(blobs) - 1 + len(parts.get((r, c), []))
         if n_extra:
@@ -636,6 +700,10 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
 
     if preview:
         _preview(written, out_dir, preview)
+    if which in GROUND_SHADOW_FIX:
+        _strip_violet_shadow(which, out_dir)
+    if which == "mulgore_warcamp":
+        _split_waystones()
     return written, problems
 
 

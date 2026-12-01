@@ -27,7 +27,9 @@ from tools.bake_central_barrens import build_material_dir, MATERIALS, post   # n
 from tools.terrain_painter import Painter, smoothstep, TILE_PX              # noqa: E402
 
 TOWNS = {"crossroads": "tools.handbuilt_crossroads", "camp_taurajo": "tools.handbuilt_camp_taurajo",
-         "ratchet": "tools.handbuilt_ratchet"}
+         "ratchet": "tools.handbuilt_ratchet",
+         # Camp Taurajo's layout under the eclipse (docs/mulgore_brief.md); its module grades the bake (grade()).
+         "eclipsed_taurajo": "tools.handbuilt_eclipsed_taurajo"}
 
 
 def build_scores(P, M):
@@ -119,6 +121,11 @@ def bake(key, mat_dir, preview=None, sc=10):
     scores = build_scores(P, M)
     out = ROOT / M.BAKED_DIR
     written = P.bake(MATERIALS, scores, out, chunk_tiles=20, post=post)
+    # A town can grade its own ground after painting (Eclipsed Taurajo: Camp T's ground under the eclipse).
+    if hasattr(M, "grade"):
+        for fn, *_ in written:
+            im = Image.open(fn).convert("RGB")
+            M.grade(im).save(fn, quality=92) if str(fn).endswith(".jpg") else M.grade(im).save(fn)
     print(f"{key}: baked {len(written)} chunks -> {out}")
     if preview:
         full = Image.new("RGB", (M.W * TILE_PX, M.H * TILE_PX))
