@@ -37,6 +37,14 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 #: gave one fewer syndicate rogue, boar and skeleton archer than asked, and one extra felhound
 #: and two extra spore caps. Asking for a count does not get you that count.
 SHEETS = {
+    # ---- The Fallen Bluff, the Thunder Bluff raid (docs/mulgore_raid_boss_prompt.md). Delivered 18 Nov 2026, saved only
+    # in a session's ignored building_sheets folder and lost; Kyle re-sent them 30 Nov 2026 and they're sliced here.
+    'fallen_bluff_a': ['fb_lift_warden', 'fb_mother_of_hooks', 'fb_totem_of_mouths', 'fb_butcher_of_the_bluff',
+                       'fb_huntress_who_rises', 'fb_tanner', 'fb_hungering_pack', 'fb_risen_brave'],
+    'fallen_bluff_b': ['fb_vision_drinker', 'fb_ancestor_engine', 'fb_pain_shaman',
+                       'fb_rootflesh_elder', 'fb_choir_of_elders', 'fb_mourning_mother'],
+    'fallen_bluff_cairne': ['fb_cairne_chained', 'fb_cairne_splitting', 'fb_cairne_two_of_him', 'fb_cairne_unmade_v2'],
+    'fallen_bluff_cairne_unmade': ['fb_cairne_unmade'],
     # ---- Feralas (Kyle's sheet 7, 20 Nov 2026; docs/feralas_art_prompts.md, tools/build_feralas_openworld.py and tools/build_zukkash_hive_content.py)
     'feralas_creatures': ['fe_boss_deep_mother', 'fe_chimaera', 'fe_chimaera_matriarch', 'fe_coast_hydra', 'fe_feralas_stalker', 'fe_forest_giant', 'fe_gordunni_brute', 'fe_gordunni_lord', 'fe_gordunni_mage', 'fe_gordunni_mauler', 'fe_gordunni_shaman', 'fe_gordunni_warlord', 'fe_hyena', 'fe_ironfur_bear', 'fe_longtooth_wolf', 'fe_makrura', 'fe_naga_digger', 'fe_naga_guardian', 'fe_naga_priestess', 'fe_naga_raider', 'fe_rage_scar_matriarch', 'fe_rage_scar_yeti', 'fe_resin_spitter', 'fe_roosevelt_elk', 'fe_sea_giant', 'fe_silithid_ravager', 'fe_silithid_swarmer', 'fe_silithid_tunneler', 'fe_silithid_warrior', 'fe_skystalker', 'fe_windwing', 'fe_woodpaw_alpha', 'fe_woodpaw_brute', 'fe_woodpaw_mystic', 'fe_woodpaw_reaver', 'fe_woodpaw_trapper'],
     # ---- the World Tree (Kyle's sheet W6, 19 Nov 2026; docs/worldtree_art_prompts.md, tools/build_rootwater_isle_content.py)
