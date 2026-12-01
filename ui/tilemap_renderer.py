@@ -20,6 +20,23 @@ def _secret_door(zone_name, x, y):
     return get_secrets().is_door(zone_name, x, y)
 
 
+
+def _landmark_key(lm):
+    """A landmark's sprite, or its "after" sprite once its quest is turned in: Mulgore's world changes (Kyle, 30 Nov
+    2026, the one exception to "no quest-driven world changes"), e.g. Hakan's war totem cleansed. A landmark carries
+    {"after_quest": quest_id, "after_sprite": path}."""
+    q = lm.get("after_quest")
+    if q:
+        try:
+            from world.quest import QuestStatus
+            from world.quest_manager import get_quest_manager
+            quest = get_quest_manager().quests.get(q)
+            if quest is not None and quest.status == QuestStatus.COMPLETED:
+                return lm.get("after_sprite") or lm["sprite_key"]
+        except Exception:
+            pass
+    return lm["sprite_key"]
+
 class TilemapRenderer:
     """Renders tilemaps as textured (or flat-color fallback) grids with camera viewport."""
 
@@ -828,7 +845,7 @@ class TilemapRenderer:
                 if sprite is not None:
                     sprite = pygame.transform.rotate(sprite, -rotation)
             else:
-                sprite = get_landmark_sprite(lm["sprite_key"], lm_w, lm_h)
+                sprite = get_landmark_sprite(_landmark_key(lm), lm_w, lm_h)
             if sprite is not None and lm.get("match_ground"):
                 sprite = self._matched_to_ground(screen, lm, sprite,
                                                  pygame.Rect(lm_screen_x, lm_screen_y, lm_w, lm_h),

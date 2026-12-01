@@ -251,6 +251,7 @@ _ZONE_TOPIC_MODULES = (
     "crossroads",
     "black_strand",
     "tempest",
+    "mulgore",
 )
 
 for _mod_name in _ZONE_TOPIC_MODULES:

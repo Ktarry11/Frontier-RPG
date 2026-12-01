@@ -311,7 +311,10 @@
           "scq_both_sides_of_the_stones",
           "scq_carry_it_to_the_war_leader",
           "wex_meat_for_the_envoy",
-          "wex_testing_the_sentries"
+          "wex_testing_the_sentries",
+          "mq_know_the_enemy",
+          "mq_break_the_raiders",
+          "mq_the_turn"
         ]
       },
       "kill_rep": {
@@ -560,7 +563,8 @@
           "pls_old_darrowjaw",
           "pls_samples_for_the_bulwark",
           "lzx_a_specimen_of_my_own",
-          "lzx_dead_who_read_the_stars"
+          "lzx_dead_who_read_the_stars",
+          "mq_what_rises_at_red_rocks"
         ]
       },
       "kill_rep": {
@@ -755,7 +759,9 @@
       "quest_rep": {
         "default": 225,
         "boss": 250,
-        "capstones": {},
+        "capstones": {
+          "mq_hold_the_wall": 250
+        },
         "zones": [
           "camp_taurajo",
           "southern_barrens",
@@ -810,7 +816,13 @@
           "st_a_name_on_the_post",
           "sm_the_sleepless",
           "gcx_the_maddened_stags",
-          "gcx_the_rotting_wood"
+          "gcx_the_rotting_wood",
+          "mq_the_line",
+          "mq_under_the_eclipse",
+          "mq_the_war_council",
+          "mq_the_braves_totem",
+          "mq_sit_with_hakan",
+          "mq_something_is_massing"
         ]
       },
       "kill_rep": {
@@ -1101,6 +1113,9 @@
           "south_felwood",
           "north_felwood",
           "emerald_sanctuary"
+        ],
+        "also": [
+          "mq_the_crimson_growth"
         ]
       },
       "kill_rep": {
@@ -1376,7 +1391,9 @@
           "pln_supplies_from_felwood",
           "pln_closing_hearthglens_books",
           "pln_the_infirmary",
-          "pln_the_kennels"
+          "pln_the_kennels",
+          "mq_mindless",
+          "mq_a_letter_home"
         ]
       },
       "kill_rep": {
@@ -1769,7 +1786,9 @@
           "ple_the_bones_of_the_east",
           "ple_the_overseer",
           "ple_the_ossifier",
-          "ple_hammerfalls_answer"
+          "ple_hammerfalls_answer",
+          "mq_consecrate_the_pyres",
+          "mq_sit_with_bertrand"
         ]
       },
       "kill_rep": {
@@ -2528,7 +2547,8 @@
           "dhq_the_spire_wakes",
           "dhq_room_for_everyone",
           "cwx_wisps_on_the_plinths",
-          "cwx_the_gravity_binders"
+          "cwx_the_gravity_binders",
+          "mq_anchors_for_the_portal"
         ]
       },
       "kill_rep": {
@@ -2797,7 +2817,9 @@
           "dw_the_volunteers_kits",
           "dw_deep_samples",
           "dw_the_board_of_names",
-          "dw_let_it_go_out"
+          "dw_let_it_go_out",
+          "mq_readings_at_the_lip",
+          "mq_kharkiv_time"
         ]
       },
       "kill_rep": {
@@ -3178,7 +3200,8 @@
           "mg_what_the_sleepers_say",
           "mg_a_doctor_and_a_keeper",
           "mg_the_ones_who_dont_wake",
-          "mg_iron_from_nothing"
+          "mg_iron_from_nothing",
+          "mq_nobody_sleeps"
         ]
       },
       "rewards": {
@@ -3939,7 +3962,9 @@
           "cwx_the_turned_away_list",
           "cwx_lynx_on_the_landing",
           "cwx_apes_on_the_levy_road",
-          "cwx_lancers_for_practice"
+          "cwx_lancers_for_practice",
+          "mq_bones_for_an_engine",
+          "mq_sit_with_ottavin"
         ]
       },
       "rewards": {
