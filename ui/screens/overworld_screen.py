@@ -1783,6 +1783,21 @@ class OverworldScreen(BaseScreen):
                 # boss chamber - so the boss check always runs first in a
                 # cave, and only cave-like ones fall through to the random
                 # roll when no boss spawn is standing on this tile.
+                # A SCRIPTED QUEST FIGHT (world/quest_fights.py) comes first and is the only fight a town can ever
+                # start: a fixed spot, armed while a quest waits on it, its waves back to back.
+                from world.quest_fights import runner as _fights
+                _px, _py = self.zone_manager.get_player_pos()
+                _fid = _fights().check(zone.name, _px, _py) if not self.zone_manager.is_in_cave() else None
+                if _fid:
+                    foes = _fights().start(_fid, self.zone_manager.creature_manager)
+                    if foes:
+                        if _fights().line():
+                            self._notify(_fights().line(), (240, 190, 120), duration=5.0)
+                        self.state_manager.current_enemy = foes[0]
+                        self.state_manager.current_enemies = foes
+                        self.state_manager.transition_to(GameState.COMBAT)
+                        return
+                    _fights().lost()
                 if self.encounters_enabled:
                     party = self.state_manager.get_party()
                     party_size = len(party.members) if party else 1

@@ -421,6 +421,11 @@ class CombatScreen(BaseScreen):
                 f"Combat started: {len(party.members)} party members vs {foes}!")
         else:
             self.message_log.append(f"Combat started: {player.name} vs {foes}!")
+        # the next wave of a scripted quest fight comes in with its line (world/quest_fights.py)
+        wave_line = getattr(self, "_wave_line", None)
+        if wave_line:
+            self.message_log.append(wave_line)
+            self._wave_line = None
         self.message_log.append("---")
         
         # Auto-slot abilities if the hotbar is completely empty (first
@@ -579,10 +584,29 @@ class CombatScreen(BaseScreen):
                             zm.pending_spawn = None
                     except Exception:
                         pass
+                # A SCRIPTED QUEST FIGHT (world/quest_fights.py): a won wave brings the next one straight in, no
+                # rest; the last one credits the quest. Lost or fled, it goes back to wave 1 and waits.
+                from world.quest_fights import runner as _fights
+                next_wave = None
+                if _fights().active:
+                    fid = _fights().fight_id
+                    if engine.victory:
+                        zm = self.state_manager._live_zone_manager()
+                        next_wave = _fights().won_wave(zm.creature_manager) if zm is not None else None
+                        if next_wave is None and not _fights().active:
+                            self._fight_won_line = _fights().won_text(fid)
+                    else:
+                        _fights().lost()
                 if not engine.victory and not getattr(engine, "fled", False) and party.is_wiped():
                     self.state_manager.resolve_wipe()
                 # Clear combat engine so next combat reinitializes
                 self.combat_engine = None
+                if next_wave:
+                    self.state_manager.current_enemy = next_wave[0]
+                    self.state_manager.current_enemies = next_wave
+                    self._wave_line = _fights().line()
+                    self.state_manager.transition_to(GameState.COMBAT)
+                    return
 
                 # Autosave on leaving combat. This is the natural checkpoint:
                 # XP, loot and levels have all just been awarded, and it means
@@ -590,6 +614,12 @@ class CombatScreen(BaseScreen):
                 # having to remember F5.
                 self.state_manager.save_game()
 
+                won_line = getattr(self, "_fight_won_line", None)
+                if won_line:
+                    self._fight_won_line = None
+                    ow = self.state_manager.states.get(GameState.OVERWORLD)
+                    if ow is not None and hasattr(ow, "_notify"):
+                        ow._notify(won_line, (240, 210, 140), duration=6.0)
                 self.state_manager.transition_to(GameState.OVERWORLD)
             return
         

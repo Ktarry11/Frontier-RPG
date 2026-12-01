@@ -503,6 +503,20 @@ class QuestManager:
             if advanced and quest.is_complete():
                 quest.status = QuestStatus.READY_TO_TURN_IN
 
+    def record_fight_won(self, fight_id):
+        """A scripted quest fight's last wave is down (world/quest_fights.py): complete every FIGHT objective for it."""
+        for quest in self.quests.values():
+            if quest.status != QuestStatus.ACTIVE:
+                continue
+            advanced = False
+            for objective in quest.objectives:
+                if objective.objective_type == ObjectiveType.FIGHT and objective.target == fight_id \
+                        and not objective.is_complete():
+                    objective.progress = objective.count
+                    advanced = True
+            if advanced and quest.is_complete():
+                quest.status = QuestStatus.READY_TO_TURN_IN
+
     def record_zone_entered(self, zone):
         """Called on zone transition (see world/zone_manager.py). Advances
         any ACTIVE quest with a plain (non-position-gated) EXPLORE
@@ -711,6 +725,11 @@ class QuestManager:
             if quest:
                 quest.apply_saved_state(q_state)
 
+
+#: PRESTIGE NEVER RESETS THESE (docs/mulgore_brief.md; Kyle, 30 Nov 2026: prestige "restarts you to lvl 1 and
+#: refreshes each quest except here"). Prestige doesn't reset any quests yet; whatever builds that reset must skip
+#: every quest whose zone is in this set, and the scripted fights and world changes those quests left behind.
+PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground"})
 
 _quest_manager = None
 

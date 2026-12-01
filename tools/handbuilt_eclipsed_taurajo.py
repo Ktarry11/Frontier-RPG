@@ -124,7 +124,20 @@ PAINT = {
 }
 
 #: Filled by tools/build_eclipsed_taurajo_people.py (the war council, the five allies, the camp's services).
-NPC_POSITIONS = {}
+#: Mulgore's people (tools/build_mulgore_people.py): the war council at their tents, the allies by their work, the
+#: camp's services round the fire. Every spot checked walkable and reachable from the gates.
+NPC_POSITIONS = {
+    # the war council: each leader's copy at their delegation's door
+    "et_longtread": (19, 15), "et_thrall": (43, 14), "et_sylvanas": (16, 24), "et_aldren": (57, 18),
+    "et_velanthe": (47, 26), "et_halyna": (17, 36), "et_rory": (30, 42), "et_ingrid": (37, 14),
+    "et_eligor": (47, 36), "et_aelyra": (29, 52),
+    # the allies, by their work, and the gate
+    "et_hakan": (11, 16), "et_ottavin": (49, 19), "et_bertrand": (52, 38), "et_danny": (39, 44),
+    "et_gate_sergeant": (9, 28),
+    # the services
+    "et_innkeeper": (36, 31), "mailbox_et_innkeeper": (36, 33), "et_banker": (40, 27),
+    "et_quartermaster": (9, 39), "ct_eclipsed": (38, 26), "pt_et_herbs": (24, 48), "pt_et_smith": (11, 23),
+}
 CHESTS = []
 
 #: the wall: a palisade down the west side, hugging the inside of the ring (west of the old crafters' huts) so it reads

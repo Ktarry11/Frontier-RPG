@@ -846,6 +846,10 @@ class QuestJournalScreen(BaseScreen):
             return f"Deliver to: {where}" if where else ""
         if objective.objective_type == ObjectiveType.CRAFT:
             return "Craft it at a Forge (Professions, K)."
+        if objective.objective_type == ObjectiveType.FIGHT:
+            from world.quest_fights import fights as _fights
+            f = _fights().get(str(objective.target), {})
+            return f"Go to: {f.get('where')} ({f.get('zone')})" if f.get("where") else ""
         if objective.objective_type == ObjectiveType.EXPLORE and objective.target:
             zone = str(objective.target).replace('_', ' ').title()
             spot = getattr(objective, "label", None)
