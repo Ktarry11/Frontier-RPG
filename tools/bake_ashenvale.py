@@ -1276,9 +1276,51 @@ FIRSTLIGHT_SHEET.update({
     "av_mossy_cobble":   _dh("dh_elven_paving"),
     "av_forest_grass":   _dh("dh_gold_grass"),
 })
+#: MULGORE (docs/mulgore_brief.md, tools/handbuilt_mulgore_*.py): Kyle's ground sheets MG1 and MG2
+#: (docs/mulgore_art_prompts.md, 30 Nov 2026, sliced to assets/tiles/mulgore/ground). The chasm is the sea (its lip the
+#: wet sand, its cracked edge the beach, its torn wall the shallows, its depth the deep), the warp the bluebell layer,
+#: the quillboar warrens the corrupt and satyr layers, Red Rocks' pyres the burned layer, its sacred path the paving.
+_MU = T / "mulgore" / "ground"
+
+
+def _mu(name, off=0.5, rec=None, extra=None):
+    return (_MU / f"{name}.png", off, rec, extra)
+
+
+MULGORE_SHEET = dict(DEADWIND_SHEET)
+MULGORE_SHEET.update({
+    "av_forest_floor":   _mu("mu_red_grass"),
+    "av_forest_grass":   _mu("mu_rot_gold_grass"),
+    "av_fern_floor":     _mu("mu_wine_grass"),
+    "av_root_earth":     _mu("mu_veined_grass"),
+    "av_needle_mulch":   _mu("mu_black_grass"),
+    "av_bluebell":       _mu("mu_crimson_coral"),
+    "av_road_centre":    _mu("mu_hoof_trail"),
+    "av_road_edge":      _mu("mu_trail_edge"),
+    "av_elven_paving":   _mu("mu_sacred_flags"),
+    "av_mossy_cobble":   _mu("mu_sacred_flags"),
+    "av_plaza_stone":    _mu("mu_village_flags"),
+    "av_rocky_ground":   _mu("mu_red_sandstone"),
+    "av_stream_bed":     _mu("mu_red_mud"),
+    "av_lake_mud":       _mu("mu_red_mud"),
+    "av_lake_shallow":   _mu("mu_stream"),
+    "av_lake_deep":      _mu("mu_deep_water"),
+    "av_cliff_a":        _mu("mu_red_sandstone"),       # not mu_red_cliff: its painted handprints are Red Rocks' alone
+    "av_cliff_b":        _mu("mu_granite"),
+    "av_canopy":         _mu("mu_black_rot"),
+    "av_beach":          _mu("mu_chasm_cracks"),
+    "av_wet_sand":       _mu("mu_chasm_lip"),
+    "av_sea_shallow":    _mu("mu_chasm_wall"),
+    "av_sea_deep":       _mu("mu_chasm_deep"),
+    "av_scorched":       _mu("mu_pyre_ash"),
+    "av_burned_forest":  _mu("mu_burial_torn"),
+    "av_fel_earth":      _mu("mu_spore_stain"),
+    "av_corrupt_ground": _mu("mu_den_mud"),
+    "av_satyr_earth":    _mu("mu_thorn_mud"),
+})
 WPL_SHEET = _plague_sheet(east=False)
 EPL_SHEET = _plague_sheet(east=True)
-ZONE_SHEETS = {"wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
@@ -1595,7 +1637,47 @@ def build_scores(P, M):
     S["canopy"] = (S["canopy"] - 16.0 * cl_k).astype(np.float32)
     S["cliff_a"] = (S["cliff_a"] - 16.0 * wd_k * (1 - cl_k)).astype(np.float32)
     S["cliff_d"] = (S["cliff_d"] - 16.0 * wd_k * (1 - cl_k)).astype(np.float32)
+    if getattr(M, "elevation", None):
+        P.relief = _relief(M, gx, gy)
     return S
+
+
+#: RELIEF, for a map that defines elevation(gx, gy) in tiles (tools/handbuilt_mulgore_quillboar_ground.py first, 30 Nov
+#: 2026). The method is Southern Thousand Needles' (tools/bake_southern_needles.py): the light IS the elevation. A
+#: hillshade with the sun in the NORTH-WEST (faces turned that way lit, the south-east faces dark), the shadow each
+#: wall throws across the ground below it, and ENCLOSURE: a floor hemmed in by rock on both sides sits in shade, which
+#: is what makes a ravine read deep from straight above. Kyle, 30 Nov 2026: "a ravine is not a prop, its a massive
+#: gorge you bake into the land", and "you know how to make deep ravines".
+RELIEF_SHADOW_STEPS = 12
+
+
+def _relief(M, gx, gy):
+    from scipy import ndimage as _ndi
+    elev = np.asarray(M.elevation(gx, gy), np.float32)
+    dzdx = ((M.elevation(gx + 1.0, gy) - M.elevation(gx - 1.0, gy)) * 0.5).astype(np.float32)
+    dzdy = ((M.elevation(gx, gy + 1.0) - M.elevation(gx, gy - 1.0)) * 0.5).astype(np.float32)
+    shadow = np.zeros_like(elev)
+    for k in range(1, RELIEF_SHADOW_STEPS + 1):
+        ahead = np.asarray(M.elevation(gx - k * 0.75, gy - k * 0.75), np.float32)
+        shadow = np.maximum(shadow, smoothstep(0.3, 1.8, ahead - elev - k * 0.22))
+    high = smoothstep(0.6, 1.4, elev)
+    mpt = gx.shape[1] / M.W                                   # mask cells per tile
+    around = _ndi.gaussian_filter(high, sigma=3.0 * mpt)
+    enclosure = (around * (1 - high)).astype(np.float32)
+    return dict(dzdx=dzdx, dzdy=dzdy, shadow=shadow.astype(np.float32), enclosure=enclosure, high=high)
+
+
+def _light_relief(rgb, X, Y, P):
+    R = P.relief
+    sf = lambda a: P.sample_field(a, X, Y)                     # noqa: E731
+    shade = np.clip(1.0 + 0.42 * (sf(R["dzdx"]) * 0.70 + sf(R["dzdy"]) * 0.70), 0.45, 1.35)
+    rgb = rgb * shade[..., None]
+    sh = sf(R["shadow"])[..., None]
+    rgb = rgb * (1.0 - 0.48 * sh) * (1.0 - sh + sh * np.array([0.90, 0.92, 1.06], np.float32))
+    enc = smoothstep(0.18, 0.55, sf(R["enclosure"]))[..., None]
+    rgb = rgb * (1.0 - 0.42 * enc)
+    rgb = rgb * (1.0 + 0.10 * sf(R["high"]))[..., None]         # the tops catch the light
+    return rgb
 
 
 def drop_depth(rgb, X, Y, drop):
@@ -1752,6 +1834,12 @@ def post(rgb, X, Y, P):
         k_s = (1 + (sat - 1) * live)[..., None]
         k_v = (1 + (val - 1) * live)[..., None]
         rgb = (lum + (rgb - lum) * k_s) * k_v
+    if getattr(P, "relief", None) is not None:
+        rgb = _light_relief(rgb, X, Y, P)
+    tint = getattr(P, "tint", None)
+    if tint:
+        # a colour cast over the whole map (Mulgore's stand-in ground, pushed toward the eclipse's dried red)
+        rgb = rgb * np.array(tint, np.float32)
     lift = getattr(P, "lift", None)
     if lift:
         # the whole map, corruption and all (North Felwood: its blighted textures are dark at source)
@@ -1811,7 +1899,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("feralas_", "worldtree_", "caelora_")):
+    elif zone.startswith(("feralas_", "worldtree_", "caelora_", "mulgore_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -1830,6 +1918,8 @@ def bake(zone="west", preview=None, scale=4, only=None):
     P.sealed_water = getattr(L, "sealed_water", [])
     P.grade = getattr(M, "GRADE", None)
     P.lift = getattr(M, "LIFT", None)
+    P.tint = getattr(M, "TINT", None)
+    P.relief = None
     P.light = getattr(M, "LIGHT", None)
     P.drop = dict(getattr(M, "DROP"), sea=M.sea) if getattr(M, "DROP", None) else None
     if getattr(M, "SKY", None):
@@ -1867,7 +1957,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

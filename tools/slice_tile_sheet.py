@@ -425,6 +425,12 @@ _set("worldtree_w1", 8, 6, "tools/building_sheets/worldtree_w1.png", "assets/til
      " ".join(_md_slice_names("docs/worldtree_art_prompts.md", "W1")), rows_y=[0, 187, 363, 512, 663, 836, 1024])
 
 
+# MULGORE (docs/mulgore_art_prompts.md MG1 and MG2, Kyle 30 Nov 2026): two 1536x1024 sheets of 24, an even 6x4.
+for _k, _f in (("MG1", "sheet_MG1_mulgore_ground_a.png"), ("MG2", "sheet_MG2_mulgore_ground_b.png")):
+    _set(f"mulgore_{_k.lower()}", 6, 4, f"assets/sheets/{_f}", "assets/tiles/mulgore/ground",
+         " ".join(_md_slice_names("docs/mulgore_art_prompts.md", _k)))
+
+
 # DAWNHAVEN (docs/dawnhaven_art_prompts.md sheet DH1, Kyle 21 Nov 2026): 1536x1024, an even 6x4 with thin dark gutters.
 _set("dawnhaven", 6, 4, "tools/building_sheets/dawnhaven_dh1.png", "assets/tiles/dawnhaven/ground",
      " ".join(__import__("re").findall(r"`(dh_[a-z_]+)`", (lambda t: t[t.index("Slices:", t.index("## SHEET DH1:")):
