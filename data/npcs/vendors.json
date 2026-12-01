@@ -10034,6 +10034,34 @@
         "worn_leather_satchel",
         "kit_field_repair"
       ]
+    },
+    {
+      "vendor_id": "et_quartermaster",
+      "name": "Quartermaster Tooga Redmane",
+      "zone": "eclipsed_taurajo",
+      "x": 9,
+      "y": 39,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "tauren",
+      "gender": "female",
+      "appearance_variant": 9,
+      "facing": "down",
+      "greeting": "Every leader in this camp sends me a list, and I fill all of them. Potions, repairs and food that keeps in the dark are on the shelf. If it isn't there, the line out west ate it.",
+      "sells": [
+        "healing_potion_supreme",
+        "mana_potion_supreme",
+        "kit_field_repair",
+        "whetstone",
+        "flux_strong",
+        "high_table_feast",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "beast_lure_greater"
+      ]
     }
   ]
 }

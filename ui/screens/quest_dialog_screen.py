@@ -1267,6 +1267,9 @@ class QuestDialogScreen(BaseScreen):
                 out.append(f"Deliver {name}.")
             elif kind == "craft":
                 out.append(f"Craft {count} {name}." if count > 1 else f"Craft {name}.")
+            elif kind == "fight":
+                from world.quest_fights import fights as _fights
+                out.append(_fights().get(str(target), {}).get("objective") or f"Win the fight at {name}.")
             elif kind == "explore":
                 where = field(obj, "zone") or name
                 # Zones are stored as ids ("northern_tanaris"); title-case
