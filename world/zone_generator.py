@@ -5780,6 +5780,7 @@ def _build_all_zones():
     from tools import handbuilt_feralas_twin_colossals as dftc
     from tools import handbuilt_camp_mojache as dcmj
     from tools import handbuilt_eclipsed_taurajo as dect     # MULGORE (docs/mulgore_brief.md, 30 Nov 2026)
+    from tools import handbuilt_mulgore_quillboar_ground as dmqg
     from tools import handbuilt_feathermoon_stronghold as dfms
     from tools.handbuilt_zukkash_hive import generate_zukkash_hive
     from tools import handbuilt_timbermaw_hold as dth
@@ -6010,6 +6011,7 @@ def _build_all_zones():
         "Camp Mojache": dcmj.generate_camp_mojache(),                 # the tauren camp, its own map
         # ===== MULGORE (pure 60, the Fallen Bluff's zone; docs/mulgore_brief.md, 30 Nov 2026) =====
         "Eclipsed Taurajo": dect.generate_eclipsed_taurajo(),        # Camp T under the eclipse, the war camp
+        "The Quillboar Ground": dmqg.generate_quillboar_ground(),    # west of the camp: the warped quillboar
         "Feathermoon Stronghold": dfms.generate_feathermoon_stronghold(),  # the Sentinels' island, by boat
         "The Zukk'ash Hive": generate_zukkash_hive(),                 # the silithid cave; its tunnel reaches the Dry Deep
         # HAMMERFALL IS ITS OWN ZONE as of 7 Nov. It was nine props on the open moor

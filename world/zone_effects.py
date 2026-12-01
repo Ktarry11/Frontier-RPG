@@ -284,6 +284,7 @@ ECLIPSE = {
     "light": {"layer": "light_ember_underglow", "strength": 0.18, "breathe": 0.14},
 }
 ZONES["Eclipsed Taurajo"] = ECLIPSE
+ZONES["The Quillboar Ground"] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

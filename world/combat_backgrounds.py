@@ -280,6 +280,7 @@ ZONE_BACKGROUND = {
     "The Twin Colossals": "mossy_forest",
     "Camp Mojache": "mossy_forest",               # the tauren camp in the forest clearing
     "Eclipsed Taurajo": "st_mulgore_rim",         # the town wall's defence; stand-in until Mulgore has its own
+    "The Quillboar Ground": "st_mulgore_rim",     # stand-in until Mulgore has its own
     "Feathermoon Stronghold": "coast",            # the Sentinels' island
     "The Zukk'ash Hive": "hive",                  # the silithid dig
     "Timbermaw Hold": "mountain",                 # the Timbermaw's caldera

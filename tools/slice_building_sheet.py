@@ -239,6 +239,26 @@ _set("mulgore_warcamp", 6, 4, "assets/buildings", """
     mw_siege_engine_frame mw_engineer_bench mw_rift_instruments mw_sandbag_wall mw_argent_altar mw_letter_bedroll
     mw_shrouded_bier mw_mourning_totem mw_eclipse_brazier mw_risen_pyre mw_sunreach_portal_unlit mw_sunreach_portal_lit""")
 
+def _md_names(doc, sheet_key):
+    """A prompt doc's slice table for one sheet, row by row (the doc and the slicer can't drift)."""
+    text = (ROOT / doc).read_text(encoding="utf-8")
+    i = text.index(f"## SHEET {sheet_key}:")
+    j = text.index("### Slice order", i)
+    out = []
+    for line in text[j:].splitlines()[3:]:
+        if not line.startswith("|") or line.startswith(("|---", "| row")):
+            if out:
+                break
+            continue
+        out += [c.strip() for c in line.strip("|").split("|")[1:]]
+    return " ".join(out)
+
+
+#: MULGORE'S QUILLBOAR GROUND (docs/mulgore_art_prompts.md MG3 to MG7, Kyle 30 Nov 2026): 20 props a sheet, 5x4.
+for _k in ("MG3", "MG4", "MG5", "MG6", "MG7"):
+    _set(f"mulgore_{_k.lower()}", 5, 4, "assets/tiles/mulgore/props", _md_names("docs/mulgore_art_prompts.md", _k))
+_set("mulgore_mg8", 3, 3, "assets/tiles/mulgore/landmarks", _md_names("docs/mulgore_art_prompts.md", "MG8"))
+
 #: FELWOOD (claude/felwood_art_prompts.md, sheets 1 and 2). The creatures cut to a staging folder and are
 #: filed into assets/creatures/ by tools/file_felwood_art.py; the buildings and props likewise, split
 #: between assets/buildings/ and assets/tiles/felwood/props/.
@@ -570,6 +590,16 @@ def _strip_violet_shadow(which, out_dir):
             Image.fromarray(a.astype(np.uint8), "RGBA").save(path)
 
 
+def _violet_unspill(path):
+    """The key's despill turns a violet glow next to the magenta green (MG8's chasm lip, 30 Nov 2026): put it back."""
+    a = np.asarray(Image.open(path).convert("RGBA")).astype(np.int32)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    m = (al > 0) & (g > r + 15) & (g > b + 5)
+    gm = g[m]
+    a[m, 0], a[m, 1], a[m, 2] = np.clip(gm * 0.9, 0, 255), np.clip(gm * 0.45, 0, 255), np.clip(gm * 1.1, 0, 255)
+    Image.fromarray(a.astype(np.uint8), "RGBA").save(path)
+
+
 def _split_waystones():
     """MW1's waystone gate faces the camera, and every road it stands on runs east-west (world/exit_frames.SIDE). Its
     two stones are separate, so each is cut out as a side post: A the west stone, B the east one, with whatever comes
@@ -704,6 +734,8 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
         _strip_violet_shadow(which, out_dir)
     if which == "mulgore_warcamp":
         _split_waystones()
+    if which == "mulgore_mg8":
+        _violet_unspill(out_dir / "mu_chasm_lip.png")
     return written, problems
 
 
