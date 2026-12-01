@@ -1,0 +1,117 @@
+"""Scripted quest fights: a fixed spot, fixed waves fought back to back, won once.
+
+Kyle, 30 Nov 2026, on Mulgore's Act 1 defence at Eclipsed Taurajo's wall: "Towns never have fights - wait can we ensure
+its scripted and not random fights in town? if so we do it in town". A town has no encounter table and never rolls a
+fight; a quest fight is the one way a fight starts there, and only while a quest is waiting for it.
+
+HOW IT WORKS
+  data/quests/quest_fights.json   fight id -> {zone, at: [x, y], radius, waves: [[creature, ...], ...], level,
+                                   intro, between: [line per wave after the first], won}
+  A quest objective of type "fight" with target <fight id> is what arms it: step within `radius` of `at` while that
+  objective is unfinished and wave 1 starts. Win it and wave 2 starts straight away, no rest, and so on. Win the last
+  and the objective completes (QuestManager.record_fight_won), so it can never fire again. Lose or flee and the fight
+  resets to wave 1 and waits for you; nothing it costs you is different from any other wipe.
+"""
+import json
+from pathlib import Path
+
+_PATH = Path(__file__).resolve().parent.parent / "data" / "quests" / "quest_fights.json"
+_FIGHTS = None
+
+
+def fights():
+    global _FIGHTS
+    if _FIGHTS is None:
+        try:
+            _FIGHTS = json.loads(_PATH.read_text(encoding="utf-8")).get("fights") or {}
+        except (OSError, ValueError):
+            _FIGHTS = {}
+    return _FIGHTS
+
+
+class QuestFightRunner:
+    """The fight in progress, if any: which one, and which wave is up."""
+
+    def __init__(self):
+        self.fight_id = None
+        self.wave = 0
+
+    @property
+    def active(self):
+        return self.fight_id is not None
+
+    def _armed(self, fight_id):
+        """True while some active quest still needs this fight won."""
+        from world.quest import ObjectiveType, QuestStatus
+        from world.quest_manager import get_quest_manager
+        for q in get_quest_manager().quests.values():
+            if q.status != QuestStatus.ACTIVE:
+                continue
+            for o in q.objectives:
+                if o.objective_type == ObjectiveType.FIGHT and o.target == fight_id and not o.is_complete():
+                    return True
+        return False
+
+    def check(self, zone_name, x, y):
+        """A step at (x, y) in zone_name: the fight id it starts, or None."""
+        if self.active:
+            return None
+        for fid, f in fights().items():
+            if f.get("zone") != zone_name:
+                continue
+            ax, ay = f["at"]
+            r = float(f.get("radius", 2))
+            if (x - ax) ** 2 + (y - ay) ** 2 > r * r:
+                continue
+            if self._armed(fid):
+                return fid
+        return None
+
+    def start(self, fight_id, creature_manager):
+        self.fight_id, self.wave = fight_id, 0
+        return self.enemies(creature_manager)
+
+    def enemies(self, creature_manager):
+        f = fights()[self.fight_id]
+        zone = f.get("zone")
+        level = f.get("level")
+        out = []
+        for name in f["waves"][self.wave]:
+            m = creature_manager.spawn_creature(name, level=level, zone_name=zone)
+            if m is not None:
+                m.location_type = "open"
+                out.append(m)
+        return out
+
+    def line(self):
+        """What's said as the current wave starts."""
+        f = fights()[self.fight_id]
+        if self.wave == 0:
+            return f.get("intro")
+        between = f.get("between") or []
+        return between[self.wave - 1] if self.wave - 1 < len(between) else None
+
+    def won_wave(self, creature_manager):
+        """After a won fight: the next wave's enemies, or None when the last one is done (and the quest credited)."""
+        f = fights()[self.fight_id]
+        self.wave += 1
+        if self.wave < len(f["waves"]):
+            return self.enemies(creature_manager)
+        from world.quest_manager import get_quest_manager
+        get_quest_manager().record_fight_won(self.fight_id)
+        self.fight_id, self.wave = None, 0
+        return None
+
+    def lost(self):
+        """Lost or fled: back to wave 1, waiting where it was."""
+        self.fight_id, self.wave = None, 0
+
+    def won_text(self, fight_id):
+        return fights().get(fight_id, {}).get("won")
+
+
+_RUNNER = QuestFightRunner()
+
+
+def runner():
+    return _RUNNER

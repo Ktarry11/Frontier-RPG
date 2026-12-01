@@ -149,8 +149,8 @@ SPEC = MulgoreSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DE
                    mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
                    rim={}, rock_rim={"south": 7, "west": 6}, gaps=GAPS, fords=FORDS)
 
-#: the open-world people come with the quest pass (#149)
-NPC_POSITIONS = {}
+#: Sasha's post on the chasm's lip (tools/build_mulgore_people.py)
+NPC_POSITIONS = {"qg_sasha": (202, 50)}
 
 
 def fields(gx, gy):

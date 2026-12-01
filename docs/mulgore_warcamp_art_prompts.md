@@ -116,3 +116,36 @@ the two `ent_` road gates, which go to `assets/tiles/cave_entrances/` where `wor
 | 21 | mw_eclipse_brazier | light through the camp |
 | 22 | mw_risen_pyre | where the camp burns the Risen |
 | 23-24 | mw_sunreach_portal_unlit, mw_sunreach_portal_lit | Velanthe's portal to Bloodhoof, unlit and then lit (when it lights is still to be decided) |
+
+---------------------------------------------------------------------
+# Sheet MW2: the five allies and the gate sergeant (6 people)
+
+For `tools/build_mulgore_people.py` (1 Dec 2026). Five of these people die taking Bloodhoof (docs/mulgore_brief.md),
+so each gets art of his own. Front-only, like the leaders (`assets/npcs/leaders/<npc_id>/down.png`); six to a sheet so
+each figure gets a big cell. **Nothing on the art says how any of them ends.**
+
+| Sheet | What | Image | Grid (cell) | Key |
+|---|---|---|---|---|
+| MW2 | the five allies and the gate sergeant | 1536x1024 | 3 x 2 (512 x 512) | magenta |
+
+**References to attach:** `assets/npcs/leaders/taurajo_elder/down.png`, `assets/npcs/leaders/dw_halyna/down.png` and
+`assets/npcs/leaders/au_first_speaker/down.png` (the style and scale, the Liquidators, the Aetherians).
+
+```
+Generate ONE sprite sheet image, 1536x1024, a grid of 3 columns x 2 rows = 6 separate full-body character sprites (each cell 512x512). Flat pure #FF00FF magenta background everywhere. Each character stands fully inside its own cell with a wide margin and does NOT touch or overlap neighbours or the image edge. Every character is a single standing figure, FULL BODY head to feet, facing straight toward the viewer (front view, "facing down" on a top-down game map), a confident idle pose, slight 3/4 top-down camera angle. All 6 are drawn at the same scale as the attached references, so a tauren is taller than a human and every figure's feet sit at the same baseline in its cell. No ground shadow, no ground plane, no text, no letters, no labels, no grid lines. Match the attached references EXACTLY in style: crisp detailed pixel art with a clean dark outline, the same head size, rich colours, consistent lighting from the top-left. No magenta or pink anywhere in the characters. These are the named people of a war camp on the edge of a land under a long, unnatural eclipse: each is more detailed than ordinary townsfolk, with one clear signature detail, dressed for hard fighting, tired but steady.
+
+The 6, in order, row by row:
+Row 1:
+1. HAKAN DUSKHORN, a tauren brave-captain (tauren are huge horned bull-people with hooves): broad and scarred, dark brown hide, one horn chipped, red war paint across the eyes, a heavy hide-and-bone war harness, a great two-handed totem axe resting on his shoulder, feathers and beads braided into his mane.
+2. OTTAVIN SERRANE, an Aetherian engineer (Aetherians are tall and pale with faintly luminous skin, small lines of sky-blue crystal along the forearms and temples, softly glowing pale eyes): slim, sleeves rolled up, a leather work apron over a royal blue coat with bronze buttons, brass goggles pushed up on his forehead, a large bronze wrench in one hand and a coil of rope over his shoulder, a smudge of grease on his cheek, a quick friendly smile.
+3. BROTHER BERTRAND ASHFORD, a human chaplain of the Argent Dawn: middle-aged, close-cropped grey hair, a kind lined face, a white and pale silver tabard with a silver sunrise emblem over light mail, a worn prayer book on a chain at his belt, a small censer in one hand, ash on his sleeves.
+Row 2:
+4. DANNY WHITLOCK, a young human man from our world, from Oklahoma, a defector who once wore the Scarlet Crusade's red: mid-twenties, sandy hair, an open freckled face, plain grey and cream armour with the red scraped off it, a pale golden flame painted on his shield, a folded letter tucked into his belt, a hopeful grin.
+5. OLEKSANDR "SASHA" MOROZ, a human man from our world, Ukrainian, a crew chief of people who contain a dangerous rupture: forties, stubble, short dark hair going grey, a heavy olive canvas coat over protective layers, a cloth mask pulled down round his neck, a battered metal dial instrument hanging on a strap at his chest, a cheap wristwatch on his wrist he keeps glancing at.
+6. SERGEANT MATO IRONHIDE, a tauren gate sergeant: tall, grey-brown hide, a scarred muzzle, a battered iron helm with horns through it, a long war spear held upright, a round hide shield painted with a red hand, a horn on a cord at his chest.
+
+Keep every figure fully separated in its own cell. Before you finish, check that there are 6 different people, each standing alone in their own cell on flat magenta.
+```
+
+Slices (`assets/npcs/leaders/<id>/down.png`, `tools/asset_pipeline/slice_leader_sheet.py`): `et_hakan`, `et_ottavin`,
+`et_bertrand`, `et_danny`, `qg_sasha`, `et_gate_sergeant`.

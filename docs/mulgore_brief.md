@@ -4,7 +4,7 @@ Kyle, 30 Nov 2026: "So i think we should build mulgore... we need to very very c
 assume, we will talk....especially with this". **Everything below is a decision Kyle made in that conversation**, in
 his words where he gave them. Proposals not yet agreed are under Open, at the bottom.
 
-**Built so far:** Eclipsed Taurajo (30 Nov 2026: `tools/handbuilt_eclipsed_taurajo.py`, art sheet MW1 in
+**Built so far:** the Quillboar Ground (its map, art and 25 creatures), Eclipsed Taurajo (30 Nov 2026: `tools/handbuilt_eclipsed_taurajo.py`, art sheet MW1 in
 `docs/mulgore_warcamp_art_prompts.md`), Camp Taurajo's west gate into it, and the level 60 gate (`world/zone_gates.py`).
 
 ## The premise
@@ -33,6 +33,10 @@ his words where he gave them. Proposals not yet agreed are under Open, at the bo
      horrors, their own thing and not serving the demons.
    - **Old landmarks kept, warped:** **Brambleblade Ravine**, **Red Rocks** and **Palemane Rock**.
    - Act 1's fights out of the camp (Hakan's totem, Sasha's readings) are here.
+   - **Its creatures** (Kyle, 1 Dec 2026: "Warped and mutilated, likely about 24 unique creatures"): 25 in
+     `tools/build_mulgore_creatures.py`, each with its own kit and its own tune (no zone multiplier), fitted with
+     `tools/tune_mulgore.py` so an item level 66 party loses someone in about a third of its pulls and wins rares
+     about 85% of the time. Chieftain Hesk Thornmaw, the ravine's boss, waits for his quest fight.
 4. **Narache and the gorge** (one map). **Narache is a demon spawning ground.** The gorge separates Narache from
    Bloodhoof; **the chasm is where the worlds ripped into each other**, and it cuts the direct road from the camp to
    Bloodhoof, so the way is south through the quillboar and Narache.
@@ -128,7 +132,6 @@ player or a recruit.**
 
 ## Open (to talk through with Kyle)
 - The beat-by-beat for each act past Act 1, and Narache's and the north's landmarks.
-- **The quillboar ground's creature roster** (hand crafted, item level 66).
 - Bloodhoof's 3 or 4 stages in detail.
 - The leaders' plans (a first draft exists in the conversation) and the Act 2 allies' names.
 - The creature rosters for the other maps.

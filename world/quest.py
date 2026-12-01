@@ -45,6 +45,8 @@ class ObjectiveType(Enum):
                               # quest's turn_in_npc_id; counted from the bag like FETCH and consumed at turn-in
     CRAFT = "craft"          # make N of a profession recipe (target = recipe id; Blacksmithing recipe id or a
                               # Smelting output id); advanced by QuestManager.record_craft
+    FIGHT = "fight"          # win a scripted quest fight (target = fight id in data/quests/quest_fights.json, all
+                              # its waves back to back); advanced by QuestManager.record_fight_won, world/quest_fights
 
 
 class QuestObjective:
