@@ -32711,19 +32711,6 @@
       "sprite_scale": 2.0
     },
     {
-      "npc_id": "ct_eclipsed",
-      "name": "Trainer Elsu Stormhorn",
-      "zone": "eclipsed_taurajo",
-      "x": 38,
-      "y": 26,
-      "greeting": "Whatever you are, I'll teach you the next of it. The bluffs won't wait for anyone to finish learning, so let's use the time we've got.",
-      "gender": "male",
-      "race": "tauren",
-      "appearance_variant": 6,
-      "facing": "down",
-      "trains_class": "*"
-    },
-    {
       "npc_id": "pt_et_herbs",
       "name": "Herbalist Kanti Bloodroot",
       "zone": "eclipsed_taurajo",
@@ -32739,8 +32726,8 @@
       "npc_id": "pt_et_smith",
       "name": "Smith Hosa Anvilhoof",
       "zone": "eclipsed_taurajo",
-      "x": 11,
-      "y": 23,
+      "x": 18,
+      "y": 47,
       "greeting": "Mining and smithing. I rebuilt this forge from what we carried out of Taurajo, and it still rings true. Bring me ore and I'll show you what to make of it.",
       "gender": "male",
       "race": "tauren",
@@ -32759,6 +32746,66 @@
       "appearance_variant": 0,
       "is_mailbox": true,
       "prop": "assets/tiles/market/props/mailbox_tauren.png"
+    },
+    {
+      "npc_id": "pt_et_wood",
+      "name": "Woodwright Takoda Ashbark",
+      "zone": "eclipsed_taurajo",
+      "x": 21,
+      "y": 46,
+      "greeting": "Woodcutting and woodworking. Every stake in that wall came through my hands, and the trees out there bleed when you cut them now. I'll teach you to cut them anyway.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 3,
+      "facing": "down"
+    },
+    {
+      "npc_id": "pt_et_hide",
+      "name": "Hidewright Ayasha Greymane",
+      "zone": "eclipsed_taurajo",
+      "x": 27,
+      "y": 47,
+      "greeting": "Skinning, leather and cloth. Half the camp is wearing something I stitched, and the other half will be soon. What comes off the plains needs cleaning twice before it's fit to wear.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 7,
+      "facing": "down"
+    },
+    {
+      "npc_id": "pt_et_engineer",
+      "name": "Grizzle Sparkwhistle",
+      "zone": "eclipsed_taurajo",
+      "x": 19,
+      "y": 50,
+      "greeting": "I teach engineering. The Aetherians build siege engines and I build everything they forget, like the bits that stop it shaking itself apart. Pull up a crate and I'll teach you.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 4,
+      "facing": "down"
+    },
+    {
+      "npc_id": "pt_et_enchant",
+      "name": "Enchanter Lirael Dawnmere",
+      "zone": "eclipsed_taurajo",
+      "x": 22,
+      "y": 50,
+      "greeting": "I teach enchanting. The Conclave lent me to the camp while the Grand Magister builds her door. Magic behaves strangely under the eclipse, which makes this the most interesting place I've worked.",
+      "gender": "female",
+      "race": "blood_elf",
+      "appearance_variant": 5,
+      "facing": "down"
+    },
+    {
+      "npc_id": "pt_et_cook",
+      "name": "Cook Bear-Eats-Twice",
+      "zone": "eclipsed_taurajo",
+      "x": 32,
+      "y": 33,
+      "greeting": "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and even then I'd taste it first. The stream west of here still has fish in it, mostly.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 9,
+      "facing": "down"
     }
   ]
 }
