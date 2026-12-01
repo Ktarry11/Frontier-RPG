@@ -474,6 +474,8 @@ ZONE_POPULATION_MIX = {
     "upper_boughs": [("troll", 90), ("human", 10)],
     "great_settlement": [("troll", 78), ("goblin", 8), ("human", 8), ("orc", 6)],
     "camp_mojache": [("tauren", 85), ("orc", 10), ("goblin", 5)],
+    # the war camp: Longtread's braves first, then everyone the war council brought (docs/mulgore_brief.md)
+    "eclipsed_taurajo": [("tauren", 55), ("orc", 15), ("forsaken", 10), ("human", 10), ("blood_elf", 5), ("night_elf", 5)],
     "feathermoon_stronghold": [("night_elf", 100)],
     "the_high_wilderness": [("tauren", 80), ("orc", 20)],
     "the_forgotten_coast": [("night_elf", 60), ("human", 40)],
