@@ -13027,6 +13027,3724 @@
       },
       "source": "drop",
       "count": 2
+    },
+    "path_le_leather_agi_int_hybrid_legs_8": {
+      "name": "Charmstrung Leggings",
+      "inputs": {
+        "leather_light": 3,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Charmstrung Leggings",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_legs_leather_06_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_light_agint_bracers"
+    },
+    "path_le_leather_agi_int_hybrid_head_17": {
+      "name": "Juju-Stitched Cap",
+      "inputs": {
+        "leather_medium": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Juju-Stitched Cap",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 40,
+          "required_level": 17,
+          "sell_price": 892,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_head_154"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_int_helm"
+    },
+    "path_le_leather_agi_int_hybrid_hands_17": {
+      "name": "Juju-Stitched Gloves",
+      "inputs": {
+        "leather_medium": 5,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Juju-Stitched Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 33,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_hands_desecrated_leatherglove"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_str_gloves"
+    },
+    "path_le_leather_agi_int_hybrid_feet_17": {
+      "name": "Juju-Stitched Boots",
+      "inputs": {
+        "leather_medium": 5,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Juju-Stitched Boots",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 33,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_feet_leather_07"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_leather_boots"
+    },
+    "path_le_leather_agi_int_hybrid_chest_26": {
+      "name": "Bonecharm Tunic",
+      "inputs": {
+        "leather_heavy": 5,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Bonecharm Tunic",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 70,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_chest_leather_22"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_heavy_leather_gloves"
+    },
+    "path_le_leather_agi_int_hybrid_feet_26": {
+      "name": "Bonecharm Boots",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Bonecharm Boots",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 48,
+          "required_level": 26,
+          "sell_price": 1636,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_feet_leather_9"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_heavy_leather_boots"
+    },
+    "path_le_leather_agi_int_hybrid_shoulder_26": {
+      "name": "Bonecharm Shoulderpads",
+      "inputs": {
+        "leather_medium": 6,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Bonecharm Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 26,
+          "sell_price": 2013,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_29"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_leather_shoulders"
+    },
+    "path_le_leather_agi_int_hybrid_chest_36": {
+      "name": "Felbrand Tunic",
+      "inputs": {
+        "leather_thick": 12,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Felbrand Tunic",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_chest_leather_21"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_razorfang_leather_vest"
+    },
+    "path_le_leather_agi_int_hybrid_legs_36": {
+      "name": "Felbrand Leggings",
+      "inputs": {
+        "leather_thick": 9,
+        "leather_cragscale": 3,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Felbrand Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_legs_leather_07_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_thick_leather_pants"
+    },
+    "path_le_leather_agi_int_hybrid_head_36": {
+      "name": "Felbrand Cap",
+      "inputs": {
+        "leather_thick": 12,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Felbrand Cap",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 105,
+          "required_level": 36,
+          "sell_price": 5734,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_head_137"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_chest_36"
+    },
+    "path_le_leather_agi_int_hybrid_hands_36": {
+      "name": "Felbrand Gloves",
+      "inputs": {
+        "leather_thick": 12,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Felbrand Gloves",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 86,
+          "required_level": 36,
+          "sell_price": 4659,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_hands_92_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_chest_36"
+    },
+    "path_le_leather_agi_int_hybrid_feet_36": {
+      "name": "Felbrand Boots",
+      "inputs": {
+        "leather_thick": 12,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Felbrand Boots",
+          "slot": "feet",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 86,
+          "required_level": 36,
+          "sell_price": 4659,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_feet_leather_22_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_chest_36"
+    },
+    "path_le_leather_agi_int_hybrid_legs_46": {
+      "name": "Hexwarden's Leggings",
+      "inputs": {
+        "leather_rugged": 14,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Hexwarden's Leggings",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 157,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_legs_leather_03_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_rugged_agint_vest"
+    },
+    "path_le_leather_agi_int_hybrid_head_46": {
+      "name": "Hexwarden's Cap",
+      "inputs": {
+        "leather_rugged": 14,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Hexwarden's Cap",
+          "slot": "head",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 133,
+          "required_level": 46,
+          "sell_price": 9365,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_head_116green"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_46"
+    },
+    "path_le_leather_agi_int_hybrid_hands_46": {
+      "name": "Hexwarden's Gloves",
+      "inputs": {
+        "leather_fiendish": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "fiendish",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Hexwarden's Gloves",
+          "slot": "hands",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 109,
+          "required_level": 46,
+          "sell_price": 7609,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_gauntlets_17"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_fiendish_gloves"
+    },
+    "m60_path_le_leather_agi_int_hybrid_hands_60": {
+      "name": "Soulbrand Gloves",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "hunter",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_grips"
+    },
+    "m60_path_le_leather_agi_int_hybrid_feet_60": {
+      "name": "Soulbrand Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "hunter",
+        "flavor": "The brands still smoulder where the leather meets the skin.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Boots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 27408,
+          "flavor_text": "The brands still smoulder where the leather meets the skin.",
+          "identity": "hunter",
+          "icon_id": "t0_mage_feet"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_boots"
+    },
+    "m60_path_le_leather_agi_int_hybrid_shoulder_60": {
+      "name": "Soulbrand Shoulderpads",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "wildheart",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 183,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_shoulder_24"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_leather_agi_int_hybrid_waist_60": {
+      "name": "Soulbrand Belt",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "hunter",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Belt",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_29"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_belt"
+    },
+    "m60_path_le_leather_agi_int_hybrid_wrist_60": {
+      "name": "Soulbrand Bracers",
+      "inputs": {
+        "leather_manticore": 4,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "leather",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "wildheart",
+        "flavor": "Every charm on it was paid for, one way or another.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Bracers",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 18,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 21083,
+          "flavor_text": "Every charm on it was paid for, one way or another.",
+          "identity": "wildheart",
+          "icon_id": "t0_mage_wrist__cryotherapist"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_bracers"
+    },
+    "path_le_leather_int_caster_chest_8": {
+      "name": "Thornleaf Tunic",
+      "inputs": {
+        "leather_light": 5,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Thornleaf Tunic",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_chest_leather_37"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_light_leather_belt"
+    },
+    "path_le_leather_int_caster_legs_8": {
+      "name": "Thornleaf Leggings",
+      "inputs": {
+        "leather_light": 3,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Thornleaf Leggings",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 25,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_legs_desecrated_leatherpants"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_8"
+    },
+    "path_le_leather_int_caster_head_8": {
+      "name": "Thornleaf Cap",
+      "inputs": {
+        "leather_light": 5,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Thornleaf Cap",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 21,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_head_138"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_int_caster_chest_8"
+    },
+    "path_le_leather_int_caster_feet_8": {
+      "name": "Thornleaf Boots",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Thornleaf Boots",
+          "slot": "feet",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 17,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_feet_leather_02"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_light_int_boots"
+    },
+    "path_le_leather_int_caster_chest_17": {
+      "name": "Wildmoon Tunic",
+      "inputs": {
+        "leather_medium": 5,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "nature",
+        "flavor": "",
+        "item": {
+          "name": "Wildmoon Tunic",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "nature_spell_power": 13
+          },
+          "armor_value": 47,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_wow_chest_leather_01_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_leather_boots"
+    },
+    "path_le_leather_int_caster_legs_26": {
+      "name": "Starhide Leggings",
+      "inputs": {
+        "leather_medium": 8,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Starhide Leggings",
+          "slot": "legs",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 70,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_legs_leather_12"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_medium_int_leggings"
+    },
+    "path_le_leather_int_caster_head_26": {
+      "name": "Starhide Cap",
+      "inputs": {
+        "leather_medium": 8,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "medium",
+        "identity": "nature",
+        "flavor": "",
+        "item": {
+          "name": "Starhide Cap",
+          "slot": "head",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "nature_spell_power": 15
+          },
+          "armor_value": 59,
+          "required_level": 26,
+          "sell_price": 2013,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_wow_head_136"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_int_caster_legs_26"
+    },
+    "path_le_leather_int_caster_legs_36": {
+      "name": "Dreamhide Leggings",
+      "inputs": {
+        "leather_thick": 9,
+        "leather_cragscale": 3,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Dreamhide Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_legs_leather_02_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_36"
+    },
+    "path_le_leather_int_caster_head_36": {
+      "name": "Dreamhide Cap",
+      "inputs": {
+        "leather_thick": 12,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "nature",
+        "flavor": "",
+        "item": {
+          "name": "Dreamhide Cap",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 27
+          },
+          "armor_value": 105,
+          "required_level": 36,
+          "sell_price": 5734,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_wow_head_161"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_head_36"
+    },
+    "path_le_leather_int_caster_chest_46": {
+      "name": "Stormfeather Tunic",
+      "inputs": {
+        "leather_rugged": 14,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Stormfeather Tunic",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 34
+          },
+          "armor_value": 157,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_chest_leather_15_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_rugged_int_vest"
+    },
+    "m60_path_le_leather_int_caster_chest_60": {
+      "name": "Evergrove Tunic",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "nature",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Tunic",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "nature_spell_power": 59
+          },
+          "armor_value": 216,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_wow_chest_leather_33"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_tunic"
+    },
+    "m60_path_le_leather_int_caster_legs_60": {
+      "name": "Evergrove Leggings",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Leggings",
+          "slot": "legs",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "spell_power": 49
+          },
+          "armor_value": 216,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_legs_leather_01"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_leggings"
+    },
+    "m60_path_le_leather_int_caster_head_60": {
+      "name": "Evergrove Cap",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "nature",
+        "flavor": "It smells of rain on old leaves, whatever the weather.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Cap",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 25
+          },
+          "secondary_stats": {
+            "nature_spell_power": 70
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "It smells of rain on old leaves, whatever the weather.",
+          "identity": "nature",
+          "icon_id": "t0_druid_head__cat"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_int_caster_chest_60"
+    },
+    "m60_path_le_leather_int_caster_hands_60": {
+      "name": "Evergrove Gloves",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_hands_90_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_leather_int_caster_feet_60": {
+      "name": "Evergrove Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "nature",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 41
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_wow_feet_leather_35"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_feet_60"
+    },
+    "m60_path_le_leather_int_caster_shoulder_60": {
+      "name": "Evergrove Shoulderpads",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "caster",
+        "flavor": "Stitched with thread spun from a moonlit thistle.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "Stitched with thread spun from a moonlit thistle.",
+          "identity": "caster",
+          "icon_id": "t0_druid_shoulder__cat"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_shoulder_60"
+    },
+    "m60_path_le_leather_int_caster_waist_60": {
+      "name": "Evergrove Belt",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "nature",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Belt",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 41
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "nature",
+          "icon_id": "gear_inv_belt_16"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_belt"
+    },
+    "m60_path_le_leather_int_caster_wrist_60": {
+      "name": "Evergrove Bracers",
+      "inputs": {
+        "leather_manticore": 4,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "leather",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Evergrove Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_wrist_82"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_wrist_60"
+    },
+    "path_le_mail_agi_int_hybrid_chest_8": {
+      "name": "Riveted Hauberk",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Riveted Hauberk",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 40,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_chest_chain_06"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_scaled_isle_boots"
+    },
+    "path_le_mail_agi_int_hybrid_chest_17": {
+      "name": "Fuse-Scaled Hauberk",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Fuse-Scaled Hauberk",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_chest_chain_05"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_verdant_scale_gloves"
+    },
+    "path_le_mail_agi_int_hybrid_legs_17": {
+      "name": "Fuse-Scaled Leggings",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Fuse-Scaled Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_legs_mail_35"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_int_hybrid_chest_17"
+    },
+    "path_le_mail_agi_int_hybrid_legs_46": {
+      "name": "Toxinward Leggings",
+      "inputs": {
+        "leather_rugged": 12,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "wildheart",
+        "flavor": "",
+        "item": {
+          "name": "Toxinward Leggings",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 252,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_legs_mail_16"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_rot_scale_mail_vest"
+    },
+    "path_le_mail_agi_int_hybrid_hands_46": {
+      "name": "Toxinward Gloves",
+      "inputs": {
+        "leather_rugged": 12,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "hunter",
+        "flavor": "",
+        "item": {
+          "name": "Toxinward Gloves",
+          "slot": "hands",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 174,
+          "required_level": 46,
+          "sell_price": 7609,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_int_hybrid_legs_46"
+    },
+    "m60_path_le_mail_agi_int_hybrid_hands_60": {
+      "name": "Detonator's Gloves",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "wildheart",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 239,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_hands_85_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_gauntlets"
+    },
+    "m60_path_le_mail_agi_int_hybrid_feet_60": {
+      "name": "Detonator's Greaves",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "wildheart",
+        "flavor": "Every plate's oiled against acid, and it needs to be.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Greaves",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 18,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 319,
+          "required_level": 60,
+          "sell_price": 27408,
+          "flavor_text": "Every plate's oiled against acid, and it needs to be.",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_feet_mail_07_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_mail_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_mail_agi_int_hybrid_shoulder_60": {
+      "name": "Detonator's Spaulders",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "hunter",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Spaulders",
+          "slot": "shoulder",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 293,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_mail_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_mail_agi_int_hybrid_waist_60": {
+      "name": "Detonator's Belt",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "wildheart",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Belt",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 239,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_belt_35"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_mail_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_mail_agi_int_hybrid_wrist_60": {
+      "name": "Detonator's Bracers",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "mail",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "hunter",
+        "flavor": "Blast-proof, mostly. The scorch marks are from testing.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Bracers",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 319,
+          "required_level": 60,
+          "sell_price": 21083,
+          "flavor_text": "Blast-proof, mostly. The scorch marks are from testing.",
+          "identity": "hunter",
+          "icon_id": "t0_reaper_wrist"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_mail_agi_int_hybrid_hands_60"
+    },
+    "path_le_leather_str_physical_chest_26": {
+      "name": "Gutpunch Tunic",
+      "inputs": {
+        "leather_heavy": 5,
+        "thread_fine": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "bruiser",
+        "flavor": "",
+        "item": {
+          "name": "Gutpunch Tunic",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 70,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_wow_chest_leather_10"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_chest_26"
+    },
+    "path_le_leather_str_physical_legs_36": {
+      "name": "Maulhide Leggings",
+      "inputs": {
+        "leather_thick": 9,
+        "leather_cragscale": 3,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Maulhide Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_legs_leather_13_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_36"
+    },
+    "path_le_leather_str_physical_legs_46": {
+      "name": "Warbrand Leggings",
+      "inputs": {
+        "leather_rugged": 14,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "bruiser",
+        "flavor": "",
+        "item": {
+          "name": "Warbrand Leggings",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 157,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_wow_legs_leather_14"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_46"
+    },
+    "path_le_leather_str_physical_head_46": {
+      "name": "Warbrand Cap",
+      "inputs": {
+        "leather_rugged": 14,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Warbrand Cap",
+          "slot": "head",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 133,
+          "required_level": 46,
+          "sell_price": 9365,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_head_116_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_head_46"
+    },
+    "path_le_leather_str_physical_hands_46": {
+      "name": "Warbrand Gloves",
+      "inputs": {
+        "leather_fiendish": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "fiendish",
+        "identity": "bruiser",
+        "flavor": "",
+        "item": {
+          "name": "Warbrand Gloves",
+          "slot": "hands",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 109,
+          "required_level": 46,
+          "sell_price": 7609,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_hands_46"
+    },
+    "m60_path_le_leather_str_physical_head_60": {
+      "name": "Bloodhorn Cap",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "strength",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Cap",
+          "slot": "head",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 183,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_head_78a"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_int_caster_head_60"
+    },
+    "m60_path_le_leather_str_physical_hands_60": {
+      "name": "Bloodhorn Gloves",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "bruiser",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_wow_hands_desecrated_leatherglove"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_hands_60"
+    },
+    "m60_path_le_leather_str_physical_feet_60": {
+      "name": "Bloodhorn Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "strength",
+        "flavor": "The horn on the shoulder is real. Ask where it came from, if you dare.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Boots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 27408,
+          "flavor_text": "The horn on the shoulder is real. Ask where it came from, if you dare.",
+          "identity": "strength",
+          "icon_id": "gear_wow_feet_desecrated_leatherboots"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_feet_60"
+    },
+    "m60_path_le_leather_str_physical_shoulder_60": {
+      "name": "Bloodhorn Shoulderpads",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "bruiser",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 183,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_inv_shoulder_23"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_shoulder_60"
+    },
+    "m60_path_le_leather_str_physical_waist_60": {
+      "name": "Bloodhorn Belt",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "strength",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Belt",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_08"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_belt"
+    },
+    "m60_path_le_leather_str_physical_wrist_60": {
+      "name": "Bloodhorn Bracers",
+      "inputs": {
+        "leather_manticore": 4,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "leather",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "bruiser",
+        "flavor": "Cut big, for someone who doesn't plan to dodge.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Bracers",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 21083,
+          "flavor_text": "Cut big, for someone who doesn't plan to dodge.",
+          "identity": "bruiser",
+          "icon_id": "t0_sun_cleric_wrist__tank"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_wrist_60"
+    },
+    "path_le_mail_agi_physical_chest_8": {
+      "name": "Trapper's Hauberk",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "item": {
+          "name": "Trapper's Hauberk",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 40,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_wow_chest_mail_12"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_int_hybrid_chest_8"
+    },
+    "path_le_mail_agi_physical_legs_8": {
+      "name": "Trapper's Leggings",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "hunter_precise",
+        "flavor": "",
+        "item": {
+          "name": "Trapper's Leggings",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 40,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "hunter_precise",
+          "icon_id": "gear_wow_legs_mail_06_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_physical_chest_8"
+    },
+    "path_le_mail_agi_physical_head_8": {
+      "name": "Trapper's Coif",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "item": {
+          "name": "Trapper's Coif",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 33,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_wow_head_87"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_physical_chest_8"
+    },
+    "path_le_mail_agi_physical_hands_8": {
+      "name": "Trapper's Gloves",
+      "inputs": {
+        "leather_light": 4,
+        "thread_coarse": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "light",
+        "identity": "hunter_precise",
+        "flavor": "",
+        "item": {
+          "name": "Trapper's Gloves",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_physical_chest_8"
+    },
+    "path_le_mail_agi_physical_legs_17": {
+      "name": "Tracker's Leggings",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "item": {
+          "name": "Tracker's Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_wow_legs_mail_10"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_int_hybrid_legs_17"
+    },
+    "path_le_mail_agi_physical_hands_17": {
+      "name": "Tracker's Gloves",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "hunter_precise",
+        "flavor": "",
+        "item": {
+          "name": "Tracker's Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_physical_legs_17"
+    },
+    "path_le_mail_agi_physical_feet_17": {
+      "name": "Tracker's Greaves",
+      "inputs": {
+        "leather_heavy": 6,
+        "thread_coarse": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "heavy",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "item": {
+          "name": "Tracker's Greaves",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 2
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 52,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_wow_feet_chain_12_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_mail_agi_physical_legs_17"
+    },
+    "path_le_mail_agi_physical_legs_36": {
+      "name": "Huntsman's Leggings",
+      "inputs": {
+        "leather_dredged": 7,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "dredged",
+        "identity": "hunter_precise",
+        "flavor": "",
+        "item": {
+          "name": "Huntsman's Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "armor_value": 199,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "hunter_precise",
+          "icon_id": "gear_wow_legs_desecrated_mailpants"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "p300_le_dredged_legs"
+    },
+    "path_le_mail_agi_physical_chest_46": {
+      "name": "Wildstalker Hauberk",
+      "inputs": {
+        "leather_rugged": 12,
+        "thread_silken": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "item": {
+          "name": "Wildstalker Hauberk",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 252,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_wow_chest_mail_27"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "lw_rugged_int_mail_vest"
+    },
+    "m60_path_le_mail_agi_physical_legs_60": {
+      "name": "Apex Stalker's Leggings",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "hunter_precise",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Apex Stalker's Leggings",
+          "slot": "legs",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15
+          },
+          "secondary_stats": {
+            "attack_power": 40,
+            "hit_rating": 15
+          },
+          "armor_value": 346,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "",
+          "identity": "hunter_precise",
+          "icon_id": "gear_wow_legs_mail_12_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_legguards"
+    },
+    "path_le_leather_spi_healer_legs_36": {
+      "name": "Bloomhide Leggings",
+      "inputs": {
+        "leather_thick": 9,
+        "leather_cragscale": 3,
+        "thread_fine": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "leather",
+        "stat_template": "spi_healer",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "thick",
+        "identity": "spirit_healer",
+        "flavor": "",
+        "item": {
+          "name": "Bloomhide Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "spirit_healer",
+          "icon_id": "gear_wow_legs_leather_06_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_le_leather_agi_int_hybrid_legs_36"
+    },
+    "m60_path_le_leather_spi_healer_head_60": {
+      "name": "Lifebinder's Cap",
+      "inputs": {
+        "leather_manticore": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "leather",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Lifebinder's Cap",
+          "slot": "head",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 46
+          },
+          "armor_value": 183,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "healer",
+          "icon_id": "gear_wow_head_121"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_int_caster_head_60"
+    },
+    "m60_path_le_leather_spi_healer_feet_60": {
+      "name": "Lifebinder's Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "leather",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "spirit_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Lifebinder's Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "spirit_healer",
+          "icon_id": "gear_wow_feet_leather_28"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_feet_60"
+    },
+    "m60_path_le_leather_spi_healer_waist_60": {
+      "name": "Lifebinder's Belt",
+      "inputs": {
+        "leather_manticore": 5,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "leather",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "manticore",
+        "identity": "healer",
+        "flavor": "Soft as moss, and somehow it never tears.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Lifebinder's Belt",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 53
+          },
+          "armor_value": 199,
+          "required_level": 60,
+          "sell_price": 23192,
+          "flavor_text": "Soft as moss, and somehow it never tears.",
+          "identity": "healer",
+          "icon_id": "gear_wow_waist_91_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_manticore_belt"
+    },
+    "m60_path_le_leather_spi_healer_wrist_60": {
+      "name": "Lifebinder's Bracers",
+      "inputs": {
+        "leather_manticore": 4,
+        "thread_silken": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "leather",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "spirit_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Lifebinder's Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "spirit_healer",
+          "icon_id": "gear_wow_wrist_desecrated_leatherbracer"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_le_leather_agi_int_hybrid_wrist_60"
     }
   }
 }

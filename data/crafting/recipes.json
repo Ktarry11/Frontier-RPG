@@ -14277,6 +14277,261 @@
           },
           "source": "drop",
           "count": 2
+        },
+        "m60_path_ta_leather_agi_int_hybrid_back_60": {
+          "name": "Soulbrand Cloak",
+          "inputs": {
+            "bolt_dreamsilk": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "armor_type": "cloth",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "hunter",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Soulbrand Cloak",
+              "slot": "back",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 10,
+                "intellect": 8
+              },
+              "secondary_stats": {
+                "attack_power": 28
+              },
+              "armor_value": 66,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "",
+              "identity": "hunter",
+              "icon_id": "gear_wow_back_cape_11"
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_dreamsilk_cloak"
+        },
+        "m60_path_ta_leather_str_physical_back_60": {
+          "name": "Bloodhorn Cloak",
+          "inputs": {
+            "bolt_dreamsilk": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "armor_type": "cloth",
+            "stat_template": "str_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "strength",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Bloodhorn Cloak",
+              "slot": "back",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 11,
+                "stamina": 6
+              },
+              "secondary_stats": {
+                "attack_power": 28
+              },
+              "armor_value": 66,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "",
+              "identity": "strength",
+              "icon_id": "gear_wow_back_cape_naxxramas_01"
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_path_ta_leather_agi_int_hybrid_back_60"
+        },
+        "m60_path_ta_mail_agi_physical_back_60": {
+          "name": "Apex Stalker's Cloak",
+          "inputs": {
+            "bolt_dreamsilk": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "armor_type": "cloth",
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "hunter_precise",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Apex Stalker's Cloak",
+              "slot": "back",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 9
+              },
+              "secondary_stats": {
+                "attack_power": 24,
+                "hit_rating": 9
+              },
+              "armor_value": 66,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "",
+              "identity": "hunter_precise",
+              "icon_id": "gear_wow_back_cape_10"
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_path_ta_leather_agi_int_hybrid_back_60"
+        },
+        "path_ta_cloth_spi_healer_head_8": {
+          "name": "Novice's Mending Hood",
+          "inputs": {
+            "bolt_linen": 3,
+            "thread_coarse": 1
+          },
+          "skill_required": 35,
+          "skill_range": [
+            35,
+            45,
+            55,
+            65
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 10,
+            "rarity": "uncommon",
+            "material_tier": "linen",
+            "identity": "healer",
+            "flavor": "",
+            "item": {
+              "name": "Novice's Mending Hood",
+              "slot": "head",
+              "item_level": 10,
+              "rarity": "uncommon",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 4
+              },
+              "secondary_stats": {},
+              "armor_value": 10,
+              "required_level": 8,
+              "sell_price": 232,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_wow_head_133_1"
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "tail_linen_hood"
+        },
+        "m60_path_ta_cloth_spi_healer_waist_60": {
+          "name": "Grace-Spun Sash",
+          "inputs": {
+            "bolt_dreamsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "high_healer",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Grace-Spun Sash",
+              "slot": "waist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 9,
+                "spirit": 7
+              },
+              "secondary_stats": {
+                "healing_power": 38
+              },
+              "armor_value": 74,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_belt_15"
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_dreamsilk_sash"
         }
       }
     },
@@ -28577,6 +28832,76 @@
             "consumable_id": "wood_x29_arcane_charm_50"
           },
           "source": "drop"
+        },
+        "m60_path_wo_leather_agi_int_hybrid_trinket_60": {
+          "name": "Soulbrand Fetish",
+          "inputs": {
+            "plank_voidwood": 7,
+            "fiber_warded": 1,
+            "stick_ironbound": 1,
+            "resin": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "heroic",
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "armor_type": null,
+            "stat_template": "agi_int_hybrid",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "voidwood",
+            "identity": "wildheart",
+            "flavor": "Every charm on it was paid for, one way or another.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Soulbrand Fetish",
+              "slot": "trinket",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 17,
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "attack_power": 34
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29517,
+              "flavor_text": "Every charm on it was paid for, one way or another.",
+              "identity": "wildheart",
+              "icon_id": "gear_epic_trinket_1",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "path_trinket_ap",
+                  "name": "Quickened",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 55
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical hits have a chance to grant 55 attack power for 3 turns."
+              }
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_voidwood_libram"
         }
       }
     },
@@ -36488,6 +36813,74 @@
             "consumable_id": "engi_x29_barrier_60"
           },
           "source": "drop"
+        },
+        "m60_path_en_mail_agi_physical_trinket_60": {
+          "name": "Apex Stalker's Lure",
+          "inputs": {
+            "bar_frostforged_silver": 6,
+            "part_gear_assembly": 1
+          },
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "heroic",
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "frostforged_silver",
+            "identity": "hunter_crit",
+            "flavor": "Quiet at the shoulder, so the bowstring never catches.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Apex Stalker's Lure",
+              "slot": "trinket",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 12
+              },
+              "secondary_stats": {
+                "attack_power": 33,
+                "crit_chance_physical": 12
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29517,
+              "flavor_text": "Quiet at the shoulder, so the bowstring never catches.",
+              "identity": "hunter_crit",
+              "icon_id": "gear_epic_trinket_3",
+              "proc": {
+                "trigger": "on_crit",
+                "chance": 15,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "path_trinket_ap",
+                  "name": "Quickened",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "attack_power": 55
+                  },
+                  "on_target": false
+                },
+                "describe": "Your critical hits have a chance to grant 55 attack power for 3 turns."
+              }
+            }
+          },
+          "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+          "_materials_from": "m60_frostforged_crossbow"
         }
       }
     },

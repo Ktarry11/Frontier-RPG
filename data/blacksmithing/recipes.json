@@ -13464,6 +13464,4446 @@
         "consumable_id": "blac_x29_brace_55"
       },
       "source": "trainer"
+    },
+    "path_bl_leather_agi_int_hybrid_weapon_17": {
+      "name": "Juju-Stitched Cudgel",
+      "inputs": {
+        "bar_copper": 8,
+        "flux_weak": 1,
+        "whetstone": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "hunter",
+        "flavor": "",
+        "weapon_type": "mace_1h",
+        "item": {
+          "name": "Juju-Stitched Cudgel",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1059,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 2.6,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_stonemace"
+    },
+    "path_bl_leather_agi_int_hybrid_weapon_36": {
+      "name": "Felbrand Knuckles",
+      "inputs": {
+        "bar_bronze": 10,
+        "flux_medium": 1,
+        "whetstone": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "wildheart",
+        "flavor": "",
+        "weapon_type": "fist_weapon",
+        "item": {
+          "name": "Felbrand Knuckles",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "fist_weapon",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 6809,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_weapon_shortblade_27",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 94,
+          "attack_speed": 1.8,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_mace"
+    },
+    "m60_path_bl_leather_agi_int_hybrid_weapon_60": {
+      "name": "Soulbrand Knuckles",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "wildheart",
+        "flavor": "",
+        "weapon_type": "fist_weapon",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Knuckles",
+          "slot": "main_hand",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "fist_weapon",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21706,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 114,
+          "weapon_damage_max": 154,
+          "attack_speed": 1.8,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_longsword"
+    },
+    "path_bl_plate_str_int_hybrid_chest_8": {
+      "name": "Squire's Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Breastplate",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_inv_chest_plate12"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_tin_hands"
+    },
+    "path_bl_plate_str_int_hybrid_legs_8": {
+      "name": "Squire's Legplates",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Legplates",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_legs_plate_18_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_int_hybrid_head_8": {
+      "name": "Squire's Helm",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Helm",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_head_97_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_int_hybrid_hands_8": {
+      "name": "Squire's Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Gauntlets",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_hands_104_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_int_hybrid_feet_8": {
+      "name": "Squire's Sabatons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Sabatons",
+          "slot": "feet",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_int_hybrid_shoulder_8": {
+      "name": "Squire's Pauldrons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Squire's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 2
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_int_hybrid_chest_17": {
+      "name": "Vowkeeper Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Breastplate",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_chest_plate_22_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_tin_feet"
+    },
+    "path_bl_plate_str_int_hybrid_legs_17": {
+      "name": "Vowkeeper Legplates",
+      "inputs": {
+        "bar_tin": 7,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Legplates",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_legs_plate_02_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_tin_legs"
+    },
+    "path_bl_plate_str_int_hybrid_head_17": {
+      "name": "Vowkeeper Helm",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Helm",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 96,
+          "required_level": 17,
+          "sell_price": 892,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_head_146"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_17"
+    },
+    "path_bl_plate_str_int_hybrid_hands_17": {
+      "name": "Vowkeeper Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Gauntlets",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 79,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_17"
+    },
+    "path_bl_plate_str_int_hybrid_feet_17": {
+      "name": "Vowkeeper Sabatons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Sabatons",
+          "slot": "feet",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "armor_value": 79,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_feet_desecrated_plateboots"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_tin_feet"
+    },
+    "path_bl_plate_str_int_hybrid_shoulder_17": {
+      "name": "Vowkeeper Pauldrons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Vowkeeper Pauldrons",
+          "slot": "shoulder",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 96,
+          "required_level": 17,
+          "sell_price": 892,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_shoulder_87_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_17"
+    },
+    "path_bl_plate_str_int_hybrid_hands_36": {
+      "name": "Oathbound Gauntlets",
+      "inputs": {
+        "bar_bronze": 10,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Oathbound Gauntlets",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 207,
+          "required_level": 36,
+          "sell_price": 4659,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_plate_gloves"
+    },
+    "path_bl_plate_str_int_hybrid_feet_36": {
+      "name": "Oathbound Sabatons",
+      "inputs": {
+        "bar_bronze": 10,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Oathbound Sabatons",
+          "slot": "feet",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 207,
+          "required_level": 36,
+          "sell_price": 4659,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_36"
+    },
+    "path_bl_plate_str_int_hybrid_chest_46": {
+      "name": "Lightforged Breastplate",
+      "inputs": {
+        "bar_mithril": 10,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "crusader",
+        "flavor": "",
+        "item": {
+          "name": "Lightforged Breastplate",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 378,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_chest_plate14"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_mithril_breastplate"
+    },
+    "path_bl_plate_str_int_hybrid_feet_46": {
+      "name": "Lightforged Sabatons",
+      "inputs": {
+        "bar_bloodiron": 4,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "bloodiron",
+        "identity": "earthen",
+        "flavor": "",
+        "item": {
+          "name": "Lightforged Sabatons",
+          "slot": "feet",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 261,
+          "required_level": 46,
+          "sell_price": 7609,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_feet_plate_26_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_bloodiron_feet"
+    },
+    "m60_path_bl_plate_str_int_hybrid_hands_60": {
+      "name": "Dawnsworn Gauntlets",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "crusader",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Gauntlets",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_hands_90_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_gauntlets"
+    },
+    "m60_path_bl_plate_str_int_hybrid_feet_60": {
+      "name": "Dawnsworn Sabatons",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "earthen",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Sabatons",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_wow_feet_plate_01"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_sabatons"
+    },
+    "m60_path_bl_plate_str_int_hybrid_shoulder_60": {
+      "name": "Dawnsworn Pauldrons",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "crusader",
+        "flavor": "Forged to be prayed in and bled in, often on the same day.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Pauldrons",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 20,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "attack_power": 50
+          },
+          "armor_value": 586,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "Forged to be prayed in and bled in, often on the same day.",
+          "identity": "crusader",
+          "icon_id": "t0_stormbringer_shoulder"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_hands_60"
+    },
+    "m60_path_bl_plate_str_int_hybrid_waist_60": {
+      "name": "Dawnsworn Girdle",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "earthen",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Girdle",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_inv_belt_03"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_girdle"
+    },
+    "m60_path_bl_plate_str_int_hybrid_wrist_60": {
+      "name": "Dawnsworn Vambraces",
+      "inputs": {
+        "bar_frostforged_silver": 4,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "plate",
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "crusader",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Vambraces",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_wow_wrist_80_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_bracers"
+    },
+    "path_bl_plate_int_caster_chest_8": {
+      "name": "Moonlit Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Moonlit Breastplate",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_chest_plate19"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_int_caster_legs_8": {
+      "name": "Moonlit Legplates",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Moonlit Legplates",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_legs_plate_10_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_legs_8"
+    },
+    "path_bl_plate_int_caster_head_8": {
+      "name": "Moonlit Helm",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Moonlit Helm",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_head_135"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_head_8"
+    },
+    "path_bl_plate_int_caster_hands_8": {
+      "name": "Moonlit Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Moonlit Gauntlets",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_hands_85_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_8"
+    },
+    "path_bl_plate_int_caster_feet_8": {
+      "name": "Moonlit Sabatons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Moonlit Sabatons",
+          "slot": "feet",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_feet_plate_04"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_feet_8"
+    },
+    "path_bl_plate_int_caster_chest_17": {
+      "name": "Starward Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "battlemage",
+        "flavor": "",
+        "item": {
+          "name": "Starward Breastplate",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "spell_power": 6,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "battlemage",
+          "icon_id": "gear_wow_chest_plate09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_17"
+    },
+    "path_bl_plate_int_caster_legs_17": {
+      "name": "Starward Legplates",
+      "inputs": {
+        "bar_tin": 7,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Starward Legplates",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_legs_plate_05_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_legs_17"
+    },
+    "path_bl_plate_int_caster_chest_26": {
+      "name": "Lunar-Etched Breastplate",
+      "inputs": {
+        "bar_bronze": 14,
+        "bar_copper": 4,
+        "flux_medium": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "bronze",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Lunar-Etched Breastplate",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 13,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 168,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_chest_plate11"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_bronze_crusader_plate"
+    },
+    "path_bl_plate_int_caster_legs_26": {
+      "name": "Lunar-Etched Legplates",
+      "inputs": {
+        "bar_bronze": 14,
+        "bar_copper": 4,
+        "flux_medium": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "bronze",
+        "identity": "battlemage",
+        "flavor": "",
+        "item": {
+          "name": "Lunar-Etched Legplates",
+          "slot": "legs",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 11,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 168,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "battlemage",
+          "icon_id": "gear_wow_legs_plate_14"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_int_caster_chest_26"
+    },
+    "path_bl_plate_int_caster_head_26": {
+      "name": "Lunar-Etched Helm",
+      "inputs": {
+        "bar_bronze": 12,
+        "flux_medium": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "bronze",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Lunar-Etched Helm",
+          "slot": "head",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 142,
+          "required_level": 26,
+          "sell_price": 2013,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_head_106_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_bronze_crusader_helm"
+    },
+    "path_bl_plate_int_caster_chest_36": {
+      "name": "Nightfall Breastplate",
+      "inputs": {
+        "bar_bronze": 18,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Nightfall Breastplate",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 299,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_chest_plate11"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_boarplate_cuirass"
+    },
+    "path_bl_plate_int_caster_legs_36": {
+      "name": "Nightfall Legplates",
+      "inputs": {
+        "bar_bronze": 14,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "battlemage",
+        "flavor": "",
+        "item": {
+          "name": "Nightfall Legplates",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 299,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "battlemage",
+          "icon_id": "gear_inv_pants_08"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_plate_leggings"
+    },
+    "path_bl_plate_int_caster_head_36": {
+      "name": "Nightfall Helm",
+      "inputs": {
+        "bar_bronze": 12,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Nightfall Helm",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_value": 253,
+          "required_level": 36,
+          "sell_price": 5734,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_head_desecrated_platehelm"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_plate_helm"
+    },
+    "path_bl_plate_int_caster_chest_46": {
+      "name": "Starforged Breastplate",
+      "inputs": {
+        "bar_mithril": 10,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Starforged Breastplate",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 378,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_chest_plate09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_46"
+    },
+    "path_bl_plate_int_caster_legs_46": {
+      "name": "Starforged Legplates",
+      "inputs": {
+        "bar_mithril": 10,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "battlemage",
+        "flavor": "",
+        "item": {
+          "name": "Starforged Legplates",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "crit_chance_spell": 13
+          },
+          "armor_value": 378,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "battlemage",
+          "icon_id": "gear_inv_pants_11"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_int_caster_chest_46"
+    },
+    "m60_path_bl_plate_int_caster_chest_60": {
+      "name": "Astral Sentinel's Breastplate",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Breastplate",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "spell_power": 49
+          },
+          "armor_value": 519,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_chest_plate09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_breastplate"
+    },
+    "m60_path_bl_plate_int_caster_legs_60": {
+      "name": "Astral Sentinel's Legplates",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster_crit",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Legplates",
+          "slot": "legs",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 41,
+            "crit_chance_spell": 17
+          },
+          "armor_value": 519,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_legs_plate_23_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_legplates"
+    },
+    "m60_path_bl_plate_int_caster_head_60": {
+      "name": "Astral Sentinel's Helm",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "battlemage",
+        "flavor": "Heavy as any warplate, and it hums when the stars come out.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Helm",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "spell_power": 40,
+            "crit_chance_spell": 21
+          },
+          "armor_value": 586,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "Heavy as any warplate, and it hums when the stars come out.",
+          "identity": "battlemage",
+          "icon_id": "t0_reaper_head"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_int_caster_chest_60"
+    },
+    "m60_path_bl_plate_int_caster_hands_60": {
+      "name": "Astral Sentinel's Gauntlets",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Gauntlets",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_wow_hands_104_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_hands_60"
+    },
+    "m60_path_bl_plate_int_caster_feet_60": {
+      "name": "Astral Sentinel's Sabatons",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster_crit",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Sabatons",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_feet_desecrated_plateboots"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_feet_60"
+    },
+    "m60_path_bl_plate_int_caster_shoulder_60": {
+      "name": "Astral Sentinel's Pauldrons",
+      "inputs": {
+        "bar_frostforged_silver": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "battlemage",
+        "flavor": "Moonlight pools in the engraving and doesn't run out.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "spell_power": 40,
+            "crit_chance_spell": 21
+          },
+          "armor_value": 586,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "Moonlight pools in the engraving and doesn't run out.",
+          "identity": "battlemage",
+          "icon_id": "t0_reaper_shoulder"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_shoulder_60"
+    },
+    "m60_path_bl_plate_int_caster_waist_60": {
+      "name": "Astral Sentinel's Girdle",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Girdle",
+          "slot": "waist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_29"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_girdle"
+    },
+    "m60_path_bl_plate_int_caster_wrist_60": {
+      "name": "Astral Sentinel's Vambraces",
+      "inputs": {
+        "bar_frostforged_silver": 4,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "plate",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "caster_crit",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Astral Sentinel's Vambraces",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_wow_wrist_96"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_wrist_60"
+    },
+    "path_bl_mail_agi_int_hybrid_weapon_17": {
+      "name": "Fuse-Scaled Blade",
+      "inputs": {
+        "bar_copper": 8,
+        "flux_weak": 1,
+        "whetstone": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "wildheart",
+        "flavor": "",
+        "weapon_type": "sword_1h",
+        "item": {
+          "name": "Fuse-Scaled Blade",
+          "slot": "main_hand",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": 0,
+          "required_level": 17,
+          "sell_price": 1059,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_wow_dagger_shortblade_43",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 40,
+          "attack_speed": 2.4,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_leather_agi_int_hybrid_weapon_17"
+    },
+    "path_bl_mail_agi_int_hybrid_weapon_36": {
+      "name": "Blackpowder Shiv",
+      "inputs": {
+        "bar_bronze": 10,
+        "flux_medium": 1,
+        "whetstone": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "hunter",
+        "flavor": "",
+        "weapon_type": "dagger",
+        "item": {
+          "name": "Blackpowder Shiv",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 6809,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_dagger_shortblade_60",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 94,
+          "attack_speed": 1.7,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_leather_agi_int_hybrid_weapon_36"
+    },
+    "m60_path_bl_mail_agi_int_hybrid_weapon_60": {
+      "name": "Detonator's Shiv",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "hunter",
+        "flavor": "",
+        "weapon_type": "dagger",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Detonator's Shiv",
+          "slot": "main_hand",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 21706,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_wow_dagger_shortblade_95",
+          "weapon_damage_min": 114,
+          "weapon_damage_max": 154,
+          "attack_speed": 1.7,
+          "block_value": 0
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_leather_agi_int_hybrid_weapon_60"
+    },
+    "path_bl_mail_spi_healer_chest_8": {
+      "name": "Rivershell Hauberk",
+      "inputs": {
+        "bar_copper": 6,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Rivershell Hauberk",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 40,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_chest_chain_09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "blacksmith_copper_chain_belt"
+    },
+    "path_bl_mail_spi_healer_head_8": {
+      "name": "Rivershell Coif",
+      "inputs": {
+        "bar_copper": 6,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Rivershell Coif",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 33,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_head_89_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_copper_mystic_coif"
+    },
+    "path_bl_mail_spi_healer_hands_8": {
+      "name": "Rivershell Gloves",
+      "inputs": {
+        "bar_copper": 5,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Rivershell Gloves",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_copper_warden_gloves"
+    },
+    "path_bl_mail_spi_healer_feet_8": {
+      "name": "Rivershell Greaves",
+      "inputs": {
+        "bar_copper": 6,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Rivershell Greaves",
+          "slot": "feet",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 27,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_feet_mail_13_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_mail_spi_healer_chest_8"
+    },
+    "path_bl_mail_spi_healer_chest_17": {
+      "name": "Tidewoven Hauberk",
+      "inputs": {
+        "bar_copper": 12,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Tidewoven Hauberk",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_chest_mail_25"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_plains_scale_vest"
+    },
+    "path_bl_mail_spi_healer_legs_17": {
+      "name": "Tidewoven Leggings",
+      "inputs": {
+        "bar_copper": 10,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Tidewoven Leggings",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 76,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_legs_mail_35"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_copper_runic_leggings"
+    },
+    "path_bl_mail_spi_healer_hands_17": {
+      "name": "Tidewoven Gloves",
+      "inputs": {
+        "bar_copper": 12,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Tidewoven Gloves",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 52,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_mail_spi_healer_chest_17"
+    },
+    "path_bl_mail_spi_healer_chest_26": {
+      "name": "Coralscale Hauberk",
+      "inputs": {
+        "bar_living_copper": 4,
+        "flux_medium": 1
+      },
+      "skill_required": 125,
+      "skill_range": [
+        125,
+        135,
+        145,
+        155
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 28,
+        "rarity": "uncommon",
+        "material_tier": "living_copper",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Coralscale Hauberk",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 112,
+          "required_level": 26,
+          "sell_price": 2516,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_chest_mail_07"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_living_copper_feet"
+    },
+    "path_bl_mail_spi_healer_chest_36": {
+      "name": "Mendscale Hauberk",
+      "inputs": {
+        "bar_bronze": 14,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Mendscale Hauberk",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 199,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_chest_mail_28"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_runic_cuirass"
+    },
+    "path_bl_mail_spi_healer_chest_46": {
+      "name": "Wavecaller's Hauberk",
+      "inputs": {
+        "bar_deepearth": 8,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "deepearth",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Wavecaller's Hauberk",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 252,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_chest_mail_06_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_deepearth_chest"
+    },
+    "path_bl_mail_spi_healer_legs_46": {
+      "name": "Wavecaller's Leggings",
+      "inputs": {
+        "bar_deepearth": 8,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "deepearth",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Wavecaller's Leggings",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 252,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_legs_mail_09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_mail_spi_healer_chest_46"
+    },
+    "path_bl_mail_spi_healer_head_46": {
+      "name": "Wavecaller's Coif",
+      "inputs": {
+        "bar_deepearth": 6,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "deepearth",
+        "identity": "tide_healer",
+        "flavor": "",
+        "item": {
+          "name": "Wavecaller's Coif",
+          "slot": "head",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 213,
+          "required_level": 46,
+          "sell_price": 9365,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_head_164"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs300_deepearth_head"
+    },
+    "m60_path_bl_mail_spi_healer_head_60": {
+      "name": "Tidemother's Coif",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "tide_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Tidemother's Coif",
+          "slot": "head",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 50
+          },
+          "armor_value": 293,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_head_100"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_girdle"
+    },
+    "m60_path_bl_mail_spi_healer_hands_60": {
+      "name": "Tidemother's Gloves",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "tide_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Tidemother's Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 239,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_hands_92_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_spi_healer_head_60"
+    },
+    "m60_path_bl_mail_spi_healer_feet_60": {
+      "name": "Tidemother's Greaves",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "tide_healer",
+        "flavor": "Hold it to your ear and you'll hear the tide coming in.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Tidemother's Greaves",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 58
+          },
+          "armor_value": 319,
+          "required_level": 60,
+          "sell_price": 27408,
+          "flavor_text": "Hold it to your ear and you'll hear the tide coming in.",
+          "identity": "tide_healer",
+          "icon_id": "t0_starcaller_feet__caster"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_spi_healer_head_60"
+    },
+    "m60_path_bl_mail_spi_healer_wrist_60": {
+      "name": "Tidemother's Bracers",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "mail",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "tide_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Tidemother's Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 239,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_wow_wrist_80_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_spi_healer_head_60"
+    },
+    "path_bl_plate_spi_healer_chest_8": {
+      "name": "Acolyte's Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Acolyte's Breastplate",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_chest_plate19"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_spi_healer_legs_8": {
+      "name": "Acolyte's Legplates",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Acolyte's Legplates",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_legs_plate_10_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_legs_8"
+    },
+    "path_bl_plate_spi_healer_head_8": {
+      "name": "Acolyte's Helm",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Acolyte's Helm",
+          "slot": "head",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 50,
+          "required_level": 8,
+          "sell_price": 232,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_head_108b"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_head_8"
+    },
+    "path_bl_plate_spi_healer_hands_8": {
+      "name": "Acolyte's Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Acolyte's Gauntlets",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_hands_92_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_8"
+    },
+    "path_bl_plate_spi_healer_feet_8": {
+      "name": "Acolyte's Sabatons",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Acolyte's Sabatons",
+          "slot": "feet",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_feet_desecrated_plateboots"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_feet_8"
+    },
+    "path_bl_plate_spi_healer_chest_17": {
+      "name": "Devout Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Devout Breastplate",
+          "slot": "chest",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_chest_plate02"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_17"
+    },
+    "path_bl_plate_spi_healer_legs_17": {
+      "name": "Devout Legplates",
+      "inputs": {
+        "bar_tin": 7,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Devout Legplates",
+          "slot": "legs",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 114,
+          "required_level": 17,
+          "sell_price": 1115,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_legs_plate_18_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_legs_17"
+    },
+    "path_bl_plate_spi_healer_head_17": {
+      "name": "Devout Helm",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Devout Helm",
+          "slot": "head",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 96,
+          "required_level": 17,
+          "sell_price": 892,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_head_122_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_head_17"
+    },
+    "path_bl_plate_spi_healer_hands_17": {
+      "name": "Devout Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 80,
+      "skill_range": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 19,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Devout Gauntlets",
+          "slot": "hands",
+          "item_level": 19,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 9
+          },
+          "armor_value": 79,
+          "required_level": 17,
+          "sell_price": 724,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_hands_92_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_17"
+    },
+    "path_bl_plate_spi_healer_legs_36": {
+      "name": "Sanctified Legplates",
+      "inputs": {
+        "bar_bronze": 14,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "vendor",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Sanctified Legplates",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 299,
+          "required_level": 36,
+          "sell_price": 7167,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_legs_plate_23_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_int_caster_legs_36"
+    },
+    "path_bl_plate_spi_healer_head_36": {
+      "name": "Sanctified Helm",
+      "inputs": {
+        "bar_bronze": 12,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Sanctified Helm",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 253,
+          "required_level": 36,
+          "sell_price": 5734,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_head_169"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "bs_iron_plate_helm"
+    },
+    "path_bl_plate_spi_healer_hands_36": {
+      "name": "Sanctified Gauntlets",
+      "inputs": {
+        "bar_bronze": 10,
+        "flux_medium": 1
+      },
+      "skill_required": 175,
+      "skill_range": [
+        175,
+        185,
+        195,
+        205
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 38,
+        "rarity": "rare",
+        "material_tier": "bronze",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Sanctified Gauntlets",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 207,
+          "required_level": 36,
+          "sell_price": 4659,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_36"
+    },
+    "path_bl_plate_spi_healer_chest_46": {
+      "name": "Lightbearer's Breastplate",
+      "inputs": {
+        "bar_mithril": 10,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Lightbearer's Breastplate",
+          "slot": "chest",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 378,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_chest_plate18"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_46"
+    },
+    "path_bl_plate_spi_healer_legs_46": {
+      "name": "Lightbearer's Legplates",
+      "inputs": {
+        "bar_mithril": 10,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "plate_healer",
+        "flavor": "",
+        "item": {
+          "name": "Lightbearer's Legplates",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 378,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_legs_plate_09"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_int_caster_legs_46"
+    },
+    "m60_path_bl_plate_spi_healer_head_60": {
+      "name": "Hallowed Helm",
+      "inputs": {
+        "bar_frostforged_silver": 10,
+        "flux_strong": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "plate_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Hallowed Helm",
+          "slot": "head",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 50
+          },
+          "armor_value": 439,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_head_99_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_int_caster_head_60"
+    },
+    "m60_path_bl_plate_spi_healer_wrist_60": {
+      "name": "Hallowed Vambraces",
+      "inputs": {
+        "bar_frostforged_silver": 4,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "armor_type": "plate",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "plate_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Hallowed Vambraces",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "",
+          "identity": "plate_healer",
+          "icon_id": "gear_wow_wrist_96"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_plate_str_int_hybrid_wrist_60"
+    },
+    "path_bl_plate_str_physical_chest_8": {
+      "name": "Footman's Breastplate",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "armor_type": "plate",
+        "stat_template": "str_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Footman's Breastplate",
+          "slot": "chest",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_chest_plate04"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_chest_8"
+    },
+    "path_bl_plate_str_physical_legs_8": {
+      "name": "Footman's Legplates",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "plate",
+        "stat_template": "str_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Footman's Legplates",
+          "slot": "legs",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {},
+          "armor_value": 60,
+          "required_level": 8,
+          "sell_price": 290,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_legs_plate_05_1"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_legs_8"
+    },
+    "path_bl_plate_str_physical_hands_8": {
+      "name": "Footman's Gauntlets",
+      "inputs": {
+        "bar_tin": 4,
+        "flux_weak": 1
+      },
+      "skill_required": 35,
+      "skill_range": [
+        35,
+        45,
+        55,
+        65
+      ],
+      "source": "drop",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "plate",
+        "stat_template": "str_physical",
+        "item_level": 10,
+        "rarity": "uncommon",
+        "material_tier": "tin",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Footman's Gauntlets",
+          "slot": "hands",
+          "item_level": 10,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {},
+          "armor_value": 41,
+          "required_level": 8,
+          "sell_price": 188,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_wow_hands_104_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_plate_str_int_hybrid_hands_8"
+    },
+    "path_bl_mail_int_caster_legs_46": {
+      "name": "Thunderlink Leggings",
+      "inputs": {
+        "bar_deepearth": 8,
+        "flux_strong": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "armor_type": "mail",
+        "stat_template": "int_caster",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "deepearth",
+        "identity": "mail_caster",
+        "flavor": "",
+        "item": {
+          "name": "Thunderlink Leggings",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 32,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 252,
+          "required_level": 46,
+          "sell_price": 11706,
+          "flavor_text": "",
+          "identity": "mail_caster",
+          "icon_id": "gear_wow_legs_mail_21"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "path_bl_mail_spi_healer_legs_46"
+    },
+    "m60_path_bl_mail_int_caster_hands_60": {
+      "name": "Stormcrown Gloves",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "armor_type": "mail",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "storm",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Stormcrown Gloves",
+          "slot": "hands",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "nature_spell_power": 36,
+            "haste": 11
+          },
+          "armor_value": 239,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "",
+          "identity": "storm",
+          "icon_id": "gear_wow_hands_104_2"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_spi_healer_hands_60"
+    },
+    "m60_path_bl_mail_int_caster_shoulder_60": {
+      "name": "Stormcrown Spaulders",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "armor_type": "mail",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "mail_caster",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Stormcrown Spaulders",
+          "slot": "shoulder",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 40,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 293,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "",
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_shoulder_02"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_int_caster_hands_60"
+    },
+    "m60_path_bl_mail_int_caster_waist_60": {
+      "name": "Stormcrown Belt",
+      "inputs": {
+        "bar_frostforged_silver": 5,
+        "flux_strong": 1
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "armor_type": "mail",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "storm",
+        "flavor": "It's never quite still, like the air before a storm.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Stormcrown Belt",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "nature_spell_power": 52,
+            "haste": 16
+          },
+          "armor_value": 319,
+          "required_level": 60,
+          "sell_price": 23192,
+          "flavor_text": "It's never quite still, like the air before a storm.",
+          "identity": "storm",
+          "icon_id": "t0_runemaster_waist"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_bl_mail_int_caster_hands_60"
     }
   }
 }
