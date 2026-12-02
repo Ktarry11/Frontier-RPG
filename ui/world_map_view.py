@@ -138,6 +138,11 @@ class WorldMapView:
             if b:
                 out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s),
                                               max(3, int(b["w"] * s)), max(3, int(b["h"] * s))), b, None))
+        for name, info in (c.get("planned") or {}).items():       # not built yet: always fogged
+            (x, y), (w, h) = info["at"], info["size"]
+            out.append((name, pygame.Rect(canvas.x + int(x * s), canvas.y + int(y * s), max(3, int(w * s)),
+                                          max(3, int(h * s))), {"w": w, "h": h, "levels": info.get("levels", [60, 60]),
+                                                                "ways": []}, None))
         for name, info in (c.get("below") or {}).items():
             b = baked.get(name)
             if b:
