@@ -26,13 +26,24 @@ def _party():
         return None
 
 
+def _carried(party, player):
+    """Everything the party has: gear bags, the consumables bag (a bought lantern lands there; Kyle, 2 Dec 2026: "the
+    lattern from org doesnt work", because only the gear bags were looked in), worn gear, and the bank."""
+    from world.collection import _all_items
+    yield from _all_items(party, player)
+    who = list(getattr(party, "members", None) or []) + list(getattr(party, "bench", None) or []) if party else []
+    if player is not None and player not in who:
+        who.append(player)
+    for m in who:
+        yield from (getattr(m, "consumables", None) or [])
+
+
 def owns_lantern(player=None, party=None, now=None):
     now = time.monotonic() if now is None else now
     if party is None and now - _cache["at"] < RECHECK_SECONDS:
         return _cache["owned"]
-    from world.collection import _all_items
     owned = any(getattr(it, "consumable_id", None) == LANTERN_ID or getattr(it, "item_id", None) == LANTERN_ID
-                for it in _all_items(party if party is not None else _party(), player))
+                for it in _carried(party if party is not None else _party(), player))
     if party is None:
         _cache.update(at=now, owned=owned)
     return owned

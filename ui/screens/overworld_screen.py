@@ -2064,6 +2064,8 @@ class OverworldScreen(BaseScreen):
         _old_clip = screen.get_clip()
         screen.set_clip(self.viewport_rect)
         try:
+                    from world.market.market import bind_live as _bind_live
+                    _bind_live(party=self.state_manager.get_party())       # the Pathfinder's Lantern looks in the whole party's bags
                     self.tilemap_renderer.render_tilemap(screen, zone, player_pos, camera=self.camera, viewport_rect=self.viewport_rect, vendors=vendors_in_zone, recruits=recruits_in_zone, ambient_npcs=ambient_npcs_in_zone, cave_spawns=cave_spawn_positions, gathering_nodes=gathering_node_positions, creature_manager=self.zone_manager.creature_manager, player=player, player_facing=self.zone_manager.player_facing, quest_indicators=quest_indicators, player_draw_pos=self._slide_pos())
                     self._render_tracking(screen)
                     self._render_cast(screen)
