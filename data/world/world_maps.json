@@ -1,0 +1,366 @@
+{
+  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Draft for Kyle's sign-off; tools/preview_world_maps.py draws it.",
+  "continents": {
+    "kalimdor": {
+      "title": "Kalimdor",
+      "size": [
+        1400,
+        2060
+      ],
+      "zones": {
+        "North Felwood": [
+          520,
+          0
+        ],
+        "South Felwood": [
+          520,
+          180
+        ],
+        "Ashenvale West": [
+          300,
+          380
+        ],
+        "Ashenvale East": [
+          520,
+          380
+        ],
+        "West Azshara": [
+          740,
+          340
+        ],
+        "Central Azshara": [
+          940,
+          300
+        ],
+        "East Azshara": [
+          1140,
+          260
+        ],
+        "Stonetalon West": [
+          80,
+          590
+        ],
+        "Stonetalon East": [
+          280,
+          590
+        ],
+        "Northern Barrens": [
+          480,
+          580
+        ],
+        "Orgrimmar": [
+          770,
+          545
+        ],
+        "Durotar": [
+          820,
+          750
+        ],
+        "Valley of Trials": [
+          830,
+          975
+        ],
+        "Echo Isles": [
+          960,
+          900
+        ],
+        "Zeppelin Tower": [
+          960,
+          790
+        ],
+        "Duskfall Woods": [
+          1150,
+          700
+        ],
+        "Amberleaf Glade": [
+          1155,
+          900
+        ],
+        "Central Barrens": [
+          470,
+          840
+        ],
+        "The Quillboar Ground": [
+          200,
+          1090
+        ],
+        "Southern Barrens": [
+          490,
+          1160
+        ],
+        "The Bloodsail Anchorage": [
+          980,
+          1080
+        ],
+        "The Crossing": [
+          985,
+          1215
+        ],
+        "The Twin Colossals": [
+          100,
+          1260
+        ],
+        "The Aspen Wilderness": [
+          520,
+          1410
+        ],
+        "The High Wilderness": [
+          300,
+          1460
+        ],
+        "The Forgotten Coast": [
+          100,
+          1480
+        ],
+        "Southern Thousand Needles": [
+          520,
+          1600
+        ],
+        "The Shimmering Flats": [
+          740,
+          1560
+        ],
+        "Northern Tanaris": [
+          745,
+          1750
+        ],
+        "The Abyssal Sands": [
+          760,
+          1865
+        ],
+        "Glittervein": [
+          945,
+          1860
+        ]
+      },
+      "below": {
+        "The Black Strand": {
+          "under": "The Abyssal Sands",
+          "at": [
+            1130,
+            1885
+          ]
+        }
+      }
+    },
+    "eastern_kingdoms": {
+      "title": "Eastern Kingdoms",
+      "size": [
+        1520,
+        2000
+      ],
+      "zones": {
+        "Deathknell": [
+          110,
+          150
+        ],
+        "Western Tirisfal": [
+          215,
+          110
+        ],
+        "Eastern Tirisfal": [
+          338,
+          110
+        ],
+        "Scarlet Monastery Grounds": [
+          365,
+          40
+        ],
+        "Undercity Zeppelin Tower": [
+          400,
+          290
+        ],
+        "Western Plaguelands North": [
+          480,
+          10
+        ],
+        "Western Plaguelands South": [
+          480,
+          160
+        ],
+        "Eastern Plaguelands West": [
+          665,
+          10
+        ],
+        "Eastern Plaguelands East": [
+          840,
+          10
+        ],
+        "Silverpine North": [
+          220,
+          265
+        ],
+        "Silverpine South": [
+          220,
+          430
+        ],
+        "Fenris Isle": [
+          390,
+          410
+        ],
+        "Western Hillsbrad": [
+          320,
+          600
+        ],
+        "Eastern Hillsbrad": [
+          485,
+          600
+        ],
+        "Arathi West": [
+          650,
+          620
+        ],
+        "Arathi Central": [
+          835,
+          620
+        ],
+        "Arathi East": [
+          1030,
+          620
+        ],
+        "The Ashen Reach": [
+          1270,
+          540
+        ],
+        "Tempest Shallows": [
+          1270,
+          710
+        ],
+        "Deadwind West": [
+          560,
+          1290
+        ],
+        "Deadwind East": [
+          765,
+          1290
+        ],
+        "Northern Stranglethorn": [
+          360,
+          1440
+        ],
+        "Central Stranglethorn": [
+          360,
+          1625
+        ],
+        "Southern Stranglethorn": [
+          360,
+          1810
+        ],
+        "Grom'gol Zeppelin Tower": [
+          300,
+          1370
+        ],
+        "Rootwater Isle": [
+          120,
+          1440
+        ],
+        "The Lower Boughs": [
+          120,
+          1280
+        ],
+        "The Middle Boughs": [
+          120,
+          1120
+        ],
+        "The Upper Boughs": [
+          120,
+          960
+        ],
+        "The Cloudbreak": [
+          178,
+          830
+        ]
+      },
+      "below": {
+        "The Crystalline Underdark": {
+          "under": "Eastern Hillsbrad",
+          "at": [
+            650,
+            800
+          ]
+        }
+      },
+      "to_sky": {
+        "from": "The Cloudbreak",
+        "label": "Up to Caelora"
+      }
+    },
+    "caelora": {
+      "title": "Caelora",
+      "size": [
+        1160,
+        1840
+      ],
+      "zones": {
+        "The White Expanse": [
+          520,
+          0
+        ],
+        "The Shattered Reaches": [
+          520,
+          180
+        ],
+        "The North Shardcut": [
+          355,
+          140
+        ],
+        "The Gilded Canopy": [
+          515,
+          370
+        ],
+        "The South Shardcut": [
+          300,
+          400
+        ],
+        "The Lenswold": [
+          520,
+          560
+        ],
+        "The Coffer Ring": [
+          730,
+          600
+        ],
+        "The Crownlands": [
+          560,
+          790
+        ],
+        "Aurelion": [
+          530,
+          1060
+        ],
+        "The Fading Firmament": [
+          830,
+          795
+        ],
+        "The Ascendant Bastions": [
+          800,
+          1060
+        ],
+        "The Celestial Expanse": [
+          510,
+          1320
+        ],
+        "The Anchorfields": [
+          830,
+          1330
+        ],
+        "Lenswatch": [
+          375,
+          1490
+        ],
+        "The Sunward Crown": [
+          60,
+          1450
+        ],
+        "The Cloudbreak": [
+          180,
+          1700
+        ]
+      },
+      "to_ground": {
+        "from": "The Cloudbreak",
+        "label": "Down the World Tree"
+      }
+    }
+  }
+}
