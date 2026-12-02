@@ -24,6 +24,21 @@
        "y": 4,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "South Felwood",
+       "x": 70,
+       "y": 176,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "West Azshara",
+       "x": 94,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Tunnel"
+      }
      ]
     },
     "South Felwood": {
@@ -40,6 +55,20 @@
        "x": 100,
        "y": 118,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "North Felwood",
+       "x": 70,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Ashenvale East",
+       "x": 74,
+       "y": 196,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -76,6 +105,27 @@
        "y": 160,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Stonetalon East",
+       "x": 68,
+       "y": 196,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Ashenvale East",
+       "x": 215,
+       "y": 100,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Rootwater Isle",
+       "x": 15,
+       "y": 30,
+       "continent": "eastern_kingdoms",
+       "via": "Zoram Strand"
+      }
      ]
     },
     "Ashenvale East": {
@@ -104,6 +154,32 @@
        "x": 200,
        "y": 40,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Ashenvale West",
+       "x": 4,
+       "y": 100,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "South Felwood",
+       "x": 40,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Northern Barrens",
+       "x": 110,
+       "y": 195,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "West Azshara",
+       "x": 215,
+       "y": 102,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -134,6 +210,33 @@
        "y": 154,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Ashenvale East",
+       "x": 4,
+       "y": 104,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Orgrimmar",
+       "x": 120,
+       "y": 196,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Central Azshara",
+       "x": 196,
+       "y": 96,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "North Felwood",
+       "x": 62,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Hold"
+      }
      ]
     },
     "Central Azshara": {
@@ -151,6 +254,20 @@
        "y": 58,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "West Azshara",
+       "x": 4,
+       "y": 96,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "East Azshara",
+       "x": 196,
+       "y": 130,
+       "continent": "kalimdor"
+      }
      ]
     },
     "East Azshara": {
@@ -167,6 +284,14 @@
        "x": 178,
        "y": 92,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Central Azshara",
+       "x": 4,
+       "y": 130,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -191,6 +316,14 @@
        "y": 40,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Stonetalon East",
+       "x": 196,
+       "y": 118,
+       "continent": "kalimdor"
+      }
      ]
     },
     "Stonetalon East": {
@@ -213,6 +346,26 @@
        "x": 188,
        "y": 44,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Stonetalon West",
+       "x": 4,
+       "y": 118,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Ashenvale West",
+       "x": 172,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Northern Barrens",
+       "x": 196,
+       "y": 96,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -237,6 +390,26 @@
        "y": 45,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Stonetalon East",
+       "x": 4,
+       "y": 92,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Ashenvale East",
+       "x": 150,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 150,
+       "y": 256,
+       "continent": "kalimdor"
+      }
      ]
     },
     "Orgrimmar": {
@@ -253,6 +426,20 @@
        "x": 34,
        "y": 184,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 100,
+       "y": 197,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "West Azshara",
+       "x": 134,
+       "y": 1,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -307,6 +494,45 @@
        "y": 86,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Central Barrens",
+       "x": 5,
+       "y": 85,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Valley of Trials",
+       "x": 28,
+       "y": 150,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Orgrimmar",
+       "x": 65,
+       "y": 26,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Echo Isles",
+       "x": 110,
+       "y": 150,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Zeppelin Tower",
+       "x": 112,
+       "y": 35,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Duskfall Woods",
+       "x": 123,
+       "y": 86,
+       "continent": "kalimdor",
+       "via": "Firstlight Spire"
+      }
      ]
     },
     "Valley of Trials": {
@@ -329,6 +555,14 @@
        "x": 95,
        "y": 22,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 115,
+       "y": 60,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -353,6 +587,14 @@
        "y": 117,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 80,
+       "y": 8,
+       "continent": "kalimdor"
+      }
      ]
     },
     "Zeppelin Tower": {
@@ -363,7 +605,33 @@
       12
      ],
      "thumb": "zeppelin_tower.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "Aurelion",
+       "x": 6,
+       "y": 32,
+       "continent": "caelora"
+      },
+      {
+       "to": "Undercity Zeppelin Tower",
+       "x": 32,
+       "y": 6,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Durotar",
+       "x": 32,
+       "y": 58,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Grom'gol Zeppelin Tower",
+       "x": 58,
+       "y": 32,
+       "continent": "eastern_kingdoms"
+      }
+     ]
     },
     "Duskfall Woods": {
      "w": 160,
@@ -398,6 +666,22 @@
        "y": 44,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Durotar",
+       "x": 80,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Firstlight Spire"
+      },
+      {
+       "to": "Amberleaf Glade",
+       "x": 80,
+       "y": 136,
+       "continent": "kalimdor",
+       "via": "Dawnrest"
+      }
      ]
     },
     "Amberleaf Glade": {
@@ -426,6 +710,15 @@
        "x": 126,
        "y": 94,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Duskfall Woods",
+       "x": 75,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Dawnrest"
       }
      ]
     },
@@ -462,6 +755,41 @@
        "y": 270,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Northern Barrens",
+       "x": 150,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Durotar",
+       "x": 270,
+       "y": 30,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Southern Barrens",
+       "x": 150,
+       "y": 296,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      },
+      {
+       "to": "The Quillboar Ground",
+       "x": 150,
+       "y": 296,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      },
+      {
+       "to": "Southern Stranglethorn",
+       "x": 285,
+       "y": 270,
+       "continent": "eastern_kingdoms",
+       "via": "Ratchet"
+      }
      ]
     },
     "The Quillboar Ground": {
@@ -478,6 +806,22 @@
        "x": 216,
        "y": 80,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Central Barrens",
+       "x": 216,
+       "y": 80,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
+      },
+      {
+       "to": "Southern Barrens",
+       "x": 216,
+       "y": 80,
+       "continent": "kalimdor",
+       "via": "Eclipsed Taurajo"
       }
      ]
     },
@@ -508,6 +852,28 @@
        "y": 220,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "The Aspen Wilderness",
+       "x": 140,
+       "y": 236,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 130,
+       "y": 2,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      },
+      {
+       "to": "The Quillboar Ground",
+       "x": 130,
+       "y": 2,
+       "continent": "kalimdor",
+       "via": "Camp Taurajo"
+      }
      ]
     },
     "The Twin Colossals": {
@@ -518,7 +884,15 @@
       49
      ],
      "thumb": "the_twin_colossals.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "The Forgotten Coast",
+       "x": 112,
+       "y": 216,
+       "continent": "kalimdor"
+      }
+     ]
     },
     "The Aspen Wilderness": {
      "w": 210,
@@ -540,6 +914,32 @@
        "x": 145,
        "y": 48,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The High Wilderness",
+       "x": 4,
+       "y": 154,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Southern Thousand Needles",
+       "x": 104,
+       "y": 176,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Southern Barrens",
+       "x": 105,
+       "y": 5,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Shimmering Flats",
+       "x": 204,
+       "y": 150,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -564,6 +964,20 @@
        "y": 142,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "The Forgotten Coast",
+       "x": 4,
+       "y": 110,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Aspen Wilderness",
+       "x": 216,
+       "y": 80,
+       "continent": "kalimdor"
+      }
      ]
     },
     "The Forgotten Coast": {
@@ -580,6 +994,20 @@
        "x": 62,
        "y": 118,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Twin Colossals",
+       "x": 112,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The High Wilderness",
+       "x": 196,
+       "y": 110,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -603,6 +1031,20 @@
        "x": 168,
        "y": 88,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Aspen Wilderness",
+       "x": 110,
+       "y": 4,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Shimmering Flats",
+       "x": 214,
+       "y": 150,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -633,6 +1075,26 @@
        "y": 113,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "The Aspen Wilderness",
+       "x": 6,
+       "y": 40,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Southern Thousand Needles",
+       "x": 6,
+       "y": 132,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Northern Tanaris",
+       "x": 120,
+       "y": 176,
+       "continent": "kalimdor"
+      }
      ]
     },
     "Northern Tanaris": {
@@ -661,6 +1123,20 @@
        "x": 222,
        "y": 26,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Abyssal Sands",
+       "x": 60,
+       "y": 108,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Shimmering Flats",
+       "x": 92,
+       "y": 2,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -715,6 +1191,20 @@
        "y": 116,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Northern Tanaris",
+       "x": 60,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Glittervein",
+       "x": 176,
+       "y": 96,
+       "continent": "kalimdor"
+      }
      ]
     },
     "Glittervein": {
@@ -731,6 +1221,14 @@
        "x": 86,
        "y": 100,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Abyssal Sands",
+       "x": 6,
+       "y": 96,
+       "continent": "kalimdor"
       }
      ]
     },
@@ -761,7 +1259,8 @@
        "y": 115,
        "kind": "dungeon"
       }
-     ]
+     ],
+     "next": []
     }
    }
   },
@@ -788,6 +1287,14 @@
        "y": 19,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Western Tirisfal",
+       "x": 96,
+       "y": 47,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Western Tirisfal": {
@@ -804,6 +1311,20 @@
        "x": 113,
        "y": 84,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Deathknell",
+       "x": 60,
+       "y": 106,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Tirisfal",
+       "x": 116,
+       "y": 62,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -840,6 +1361,39 @@
        "y": 126,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Western Tirisfal",
+       "x": 4,
+       "y": 62,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Silverpine North",
+       "x": 16,
+       "y": 136,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Undercity Zeppelin Tower",
+       "x": 21,
+       "y": 97,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Scarlet Monastery Grounds",
+       "x": 70,
+       "y": 29,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Western Plaguelands South",
+       "x": 88,
+       "y": 126,
+       "continent": "eastern_kingdoms",
+       "via": "The Bulwark"
+      }
      ]
     },
     "Scarlet Monastery Grounds": {
@@ -875,6 +1429,14 @@
        "y": 13,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Eastern Tirisfal",
+       "x": 32,
+       "y": 50,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Undercity Zeppelin Tower": {
@@ -885,7 +1447,27 @@
       12
      ],
      "thumb": "undercity_zeppelin_tower.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "Zeppelin Tower",
+       "x": 32,
+       "y": 6,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Eastern Tirisfal",
+       "x": 32,
+       "y": 58,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Aurelion",
+       "x": 58,
+       "y": 32,
+       "continent": "caelora"
+      }
+     ]
     },
     "Western Plaguelands North": {
      "w": 180,
@@ -913,6 +1495,20 @@
        "x": 146,
        "y": 28,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Western Plaguelands South",
+       "x": 96,
+       "y": 137,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Plaguelands West",
+       "x": 176,
+       "y": 70,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -943,6 +1539,21 @@
        "y": 128,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Western Plaguelands North",
+       "x": 96,
+       "y": 3,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Tirisfal",
+       "x": 3,
+       "y": 84,
+       "continent": "eastern_kingdoms",
+       "via": "The Bulwark"
+      }
      ]
     },
     "Eastern Plaguelands West": {
@@ -972,6 +1583,20 @@
        "y": 5,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Western Plaguelands North",
+       "x": 3,
+       "y": 80,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Plaguelands East",
+       "x": 167,
+       "y": 80,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Eastern Plaguelands East": {
@@ -994,6 +1619,14 @@
        "x": 128,
        "y": 72,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Plaguelands West",
+       "x": 3,
+       "y": 80,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1018,6 +1651,20 @@
        "y": 84,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Eastern Tirisfal",
+       "x": 80,
+       "y": 5,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Silverpine South",
+       "x": 80,
+       "y": 156,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Silverpine South": {
@@ -1040,6 +1687,26 @@
        "x": 138,
        "y": 90,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "Silverpine North",
+       "x": 80,
+       "y": 5,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Western Hillsbrad",
+       "x": 138,
+       "y": 155,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Fenris Isle",
+       "x": 151,
+       "y": 44,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1064,6 +1731,14 @@
        "y": 104,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Silverpine South",
+       "x": 80,
+       "y": 129,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Western Hillsbrad": {
@@ -1086,6 +1761,20 @@
        "x": 94,
        "y": 128,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Silverpine South",
+       "x": 40,
+       "y": 5,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 155,
+       "y": 86,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1122,6 +1811,20 @@
        "y": 7,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Western Hillsbrad",
+       "x": 5,
+       "y": 86,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi West",
+       "x": 136,
+       "y": 148,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Arathi West": {
@@ -1144,6 +1847,20 @@
        "x": 44,
        "y": 34,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Eastern Hillsbrad",
+       "x": 4,
+       "y": 118,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi Central",
+       "x": 176,
+       "y": 84,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1173,6 +1890,20 @@
        "x": 170,
        "y": 114,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Arathi West",
+       "x": 4,
+       "y": 84,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi East",
+       "x": 186,
+       "y": 92,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1209,6 +1940,21 @@
        "y": 132,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Arathi Central",
+       "x": 4,
+       "y": 92,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Tempest Shallows",
+       "x": 50,
+       "y": 96,
+       "continent": "eastern_kingdoms",
+       "via": "Saltspur Landing"
+      }
      ]
     },
     "The Ashen Reach": {
@@ -1231,6 +1977,14 @@
        "x": 176,
        "y": 98,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Tempest Shallows",
+       "x": 58,
+       "y": 156,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1255,6 +2009,21 @@
        "y": 76,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "The Ashen Reach",
+       "x": 58,
+       "y": 4,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi East",
+       "x": 74,
+       "y": 66,
+       "continent": "eastern_kingdoms",
+       "via": "Saltspur Landing"
+      }
      ]
     },
     "Deadwind West": {
@@ -1277,6 +2046,20 @@
        "x": 150,
        "y": 24,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Northern Stranglethorn",
+       "x": 34,
+       "y": 177,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Deadwind East",
+       "x": 196,
+       "y": 62,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1301,6 +2084,14 @@
        "y": 93,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Deadwind West",
+       "x": 4,
+       "y": 62,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Northern Stranglethorn": {
@@ -1323,6 +2114,34 @@
        "x": 150,
        "y": 40,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Central Stranglethorn",
+       "x": 100,
+       "y": 177,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Deadwind West",
+       "x": 182,
+       "y": 115,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Grom'gol Zeppelin Tower",
+       "x": 54,
+       "y": 96,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
+      },
+      {
+       "to": "Rootwater Isle",
+       "x": 54,
+       "y": 96,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
       }
      ]
     },
@@ -1347,6 +2166,20 @@
        "y": 100,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Northern Stranglethorn",
+       "x": 100,
+       "y": 3,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Southern Stranglethorn",
+       "x": 100,
+       "y": 177,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Southern Stranglethorn": {
@@ -1370,6 +2203,14 @@
        "y": 116,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "Central Stranglethorn",
+       "x": 100,
+       "y": 3,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "Grom'gol Zeppelin Tower": {
@@ -1386,6 +2227,28 @@
        "x": 32,
        "y": 58,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Zeppelin Tower",
+       "x": 32,
+       "y": 6,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Northern Stranglethorn",
+       "x": 32,
+       "y": 58,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
+      },
+      {
+       "to": "Rootwater Isle",
+       "x": 32,
+       "y": 58,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
       }
      ]
     },
@@ -1410,6 +2273,35 @@
        "x": 170,
        "y": 92,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Lower Boughs",
+       "x": 114,
+       "y": 46,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Ashenvale West",
+       "x": 14,
+       "y": 46,
+       "continent": "kalimdor",
+       "via": "Zoram Strand"
+      },
+      {
+       "to": "Grom'gol Zeppelin Tower",
+       "x": 170,
+       "y": 92,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
+      },
+      {
+       "to": "Northern Stranglethorn",
+       "x": 170,
+       "y": 92,
+       "continent": "eastern_kingdoms",
+       "via": "Grom'gol"
       }
      ]
     },
@@ -1440,6 +2332,21 @@
        "y": 16,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "Rootwater Isle",
+       "x": 40,
+       "y": 16,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Middle Boughs",
+       "x": 130,
+       "y": 16,
+       "continent": "eastern_kingdoms",
+       "via": "The Great Settlement"
+      }
      ]
     },
     "The Middle Boughs": {
@@ -1469,6 +2376,21 @@
        "y": 42,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "The Upper Boughs",
+       "x": 16,
+       "y": 18,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Lower Boughs",
+       "x": 16,
+       "y": 128,
+       "continent": "eastern_kingdoms",
+       "via": "The Great Settlement"
+      }
      ]
     },
     "The Upper Boughs": {
@@ -1492,6 +2414,20 @@
        "y": 105,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "The Middle Boughs",
+       "x": 74,
+       "y": 86,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Cloudbreak",
+       "x": 90,
+       "y": 52,
+       "continent": "eastern_kingdoms"
+      }
      ]
     },
     "The Cloudbreak": {
@@ -1502,7 +2438,21 @@
       49
      ],
      "thumb": "the_cloudbreak.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "The Sunward Crown",
+       "x": 32,
+       "y": 13,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Upper Boughs",
+       "x": 32,
+       "y": 120,
+       "continent": "eastern_kingdoms"
+      }
+     ]
     },
     "The Crossing": {
      "w": 120,
@@ -1531,6 +2481,28 @@
        "y": 50,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "The Bloodsail Anchorage",
+       "x": 60,
+       "y": 80,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Central Barrens",
+       "x": 24,
+       "y": 50,
+       "continent": "kalimdor",
+       "via": "Ratchet"
+      },
+      {
+       "to": "Southern Stranglethorn",
+       "x": 24,
+       "y": 50,
+       "continent": "eastern_kingdoms",
+       "via": "Ratchet"
+      }
      ]
     },
     "The Bloodsail Anchorage": {
@@ -1547,6 +2519,14 @@
        "x": 48,
        "y": 30,
        "kind": "dungeon"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Crossing",
+       "x": 54,
+       "y": 112,
+       "continent": "eastern_kingdoms"
       }
      ]
     },
@@ -1583,7 +2563,8 @@
        "y": 62,
        "kind": "cave"
       }
-     ]
+     ],
+     "next": []
     }
    }
   },
@@ -1616,6 +2597,14 @@
        "y": 52,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "The Shattered Reaches",
+       "x": 98,
+       "y": 168,
+       "continent": "caelora"
+      }
      ]
     },
     "The Shattered Reaches": {
@@ -1645,6 +2634,26 @@
        "y": 162,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "The North Shardcut",
+       "x": 1,
+       "y": 144,
+       "continent": "caelora"
+      },
+      {
+       "to": "The White Expanse",
+       "x": 100,
+       "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Gilded Canopy",
+       "x": 116,
+       "y": 178,
+       "continent": "caelora"
+      }
      ]
     },
     "The North Shardcut": {
@@ -1667,6 +2676,21 @@
        "x": 75,
        "y": 198,
        "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Shattered Reaches",
+       "x": 75,
+       "y": 1,
+       "continent": "caelora"
+      },
+      {
+       "to": "The South Shardcut",
+       "x": 75,
+       "y": 198,
+       "continent": "caelora",
+       "via": "Low Hoist"
       }
      ]
     },
@@ -1697,6 +2721,20 @@
        "y": 58,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "The Shattered Reaches",
+       "x": 108,
+       "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Lenswold",
+       "x": 110,
+       "y": 178,
+       "continent": "caelora"
+      }
      ]
     },
     "The South Shardcut": {
@@ -1719,6 +2757,21 @@
        "x": 186,
        "y": 96,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Lenswold",
+       "x": 152,
+       "y": 148,
+       "continent": "caelora"
+      },
+      {
+       "to": "The North Shardcut",
+       "x": 1,
+       "y": 40,
+       "continent": "caelora",
+       "via": "Low Hoist"
       }
      ]
     },
@@ -1755,6 +2808,32 @@
        "y": 200,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "The South Shardcut",
+       "x": 1,
+       "y": 32,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Gilded Canopy",
+       "x": 100,
+       "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Crownlands",
+       "x": 130,
+       "y": 218,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Coffer Ring",
+       "x": 198,
+       "y": 123,
+       "continent": "caelora"
+      }
      ]
     },
     "The Coffer Ring": {
@@ -1777,6 +2856,20 @@
        "x": 48,
        "y": 160,
        "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Lenswold",
+       "x": 1,
+       "y": 46,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Crownlands",
+       "x": 184,
+       "y": 186,
+       "continent": "caelora"
       }
      ]
     },
@@ -1807,6 +2900,26 @@
        "y": 114,
        "kind": "town"
       }
+     ],
+     "next": [
+      {
+       "to": "The Lenswold",
+       "x": 100,
+       "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "Aurelion",
+       "x": 100,
+       "y": 258,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Coffer Ring",
+       "x": 198,
+       "y": 232,
+       "continent": "caelora"
+      }
      ]
     },
     "Aurelion": {
@@ -1817,7 +2930,39 @@
       57
      ],
      "thumb": "aurelion.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "The Crownlands",
+       "x": 130,
+       "y": 4,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Celestial Expanse",
+       "x": 130,
+       "y": 246,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Ascendant Bastions",
+       "x": 230,
+       "y": 87,
+       "continent": "caelora"
+      },
+      {
+       "to": "Undercity Zeppelin Tower",
+       "x": 236,
+       "y": 70,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Zeppelin Tower",
+       "x": 237,
+       "y": 60,
+       "continent": "kalimdor"
+      }
+     ]
     },
     "The Fading Firmament": {
      "w": 300,
@@ -1834,6 +2979,14 @@
        "y": 190,
        "kind": "crossing",
        "continent": "eastern_kingdoms"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Ascendant Bastions",
+       "x": 122,
+       "y": 257,
+       "continent": "caelora"
       }
      ]
     },
@@ -1865,6 +3018,20 @@
        "y": 124,
        "kind": "dungeon"
       }
+     ],
+     "next": [
+      {
+       "to": "Aurelion",
+       "x": 4,
+       "y": 206,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Fading Firmament",
+       "x": 160,
+       "y": 4,
+       "continent": "caelora"
+      }
      ]
     },
     "The Celestial Expanse": {
@@ -1888,6 +3055,26 @@
        "y": 74,
        "kind": "crossing",
        "continent": "eastern_kingdoms"
+      }
+     ],
+     "next": [
+      {
+       "to": "Lenswatch",
+       "x": 103,
+       "y": 206,
+       "continent": "caelora"
+      },
+      {
+       "to": "Aurelion",
+       "x": 226,
+       "y": 2,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Anchorfields",
+       "x": 295,
+       "y": 30,
+       "continent": "caelora"
       }
      ]
     },
@@ -1913,6 +3100,14 @@
        "y": 206,
        "kind": "cave"
       }
+     ],
+     "next": [
+      {
+       "to": "The Celestial Expanse",
+       "x": 3,
+       "y": 74,
+       "continent": "caelora"
+      }
      ]
     },
     "Lenswatch": {
@@ -1923,7 +3118,21 @@
       51
      ],
      "thumb": "lenswatch.png",
-     "ways": []
+     "ways": [],
+     "next": [
+      {
+       "to": "The Sunward Crown",
+       "x": 2,
+       "y": 46,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Celestial Expanse",
+       "x": 119,
+       "y": 13,
+       "continent": "caelora"
+      }
+     ]
     },
     "The Sunward Crown": {
      "w": 300,
@@ -1940,6 +3149,20 @@
        "y": 121,
        "kind": "crossing",
        "continent": "eastern_kingdoms"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Cloudbreak",
+       "x": 100,
+       "y": 164,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Lenswatch",
+       "x": 295,
+       "y": 130,
+       "continent": "caelora"
       }
      ]
     },

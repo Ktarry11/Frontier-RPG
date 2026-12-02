@@ -108,6 +108,8 @@ class MapScreen(BaseScreen):
         self.close_button = pygame.Rect(SCREEN_WIDTH - 120, 20, 100, 40)
         self.world_button = pygame.Rect(SCREEN_WIDTH - 260, 20, 130, 40)
         self.world_mode = False
+        self.browse = None              # a neighbour's map being looked at instead of the current zone's
+        self._next_rects = []           # (rect, zone) for this frame's arrows
 
         # Cached render of the terrain. Rebuilding a 200x160 map every frame
         # is wasteful when it only changes on zone transition, so the surface
@@ -186,16 +188,26 @@ class MapScreen(BaseScreen):
     def handle_event(self, event):
         world = getattr(self, "world_mode", False)
         if event.type == pygame.KEYDOWN:
-            if event.key in (pygame.K_ESCAPE, pygame.K_m):
+            if event.key == pygame.K_BACKSPACE and self.browse and not world:
+                self.browse = None
+            elif event.key in (pygame.K_ESCAPE, pygame.K_m):
                 self.world_mode = False
+                self.browse = None
                 self.state_manager.transition_to(GameState.OVERWORLD)
             elif event.key == pygame.K_TAB:
                 self._toggle_world()
             elif world and event.key in (pygame.K_LEFT, pygame.K_RIGHT):
                 self._world().cycle(1 if event.key == pygame.K_RIGHT else -1)
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-            if self.close_button.collidepoint(event.pos):
+            hit = None if world else next((z for r, z in self._next_rects if r.collidepoint(event.pos)), None)
+            if hit:
+                self.browse = hit
+            elif not world and self.browse and getattr(self, "_back_button", None) \
+                    and self._back_button.collidepoint(event.pos):
+                self.browse = None
+            elif self.close_button.collidepoint(event.pos):
                 self.world_mode = False
+                self.browse = None
                 self.state_manager.transition_to(GameState.OVERWORLD)
             elif self.world_button.collidepoint(event.pos):
                 self._toggle_world()
@@ -229,8 +241,136 @@ class MapScreen(BaseScreen):
             self.renderer.draw_text(screen, "Tab: zone map   Left/Right: continent   Wheel: zoom   Drag: move   M or Esc: close",
                                     (30, SCREEN_HEIGHT - 18), size="small", color=(130, 130, 150))
             return
-        self._render_zone(screen)
+        zm = self._zone_manager()
+        here = zm.current_zone.name if zm and zm.current_zone else None
+        if self.browse and self.browse != here:
+            self._render_browse(screen, here)
+        else:
+            self.browse = None
+            self._render_zone(screen)
+            if zm and zm.current_zone:
+                self._draw_next(screen, here, self._map_rect(zm.current_zone))
         self._draw_world_button(screen)
+
+    # ------------------------------------------------------------------
+    # NEXT DOOR (Kyle, 2 Dec 2026): "Maybe if we have some way to just look at adjacent zones on the map. Like we can
+    # click out of VoT to the east and it shows durotar but as a grey map if we havent been there?" He picked the
+    # greyed-out real map: a zone you haven't stood in shows its own map in grey, with its name and levels and no
+    # towns, people or flight points; once you've been there it's in colour. The arrows are the zone's open-world
+    # exits from tools/bake_world_maps.py ("next"), which never lists a hidden zone, a secret path or a surprise.
+
+    _baked = None
+
+    @classmethod
+    def _baked_zone(cls, name):
+        if cls._baked is None:
+            import json
+            try:
+                with open("data/world/world_map_baked.json", encoding="utf-8") as fh:
+                    doc = json.load(fh)
+            except (OSError, ValueError):
+                doc = {"continents": {}}
+            cls._baked = {}
+            for c in doc.get("continents", {}).values():
+                for zn, z in c.get("zones", {}).items():
+                    if zn not in cls._baked or (z.get("next") and not cls._baked[zn].get("next")):
+                        cls._baked[zn] = z
+        return cls._baked.get(name)
+
+    @staticmethod
+    def _visited():
+        try:
+            from world.travel_manager import get_travel_manager
+            return getattr(get_travel_manager(), "visited_zones", set()) or set()
+        except Exception:
+            return set()
+
+    def _draw_next(self, screen, zone, rect):
+        """The arrows off this map's edge, one per neighbour, clickable."""
+        self._next_rects = []
+        b = self._baked_zone(zone)
+        if not b or not b.get("next"):
+            return
+        font = self.renderer.font_small if hasattr(self.renderer, "font_small") else self.renderer.font_normal
+        placed = []
+        for n in b["next"]:
+            px = rect.x + int((n["x"] + 0.5) / b["w"] * rect.width)
+            py = rect.y + int((n["y"] + 0.5) / b["h"] * rect.height)
+            px = max(rect.x + 10, min(rect.right - 10, px))
+            py = max(rect.y + 10, min(rect.bottom - 10, py))
+            # point at the map edge the exit is nearest to (a road off the east edge points east)
+            ex, ey = n["x"], n["y"]
+            ux, uy = min(((-1, 0, ex), (1, 0, b["w"] - 1 - ex), (0, -1, ey), (0, 1, b["h"] - 1 - ey)),
+                         key=lambda e: e[2])[:2]
+            pygame.draw.circle(screen, (40, 30, 12), (px, py), 13)
+            pygame.draw.circle(screen, (232, 200, 92), (px, py), 11)
+            tip = (px + ux * 5, py + uy * 5)            # a bold chevron
+            back = (px - ux * 3, py - uy * 3)
+            pygame.draw.lines(screen, (40, 30, 12), False, [(back[0] - uy * 6, back[1] + ux * 6), tip,
+                                                           (back[0] + uy * 6, back[1] - ux * 6)], 3)
+            label = n["to"] + (f" (through {n['via']})" if n.get("via") else "")
+            t = font.render(label, True, (245, 235, 205))
+            lr = t.get_rect(midtop=(px, py + 15))
+            lr.clamp_ip(pygame.Rect(4, 80, SCREEN_WIDTH - 8, SCREEN_HEIGHT - 120))
+            lr = clear_label_rect(lr, placed)
+            placed.append(lr)
+            bg = pygame.Surface((lr.width + 6, lr.height + 2), pygame.SRCALPHA)
+            bg.fill((0, 0, 0, 160))
+            screen.blit(bg, (lr.x - 3, lr.y - 1))
+            screen.blit(t, lr)
+            self._next_rects.append((pygame.Rect(px - 13, py - 13, 26, 26).union(lr), n["to"]))
+
+    def _render_browse(self, screen, here):
+        """A neighbour's map: in colour if you've been there, in grey with no detail if you haven't."""
+        from types import SimpleNamespace
+        screen.fill((18, 18, 26))
+        name = self.browse
+        b = self._baked_zone(name)
+        if not b:
+            self.browse = None
+            return
+        seen = name in self._visited()
+        lo, hi = b.get("levels", [1, 1])
+        lv = f"Level {lo}" if lo == hi else f"Levels {lo}-{hi}"
+        self.renderer.draw_text(screen, name, (30, 22), size="large", color=(220, 200, 120))
+        self.renderer.draw_text(screen, f"{lv}   {'Explored' if seen else 'Not yet explored'}", (30, 56),
+                                color=(170, 170, 190) if seen else (150, 150, 160))
+        cache = getattr(self, "_thumb_cache", None)
+        if cache is None:
+            cache = self._thumb_cache = {}
+        key = (name, seen)
+        if key not in cache:
+            try:
+                img = pygame.image.load("assets/ui/world_map/thumbs/" + b["thumb"]).convert()
+            except (pygame.error, FileNotFoundError, KeyError):
+                img = pygame.Surface((b["w"], b["h"]))
+                img.fill(self.UNKNOWN)
+            if not seen:
+                img = pygame.transform.grayscale(img)
+                shade = pygame.Surface(img.get_size(), pygame.SRCALPHA)
+                shade.fill((26, 26, 32, 95))
+                img.blit(shade, (0, 0))
+            cache[key] = img
+        rect = self._map_rect(SimpleNamespace(width=b["w"], height=b["h"]))
+        screen.blit(pygame.transform.scale(cache[key], rect.size), rect.topleft)
+        pygame.draw.rect(screen, (120, 110, 90) if seen else (90, 90, 100), rect, 2)
+        self._draw_next(screen, name, rect)
+
+        pygame.draw.rect(screen, (70, 60, 40), self.close_button)
+        pygame.draw.rect(screen, (200, 180, 120), self.close_button, 2)
+        ct = self.renderer.font_normal.render("Close", True, (255, 240, 200))
+        screen.blit(ct, ct.get_rect(center=self.close_button.center))
+        self._back_button = pygame.Rect(SCREEN_WIDTH - 260, 70, 240, 34)
+        pygame.draw.rect(screen, (40, 52, 70), self._back_button)
+        pygame.draw.rect(screen, (150, 180, 220), self._back_button, 2)
+        bt = self.renderer.font_normal.render(f"Back to {here}" if here else "Back", True, (230, 238, 250))
+        if bt.get_width() > self._back_button.width - 12:
+            bt = self.renderer.font_normal.render("Back to your zone", True, (230, 238, 250))
+        screen.blit(bt, bt.get_rect(center=self._back_button.center))
+        footer = "Click an arrow: next zone   Backspace: back to your zone   M or ESC: close map"
+        fw = self.renderer.font_normal.size(footer)[0]
+        self.renderer.draw_text(screen, footer, (SCREEN_WIDTH // 2 - fw // 2, SCREEN_HEIGHT - 34),
+                                color=(150, 150, 150))
 
     def _render_zone(self, screen):
         self._seen = {"player"}           # every marker kind this map draws, for the legend
@@ -724,7 +864,7 @@ class MapScreen(BaseScreen):
                 self.renderer.draw_text(screen, label, (SCREEN_WIDTH - sw - 24, SCREEN_HEIGHT - 34),
                                         color=(230, 200, 120) if got < total else (150, 230, 120))
 
-        footer = "M or ESC: close map"
+        footer = "Click an arrow: next zone   M or ESC: close map"
         fw = self.renderer.font_normal.size(footer)[0]
         self.renderer.draw_text(screen, footer,
                                 (SCREEN_WIDTH // 2 - fw // 2, SCREEN_HEIGHT - 34),
