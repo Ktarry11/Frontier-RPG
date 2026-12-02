@@ -271,6 +271,13 @@ def curved_ranks(entry):
             r["heal_value"] = int(round(new if new is not None else curved))
         if r.get("absorb"):
             r["absorb"] = int(round(r["absorb"] * m))
+        # A TRAIT MEASURED IN PLAY (tools/scale_trait_power.py, Kyle 1 Dec 2026: "Some character trait skills are
+        # underscaled"): a recruit's own trump card is lifted until it beats what their class can press at that level.
+        ts = entry.get("trait_scale")
+        if ts and ts != 1.0:
+            for key in ("effect_value", "heal_value", "absorb"):
+                if r.get(key):
+                    r[key] = int(round(r[key] * ts))
         # "fixed_cost": the data's costs are meant exactly (Shock, 23 Nov 2026: 15% of the bar at each rank's level)
         if r.get("cost") and entry.get("resource_type", "mana") == "mana" and USE_MANA_TABLE \
                 and not entry.get("fixed_cost"):

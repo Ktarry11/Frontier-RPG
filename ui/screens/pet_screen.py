@@ -71,6 +71,61 @@ class PetScreen(BaseScreen):
         # the (should-be-impossible-via-UI, but now actually enforced)
         # rejection is visible rather than silently doing nothing.
 
+    @staticmethod
+    def own_summons(char):
+        """The character's own summon abilities from their kit (personal_*), learned ones only."""
+        book = getattr(char, "ability_book", None)
+        if book is None:
+            return []
+        return [a for a in book.get_all_abilities()
+                if a.effect_type == "summon_pet" and str(a.ability_id).startswith("personal_")
+                and getattr(a, "is_learned", True) and getattr(a, "summon_pet_template", None)]
+
+    def _draw_fielded(self, screen, char, y):
+        """Every pet this character has out right now, the primary and any extra ones."""
+        pets = [p for p in (getattr(char, "all_pets", None) or []) if p is not None]
+        if not pets:
+            self.renderer.draw_text(screen, f"{char.name} has no pet out.", (40, y),
+                                    color=COLOR_DARK_GRAY, font_size=16)
+            return y + 24
+        for p in pets:
+            hp = f"  {int(p.current_health)}/{int(p.health)} health" if hasattr(p, "health") else ""
+            self.renderer.draw_text(screen, f"Out now: {p.name}, level {p.level}{hp}", (40, y),
+                                    color=COLOR_GREEN, font_size=16)
+            y += 22
+        return y
+
+    def _draw_own(self, screen, char, own, y):
+        self.renderer.draw_text(screen, f"{char.name}'s own", (40, y), color=COLOR_GOLD, font_size=16)
+        y += 24
+        for a in own:
+            rect = pygame.Rect(40, y, SCREEN_WIDTH - 80, 52)
+            name = getattr(a, "pet_name", None) or a.name
+            out = any(p is not None and p.name == name for p in (getattr(char, "all_pets", None) or []))
+            pygame.draw.rect(screen, (60, 50, 20) if out else (28, 28, 36), rect)
+            pygame.draw.rect(screen, COLOR_GOLD if out else COLOR_WHITE, rect, 2 if out else 1)
+            self.renderer.draw_text(screen, name, (rect.x + 15, rect.y + 6), color=COLOR_WHITE, font_size=18)
+            self.renderer.draw_text(screen, a.description or "", (rect.x + 15, rect.y + 30),
+                                    color=(185, 185, 195), font_size=13)
+            if out:
+                self.renderer.draw_text(screen, "Out", (rect.right - 100, rect.y + 8), color=COLOR_GOLD, font_size=14)
+            else:
+                self.renderer.draw_text(screen, "Summon", (rect.right - 110, rect.y + 8),
+                                        color=COLOR_GREEN, font_size=14)
+                self._row_rects.append((rect, lambda ab=a: self._pick_own(ab)))
+            y += 60
+        return y
+
+    def _pick_own(self, ability):
+        """Out of a fight it costs nothing, like a class pet picked from this screen."""
+        if self.character is None:
+            return
+        name = getattr(ability, "pet_name", None) or None
+        success, result = self.character.summon_pet(ability.summon_pet_template, name=name,
+                                                    additional=getattr(ability, "additional_pet", False))
+        if success:
+            self._back()
+
     def render(self, screen):
         screen.fill((15, 15, 20))
         char = self.character or getattr(self.state_manager, "player", None)
@@ -83,22 +138,25 @@ class PetScreen(BaseScreen):
             return
 
         pet_type = self._pet_type_for_class(char.char_class)
+        own = self.own_summons(char)
+        self._row_rects = []
+        y = self._draw_fielded(screen, char, 95)
+        if own:
+            # A RECRUIT'S OWN ANIMAL (Kyle, 1 Dec 2026: "we cant see pets for our party members ... Im trying to summon
+            # Kashtan for Taras, cant see him"). Kashtan is Taras's kit ability, not a Witch Hunter template, so this
+            # screen never offered him. Listed first, by the ability's own name and description.
+            y = self._draw_own(screen, char, own, y + 10)
         if pet_type is None:
-            self.renderer.draw_text(
-                screen, f"{char.char_class}s cannot summon pets.", (40, 100), color=COLOR_RED)
+            if not own:
+                self.renderer.draw_text(
+                    screen, f"{char.char_class}s cannot summon pets.", (40, 100), color=COLOR_RED)
             return
 
         from combat.pet_templates import pets_for_class, PET_TEMPLATES
         available = pets_for_class(pet_type, char.level)
         available_ids = {tid for tid, _ in available}
 
-        if char.active_pet is not None:
-            self.renderer.draw_text(
-                screen, f"Current pet: {char.active_pet.name}", (40, 95),
-                color=COLOR_GREEN, font_size=16)
-
-        self._row_rects = []
-        y = 140
+        y = max(y + 15, 140)
         row_h = 60
         all_for_class = [(tid, t) for tid, t in PET_TEMPLATES.items() if t["pet_type"] == pet_type]
         all_for_class.sort(key=lambda pair: pair[1].get("level_req", 1))

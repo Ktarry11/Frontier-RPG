@@ -56,7 +56,7 @@ ART_OF = {
 #: vendor_id -> (map, name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
 VENDORS = {
     "et_quartermaster": ("camp", "Quartermaster Tooga Redmane", "tauren", F, 9, "down", 60, True,
-                         ["healing_potion_supreme", "mana_potion_supreme", "kit_field_repair", "whetstone",
+                         ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone",
                           "flux_strong", "high_table_feast", "meal_ember_glazed_ribs", "drink_starfall_wine",
                           "beast_lure_greater"],
                          "Every leader in this camp sends me a list, and I fill all of them. Potions, repairs and "

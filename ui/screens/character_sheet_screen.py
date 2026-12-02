@@ -314,7 +314,7 @@ class CharacterSheetScreen(BaseScreen):
         self.renderer.draw_text(screen, f"Ranged Power: {derived['ranged_attack_power']}", (mid_x, mid_y))
         mid_y += 22
         self.renderer.draw_text(screen, f"Healing Power: {derived['healing_power']}", (mid_x, mid_y))
-        mid_y += 30
+        mid_y += 24
         self._draw_divider(screen, mid_x, mid_y, col_w)
         mid_y += 20
 
@@ -325,7 +325,7 @@ class CharacterSheetScreen(BaseScreen):
         self.renderer.draw_text(screen, f"Crit (Spell): {derived['crit_spell']}", (mid_x, mid_y))
         mid_y += 22
         self.renderer.draw_text(screen, f"Haste: {derived['haste']}", (mid_x, mid_y))
-        mid_y += 28
+        mid_y += 23
         # HIT, four ways. A dual-wielder, a caster and an archer face
         # completely different miss chances off the same hit rating, so one
         # number could not tell any of them what they needed - Kyle: "we
@@ -341,7 +341,7 @@ class CharacterSheetScreen(BaseScreen):
                            ("Main Hand", "hit_main_hand"), ("Off Hand", "hit_off_hand"),
                            ("Abilities", "hit_ability"), ("Spells", "hit_spell"), ("Ranged", "hit_ranged")):
             self.renderer.draw_text(screen, f"{label}: {derived[key]}", (mid_x, mid_y), size="small")
-            mid_y += 19
+            mid_y += 18
         # Shown next to Hit Rating deliberately - the two are the same kind
         # of stat on the same kind of scale (30 against 27), one per role.
         self.renderer.draw_text(
@@ -351,6 +351,13 @@ class CharacterSheetScreen(BaseScreen):
         self.renderer.draw_text(
             screen, f"Armor Penetration: {derived['armor_penetration']}",
             (mid_x, mid_y), size="small")
+        mid_y += 19
+        # EXPERTISE (Kyle, 1 Dec 2026: "theres no stat on the menu for expertise"): each point takes a percent off
+        # what a monster dodges and parries, the same sum combat uses (entities/monster.expertise_of)
+        from entities.monster import expertise_of
+        exp = expertise_of(player)
+        self.renderer.draw_text(
+            screen, f"Expertise: {exp:g} (-{exp:g}% enemy dodge and parry)", (mid_x, mid_y), size="small")
         # Dodge / Block / Parry used to follow here and overflowed the panel;
         # they are now in the left column's DEFENSE block. See the note there.
 
@@ -422,7 +429,9 @@ class CharacterSheetScreen(BaseScreen):
         if class_key(player.char_class) == "shaman":
             return GameState.TOTEM
         from ui.screens.pet_screen import PetScreen
-        return GameState.PET if PetScreen._pet_type_for_class(None, player.char_class) else None
+        if PetScreen._pet_type_for_class(None, player.char_class) or PetScreen.own_summons(player):
+            return GameState.PET     # a recruit's own animal counts too (Taras's Kashtan, Rhys's Tegan)
+        return None
 
     def _draw_panel_bg(self, screen, x, y, w, h):
         """Subtle panel background + border so each column reads as a
