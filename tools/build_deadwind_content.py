@@ -28,7 +28,7 @@ Younger and dw_echo is the Bridge Echo (tools/build_deadwind.py).
       The Stopped Places      the same, thickest                                     rare: Old Three-Heads
       The Hanging Slide       wolves and wraiths
       The Rupture             the fallout's worst: bloated walkers, fused masses, the many-armed
-      Ariden's Camp           safe
+      The Rimfire           safe
     THE WIDOWS' NEST (56-58)  funnel widows and their hatchlings                    the Silk Mother
     THE DROWNED SEEP (57-58)  leeches, drain horrors, the drowned                    the Drowned Thing
     THE EXCLUSION ZONE (57-60)   six bosses, round the rim and in along the spoke:
@@ -473,7 +473,7 @@ TABLES = {
             "The Ashen Rise": {"Three-Age Wolf": 4, "Flicker Hound": 4, "Many-Eyed Crow": 2},
             "The Sleeping Gorge": {"Gorge Slagcrawler": 4, "Seep Wyrm": 4, "Flicker Hound": 2},
             "The Broken Bridge": {"Bridge Onlooker": 6, "Many-Eyed Crow": 2},
-            "Ariden's Camp": SAFE,
+            "The Rimfire": SAFE,
             "The Drowned Hollow": {"Hollow Mudhorror": 5, "Many-Eyed Crow": 3, "Seep Wyrm": 2, "The Crow King": 0},
             "The Vice": {"Shard Wraith": 4, "Many Moments": 4, "Three-Age Wolf": 2},
             "Karazhan": {"Spectral Servant": 4, "Spectral Stablehand": 3, "Ballroom Phantom": 4, "Violet Sentinel": 3,
