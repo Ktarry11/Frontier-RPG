@@ -865,7 +865,7 @@ WEAPON_ARMOR_COST = 0.04
 _OVERRIDES = None
 
 
-def identity_for(rid, ident):
+def override_identity(rid, ident):
     """The identity a piece is authored with: its own, unless data/items/crafted_identity_overrides.json says
     otherwise (Kyle, 16 Nov 2026: "Some of these are identical! we need a bit of diversity here")."""
     global _OVERRIDES
@@ -879,7 +879,7 @@ def identity_for(rid, ident):
 
 
 def author(rid, recipe, ident, flavour):
-    ident = identity_for(rid, ident)
+    ident = override_identity(rid, ident)
     out = recipe["output"]
     if out.get("stat_template") != IDENTITIES[ident][1]:
         out = dict(out, stat_template=IDENTITIES[ident][1])
