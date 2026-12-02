@@ -107,8 +107,6 @@ MULGORE, THE WEST (all of it is under a permanent black eclipse: dark, red-lit, 
 THE SOUTH
 - Southern Barrens: kodo-bone badlands. A winding dry canyon cuts west to east across the middle; a walled fort on a
   plateau, a stepped quarry round a flooded pit, a bone plain with giant ribcage arches, a sinkhole in the south-east.
-- The Bloodsail Anchorage and The Crossing: open sea east of the Barrens: a pirate anchorage of a few moored ships
-  among rocks, and a sea lane with a ship on it.
 - The Twin Colossals: Feralas's north coast: sea down the west side; two enormous granite arches standing over the
   middle; rocky hills in the east; a great tree in the north-east.
 - The Forgotten Coast: misty rainforest of giant redwoods and ferns in fog; the whole west side and south-west corner
@@ -125,8 +123,9 @@ THE SOUTH
   one road, a live port on the east coast.
 - The Abyssal Sands: open desert pocked with eleven deep collapse sinkholes, no roads.
 - Glittervein: a great round sunken valley (a cenote) with glittering crystal walls and a blue pool at its heart.
-- The small framed panel in the bottom right is UNDERGROUND (the Black Strand): paint it as a separate dark inset, as if
-  seen through a hole in the ground: black sand, glowing mushrooms, a dwarven town in the dark.
+- The small framed panel overlapping the bottom of the Abyssal Sands is UNDERGROUND (the Black Strand), the cavern
+  directly beneath those sands: paint it as a cutaway, as if the desert floor were broken open to show what lies below
+  it: black sand, glowing mushrooms, a dwarven town in the dark.
 ```
 
 ## 2. The Eastern Kingdoms (attach `eastern_kingdoms_guide.png` and `eastern_kingdoms_guide_named.png`)
@@ -177,6 +176,10 @@ THE SOUTH
   the north-west of the middle; a gladiator arena on bare ground east of centre; ogre mesas in the north-east; a
   terraced troll city half drowned by the sea in the south-east; beaches and wrecks along the south coast; a pirate
   port town in a cove at the south-west tip.
+- The Crossing and The Bloodsail Anchorage: far out in open ocean, due west of the pirate port at Stranglethorn's
+  south-west tip, nowhere near any coast: one merchant ship under sail on deep blue water (The Crossing), and just
+  west of it a lone sand bar with a few rocks where a big pirate galleon and smaller ships lie at anchor (The
+  Bloodsail Anchorage).
 - Rootwater Isle, The Lower Boughs, The Middle Boughs, The Upper Boughs, The Cloudbreak: the WORLD TREE off the west
   coast of Stranglethorn, painted as a column read bottom to top: a reef island where vast roots meet the sea at the
   bottom; above it broad leafy boughs with troll villages on platforms; then a heart tier of mossy and rotting boughs;

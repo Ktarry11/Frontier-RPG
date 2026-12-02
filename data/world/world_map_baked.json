@@ -510,53 +510,6 @@
       }
      ]
     },
-    "The Bloodsail Anchorage": {
-     "w": 110,
-     "h": 124,
-     "levels": [
-      47,
-      48
-     ],
-     "thumb": "the_bloodsail_anchorage.png",
-     "ways": [
-      {
-       "to": "The Galleon's Weather Deck",
-       "x": 48,
-       "y": 30,
-       "kind": "dungeon"
-      }
-     ]
-    },
-    "The Crossing": {
-     "w": 120,
-     "h": 100,
-     "levels": [
-      38,
-      48
-     ],
-     "thumb": "the_crossing.png",
-     "ways": [
-      {
-       "to": "Ratchet",
-       "x": 24,
-       "y": 50,
-       "kind": "town"
-      },
-      {
-       "to": "The Bloodsail Raider",
-       "x": 58,
-       "y": 32,
-       "kind": "dungeon"
-      },
-      {
-       "to": "Booty Bay",
-       "x": 98,
-       "y": 50,
-       "kind": "crossing",
-       "continent": "eastern_kingdoms"
-      }
-     ]
-    },
     "The Twin Colossals": {
      "w": 180,
      "h": 220,
@@ -1550,6 +1503,52 @@
      ],
      "thumb": "the_cloudbreak.png",
      "ways": []
+    },
+    "The Crossing": {
+     "w": 120,
+     "h": 100,
+     "levels": [
+      38,
+      48
+     ],
+     "thumb": "the_crossing.png",
+     "ways": [
+      {
+       "to": "Ratchet",
+       "x": 24,
+       "y": 50,
+       "kind": "town"
+      },
+      {
+       "to": "The Bloodsail Raider",
+       "x": 58,
+       "y": 32,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Booty Bay",
+       "x": 98,
+       "y": 50,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Bloodsail Anchorage": {
+     "w": 110,
+     "h": 124,
+     "levels": [
+      47,
+      48
+     ],
+     "thumb": "the_bloodsail_anchorage.png",
+     "ways": [
+      {
+       "to": "The Galleon's Weather Deck",
+       "x": 48,
+       "y": 30,
+       "kind": "dungeon"
+      }
+     ]
     },
     "The Crystalline Underdark": {
      "w": 170,
@@ -2580,7 +2579,7 @@
    "zone": "The Bloodsail Anchorage",
    "x": 48,
    "y": 30,
-   "continent": "kalimdor"
+   "continent": "eastern_kingdoms"
   },
   "The Golem Vault": {
    "zone": "The Celestial Expanse",
@@ -2610,7 +2609,7 @@
    "zone": "The Crossing",
    "x": 58,
    "y": 32,
-   "continent": "kalimdor"
+   "continent": "eastern_kingdoms"
   },
   "The Folly Grottoes": {
    "zone": "The Crownlands",
@@ -2916,19 +2915,19 @@
    "zone": "The Crossing",
    "x": 58,
    "y": 32,
-   "continent": "kalimdor"
+   "continent": "eastern_kingdoms"
   },
   "The Galleon's Hold": {
    "zone": "The Bloodsail Anchorage",
    "x": 48,
    "y": 30,
-   "continent": "kalimdor"
+   "continent": "eastern_kingdoms"
   },
   "The Captain's Cabin": {
    "zone": "The Bloodsail Anchorage",
    "x": 48,
    "y": 30,
-   "continent": "kalimdor"
+   "continent": "eastern_kingdoms"
   },
   "The Rotroot Deeps": {
    "zone": "West Azshara",
