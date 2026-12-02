@@ -699,6 +699,18 @@ class CombatEngine:
         # still matters for aiming single-target abilities, but an AoE
         # ability shouldn't be limited to whichever one enemy happened to
         # be highlighted.
+        # TANK CLEAVE TALENTS (Kyle, 2 Dec 2026: "lets give shaman a talent that lets earth shock hit 3 targets when
+        # they have earthen guardian up"). A talent effect "ability_<id>_tank_targets": N makes that single-target
+        # ability an N-target hit in the clicked row while the caster is in a tank posture. Put back after the cast.
+        _cleave_restore = None
+        if getattr(ability, "target_type", None) in (None, "enemy") and hasattr(actor, "get_talent_effect") \
+                and target is not None and not isinstance(target, (list, tuple)) and not self.is_ally(target):
+            _n = int(actor.get_talent_effect(f"ability_{ability.ability_id}_tank_targets", 0) or 0)
+            if _n > 1:
+                from combat.tank_stance import in_tank_posture
+                if in_tank_posture(actor):
+                    _cleave_restore = (ability.target_type, ability.max_targets)
+                    ability.target_type, ability.max_targets = "enemy_aoe", _n
         if getattr(ability, "target_type", None) == "enemy_aoe":
             # AN AOE HITS ONE ROW, AND THE PLAYER PICKS IT. Kyle's spec,
             # 6 Nov: "a warrior cleave only hits the front row when other
@@ -757,8 +769,17 @@ class CombatEngine:
         # living allies (mirrors living_allies() usage a few lines up for
         # AoE targeting), so it naturally includes the actor's whole party
         # regardless of who's currently selected as the enemy target.
-        success, message = ability.use(actor, target, party=self.living_allies(),
-                                       engine=self)
+        if _cleave_restore is not None and isinstance(target, list):
+            # the enemy you clicked is always one of the N
+            _aimed = locals().get("aimed")
+            if _aimed in target:
+                target = [_aimed] + [t for t in target if t is not _aimed]
+        try:
+            success, message = ability.use(actor, target, party=self.living_allies(),
+                                           engine=self)
+        finally:
+            if _cleave_restore is not None:
+                ability.target_type, ability.max_targets = _cleave_restore
         
         if success:
             self.combat_log.append(message)

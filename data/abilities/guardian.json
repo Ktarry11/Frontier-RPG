@@ -1264,36 +1264,42 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 12,
+          "cost": 17,
+          "effect_value": 9
+        },
+        {
+          "rank": 2,
           "level_req": 18,
           "cost": 25,
           "effect_value": 13
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 26,
           "cost": 25,
           "effect_value": 15
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 34,
           "cost": 25,
           "effect_value": 17
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 42,
           "cost": 25,
           "effect_value": 19
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 50,
           "cost": 25,
           "effect_value": 22
         },
         {
-          "rank": 6,
+          "rank": 7,
           "level_req": 58,
           "cost": 25,
           "effect_value": 24
@@ -1306,7 +1312,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.32x steeper than it, biggest single-rank jump 1.10x); overall size kept. tools/fix_rank_lines.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "2 Dec 2026: a weak first rank at 12 so the tank has an AoE early (tools/add_tank_early_aoe.py)"
       ],
       "cast_speed": "instant"
     },

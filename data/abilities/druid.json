@@ -1127,24 +1127,30 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 12,
+          "cost": 15,
+          "effect_value": 15
+        },
+        {
+          "rank": 2,
           "level_req": 26,
           "cost": 33,
           "effect_value": 32
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 36,
           "cost": 33,
           "effect_value": 38
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 48,
           "cost": 33,
           "effect_value": 47
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 58,
           "cost": 40,
           "effect_value": 55
@@ -1161,7 +1167,8 @@
       "cast_speed": "short",
       "_tuning": [
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
-        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)"
+        "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
+        "2 Dec 2026: a weak first rank at 12 so the tank has an AoE early (tools/add_tank_early_aoe.py)"
       ]
     },
     {

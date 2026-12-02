@@ -610,6 +610,22 @@
       },
       "_source": "KYLE'S HOMEBREW SHAMAN TANK, preserved exactly through the Enhancement rebuild of 5 Nov 2026 - same talent_id, effects, values, tier and column. NOT a WotLK talent. Verified live on a level-60 shaman before anything was touched: the seven tank nodes together move health 428 -> 470, block +10, crit-taken -6%, and Earthen Attunement's guardian mitigation registers at -6% physical / -9% magic with a 58 AP shred. Its keys are read by combat/guardian_stance.py's Earthen Guardian toggle. The tank column reaches only 16 points by tier 4, and tier 5's gate is 25 - so this node CANNOT be reached without spending in the DPS body too. That is deliberate: a tanking shaman still needs weapon talents, and the tier gates enforce it rather than a rule saying so.",
       "connected_to": []
+    },
+    {
+      "talent_id": "shaman_enhancement_shattering_earth",
+      "name": "Shattering Earth",
+      "description": "While Earthen Guardian is active, Earth Shock hits up to 3 targets in a row.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 5,
+      "hex_y": -4,
+      "effects": {
+        "ability_shaman_earth_shock_tank_targets": 3
+      },
+      "icon_id": "shaman_earth_shock",
+      "_source": "2 Dec 2026, Kyle: 'lets give shaman a talent that lets earth shock hit 3 targets when they have earthen guardian up (It helps them to tank easier)'"
     }
   ]
 }
