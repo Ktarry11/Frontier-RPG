@@ -14,7 +14,7 @@ in you go the less time behaves.
                            floor south. A black stream runs along it, and in one stretch it has stopped. The old high
                            road crossed it on a bridge (66,44) that broke in the tear; a liquidator's echo is stuck at
                            its west end mid-stride.
-    Ariden's Camp ........ the gorge's west rim, south (42,118), looking out over the Vice at the tower
+    The Rimfire ........ the gorge's west rim, south (42,118), looking out over the Vice at the tower
     The Drowned Hollow ... south-west: a mere of seep water, and the Drowned Seep's mouth in the hill above it (30,145)
     The Vice ............. the narrow valley east from the gorge's foot to Karazhan
     Karazhan ............. south-east: the tower on its crag, sealed in stopped time, and the ground at its foot where
@@ -66,7 +66,7 @@ ROADS = {
     "swamp":    ([(158, 112), (176, 117), (190, 118)], 2.6),
     # north along the west rim to the broken bridge
     "bridge":   ([(46, 62), (44, 52), (46, 44)], 2.2),
-    # south along the west rim to Ariden's Camp and the Drowned Hollow
+    # south along the west rim to the Rimfire and the Drowned Hollow
     "rim":      ([(46, 62), (42, 80), (38, 100), (40, 116), (36, 132), (30, 144)], 2.4),
 }
 
@@ -103,7 +103,7 @@ CLEARINGS = [
     (8, 62, 8, 6),              # the west road in
     (46, 62, 8, 6),             # the gorge's rim, where the road goes down
     (46, 44, 6, 4),             # the broken bridge's west end
-    (42, 118, 9, 7),            # Ariden's Camp
+    (42, 118, 9, 7),            # The Rimfire
     (32, 148, 8, 5),            # the Drowned Hollow
     (112, 70, 16, 11),          # the Stopped Places
     (96, 44, 8, 6),             # under the Hanging Slide
@@ -168,7 +168,7 @@ SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win
     ("The Ashen Rise", 0, 0, 200, 180, None),
     ("The Sleeping Gorge", 52, 8, 34, 136, None),
     ("The Broken Bridge", 40, 34, 40, 16, None),
-    ("Ariden's Camp", 28, 106, 26, 24, None),
+    ("The Rimfire", 28, 106, 26, 24, None),      # Ariden's fire on the rim; was "Ariden's Camp", too near "Ariden's Watch" (Kyle, 2 Dec 2026)
     ("The Drowned Hollow", 14, 128, 46, 46, None),
     ("The Vice", 78, 126, 70, 22, None),
     ("Karazhan", 140, 122, 56, 50, None),
@@ -288,7 +288,7 @@ def dress(L):
     D("dw_frozen_leaves", 64, 80, 4, solid=False)
     D("dw_carcass_heap", 66, 110, 4, solid="core")
     D("dw_bone_rock", 72, 96, 4, solid="core")
-    # ---- Ariden's Camp on the rim, looking out at the tower
+    # ---- the Rimfire, Ariden on the rim, looking out at the tower
     B("dw_lean_to", 38, 114, 5, solid="core")
     D("dw_pyre_burned", 46, 122, 3, solid="core")
     D("dw_sundial", 36, 122, 4, solid="core")
