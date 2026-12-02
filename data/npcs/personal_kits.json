@@ -424,7 +424,8 @@
             "effect_value": 450
           }
         ],
-        "cannot_miss": true
+        "cannot_miss": true,
+        "trait_scale": 1.19
       },
       {
         "ability_id": "personal_emre_the_thing_behind_the_door",
@@ -579,7 +580,8 @@
             "effect_value": 371
           }
         ],
-        "reach": "ranged"
+        "reach": "ranged",
+        "trait_scale": 1.54
       },
       {
         "ability_id": "personal_kiet_two_rooms_away",
@@ -777,7 +779,8 @@
             "effect_value": 448
           }
         ],
-        "is_instant": true
+        "is_instant": true,
+        "trait_scale": 1.1
       },
       {
         "ability_id": "personal_marcus_the_biggest_one_there_is",
@@ -3811,7 +3814,8 @@
           "pct": 12,
           "cap": 60,
           "any": true
-        }
+        },
+        "trait_scale": 1.39
       },
       {
         "ability_id": "personal_eino_timber_the_size_of_towers",
@@ -4431,7 +4435,8 @@
         "high_health_bonus": {
           "above": 100,
           "bonus": 40
-        }
+        },
+        "trait_scale": 1.65
       },
       {
         "ability_id": "personal_ratih_signed_none_of_the_reports",
@@ -5125,7 +5130,8 @@
             "effect_value": 1413
           }
         ],
-        "is_instant": true
+        "is_instant": true,
+        "trait_scale": 1.25
       },
       {
         "ability_id": "personal_berat_a_frightened_patient_moves",
@@ -5447,7 +5453,8 @@
             "effect_value": 227
           }
         ],
-        "is_instant": true
+        "is_instant": true,
+        "trait_scale": 1.82
       },
       {
         "ability_id": "personal_camille_twenty_two_minutes",
@@ -7480,7 +7487,8 @@
           }
         ],
         "is_instant": true,
-        "summon_pet_template": "war_falcon"
+        "summon_pet_template": "war_falcon",
+        "pet_name": "Tegan"
       },
       {
         "ability_id": "personal_rhys_weather_off_the_beacons",
@@ -7530,7 +7538,8 @@
         "high_health_bonus": {
           "above": 100,
           "bonus": 40
-        }
+        },
+        "trait_scale": 1.07
       },
       {
         "ability_id": "personal_rhys_the_hawk_s_opinion",
@@ -7987,7 +7996,8 @@
           }
         ],
         "is_instant": true,
-        "armor_ignore_pct": 60
+        "armor_ignore_pct": 60,
+        "trait_scale": 1.23
       }
     ]
   },
@@ -8975,7 +8985,8 @@
           }
         ],
         "is_instant": true,
-        "cannot_miss": true
+        "cannot_miss": true,
+        "trait_scale": 1.4
       },
       {
         "ability_id": "personal_santiago_session_by_session",
@@ -10549,7 +10560,8 @@
           }
         ],
         "is_instant": true,
-        "summon_pet_template": "wolf"
+        "summon_pet_template": "wolf",
+        "pet_name": "Kashtan"
       },
       {
         "ability_id": "personal_taras_kashtan_won_t_go_there",
@@ -10908,7 +10920,8 @@
           }
         ],
         "is_instant": true,
-        "damage_school": "fire"
+        "damage_school": "fire",
+        "trait_scale": 1.84
       },
       {
         "ability_id": "personal_neil_he_wants_the_dose",
@@ -11740,7 +11753,8 @@
           "pct": 12,
           "cap": 60,
           "any": true
-        }
+        },
+        "trait_scale": 1.61
       },
       {
         "ability_id": "personal_etienne_the_quiet_before_anyone_came_in",
@@ -11813,7 +11827,8 @@
           }
         ],
         "is_instant": true,
-        "damage_school": "frost"
+        "damage_school": "frost",
+        "trait_scale": 1.61
       }
     ]
   },
@@ -12414,7 +12429,8 @@
         "consecutive_target_bonus": {
           "pct": 25,
           "cap": 100
-        }
+        },
+        "trait_scale": 1.38
       },
       {
         "ability_id": "personal_raul_among_their_trophies",
@@ -12716,7 +12732,8 @@
         "low_health_bonus": {
           "below": 50,
           "bonus": 30
-        }
+        },
+        "trait_scale": 1.1
       },
       {
         "ability_id": "personal_yiannis_wrapped_in_a_blanket",
@@ -13109,7 +13126,8 @@
           }
         ],
         "is_instant": true,
-        "armor_ignore_pct": 50
+        "armor_ignore_pct": 50,
+        "trait_scale": 1.22
       },
       {
         "ability_id": "personal_marcelo_that_one_s_coming_down",
@@ -13155,7 +13173,8 @@
             "effect_value": 234
           }
         ],
-        "is_instant": true
+        "is_instant": true,
+        "trait_scale": 1.9
       },
       {
         "ability_id": "personal_marcelo_too_tired_to_think",
@@ -14263,7 +14282,8 @@
           }
         ],
         "is_instant": true,
-        "damage_school": "nature"
+        "damage_school": "nature",
+        "trait_scale": 1.65
       },
       {
         "ability_id": "personal_samir_cleared_for_approach",

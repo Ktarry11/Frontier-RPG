@@ -54,6 +54,16 @@ def potion_amount(kind, level, effect_value):
     return int(round(POTION_SHARE[kind] * _at(table, level) * better))
 
 
+def potion_description(c):
+    """'Restores 1,577 mana.', keeping any flavour sentence the potion's own text carries ahead of it."""
+    import re
+    bar = "health" if c.consumable_type == "health_potion" else "mana"
+    amount = potion_amount(c.consumable_type, c.required_level or 1, c.effect_value)
+    flavour = [x for x in re.split(r"(?<=[.!?])\s+", (c.description or "").strip())
+               if x and not re.match(r"(?i)restores\b", x)]
+    return " ".join(flavour + [f"Restores {amount:,} {bar}."])
+
+
 class Consumable:
     """A consumable item (potion, elixir, food buff) with quantity tracking."""
     
@@ -108,7 +118,13 @@ class Consumable:
         self.sell_price = sell_price
         self.buff_category = buff_category  # "guardian", "battle", "food", or None
         self.stat_bonuses = stat_bonuses or {}
-        
+        # A POTION SAYS HOW MUCH (Kyle, 1 Dec 2026: "we need mana and hp pots to say what they do"). "Restores a large
+        # amount of mana" told nobody anything at the auction house, the vendors or the bank, which show the item's
+        # description rather than the bag's worked-out card. The amount is the one combat uses (potion_amount, set by
+        # the potion's own level), so every place that shows the description now shows the number.
+        if consumable_type in ("health_potion", "mana_potion"):
+            self.description = potion_description(self)
+
         self.quantity = 1  # number in this stack
     
     def can_use(self, character):

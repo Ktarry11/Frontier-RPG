@@ -121,6 +121,28 @@ MANA_DRAIN_NAME = _re.compile(r"\b(mana drain|drain mana|mana siphon|siphon mana
 MANA_DRAIN_SHARE = 0.08
 
 
+
+def expertise_of(attacker):
+    """An attacker's expertise in percent points: each point takes one off a monster's dodge and parry. From talents,
+    the character's own stat, an always-on weapon bonus (an Orc's Axe Specialization) and buffs. One place, so the
+    character sheet shows what combat uses (Kyle, 1 Dec 2026: "theres no stat on the menu for expertise")."""
+    if attacker is None:
+        return 0.0
+    expertise = 0.0
+    if hasattr(attacker, "get_talent_effect"):
+        expertise += attacker.get_talent_effect("expertise", 0.0) or 0.0
+    expertise += getattr(attacker, "expertise", 0) or 0
+    try:
+        from world.personal_kits import weapon_expertise
+        expertise += weapon_expertise(attacker)
+    except Exception:
+        pass
+    # ...and from a BUFF on the attacker. A talent's expertise was read and a buff's was not, so Carolina Santos's
+    # "attacks cannot be dodged or parried" (expertise 50 for 3 turns) removed nothing.
+    if hasattr(attacker, "get_status_stat_mod"):
+        expertise += attacker.get_status_stat_mod("expertise") or 0.0
+    return expertise
+
 class MonsterAbility:
     """
     One entry in a monster's moveset.
@@ -1286,22 +1308,7 @@ class Monster(StatusEffectMixin):
         if damage_type == "physical" and not getattr(self, "_unavoidable_hit", False) and (
                 self.dodge or self.parry or self.block_chance):
             import random
-            expertise = 0.0
-            if attacker is not None:
-                if hasattr(attacker, "get_talent_effect"):
-                    expertise += attacker.get_talent_effect("expertise", 0.0) or 0.0
-                expertise += getattr(attacker, "expertise", 0) or 0
-                # an always-on bonus that needs a weapon kind in hand (an Orc's Axe Specialization)
-                try:
-                    from world.personal_kits import weapon_expertise
-                    expertise += weapon_expertise(attacker)
-                except Exception:
-                    pass
-                # ...and from a BUFF on the attacker. A talent's expertise was read and a
-                # buff's was not, so Carolina Santos's "attacks cannot be dodged or parried"
-                # (expertise 50 for 3 turns) removed nothing.
-                if hasattr(attacker, "get_status_stat_mod"):
-                    expertise += attacker.get_status_stat_mod("expertise") or 0.0
+            expertise = expertise_of(attacker)
             # A debuff on the monster itself ("cannot dodge or parry for 3 turns") counts the
             # same way: dodge and parry in stat_mods, in percent points.
             dodge = max(0.0, self.dodge + (self.get_status_stat_mod("dodge") or 0.0) - expertise)

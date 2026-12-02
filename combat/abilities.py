@@ -5907,8 +5907,11 @@ class Ability:
             # plus proc'd Clockwork Guardians") and Necromancer Animation
             # ("several bodies soaking and dealing damage at once"). The cap
             # and the no-duplicates rule live on Character.
+            # A RECRUIT'S OWN ANIMAL COMES BY NAME (Kyle, 1 Dec 2026: "Im trying to summon Kashtan for Taras, cant see
+            # him"): it arrived as "Wolf", the template's name. A kit summon may carry pet_name.
             success, result = caster.summon_pet(
-                self.summon_pet_template, additional=self.additional_pet, temporary=bool(self.pet_lifespan))
+                self.summon_pet_template, name=getattr(self, "pet_name", None) or None,
+                additional=self.additional_pet, temporary=bool(self.pet_lifespan))
             if not success:
                 self._refund_failed_cast(caster, cost=cost)
                 return result
@@ -6467,6 +6470,8 @@ def _ability_from_data(entry):
     ability.spends_all = bool(entry.get("spends_all", False))
     ability.per_stack_damage = float(entry.get("per_stack_damage", 0.0) or 0.0)
     ability.per_stack_norm = int(entry.get("per_stack_norm", 4) or 4)
+    if entry.get("pet_name"):
+        ability.pet_name = entry["pet_name"]
     return ability
 
 

@@ -33,9 +33,11 @@ SLACK = 8
 CHAINS = {
     "health potions": ["healing_potion_minor", "healing_potion_standard", "healing_potion_greater",
                        "healing_potion_superior", "healing_potion_major", "healing_potion_mega",
-                       "healing_potion_masterwork", "healing_potion_supreme"],
+                       "healing_potion_masterwork", "healing_potion_supreme",
+                       "healing_potion_sovereign"],
     "mana potions": ["mana_potion_minor", "mana_potion_standard", "mana_potion_greater", "mana_potion_superior",
-                     "mana_potion_major", "mana_potion_mega", "mana_potion_masterwork", "mana_potion_supreme"],
+                     "mana_potion_major", "mana_potion_mega", "mana_potion_masterwork", "mana_potion_supreme",
+                     "mana_potion_sovereign"],
     # the food group's three level-10 side dishes (spiced wine, honeyed fruit, mushroom broth) are tier 10 of it
     "food": ["bread_and_cheese", "roasted_meat", "spiced_wine", "honeyed_fruit", "mushroom_broth", "spiced_stew",
              "hunters_brace_platter", "high_table_feast"],

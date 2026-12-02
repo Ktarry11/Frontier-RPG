@@ -229,6 +229,36 @@
       "vendor_price": 0,
       "sell_price": 90,
       "buff_category": null
+    },
+    {
+      "consumable_id": "healing_potion_sovereign",
+      "name": "Sovereign Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "Restores health.",
+      "effect_value": 1190,
+      "effect_duration": 0,
+      "level_multiplier": 2.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 980,
+      "sell_price": 245,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "healing_potion_lotus_heart",
+      "name": "Lotus-Heart Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "Brewed around a sliver of golden sansam root.",
+      "effect_value": 1600,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 700,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -460,6 +490,36 @@
       "stack_limit": 20,
       "vendor_price": 0,
       "sell_price": 90,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "mana_potion_sovereign",
+      "name": "Sovereign Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "Restores mana.",
+      "effect_value": 1190,
+      "effect_duration": 0,
+      "level_multiplier": 2.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 980,
+      "sell_price": 245,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "mana_potion_lotus_heart",
+      "name": "Lotus-Heart Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "Dreamfoil steeped cold until the water turns the colour of deep sea.",
+      "effect_value": 1600,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 700,
       "buff_category": null
     }
   ],
