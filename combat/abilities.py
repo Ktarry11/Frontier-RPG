@@ -2910,8 +2910,14 @@ class Ability:
         # Three things a recruit's heal can say about WHO it lands on.
         if self.auto_lowest_ally and party:
             living = [m for m in getattr(party, "members", party) if m is not None and m.is_alive()]
+            # A skill that takes a hit FOR someone (Hugo's "The Save He Never Saw": damage_share) never picks its own
+            # caster: with the whole party unhurt, the first name in the list won the tie, and that was Hugo, so he
+            # dove in front of himself. A tie now goes to whoever was clicked.
+            if getattr(self, "damage_share", None):
+                living = [m for m in living if m is not caster] or living
             if living:
-                target = min(living, key=lambda m: m.current_health / max(1, m.health))
+                clicked = target
+                target = min(living, key=lambda m: (m.current_health / max(1, m.health), m is not clicked))
         if self.max_recipients and isinstance(target, (list, tuple)):
             living = sorted((m for m in target if m is not None and m.is_alive()),
                             key=lambda m: m.current_health / max(1, m.health))
