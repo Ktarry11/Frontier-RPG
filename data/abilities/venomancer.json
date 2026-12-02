@@ -1059,7 +1059,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Slam your body against the ground, damaging nearby enemies. Requires Beetle Form.",
+      "description": "Slam your body against the ground, damaging nearby enemies. Requires Beetle Form. Double threat while you're tanking.",
       "_source": "Confirmed screenshot: Lvl 10/16 (Rank 1/2), 'dealing 33/45 Nature damage to enemies within 8 yds.'",
       "requires_form": "beetle",
       "target_type": "enemy_aoe",
@@ -1111,7 +1111,8 @@
         "venomancer_fortitude"
       ],
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
-      "requires_talent": true
+      "requires_talent": true,
+      "threat_mult": 2.0
     },
     {
       "ability_id": "venomancer_hivebreak",

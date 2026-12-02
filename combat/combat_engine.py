@@ -762,7 +762,7 @@ class CombatEngine:
         
         if success:
             self.combat_log.append(message)
-            self._generate_threat_from_ability(actor, ability)
+            self._generate_threat_from_ability(actor, ability, target)
 
             # death_threat_retention_pct (Venomancer's Unyielding Will:
             # "reduces threat lost on death by 5%/rank") - a real talent
@@ -866,7 +866,7 @@ class CombatEngine:
         
         return success, message
 
-    def _generate_threat_from_ability(self, actor, ability):
+    def _generate_threat_from_ability(self, actor, ability, target=None):
         """Convert the damage/healing an ability's cast actually dealt
         (Ability._last_threat_events, populated by _apply_effect) into real
         threat table entries.
@@ -893,7 +893,27 @@ class CombatEngine:
         ability generated no threat events (e.g. a self-buff) - existing
         fights that never touch threat stay exactly as fast as before.
         """
-        events = getattr(ability, "_last_threat_events", None)
+        events = list(getattr(ability, "_last_threat_events", None) or [])
+        # A TANK'S HIGH-THREAT STRIKE (Kyle, 2 Dec 2026: "tanks should have higher threat abilities like sunder armor,
+        # or earth shock etc. Each class in wow gets a high threat tank ability"). An ability may carry threat_mult
+        # (its damage counts that many times over, Earth Shock's 2x) and bonus_threat (flat threat per enemy level
+        # on the enemy it was aimed at, Sunder Armor's, which lands even when the strike does little damage). Both go
+        # through every multiplier below, the tank posture's x3 included.
+        ab_mult = float(getattr(ability, "threat_mult", 1.0) or 1.0)
+        bonus = float(getattr(ability, "bonus_threat", 0) or 0)
+        if ab_mult != 1.0 or bonus:
+            # only while tanking: Earth Shock and Judgement are every shaman's and paladin's, and an Elemental or a
+            # Retribution caster mustn't pull with them
+            from combat.tank_stance import in_tank_posture
+            if not in_tank_posture(actor):
+                ab_mult, bonus = 1.0, 0.0
+        if bonus > 0:
+            aim = target if (target is not None and not isinstance(target, (list, tuple))
+                             and not self.is_ally(target)) else next((e for e, _a, dmg in events if dmg), None)
+            if aim is not None and aim.is_alive():
+                events.append((aim, bonus * max(1, getattr(aim, "level", 1)), True))
+        if ab_mult != 1.0:
+            events = [(e, a * ab_mult if dmg else a, dmg) for e, a, dmg in events]
         if not events:
             return
 
@@ -979,6 +999,10 @@ class CombatEngine:
                 # Heals have no single target enemy - threaten everyone
                 # currently in the fight, same amount each.
                 heal_threat = amount * HEAL_THREAT_RATIO * threat_mult
+                # a healer's own talent (Kyle, 2 Dec 2026: "each healer class should get aggro reduction talents they
+                # can spec into ... 3 point talents that reduce aggro by 10/20/30% for HEALS"); heals only
+                if hasattr(actor, "get_talent_effect"):
+                    heal_threat *= max(0.0, 1.0 - (actor.get_talent_effect("heal_threat_reduction_pct", 0.0) or 0.0))
                 for e in self.living_enemies():
                     self.gain_threat(actor, e, heal_threat)
 

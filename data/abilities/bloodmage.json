@@ -1657,7 +1657,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals damage to the target.",
+      "description": "Deals damage to the target. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1716,7 +1716,8 @@
         "cursed",
         "accursed",
         "eternal"
-      ]
+      ],
+      "threat_mult": 2.0
     },
     {
       "ability_id": "bloodmage_claw_sweep",

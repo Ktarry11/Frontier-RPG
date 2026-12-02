@@ -1187,7 +1187,7 @@
       "stat_mods": {
         "armor": -60
       },
-      "description": "Weakens the target's Armor for a short time.",
+      "description": "Weakens the target's Armor for a short time. Generates a large amount of extra threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1241,7 +1241,8 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "bonus_threat": 10
     },
     {
       "ability_id": "warrior_commanding_shout",

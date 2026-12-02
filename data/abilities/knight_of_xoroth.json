@@ -743,7 +743,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Put the spikes of your shield through them. It is the loudest thing you can do.",
+      "description": "Put the spikes of your shield through them. It is the loudest thing you can do. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -804,7 +804,8 @@
       "specs": [
         "knight_of_xoroth_defiance"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "knight_of_xoroth_call_hellfire_imp",
