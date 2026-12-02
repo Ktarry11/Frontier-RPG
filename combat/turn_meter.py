@@ -70,7 +70,12 @@ class TurnMeter:
         Veins, a slow debuff, Frenzy) takes effect on the very next
         meter tick - not frozen at whatever it was when combat started.
         """
-        if hasattr(char, "agility"):
+        if getattr(char, "is_pet", False):
+            # A pet has Agility now (entities/pet.py), but its pace stays what it always was: 1.0, then haste (its
+            # owner's). The templates' own "speed" was never read (a Pet had no speed attribute), so turning it on
+            # would re-pace every pet; that's a separate call.
+            base_speed = 1.0
+        elif hasattr(char, "agility"):
             base_speed = 1.0 + (char.agility / 100.0)
         elif hasattr(char, "speed"):
             base_speed = char.speed
