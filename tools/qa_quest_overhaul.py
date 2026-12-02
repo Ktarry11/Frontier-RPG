@@ -141,6 +141,19 @@ def main():
                 if _n["to"] in ("The Crossing", "The Bloodsail Anchorage") and _z not in ("The Crossing",
                                                                                          "The Bloodsail Anchorage"):
                     bad.append(f"world map: {_z}'s arrow points at {_n['to']}, which is found only by sailing")
+    # The Pathfinder's Lantern counts wherever the party keeps it, the consumables bag included (Kyle, 2 Dec 2026:
+    # "the lattern from org doesnt work"; a bought one lands in consumables, which nothing looked in)
+    from world import pathfinder as _pf
+    from entities.consumable_manager import get_consumable_manager as _gcm
+
+    class _Who:
+        inventory, equipment, consumables = [], None, []
+    _w = _Who()
+    _w.consumables = [_gcm().get_consumable(_pf.LANTERN_ID)]
+    _pf.forget()
+    if not _pf.owns_lantern(_w, now=1e9):
+        bad.append("the Pathfinder's Lantern in a consumables bag doesn't light anything")
+    _pf.forget()
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
