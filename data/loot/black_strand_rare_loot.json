@@ -11,7 +11,7 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 22
+        "stamina": 30
       },
       "secondary_stats": {
         "fire_resistance": 2
@@ -49,7 +49,7 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 42
+        "strength": 30
       },
       "secondary_stats": {},
       "armor_value": 366,
@@ -85,11 +85,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 25,
-        "crit_chance_spell": 10
+        "spell_power": 22,
+        "crit_chance_spell": 9
       },
       "armor_value": 62,
       "weapon_damage_min": 0,
@@ -124,7 +124,7 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 17
+        "agility": 24
       },
       "secondary_stats": {
         "armor_penetration_pct": 17,
@@ -243,11 +243,11 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 15
+        "agility": 12
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "hit_rating": 10
+        "attack_power": 17,
+        "hit_rating": 8
       },
       "armor_value": 203,
       "weapon_damage_min": 0,
@@ -282,7 +282,7 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 77
+        "intellect": 69
       },
       "secondary_stats": {},
       "armor_value": 0,
@@ -320,10 +320,10 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 21
+        "stamina": 19
       },
       "secondary_stats": {
-        "dodge_rating": 13
+        "dodge_rating": 11
       },
       "armor_value": 127,
       "weapon_damage_min": 0,
@@ -358,12 +358,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 26
+        "stamina": 36
       },
       "secondary_stats": {
         "holy_resistance": 22
       },
-      "armor_value": 458,
+      "armor_value": 441,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -402,7 +402,7 @@
         "spell_power": 25,
         "crit_chance_spell": 13
       },
-      "armor_value": 91,
+      "armor_value": 77,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -482,7 +482,7 @@
       "secondary_stats": {
         "hit_rating": 15
       },
-      "armor_value": 458,
+      "armor_value": 441,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -515,11 +515,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 16
+        "stamina": 12
       },
       "secondary_stats": {
-        "block_value": 14,
-        "defense_rating": 27
+        "block_value": 10,
+        "defense_rating": 19
       },
       "armor_value": 248,
       "weapon_damage_min": 0,
@@ -593,7 +593,7 @@
       "weapon_type": "mace_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 24
+        "stamina": 67
       },
       "secondary_stats": {
         "holy_resistance": 19
@@ -633,13 +633,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 20
+        "agility": 18
       },
       "secondary_stats": {
-        "attack_power": 27,
-        "hit_rating": 15
+        "attack_power": 24,
+        "hit_rating": 13
       },
-      "armor_value": 316,
+      "armor_value": 299,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -672,10 +672,10 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 37
+        "intellect": 33
       },
       "secondary_stats": {
-        "crit_chance_spell": 9,
+        "crit_chance_spell": 8,
         "haste": 5
       },
       "armor_value": 187,
@@ -718,7 +718,7 @@
         "haste": 5,
         "armor_penetration_pct": 7
       },
-      "armor_value": 322,
+      "armor_value": 310,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -751,8 +751,8 @@
       "weapon_type": "sword_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 15
+        "strength": 37,
+        "stamina": 40
       },
       "secondary_stats": {
         "crit_chance_physical": 13
@@ -792,11 +792,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 21
+        "intellect": 18
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "crit_chance_spell": 13
+        "spell_power": 17,
+        "crit_chance_spell": 11
       },
       "armor_value": 80,
       "weapon_damage_min": 0,
@@ -831,12 +831,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 14
+        "stamina": 31
       },
       "secondary_stats": {
         "parry_rating": 17
       },
-      "armor_value": 434,
+      "armor_value": 386,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
@@ -870,8 +870,8 @@
       "stat_template": "spi_healer",
       "primary_stats": {},
       "secondary_stats": {
-        "arcane_spell_power": 55,
-        "nature_spell_power": 42
+        "arcane_spell_power": 45,
+        "nature_spell_power": 35
       },
       "armor_value": 95,
       "weapon_damage_min": 0,
@@ -945,8 +945,8 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 10
+        "intellect": 19,
+        "stamina": 17
       },
       "secondary_stats": {
         "spell_power": 13
@@ -984,10 +984,10 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 30
+        "intellect": 25
       },
       "secondary_stats": {
-        "crit_chance_spell": 13
+        "crit_chance_spell": 11
       },
       "armor_value": 0,
       "weapon_damage_min": 101,

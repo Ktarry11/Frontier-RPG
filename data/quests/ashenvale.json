@@ -50,8 +50,9 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "intellect": 8
-          }
+            "intellect": 7
+          },
+          "secondary_stats": null
         }
       ],
       "_xp_factor": 0.706,
@@ -87,11 +88,11 @@
           "rarity": "rare",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 14,
-            "stamina": 5
+            "strength": 12,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
@@ -162,7 +163,7 @@
             "agility": 11,
             "stamina": 3
           },
-          "armor_value": 50
+          "armor_value": 65
         }
       ],
       "_xp_factor": 1.312,
@@ -222,7 +223,7 @@
           "rarity": "rare",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15,
+            "intellect": 26,
             "spirit": 7
           },
           "secondary_stats": {
@@ -242,7 +243,7 @@
             "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 13
           }
         }
       ],
@@ -300,8 +301,8 @@
           "item_level": 24,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 4,
-            "intellect": 4
+            "agility": 5,
+            "intellect": 5
           }
         }
       ],
@@ -384,10 +385,10 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 7,
+            "agility": 9,
             "stamina": 3
           },
-          "armor_value": 53
+          "armor_value": 78
         }
       ],
       "_xp_factor": 1.056,
@@ -448,8 +449,8 @@
           "rarity": "uncommon",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 3
+            "agility": 5,
+            "stamina": 2
           },
           "secondary_stats": {
             "crit_chance_physical": 5
@@ -493,10 +494,10 @@
           "rarity": "uncommon",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 6,
+            "spell_power": 5,
             "crit_chance_spell": 5
           },
           "weapon_damage_min": 37,
@@ -510,10 +511,10 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 4
+            "agility": 8,
+            "stamina": 3
           },
-          "armor_value": 48,
+          "armor_value": 62,
           "secondary_stats": {
             "crit_chance_physical": 5
           }
@@ -579,8 +580,8 @@
           "rarity": "rare",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 6,
-            "intellect": 5,
+            "strength": 17,
+            "intellect": 16,
             "stamina": 3
           },
           "secondary_stats": {
@@ -625,7 +626,7 @@
           "rarity": "uncommon",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
+            "strength": 20,
             "stamina": 2
           },
           "secondary_stats": {
@@ -642,9 +643,9 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4,
-            "stamina": 2
+            "strength": 2,
+            "intellect": 2,
+            "stamina": 1
           },
           "secondary_stats": {
             "hit_rating": 5
@@ -727,10 +728,11 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 6
+            "agility": 7,
+            "stamina": 4
           },
-          "armor_type": "leather"
+          "armor_type": "leather",
+          "secondary_stats": null
         }
       ]
     },
@@ -1037,9 +1039,10 @@
           "item_level": 24,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 6
-          }
+            "agility": 5,
+            "stamina": 4
+          },
+          "secondary_stats": null
         }
       ]
     },
@@ -1150,7 +1153,7 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 9,
+            "strength": 23,
             "stamina": 4
           },
           "weapon_type": "mace_2h",
@@ -1253,10 +1256,11 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 5
+            "intellect": 6,
+            "spirit": 4
           },
-          "armor_type": "cloth"
+          "armor_type": "cloth",
+          "secondary_stats": null
         }
       ]
     }

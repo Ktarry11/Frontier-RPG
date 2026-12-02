@@ -65,11 +65,11 @@
           "required_level": 50,
           "flavor_text": "It came off the rack in the watch-hall with a tag that just says Line.",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "spell_hit_rating": 6
+            "spell_power": 14,
+            "spell_hit_rating": 5
           },
           "label": "Necklace (Int/Hit/SP)"
         }
@@ -118,8 +118,8 @@
           "required_level": 51,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 11
+            "intellect": 14,
+            "stamina": 14
           },
           "secondary_stats": {
             "spell_power": 15
@@ -136,10 +136,10 @@
           "required_level": 51,
           "flavor_text": "Grown, not made, by the Sanctuary's druids.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 13
+            "defense_rating": 12
           },
           "armor_type": "plate",
           "armor_value": 216,
@@ -232,9 +232,9 @@
           "required_level": 51,
           "flavor_text": "It smells faintly of moonflowers.",
           "primary_stats": {
-            "strength": 8,
-            "agility": 7,
-            "stamina": 7
+            "strength": 10,
+            "agility": 9,
+            "stamina": 9
           },
           "armor_type": "leather",
           "armor_value": 92,
@@ -249,10 +249,10 @@
           "flavor_text": "It smells faintly of moonflowers.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 21
+            "agility": 18
           },
           "secondary_stats": {
-            "hit_rating": 8
+            "hit_rating": 7
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
@@ -344,13 +344,15 @@
           "rarity": "rare",
           "required_level": 53,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 11
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
           },
           "armor_type": "leather",
-          "armor_value": 111,
+          "armor_value": 55,
           "label": "Leather Cloak (Dodge/Parry)"
         }
       ],
@@ -501,10 +503,10 @@
           "required_level": 53,
           "flavor_text": "Somebody carved a tally of nights on it and stopped at forty.",
           "primary_stats": {
-            "agility": 22
+            "agility": 16
           },
           "secondary_stats": {
-            "hit_rating": 7
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 93,
@@ -519,8 +521,8 @@
           "flavor_text": "Sentinel issue, made for the north.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 8
+            "agility": 12,
+            "stamina": 12
           },
           "secondary_stats": {
             "attack_power": 14
@@ -564,11 +566,11 @@
           "required_level": 53,
           "flavor_text": "There's a moon stamped inside it, worn half away.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 11
           },
           "secondary_stats": {
-            "block_value": 13,
-            "defense_rating": 23
+            "block_value": 11,
+            "defense_rating": 19
           },
           "armor_type": "plate",
           "armor_value": 366,
@@ -615,8 +617,8 @@
           "required_level": 53,
           "flavor_text": "Somebody carved a tally of nights on it and stopped at forty.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 10
+            "intellect": 13,
+            "stamina": 13
           },
           "secondary_stats": {
             "spell_power": 13
@@ -677,11 +679,11 @@
           "required_level": 52,
           "flavor_text": "Sentinel issue, made for the north.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "crit_chance_physical": 6
           },
           "armor_type": "mail",
           "armor_value": 150,
@@ -818,9 +820,9 @@
           "required_level": 53,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "strength": 9,
-            "agility": 9,
-            "stamina": 9
+            "strength": 11,
+            "agility": 11,
+            "stamina": 11
           },
           "armor_type": "leather",
           "armor_value": 114,
@@ -851,7 +853,9 @@
           "required_level": 53,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "weapon_type": "mace_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 13
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -922,8 +926,8 @@
           "required_level": 51,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "intellect": 9,
-            "stamina": 12
+            "intellect": 11,
+            "stamina": 14
           },
           "secondary_stats": {
             "mp5": 2
@@ -986,11 +990,11 @@
           "required_level": 53,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 11
           },
           "secondary_stats": {
-            "block_value": 13,
-            "dodge_rating": 16
+            "block_value": 11,
+            "dodge_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 366,
@@ -1023,8 +1027,8 @@
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 9
+            "agility": 16,
+            "intellect": 16
           },
           "secondary_stats": {
             "attack_power": 16
@@ -1126,7 +1130,9 @@
           "required_level": 51,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "weapon_type": "dagger",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 12
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -1178,7 +1184,7 @@
           "required_level": 51,
           "flavor_text": "There's a sprig of something green worked into the stitching.",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 10
           },
           "secondary_stats": {
             "spell_power": 15
@@ -1195,9 +1201,9 @@
           "required_level": 51,
           "flavor_text": "There's a sprig of something green worked into the stitching.",
           "primary_stats": {
-            "strength": 11,
-            "agility": 11,
-            "stamina": 11
+            "strength": 13,
+            "agility": 13,
+            "stamina": 13
           },
           "armor_type": "leather",
           "armor_value": 133,
@@ -1211,8 +1217,8 @@
           "required_level": 51,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {},
           "label": "Ring (Str/Sta/Crit)"
@@ -1269,11 +1275,11 @@
           "required_level": 52,
           "flavor_text": "It smells faintly of moonflowers.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 9,
+            "stamina": 12
           },
           "secondary_stats": {
-            "crit_chance_physical": 10
+            "crit_chance_physical": 9
           },
           "armor_type": "plate",
           "armor_value": 294,
@@ -1363,12 +1369,12 @@
           "required_level": 51,
           "flavor_text": "There's a sprig of something green worked into the stitching.",
           "primary_stats": {
-            "strength": 7,
-            "agility": 6,
-            "stamina": 6
+            "strength": 9,
+            "agility": 8,
+            "stamina": 8
           },
           "armor_type": "leather",
-          "armor_value": 81,
+          "armor_value": 40,
           "label": "Leather Cloak (Str/Agi/Sta)"
         },
         {
@@ -1420,11 +1426,11 @@
           "required_level": 52,
           "flavor_text": "It smells faintly of moonflowers.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 8
           },
           "secondary_stats": {
-            "block_value": 9,
-            "defense_rating": 17
+            "block_value": 8,
+            "defense_rating": 15
           },
           "armor_type": "plate",
           "armor_value": 275,
@@ -1438,10 +1444,10 @@
           "required_level": 52,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "agility": 22
+            "agility": 16
           },
           "secondary_stats": {
-            "hit_rating": 7
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 93,
@@ -1515,8 +1521,8 @@
           "required_level": 51,
           "flavor_text": "It smells faintly of moonflowers.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "strength": 11,
+            "stamina": 13
           },
           "secondary_stats": {},
           "armor_type": "mail",
@@ -1532,8 +1538,8 @@
           "flavor_text": "It smells faintly of moonflowers.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 8
+            "agility": 11,
+            "stamina": 11
           },
           "secondary_stats": {
             "attack_power": 14
@@ -1614,8 +1620,8 @@
           "required_level": 52,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {},
           "label": "Ring (Str/Sta/Crit)"
@@ -1684,11 +1690,11 @@
           "required_level": 53,
           "flavor_text": "There's a sprig of something green worked into the stitching.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "plate",
           "armor_value": 229,
@@ -1703,7 +1709,7 @@
           "flavor_text": "It smells faintly of moonflowers.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 30
           },
           "secondary_stats": {
             "spell_power": 31,
@@ -1805,7 +1811,7 @@
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 29
           },
           "secondary_stats": {
             "spell_power": 30,
@@ -2027,7 +2033,7 @@
           "required_level": 51,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "stamina": 16
+            "stamina": 20
           },
           "secondary_stats": {
             "defense_rating": 12,
@@ -2114,7 +2120,9 @@
           "rarity": "uncommon",
           "required_level": 52,
           "flavor_text": "It smells faintly of moonflowers.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 6
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2208,11 +2216,11 @@
           "required_level": 53,
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 11
           },
           "secondary_stats": {
-            "block_value": 13,
-            "defense_rating": 23
+            "block_value": 11,
+            "defense_rating": 19
           },
           "armor_type": "plate",
           "armor_value": 366,
@@ -2227,8 +2235,8 @@
           "flavor_text": "A volunteer from the camp kitchen patched it, and the patch is the best part.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 20,
-            "spirit": 20
+            "intellect": 29,
+            "spirit": 29
           },
           "secondary_stats": {
             "healing_power": 53
@@ -2299,11 +2307,11 @@
           "required_level": 53,
           "flavor_text": "The leather's stained green in one corner and it won't scrub out.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 14
+            "strength": 9,
+            "stamina": 13
           },
           "secondary_stats": {
-            "crit_chance_physical": 9
+            "crit_chance_physical": 8
           },
           "armor_type": "plate",
           "armor_value": 280,
@@ -2317,8 +2325,8 @@
           "required_level": 53,
           "flavor_text": "It came through the wastes and it shows.",
           "primary_stats": {
-            "intellect": 8,
-            "stamina": 8
+            "intellect": 10,
+            "stamina": 10
           },
           "secondary_stats": {
             "spell_power": 11
@@ -2394,7 +2402,9 @@
           "rarity": "uncommon",
           "required_level": 54,
           "flavor_text": "Carried up to Talonbranch in somebody's pack.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 7
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2430,7 +2440,7 @@
           "flavor_text": "Carried up to Talonbranch in somebody's pack.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 30
           },
           "secondary_stats": {
             "spell_power": 31,
@@ -2493,10 +2503,10 @@
           "required_level": 54,
           "flavor_text": "There's a moon stamped inside it, worn half away.",
           "primary_stats": {
-            "agility": 22
+            "agility": 19
           },
           "secondary_stats": {
-            "hit_rating": 9
+            "hit_rating": 8
           },
           "armor_type": "leather",
           "armor_value": 116,
@@ -2510,8 +2520,8 @@
           "required_level": 54,
           "flavor_text": "Somebody carved a tally of nights on it and stopped at forty.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {},
           "label": "Necklace (Str/Sta/Crit)"
@@ -2694,7 +2704,9 @@
           "required_level": 53,
           "flavor_text": "Carried up to Talonbranch in somebody's pack.",
           "weapon_type": "sword_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 13
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2738,7 +2750,7 @@
           "required_level": 54,
           "flavor_text": "There's a burn on it from something that wasn't fire.",
           "primary_stats": {
-            "agility": 23
+            "agility": 27
           },
           "secondary_stats": {
             "hit_rating": 9,
@@ -2861,7 +2873,7 @@
             "attack_power": 13
           },
           "armor_type": "leather",
-          "armor_value": 86,
+          "armor_value": 43,
           "label": "Leather Cloak (Agi/Int/AP)"
         },
         {
@@ -2932,7 +2944,7 @@
           "required_level": 55,
           "flavor_text": "It came through the wastes and it shows.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 19
           },
           "secondary_stats": {
             "defense_rating": 12,
@@ -3052,8 +3064,8 @@
           "required_level": 53,
           "flavor_text": "Timbermaw work, heavy and honest.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {},
           "label": "Necklace (Str/Sta/Crit)"
@@ -3091,11 +3103,11 @@
           "required_level": 54,
           "flavor_text": "Timbermaw work, heavy and honest.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 152,
@@ -3190,13 +3202,13 @@
           "required_level": 55,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "agility": 22
+            "agility": 18
           },
           "secondary_stats": {
-            "hit_rating": 9
+            "hit_rating": 7
           },
           "armor_type": "leather",
-          "armor_value": 115,
+          "armor_value": 57,
           "label": "Leather Cloak (Agi/Hit/Crit)"
         },
         {
@@ -3223,8 +3235,8 @@
           "required_level": 55,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "intellect": 16,
-            "stamina": 16
+            "intellect": 19,
+            "stamina": 19
           },
           "secondary_stats": {
             "spell_power": 21
@@ -3272,11 +3284,11 @@
           "required_level": 54,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
-            "block_value": 8,
-            "dodge_rating": 10
+            "block_value": 7,
+            "dodge_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 233,
@@ -3449,7 +3461,9 @@
           "rarity": "uncommon",
           "required_level": 54,
           "flavor_text": "It came through the wastes and it shows.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 8
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -3520,11 +3534,11 @@
           "required_level": 54,
           "flavor_text": "There's a burn on it from something that wasn't fire.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "plate",
           "armor_value": 233,
@@ -3598,11 +3612,11 @@
           "required_level": 55,
           "flavor_text": "Carried up to Talonbranch in somebody's pack.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {
-            "crit_chance_physical": 11
+            "crit_chance_physical": 10
           },
           "armor_type": "mail",
           "armor_value": 207,
@@ -3616,9 +3630,9 @@
           "required_level": 55,
           "flavor_text": "There's a burn on it from something that wasn't fire.",
           "primary_stats": {
-            "strength": 11,
-            "agility": 10,
-            "stamina": 10
+            "strength": 13,
+            "agility": 12,
+            "stamina": 12
           },
           "armor_type": "leather",
           "armor_value": 129,
@@ -3632,7 +3646,9 @@
           "required_level": 55,
           "flavor_text": "It came through the wastes and it shows.",
           "weapon_type": "mace_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 10
+          },
           "secondary_stats": {
             "dodge_rating": 23,
             "parry_rating": 14
@@ -3719,10 +3735,10 @@
           "required_level": 53,
           "flavor_text": "The leather's stained green in one corner and it won't scrub out.",
           "primary_stats": {
-            "stamina": 18
+            "stamina": 15
           },
           "secondary_stats": {
-            "dodge_rating": 10
+            "dodge_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 152,
@@ -3736,11 +3752,11 @@
           "required_level": 53,
           "flavor_text": "It came through the wastes and it shows.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 16,
-            "spell_hit_rating": 7
+            "spell_power": 14,
+            "spell_hit_rating": 6
           },
           "label": "Ring (Int/Hit/SP)"
         }
@@ -3778,7 +3794,7 @@
           "required_level": 54,
           "flavor_text": "There's a burn on it from something that wasn't fire.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 18
           },
           "secondary_stats": {
             "defense_rating": 12,
@@ -3834,7 +3850,7 @@
           "required_level": 54,
           "flavor_text": "There's a burn on it from something that wasn't fire.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 18
           },
           "secondary_stats": {
             "defense_rating": 12,
@@ -3944,7 +3960,7 @@
           "required_level": 53,
           "flavor_text": "It still smells of the incense they burn in the Hold.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 18
           },
           "secondary_stats": {
             "defense_rating": 12,
@@ -3998,8 +4014,8 @@
           "flavor_text": "Highborne work under it, and the Council's work over it.",
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 63,
-            "mp5": 5
+            "healing_power": 44,
+            "mp5": 4
           },
           "armor_type": "cloth",
           "armor_value": 93,
@@ -4093,7 +4109,9 @@
           "rarity": "rare",
           "required_level": 54,
           "flavor_text": "Highborne work under it, and the Council's work over it.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 8
+          },
           "secondary_stats": {
             "dodge_rating": 19,
             "parry_rating": 11
@@ -4110,11 +4128,11 @@
           "required_level": 54,
           "flavor_text": "Taken back out of Jaedenar.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {
-            "crit_chance_physical": 11
+            "crit_chance_physical": 10
           },
           "armor_type": "mail",
           "armor_value": 207,
@@ -4129,7 +4147,7 @@
           "flavor_text": "There's a Council sigil under the strap that somebody tried to scratch off.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 16
           },
           "secondary_stats": {
             "spell_power": 22,
@@ -4378,7 +4396,9 @@
           "rarity": "uncommon",
           "required_level": 54,
           "flavor_text": "There's a Council sigil under the strap that somebody tried to scratch off.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 14
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -4395,11 +4415,11 @@
           "required_level": 54,
           "flavor_text": "Taken back out of Jaedenar.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 155,
@@ -4413,7 +4433,9 @@
           "required_level": 54,
           "flavor_text": "There's a Council sigil under the strap that somebody tried to scratch off.",
           "weapon_type": "axe_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 14
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -4457,7 +4479,7 @@
           "required_level": 55,
           "flavor_text": "There's a Council sigil under the strap that somebody tried to scratch off.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 22
           },
           "secondary_stats": {
             "defense_rating": 15,
@@ -4475,11 +4497,11 @@
           "required_level": 55,
           "flavor_text": "Taken back out of Jaedenar.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {
-            "crit_chance_physical": 11
+            "crit_chance_physical": 10
           },
           "armor_type": "plate",
           "armor_value": 310,
@@ -4494,7 +4516,7 @@
           "flavor_text": "Taken back out of Jaedenar.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "stamina": 34
+            "stamina": 66
           },
           "secondary_stats": {
             "parry_rating": 51
@@ -4513,8 +4535,8 @@
           "required_level": 55,
           "flavor_text": "Highborne work under it, and the Council's work over it.",
           "primary_stats": {
-            "intellect": 16,
-            "stamina": 16
+            "intellect": 19,
+            "stamina": 19
           },
           "secondary_stats": {
             "spell_power": 21

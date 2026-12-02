@@ -27,10 +27,11 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 6
+            "agility": 6,
+            "stamina": 4
           },
-          "armor_type": "leather"
+          "armor_type": "leather",
+          "secondary_stats": null
         },
         {
           "name": "Chantry of the Drowned Choir",
@@ -149,11 +150,12 @@
           "item_level": 25,
           "rarity": "rare",
           "primary_stats": {
-            "stamina": 8,
-            "agility": 6
+            "stamina": 7,
+            "agility": 5
           },
           "armor_type": "cloth",
-          "armor_value": 25
+          "armor_value": 25,
+          "secondary_stats": null
         }
       ]
     },
@@ -185,9 +187,10 @@
           "item_level": 25,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 10,
-            "spirit": 8
-          }
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": null
         },
         {
           "name": "Keeper's Mended Boots",
@@ -208,7 +211,7 @@
           "required_level": 24,
           "weapon_type": "fist_weapon",
           "primary_stats": {
-            "strength": 22
+            "strength": 13
           },
           "secondary_stats": {
             "hit_rating": 5
@@ -247,13 +250,14 @@
           "item_level": 22,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 5
+            "agility": 5,
+            "stamina": 3
           },
           "weapon_type": "bow",
           "weapon_damage_min": 28,
           "weapon_damage_max": 38,
-          "attack_speed": 2.8
+          "attack_speed": 2.8,
+          "secondary_stats": null
         }
       ]
     },
@@ -320,10 +324,11 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 6
+            "strength": 6,
+            "stamina": 4
           },
-          "armor_type": "mail"
+          "armor_type": "mail",
+          "secondary_stats": null
         }
       ]
     },
@@ -355,11 +360,12 @@
           "item_level": 24,
           "rarity": "rare",
           "primary_stats": {
-            "agility": 10,
-            "stamina": 6
+            "agility": 7,
+            "stamina": 4
           },
           "armor_type": "cloth",
-          "armor_value": 24
+          "armor_value": 24,
+          "secondary_stats": null
         },
         {
           "name": "Frostbrand Whetstone Charm",
@@ -367,10 +373,11 @@
           "item_level": 24,
           "rarity": "rare",
           "primary_stats": {
-            "strength": 6,
-            "agility": 6,
-            "stamina": 4
-          }
+            "strength": 5,
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": null
         }
       ]
     },
@@ -426,7 +433,7 @@
           "required_level": 26,
           "weapon_type": "thrown",
           "primary_stats": {
-            "agility": 7
+            "agility": 12
           },
           "secondary_stats": {},
           "weapon_damage_min": 47,
@@ -498,8 +505,8 @@
           "item_level": 28,
           "rarity": "rare",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 7
+            "strength": 11,
+            "stamina": 8
           },
           "weapon_type": "axe_1h",
           "weapon_damage_min": 53,
@@ -536,8 +543,8 @@
           "item_level": 29,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 9,
-            "spirit": 6
+            "intellect": 12,
+            "spirit": 9
           },
           "armor_type": "cloth"
         }
@@ -644,8 +651,8 @@
           "item_level": 31,
           "rarity": "rare",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 9
+            "strength": 11,
+            "stamina": 11
           },
           "armor_type": "plate"
         }
@@ -748,8 +755,8 @@
           "item_level": 26,
           "rarity": "rare",
           "primary_stats": {
-            "stamina": 10,
-            "strength": 7
+            "stamina": 12,
+            "strength": 9
           },
           "armor_type": "mail"
         }
@@ -818,8 +825,8 @@
           "item_level": 26,
           "rarity": "rare",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 7
+            "agility": 10,
+            "stamina": 8
           },
           "armor_type": "leather"
         }
@@ -916,8 +923,8 @@
           "item_level": 27,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 7
+            "intellect": 13,
+            "spirit": 9
           },
           "armor_type": "cloth"
         }
@@ -962,8 +969,8 @@
           "item_level": 27,
           "rarity": "rare",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 7
+            "agility": 23,
+            "stamina": 19
           },
           "weapon_type": "polearm",
           "secondary_stats": {},

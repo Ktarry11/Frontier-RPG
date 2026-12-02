@@ -8,11 +8,11 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 6
+        "agility": 12
       },
       "secondary_stats": {},
       "armor_type": "leather",
-      "armor_value": 42
+      "armor_value": 61
     },
     {
       "name": "Warden's Chitin Bands",
@@ -28,7 +28,7 @@
         "mp5": 1
       },
       "armor_type": "cloth",
-      "armor_value": 14
+      "armor_value": 24
     },
     {
       "name": "Burrower's Girdle",
@@ -42,7 +42,7 @@
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 44
+      "armor_value": 79
     },
     {
       "name": "Carapace-Splitter",
@@ -76,7 +76,7 @@
         "healing_power": 13
       },
       "armor_type": "cloth",
-      "armor_value": 30
+      "armor_value": 39
     },
     {
       "name": "Caustic-Woven Leggings",
@@ -92,7 +92,7 @@
         "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 61
+      "armor_value": 78
     },
     {
       "name": "Chitinguard Gauntlets",
@@ -101,11 +101,11 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 8
+        "stamina": 11
       },
       "secondary_stats": {},
       "armor_type": "plate",
-      "armor_value": 91
+      "armor_value": 130
     },
     {
       "name": "Keeper's Brood-Crook",
@@ -115,8 +115,8 @@
       "required_level": 21,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 13,
+        "spirit": 13
       },
       "secondary_stats": {
         "healing_power": 23
@@ -152,13 +152,13 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 16
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 76
+      "armor_value": 111
     },
     {
       "name": "Broodguard's Signet",
@@ -168,7 +168,7 @@
       "required_level": 22,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 18,
+        "healing_power": 13,
         "mp5": 1
       }
     },
@@ -193,13 +193,15 @@
       "item_level": 27,
       "rarity": "rare",
       "required_level": 24,
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 10
+      },
       "secondary_stats": {
         "parry_rating": 13,
         "dodge_rating": 10
       },
       "armor_type": "plate",
-      "armor_value": 165
+      "armor_value": 212
     },
     {
       "name": "Hivemind Legguards",
@@ -215,7 +217,7 @@
         "spell_power": 11
       },
       "armor_type": "mail",
-      "armor_value": 110
+      "armor_value": 141
     },
     {
       "name": "Queenmother's Mace",
@@ -225,11 +227,11 @@
       "required_level": 24,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 11
+        "strength": 7,
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 7
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
@@ -243,11 +245,11 @@
       "required_level": 24,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 20,
-        "mp5": 2
+        "healing_power": 12,
+        "mp5": 1
       },
       "armor_type": "cloth",
-      "armor_value": 13
+      "armor_value": 27
     }
   ],
   "Mother Amberwing": [
@@ -263,7 +265,7 @@
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 46
+      "armor_value": 83
     },
     {
       "name": "Amber-Drop Pendant",
@@ -285,7 +287,7 @@
       "required_level": 20,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 22
+        "agility": 10
       },
       "secondary_stats": {
         "hit_rating": 5
@@ -304,7 +306,7 @@
       "required_level": 22,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 12
+        "strength": 28
       },
       "secondary_stats": {
         "hit_rating": 5
@@ -325,7 +327,7 @@
       },
       "secondary_stats": {},
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 82
     },
     {
       "name": "Marrow-Cracker Band",
@@ -334,8 +336,8 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 6
+        "strength": 6,
+        "stamina": 7
       },
       "secondary_stats": {}
     },
@@ -347,7 +349,7 @@
       "required_level": 22,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 3
+        "intellect": 6
       },
       "secondary_stats": {
         "spell_power": 11,
@@ -364,7 +366,7 @@
       "required_level": 22,
       "weapon_type": "thrown",
       "primary_stats": {
-        "agility": 20
+        "agility": 6
       },
       "secondary_stats": {
         "hit_rating": 5
@@ -385,7 +387,7 @@
       "weapon_type": "wand",
       "primary_stats": {},
       "secondary_stats": {
-        "nature_spell_power": 25
+        "nature_spell_power": 18
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 58,
@@ -398,14 +400,14 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 8,
+        "stamina": 8
       },
       "secondary_stats": {
         "spell_power": 8
       },
       "armor_type": "cloth",
-      "armor_value": 24
+      "armor_value": 36
     },
     {
       "name": "Veil of a Thousand Legs",
@@ -419,7 +421,7 @@
       },
       "secondary_stats": {},
       "armor_type": "cloth",
-      "armor_value": 13
+      "armor_value": 26
     }
   ]
 }
