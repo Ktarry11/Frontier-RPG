@@ -174,7 +174,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Consumes your active Seal, detonating it against the target for holy damage plus the Seal's own Judgement bonus. Requires an active Seal - matches real WoW: Judgement with no Seal up cannot be cast.",
+      "description": "Consumes your active Seal, detonating it against the target for holy damage plus the Seal's own Judgement bonus. Requires an active Seal - matches real WoW: Judgement with no Seal up cannot be cast. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -226,7 +226,8 @@
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.35x steeper than it, biggest single-rank jump 1.12x); overall size kept. tools/fix_rank_lines.py",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 50, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "paladin_consecration",

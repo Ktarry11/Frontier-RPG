@@ -636,6 +636,22 @@
       ],
       "_source": "27 Nov 2026, Kyle: 'a lot of these things you're seeing are talents. Are you making them talent unlocks?' A talent node in the CoA client's spec tree (coa-preservation-data), so it is a talent here too.",
       "icon_id": "tinker_combat_symbiosis"
+    },
+    {
+      "talent_id": "tinker_invention_silent_servos",
+      "name": "Silent Servos",
+      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -4,
+      "effects": {
+        "heal_threat_reduction_pct": 0.1
+      },
+      "icon_id": "priest_discipline_silent_resolve",
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
     }
   ]
 }

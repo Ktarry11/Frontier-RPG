@@ -1700,7 +1700,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Smash an enemy and heal yourself for a percentage of the damage dealt. Shares a cooldown with other Gavels.",
+      "description": "Smash an enemy and heal yourself for a percentage of the damage dealt. Shares a cooldown with other Gavels. Double threat while you're tanking.",
       "_source": "Confirmed screenshot: Lvl 4, '100% Weapon Damage plus 12 and heal yourself equal to 50% of the damage dealt.'",
       "ranks": [
         {
@@ -1764,7 +1764,8 @@
       "specs": [
         "sun_cleric_seraphim"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "sun_cleric_seraphic_bulwark",

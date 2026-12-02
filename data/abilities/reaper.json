@@ -250,7 +250,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals damage to the target. Generates 25 Souls.",
+      "description": "Deals damage to the target. Generates 25 Souls. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -301,7 +301,8 @@
         "reaper_domination",
         "reaper_soul"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "reaper_soulrend",

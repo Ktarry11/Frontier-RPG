@@ -1191,7 +1191,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Holy damage to up to 4 targets.",
+      "description": "Deals Holy damage to up to 4 targets. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1240,7 +1240,8 @@
         "templar_oathkeeper",
         "templar_zealot"
       ],
-      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data)."
+      "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: CoA spec tab, from the live CoA client (github.com/Bharph/coa-preservation-data).",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "templar_absolution",

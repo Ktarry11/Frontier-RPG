@@ -1172,7 +1172,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Requires Bear or Dire Bear Form. A powerful melee strike.",
+      "description": "Requires Bear or Dire Bear Form. A powerful melee strike. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -1229,7 +1229,8 @@
       ],
       "is_instant": true,
       "icon_id": null,
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "druid_bash",

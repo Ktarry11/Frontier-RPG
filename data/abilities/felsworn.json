@@ -254,7 +254,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Shadow/Fire damage to up to 4 targets.",
+      "description": "Deals Shadow/Fire damage to up to 4 targets. Double threat while you're tanking.",
       "ranks": [
         {
           "rank": 1,
@@ -301,7 +301,8 @@
         "shadow",
         "fire"
       ],
-      "cast_speed": "medium"
+      "cast_speed": "medium",
+      "threat_mult": 2.0
     },
     {
       "ability_id": "felsworn_chaos_rush",
