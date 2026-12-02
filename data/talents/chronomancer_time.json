@@ -590,6 +590,22 @@
         "chronomancer_time_hasten_unlock"
       ],
       "_source": "28 Nov 2026, Kyle: 'flesh out talents, keep % boosts in line with classic'. A CoA talent (coa-preservation-data) at classic's typical per-point value, not CoA's."
+    },
+    {
+      "talent_id": "chronomancer_time_unnoticed_moments",
+      "name": "Unnoticed Moments",
+      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -4,
+      "effects": {
+        "heal_threat_reduction_pct": 0.1
+      },
+      "icon_id": "priest_discipline_silent_resolve",
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
     }
   ]
 }

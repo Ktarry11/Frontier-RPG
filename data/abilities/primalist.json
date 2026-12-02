@@ -843,7 +843,7 @@
       "effect_type": "debuff",
       "duration": 1,
       "stat_mods": {},
-      "description": "Throw a hammer at an enemy, dealing Physical damage and stunning them.",
+      "description": "Throw a hammer at an enemy, dealing Physical damage and stunning them. Generates a large amount of extra threat while you're tanking.",
       "_source": "Confirmed screenshot: Mountain King-locked (was wrongly class-wide), Lvl 26 (was 20), '80 Physical damage and stunning them for 5 sec.'  Removed dead flag stat_mod(s) ['stunned']: nothing in the engine reads them. The real mechanism is the ability-level is_stun flag, which this ability already carries. Keeping them was the is_aoe trap waiting to happen: data that looks like the mechanism and is not. This engine has exactly one incapacitate mechanic, is_stun, with no separate silence or root category (see StatusEffect.is_stun).",
       "ranks": [
         {
@@ -875,7 +875,8 @@
       "_spec_source": "28 Nov 2026, tools/coa_spec_assign.py: taught by our tree, from the live CoA client (github.com/Bharph/coa-preservation-data).",
       "_tuning": [
         "28 Nov 2026: its talent opens at level 9 but rank 1 was 26; ranks added from 9 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "bonus_threat": 10
     },
     {
       "ability_id": "primalist_quake",

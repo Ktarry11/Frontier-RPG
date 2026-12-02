@@ -6482,6 +6482,11 @@ def _ability_from_data(entry):
     ability.per_stack_norm = int(entry.get("per_stack_norm", 4) or 4)
     if entry.get("pet_name"):
         ability.pet_name = entry["pet_name"]
+    # a tank's high-threat strike (CombatEngine._generate_threat_from_ability)
+    if entry.get("threat_mult"):
+        ability.threat_mult = float(entry["threat_mult"])
+    if entry.get("bonus_threat"):
+        ability.bonus_threat = float(entry["bonus_threat"])
     return ability
 
 

@@ -620,6 +620,22 @@
       ],
       "icon_id": "cultist_instill_despair",
       "_source": "28 Nov 2026: its own unlock node at the tier its level calls for. It had been merged into a same-named node that is a different talent, several tiers too low."
+    },
+    {
+      "talent_id": "cultist_heretic_hushed_rites",
+      "name": "Hushed Rites",
+      "description": "Reduces the threat your healing generates by 10% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 7,
+      "hex_y": -4,
+      "effects": {
+        "heal_threat_reduction_pct": 0.1
+      },
+      "icon_id": "priest_discipline_silent_resolve",
+      "_source": "2 Dec 2026, tools/add_healer_threat_talents.py"
     }
   ]
 }
