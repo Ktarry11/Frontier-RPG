@@ -15,7 +15,7 @@
         "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 61
+      "armor_value": 78
     },
     {
       "name": "Ironclaw of the Isle",
@@ -40,8 +40,8 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 6
+        "strength": 5,
+        "stamina": 7
       },
       "secondary_stats": {}
     },
@@ -52,13 +52,13 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 18
+        "stamina": 13
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 7
       },
       "armor_type": "plate",
-      "armor_value": 146
+      "armor_value": 189
     }
   ],
   "Baron Ashbury": [
@@ -83,7 +83,9 @@
       "rarity": "rare",
       "required_level": 22,
       "weapon_type": "sword_1h",
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 5
+      },
       "secondary_stats": {
         "dodge_rating": 10,
         "parry_rating": 6
@@ -107,7 +109,7 @@
         "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 12
+      "armor_value": 25
     },
     {
       "name": "Footman's Last Orders Mail",
@@ -116,12 +118,12 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 10
+        "strength": 9,
+        "stamina": 12
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 102
+      "armor_value": 131
     }
   ],
   "Captain's Ghost": [
@@ -133,11 +135,11 @@
       "required_level": 22,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 6,
+        "stamina": 6
       },
       "secondary_stats": {
-        "attack_power": 12
+        "attack_power": 10
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
@@ -155,7 +157,7 @@
       },
       "secondary_stats": {},
       "armor_type": "leather",
-      "armor_value": 47
+      "armor_value": 69
     },
     {
       "name": "Spectral Logbook Charm",
@@ -164,7 +166,7 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 6
       },
       "secondary_stats": {
         "spell_power": 9
@@ -184,7 +186,7 @@
         "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 31
+      "armor_value": 56
     }
   ],
   "The Alpha Cur": [
@@ -196,11 +198,11 @@
       "required_level": 22,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 9
+        "strength": 7,
+        "stamina": 7
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 7
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
@@ -213,9 +215,9 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 4,
-        "agility": 4,
-        "stamina": 4
+        "strength": 5,
+        "agility": 5,
+        "stamina": 5
       },
       "secondary_stats": {}
     },
@@ -231,7 +233,7 @@
       },
       "secondary_stats": {},
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 82
     },
     {
       "name": "Howling Skull Mantle",
@@ -240,13 +242,13 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 9
+        "stamina": 11
       },
       "secondary_stats": {
         "dodge_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 76
+      "armor_value": 111
     }
   ],
   "Bonewarden Aldric": [
@@ -258,7 +260,7 @@
       "required_level": 21,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "stamina": 11
+        "stamina": 29
       },
       "secondary_stats": {},
       "weapon_damage_min": 63,
@@ -272,13 +274,15 @@
       "item_level": 24,
       "rarity": "rare",
       "required_level": 21,
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 7
+      },
       "secondary_stats": {
         "parry_rating": 11,
         "dodge_rating": 8
       },
       "armor_type": "plate",
-      "armor_value": 110
+      "armor_value": 159
     },
     {
       "name": "Ritual Knucklebone Ring",
@@ -287,8 +291,8 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 4,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 7
       },
       "secondary_stats": {}
     },
@@ -299,14 +303,14 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 6,
-        "spirit": 6
+        "stamina": 5,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 8
+        "healing_power": 7
       },
       "armor_type": "cloth",
-      "armor_value": 15
+      "armor_value": 27
     }
   ],
   "Curse Keeper Tael": [
@@ -318,7 +322,7 @@
       "required_level": 22,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 14
       },
       "secondary_stats": {
         "spell_power": 27,
@@ -335,14 +339,14 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "intellect": 9,
+        "stamina": 9
       },
       "secondary_stats": {
         "spell_power": 9
       },
       "armor_type": "cloth",
-      "armor_value": 31
+      "armor_value": 41
     },
     {
       "name": "Curse-Breaker's Bracers",
@@ -356,7 +360,7 @@
         "spell_penetration": 5
       },
       "armor_type": "leather",
-      "armor_value": 31
+      "armor_value": 56
     },
     {
       "name": "Pendant of the Last Rite",
@@ -364,7 +368,9 @@
       "item_level": 25,
       "rarity": "rare",
       "required_level": 22,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 3
+      },
       "secondary_stats": {
         "healing_power": 9,
         "mp5": 1,
@@ -398,8 +404,8 @@
       "required_level": 24,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 7,
+        "intellect": 7
       },
       "secondary_stats": {
         "attack_power": 10,
@@ -421,7 +427,7 @@
       },
       "secondary_stats": {},
       "armor_type": "leather",
-      "armor_value": 68
+      "armor_value": 88
     },
     {
       "name": "Greaves of the Howling Dark",
@@ -430,12 +436,12 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 5,
-        "stamina": 7
+        "strength": 7,
+        "stamina": 9
       },
       "secondary_stats": {},
       "armor_type": "plate",
-      "armor_value": 82
+      "armor_value": 147
     },
     {
       "name": "Moonbound Curse-Ring",
@@ -444,7 +450,7 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 8
       },
       "secondary_stats": {
         "spell_power": 5,

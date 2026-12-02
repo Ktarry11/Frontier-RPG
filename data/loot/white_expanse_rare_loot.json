@@ -28,8 +28,8 @@
         "strength": 7
       },
       "secondary_stats": {},
-      "weapon_damage_min": 20,
-      "weapon_damage_max": 27,
+      "weapon_damage_min": 25,
+      "weapon_damage_max": 34,
       "attack_speed": 3.3,
       "stat_template": "str_physical",
       "item_id": "wei_crooked_harvest_scythe"
@@ -42,7 +42,7 @@
       "required_level": 3,
       "primary_stats": {
         "intellect": 2,
-        "spirit": 2
+        "spirit": 3
       },
       "secondary_stats": {},
       "armor_type": "cloth",
@@ -92,7 +92,7 @@
       "required_level": 4,
       "primary_stats": {
         "agility": 2,
-        "stamina": 2
+        "stamina": 3
       },
       "secondary_stats": {},
       "armor_type": "leather",
@@ -121,7 +121,7 @@
       "rarity": "rare",
       "required_level": 4,
       "primary_stats": {
-        "stamina": 6
+        "stamina": 5
       },
       "secondary_stats": {},
       "armor_type": "plate",
@@ -139,8 +139,8 @@
       "required_level": 5,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 2,
-        "agility": 2
+        "strength": 3,
+        "agility": 3
       },
       "secondary_stats": {},
       "weapon_damage_min": 21,
@@ -175,10 +175,11 @@
       "primary_stats": {
         "stamina": 4
       },
-      "armor_value": 16,
-      "block_value": 20,
+      "armor_value": 81,
+      "block_value": 9,
       "stat_template": "int_caster",
-      "item_id": "wei_order_etched_bulwark"
+      "item_id": "wei_order_etched_bulwark",
+      "secondary_stats": null
     },
     {
       "name": "Gearwork Girdle",

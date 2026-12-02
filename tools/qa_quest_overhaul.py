@@ -120,6 +120,10 @@ def main():
             if os.path.exists(f"world/quest_dialogue_{stem}.py"):
                 for qid, tid, p in topic_findings(stem):
                     bad.append(f"voice: {stem} topic {qid}/{tid}: {p}")
+    # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
+    # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
+    from curve_pass import findings as curve_findings
+    bad += curve_findings()
     # Every town keeps its people: Kyle's floors per tier, no big clumps, few "I" openers (tools/qa_townsfolk.py).
     from qa_townsfolk import findings as townsfolk_findings
     bad += townsfolk_findings()

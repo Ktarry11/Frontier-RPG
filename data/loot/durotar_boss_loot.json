@@ -9,7 +9,7 @@
       "required_level": 11,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 3
+        "agility": 8
       },
       "secondary_stats": {},
       "weapon_damage_min": 31,
@@ -30,7 +30,7 @@
         "attack_power": 6
       },
       "armor_type": "leather",
-      "armor_value": 26
+      "armor_value": 38
     },
     {
       "name": "Pack-Mother's Charm",
@@ -40,7 +40,7 @@
       "required_level": 11,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 10,
+        "healing_power": 5,
         "mp5": 1
       }
     },
@@ -57,7 +57,7 @@
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 57
+      "armor_value": 73
     }
   ],
   "Rumblejaw": [
@@ -69,10 +69,11 @@
       "required_level": 12,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 8
+        "stamina": 7
       },
       "armor_value": 153,
-      "block_value": 17
+      "block_value": 17,
+      "secondary_stats": null
     },
     {
       "name": "Thunderbitten Staff",
@@ -82,7 +83,7 @@
       "required_level": 12,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 11
       },
       "secondary_stats": {
         "spell_power": 17
@@ -98,14 +99,14 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "intellect": 4,
-        "stamina": 4
+        "intellect": 3,
+        "stamina": 3
       },
       "secondary_stats": {
         "mp5": 1
       },
       "armor_type": "mail",
-      "armor_value": 30
+      "armor_value": 54
     },
     {
       "name": "Quake-Walker's Greaves",
@@ -114,12 +115,12 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "strength": 6,
+        "stamina": 7
       },
       "secondary_stats": {},
       "armor_type": "plate",
-      "armor_value": 91
+      "armor_value": 118
     }
   ],
   "Bloodhoof the Lamed": [
@@ -131,7 +132,7 @@
       "required_level": 12,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "agility": 10
+        "agility": 18
       },
       "secondary_stats": {},
       "weapon_damage_min": 44,
@@ -145,14 +146,14 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "agility": 4,
-        "intellect": 4
+        "agility": 3,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 5
+        "attack_power": 4
       },
       "armor_type": "leather",
-      "armor_value": 19
+      "armor_value": 34
     },
     {
       "name": "Hoofbeat Greaves",
@@ -166,7 +167,7 @@
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 30
+      "armor_value": 54
     },
     {
       "name": "Wrangler's Mending Band",
@@ -176,7 +177,7 @@
       "required_level": 12,
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 10,
+        "healing_power": 6,
         "mp5": 1
       }
     }
@@ -209,10 +210,10 @@
         "spirit": 3
       },
       "secondary_stats": {
-        "healing_power": 8
+        "healing_power": 7
       },
       "armor_type": "cloth",
-      "armor_value": 12
+      "armor_value": 18
     },
     {
       "name": "Matron's Ear-Tag",
@@ -221,7 +222,7 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "stamina": 2
+        "stamina": 5
       },
       "secondary_stats": {}
     },
@@ -232,12 +233,12 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "strength": 2,
+        "strength": 3,
         "stamina": 4
       },
       "secondary_stats": {},
       "armor_type": "plate",
-      "armor_value": 39
+      "armor_value": 70
     }
   ],
   "Gillfin the Net-Cutter": [
@@ -250,8 +251,8 @@
       "weapon_type": "sword_1h",
       "primary_stats": {},
       "secondary_stats": {
-        "dodge_rating": 10,
-        "parry_rating": 6
+        "dodge_rating": 7,
+        "parry_rating": 5
       },
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
@@ -265,8 +266,8 @@
       "required_level": 11,
       "weapon_type": "crossbow",
       "primary_stats": {
-        "agility": 2,
-        "stamina": 2
+        "agility": 3,
+        "stamina": 4
       },
       "secondary_stats": {},
       "weapon_damage_min": 26,
@@ -280,13 +281,13 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 4
       },
       "secondary_stats": {
         "spell_power": 6
       },
       "armor_type": "cloth",
-      "armor_value": 8
+      "armor_value": 15
     },
     {
       "name": "Pearl of the Net-Cutter",
@@ -298,7 +299,7 @@
         "intellect": 2
       },
       "secondary_stats": {
-        "spell_power": 6,
+        "spell_power": 3,
         "mp5": 1
       }
     }
@@ -313,7 +314,7 @@
       "weapon_type": "wand",
       "primary_stats": {},
       "secondary_stats": {
-        "shadow_spell_power": 16
+        "shadow_spell_power": 11
       },
       "weapon_damage_min": 29,
       "weapon_damage_max": 39,
@@ -328,7 +329,7 @@
       "weapon_type": "gun",
       "primary_stats": {},
       "secondary_stats": {
-        "healing_power": 13,
+        "healing_power": 6,
         "mp5": 1
       },
       "weapon_damage_min": 29,
@@ -342,11 +343,11 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "stamina": 7
+        "stamina": 11
       },
       "secondary_stats": {},
       "armor_type": "plate",
-      "armor_value": 114
+      "armor_value": 126
     },
     {
       "name": "Netherfire Handwraps",
@@ -356,11 +357,11 @@
       "required_level": 13,
       "primary_stats": {},
       "secondary_stats": {
-        "shadow_spell_power": 9,
-        "fire_spell_power": 9
+        "shadow_spell_power": 8,
+        "fire_spell_power": 8
       },
       "armor_type": "cloth",
-      "armor_value": 10
+      "armor_value": 18
     }
   ],
   "Warlord Krellian": [
@@ -372,7 +373,7 @@
       "required_level": 12,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 4
+        "strength": 18
       },
       "secondary_stats": {
         "haste": 5
@@ -388,8 +389,8 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "stamina": 2,
-        "spirit": 2
+        "stamina": 3,
+        "spirit": 3
       },
       "secondary_stats": {
         "healing_power": 5
@@ -404,11 +405,11 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "stamina": 5
+        "stamina": 10
       },
       "secondary_stats": {},
       "armor_type": "mail",
-      "armor_value": 61
+      "armor_value": 78
     },
     {
       "name": "Kolkar Horn Bow",
@@ -437,7 +438,9 @@
       "rarity": "rare",
       "required_level": 12,
       "weapon_type": "mace_2h",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 15
+      },
       "secondary_stats": {
         "spell_power": 11,
         "spell_penetration": 5
@@ -453,14 +456,14 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "stamina": 1,
-        "agility": 1
+        "stamina": 5,
+        "agility": 5
       },
       "secondary_stats": {
         "haste": 5
       },
       "armor_type": "leather",
-      "armor_value": 28
+      "armor_value": 41
     },
     {
       "name": "Cracked-Plate Girdle",
@@ -468,12 +471,14 @@
       "item_level": 15,
       "rarity": "rare",
       "required_level": 12,
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 7
+      },
       "secondary_stats": {
         "parry_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 45
+      "armor_value": 81
     },
     {
       "name": "Storm-Eye Idol",
@@ -482,7 +487,7 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 3
       },
       "secondary_stats": {
         "spell_power": 6
