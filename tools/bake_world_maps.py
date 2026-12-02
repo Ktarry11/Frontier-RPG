@@ -10,7 +10,9 @@ now") this writes:
   data/world/world_map_baked.json         every placed zone's size and levels, and its ways in: towns, dungeons,
                                           caves, and crossings to another continent, at their tile; plus, for every
                                           town, cave and dungeon, which placed zone it opens off (the "you are here"
-                                          marker for a player inside one)
+                                          marker for a player inside one); and each zone's "next": its open-world
+                                          neighbours (roads, gates, boats into another placed zone), so the zone map
+                                          can step from VoT to Durotar (Kyle, 2 Dec 2026)
 Hidden zones are never written, as places or as ways in. Re-run it after a zone is rebuilt or a new one is placed;
 the QA gate checks the baked file covers every placed zone.
 """
@@ -94,8 +96,21 @@ def main():
                            "ways": []}
         out["continents"][cid] = {"zones": zones}
 
+    from world.secrets import get_secrets
+    sec = get_secrets()
+    # never pointed to from a neighbour's map: the Crossing is an ambush you only find by sailing north out of Booty Bay
+    # (portal_manager's "THE ASYMMETRY"), and the Anchorage opens off it
+    SURPRISE = {"The Crossing", "The Bloodsail Anchorage"}
     for (z, x, y), (dest, _dx, _dy) in sorted(pm._lookup.items()):
-        if z not in placed or z in hidden or dest in hidden or dest in placed:
+        if z not in placed or z in hidden or dest in hidden:
+            continue
+        if dest in placed:
+            # a neighbour on the zone map; never through a secret's ground, and one arrow per neighbour
+            if dest == z or sec.is_secret_tile(z, x, y) or (dest in SURPRISE and z not in SURPRISE):
+                continue
+            nxt = out["continents"][placed[z]]["zones"][z].setdefault("next", [])
+            if all(n["to"] != dest for n in nxt):
+                nxt.append({"to": dest, "x": x, "y": y, "continent": placed[dest]})
             continue
         cid = placed[z]
         k = kind(dest)
@@ -110,6 +125,33 @@ def main():
         out["continents"][cid]["zones"][z]["ways"].append(way)
         if way["kind"] != "crossing" or dest not in out["opens_off"]:
             out["opens_off"].setdefault(dest, {"zone": z, "x": x, "y": y, "continent": cid})
+    # a road that runs THROUGH a town (Camp Taurajo, Booty Bay, the Great Settlement) still joins the zones either side
+    out_of = {}
+    for (z, x, y), (dest, _a, _b) in pm._lookup.items():
+        out_of.setdefault(z, []).append(dest)
+    for (z, x, y), (town, _a, _b) in sorted(pm._lookup.items()):
+        if z not in placed or z in hidden or town in placed or town in hidden or kind(town) not in ("town", "open"):
+            continue
+        if sec.is_secret_tile(z, x, y):
+            continue
+        nxt = out["continents"][placed[z]]["zones"][z].setdefault("next", [])
+        # through a town, or a camp of towns (Eclipsed Taurajo -> Camp Taurajo), never through a cave or dungeon
+        seen, frontier = {z, town}, [town]
+        for _hop in range(3):
+            step = []
+            for t in frontier:
+                for far in sorted(set(out_of.get(t, []))):
+                    if far in seen or far in hidden:
+                        continue
+                    seen.add(far)
+                    if far in placed:
+                        if far in SURPRISE:
+                            continue
+                        if all(n["to"] != far for n in nxt):
+                            nxt.append({"to": far, "x": x, "y": y, "continent": placed[far], "via": town})
+                    elif kind(far) in ("town", "open"):
+                        step.append(far)
+            frontier = step
     # deeper places (a dungeon's second wing, a cave inside a cave) take the entrance of the place they open off
     nbrs = {}
     for (z, _x, _y), (dest, _a, _b) in pm._lookup.items():

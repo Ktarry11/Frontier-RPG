@@ -129,6 +129,18 @@ def main():
         for _z in list(_c.get("zones", {})) + list(_c.get("below") or {}):
             if _z not in _baked.get(_cid, {}).get("zones", {}):
                 bad.append(f"world map: {_z} is placed on {_cid} but not baked (run tools/bake_world_maps.py)")
+    # The zone map's arrows next door never lead into a hidden zone, onto secret ground or at the Crossing
+    # (tools/qa_map_next_door.py; Kyle, 2 Dec 2026: "click out of VoT to the east and it shows durotar")
+    _hidden = set(_json.loads(Path(ROOT, "data/world/hidden_zones.json").read_text(encoding="utf-8"))["zones"])
+    from world.secrets import get_secrets as _gs
+    for _cid, _c in _baked.items():
+        for _z, _e in _c["zones"].items():
+            for _n in _e.get("next", []):
+                if _n["to"] in _hidden or _n.get("via") in _hidden or _gs().is_secret_tile(_z, _n["x"], _n["y"]):
+                    bad.append(f"world map: {_z}'s arrow to {_n['to']} gives away something hidden")
+                if _n["to"] in ("The Crossing", "The Bloodsail Anchorage") and _z not in ("The Crossing",
+                                                                                         "The Bloodsail Anchorage"):
+                    bad.append(f"world map: {_z}'s arrow points at {_n['to']}, which is found only by sailing")
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
