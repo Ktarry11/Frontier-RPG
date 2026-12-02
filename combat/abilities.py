@@ -1086,6 +1086,10 @@ class Ability:
         # Mechsuit is active sets requires_form=["mechsuit"] in its JSON.
         if getattr(character, "current_mechsuit", False) and "mechsuit" in self.requires_form:
             return True
+        # the Shaman's Earthen Guardian is a toggle too (guardian_stance_active), gated the same way: Stone Summons,
+        # the shaman taunt, only works while it's up, so a damage-dealing shaman can't pull by accident
+        if getattr(character, "guardian_stance_active", False) and "earthen_guardian" in self.requires_form:
+            return True
         return False
 
     def is_ranged_weapon_ready(self, character):

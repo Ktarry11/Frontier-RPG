@@ -2235,6 +2235,35 @@
       "icon_id": null,
       "cast_speed": "medium",
       "_source": "27 Nov 2026, Kyle: 'Shaman tank has talents for Earthen Guardian but does not have an actual Earthen Guardian tank stance/form.' combat/guardian_stance.py existed with only an old menu (ui/screens/guardian_screen.py) to reach it; this is the spell. Its toggle charges guardian_stance's own activation cost."
+    },
+    {
+      "ability_id": "shaman_stone_summons",
+      "name": "Stone Summons",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Strikes the ground and calls the target to you. It turns on you. Earthen Guardian only.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "_source": "2 Dec 2026: Kyle, 'Can we ensure all tank classes have a taunt. Like i didn't see one for enhancement shaman.' The shaman tanks in Earthen Guardian (any shaman can toggle it), so the taunt is gated on it the way Growl is gated on Bear Form; same shape as tools/add_tank_taunts.py's.",
+      "requires_form": [
+        "earthen_guardian"
+      ]
     }
   ]
 }
