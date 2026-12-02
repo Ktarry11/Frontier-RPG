@@ -658,6 +658,15 @@ class ZoneManager:
             from world.quest_manager import get_quest_manager
             from world.zone_keys import zone_slug
             get_quest_manager().record_zone_entered(zone_slug(new_zone.name))
+            # the world maps lift their fog off a zone once you've stood in it (ui/screens/map_screen, world mode)
+            try:
+                from world.travel_manager import get_travel_manager
+                tm_ = get_travel_manager()
+                if not hasattr(tm_, "visited_zones"):
+                    tm_.visited_zones = set()
+                tm_.visited_zones.add(new_zone.name)
+            except Exception:
+                pass
 
             # A HEROIC RUN ends when the party walks out of the dungeons (world/heroic.py)
             try:

@@ -16,6 +16,7 @@ pass promises:
 import json
 import os
 import sys
+from pathlib import Path
 
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
@@ -120,6 +121,14 @@ def main():
             if os.path.exists(f"world/quest_dialogue_{stem}.py"):
                 for qid, tid, p in topic_findings(stem):
                     bad.append(f"voice: {stem} topic {qid}/{tid}: {p}")
+    # The world maps' bake covers every placed zone (tools/bake_world_maps.py; re-run it when a zone is placed)
+    import json as _json
+    _places = _json.loads(Path(ROOT, "data/world/world_maps.json").read_text(encoding="utf-8"))["continents"]
+    _baked = _json.loads(Path(ROOT, "data/world/world_map_baked.json").read_text(encoding="utf-8"))["continents"]
+    for _cid, _c in _places.items():
+        for _z in list(_c.get("zones", {})) + list(_c.get("below") or {}):
+            if _z not in _baked.get(_cid, {}).get("zones", {}):
+                bad.append(f"world map: {_z} is placed on {_cid} but not baked (run tools/bake_world_maps.py)")
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
