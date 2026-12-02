@@ -1,0 +1,3036 @@
+{
+ "_about": "Bake what the world maps need, so opening one never has to build a zone. Idempotent.",
+ "continents": {
+  "kalimdor": {
+   "zones": {
+    "North Felwood": {
+     "w": 150,
+     "h": 180,
+     "levels": [
+      53,
+      55
+     ],
+     "thumb": "north_felwood.png",
+     "ways": [
+      {
+       "to": "Jaedenar",
+       "x": 19,
+       "y": 106,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Timbermaw Tunnel",
+       "x": 94,
+       "y": 4,
+       "kind": "town"
+      }
+     ]
+    },
+    "South Felwood": {
+     "w": 150,
+     "h": 200,
+     "levels": [
+      51,
+      53
+     ],
+     "thumb": "south_felwood.png",
+     "ways": [
+      {
+       "to": "Emerald Sanctuary",
+       "x": 100,
+       "y": 118,
+       "kind": "town"
+      }
+     ]
+    },
+    "Ashenvale West": {
+     "w": 220,
+     "h": 200,
+     "levels": [
+      22,
+      28
+     ],
+     "thumb": "ashenvale_west.png",
+     "ways": [
+      {
+       "to": "Zoram Strand",
+       "x": 15,
+       "y": 30,
+       "kind": "town"
+      },
+      {
+       "to": "Blackfathom Deeps",
+       "x": 30,
+       "y": 20,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Moonwell Hollow",
+       "x": 110,
+       "y": 82,
+       "kind": "cave"
+      },
+      {
+       "to": "Astranaar",
+       "x": 110,
+       "y": 160,
+       "kind": "town"
+      }
+     ]
+    },
+    "Ashenvale East": {
+     "w": 220,
+     "h": 200,
+     "levels": [
+      20,
+      25
+     ],
+     "thumb": "ashenvale_east.png",
+     "ways": [
+      {
+       "to": "Splintertree Post",
+       "x": 110,
+       "y": 160,
+       "kind": "town"
+      },
+      {
+       "to": "Grom's Rest",
+       "x": 165,
+       "y": 175,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Howling Barrows",
+       "x": 200,
+       "y": 40,
+       "kind": "cave"
+      }
+     ]
+    },
+    "West Azshara": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      52,
+      56
+     ],
+     "thumb": "west_azshara.png",
+     "ways": [
+      {
+       "to": "Talrendis Landing",
+       "x": 40,
+       "y": 150,
+       "kind": "town"
+      },
+      {
+       "to": "Timbermaw Hold",
+       "x": 62,
+       "y": 4,
+       "kind": "town"
+      },
+      {
+       "to": "Haldarr Den",
+       "x": 166,
+       "y": 154,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Central Azshara": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      52,
+      57
+     ],
+     "thumb": "central_azshara.png",
+     "ways": [
+      {
+       "to": "Hetaera's Grotto",
+       "x": 186,
+       "y": 58,
+       "kind": "cave"
+      }
+     ]
+    },
+    "East Azshara": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      52,
+      59
+     ],
+     "thumb": "east_azshara.png",
+     "ways": [
+      {
+       "to": "The Drowned Palace",
+       "x": 178,
+       "y": 92,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Stonetalon West": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      29,
+      32
+     ],
+     "thumb": "stonetalon_west.png",
+     "ways": [
+      {
+       "to": "The Eldest Sequoia",
+       "x": 96,
+       "y": 70,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Ashvent",
+       "x": 150,
+       "y": 40,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Stonetalon East": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      26,
+      29
+     ],
+     "thumb": "stonetalon_east.png",
+     "ways": [
+      {
+       "to": "Sun Rock Retreat",
+       "x": 144,
+       "y": 93,
+       "kind": "town"
+      },
+      {
+       "to": "Windshear Mine",
+       "x": 188,
+       "y": 44,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Northern Barrens": {
+     "w": 280,
+     "h": 260,
+     "levels": [
+      12,
+      22
+     ],
+     "thumb": "northern_barrens.png",
+     "ways": [
+      {
+       "to": "Serena's Hollow",
+       "x": 60,
+       "y": 150,
+       "kind": "cave"
+      },
+      {
+       "to": "Boulder Lode Mine",
+       "x": 255,
+       "y": 45,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Orgrimmar": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      6,
+      56
+     ],
+     "thumb": "orgrimmar.png",
+     "ways": [
+      {
+       "to": "Ragefire Chasm",
+       "x": 34,
+       "y": 184,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Durotar": {
+     "w": 130,
+     "h": 220,
+     "levels": [
+      6,
+      12
+     ],
+     "thumb": "durotar.png",
+     "ways": [
+      {
+       "to": "Dustwind Cave",
+       "x": 40,
+       "y": 130,
+       "kind": "cave"
+      },
+      {
+       "to": "Thunder Ridge",
+       "x": 55,
+       "y": 45,
+       "kind": "cave"
+      },
+      {
+       "to": "Drygulch Ravine",
+       "x": 95,
+       "y": 25,
+       "kind": "cave"
+      },
+      {
+       "to": "Tiragarde Keep",
+       "x": 95,
+       "y": 178,
+       "kind": "cave"
+      },
+      {
+       "to": "Skull Rock",
+       "x": 118,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "Sunken Grotto of the Deep",
+       "x": 120,
+       "y": 40,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Firstlight Spire",
+       "x": 123,
+       "y": 86,
+       "kind": "town"
+      }
+     ]
+    },
+    "Valley of Trials": {
+     "w": 120,
+     "h": 120,
+     "levels": [
+      1,
+      6
+     ],
+     "thumb": "valley_of_trials.png",
+     "ways": [
+      {
+       "to": "The Den",
+       "x": 40,
+       "y": 30,
+       "kind": "cave"
+      },
+      {
+       "to": "Burning Blade Coven",
+       "x": 95,
+       "y": 22,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Echo Isles": {
+     "w": 160,
+     "h": 160,
+     "levels": [
+      10,
+      14
+     ],
+     "thumb": "echo_isles.png",
+     "ways": [
+      {
+       "to": "Sunken Temple Grotto",
+       "x": 24,
+       "y": 98,
+       "kind": "cave"
+      },
+      {
+       "to": "Zalazane's Hollow",
+       "x": 141,
+       "y": 117,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Zeppelin Tower": {
+     "w": 64,
+     "h": 64,
+     "levels": [
+      6,
+      12
+     ],
+     "thumb": "zeppelin_tower.png",
+     "ways": []
+    },
+    "Duskfall Woods": {
+     "w": 160,
+     "h": 140,
+     "levels": [
+      5,
+      9
+     ],
+     "thumb": "duskfall_woods.png",
+     "ways": [
+      {
+       "to": "Saltspine Hollow",
+       "x": 20,
+       "y": 32,
+       "kind": "cave"
+      },
+      {
+       "to": "Firstlight Spire",
+       "x": 80,
+       "y": 4,
+       "kind": "town"
+      },
+      {
+       "to": "Dawnrest",
+       "x": 80,
+       "y": 136,
+       "kind": "town"
+      },
+      {
+       "to": "The Lightwell Deep",
+       "x": 124,
+       "y": 44,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Amberleaf Glade": {
+     "w": 150,
+     "h": 130,
+     "levels": [
+      1,
+      6
+     ],
+     "thumb": "amberleaf_glade.png",
+     "ways": [
+      {
+       "to": "The Quiet Vault",
+       "x": 34,
+       "y": 20,
+       "kind": "cave"
+      },
+      {
+       "to": "Dawnrest",
+       "x": 75,
+       "y": 4,
+       "kind": "town"
+      },
+      {
+       "to": "Brinecoil Grotto",
+       "x": 126,
+       "y": 94,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Central Barrens": {
+     "w": 300,
+     "h": 300,
+     "levels": [
+      12,
+      19
+     ],
+     "thumb": "central_barrens.png",
+     "ways": [
+      {
+       "to": "Wailing Caverns",
+       "x": 75,
+       "y": 223,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Crossroads",
+       "x": 150,
+       "y": 150,
+       "kind": "town"
+      },
+      {
+       "to": "Camp Taurajo",
+       "x": 150,
+       "y": 296,
+       "kind": "town"
+      },
+      {
+       "to": "Ratchet",
+       "x": 285,
+       "y": 270,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Quillboar Ground": {
+     "w": 220,
+     "h": 160,
+     "levels": [
+      60,
+      60
+     ],
+     "thumb": "the_quillboar_ground.png",
+     "ways": [
+      {
+       "to": "Eclipsed Taurajo",
+       "x": 216,
+       "y": 80,
+       "kind": "town"
+      }
+     ]
+    },
+    "Southern Barrens": {
+     "w": 260,
+     "h": 240,
+     "levels": [
+      18,
+      24
+     ],
+     "thumb": "southern_barrens.png",
+     "ways": [
+      {
+       "to": "Razorfen Kraul",
+       "x": 55,
+       "y": 175,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Camp Taurajo",
+       "x": 130,
+       "y": 2,
+       "kind": "town"
+      },
+      {
+       "to": "The Broodspiral",
+       "x": 225,
+       "y": 220,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Bloodsail Anchorage": {
+     "w": 110,
+     "h": 124,
+     "levels": [
+      47,
+      48
+     ],
+     "thumb": "the_bloodsail_anchorage.png",
+     "ways": [
+      {
+       "to": "The Galleon's Weather Deck",
+       "x": 48,
+       "y": 30,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Crossing": {
+     "w": 120,
+     "h": 100,
+     "levels": [
+      38,
+      48
+     ],
+     "thumb": "the_crossing.png",
+     "ways": [
+      {
+       "to": "Ratchet",
+       "x": 24,
+       "y": 50,
+       "kind": "town"
+      },
+      {
+       "to": "The Bloodsail Raider",
+       "x": 58,
+       "y": 32,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Booty Bay",
+       "x": 98,
+       "y": 50,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Twin Colossals": {
+     "w": 180,
+     "h": 220,
+     "levels": [
+      46,
+      49
+     ],
+     "thumb": "the_twin_colossals.png",
+     "ways": []
+    },
+    "The Aspen Wilderness": {
+     "w": 210,
+     "h": 180,
+     "levels": [
+      25,
+      30
+     ],
+     "thumb": "the_aspen_wilderness.png",
+     "ways": [
+      {
+       "to": "Rocky Pass",
+       "x": 48,
+       "y": 35,
+       "kind": "cave"
+      },
+      {
+       "to": "The Weeping Ice",
+       "x": 145,
+       "y": 48,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The High Wilderness": {
+     "w": 220,
+     "h": 160,
+     "levels": [
+      44,
+      46
+     ],
+     "thumb": "the_high_wilderness.png",
+     "ways": [
+      {
+       "to": "Camp Mojache",
+       "x": 160,
+       "y": 86,
+       "kind": "town"
+      },
+      {
+       "to": "The Zukk'ash Hive",
+       "x": 176,
+       "y": 142,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The Forgotten Coast": {
+     "w": 200,
+     "h": 200,
+     "levels": [
+      46,
+      48
+     ],
+     "thumb": "the_forgotten_coast.png",
+     "ways": [
+      {
+       "to": "Feathermoon Stronghold",
+       "x": 62,
+       "y": 118,
+       "kind": "town"
+      }
+     ]
+    },
+    "Southern Thousand Needles": {
+     "w": 220,
+     "h": 200,
+     "levels": [
+      29,
+      34
+     ],
+     "thumb": "southern_thousand_needles.png",
+     "ways": [
+      {
+       "to": "The Drowning Floor",
+       "x": 104,
+       "y": 112,
+       "kind": "cave"
+      },
+      {
+       "to": "Freewind Post",
+       "x": 168,
+       "y": 88,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Shimmering Flats": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      35,
+      40
+     ],
+     "thumb": "the_shimmering_flats.png",
+     "ways": [
+      {
+       "to": "The Undercrust",
+       "x": 92,
+       "y": 140,
+       "kind": "cave"
+      },
+      {
+       "to": "Saltwheel",
+       "x": 104,
+       "y": 56,
+       "kind": "town"
+      },
+      {
+       "to": "The Undercrust",
+       "x": 172,
+       "y": 113,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Northern Tanaris": {
+     "w": 240,
+     "h": 110,
+     "levels": [
+      41,
+      44
+     ],
+     "thumb": "northern_tanaris.png",
+     "ways": [
+      {
+       "to": "The Drownbell",
+       "x": 200,
+       "y": 88,
+       "kind": "cave"
+      },
+      {
+       "to": "Steamwheedle Port",
+       "x": 216,
+       "y": 56,
+       "kind": "town"
+      },
+      {
+       "to": "The Lashings",
+       "x": 222,
+       "y": 26,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Abyssal Sands": {
+     "w": 180,
+     "h": 160,
+     "levels": [
+      44,
+      47
+     ],
+     "thumb": "the_abyssal_sands.png",
+     "ways": [
+      {
+       "to": "The Dry Deep",
+       "x": 36,
+       "y": 92,
+       "kind": "cave"
+      },
+      {
+       "to": "The Dry Deep",
+       "x": 44,
+       "y": 34,
+       "kind": "cave"
+      },
+      {
+       "to": "The Dry Deep",
+       "x": 62,
+       "y": 66,
+       "kind": "cave"
+      },
+      {
+       "to": "The Dry Deep",
+       "x": 84,
+       "y": 112,
+       "kind": "cave"
+      },
+      {
+       "to": "The Dry Deep",
+       "x": 104,
+       "y": 48,
+       "kind": "cave"
+      },
+      {
+       "to": "Fourth Peg",
+       "x": 140,
+       "y": 22,
+       "kind": "town"
+      },
+      {
+       "to": "The Dry Deep",
+       "x": 148,
+       "y": 116,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Glittervein": {
+     "w": 170,
+     "h": 170,
+     "levels": [
+      46,
+      49
+     ],
+     "thumb": "glittervein.png",
+     "ways": [
+      {
+       "to": "The Mother Vein",
+       "x": 86,
+       "y": 100,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Black Strand": {
+     "w": 150,
+     "h": 120,
+     "levels": [
+      50,
+      53
+     ],
+     "thumb": "the_black_strand.png",
+     "ways": [
+      {
+       "to": "The Dry Deep",
+       "x": 20,
+       "y": 11,
+       "kind": "cave"
+      },
+      {
+       "to": "Onyxhollow",
+       "x": 84,
+       "y": 52,
+       "kind": "town"
+      },
+      {
+       "to": "The Royal Hive",
+       "x": 138,
+       "y": 115,
+       "kind": "dungeon"
+      }
+     ]
+    }
+   }
+  },
+  "eastern_kingdoms": {
+   "zones": {
+    "Deathknell": {
+     "w": 100,
+     "h": 90,
+     "levels": [
+      1,
+      6
+     ],
+     "thumb": "deathknell.png",
+     "ways": [
+      {
+       "to": "Night Web's Hollow",
+       "x": 17,
+       "y": 21,
+       "kind": "cave"
+      },
+      {
+       "to": "Scarlet Crypt",
+       "x": 83,
+       "y": 19,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Western Tirisfal": {
+     "w": 118,
+     "h": 140,
+     "levels": [
+      4,
+      10
+     ],
+     "thumb": "western_tirisfal.png",
+     "ways": [
+      {
+       "to": "Brill",
+       "x": 113,
+       "y": 84,
+       "kind": "town"
+      }
+     ]
+    },
+    "Eastern Tirisfal": {
+     "w": 90,
+     "h": 140,
+     "levels": [
+      7,
+      12
+     ],
+     "thumb": "eastern_tirisfal.png",
+     "ways": [
+      {
+       "to": "Brill",
+       "x": 6,
+       "y": 86,
+       "kind": "town"
+      },
+      {
+       "to": "Undercity",
+       "x": 10,
+       "y": 112,
+       "kind": "town"
+      },
+      {
+       "to": "Scourge Cave",
+       "x": 52,
+       "y": 112,
+       "kind": "cave"
+      },
+      {
+       "to": "The Bulwark",
+       "x": 88,
+       "y": 126,
+       "kind": "town"
+      }
+     ]
+    },
+    "Scarlet Monastery Grounds": {
+     "w": 64,
+     "h": 52,
+     "levels": [
+      28,
+      41
+     ],
+     "thumb": "scarlet_monastery_grounds.png",
+     "ways": [
+      {
+       "to": "Scarlet Monastery: Graveyard",
+       "x": 12,
+       "y": 34,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Scarlet Monastery: Library",
+       "x": 14,
+       "y": 13,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Scarlet Monastery: Armory",
+       "x": 32,
+       "y": 13,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Scarlet Monastery: Cathedral",
+       "x": 50,
+       "y": 13,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Undercity Zeppelin Tower": {
+     "w": 64,
+     "h": 64,
+     "levels": [
+      7,
+      12
+     ],
+     "thumb": "undercity_zeppelin_tower.png",
+     "ways": []
+    },
+    "Western Plaguelands North": {
+     "w": 180,
+     "h": 140,
+     "levels": [
+      53,
+      56
+     ],
+     "thumb": "western_plaguelands_north.png",
+     "ways": [
+      {
+       "to": "The Pale Watch",
+       "x": 80,
+       "y": 112,
+       "kind": "town"
+      },
+      {
+       "to": "Hearthglen",
+       "x": 100,
+       "y": 6,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Weeping Cave",
+       "x": 146,
+       "y": 28,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Western Plaguelands South": {
+     "w": 180,
+     "h": 160,
+     "levels": [
+      51,
+      54
+     ],
+     "thumb": "western_plaguelands_south.png",
+     "ways": [
+      {
+       "to": "The Bulwark",
+       "x": 3,
+       "y": 84,
+       "kind": "town"
+      },
+      {
+       "to": "The Writhing Deep",
+       "x": 150,
+       "y": 53,
+       "kind": "cave"
+      },
+      {
+       "to": "Scholomance",
+       "x": 156,
+       "y": 128,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Eastern Plaguelands West": {
+     "w": 170,
+     "h": 150,
+     "levels": [
+      55,
+      58
+     ],
+     "thumb": "eastern_plaguelands_west.png",
+     "ways": [
+      {
+       "to": "Stratholme",
+       "x": 40,
+       "y": 5,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Marris Crypt",
+       "x": 66,
+       "y": 122,
+       "kind": "cave"
+      },
+      {
+       "to": "Stratholme: Service Entrance",
+       "x": 88,
+       "y": 5,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Eastern Plaguelands East": {
+     "w": 170,
+     "h": 150,
+     "levels": [
+      56,
+      59
+     ],
+     "thumb": "eastern_plaguelands_east.png",
+     "ways": [
+      {
+       "to": "The Bone Mines",
+       "x": 106,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "Light's Hope Chapel",
+       "x": 128,
+       "y": 72,
+       "kind": "town"
+      }
+     ]
+    },
+    "Silverpine North": {
+     "w": 160,
+     "h": 160,
+     "levels": [
+      11,
+      17
+     ],
+     "thumb": "silverpine_north.png",
+     "ways": [
+      {
+       "to": "The Sepulcher",
+       "x": 32,
+       "y": 98,
+       "kind": "town"
+      },
+      {
+       "to": "Widow's Lair",
+       "x": 150,
+       "y": 84,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Silverpine South": {
+     "w": 160,
+     "h": 160,
+     "levels": [
+      14,
+      20
+     ],
+     "thumb": "silverpine_south.png",
+     "ways": [
+      {
+       "to": "Shadowfang Keep",
+       "x": 48,
+       "y": 144,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Ambermill Tower",
+       "x": 138,
+       "y": 90,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Fenris Isle": {
+     "w": 160,
+     "h": 140,
+     "levels": [
+      17,
+      21
+     ],
+     "thumb": "fenris_isle.png",
+     "ways": [
+      {
+       "to": "Shadowpine Altar",
+       "x": 30,
+       "y": 55,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Bloodmoon Village",
+       "x": 58,
+       "y": 104,
+       "kind": "town"
+      }
+     ]
+    },
+    "Western Hillsbrad": {
+     "w": 160,
+     "h": 160,
+     "levels": [
+      20,
+      26
+     ],
+     "thumb": "western_hillsbrad.png",
+     "ways": [
+      {
+       "to": "Azurelode Mine",
+       "x": 33,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "Southshore",
+       "x": 94,
+       "y": 128,
+       "kind": "town"
+      }
+     ]
+    },
+    "Eastern Hillsbrad": {
+     "w": 160,
+     "h": 160,
+     "levels": [
+      22,
+      27
+     ],
+     "thumb": "eastern_hillsbrad.png",
+     "ways": [
+      {
+       "to": "Tarren Mill",
+       "x": 62,
+       "y": 28,
+       "kind": "town"
+      },
+      {
+       "to": "Dun Garok",
+       "x": 95,
+       "y": 138,
+       "kind": "cave"
+      },
+      {
+       "to": "Durnholde Keep",
+       "x": 109,
+       "y": 74,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Frostward Descent",
+       "x": 116,
+       "y": 7,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Arathi West": {
+     "w": 180,
+     "h": 170,
+     "levels": [
+      28,
+      33
+     ],
+     "thumb": "arathi_west.png",
+     "ways": [
+      {
+       "to": "Stromgarde Keep",
+       "x": 36,
+       "y": 140,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Boulder'gor",
+       "x": 44,
+       "y": 34,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Arathi Central": {
+     "w": 190,
+     "h": 170,
+     "levels": [
+      33,
+      37
+     ],
+     "thumb": "arathi_central.png",
+     "ways": [
+      {
+       "to": "Boulderfist Hall",
+       "x": 38,
+       "y": 40,
+       "kind": "cave"
+      },
+      {
+       "to": "Hammerfall",
+       "x": 138,
+       "y": 62,
+       "kind": "town"
+      },
+      {
+       "to": "Drywhisker Deeps",
+       "x": 170,
+       "y": 114,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Arathi East": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      37,
+      40
+     ],
+     "thumb": "arathi_east.png",
+     "ways": [
+      {
+       "to": "The Drowned Barrow",
+       "x": 34,
+       "y": 38,
+       "kind": "cave"
+      },
+      {
+       "to": "Saltspur Landing",
+       "x": 50,
+       "y": 96,
+       "kind": "town"
+      },
+      {
+       "to": "Wrackline Hold",
+       "x": 150,
+       "y": 60,
+       "kind": "cave"
+      },
+      {
+       "to": "The Tidewrack",
+       "x": 160,
+       "y": 132,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The Ashen Reach": {
+     "w": 230,
+     "h": 160,
+     "levels": [
+      55,
+      58
+     ],
+     "thumb": "the_ashen_reach.png",
+     "ways": [
+      {
+       "to": "The Emberdeep",
+       "x": 115,
+       "y": 132,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Cinderwharf",
+       "x": 176,
+       "y": 98,
+       "kind": "town"
+      }
+     ]
+    },
+    "Tempest Shallows": {
+     "w": 230,
+     "h": 140,
+     "levels": [
+      52,
+      55
+     ],
+     "thumb": "tempest_shallows.png",
+     "ways": [
+      {
+       "to": "Saltspur Landing",
+       "x": 74,
+       "y": 66,
+       "kind": "town"
+      },
+      {
+       "to": "Khaz Varun, the Black Hollow",
+       "x": 102,
+       "y": 76,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Deadwind West": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      55,
+      57
+     ],
+     "thumb": "deadwind_west.png",
+     "ways": [
+      {
+       "to": "Ariden's Watch",
+       "x": 96,
+       "y": 74,
+       "kind": "town"
+      },
+      {
+       "to": "The Widows' Nest",
+       "x": 150,
+       "y": 24,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Deadwind East": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      55,
+      58
+     ],
+     "thumb": "deadwind_east.png",
+     "ways": [
+      {
+       "to": "The Drowned Seep",
+       "x": 30,
+       "y": 145,
+       "kind": "cave"
+      },
+      {
+       "to": "The Exclusion Zone",
+       "x": 152,
+       "y": 93,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Northern Stranglethorn": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      30,
+      34
+     ],
+     "thumb": "northern_stranglethorn.png",
+     "ways": [
+      {
+       "to": "Grom'gol",
+       "x": 54,
+       "y": 96,
+       "kind": "town"
+      },
+      {
+       "to": "Rotvine Hollow",
+       "x": 150,
+       "y": 40,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Central Stranglethorn": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      33,
+      37
+     ],
+     "thumb": "central_stranglethorn.png",
+     "ways": [
+      {
+       "to": "Veilfall Cave",
+       "x": 40,
+       "y": 58,
+       "kind": "cave"
+      },
+      {
+       "to": "Gurbashi Arena",
+       "x": 150,
+       "y": 100,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "Southern Stranglethorn": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      38,
+      42
+     ],
+     "thumb": "southern_stranglethorn.png",
+     "ways": [
+      {
+       "to": "Booty Bay",
+       "x": 36,
+       "y": 150,
+       "kind": "town"
+      },
+      {
+       "to": "The Drowned Shrine",
+       "x": 170,
+       "y": 116,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Grom'gol Zeppelin Tower": {
+     "w": 64,
+     "h": 64,
+     "levels": [
+      30,
+      34
+     ],
+     "thumb": "grom_gol_zeppelin_tower.png",
+     "ways": [
+      {
+       "to": "Grom'gol",
+       "x": 32,
+       "y": 58,
+       "kind": "town"
+      }
+     ]
+    },
+    "Rootwater Isle": {
+     "w": 180,
+     "h": 150,
+     "levels": [
+      42,
+      44
+     ],
+     "thumb": "rootwater_isle.png",
+     "ways": [
+      {
+       "to": "Zoram Strand",
+       "x": 14,
+       "y": 46,
+       "kind": "crossing",
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Grom'gol",
+       "x": 170,
+       "y": 92,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Lower Boughs": {
+     "w": 180,
+     "h": 150,
+     "levels": [
+      44,
+      45
+     ],
+     "thumb": "the_lower_boughs.png",
+     "ways": [
+      {
+       "to": "The Knothollow",
+       "x": 62,
+       "y": 16,
+       "kind": "cave"
+      },
+      {
+       "to": "Mossroof",
+       "x": 80,
+       "y": 16,
+       "kind": "town"
+      },
+      {
+       "to": "The Great Settlement",
+       "x": 130,
+       "y": 16,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Middle Boughs": {
+     "w": 180,
+     "h": 150,
+     "levels": [
+      45,
+      47
+     ],
+     "thumb": "the_middle_boughs.png",
+     "ways": [
+      {
+       "to": "Shriekhollow",
+       "x": 16,
+       "y": 82,
+       "kind": "cave"
+      },
+      {
+       "to": "The Great Settlement",
+       "x": 16,
+       "y": 128,
+       "kind": "town"
+      },
+      {
+       "to": "Heartwatch",
+       "x": 44,
+       "y": 42,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Upper Boughs": {
+     "w": 180,
+     "h": 150,
+     "levels": [
+      47,
+      48
+     ],
+     "thumb": "the_upper_boughs.png",
+     "ways": [
+      {
+       "to": "The Stormsplit",
+       "x": 68,
+       "y": 66,
+       "kind": "cave"
+      },
+      {
+       "to": "Highrest",
+       "x": 90,
+       "y": 105,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Cloudbreak": {
+     "w": 64,
+     "h": 124,
+     "levels": [
+      47,
+      49
+     ],
+     "thumb": "the_cloudbreak.png",
+     "ways": []
+    },
+    "The Crystalline Underdark": {
+     "w": 170,
+     "h": 170,
+     "levels": [
+      32,
+      37
+     ],
+     "thumb": "the_crystalline_underdark.png",
+     "ways": [
+      {
+       "to": "The Deep Bloom",
+       "x": 34,
+       "y": 142,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Kael's Bastion",
+       "x": 72,
+       "y": 80,
+       "kind": "town"
+      },
+      {
+       "to": "The Frostward Descent",
+       "x": 85,
+       "y": 12,
+       "kind": "cave"
+      },
+      {
+       "to": "The Hollow Geode",
+       "x": 150,
+       "y": 62,
+       "kind": "cave"
+      }
+     ]
+    }
+   }
+  },
+  "caelora": {
+   "zones": {
+    "The White Expanse": {
+     "w": 196,
+     "h": 170,
+     "levels": [
+      1,
+      6
+     ],
+     "thumb": "the_white_expanse.png",
+     "ways": [
+      {
+       "to": "The Shardlight Grotto",
+       "x": 22,
+       "y": 124,
+       "kind": "cave"
+      },
+      {
+       "to": "Lumen Reach",
+       "x": 94,
+       "y": 49,
+       "kind": "town"
+      },
+      {
+       "to": "The Wellstone Cistern",
+       "x": 112,
+       "y": 52,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The Shattered Reaches": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      6,
+      11
+     ],
+     "thumb": "the_shattered_reaches.png",
+     "ways": [
+      {
+       "to": "Anchorhold",
+       "x": 62,
+       "y": 52,
+       "kind": "town"
+      },
+      {
+       "to": "The Severed Vein",
+       "x": 122,
+       "y": 110,
+       "kind": "cave"
+      },
+      {
+       "to": "The Hanging Deep",
+       "x": 134,
+       "y": 162,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The North Shardcut": {
+     "w": 150,
+     "h": 200,
+     "levels": [
+      9,
+      13
+     ],
+     "thumb": "the_north_shardcut.png",
+     "ways": [
+      {
+       "to": "The Old Workings",
+       "x": 26,
+       "y": 160,
+       "kind": "cave"
+      },
+      {
+       "to": "Low Hoist",
+       "x": 75,
+       "y": 198,
+       "kind": "town"
+      }
+     ]
+    },
+    "The Gilded Canopy": {
+     "w": 210,
+     "h": 180,
+     "levels": [
+      10,
+      16
+     ],
+     "thumb": "the_gilded_canopy.png",
+     "ways": [
+      {
+       "to": "The Glimmerpools",
+       "x": 22,
+       "y": 96,
+       "kind": "cave"
+      },
+      {
+       "to": "Rootmother's Hollow",
+       "x": 60,
+       "y": 150,
+       "kind": "cave"
+      },
+      {
+       "to": "Loftwood",
+       "x": 98,
+       "y": 58,
+       "kind": "town"
+      }
+     ]
+    },
+    "The South Shardcut": {
+     "w": 200,
+     "h": 150,
+     "levels": [
+      13,
+      17
+     ],
+     "thumb": "the_south_shardcut.png",
+     "ways": [
+      {
+       "to": "Low Hoist",
+       "x": 1,
+       "y": 40,
+       "kind": "town"
+      },
+      {
+       "to": "The Seam Heart",
+       "x": 186,
+       "y": 96,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The Lenswold": {
+     "w": 200,
+     "h": 220,
+     "levels": [
+      15,
+      20
+     ],
+     "thumb": "the_lenswold.png",
+     "ways": [
+      {
+       "to": "The Specimen Vaults",
+       "x": 22,
+       "y": 118,
+       "kind": "cave"
+      },
+      {
+       "to": "The Undercroft",
+       "x": 58,
+       "y": 188,
+       "kind": "cave"
+      },
+      {
+       "to": "Lowstair",
+       "x": 66,
+       "y": 27,
+       "kind": "town"
+      },
+      {
+       "to": "The Meridian Athenaeum",
+       "x": 100,
+       "y": 200,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Coffer Ring": {
+     "w": 190,
+     "h": 190,
+     "levels": [
+      18,
+      22
+     ],
+     "thumb": "the_coffer_ring.png",
+     "ways": [
+      {
+       "to": "The Underhang",
+       "x": 16,
+       "y": 112,
+       "kind": "cave"
+      },
+      {
+       "to": "The Bonded Vaults",
+       "x": 48,
+       "y": 160,
+       "kind": "cave"
+      }
+     ]
+    },
+    "The Crownlands": {
+     "w": 200,
+     "h": 260,
+     "levels": [
+      18,
+      24
+     ],
+     "thumb": "the_crownlands.png",
+     "ways": [
+      {
+       "to": "The Folly Grottoes",
+       "x": 20,
+       "y": 86,
+       "kind": "cave"
+      },
+      {
+       "to": "The Levy Vaults",
+       "x": 28,
+       "y": 214,
+       "kind": "cave"
+      },
+      {
+       "to": "Ardenhall",
+       "x": 194,
+       "y": 114,
+       "kind": "town"
+      }
+     ]
+    },
+    "Aurelion": {
+     "w": 260,
+     "h": 250,
+     "levels": [
+      49,
+      57
+     ],
+     "thumb": "aurelion.png",
+     "ways": []
+    },
+    "The Fading Firmament": {
+     "w": 300,
+     "h": 260,
+     "levels": [
+      57,
+      60
+     ],
+     "thumb": "the_fading_firmament.png",
+     "ways": [
+      {
+       "to": "Lastlight",
+       "x": 100,
+       "y": 190,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Ascendant Bastions": {
+     "w": 300,
+     "h": 260,
+     "levels": [
+      54,
+      57
+     ],
+     "thumb": "the_ascendant_bastions.png",
+     "ways": [
+      {
+       "to": "Dawnspear Wreck",
+       "x": 40,
+       "y": 209,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Ascendant Spire",
+       "x": 160,
+       "y": 54,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Gravity Foundry",
+       "x": 160,
+       "y": 124,
+       "kind": "dungeon"
+      }
+     ]
+    },
+    "The Celestial Expanse": {
+     "w": 300,
+     "h": 260,
+     "levels": [
+      49,
+      51
+     ],
+     "thumb": "the_celestial_expanse.png",
+     "ways": [
+      {
+       "to": "The Golem Vault",
+       "x": 90,
+       "y": 156,
+       "kind": "cave"
+      },
+      {
+       "to": "Halcyon Rest",
+       "x": 196,
+       "y": 74,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Anchorfields": {
+     "w": 300,
+     "h": 250,
+     "levels": [
+      51,
+      54
+     ],
+     "thumb": "the_anchorfields.png",
+     "ways": [
+      {
+       "to": "Keelstone",
+       "x": 168,
+       "y": 88,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Keel",
+       "x": 188,
+       "y": 206,
+       "kind": "cave"
+      }
+     ]
+    },
+    "Lenswatch": {
+     "w": 130,
+     "h": 96,
+     "levels": [
+      48,
+      51
+     ],
+     "thumb": "lenswatch.png",
+     "ways": []
+    },
+    "The Sunward Crown": {
+     "w": 300,
+     "h": 240,
+     "levels": [
+      48,
+      49
+     ],
+     "thumb": "the_sunward_crown.png",
+     "ways": [
+      {
+       "to": "Spearhold",
+       "x": 36,
+       "y": 121,
+       "kind": "crossing",
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The Cloudbreak": {
+     "w": 64,
+     "h": 124,
+     "levels": [
+      47,
+      49
+     ],
+     "thumb": "the_cloudbreak.png",
+     "ways": []
+    }
+   }
+  }
+ },
+ "opens_off": {
+  "The Quiet Vault": {
+   "zone": "Amberleaf Glade",
+   "x": 34,
+   "y": 20,
+   "continent": "kalimdor"
+  },
+  "Dawnrest": {
+   "zone": "Amberleaf Glade",
+   "x": 75,
+   "y": 4,
+   "continent": "kalimdor"
+  },
+  "Brinecoil Grotto": {
+   "zone": "Amberleaf Glade",
+   "x": 126,
+   "y": 94,
+   "continent": "kalimdor"
+  },
+  "Boulderfist Hall": {
+   "zone": "Arathi Central",
+   "x": 38,
+   "y": 40,
+   "continent": "eastern_kingdoms"
+  },
+  "Hammerfall": {
+   "zone": "Arathi Central",
+   "x": 138,
+   "y": 62,
+   "continent": "eastern_kingdoms"
+  },
+  "Drywhisker Deeps": {
+   "zone": "Arathi Central",
+   "x": 170,
+   "y": 114,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drowned Barrow": {
+   "zone": "Arathi East",
+   "x": 34,
+   "y": 38,
+   "continent": "eastern_kingdoms"
+  },
+  "Saltspur Landing": {
+   "zone": "Arathi East",
+   "x": 50,
+   "y": 96,
+   "continent": "eastern_kingdoms"
+  },
+  "Wrackline Hold": {
+   "zone": "Arathi East",
+   "x": 150,
+   "y": 60,
+   "continent": "eastern_kingdoms"
+  },
+  "The Tidewrack": {
+   "zone": "Arathi East",
+   "x": 160,
+   "y": 132,
+   "continent": "eastern_kingdoms"
+  },
+  "Stromgarde Keep": {
+   "zone": "Arathi West",
+   "x": 36,
+   "y": 140,
+   "continent": "eastern_kingdoms"
+  },
+  "Boulder'gor": {
+   "zone": "Arathi West",
+   "x": 44,
+   "y": 34,
+   "continent": "eastern_kingdoms"
+  },
+  "Splintertree Post": {
+   "zone": "Ashenvale East",
+   "x": 110,
+   "y": 160,
+   "continent": "kalimdor"
+  },
+  "Grom's Rest": {
+   "zone": "Ashenvale East",
+   "x": 165,
+   "y": 175,
+   "continent": "kalimdor"
+  },
+  "Howling Barrows": {
+   "zone": "Ashenvale East",
+   "x": 200,
+   "y": 40,
+   "continent": "kalimdor"
+  },
+  "Zoram Strand": {
+   "zone": "Ashenvale West",
+   "x": 15,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "Blackfathom Deeps": {
+   "zone": "Ashenvale West",
+   "x": 30,
+   "y": 20,
+   "continent": "kalimdor"
+  },
+  "Moonwell Hollow": {
+   "zone": "Ashenvale West",
+   "x": 110,
+   "y": 82,
+   "continent": "kalimdor"
+  },
+  "Astranaar": {
+   "zone": "Ashenvale West",
+   "x": 110,
+   "y": 160,
+   "continent": "kalimdor"
+  },
+  "Hetaera's Grotto": {
+   "zone": "Central Azshara",
+   "x": 186,
+   "y": 58,
+   "continent": "kalimdor"
+  },
+  "Wailing Caverns": {
+   "zone": "Central Barrens",
+   "x": 75,
+   "y": 223,
+   "continent": "kalimdor"
+  },
+  "Crossroads": {
+   "zone": "Central Barrens",
+   "x": 150,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "Camp Taurajo": {
+   "zone": "Central Barrens",
+   "x": 150,
+   "y": 296,
+   "continent": "kalimdor"
+  },
+  "Ratchet": {
+   "zone": "Central Barrens",
+   "x": 285,
+   "y": 270,
+   "continent": "kalimdor"
+  },
+  "Veilfall Cave": {
+   "zone": "Central Stranglethorn",
+   "x": 40,
+   "y": 58,
+   "continent": "eastern_kingdoms"
+  },
+  "Gurbashi Arena": {
+   "zone": "Central Stranglethorn",
+   "x": 150,
+   "y": 100,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drowned Seep": {
+   "zone": "Deadwind East",
+   "x": 30,
+   "y": 145,
+   "continent": "eastern_kingdoms"
+  },
+  "The Exclusion Zone": {
+   "zone": "Deadwind East",
+   "x": 152,
+   "y": 93,
+   "continent": "eastern_kingdoms"
+  },
+  "Ariden's Watch": {
+   "zone": "Deadwind West",
+   "x": 96,
+   "y": 74,
+   "continent": "eastern_kingdoms"
+  },
+  "The Widows' Nest": {
+   "zone": "Deadwind West",
+   "x": 150,
+   "y": 24,
+   "continent": "eastern_kingdoms"
+  },
+  "Night Web's Hollow": {
+   "zone": "Deathknell",
+   "x": 17,
+   "y": 21,
+   "continent": "eastern_kingdoms"
+  },
+  "Scarlet Crypt": {
+   "zone": "Deathknell",
+   "x": 83,
+   "y": 19,
+   "continent": "eastern_kingdoms"
+  },
+  "Dustwind Cave": {
+   "zone": "Durotar",
+   "x": 40,
+   "y": 130,
+   "continent": "kalimdor"
+  },
+  "Thunder Ridge": {
+   "zone": "Durotar",
+   "x": 55,
+   "y": 45,
+   "continent": "kalimdor"
+  },
+  "Drygulch Ravine": {
+   "zone": "Durotar",
+   "x": 95,
+   "y": 25,
+   "continent": "kalimdor"
+  },
+  "Tiragarde Keep": {
+   "zone": "Durotar",
+   "x": 95,
+   "y": 178,
+   "continent": "kalimdor"
+  },
+  "Skull Rock": {
+   "zone": "Durotar",
+   "x": 118,
+   "y": 60,
+   "continent": "kalimdor"
+  },
+  "Sunken Grotto of the Deep": {
+   "zone": "Durotar",
+   "x": 120,
+   "y": 40,
+   "continent": "kalimdor"
+  },
+  "Firstlight Spire": {
+   "zone": "Durotar",
+   "x": 123,
+   "y": 86,
+   "continent": "kalimdor"
+  },
+  "Saltspine Hollow": {
+   "zone": "Duskfall Woods",
+   "x": 20,
+   "y": 32,
+   "continent": "kalimdor"
+  },
+  "The Lightwell Deep": {
+   "zone": "Duskfall Woods",
+   "x": 124,
+   "y": 44,
+   "continent": "kalimdor"
+  },
+  "The Drowned Palace": {
+   "zone": "East Azshara",
+   "x": 178,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "Tarren Mill": {
+   "zone": "Eastern Hillsbrad",
+   "x": 62,
+   "y": 28,
+   "continent": "eastern_kingdoms"
+  },
+  "Dun Garok": {
+   "zone": "Eastern Hillsbrad",
+   "x": 95,
+   "y": 138,
+   "continent": "eastern_kingdoms"
+  },
+  "Durnholde Keep": {
+   "zone": "Eastern Hillsbrad",
+   "x": 109,
+   "y": 74,
+   "continent": "eastern_kingdoms"
+  },
+  "The Frostward Descent": {
+   "zone": "Eastern Hillsbrad",
+   "x": 116,
+   "y": 7,
+   "continent": "eastern_kingdoms"
+  },
+  "The Bone Mines": {
+   "zone": "Eastern Plaguelands East",
+   "x": 106,
+   "y": 60,
+   "continent": "eastern_kingdoms"
+  },
+  "Light's Hope Chapel": {
+   "zone": "Eastern Plaguelands East",
+   "x": 128,
+   "y": 72,
+   "continent": "eastern_kingdoms"
+  },
+  "Stratholme": {
+   "zone": "Eastern Plaguelands West",
+   "x": 40,
+   "y": 5,
+   "continent": "eastern_kingdoms"
+  },
+  "The Marris Crypt": {
+   "zone": "Eastern Plaguelands West",
+   "x": 66,
+   "y": 122,
+   "continent": "eastern_kingdoms"
+  },
+  "Stratholme: Service Entrance": {
+   "zone": "Eastern Plaguelands West",
+   "x": 88,
+   "y": 5,
+   "continent": "eastern_kingdoms"
+  },
+  "Brill": {
+   "zone": "Eastern Tirisfal",
+   "x": 6,
+   "y": 86,
+   "continent": "eastern_kingdoms"
+  },
+  "Undercity": {
+   "zone": "Eastern Tirisfal",
+   "x": 10,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  },
+  "Scourge Cave": {
+   "zone": "Eastern Tirisfal",
+   "x": 52,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  },
+  "The Bulwark": {
+   "zone": "Eastern Tirisfal",
+   "x": 88,
+   "y": 126,
+   "continent": "eastern_kingdoms"
+  },
+  "Sunken Temple Grotto": {
+   "zone": "Echo Isles",
+   "x": 24,
+   "y": 98,
+   "continent": "kalimdor"
+  },
+  "Zalazane's Hollow": {
+   "zone": "Echo Isles",
+   "x": 141,
+   "y": 117,
+   "continent": "kalimdor"
+  },
+  "Shadowpine Altar": {
+   "zone": "Fenris Isle",
+   "x": 30,
+   "y": 55,
+   "continent": "eastern_kingdoms"
+  },
+  "Bloodmoon Village": {
+   "zone": "Fenris Isle",
+   "x": 58,
+   "y": 104,
+   "continent": "eastern_kingdoms"
+  },
+  "The Mother Vein": {
+   "zone": "Glittervein",
+   "x": 86,
+   "y": 100,
+   "continent": "kalimdor"
+  },
+  "Grom'gol": {
+   "zone": "Grom'gol Zeppelin Tower",
+   "x": 32,
+   "y": 58,
+   "continent": "eastern_kingdoms"
+  },
+  "Jaedenar": {
+   "zone": "North Felwood",
+   "x": 19,
+   "y": 106,
+   "continent": "kalimdor"
+  },
+  "Timbermaw Tunnel": {
+   "zone": "North Felwood",
+   "x": 94,
+   "y": 4,
+   "continent": "kalimdor"
+  },
+  "Serena's Hollow": {
+   "zone": "Northern Barrens",
+   "x": 60,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "Boulder Lode Mine": {
+   "zone": "Northern Barrens",
+   "x": 255,
+   "y": 45,
+   "continent": "kalimdor"
+  },
+  "Rotvine Hollow": {
+   "zone": "Northern Stranglethorn",
+   "x": 150,
+   "y": 40,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drownbell": {
+   "zone": "Northern Tanaris",
+   "x": 200,
+   "y": 88,
+   "continent": "kalimdor"
+  },
+  "Steamwheedle Port": {
+   "zone": "Northern Tanaris",
+   "x": 216,
+   "y": 56,
+   "continent": "kalimdor"
+  },
+  "The Lashings": {
+   "zone": "Northern Tanaris",
+   "x": 222,
+   "y": 26,
+   "continent": "kalimdor"
+  },
+  "Ragefire Chasm": {
+   "zone": "Orgrimmar",
+   "x": 34,
+   "y": 184,
+   "continent": "kalimdor"
+  },
+  "Scarlet Monastery: Graveyard": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 12,
+   "y": 34,
+   "continent": "eastern_kingdoms"
+  },
+  "Scarlet Monastery: Library": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 14,
+   "y": 13,
+   "continent": "eastern_kingdoms"
+  },
+  "Scarlet Monastery: Armory": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 32,
+   "y": 13,
+   "continent": "eastern_kingdoms"
+  },
+  "Scarlet Monastery: Cathedral": {
+   "zone": "Scarlet Monastery Grounds",
+   "x": 50,
+   "y": 13,
+   "continent": "eastern_kingdoms"
+  },
+  "The Sepulcher": {
+   "zone": "Silverpine North",
+   "x": 32,
+   "y": 98,
+   "continent": "eastern_kingdoms"
+  },
+  "Widow's Lair": {
+   "zone": "Silverpine North",
+   "x": 150,
+   "y": 84,
+   "continent": "eastern_kingdoms"
+  },
+  "Shadowfang Keep": {
+   "zone": "Silverpine South",
+   "x": 48,
+   "y": 144,
+   "continent": "eastern_kingdoms"
+  },
+  "Ambermill Tower": {
+   "zone": "Silverpine South",
+   "x": 138,
+   "y": 90,
+   "continent": "eastern_kingdoms"
+  },
+  "Emerald Sanctuary": {
+   "zone": "South Felwood",
+   "x": 100,
+   "y": 118,
+   "continent": "kalimdor"
+  },
+  "Razorfen Kraul": {
+   "zone": "Southern Barrens",
+   "x": 55,
+   "y": 175,
+   "continent": "kalimdor"
+  },
+  "The Broodspiral": {
+   "zone": "Southern Barrens",
+   "x": 225,
+   "y": 220,
+   "continent": "kalimdor"
+  },
+  "Booty Bay": {
+   "zone": "Southern Stranglethorn",
+   "x": 36,
+   "y": 150,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drowned Shrine": {
+   "zone": "Southern Stranglethorn",
+   "x": 170,
+   "y": 116,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drowning Floor": {
+   "zone": "Southern Thousand Needles",
+   "x": 104,
+   "y": 112,
+   "continent": "kalimdor"
+  },
+  "Freewind Post": {
+   "zone": "Southern Thousand Needles",
+   "x": 168,
+   "y": 88,
+   "continent": "kalimdor"
+  },
+  "Sun Rock Retreat": {
+   "zone": "Stonetalon East",
+   "x": 144,
+   "y": 93,
+   "continent": "kalimdor"
+  },
+  "Windshear Mine": {
+   "zone": "Stonetalon East",
+   "x": 188,
+   "y": 44,
+   "continent": "kalimdor"
+  },
+  "The Eldest Sequoia": {
+   "zone": "Stonetalon West",
+   "x": 96,
+   "y": 70,
+   "continent": "kalimdor"
+  },
+  "The Ashvent": {
+   "zone": "Stonetalon West",
+   "x": 150,
+   "y": 40,
+   "continent": "kalimdor"
+  },
+  "Khaz Varun, the Black Hollow": {
+   "zone": "Tempest Shallows",
+   "x": 102,
+   "y": 76,
+   "continent": "eastern_kingdoms"
+  },
+  "The Dry Deep": {
+   "zone": "The Abyssal Sands",
+   "x": 36,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "Fourth Peg": {
+   "zone": "The Abyssal Sands",
+   "x": 140,
+   "y": 22,
+   "continent": "kalimdor"
+  },
+  "Keelstone": {
+   "zone": "The Anchorfields",
+   "x": 168,
+   "y": 88,
+   "continent": "caelora"
+  },
+  "The Keel": {
+   "zone": "The Anchorfields",
+   "x": 188,
+   "y": 206,
+   "continent": "caelora"
+  },
+  "Dawnspear Wreck": {
+   "zone": "The Ascendant Bastions",
+   "x": 40,
+   "y": 209,
+   "continent": "caelora"
+  },
+  "The Ascendant Spire": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 54,
+   "continent": "caelora"
+  },
+  "The Gravity Foundry": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 124,
+   "continent": "caelora"
+  },
+  "The Emberdeep": {
+   "zone": "The Ashen Reach",
+   "x": 115,
+   "y": 132,
+   "continent": "eastern_kingdoms"
+  },
+  "Cinderwharf": {
+   "zone": "The Ashen Reach",
+   "x": 176,
+   "y": 98,
+   "continent": "eastern_kingdoms"
+  },
+  "Rocky Pass": {
+   "zone": "The Aspen Wilderness",
+   "x": 48,
+   "y": 35,
+   "continent": "kalimdor"
+  },
+  "The Weeping Ice": {
+   "zone": "The Aspen Wilderness",
+   "x": 145,
+   "y": 48,
+   "continent": "kalimdor"
+  },
+  "Onyxhollow": {
+   "zone": "The Black Strand",
+   "x": 84,
+   "y": 52,
+   "continent": "kalimdor"
+  },
+  "The Royal Hive": {
+   "zone": "The Black Strand",
+   "x": 138,
+   "y": 115,
+   "continent": "kalimdor"
+  },
+  "The Galleon's Weather Deck": {
+   "zone": "The Bloodsail Anchorage",
+   "x": 48,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "The Golem Vault": {
+   "zone": "The Celestial Expanse",
+   "x": 90,
+   "y": 156,
+   "continent": "caelora"
+  },
+  "Halcyon Rest": {
+   "zone": "The Celestial Expanse",
+   "x": 196,
+   "y": 74,
+   "continent": "caelora"
+  },
+  "The Underhang": {
+   "zone": "The Coffer Ring",
+   "x": 16,
+   "y": 112,
+   "continent": "caelora"
+  },
+  "The Bonded Vaults": {
+   "zone": "The Coffer Ring",
+   "x": 48,
+   "y": 160,
+   "continent": "caelora"
+  },
+  "The Bloodsail Raider": {
+   "zone": "The Crossing",
+   "x": 58,
+   "y": 32,
+   "continent": "kalimdor"
+  },
+  "The Folly Grottoes": {
+   "zone": "The Crownlands",
+   "x": 20,
+   "y": 86,
+   "continent": "caelora"
+  },
+  "The Levy Vaults": {
+   "zone": "The Crownlands",
+   "x": 28,
+   "y": 214,
+   "continent": "caelora"
+  },
+  "Ardenhall": {
+   "zone": "The Crownlands",
+   "x": 194,
+   "y": 114,
+   "continent": "caelora"
+  },
+  "The Deep Bloom": {
+   "zone": "The Crystalline Underdark",
+   "x": 34,
+   "y": 142,
+   "continent": "eastern_kingdoms"
+  },
+  "Kael's Bastion": {
+   "zone": "The Crystalline Underdark",
+   "x": 72,
+   "y": 80,
+   "continent": "eastern_kingdoms"
+  },
+  "The Hollow Geode": {
+   "zone": "The Crystalline Underdark",
+   "x": 150,
+   "y": 62,
+   "continent": "eastern_kingdoms"
+  },
+  "Lastlight": {
+   "zone": "The Fading Firmament",
+   "x": 100,
+   "y": 190,
+   "continent": "caelora"
+  },
+  "Feathermoon Stronghold": {
+   "zone": "The Forgotten Coast",
+   "x": 62,
+   "y": 118,
+   "continent": "kalimdor"
+  },
+  "The Glimmerpools": {
+   "zone": "The Gilded Canopy",
+   "x": 22,
+   "y": 96,
+   "continent": "caelora"
+  },
+  "Rootmother's Hollow": {
+   "zone": "The Gilded Canopy",
+   "x": 60,
+   "y": 150,
+   "continent": "caelora"
+  },
+  "Loftwood": {
+   "zone": "The Gilded Canopy",
+   "x": 98,
+   "y": 58,
+   "continent": "caelora"
+  },
+  "Camp Mojache": {
+   "zone": "The High Wilderness",
+   "x": 160,
+   "y": 86,
+   "continent": "kalimdor"
+  },
+  "The Zukk'ash Hive": {
+   "zone": "The High Wilderness",
+   "x": 176,
+   "y": 142,
+   "continent": "kalimdor"
+  },
+  "The Specimen Vaults": {
+   "zone": "The Lenswold",
+   "x": 22,
+   "y": 118,
+   "continent": "caelora"
+  },
+  "The Undercroft": {
+   "zone": "The Lenswold",
+   "x": 58,
+   "y": 188,
+   "continent": "caelora"
+  },
+  "Lowstair": {
+   "zone": "The Lenswold",
+   "x": 66,
+   "y": 27,
+   "continent": "caelora"
+  },
+  "The Meridian Athenaeum": {
+   "zone": "The Lenswold",
+   "x": 100,
+   "y": 200,
+   "continent": "caelora"
+  },
+  "The Knothollow": {
+   "zone": "The Lower Boughs",
+   "x": 62,
+   "y": 16,
+   "continent": "eastern_kingdoms"
+  },
+  "Mossroof": {
+   "zone": "The Lower Boughs",
+   "x": 80,
+   "y": 16,
+   "continent": "eastern_kingdoms"
+  },
+  "The Great Settlement": {
+   "zone": "The Lower Boughs",
+   "x": 130,
+   "y": 16,
+   "continent": "eastern_kingdoms"
+  },
+  "Shriekhollow": {
+   "zone": "The Middle Boughs",
+   "x": 16,
+   "y": 82,
+   "continent": "eastern_kingdoms"
+  },
+  "Heartwatch": {
+   "zone": "The Middle Boughs",
+   "x": 44,
+   "y": 42,
+   "continent": "eastern_kingdoms"
+  },
+  "The Old Workings": {
+   "zone": "The North Shardcut",
+   "x": 26,
+   "y": 160,
+   "continent": "caelora"
+  },
+  "Low Hoist": {
+   "zone": "The North Shardcut",
+   "x": 75,
+   "y": 198,
+   "continent": "caelora"
+  },
+  "Eclipsed Taurajo": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "Anchorhold": {
+   "zone": "The Shattered Reaches",
+   "x": 62,
+   "y": 52,
+   "continent": "caelora"
+  },
+  "The Severed Vein": {
+   "zone": "The Shattered Reaches",
+   "x": 122,
+   "y": 110,
+   "continent": "caelora"
+  },
+  "The Hanging Deep": {
+   "zone": "The Shattered Reaches",
+   "x": 134,
+   "y": 162,
+   "continent": "caelora"
+  },
+  "The Undercrust": {
+   "zone": "The Shimmering Flats",
+   "x": 92,
+   "y": 140,
+   "continent": "kalimdor"
+  },
+  "Saltwheel": {
+   "zone": "The Shimmering Flats",
+   "x": 104,
+   "y": 56,
+   "continent": "kalimdor"
+  },
+  "The Seam Heart": {
+   "zone": "The South Shardcut",
+   "x": 186,
+   "y": 96,
+   "continent": "caelora"
+  },
+  "Spearhold": {
+   "zone": "The Sunward Crown",
+   "x": 36,
+   "y": 121,
+   "continent": "caelora"
+  },
+  "The Stormsplit": {
+   "zone": "The Upper Boughs",
+   "x": 68,
+   "y": 66,
+   "continent": "eastern_kingdoms"
+  },
+  "Highrest": {
+   "zone": "The Upper Boughs",
+   "x": 90,
+   "y": 105,
+   "continent": "eastern_kingdoms"
+  },
+  "The Shardlight Grotto": {
+   "zone": "The White Expanse",
+   "x": 22,
+   "y": 124,
+   "continent": "caelora"
+  },
+  "Lumen Reach": {
+   "zone": "The White Expanse",
+   "x": 94,
+   "y": 49,
+   "continent": "caelora"
+  },
+  "The Wellstone Cistern": {
+   "zone": "The White Expanse",
+   "x": 112,
+   "y": 52,
+   "continent": "caelora"
+  },
+  "The Den": {
+   "zone": "Valley of Trials",
+   "x": 40,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "Burning Blade Coven": {
+   "zone": "Valley of Trials",
+   "x": 95,
+   "y": 22,
+   "continent": "kalimdor"
+  },
+  "Talrendis Landing": {
+   "zone": "West Azshara",
+   "x": 40,
+   "y": 150,
+   "continent": "kalimdor"
+  },
+  "Timbermaw Hold": {
+   "zone": "West Azshara",
+   "x": 62,
+   "y": 4,
+   "continent": "kalimdor"
+  },
+  "Haldarr Den": {
+   "zone": "West Azshara",
+   "x": 166,
+   "y": 154,
+   "continent": "kalimdor"
+  },
+  "Azurelode Mine": {
+   "zone": "Western Hillsbrad",
+   "x": 33,
+   "y": 60,
+   "continent": "eastern_kingdoms"
+  },
+  "Southshore": {
+   "zone": "Western Hillsbrad",
+   "x": 94,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "The Pale Watch": {
+   "zone": "Western Plaguelands North",
+   "x": 80,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  },
+  "Hearthglen": {
+   "zone": "Western Plaguelands North",
+   "x": 100,
+   "y": 6,
+   "continent": "eastern_kingdoms"
+  },
+  "The Weeping Cave": {
+   "zone": "Western Plaguelands North",
+   "x": 146,
+   "y": 28,
+   "continent": "eastern_kingdoms"
+  },
+  "The Writhing Deep": {
+   "zone": "Western Plaguelands South",
+   "x": 150,
+   "y": 53,
+   "continent": "eastern_kingdoms"
+  },
+  "Scholomance": {
+   "zone": "Western Plaguelands South",
+   "x": 156,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "The Cistern": {
+   "zone": "Glittervein",
+   "x": 86,
+   "y": 100,
+   "continent": "kalimdor"
+  },
+  "The Raider's Hold": {
+   "zone": "The Crossing",
+   "x": 58,
+   "y": 32,
+   "continent": "kalimdor"
+  },
+  "The Galleon's Hold": {
+   "zone": "The Bloodsail Anchorage",
+   "x": 48,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "The Captain's Cabin": {
+   "zone": "The Bloodsail Anchorage",
+   "x": 48,
+   "y": 30,
+   "continent": "kalimdor"
+  },
+  "The Rotroot Deeps": {
+   "zone": "West Azshara",
+   "x": 62,
+   "y": 4,
+   "continent": "kalimdor"
+  },
+  "The Drowned Palace: The Queen's Vault": {
+   "zone": "East Azshara",
+   "x": 178,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "The Exclusion Zone: The Reactor Hall": {
+   "zone": "Deadwind East",
+   "x": 152,
+   "y": 93,
+   "continent": "eastern_kingdoms"
+  },
+  "The Exclusion Zone: The Foot": {
+   "zone": "Deadwind East",
+   "x": 152,
+   "y": 93,
+   "continent": "eastern_kingdoms"
+  },
+  "The Meridian Athenaeum: The Sealed Wing": {
+   "zone": "The Lenswold",
+   "x": 100,
+   "y": 200,
+   "continent": "caelora"
+  },
+  "The Eldest's Crown": {
+   "zone": "Stonetalon West",
+   "x": 96,
+   "y": 70,
+   "continent": "kalimdor"
+  },
+  "Moonglade": {
+   "zone": "North Felwood",
+   "x": 94,
+   "y": 4,
+   "continent": "kalimdor"
+  },
+  "The Hearthdeep": {
+   "zone": "The Fading Firmament",
+   "x": 100,
+   "y": 190,
+   "continent": "caelora"
+  },
+  "The Hollow Engine": {
+   "zone": "The Fading Firmament",
+   "x": 100,
+   "y": 190,
+   "continent": "caelora"
+  },
+  "The Wellspring": {
+   "zone": "The Fading Firmament",
+   "x": 100,
+   "y": 190,
+   "continent": "caelora"
+  },
+  "The Gravity Foundry: The Keelworks": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 124,
+   "continent": "caelora"
+  },
+  "The Ascendant Spire: The Command Spire": {
+   "zone": "The Ascendant Bastions",
+   "x": 160,
+   "y": 54,
+   "continent": "caelora"
+  },
+  "The Storm-Well": {
+   "zone": "The Celestial Expanse",
+   "x": 90,
+   "y": 156,
+   "continent": "caelora"
+  },
+  "Scholomance: Lower Halls": {
+   "zone": "Western Plaguelands South",
+   "x": 156,
+   "y": 128,
+   "continent": "eastern_kingdoms"
+  },
+  "Stratholme: Slaughter Square": {
+   "zone": "Eastern Plaguelands West",
+   "x": 88,
+   "y": 5,
+   "continent": "eastern_kingdoms"
+  },
+  "Hearthglen: Mardenholde Keep": {
+   "zone": "Western Plaguelands North",
+   "x": 100,
+   "y": 6,
+   "continent": "eastern_kingdoms"
+  },
+  "Plague Depths": {
+   "zone": "Eastern Tirisfal",
+   "x": 10,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  }
+ }
+}

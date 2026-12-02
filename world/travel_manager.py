@@ -52,6 +52,7 @@ class TravelManager:
                          "y": db["y"] if db["y"] is not None else 40, "name": db["name"]}
         self.hearth_steps_left = 0          # overworld steps until the hearth is ready again
         self.known_nodes = set()            # flight node ids discovered
+        self.visited_zones = set()          # zones stood in: the world maps lift their fog off these
         self.riding_rank = 0                # 0 none, 1 apprentice, 2 journeyman, 3 master
         self.owned_mounts = []              # mount ids
         self.active_mount = None            # mount id the player prefers/summons
@@ -374,11 +375,23 @@ class TravelManager:
             "heroic_run": self.heroic_run,
             "heroic_locks": dict(self.heroic_locks),
             "active_title": self.active_title,
+            "visited_zones": sorted(getattr(self, "visited_zones", set())),
         }
 
     def load_from_dict(self, data):
         if not data:
             return
+        # THE WORLD MAPS' FOG (Kyle, 2 Dec 2026): a zone's own map shows on the world map once you've stood in it.
+        # A save from before this has no record, so it starts from the places it plainly has been: its known flight
+        # points and its hearth.
+        self.visited_zones = set(data.get("visited_zones") or [])
+        if "visited_zones" not in data:
+            nodes = travel_data()["flight_nodes"]
+            self.visited_zones |= {nodes[n].get("zone") for n in data.get("known_nodes", []) if n in nodes}
+            for b in (data.get("bind"), data.get("bind2")):
+                if b and b.get("zone"):
+                    self.visited_zones.add(b["zone"])
+            self.visited_zones.discard(None)
         bind = data.get("bind")
         if bind and bind.get("zone"):
             self.bind = {"zone": bind["zone"], "x": int(bind.get("x", 0)), "y": int(bind.get("y", 0)),

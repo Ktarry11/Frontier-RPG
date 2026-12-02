@@ -1,11 +1,11 @@
 {
-  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Draft for Kyle's sign-off; tools/preview_world_maps.py draws it.",
+  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Signed off by Kyle 2 Dec 2026 (\"these look fine. EK we keep empty for now\"). Every canvas is 2:3, the shape of the paintings (1024x1536), so a painting lays over its canvas exactly. tools/preview_world_maps.py draws the guide; tools/bake_world_maps.py bakes what the screen reads.",
   "continents": {
     "kalimdor": {
       "title": "Kalimdor",
       "size": [
         1400,
-        2060
+        2100
       ],
       "zones": {
         "North Felwood": [
@@ -147,7 +147,7 @@
       "title": "Eastern Kingdoms",
       "size": [
         1520,
-        2000
+        2280
       ],
       "zones": {
         "Deathknell": [
@@ -288,8 +288,8 @@
     "caelora": {
       "title": "Caelora",
       "size": [
-        1160,
-        1840
+        1230,
+        1845
       ],
       "zones": {
         "The White Expanse": [

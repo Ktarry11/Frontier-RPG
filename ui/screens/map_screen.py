@@ -106,6 +106,8 @@ class MapScreen(BaseScreen):
         super().__init__(state_manager)
         self.renderer = Renderer()
         self.close_button = pygame.Rect(SCREEN_WIDTH - 120, 20, 100, 40)
+        self.world_button = pygame.Rect(SCREEN_WIDTH - 260, 20, 130, 40)
+        self.world_mode = False
 
         # Cached render of the terrain. Rebuilding a 200x160 map every frame
         # is wasteful when it only changes on zone transition, so the surface
@@ -168,15 +170,69 @@ class MapScreen(BaseScreen):
 
     # ------------------------------------------------------------------
 
+    # THE WORLD MAPS (Kyle, 2 Dec 2026): one per continent, behind the World button or Tab (ui/world_map_view.py)
+    def _world(self):
+        if getattr(self, "_world_view", None) is None:
+            from ui.world_map_view import WorldMapView
+            self._world_view = WorldMapView(self.renderer)
+        return self._world_view
+
+    def _toggle_world(self):
+        self.world_mode = not getattr(self, "world_mode", False)
+        if self.world_mode:
+            zm = self._zone_manager()
+            self._world().open_on(zm.current_zone.name if zm and zm.current_zone else "")
+
     def handle_event(self, event):
+        world = getattr(self, "world_mode", False)
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_ESCAPE, pygame.K_m):
+                self.world_mode = False
                 self.state_manager.transition_to(GameState.OVERWORLD)
+            elif event.key == pygame.K_TAB:
+                self._toggle_world()
+            elif world and event.key in (pygame.K_LEFT, pygame.K_RIGHT):
+                self._world().cycle(1 if event.key == pygame.K_RIGHT else -1)
         elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             if self.close_button.collidepoint(event.pos):
+                self.world_mode = False
                 self.state_manager.transition_to(GameState.OVERWORLD)
+            elif self.world_button.collidepoint(event.pos):
+                self._toggle_world()
+            elif world:
+                self._world().handle_click(event.pos)
+                self._dragging = True
+        elif event.type == pygame.MOUSEBUTTONUP and event.button == 1:
+            self._dragging = False
+        elif event.type == pygame.MOUSEMOTION and world and getattr(self, "_dragging", False):
+            self._world().drag(event.rel)
+        elif event.type == pygame.MOUSEWHEEL and world:
+            self._world().zoom_at(1 if event.y > 0 else -1, pygame.mouse.get_pos())
+
+    def _draw_world_button(self, screen):
+        world = getattr(self, "world_mode", False)
+        pygame.draw.rect(screen, (40, 52, 70), self.world_button)
+        pygame.draw.rect(screen, (150, 180, 220), self.world_button, 2)
+        t = self.renderer.font_normal.render("Zone Map" if world else "World Map", True, (230, 238, 250))
+        screen.blit(t, t.get_rect(center=self.world_button.center))
 
     def render(self, screen):
+        if getattr(self, "world_mode", False):
+            screen.fill((14, 16, 24))
+            self.renderer.draw_text(screen, "World Map", (30, 14), size="large", color=(220, 200, 120))
+            self._world().render(screen, self._zone_manager())
+            pygame.draw.rect(screen, (70, 60, 40), self.close_button)
+            pygame.draw.rect(screen, (200, 180, 120), self.close_button, 2)
+            ct = self.renderer.font_normal.render("Close", True, (255, 240, 200))
+            screen.blit(ct, ct.get_rect(center=self.close_button.center))
+            self._draw_world_button(screen)
+            self.renderer.draw_text(screen, "Tab: zone map   Left/Right: continent   Wheel: zoom   Drag: move   M or Esc: close",
+                                    (30, SCREEN_HEIGHT - 18), size="small", color=(130, 130, 150))
+            return
+        self._render_zone(screen)
+        self._draw_world_button(screen)
+
+    def _render_zone(self, screen):
         self._seen = {"player"}           # every marker kind this map draws, for the legend
         screen.fill((18, 18, 26))
         zm = self._zone_manager()
