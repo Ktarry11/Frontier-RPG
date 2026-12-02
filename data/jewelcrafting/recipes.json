@@ -6907,6 +6907,468 @@
       },
       "source": "trainer",
       "tool": "jewelers_kit"
+    },
+    "m60_path_je_leather_agi_int_hybrid_finger_60": {
+      "name": "Soulbrand Band",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "hunter",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Band",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "hunter",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_band"
+    },
+    "m60_path_je_leather_agi_int_hybrid_neck_60": {
+      "name": "Soulbrand Pendant",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "wildheart",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Soulbrand Pendant",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "wildheart",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_frostforged_choker"
+    },
+    "m60_path_je_plate_str_int_hybrid_finger_60": {
+      "name": "Dawnsworn Band",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "heroic",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "str_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostforged_silver",
+        "identity": "earthen",
+        "flavor": "The oath's engraved inside, where only the wearer reads it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Band",
+          "slot": "ring",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 14,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25300,
+          "flavor_text": "The oath's engraved inside, where only the wearer reads it.",
+          "identity": "earthen",
+          "icon_id": "t0_stormbringer_waist"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_leather_agi_int_hybrid_finger_60"
+    },
+    "m60_path_je_plate_str_int_hybrid_neck_60": {
+      "name": "Dawnsworn Pendant",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "crusader",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Pendant",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_leather_agi_int_hybrid_neck_60"
+    },
+    "m60_path_je_plate_str_int_hybrid_trinket_60": {
+      "name": "Dawnsworn Emblem",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "armor_type": null,
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "earthen",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Dawnsworn Emblem",
+          "slot": "trinket",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 15994,
+          "flavor_text": "",
+          "identity": "earthen",
+          "icon_id": "gear_inv_jewelry_talisman_01",
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 10,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "path_trinket_ward",
+              "name": "Oath Ward",
+              "effect_type": "buff",
+              "duration": 3,
+              "absorb_pct_max_health": 0.08,
+              "stat_mods": {},
+              "on_target": false
+            },
+            "describe": "When you're struck, you have a chance to raise a ward that absorbs 8% of your health."
+          }
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_leather_agi_int_hybrid_finger_60"
+    },
+    "m60_path_je_mail_spi_healer_trinket_60": {
+      "name": "Tidemother's Shell",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "armor_type": null,
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "tide_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Tidemother's Shell",
+          "slot": "trinket",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 15994,
+          "flavor_text": "",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_jewelry_talisman_02",
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "path_trinket_hp",
+              "name": "Welling Grace",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "healing_power": 44
+              },
+              "on_target": false
+            },
+            "describe": "Your healing spells have a chance to grant 44 healing power for 3 turns."
+          }
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_plate_str_int_hybrid_trinket_60"
+    },
+    "m60_path_je_leather_str_physical_trinket_60": {
+      "name": "Bloodhorn Trophy",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "armor_type": null,
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "bruiser",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Bloodhorn Trophy",
+          "slot": "trinket",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 15994,
+          "flavor_text": "",
+          "identity": "bruiser",
+          "icon_id": "gear_inv_jewelry_talisman_09",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 15,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "path_trinket_ap",
+              "name": "Quickened",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "attack_power": 55
+              },
+              "on_target": false
+            },
+            "describe": "Your critical hits have a chance to grant 55 attack power for 3 turns."
+          }
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_plate_str_int_hybrid_trinket_60"
+    },
+    "m60_path_je_mail_agi_physical_neck_60": {
+      "name": "Apex Stalker's Pendant",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 310,
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "hunter_crit",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Apex Stalker's Pendant",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
+      "_materials_from": "m60_path_je_leather_agi_int_hybrid_neck_60"
     }
   }
 }
