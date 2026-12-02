@@ -358,11 +358,22 @@ class MapScreen(BaseScreen):
         # Towns inside an open map (Kyle, 29 Nov 2026: "do we have a unique minimap icon showing towns on the map
         # yet"): a settlement subzone flagged safe gets the town mark at its middle, the same mark a portal into a
         # town map gets, so a player who comes in at the far end of a zone can see where the town is.
+        # ONLY A REAL SETTLEMENT (Kyle, 2 Dec 2026, on Deadwind: "Looks like similar named towns or town icons for
+        # open world 'towns'"). "Safe" only means nothing jumps you there, and it's set on gates, camps, landings
+        # and one corporal's fence too, so Deadwind West showed three town marks (Delgado's Fence, Deadman's
+        # Crossing, and the way into Ariden's Watch on top of it) and Deadwind East a fourth at Ariden's Camp, none
+        # of them a town. The mark now needs an innkeeper, flight master or class trainer inside the subzone (_inn_tiles);
+        # a gate in front of a town map already gets the mark on its portal. Kept: Lastwater, Ashclaim Landing,
+        # Amberwatch, Farbeacon.
         if not getattr(tilemap, "is_town", False):
             cm = getattr(zm, "creature_manager", None)
+            settled = self._inn_tiles(zm, tilemap.name)
             for sz in getattr(tilemap, "subzones", []) or []:
                 key = sz.get("table_key")
                 if cm is None or not key or not cm.is_safe_subzone(tilemap.name, key):
+                    continue
+                if not any(sz["x"] <= x < sz["x"] + sz["w"] and sz["y"] <= y < sz["y"] + sz["h"]
+                           for x, y in settled):
                     continue
                 px, py = self._tile_to_screen(tilemap, rect, sz["x"] + sz["w"] // 2, sz["y"] + sz["h"] // 2)
                 self._seen.add("town")
@@ -709,6 +720,23 @@ class MapScreen(BaseScreen):
             MapScreen._leaders_cache = {(f.get("leader") or {}).get("npc_id") for f in facs.values()
                                         if not f.get("secret")} - {None}
         return MapScreen._leaders_cache
+
+    @staticmethod
+    def _inn_tiles(zm, zone):
+        """Where this zone's settlement services stand: an innkeeper, a flight master or a class trainer (ambient
+        people and vendors alike). A camp with a seller or two is a camp; a place with one of these is a town."""
+        try:
+            from world.ambient_npc_manager import get_ambient_npc_manager
+            from world.travel_manager import services_for_npc
+            npcs = list(get_ambient_npc_manager().get_npcs_in_zone(zone))
+            vm = getattr(zm, "vendor_manager", None)
+            if vm is not None:
+                npcs += list(vm.get_vendors_in_zone(zone))
+            hub = {"inn", "flight", "train_class"}
+            return [(n.x, n.y) for n in npcs
+                    if not getattr(n, "hidden", False) and hub & set(services_for_npc(n))]
+        except Exception:
+            return []
 
     @staticmethod
     def _leads_to_town(zm, zone, x, y):
