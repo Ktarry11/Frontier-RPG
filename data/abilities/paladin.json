@@ -241,30 +241,36 @@
       "ranks": [
         {
           "rank": 1,
+          "level_req": 12,
+          "cost": 24,
+          "effect_value": 48
+        },
+        {
+          "rank": 2,
           "level_req": 20,
           "cost": 40,
           "effect_value": 80
         },
         {
-          "rank": 2,
+          "rank": 3,
           "level_req": 32,
           "cost": 60,
           "effect_value": 101
         },
         {
-          "rank": 3,
+          "rank": 4,
           "level_req": 40,
           "cost": 70,
           "effect_value": 114
         },
         {
-          "rank": 4,
+          "rank": 5,
           "level_req": 48,
           "cost": 80,
           "effect_value": 128
         },
         {
-          "rank": 5,
+          "rank": 6,
           "level_req": 60,
           "cost": 100,
           "effect_value": 149
@@ -274,7 +280,8 @@
       "target_type": "enemy_aoe",
       "_tuning": [
         "15 Nov 2026, class pass: ranks put on the authored line (they ran 1.86x steeper than it, biggest single-rank jump 1.26x); overall size kept. tools/fix_rank_lines.py",
-        "15 Nov 2026, deep dive: damage_school holy - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it"
+        "15 Nov 2026, deep dive: damage_school holy - it had none, so it landed as generic 'magic' and no school talent (Shadow Weaving, +shadow/fire/holy damage) ever touched it",
+        "2 Dec 2026: a weak first rank at 12 so the tank has an AoE early (tools/add_tank_early_aoe.py)"
       ],
       "damage_school": "holy",
       "cast_speed": "medium"
