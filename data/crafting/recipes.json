@@ -4630,6 +4630,48 @@
             "consumable_id": "alch_x29_arcane_protection_30"
           },
           "source": "drop"
+        },
+        "alch_lotus_heart_healing": {
+          "name": "Lotus-Heart Healing Potion",
+          "skill_required": 295,
+          "source": "trainer",
+          "inputs": {
+            "herb_golden_sansam": 2,
+            "herb_icecap": 1,
+            "herb_sungrass": 1,
+            "vial_crystal": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "healing_potion_lotus_heart"
+          },
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ]
+        },
+        "alch_lotus_heart_mana": {
+          "name": "Lotus-Heart Mana Potion",
+          "skill_required": 295,
+          "source": "trainer",
+          "inputs": {
+            "herb_dreamfoil": 2,
+            "herb_icecap": 1,
+            "herb_blindweed": 1,
+            "vial_crystal": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "mana_potion_lotus_heart"
+          },
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ]
         }
       }
     },
