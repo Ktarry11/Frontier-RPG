@@ -62,8 +62,9 @@
             "intellect": 2,
             "spirit": 2
           },
-          "armor_value": 4,
-          "label": "Cloth (Int)"
+          "armor_value": 8,
+          "label": "Cloth (Int)",
+          "secondary_stats": null
         },
         {
           "name": "Blood-Soaked Grips",
@@ -76,8 +77,9 @@
             "agility": 2,
             "stamina": 2
           },
-          "armor_value": 9,
-          "label": "Leather (Agi)"
+          "armor_value": 17,
+          "label": "Leather (Agi)",
+          "secondary_stats": null
         },
         {
           "name": "Blood-Soaked Handguards",
@@ -90,8 +92,9 @@
             "agility": 2,
             "strength": 2
           },
-          "armor_value": 15,
-          "label": "Mail (Agi/Str)"
+          "armor_value": 27,
+          "label": "Mail (Agi/Str)",
+          "secondary_stats": null
         },
         {
           "name": "Blood-Soaked Gauntlets",
@@ -104,8 +107,9 @@
             "strength": 2,
             "stamina": 2
           },
-          "armor_value": 23,
-          "label": "Plate (Str)"
+          "armor_value": 41,
+          "label": "Plate (Str)",
+          "secondary_stats": null
         }
       ]
     },
@@ -209,7 +213,7 @@
             "strength": 3,
             "stamina": 3
           },
-          "armor_value": 31,
+          "armor_value": 40,
           "label": "Mail (Str)"
         }
       ]
@@ -244,7 +248,7 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 5,
+            "intellect": 13,
             "spirit": 2
           },
           "weapon_damage_min": 14,
@@ -265,7 +269,8 @@
             "intellect": 4,
             "spirit": 2
           },
-          "label": "Neck (Str/Sta)"
+          "label": "Neck (Str/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Tidewatcher's Almanac",
@@ -276,7 +281,7 @@
           "weapon_type": "tome",
           "primary_stats": {
             "intellect": 2,
-            "stamina": 3
+            "stamina": 2
           },
           "secondary_stats": {
             "mp5": 1
@@ -365,7 +370,8 @@
           },
           "armor_type": "accessory",
           "armor_value": 6,
-          "label": "Cloak (Agi/Sta)"
+          "label": "Cloak (Agi/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Gate-Watch Brigandine",
@@ -378,8 +384,9 @@
             "agility": 3
           },
           "armor_type": "mail",
-          "armor_value": 24,
-          "label": "Mail Chest (Str/Agi)"
+          "armor_value": 32,
+          "label": "Mail Chest (Str/Agi)",
+          "secondary_stats": null
         },
         {
           "name": "Wasteland Spear",
@@ -389,10 +396,10 @@
           "required_level": 5,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 4
+            "strength": 8
           },
-          "weapon_damage_min": 18,
-          "weapon_damage_max": 24,
+          "weapon_damage_min": 22,
+          "weapon_damage_max": 30,
           "attack_speed": 3.3,
           "label": "Polearm (Str)",
           "secondary_stats": {}
@@ -407,7 +414,8 @@
             "agility": 2,
             "intellect": 2
           },
-          "label": "Ring (Agi/Int)"
+          "label": "Ring (Agi/Int)",
+          "secondary_stats": null
         }
       ],
       "gear_reward_gear_level": 8
@@ -446,7 +454,7 @@
           "required_level": 11,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 3
+            "agility": 8
           },
           "secondary_stats": {},
           "weapon_damage_min": 31,
@@ -468,7 +476,7 @@
             "attack_power": 6
           },
           "armor_type": "leather",
-          "armor_value": 26,
+          "armor_value": 38,
           "label": "Leather Helm (Agi/Int/AP)"
         },
         {
@@ -479,7 +487,7 @@
           "required_level": 11,
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 10,
+            "healing_power": 5,
             "mp5": 1
           },
           "label": "Necklace (Healing/MP5)"
@@ -496,7 +504,7 @@
             "stamina": 4
           },
           "armor_type": "mail",
-          "armor_value": 57,
+          "armor_value": 73,
           "label": "Mail Chest (Str/Agi/Sta)"
         }
       ],
@@ -530,12 +538,13 @@
           "rarity": "uncommon",
           "required_level": 6,
           "primary_stats": {
-            "strength": 3,
+            "strength": 2,
             "stamina": 3
           },
           "armor_type": "plate",
-          "armor_value": 31,
-          "label": "Plate Shoulders (Str/Sta)"
+          "armor_value": 45,
+          "label": "Plate Shoulders (Str/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Sentry's Quilted Wraps",
@@ -548,7 +557,7 @@
             "spirit": 2
           },
           "armor_type": "cloth",
-          "armor_value": 4,
+          "armor_value": 7,
           "label": "Cloth Bracers (Int/Spi)"
         },
         {
@@ -560,7 +569,7 @@
           "weapon_type": "dagger",
           "primary_stats": {
             "agility": 2,
-            "stamina": 2
+            "stamina": 3
           },
           "weapon_damage_min": 18,
           "weapon_damage_max": 24,
@@ -575,7 +584,7 @@
           "required_level": 6,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 2
+            "stamina": 3
           },
           "armor_value": 70,
           "block_value": 8,
@@ -616,7 +625,7 @@
             "spirit": 3
           },
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 22,
           "label": "Leather Chest (Agi/Spi)"
         },
         {
@@ -627,8 +636,8 @@
           "required_level": 6,
           "weapon_type": "staff",
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "stamina": 6,
+            "spirit": 6
           },
           "weapon_damage_min": 9,
           "weapon_damage_max": 13,
@@ -646,7 +655,8 @@
             "intellect": 2,
             "stamina": 2
           },
-          "label": "Trinket (Int/Sta)"
+          "label": "Trinket (Int/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Dustproof Boots",
@@ -659,7 +669,7 @@
             "spirit": 2
           },
           "armor_type": "mail",
-          "armor_value": 14,
+          "armor_value": 25,
           "label": "Mail Boots (Str/Spi)"
         }
       ],
@@ -702,7 +712,7 @@
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 31,
+          "armor_value": 40,
           "label": "Mail Chest (Str/Sta/Crit)"
         },
         {
@@ -718,7 +728,7 @@
             "spell_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 4,
+          "armor_value": 8,
           "label": "Cloth Gloves (Int/SP/MP5)"
         },
         {
@@ -732,8 +742,9 @@
             "stamina": 2
           },
           "armor_type": "leather",
-          "armor_value": 9,
-          "label": "Leather Boots (Agi/Sta/Hit)"
+          "armor_value": 17,
+          "label": "Leather Boots (Agi/Sta/Hit)",
+          "secondary_stats": null
         },
         {
           "name": "Thunderhide Girdle",
@@ -747,7 +758,7 @@
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 23,
+          "armor_value": 41,
           "label": "Plate Belt (Str/Sta/Defense)"
         }
       ],
@@ -786,13 +797,13 @@
           "rarity": "uncommon",
           "required_level": 8,
           "primary_stats": {
-            "intellect": 1
+            "intellect": 3
           },
           "secondary_stats": {
             "spell_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 11,
           "label": "Cloth Shoulders (Int/SP/Crit)"
         },
         {
@@ -803,11 +814,11 @@
           "required_level": 8,
           "primary_stats": {
             "stamina": 2,
-            "agility": 2
+            "agility": 3
           },
           "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 10,
+          "armor_value": 19,
           "label": "Leather Bracers (Sta/Agi/Dodge)"
         },
         {
@@ -818,7 +829,7 @@
           "required_level": 8,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 6
+            "strength": 11
           },
           "secondary_stats": {},
           "weapon_damage_min": 27,
@@ -833,7 +844,7 @@
           "rarity": "uncommon",
           "required_level": 8,
           "primary_stats": {
-            "stamina": 2
+            "stamina": 3
           },
           "secondary_stats": {},
           "label": "Ring (Sta/Defense/Dodge)"
@@ -878,11 +889,12 @@
           "required_level": 12,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "armor_value": 153,
           "block_value": 17,
-          "label": "Shield (Sta/Block)"
+          "label": "Shield (Sta/Block)",
+          "secondary_stats": null
         },
         {
           "name": "Thunderbitten Staff",
@@ -892,7 +904,7 @@
           "required_level": 12,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 11
           },
           "secondary_stats": {
             "spell_power": 17
@@ -909,14 +921,14 @@
           "rarity": "rare",
           "required_level": 12,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
+            "intellect": 3,
+            "stamina": 3
           },
           "secondary_stats": {
             "mp5": 1
           },
           "armor_type": "mail",
-          "armor_value": 30,
+          "armor_value": 54,
           "label": "Mail Bracers (Int/Sta/MP5)"
         },
         {
@@ -926,12 +938,12 @@
           "rarity": "rare",
           "required_level": 12,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 5
+            "strength": 6,
+            "stamina": 7
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 91,
+          "armor_value": 118,
           "label": "Plate Legs (Str/Sta/Crit)"
         }
       ],
@@ -975,8 +987,9 @@
             "stamina": 2
           },
           "armor_type": "cloth",
-          "armor_value": 4,
-          "label": "Cloth Bracers (Int/Sta)"
+          "armor_value": 8,
+          "label": "Cloth Bracers (Int/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Torchbearer's Cord",
@@ -989,8 +1002,9 @@
             "stamina": 2
           },
           "armor_type": "mail",
-          "armor_value": 15,
-          "label": "Mail Belt (Str/Sta/Hit)"
+          "armor_value": 27,
+          "label": "Mail Belt (Str/Sta/Hit)",
+          "secondary_stats": null
         },
         {
           "name": "Cinderproof Cloak",
@@ -1014,12 +1028,13 @@
           "required_level": 7,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "agility": 7
+            "agility": 4
           },
           "weapon_damage_min": 19,
           "weapon_damage_max": 26,
           "attack_speed": 2.6,
-          "label": "Mace (Str/Agi)"
+          "label": "Mace (Str/Agi)",
+          "secondary_stats": null
         }
       ],
       "gear_reward_gear_level": 10
@@ -1059,7 +1074,7 @@
           "weapon_type": "wand",
           "primary_stats": {},
           "secondary_stats": {
-            "shadow_spell_power": 16
+            "shadow_spell_power": 11
           },
           "weapon_damage_min": 29,
           "weapon_damage_max": 39,
@@ -1075,7 +1090,7 @@
           "weapon_type": "gun",
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 13,
+            "healing_power": 6,
             "mp5": 1
           },
           "weapon_damage_min": 29,
@@ -1090,11 +1105,11 @@
           "rarity": "rare",
           "required_level": 13,
           "primary_stats": {
-            "stamina": 7
+            "stamina": 11
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 114,
+          "armor_value": 126,
           "label": "Plate Chest (Sta/Armor/Parry)"
         },
         {
@@ -1105,11 +1120,11 @@
           "required_level": 13,
           "primary_stats": {},
           "secondary_stats": {
-            "shadow_spell_power": 9,
-            "fire_spell_power": 9
+            "shadow_spell_power": 8,
+            "fire_spell_power": 8
           },
           "armor_type": "cloth",
-          "armor_value": 10,
+          "armor_value": 18,
           "label": "Cloth Gloves (Shadow+Fire Power)"
         }
       ],
@@ -1147,7 +1162,7 @@
             "intellect": 3
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 25,
           "label": "Leather Chest (Agi/Int)"
         },
         {
@@ -1164,7 +1179,8 @@
           "weapon_damage_min": 19,
           "weapon_damage_max": 26,
           "attack_speed": 2.6,
-          "label": "Mace (Str/Int)"
+          "label": "Mace (Str/Int)",
+          "secondary_stats": null
         },
         {
           "name": "Glittering Ore Pendant",
@@ -1173,11 +1189,9 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "intellect": 2
+            "intellect": 3
           },
-          "secondary_stats": {
-            "spell_power": 2
-          },
+          "secondary_stats": {},
           "label": "Necklace (Int/SP/Hit)"
         },
         {
@@ -1187,11 +1201,11 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "stamina": 3
+            "stamina": 5
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 46,
+          "armor_value": 60,
           "label": "Plate Legs (Sta/Defense/Dodge)"
         }
       ],
@@ -1231,13 +1245,14 @@
           "rarity": "uncommon",
           "required_level": 6,
           "primary_stats": {
-            "strength": 1,
-            "agility": 1,
-            "stamina": 1
+            "strength": 2,
+            "agility": 2,
+            "stamina": 2
           },
           "armor_type": "leather",
-          "armor_value": 17,
-          "label": "Leather Chest (Str/Agi/Sta)"
+          "armor_value": 22,
+          "label": "Leather Chest (Str/Agi/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Pitchfork of Leaning",
@@ -1247,11 +1262,11 @@
           "required_level": 6,
           "weapon_type": "polearm",
           "primary_stats": {
-            "agility": 2,
-            "spirit": 2
+            "agility": 6,
+            "spirit": 6
           },
-          "weapon_damage_min": 19,
-          "weapon_damage_max": 26,
+          "weapon_damage_min": 24,
+          "weapon_damage_max": 32,
           "attack_speed": 3.3,
           "label": "Polearm (Agi/Spi)",
           "secondary_stats": {}
@@ -1267,7 +1282,7 @@
             "stamina": 2
           },
           "armor_type": "plate",
-          "armor_value": 21,
+          "armor_value": 37,
           "label": "Plate Boots (Str/Sta)"
         },
         {
@@ -1281,7 +1296,7 @@
             "spirit": 2
           },
           "armor_type": "cloth",
-          "armor_value": 4,
+          "armor_value": 7,
           "label": "Cloth Bracers (Int/Spi)"
         }
       ],
@@ -1341,10 +1356,10 @@
             "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 7
           },
           "armor_type": "cloth",
-          "armor_value": 12,
+          "armor_value": 18,
           "label": "Cloth Shoulders (Int/Spi/Healing)"
         },
         {
@@ -1354,7 +1369,7 @@
           "rarity": "rare",
           "required_level": 10,
           "primary_stats": {
-            "stamina": 2
+            "stamina": 5
           },
           "secondary_stats": {},
           "label": "Trinket (Sta/Defense/Dodge)"
@@ -1366,12 +1381,12 @@
           "rarity": "rare",
           "required_level": 10,
           "primary_stats": {
-            "strength": 2,
+            "strength": 3,
             "stamina": 4
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 39,
+          "armor_value": 70,
           "label": "Plate Gloves (Str/Sta/Defense)"
         }
       ],
@@ -1411,13 +1426,13 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "intellect": 1
+            "intellect": 3
           },
           "secondary_stats": {
             "spell_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 7,
+          "armor_value": 10,
           "label": "Cloth Helm (Int/SP/MP5)"
         },
         {
@@ -1428,11 +1443,11 @@
           "required_level": 7,
           "primary_stats": {
             "strength": 1,
-            "stamina": 3
+            "stamina": 4
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 35,
+          "armor_value": 50,
           "label": "Plate Shoulders (Str/Sta/Hit)"
         },
         {
@@ -1445,11 +1460,9 @@
             "agility": 2,
             "intellect": 2
           },
-          "secondary_stats": {
-            "attack_power": 3
-          },
+          "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 9,
+          "armor_value": 17,
           "label": "Leather Gloves (Agi/Int/AP)"
         },
         {
@@ -1462,9 +1475,7 @@
             "stamina": 2,
             "intellect": 2
           },
-          "secondary_stats": {
-            "healing_power": 3
-          },
+          "secondary_stats": {},
           "label": "Necklace (Sta/Int/Healing)"
         }
       ],
@@ -1505,8 +1516,8 @@
           "weapon_type": "sword_1h",
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "dodge_rating": 7,
+            "parry_rating": 5
           },
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
@@ -1521,8 +1532,8 @@
           "required_level": 11,
           "weapon_type": "crossbow",
           "primary_stats": {
-            "agility": 2,
-            "stamina": 2
+            "agility": 3,
+            "stamina": 4
           },
           "secondary_stats": {},
           "weapon_damage_min": 26,
@@ -1537,13 +1548,13 @@
           "rarity": "rare",
           "required_level": 11,
           "primary_stats": {
-            "intellect": 2
+            "intellect": 4
           },
           "secondary_stats": {
             "spell_power": 6
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 15,
           "label": "Cloth Bracers (Int/SP/Hit)"
         },
         {
@@ -1556,7 +1567,7 @@
             "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 6,
+            "spell_power": 3,
             "mp5": 1
           },
           "label": "Necklace (Int/SP/MP5)"
@@ -1599,11 +1610,11 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "strength": 2
+            "strength": 4
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 23,
+          "armor_value": 41,
           "label": "Plate Gloves (Str/Hit/Crit)"
         },
         {
@@ -1628,14 +1639,14 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 2,
+            "intellect": 2
           },
           "secondary_stats": {
             "attack_power": 4
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 25,
           "label": "Leather Legs (Agi/Int/AP)"
         },
         {
@@ -1646,7 +1657,7 @@
           "required_level": 7,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 6
           },
           "secondary_stats": {
             "spell_power": 9
@@ -1693,7 +1704,7 @@
           "required_level": 12,
           "weapon_type": "sword_2h",
           "primary_stats": {
-            "agility": 10
+            "agility": 18
           },
           "secondary_stats": {},
           "weapon_damage_min": 44,
@@ -1708,14 +1719,14 @@
           "rarity": "rare",
           "required_level": 12,
           "primary_stats": {
-            "agility": 4,
-            "intellect": 4
+            "agility": 3,
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 5
+            "attack_power": 4
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 34,
           "label": "Leather Belt (Agi/Int/AP)"
         },
         {
@@ -1729,7 +1740,7 @@
             "agility": 4
           },
           "armor_type": "mail",
-          "armor_value": 30,
+          "armor_value": 54,
           "label": "Mail Boots (Str/Agi)"
         },
         {
@@ -1740,7 +1751,7 @@
           "required_level": 12,
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 10,
+            "healing_power": 6,
             "mp5": 1
           },
           "label": "Ring (Healing/MP5)"
@@ -1806,9 +1817,7 @@
             "intellect": 2,
             "spirit": 2
           },
-          "secondary_stats": {
-            "healing_power": 3
-          },
+          "secondary_stats": {},
           "label": "Necklace (Int/Spi/Healing)"
         },
         {
@@ -1818,11 +1827,11 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "stamina": 2
+            "stamina": 4
           },
           "secondary_stats": {},
           "armor_type": "plate",
-          "armor_value": 23,
+          "armor_value": 41,
           "label": "Plate Boots (Sta/Defense/Dodge)"
         }
       ],
@@ -1865,7 +1874,7 @@
             "spirit": 3
           },
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 22,
           "label": "Leather Chest (Agi/Spi)"
         },
         {
@@ -1876,13 +1885,14 @@
           "required_level": 6,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 3,
+            "strength": 2,
             "stamina": 3
           },
           "weapon_damage_min": 18,
           "weapon_damage_max": 24,
           "attack_speed": 2.6,
-          "label": "Mace (Str/Sta)"
+          "label": "Mace (Str/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Grekka's Spare Cloak",
@@ -1896,7 +1906,8 @@
           },
           "armor_type": "accessory",
           "armor_value": 6,
-          "label": "Cloak (Int/Sta)"
+          "label": "Cloak (Int/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Southbound Sash",
@@ -1909,7 +1920,7 @@
             "stamina": 2
           },
           "armor_type": "leather",
-          "armor_value": 8,
+          "armor_value": 15,
           "label": "Leather Belt (Agi/Sta)"
         }
       ],
@@ -1943,14 +1954,14 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "stamina": 1,
-            "intellect": 1
+            "stamina": 2,
+            "intellect": 2
           },
           "secondary_stats": {
             "healing_power": 3
           },
           "armor_type": "cloth",
-          "armor_value": 7,
+          "armor_value": 10,
           "label": "Cloth Shoulders (Sta/Int/Healing)"
         },
         {
@@ -1960,13 +1971,14 @@
           "rarity": "uncommon",
           "required_level": 7,
           "primary_stats": {
-            "strength": 3,
+            "strength": 2,
             "agility": 3,
             "stamina": 3
           },
           "armor_type": "mail",
-          "armor_value": 31,
-          "label": "Mail Chest (Str/Agi/Sta)"
+          "armor_value": 40,
+          "label": "Mail Chest (Str/Agi/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Strongbox Shield",
@@ -1980,7 +1992,8 @@
           },
           "armor_value": 78,
           "block_value": 9,
-          "label": "Shield (Sta/Block)"
+          "label": "Shield (Sta/Block)",
+          "secondary_stats": null
         },
         {
           "name": "Bok's Lucky Coin",

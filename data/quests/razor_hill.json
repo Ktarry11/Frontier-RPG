@@ -32,14 +32,12 @@
           "required_level": 4,
           "weapon_type": "thrown",
           "primary_stats": {
-            "agility": 2,
-            "intellect": 2
+            "agility": 1,
+            "intellect": 1
           },
-          "secondary_stats": {
-            "attack_power": 3
-          },
-          "weapon_damage_min": 16,
-          "weapon_damage_max": 22,
+          "secondary_stats": {},
+          "weapon_damage_min": 13,
+          "weapon_damage_max": 17,
           "attack_speed": 1.8,
           "label": "Thrown (Agi)"
         }
@@ -151,8 +149,8 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 2
+            "strength": 6,
+            "stamina": 5
           },
           "weapon_damage_min": 24,
           "weapon_damage_max": 32,
@@ -171,7 +169,7 @@
             "intellect": 2,
             "spirit": 2
           },
-          "armor_value": 8,
+          "armor_value": 15,
           "label": "Leather (Agi)"
         },
         {
@@ -235,7 +233,7 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5,
+            "strength": 13,
             "stamina": 2
           },
           "weapon_damage_min": 36,
@@ -255,7 +253,7 @@
             "agility": 4,
             "stamina": 3
           },
-          "armor_value": 33,
+          "armor_value": 48,
           "label": "Mail (Agi)"
         },
         {
@@ -363,8 +361,8 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 2
+            "strength": 6,
+            "stamina": 5
           },
           "weapon_damage_min": 24,
           "weapon_damage_max": 32,
@@ -383,7 +381,7 @@
             "spirit": 2,
             "intellect": 2
           },
-          "armor_value": 8,
+          "armor_value": 15,
           "label": "Leather (Agi)"
         }
       ],

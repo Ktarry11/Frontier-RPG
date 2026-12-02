@@ -35,7 +35,7 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 16
           },
           "secondary_stats": {
             "block_value": 8,
@@ -72,7 +72,7 @@
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "stamina": 10
+            "stamina": 53
           },
           "secondary_stats": {
             "parry_rating": 11
@@ -150,8 +150,8 @@
           "required_level": 56,
           "flavor_text": "You can still see where the barnacles were.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "strength": 10,
+            "stamina": 12
           },
           "secondary_stats": {
             "defense_rating": 22
@@ -224,7 +224,7 @@
             "attack_power": 17
           },
           "armor_type": "leather",
-          "armor_value": 119,
+          "armor_value": 59,
           "label": "Leather Cloak (Agi/Int/AP)"
         },
         {
@@ -254,8 +254,8 @@
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 16
+            "strength": 38,
+            "stamina": 42
           },
           "secondary_stats": {
             "crit_chance_physical": 14
@@ -272,7 +272,9 @@
           "rarity": "rare",
           "required_level": 57,
           "flavor_text": "It was under water for a long time and is still in good condition.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 22
+          },
           "secondary_stats": {
             "parry_rating": 19,
             "dodge_rating": 15
@@ -353,11 +355,11 @@
           "required_level": 56,
           "flavor_text": "You can still see where the barnacles were.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "spell_hit_rating": 7
+            "spell_power": 15,
+            "spell_hit_rating": 6
           },
           "label": "Necklace (Int/Hit/SP)"
         }
@@ -405,10 +407,10 @@
           "required_level": 55,
           "flavor_text": "Salvage from a ship older than the Ashclaim.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 14
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 14
           },
           "armor_type": "plate",
           "armor_value": 233,
@@ -422,10 +424,10 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 14
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 14
           },
           "armor_type": "mail",
           "armor_value": 155,
@@ -576,8 +578,8 @@
           "required_level": 55,
           "flavor_text": "Signed out of the Ashclaim stores in Cinderwharf.",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 7
+            "intellect": 10,
+            "stamina": 10
           },
           "secondary_stats": {
             "spell_power": 9
@@ -653,11 +655,11 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 158,
@@ -671,8 +673,8 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 10
+            "intellect": 13,
+            "stamina": 13
           },
           "secondary_stats": {
             "spell_power": 13
@@ -731,11 +733,11 @@
           "required_level": 56,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 11
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 161,
@@ -749,8 +751,8 @@
           "required_level": 56,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "stamina": 12,
-            "intellect": 12
+            "stamina": 14,
+            "intellect": 14
           },
           "secondary_stats": {
             "healing_power": 20
@@ -907,12 +909,12 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "strength": 7,
-            "agility": 7,
-            "stamina": 7
+            "strength": 9,
+            "agility": 9,
+            "stamina": 9
           },
           "armor_type": "leather",
-          "armor_value": 86,
+          "armor_value": 43,
           "label": "Leather Cloak (Str/Agi/Sta)"
         },
         {
@@ -923,11 +925,11 @@
           "required_level": 55,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "plate",
           "armor_value": 233,
@@ -941,7 +943,9 @@
           "required_level": 55,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "weapon_type": "sword_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 14
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -1098,9 +1102,9 @@
           "flavor_text": "It came over on the supply boat and has been repaired twice since.",
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 7,
-            "agility": 7,
-            "stamina": 7
+            "strength": 12,
+            "agility": 12,
+            "stamina": 12
           },
           "weapon_damage_min": 64,
           "weapon_damage_max": 87,
@@ -1153,7 +1157,9 @@
           "rarity": "uncommon",
           "required_level": 57,
           "flavor_text": "The brass has gone green from the air off the vents.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 19
+          },
           "secondary_stats": {
             "parry_rating": 13,
             "dodge_rating": 10
@@ -1169,7 +1175,9 @@
           "rarity": "uncommon",
           "required_level": 57,
           "flavor_text": "The brass has gone green from the air off the vents.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 9
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -1186,11 +1194,11 @@
           "required_level": 57,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "spell_hit_rating": 7
+            "spell_power": 16,
+            "spell_hit_rating": 6
           },
           "label": "Necklace (Int/Hit/SP)"
         }
@@ -1265,8 +1273,8 @@
           "flavor_text": "It stays slightly warm to the touch.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 8,
-            "stamina": 10
+            "intellect": 13,
+            "stamina": 15
           },
           "secondary_stats": {
             "mp5": 2
@@ -1346,8 +1354,8 @@
           "required_level": 56,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "intellect": 12,
-            "stamina": 12
+            "intellect": 15,
+            "stamina": 15
           },
           "secondary_stats": {
             "spell_power": 15
@@ -1365,8 +1373,8 @@
           "flavor_text": "It stays slightly warm to the touch.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 10
+            "strength": 29,
+            "stamina": 32
           },
           "secondary_stats": {
             "defense_rating": 18
@@ -1443,11 +1451,11 @@
           "required_level": 57,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "stamina": 7
+            "stamina": 6
           },
           "secondary_stats": {
-            "block_value": 7,
-            "hit_rating": 12
+            "block_value": 6,
+            "hit_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 241,
@@ -1462,7 +1470,7 @@
           "flavor_text": "Works issue, patched with basilisk hide.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 33
           },
           "secondary_stats": {
             "spell_power": 39,
@@ -1510,7 +1518,7 @@
           "required_level": 58,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 19
           },
           "secondary_stats": {
             "defense_rating": 13,
@@ -1546,11 +1554,11 @@
           "required_level": 58,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "spell_hit_rating": 10
+            "spell_power": 19,
+            "spell_hit_rating": 9
           },
           "label": "Ring (Int/Hit/SP)"
         },
@@ -1627,11 +1635,11 @@
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 7
           },
           "secondary_stats": {
-            "block_value": 8,
-            "defense_rating": 15
+            "block_value": 7,
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 237,
@@ -1664,8 +1672,8 @@
           "flavor_text": "Works issue, patched with basilisk hide.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 10
+            "intellect": 12,
+            "stamina": 15
           },
           "secondary_stats": {
             "mp5": 2
@@ -1746,8 +1754,8 @@
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 10
+            "intellect": 18,
+            "stamina": 18
           },
           "secondary_stats": {
             "spell_power": 13
@@ -1852,11 +1860,11 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "spell_hit_rating": 7
+            "spell_power": 16,
+            "spell_hit_rating": 6
           },
           "label": "Necklace (Int/Hit/SP)"
         }
@@ -1922,11 +1930,11 @@
           "required_level": 55,
           "flavor_text": "There's a weigh stamp inside from the Cinderwharf gate.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "plate",
           "armor_value": 233,
@@ -2000,11 +2008,11 @@
           "required_level": 56,
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 8,
+            "stamina": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "crit_chance_physical": 7
           },
           "armor_type": "plate",
           "armor_value": 237,
@@ -2018,7 +2026,9 @@
           "required_level": 56,
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "weapon_type": "mace_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 6
+          },
           "secondary_stats": {
             "dodge_rating": 19,
             "parry_rating": 11
@@ -2073,11 +2083,11 @@
           "required_level": 56,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "spell_hit_rating": 11
+            "spell_power": 21,
+            "spell_hit_rating": 10
           },
           "armor_type": "cloth",
           "armor_value": 65,
@@ -2108,7 +2118,9 @@
           "required_level": 56,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "weapon_type": "mace_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 11
+          },
           "secondary_stats": {
             "dodge_rating": 23,
             "parry_rating": 14
@@ -2172,7 +2184,9 @@
           "rarity": "rare",
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 22
+          },
           "secondary_stats": {
             "parry_rating": 19,
             "dodge_rating": 15
@@ -2208,7 +2222,7 @@
           "flavor_text": "There's a thin seam of red running through the metal.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 71
           },
           "secondary_stats": {
             "parry_rating": 15
@@ -2226,7 +2240,9 @@
           "rarity": "rare",
           "required_level": 57,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 10
+          },
           "secondary_stats": {
             "dodge_rating": 19,
             "parry_rating": 11
@@ -2271,11 +2287,11 @@
           "required_level": 57,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 9
           },
           "secondary_stats": {
-            "block_value": 12,
-            "dodge_rating": 13
+            "block_value": 9,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 295,
@@ -2296,7 +2312,7 @@
             "attack_power": 13
           },
           "armor_type": "leather",
-          "armor_value": 89,
+          "armor_value": 44,
           "label": "Leather Cloak (Agi/Int/AP)"
         },
         {
@@ -2308,8 +2324,8 @@
           "flavor_text": "There's a thin seam of red running through the metal.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 30,
+            "stamina": 33
           },
           "secondary_stats": {
             "crit_chance_physical": 10
@@ -2352,9 +2368,9 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "strength": 10,
-            "agility": 10,
-            "stamina": 10
+            "strength": 12,
+            "agility": 12,
+            "stamina": 12
           },
           "armor_type": "leather",
           "armor_value": 123,
@@ -2386,7 +2402,9 @@
           "required_level": 57,
           "flavor_text": "The Doorwarden wrote it down in his book when it came out.",
           "weapon_type": "dagger",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 15
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2562,7 +2580,9 @@
           "required_level": 58,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "weapon_type": "sword_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 13
+          },
           "secondary_stats": {
             "dodge_rating": 23,
             "parry_rating": 14
@@ -2627,7 +2647,9 @@
           "rarity": "uncommon",
           "required_level": 58,
           "flavor_text": "There's an Ashhold oath-mark stamped under the strap.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 9
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2643,7 +2665,9 @@
           "rarity": "uncommon",
           "required_level": 58,
           "flavor_text": "There's an Ashhold oath-mark stamped under the strap.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 14
+          },
           "secondary_stats": {
             "parry_rating": 13,
             "dodge_rating": 10
@@ -2716,7 +2740,7 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 21
           },
           "secondary_stats": {
             "defense_rating": 13,
@@ -2734,9 +2758,9 @@
           "required_level": 55,
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "primary_stats": {
-            "strength": 8,
-            "agility": 8,
-            "stamina": 8
+            "strength": 10,
+            "agility": 10,
+            "stamina": 10
           },
           "armor_type": "leather",
           "armor_value": 97,
@@ -2751,10 +2775,10 @@
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 20
           },
-          "armor_value": 87,
-          "block_value": 109,
+          "armor_value": 436,
+          "block_value": 50,
           "label": "Shield (Sta/Block/BV)"
         }
       ],
@@ -2791,7 +2815,9 @@
           "rarity": "uncommon",
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 8
+          },
           "secondary_stats": {
             "dodge_rating": 14,
             "parry_rating": 8
@@ -2826,7 +2852,9 @@
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "weapon_type": "polearm",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 44
+          },
           "secondary_stats": {
             "dodge_rating": 19,
             "parry_rating": 11

@@ -32,7 +32,7 @@
             "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 33,
+          "armor_value": 42,
           "label": "Leather Chest (Str/Sta)"
         },
         {
@@ -43,8 +43,8 @@
           "required_level": 14,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 5,
-            "agility": 3
+            "stamina": 6,
+            "agility": 4
           },
           "secondary_stats": {},
           "weapon_damage_min": 27,
@@ -63,7 +63,7 @@
             "stamina": 4
           },
           "armor_type": "leather",
-          "armor_value": 16,
+          "armor_value": 29,
           "label": "Leather Boots (Agi/Sta)"
         }
       ],
@@ -98,11 +98,11 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
+            "intellect": 5,
+            "stamina": 5
           },
           "armor_type": "cloth",
-          "armor_value": 13,
+          "armor_value": 19,
           "label": "Cloth Helm (Int/Sta)"
         },
         {
@@ -116,7 +116,7 @@
             "agility": 4
           },
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 31,
           "label": "Leather Bracers (Str/Agi)"
         },
         {
@@ -127,7 +127,7 @@
           "required_level": 15,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 3
+            "agility": 8
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -144,8 +144,8 @@
           "weapon_type": "thrown",
           "primary_stats": {
             "strength": 2,
-            "agility": 2,
-            "stamina": 2
+            "agility": 3,
+            "stamina": 3
           },
           "secondary_stats": {},
           "weapon_damage_min": 24,
@@ -190,12 +190,12 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 5
+            "strength": 6,
+            "stamina": 7
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 59,
+          "armor_value": 76,
           "label": "Mail Chest (Str/Sta)"
         },
         {
@@ -260,11 +260,11 @@
           "required_level": 14,
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 7,
-            "defense_rating": 7
+            "dodge_rating": 6,
+            "defense_rating": 6
           },
           "armor_type": "mail",
-          "armor_value": 53,
+          "armor_value": 68,
           "label": "Mail Chest"
         },
         {
@@ -276,8 +276,8 @@
           "weapon_type": "sword_1h",
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "dodge_rating": 6,
+            "parry_rating": 5
           },
           "weapon_damage_min": 27,
           "weapon_damage_max": 37,
@@ -295,7 +295,7 @@
             "spirit": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 14,
           "label": "Cloth Belt (Sta/Spi)"
         }
       ],
@@ -330,12 +330,13 @@
           "rarity": "uncommon",
           "required_level": 14,
           "primary_stats": {
-            "intellect": 4,
+            "intellect": 3,
             "stamina": 4
           },
           "armor_type": "cloth",
-          "armor_value": 6,
-          "label": "Cloak (Int/Sta)"
+          "armor_value": 13,
+          "label": "Cloak (Int/Sta)",
+          "secondary_stats": null
         },
         {
           "name": "Brigand-Taker's Cutlass",
@@ -345,8 +346,8 @@
           "required_level": 14,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 5,
-            "agility": 3
+            "stamina": 6,
+            "agility": 4
           },
           "secondary_stats": {},
           "weapon_damage_min": 27,
@@ -365,7 +366,7 @@
             "stamina": 4
           },
           "armor_type": "leather",
-          "armor_value": 16,
+          "armor_value": 29,
           "label": "Leather Gloves (Str/Sta)"
         }
       ],
@@ -405,12 +406,12 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "agility": 2,
-            "stamina": 4
+            "agility": 3,
+            "stamina": 5
           },
           "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 31,
           "label": "Leather Gloves (Agi/Sta)"
         },
         {
@@ -421,7 +422,7 @@
           "required_level": 15,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 3
+            "agility": 8
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -436,12 +437,12 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "strength": 3,
-            "stamina": 4
+            "strength": 5,
+            "stamina": 5
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 42,
+          "armor_value": 61,
           "label": "Mail Shoulders (Str/Sta)"
         }
       ],
@@ -485,7 +486,7 @@
             "dodge_rating": 7
           },
           "armor_type": "leather",
-          "armor_value": 27,
+          "armor_value": 40,
           "label": "Leather Helm"
         },
         {
@@ -496,8 +497,8 @@
           "required_level": 16,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 5
+            "strength": 4,
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 30,
@@ -568,12 +569,13 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 6,
-            "spirit": 6
+            "agility": 5,
+            "spirit": 5
           },
           "armor_type": "leather",
-          "armor_value": 29,
-          "label": "Leather Helm (Agi/Spi)"
+          "armor_value": 42,
+          "label": "Leather Helm (Agi/Spi)",
+          "secondary_stats": null
         },
         {
           "name": "Hound-Tamer's Chain-Whip",
@@ -599,10 +601,10 @@
           "required_level": 17,
           "primary_stats": {
             "intellect": 4,
-            "stamina": 4
+            "stamina": 5
           },
           "armor_type": "cloth",
-          "armor_value": 9,
+          "armor_value": 17,
           "label": "Cloth Bracers (Int/Sta)"
         }
       ],
@@ -637,12 +639,12 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "strength": 3,
-            "stamina": 4
+            "strength": 5,
+            "stamina": 6
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 46,
+          "armor_value": 67,
           "label": "Mail Helm (Str/Sta)"
         },
         {
@@ -653,10 +655,10 @@
           "required_level": 17,
           "primary_stats": {
             "agility": 4,
-            "intellect": 4
+            "intellect": 5
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 34,
           "label": "Leather Bracers (Agi/Int)"
         },
         {
@@ -668,8 +670,8 @@
           "weapon_type": "sword_1h",
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "dodge_rating": 7,
+            "parry_rating": 5
           },
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
@@ -715,7 +717,7 @@
             "spell_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 10,
+          "armor_value": 18,
           "label": "Cloth Gloves (Int/Sta)"
         },
         {
@@ -726,8 +728,8 @@
           "required_level": 18,
           "weapon_type": "totem",
           "primary_stats": {
-            "intellect": 2,
-            "stamina": 2
+            "intellect": 4,
+            "stamina": 5
           },
           "secondary_stats": {},
           "attack_speed": 0.0,
@@ -785,12 +787,13 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "strength": 6,
-            "agility": 6
+            "strength": 5,
+            "agility": 5
           },
           "armor_type": "leather",
-          "armor_value": 21,
-          "label": "Leather Belt (Str/Agi)"
+          "armor_value": 38,
+          "label": "Leather Belt (Str/Agi)",
+          "secondary_stats": null
         },
         {
           "name": "Dervish-Slayer's Greaves",
@@ -799,11 +802,11 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "stamina": 7
+            "stamina": 11
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 86,
+          "armor_value": 88,
           "label": "Mail Legs (Sta)"
         },
         {
@@ -814,7 +817,7 @@
           "required_level": 19,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 5
+            "strength": 10
           },
           "secondary_stats": {},
           "weapon_damage_min": 33,
@@ -873,7 +876,7 @@
             "crit_chance_physical": 5
           },
           "armor_type": "leather",
-          "armor_value": 35,
+          "armor_value": 45,
           "label": "Leather Chest (Str/Sta)"
         },
         {
@@ -884,8 +887,8 @@
           "required_level": 15,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 11,
+            "stamina": 11
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 52,
@@ -903,7 +906,8 @@
             "stamina": 4,
             "spirit": 4
           },
-          "label": "Ring (Sta/Spi)"
+          "label": "Ring (Sta/Spi)",
+          "secondary_stats": null
         }
       ],
       "gear_reward_gear_level": 18,
@@ -941,8 +945,9 @@
             "intellect": 4
           },
           "armor_type": "cloth",
-          "armor_value": 7,
-          "label": "Cloak (Agi/Int)"
+          "armor_value": 13,
+          "label": "Cloak (Agi/Int)",
+          "secondary_stats": null
         },
         {
           "name": "Standard-Taker's Bracers",
@@ -951,12 +956,12 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "strength": 2,
-            "stamina": 4
+            "strength": 3,
+            "stamina": 5
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 28,
+          "armor_value": 50,
           "label": "Mail Bracers (Str/Sta)"
         },
         {
@@ -967,8 +972,8 @@
           "required_level": 15,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 5
+            "strength": 4,
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -1013,11 +1018,11 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "agility": 5,
-            "stamina": 5
+            "agility": 6,
+            "stamina": 6
           },
           "armor_type": "leather",
-          "armor_value": 37,
+          "armor_value": 47,
           "label": "Leather Legs (Agi/Sta)"
         },
         {
@@ -1046,11 +1051,11 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 4
+            "strength": 5,
+            "stamina": 6
           },
           "armor_type": "mail",
-          "armor_value": 44,
+          "armor_value": 64,
           "label": "Mail Shoulders (Str/Sta)"
         }
       ],
@@ -1090,11 +1095,11 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "stamina": 6
+            "stamina": 9
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 59,
+          "armor_value": 67,
           "label": "Mail Helm (Sta)"
         },
         {
@@ -1105,7 +1110,7 @@
           "required_level": 17,
           "weapon_type": "mace_2h",
           "primary_stats": {
-            "strength": 4
+            "strength": 19
           },
           "secondary_stats": {
             "haste": 5
@@ -1123,10 +1128,10 @@
           "required_level": 17,
           "primary_stats": {
             "strength": 4,
-            "stamina": 4
+            "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 34,
           "label": "Leather Belt (Str/Sta)"
         },
         {
@@ -1140,7 +1145,7 @@
             "stamina": 4
           },
           "armor_type": "cloth",
-          "armor_value": 7,
+          "armor_value": 15,
           "label": "Cloak (Int/Sta)"
         }
       ],
@@ -1175,11 +1180,11 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 6,
+            "stamina": 6
           },
           "armor_type": "leather",
-          "armor_value": 35,
+          "armor_value": 45,
           "label": "Leather Chest (Str/Sta)"
         },
         {
@@ -1212,7 +1217,7 @@
             "spirit": 4
           },
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 31,
           "label": "Leather Boots (Sta/Spi)"
         }
       ],
@@ -1247,11 +1252,11 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "agility": 4
+            "agility": 7
           },
           "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 31,
           "label": "Leather Gloves (Agi)"
         },
         {
@@ -1262,7 +1267,7 @@
           "required_level": 15,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 3
+            "agility": 8
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -1278,8 +1283,8 @@
           "required_level": 15,
           "primary_stats": {
             "strength": 2,
-            "agility": 2,
-            "stamina": 2
+            "agility": 3,
+            "stamina": 3
           },
           "label": "Necklace (Str/Agi/Sta)"
         }
@@ -1320,11 +1325,11 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "stamina": 5,
+            "spirit": 6
           },
           "armor_type": "cloth",
-          "armor_value": 13,
+          "armor_value": 20,
           "label": "Cloth Helm (Sta/Spi)"
         },
         {
@@ -1334,11 +1339,11 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 6,
+            "stamina": 6
           },
           "armor_type": "leather",
-          "armor_value": 37,
+          "armor_value": 47,
           "label": "Leather Legs (Str/Sta)"
         },
         {
@@ -1349,8 +1354,8 @@
           "required_level": 16,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 6,
-            "stamina": 9
+            "intellect": 9,
+            "stamina": 12
           },
           "secondary_stats": {
             "mp5": 1
@@ -1397,11 +1402,11 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "stamina": 7
+            "stamina": 10
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 78,
+          "armor_value": 80,
           "label": "Mail Chest (Sta)"
         },
         {
@@ -1412,7 +1417,7 @@
           "required_level": 17,
           "weapon_type": "axe_2h",
           "primary_stats": {
-            "strength": 10
+            "strength": 19
           },
           "secondary_stats": {},
           "weapon_damage_min": 42,
@@ -1468,7 +1473,7 @@
             "stamina": 7
           },
           "armor_type": "leather",
-          "armor_value": 39,
+          "armor_value": 50,
           "label": "Leather Chest (Str/Sta)"
         },
         {
@@ -1479,8 +1484,8 @@
           "required_level": 17,
           "weapon_type": "mace_2h",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 4
+            "strength": 12,
+            "stamina": 12
           },
           "secondary_stats": {
             "armor_penetration_pct": 5
@@ -1497,12 +1502,13 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 6,
-            "stamina": 6
+            "agility": 5,
+            "stamina": 5
           },
           "armor_type": "cloth",
-          "armor_value": 14,
-          "label": "Cloth Helm (Agi/Sta)"
+          "armor_value": 21,
+          "label": "Cloth Helm (Agi/Sta)",
+          "secondary_stats": null
         }
       ],
       "gear_reward_gear_level": 20,
@@ -1542,11 +1548,11 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 4
+            "strength": 5,
+            "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 20,
+          "armor_value": 36,
           "label": "Leather Gloves (Str/Sta)"
         },
         {
@@ -1558,8 +1564,8 @@
           "weapon_type": "dagger",
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "dodge_rating": 8,
+            "parry_rating": 5
           },
           "weapon_damage_min": 32,
           "weapon_damage_max": 44,
@@ -1573,8 +1579,8 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 2,
-            "stamina": 4
+            "strength": 3,
+            "stamina": 5
           },
           "secondary_stats": {},
           "label": "Ring (Str/Sta)"
@@ -1620,7 +1626,7 @@
             "spirit": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 16,
           "label": "Cloak (Sta/Spi)"
         },
         {
@@ -1630,14 +1636,14 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 2,
-            "stamina": 2
+            "strength": 4,
+            "stamina": 4
           },
           "secondary_stats": {
             "hit_rating": 5
           },
           "armor_type": "mail",
-          "armor_value": 65,
+          "armor_value": 84,
           "label": "Mail Legs (Str/Sta)"
         },
         {
@@ -1692,11 +1698,11 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "stamina": 4
+            "stamina": 8
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 44,
+          "armor_value": 58,
           "label": "Mail Gloves (Sta)"
         },
         {
@@ -1706,8 +1712,8 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 2,
-            "stamina": 4
+            "strength": 3,
+            "stamina": 5
           },
           "secondary_stats": {},
           "label": "Necklace (Str/Sta)"
@@ -1720,8 +1726,8 @@
           "required_level": 18,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 6,
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 32,
@@ -1773,7 +1779,7 @@
             "mp5": 1
           },
           "armor_type": "cloth",
-          "armor_value": 16,
+          "armor_value": 23,
           "label": "Cloth Helm (Int)"
         },
         {
@@ -1782,13 +1788,15 @@
           "item_level": 22,
           "rarity": "uncommon",
           "required_level": 19,
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 4
+          },
           "secondary_stats": {
             "parry_rating": 11,
             "dodge_rating": 8
           },
           "armor_type": "mail",
-          "armor_value": 68,
+          "armor_value": 88,
           "label": "Mail Chest"
         },
         {
@@ -1802,7 +1810,7 @@
             "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 21,
+          "armor_value": 38,
           "label": "Leather Boots (Agi/Sta)"
         },
         {
@@ -1814,7 +1822,7 @@
           "weapon_type": "gun",
           "primary_stats": {
             "agility": 2,
-            "stamina": 5
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -1859,7 +1867,7 @@
             "stamina": 4
           },
           "armor_type": "leather",
-          "armor_value": 16,
+          "armor_value": 29,
           "label": "Leather Belt (Str/Sta)"
         },
         {
@@ -1870,8 +1878,8 @@
           "required_level": 14,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 5
+            "strength": 4,
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 27,
@@ -1886,11 +1894,11 @@
           "rarity": "uncommon",
           "required_level": 14,
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "stamina": 5,
+            "spirit": 5
           },
           "armor_type": "mail",
-          "armor_value": 39,
+          "armor_value": 57,
           "label": "Mail Helm (Sta/Spi)"
         }
       ],
@@ -1931,11 +1939,11 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
+            "intellect": 5,
+            "stamina": 5
           },
           "armor_type": "cloth",
-          "armor_value": 13,
+          "armor_value": 19,
           "label": "Cloth Helm (Int/Sta)"
         },
         {
@@ -1946,8 +1954,8 @@
           "required_level": 15,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 2,
-            "stamina": 3
+            "strength": 5,
+            "stamina": 5
           },
           "secondary_stats": {
             "armor_penetration_pct": 5
@@ -2010,14 +2018,14 @@
           "rarity": "uncommon",
           "required_level": 15,
           "primary_stats": {
-            "intellect": 2,
-            "stamina": 2
+            "intellect": 3,
+            "stamina": 4
           },
           "secondary_stats": {
             "spell_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 15,
           "label": "Cloth Gloves (Int/Sta)"
         },
         {
@@ -2031,7 +2039,7 @@
             "intellect": 4
           },
           "armor_type": "leather",
-          "armor_value": 17,
+          "armor_value": 31,
           "label": "Leather Bracers (Agi/Int)"
         },
         {
@@ -2045,7 +2053,7 @@
             "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 6,
+            "spell_power": 4,
             "mp5": 1
           },
           "weapon_damage_min": 24,
@@ -2092,12 +2100,12 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "agility": 4,
-            "stamina": 5
+            "agility": 6,
+            "stamina": 7
           },
           "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 37,
+          "armor_value": 47,
           "label": "Leather Chest (Agi/Sta)"
         },
         {
@@ -2170,11 +2178,11 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "stamina": 6
+            "stamina": 9
           },
           "secondary_stats": {},
           "armor_type": "mail",
-          "armor_value": 59,
+          "armor_value": 67,
           "label": "Mail Helm (Sta)"
         },
         {
@@ -2185,8 +2193,8 @@
           "required_level": 17,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 5
+            "strength": 5,
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 31,
@@ -2204,7 +2212,7 @@
             "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 6,
+            "spell_power": 5,
             "mp5": 1
           },
           "label": "Necklace (Int)"
@@ -2215,12 +2223,14 @@
           "item_level": 20,
           "rarity": "uncommon",
           "required_level": 17,
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 9
+          },
           "secondary_stats": {
             "parry_rating": 5
           },
           "armor_type": "mail",
-          "armor_value": 46,
+          "armor_value": 67,
           "label": "Mail Shoulders"
         }
       ],
@@ -2255,11 +2265,11 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "agility": 5,
-            "spirit": 5
+            "agility": 6,
+            "spirit": 6
           },
           "armor_type": "leather",
-          "armor_value": 37,
+          "armor_value": 47,
           "label": "Leather Chest (Agi/Spi)"
         },
         {
@@ -2269,14 +2279,14 @@
           "rarity": "uncommon",
           "required_level": 16,
           "primary_stats": {
-            "agility": 2,
-            "intellect": 2
+            "agility": 3,
+            "intellect": 3
           },
           "secondary_stats": {
             "attack_power": 4
           },
           "armor_type": "cloth",
-          "armor_value": 7,
+          "armor_value": 14,
           "label": "Cloak (Agi/Int)"
         },
         {
@@ -2287,8 +2297,8 @@
           "required_level": 16,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 6
+            "strength": 11,
+            "stamina": 13
           },
           "secondary_stats": {},
           "weapon_damage_min": 40,
@@ -2332,7 +2342,7 @@
             "stamina": 4
           },
           "armor_type": "leather",
-          "armor_value": 18,
+          "armor_value": 33,
           "label": "Leather Boots (Agi/Sta)"
         },
         {
@@ -2401,12 +2411,13 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 6,
-            "intellect": 6
+            "agility": 5,
+            "intellect": 5
           },
           "armor_type": "leather",
-          "armor_value": 29,
-          "label": "Leather Helm (Agi/Int)"
+          "armor_value": 42,
+          "label": "Leather Helm (Agi/Int)",
+          "secondary_stats": null
         },
         {
           "name": "Scout-Captain's Spyglass-Blade",
@@ -2417,8 +2428,8 @@
           "weapon_type": "sword_1h",
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "dodge_rating": 7,
+            "parry_rating": 5
           },
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
@@ -2433,10 +2444,10 @@
           "required_level": 17,
           "primary_stats": {
             "intellect": 4,
-            "stamina": 4
+            "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 34,
           "label": "Leather Belt (Int/Sta)"
         }
       ],
@@ -2477,11 +2488,11 @@
           "required_level": 17,
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 7,
+            "dodge_rating": 6,
             "hit_rating": 5
           },
           "armor_type": "mail",
-          "armor_value": 62,
+          "armor_value": 80,
           "label": "Mail Chest"
         },
         {
@@ -2492,8 +2503,8 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "stamina": 6,
-            "agility": 5
+            "stamina": 13,
+            "agility": 12
           },
           "secondary_stats": {},
           "weapon_damage_min": 42,
@@ -2545,11 +2556,11 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "agility": 4
+            "agility": 8
           },
           "secondary_stats": {},
           "armor_type": "leather",
-          "armor_value": 20,
+          "armor_value": 36,
           "label": "Leather Boots (Agi)"
         },
         {
@@ -2563,7 +2574,7 @@
             "intellect": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 16,
           "label": "Cloak (Agi/Int)"
         },
         {
@@ -2574,8 +2585,8 @@
           "required_level": 18,
           "weapon_type": "fist_weapon",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 5
+            "strength": 5,
+            "stamina": 7
           },
           "secondary_stats": {},
           "weapon_damage_min": 32,
@@ -2616,11 +2627,11 @@
           "required_level": 19,
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 15,
+            "healing_power": 12,
             "mp5": 1
           },
           "armor_type": "cloth",
-          "armor_value": 16,
+          "armor_value": 23,
           "label": "Cloth Helm"
         },
         {
@@ -2630,14 +2641,14 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 4
+            "intellect": 3,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 7
           },
           "armor_type": "cloth",
-          "armor_value": 10,
+          "armor_value": 19,
           "label": "Cloth Bracers (Int/Spi)"
         },
         {
@@ -2648,7 +2659,7 @@
           "required_level": 19,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 1
+            "agility": 5
           },
           "secondary_stats": {
             "hit_rating": 5
@@ -2696,10 +2707,10 @@
           "required_level": 20,
           "primary_stats": {},
           "secondary_stats": {
-            "dodge_rating": 11
+            "dodge_rating": 9
           },
           "armor_type": "mail",
-          "armor_value": 53,
+          "armor_value": 78,
           "label": "Mail Helm"
         },
         {
@@ -2710,7 +2721,7 @@
           "required_level": 20,
           "weapon_type": "sword_2h",
           "primary_stats": {
-            "agility": 12
+            "agility": 22
           },
           "secondary_stats": {},
           "weapon_damage_min": 47,
@@ -2725,11 +2736,11 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "stamina": 5,
+            "spirit": 5
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 17,
           "label": "Cloak (Sta/Spi)"
         },
         {
@@ -2739,8 +2750,8 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 4
+            "strength": 5,
+            "stamina": 5
           },
           "secondary_stats": {},
           "label": "Necklace (Str/Sta)"
@@ -2782,7 +2793,7 @@
             "stamina": 7
           },
           "armor_type": "leather",
-          "armor_value": 42,
+          "armor_value": 55,
           "label": "Leather Chest (Int/Sta)"
         },
         {
@@ -2796,7 +2807,7 @@
             "intellect": 4
           },
           "armor_type": "cloth",
-          "armor_value": 8,
+          "armor_value": 16,
           "label": "Cloak (Agi/Int)"
         },
         {
@@ -2808,7 +2819,7 @@
           "weapon_type": "bow",
           "primary_stats": {
             "agility": 2,
-            "stamina": 5
+            "stamina": 6
           },
           "secondary_stats": {},
           "weapon_damage_min": 28,
@@ -2860,7 +2871,7 @@
             "mp5": 1
           },
           "armor_type": "cloth",
-          "armor_value": 11,
+          "armor_value": 19,
           "label": "Cloth Gloves (Int/Sta)"
         },
         {
@@ -2887,8 +2898,8 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "intellect": 1,
-            "spirit": 1
+            "intellect": 4,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 2,
@@ -2932,7 +2943,7 @@
             "agility": 7
           },
           "armor_type": "leather",
-          "armor_value": 44,
+          "armor_value": 57,
           "label": "Leather Legs (Str/Agi)"
         },
         {
@@ -2943,8 +2954,8 @@
           "required_level": 20,
           "weapon_type": "crossbow",
           "primary_stats": {
-            "agility": 2,
-            "intellect": 2
+            "agility": 3,
+            "intellect": 3
           },
           "secondary_stats": {
             "attack_power": 6
@@ -2965,7 +2976,7 @@
             "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 22,
+          "armor_value": 39,
           "label": "Leather Boots (Agi/Sta)"
         }
       ],
@@ -3009,7 +3020,7 @@
             "stamina": 6
           },
           "armor_type": "leather",
-          "armor_value": 33,
+          "armor_value": 48,
           "label": "Leather Shoulders (Int/Sta)"
         },
         {
@@ -3020,7 +3031,7 @@
           "required_level": 20,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 5
+            "agility": 10
           },
           "secondary_stats": {},
           "weapon_damage_min": 35,
@@ -3035,8 +3046,8 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "intellect": 2,
-            "stamina": 2
+            "intellect": 4,
+            "stamina": 5
           },
           "secondary_stats": {
             "spell_power": 2,
@@ -3052,8 +3063,8 @@
           "required_level": 20,
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 2,
-            "intellect": 2
+            "agility": 3,
+            "intellect": 3
           },
           "secondary_stats": {
             "attack_power": 6
@@ -3100,7 +3111,7 @@
             "spirit": 7
           },
           "armor_type": "leather",
-          "armor_value": 39,
+          "armor_value": 50,
           "label": "Leather Chest (Sta/Spi)"
         },
         {
@@ -3111,10 +3122,10 @@
           "required_level": 17,
           "primary_stats": {
             "agility": 4,
-            "stamina": 4
+            "stamina": 5
           },
           "armor_type": "leather",
-          "armor_value": 19,
+          "armor_value": 34,
           "label": "Leather Gloves (Agi/Sta)"
         },
         {
@@ -3125,8 +3136,8 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "stamina": 6,
-            "agility": 5
+            "stamina": 13,
+            "agility": 12
           },
           "secondary_stats": {},
           "weapon_damage_min": 42,
@@ -3176,7 +3187,7 @@
             "stamina": 4
           },
           "armor_type": "cloth",
-          "armor_value": 7,
+          "armor_value": 15,
           "label": "Cloak (Int/Sta)"
         },
         {
@@ -3187,7 +3198,7 @@
           "required_level": 17,
           "primary_stats": {
             "intellect": 2,
-            "stamina": 4
+            "stamina": 3
           },
           "secondary_stats": {
             "mp5": 1
@@ -3202,10 +3213,10 @@
           "required_level": 17,
           "primary_stats": {
             "stamina": 4,
-            "spirit": 4
+            "spirit": 5
           },
           "armor_type": "cloth",
-          "armor_value": 9,
+          "armor_value": 17,
           "label": "Cloth Belt (Sta/Spi)"
         }
       ],
@@ -3247,14 +3258,14 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
+            "intellect": 6,
+            "stamina": 6
           },
           "secondary_stats": {
             "spell_power": 6
           },
           "armor_type": "cloth",
-          "armor_value": 20,
+          "armor_value": 26,
           "label": "Cloth Chest (Int/Sta)"
         },
         {
@@ -3266,7 +3277,7 @@
           "weapon_type": "totem",
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 10,
+            "healing_power": 7,
             "mp5": 1
           },
           "attack_speed": 0.0,
@@ -3327,11 +3338,11 @@
           "required_level": 20,
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 18,
+            "healing_power": 13,
             "mp5": 1
           },
           "armor_type": "cloth",
-          "armor_value": 16,
+          "armor_value": 24,
           "label": "Cloth Shoulders"
         },
         {
@@ -3342,7 +3353,7 @@
           "required_level": 20,
           "weapon_type": "mace_2h",
           "primary_stats": {
-            "strength": 12
+            "strength": 22
           },
           "secondary_stats": {},
           "weapon_damage_min": 47,
@@ -3356,13 +3367,15 @@
           "item_level": 23,
           "rarity": "uncommon",
           "required_level": 20,
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 4
+          },
           "secondary_stats": {
             "parry_rating": 11,
             "dodge_rating": 8
           },
           "armor_type": "mail",
-          "armor_value": 71,
+          "armor_value": 92,
           "label": "Mail Legs"
         },
         {
@@ -3372,8 +3385,8 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
+            "intellect": 5,
+            "stamina": 5
           },
           "label": "Necklace (Int/Sta)"
         }

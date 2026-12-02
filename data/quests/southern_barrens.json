@@ -56,11 +56,11 @@
           "item_level": 21,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4,
-            "stamina": 3
+            "strength": 5,
+            "intellect": 5,
+            "stamina": 4
           },
-          "armor_value": 65,
+          "armor_value": 84,
           "secondary_stats": {
             "spell_power": 4
           }
@@ -96,13 +96,13 @@
           "item_level": 23,
           "rarity": "rare",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 12
+            "strength": 6,
+            "stamina": 10
           },
           "secondary_stats": {
-            "dodge_rating": 6
+            "dodge_rating": 5
           },
-          "armor_value": 140
+          "armor_value": 181
         }
       ]
     },
@@ -137,7 +137,7 @@
             "agility": 6,
             "stamina": 2
           },
-          "armor_value": 19
+          "armor_value": 34
         }
       ]
     },
@@ -175,7 +175,7 @@
           "rarity": "uncommon",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
+            "agility": 20,
             "stamina": 3
           },
           "secondary_stats": {
@@ -219,7 +219,7 @@
             "agility": 9
           },
           "secondary_stats": {},
-          "armor_value": 23
+          "armor_value": 41
         }
       ],
       "reward_recipe": "lw_chitin_leather_helm"
@@ -307,7 +307,7 @@
             "strength": 6,
             "stamina": 2
           },
-          "armor_value": 102,
+          "armor_value": 132,
           "secondary_stats": {
             "crit_chance_physical": 5
           }
@@ -343,14 +343,14 @@
           "item_level": 22,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 11,
+            "healing_power": 8,
             "mp5": 1,
             "crit_chance_spell": 5
           },
-          "armor_value": 21
+          "armor_value": 30
         }
       ]
     },
@@ -408,11 +408,11 @@
           "item_level": 20,
           "rarity": "uncommon",
           "primary_stats": {
-            "stamina": 3,
-            "agility": 7
+            "stamina": 2,
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 8
           },
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
@@ -451,7 +451,7 @@
           "rarity": "rare",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12,
+            "intellect": 21,
             "spirit": 6
           },
           "secondary_stats": {
@@ -467,11 +467,11 @@
           "item_level": 23,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 8,
-            "spirit": 4
+            "intellect": 6,
+            "spirit": 3
           },
           "secondary_stats": {
-            "spell_power": 6
+            "spell_power": 5
           }
         }
       ]
@@ -504,11 +504,11 @@
           "item_level": 25,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 8,
-            "spirit": 4
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "spell_power": 13
+            "spell_power": 9
           }
         }
       ]
@@ -542,9 +542,7 @@
           "primary_stats": {
             "agility": 6
           },
-          "secondary_stats": {
-            "crit_chance_physical": 5
-          }
+          "secondary_stats": {}
         }
       ]
     },
