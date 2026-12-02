@@ -107,6 +107,7 @@ class Pet(StatusEffectMixin):
         and whenever the pet should re-sync to a new owner level (e.g. the
         owner leveled up between fights)."""
         t = self.template
+        fresh = not hasattr(self, "current_health")      # a new summon arrives at full health
         level_mult = 1.0 + (self.level - 1) * 0.15  # same curve as Monster: armour and resistances
         from combat.world_curve import growth as _growth
         size_mult = _growth(self.level)            # health, attack and spell power: the world curve (15 Nov)
@@ -217,6 +218,9 @@ class Pet(StatusEffectMixin):
             arm = owner.get_talent_effect("pet_armor", 0.0) or 0.0
             if arm:
                 self.base_armor = int(self.base_armor * (1.0 + arm))
+        if fresh:
+            # the owner's pet_health talent raised the maximum after the current was set (2443/2919 on summoning)
+            self.current_health = self.max_health
         self.healing_power = 0  # no pet heals itself/others in the starting template set
 
         self.resource_type = t.get("resource_type", "mana")
@@ -234,10 +238,101 @@ class Pet(StatusEffectMixin):
 
         self.crit_chance_physical = t.get("crit_chance", 5.0)
         self.crit_chance_spell = t.get("crit_chance", 5.0)
+        self._apply_primary_stats(owner, hp_share, power_share, t)
         # Guarded because __init__ calls this BEFORE the ability book is
         # built; the construction path calls it again afterwards.
         if getattr(self, "ability_book", None) is not None:
             self._scale_ability_power()
+
+    #: what a pet takes of each of its owner's main stats beyond its own role (WoW's 30%)
+    OWNER_SHARE = 0.30
+
+    def _apply_primary_stats(self, owner, hp_share, power_share, t):
+        """THE FIVE MAIN STATS, AND WHAT A PET TAKES FROM ITS OWNER (Kyle, 1 Dec 2026: "Let's give familiars actual
+        stats. Since they do stuff etc. Pets should have stats", picking the WoW-style option).
+
+        Stamina is the pet's health share of its owner's stamina, so health still comes out where it was tuned (the
+        owner's health per stamina, times the pet's stamina, is hp_share of the owner's health). The pet's lead stat
+        (Strength and some Agility for a beast or demon that hits, Intellect for a caster) is its power share of the
+        owner's best stat, the same share its attack or spell power takes. Every other main stat is OWNER_SHARE of the
+        owner's. Then, as WoW's pets do:
+          dodge      its own base 5% plus its Agility, on its owner's rating curve
+          crit       the better of its template's and its owner's
+          hit        its owner's, for attacks and spells alike (Character.hit_chance_vs), so a pet misses a boss
+                     exactly as often as its owner would; it used to never miss at all
+          expertise  its owner's (entities/monster.expertise_of)
+          haste      its owner's (combat/turn_meter: a pet's pace is 1.0, then haste, never its Agility)"""
+        def stat(name):
+            v = getattr(owner, f"effective_{name}", None) if owner is not None else None
+            if v is None:
+                v = getattr(owner, name, 0) if owner is not None else 0
+            return float(v or 0)
+        o = {k: stat(k) for k in ("strength", "agility", "stamina", "intellect", "spirit")}
+        caster = t.get("base_spell_power", 0) > t.get("base_attack", 0)
+        best = max(o["strength"], o["agility"], o["intellect"])
+        share = self.OWNER_SHARE
+        self.stamina = int(round(o["stamina"] * hp_share))
+        self.spirit = int(round(o["spirit"] * share))
+        if caster:
+            self.intellect = int(round(best * power_share))
+            self.strength = int(round(o["strength"] * share))
+            self.agility = int(round(o["agility"] * share))
+        else:
+            self.strength = int(round(best * power_share))
+            self.agility = int(round(o["agility"] * share + best * power_share * 0.5))
+            self.intellect = int(round(o["intellect"] * share))
+        for k in ("strength", "agility", "stamina", "intellect", "spirit"):
+            setattr(self, f"effective_{k}", getattr(self, k))
+
+        self.dodge = 5.0
+        if owner is not None and hasattr(owner, "_from_stat"):
+            try:
+                from entities.character import Character
+                self.dodge = 5.0 + owner._from_stat(Character.AGI_PER_DODGE, self.agility)
+            except Exception:
+                pass
+        if owner is not None:
+            self.crit_chance_physical = max(self.crit_chance_physical,
+                                            float(getattr(owner, "crit_chance_physical", 0) or 0))
+            self.crit_chance_spell = max(self.crit_chance_spell, float(getattr(owner, "crit_chance_spell", 0) or 0))
+            for k in ("hit_chance_physical", "hit_chance_spell", "hit_chance_ranged"):
+                if hasattr(owner, k):
+                    setattr(self, k, getattr(owner, k))
+            self.haste = float(getattr(owner, "haste", 0) or 0)
+            try:
+                from entities.monster import expertise_of
+                self.expertise = expertise_of(owner)
+            except Exception:
+                self.expertise = 0
+        else:
+            self.haste = 0.0
+            self.expertise = 0
+
+    def hit_chance_vs(self, kind, target=None, gap=None):
+        """Its owner's chance to land this kind of attack on this target (a pet's own swing is a white swing)."""
+        fn = getattr(getattr(self, "owner", None), "hit_chance_vs", None)
+        if fn is None:
+            return 100.0
+        kind = "ability" if kind == "white" else kind     # one weapon: no dual-wield penalty on a pet's swing
+        try:
+            return fn(kind, target, gap)
+        except TypeError:
+            return fn(kind, target)
+
+    def stat_card(self):
+        """[(label, value)] for the Pets screen and the combat hover."""
+        rows = [("Health", f"{int(self.current_health)}/{int(self.max_health)}"),
+                ("Strength", self.strength), ("Agility", self.agility), ("Stamina", self.stamina),
+                ("Intellect", self.intellect), ("Spirit", self.spirit),
+                ("Armor", int(self.armor)), ("Attack Power", int(self.attack_power))]
+        if getattr(self, "spell_power", 0):
+            rows.append(("Spell Power", int(self.spell_power)))
+        rows += [("Crit", f"{self.crit_chance_physical:.1f}%"), ("Dodge", f"{self.dodge:.1f}%"),
+                 ("Haste", f"{self.haste:.1f}%"), ("Expertise", f"{self.expertise:g}"),
+                 ("Hit", "its owner's")]
+        if getattr(self, "magic_resistance", 0):
+            rows.append(("Magic Resistance", int(self.magic_resistance)))
+        return rows
 
     def _scale_ability_power(self):
         """Put this pet's ability damage on the same footing as the rest
@@ -384,6 +479,18 @@ class Pet(StatusEffectMixin):
         # why (combat/abilities.py calls this uniformly across target
         # types). Pet doesn't use it either.
         from entities.character import Character
+        # A PET DODGES (its Agility, _apply_primary_stats): a physical blow it slips is no damage at all
+        if damage_type == "physical" and amount > 0 and getattr(self, "dodge", 0) > 0:
+            import random
+            if random.uniform(0, 100) < self.dodge:
+                self._avoided_last_attack = True
+                pending = getattr(self, "_pending_proc_messages", None)
+                if pending is None:
+                    pending = []
+                    self._pending_proc_messages = pending
+                pending.append(f"{self.name} dodges!")
+                return 0
+        self._avoided_last_attack = False
         if damage_type == "physical":
             reduction = Character.mitigation_from(self.armor, attacker_level)
         elif damage_type == "magic":

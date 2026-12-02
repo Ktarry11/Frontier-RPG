@@ -93,6 +93,15 @@ class PetScreen(BaseScreen):
             self.renderer.draw_text(screen, f"Out now: {p.name}, level {p.level}{hp}", (40, y),
                                     color=COLOR_GREEN, font_size=16)
             y += 22
+            if hasattr(p, "stat_card"):
+                # its stats (Kyle, 1 Dec 2026: "Pets should have stats"), two lines under its name
+                card = [(k, v) for k, v in p.stat_card() if k not in ("Health", "Hit")]
+                half = (len(card) + 1) // 2
+                for part in (card[:half], card[half:]):
+                    self.renderer.draw_text(screen, "   ".join(f"{k} {v}" for k, v in part), (60, y),
+                                            color=(185, 185, 195), font_size=13)
+                    y += 18
+                y += 4
         return y
 
     def _draw_own(self, screen, char, own, y):

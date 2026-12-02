@@ -1692,6 +1692,7 @@ class CombatScreen(BaseScreen):
         could die with nothing on screen ever mentioning it.
         """
         pets = self._living_pets()
+        self._pet_chip_rects = []
         if not pets:
             return
         rows = self._pet_chip_rows()
@@ -1707,6 +1708,7 @@ class CombatScreen(BaseScreen):
             rect = pygame.Rect(x0 + c * (chip_w + 12), top + r * (self.PET_CHIP_H + 4),
                                chip_w, self.PET_CHIP_H)
             is_acting = pet is acting
+            self._pet_chip_rects.append((rect, pet))
             pygame.draw.rect(screen, (26, 34, 28), rect)
             pygame.draw.rect(screen, COLOR_GOLD if is_acting else (90, 120, 95), rect,
                              3 if is_acting else 1)
@@ -1718,6 +1720,20 @@ class CombatScreen(BaseScreen):
                                           pet.current_health, pet.health,
                                           width=rect.width - 14, height=10,
                                           bar_color=COLOR_GREEN)
+
+    def _draw_pet_hover(self, screen):
+        """A pet's stats on hover over its chip (Kyle, 1 Dec 2026: "Pets should have stats"; entities/pet.stat_card)."""
+        pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
+        for rect, pet in getattr(self, "_pet_chip_rects", []) or []:
+            if rect.collidepoint(pos) and hasattr(pet, "stat_card"):
+                from ui.market_widgets import draw_tooltip
+                owner = getattr(getattr(pet, "owner", None), "name", "")
+                lines = [(f"{pet.name}, level {pet.level}", COLOR_GOLD)]
+                if owner:
+                    lines.append((f"{owner}'s pet", (170, 200, 175)))
+                lines += [(f"{k}: {v}", COLOR_WHITE) for k, v in pet.stat_card()]
+                draw_tooltip(self.renderer, screen, lines, (pos[0], max(10, pos[1] - 18 * len(lines))), width=240)
+                return
 
     def _draw_party_strip(self, screen, acting):
         """
@@ -2265,6 +2281,7 @@ class CombatScreen(BaseScreen):
             self._render_ability_tooltip(screen, self.hovered_ability, self.mouse_pos)
         elif self.combat_engine.is_active:
             self._draw_effect_hover(screen)
+            self._draw_pet_hover(screen)
         
         # Combat over overlay. Result text is now measured and truly
         # centered (the old fixed "-80" offset only centered "Victory!" by
