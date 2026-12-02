@@ -72,7 +72,9 @@ def dungeon_names():
 
 def main():
     import pygame
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/world_maps")
+    guide = "--guide" in sys.argv      # exactly 1024x1536, the canvas edge to edge: the painting's reference image
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    out = Path(args[0]) if args else Path("/tmp/world_maps")
     out.mkdir(parents=True, exist_ok=True)
     pygame.init()
     font = pygame.font.SysFont(None, 18)
@@ -103,13 +105,18 @@ def main():
     for cid, c in doc["continents"].items():
         W, H = c["size"]
         s = min(1500 / W, 1500 / H)
-        surf = pygame.Surface((int(W * s) + 40, int(H * s) + 80))
+        ox, oy = 20, 60
+        if guide:
+            s, ox, oy = 1024 / W, 0, 0
+            surf = pygame.Surface((1024, 1536))
+        else:
+            surf = pygame.Surface((int(W * s) + 40, int(H * s) + 80))
         surf.fill((22, 34, 52) if cid != "caelora" else (70, 96, 130))
         rects = {}
         for name, (x, y) in c["zones"].items():
             assert name not in hidden, name
             k, w, h = kind_of(zm, name)
-            r = pygame.Rect(20 + int(x * s), 60 + int(y * s), max(4, int(w * s)), max(4, int(h * s)))
+            r = pygame.Rect(ox + int(x * s), oy + int(y * s), max(4, int(w * s)), max(4, int(h * s)))
             rects[name] = (r, w, h)
         for (n1, (r1, *_)) in rects.items():
             for (n2, (r2, *_)) in rects.items():
@@ -150,7 +157,7 @@ def main():
         for name, b in (c.get("below") or {}).items():
             k, w, h = kind_of(zm, name)
             x, y = b["at"]
-            r = pygame.Rect(20 + int(x * s), 60 + int(y * s), int(w * s), int(h * s))
+            r = pygame.Rect(ox + int(x * s), oy + int(y * s), int(w * s), int(h * s))
             pygame.draw.rect(surf, (45, 40, 55), r)
             pygame.draw.rect(surf, (200, 180, 230), r, 1)
             lo, hi = levels.get(name, [1, 1])
@@ -162,8 +169,9 @@ def main():
                 r = rects[c[key]["from"]][0]
                 t = font.render(c[key]["label"], True, (255, 255, 255))
                 surf.blit(t, (r.right + 6, r.y))
-        surf.blit(big.render(c["title"], True, (240, 220, 160)), (20, 14))
-        pygame.image.save(surf, str(out / f"{cid}.png"))
+        if not guide:
+            surf.blit(big.render(c["title"], True, (240, 220, 160)), (20, 14))
+        pygame.image.save(surf, str(out / (f"{cid}_guide.png" if guide else f"{cid}.png")))
         print(f"{c['title']}: {len(rects)} zones -> {out / (cid + '.png')}")
     return 0
 
