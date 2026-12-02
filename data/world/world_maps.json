@@ -1,5 +1,5 @@
 {
-  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Signed off by Kyle 2 Dec 2026 (\"these look fine. EK we keep empty for now\"). Every canvas is 2:3, the shape of the paintings (1024x1536), so a painting lays over its canvas exactly. tools/preview_world_maps.py draws the guide; tools/bake_world_maps.py bakes what the screen reads.",
+  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Signed off by Kyle 2 Dec 2026 (\"these look fine. EK we keep empty for now\"). Every canvas is 2:3, the shape of the paintings (1024x1536), so a painting lays over its canvas exactly. tools/preview_world_maps.py draws the guide; tools/bake_world_maps.py bakes what the screen reads. A continent's 'planned' entries are zones not built yet (Mulgore's, at Kyle's ask, 2 Dec 2026: \"Also include ALL of mulgore please\"): they're painted and shown fogged with their name and levels, at a size that can change when they're built.",
   "continents": {
     "kalimdor": {
       "title": "Kalimdor",
@@ -140,6 +140,53 @@
             1130,
             1885
           ]
+        }
+      },
+      "planned": {
+        "The Fallen Bluff Approach": {
+          "at": [
+            20,
+            785
+          ],
+          "size": [
+            300,
+            190
+          ],
+          "levels": [
+            60,
+            60
+          ],
+          "note": "North of Bloodhoof, one large map with Thunder Bluff at its top (docs/mulgore_brief.md map 6). Working name."
+        },
+        "Bloodhoof": {
+          "at": [
+            100,
+            980
+          ],
+          "size": [
+            150,
+            110
+          ],
+          "levels": [
+            60,
+            60
+          ],
+          "note": "The bastion, a town map held by demons on arrival (map 5)."
+        },
+        "Narache and the Gorge": {
+          "at": [
+            0,
+            1095
+          ],
+          "size": [
+            200,
+            160
+          ],
+          "levels": [
+            60,
+            60
+          ],
+          "note": "One map: Narache, the demons' spawning ground, and the gorge between it and Bloodhoof (map 4). Working name."
         }
       }
     },
