@@ -27,9 +27,8 @@ WHAT IS CAREFUL HERE
     far as 0.85 of it, and only when it's under 0.8.
   * Only priced stats scale. An unpriced stat (spell penetration, armour penetration, resistances) is left alone,
     because scaling it can't move the item toward its line, only inflate it.
-  * Ratings stay whole and at least 5 (entities/item_budget.MIN_RATING). A non-rating secondary stat that shrinks to
-    a sliver (worth under two points of a primary) is dropped and the rest re-fitted, since a +2 attack power left
-    behind is exactly the drip stat Kyle banned.
+  * Ratings stay whole and at least 5 (entities/item_budget.MIN_RATING). A stat that shrinks into a drip
+    (tools/drip_stats.drips, Kyle's rule) is dropped and the rest re-fitted.
   * Low-level items can't always reach the band in whole points. An item only changes if the change brings it
     closer to its line.
 """
@@ -52,7 +51,6 @@ DIRS = ["data/loot", "data/items", "data/crafting", "data/leatherworking", "data
         "data/jewelcrafting", "data/gathering"]
 LOW, HIGH = 0.90, 1.10
 DMG_TOL = 0.10
-DRIP = 2.0                   # a non-rating secondary stat worth less than two primary points is a drip
 
 _W = A._WEAPONS["weapon_types"]
 SHIELD_ARMOR_K, SHIELD_BLOCK_K = A._SHIELD_ARMOR_K, 0.7
@@ -161,16 +159,13 @@ def _scale(item, f):
 
 
 def _drop_drips(item):
-    sec = item.get("secondary_stats") or {}
-    others = [(g, s) for g in ("primary_stats", "secondary_stats") for s, v in (item.get(g) or {}).items()
-              if s in STAT_MOD and isinstance(v, (int, float)) and v > 0]
+    """The game's own drip rule (tools/drip_stats.drips, in the QA gate): a stat under the size that reads as real AND
+    worth under a tenth of the item. Shrinking an item can make one, so it comes off and the rest is re-fitted."""
+    from drip_stats import drips
     dropped = []
-    for s, v in list(sec.items()):
-        if s in STAT_MOD and s not in RATING_KEYS and isinstance(v, (int, float)) and v > 0 \
-                and v * STAT_MOD[s] < DRIP and len(others) > 1:
-            del sec[s]
-            dropped.append(s)
-            others = [o for o in others if o != ("secondary_stats", s)]
+    for g, k, _v in drips(item):
+        (item.get(g) or {}).pop(k, None)
+        dropped.append(k)
     return dropped
 
 
