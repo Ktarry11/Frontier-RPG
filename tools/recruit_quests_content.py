@@ -14215,3 +14215,799 @@ RECRUITS["connor_shaman"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# OLIVER HAYES (Sun-Cleric 48, Lenswatch). Goal: to catch it in time. His father lost his sight to glaucoma when Oliver was
+# fifteen, entirely catchable, and nobody caught it; the lensmaster's apprentice is going blind from the crystal light the
+# same slow way and the Aetherians think nothing can be done; he can make her glasses with a lens cut from crystal deep in the
+# Keel. Ending (bonds sworn line: happy): she reads the lens-plates across the workshop; she cries, he cries, the lensmaster
+# cries and denies it; he tells her about his dad and describes Bristol for two hours. Happy.
+# =====================================================================================================================
+RECRUITS["oliver_suncleric"] = dict(
+    level=48,
+    ask=("Sorry, can I borrow you for something important? The lensmaster's apprentice is going blind from the crystal light, the "
+         "same slow way my dad did. I think I can make her glasses, but I need a lens cut from crystal deep in the Keel. I "
+         "can't get this one wrong."),
+    after=("She can see. She put the glasses on and read the lens-plates right across the workshop, and then she cried, and so "
+           "did I, and so did the lensmaster, who'll deny it. That night I told her about my dad. She asked me to describe Bristol, "
+           "and I did, for two hours."),
+    people=[
+        ("rq_ilsabet_corrow", "Apprentice Ilsabet Corrow", "Lenswatch", 58, 44, "aetherian", "female", 2,
+         "Hold the plate further away, please, no, further than that. I'm sorry, it's my eyes, it's only my eyes, I'm quite all right."),
+    ],
+    fights={
+        "rq_oliver_keel": dict(
+            zone="The Keel", sub="The Crystal Keel", level=52, scales=True,
+            waves=[["Keel-Crystal Shard", "Keel-Crystal Shard"],
+                   ["Chainwell Crawler", "Keel-Crystal Shard"],
+                   ["Ballast Golem", "Keel-Crystal Shard", "Chainwell Crawler"]],
+            intro=("The Crystal Keel glows from inside, a forest of pale crystal in the dark, and the light of it makes your eyes "
+                   "water. Oliver kneels at the clearest growth he can find with a little cutting wheel and a loupe, squinting, and "
+                   "says sorry to the crystal before he starts. The Keel doesn't like being cut."),
+            between=["Oliver's cutting a blank the size of a coin, slow and careful, checking it against the light every few strokes "
+                     "and muttering numbers, minus two, minus two and a quarter. Keep the Keel off him.",
+                     "He's got one good blank, and he wants a second, for the other eye. He says, sorry, sorry, one more, I'm nearly "
+                     "there, and the crystal shards come again."],
+            won=("The Keel goes quiet. Oliver holds two small crystal blanks up to his lamp and turns them slowly, looking through "
+                 "each one at the far wall. Then he wraps them in a clean cloth, very gently, and puts them in his breast pocket."),
+            where="the Crystal Keel"),
+    },
+    quests=[
+        dict(id="rq_oliver_eyes", title="The Same Slow Way", giver="lw_lensmaster", turn_in="lw_lensmaster",
+             zone="Lenswatch",
+             desc=("Oliver had a little optician's shop with a green door up the hill in Clifton, by the suspension bridge in Bristol, "
+                   "and a cat that slept in the frames display. His father lost his sight to glaucoma when Oliver was fifteen. Nobody "
+                   "caught it in time, and it was entirely catchable. Now the lensmaster's apprentice is going blind from years of "
+                   "crystal light, the same slow way, and the Aetherians don't think anything can be done. Ask Lensmaster Aldaer about "
+                   "her."),
+             objectives=[{"type": "dialogue", "topics": ["ilsabet", "the_crystal_light", "the_glasses"]}],
+             accept=("The Earthborn with the little lenses sent you? Sit, newcomer, though there's nothing to be done for her."),
+             done=("He's drawn me a diagram of her eye and of the lens, two curves and a great many numbers, and I'll admit I "
+                   "understood about half of it. He needs crystal from the Crystal Keel, the clearest there is, cut fresh. If he can "
+                   "do what he says, I'll owe him more than I can say. Go with him."),
+             line=("Ask the lensmaster, please. He'll tell you it can't be done, and I'd like to hear why."),
+             topics={
+                 "ilsabet": T(
+                     "Who is the apprentice?",
+                     "Ilsabet Corrow, the best apprentice I've had in forty years, with a hand for the lens-plates nobody else can "
+                     "match. Over two years her eyes have gone, slowly, then faster. Now she holds the plates at arm's length and still "
+                     "can't read them. She tells everyone she's quite all right."),
+                 "the_crystal_light": T(
+                     "What's happening to her eyes?",
+                     "The crystal light, we think, years of staring into the lens-plates, which is the work. Some of us lose our sight "
+                     "to it in the end, slowly, and there's never been anything to do but stop working and wait. That's what I told "
+                     "her. Oliver says that's what they told his father, too."),
+                 "the_glasses": T(
+                     "What does Oliver want to make?",
+                     "Glasses, he calls them, two lenses on a frame that sit in front of the eyes and bend the light back where it "
+                     "should go. He says on Earth half the people wear them. We've never made such a thing, not in all our records. He "
+                     "says he made thousands of them, and he's very sorry to contradict me."),
+             }),
+        dict(id="rq_oliver_keel", title="Clearer Than Glass", giver="lw_lensmaster", turn_in="lw_lensmaster",
+             zone="The Keel",
+             desc=("Oliver needs crystal for Ilsabet's lenses, the clearest there is, cut fresh from the Crystal Keel at the bottom of "
+                   "the Keel under the Anchorfields. He'll cut two blanks the size of coins, slowly, checking each one against the "
+                   "light. The Keel's crystal doesn't like being cut, and its guardians come for anyone who tries. Keep them off him "
+                   "while he works. Bring him back to the lensmaster."),
+             objectives=[{"type": "fight", "target": "rq_oliver_keel", "count": 1,
+                          "label": "Keep the Keel off Oliver while he cuts the lens blanks"}],
+             accept=("Bring the crystal back, newcomer, and bring him back with it, in that order if you must."),
+             done=("He's been at my grinding wheel for two days, shaping them, measuring them against numbers he wrote down from "
+                   "her reading the plates. He won't let anybody touch them, not even me. Last night he made a little frame from wire "
+                   "and polished brass. He says they're ready, and he's terrified."),
+             line=("Sorry, this takes a while, I can't rush a lens. Keep them off me, and I'll cut as fast as I safely can."),
+             topics={}),
+        dict(id="rq_oliver_sight", title="Describing Bristol", giver="lw_lensmaster", turn_in="rq_ilsabet_corrow",
+             zone="Lenswatch",
+             desc=("Oliver has finished Ilsabet's glasses, two lenses of Keel crystal ground to his numbers, in a little frame of wire "
+                   "and polished brass. This morning he put them on her in the lensmaster's workshop. The whole of Lenswatch heard what "
+                   "happened next. Ilsabet is still in the workshop, holding a lens-plate. Go and see her."),
+             objectives=[{"type": "explore", "target": "Lenswatch", "target_x": 58, "target_y": 44, "radius": 6, "count": 1,
+                          "label": "Go to Ilsabet in the lensmaster's workshop"}],
+             accept=("Go to her, newcomer. I can't, not yet, I'm told my face is a mess."),
+             done=("I can see you. I can see the grain in the bench and the dust on the window and your face, all of it. I read the "
+                   "plates across the workshop, and then I cried, and so did he, and so did the lensmaster, who says he didn't. Last "
+                   "night Oliver told me about his father. Then I asked him to describe his city, and he talked for two hours."),
+             line=("Go and see her, please. I've done my bit, and I'd only cry again in front of you."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# ETIENNE GAGNON (Mage 49, the Sunward Crown, the Annex). Goal: to get back on the ice. At nineteen he wrecked his knee in a
+# junior game, the end of playing properly in the Q, and the Zamboni was as close as he could get after; up here he wants to
+# build a real rink on a cloud pond and teach somebody to skate, but something keeps freezing the pond wrong. It's the
+# Stormbank's elementals drifting over and cracking it; you drive them off. Ending (bonds sworn line: happy): the first game,
+# on his ice; an Aetherian kid scores on him and he lets him, mostly; he skates an hour after, knee and all; first time he's
+# felt like that since nineteen. Happy.
+# =====================================================================================================================
+RECRUITS["etienne_mage"] = dict(
+    level=49,
+    ask=("Hey, mon ami, I want to build a real rink on the cloud pond by the Annex and teach somebody to skate. Something keeps "
+         "freezing the pond wrong, cracked and lumpy every morning. Will you help me find out what's doing it?"),
+    after=("We had our first game, on the cloud, on my ice, and it was beautiful. An Aetherian kid scored on me and I let him, "
+           "mostly. I skated an hour after everyone left, knee and all, just going round. I haven't felt like that since I was "
+           "nineteen."),
+    people=[
+        ("rq_lise_benoit", "Survey Hand Lise Benoit", "Lenswatch", 20, 70, "human", "female", 8,
+         "Another Quebecer, at the top of the sky, imagine. He's taught half the Annex what a hat trick is, and the trolls love it."),
+    ],
+    fights={
+        "rq_etienne_stormbank": dict(
+            zone="The Sunward Crown", sub="The Stormbank", level=49, scales=True,
+            waves=[["Bolt-Born Elemental", "Bolt-Born Elemental"],
+                   ["Stormbank Elemental", "Bolt-Born Elemental"],
+                   ["Stormbank Elemental", "Stormbank Thunderbird", "Bolt-Born Elemental"]],
+            intro=("You followed the scorch marks from the cracked pond back across the Cloud Shelf to the Stormbank, and there they "
+                   "are, little storms come loose and drifting, crackling as they go. Every night they've been wandering over the "
+                   "pond and splitting the ice. Etienne pulls his toque down over his ears and says, okay, les boys, game on."),
+            between=["Etienne freezes the air in front of a bolt-born elemental and it shatters like a puck through a pane of glass. "
+                     "He whoops, and his knee clicks, and he swears about it in French.",
+                     "The bigger ones are coming now, thunder rolling. Etienne grins at you and shouts, line change, line change, your "
+                     "turn, go, go."],
+            won=("The Stormbank's quiet, the loose storms broken up and blown away over the cloud. Etienne leans on his staff like a "
+                 "hockey stick, breathing hard, rubbing his knee. He says the ice will hold tonight. He's sure of it."),
+            where="the loose storms of the Stormbank"),
+    },
+    quests=[
+        dict(id="rq_etienne_pond", title="Something Freezes It Wrong", giver="rq_lise_benoit", turn_in="rq_lise_benoit",
+             zone="Lenswatch",
+             desc=("Etienne drove the Zamboni at a hockey rink in Hochelaga, in Montreal's east end, and flooded the ice every morning "
+                   "at six, slow and even. At nineteen he was supposed to play properly, in the Q, until he wrecked his knee in a "
+                   "junior game, and that was the end of it. Up here the cold comes when he calls it, and he wants to build a real rink "
+                   "on the cloud pond by the Annex and teach somebody to skate. Every morning the ice comes up cracked and lumpy. Lise "
+                   "Benoit at the Annex has been helping him, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_rink", "the_cracks", "etienne"]}],
+             accept=("Bonjour to you, newcomer. Sit, I'll tell you about our famous rink that won't stay a rink."),
+             done=("So it's the scorch marks, then, the little burns on the ice. I followed them back across the shelf yesterday, to "
+                   "the Stormbank, which is where the loose storms live. He's there now, waiting for you, with his toque on. Bring him "
+                   "back with his knee in one piece, please. He needs it."),
+             line=("Ask Lise, mon ami. She's helped me flood that pond every night for a month, and she's sick of me."),
+             topics={
+                 "the_rink": T(
+                     "What's the rink like?",
+                     "A cloud pond by the Annex, flat and round, and he freezes it every night himself, slow and even, the way he did "
+                     "at home. He's made boards round it out of skiff planks and two goals out of netting. Half the Annex has been "
+                     "out on it on their backsides. The trolls want to learn the most."),
+                 "the_cracks": T(
+                     "What's wrong with the ice?",
+                     "Every morning it comes up cracked and lumpy, split right across like something's hit it from above. There are "
+                     "little scorch marks in the cracks, burns, like lightning. Etienne's been out every night trying to catch whatever "
+                     "it is. He hasn't, and he's not slept properly in a week."),
+                 "etienne": T(
+                     "What's Etienne like?",
+                     "Loud, funny, and coaches anything that stands still for long enough, newcomer. He coached a team of little kids "
+                     "back home that never won a single game, he says, and he loved every one of them. His knee clicks when he walks. "
+                     "When he talks about the ice, he goes quiet."),
+             }),
+        dict(id="rq_etienne_stormbank", title="Line Change", giver="rq_lise_benoit", turn_in="rq_lise_benoit",
+             zone="The Sunward Crown",
+             desc=("The scorch marks in the cracked ice lead back across the Cloud Shelf to the Stormbank, where little storms have "
+                   "come loose and drift about the cloud. Every night they've been wandering over Etienne's pond and splitting the ice. "
+                   "Etienne's going to break them up so the rink can hold. Fight beside him, and keep an eye on his knee. Then bring "
+                   "him back to Lise."),
+             objectives=[{"type": "fight", "target": "rq_etienne_stormbank", "count": 1,
+                          "label": "Break up the loose storms at the Stormbank with Etienne"}],
+             accept=("Go on, then, newcomer. If you see him limping, make him sit down. He won't listen to me."),
+             done=("The ice held, newcomer, all night, smooth as glass, not a crack in it, and he was out at dawn flooding it again "
+                   "just for the pleasure. He's called a game for tonight, the Annex against the trolls, with Aetherian children on "
+                   "both sides. He's sharpening skates he's made out of skiff runners."),
+             line=("Game on, game on, okay. You take the left wing, I'll take the big ones in the slot."),
+             topics={}),
+        dict(id="rq_etienne_game", title="The First Game on the Cloud", giver="rq_lise_benoit", turn_in="rq_lise_benoit",
+             zone="Lenswatch",
+             desc=("The ice held, and last night Etienne called the first game ever played on the cloud pond by the Annex, Earthborn "
+                   "against trolls, with Aetherian children on both sides. Half of Lenswatch came to watch, wrapped in blankets. Etienne "
+                   "kept goal, knee and all. Lise Benoit refereed, badly, she says. Ask her how it went."),
+             objectives=[{"type": "dialogue", "topics": ["the_game", "the_goal", "after"]}],
+             accept=("Sit down, newcomer, I've still got my whistle on. What a night that was."),
+             done=("He's teaching a skating class every morning now, before the Survey Court opens, and there's a waiting list. The "
+                   "Aetherian boy who scored on him comes every day and falls over a great deal. He gave you his toque, I saw, the one "
+                   "his grandmother knitted. He says he's warm enough now."),
+             line=("Ask Lise, mon ami. I'm still out of breath, and I'll only tell it like we won."),
+             topics={
+                 "the_game": T(
+                     "How did the game go?",
+                     "Chaos, newcomer, beautiful chaos, trolls sliding into the boards, children everywhere, nobody staying up for long. "
+                     "We had a little band of Earthborn on drums and pans. The Aetherians at the edge didn't understand a single thing "
+                     "and cheered for everything anyway. The trolls won, I think, though nobody kept the score properly."),
+                 "the_goal": T(
+                     "What happened with the goal?",
+                     "An Aetherian boy of ten or so, who'd never stood on ice a week ago, came down the middle all alone and shot, and "
+                     "it went in past Etienne. Etienne says he let it in, mostly. The boy was carried round the pond on the trolls' "
+                     "shoulders. I'll swear Etienne was crying behind that mask."),
+                 "after": T(
+                     "What did Etienne do afterwards?",
+                     "When everybody had gone home he went back out on the ice alone, and skated, just round and round, for an hour, "
+                     "knee and all, in the dark. I watched from the Annex door and didn't say anything. He told me later he hadn't felt "
+                     "like that since he was nineteen. I believed him."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# MAURICIO PENA (Reaper 49, the Sunward Crown, the Annex). Goal: to grieve his father. He ran his father's funeral himself,
+# every detail, and never once stopped to grieve him; up here the Earthborn have nowhere to put their dead and nothing to
+# remember them by; an altar for all of them, for the Day of the Dead; gold blooms from the Goldenwood for marigolds. Ending
+# (bonds sworn line: happy): every Earthborn at the Annex brings something; at the end he puts his father's picture in the
+# middle and cries in front of everyone, twenty years late; the Aetherians take notes, and he lets them. Happy.
+# =====================================================================================================================
+RECRUITS["mauricio_reaper"] = dict(
+    level=49,
+    ask=("Friend, con permiso, a favour. The Earthborn up here have nowhere to put their dead and nothing to remember them by. I "
+         "want to build an altar, a proper one, for everyone who came through and everyone they left behind. Will you help me "
+         "gather what it needs?"),
+    after=("The altar's built, friend, and every Earthborn at the Annex brought something for it. At the end I put my father's "
+           "picture in the middle and cried in front of everyone, twenty years late. The Aetherians took notes at the back, and I "
+           "let them."),
+    people=[
+        ("rq_dora_saldana", "Dora Saldana", "Lenswatch", 26, 72, "human", "female", 9,
+         "Mauricio buried my husband back in Tucson, did you know? Twenty years later he's building us all an altar in the sky."),
+    ],
+    fights={
+        "rq_mauricio_goldenwood": dict(
+            zone="The Sunward Crown", sub="The Goldenwood", level=49, scales=True,
+            waves=[["Gilded Moth", "Gilded Moth", "Gold Wisp"],
+                   ["Sunlit Stag", "Gold Wisp"],
+                   ["Sunlit Stag", "Gilded Moth", "Gold Wisp"]],
+            intro=("The Goldenwood's floor is thick with sun-blooms, orange-gold and ruffled, close enough to marigolds that Mauricio "
+                   "stops dead and takes his hat off. He kneels and starts cutting them into a basket, armful after armful, humming a "
+                   "song his wife sang at services. The wood's creatures don't care for the cutting."),
+            between=["Mauricio works steadily, a basket on each arm, and talks the whole time about how you lay a path of petals from "
+                     "the door to the altar so the dead can find their way. Keep the wood off him.",
+                     "Both baskets are full and he's started on a third. He says, one more, friend, the path must be long, and the "
+                     "stags lower their heads."],
+            won=("The Goldenwood settles. Mauricio stands among the cut stems with three baskets full of gold, and holds a single "
+                 "bloom up to the light for a while. Then he tucks it into his hatband and says, now we can begin."),
+            where="the sun-blooms of the Goldenwood"),
+    },
+    quests=[
+        dict(id="rq_mauricio_altar", title="Nowhere to Put Their Dead", giver="rq_dora_saldana", turn_in="rq_dora_saldana",
+             zone="Lenswatch",
+             desc=("Mauricio's family has buried Guadalajara for three generations, from a funeral home with blue tiles on the front, "
+                   "and every Day of the Dead he built the biggest altar in the barrio, with marigolds from the door to the street. When "
+                   "his father died, he ran the funeral himself, every detail, and never once stopped to grieve him. Up here the "
+                   "Earthborn have nowhere to put their dead and nothing to remember them by. He wants to build an altar for all of "
+                   "them, at the Annex. Dora Saldana is helping him, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_altar", "the_marigolds", "mauricio"]}],
+             accept=("Sit, sit, newcomer. He's told me what he wants to build, and I've cried twice already."),
+             done=("He's gone out toward the Goldenwood with three baskets and a pair of shears, humming. He says the sun-blooms are "
+                   "near enough to marigolds that his grandmother would allow it. Go with him. The creatures out there don't like "
+                   "anyone cutting their flowers."),
+             line=("Ask Dora, friend. She's been sorting what people bring, and she knows what's still missing."),
+             topics={
+                 "the_altar": T(
+                     "What kind of altar?",
+                     "An ofrenda, he calls it, the kind they build in Mexico for the Day of the Dead, tiers of it, covered in candles "
+                     "and food and photographs. It's for everyone who came through, and everyone they left behind on Earth. He's "
+                     "building it against the Annex wall. People are already bringing things."),
+                 "the_marigolds": T(
+                     "Why does he need marigolds?",
+                     "For the colour and the smell, he says, so the dead can find their way to the altar, a path of petals from the "
+                     "door. There are no marigolds up here, of course. But there are sun-blooms in the Goldenwood, gold and orange. "
+                     "He says they'll do."),
+                 "mauricio": T(
+                     "What's Mauricio like?",
+                     "Courtly, funny, very dark about death, and kinder than anyone I know, newcomer. He buried my husband in Tucson "
+                     "twenty years ago, did you know, and remembered his favourite song. He's been arranging everybody's grief up here "
+                     "for two years. Nobody's ever arranged his."),
+             }),
+        dict(id="rq_mauricio_blooms", title="A Path of Petals", giver="rq_dora_saldana", turn_in="rq_dora_saldana",
+             zone="The Sunward Crown",
+             desc=("Mauricio needs marigolds for the altar, a path of petals from the door so the dead can find their way, and the "
+                   "nearest thing up here are the gold sun-blooms on the floor of the Goldenwood. He's going to cut three baskets of "
+                   "them. The wood's creatures don't care for anyone cutting their flowers. Keep them off him while he works. Then "
+                   "bring the baskets back to Dora at the Annex."),
+             objectives=[{"type": "fight", "target": "rq_mauricio_goldenwood", "count": 1,
+                          "label": "Keep the Goldenwood off Mauricio while he cuts the sun-blooms"}],
+             accept=("Bring back as many as you can carry, newcomer. The path should be long."),
+             done=("Three baskets, and the Annex smells like a market in Guadalajara, he says. He's laying the path now, door to wall, "
+                   "petal by petal, and won't let anyone help. The altar's tiers are up, and people have been bringing things all day. "
+                   "Tonight's the night, he says. He wants you there."),
+             line=("One more armful, friend, the path must be long. The dead have a long way to come."),
+             topics={}),
+        dict(id="rq_mauricio_night", title="Twenty Years Late", giver="rq_dora_saldana", turn_in="rq_dora_saldana",
+             zone="Lenswatch",
+             desc=("Last night every Earthborn at the Annex came to Mauricio's altar, along the path of gold petals from the door, and "
+                   "put something on it. The candles burned until dawn. At the very end, Mauricio did something nobody expected. Dora "
+                   "Saldana was standing beside him. Ask her what happened."),
+             objectives=[{"type": "dialogue", "topics": ["the_offerings", "his_father", "the_aetherians"]}],
+             accept=("Sit with me, newcomer. I haven't slept, and I don't want to, not yet."),
+             done=("The altar's staying up, he says, all year, and anybody can add to it, any time. He's teaching Lupita's song to the "
+                   "Annex children for next year. He gave you his paper marigold, I saw, the one from his lapel. He says his father "
+                   "would want it to go somewhere new."),
+             line=("Ask Dora, friend. I've done my crying in public now, and I'd like a little rest from it."),
+             topics={
+                 "the_offerings": T(
+                     "What did people bring?",
+                     "Everything, newcomer, everything they had. Photographs from wallets, a wedding ring, a bus ticket, a child's "
+                     "drawing folded small, a football scarf, a lighter. One man put down his house keys and walked away without a "
+                     "word. By midnight there was no room left on the altar, and people were laying things on the floor."),
+                 "his_father": T(
+                     "What did Mauricio do at the end?",
+                     "When everyone had put their things down, he took a little photograph out of his jacket, his father, and put it in "
+                     "the middle of the altar. Then he stood there and cried, in front of all of us, for a long time. Twenty years late, "
+                     "he said afterwards. Nobody moved until he was done."),
+                 "the_aetherians": T(
+                     "What did the Aetherians make of it?",
+                     "A row of scholars stood at the back all night and took notes, which some people didn't like. Mauricio let them. He "
+                     "said grief is worth studying, and they might as well learn it from people who know how. One of them came up at "
+                     "dawn and asked if she could add a name of her own."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# FACUNDO HERRERA (Chronomancer 50, the Celestial Expanse, Halcyon Rest). Goal: to stop counting the seconds. His grandfather
+# died while he was away at a watch fair; he wound the old man's pocket watch at the graveside and has wound it at the same
+# minute every morning since; a golem core on the Golem Fields ticking wrong and hurting the golem that carries it; he sets it
+# right while you keep the wards off. Ending (bonds sworn line: happy): ticking true, slow and even like a good heart; the
+# golem lies down gently and sleeps; he sits with it till dark; keeps the smallest loose gear with his grandfather's watch;
+# not counting the seconds for the first time in years. Happy.
+# =====================================================================================================================
+RECRUITS["facundo_chronomancer"] = dict(
+    level=50,
+    ask=("Che, listen to me a moment. There's a golem core on the Fields that's ticking wrong, and it's hurting the golem that "
+         "carries it. I can hear it from Halcyon Rest at night. I think I can set it right. Will you keep the wards off me while "
+         "I work?"),
+    after=("It's ticking true now, slow and even, like a good heart. The golem lay down afterwards, gently, and went to sleep, and "
+           "I sat with it until dark. I kept the smallest gear that came loose, and I'll carry it with my grandfather's watch. For "
+           "the first time in years I'm not counting the seconds."),
+    people=[
+        ("rq_tomas_otero", "Tomas Otero", "The Celestial Expanse", 182, 70, "human", "male", 6,
+         "A Mendocino and a Cordobes on the same island in the sky, and still we can't agree whose wine is better."),
+    ],
+    fights={
+        "rq_facundo_golem": dict(
+            zone="The Celestial Expanse", sub="The Golem Fields", level=50, scales=True,
+            waves=[["Ward-Spark", "Ward-Spark"],
+                   ["Golem-Field Rubble", "Ward-Spark"],
+                   ["Kharad Sentinel", "Golem-Field Rubble", "Ward-Spark"]],
+            intro=("The great golem stands alone in the Fields, shuddering, and you can hear its core from twenty paces, a ragged "
+                   "tick that skips and catches like a heart in trouble. Facundo climbs its leg with his loupe in his eye and his tools "
+                   "in his teeth and opens the plate on its chest. The old wards round the Fields wake when he touches it."),
+            between=["Facundo's talking to the core under his breath in Spanish, counting, uno, dos, tres, and his hands are moving "
+                     "faster than you can follow. A little gear drops past you and he says, leave it, leave it, keep them off me.",
+                     "The ticking's steadier now, but not yet right. He winds something back, just a little, and for a breath "
+                     "everything round him moves slower, and the wards come again."],
+            won=("The last ward falls. Above you the core ticks once, slow and even, and again, and again, like a good heart. The "
+                 "golem stops shuddering, and very slowly, very gently, it kneels, and lies down in the grass, and goes still."),
+            where="the shuddering golem on the Golem Fields"),
+    },
+    quests=[
+        dict(id="rq_facundo_core", title="Ticking Wrong", giver="rq_tomas_otero", turn_in="rq_tomas_otero",
+             zone="The Celestial Expanse",
+             desc=("Facundo sat at the bench by the window of his grandfather's watch shop in Mendoza for twenty years, between a "
+                   "bakery and a shoe repairer, with a loupe in his eye. His grandfather died while he was away at a watch fair in "
+                   "Buenos Aires. He wound the old man's pocket watch at the graveside, and he's wound it at the same minute every "
+                   "morning since. Now there's a golem core on the Golem Fields ticking wrong, and it's hurting the golem that carries "
+                   "it. Tomas Otero at Halcyon Rest has heard it too, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_golem", "the_ticking", "facundo"]}],
+             accept=("The watchmaker, of course. Sit, newcomer, and I'll tell you what keeps us both awake."),
+             done=("He's packed his little tools in a leather roll and gone out toward the Fields, with his grandfather's watch in his "
+                   "waistcoat, wound at the usual minute. The old wards there wake when anyone touches the golems, the scholars say. "
+                   "Keep them off him. He'll forget they're there the moment he opens that plate."),
+             line=("Ask Tomas, che. He's from Cordoba, so he'll say I'm fussy, which is true, but listen anyway."),
+             topics={
+                 "the_golem": T(
+                     "What's wrong with the golem?",
+                     "One of the old war-golems on the Fields, a big one, standing alone. For a month it's been shuddering, all day and "
+                     "all night, and the shudders are getting worse. The scholars say its core is failing. They say there's nothing to "
+                     "be done but wait for it to stop."),
+                 "the_ticking": T(
+                     "What does the core sound like?",
+                     "A tick, you can hear it from here on a still night, a ragged one that skips and catches, like a clock that's been "
+                     "dropped. Facundo heard it the first night and sat up in bed. He says it's wrong by eleven parts in a hundred, "
+                     "and that it hurts. I don't know how he knows that."),
+                 "facundo": T(
+                     "What's Facundo like?",
+                     "Precise, patient, and never late in his life, because he always knows exactly what time it really is, his wife "
+                     "used to say. He winds his grandfather's watch at the same minute every morning, and he won't talk to anybody "
+                     "until he's done it. He's been counting seconds a long time, I think. Longer than he knows."),
+             }),
+        dict(id="rq_facundo_golem", title="Like a Good Heart", giver="rq_tomas_otero", turn_in="rq_tomas_otero",
+             zone="The Celestial Expanse",
+             desc=("Facundo is going to climb the shuddering golem on the Golem Fields, open the plate on its chest, and set its core "
+                   "right with his little tools and a touch of his own power. The old wards round the Fields wake when anyone touches "
+                   "the golems. He won't notice them once he's started. Keep them off him until the core ticks true. Then bring word "
+                   "back to Tomas."),
+             objectives=[{"type": "fight", "target": "rq_facundo_golem", "count": 1,
+                          "label": "Keep the wards off Facundo while he mends the golem's core"}],
+             accept=("Go with him, newcomer. If anybody can do it, it's that fussy Mendocino."),
+             done=("He stayed with it until dark, sitting in the grass by the golem's head, and came back to Halcyon Rest with a gear in "
+                   "his palm, the smallest one that came loose. He says the golem's asleep, properly asleep, the first time in a month. "
+                   "And this morning, newcomer, he forgot to wind his watch at the usual minute."),
+             line=("Uno, dos, tres, there, almost. Keep them off me, che, I need both hands and all my ears."),
+             topics={}),
+        dict(id="rq_facundo_seconds", title="Not Counting", giver="rq_tomas_otero", turn_in="rq_tomas_otero",
+             zone="The Celestial Expanse",
+             desc=("Facundo set the golem's core ticking true, and it lay down in the grass on the Golem Fields and went to sleep. He "
+                   "sat beside it until dark. This morning, for the first time anyone at Halcyon Rest can remember, he didn't wind his "
+                   "grandfather's watch at the usual minute. Tomas Otero noticed. Ask him about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_watch", "the_gear", "facundo_now"]}],
+             accept=("Sit, newcomer, have some of this wine. It's from Cordoba, so it's better than his, but don't tell him."),
+             done=("He wound it in the end, at noon, which isn't his minute at all, and laughed about it. He gave you his loupe, I saw, "
+                   "the one he wore for twenty years at the window in Mendoza. He says he'd like to look at things without measuring "
+                   "them for a while."),
+             line=("Ask Tomas, please. I'm going to sit in the sun and do nothing at all, and I've no idea how long for."),
+             topics={
+                 "the_watch": T(
+                     "What happened with his watch?",
+                     "He came to breakfast and talked about the golem, and the weather, and the wine, and halfway through his coffee he "
+                     "stopped and took the watch out and looked at it. He'd missed his minute by an hour, newcomer. I've never seen him "
+                     "do that, not once in two years. Then he smiled about it."),
+                 "the_gear": T(
+                     "What's the gear he kept?",
+                     "The smallest one that came loose from the golem's core, no bigger than a lentil. He's put it in the case of his "
+                     "grandfather's watch, under the glass, where it rattles a little. He says the two of them can keep each other "
+                     "company. He says it ticked for a thousand years, and that's long enough."),
+                 "facundo_now": T(
+                     "How is Facundo now?",
+                     "Quiet, and happy, and a little lost, like a man on the first day of a holiday. He told me his grandfather would "
+                     "have liked that golem. He told me he's been counting seconds since the funeral, without knowing it. For the first "
+                     "time in years, he says, he isn't."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# RENATA ROJAS (Rogue 51, the Celestial Expanse). Goal: to fall for herself. On a car stunt in 2021 a rigger skipped his checks
+# and her friend Beto went through a windscreen that should have been sugar glass, and he can't work anymore; she checks
+# everyone's straps every time; a drop off the edge of the Expanse at the Last Falls into the cloud, and she wants to dive it
+# on purpose and come up somewhere else; she needs someone watching who knows what they're looking at. Ending (bonds sworn
+# line: happy): she comes up through the cloud right where she said, screaming the good kind; the first time anybody's watched
+# her fall who wasn't paid to; a letter to Beto she'll keep till she can send it. Happy.
+# =====================================================================================================================
+RECRUITS["renata_rogue"] = dict(
+    level=51,
+    ask=("Orale, I've got a jump to do. There's a drop off the Last Falls into the cloud, and the currents bring you up by the "
+         "Whale Shallows if you go in right. I want to dive it on purpose. I need somebody watching who knows what they're "
+         "looking at. Will you be my eyes?"),
+    after=("I dove, and I came up through the cloud right where I said I would, screaming the whole way, the good kind. You were "
+           "watching, and nobody's ever watched me fall before who wasn't being paid to. I've written Beto a letter about it. I'll "
+           "keep it until I can send it."),
+    people=[
+        ("rq_yara_quaresma", "Rigger Yara Quaresma", "The Celestial Expanse", 30, 226, "human", "female", 4,
+         "She checks my knots, then I check hers, then she checks mine again. That's the deal. I've never worked safer in my life."),
+    ],
+    fights={
+        "rq_renata_cliff": dict(
+            zone="The Celestial Expanse", sub="Crashfall", level=51, scales=True,
+            waves=[["Crashfall Scuttler", "Crashfall Scuttler"],
+                   ["Ward-Spark", "Crashfall Scuttler"],
+                   ["Crashfall Scuttler", "Crashfall Scuttler", "Ward-Spark"]],
+            intro=("Renata wants the whole run clear before she rigs it, from Crashfall down to the lip of the Last Falls, every rock "
+                   "checked, every handhold tested. The scuttlers in the crash rubble don't want company. Renata tightens her red "
+                   "bandana and says, okay, safety pass, nobody touches my line."),
+            between=["Renata's checking a rope anchor while she fights, one hand on the knot and one on her knife. She says the anchor "
+                     "is good, then checks it again anyway.",
+                     "The run's nearly clear, and the edge of the Last Falls is right there, the cloud far below. Renata looks over it "
+                     "and grins, and then goes very quiet, the way pros do before a take."],
+            won=("The run's clear, every anchor checked twice, Renata's line coiled at the lip of the Last Falls. She hands you a "
+                 "little red flag on a stick. She says, when I go, you watch the Whale Shallows, and if I don't come up by the count "
+                 "of sixty, you wave it and shout."),
+            where="the run down from Crashfall to the Last Falls"),
+    },
+    quests=[
+        dict(id="rq_renata_beto", title="Everybody's Straps", giver="rq_yara_quaresma", turn_in="rq_yara_quaresma",
+             zone="The Celestial Expanse",
+             desc=("Renata doubled for actresses in Mexico City for nine years, off buildings, out of cars, through windows of sugar "
+                   "glass. On a car stunt in 2021 a rigger skipped his checks because they were behind schedule, and her friend Beto "
+                   "went through a windscreen that should have been sugar glass. He lived, but he can't work anymore, and ever since "
+                   "Renata checks everybody's straps, every time. Now she wants to dive off the Last Falls into the cloud, on purpose. "
+                   "Rigger Yara Quaresma is rigging it with her, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_dive", "the_currents", "renata"]}],
+             accept=("Sit, newcomer, mind the ropes. She's told me she wants you watching, and I can see why."),
+             done=("She wants the whole run cleared before she rigs anything, Crashfall down to the lip, and every anchor checked by "
+                   "two people. You're one of the two, she says. She's waiting at Crashfall with her red bandana on. Don't let her "
+                   "skip a single check, not even one she's already done."),
+             line=("Ask Yara, please. She's a professional, and she'll tell you exactly how mad this is."),
+             topics={
+                 "the_dive": T(
+                     "What's the dive?",
+                     "Off the Last Falls, where the water goes over the edge of the Expanse and turns to mist, straight down into the "
+                     "cloud. Nobody's ever gone off there on purpose. People have fallen, and some of them came up again by the Whale "
+                     "Shallows, carried on the currents. Renata's worked out how to do it right."),
+                 "the_currents": T(
+                     "How do the currents work?",
+                     "There's an updraught under the Falls, warm air coming up through the cloud, and it bends round toward the Shallows "
+                     "and lifts. Go in at the right angle and the cloud carries you along and brings you up. Go in wrong and it doesn't. "
+                     "She's watched the mist for a month, throwing things off and timing them."),
+                 "renata": T(
+                     "What's Renata like?",
+                     "Fearless near an edge, and the most careful rigger I've ever worked with, which surprises people. She checks my "
+                     "knots, then I check hers, then she checks mine again, every single time. She told me about her friend Beto on "
+                     "the first day. She wants someone watching who knows what they're looking at."),
+             }),
+        dict(id="rq_renata_cliff", title="Safety Pass", giver="rq_yara_quaresma", turn_in="rq_yara_quaresma",
+             zone="The Celestial Expanse",
+             desc=("Renata won't rig her dive until the whole run is clear, from Crashfall down to the lip of the Last Falls, every "
+                   "anchor tested by two people. The scuttlers in the crash rubble don't want company. Clear the run with her. Check "
+                   "every anchor she checks. Then go back to Yara Quaresma at the top of the Falls."),
+             objectives=[{"type": "fight", "target": "rq_renata_cliff", "count": 1,
+                          "label": "Clear the run from Crashfall to the Last Falls with Renata"}],
+             accept=("Check every anchor she checks, newcomer. Twice is the rule, and the rule's the job."),
+             done=("Run's clear and every anchor's checked twice, she says, and she's at the lip now with her line coiled and her eyes "
+                   "shut, breathing slowly. She gave you the red flag, did she? That's good, then. Get yourself down to the Whale Shallows quickly. "
+                   "She goes on the count of three."),
+             line=("Safety pass, okay, nobody touches my line. I check, you check, then I check again."),
+             topics={}),
+        dict(id="rq_renata_dive", title="Be My Eyes", giver="rq_yara_quaresma", turn_in="rq_yara_quaresma",
+             zone="The Celestial Expanse",
+             desc=("Renata is at the lip of the Last Falls, about to dive into the cloud on purpose, and the currents should bring her "
+                   "up by the Whale Shallows. She's given you a red flag. Get to the Shallows and watch for her. If she doesn't come up "
+                   "by the count of sixty, wave it and shout. Then go back up to Yara and tell her what you saw."),
+             objectives=[{"type": "explore", "target": "The Celestial Expanse", "sub": "The Whale Shallows", "count": 1,
+                          "label": "Watch for Renata at the Whale Shallows"}],
+             accept=("Go, go, quickly. She won't jump until she knows you're there."),
+             done=("Forty one, you counted? She came up through the cloud right on the line, screaming her head off, the good kind. "
+                   "I heard her from up here. She's still laughing. She wants to tell you herself, but first she says she has to sit "
+                   "down for about a year."),
+             line=("Watch the Shallows, okay? If I'm not up by sixty, wave the flag. I'll be up by forty."),
+             topics={}),
+        dict(id="rq_renata_letter", title="Somebody Watching", giver="rq_yara_quaresma", turn_in="rq_yara_quaresma",
+             zone="The Celestial Expanse",
+             desc=("Renata dove off the Last Falls and came up through the cloud by the Whale Shallows right where she said she would, "
+                   "screaming the whole way. You were watching. That night she sat by the rigging fire at the top of the Falls with "
+                   "paper and a pencil, writing. Yara Quaresma sat with her. Ask Yara what she was writing."),
+             objectives=[{"type": "dialogue", "topics": ["the_fall", "being_watched", "beto"]}],
+             accept=("Sit by the fire, newcomer. She's asleep, finally, and she smiled the whole time she was writing."),
+             done=("She's going to dive it again next month, she says, and teach me how, and I'm going to let her. She gave you her red "
+                   "bandana, I saw. She wore it on every stunt for nine years. She says it was for luck, and she doesn't need luck "
+                   "anymore, only somebody watching."),
+             line=("Ask Yara, okay? I'm still shaking, and I'll only scream again if I tell it."),
+             topics={
+                 "the_fall": T(
+                     "What was the fall like?",
+                     "She says the cloud was warm, and loud, and white, and it took her and turned her and then lifted, exactly the way "
+                     "she'd timed it. She screamed the whole way down and the whole way up. She came out of the cloud by the Shallows "
+                     "with her arms up like she'd won something, and she had. I've never heard anyone so happy."),
+                 "being_watched": T(
+                     "What did she say about being watched?",
+                     "That nobody's ever watched her fall before who wasn't being paid to, not once in nine years. Her mother left the "
+                     "room whenever her films came on, she says, and only watched them alone at night with the sound off. You were the "
+                     "first person watching just to see her come up. She cried about that, and then laughed."),
+                 "beto": T(
+                     "Who was she writing to?",
+                     "Beto, her friend who went through the windscreen, the one who can't work anymore. She wrote him three pages about "
+                     "the dive, every detail, the anchors, the count, the cloud. She's no way to send it. She folded it up and said "
+                     "she'll keep it until she can."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ISABELA MOURA (Mage 52, Aurelion). Goal: to give her father his glass back. At twenty her father's workshop burned and the
+# scars on her arms are from pulling his pipes and molds out; he never blew glass again; she wants to make a lamp of Aetherian
+# crystal, which nobody's managed, and needs a fire hot enough to melt it, the heart of the Silent Forge. Ending (bonds sworn
+# line: happy): it works, the lamp sings a long low note when lit, the Academy stands round with their mouths open; she names
+# it after her father; she'll blow a second for him, to take home, and then he'll have to start again. Happy.
+# =====================================================================================================================
+RECRUITS["isabela_mage"] = dict(
+    level=52,
+    ask=("Querido, listen, I want to make a lamp out of Aetherian crystal, which nobody up here has ever managed! I need a fire hot "
+         "enough to melt it, and the only one is in the heart of the Silent Forge. Will you help me get there?"),
+    after=("It worked, it really worked! The lamp sings, a long low note, every time it's lit, and the Academy stood round it with "
+           "their mouths open. I named it after my father. I'm blowing a second one for him, and then he'll have to start again, "
+           "because I'll need someone to argue with."),
+    people=[
+        ("rq_pellam_vasari", "Lampwright Pellam Vasari", "Aurelion", 170, 102, "aetherian", "male", 5,
+         "Three hundred years my house has tried to melt crystal for lamps. A glassblower from somewhere called Floripa says she can."),
+    ],
+    fights={
+        "rq_isabela_forge": dict(
+            zone="The Celestial Expanse", sub="The Silent Forge", level=52, scales=True,
+            waves=[["Molten Crystal Elemental", "Molten Crystal Elemental"],
+                   ["Forge Guardian", "Molten Crystal Elemental"],
+                   ["Forge Guardian", "Ancestral Smith", "Molten Crystal Elemental"]],
+            intro=("The heart of the Silent Forge still burns after however many centuries, white at its core, hot enough that the air "
+                   "ripples. Isabela pulls her sleeves up past the old scars on her arms, sets the crystal in a clay crucible, and "
+                   "pushes it into the white. The Forge's guardians wake to the work, as if they'd been waiting."),
+            between=["The crystal's glowing, softening at the edges. Isabela turns the crucible with a long iron, singing to it in "
+                     "Portuguese, and says, nossa, it's going, it's going, keep them away from my fire.",
+                     "She's got the crystal on the end of her pipe now, a slumped gold blob, and she's blowing, cheeks round, turning "
+                     "it all the time. She can't stop, she says, not now, not for anything."],
+            won=("The Forge goes quiet. On the end of Isabela's pipe hangs a globe of crystal, gold and clear, still glowing faintly. "
+                 "She sets it down in the sand very gently, and it gives out a long low note as it cools. Isabela stares at it, and "
+                 "then starts laughing."),
+            where="the heart of the Silent Forge"),
+    },
+    quests=[
+        dict(id="rq_isabela_crystal", title="Nobody Has Ever Managed It", giver="rq_pellam_vasari", turn_in="rq_pellam_vasari",
+             zone="Aurelion",
+             desc=("Isabela had a workshop on the lagoon in Florianopolis with the doors open to the water and a furnace that never went "
+                   "out. Once she made a chandelier for a church that took her a whole summer, and when they lit it the priest cried. "
+                   "When she was twenty her father's workshop burned, and the scars on her arms are from pulling his pipes and molds out "
+                   "of the fire. He never blew glass again. Now she wants to make a lamp out of Aetherian crystal. Lampwright Vasari "
+                   "says it can't be done, so ask him why."),
+             objectives=[{"type": "dialogue", "topics": ["the_crystal", "the_forge", "isabela"]}],
+             accept=("The glassblower sent you? Sit down, newcomer. I'll tell you what three hundred years of failure looks like."),
+             done=("She's packed a pipe and a crucible and a bag of good crystal, and she's off to the Silent Forge, singing. The heart "
+                   "of it's still burning, the scholars say, and the old guardians still keep it. If she's right, newcomer, she'll "
+                   "change my whole house's craft. I find I'd quite like her to be right."),
+             line=("Ask Pellam, querido, he'll tell you it's impossible. He's very sweet about it, but he's wrong."),
+             topics={
+                 "the_crystal": T(
+                     "Why can't crystal be melted?",
+                     "It can, newcomer, but nothing we have burns hot enough to soften it without cracking it to dust. My house has tried "
+                     "for three hundred years to make lamps of it, and every one has shattered in the fire. We cut it instead. A cut "
+                     "lamp is dead, though, and it doesn't sing."),
+                 "the_forge": T(
+                     "What's the Silent Forge?",
+                     "An old forge out on the Expanse from the days before the houses, where the ancestral smiths worked, and its heart "
+                     "still burns white after all this time. Nobody's worked it in centuries. The old guardians still stand round it. "
+                     "Isabela says it's the only fire in the sky hot enough."),
+                 "isabela": T(
+                     "What's Isabela like?",
+                     "Loud, warm, and quite certain, newcomer, and she makes everybody put their hand on the walls to hear the city "
+                     "sing. She's got burn scars all up her arms, from a fire at her father's workshop, she says. He never blew glass "
+                     "again. I think this lamp is for him."),
+             }),
+        dict(id="rq_isabela_forge", title="Hot Enough", giver="rq_pellam_vasari", turn_in="rq_pellam_vasari",
+             zone="The Celestial Expanse",
+             desc=("Isabela is taking her pipe, a clay crucible and a bag of good crystal to the heart of the Silent Forge, the only "
+                   "fire in the sky hot enough to melt it. Once she's started, she can't stop, not for anything. The Forge's old "
+                   "guardians wake to anyone working its fire. Keep them off her until the lamp's blown. Then bring it back to Vasari "
+                   "in Aurelion."),
+             objectives=[{"type": "fight", "target": "rq_isabela_forge", "count": 1,
+                          "label": "Keep the Forge's guardians off Isabela while she blows the lamp"}],
+             accept=("Go with her, newcomer, and bring it back in one piece if it can be done. I'll believe it when I hear it."),
+             done=("She set it on my bench and lit it, and it sang, newcomer, a long low note, the way the crystal sings in the walls "
+                   "but warmer. The whole Academy came running. The Master stood with his mouth open. I sat down on the floor of my own "
+                   "workshop and laughed."),
+             line=("Keep them away from my fire, querido, please. Once the glass is moving, I can't stop for anything."),
+             topics={}),
+        dict(id="rq_isabela_lamp", title="Named for Her Father", giver="rq_pellam_vasari", turn_in="rq_pellam_vasari",
+             zone="Aurelion",
+             desc=("Isabela blew the first lamp of Aetherian crystal anyone has ever made, in the heart of the Silent Forge, and when "
+                   "it's lit it sings. The whole Academy came to see it. She gave it a name, and it isn't an Aetherian one. Lampwright "
+                   "Vasari was there. Ask him about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_song", "the_name", "the_second_lamp"]}],
+             accept=("Sit down, newcomer. I've been looking at that lamp all morning, and I still can't quite believe it."),
+             done=("She's teaching my house to do it, every morning, at the Forge, with her sleeves rolled up and her scars showing. "
+                   "She gave you one of her little glass fish, I saw, the ones she made for the tourists on her lagoon. She says it was "
+                   "in her apron when she woke."),
+             line=("Ask Pellam, please! I'm already at the bench, I'm blowing the second one, I can't stop."),
+             topics={
+                 "the_song": T(
+                     "What does the lamp sound like?",
+                     "A long low note, every time it's lit, like the crystal in the walls of the city but warmer, newcomer, almost like "
+                     "a voice. The cut lamps we make never sang, not once. Three hundred years my house has tried. She did it in an "
+                     "afternoon."),
+                 "the_name": T(
+                     "What did she name it?",
+                     "After her father, she says, an Earth name, and she wrote it on a card and set it by the lamp. He was a glassblower "
+                     "too, and taught her the craft. His workshop burned when she was twenty, and he never blew glass again. She cried "
+                     "when she wrote it, and then laughed, which seems to be her way."),
+                 "the_second_lamp": T(
+                     "What's the second lamp for?",
+                     "For him, she says, for when she can get it home to him. She's blowing it now, in my workshop, and won't let anybody "
+                     "help. When he sees it, she says, he'll have to start again. She says she'll need somebody to argue with."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# TARIQ AL-JUBOURI (Blood Mage 52, Aurelion). Goal: to open the gym, keep the Ascendancy out of it, and tell somebody about
+# Hamid. The Ascendancy keeps trying to take his trainees; a gym in Aurelion for anyone at all; on the way he tells you about
+# Hamid and the six hours at the blood bank, and makes you tea every morning instead of thanking you; on the opening morning
+# the recruiters come to the door and the two of you stand in it until they leave. Ending (profile: happy): open, a fan that
+# works, a sign saying everyone is welcome; two biscuits each; he tells them about Hamid, and nobody hurries him. Happy.
+# (The recruiters leave without a fight; standing in the door is the whole of it.)
+# =====================================================================================================================
+RECRUITS["tariq_bloodmage"] = dict(
+    level=52,
+    ask=("Habibi, sit, there's time. The Ascendancy keeps trying to take my trainees for soldiers. I want to open a gym in "
+         "Aurelion for anyone at all, and keep them out of it. It'll take weights and a door and somebody to stand in it with "
+         "me. Will you be that somebody?"),
+    after=("The gym's open, friend, with a fan that works and a sign over the door that says everyone is welcome. On the first "
+           "morning I gave every one of them two biscuits. I told them about Hamid, and they listened, and nobody hurried me."),
+    people=[
+        ("rq_kestrel_arkwright", "Trainee Kestrel Arkwright", "Aurelion", 48, 168, "aetherian", "male", 1,
+         "Coach Tariq says shwaya shwaya, little by little. I lifted my own weight this week. The recruiters say I'd make a lancer."),
+    ],
+    fights={
+        "rq_tariq_weights": dict(
+            zone="The Celestial Expanse", sub="The Golem Fields", level=52, scales=True,
+            waves=[["Golem-Field Rubble", "Golem-Field Rubble"],
+                   ["Golem-Field Rubble", "Ward-Spark"],
+                   ["Golem-Field Rubble", "Golem-Field Rubble", "Ward-Spark"]],
+            intro=("The rubble of the old golems lies all over the Fields, round stones and broken limbs of good dense crystal-stone, "
+                   "and Tariq says they're the best weights in the sky. Some of the rubble isn't as dead as it looks. Tariq rolls his "
+                   "shoulders slowly and says, shwaya shwaya, we take only what we can carry."),
+            between=["Tariq lifts a stone the size of a sheep onto the cart without changing his breathing, and while he does it he "
+                     "tells you about the market at Karrada, the day of the bomb, very quietly.",
+                     "He's telling you about the blood bank now, the six hours, until they sent him home. He stops, and sets down a "
+                     "stone, and says, there's time, I'll finish this later, and the rubble stirs again."],
+            won=("The cart is full of good round stones, and the rubble round it has gone still. Tariq sits down on the cart's edge, "
+                 "breathing slowly, and finishes telling you about Hamid. Then he pours you tea from a flask, and doesn't say thank you, "
+                 "and doesn't need to."),
+            where="the rubble of the Golem Fields"),
+    },
+    quests=[
+        dict(id="rq_tariq_gym", title="For Anyone at All", giver="rq_kestrel_arkwright", turn_in="rq_kestrel_arkwright",
+             zone="Aurelion",
+             desc=("Tariq ran a weightlifting gym for boys in Baghdad with a fan that never worked, and gave blood every eight weeks "
+                   "for twenty years. Up here his blood gives him strength back, and he's been training anyone who'll come, Aetherians, "
+                   "trolls and Earthborn. The Ascendancy keeps sending recruiters to take his trainees for soldiers. He wants to open a "
+                   "gym in Aurelion for anyone at all, and keep them out of it. Trainee Kestrel Arkwright is one of his, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_gym", "the_recruiters", "coach_tariq"]}],
+             accept=("You're the one Coach Tariq talks about! Sit, newcomer, he says there's always time to sit."),
+             done=("He's found an old storehouse by the Trainers' Ring, with a door that shuts and a roof that doesn't leak, and he's "
+                   "got the key. What he hasn't got is weights. He says the best weights in the sky are the golem stones on the Fields, "
+                   "and he's taking a cart out. Go with him, please."),
+             line=("Ask Kestrel, habibi, he's my best lifter. Don't tell him I said so, he'll get proud."),
+             topics={
+                 "the_gym": T(
+                     "What kind of gym does he want?",
+                     "One for anybody, newcomer, Aetherian or troll or Earthborn, high house or no house, whoever walks in. He says on "
+                     "Earth he had a gym for boys with a fan that never worked, and it was the best place in the city. He wants a sign "
+                     "over the door saying everyone's welcome. He wants the fan to work this time."),
+                 "the_recruiters": T(
+                     "What about the recruiters?",
+                     "The Ascendancy sends them to the Trainers' Ring every week, looking at the strongest of us and talking about honour "
+                     "and the lances. Two of Coach's lifters have gone already. They came to me last week. Coach stood behind me and "
+                     "didn't say anything, and they left."),
+                 "coach_tariq": T(
+                     "What's Coach Tariq like?",
+                     "Slow, calm, and never in a hurry, newcomer, and he never finishes your sentence for you, however long you take. He "
+                     "makes tea for everybody and gives them two biscuits, always two. He's the strongest man I've ever seen. He's never "
+                     "once raised his voice."),
+             }),
+        dict(id="rq_tariq_weights", title="Shwaya Shwaya", giver="rq_kestrel_arkwright", turn_in="rq_kestrel_arkwright",
+             zone="The Celestial Expanse",
+             desc=("Tariq's gym has a door and a roof, and now it needs weights. He says the best weights in the sky are the round "
+                   "stones of the old golems' rubble on the Golem Fields, and he's taking a cart out to load them. Some of that rubble "
+                   "isn't as dead as it looks. Help him fill the cart. On the way, he says, he has something to tell you."),
+             objectives=[{"type": "fight", "target": "rq_tariq_weights", "count": 1,
+                          "label": "Help Tariq load golem stones on the Golem Fields"}],
+             accept=("Bring back the heavy ones, newcomer. Coach says I'm ready for the heavy ones."),
+             done=("He came back with a cart full of stones and set them out on the floor in rows, smallest to biggest, and stood "
+                   "looking at them for a long time. He made you tea, didn't he? He does that instead of thanking people. Tomorrow's the "
+                   "opening, he says, at dawn. The recruiters have heard about it."),
+             line=("Shwaya shwaya, habibi, we take only what we can carry. There's plenty of time. Lift with your legs."),
+             topics={}),
+        dict(id="rq_tariq_door", title="Standing in the Door", giver="rq_kestrel_arkwright", turn_in="rq_kestrel_arkwright",
+             zone="Aurelion",
+             desc=("It's the opening morning of Tariq's gym by the Trainers' Ring, with the stones set out in rows and a fan that "
+                   "works and a sign over the door. The Ascendancy's recruiters have heard about it, and they're coming to the door. "
+                   "Tariq isn't going to fight them. He's going to stand in the doorway with you beside him until they leave. Go and "
+                   "stand with him."),
+             objectives=[{"type": "explore", "target": "Aurelion", "target_x": 48, "target_y": 168, "radius": 6, "count": 1,
+                          "label": "Stand in the gym door with Tariq"}],
+             accept=("Go and stand with him, newcomer. He doesn't need you to say anything, only to be there."),
+             done=("They came at dawn, four of them in good armour, and talked about honour and the lances for a long time. Coach stood "
+                   "in the door and didn't move, and you stood beside him, and neither of you said a word. In the end they left. Then "
+                   "Coach turned round, and opened the gym, and gave everyone two biscuits."),
+             line=("Stand here with me, habibi. We don't need to say anything. They'll leave when they're ready."),
+             topics={}),
+        dict(id="rq_tariq_hamid", title="Nobody Hurried Him", giver="rq_kestrel_arkwright", turn_in="rq_kestrel_arkwright",
+             zone="Aurelion",
+             desc=("Tariq's gym is open, with a sign over the door that says everyone is welcome, and it was full by midmorning, "
+                   "Aetherians, trolls and Earthborn lifting together. At noon he sat everybody down on the floor with tea and two "
+                   "biscuits each, and told them something. Kestrel Arkwright was sitting at the front. He hasn't stopped thinking about it. Ask him what Tariq said."),
+             objectives=[{"type": "dialogue", "topics": ["hamid", "the_blood", "the_gym_now"]}],
+             accept=("Sit, newcomer, have your two biscuits first. Coach says nobody talks without their two biscuits."),
+             done=("I told the recruiters no, newcomer, myself, this morning, at the door, and Coach didn't even have to stand behind me. "
+                   "He gave you his donor card, I saw, the one with all the dates on the back. He says there's no more room on it, and "
+                   "it's time somebody else kept it."),
+             line=("Ask Kestrel, habibi. I told it once today, and once was what I needed."),
+             topics={
+                 "hamid": T(
+                     "What did Tariq tell you?",
+                     "About his younger brother, Hamid, in a market in his city called Karrada, in the year two thousand and six, when a "
+                     "bomb went off. Hamid didn't come home. Coach told it very slowly, with long stops, and nobody said anything, and "
+                     "nobody hurried him. Even the trolls kept still."),
+                 "the_blood": T(
+                     "What's this about blood?",
+                     "That day he went to the blood bank and gave blood for six hours, until they sent him home, in case it could reach "
+                     "his brother. Then he gave it every eight weeks for twenty years, as if it still could. Up here his blood gives him "
+                     "strength back. He says that's the strangest thing about this whole sky."),
+                 "the_gym_now": T(
+                     "How's the gym now?",
+                     "Full every morning, newcomer, and the fan works, and Coach says that's a miracle in itself. A troll is teaching an "
+                     "Aetherian lady to squat, and an Earthborn grandmother has out-lifted half the Ring. The sign over the door says "
+                     "everyone's welcome, in three languages. Nobody's left to join the lances since."),
+             }),
+    ],
+)
