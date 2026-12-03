@@ -10873,3 +10873,229 @@ RECRUITS["tobias_paladin"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# ISLA FRASER (Witch Hunter 57, Light's Hope Chapel, Order of the Pale Flame). Goal: to find her dad. A Highland voice in a
+# camp of Scottish transplants far to the east of the Plaguelands, an old gamekeeper who tells terrible jokes; the road past
+# Stratholme cleared shot by shot; the camp, and he's there. Ending (profile): alive, old, very ill, holding on; he laughs
+# the big laugh and says he knew she'd come because she never misses; nine days of terrible jokes; he dies on the tenth
+# morning with her holding his hand; buried on a hill above the camp that looks a bit like the glen; back on the eastern road,
+# laughing at one of his jokes out loud, by herself. Sad. (The camp is at the old Crown Guard Tower; nobody is placed for
+# Alasdair, who's told of.)
+# =====================================================================================================================
+RECRUITS["isla_witchhunter"] = dict(
+    level=57,
+    ask=("Somebody heard a Highland voice in a camp of Scots out east, past Stratholme, aye. An old gamekeeper who tells "
+         "terrible jokes. I'm going tonight, and the road's bad. Breathe slow, stay behind me, and don't waste a shot."),
+    after=("He told me a joke about a ferret and a minister on the ninth night, and it was the worst one yet, and I laughed till "
+           "I cried. I still laugh at it, out on the road, when nobody's about. He knew I'd come, he said, because I never miss. "
+           "Dinnae fash about me, I'm all right."),
+    people=[
+        ("rq_morven_lindsay", "Morven Lindsay", "Eastern Plaguelands East", "Crown Guard Tower", None,
+         "human", "female", 7,
+         "Camp healer, for what that's worth out here, and nurse, and cook when the cook's drunk. Sit, you look like you've "
+         "walked past Stratholme."),
+    ],
+    fights={
+        "rq_isla_stratholme": dict(
+            zone="Eastern Plaguelands West", sub="Stratholme Gates", level=59, scales=True,
+            waves=[["Gate Gargoyle", "Gate Gargoyle"],
+                   ["Gate Death Knight", "Gate Gargoyle"],
+                   ["Gate Death Knight", "Gate Gargoyle", "Gate Death Knight"]],
+            intro=("The road east runs right under the walls of Stratholme, where the dead keep the gates, and there's no other way "
+                   "round. Isla stops at the edge of it, breathes out slowly, and says aye, here we go. The gargoyles come off the "
+                   "walls."),
+            between=["Isla doesn't hurry. One breath, one bolt, one gargoyle, and then the next breath. She doesn't waste a single "
+                     "one.",
+                     "A death knight rides out of the gate. Isla goes very still, the way she'd go still on the hill with a stag below "
+                     "her, and the bolt's in its visor before it's halfway."],
+            won=("The road's clear past the walls. Isla collects every bolt she can find, wipes each one, and puts it back in the "
+                 "quiver. Then she looks east along the road toward the old tower, and you can see her not letting herself hope."),
+            where="the road under the walls of Stratholme"),
+    },
+    quests=[
+        dict(id="rq_isla_voice", title="A Highland Voice", giver="epl_lh_ranger", turn_in="epl_lh_ranger",
+             zone="Eastern Plaguelands East",
+             desc=("Isla stalked deer on a Highland estate above Glen Affric and shot biathlon for Scotland, and the month before the "
+                   "worlds joined she qualified for the World Cup. Her dad, Alasdair, the estate's old gamekeeper, who raised her alone "
+                   "and taught her to shoot, booked the time off to come and watch. He'd never been abroad. She's the stillest person "
+                   "you'll ever meet with a weapon, and she keeps watch on Light's Hope's eastern road. Ranger Dawnreach has heard "
+                   "something from a trader, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_voice", "the_road", "isla"]}],
+             accept=("Isla's asked you to come? Then it's true, what I told her. Sit, and I'll tell you too."),
+             done=("She's packing already, and she never packs for anything. The camp's at the old Crown Guard Tower, east past the "
+                   "walls of Stratholme, and there's no road round them. If anybody can shoot her way past those gates, it's her. "
+                   "Keep up with her, and keep quiet, she'll want to hear it if he laughs."),
+             line=("Ask her, aye. I'll only ask the same question twice, and she's already told me once."),
+             topics={
+                 "the_voice": T(
+                     "What did the trader hear?",
+                     "A camp of Scots out east, at the old Crown Guard Tower, maybe forty of them, farming the ground nobody else will. "
+                     "There's an old man there, the trader said, a gamekeeper from the Highlands, with a laugh you can hear across a "
+                     "valley. He tells terrible jokes to anybody who'll stand still. Isla went white when I said gamekeeper."),
+                 "the_road": T(
+                     "How do we get to the camp?",
+                     "East, along the road under the walls of Stratholme, where the dead hold the gates. There's no other way through, "
+                     "the hills either side are worse. Gargoyles off the walls and death knights out of the gate. Few go that way, "
+                     "and fewer come back."),
+                 "isla": T(
+                     "What's Isla like?",
+                     "Still, the stillest hunter I've ever stood beside, elf or human, and she doesn't miss, not ever. Kind after a fight, "
+                     "never during. She's never talked about her family, not once in two years. Tonight she asked me what the old man's "
+                     "jokes were like."),
+             }),
+        dict(id="rq_isla_stratholme", title="Shot by Shot", giver="epl_lh_ranger", turn_in="rq_morven_lindsay",
+             zone="Eastern Plaguelands West",
+             desc=("The Scottish camp is at the old Crown Guard Tower, east past Stratholme, and the only road runs under the city's "
+                   "walls, where the dead hold the gates. Gargoyles come off the walls and death knights ride out of the gate. Isla means "
+                   "to clear it shot by shot, one breath at a time. Stay behind her, and keep up. At the camp, ask for the healer."),
+             objectives=[{"type": "fight", "target": "rq_isla_stratholme", "count": 1,
+                          "label": "Clear the road past Stratholme with Isla"}],
+             accept=("Breathe slow, she says, and stay behind her. That's all the advice I've got, and it's good advice."),
+             done=("He's here, aye, Alasdair Fraser, the gamekeeper, and he's been asking after a daughter for three years. I've "
+                   "got to tell you before she goes in, because she'll not hear it from me. He's old, and he's very ill, and he's been "
+                   "holding on, I think, for this. He saw her coming up the road from his window and laughed so loud the whole camp "
+                   "heard."),
+             line=("Behind me, and quiet. One breath, one shot. Och, here they come, aye."),
+             topics={}),
+        dict(id="rq_isla_nine_days", title="Nine Days of Terrible Jokes", giver="rq_morven_lindsay",
+             turn_in="rq_morven_lindsay", zone="Eastern Plaguelands East",
+             desc=("Alasdair Fraser was alive at the Scottish camp, old and very ill, and he'd been holding on. He saw his daughter "
+                   "coming up the road and laughed the big laugh she'd wanted to hear for three years, and said he knew she'd come, "
+                   "because she never misses. Isla stayed with him. Morven Lindsay, the camp's healer, nursed him the whole time. Ask "
+                   "her about it."),
+             objectives=[{"type": "dialogue", "topics": ["nine_days", "the_tenth_morning", "the_hill"]}],
+             accept=("Come and sit by the fire, it's over now. I'll tell you about it, she's asked me to."),
+             done=("She's gone back to Light's Hope, to the eastern road, and she said she'd come back every spring to sit on that hill. "
+                   "I heard her laugh this morning as she left, out loud, on her own, at nothing. I think it was one of his. He'd have "
+                   "liked that more than anything."),
+             line=("Da, it's me. Aye, I know, I never miss. Tell me one of your terrible jokes."),
+             topics={
+                 "nine_days": T(
+                     "How were the nine days?",
+                     "She sat with him every hour of them, and he told her terrible jokes the whole time, one after another, the worse the "
+                     "better. She laughed at every single one. He hadn't laughed like that since he came, not once. I think he was "
+                     "saving it up for her."),
+                 "the_tenth_morning": T(
+                     "What happened on the tenth morning?",
+                     "He went peacefully, just after dawn, with her holding his hand and the window open so he could hear the birds. "
+                     "The last thing he said was a joke, and it wasn't finished. She finished it for him, quietly. Then she sat there a long while, holding on."),
+                 "the_hill": T(
+                     "Where is he buried?",
+                     "On the hill above the camp, the high one with the heather and the view east, because she said it looked a bit like "
+                     "the glen. She dug it herself and wouldn't let anybody help. She put a stone on it, and his old gamekeeper's knife "
+                     "underneath. The whole camp came and stood with her."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# TARAS KOVALENKO (Witch Hunter 57, Ariden's Watch, with Kashtan). Goal: to stand under the wheel and understand why it's
+# here. Through the worst ground in Deadwind to the foot of the wheel, Kashtan leading; he stands under it exactly where he
+# stood at the end of every tour for nine years. Ending (profile): nothing happens; no answer, no sign; the one question every
+# tourist asked was why, and he never had an answer then either; a photograph in his head, and back out counting heads; he
+# stays at the gate, because somebody who knows the wheel by heart should keep people away from it. Still unknown. (Nothing
+# here explains the wheel.)
+# =====================================================================================================================
+RECRUITS["taras_witchhunter"] = dict(
+    level=57,
+    ask=("I'd like to go and stand under the wheel, once, and see if I understand why it's here. The way to it crosses the worst ground in Deadwind. Kashtan leads, and we step where he steps, bud laska. Don't touch anything that glows."),
+    after=("Nothing, no answer, no reason, just the wheel, rusting the way it always did. Every tourist I ever had asked me why, "
+           "and I never knew then either. I'll stay on at the gate. Somebody who knows that wheel by heart should be the one keeping "
+           "people away from it, dobre."),
+    people=[
+        ("rq_bohdan_melnyk", "Gate Warden Bohdan Melnyk", "Ariden's Watch", 40, 40, "human", "male", 10,
+         "Through the troughs, both feet, both hands, and your boots twice. I don't care who you are, nobody skips the wash."),
+    ],
+    fights={
+        "rq_taras_rupture": dict(
+            zone="Deadwind East", sub="The Rupture", level=59, scales=True,
+            waves=[["Bloated Walker", "Gorge Slagcrawler"],
+                   ["Fused Mass", "Bloated Walker"],
+                   ["Many-Armed Thing", "Bloated Walker", "Gorge Slagcrawler"]],
+            intro=("The way to the wheel runs through the Rupture, where the ground's gone worst, and Kashtan goes first with his "
+                   "nose down, picking a path nobody else could see. Taras follows exactly in his tracks, counting heads out loud. "
+                   "Then the things that live in the Rupture come up out of it."),
+            between=["Kashtan stops dead and won't go on, and Taras stops with him, and a moment later the ground where you'd have "
+                     "stepped bubbles and splits.",
+                     "Something with too many arms comes out of the seep. Taras swears in Ukrainian and tells you, very calmly, not to "
+                     "let it touch you, whatever you do."],
+            won=("The Rupture's quiet. Taras checks the dosimeter on his collar, gives Kashtan a piece of sausage from his pocket, and "
+                 "counts heads again. Ahead, over the broken ground, the yellow wheel stands against the sky, rusting, not turning."),
+            where="the Rupture, on the way to the wheel"),
+    },
+    quests=[
+        dict(id="rq_taras_tour", title="Stay on the Path", giver="rq_bohdan_melnyk", turn_in="rq_bohdan_melnyk",
+             zone="Ariden's Watch",
+             desc=("Taras guided tourists through the Chernobyl Exclusion Zone for nine years, from a minibus that smelled of instant "
+                   "coffee, and ended every tour under the yellow Ferris wheel in Pripyat that never once turned. His father was a "
+                   "liquidator who died of the cleanup. Kashtan, a brown stray he fed at the checkpoint gate, came through with him. "
+                   "When the same yellow wheel turned up in Deadwind, he was the first to volunteer for the liquidators' camp. Gate "
+                   "Warden Melnyk knows why he's asked for a day off, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_wheel", "the_way", "taras"]}],
+             accept=("Taras wants to walk to the wheel? Sit, and listen, and then decide if you're mad enough to go with him."),
+             done=("Through the Rupture, then, Kashtan in front, and you step where the dog steps, not where you think is safe. He's "
+                   "never once asked for a day off in two years, and he's asked for this one. Wash at the troughs on the way back, both "
+                   "of you. And the dog."),
+             line=("Ask him, please. I'll only give you the tour patter, and you've heard it already, I think."),
+             topics={
+                 "the_wheel": T(
+                     "What's the wheel?",
+                     "The yellow wheel, out past the Rupture, the same one that stood in his Zone back on Earth, he says, bolt for bolt. "
+                     "It's the only thing from his world anybody's found standing in ours. He told himself it was a coincidence for "
+                     "about a day. Then he stopped telling himself that."),
+                 "the_way": T(
+                     "How do we get there?",
+                     "Through the Rupture, the worst ground in Deadwind, where the seep's thickest and the things that live in it are the "
+                     "worst we've got. No path, no markers, nothing you can trust. Except the dog, Kashtan, who won't set a paw where the "
+                     "ground's gone bad. Taras follows him, and so should you."),
+                 "taras": T(
+                     "Why does Taras want to go?",
+                     "To stand under it, once, where he stood at the end of every tour for nine years, and see if he understands why it "
+                     "came here when nothing else did. He's dry about it, the way he's dry about everything. I don't think he expects an "
+                     "answer. I think he needs to ask."),
+             }),
+        dict(id="rq_taras_rupture", title="Step Where the Dog Steps", giver="rq_bohdan_melnyk",
+             turn_in="rq_bohdan_melnyk", zone="Deadwind East",
+             desc=("The way to the yellow wheel runs through the Rupture, the worst ground in Deadwind, where the seep is thickest and "
+                   "the things that live in it are worse than anything else in the pass. Kashtan leads, nose down, and won't set a paw "
+                   "where the ground's gone bad. Taras follows exactly in his tracks, counting heads out loud. Step where the dog steps. "
+                   "Get through to the wheel."),
+             objectives=[{"type": "fight", "target": "rq_taras_rupture", "count": 1,
+                          "label": "Cross the Rupture with Taras and Kashtan"},
+                         {"type": "explore", "target": "Deadwind East", "target_x": 152, "target_y": 93, "radius": 5,
+                          "count": 1, "label": "Stand under the wheel with Taras"}],
+             accept=("Step where the dog steps, and count heads with him. Come back the same number you went."),
+             done=("Back, the same number, and the dog, and I've watched you all through the troughs twice. He stood under it a long "
+                   "time, you say, and nothing happened. Nothing at all. He hasn't said a word since he came through the gate."),
+             line=("Stay on the path, everybody, stay together, and don't touch anything. Kashtan, dobre, show us the way."),
+             topics={}),
+        dict(id="rq_taras_why", title="The Question Every Tourist Asked", giver="rq_bohdan_melnyk",
+             turn_in="rq_bohdan_melnyk", zone="Ariden's Watch",
+             desc=("Taras stood under the yellow wheel, exactly where he stood at the end of every tour in Pripyat for nine years, and "
+                   "nothing happened. No answer, no sign, no reason, just the wheel, rusting, not turning. He walked back out through "
+                   "the Rupture counting heads and hasn't said a word since. He's at the troughs now with Kashtan. Ask Melnyk how he "
+                   "seems."),
+             objectives=[{"type": "dialogue", "topics": ["nothing", "the_question", "the_gate"]}],
+             accept=("Come and sit by the troughs. He's talking again, a little, mostly to the dog."),
+             done=("He's put his name down for the gate, permanently, the wash troughs and the count, in and out. He says somebody who "
+                   "knows that wheel by heart should be the one keeping people away from it. I've never heard a better reason for "
+                   "anything. Kashtan's asleep on his feet."),
+             line=("It's all right, I'm all right. Bozhe, it looked exactly the same. Let me feed the dog first."),
+             topics={
+                 "nothing": T(
+                     "What happened under the wheel?",
+                     "Nothing, he says, nothing at all. He stood exactly where he used to stand at the end of every tour, and looked up, "
+                     "and it was just the wheel, rusting, the same as it always was. No sign, no answer. He took a photograph in his head, "
+                     "he said, the way he used to for the tourists."),
+                 "the_question": T(
+                     "What did Taras say about it?",
+                     "He said that in nine years of tours, every single tourist asked him the same question at the foot of that wheel, "
+                     "why, why here, why this, why did it happen. He never had an answer for any of them, and he hasn't got one now. He says that's almost a comfort. Then he went and fed the dog."),
+                 "the_gate": T(
+                     "What's he going to do now?",
+                     "Stay, at the gate, at the troughs, counting heads in and out, for good. He says somebody who knows the wheel by "
+                     "heart should keep people away from it. He's very calm about it. I think it's the calmest I've ever seen him."),
+             }),
+    ],
+)
