@@ -46,8 +46,10 @@ def _pool():
     global _POOL
     if _POOL is None:
         from world.recipe_manager import all_recipes_by_source
+        from world.recipe_finds import exclusive_ids
+        placed = exclusive_ids()        # a rare's, a boss's or a cache's own gear pattern drops there, not anywhere
         _POOL = sorted((r.get("skill_required", 0), rid)
-                       for rid, (_prof, r) in all_recipes_by_source("drop").items())
+                       for rid, (_prof, r) in all_recipes_by_source("drop").items() if rid not in placed)
     return _POOL
 
 

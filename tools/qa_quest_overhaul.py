@@ -157,6 +157,10 @@ def main():
     # Crafting specialisations (world/specialisations.py; Kyle, 2 Dec 2026: "unlock at 225, yes")
     from qa_specialisations import findings as spec_findings
     bad += [f"specialisations: {x}" for x in spec_findings()]
+    # The places' own patterns: rares, bosses and a third of the hidden caches (Kyle: "People should be rewarded for
+    # exploring!"; tools/qa_recipe_finds.py)
+    from qa_recipe_finds import findings as finds_findings
+    bad += [f"recipe finds: {x}" for x in finds_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings

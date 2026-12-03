@@ -58,7 +58,20 @@ def main():
     top_level = max((max(c.get("level_range") or [1]) for c in creatures.values()), default=1)
     droppable = set(eligible(top_level))
 
-    fails, routes = [], {"trainer": 0, "vendor": 0, "drop": 0, "quest": 0, "heroic": 0}
+    fails, routes = [], {"trainer": 0, "vendor": 0, "drop": 0, "quest": 0, "heroic": 0, "find": 0}
+    # a rare's, a boss's or a hidden cache's own pattern (world/recipe_finds.py), and the holder has to exist
+    from world.recipe_finds import data as _finds
+    secret_ids = {s["id"] for s in json.loads((ROOT / "data/world/secrets.json").read_text(encoding="utf-8"))["secrets"]
+                  if s.get("cache")}
+    placed = set()
+    for who, rid in _finds().get("creatures", {}).items():
+        if who not in creatures:
+            fails.append(f"recipe find {rid}: its holder {who} isn't a creature")
+        placed.add(rid)
+    for sid, rid in _finds().get("caches", {}).items():
+        if sid not in secret_ids:
+            fails.append(f"recipe find {rid}: its cache isn't a cache")
+        placed.add(rid)
     # a Master epic pattern drops from heroic bosses (world/heroic.roll_pattern, tools/build_master_crafting.py)
     from world.recipe_manager import all_recipes_by_source
     heroic = set(all_recipes_by_source("heroic"))
@@ -75,6 +88,8 @@ def main():
             got.append("quest")
         if rid in heroic:
             got.append("heroic")
+        if rid in placed:
+            got.append("find")
         if not got:
             fails.append(f"{rid} ({prof}, source={source}, skill "
                          f"{r.get('skill_required', 0)}) has no route to a player")

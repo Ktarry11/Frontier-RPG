@@ -1643,7 +1643,14 @@ class OverworldScreen(BaseScreen):
         _gather_node's shape directly - one-shot consume, notify,
         return."""
         player = self.state_manager.player
+        cm = self.zone_manager.chest_manager
+        cm.last_bonus = None
         item = self.zone_manager.open_chest(chest_pos, player.level)
+        bonus = getattr(cm, "last_bonus", None)          # a hidden cache's own pattern (world/recipe_finds.py)
+        cm.last_bonus = None
+        also = ""
+        if bonus is not None:
+            also = f" and {bonus.name}" if player.add_to_inventory(bonus) else f" (no room for {bonus.name})"
 
         if item is None:
             self._notify("The chest is empty.", (170, 170, 170))
@@ -1658,10 +1665,10 @@ class OverworldScreen(BaseScreen):
 
         added = player.add_to_inventory(item)
         if not added:
-            self._notify(f"Bag full - couldn't loot {item.name}.", (240, 140, 140))
+            self._notify(f"Bag full - couldn't loot {item.name}{also}.", (240, 140, 140))
             return
 
-        self._notify(f"Looted: {item.name}!", (140, 220, 160))
+        self._notify(f"Looted: {item.name}{also}!", (140, 220, 160))
 
     def update(self, dt):
         """Update state."""
