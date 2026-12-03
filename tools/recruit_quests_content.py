@@ -9722,3 +9722,465 @@ RECRUITS["elie_bloodmage"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# BRUNO TEIXEIRA (Templar 53, the Bulwark, Order of the Pale Flame). Goal: to grow the Order, and bring people out of the
+# Crusade. A Scarlet unit preparing to purge a transplant settlement, led by Kleber, a young Brazilian Bruno trained to box
+# in the Crusade's camp; Bruno faces him first and asks him to walk away, the way Bruno did; Kleber won't. Ending
+# (profile): they fight the way Bruno taught him; Bruno wins and Kleber dies; the settlement saved; Bruno sits with him a
+# long time, then tells you about the night of the camp without waiting for Rory; "I should have gone back for him"; forty
+# defectors that winter; he still smiles, but less. Sad. (The settlement is near Andorhal; Kleber dies in the words.)
+# =====================================================================================================================
+RECRUITS["bruno_templar"] = dict(
+    level=53,
+    ask=("Bora, meu irmao, there's a Scarlet unit getting ready to purge a settlement of newcomers by Andorhal. A kid I taught to box in the Crusade's camp is leading it, Kleber. I want to talk to him first. I want him to walk "
+         "away, like I did."),
+    after=("Forty of them came over this winter, forty, because they heard what happened by Andorhal. I'm training every "
+           "one, and they're terrible, and I love them. I still smile, you know. Less, maybe, but I still smile. Somebody in "
+           "the Order has to."),
+    people=[],
+    fights={
+        "rq_bruno_andorhal": dict(
+            zone="Western Plaguelands South", sub="Andorhal", level=55, scales=True,
+            waves=[["Scarlet Outrider", "Scarlet Outrider"],
+                   ["Scarlet Field Chaplain", "Scarlet Outrider"],
+                   ["Scarlet Outrider", "Scarlet Field Chaplain", "Scarlet Outrider"]],
+            intro=("The Scarlet unit is drawn up on the road outside the settlement, torches lit, and at its head is a young man "
+                   "with a boxer's shoulders. Bruno walks out alone, hands open, and asks Kleber to walk away with him, the way "
+                   "Bruno did. Kleber says no. Then his men come."),
+            between=["Bruno fights like the bell's about to go, all in, and grins at the outriders, and the grin doesn't reach his "
+                     "eyes this time.",
+                     "The chaplain calls the Light down against him. Bruno takes it full in the chest, shakes his head like a man "
+                     "taking a good punch, and keeps walking."],
+            won=("The unit's broken and the settlement's standing. Kleber stays, the last one, and squares up to Bruno the way Bruno taught him, chin down, hands high. They fight, and Bruno wins, and Kleber doesn't get up, and Bruno kneels on the "
+                 "road beside him and stays there."),
+            where="the road outside the settlement by Andorhal"),
+    },
+    quests=[
+        dict(id="rq_bruno_kleber", title="A Kid I Taught to Box", giver="wpl_pf_scout", turn_in="wpl_pf_scout",
+             zone="The Bulwark",
+             desc=("Bruno fought twenty three heavyweight bouts in small loud halls in Curitiba, and his mother came to every one and "
+                   "covered her eyes. Here he joined the Scarlet Crusade in the first months, because they were winning and they took "
+                   "in big men, and he walked out beside Rory Callahan the night they burned a transplant camp. He's never talked about "
+                   "that night unless Rory does first. Now Scout Wrobel has word that a Scarlet unit is getting ready to purge a "
+                   "settlement of newcomers near Andorhal, led by a young man Bruno trained himself. Hear it from the scout."),
+             objectives=[{"type": "dialogue", "topics": ["the_purge", "kleber", "bruno"]}],
+             accept=("You're going with the big man? Good, somebody should. Sit, I'll tell you what I saw."),
+             done=("They march at dawn the day after tomorrow, forty of them, with Kleber at the front. Bruno wants to walk out and "
+                   "talk to him before it starts, alone, with his hands open. I told him it's stupid. He said that's what Rory did "
+                   "for him once. Go with him, and stand where he can see you."),
+             line=("Ask her about Kleber, please. If I ask, I'll start smiling, and she'll think I'm not taking it seriously."),
+             topics={
+                 "the_purge": T(
+                     "What's the Crusade planning?",
+                     "A purge of the newcomer settlement on the old farms past Andorhal, a hundred and twenty people, farmers mostly. "
+                     "The Crusade calls them tainted because they trade with the Forsaken for medicine. Forty Scarlets, torches, the "
+                     "usual. I've seen what's left after the usual."),
+                 "kleber": T(
+                     "Who's leading the Scarlets?",
+                     "A young Brazilian called Kleber, twenty two, big, fast, very proud of his hands. Bruno taught him to box in the "
+                     "Crusade's camp, the first winter, before he walked out. He was a scared kid then, Bruno says. Now he's leading "
+                     "forty men to burn a farm."),
+                 "bruno": T(
+                     "What does Bruno want to do?",
+                     "Talk to him, before anything starts, alone, hands open, and ask him to walk away, the way Bruno and Rory walked "
+                     "away. He says Kleber's a good kid underneath, and that the Crusade taught him everything that isn't. I hope "
+                     "he's right. I don't think he is."),
+             }),
+        dict(id="rq_bruno_andorhal", title="The Way I Taught Him", giver="wpl_pf_scout", turn_in="wpl_pf_flamekeeper",
+             zone="Western Plaguelands South",
+             desc=("The Scarlet unit marches on the newcomer settlement past Andorhal at dawn, forty men with torches, and Kleber is "
+                   "at the front. Bruno means to walk out alone first, with his hands open, and ask Kleber to walk away the way Bruno "
+                   "did. If Kleber won't, the settlement has to be held. Stand where Bruno can see you. Afterwards, Flamekeeper "
+                   "Callahan will want to hear it from you."),
+             objectives=[{"type": "fight", "target": "rq_bruno_andorhal", "count": 1,
+                          "label": "Hold the settlement past Andorhal with Bruno"}],
+             accept=("Watch his back, and watch the boy's hands. The Crusade taught him the rest."),
+             done=("He came back to the Bulwark carrying the boy, and he laid him in our chapel himself. Then he sat down with me in "
+                   "the dark and told me about the night of the camp, all of it, before I'd said a word. He's never done that. He "
+                   "said he taught Kleber to fight and the Crusade taught him everything else, and that he should have gone back for "
+                   "him. I told him he couldn't have. He said he should have anyway."),
+             line=("Stay back, please. I'm going to talk to him first, hands open. If he hits me, then you can come."),
+             topics={}),
+        dict(id="rq_bruno_forty", title="Less, Maybe", giver="wpl_pf_scout", turn_in="wpl_pf_flamekeeper",
+             zone="The Bulwark",
+             desc=("Bruno saved the settlement past Andorhal, and Kleber died on the road, in a fight Bruno taught him how to have. "
+                   "Bruno carried him back to the Bulwark himself. Then he told Rory about the night of the camp, all of it, without "
+                   "waiting. Word went round the Crusade's camps of what happened by Andorhal. Rory has something to tell you about "
+                   "this winter."),
+             objectives=[{"type": "dialogue", "topics": ["the_night", "the_forty", "the_smile"]}],
+             accept=("Go and see Rory. He's had a winter like he's never had, and he wants to tell somebody."),
+             done=("Forty of them, and every one asked for Bruno by name at the gate. He's training them in the yard every morning, "
+                   "with his hands, the way he trains everybody, and he's delighted with every one, however bad. He still smiles. "
+                   "Less, maybe, and I think he's earned the right to. Thank you for standing where he could see you."),
+             line=("Rory'll tell it better than me, meu irmao. I'll be in the yard with the new ones."),
+             topics={
+                 "the_night": T(
+                     "What happened the night you both left the Crusade?",
+                     "Bruno's told it now, so I can. The Crusade burned a camp of newcomers outside Hearthglen, families, because "
+                     "somebody said one of them was a cultist. We were both there, in the line, with torches. We put them down and "
+                     "walked out the gate, the two of us, and we didn't look back, and we've never been sure it was enough."),
+                 "the_forty": T(
+                     "What happened this winter?",
+                     "Forty Scarlet soldiers walked out of their camps this winter and came to our gate, one or two at a time, in the "
+                     "snow. Every one of them had heard what Bruno did by Andorhal, how he asked the boy first, hands open. That's "
+                     "the most we've ever had in a year. The Order's bigger than it's ever been."),
+                 "the_smile": T(
+                     "How's Bruno now?",
+                     "Training the forty, every morning, in the yard, with his hands, telling them they're wonderful when they're "
+                     "awful. He still smiles, he always will, somebody in the Order has to. It's a bit less than it was, and a bit "
+                     "more real. He sits with the boy's grave on Sundays."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# JOAQUIN DUARTE (Sun Cleric 54, the Bulwark, Order of the Pale Flame). Goal: to find the people he questioned, and to say
+# sorry. The last name on his list, Nahuel, seventeen, a transplant the Crusade thought was a spy, questioned for two days;
+# into Scarlet country for the records and out with them; Nahuel died in the cells a week after, and his mother is alive
+# near the Bulwark. Ending (profile): he tells her everything; she doesn't hit him and doesn't forgive him; she asks what
+# Nahuel said in those two days, every word, and he tells her, for hours; she asks him never to come back, and he doesn't;
+# he crosses the name off and feels no lighter, and says that's right. Sad. (The records are kept at Northridge.)
+# =====================================================================================================================
+RECRUITS["joaquin_suncleric"] = dict(
+    level=54,
+    ask=("There's one name left on my list, che, a boy called Nahuel. I questioned him for two days and I don't know what "
+         "happened after. The Crusade keeps its cell records at Northridge. I'd like to go and get them, and I'd like you "
+         "with me when I read them."),
+    after=("She asked me never to come back, and I won't. I've crossed his name off, and I don't feel any lighter, and that's "
+           "right, it shouldn't. Drink some mate with me, dale, it's the one thing from before I'm not ashamed of."),
+    people=[
+        ("rq_mirta_cayupan", "Mirta Cayupan", "The Bulwark", 74, 72, "human", "female", 13,
+         "I mend, I wash, I keep my head down. If you've news of a boy called Nahuel, sit. If you haven't, please go."),
+    ],
+    fights={
+        "rq_joaquin_northridge": dict(
+            zone="Western Plaguelands North", sub="Northridge Lumber Camp", level=56, scales=True,
+            waves=[["Scarlet Lumberjack", "Scarlet Sawyer"],
+                   ["Scarlet Woodsman Archer", "Scarlet Lumberjack"],
+                   ["Scarlet Sawyer", "Scarlet Woodsman Archer", "Scarlet Lumberjack"]],
+            intro=("The Crusade keeps its cell records in a locked shed at the back of the Northridge camp, away from Hearthglen's "
+                   "fires. Joaquin walks in through the gate the way a teacher walks into a classroom, quietly, and asks the "
+                   "first Scarlet he sees where the records are kept. The man reaches for an axe."),
+            between=["Joaquin fights with his hands and heals with them too, steadily, and he never raises his voice once.",
+                     "The archers come down off the stacks. Joaquin takes an arrow meant for you, pulls it out, closes the wound, "
+                     "and asks you, gently, to keep going."],
+            won=("The shed's open. Joaquin goes through the ledgers by lamplight, one by one, with his finger under every line, "
+                 "until he finds the page. He reads it twice. Then he closes the ledger, and puts it under his arm, and says he "
+                 "knows where the boy's mother is."),
+            where="the records shed at the Northridge camp"),
+    },
+    quests=[
+        dict(id="rq_joaquin_last_name", title="The Last Name", giver="wpl_pf_chaplain", turn_in="wpl_pf_chaplain",
+             zone="The Bulwark",
+             desc=("Joaquin taught history to fifteen year olds in Rosario for fourteen years, and he was good with the difficult "
+                   "ones because he listened. In the Crusade they made him an interrogator for the same reason, and he was good at "
+                   "it, and he'll be sorry until he dies. He's writing down the name of everyone he questioned, to find the ones who "
+                   "lived and say sorry to their faces. Four found, two who hit him. Chaplain Marchand knows the last name on his "
+                   "list, so ask her about it."),
+             objectives=[{"type": "dialogue", "topics": ["nahuel", "the_list", "joaquin"]}],
+             accept=("He's ready to go after the last one, then. Sit with me. I'll tell you what he told me in confession, the "
+                     "parts he asked me to."),
+             done=("The records are at Northridge, in a shed at the back of the lumber camp, if they're anywhere. He knows the way, "
+                   "God help him, he walked it in red. Go with him, and when he reads that page, stay close. He'll want to read it "
+                   "alone, and he shouldn't."),
+             line=("Ask her about the boy, please. I'd tell it in a way that makes me sound sorry, and that isn't the point."),
+             topics={
+                 "nahuel": T(
+                     "Who was Nahuel?",
+                     "A boy, seventeen, a newcomer from Argentina like Joaquin, who the Crusade decided was a spy for the dead because "
+                     "he'd been seen talking to a Forsaken trader. Joaquin questioned him for two days in the cells at Hearthglen. "
+                     "Then Joaquin was moved to other work. He's never known what happened to the boy after."),
+                 "the_list": T(
+                     "What's Joaquin's list?",
+                     "Every person he questioned for the Crusade, by name, as best he remembers them, in a notebook he keeps in his "
+                     "coat. He's found four who lived and gone to each of them and said sorry, face to face. Two of them hit him. He "
+                     "says they were right to."),
+                 "joaquin": T(
+                     "Has he ever asked to be forgiven?",
+                     "Never, not once, not by me and not by God, and I've offered both. He says forgiveness isn't his to ask for, it's "
+                     "theirs to give or keep. He wants to say sorry to the right people, that's all. I think it's the most honest "
+                     "thing I've ever heard a man say in my chapel."),
+             }),
+        dict(id="rq_joaquin_northridge", title="The Records Shed", giver="wpl_pf_chaplain", turn_in="wpl_pf_chaplain",
+             zone="Western Plaguelands North",
+             desc=("The Crusade keeps its cell records in a locked shed at the back of the Northridge lumber camp, away from the "
+                   "fires at Hearthglen. Somewhere in them is a page about a boy called Nahuel, the last name on Joaquin's list. "
+                   "Joaquin knows the camp, because he walked it in red. Get into the shed with him, and get out with the ledger. "
+                   "Stay close when he reads the page."),
+             objectives=[{"type": "fight", "target": "rq_joaquin_northridge", "count": 1,
+                          "label": "Take the cell records from Northridge with Joaquin"}],
+             accept=("Bring him back, and bring back the book. I'll keep the candle lit in the chapel till you do."),
+             done=("He brought me the ledger and showed me the page, and he didn't say anything. The boy died in the cells a week "
+                   "after Joaquin was moved on, of what they did to him. His mother's alive, in the camp outside our own gate, "
+                   "washing and mending, and she's been here a year, and none of us knew. He's going to her today. He asked me not "
+                   "to come."),
+             line=("I'll read it myself, please, all of it. Stay close, though. I'd like somebody close."),
+             topics={}),
+        dict(id="rq_joaquin_mirta", title="Every Word", giver="wpl_pf_chaplain", turn_in="rq_mirta_cayupan",
+             zone="The Bulwark",
+             desc=("Nahuel died in the Crusade's cells a week after Joaquin finished with him, and his mother, Mirta Cayupan, is "
+                   "alive in the camp outside the Bulwark's gate, washing and mending. Joaquin went to her today and told her "
+                   "everything, who he was and what he did, and that her son died because of the Crusade and because of him. He was "
+                   "with her for hours. Now he's gone, and she's sitting alone by her wash tub. Go and see if she'll speak to you."),
+             objectives=[{"type": "dialogue", "topics": ["the_telling", "every_word", "never"]}],
+             accept=("Go gently, if you go. She didn't throw him out, and she didn't take his hand either."),
+             done=("Tell your friend he did what he came to do, and that I meant what I said. He's not to come back, and he won't, I "
+                   "could see it. He told me every word my son said in those two days. Nobody else alive could have. I'll keep them, "
+                   "and I'll keep the rest of it too, and that's mine, not his."),
+             line=("I'll go to her alone, please, so wait here. If I don't come back for a while, that's right too."),
+             topics={
+                 "the_telling": T(
+                     "What did Joaquin tell you?",
+                     "Everything, from the beginning, without stopping and without making it smaller than it was. Who he was in the "
+                     "Crusade, what he did to my son in those two days, what he was told my son was. He said my son died because of "
+                     "the Crusade and because of him, both. He didn't ask me for anything."),
+                 "every_word": T(
+                     "What did you ask him?",
+                     "I asked him to tell me what Nahuel said, those two days, every word, because nobody else alive heard my son's "
+                     "last words but him. He told me, for hours, all of it, the brave things and the frightened things and the joke "
+                     "my boy made about the soup. I'd have died not knowing that joke. Now I'll know it till I die."),
+                 "never": T(
+                     "Did you forgive him?",
+                     "No, I didn't, and I didn't hit him either, though I thought about it. I asked him never to come back here, and "
+                     "he said he wouldn't, and he meant it. He thanked me for listening, which was strange, because he was the one "
+                     "who talked. I'll never see him again, and that's how it should be."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ASTRID NYSTROM (Starcaller 54, North Felwood). Goal: to see something in this sky nobody's seen. Her map shows one night
+# this winter when the stars over Felwood line up, and she thinks something will happen; the night's dangerous, the fel
+# creatures out in force; guarding her on a high ridge; at midnight green and violet curtains, an aurora, the first anyone's
+# seen. Ending (profile): she cries, which she never does; draws it as fast as she can; a Swedish trader at Talonbranch says
+# his cousin Erik talks about a sister who chased the northern lights; a letter; "Are you still alive?"; "barely"; every
+# Sunday after. Happy. (The ridge is the rim of Felbrand Crater.)
+# =====================================================================================================================
+RECRUITS["astrid_starcaller"] = dict(
+    level=54,
+    ask=("My map says the stars over Felwood line up on one night this winter, ja, and I think something's going to happen. "
+         "It's the worst night to be out, because the fel comes up in force. I'd like to watch from the crater rim. Will you "
+         "keep things off me while I look?"),
+    after=("He wrote back, are you still alive, and I wrote barely, and now we write every Sunday, the way he used to call. "
+           "I saw an aurora over Felwood, the first one anybody's seen here, and I didn't need a camera. That's lagom, I think. "
+           "That's just enough."),
+    people=[
+        ("rq_olle_bergqvist", "Trader Olle Bergqvist", "North Felwood", "Talonbranch Glade", None,
+         "human", "male", 8,
+         "Wool, salt fish and lingonberry jam, if you can believe it, from a Swedish camp up north. The jam's the expensive "
+         "one."),
+    ],
+    fights={
+        "rq_astrid_crater": dict(
+            zone="North Felwood", sub="Felbrand Crater", level=56, scales=True,
+            waves=[["Crater Imp", "Felbrand Hellhound"],
+                   ["Felbrand Felguard", "Crater Imp"],
+                   ["Felbrand Infernal", "Felbrand Hellhound", "Crater Imp"]],
+            intro=("The night the stars line up, Astrid lies on her back on the crater rim in the snow, the way she lay in the snow "
+                   "outside Kiruna for twelve winters, with her notebook open on her chest. The fel comes up out of the crater in "
+                   "force, just as she said it would."),
+            between=["Astrid doesn't move from her back. She looses arrows from the ground without looking away from the sky, and "
+                     "every one finds something.",
+                     "An infernal comes down out of the dark like a falling star, the wrong kind. Astrid swears in Swedish at the "
+                     "light it makes, and tells you to hurry, it's ruining the exposure."],
+            won=("At midnight the crater's quiet, and the sky over Felwood lights up in great slow curtains of green and violet, "
+                 "moving like cloth in wind. Astrid sits up. She's crying, which she never does, and drawing as fast as she can, "
+                 "and laughing, all at once."),
+            where="the rim of Felbrand Crater, under the aurora"),
+    },
+    quests=[
+        dict(id="rq_astrid_map", title="The Night the Stars Line Up", giver="fn_talonbranch_captain",
+             turn_in="fn_talonbranch_captain", zone="North Felwood",
+             desc=("Astrid photographed the northern lights above Kiruna for twelve winters, lying in the snow waiting for the sky to "
+                   "do something, and her camera died within a week of landing here, which she found harder than anything. Now she "
+                   "maps the new sky by hand, in a notebook the size of a brick. Her brother Erik used to ring every Sunday to ask if "
+                   "she was still alive, and every Sunday evening she still stops for the call that doesn't come. Her map says the "
+                   "stars over Felwood line up on one night this winter. Captain Swiftbrook knows what that night's like."),
+             objectives=[{"type": "dialogue", "topics": ["the_night", "the_rim", "astrid"]}],
+             accept=("Astrid's going out on the dark night? Then hear me first, because she won't listen to me about it."),
+             done=("She's going whatever I say, then, and I'd rather she went with you than alone. The crater rim's high and open, and "
+                   "she'll see the whole sky from there, and everything in the crater will see her. Keep it off her, all night. If "
+                   "something does happen up there, I'd like to hear about it."),
+             line=("Ask her about the night, please. She'll tell you it's dangerous, and that's fine, I know."),
+             topics={
+                 "the_night": T(
+                     "What's special about this night?",
+                     "It's the longest night of the Felwood winter, no moon, the darkest night of the year. The fel creatures come up "
+                     "out of the crater and the rot in force on nights like that, and we bar the gate. Astrid says the stars line up "
+                     "tonight into something she's never seen. She says she's waited three years for it."),
+                 "the_rim": T(
+                     "Where will Astrid watch from?",
+                     "The rim of Felbrand Crater, the highest open ground in the north of the forest, with the whole sky over it. It's "
+                     "also the rim of the crater, where the worst of the fel comes from. She'll be lying on her back in the snow up "
+                     "there, looking up, all night. Someone needs to be looking down."),
+                 "astrid": T(
+                     "What's Astrid like?",
+                     "Quiet, patient, deadly with a bow, the best I've seen among the newcomers, because she can wait. She'd rather "
+                     "be alone than in company, mostly. Every Sunday evening she stops whatever she's doing for a few minutes and "
+                     "looks at nothing. I've never asked why."),
+             }),
+        dict(id="rq_astrid_crater", title="Green and Violet", giver="fn_talonbranch_captain",
+             turn_in="fn_talonbranch_captain", zone="North Felwood",
+             desc=("On the darkest night of the Felwood winter, Astrid means to lie on her back on the rim of Felbrand Crater and "
+                   "watch the stars line up. The fel creatures will come up out of the crater in force, the way they do on nights "
+                   "without a moon. She won't stop looking at the sky for any of them. Keep them off her until midnight. Then see what she sees."),
+             objectives=[{"type": "fight", "target": "rq_astrid_crater", "count": 1,
+                          "label": "Guard Astrid on the crater rim until midnight"}],
+             accept=("Bring her back by dawn. And if the sky does something, remember it for me, I'll be behind the gate."),
+             done=("We saw it from the gate, all of us, curtains of green and violet over the whole north of the forest. The druids "
+                   "are arguing about what it means, and the scouts are just standing about with their mouths open. Astrid came down "
+                   "at dawn with her notebook full and her face wet. There's a trader by the fire this morning who was listening to "
+                   "her describe it, and he's gone very pale."),
+             line=("Don't talk, please, and don't make any light. If you have to fight, fight in the dark."),
+             topics={}),
+        dict(id="rq_astrid_barely", title="Barely", giver="fn_talonbranch_captain", turn_in="rq_olle_bergqvist",
+             zone="North Felwood",
+             desc=("Astrid saw an aurora over Felwood, the first anyone's seen on this world, and she came down from the crater rim "
+                   "at dawn and described it at the Talonbranch fire. Trader Olle Bergqvist, a Swede passing through with wool and "
+                   "jam from a camp in the north, was listening. He went very pale. Then he asked her what her brother's name was. "
+                   "Go and hear it from him."),
+             objectives=[{"type": "dialogue", "topics": ["the_cousin", "the_letter", "the_answer"]}],
+             accept=("Go and talk to the trader, he's been shaking since breakfast. Something about a cousin."),
+             done=("The letter went north with my cart this morning, and the answer came back on the next one, just this. Are you "
+                   "still alive? She laughed so hard she had to sit down, and then she wrote back one word, barely, and gave it to "
+                   "me. I'll carry every one of them, every Sunday, for nothing. My cousin's been waiting three years for that word."),
+             line=("He's from home, I can hear it. Ask him, please, I'm too nervous to understand Swedish right now."),
+             topics={
+                 "the_cousin": T(
+                     "Why did you go pale?",
+                     "My cousin Erik lives in the Swedish camp up north, where I buy my jam. Every Sunday evening he stops whatever "
+                     "he's doing and talks about his little sister, who chased the northern lights above Kiruna. He used to ring her "
+                     "every Sunday, he says, to ask if she was still alive. She's sitting right there."),
+                 "the_letter": T(
+                     "What did Astrid do?",
+                     "She went very quiet and then she wrote a letter, right there at the fire, three lines, and gave it to me to "
+                     "carry north. I don't know what it said. I've never seen anybody's hands shake like that writing three lines. I "
+                     "rode north the same day."),
+                 "the_answer": T(
+                     "Did Erik answer?",
+                     "He answered on my very next cart, a single line in his own hand, and I knew it was him before I read it. Are you "
+                     "still alive, it said, that's all. She laughed till she cried and wrote back one word. Barely, she wrote, and "
+                     "she said he'd understand."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# LUKA PERIC (Stormbringer 54, the Tempest Shallows). Goal: a boat, and to find his family. The Ashclaim offer a small boat
+# for a supply run through a storm that's pinned their ships for weeks; you crew; he calls the storm around the boat and
+# steers through the middle of it; on the far side a merchant ship battered and sinking, and he takes the crew aboard.
+# Ending (profile): the youngest sailor, tall and clumsy, swims like a terrible water polo player: Marko, two years crewing
+# merchant ships looking for his father on every coast, because his mother said if Luka was alive he'd be near the sea;
+# Ivana runs a konoba in a Croatian camp on the coast, keeping a table by the window; Luka gets his boat and sails it
+# there. Happy.
+# =====================================================================================================================
+RECRUITS["luka_stormbringer"] = dict(
+    level=54,
+    ask=("The Ashclaim's ships have been pinned in harbour by a storm for three weeks, and they'll give me a boat of my own "
+         "if I take a supply run through it. Polako, I know the storm. I'd like a crew of one, and I'd like it to be you."),
+    after=("Ivana kept a table by the window for me for two years, in a konoba on the coast, and she made me pay for my wine "
+           "the first night, to make a point. Marko still swims like a terrible water polo player. I don't blow the whistle "
+           "any more, because I'm home."),
+    people=[
+        ("rq_dagna_saltbeard", "Harbourmaster Dagna Saltbeard", "Tempest Shallows", "Ashclaim Landing", None,
+         "dwarf", "female", 6,
+         "Three weeks pinned in harbour by that blow, and the stores are getting thin. If you can sail, I want to talk to you."),
+        ("rq_marko_peric", "Marko Peric", "Tempest Shallows", "Ashclaim Landing", None,
+         "human", "male", 12,
+         "I'm still dripping, sorry. Two years at sea and I still can't swim properly, my father would laugh at me."),
+    ],
+    fights={
+        "rq_luka_storm_run": dict(
+            zone="Tempest Shallows", sub="The Tempest Shallows", level=56, scales=True,
+            waves=[["Shallows Snapper", "Bargebreaker Crab"],
+                   ["Wreckpicker Murloc", "Wreckpicker Murloc"],
+                   ["Bargebreaker Crab", "Shallows Snapper", "Wreckpicker Murloc"]],
+            intro=("Luka takes the little supply boat out of the harbour into the teeth of the storm, and then he does something "
+                   "nobody's seen: he calls the storm down around the boat, close, and steers straight through the middle of it, "
+                   "where it's calm. On the far side a merchant ship's going down by the head, and the shallows are full of things "
+                   "come for the wreck."),
+            between=["Luka holds the tiller with one hand and the storm with the other, swearing at the weather in Croatian, and "
+                     "brings the boat alongside the sinking ship as neat as a ferry at a quay.",
+                     "The wreckpickers come up the side of the boat for the sailors in the water. Luka tells you to keep them off "
+                     "the crew and he'll keep the sea off everybody."],
+            won=("Every sailor off the sinking ship is aboard, soaked and shaking, and the last one up the side is a tall, clumsy "
+                 "young man who swims like a terrible water polo player. Luka looks at him for a long moment, and lets go of the "
+                 "storm, and the tiller, and both of them sit down in the bottom of the boat."),
+            where="the storm over the Tempest Shallows"),
+    },
+    quests=[
+        dict(id="rq_luka_offer", title="A Boat of His Own", giver="rq_dagna_saltbeard", turn_in="rq_dagna_saltbeard",
+             zone="Tempest Shallows",
+             desc=("Luka captained a car ferry, the Marjan, between Split and the islands for fifteen years, in every weather, and "
+                   "never let the passengers see him worried. His wife Ivana ran a little tavern on the island of Brac, and their son "
+                   "Marko played water polo, badly, and Luka never missed a match. He woke on a beach with the ferry's brass whistle "
+                   "in his hand and no ferry. Here the storm found him, and he calls it carefully. Harbourmaster Saltbeard's ships "
+                   "have been pinned by a blow for three weeks, and she's made him an offer, so hear it."),
+             objectives=[{"type": "dialogue", "topics": ["the_storm", "the_offer", "luka"]}],
+             accept=("The weather man sent you? Good, sit down. I'll put it to you plain, the way I put it to him."),
+             done=("He's said yes before I finished, and he's already down on the jetty checking the little boat's lines. Crew for "
+                   "him, will you? He says one good hand is plenty, and he wants you. If he gets those stores through, the boat's his, "
+                   "my word on it."),
+             line=("Ask her about the boat, please. I'll only ask about the lines, and she'll think I'm being rude about her boat."),
+             topics={
+                 "the_storm": T(
+                     "What's this storm?",
+                     "A blow that's sat across the mouth of the shallows for three weeks and won't move, wind and rain and seas like "
+                     "houses. Three of our ships tried and two came back with their masts gone. The stores are getting thin. The "
+                     "diggers are on half rations already."),
+                 "the_offer": T(
+                     "What's the offer?",
+                     "The little supply boat on the end of the jetty, sound and dry, his to keep, if he takes a run of stores through "
+                     "that storm to the camps up the coast and back. I'd not ask anybody else. He's the only one I know who calls the weather instead of waiting for it. I'd give him two boats if I had them."),
+                 "luka": T(
+                     "What do you make of Luka?",
+                     "Steady, the steadiest man on this coast, and he knows exactly how much of it's practice. He's taught my crews to "
+                     "read a sky before it reads them. Every evening he blows an old brass whistle, once, at the same time. I asked him "
+                     "why, and he said it's for the last ferry."),
+             }),
+        dict(id="rq_luka_storm_run", title="Through the Middle of It", giver="rq_dagna_saltbeard",
+             turn_in="rq_marko_peric", zone="Tempest Shallows",
+             desc=("Luka is taking the little supply boat out through the storm that's pinned the Ashclaim's ships for three weeks. "
+                   "He means to call the storm down around the boat and steer through the middle of it, where it's calm, the way "
+                   "nobody else could. You're his crew. Keep anything that comes over the side off the boat, and do what he says, "
+                   "when he says it. Bring back whoever you find out there."),
+             objectives=[{"type": "fight", "target": "rq_luka_storm_run", "count": 1,
+                          "label": "Crew for Luka through the storm"}],
+             accept=("Good luck, and bring my boat back. Well, his boat, if you bring it back."),
+             done=("He knew me before I'd got my breath. I'm Marko, his son, and I've crewed merchant ships for two years, on every "
+                   "coast, because Mama said if Papa was alive he'd be near the sea. Then our ship went down in that storm, and the "
+                   "boat that came for us was his. Give us a minute, please. I've got a lot to tell him, and I can't stop crying."),
+             line=("Hold on, and stay low. Ajme, here's the bura. Polako, polako, we go through the middle."),
+             topics={}),
+        dict(id="rq_luka_konoba", title="A Table by the Window", giver="rq_marko_peric", turn_in="rq_marko_peric",
+             zone="Tempest Shallows",
+             desc=("The youngest sailor off the sinking merchant ship was Marko, Luka's son, who's been crewing ships on every coast "
+                   "for two years looking for his father. Luka sat down in the bottom of the boat with him and didn't let go. Now "
+                   "they're both on the jetty at Ashclaim Landing, with Luka's new boat tied up beside them. Marko has news of his mother, and he's bursting with it. Ask him what he knows."),
+             objectives=[{"type": "dialogue", "topics": ["ivana", "the_table", "the_boat"]}],
+             accept=("Come and sit with us on the jetty. Papa's checking the lines again, and he's not even pretending he isn't "
+                     "crying."),
+             done=("We sail tomorrow, the three of us if you want to come, me and Papa and his boat. He hasn't blown the whistle "
+                   "tonight, the first evening he's missed in three years. He says he doesn't need to call the last ferry home any "
+                   "more. Mama's going to make him pay for his wine, I know her."),
+             line=("Marko, sit, sit down with me, you're dripping on my new boat. Ajme, look at you."),
+             topics={
+                 "ivana": T(
+                     "Where's your mother?",
+                     "In a Croatian camp on the coast, three days north, running a little konoba, a tavern, the way she did on Brac. "
+                     "She told me two years ago that if Papa was alive he'd be near the sea, so I went to sea to find him. She said "
+                     "she'd keep the konoba going till we both came back. She always keeps her word."),
+                 "the_table": T(
+                     "What's this table by the window?",
+                     "In her konoba, there's a table by the window that nobody's allowed to sit at, not even the camp boss. She's kept "
+                     "it for Papa for two years, with a glass on it, turned upside down. She says it's the captain's table. She told "
+                     "anybody who asked that he'd be along, eventually, and they all laughed."),
+                 "the_boat": T(
+                     "What's Luka going to do now?",
+                     "Sail his new boat north to the camp, the Ashclaim gave it to him like they promised. Three days up the coast, and "
+                     "he's already planned the course and read the sky for all of them. He's going to walk into that konoba and sit "
+                     "at the table by the window. I've never seen him so frightened of anything."),
+             }),
+    ],
+)
