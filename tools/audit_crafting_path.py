@@ -68,7 +68,9 @@ def crafted_gear():
         out.append({"trade": trade, "name": r.get("name"), "slot": slot, "armor": it.get("armor_type"),
                     "weapon": it.get("weapon_type"), "tmpl": tmpl, "req": int(it.get("required_level") or 1),
                     "ilvl": int(it.get("item_level") or 0), "rarity": it.get("rarity"),
-                    "source": r.get("source") or "trainer", "skill": int(r.get("skill_required") or 0)})
+                    "source": r.get("source") or "trainer", "skill": int(r.get("skill_required") or 0),
+                    # a specialisation's exclusive (world/specialisations.py): only that specialist can make it
+                    "spec": r.get("specialisation")})
     return out, mismatch
 
 
