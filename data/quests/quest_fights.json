@@ -1629,7 +1629,7 @@
       "zone": "Northern Stranglethorn",
       "at": [
         92,
-        84
+        83
       ],
       "radius": 3,
       "level": 33,
@@ -1767,7 +1767,7 @@
       "zone": "Northern Stranglethorn",
       "at": [
         92,
-        84
+        83
       ],
       "radius": 3,
       "level": 34,
@@ -1830,6 +1830,311 @@
       "objective": "rq_driss_spring",
       "where": "the Deep Pan, at the spring under the salt",
       "recruit": "driss_shaman"
+    },
+    "rq_thiago_cape_road": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        73,
+        74
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": true,
+      "waves": [
+        [
+          "Capecrest Raptor",
+          "Capecrest Raptor"
+        ],
+        [
+          "Kundaraz Vinecutter",
+          "Blackpelt Panther"
+        ],
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab",
+          "Capecrest Raptor"
+        ]
+      ],
+      "intro": "The Cape Road runs south along the coast through the worst country in Stranglethorn. Thiago walks in the middle of it, the way he always walks in the middle of a party, where he can reach either end. Then the raptors come out of the ferns.",
+      "between": [
+        "A troll vinecutter drops out of the canopy onto the road, and Thiago steps in front of you without thinking about it, the way he'd catch a patient falling.",
+        "Bloodsail swabs come up from the shallows with their knives out, and Thiago says nossa senhora under his breath and lights the road up with the Light."
+      ],
+      "won": "The road's clear. Thiago checks your shoulder, your knee and your posture, one after the other, before he lets you walk on. Then he looks south down the coast at the smoke from a camp's cooking fires, and goes very quiet.",
+      "objective": "rq_thiago_cape_road",
+      "where": "the Cape Road, on the way down the coast",
+      "recruit": "thiago_paladin"
+    },
+    "rq_junseo_road_north": {
+      "zone": "Eastern Tirisfal",
+      "at": [
+        51,
+        27
+      ],
+      "radius": 3,
+      "level": 34,
+      "scales": true,
+      "waves": [
+        [
+          "Scarlet Zealot",
+          "Scarlet Bowman"
+        ],
+        [
+          "Scarlet Preacher",
+          "Scarlet Zealot"
+        ],
+        [
+          "Scarlet Zealot",
+          "Scarlet Bowman",
+          "Scarlet Preacher"
+        ]
+      ],
+      "intro": "On the north road past the zeppelin landing a Scarlet patrol comes out of the trees, and an arrow's in the air at your back before you've seen the bowman. Jun-seo moves before he's thought about it. He's between you and it, and the arrow's in two pieces on the road, and you never saw him decide to.",
+      "between": [
+        "Jun-seo fights the way he worked the welding line, the same two motions, fast and exact. He looks down at his own hands between blows as though they belong to somebody else.",
+        "The last of the patrol comes on shouting about the Light. Jun-seo says hwaiting, very quietly, to himself, and his body does the rest."
+      ],
+      "won": "It's over, and Jun-seo sits down on the road, which he never does first. His hands are shaking. He says he didn't choose any of that, not one movement, and it saved you, and that frightens him more than the arrows did. After a while he gets up, and you walk on north.",
+      "objective": "rq_junseo_road_north",
+      "where": "the north road in Tirisfal, by the Scarlet watch post",
+      "recruit": "junseo_reaper"
+    },
+    "rq_enzo_duel": {
+      "zone": "Scarlet Monastery Grounds",
+      "at": [
+        32,
+        30
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": true,
+      "waves": [
+        [
+          "Scarlet Champion"
+        ],
+        [
+          "Scarlet Gallant",
+          "Scarlet Myrmidon"
+        ],
+        [
+          "Scarlet Gallant",
+          "Scarlet Soldier",
+          "Scarlet Myrmidon"
+        ]
+      ],
+      "intro": "Witnesses stand along the road from both sides, Forsaken by the trees and Scarlets by the gate. The champion salutes, and Enzo salutes back, perfectly, the way he was taught in Naples at eight years old. Then the voice moves in his arm, and you can see it move.",
+      "between": [
+        "The champion's down in three passes, and it isn't close. His seconds don't wait for the referee. They draw and come at Enzo from both sides, and that's your job.",
+        "More of them come off the gate shouting about cheating and the Light. Enzo laughs, says mannaggia, and keeps his feet exactly where they should be."
+      ],
+      "won": "The road's quiet. The Scarlet witnesses carry their champion inside without a word, and the Forsaken by the trees nod to Enzo, one by one. He wipes his blade and looks at his own arm for a long time. Then he says it wasn't close, and he doesn't sound pleased.",
+      "objective": "rq_enzo_duel",
+      "where": "the road outside the Scarlet Monastery gate",
+      "recruit": "enzo_cultist"
+    },
+    "rq_alonso_kiln": {
+      "zone": "Central Stranglethorn",
+      "at": [
+        145,
+        103
+      ],
+      "radius": 3,
+      "level": 37,
+      "scales": true,
+      "waves": [
+        [
+          "Gurbashi Gatekeeper",
+          "Gurbashi Beast-Drover"
+        ],
+        [
+          "Gurbashi Drum-Caller",
+          "Bloodvine Raptor"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Gurbashi Drum-Caller",
+          "Gurbashi Beast-Drover"
+        ]
+      ],
+      "intro": "The kiln's half built, stone on stone in the old troll fire pit, and Alonso's mixing clay for the mortar with his sleeves rolled up, when the Gurbashi come down out of the ruins. They don't like strangers in their old pit. Alonso puts down his trowel very carefully and tells you to give him more room than that.",
+      "between": [
+        "Alonso's fire goes exactly where he means it, never an inch wider, and he shouts at you in Spanish for standing too close to it.",
+        "A drum-caller starts beating up the rest of the ruins. Alonso says the kiln's going to be finished tonight whether the trolls like it or not, and he says it like a promise to somebody."
+      ],
+      "won": "The ruins go quiet. Alonso picks his trowel back up, checks the courses for cracks, and finds none. A thin young troll girl comes out from behind a broken idol, where she's plainly been watching for a long time, and picks up a stone, and hands it to him. He takes it.",
+      "objective": "rq_alonso_kiln",
+      "where": "the old troll fire pit in the Gurbashi Flats",
+      "recruit": "alonso_pyromancer"
+    },
+    "rq_vuk_cleft": {
+      "zone": "Rocky Pass",
+      "at": [
+        64,
+        92
+      ],
+      "radius": 3,
+      "level": 37,
+      "scales": true,
+      "waves": [
+        [
+          "Pass-Climber Quilboar",
+          "Pass-Climber Quilboar"
+        ],
+        [
+          "Thornweald Geomancer",
+          "Ridge-Wind Harpy"
+        ],
+        [
+          "Pass-Climber Quilboar",
+          "Thornweald Geomancer",
+          "Snowcrest Windcaller"
+        ]
+      ],
+      "intro": "The settlers' caravan is pulled up by Vuk's fire in the Narrows, with the beans on and the bowls out, when the quilboar come down the cleft from both ends at once. Vuk swears in Serbian, puts the lid on the pot, and picks up his axe. He plants himself between the wagons and the quilboar like a door.",
+      "between": [
+        "Vuk swings his axe the way a bad cook swings a ladle, badly, and nothing gets past him anyway. He shouts at the settlers to get under the wagons and keep their children down.",
+        "Harpies come off the cliffs at the last wagon. Vuk goes back for it without a word and stands over it, and the dark power of his order comes up off him like heat off a stove."
+      ],
+      "won": "The cleft's quiet. Vuk leans on his axe, breathing hard, and says that's the best he's ever fought, and that it still wasn't very good. Then a girl climbs down from the last wagon, sniffs the air, and walks straight past everybody to his fire.",
+      "objective": "rq_vuk_cleft",
+      "where": "the Narrows in Rocky Pass, at Vuk's fire",
+      "recruit": "vuk_knight"
+    },
+    "rq_gunnar_ring_road": {
+      "zone": "Arathi Central",
+      "at": [
+        89,
+        87
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": true,
+      "waves": [
+        [
+          "Ring Wisp",
+          "Ring Wisp"
+        ],
+        [
+          "Bound Sentinel",
+          "Witherbark Berserker"
+        ],
+        [
+          "Bound Sentinel",
+          "Ring Wisp",
+          "Bound Sentinel"
+        ]
+      ],
+      "intro": "The wild barley's growing exactly where Gunnar said it would, gold and thin and tough, in the shelter of the old standing stones on the Ring Road. He's down on his knees picking seed heads into his hat when the stones start to hum, and the things bound to them wake up.",
+      "between": [
+        "Gunnar roars a toast to his ancestors and to yours, and charges a sentinel with his hat still full of barley in one hand.",
+        "A troll comes up out of the heather to see what the noise is. Gunnar tells it, very loudly, that it's barley, and that it can't have any."
+      ],
+      "won": "The stones go quiet. Gunnar sits down in the heather and counts his seed heads, every one, and then he laughs and says there's enough for a field. He tucks his hat inside his shirt like it's a baby.",
+      "objective": "rq_gunnar_ring_road",
+      "where": "the Ring Road, among the old standing stones",
+      "recruit": "gunnar_barbarian"
+    },
+    "rq_gunnar_field": {
+      "zone": "Arathi Central",
+      "at": [
+        97,
+        134
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": true,
+      "waves": [
+        [
+          "Highland Elk",
+          "Highland Elk"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Witherbark Berserker"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Mauler",
+          "Witherbark Berserker"
+        ]
+      ],
+      "intro": "The barley's standing tall and gold in Gunnar's field by the Refuge Road, a week from harvest. Everything on the moor knows it, and first it's the elk, and then it's the ogres, and then it's the trolls.",
+      "between": [
+        "Gunnar chases an elk out of the barley with a shovel, shouting in Icelandic, and comes back looking very pleased with himself.",
+        "The ogres come for the barley in a crowd. Gunnar plants himself in the middle of his field and says they'll have to drink it first, and he isn't serving."
+      ],
+      "won": "The field's standing, nearly all of it. Gunnar walks up and down the rows, touching the heads, and says it's the best barley he's ever seen, on two worlds. Then he says it's time to brew.",
+      "objective": "rq_gunnar_field",
+      "where": "Gunnar's barley field by the Refuge Road",
+      "recruit": "gunnar_barbarian"
+    },
+    "rq_kourosh_lattice": {
+      "zone": "The Crystalline Underdark",
+      "at": [
+        134,
+        46
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": true,
+      "waves": [
+        [
+          "Lattice Sentry",
+          "Crystalback Skitterer"
+        ],
+        [
+          "Shard Diviner",
+          "Lattice Sentry"
+        ],
+        [
+          "Lattice Sentry",
+          "Shard Diviner",
+          "Lattice Sentry"
+        ]
+      ],
+      "intro": "At the heart of the lattice the crystal is ringing, a note just below hearing that you feel in your teeth. Kourosh sets down his case, clicks his silver pencil twice, and starts writing. The sentries of the lattice turn toward him all at once.",
+      "between": [
+        "Kourosh doesn't stop writing. He tells you the sentry on the left has a sixty percent chance of going for him first, and it does.",
+        "The crystal flares as the diviners come, and Kourosh reads a figure off it and writes it down, and says that's the one he needed, and could you possibly keep them off him for another four minutes."
+      ],
+      "won": "The lattice is quiet except for the ringing. Kourosh closes his notebook, puts the pencil back in his collar, and says it's worse than he thought, by about eleven percent. He doesn't look frightened. He looks like a man who's been proved right and wishes he hadn't been.",
+      "objective": "rq_kourosh_lattice",
+      "where": "the heart of the Lattice",
+      "recruit": "kourosh_mage"
+    },
+    "rq_hector_lucha_night": {
+      "zone": "Gurbashi Arena",
+      "at": [
+        52,
+        56
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": true,
+      "waves": [
+        [
+          "Gurbashi Gatekeeper",
+          "Gurbashi Drum-Caller"
+        ],
+        [
+          "Mosh'Ogg Brute",
+          "Mosh'Ogg Mauler"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Mosh'Ogg Brute",
+          "Gurbashi Beast-Drover"
+        ]
+      ],
+      "intro": "The arena's full, every seat, goblins and trolls and orcs and newcomers packed shoulder to shoulder, and Razzle's never seen anything like it. Hector crosses himself, steps into the ring right foot first, and raises both arms. The crowd roars his name. Then the challengers come through the gate, and it's a show.",
+      "between": [
+        "Hector flies off the ropes onto a troll with the spirits trailing behind him like silver flames, and the whole arena comes up out of its seats.",
+        "The ogres climb into the ring together, which is against the rules, and Hector tells the crowd so, very loudly, and then he makes them pay for it, beautifully."
+      ],
+      "won": "The last challenger's flat on the sand and the crowd's on its feet, roaring, stamping, throwing things. Hector stands in the middle of the ring with his arms up, soaking in every second of it. Then he looks down at the front row and stops moving completely.",
+      "objective": "rq_hector_lucha_night",
+      "where": "the ring in the Gurbashi Arena",
+      "recruit": "hector_witchdoctor"
     }
   }
 }
