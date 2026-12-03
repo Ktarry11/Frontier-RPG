@@ -359,6 +359,8 @@ class Quest:
         escaping it. Restructured to a single return for that reason -
         three separate returns meant three places to remember to apply it.
         """
+        if not self.reward_exp:
+            return 0            # a quest that pays no XP (the callboard dailies) pays none at any level
         from config import QUEST_EXP_MULTIPLIER
         from combat.difficulty import quest_xp_multiplier
 

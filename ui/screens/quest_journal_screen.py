@@ -476,7 +476,8 @@ class QuestJournalScreen(BaseScreen):
                     if self.active_tab in ("active", "dailies"):
                         summary = self._objective_summary(quest)
                         status_note = "  (ready to turn in)" if quest.status == QuestStatus.READY_TO_TURN_IN else ""
-                        self.renderer.draw_text(screen, summary + status_note, (row_rect.x + 12, row_rect.y + 32),
+                        line = self._fit_summary(summary, status_note, row_rect.width - 24, 16)
+                        self.renderer.draw_text(screen, line, (row_rect.x + 12, row_rect.y + 32),
                                                 color=(170, 176, 190), font_size=16)
                     else:
                         self.renderer.draw_text(screen, "Completed", (row_rect.x + 12, row_rect.y + 32),
@@ -810,6 +811,24 @@ class QuestJournalScreen(BaseScreen):
         thumb = pygame.Rect(track_x, thumb_y, WIDTH, thumb_h)
         pygame.draw.rect(screen, (150, 140, 100), thumb, border_radius=4)
 
+    @staticmethod
+    def _fit_summary(summary, note, width, size):
+        """The row's one line of objectives, kept inside the row: whole objectives as far as they fit, then
+        "and N more" (a hunt with five kinds ran off the right of the screen)."""
+        from ui import theme
+        font = pygame.font.Font(theme.FONT_REGULAR, size)
+        if font.size(summary + note)[0] <= width:
+            return summary + note
+        parts = summary.split("  |  ")
+        for keep in range(len(parts) - 1, 0, -1):
+            line = "  |  ".join(parts[:keep]) + f"  |  and {len(parts) - keep} more" + note
+            if font.size(line)[0] <= width:
+                return line
+        line = parts[0]
+        while line and font.size(line + "..." + note)[0] > width:
+            line = line[:-1]
+        return line.rstrip() + "..." + note
+
     def _objective_summary(self, quest):
         """One-line 'N/M target, N/M target' progress string for the list
         row - the detail panel breaks this out per-objective, this is
@@ -848,6 +867,11 @@ class QuestJournalScreen(BaseScreen):
                 for place in locate(n, zones):
                     if place not in places:
                         places.append(place)
+            # a kill that only counts in one zone only points at that zone
+            if getattr(objective, "zone", None) and places:
+                want = str(objective.zone).replace("_", " ").lower()
+                inside = [p for p in places if want in p.lower()]
+                places = inside or places
             if not places:
                 return ""
             shown = places[:3]
@@ -913,21 +937,25 @@ class QuestJournalScreen(BaseScreen):
                                                 color=(120, 170, 230), line_height=20, font_size=15)
                     y += 6
 
-        y += 14
+        # The level range and the hand-in line sit in the footer beside the Abandon button, so a long quest's
+        # objectives never run underneath them (Kyle, 3 Dec 2026: "stuff running off UI").
         level_text = f"Level range: {quest.level_min}"
-        if quest.level_max:
+        if quest.level_max and quest.level_max != quest.level_min:
             level_text += f" - {quest.level_max}"
-        self.renderer.draw_text(screen, level_text, (20, y), color=(150, 150, 150), font_size=16)
-
+        elif quest.level_max:
+            level_text = f"Level {quest.level_min}"
+        fy = SCREEN_HEIGHT - 66
+        self.renderer.draw_text(screen, level_text, (240, fy), color=(150, 150, 150), font_size=16)
         if quest.status == QuestStatus.READY_TO_TURN_IN:
-            y += 40
             collector = ""
-            if quest.collector_npc_id != quest.giver_npc_id:
+            if getattr(quest, "callboard", None):
+                collector = "any callboard"
+            elif quest.collector_npc_id != quest.giver_npc_id:
                 from world.quest_locator import npc_place
                 collector = npc_place(quest.collector_npc_id)
-            self.renderer.draw_text(screen, f"Ready to turn in - hand in to {collector}." if collector
-                                    else "Ready to turn in - return to the quest giver.",
-                                    (20, y), color=COLOR_GOLD)
+            self.renderer.draw_text(screen, f"Ready to turn in. Hand it in at {collector}." if collector
+                                    else "Ready to turn in. Return to the quest giver.",
+                                    (240, fy + 24), color=COLOR_GOLD, font_size=16)
 
         self._render_rewards(screen, quest)
 
@@ -951,9 +979,13 @@ class QuestJournalScreen(BaseScreen):
             self.state_manager.get_party(), fallback=player.level if player else 1)
         self.renderer.draw_text(screen, "Rewards:", (x, y), color=COLOR_GOLD, size="large")
         y += 36
-        line = f"{quest.get_scaled_exp_reward(player_level)} XP"
+        bits = [f"{quest.get_scaled_exp_reward(player_level)} XP"] if quest.reward_exp else []
         if quest.reward_gold:
-            line += f"     {coins(quest.reward_gold)}"
+            bits.append(coins(quest.reward_gold))
+        marks = (getattr(quest, "callboard", None) or {}).get("marks")
+        if marks:
+            bits.append(f"{marks} Callboard Marks")
+        line = "     ".join(bits)
         self.renderer.draw_text(screen, line, (x, y))
         y += 34
 
