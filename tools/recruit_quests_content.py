@@ -9241,3 +9241,484 @@ RECRUITS["nizar_chronomancer"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# YUSUF AL-RAWI (Venomancer 48, the Bloodsail Anchorage). Goal: to find his family, and to open his dispensary. A pressed
+# Iraqi boy at the Anchorage whispers that he crewed a ship that carried a family from Basra to a camp on the far coast,
+# a mother, three tall sons and a girl who counted everything; the Bloodsail won't let him go; the boy got out and the
+# ship's log found; the log followed to the camp. Ending (profile): all of them; Zainab, seventeen, running the camp's
+# medicine tent with labels in her own hand, exactly like his; he checks her doses and every one is right; "I told
+# everyone I was certain", "you always do, and it's insufferable"; the dispensary opened at the camp. Happy. (The log is
+# Quartermaster Renn's; the camp is in Cedar Hollow on the Forgotten Coast.)
+# =====================================================================================================================
+RECRUITS["yusuf_venomancer"] = dict(
+    level=48,
+    ask=("Sit, sit, please. A boy in the pressed crews here, from Basra, whispered something to me while I was dosing him, about a "
+         "ship and a family. The Bloodsail won't let him go, and his quartermaster keeps the logs. I'd like him out, and I'd "
+         "like that log. You'll help, inshallah."),
+    after=("Every dose right, every label in her own hand, and she made me check them all twice to be sure I was proud. I "
+           "told everybody I was certain, and Suhad says I always do, and it's insufferable, and she's right. The dispensary "
+           "opens at sunrise, and Zainab runs it when I'm out. Sit, habibi, have some tea."),
+    people=[
+        ("rq_haidar_jabbar", "Haidar Jabbar", "Ratchet", 58, 46, "human", "male", 1,
+         "I can't stop looking at the sea, sorry. Three years on their ships, and now it's only water again."),
+        ("rq_zainab_alrawi", "Zainab Al-Rawi", "The Forgotten Coast", "Cedar Hollow", None,
+         "human", "female", 2,
+         "Medicine tent, labels on the left, doses on the right, and don't touch anything I haven't labelled. Sit down there."),
+    ],
+    fights={},
+    quests=[
+        dict(id="rq_yusuf_log", title="The Quartermaster's Log", giver="rq_andre_beckford", turn_in="rq_haidar_jabbar",
+             zone="The Crossing",
+             desc=("Yusuf ran his own pharmacy in Basra for nineteen years, with a wall of drawers and a queue that was a social "
+                   "occasion, and his daughter Zainab did her homework behind the counter counting pills on his brass tray. Here he "
+                   "doses the pressed crews and the prisoners at the Bloodsail Anchorage, because nobody else will. He talks about "
+                   "his wife and children in the present tense, and he's certain he'll see them again. Now a pressed boy from Basra "
+                   "has whispered to him about a ship that carried a family to a camp on the far coast. Quartermaster Ilsa Renn "
+                   "keeps the boy's papers and the ship's logs, so get the boy out and the log with him, and take him to Ratchet."),
+             objectives=[{"type": "kill", "target": "Quartermaster Ilsa Renn", "count": 1, "zone": "the_bloodsail_anchorage",
+                          "label": "Take the logs from Quartermaster Ilsa Renn"}],
+             accept=("You're going into the Anchorage? I was in their hold two years, at the Raider, and I'd know that quartermaster's voice anywhere. "
+                     "Get the boy out, and bring him to me in Ratchet. We look after the pressed ones here, now."),
+             done=("I'm out, I'm out, and I'm in Ratchet, and I keep looking at the sea. Thank you, and thank the doctor, he dosed me "
+                   "every day for a year without being asked. You've got the log, I can see it under his arm. He's been reading the "
+                   "same page for ten minutes. Ask me about the ship, please, I'll tell you everything."),
+             line=("Quietly, please, and quickly. I'll keep anyone hurt on their feet, and you keep the quartermaster busy."),
+             topics={}),
+        dict(id="rq_yusuf_whisper", title="A Girl Who Counted Everything", giver="rq_haidar_jabbar",
+             turn_in="rq_haidar_jabbar", zone="Ratchet",
+             desc=("Haidar Jabbar is out of the Anchorage and in Ratchet, after a year pressed on Bloodsail ships, and Yusuf has "
+                   "the quartermaster's log under his arm. Two years ago Haidar crewed a ship that carried a family from Basra down "
+                   "to a camp on the far coast. He whispered about them at the Anchorage. Yusuf has read the same page of the log "
+                   "for ten minutes now. Hear it from Haidar."),
+             objectives=[{"type": "dialogue", "topics": ["the_family", "the_girl", "the_log"]}],
+             accept=("Sit down, I'll tell you all of it. I've been waiting a year to tell somebody who'd listen."),
+             done=("The Forgotten Coast, Cedar Hollow, where the Feralas forest comes down to the sea. That's where we put them "
+                   "ashore, all five, and the log says so too, in the quartermaster's own hand. He's already gone to find a boat, "
+                   "with his tray on his back. He told me he was certain. I've never heard anybody sound so certain of anything."),
+             line=("Tell him slowly, please. I'm certain, but I'd like to hear it slowly anyway."),
+             topics={
+                 "the_family": T(
+                     "Who did your ship carry?",
+                     "A family from Basra, two summers ago, before the Bloodsail took me. A mother, a schoolteacher, very strict with "
+                     "us sailors about our manners. Three sons, tall, taller than me, always eating. And a girl, the youngest, who "
+                     "counted everything on the ship, the ropes, the barrels, us."),
+                 "the_girl": T(
+                     "Tell me about the girl.",
+                     "Zainab, her name was, and she was always counting, on her fingers, on the deck, on a little tray she'd made out "
+                     "of a tin lid. She told me her father was a pharmacist and she was going to be one too. She labelled our "
+                     "medicine box for the captain, in her own writing. He kept the labels."),
+                 "the_log": T(
+                     "What does the log say?",
+                     "Passengers, five, a family, Al-Rawi, put ashore at Cedar Hollow on the Forgotten Coast, fare paid in full. "
+                     "That's the quartermaster's hand, she wrote everything down. Your friend touched the name with his finger. He "
+                     "said, I told you, very quietly, to nobody."),
+             }),
+        dict(id="rq_yusuf_zainab", title="Every Dose Right", giver="rq_haidar_jabbar", turn_in="rq_zainab_alrawi",
+             zone="The Forgotten Coast",
+             desc=("The quartermaster's log says the Al-Rawi family was put ashore at Cedar Hollow on the Forgotten Coast two years "
+                   "ago, all five of them, fare paid in full. Yusuf found a boat in an afternoon. He's been certain the whole time, "
+                   "and he says so calmly, and people believe him while he's in the room. There's a camp in Cedar Hollow now, with "
+                   "a medicine tent. Go with him and find out who runs it."),
+             objectives=[{"type": "dialogue", "topics": ["the_tent", "the_labels", "the_family"]}],
+             accept=("Go on, go and find them, he's already on the boat. Send me word, please. I want to know."),
+             done=("He checked every label, every dose, every drawer in my tent, all morning, very slowly, while Mama shouted at "
+                   "him to sit down. Every one's right. He told me so twice, and then he sat down on a crate and laughed until he "
+                   "cried. He's opening his dispensary here, and I'm to run it when he's out. I've been waiting two years for him "
+                   "to come and check my doses."),
+             line=("Sit, sit, all of you, I'm only going to look at the labels. I'm certain, I'm certain, and I'd like to look."),
+             topics={
+                 "the_tent": T(
+                     "Who runs this medicine tent?",
+                     "I do, Zainab Al-Rawi, seventeen, and I've run it for two years, ever since we landed here and nobody else knew "
+                     "how. Every label's in my own hand, every dose counted on a tray I made from a tin lid. My father taught me "
+                     "everything behind his counter in Basra. I just kept doing it."),
+                 "the_labels": T(
+                     "Your labels look like his.",
+                     "They're his, near enough, I copied his hand from the labels in his shop since I was six. He saw the first drawer "
+                     "and went completely still. Then he started checking them, one by one, out loud, the dose and the date. I held "
+                     "my breath for every single one."),
+                 "the_family": T(
+                     "Is the rest of your family here?",
+                     "All of us, all five. Mama teaches the camp's children and terrifies them. Ali, Hassan and Mustafa fish and eat "
+                     "everything, and they're taller and thinner than he remembers. Mama says Baba always says he's certain, and "
+                     "it's insufferable, and she's been crying since he walked in."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# REKA FARKAS (Necromancer 51, the Black Strand). Goal: to make something move that's never moved before: a film. A moving
+# picture for the children of the Black Strand, who've never seen one; no camera, so a zoetrope, a spinning drum of
+# drawings; glass lenses, a gear and black lacquer from dangerous places; the frames: a wooden puppet who wants to be a
+# real bird. Ending (profile): shown on the Black Strand by lantern; the puppet flies; the children scream with delight;
+# the first thing she's made move here without anything dying first, and she cries; forty showings; a longer one begun,
+# and the mannequin's wire given back. Happy. (Lenses from the Glasswall, the gear from the Castout Diggings, the lacquer
+# from the hive's resinspitters.)
+# =====================================================================================================================
+RECRUITS["reka_necromancer"] = dict(
+    level=51,
+    ask=("Na, I'll tell you my secret, since you're still here. I want to make the children down here a moving picture, "
+         "a real one, with nothing dead in it. I need glass, a gear and some very black lacquer from very unpleasant places. "
+         "Come and carry things."),
+    after=("Forty times they made me show it, forty, and they screamed every time the puppet flew. It's the first thing I've "
+           "made move on this world without anything dying first, and yes, I cried, jo, shut up. I've started a longer one. "
+           "It has a cat in it."),
+    people=[],
+    fights={
+        "rq_reka_glasswall": dict(
+            zone="The Abyssal Sands", sub="The Glasswall", level=52, scales=True,
+            waves=[["Glasswall Elemental", "Glasswall Elemental"],
+                   ["Hollowing Ooze", "Glasswall Elemental"],
+                   ["Glasswall Elemental", "Limestone Crawler", "Glasswall Elemental"]],
+            intro=("The Glasswall is a cliff of sand turned to glass, clear in places as a window, and the elementals that live in "
+                   "it don't like being chipped. Reka picks out the two clearest pieces with a jeweller's eye, and the wall "
+                   "wakes up."),
+            between=["Reka's crow flutters round the elementals' heads, a beat behind the music she's humming, and she corrects "
+                     "its timing out loud.",
+                     "An ooze slides out of the base of the cliff. Reka says its follow-through is terrible, and her dead go "
+                     "for it anyway."],
+            won=("Reka chips two lenses out of the wall, round and clear, and wraps them in her scarf like eggs. She holds one up "
+                 "to the light and looks at you through it, upside down, and laughs."),
+            where="the Glasswall in the Abyssal Sands"),
+        "rq_reka_diggings": dict(
+            zone="The Black Strand", sub="The Castout Diggings", level=53, scales=True,
+            waves=[["Castout Digger", "Castout Digger"],
+                   ["Castout Slagcaller", "Castout Cutthroat"],
+                   ["Hive Resinspitter", "Hive Resinspitter", "Castout Digger"]],
+            intro=("The Castout dwarves in the Diggings have a winch with exactly the right gear in it, small and toothed and "
+                   "beautifully cut, and they won't sell it. Past their diggings the hive's resinspitters leave pools of black "
+                   "lacquer on the rocks. Reka wants both, and she's brought a pot."),
+            between=["Reka takes the gear out of the winch while the diggers are still arguing about it, and says, na, that'll "
+                     "do nicely.",
+                     "The resinspitters come out of the dark. Reka holds her pot out and catches the black spray, cheerfully, "
+                     "and her dead do the rest."],
+            won=("A gear in Reka's pocket, a pot of black lacquer in her hands, still warm, and a very cross dwarf somewhere "
+                 "behind you. She says that's everything, and she's already drawing the first frame in her head."),
+            where="the Castout Diggings"),
+    },
+    quests=[
+        dict(id="rq_reka_secret", title="Something That's Never Moved", giver="bs_lookout", turn_in="bs_lookout",
+             zone="The Black Strand",
+             desc=("Reka made stop-motion films in a studio above a bakery in Budapest for twelve years, one millimetre at a time, "
+                   "and her short film about a puppet who wanted to be a real bird won a prize. Her father was a puppeteer, and she "
+                   "grew up backstage. Here the patience made her a necromancer, and the first time she raised something, she knew "
+                   "exactly where she'd gone wrong with the elbow. Now she wants to make the children of the Black Strand a moving "
+                   "picture, a zoetrope, with nothing dead in it. Lookout Longstair knows the children and the Strand, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_children", "the_zoetrope", "the_materials"]}],
+             accept=("The crow lady's making something for the young ones? Sit down here, and I'll tell you whatever helps."),
+             done=("So that's the list, glass from the Glasswall up in the Sands, and a gear from the Castouts' winch, and black "
+                   "lacquer from the hive. Three of the worst places on two layers of the world, and she wants all of them for a "
+                   "toy. She says it's not a toy, it's a film. I didn't argue, she had a look on her."),
+             line=("Ask him, please. I'll only say it's a zoetrope, and he'll think I've raised something called that."),
+             topics={
+                 "the_children": T(
+                     "Are there children on the Black Strand?",
+                     "Eleven, from the families who came down to dig and the castouts who've settled. They've never seen the sky most "
+                     "of them, let alone a picture show. They follow the crow lady about at a distance, because her dead birds "
+                     "fascinate them. Their mothers don't like it, but they don't stop them."),
+                 "the_zoetrope": T(
+                     "What's a zoetrope?",
+                     "She drew it for me in the sand, a drum that spins on a spindle, with slits round the top and drawings inside. "
+                     "You look through the slits while it spins, and the drawings move, she says, like they're alive. Nothing "
+                     "dead in it, she says, which she seemed to think was the important part. She drew it very carefully."),
+                 "the_materials": T(
+                     "What does she need to build it?",
+                     "Glass lenses, two, clear, to look through, and the clearest glass anywhere is the Glasswall in the Sands. A "
+                     "small toothed gear to make the drum turn smooth, and the Castout dwarves have one in their winch. Black "
+                     "lacquer for the inside of the drum, and the hive's resinspitters leave pools of it on the rocks. She wants every one of them by the end of the week."),
+             }),
+        dict(id="rq_reka_glasswall", title="Two Clear Lenses", giver="bs_lookout", turn_in="bs_lookout",
+             zone="The Abyssal Sands",
+             desc=("Reka's zoetrope needs two lenses of clear glass to look through, and the clearest glass anywhere is the "
+                   "Glasswall in the Abyssal Sands, a cliff of sand turned to glass. The elementals that live in the wall don't like "
+                   "being chipped. Reka will choose the pieces herself, with a jeweller's eye. Keep the wall off her while she does. "
+                   "Bring the lenses back to Lookout Longstair."),
+             objectives=[{"type": "fight", "target": "rq_reka_glasswall", "count": 1,
+                          "label": "Chip lenses from the Glasswall with Reka"}],
+             accept=("Up to the Sands for glass, then. Mind those walls, they've a temper."),
+             done=("Two lenses, clear as water, and she's polishing them in her lap with a rag and humming. Now she says she needs "
+                   "the gear and the lacquer, both from the far end of the Strand, and both from folk who'll object. I'd take a "
+                   "strong arm and a big pot."),
+             line=("Hold still, please, no, you, not the wall. The wall can do what it likes."),
+             topics={}),
+        dict(id="rq_reka_diggings", title="A Gear and a Pot of Black", giver="bs_lookout", turn_in="bs_lookout",
+             zone="The Black Strand",
+             desc=("The last things Reka needs are a small toothed gear and a pot of black lacquer. The Castout dwarves in the "
+                   "Diggings have the gear in their winch, and they won't sell it. Past the Diggings, the hive's resinspitters leave "
+                   "pools of black lacquer on the rocks, and spit more of it at anybody nearby. Reka has brought a pot, and a plan "
+                   "she says is very simple. Get both and bring her back."),
+             objectives=[{"type": "fight", "target": "rq_reka_diggings", "count": 1,
+                          "label": "Take the gear and the lacquer with Reka"}],
+             accept=("A gear off the Castouts and a pot of bug spit. You've had worse days, I expect. I'm not sure I have."),
+             done=("She's built it, there on the Bottom Step, a drum on a spindle, black inside, lenses on the side, and she's "
+                   "been drawing frames for three nights straight by lantern. A little wooden puppet who wants to be a real bird, "
+                   "she says. She's showing it tonight, to the children. You'll want to be there."),
+             line=("The gear first, then the lacquer, then we run. Jo, very simple, nobody panic."),
+             topics={}),
+        dict(id="rq_reka_showing", title="The Puppet Who Flew", giver="bs_lookout", turn_in="bs_lookout",
+             zone="The Black Strand",
+             desc=("Reka built her zoetrope on the Bottom Step and drew the frames for three nights by lantern: a little wooden "
+                   "puppet who wants to become a real bird. Tonight she's showing it to the children of the Black Strand, in the "
+                   "dark, by lantern, the first moving picture any of them have ever seen. Every child on the Strand has come, and "
+                   "most of the mothers. She's been sick with nerves since noon. Watch with them, then ask Lookout Longstair how it went."),
+             objectives=[{"type": "dialogue", "topics": ["the_showing", "the_bird", "reka"]}],
+             accept=("Come and stand at the back with me. I don't want to miss it, and I don't want the children to see me "
+                     "looking."),
+             done=("They made her show it forty times, and they screamed every time, and so did I, I'll admit it. She says she's "
+                   "drawing a longer one, with a cat in it. I've never seen her look like she did tonight. Thank you for carrying "
+                   "her things. She'd never ask anybody twice."),
+             line=("Lantern up, drum steady, and everybody look through the slits. Na, here goes nothing, szia, little bird."),
+             topics={
+                 "the_showing": T(
+                     "How did the showing go?",
+                     "She spun the drum, and the children looked through the slits, one after another, and the first one screamed so "
+                     "loud I went for my axe. It was delight, only delight. Then they all screamed. They made her show it forty "
+                     "times, I counted."),
+                 "the_bird": T(
+                     "What did the picture show?",
+                     "A little wooden puppet on strings, flapping its arms on a hill, trying to fly, falling over, trying again. "
+                     "Then on the last frames it lifts off the hill and flies away, a real bird. The children cheered it every time "
+                     "it flew. So did the mothers, and so did I."),
+                 "reka": T(
+                     "How's Reka doing?",
+                     "She cried, the first time the children screamed, and then she laughed at herself for crying, and then she "
+                     "cried again. She told me it's the first thing she's made move on this world without anything dying first. "
+                     "Then she took that little wooden doll of hers and put a wire back in its arm. She said it can have its job back now."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# RAMIRO QUISPE (Primalist 51, Onyxhollow). Goal: to find out what happened to Potosi. Deep below Onyxhollow the Dark Iron
+# break into old tunnels that aren't theirs, timbered the way his father timbered, with a Bolivian miners' shrine at a
+# junction: part of the Cerro Rico came through underground; down into tunnels slowly collapsing, listening the whole way;
+# his shift. Ending (profile): they didn't make it out; the tunnels came through sealed and his shift died in the first
+# weeks waiting for a rescue; he brings them up one by one with the Dark Iron and buries them in good stone under
+# Onyxhollow with an offering to El Tio; his family were in the city above and he still doesn't know where it landed; the
+# names carved over the tunnel mouth. Sad. (The old tunnels open off the Last Water, at the bottom of the Black Strand.)
+# =====================================================================================================================
+RECRUITS["ramiro_primalist"] = dict(
+    level=51,
+    ask=("The Dark Iron broke into old tunnels below the Last Water, compadre, timbered like my father timbered, with a "
+         "shrine to El Tio at the junction. That's the Cerro Rico. My shift was down there with me. I'm going in, and the rock "
+         "is talking. Listen with me."),
+    after=("They're out of the dark now, all fourteen, in good stone under Onyxhollow, with coca and a cigarette for El Tio, "
+           "the way it's done. Their names are over the tunnel mouth, carved deep. I still don't know where the city landed, or "
+           "Rosario, or my girls. Ya, I'll keep listening."),
+    people=[],
+    fights={
+        "rq_ramiro_tunnels": dict(
+            zone="The Black Strand", sub="The Last Water", level=53, scales=True,
+            waves=[["Blindwater Lurker", "Gloomcap Trampler"],
+                   ["Hive Resinspitter", "Blindwater Lurker"],
+                   ["Gloomcap Trampler", "Blindwater Lurker", "Hive Resinspitter"]],
+            intro=("The old tunnels open off the Last Water, and the timbering is exactly his father's, the same joints, the same "
+                   "wedges. Ramiro puts his hand flat on the rock and listens for a long time. Then he says the mountain's "
+                   "unhappy, and things have been living in his tunnels."),
+            between=["Ramiro lifts the rock itself between you and the lurkers, politely, and the tunnel groans. He swears "
+                     "quietly in Spanish and holds the roof up with his other hand.",
+                     "Further in, the props are rotten and the ceiling's coming down by inches. Ramiro walks under every one "
+                     "first, listening, and tells you exactly where to step."],
+            won=("The tunnel's quiet, and the shrine at the junction is just as he remembered, the old clay figure with its horns, "
+                 "and the offerings still there, dried. Beyond it lies the drift where his shift was working. Ramiro walks into it "
+                 "with his dead lamp held up, out of habit."),
+            where="the old Cerro Rico drift below the Last Water"),
+    },
+    quests=[
+        dict(id="rq_ramiro_shrine", title="A Shrine at the Junction", giver="oh_geomancer", turn_in="oh_geomancer",
+             zone="Onyxhollow",
+             desc=("Ramiro mined silver in the Cerro Rico above Potosi for twenty years, like his father and grandfather, in a "
+                   "cooperative that never paid on time, saving so his daughter Maribel could study the mountain instead of dying "
+                   "in it. He came through underground with his whole shift down there with him, and he found his way out alone. "
+                   "Here the rock answers him, and the Dark Iron of Onyxhollow respect him for it. Now Geomancer Stonesong's diggers "
+                   "have broken into old tunnels below the Last Water that aren't theirs. Ask her what they found."),
+             objectives=[{"type": "dialogue", "topics": ["the_tunnels", "the_shrine", "the_rock"]}],
+             accept=("The listener wants to hear about the old drift? Sit down with me. My diggers came up white, and Dark Iron don't go "
+                     "white easy."),
+             done=("Go down with him, then, and take my best lamp, his is empty. The props down there are rotten and the ceiling's "
+                   "coming in by the inch, and I'll not send diggers in after you. If anybody can hear that rock in time, he can. "
+                   "If you find what he thinks you'll find, send for us. We'll help him carry."),
+             line=("Ask her, compadre. I already know what the timbering looks like. I want to hear about the shrine."),
+             topics={
+                 "the_tunnels": T(
+                     "What did your diggers find?",
+                     "We cut a new drift down past the Last Water and broke straight into somebody else's tunnel. Old timbering, not "
+                     "dwarf work, every prop cut and wedged by hand, very neat, very old fashioned. It runs a long way back into the "
+                     "rock, further than our lamps reached. The air in it's bad."),
+                 "the_shrine": T(
+                     "What's at the junction?",
+                     "A little shrine, cut into the rock where two tunnels meet, with a clay figure in it, horned, grinning, sitting on "
+                     "a stone. There were offerings in front of it, dried leaves and the end of a cigarette. Your friend went very "
+                     "still when I said horns. He said its name, El Tio, the uncle."),
+                 "the_rock": T(
+                     "Is it safe down there?",
+                     "No, and I'll not pretend it is. The props have rotted for three years in the damp and the ceiling's coming down "
+                     "by inches, and things from the Last Water have moved in. My diggers wouldn't go past the shrine. Your friend "
+                     "says the rock will tell him before it moves, and I believe him."),
+             }),
+        dict(id="rq_ramiro_tunnels", title="Listening to the Rock", giver="oh_geomancer", turn_in="oh_shrine_keeper",
+             zone="The Black Strand",
+             desc=("The tunnels below the Last Water are part of the Cerro Rico, come through underground, timbered exactly as "
+                   "Ramiro's father timbered, with a shrine to El Tio at the junction. The props have rotted and the ceiling's "
+                   "coming down by inches, and things from the Last Water have moved in. Ramiro's going in anyway, with his hand on "
+                   "the rock, listening. Go in with him, and step only where he tells you. When it's done, Ashkeeper Torvald will "
+                   "want to know."),
+             objectives=[{"type": "fight", "target": "rq_ramiro_tunnels", "count": 1,
+                          "label": "Go down the old drift with Ramiro"}],
+             accept=("Bring them up if they're there, listener. We'll help you carry. Every one of them."),
+             done=("Fourteen of them, in the drift past the shrine, sitting together against the far wall where the air lasted "
+                   "longest. The tunnels came through sealed, and they waited for a rescue that couldn't come. He found his way out "
+                   "only because he was in another drift that day. My diggers and I carried them up with him, one by one, all night. "
+                   "He wants them buried in good stone, with an offering, and I've said yes."),
+             line=("Quiet, please, and step where I step. Ya, the mountain's talking, and it isn't happy."),
+             topics={}),
+        dict(id="rq_ramiro_names", title="Names Over the Tunnel Mouth", giver="oh_shrine_keeper",
+             turn_in="oh_shrine_keeper", zone="Onyxhollow",
+             desc=("Ramiro's shift died in the old tunnels in the first weeks, fourteen men he worked beside for twenty years, "
+                   "waiting for a rescue that couldn't come. He and the Dark Iron carried them up one by one, and they lie now in good "
+                   "stone under Onyxhollow, with an offering to El Tio the way the miners of Potosi do it. His wife and daughters "
+                   "weren't underground. They were in the city above, and nobody knows where it landed. Ask Ashkeeper Torvald about "
+                   "the burial."),
+             objectives=[{"type": "dialogue", "topics": ["the_burial", "the_names", "the_city"]}],
+             accept=("Come down to the ash hall. He's finished the carving, and he's sitting there. Sit with him."),
+             done=("Our people stood for his, every one of them, and our forgemaster struck the bell fourteen times. He thanked us "
+                   "in his own tongue, and then in ours, which he's never spoken. He told me he'll keep listening to the rock for "
+                   "his city and his girls. If the stone ever tells me anything of them, I'll send for him first."),
+             line=("Tupananchiskama, compadres, until we meet again. I'll stay here a while, if that's all right."),
+             topics={
+                 "the_burial": T(
+                     "How were they buried?",
+                     "In good stone, deep under Onyxhollow, in a hall we cut for them ourselves, fourteen niches in a row. He laid each "
+                     "one in with his own hands and said a word over him. At the end he put coca leaves and a cigarette in front of a "
+                     "clay figure he made himself, for El Tio. We stood with him, all of us."),
+                 "the_names": T(
+                     "Did he mark the tunnel?",
+                     "He carved their names over the tunnel mouth below the Last Water, all fourteen, deep and straight, in the old way, "
+                     "and his own name under them, smaller, with a line beside it. It took him two days. Our rune carvers asked to help "
+                     "and he let them cut the border. Any digger going down that way reads them now."),
+                 "the_city": T(
+                     "What about his family?",
+                     "His wife and daughters were in the city above the mountain, not in it, he says, and that's the only good thing "
+                     "he's found down there. Where the city landed, nobody knows yet. He's going to keep listening. The rock talks to "
+                     "him, and he says one day it'll tell him."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ELIE KHOURY (Bloodmage 53, Khaz Varun, the Black Hollow). Goal: to train healers, and to see the sea. The Ashclaim ask
+# him to teach a class of six; first he needs to see the sea, three years gone; taken to the coast through dangerous
+# country, healing everyone on the road; he stands in the surf at sunset. Ending (profile): not the Mediterranean, and
+# enough; he stands until dark; it sounds like the Corniche, almost; he asks at every hub on the way back and finds nothing;
+# he teaches his six and cooks for them on Sundays, a table of twenty if he can find twenty. Still unknown.
+# =====================================================================================================================
+RECRUITS["elie_bloodmage"] = dict(
+    level=53,
+    ask=("The Ashclaim want me to teach six of their healers my way, and I've said yes, habibi. First I need to see the sea. "
+         "It's been three years and I'm starting to forget what it sounds like. Take me to the shallows, please, and I'll "
+         "heal anybody we meet on the road."),
+    after=("It isn't the Mediterranean, and it's enough, and it sounds like the Corniche, almost. My six are learning fast, and "
+           "on Sundays I cook for them the way my mother did, and the table's getting longer. Give me your arm a minute, it's "
+           "the least frightening thing you'll see down here."),
+    people=[
+        ("rq_brynja_ashvein", "Healer Brynja Ashvein", "Tempest Shallows", "Ashclaim Landing", None,
+         "dwarf", "female", 4,
+         "Burns, cuts, crushed fingers and worse, and all of them come up out of the Hollow at once. Sit, and don't bleed on "
+         "the clean side."),
+    ],
+    fights={
+        "rq_elie_gate": dict(
+            zone="Tempest Shallows", sub="Khaz Varun's Gate", level=55, scales=True,
+            waves=[["Gate-Squatter Brawler", "Gate-Squatter Brawler"],
+                   ["Gate-Squatter Ashpreacher", "Rubble Basilisk"],
+                   ["Gate-Squatter Brawler", "Gate-Squatter Ashpreacher", "Gate-Squatter Brawler"]],
+            intro=("The road from the upper halls to the sea runs out through Khaz Varun's Gate, where the squatters camp in the "
+                   "rubble and don't let anybody by for free. Elie stops to heal a squatter's child's cut knee before anything "
+                   "starts, and the child's father attacks anyway."),
+            between=["Elie keeps everyone standing with the blood moving under his hands, calm, talking you through it the way he "
+                     "talked nervous patients through a blood draw.",
+                     "The ashpreacher brings a basilisk out of the rubble. Elie says, ca va, yalla, gently, and nobody on your "
+                     "side falls."],
+            won=("The gate's clear. Elie goes back and finishes the squatter child's knee, properly, with a small joke the child "
+                 "doesn't understand and laughs at anyway. Then he turns toward the smell of salt on the wind, and walks faster."),
+            where="Khaz Varun's Gate, on the road to the sea"),
+    },
+    quests=[
+        dict(id="rq_elie_class", title="Six Healers", giver="rq_brynja_ashvein", turn_in="rq_brynja_ashvein",
+             zone="Tempest Shallows",
+             desc=("Elie drew blood at a clinic in Achrafieh, in Beirut, for ten years, the one the nervous patients asked for, and "
+                   "he saved for medical school in Montpellier for six of them and never quite had enough. He grew up beside the "
+                   "sea and rode his motorbike along the Corniche every evening. Here he heals with blood in the upper halls of Khaz "
+                   "Varun, and the Ashclaim's healers keep asking him to train them. Now Healer Ashvein has asked him to teach a "
+                   "class of six his way. He's said yes, on one condition. Ask her what it is."),
+             objectives=[{"type": "dialogue", "topics": ["the_class", "the_condition", "elie"]}],
+             accept=("The blood healer sent you about my class? Good, sit, I'll not have him wriggling out of it."),
+             done=("So that's the bargain, then. The sea first, and then my six, and he's promised. The road out runs through the "
+                   "Gate, where the squatters camp, and then down to the shallows, and none of it's friendly. Get him there and back. "
+                   "My six are already arguing about who sits nearest him."),
+             line=("Ask her, please. I'll only say yes to everything she wants, and then I'll have twelve students."),
+             topics={
+                 "the_class": T(
+                     "What's the class?",
+                     "Six of our healers, young ones, the best I've got, to learn his way of it. He heals with blood and doesn't hurt "
+                     "anybody doing it, which every other bloodmage says is a waste. I've watched him close up a man the Hollow had "
+                     "opened, in a minute, talking him through it like a barber. I want six more of him."),
+                 "the_condition": T(
+                     "What's his condition?",
+                     "He wants to see the sea first, before he starts, and he says it plain, like it's a medicine. He hasn't seen it "
+                     "in three years, he says, and he's starting to forget what it sounds like. He grew up beside it. I'm a dwarf and I "
+                     "don't understand it, but I said yes."),
+                 "elie": T(
+                     "What's Elie like with patients?",
+                     "Gentle, calm, never in a hurry, and always a little joke right when it hurts most, so you're laughing when it's "
+                     "done. He asks for your arm first, every time, even down here. The frightened ones ask for him by name. I'd "
+                     "ask for him myself, if I ever got hurt, which I won't."),
+             }),
+        dict(id="rq_elie_gate", title="The Road to the Shallows", giver="rq_brynja_ashvein",
+             turn_in="rq_brynja_ashvein", zone="Tempest Shallows",
+             desc=("The road from Khaz Varun's upper halls to the sea runs out through the Gate, where the squatters camp in the "
+                   "rubble and don't let anybody through for free. Elie will stop and heal anybody hurt on the way, including the "
+                   "squatters, and he won't be talked out of it. Get him through the Gate. Then the shallows are only a walk away. "
+                   "Healer Ashvein will want to know he got there."),
+             objectives=[{"type": "fight", "target": "rq_elie_gate", "count": 1,
+                          "label": "Get Elie through Khaz Varun's Gate"},
+                         {"type": "explore", "target": "Tempest Shallows", "sub": "The Tempest Shallows", "radius": 6,
+                          "count": 1, "label": "Stand in the surf with Elie at sunset"}],
+             accept=("Mind the Gate, and mind him, he'll stop to bandage the people trying to rob you."),
+             done=("He came back up after dark with salt in his hair and sand to the knees, and he didn't say a word for an hour. "
+                   "Then he told me it isn't his sea, and it was enough, and it sounded like the Corniche, almost. He's asked me "
+                   "for the lists at every hub on the coast road. He starts my six on Monday."),
+             line=("A little cut, habibi, that's all, I'll be quick. Yalla, then the road, I promise."),
+             topics={}),
+        dict(id="rq_elie_sunday", title="A Table of Twenty", giver="rq_brynja_ashvein",
+             turn_in="rq_brynja_ashvein", zone="Tempest Shallows",
+             desc=("Elie saw the sea, and stood in the surf until dark, and came back and started teaching Healer Ashvein's class "
+                   "of six. On the way back he asked at every hub on the coast road for his mother and his sisters, and found "
+                   "nothing. He doesn't know if Beirut came through, or the sea with it. It's Sunday now, and something's going on "
+                   "in the healers' hall. Ask Ashvein what he's up to."),
+             objectives=[{"type": "dialogue", "topics": ["the_six", "the_lists", "sunday"]}],
+             accept=("Come up to the healers' hall, it's Sunday, and there's a smell coming out of it I've never smelled."),
+             done=("Twenty of us at the table, in the end, my six and their families and two squatters from the Gate and me. He "
+                   "cooked all day, food from his home I can't pronounce, and he kept apologising that it wasn't his mother's. He "
+                   "says he'll do it every Sunday, if he can find twenty. He'll find them."),
+             line=("Sit, sit, everybody, there's more than enough. My mother would say it isn't, but there is."),
+             topics={
+                 "the_six": T(
+                     "How are your six healers doing?",
+                     "Better than I dared hope, all six of them, after a week. They're learning to feel the blood move under their "
+                     "hands, the way he does, and not to rush it. One of them closed up a digger's arm yesterday without a scar, and "
+                     "cried. Elie made a joke and she laughed while she cried."),
+                 "the_lists": T(
+                     "Did Elie find his family?",
+                     "He read every list at every hub on the coast road, on the way back from the sea, and his mother and sisters "
+                     "weren't on any of them. He doesn't know if his city came through, he says, or the sea with it. He said it very "
+                     "calmly. Then he asked me where he could buy lemons and parsley."),
+                 "sunday": T(
+                     "What's happening in the hall?",
+                     "He's cooking, for my six and anybody else he can find, the way his mother did every Sunday, a table of twenty. "
+                     "He's been at it since dawn and the whole Landing can smell it. He says he can't find half of what he needs, so "
+                     "he's making it up. Come and eat before the diggers find out."),
+             }),
+    ],
+)
