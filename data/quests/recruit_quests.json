@@ -9319,6 +9319,256 @@
       "reward_gold": 3825,
       "unique_item_defs": [],
       "completes_bond": "matthias_necromancer"
+    },
+    {
+      "quest_id": "rq_ines_seed",
+      "title": "The Last Seed from Triana",
+      "giver_npc_id": "rq_olwen_hartsell",
+      "turn_in_npc_id": "rq_olwen_hartsell",
+      "zone": "gilded_canopy",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "For five years Ines looked after the orange trees in the courtyard of Seville's cathedral, the Patio de los Naranjos, and she knew every one of them by its bark. Up here everything she plants grows overnight, far bigger than it should, and some nights she lies in her garden and wonders whether the surge started the day she arrived. She has one seed left from the oldest tree in that courtyard. She wants to plant it in the keepers' old glade on the Rootward, where the roots come up broken every morning. Ask Keeper Hartsell about the glade first.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_glade",
+            "the_pruners",
+            "the_seed"
+          ]
+        }
+      ],
+      "accept_text": "The gardener with the Seville voice? Sit with me, newcomer, and I'll tell you about my glade.",
+      "turn_in_text": "She can plant it tonight, and the keepers will stand back and let her. The Pruners won't like it, but they'll wait till morning to see what grows before they light anything. If it's wild, it burns, she knows that. Watch the edge of the glade for her. Things come up out of those roots after dark.",
+      "next_quest_id": "rq_ines_glade",
+      "recruit": "ines_druid",
+      "with_recruit": "ines_druid",
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_ines_glade",
+      "title": "Keep the Night Watch",
+      "giver_npc_id": "rq_olwen_hartsell",
+      "turn_in_npc_id": "gc_branch_pruner",
+      "zone": "gilded_canopy",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "Ines is planting her last seed from Seville in the old keepers' glade on the Rootward tonight, and she's asked you to guard it while it grows. After dark the ground at the edge of the glade heaves, and things come up out of the broken roots. Keep them off the seed until dawn. The Pruners have agreed to wait for morning before they decide anything. Once the sun's up, find Pruner Wren Talley and see what she makes of it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_ines_glade",
+          "count": 1,
+          "label": "Guard Ines's seed in the keepers' glade until dawn"
+        }
+      ],
+      "accept_text": "Take a blanket, newcomer, the Rootward's cold before morning. Keep her seed safe for us.",
+      "turn_in_text": "I came up the path with the torch already lit, I won't pretend I didn't. Then I smelled it, before I even saw the tree. I put the torch out in the dirt.",
+      "next_quest_id": "rq_ines_blossom",
+      "recruit": "ines_druid",
+      "with_recruit": "ines_druid",
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_ines_blossom",
+      "title": "Seville in Spring",
+      "giver_npc_id": "gc_branch_pruner",
+      "turn_in_npc_id": "gc_branch_pruner",
+      "zone": "gilded_canopy",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "Ines's orange tree stood up through the night in the keepers' glade and stopped at the size an orange tree should be, and by morning it was covered in blossom. Pruner Wren Talley came up the path at dawn with a torch, and put it out. Half the Canopy's keepers have been up to the glade since, Bloomwardens and Pruners both. Nobody has argued once. Ask Wren what happened.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_tree",
+            "the_keepers",
+            "ines"
+          ]
+        }
+      ],
+      "accept_text": "Sit a moment, newcomer. I've been a Pruner thirty years and I've never had a morning like this one.",
+      "turn_in_text": "Bloomwardens and Pruners stood under one tree together this morning, and not one of us argued, which hasn't happened since the surge began. Ines is still sitting under it, with orange blossom in her hair. Let her be. She's earned a morning in the shade.",
+      "next_quest_id": null,
+      "recruit": "ines_druid",
+      "with_recruit": "ines_druid",
+      "reward_exp": 1110,
+      "reward_gold": 3900,
+      "unique_item_defs": [],
+      "completes_bond": "ines_druid"
+    },
+    {
+      "quest_id": "rq_lukas_jacket",
+      "title": "A Man in a Red Jacket",
+      "giver_npc_id": "rq_agnes_rudd",
+      "turn_in_npc_id": "rq_agnes_rudd",
+      "zone": "north_shardcut",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "Lukas was a night ski patroller above Innsbruck for nine years, grooming the runs and fetching people off the mountain in the dark. For eight of those years he worked beside Toni, who talked enough for both of them, and they were checking a slope a hundred metres apart when the light came. His avalanche beacon has been searching for Toni's signal ever since. Last week a crew told him something. Cutter Agnes Rudd was there, so ask her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_story",
+            "the_collapse",
+            "lukas"
+          ]
+        }
+      ],
+      "accept_text": "The quiet man from the ledges sent you? Sit down, then, and I'll tell it the way I told him.",
+      "turn_in_text": "He's at the mouth of the Old Workings with a lamp and that little box of his, waiting for you. He hasn't said a word since I told him. Go carefully down there, the Back Gallery's still moving. And whatever's down there, bring him back up.",
+      "next_quest_id": "rq_lukas_workings",
+      "recruit": "lukas_starcaller",
+      "with_recruit": "lukas_starcaller",
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_lukas_workings",
+      "title": "Follow the Signal",
+      "giver_npc_id": "rq_agnes_rudd",
+      "turn_in_npc_id": "rq_agnes_rudd",
+      "zone": "old_workings",
+      "level_min": 12,
+      "level_max": 12,
+      "description": "Lukas is going down into the Old Workings with his avalanche beacon, toward the Back Gallery where a man in a red jacket was last seen before the collapse. The galleries are full of splitters who've gone to ground and the things that live in old mines. Keep them off him while he follows the signal, if there's a signal at all. He won't stop for anything else. Whatever you find, bring him back up to Agnes Rudd.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_lukas_workings",
+          "count": 1,
+          "label": "Follow Lukas's beacon through the Old Workings"
+        }
+      ],
+      "accept_text": "Bring him back up, whatever's down there. I'll keep the lamp burning at the post.",
+      "turn_in_text": "He came up holding two beacons, his and another, both switched off, and sat down by my fire without a word. The cairn we built for a stranger was over his friend all along. A year, a few hundred metres from those ledges. Sit with him a while, he'll talk when he's ready.",
+      "next_quest_id": "rq_lukas_toni",
+      "recruit": "lukas_starcaller",
+      "with_recruit": "lukas_starcaller",
+      "reward_exp": 800,
+      "reward_gold": 2850,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_lukas_toni",
+      "title": "Switching It Off",
+      "giver_npc_id": "rq_agnes_rudd",
+      "turn_in_npc_id": "rq_agnes_rudd",
+      "zone": "north_shardcut",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "Toni's beacon was still working, a year on, tucked into the cairn the cutters built at the fall in the Back Gallery. Lukas switched it off and sat with him in the dark for a long time. Now he's at Agnes Rudd's fire at the Cutters' Post with both beacons in his lap. Agnes has been sitting with him. Ask her how he is.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_beacon",
+            "toni",
+            "after"
+          ]
+        }
+      ],
+      "accept_text": "He's talking a little now. Sit, newcomer, there's room on the bench.",
+      "turn_in_text": "He's going to say a few words at the cairn tomorrow, he says, the way they do in his valley, and he asked if the crew would come. Every one of them will. Then he's going back on the ledges for the night shift. He says Toni would laugh at him for sitting about.",
+      "next_quest_id": null,
+      "recruit": "lukas_starcaller",
+      "with_recruit": "lukas_starcaller",
+      "reward_exp": 1110,
+      "reward_gold": 3900,
+      "unique_item_defs": [],
+      "completes_bond": "lukas_starcaller"
+    },
+    {
+      "quest_id": "rq_andres_voice",
+      "title": "The Voice Near the Shrine",
+      "giver_npc_id": "rq_iselde_vantor",
+      "turn_in_npc_id": "rq_iselde_vantor",
+      "zone": "gilded_canopy",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Andres was a prison officer at La Picota in Bogota for twelve years, on the wing for the men nobody else wanted. He woke in the Canopy with his keys on his belt and a voice in his head that hadn't been there before, and a scholar spent a month explaining that he was holding something, not the other way round. Lately the voice talks louder near an old Kharad shrine in the roots of the Strangled Sanctuary, and it's offering him a bargain. Temple Keeper Vantor knows the shrine, so ask her about it. He doesn't lie, and he won't start now.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_shrine",
+            "the_bargain",
+            "andres"
+          ]
+        }
+      ],
+      "accept_text": "You're the one he trusts, then. Sit down, newcomer. He asked me to tell you all of it plainly.",
+      "turn_in_text": "He's at the sanctuary gate now, with his back to the wall the way he always stands, waiting for you. He told me that if he says yes at the shrine, you're to stop him however you have to. I've never heard a man say that so calmly. Go with him, please.",
+      "next_quest_id": "rq_andres_approach",
+      "recruit": "andres_felsworn",
+      "with_recruit": "andres_felsworn",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_andres_approach",
+      "title": "Through the Sanctuary",
+      "giver_npc_id": "rq_iselde_vantor",
+      "turn_in_npc_id": "rq_iselde_vantor",
+      "zone": "gilded_canopy",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Andres is going to the old Kharad shrine in the roots of the Strangled Sanctuary, where the voice inside him gets louder and offers him a bargain. He's asked you to come and to stop him if he says yes. The way to the shrine runs through the deep vines, where the strangled things move. Get him there with his head clear, and keep your eyes on him the whole way. He's counting on you to.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_andres_approach",
+          "count": 1,
+          "label": "Get Andres through the Strangled Sanctuary to the shrine"
+        }
+      ],
+      "accept_text": "Keep your eyes on him, newcomer, and remember what he asked of you.",
+      "turn_in_text": "A keeper's bird came back from the shrine's edge with a note in his small square hand, very calm. The voice is shouting now, he wrote, and he's going in. He wrote that he trusts you to do what he asked.",
+      "next_quest_id": "rq_andres_shrine",
+      "recruit": "andres_felsworn",
+      "with_recruit": "andres_felsworn",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_andres_shrine",
+      "title": "Holding the Leash",
+      "giver_npc_id": "rq_iselde_vantor",
+      "turn_in_npc_id": "rq_iselde_vantor",
+      "zone": "gilded_canopy",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Andres is at the old Kharad shrine in the roots of the Strangled Sanctuary, and the voice in him is shouting. He's going to answer it, one way or the other, and you're there to stop him if the answer's yes. Whatever comes out of him at that stone, it can't be allowed to reach the hanging villages beyond the trees. Stand with him, then bring word back to Temple Keeper Vantor. She'll be waiting at her temple step.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_andres_shrine",
+          "count": 1,
+          "label": "Fight the thing back into Andres at the shrine"
+        }
+      ],
+      "accept_text": "Go, newcomer, and bring him back to us. Whatever he chooses, bring him back.",
+      "turn_in_text": "He came back with you, on his own feet, and sat on my temple step for an hour without a word. Then he told me he could have taken the deal, and it would have gone through our villages on its way out. So he's keeping it, he says, for good. He gave you his keys, I saw. I've never seen him without them.",
+      "next_quest_id": null,
+      "recruit": "andres_felsworn",
+      "with_recruit": "andres_felsworn",
+      "reward_exp": 1290,
+      "reward_gold": 4950,
+      "unique_item_defs": [],
+      "completes_bond": "andres_felsworn"
     }
   ],
   "topics": {
@@ -11911,6 +12161,76 @@
         "label": "Who is Katrin?",
         "response": "His partner, from Leipzig, eleven years, he says, and they never married because neither of them saw the point. He told me he wishes they had. He's never once said where she might be. He just keeps writing names."
       }
+    },
+    "rq_ines_seed": {
+      "the_glade": {
+        "label": "What's the old keepers' glade?",
+        "response": "The first place my order ever tended, on the Rootward, long before the surge. Lately the roots under it come up broken and chewed every morning, as if something's digging from below. Nothing we plant there lasts a night. It's a sad place now, and it used to be the loveliest in the Canopy."
+      },
+      "the_pruners": {
+        "label": "What will the Pruners do?",
+        "response": "Burn anything new that goes into the ground there, they say, because everything new grows wild and strangles what's around it. They're not wrong about that, and it makes me sad to admit it. Wren Talley's agreed to wait till morning, for Ines. If it's ordinary, they'll leave it be."
+      },
+      "the_seed": {
+        "label": "What's so special about the seed?",
+        "response": "She says it came from the oldest orange tree in a courtyard in her city, a tree people have walked past for hundreds of years. It's the last thing from home she's got that's alive. She's afraid it'll grow into a monster like everything else does here. She'd rather never plant it than see that."
+      }
+    },
+    "rq_ines_blossom": {
+      "the_tree": {
+        "label": "What's it like?",
+        "response": "An ordinary orange tree, the size an orange tree is supposed to be, nothing wild in it anywhere. It's covered in white blossom, and the smell carries right across the Rootward. Ines says it's exactly how her city smells in spring. I believe her, though I've never been anywhere but here."
+      },
+      "the_keepers": {
+        "label": "What do the keepers say?",
+        "response": "That it can stay, every one of them, Bloomwardens and Pruners both, the first thing we've agreed on in a year. It's the only thing planted in that glade since the surge that's kept its proper shape. Nobody can say why it's different. Nobody minds not knowing."
+      },
+      "ines": {
+        "label": "How is Ines doing?",
+        "response": "She sat down under it and cried, right there in front of all of us, and didn't care who was watching. Then she laughed, and then she cried some more. She says it's the first thing up here that's stayed the size she meant. Half the keepers cried with her, and I'm not saying which half."
+      }
+    },
+    "rq_lukas_jacket": {
+      "the_story": {
+        "label": "What did the crew see?",
+        "response": "A year ago, a little after the sky broke, one of our cutters saw a man in the Old Workings, an Earthborn, in a bright red jacket. He was going down the Back Gallery with a lamp, alone, as if he was looking for someone. She called out to him and he waved. Two days later the gallery came down."
+      },
+      "the_collapse": {
+        "label": "What happened in the collapse?",
+        "response": "The Back Gallery fell in, timber and rock, the way old workings do when nobody's shoring them. We dug as far as we dared and found nobody, and the miners who'd gone off with the splitters had stopped coming back anyway. We built a cairn at the fall for whoever might be under it. It's what you do."
+      },
+      "lukas": {
+        "label": "How did Lukas take it?",
+        "response": "He went white and asked what colour the jacket was, twice, and then he asked if it had a white cross on the back. I couldn't tell him. He thanked me very politely, and then he stood on the ledge all night looking at the Workings. He said patrol jackets are red."
+      }
+    },
+    "rq_lukas_toni": {
+      "the_beacon": {
+        "label": "What about the beacon?",
+        "response": "It was still calling, he says, a year on, steady as anything, tucked between the stones of our cairn. His own has been listening for it every night, only a few hundred metres away, through all that rock. He switched them both off down there. He said it felt like finally letting a phone stop ringing."
+      },
+      "toni": {
+        "label": "Who was Toni?",
+        "response": "His partner on the mountain for eight years, a talker, Lukas says, who could talk enough for both of them so he never had to. Toni must have woken near here and gone looking for him, the same as Lukas has been looking. He went down the Back Gallery with a lamp and never came up. They missed each other by a year."
+      },
+      "after": {
+        "label": "How is Lukas now?",
+        "response": "Quiet, the way he always is, but different quiet, if that makes sense. He told me he's glad he knows where Toni is, and that it's a terrible thing to be glad of. I told him it isn't. Nobody should have to keep listening for a signal forever."
+      }
+    },
+    "rq_andres_voice": {
+      "the_shrine": {
+        "label": "What's the shrine?",
+        "response": "An old Kharad stone, from before my people kept records, sunk deep into the roots in the Strangled Sanctuary. We don't go near it. Things were bound there once, the oldest keepers said, and the stone still remembers how. Andres says the voice in him gets louder every step closer."
+      },
+      "the_bargain": {
+        "label": "What does the voice offer him?",
+        "response": "Let it out once, at the shrine, and it'll leave him forever, it says. Free, after all this time, and only for one moment of letting go. He told me he wants it more than he's wanted anything. That's why he wants you there, to stop him if he says yes."
+      },
+      "andres": {
+        "label": "Why does he trust you?",
+        "response": "Because when he first came to the Canopy he asked my leave before he set foot in our sanctuary, the only newcomer who ever has. He guards our hanging villages now, and he's never once raised his voice to a keeper. He doesn't lie, either. That's rarer than you'd think."
+      }
     }
   },
   "recruits": {
@@ -12869,6 +13189,33 @@
       "lines": {
         "rq_matthias_names": "Chalk, paper, and keep them off me, please. If the dead get up, let me talk to them first.",
         "rq_matthias_founder": "Ask her, please. I'd like to hear it from someone who can read the old hand better than I can."
+      }
+    },
+    "ines_druid": {
+      "ask": "Mira, carino, I've got one seed left from the oldest orange tree in Seville, and I've been too frightened to plant it up here. I want to put it in the old keepers' glade, where the roots are being dug up. Will you guard it with me tonight while it grows?",
+      "after": "It's an ordinary orange tree, carino, the size an orange tree ought to be, and it smells exactly like Triana in April. Even Wren stopped to breathe it in. I sat under it and cried like a fool, and I'd do it again tomorrow.",
+      "lines": {
+        "rq_ines_seed": "Ask her, carino, she knows that glade better than anyone alive. I'll warm up the water for the seed.",
+        "rq_ines_glade": "Stay close, carino, and keep your back to the tree. Ay, look at it, it's already up.",
+        "rq_ines_blossom": "Ask Wren, carino. I can't talk yet, I'll only start crying again."
+      }
+    },
+    "lukas_starcaller": {
+      "ask": "A crew told me somebody saw an Earthborn man in a red jacket in the Old Workings a year ago, before a collapse. Patrol jackets are red. I need to go down there with the beacon and look. I'd like you beside me, if you'll come.",
+      "after": "He's under a little cairn the cutters built for a stranger, a few hundred metres from my ledges, and his beacon kept calling for a year. I switched it off. It's a hard thing to say, but I'm glad I know where he is now.",
+      "lines": {
+        "rq_lukas_jacket": "Ask her, please. I want to hear it once more from somebody who was there.",
+        "rq_lukas_workings": "Stay where I can see your lamp. If you hear the rock move, you move first and ask me later.",
+        "rq_lukas_toni": "Ask her, please. I've said more tonight than in a whole year, and I need a minute."
+      }
+    },
+    "andres_felsworn": {
+      "ask": "Sir, ma'am, whichever you prefer, I need a favour, and it isn't a small one. There's an old shrine in the roots of the Strangled Sanctuary, and near it the thing in me talks louder and offers me a deal. I'm going there. If I say yes to it, stop me.",
+      "after": "I could have let it go, parce, and it would have killed every family in those villages on its way out. So I keep it, for the rest of my life, so nobody else has to. I'm not asking you to agree with me. I only wanted you to know why.",
+      "lines": {
+        "rq_andres_voice": "Ask the keeper, sir. She knows the shrine, and I'd rather you heard it from someone who isn't me.",
+        "rq_andres_approach": "Behind me, please, and keep your eyes on me, not on the vines. If I stop answering you, that's your signal.",
+        "rq_andres_shrine": "I'm saying no. Whatever it does now, it doesn't get past us to the villages. Hold the path with me."
       }
     }
   }
