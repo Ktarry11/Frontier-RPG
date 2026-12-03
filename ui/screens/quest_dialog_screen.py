@@ -187,6 +187,7 @@ class QuestDialogScreen(BaseScreen):
         player = getattr(self.state_manager, "player", None)
         if player is not None:
             self.quest_mgr.refresh_gather_progress(player)
+        self.quest_mgr.viewer = player              # a specialisation quest asks about this character's trade
 
         turn_ins = self.quest_mgr.get_turn_in_ready_quests(self.npc_id)
         offerable_now = self.quest_mgr.get_offerable_quests(self.npc_id)
@@ -349,7 +350,8 @@ class QuestDialogScreen(BaseScreen):
                 # gear choice would be lost.
                 self.active_quest = quest
                 return
-            self.result_message = "Quest complete!" if ok else "Something went wrong."
+            self.result_message = "Quest complete!" if ok else (getattr(self.quest_mgr, "last_error", None)
+                                                                or "Something went wrong.")
             # Faction standing, set by QuestManager.turn_in_quest. Appended rather than replacing, so the
             # player still sees the completion line - and a tier change gets its own sentence, because
             # crossing into Honored is the kind of thing that should not scroll past as a number.
@@ -366,6 +368,10 @@ class QuestDialogScreen(BaseScreen):
                         if tier_up.get("id") == "exalted" and exalted_line(fid):
                             self.result_message += "\n" + exalted_line(fid)
                 self.quest_mgr.faction_gain = (None, 0, None)
+            # a crafting specialisation taken up (world/specialisations.py)
+            if ok and getattr(self.quest_mgr, "specialisation_message", None):
+                self.result_message += "\n" + self.quest_mgr.specialisation_message
+                self.quest_mgr.specialisation_message = None
             # Asher's scripted departure (see QuestManager.turn_in_quest)
             # overrides the generic "Quest complete!" line with his actual
             # farewell, when this was the quest that triggers it.
