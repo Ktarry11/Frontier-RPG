@@ -254,6 +254,10 @@ class Item:
         # application already banked). None until the first upgrade
         # happens, and never read again after the second.
         self.upgrade_deltas = upgrade_deltas
+        # a found piece reworked by a trade (world/rework.py): reworks used (two at most) and what each added,
+        # so a reroll can take them off again
+        self.rework_count = 0
+        self.rework_log = []
 
         # The permanent attachment fitted to this weapon (a scope, a set of
         # limbs) as its material_id, or None. See world/attachment_manager.py -
@@ -389,6 +393,9 @@ class Item:
             "crafting_material": self.crafting_material,
             "upgrade_count": self.upgrade_count,
             "upgrade_deltas": self.upgrade_deltas,
+            # a found piece reworked by a trade (world/rework.py): how many times, and what each one added
+            "rework_count": getattr(self, "rework_count", 0),
+            "rework_log": list(getattr(self, "rework_log", None) or []),
             "attachment": self.attachment,
             "recipe_id": self.recipe_id,
             "recipe_profession": self.recipe_profession,
@@ -442,6 +449,8 @@ class Item:
         )
         item.collection_id = data.get("collection_id")
         item.heirloom_id = data.get("heirloom_id")
+        item.rework_count = int(data.get("rework_count", 0) or 0)
+        item.rework_log = list(data.get("rework_log") or [])
         item.socket_bonus = dict(data.get("socket_bonus") or {})
         _scale = data.get("power_scale", 1)
         if _scale < 3:

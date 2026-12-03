@@ -398,6 +398,9 @@ class Character(StatusEffectMixin):
         self.known_recipes: set = set()
         # crafting specialisations, trade -> specialisation id (world/specialisations.py)
         self.profession_specs: dict = {}
+        # reworking found gear (world/rework.py): copies taken apart so far, by piece name, and the pieces learned
+        self.rework_research: dict = {}
+        self.rework_known: set = set()
         
         # Buff slots (Phase 6) - 1 guardian, 1 battle, 1 food buff active at a time
         self.guardian_buff = None  # (consumable, remaining_duration)
@@ -4653,6 +4656,8 @@ class Character(StatusEffectMixin):
             "known_professions": list(self.known_professions),
             "known_recipes": list(self.known_recipes),
             "profession_specs": dict(self.profession_specs or {}),
+            "rework_research": dict(getattr(self, "rework_research", None) or {}),
+            "rework_known": sorted(getattr(self, "rework_known", None) or ()),
             "soul_runes": list(getattr(self, "soul_runes", None) or [None] * 4),
             "profession_tiers": dict(self.profession_tiers),
             "codices": int(getattr(self, "codices", 0) or 0),
@@ -4826,6 +4831,8 @@ class Character(StatusEffectMixin):
         # below the character's current skill as already known (graceful migration: existing characters keep access
         # to everything they could already craft).
         char.profession_specs = dict(data.get("profession_specs") or {})
+        char.rework_research = dict(data.get("rework_research") or {})
+        char.rework_known = set(data.get("rework_known") or ())
         if "known_recipes" in data:
             char.known_recipes = set(data["known_recipes"])
         else:

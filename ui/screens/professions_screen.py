@@ -139,6 +139,11 @@ class ProfessionsScreen(BaseScreen):
         #: Index-aligned rect lists rebuilt every render, same convention
         #: as recipe_rects/craft_recipe_rects above.
         self.selected_upgrade_item = None
+        #: Rework tab (world/rework.py): the found piece chosen, the list rows and the action buttons on the right
+        self.selected_rework_item = None
+        self.rework_item_rects = []
+        self.rework_action_rects = []
+        self.rework_scroll = 0
         self.upgrade_item_rects = []  # eligible crafted items in the bag
         self.upgrade_kit_button_rects = []  # one rect per kit the player holds that fits the selected item
         #: One rect per weapon ATTACHMENT that fits the selected item (scopes,
@@ -194,6 +199,9 @@ class ProfessionsScreen(BaseScreen):
             if new is not None:
                 self.craft_scroll = new
                 return
+        if event.type == pygame.MOUSEWHEEL and self.active_tab == "rework":
+            self.rework_scroll = max(0, self.rework_scroll - event.y)
+            return
         if event.type == pygame.MOUSEWHEEL and self.active_tab in CRAFT_TABS:
             self.craft_scroll = max(0, self.craft_scroll - event.y * 2)
             return
@@ -235,6 +243,15 @@ class ProfessionsScreen(BaseScreen):
                         times = (self.ALL_COUNT if mods & pygame.KMOD_CTRL
                                  else self.SHIFT_COUNT if mods & pygame.KMOD_SHIFT else 1)
                         self._attempt_craft(recipe_id, times)
+                        return
+            if self.active_tab == "rework":
+                for item, rect in self.rework_item_rects:
+                    if rect.collidepoint(event.pos):
+                        self.selected_rework_item = None if self.selected_rework_item is item else item
+                        return
+                for action, payload, rect in self.rework_action_rects:
+                    if rect.collidepoint(event.pos):
+                        self._attempt_rework(action, payload)
                         return
             if self.active_tab == "upgrade":
                 for item, rect in self.upgrade_item_rects:
@@ -434,6 +451,9 @@ class ProfessionsScreen(BaseScreen):
             if player.knows_profession(key):
                 tabs.append((key, CRAFT_TABS[key][1]))
         tabs.append(("upgrade", "Upgrade"))
+        from world.rework import TRADES
+        if any(player.knows_profession(t) for t in TRADES):
+            tabs.append(("rework", "Rework"))
         return tabs
 
     def render(self, screen):
@@ -443,7 +463,8 @@ class ProfessionsScreen(BaseScreen):
         tabs = self._tab_list()
         if self.active_tab not in {k for k, _ in tabs}:
             self.active_tab = "overview"
-        base_title = {"overview": "PROFESSIONS", "smelting": "SMELTING", "upgrade": "UPGRADE GEAR"}.get(
+        base_title = {"overview": "PROFESSIONS", "smelting": "SMELTING", "upgrade": "UPGRADE GEAR",
+                      "rework": "REWORK FOUND GEAR"}.get(
             self.active_tab, (CRAFT_TABS.get(self.active_tab, ("", "PROFESSIONS"))[1]).upper())
         if subject is player:
             title = base_title
@@ -477,6 +498,8 @@ class ProfessionsScreen(BaseScreen):
             self._render_craft_tab(screen)
         elif self.active_tab == "upgrade":
             self._render_upgrade_tab(screen)
+        elif self.active_tab == "rework":
+            self._render_rework_tab(screen)
         else:
             self._render_overview_tab(screen, subject)
         self.renderer.draw_button(screen, self.close_button, "Close")
@@ -1117,6 +1140,116 @@ class ProfessionsScreen(BaseScreen):
             if can:
                 self.attachment_button_rects.append((aid, rect))
             y += 50
+
+    # ------------------------------------------------------------------------------------- reworking found gear
+    def _attempt_rework(self, action, payload):
+        """Research a copy, spend a rework on a stat, or reroll (world/rework.py). Always the player's own."""
+        from world import rework as RW
+        player = self.state_manager.player
+        item = self.selected_rework_item
+        if item is None:
+            return
+        party = self.state_manager.get_party() if hasattr(self.state_manager, "get_party") else None
+        if action == "research":
+            ok, msg = RW.research(player, item)
+        elif action == "stat":
+            ok, msg = RW.rework(player, item, payload, party)
+        else:
+            ok, msg = RW.reroll(player, item, party)
+        self.upgrade_message = msg
+        self.upgrade_message_color = (140, 220, 160) if ok else (240, 140, 140)
+        self.upgrade_message_timer = 3.0
+
+    def _render_rework_tab(self, screen):
+        """Found gear (bag and worn) a trade the player knows can rework: research it from duplicates, then spend two
+        reworks on the stats they pick, or reroll (Kyle, 2 Dec 2026)."""
+        from world import rework as RW
+        from world.upgrade_manager import MAX_UPGRADE_COUNT  # noqa: F401  (the Upgrade tab's sibling)
+        player = self.state_manager.player
+        self.rework_item_rects = []
+        self.rework_action_rects = []
+        worn = [i for i in player.equipment.get_all_equipped()]
+        pool = worn + [i for i in player.inventory if i not in worn]
+        items = [i for i in pool if RW.eligible(i) and player.knows_profession(RW.trade_for(i))]
+        if not items:
+            self.renderer.draw_text(screen, "Nothing you're carrying or wearing can be reworked by your trades.",
+                                    (PANEL_X, PANEL_Y), color=(150, 150, 150))
+            self.renderer.draw_text(screen, "Found gear (not crafted) can be reworked by the trade that matches it, "
+                                    f"once you've taken {RW.RESEARCH_COPIES} copies apart to learn it.",
+                                    (PANEL_X, PANEL_Y + 28), size="small", color=(120, 120, 120))
+            self._draw_upgrade_message(screen)
+            return
+        list_width, row_h = 420, 48
+        visible = max(1, (SCREEN_HEIGHT - PANEL_Y - 120) // row_h)
+        self.rework_scroll = min(self.rework_scroll, max(0, len(items) - visible))
+        self.renderer.draw_text(screen, "FOUND GEAR", (PANEL_X, PANEL_Y), color=COLOR_GOLD)
+        y = PANEL_Y + 32
+        for item in items[self.rework_scroll:self.rework_scroll + visible]:
+            rect = pygame.Rect(PANEL_X, y, list_width, row_h - 8)
+            self.renderer.draw_rect(screen, rect, (30, 30, 35))
+            self.renderer.draw_rect(screen, rect, COLOR_GOLD if item is self.selected_rework_item else (100, 100, 100),
+                                    fill=False)
+            self.renderer.draw_text(screen, item.name, (rect.x + 10, rect.y + 6), color=COLOR_WHITE)
+            state = ("learned" if RW.known(player, item)
+                     else f"research {RW.progress(player, item)}/{RW.RESEARCH_COPIES}")
+            sub = (f"{'Worn, ' if item in worn else ''}{RW.trade_for(item).title()}   {state}   "
+                   f"reworked {getattr(item, 'rework_count', 0)}/{RW.MAX_REWORKS}")
+            self.renderer.draw_text(screen, sub, (rect.x + 10, rect.y + 24), size="small", color=COLOR_LIGHT_GRAY)
+            self.rework_item_rects.append((item, rect))
+            y += row_h
+        px = PANEL_X + list_width + 40
+        self.renderer.draw_text(screen, "REWORK", (px, PANEL_Y), color=COLOR_GOLD)
+        item = self.selected_rework_item
+        if item is None or item not in items:
+            self.selected_rework_item = None
+            self.renderer.draw_text(screen, "Select a piece on the left.", (px, PANEL_Y + 32), color=(150, 150, 150))
+            self._draw_upgrade_message(screen)
+            return
+        trade, need = RW.trade_for(item), RW.skill_for(item)
+        have = (player.profession_skills or {}).get(trade, 0)
+        y = PANEL_Y + 32
+        self.renderer.draw_text(screen, f"{trade.title()} {need} needed (you have {have})", (px, y),
+                                color=COLOR_LIGHT_GRAY if have >= need else (240, 140, 140))
+        y += 28
+        if not RW.known(player, item):
+            n = len(RW.duplicates(player, item))
+            self.renderer.draw_text(screen, f"Research: {RW.progress(player, item)} of {RW.RESEARCH_COPIES} copies taken "
+                                    f"apart. Spare copies in your bags: {n}.", (px, y), size="small",
+                                    color=COLOR_LIGHT_GRAY)
+            y += 26
+            b = pygame.Rect(px, y, 260, 36)
+            self.renderer.draw_button(screen, b, "Take a copy apart")
+            self.rework_action_rects.append(("research", None, b))
+            self._draw_upgrade_message(screen)
+            return
+        kit, k, cu = RW.cost(item)
+        from entities.coins import coins
+        self.renderer.draw_text(screen, f"Reworks used {getattr(item, 'rework_count', 0)}/{RW.MAX_REWORKS}.  Each one: "
+                                f"{k} x {RW.kit_name(kit) if kit else 'no kit'} (have "
+                                f"{player.get_material_quantity(kit) if kit else 0}) and {coins(cu)}",
+                                (px, y), size="small", color=COLOR_LIGHT_GRAY)
+        y += 26
+        if getattr(item, "rework_count", 0) < RW.MAX_REWORKS:
+            self.renderer.draw_text(screen, "Add two item levels of one stat:", (px, y), size="small", color=COLOR_GOLD)
+            y += 22
+            from world.crafted_items import SHORT
+            col_w, bh = min(182, (SCREEN_WIDTH - px - 30) // 3), 30
+            for i, (stat, amt, own) in enumerate(RW.choices(item)[:24]):
+                bx, by = px + (i % 3) * (col_w + 8), y + (i // 3) * (bh + 6)
+                b = pygame.Rect(bx, by, col_w, bh)
+                label = f"+{amt} {SHORT.get(stat, stat.replace('_', ' ').title())}" + ("  (has)" if own else "")
+                self.renderer.draw_button(screen, b, label, color=(60, 70, 50) if own else None)
+                self.rework_action_rects.append(("stat", stat, b))
+            y += ((min(24, len(RW.choices(item))) + 2) // 3) * (bh + 6) + 8
+        if getattr(item, "rework_count", 0):
+            for e in getattr(item, "rework_log", []) or []:
+                self.renderer.draw_text(screen, f"Reworked: +{e['amount']} {e['stat'].replace('_', ' ').title()}",
+                                        (px, y), size="small", color=(140, 220, 160))
+                y += 20
+            b = pygame.Rect(px, y + 6, 260, 34)
+            self.renderer.draw_button(screen, b, "Reroll (take them off)")
+            self.rework_action_rects.append(("reroll", None, b))
+        self._draw_upgrade_message(screen)
 
     def _draw_upgrade_message(self, screen):
         if self.upgrade_message:
