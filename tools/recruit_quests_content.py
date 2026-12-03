@@ -11969,3 +11969,429 @@ RECRUITS["neil_felsworn"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# PEDRO ALVES (Witch Doctor 3, Lumen Reach, the White Expanse). Goal: to talk to whatever sits on his shoulder. The spirit
+# that helps him brew guides his hand to ingredients he's never used, grown only at the cold edge where the islands drop
+# into cloud; he won't go alone; at the edge he brews what it wants and it shows itself, an old woman of steam and herb smoke
+# with Dona Benedita's face, guarding him from something that followed him out of the cloud. Ending (profile: unknown): the
+# thing driven off, the steam settles before he can ask; grandmother, spirit wearing her face, or the sky made from memory;
+# he'll keep brewing until he finds out. Still unknown. (The cold edge is the Mistrim.)
+# =====================================================================================================================
+RECRUITS["pedro_witchdoctor"] = dict(
+    level=3,
+    ask=("Look, my friend, drink this first, it's only mint and something blue. The spirit on my shoulder keeps pushing my hand "
+         "toward things that grow out on the Mistrim, where the islands fall into cloud. I'm frightened of where it's taking me. "
+         "Will you come?"),
+    after=("I don't know if it was my avo, or something wearing her face, or the sky making her out of my memory. She looked at me "
+           "the way she did when I burned the rice. I'll keep brewing until I find out, querido. Here, have a cup, I made one extra."),
+    people=[],
+    fights={
+        "rq_pedro_mistrim": dict(
+            zone="The White Expanse", sub="The Mistrim", level=6, scales=True,
+            waves=[["Cloud Crawler", "Chasm Skitter"],
+                   ["Mist Lurker", "Cloud Crawler"],
+                   ["Vapour Wraith", "Mist Lurker"]],
+            intro=("At the very edge of the Mistrim, where the grass stops and the cloud begins, Pedro sets his little pot on three "
+                   "stones and brews what the spirit wants, humming frevo under his breath. The steam rises and doesn't blow away. "
+                   "It takes the shape of an old woman with a headscarf, and she turns to face the cloud, because something's coming "
+                   "out of it."),
+            between=["Pedro heals you calmly and fussily, like a nurse on a busy ward, and keeps glancing at the steam woman, who "
+                     "stands between him and the cloud.",
+                     "Something thin and cold comes up out of the mist. The steam woman lifts one hand, the way Pedro says his "
+                     "grandmother lifted hers to stop a bus, and it hesitates long enough for you."],
+            won=("The cloud goes quiet. Pedro turns to the steam woman with his mouth open to ask her something, and she smiles at him "
+                 "exactly the way his grandmother did, and the steam settles into the grass and is gone. He stands there holding the "
+                 "empty pot for a long time."),
+            where="the edge of the Mistrim, where the islands drop into cloud"),
+    },
+    quests=[
+        dict(id="rq_pedro_shoulder", title="Something on His Shoulder", giver="pt_lumen_herbs", turn_in="pt_lumen_herbs",
+             zone="Lumen Reach",
+             desc=("Pedro ran his family's herbal remedy stall in the Sao Jose market in Recife, the third generation behind the same "
+                   "counter, and his grandmother Dona Benedita knew a remedy for everything. He woke on a hillside of pale gold grass "
+                   "with his two cloth bags on his shoulders, and he's written to his wife and boys every week since. Up here the "
+                   "recipes answer him, and a spirit he can't see sits on his shoulder when he brews. Now it's pushing his hand toward "
+                   "ingredients he's never used. Botanist Fallowe knows where they grow, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_ingredients", "the_mistrim", "the_spirit"]}],
+             accept=("Pedro's spirit again? Sit, sit down. I've had three scholars in this week asking about it."),
+             done=("Mistbloom and cloud moss, then, from the Southspan and the Mistrim, the cold edge where the islands drop away. I've "
+                   "never seen anyone use either. He wrote down every word I said, and then asked me if I had any sugar for the road. "
+                   "Go with him. He's frightened, and he's hiding it badly."),
+             line=("Look, ask her, please. If I ask, she'll give me another lecture about drying times."),
+             topics={
+                 "the_ingredients": T(
+                     "What ingredients does the spirit want?",
+                     "Mistbloom, a little white flower that only opens in cloud, and cloud moss, which grows on the undersides of rocks "
+                     "where the islands drop away. Nobody brews with either, as far as the scholars know. His hand keeps going to the "
+                     "drawings of them in my books. He says he's not doing it."),
+                 "the_mistrim": T(
+                     "Where do they grow?",
+                     "Out at the cold edge of the Expanse, the Southspan and the Mistrim, where the grass gives out and the cloud starts. "
+                     "Things live in that cloud, crawlers and lurkers and worse. Newcomers are told not to go out that far. He's going "
+                     "anyway."),
+                 "the_spirit": T(
+                     "What's this spirit?",
+                     "He says it sits on his shoulder when he brews, the way his grandmother always said hers did. He can't see it. He "
+                     "can feel it guide his hand. The scholars write down every word he says about it, and he charges them in "
+                     "ingredients."),
+             }),
+        dict(id="rq_pedro_gather", title="Mistbloom and Cloud Moss", giver="pt_lumen_herbs", turn_in="pt_lumen_herbs",
+             zone="The White Expanse",
+             desc=("The spirit on Pedro's shoulder wants mistbloom and cloud moss, two things that grow only at the cold edge of the "
+                   "White Expanse, where the islands drop into cloud. Nobody brews with either. The Southspan and the Mistrim are "
+                   "where the newcomers are told not to go. Pedro's going anyway, and he won't go alone. Gather them with him."),
+             objectives=[{"type": "explore", "target": "The White Expanse", "sub": "The Southspan", "radius": 6,
+                          "count": 1, "label": "Gather cloud moss on the Southspan with Pedro"},
+                         {"type": "explore", "target": "The White Expanse", "sub": "The Mistrim", "radius": 6,
+                          "count": 1, "label": "Gather mistbloom at the Mistrim with Pedro"}],
+             accept=("Bring back a sprig of each for me, if you can spare it. I've only ever seen drawings."),
+             done=("He's got them, both, and he's sitting on my step sorting them into paper twists the way he says he did as a boy. "
+                   "He says the spirit wants him to brew them right there at the edge, tonight, not here. He's packed his little pot. "
+                   "Go back out with him, please."),
+             line=("Stay close, querido. If anything comes out of the cloud, I'll make you a tea for it after."),
+             topics={}),
+        dict(id="rq_pedro_steam", title="A Face in the Steam", giver="pt_lumen_herbs", turn_in="pt_lumen_herbs",
+             zone="The White Expanse",
+             desc=("The spirit wants Pedro to brew the mistbloom and cloud moss at the edge of the Mistrim itself, tonight, where the "
+                   "islands drop into cloud. He's packed his little pot and three cups, though there are only two of you. Things come "
+                   "up out of that cloud at night. Go with him, and stand by him while he brews. Tell Botanist Fallowe what happened."),
+             objectives=[{"type": "fight", "target": "rq_pedro_mistrim", "count": 1,
+                          "label": "Stand with Pedro while he brews at the edge of the Mistrim"}],
+             accept=("Tell me everything, after, every last thing, please. The scholars will want it, and so do I."),
+             done=("An old woman of steam, he says, in a headscarf, with his grandmother's face, standing between him and the cloud. "
+                   "She was gone before he could ask her a single thing. He doesn't know if it was her, or something wearing her face, "
+                   "or the sky making her out of his memory. He says he'll keep brewing until he finds out."),
+             line=("Look, my friend, whatever happens, don't knock the pot over. And if you see her, don't be rude."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# RHODRI EVANS (Knight of Xoroth 4, Amberwatch, Amberleaf Glade). Goal: to keep the fire, and to be the one holding it. The
+# naga coming back on the spring tide and the wall half scaffolding; stone and timber up from the cove; on the way he tells
+# you about the raid and the ranger who fell, and wants you there when the fire comes; the night of the tide he holds the
+# gate, and this time he decides where the fire goes. Ending (profile: happy): the gate holds and nobody falls; his first
+# Saturday off; the first game of rugby Dawnhaven has ever seen; the elves are terrible at it. Happy.
+# =====================================================================================================================
+RECRUITS["rhodri_knight"] = dict(
+    level=4,
+    ask=("Now in a minute, butt, mind your head. The naga are coming back on the spring tide, and the wall's still half "
+         "scaffolding. I want it finished first, and I want you with me when they come, because of the fire. Tidy, I'll explain "
+         "on the way."),
+    after=("Nobody fell, not one, and the fire went exactly where I told it to. Then fifteen elves played their first game of "
+           "rugby and lost to six of us and a Chilean carpenter. Lush, it was. Same time next Saturday, butt, and bring boots."),
+    people=[],
+    fights={
+        "rq_rhodri_cove": dict(
+            zone="Amberleaf Glade", sub="Brinecoil Cove", level=5, scales=True,
+            waves=[["Tideshell Crab", "Brinecoil Scout"],
+                   ["Brinecoil Scout", "Brinecoil Siren"],
+                   ["Brinecoil Scout", "Brinecoil Siren", "Tideshell Crab"]],
+            intro=("The good stone for Amberwatch's wall is down at Brinecoil Cove, cut and stacked by somebody a thousand years ago, "
+                   "and the naga scouts have been watching it. Rhodri loads the cart singing a hymn he only half remembers, and the "
+                   "scouts come up out of the surf."),
+            between=["Rhodri stands between the cart and the naga like a prop at a scrum, and doesn't move an inch, and his voice "
+                     "goes very calm.",
+                     "A siren starts to sing. Rhodri sings louder, badly, out of tune, and it seems to put her off."],
+            won=("The cove's clear. Rhodri finishes loading the cart, checks every strap twice, and then sits on the tailboard and "
+                 "tells you about the night of the raid, quietly, looking at the sea."),
+            where="the old stone stacks at Brinecoil Cove"),
+        "rq_rhodri_tide": dict(
+            zone="Amberleaf Glade", sub="Amberwatch", level=6, scales=True,
+            waves=[["Brinecoil Scout", "Brinecoil Scout"],
+                   ["Brinecoil Siren", "Brinecoil Scout"],
+                   ["Brinecoil Scout", "Brinecoil Siren", "Brinecoil Scout"]],
+            intro=("The spring tide comes in after dark, and the naga come up the cove road with it, straight at Amberwatch's new "
+                   "gate. Rhodri stands in it with his shield, very still, and you can see the fire coming up through him. He looks "
+                   "at you once, and nods."),
+            between=["The fire comes out of him in a long steady line, and it goes exactly where he points it, past the scaffold, "
+                     "past the rangers, into the naga and nowhere else.",
+                     "A siren goes for the young ranger on the wall. Rhodri roars, and the fire goes with him, and stops a hand's "
+                     "width short of the lad."],
+            won=("The tide goes out and takes the naga with it. The gate's holding, and the wall, and nobody's fallen, not one. "
+                 "Rhodri stands in the gateway breathing hard, looking at his hands, and then he starts to laugh, and can't stop."),
+            where="Amberwatch's gate, on the night of the spring tide"),
+    },
+    quests=[
+        dict(id="rq_rhodri_stone", title="Up From the Cove", giver="dh_rosa_helper", turn_in="dh_rosa",
+             zone="Amberleaf Glade",
+             desc=("Rhodri ran his own scaffolding firm in the South Wales valleys and propped for Pontypridd every Saturday, and he "
+                   "was the only gaffer in the valleys who never had a fall. He woke on the Waking Shore with his podger spanner still "
+                   "on its cord, and he's been putting Amberwatch's roof back on ever since. The night the naga came, fire came up "
+                   "through him and burned one where it stood, and he liked it, and that frightens him. The naga are coming back on "
+                   "the spring tide. Help him bring stone up from Brinecoil Cove for the wall, and take it to Rosa Quintero."),
+             objectives=[{"type": "fight", "target": "rq_rhodri_cove", "count": 1,
+                          "label": "Bring stone up from Brinecoil Cove with Rhodri"}],
+             accept=("The cove stone, is it? Take the big cart. He'll overload it, mind, so check the axle."),
+             done=("Bueno, good stone, very old, very square, and he checked every strap twice before he let me unload it. The wall "
+                   "will be done before the tide, if we work all night, and we will. He told you about the night of the raid on the way, "
+                   "I think, because he's quiet. He's never quiet."),
+             line=("Tidy, up the cove we go. Mind the crabs, butt, they've got no respect at all."),
+             topics={}),
+        dict(id="rq_rhodri_raid", title="The Night of the Raid", giver="dh_rosa", turn_in="dh_rosa_helper",
+             zone="Amberleaf Glade",
+             desc=("Rhodri told you about the night of the raid on the way up from the cove, quietly, sitting on the cart's tailboard. "
+                   "The wall's going up now, stone by stone, and the spring tide is two nights off. Taelor Brightwood, who works the "
+                   "scaffold with Rosa, was there that night too. Ask him what happened. Rhodri wants you to know before the tide comes."),
+             objectives=[{"type": "dialogue", "topics": ["the_raid", "the_ranger", "the_fire"]}],
+             accept=("Talk to Taelor, he was on the scaffold that night. Rhodri asked me to send you."),
+             done=("He's asked you to stand with him at the gate when they come, he told me, because he doesn't trust himself on his "
+                   "own. I'd stand with him. I've seen him carry a man up a hill with a broken leg and not stop once. The tide's the "
+                   "night after next."),
+             line=("Ask him, butt. I'll tell it wrong. I always make myself sound better than I was."),
+             topics={
+                 "the_raid": T(
+                     "What happened the night of the raid?",
+                     "The naga came up the cove road at night, a dozen of them, and caught us with the gate half built and the wall all "
+                     "scaffolding. Rhodri climbed down and stood in the gateway with a pole, singing. Then something came up through him "
+                     "like a forge door opening. I've never seen anything like it, and I've lived a long time."),
+                 "the_ranger": T(
+                     "What happened to the ranger?",
+                     "Ranger Faelir was on Rhodri's scaffold when the naga reached it. One of them pulled him off, and he fell and broke "
+                     "his leg. Rhodri carried him all the way up to Amberwatch, through the fighting, without stopping. Faelir walks "
+                     "fine now, mostly. Rhodri hasn't forgiven himself."),
+                 "the_fire": T(
+                     "What happened with the fire?",
+                     "It came out of him and burned the naga in front of him where it stood, all the way through, in front of half the "
+                     "village. He stood there afterwards looking at his hands. He told me later he liked it, how it felt. That's what "
+                     "frightens him, more than the naga."),
+             }),
+        dict(id="rq_rhodri_tide", title="Where the Fire Goes", giver="dh_rosa_helper", turn_in="dh_rosa",
+             zone="Amberleaf Glade",
+             desc=("The spring tide comes in tonight, and the naga will come up the cove road with it, straight at Amberwatch. The "
+                   "wall's finished, just, stone up from the cove and every joint checked twice. Rhodri will hold the gate. He's asked "
+                   "you to stand with him when the fire comes, because this time he wants to be the one who decides where it goes. Hold "
+                   "the gate with him, then find Rosa."),
+             objectives=[{"type": "fight", "target": "rq_rhodri_tide", "count": 1,
+                          "label": "Hold Amberwatch's gate with Rhodri on the spring tide"}],
+             accept=("Go to the gate. He's there already, singing. He's been there since sundown."),
+             done=("Nobody fell, nobody, not even close, and the fire went where he pointed it like a dog that knows its name. This "
+                   "morning he climbed down off the scaffold and said he's taking Saturday off, the first since he woke up. Then he "
+                   "talked fifteen rangers into something called rugby, and they're terrible at it. He's never been so happy."),
+             line=("Stand by me, butt, and don't move. If it comes, I'm deciding where it goes this time. Duw, here they are."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# MARCELO IBANEZ (Barbarian 5, the Fallen Arches, the White Expanse). Goal: to build one thing that lasts. An Aetherian
+# child's toy in the rubble of a collapsed shrine, a carved sky-skiff, and the family it belonged to lost when the shrine
+# came down a year ago; he'll rebuild it himself, with stone from a quarry island cracking away from the Expanse; the ground
+# gives way under the builders and you and he hold the slab back. Ending (profile: sad): the shrine rebuilt, beautiful;
+# the skiff on its altar; he built it for a family he'll never meet because he can't get back to the one he left; no
+# sledgehammer for a week. Sad. (The quarry is on the Glasswater Terraces.)
+# =====================================================================================================================
+RECRUITS["marcelo_barbarian"] = dict(
+    level=5,
+    ask=("Okay, so, I found something in the rubble, weon, sorry, a little toy boat, a sky-skiff. The shrine it came from fell "
+         "on a family a year ago. I want to build it back up, properly, by myself. I need stone from the terraces. You'll help, "
+         "cachai?"),
+    after=("It's standing, the shrine, and it's beautiful, and the little skiff is on the altar where she'd have left it. I built "
+           "it for a family I'll never meet, because I can't get back to mine. I haven't picked up the hammer all week. I'll pick "
+           "it up again, but not yet."),
+    people=[
+        ("rq_ilvane_ardane", "Mason-Scholar Ilvane Ardane", "The White Expanse", "The Fallen Arches", None,
+         "aetherian", "female", 2,
+         "Every stone catalogued before it moves, newcomer. The Earthborn with the hammer disagrees. He's usually right, which "
+         "is irritating."),
+    ],
+    fights={
+        "rq_marcelo_quarry": dict(
+            zone="The White Expanse", sub="The Glasswater Terraces", level=6, scales=True,
+            waves=[["Crystal-Mite", "Crystal-Mite"],
+                   ["Waking Shard", "Glassback Boar"],
+                   ["Waking Shard", "Crystal-Mite", "Glassback Boar"]],
+            intro=("The quarry ledge on the Glasswater Terraces has started cracking away from the rest of the Expanse, a little more "
+                   "every week. The Aetherian builders are cutting the last good slabs when the ground lurches and a slab the size of "
+                   "a cart tips toward them. Marcelo drops his hammer and gets his shoulder under it, and the shards in the rock wake "
+                   "up."),
+            between=["Marcelo holds the slab with his back and swears at it in Chilean, very loudly, and then apologises to the "
+                     "Aetherians for the language.",
+                     "A shard wakes up right under his feet. Marcelo says okay, that one's coming down, and kicks it to pieces without "
+                     "letting go of the slab."],
+            won=("The builders are clear, every one, and the slab comes down where nobody is. Marcelo sits on it, laughing and shaking "
+                 "and rubbing his knuckles. Then he says, quietly, that it's good stone, and it'll do."),
+            where="the cracking quarry ledge on the Glasswater Terraces"),
+    },
+    quests=[
+        dict(id="rq_marcelo_skiff", title="A Little Sky-Skiff", giver="lr_wenna", turn_in="lr_wenna",
+             zone="Lumen Reach",
+             desc=("Marcelo knocked buildings down in Valparaiso for a living and never asked what had been there. He saw his daughter "
+                   "Isidora every other weekend and missed about a third of them, and the weekend the worlds joined he'd swapped her "
+                   "for overtime. He woke on the White Expanse holding his sledgehammer in front of a white marble arch, and he didn't "
+                   "hit it. Now he clears the falling monuments with the Aetherian builders. In the rubble of a collapsed shrine he's "
+                   "found a child's carved sky-skiff. Artificer Quill knows whose it was."),
+             objectives=[{"type": "dialogue", "topics": ["the_skiff", "the_shrine", "the_family"]}],
+             accept=("The hammer man brought me a toy, of all things. Sit down, I'll tell you what I told him."),
+             done=("He wants to rebuild the shrine himself, the whole thing, by hand, and he's asked for the stone from the Glasswater "
+                   "quarry, the ledge that's cracking away. The builders are cutting the last slabs before it goes. He says he can do it "
+                   "right. I believe him, which surprised me."),
+             line=("Ask her, weon, sorry, sorry, ask her, please, I'll only swear in front of the scholars."),
+             topics={
+                 "the_skiff": T(
+                     "What's the toy?",
+                     "A little sky-skiff, carved from pale wood, painted blue once, the kind Aetherian children push along the terrace "
+                     "walls. He found it in the shrine rubble and carried it to me in both hands like it was alive. Somebody carved a "
+                     "name on the keel. I knew the name."),
+                 "the_shrine": T(
+                     "What happened to the shrine?",
+                     "It came down a year ago, one of the old ones on the Expanse, cracked through like so many since the sky began to "
+                     "fail. Nobody had catalogued it for repair. It came down in the morning, when people were at it. We still haven't cleared all of it."),
+                 "the_family": T(
+                     "Whose was it?",
+                     "The Sereth family's, a father and mother and a little girl, Ilesse, six. They were at the shrine that morning, as "
+                     "they were every morning. The skiff was hers. Your friend sat down on my floor when I told him, and didn't say "
+                     "anything for a long while."),
+             }),
+        dict(id="rq_marcelo_quarry", title="Hold the Slab", giver="lr_wenna", turn_in="rq_ilvane_ardane",
+             zone="The White Expanse",
+             desc=("Marcelo means to rebuild the Sereth family's shrine himself, and he wants the stone from the Glasswater quarry, a "
+                   "ledge that's cracking away from the Expanse a little more every week. The Aetherian builders are cutting the last "
+                   "good slabs before it goes. The shards in the rock don't like being cut, and they wake when the stone moves. He'll want somebody watching the ledge. Go with him to the quarry, then bring the "
+                   "stone to Mason-Scholar Ardane at the Fallen Arches."),
+             objectives=[{"type": "fight", "target": "rq_marcelo_quarry", "count": 1,
+                          "label": "Bring stone from the Glasswater quarry with Marcelo"}],
+             accept=("Mind the ledge. If it starts to go, run first and catalogue later, whatever Ardane says."),
+             done=("He held a slab off five of my builders with his back, swearing, and then apologised to me for the swearing. Every "
+                   "one of them walked away. The stone's good. He's started on the shrine already, and he won't let anyone help, not "
+                   "even me, and I've tried to catalogue him twice."),
+             line=("Okay, so, I lift and you hit things, cachai? It's easy, I promise. Nothing's going to fall on anybody today."),
+             topics={}),
+        dict(id="rq_marcelo_shrine", title="For a Family He'll Never Meet", giver="rq_ilvane_ardane",
+             turn_in="rq_ilvane_ardane", zone="The White Expanse",
+             desc=("Marcelo rebuilt the Sereth family's shrine by himself, stone by stone, from the Glasswater quarry, and wouldn't let anybody help, and now it's finished. Every joint is tight. He put the little sky-skiff on its altar this morning, and then he sat down on the "
+                   "steps and hasn't got up. Mason-Scholar Ardane catalogued every stone of it. Ask her about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_shrine", "the_altar", "marcelo"]}],
+             accept=("Come and see it. I've never seen an Earthborn build like that, and I'll put that in writing."),
+             done=("I've catalogued it, every stone, under his name, which isn't how we do it, and I don't care. He's put his hammer down "
+                   "by the steps and says he won't swing it for a week. I think he'll pick it up again. I'll make sure there's something "
+                   "worth building when he does."),
+             line=("It's done, all of it. Sit with me a minute, please. Don't say anything nice, I can't take it today."),
+             topics={
+                 "the_shrine": T(
+                     "How's the shrine?",
+                     "Beautiful, better than it was, I'll say it though it pains me. Every stone true, every joint tight, and he did it "
+                     "the old way, by eye and by hand, the way my grandmothers built. He knocked on every block before he laid it, "
+                     "listening. It'll stand longer than I will."),
+                 "the_altar": T(
+                     "What did he put on the altar?",
+                     "The little sky-skiff, Ilesse's, blue paint and all, right where she'd have left it after her morning prayers. He "
+                     "set it down very gently. Then he stood there with his hands on the altar for a long time, and nobody spoke at all. Then he sat down on the steps."),
+                 "marcelo": T(
+                     "What did Marcelo say?",
+                     "He told me he built it for a family he'll never meet, because he can't get back to the one he left. He has a "
+                     "daughter, he said, Isidora, and he swapped her weekend for work, the day everything stopped. Then he sat down on "
+                     "the steps and put his hammer beside him. He hasn't touched it since."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# LEIF HALVORSEN (Primalist 7, Dawnrest, Duskfall Woods). Goal: to give something back to the woods. The oldest trees in the
+# Red Hollow dying from the inside, and the Conclave wanting to burn the stand before the rot spreads; a few days first; he
+# climbs the biggest of them and you're his ground man, watching the canopy and shouting; near the top what's eating them,
+# a nest fat on old magic leaking up out of the ground, fought off the trunk while he hangs on. Ending (profile: happy):
+# the stand lives and nobody burns it; he sits against the trunk and tells you about Travis, all of it, for the first time;
+# that's why the woods picked him: he knows what it costs when one comes down. Happy.
+# =====================================================================================================================
+RECRUITS["leif_primalist"] = dict(
+    level=7,
+    ask=("The Conclave wants to burn the old stand in the Red Hollow, because the big trees are rotting from the inside. I'd like "
+         "a few days first. I'm going to climb the biggest one and see what's in it, and I need a ground man. Yep, that's you."),
+    after=("The stand lives, every tree, and nobody's burning anything. I told you about Travis up against that trunk, all of it, "
+           "and I've never told anybody all of it. I think that's why the woods picked me. I know what it costs when one comes "
+           "down. You were a good ground man."),
+    people=[],
+    fights={
+        "rq_leif_hollow": dict(
+            zone="Duskfall Woods", sub="The Red Hollow", level=8, scales=True,
+            waves=[["Wildmana Sprite", "Leafweaver Spider"],
+                   ["Wildmana Sprite", "Wildmana Sprite"],
+                   ["Wildmana Elemental", "Leafweaver Spider", "Wildmana Sprite"]],
+            intro=("Leif goes up the oldest red tree in the Hollow the way he went up Douglas firs on the Oregon coast, slow and sure, "
+                   "with a rope round the trunk, and you stand at the bottom watching the canopy and shouting. Near the top he stops. "
+                   "Something's in there, a nest fat on the old magic leaking up out of the ground, and it comes out of the trunk at "
+                   "him."),
+            between=["Leif hangs on with his knees and calls the wood itself against them, and the bark closes over the sprites like a "
+                     "hand.",
+                     "Something drops off a branch toward him. You shout, the way a ground man should, and he moves, and it misses."],
+            won=("The nest's gone, burned out by the tree's own sap, and the old magic's stopped leaking up the trunk. Leif comes down "
+                 "slowly, hand over hand, and sits with his back against the old tree's bark. He doesn't say anything for a while. "
+                 "Then he starts to talk about Travis."),
+            where="the oldest tree in the Red Hollow"),
+    },
+    quests=[
+        dict(id="rq_leif_burn", title="A Few Days First", giver="dh_dawnrest_carpenter", turn_in="dh_dawnrest_carpenter",
+             zone="Duskfall Woods",
+             desc=("Leif felled and climbed trees in Oregon's Coast Range for twenty five years, and he loves them more than anybody "
+                   "you'll meet. In 2016 a dead branch came down out of a tree he was cutting and killed his falling partner, Travis, "
+                   "and it wasn't anyone's fault. Here the forest chose him, and he can't work out why. He brings in deadwood for "
+                   "Dawnrest and only deadwood. Now the Conclave wants to burn the oldest stand in the Red Hollow, and he's asked for a "
+                   "few days first. Mirelle Oakensong, Dawnrest's carpenter, knows why the trees are dying."),
+             objectives=[{"type": "dialogue", "topics": ["the_stand", "the_burning", "leif"]}],
+             accept=("Leif's asked for time, then? Sit down here. I'll tell you what we know, and what we don't."),
+             done=("Three days, the Lightwarden says, and then the stand burns, whatever he finds. He's going up the biggest one, with a "
+                   "rope and his old spurs, and he wants you at the bottom watching the branches and shouting if anything moves. He says "
+                   "a climber's only as good as his ground man."),
+             line=("Ask her, yep. I'll just look at the trees. I'd rather look at the trees, pretty much always."),
+             topics={
+                 "the_stand": T(
+                     "What's wrong with the old stand?",
+                     "The oldest red trees in the Hollow are rotting from the inside, the heartwood going soft and grey, all of them at "
+                     "once. They've stood a thousand years. Something's eating them where we can't see. If it spreads, it'll take the "
+                     "rest of Duskfall."),
+                 "the_burning": T(
+                     "Why burn them?",
+                     "The Conclave thinks it's a rot, and a rot spreads, and fire stops it. Burn the stand, save the woods. It's sense, "
+                     "I suppose, but those trees were old when my grandmother's grandmother was young. Leif looked at them for an hour "
+                     "and said there's no rot that eats a tree from the top down."),
+                 "leif": T(
+                     "What's Leif like?",
+                     "Quiet, patient, slow to speak and never wrong about wood. He won't cut a living tree, not ever, when there's "
+                     "deadwood lying about. He told me once he used to cut down forests for a living. I didn't believe him, and I still "
+                     "don't."),
+             }),
+        dict(id="rq_leif_climb", title="Ground Man", giver="dh_dawnrest_carpenter", turn_in="dh_dawnrest_carpenter",
+             zone="Duskfall Woods",
+             desc=("Leif has three days before the Conclave burns the old stand in the Red Hollow. He's going up the biggest tree with a "
+                   "rope and his old climbing spurs, the way he used to on the Oregon coast, to find what's eating it from the inside. "
+                   "A climber's only as good as his ground man, he says, the one who watches the canopy and shouts, and that's you. He's trusting your voice with his neck. "
+                   "Bring him down safe and tell Mirelle what he found."),
+             objectives=[{"type": "fight", "target": "rq_leif_hollow", "count": 1,
+                          "label": "Be Leif's ground man in the Red Hollow"}],
+             accept=("Watch every branch, and shout loud. He says he'll trust your voice. Don't make him regret it."),
+             done=("A nest, at the top, feeding on the old magic coming up out of the ground, and you and he burned it out with the "
+                   "tree's own sap. The heartwood's already firming up, he says. The Lightwarden's cancelled the burning. Nobody's ever "
+                   "seen her change her mind before. Go and sit with him, he's still out there against the trunk."),
+             line=("Watch the canopy, not me. If anything moves up there, shout, and I'll do the rest, you bet."),
+             topics={}),
+        dict(id="rq_leif_travis", title="What It Costs", giver="dh_dawnrest_carpenter", turn_in="dh_dawnrest_carpenter",
+             zone="Duskfall Woods",
+             desc=("The old stand in the Red Hollow lives, and nobody will burn it. Leif climbed down from the biggest tree, sat with "
+                   "his back against its trunk, and started talking, for the first time, about Travis, his falling partner, killed by a "
+                   "widowmaker in 2016. You were sitting beside him. Mirelle came out to find you both. Ask her what she heard."),
+             objectives=[{"type": "dialogue", "topics": ["travis", "the_woods", "the_tape"]}],
+             accept=("Come and sit with me a minute. I heard some of it, from the path. He didn't mind."),
+             done=("He's back at his woodpile behind the waystation, stacking deadwood, humming, which I've never heard him do. He told "
+                   "me the stand will outlive all of us now, and that's the first thing he's ever given back to a forest. I've given him "
+                   "the job of minding the Hollow, for as long as he wants it."),
+             line=("Sit down a minute. I'm going to tell you something, and I'm going to take my time about it."),
+             topics={
+                 "travis": T(
+                     "What happened to Travis?",
+                     "He told you about the day, the whole day, the fog and the coffee and the tree. A dead branch came down out of the "
+                     "canopy while he was cutting, a widowmaker, they call them, and Travis was standing where Leif told him to stand. "
+                     "It wasn't anybody's fault. He's carried it for ten years anyway."),
+                 "the_woods": T(
+                     "Why does Leif think the woods chose him?",
+                     "He said it out loud, sitting against that trunk. Because he knows what it costs when one comes down. Somebody who "
+                     "knows that, he said, won't let one come down for nothing. I think that's the truest thing I've heard a newcomer "
+                     "say."),
+                 "the_tape": T(
+                     "What's Leif doing now?",
+                     "He took out that old measuring tape of his, the steel one with a name scratched on the back, and looked at it a "
+                     "long time. Then he said he won't need to measure trees any more. He's going to mind them instead. He put the tape away in his pocket after."),
+             }),
+    ],
+)
