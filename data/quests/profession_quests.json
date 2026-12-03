@@ -2109,6 +2109,68 @@
       "unique_item_defs": []
     },
     {
+      "quest_id": "pq_runecrafting_6",
+      "title": "Runes for the Lift Posts",
+      "giver_npc_id": "pt_freewind_runes",
+      "turn_in_npc_id": "pt_freewind_runes",
+      "zone": "freewind_post",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The posts that hold Freewind's lift ropes are carved with runes that keep the wood from splitting in the heat, and Runecarver Sakima Stonehollow recarves them every season. He's fallen behind, because the sun on the mesas has been fiercer than anyone remembers. A Rune of Lingering keeps a carving's strength in the wood long after the carver's gone. He wants one drawn at your own bench, so he can see whether your hand is steady enough to help. If it is, he'll stop working through his meals.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "rc_rune_lingering_2",
+          "count": 1,
+          "label": "Rune of Lingering"
+        }
+      ],
+      "accept_text": "Draw it slowly and let each line dry. A lingering rune that's rushed doesn't linger long.",
+      "turn_in_text": "Every line's dry and clean. The posts will hold another season with this on them. Here's a formula I carved myself.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 164,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "rc_capstone_frost_spells_2",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_runecrafting_7",
+      "title": "A Ward That Holds the Surge",
+      "giver_npc_id": "pt_au_runes",
+      "turn_in_npc_id": "pt_au_runes",
+      "zone": "aurelion",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "When a storm rolls through Aurelion, the city's crystals drink the lightning, and sometimes they drink too much. Runewright Teodra Halvane draws the wards that bleed off the surge before a crystal cracks. A Greater Rune of Overload is the heart of those wards. She wants one drawn at your own bench, because the next storm is coming and she can't draw them fast enough. A newcomer told her it sounded like a fuse box, and she's been trying to work out what a fuse is ever since.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "rc_rune_overload_3",
+          "count": 1,
+          "label": "Greater Rune of Overload"
+        }
+      ],
+      "accept_text": "Close the rune before you lift your hand. An open overload rune's an invitation to the lightning.",
+      "turn_in_text": "Closed and clean. The next storm will bleed off into this instead of a crystal. Take this formula, it's one of the city's.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 266,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "rc_capstone_fire_hybrid_3",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
       "quest_id": "pq_alchemy_e1",
       "title": "Sap for the Menders",
       "giver_npc_id": "pt_sun_rock_herbs",
@@ -2807,6 +2869,43 @@
         "specialised": "any"
       },
       "reward_recipe": "ench_gloves_major_battlemage",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_runecrafting_e2",
+      "title": "Sparks of the Old Wards",
+      "giver_npc_id": "pt_au_runes",
+      "turn_in_npc_id": "pt_au_runes",
+      "zone": "aurelion",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The ward-sparks of the Celestial Expanse are what's left of wards drawn long before Aurelion rose, and Runewright Teodra Halvane says they still remember the shapes they were drawn in. Their cinders flicker in runes she's never seen. She wants to read them, and she wants ink good enough to copy them with. Collect Ward-Spark Cinders from the sparks in the Expanse, then mix Illusion Rune Ink at your own bench. Bring both to her in the city.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_ward_cinder",
+          "count": 6,
+          "label": "Ward-Spark Cinder"
+        },
+        {
+          "type": "craft",
+          "target": "rc_rune_ink_illusion",
+          "count": 3,
+          "label": "Illusion Rune Ink"
+        }
+      ],
+      "accept_text": "Catch them in the dark of a cloud if you can. In full sun the runes are too faint, and you'll miss them.",
+      "turn_in_text": "Look at that one, it's a ward I've only read about. The ink's good too. Here's a formula from the city's oldest book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 240,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "rune_x29r_hexbreaker_58",
       "reward_exp": 4200,
       "reward_gold": 16000,
       "unique_item_defs": []

@@ -32897,6 +32897,36 @@
       "appearance_variant": 23,
       "facing": "down",
       "specialisation_master": "jewelcrafting"
+    },
+    {
+      "npc_id": "pt_freewind_runes",
+      "name": "Runecarver Sakima Stonehollow",
+      "zone": "Freewind Post",
+      "x": 75,
+      "y": 96,
+      "greeting": "Runes are older than writing, and the earth remembers every one we've ever carved. I'll teach you to carve them so it remembers yours kindly.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 31,
+      "facing": "down",
+      "trains_profession": [
+        "runecrafting"
+      ]
+    },
+    {
+      "npc_id": "pt_au_runes",
+      "name": "Runewright Teodra Halvane",
+      "zone": "Aurelion",
+      "x": 54,
+      "y": 182,
+      "greeting": "Every crystal in this city carries a ward, and somebody had to draw it. These days that's mostly me, so sit down and learn before my hand gives out.",
+      "gender": "female",
+      "race": "aetherian",
+      "appearance_variant": 14,
+      "facing": "down",
+      "trains_profession": [
+        "runecrafting"
+      ]
     }
   ]
 }
