@@ -579,6 +579,105 @@ QUESTS += [
 ]
 
 
+# --------------------------------------------------------------------------------------------------- level 58
+# Kyle: "Yup keep going". The cap's rung: trainer jobs for crafters at the top of their trade.
+QUESTS += [
+    ("pq_alchemy_7", "pt_emerald_sanctuary_herbs", "alchemy", 58, ("alch_x16r_flask_x16_wilds", 1, "Flask of the Wilds"),
+     "A Flask for the Cleansers",
+     "Felwood's poison runs through the soil, the water and the creatures that drink it, and Druid Talenwe "
+     "Rootsong says the druids cleansing it are running out of strength before they run out of forest. A Flask of "
+     "the Wilds keeps a druid on their feet through a whole day of cleansing. She can brew one a week, and she "
+     "needs one a day. Brew a flask at your own still and bring it to her at Emerald Sanctuary. She'll take it "
+     "straight to the druid who's been cleansing the same grove for a month.",
+     "Use clean water, and I mean clean. Felwood's water will spoil the flask before you've corked it.",
+     "Clean and strong, and it smells of the forest the way it used to. The druid will drink it tonight and keep "
+     "going. Here's a recipe from the sanctuary's own book."),
+    ("pq_blacksmithing_7", "pt_au_forge", "blacksmithing", 58, ("bs300_elementium_head", 1, "Elementium Helm"),
+     "A Helm for the Terrace Guard",
+     "Aurelion's terrace guard stand at the edges of the city's floating terraces, where the wind tries to throw "
+     "them off and the things below try to climb up. Forgewright Brannoc Dray says their helms are older than most "
+     "of the guards. He wants an Elementium Helm from your anvil, the finest metal he knows how to work. If it's "
+     "good enough, it'll go to the captain of the terrace guard, who's been wearing her grandmother's helm for "
+     "twenty years.",
+     "Elementium doesn't forgive a cold hammer. Keep the forge roaring and don't stop once you've started.",
+     "Hot work, and it shows. The captain will wear this one for the rest of her career. Take this pattern, it's "
+     "one the city doesn't give out."),
+    ("pq_jewelcrafting_7", "pt_cinderwharf_forge", "jewelcrafting", 58,
+     ("jc_ring_thorium_spi_healer", 1, "Skyglass Diamond Circle"),
+     "A Ring for the Healer of the Vents",
+     "Cinderwharf's healer has pulled more miners out of the vents than anybody can count, and Forgemaster Ulfa "
+     "Hammerdeep wants to give her something for it. A Skyglass Diamond Circle carries a healer's strength back "
+     "to her when she's spent. Ulfa's hands are better with hammers than settings, she admits. She wants the ring "
+     "made at your own bench, and she wants it to be the best thing on the island.",
+     "Set the diamond high. A healer's ring should catch the light, so the wounded see it coming.",
+     "High and bright. The healer will try to refuse it, and the whole wharf will make her take it. Here's a "
+     "design from the old dwarven books."),
+    ("pq_leatherworking_7", "pt_au_hide", "leatherworking", 58, ("p300_le_netherdrake_back", 1, "Netherdrake Cloak"),
+     "A Cloak for the Sky Scouts",
+     "Aurelion's sky scouts glide between the floating islands on cloaks of drake hide, and Tanner Rusk Odell "
+     "makes them. He says a scout's cloak is the only thing between them and a very long fall. He wants a "
+     "Netherdrake Cloak from your bench, for a scout whose last cloak tore in a storm. A newcomer who saw them "
+     "glide called it a wingsuit and asked where the parachute was. Rusk didn't know the word, and the scout "
+     "didn't want to.",
+     "Stitch the edges twice and stretch the hide tight. A loose cloak flaps, and a flapping cloak's a falling one.",
+     "Tight as a drum and twice stitched. The scout will glide on this tomorrow. Here's a pattern from the "
+     "city's own book."),
+    ("pq_tailoring_7", "pt_au_cloth", "tailoring", 58, ("p300_ta_imperial_silk_hands", 1, "Imperial Silk Gloves"),
+     "Gloves for the Lens Keepers",
+     "The lens keepers of Aurelion tend the great crystals that hold the city in the sky, and Weaver Sennet Clay "
+     "dresses them. Their hands touch the crystals all day, and ordinary cloth scorches. Imperial Silk Gloves "
+     "don't. She wants a pair sewn at your own needle, so she can see whether a stranger's work is fine enough "
+     "for the crystals. The keepers are very particular, she says, and so are the crystals.",
+     "Sew it fine and keep your thread clean. A speck of dust in the seam and the crystal'll know.",
+     "Fine and clean. The keepers will wear these to the lens tomorrow, and the crystal won't object. Here's a "
+     "pattern of the city's for you."),
+    ("pq_cooking_7", "pt_cinderwharf_hide", "cooking", 58, ("cook_x16_pie_59", 3, "Grand Fisher's Pie"),
+     "Pies for the Long Shift",
+     "Cinderwharf's miners work a long shift in the deep tunnels, and Tanner Brog Ashpelt packs their meals. He "
+     "says they want pie, because a pie survives a fall down a shaft better than anything else. A Grand Fisher's "
+     "Pie fills a dwarf until supper. He wants a batch from your own fire for the deep crew, who start their "
+     "shift at the next bell.",
+     "Make the crust thick. A pie that breaks in a miner's pack is a pie that's wasted.",
+     "Thick crust and plenty of fish. The deep crew will eat well tonight. Take this recipe, it's the wharf's own."),
+    ("pq_engineering_7", "pt_au_gems", "engineering", 58,
+     ("eng_x16_goggles_cloth_58", 1, "Arcanite-Lensed Spectacles"),
+     "Spectacles for the Crystal Readers",
+     "Aurelion's crystal readers watch the lens that holds the city up, and Crystalwright Amma Fesk says their eyes "
+     "are going faster than the crystal is. Arcanite-Lensed Spectacles let a reader see the faults in a crystal "
+     "before they spread. She wants a pair from your bench, because her own grinder's been retuned for lift "
+     "crystals. A newcomer reader told her they looked like something an optician would make. Amma has no idea "
+     "what an optician is, but she's willing to be one.",
+     "Grind both lenses the same. A reader who sees double will miss a fault, and that's a fall.",
+     "Matched and clear. The readers will see every fault in the lens now. Here's a schematic of the city's."),
+    ("pq_woodworking_7", "pt_au_wood", "woodworking", 58, ("p300_wo_stormoak_wand", 1, "Stormoak Wand"),
+     "A Wand of Stormoak",
+     "Stormoak grows only on the islands that drift through Aurelion's storms, and Woodwright Garan Hesk says it "
+     "remembers every lightning strike it's ever taken. The city's mages want wands of it. He wants a Stormoak "
+     "Wand from your bench, carved without splitting the grain. Most carvers split it, he says, and the split "
+     "wands crackle when they're held.",
+     "Carve with the storm grain, never across it. Stormoak cut across the grain doesn't forgive you.",
+     "No crackle, and the grain's whole. The mages will fight over it. Take this schematic, you've earned it."),
+    ("pq_enchanting_7", "pt_au_cloth", "enchanting", 58, ("ench_chest_major_stats", 1, "Enchant Chest: Major Stats"),
+     "An Enchantment for the Terrace Captain",
+     "The captain of Aurelion's terrace guard has a new helm coming, and Weaver Sennet Clay wants the rest of her "
+     "armour to match it. She's asked for an Enchant Chest: Major Stats made at your own bench. It's the strongest "
+     "general enchantment Sennet knows, and she wants to see a stranger manage it. The captain has stood at the "
+     "terrace's edge longer than anyone, she says, and she deserves the best.",
+     "Pour it slow. Major enchantments don't like to be hurried, and they'll sulk if you rush them.",
+     "Slow and steady, and the enchantment took. The captain will be the best-dressed guard in the sky. Here's a "
+     "formula for you."),
+    ("pq_runecrafting_5", "org_enchanter", "runecrafting", 58, ("rc_rune_fortune_3", 1, "Greater Rune of Fortune"),
+     "The Greater Rune of Fortune",
+     "Voren Glimmerhand keeps one rune behind his bench that he's never managed to draw right, and it's the "
+     "Greater Rune of Fortune. He says it's a rune that wants to be drawn by somebody lucky, and he's never been "
+     "lucky. He wants you to draw one at your own bench. If you can, he'll hang it on his wall and stop trying. "
+     "If you can't, he'll be secretly pleased.",
+     "Don't try too hard. Fortune runes come out crooked if you're trying.",
+     "It came out straight, and I hate you a little. It's going on the wall. Here's a formula I've been keeping "
+     "for somebody luckier than me."),
+]
+
+
 #: a last line for the descriptions that run short of Kyle's five sentences
 CODA = {
     "pq_blacksmithing_4": "He's left a space on his rack for them, just in case.",
@@ -605,6 +704,11 @@ CODA = {
                            "at the tunnel mouth as if a message might come out of it without him.",
     "pq_tailoring_6": "He keeps a bucket of water by his bench whenever she visits, just in case.",
     "pq_cooking_6": "The feast is close, and the lobsters seem to know it.",
+    "pq_blacksmithing_7": "He's kept the forge hot all morning, waiting to see whether you'll turn up.",
+    "pq_jewelcrafting_7": "The healer's shift ends at the next bell, and Ulfa wants the ring waiting when it does.",
+    "pq_cooking_7": "The bell's not far off, and the deep crew don't wait for stragglers.",
+    "pq_woodworking_7": "He's got a stack of cracked ones in the corner to prove it.",
+    "pq_enchanting_7": "The helm's due any day, and she'd like the enchantment ready before it arrives.",
     "pq_enchanting_6": "She's tried the last one on a passing bird, and the bird wasn't impressed.",
     "pq_enchanting_4": "Without it the looms sit idle, and an idle loom in Aurelion is something the city notices.",
 }

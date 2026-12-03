@@ -32,7 +32,7 @@ from world.zone_keys import zone_key  # noqa: E402
 OUT = ROOT / "data/quests/profession_quests.json"
 #: experience and copper by level: about the median quest of that level (a craft is a short job, so a little under)
 PAY = {12: (700, 1500), 20: (1300, 3500), 28: (2000, 6000), 35: (2500, 8500), 42: (3000, 11000),
-       52: (4500, 18000)}
+       52: (4500, 18000), 58: (5500, 22000)}
 MAX_PER_GIVER = 4
 
 
@@ -85,6 +85,9 @@ def main():
     for v in json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]:
         if v.get("hidden") or sec.is_hidden_vendor(v["vendor_id"]):
             hidden_stock |= set(v.get("sells") or [])
+    # and a faction's reward patterns stay the faction's (bought with standing, data/factions/factions.json)
+    from world.faction_manager import reward_stock
+    hidden_stock |= set(reward_stock())
     bad, qs = [], []
     for qid, giver, trade, level, (rid, n, label), title, desc, accept, done in PQ.QUESTS:
         g = npcs.get(giver)
