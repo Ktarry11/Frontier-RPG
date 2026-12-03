@@ -11,6 +11,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
+from ui import backdrops as _bd
 
 SLOT_X, SLOT_Y, SLOT_W, SLOT_H = 20, 110, 560, 96
 LIST_X = SLOT_X + SLOT_W + 30
@@ -116,7 +117,7 @@ class SoulScreen(BaseScreen):
     def render(self, screen):
         from world import runes as R
         who = self._who()
-        screen.fill((10, 10, 16))
+        _bd.fill(screen, "menu_camp", (10, 10, 16))
         self.renderer.draw_text(screen, f"{who.name.upper()}'S SOUL", (20, 20), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(screen, "Three runes and one Capstone. Pick a slot, then a rune from your bags. "
                                         "Imprinting over a rune destroys it.", (20, 66), color=(170, 170, 180))

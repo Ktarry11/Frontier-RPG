@@ -370,6 +370,13 @@ class MenuScreen(BaseScreen):
         # Vista first, under everything, including the slot picker - the
         # picker used to sit on a flat fill and would look like a different
         # application next to the title.
+        # A new scene each time the title comes back up (Kyle, 3 Dec 2026: "rotate a few loading screens"): a gap
+        # in drawing means the menu was away.
+        now = pygame.time.get_ticks()
+        last = getattr(self, "_last_draw", None)
+        if last is not None and now - last > 1500:
+            self.backdrop.reroll()
+        self._last_draw = now
         self.backdrop.draw(screen)
 
         if self.slot_mode is not None:

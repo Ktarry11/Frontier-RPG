@@ -28,6 +28,7 @@ from entities.coins import coins
 from ui.screens.base_screen import BaseScreen
 from world.quest import QuestStatus
 from world.travel_manager import get_travel_manager, services_for_npc
+from ui import backdrops as _bd
 
 
 _QUEST_ITEM_NAMES = None
@@ -307,6 +308,13 @@ class QuestDialogScreen(BaseScreen):
             f"Each notice can be done {_cb.REPEATS} times a day.", True, theme.TEXT_DIM)
         screen.blit(g, (SCREEN_WIDTH - 40 - g.get_width(), 44))
         return y + 46
+
+    def _backdrop_key(self):
+        """The painting behind this dialog (ui/backdrops.py): a board's tab, or the adventurer's desk."""
+        if self.is_board:
+            return {"zone": "cb_world", "craft": "cb_craft", "gather": "cb_gather", "dungeon": "cb_heroic",
+                    "timewalk": "cb_timewalk"}.get(self.board_tab, "cb_world")
+        return "menu_desk"
 
     # ------------------------------------------------------------------------------------------- the callboard
     _BLUE = (90, 170, 255)
@@ -855,7 +863,7 @@ class QuestDialogScreen(BaseScreen):
         pass
 
     def render(self, screen):
-        screen.fill((10, 10, 15))
+        _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
 
         # NPC name banner
         self.renderer.draw_text(screen, self.npc.name, (40, 30), size="large", color=COLOR_GOLD)

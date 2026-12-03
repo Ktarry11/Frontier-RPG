@@ -31,6 +31,7 @@ from entities.loot_item import LootItem
 from ui.coin_format import format_coins
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from config import COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import backdrops as _bd
 
 
 class VendorScreen(BaseScreen):
@@ -813,8 +814,16 @@ class VendorScreen(BaseScreen):
 
     # ------------------------------------------------------------------ render
 
+    def _backdrop_key(self):
+        """The painting behind the shop (ui/backdrops.py): the quartermasters' trading post, or the town's own shop."""
+        vid = getattr(self.vendor, "vendor_id", "") or ""
+        if vid.startswith("cbq_"):
+            return "cb_quartermaster"
+        from world.zone_keys import zone_key
+        return _bd.shop_for(zone_key(str(getattr(self.vendor, "zone", "") or "")))
+
     def render(self, screen):
-        screen.fill((18, 18, 26))
+        _bd.fill(screen, self._backdrop_key(), (18, 18, 26))
 
         self.renderer.draw_text(screen, self.vendor.name, (SCREEN_WIDTH // 2 - 100, 20),
                                 size="large", color=COLOR_GOLD)

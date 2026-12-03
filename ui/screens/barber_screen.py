@@ -15,6 +15,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import backdrops as _bd
 
 FACINGS = ("down", "left", "right", "up")
 
@@ -86,7 +87,7 @@ class BarberScreen(BaseScreen):
     def render(self, screen):
         from ui.sprite_loader import get_npc_sprite
         from world.race_registry import sprite_base_path, get_race
-        screen.fill((18, 15, 22))
+        _bd.fill(screen, "menu_armoury", (18, 15, 22))
         self.hits = []
         p = self.state_manager.player
         race_id, gender_id = getattr(p, "race", None), getattr(p, "gender", None)
