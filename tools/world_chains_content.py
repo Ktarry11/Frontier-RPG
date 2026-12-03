@@ -343,3 +343,158 @@ CHAINS["porter_forty_one"] = dict(
              prefix="Postman's"),
     ],
 )
+
+# =====================================================================================================================
+# THE CROWN-AND-LANCE TAGS (13-21): Low Hoist -> the North Shardcut -> the Lenswold -> the Coffer Ring -> the Crownlands.
+# The Splitstone deserters strip the Brightvein at night and sell what they take. Their carts carry little brass tags
+# stamped with a crown and a lance, which Warden Ivo Kessel, once of the Ascendancy, knows at a glance: a requisition
+# chop for crystal bought off the books, so it never shows in any house's quota. The carts cross the light bridge, Reader
+# Ysa Ottery has been counting them all year, and the Tithe Yards' tally book shows where they end up: the Levy Vaults
+# in the Crownlands, a stockpile of anchor crystal while islands wait for anchors. Gate-Clerk Barnaby Stowe, fifty years
+# at the north gate, copies it for every house on the council. (Nothing moves in the world; the proof goes on paper.)
+# =====================================================================================================================
+CHAINS["crown_and_lance"] = dict(
+    people=[
+        ("wc_briony_cattermole", "Weigh-Master Briony Cattermole", "Low Hoist", 34, 28, "aetherian", "female", 4,
+         "Every block goes on my scales before it goes up the lift. The ones that never reach my scales worry me more."),
+    ],
+    items={
+        "wc_brass_tag": ("Brass Cart Tag", "A small brass tag on a loop of wire, cut from a Splitstone cart's trace. It's "
+                         "stamped with a crown over a crossed lance, and a number scratched underneath."),
+        "wc_tithe_book": ("Tithe Yard Tally Book", "A thick book bound in grey leather, taken from the Tithe Yards. Every "
+                          "line carries the crown-and-lance chop, a weight of crystal, and the same destination."),
+    },
+    fights={
+        "wc_crown_tithe": dict(
+            zone="The Coffer Ring", sub="The Tithe Yards", level=20, scales=False,
+            waves=[["Tithe Yard Legionary", "Cargo Lifter Construct"],
+                   ["Tithe Yard Legionary", "Yard Gravity Binder"],
+                   ["Tithe Yard Inquisitor", "Tithe Yard Legionary", "Cargo Lifter Construct"]],
+            intro=("A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass "
+                   "tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on "
+                   "it. The legionaries on the gate move to stop you."),
+            between=["The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. "
+                     "Somebody is shouting for the inquisitor.",
+                     "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has "
+                     "grabbed the book and is looking for somewhere to hide it."],
+            won=("The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's "
+                 "on the desk under the awning, open at today's date, and every line on the page carries the crown and the "
+                 "lance."),
+            where="the tally-master's desk in the Tithe Yards"),
+    },
+    quests=[
+        dict(id="wc_crown_scales", title="The Blocks That Never Reach the Scales", giver="wc_briony_cattermole",
+             turn_in="wc_briony_cattermole", zone="Low Hoist", level=13,
+             desc=("Weigh-Master Briony Cattermole weighs every block of Brightvein crystal at Low Hoist before it goes up the "
+                   "lift to become somebody's anchor. The Splitstone crews who walked off the job last spring come back at night "
+                   "to strip the seam, and she's been trying to work out what they do with it. Nobody in the sky buys crystal "
+                   "without asking where it came from, or so everybody says. She's found something on a wrecked Splitstone cart "
+                   "that suggests otherwise. Ask her about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_stripping", "the_carts", "the_tags"],
+                          "label": "Ask Weigh-Master Briony what she's found"}],
+             topics={
+                 "the_stripping": T(
+                     "What are the Splitstone taking?",
+                     "The best of the seam, newcomer, the clear crystal that an anchor needs, cut out by night with a saw and a "
+                     "sack. What they leave behind is cracked so badly nobody can cut it again. The quarrymaster's lost a year's "
+                     "worth of good faces to them. Every block they take is an island that waits longer for its anchor."),
+                 "the_carts": T(
+                     "Where do the carts go?",
+                     "South, down the Haul Road and over the Hoist Bridge onto the Lenswold, and that's as far as anybody here has "
+                     "followed one. A cart of raw crystal is worth more than a cutter earns in a year. Somebody's paying for them, "
+                     "and paying well. Nobody honest buys crystal without a quarry mark on it."),
+                 "the_tags": T(
+                     "What did you find on the cart?",
+                     "A brass tag, wired to the trace, stamped with a crown over a crossed lance and a number scratched under it. "
+                     "It isn't a quarry mark and it isn't a house mark, I know all of those. The cart it came off went over the "
+                     "edge of the Haul Road in the rain, so I only had the one. I'd like more, so I can be sure."),
+             },
+             accept=("Sit down by the scales, newcomer. I've been waiting for somebody with a sword who'll listen to a clerk."),
+             done=("I'd like more of those tags before I go accusing anybody. The cart-robbers on the Haul Road carry them, I'd "
+                   "wager. Bring me a handful and I'll know whether it's one bad cart or a whole road of them.")),
+        dict(id="wc_crown_haul", title="Tags on the Haul Road", giver="wc_briony_cattermole", turn_in="wc_briony_cattermole",
+             zone="The North Shardcut", level=14,
+             desc=("Weigh-Master Briony wants more of the brass tags she found on a wrecked Splitstone cart, stamped with a "
+                   "crown over a crossed lance. The Splitstone cart-robbers and their bruisers work the narrow stretch of the Haul "
+                   "Road in the North Shardcut, where the lantern posts are. If they're moving stolen crystal under that stamp, "
+                   "they'll carry the tags on them. Bring them down. Then bring Briony what they carry."),
+             objectives=[{"type": "kill", "target": "Splitstone Cart-Robber",
+                          "alt_targets": ["Splitstone Bruiser", "Splitstone Lookout"], "count": 8,
+                          "zone": "The North Shardcut", "label": "Take the tags off the Splitstone crews on the Haul Road"}],
+             accept=("Up the Haul Road, where it narrows above the lantern posts. They'll see you coming, they always do, so "
+                     "don't bother being quiet about it."),
+             done=("Seven tags, all the same stamp, all with a number. One road, newcomer, one buyer, and a lot of crystal. I "
+                   "don't know the mark, but I know who might. There's a warden on the Lenswold who wore that crown once, before "
+                   "he walked away from it.")),
+        dict(id="wc_crown_warden", title="A Mark From the Old Uniform", giver="wc_briony_cattermole",
+             turn_in="lz_warden_deserter", zone="Low Hoist", level=16, grant=["wc_brass_tag"],
+             desc=("The Splitstone cart-robbers all carry the same brass tag, a crown over a crossed lance, and Weigh-Master "
+                   "Briony doesn't know the mark. She knows who might. Warden Ivo Kessel keeps the doors of the Meridian Athenaeum "
+                   "on the Lenswold now, but before that he served the Ascendancy, and he left it. Take him one of the tags, over "
+                   "the Hoist Bridge and down to the Athenaeum's doors. See what he says."),
+             objectives=[{"type": "deliver", "target": "wc_brass_tag", "count": 1,
+                          "label": "Show the brass tag to Warden Ivo Kessel at the Meridian Athenaeum"}],
+             accept=("Over the Hoist Bridge, onto the Lenswold, and south to the Athenaeum. Ivo's not a friendly man, but he's "
+                     "an honest one, which up here is rarer."),
+             done=("Where did you get this? No, I can see where, it's got Shardcut dust on it. I haven't seen this mark since I "
+                   "handed my lance back. Sit yourself down, because you'd better hear what it means from somebody who used to stamp it.")),
+        dict(id="wc_crown_chop", title="Bought Off the Books", giver="lz_warden_deserter", turn_in="cr_bridge_warden",
+             zone="The Lenswold", level=17,
+             desc=("Warden Ivo Kessel served the Ascendancy before he walked away from it, and he knows the crown-and-lance "
+                   "stamp on the Splitstone tags at a glance. He used to press it himself. He doesn't much like talking about "
+                   "those years. But he's angry, and he thinks somebody should know what the stamp means. Hear him out."),
+             objectives=[{"type": "dialogue", "topics": ["the_stamp", "the_quotas", "the_light_bridge"],
+                          "label": "Ask Warden Ivo Kessel what the crown and lance means"}],
+             topics={
+                 "the_stamp": T(
+                     "What is the crown and lance?",
+                     "A requisition chop, the Ascendancy's own, for goods bought outside the houses' accounts. When I served, we "
+                     "used it for food in a bad winter, nothing worse. A number on the tag, a weight in the book, and the goods go "
+                     "where the book says. Nobody asks where they came from. That was the whole point of it."),
+                 "the_quotas": T(
+                     "Why would they buy stolen crystal?",
+                     "Because every block that comes up the Low Hoist lift is counted against a house's quota, and the houses "
+                     "watch each other's numbers like hawks. Crystal bought off a deserter's cart is counted against nobody. It "
+                     "doesn't exist, as far as the council knows. The Ascendancy could be sitting on a mountain of it."),
+                 "the_light_bridge": T(
+                     "Where does the crystal go?",
+                     "East, I'd bet my pension, over the light bridge to the Coffer Ring and into the Tithe Yards, where the "
+                     "Ascendancy keeps its books. There's a reader on the bridge, Ysa Ottery, who counts every cart that crosses. "
+                     "She'll have seen them. Go and ask her what she's counted."),
+             },
+             accept=("Sit down, newcomer. I don't talk about the lance much, but you've earned the truth about this one."),
+             done=("Carts with brass tags? Two hundred and eleven of them since the spring, newcomer, every one going east and "
+                   "not one coming back. I've written them all down and nobody's ever asked to see the list. Now somebody has.")),
+        dict(id="wc_crown_yards", title="The Tally-Master's Book", giver="cr_bridge_warden", turn_in="cr_bridge_warden",
+             zone="The Coffer Ring", level=20,
+             desc=("Reader Ysa Ottery has counted two hundred and eleven tagged carts over the light bridge since spring, all "
+                   "going east into the Coffer Ring and none coming back. Warden Kessel says the Ascendancy keeps its books in "
+                   "the Tithe Yards. If the stolen crystal is logged anywhere, it's in the tally-master's book. Ysa wants that "
+                   "book, because her count means nothing without the other half. Take it from the yards and bring it to her."),
+             objectives=[{"type": "fight", "target": "wc_crown_tithe", "count": 1,
+                          "label": "Take the tally-master's book from the Tithe Yards"}],
+             accept=("The Tithe Yards are on the Ring's far side, past the Wrack Shore. The tally-master keeps his book under "
+                     "an awning at the end of the yard. They'll fight for it, newcomer, so don't expect a polite handover."),
+             done=("Two hundred and eleven lines, and my two hundred and eleven carts, date for date. Look at the last column, "
+                   "though. Not one of these went to the capital's engines. Every one of them went to the Levy Vaults in the "
+                   "Crownlands. They're not using it, newcomer. They're keeping it.")),
+        dict(id="wc_crown_council", title="A Copy for Every House", giver="cr_bridge_warden", turn_in="cl_gate_clerk",
+             zone="The Coffer Ring", level=21, grant=["wc_tithe_book"],
+             desc=("The Tithe Yard's tally book shows two hundred and eleven carts of stolen Brightvein crystal bought under the "
+                   "Ascendancy's crown-and-lance chop and sent to the Levy Vaults in the Crownlands. It isn't being used. It's "
+                   "being stockpiled, while islands wait for anchors. Reader Ysa wants the book in front of the houses, not the "
+                   "Ascendancy. Gate-Clerk Barnaby Stowe has kept the north gate's records for fifty years, and every house on "
+                   "the council trusts his hand. Take him the book."),
+             objectives=[{"type": "deliver", "target": "wc_tithe_book", "count": 1,
+                          "label": "Take the tally book to Gate-Clerk Barnaby Stowe at Aurelion's north gate"}],
+             accept=("Barnaby's at the north gate on the far side of the Crownlands. Give it to him and nobody else. If the "
+                     "Ascendancy gets this back, my count is just a clerk's numbers again."),
+             done=("Two hundred and eleven carts of anchor crystal, in the Levy Vaults, and the council told every year there "
+                   "isn't enough to go round. I've written down every name the Ascendancy turned away at this gate for three "
+                   "years, and none of it ever mattered. This is going to matter. I'll copy it tonight, once for every house, in my own hand, "
+                   "and they'll all have it before the council sits. Tell the weigh-master at Low Hoist she was right."),
+             rewards=[("legs", "armor", "leather", "rogue_crit"), ("chest", "armor", "cloth", "arcane"),
+                      ("hands", "armor", "plate", "crusader")],
+             prefix="Quarry-Warden's"),
+    ],
+)

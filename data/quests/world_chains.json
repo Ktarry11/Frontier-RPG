@@ -462,6 +462,245 @@
           "icon_id": "gear_inv_helmet_53"
         }
       ]
+    },
+    {
+      "quest_id": "wc_crown_scales",
+      "title": "The Blocks That Never Reach the Scales",
+      "giver_npc_id": "wc_briony_cattermole",
+      "turn_in_npc_id": "wc_briony_cattermole",
+      "zone": "low_hoist",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Weigh-Master Briony Cattermole weighs every block of Brightvein crystal at Low Hoist before it goes up the lift to become somebody's anchor. The Splitstone crews who walked off the job last spring come back at night to strip the seam, and she's been trying to work out what they do with it. Nobody in the sky buys crystal without asking where it came from, or so everybody says. She's found something on a wrecked Splitstone cart that suggests otherwise. Ask her about it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_stripping",
+            "the_carts",
+            "the_tags"
+          ],
+          "label": "Ask Weigh-Master Briony what she's found"
+        }
+      ],
+      "accept_text": "Sit down by the scales, newcomer. I've been waiting for somebody with a sword who'll listen to a clerk.",
+      "turn_in_text": "I'd like more of those tags before I go accusing anybody. The cart-robbers on the Haul Road carry them, I'd wager. Bring me a handful and I'll know whether it's one bad cart or a whole road of them.",
+      "next_quest_id": "wc_crown_haul",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "world_chain": "crown_and_lance"
+    },
+    {
+      "quest_id": "wc_crown_haul",
+      "title": "Tags on the Haul Road",
+      "giver_npc_id": "wc_briony_cattermole",
+      "turn_in_npc_id": "wc_briony_cattermole",
+      "zone": "north_shardcut",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Weigh-Master Briony wants more of the brass tags she found on a wrecked Splitstone cart, stamped with a crown over a crossed lance. The Splitstone cart-robbers and their bruisers work the narrow stretch of the Haul Road in the North Shardcut, where the lantern posts are. If they're moving stolen crystal under that stamp, they'll carry the tags on them. Bring them down. Then bring Briony what they carry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Splitstone Cart-Robber",
+          "alt_targets": [
+            "Splitstone Bruiser",
+            "Splitstone Lookout"
+          ],
+          "count": 8,
+          "zone": "north_shardcut",
+          "label": "Take the tags off the Splitstone crews on the Haul Road"
+        }
+      ],
+      "accept_text": "Up the Haul Road, where it narrows above the lantern posts. They'll see you coming, they always do, so don't bother being quiet about it.",
+      "turn_in_text": "Seven tags, all the same stamp, all with a number. One road, newcomer, one buyer, and a lot of crystal. I don't know the mark, but I know who might. There's a warden on the Lenswold who wore that crown once, before he walked away from it.",
+      "next_quest_id": "wc_crown_warden",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "world_chain": "crown_and_lance"
+    },
+    {
+      "quest_id": "wc_crown_warden",
+      "title": "A Mark From the Old Uniform",
+      "giver_npc_id": "wc_briony_cattermole",
+      "turn_in_npc_id": "lz_warden_deserter",
+      "zone": "low_hoist",
+      "level_min": 16,
+      "level_max": 16,
+      "description": "The Splitstone cart-robbers all carry the same brass tag, a crown over a crossed lance, and Weigh-Master Briony doesn't know the mark. She knows who might. Warden Ivo Kessel keeps the doors of the Meridian Athenaeum on the Lenswold now, but before that he served the Ascendancy, and he left it. Take him one of the tags, over the Hoist Bridge and down to the Athenaeum's doors. See what he says.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_brass_tag",
+          "count": 1,
+          "label": "Show the brass tag to Warden Ivo Kessel at the Meridian Athenaeum"
+        }
+      ],
+      "accept_text": "Over the Hoist Bridge, onto the Lenswold, and south to the Athenaeum. Ivo's not a friendly man, but he's an honest one, which up here is rarer.",
+      "turn_in_text": "Where did you get this? No, I can see where, it's got Shardcut dust on it. I haven't seen this mark since I handed my lance back. Sit yourself down, because you'd better hear what it means from somebody who used to stamp it.",
+      "next_quest_id": "wc_crown_chop",
+      "reward_exp": 1080,
+      "reward_gold": 4100,
+      "world_chain": "crown_and_lance",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_brass_tag",
+            "name": "Brass Cart Tag",
+            "description": "A small brass tag on a loop of wire, cut from a Splitstone cart's trace. It's stamped with a crown over a crossed lance, and a number scratched underneath.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_crown_chop",
+      "title": "Bought Off the Books",
+      "giver_npc_id": "lz_warden_deserter",
+      "turn_in_npc_id": "cr_bridge_warden",
+      "zone": "lenswold",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Warden Ivo Kessel served the Ascendancy before he walked away from it, and he knows the crown-and-lance stamp on the Splitstone tags at a glance. He used to press it himself. He doesn't much like talking about those years. But he's angry, and he thinks somebody should know what the stamp means. Hear him out.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_stamp",
+            "the_quotas",
+            "the_light_bridge"
+          ],
+          "label": "Ask Warden Ivo Kessel what the crown and lance means"
+        }
+      ],
+      "accept_text": "Sit down, newcomer. I don't talk about the lance much, but you've earned the truth about this one.",
+      "turn_in_text": "Carts with brass tags? Two hundred and eleven of them since the spring, newcomer, every one going east and not one coming back. I've written them all down and nobody's ever asked to see the list. Now somebody has.",
+      "next_quest_id": "wc_crown_yards",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "world_chain": "crown_and_lance"
+    },
+    {
+      "quest_id": "wc_crown_yards",
+      "title": "The Tally-Master's Book",
+      "giver_npc_id": "cr_bridge_warden",
+      "turn_in_npc_id": "cr_bridge_warden",
+      "zone": "coffer_ring",
+      "level_min": 20,
+      "level_max": 20,
+      "description": "Reader Ysa Ottery has counted two hundred and eleven tagged carts over the light bridge since spring, all going east into the Coffer Ring and none coming back. Warden Kessel says the Ascendancy keeps its books in the Tithe Yards. If the stolen crystal is logged anywhere, it's in the tally-master's book. Ysa wants that book, because her count means nothing without the other half. Take it from the yards and bring it to her.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_crown_tithe",
+          "count": 1,
+          "label": "Take the tally-master's book from the Tithe Yards"
+        }
+      ],
+      "accept_text": "The Tithe Yards are on the Ring's far side, past the Wrack Shore. The tally-master keeps his book under an awning at the end of the yard. They'll fight for it, newcomer, so don't expect a polite handover.",
+      "turn_in_text": "Two hundred and eleven lines, and my two hundred and eleven carts, date for date. Look at the last column, though. Not one of these went to the capital's engines. Every one of them went to the Levy Vaults in the Crownlands. They're not using it, newcomer. They're keeping it.",
+      "next_quest_id": "wc_crown_council",
+      "reward_exp": 1300,
+      "reward_gold": 4850,
+      "world_chain": "crown_and_lance"
+    },
+    {
+      "quest_id": "wc_crown_council",
+      "title": "A Copy for Every House",
+      "giver_npc_id": "cr_bridge_warden",
+      "turn_in_npc_id": "cl_gate_clerk",
+      "zone": "coffer_ring",
+      "level_min": 21,
+      "level_max": 21,
+      "description": "The Tithe Yard's tally book shows two hundred and eleven carts of stolen Brightvein crystal bought under the Ascendancy's crown-and-lance chop and sent to the Levy Vaults in the Crownlands. It isn't being used. It's being stockpiled, while islands wait for anchors. Reader Ysa wants the book in front of the houses, not the Ascendancy. Gate-Clerk Barnaby Stowe has kept the north gate's records for fifty years, and every house on the council trusts his hand. Take him the book.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_tithe_book",
+          "count": 1,
+          "label": "Take the tally book to Gate-Clerk Barnaby Stowe at Aurelion's north gate"
+        }
+      ],
+      "accept_text": "Barnaby's at the north gate on the far side of the Crownlands. Give it to him and nobody else. If the Ascendancy gets this back, my count is just a clerk's numbers again.",
+      "turn_in_text": "Two hundred and eleven carts of anchor crystal, in the Levy Vaults, and the council told every year there isn't enough to go round. I've written down every name the Ascendancy turned away at this gate for three years, and none of it ever mattered. This is going to matter. I'll copy it tonight, once for every house, in my own hand, and they'll all have it before the council sits. Tell the weigh-master at Low Hoist she was right.",
+      "next_quest_id": null,
+      "reward_exp": 2220,
+      "reward_gold": 7650,
+      "world_chain": "crown_and_lance",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_tithe_book",
+            "name": "Tithe Yard Tally Book",
+            "description": "A thick book bound in grey leather, taken from the Tithe Yards. Every line carries the crown-and-lance chop, a weight of crystal, and the same destination.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Quarry-Warden's Breeches",
+          "slot": "legs",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 75,
+          "required_level": 21,
+          "sell_price": 2497,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Quarry-Warden's Robe",
+          "slot": "chest",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 20
+          },
+          "armor_value": 37,
+          "required_level": 21,
+          "sell_price": 2497,
+          "identity": "arcane",
+          "icon_id": "gear_inv_chest_cloth_16"
+        },
+        {
+          "name": "Quarry-Warden's Handguards",
+          "slot": "hands",
+          "item_level": 23,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 125,
+          "required_level": 21,
+          "sell_price": 1623,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_29"
+        }
+      ]
     }
   ],
   "topics": {
@@ -519,6 +758,34 @@
       "hammerfall": {
         "label": "Where would Davie have gone?",
         "response": "East, after his crates, if I know him, over Thoradin's Wall and into the Highlands, because he'd never come back to the Codex empty-handed. A Hammerfall rider through here last week said their infirmary had taken in an Earthborn with a broken ankle, found on the Refuge Road, who wouldn't stop talking about boxes. That's Davie, I'd put money on it. Go and see, and tell him Ovid says hello."
+      }
+    },
+    "wc_crown_scales": {
+      "the_stripping": {
+        "label": "What are the Splitstone taking?",
+        "response": "The best of the seam, newcomer, the clear crystal that an anchor needs, cut out by night with a saw and a sack. What they leave behind is cracked so badly nobody can cut it again. The quarrymaster's lost a year's worth of good faces to them. Every block they take is an island that waits longer for its anchor."
+      },
+      "the_carts": {
+        "label": "Where do the carts go?",
+        "response": "South, down the Haul Road and over the Hoist Bridge onto the Lenswold, and that's as far as anybody here has followed one. A cart of raw crystal is worth more than a cutter earns in a year. Somebody's paying for them, and paying well. Nobody honest buys crystal without a quarry mark on it."
+      },
+      "the_tags": {
+        "label": "What did you find on the cart?",
+        "response": "A brass tag, wired to the trace, stamped with a crown over a crossed lance and a number scratched under it. It isn't a quarry mark and it isn't a house mark, I know all of those. The cart it came off went over the edge of the Haul Road in the rain, so I only had the one. I'd like more, so I can be sure."
+      }
+    },
+    "wc_crown_chop": {
+      "the_stamp": {
+        "label": "What is the crown and lance?",
+        "response": "A requisition chop, the Ascendancy's own, for goods bought outside the houses' accounts. When I served, we used it for food in a bad winter, nothing worse. A number on the tag, a weight in the book, and the goods go where the book says. Nobody asks where they came from. That was the whole point of it."
+      },
+      "the_quotas": {
+        "label": "Why would they buy stolen crystal?",
+        "response": "Because every block that comes up the Low Hoist lift is counted against a house's quota, and the houses watch each other's numbers like hawks. Crystal bought off a deserter's cart is counted against nobody. It doesn't exist, as far as the council knows. The Ascendancy could be sitting on a mountain of it."
+      },
+      "the_light_bridge": {
+        "label": "Where does the crystal go?",
+        "response": "East, I'd bet my pension, over the light bridge to the Coffer Ring and into the Tithe Yards, where the Ascendancy keeps its books. There's a reader on the bridge, Ysa Ottery, who counts every cart that crosses. She'll have seen them. Go and ask her what she's counted."
       }
     }
   }

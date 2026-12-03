@@ -4680,6 +4680,40 @@
       "objective": "wc_porter_hall",
       "where": "the crates in the lee of Boulderfist Hall",
       "chain": "porter_forty_one"
+    },
+    "wc_crown_tithe": {
+      "zone": "The Coffer Ring",
+      "at": [
+        108,
+        161
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": false,
+      "waves": [
+        [
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ],
+        [
+          "Tithe Yard Legionary",
+          "Yard Gravity Binder"
+        ],
+        [
+          "Tithe Yard Inquisitor",
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ]
+      ],
+      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
+      "between": [
+        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
+        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
+      ],
+      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
+      "objective": "wc_crown_tithe",
+      "where": "the tally-master's desk in the Tithe Yards",
+      "chain": "crown_and_lance"
     }
   }
 }
