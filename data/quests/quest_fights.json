@@ -3323,6 +3323,74 @@
       "objective": "rq_dale_season",
       "where": "the edge of Dale's field, below Blackwood Lake",
       "recruit": "dale_reaper"
+    },
+    "rq_wes_crossing": {
+      "zone": "Deadwind West",
+      "at": [
+        152,
+        134
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Plot Risen",
+          "Grave Ooze"
+        ],
+        [
+          "Plot Risen",
+          "Many-Eyed Crow"
+        ],
+        [
+          "Plot Risen",
+          "Grave Ooze",
+          "Plot Risen"
+        ]
+      ],
+      "intro": "The oldest records end at Morgan's Plot, the far western edge of the Zone, and Wes walks it with his shield up and his marking stakes on his back, reading the ground. Kashtan stops at the edge of the plot and won't go further. The dead in it get up.",
+      "between": [
+        "Wes holds the line the way he holds the fence, by the procedure, eyes on, never a step out of place.",
+        "Kashtan barks once at a mound. Wes says copy that, to the dog, and plants his shield in front of it before the ground opens."
+      ],
+      "won": "The plot's quiet. Past it, at the crossing, are graves, forty or fifty, very old by Deadwind's standards, marked with whatever people had: a boot, a spoon, a sign. Wes walks the rows slowly, reading each one for the map. Then he stops at one with a softball glove nailed to the post, and he doesn't move.",
+      "objective": "rq_wes_crossing",
+      "where": "the first camp's graves at Deadman's Crossing",
+      "recruit": "wes_warrior"
+    },
+    "rq_faris_falls": {
+      "zone": "North Felwood",
+      "at": [
+        105,
+        116
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Seepage Ooze",
+          "Seepage Ooze"
+        ],
+        [
+          "Fel-Rotted Bear",
+          "Plaguefang Wolf"
+        ],
+        [
+          "Seepage Ooze",
+          "Fel-Rotted Bear",
+          "Seepage Ooze"
+        ]
+      ],
+      "intro": "The stream runs down out of Felwood clean enough until Bloodvenom Falls, where it comes over the rocks green and thick. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a sick friend where it hurts. The ooze in the pool hears him too.",
+      "between": [
+        "Faris keeps you standing with the water itself, cool and steady, and he never stops talking to the spring, not once.",
+        "A rotted bear comes down the bank. Faris says, gently, that the water first, and the rest after, and calls the stream up around it."
+      ],
+      "won": "The falls are quiet. Faris walks into the pool up to his knees and stands there, talking, turning his grandfather's beads, for a long time. Slowly the water around him clears, and then the whole pool, and then the falls run clean down toward Moonglade.",
+      "objective": "rq_faris_falls",
+      "where": "the source at Bloodvenom Falls",
+      "recruit": "faris_shaman"
     }
   }
 }
