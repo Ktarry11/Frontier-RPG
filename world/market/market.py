@@ -511,7 +511,9 @@ class Market:
         rec[1] = self.clock
 
     def index(self, ikey):
-        return math.exp(self.log_index(ikey))
+        # today's callboard orders (world/callboard.py) push what they ask for up, until the board turns over
+        from world.callboard import market_boost
+        return math.exp(self.log_index(ikey)) * market_boost(ikey)
 
     def going(self, good, ikey=None):
         """Going price per unit right now: fair value x I."""

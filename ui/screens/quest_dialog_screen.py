@@ -108,6 +108,16 @@ class QuestDialogScreen(BaseScreen):
         # Travel services this NPC offers (innkeeper bind, flight master, riding trainer, mount vendor) -
         # see world/travel_manager.py. Shown as extra buttons in greeting mode.
         self.services = services_for_npc(npc)
+        # A CALLBOARD (world/callboard.py; Kyle, 3 Dec 2026: "we need to have it separated into tabs"): always the
+        # pick list, under Zones / Crafting / Dungeons tabs, the zone dailies grouped under each zone's name
+        from world import callboard as _cb
+        self.is_board = _cb.is_board(self.npc_id)
+        self.board_tab = "zone"
+        self.board_zone = None
+        self.tab_rects = []
+        self.zone_rects = []
+        self.card_rects = []
+        self.board_note = None
 
         # Which "mode" this screen is currently showing - recomputed in
         # _refresh() rather than decided once in __init__, since turning
@@ -206,6 +216,12 @@ class QuestDialogScreen(BaseScreen):
         # taking more is what a player expects and what WoW does.
         self.menu_entries = ([("turn_in", q) for q in turn_ins]
                              + [("offer", q) for q in offerable_now])
+        if self.is_board:
+            self.menu_entries = self._board_entries(turn_ins, offerable_now)
+            self.mode = "menu"
+            self.active_quest = None
+            self.came_from_menu = False
+            return
         if len(self.menu_entries) > 1:
             self.mode = "menu"
             self.active_quest = None
@@ -239,6 +255,226 @@ class QuestDialogScreen(BaseScreen):
 
         self.mode = "greeting"
         self.active_quest = None
+
+    def _board_entries(self, turn_ins, offers):
+        """The board's list for the open tab: hand-ins first, then offers; the zone tab grouped under zone headers."""
+        from world import callboard as _cb
+        tab = self.board_tab
+        rows = [("turn_in", q) for q in turn_ins if _cb.info(q).get("tab") == tab]
+        rows += [("offer", q) for q in offers if _cb.info(q).get("tab") == tab]
+        if tab != "zone":
+            return rows
+        out, last = [], None
+        for kind, q in sorted(rows, key=lambda r: (_cb.zone_name(_cb.info(r[1]).get("zone")),
+                                                   0 if r[0] == "turn_in" else 1,
+                                                   _cb.info(r[1]).get("slot", 0))):
+            z = _cb.zone_name(_cb.info(q).get("zone"))
+            if z != last:
+                out.append(("header", z))
+                last = z
+            out.append((kind, q))
+        return out
+
+    def _render_board_tabs(self, screen, y):
+        from ui import theme
+        from world import callboard as _cb
+        self.tab_rects = []
+        x = 40
+        for key, label in _cb.TABS:
+            rect = pygame.Rect(x, y, 158, 34)
+            on = key == self.board_tab
+            self.renderer.draw_panel(screen, rect, selected=on, inset=not on, studs=False)
+            if on:
+                pygame.draw.line(screen, (90, 170, 255), (rect.x + 8, rect.bottom - 3), (rect.right - 8, rect.bottom - 3), 2)
+            f = pygame.font.Font(theme.FONT_BOLD if on else theme.FONT_REGULAR, 16)
+            g = f.render(label, True, theme.TEXT_HEADING if on else theme.TEXT_DIM)
+            screen.blit(g, g.get_rect(center=rect.center))
+            self.tab_rects.append((rect, key))
+            x += 166
+        hrs = int(_cb.hours_left())
+        g = pygame.font.Font(theme.FONT_ITALIC, 14).render(
+            f"The board turns over in {hrs} market hour{'s' if hrs != 1 else ''}.  "
+            f"Each notice can be done {_cb.REPEATS} times a day.", True, theme.TEXT_DIM)
+        screen.blit(g, (SCREEN_WIDTH - 40 - g.get_width(), 44))
+        return y + 46
+
+    # ------------------------------------------------------------------------------------------- the callboard
+    _BLUE = (90, 170, 255)
+
+    @staticmethod
+    def _notice_kind(quest):
+        from world.quest import ObjectiveType
+        cb = getattr(quest, "callboard", None) or {}
+        b = cb.get("bundle")
+        if b:
+            return {"master_craft": "Master crafter", "jack": "Jack of all trades", "mixed": "Mixed bundle",
+                    "master_gather": "Master gatherer", "provisioner": "Provisioner"}.get(b, "Bundle")
+        if cb.get("tab") == "craft":
+            return cb.get("trade", "craft").capitalize() + (" order, two parts" if cb.get("pair") else " order")
+        if cb.get("tab") == "gather":
+            return cb.get("trade", "gathering").capitalize()
+        if cb.get("tab") == "dungeon":
+            return "Heroic dungeon"
+        if cb.get("tab") == "timewalk":
+            return "Timewalking"
+        if cb.get("group"):
+            return "Group: elite"
+        kinds = {o.objective_type for o in quest.objectives}
+        if ObjectiveType.FETCH in kinds or ObjectiveType.GATHER in kinds:
+            return "Gather"
+        if ObjectiveType.EXPLORE in kinds:
+            return "Go here"
+        return "Hunt"
+
+    def _board_state(self, quest):
+        from world import callboard as _cb
+        from world.quest import QuestStatus
+        if quest.status == QuestStatus.READY_TO_TURN_IN:
+            return "ready"
+        if quest.status == QuestStatus.ACTIVE:
+            return "held"
+        return "closed" if _cb.why_not(self.quest_mgr, quest) else "offer"
+
+    @staticmethod
+    def _wrap_on_card(screen, text, font, x, y, width, color, line_h, max_lines):
+        """Word-wrap text by its measured width; returns the y under the last line drawn."""
+        lines, line = [], ""
+        for w in (text or "").split():
+            test = (line + " " + w).strip()
+            if font.size(test)[0] > width and line:
+                lines.append(line)
+                line = w
+            else:
+                line = test
+        if line:
+            lines.append(line)
+        for ln in lines[:max_lines]:
+            screen.blit(font.render(ln, True, color), (x, y))
+            y += line_h
+        return y
+
+    def _objective_line(self, o):
+        from world.quest import ObjectiveType
+        from world import callboard as _cb
+        label = o.label or o.display_label()
+        if o.objective_type == ObjectiveType.EXPLORE:
+            return label
+        if _cb.is_goods(o.target) and "(" in label:
+            label = label[:label.rindex("(")].strip()
+        if label[:1].isdigit() or o.count <= 1:
+            return label
+        return f"{o.count}  {label}"
+
+    def _draw_notice(self, screen, rect, quest, state):
+        from ui import theme
+        from world import callboard as _cb
+        cb = _cb.info(quest)
+        big = bool(cb.get("bundle")) or bool(cb.get("group"))
+        self.renderer.draw_panel(screen, rect, selected=(state == "ready" or big), inset=not big,
+                                 disabled=(state == "closed"), studs=big)
+        x, w = rect.x + 12, rect.width - 24
+        kind_col = theme.ACCENT if big else self._BLUE
+        if state == "closed":
+            kind_col = theme.TEXT_DISABLED
+        self.renderer.draw_text(screen, self._notice_kind(quest).upper(), (x, rect.y + 10), color=kind_col,
+                                font_size=12)
+        mark = {"offer": "!", "ready": "?"}.get(state)
+        if mark:
+            c = (rect.right - 18, rect.y + 18)
+            pygame.draw.circle(screen, (14, 20, 36), c, 11)
+            pygame.draw.circle(screen, self._BLUE, c, 11, 2)
+            g = pygame.font.Font(theme.FONT_BOLD, 15).render(mark, True, (140, 200, 255))
+            screen.blit(g, g.get_rect(center=(c[0], c[1] + 1)))
+        dim = state == "closed"
+        tf = pygame.font.Font(theme.FONT_BOLD, 16)
+        y = self._wrap_on_card(screen, quest.title, tf, x, rect.y + 30, w - (18 if mark else 0),
+                               theme.TEXT_DISABLED if dim else theme.TEXT_HEADING, 20, 3)
+        sf = pygame.font.Font(theme.FONT_ITALIC, 13)
+        if cb.get("tab") == "zone":
+            y = self._wrap_on_card(screen, _cb.zone_name(cb.get("zone")), sf, x, y + 2, w,
+                                   theme.TEXT_DISABLED if dim else self._BLUE, 16, 1)
+        elif cb.get("tab") == "dungeon":
+            y = self._wrap_on_card(screen, cb.get("dungeon", ""), sf, x, y + 2, w,
+                                   theme.TEXT_DISABLED if dim else self._BLUE, 16, 1)
+        pygame.draw.line(screen, theme.FRAME_INNER, (x, y + 5), (rect.right - 12, y + 5), 1)
+        y += 11
+        of = pygame.font.Font(theme.FONT_REGULAR, 12)
+        lh = 15
+        objs = list(quest.objectives)
+        for i, o in enumerate(objs):
+            room = (rect.bottom - 44 - y) // lh
+            left = len(objs) - i
+            if room <= 0 or (left > 1 and room <= 1):
+                self.renderer.draw_text(screen, f"and {left} more", (x, y), color=theme.TEXT_DIM, font_size=12)
+                break
+            ny = self._wrap_on_card(screen, self._objective_line(o), of, x, y, w,
+                                    theme.TEXT_DISABLED if dim else theme.TEXT, lh, min(3, room - (1 if left > 1 else 0)))
+            y = ny + 1
+        foot = {"ready": "Ready to hand in", "held": "In your journal", "closed": "Closed for today",
+                "offer": "Click to read and take"}[state]
+        self.renderer.draw_text(screen, foot, (x, rect.bottom - 40),
+                                color=(140, 200, 255) if state in ("offer", "ready") else theme.TEXT_DIM, font_size=13)
+        done = _cb.times_today(self.quest_mgr, quest.quest_id)
+        self.renderer.draw_text(screen, f"{cb.get('marks', 0)} marks", (x, rect.bottom - 22),
+                                color=theme.TEXT_DISABLED if dim else theme.ACCENT, font_size=13)
+        t = f"{done}/{_cb.REPEATS} today"
+        g = pygame.font.Font(theme.FONT_REGULAR, 13).render(t, True, theme.TEXT_DIM)
+        screen.blit(g, (rect.right - 12 - g.get_width(), rect.bottom - 22))
+
+    def _board_cards(self):
+        """Today's notices on this tab, plus anything you hold from an earlier day that hands in here."""
+        from world import callboard as _cb
+        qm = self.quest_mgr
+        ids = _cb.today()
+        mine = [q for qid, q in sorted(qm.quests.items()) if qid in ids and _cb.info(q).get("tab") == self.board_tab]
+        for q in qm.get_turn_in_ready_quests(self.npc_id) + qm.get_in_progress_dialogue_quests(self.npc_id):
+            if _cb.info(q).get("tab") == self.board_tab and q not in mine:
+                mine.append(q)
+        order = {"ready": 0, "offer": 1, "held": 2, "closed": 3}
+
+        def key(q):
+            cb = _cb.info(q)
+            return (not cb.get("bundle"), order[self._board_state(q)], not cb.get("group"),
+                    _cb.zone_name(cb.get("zone", "")), cb.get("trade", ""), q.title)
+        return sorted(mine, key=key)
+
+    def _render_board(self, screen):
+        """The board itself: five tabs, and today's notices as cards. A notice says where it's for; you don't pick a
+        zone, the notices cycle through by day (Kyle, 3 Dec 2026)."""
+        from ui import theme
+        y = self._render_board_tabs(screen, 74)
+        board = pygame.Rect(40, y, SCREEN_WIDTH - 80, SCREEN_HEIGHT - y - 92)
+        self.renderer.draw_panel(screen, board)
+        inner = board.inflate(-28, -28)
+        cards = self._board_cards()
+        self.card_rects = []
+        if not cards:
+            msg = ("Timewalking notices go up here once timewalking runs open." if self.board_tab == "timewalk"
+                   else "Nothing pinned here today. The board turns over at the next market day.")
+            self.renderer.draw_text(screen, msg, (inner.x + 6, inner.y + 6), color=theme.TEXT_DIM, font_size=15)
+            return
+        gap = 10
+        per_row = 5
+        cw = (inner.width - (per_row - 1) * gap) // per_row
+        ch = (inner.height - gap) // 2
+        per_row = max(1, (inner.width + gap) // (cw + gap))
+        rows_fit = max(1, (inner.height + gap) // (ch + gap))
+        total_rows = (len(cards) + per_row - 1) // per_row
+        self.board_scroll = max(0, min(getattr(self, "board_scroll", 0), total_rows - rows_fit))
+        first = self.board_scroll * per_row
+        x0 = inner.x + (inner.width - (per_row * cw + (per_row - 1) * gap)) // 2
+        for i, q in enumerate(cards[first:first + per_row * rows_fit]):
+            row, col = divmod(i, per_row)
+            r = pygame.Rect(x0 + col * (cw + gap), inner.y + row * (ch + gap), cw, ch)
+            state = self._board_state(q)
+            self._draw_notice(screen, r, q, state)
+            self.card_rects.append((r, q, state))
+        if total_rows > rows_fit:
+            self.renderer.draw_text(screen, f"Rows {self.board_scroll + 1}-{self.board_scroll + rows_fit} of "
+                                    f"{total_rows}   (scroll for more)", (40, SCREEN_HEIGHT - 80),
+                                    color=theme.TEXT_DIM, font_size=14)
+        if self.board_note:
+            self.renderer.draw_text(screen, self.board_note, (40, SCREEN_HEIGHT - 58), color=theme.WARN, font_size=15)
 
     def _build_gear_choice_rects(self, count):
         """Lay out `count` reward cards - single row for up to 4 (fits
@@ -274,6 +510,9 @@ class QuestDialogScreen(BaseScreen):
 
         # Wheel scrolling for the pick list (main.py drops the wheel's button-4/5 clicks, so the
         # wheel arrives only as MOUSEWHEEL).
+        if self.mode == "menu" and self.is_board and event.type == pygame.MOUSEWHEEL:
+            self.board_scroll = max(0, getattr(self, "board_scroll", 0) + (-1 if event.y > 0 else 1))
+            return
         if self.mode == "menu" and event.type == pygame.MOUSEWHEEL:
             self.menu_scroll = max(
                 0, min(self.menu_max_scroll,
@@ -306,8 +545,34 @@ class QuestDialogScreen(BaseScreen):
 
         # Pick list first: clicking a row drills into that quest, and Back
         # returns here rather than to the overworld.
+        if self.mode == "menu" and self.is_board:
+            for rect, key in self.tab_rects:
+                if rect.collidepoint(mouse_pos):
+                    self.board_tab = key
+                    self.menu_scroll = 0
+                    self.board_scroll = 0
+                    self.board_note = None
+                    self._refresh()
+                    return
+            for rect, quest, state in self.card_rects:
+                if rect.collidepoint(mouse_pos):
+                    if state in ("ready", "offer"):
+                        self.mode = "turn_in" if state == "ready" else "offer"
+                        self.active_quest = quest
+                        self.came_from_menu = True
+                        self.gear_choice_stage = False
+                        self.result_message = None
+                        self.offer_scroll = 0
+                    else:
+                        from world import callboard as _cb
+                        self.board_note = (_cb.why_not(self.quest_mgr, quest) if state == "closed"
+                                           else "That one's in your journal already.")
+                    return
+            return
         if self.mode == "menu":
             for (kind, quest), rect in zip(self.menu_visible, self.menu_rects):
+                if kind == "header":
+                    continue
                 if rect.collidepoint(mouse_pos):
                     self.mode = kind
                     self.active_quest = quest
@@ -571,7 +836,9 @@ class QuestDialogScreen(BaseScreen):
         # NPC name banner
         self.renderer.draw_text(screen, self.npc.name, (40, 30), size="large", color=COLOR_GOLD)
 
-        if self.mode == "menu":
+        if self.mode == "menu" and self.is_board:
+            self._render_board(screen)
+        elif self.mode == "menu":
             self._render_menu(screen)
         elif self.mode == "turn_in" and self.gear_choice_stage:
             self._render_gear_choice(screen)
@@ -627,6 +894,11 @@ class QuestDialogScreen(BaseScreen):
         """
         y = 84
         greeting = (getattr(self.npc, "greeting", "") or "").strip()
+        if self.is_board:
+            y = self._render_board_tabs(screen, y - 10)
+            greeting = ""
+            if not self.menu_entries:
+                self.renderer.draw_text(screen, "Nothing more on this tab today.", (40, y + 8), color=(170, 170, 180))
         if greeting:
             y = self._draw_wrapped_text(screen, greeting, (40, y),
                                         max_width=SCREEN_WIDTH - 80,
@@ -634,10 +906,13 @@ class QuestDialogScreen(BaseScreen):
             y += 14
 
         ready = sum(1 for kind, _ in self.menu_entries if kind == "turn_in")
-        header = (f"{len(self.menu_entries)} things to discuss"
+        n = sum(1 for kind, _ in self.menu_entries if kind != "header")
+        header = (f"{n} things to discuss"
                   if not ready else
-                  f"{len(self.menu_entries)} things to discuss "
+                  f"{n} things to discuss "
                   f"({ready} ready to hand in)")
+        if self.is_board:
+            header = f"{n} on this tab" + (f" ({ready} ready to hand in)" if ready else "")
         self.renderer.draw_text(screen, header, (40, y), color=COLOR_GOLD,
                                 font_size=18)
         y += 30
@@ -657,12 +932,20 @@ class QuestDialogScreen(BaseScreen):
         self.menu_visible = shown
         player = getattr(self.state_manager, "player", None)
         for kind, quest in shown:
+            if kind == "header":
+                rect = pygame.Rect(40, y, SCREEN_WIDTH - 420, 40)
+                self.renderer.draw_text(screen, quest, (rect.x + 4, rect.y + 14), color=(140, 190, 255), font_size=18)
+                self.menu_rects.append(rect)
+                y += ROW_H
+                continue
             rect = pygame.Rect(40, y, SCREEN_WIDTH - 420, 40)
             hovered = rect.collidepoint(pygame.mouse.get_pos())
             pygame.draw.rect(screen, (30, 30, 38) if hovered else (20, 20, 26), rect)
             pygame.draw.rect(screen, (90, 82, 60), rect, 1)
 
             mark, mark_col = ("?", (255, 214, 92)) if kind == "turn_in" else ("!", (240, 196, 48))
+            if self.is_board:
+                mark_col = (90, 170, 255)           # dailies wear blue
             self.renderer.draw_text(screen, mark, (rect.x + 12, rect.y + 8), color=mark_col)
 
             # Grey the title when the player cannot take it yet, so the
@@ -889,7 +1172,7 @@ class QuestDialogScreen(BaseScreen):
         """The bottom-pinned reward block: XP/gold/rep, then the real gear
         cards. Never clipped and never scrolled - this is the part the
         player is deciding on."""
-        reward_lines = [f"Reward: {quest.reward_exp} XP"]
+        reward_lines = [f"Reward: {quest.reward_exp} XP"] if quest.reward_exp else ["Reward:"]
         if quest.reward_gold:
             reward_lines.append(coins(quest.reward_gold))
         # REPUTATION IS A REWARD AND BELONGS HERE. It was only ever mentioned after the fact, in
@@ -905,6 +1188,9 @@ class QuestDialogScreen(BaseScreen):
                 reward_lines.append(f"+{amt} {fm.get(fid).name}")
         except Exception:
             pass        # a reward preview must never be what stops a quest being readable
+        marks = (getattr(quest, "callboard", None) or {}).get("marks")
+        if marks:
+            reward_lines.append(f"{marks} Callboard Marks")
         self.renderer.draw_text(screen, "Rewards", (40, reward_y),
                                 color=COLOR_GOLD, font_size=18)
         reward_y += 24
@@ -1126,8 +1412,8 @@ class QuestDialogScreen(BaseScreen):
         end = self._draw_wrapped_text(screen, quest.turn_in_text, (40, 130), max_width=SCREEN_WIDTH - 80)
 
         scaled_exp = quest.get_scaled_exp_reward(player_level)
-        reward_lines = [f"Reward: {scaled_exp} XP"]
-        if scaled_exp != quest.reward_exp:
+        reward_lines = [f"Reward: {scaled_exp} XP"] if scaled_exp else []
+        if scaled_exp and scaled_exp != quest.reward_exp:
             # Real, visible confirmation that level scaling happened -
             # Kyle's spec that a big level gap should NOT read as "same
             # reward regardless of level" needs to be legible in the UI,
@@ -1137,6 +1423,9 @@ class QuestDialogScreen(BaseScreen):
             reward_lines.append(f"+ {coins(quest.reward_gold)}")
         if quest.gear_reward_gear_level is not None:
             reward_lines.append("+ choice of gear")
+        marks = (getattr(quest, "callboard", None) or {}).get("marks")
+        if marks:
+            reward_lines.append(f"+ {marks} Callboard Marks")
         # The rewards start under what was said, however long it ran. They sat at a fixed y of 260, and a turn-in
         # speech of three paragraphs ran straight through them (Kyle, 23 Nov 2026: "weird ass overlap").
         ry = max(260, int(end or 130) + 16)
@@ -1259,6 +1548,13 @@ class QuestDialogScreen(BaseScreen):
                 else (str(target).replace("_", " ") if target else "the objective")
             if not name:
                 name = str(target).replace("_", " ") if target else "the objective"
+            from world import callboard as _cbo
+            if kind in ("fetch", "gather") and _cbo.is_goods(target):
+                # a callboard order: the goods by their own name ("Savage Boots", "Thorium Ore"), made or bought
+                label = field(obj, "label") or target.partition(":")[2]
+                name = label[:label.rindex("(")].strip() if "(" in label else label
+                out.append(f"Bring {count} {name}." if count > 1 else f"Bring {name}.")
+                continue
             if kind == "kill":
                 shown = plural(name, count)
                 who = shown if not alts else (

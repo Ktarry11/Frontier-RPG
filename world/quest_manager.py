@@ -40,6 +40,8 @@ class QuestManager:
         # (currently just Asher Coleman's after the Baneshadow quest) -
         # None the rest of the time. See turn_in_quest's docstring.
         self.departure_message = None
+        #: callboard dailies done, quest_id -> the market day it was handed in (world/callboard.py)
+        self.daily_done = {}
         self._load_quests()
 
     def _load_quests(self):
@@ -107,6 +109,9 @@ class QuestManager:
             )
             for o in q_def["objectives"]
         ]
+        # a callboard dungeon daily counts the last boss only on a heroic run (world/callboard.py)
+        for o, od in zip(objectives, q_def["objectives"]):
+            o.heroic = bool(od.get("heroic"))
         quest = Quest(
             quest_id=q_def["quest_id"],
             title=q_def["title"],
@@ -171,6 +176,8 @@ class QuestManager:
         quest.recruit_first = bool(q_def.get("recruit_first"))
         quest.with_recruit = q_def.get("with_recruit")
         quest.completes_bond = q_def.get("completes_bond")
+        # Callboard dailies (world/callboard.py): which tab, zone, set and slot, and the marks it pays
+        quest.callboard = q_def.get("callboard")
         return quest
 
     # ---------- Giver-facing queries (what does this NPC have to offer right now) ----------
@@ -196,6 +203,8 @@ class QuestManager:
         # level is the caller's, or the character at the giver (viewer) when the caller doesn't say.
         if player_level is None and self.viewer is not None:
             player_level = getattr(self.viewer, "level", None)
+        from world import callboard as _cb
+        npc_id = _cb.giver_key(npc_id)
         result = []
         for quest_id in self.quests_by_giver.get(npc_id, []):
             quest = self.quests[quest_id]
@@ -204,6 +213,8 @@ class QuestManager:
                     continue        # a recruit's quest is theirs to ask for (world/recruit_quests.py), nobody else's
                 if player_level is not None and quest.level_min > player_level + self.VISIBLE_AHEAD:
                     continue
+                if getattr(quest, "callboard", None) and _cb.why_not(self, quest):
+                    continue        # not on today's board, done today, or one like it already held
                 result.append(quest)
         return result
 
@@ -220,6 +231,8 @@ class QuestManager:
         """Active quests given by this NPC whose objectives are all
         complete and are waiting for the player to talk to this NPC to
         collect the reward."""
+        from world import callboard as _cb
+        npc_id = _cb.giver_key(npc_id)
         return [
             self.quests[qid] for qid in self.quests_by_collector.get(npc_id, [])
             if self.quests[qid].status == QuestStatus.READY_TO_TURN_IN
@@ -239,6 +252,8 @@ class QuestManager:
         unrelated reason (e.g. a multi-part quest with a still-incomplete
         KILL objective alongside an already-fully-asked DIALOGUE one)
         won't show here, since there's nothing left to ask."""
+        from world import callboard as _cb
+        npc_id = _cb.giver_key(npc_id)
         result = []
         for qid in self.quests_by_giver.get(npc_id, []):
             quest = self.quests[qid]
@@ -341,6 +356,12 @@ class QuestManager:
             return False
         if player_level is not None and not self.is_quest_available_to_player(quest, player_level):
             return False
+        if getattr(quest, "callboard", None):
+            from world import callboard as _cb
+            why = _cb.why_not(self, quest)
+            if why:
+                self.last_error = why
+                return False
         on_accept = (quest.grant_items or {}).get("on_accept")
         if on_accept and player is not None:
             free = player.inventory_capacity - len(player.inventory)
@@ -418,7 +439,22 @@ class QuestManager:
                 # objective hands the items over, they leave the bag.
                 # GATHER objectives (the non-consuming variant) are left
                 # alone here on purpose - see ObjectiveType docstring.
-                remove_loot_items(player, objective.target, objective.count)
+                from world import callboard as _cbh
+                if _cbh.is_goods(objective.target):
+                    _cbh.take(player, objective.target, objective.count)
+                    continue
+                from entities.loot_item import count_loot_items as _cli
+                held = _cli(player, objective.target)
+                if held >= objective.count or not hasattr(player, "consume_material"):
+                    remove_loot_items(player, objective.target, objective.count)
+                else:
+                    # the rest is a gathered material (a callboard gathering order)
+                    if held:
+                        remove_loot_items(player, objective.target, held)
+                    try:
+                        player.consume_material(objective.target, objective.count - held)
+                    except Exception:                       # noqa: BLE001
+                        pass
 
         # Quest-starter items (a drop that began this quest) are spent when it is handed in.
         for item in list(player.inventory):
@@ -473,6 +509,12 @@ class QuestManager:
             self.specialisation_message = msg
 
         quest.status = QuestStatus.COMPLETED
+        self.marks_message = None
+        if getattr(quest, "callboard", None):
+            from world import callboard as _cb
+            n = _cb.on_turned_in(self, quest, player)
+            if n:
+                self.marks_message = f"You received {n} Callboard Mark{'s' if n != 1 else ''}."
         if getattr(quest, "recruit", None):
             from world import recruit_quests as RQ
             RQ.advance(quest)
@@ -569,6 +611,10 @@ class QuestManager:
                     continue
                 if not objective.matches_target(monster_name):
                     continue
+                if getattr(objective, "heroic", False):
+                    from world import heroic as _heroic
+                    if not _heroic.active():
+                        continue    # a callboard dungeon daily: only the heroic run counts
                 if objective.zone and not same_zone(objective.zone, zone):
                     continue
                 if objective.is_complete():
@@ -689,7 +735,18 @@ class QuestManager:
             for objective in quest.objectives:
                 if objective.objective_type not in (ObjectiveType.GATHER, ObjectiveType.FETCH, ObjectiveType.DELIVER):
                     continue
+                from world import callboard as _cbh
+                if _cbh.is_goods(objective.target):
+                    objective.progress = min(_cbh.held(player, objective.target), objective.count)
+                    continue
                 have = count_loot_items(player, objective.target)
+                # a gathered material (a callboard gathering order: ore, herbs, leather, fish, wood) counts from the
+                # material bag too
+                if hasattr(player, "get_material_quantity"):
+                    try:
+                        have += int(player.get_material_quantity(objective.target) or 0)
+                    except Exception:                       # noqa: BLE001 - an id that isn't a material
+                        pass
                 if auto_quests and objective.progress >= objective.count:
                     continue        # filled by the testing switch, with nothing in the bag to count
                 objective.progress = min(have, objective.count)
@@ -764,6 +821,15 @@ class QuestManager:
         the "?" first, matching the real WoW convention of clearing what
         you're already holding before piling on more.
         """
+        # A callboard (world/callboard.py) wears the daily markers, blue like WoW's (Kyle, 3 Dec 2026)
+        from world import callboard as _cb
+        if _cb.is_board(npc_id):
+            if self.get_turn_in_ready_quests(npc_id):
+                return "blue_question"
+            if any(self.is_quest_available_to_player(q, player_level)
+                   for q in self.get_offerable_quests(npc_id, player_level)):
+                return "blue_exclaim"
+            return None
         if self.get_turn_in_ready_quests(npc_id):
             return "gold_question"
 
@@ -806,12 +872,15 @@ class QuestManager:
         definition on the next launch, see Quest.apply_saved_state."""
         return {"quest_states": [q.to_dict() for q in self.quests.values()
                                   if q.status != QuestStatus.NOT_STARTED],
-                "journal_sections": {tab: dict(v) for tab, v in getattr(self, "journal_sections", {}).items()}}
+                "journal_sections": {tab: dict(v) for tab, v in getattr(self, "journal_sections", {}).items()},
+                "daily_done": {k: list(v) for k, v in (getattr(self, "daily_done", {}) or {}).items()}}
 
     def load_from_dict(self, data):
         # which zone sections of the journal you opened or closed, per tab (ui/screens/quest_journal_screen.py)
         self.journal_sections = {tab: {z: bool(o) for z, o in (v or {}).items()}
                                  for tab, v in (data.get("journal_sections") or {}).items()}
+        self.daily_done = {k: list(v) for k, v in (data.get("daily_done") or {}).items()
+                           if isinstance(v, (list, tuple)) and len(v) == 2}
         for q_state in data.get("quest_states", []):
             quest = self.quests.get(q_state["quest_id"])
             if quest:

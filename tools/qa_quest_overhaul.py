@@ -173,6 +173,9 @@ def main():
     # World chains: quest chains that leave their zone and build to something (tools/qa_world_chains.py)
     from qa_world_chains import findings as world_chain_findings
     bad += [f"world chains: {x}" for x in world_chain_findings()]
+    # Callboards: level 60 dailies (tools/qa_callboard.py)
+    from qa_callboard import findings as callboard_findings
+    bad += [f"callboard: {x}" for x in callboard_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
