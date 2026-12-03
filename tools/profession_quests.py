@@ -391,6 +391,194 @@ QUESTS = [
 ]
 
 
+# ====================================================================================== the second pass (2 Dec 2026)
+# Kyle: "Sure we can keep adding more quests". A level 35 rung between 28 and 42, a level 52 rung for the late game,
+# and runecrafting's fourth.
+QUESTS += [
+    # --------------------------------------------------------------------------------------------- level 35
+    ("pq_alchemy_5", "pt_hammerfall_herbs", "alchemy", 35,
+     ("alch_x16r_shadow_protection_40", 3, "Shadow Protection Potion"),
+     "Against the Witherbark Hexes",
+     "The Witherbark trolls in the Arathi hills curse anything that walks past their totems, and Hammerfall's "
+     "scouts walk past them every day. Apothecary Vashka has watched too many come home grey in the face and "
+     "shaking. A Shadow Protection Potion won't stop a hex, she says, but it'll keep one from settling in the "
+     "bones. She's out of them, and the next patrol leaves at dusk. Brew a batch at your own still and bring it to "
+     "her at the wall.",
+     "Brew it dark and drink it cold. If it glows, you've done something wrong and I don't want to know what.",
+     "Dark as a cave and cold as one too. The scouts will carry these past the totems tonight. Here's a recipe "
+     "that won't be in any trainer's book."),
+    ("pq_blacksmithing_5", "pt_freewind_forge", "blacksmithing", 35,
+     ("bs300_felslag_shoulder", 1, "Felslag Pauldrons"),
+     "Pauldrons for the Harpy Hunters",
+     "Harpies dive at the shoulders, Forge Kaga says, and the hunters of Freewind Post have the scars to prove it. "
+     "He wants a set of Felslag Pauldrons from your anvil, broad enough to turn a talon and shaped so a diving "
+     "harpy slides off instead of catching hold. Felslag's a stubborn metal, and he's curious whether a stranger's "
+     "hammer can tame it. If it can, the pauldrons go to the hunter who was carried back up the lift last week.",
+     "Curve the top outward. A harpy that can't get a grip can't lift you off the mesa.",
+     "Curved right, and a talon would skate off it. The hunter's going to be very glad of these. Here's a "
+     "pattern from my own book."),
+    ("pq_jewelcrafting_5", "pt_hammerfall_forge", "jewelcrafting", 35,
+     ("jc_ring_mithril_str_physical", 1, "Star Ruby Signet"),
+     "A Signet for the Wall Captain",
+     "Hammerfall's wall captain has held the post through every ogre siege of the last few years, and the garrison wants to give her "
+     "something for it. Forge Grokk has been asked to make it, and he's honest enough to say his rings come out "
+     "looking like bolts. He wants a Star Ruby Signet from your bench instead. A newcomer in the garrison told "
+     "him that soldiers on their world get medals for this sort of thing. Grokk thinks a ring is better, because "
+     "you can punch an ogre with it.",
+     "Make the setting strong. She'll wear it in a fight, and that's where rings get tested.",
+     "Strong enough to punch an ogre, and pretty enough that she won't want to. The garrison will be proud. Take "
+     "this design for your trouble."),
+    ("pq_leatherworking_5", "pt_freewind_hide", "leatherworking", 35, ("p300_le_fiendish_head", 1, "Fiendish Helm"),
+     "A Helm for the Rope Climbers",
+     "The rope climbers of Freewind Post scale the mesas to fix the lift lines, and Tanner Moonfeather says rocks "
+     "fall on them all day long. A Fiendish Helm is heavy leather, hardened until it rings. She wants one made at "
+     "your own bench, because her own climbers have stopped trusting hers since one split on a falling stone. "
+     "Make it and bring it to her. She'll drop a rock on it herself before she hands it over.",
+     "Harden it twice. The first time makes it stiff, and the second time makes it honest, so don't skip it.",
+     "I dropped the rock, and it rang like a bell. The climbers will fight over this one. Here's a pattern of "
+     "mine to say thank you."),
+    ("pq_tailoring_5", "pt_hammerfall_hide", "tailoring", 35, ("p300_ta_emberweave_head", 1, "Emberweave Hood"),
+     "A Hood for the Wall Shaman",
+     "Hammerfall's shaman stand on the wall calling fire down on the ogres, and the wind off the hills blows the "
+     "sparks straight back into their faces. Tanner Rokan says she's tired of patching singed eyebrows. An "
+     "Emberweave Hood shrugs off sparks and keeps the heat where it belongs. She wants one sewn at your own needle "
+     "for the senior shaman, who's lost both eyebrows twice this season.",
+     "Make the brim wide. Sparks come in sideways on the wall, and they don't care whose face they land on.",
+     "Wide brim, tight weave. The shaman can keep her eyebrows this time. Here's a pattern, and don't tell her I "
+     "laughed."),
+    ("pq_cooking_5", "pt_sun_rock_hide", "cooking", 35, ("cookx_stockade_hotpot", 3, "Stockade Hotpot"),
+     "Hotpot for the Night Watch",
+     "Sun Rock Retreat's night watch stands at the top of the switchback all night, where the wind off the peaks "
+     "cuts through fur and hide. Tanner Ohanzee feeds them, and he says they've stopped thanking him for his "
+     "skewers. They want something hot. A Stockade Hotpot stays warm in the pot for hours, and it fills a tauren "
+     "right to the horns. Make a batch at your own fire and bring it to him before the watch climbs up.",
+     "Plenty of root vegetables. A hotpot without them's just soup with ideas.",
+     "Steaming, and there's enough root in it to plant a field. The watch will stop complaining for at least a "
+     "night. Here's a recipe of mine for you."),
+    ("pq_engineering_5", "pt_hammerfall_essence", "engineering", 35,
+     ("eng_x16_gun_40_strength_crit", 1, "Dwarven Handcannon"),
+     "A Cannon for the Wall",
+     "The ogres of the Arathi Highlands are too big for crossbows, Tinker Grokk says, and the grunts on "
+     "Hammerfall's wall have started asking for something louder. A Dwarven Handcannon is exactly that. He'd "
+     "rather not ask a dwarf how to build one, so he wants one from your bench instead. A newcomer on the wall "
+     "said it reminded him of something called a shotgun, and asked whether it had a safety. Grokk said the "
+     "safety was pointing it the other way.",
+     "Reinforce the barrel. A handcannon that bursts makes for a very short conversation, and it's usually the last.",
+     "The barrel's sound, and it kicks like a kodo. The grunts are going to love this. Take this schematic, "
+     "you've earned it."),
+    ("pq_woodworking_5", "pt_hammerfall_wood", "woodworking", 35,
+     ("p300_wo_thornveil_bow", 1, "Thornveil Longbow"),
+     "A Longbow for the Highland Scouts",
+     "Hammerfall's scouts range out into the Arathi Highlands, and Woodwright Naruk says they want bows that "
+     "reach further than the ogres can throw. A Thornveil Longbow does that, if the wood's seasoned right and the "
+     "string's set true. He wants one from your bench, so he can see whether a stranger's hands are as good as "
+     "his. He's not expecting much. Prove him wrong, and bring it to him at the wall.",
+     "Season the stave a full day. Thornveil fights you if it's green, and it usually wins.",
+     "Seasoned and true. I'm not often wrong, but I'm glad to be this time. Here's a schematic for you."),
+    ("pq_enchanting_5", "uc_enchanter", "enchanting", 35, ("ench_cloak_greater_warding", 2, "Enchant Cloak: Greater Warding"),
+     "Wards for the Deathguard's Cloaks",
+     "The Deathguard ride out of Undercity into lands where the Scourge's casters throw shadow at anything that "
+     "moves. Enchantress Maeve Dunmoor wards their cloaks, and she's got a stack of cloaks and no time. She wants "
+     "a pair of Greater Warding enchantments made at your own bench. The dead don't fear much, she says, but "
+     "they do fear being unmade twice. Bring the enchantments to her in the Magic Quarter.",
+     "Make them strong. A ward that fails halfway through a fight's worse than no ward at all.",
+     "Strong as old stone. The Deathguard will ride out warded tonight. Take this formula, I won't need it."),
+    ("pq_runecrafting_4", "org_enchanter", "runecrafting", 42, ("rune_x29r_hexbreaker_45", 2, "Fine Hexbreaker Rune"),
+     "Runes Against the Hexes",
+     "Voren Glimmerhand says the hexes coming out of the troll ruins have grown stronger since the Integration, "
+     "and Orgrimmar's healers can't keep up. A Fine Hexbreaker Rune drawn on a warrior's armour shrugs off the "
+     "worst of them. He wants a pair from your bench, drawn clean. Runecrafting at this level is a different art, "
+     "he says, and he wants to see whether you've grown into it or only grown older.",
+     "Draw slowly and don't breathe on the ink. Hexbreaker ink is fussy about breath.",
+     "Clean lines, and the ink took. You've grown into it after all. Here's a formula I don't give to many."),
+    # --------------------------------------------------------------------------------------------- level 52
+    ("pq_alchemy_6", "pt_cinderwharf_herbs", "alchemy", 52, ("alch_x16r_mending_55", 3, "Mighty Draught of Mending"),
+     "Burns From the Vents",
+     "The vents of Khaz Varun breathe fire without warning, and Herbalist Zinnia Sporewick says Cinderwharf's "
+     "miners come back burned more days than not. A Mighty Draught of Mending closes a burn before it scars. She "
+     "brews them as fast as she can, and the vents are winning. She wants a batch from your own still to keep the "
+     "infirmary stocked through the next shift. Bring it to her on the wharf.",
+     "Cool it before you bottle it. Hot mending on a burn's a cruel joke.",
+     "Cool and clear. The infirmary will get through the shift now. Here's a recipe from the island, and it's a "
+     "good one."),
+    ("pq_blacksmithing_6", "pt_cinderwharf_forge", "blacksmithing", 52,
+     ("bs300_ashen_steel_chest", 1, "Ashen Steel Hauberk"),
+     "A Hauberk for the Vent Wardens",
+     "The vent wardens of Cinderwharf walk into places where the ground's on fire, and Forgemaster Ulfa Hammerdeep "
+     "armours them. Ashen steel takes heat better than anything else she's worked. She wants an Ashen Steel "
+     "Hauberk from your anvil, because the island's ore is better than anything on the mainland and she wants to "
+     "see what a mainlander makes of it. Forge it and bring it to her.",
+     "Quench it in the island's own water. Mainland water makes ashen steel brittle, and nobody knows why.",
+     "Quenched right, and it'll turn a vent's breath. You've got a feel for the island's ore. Take this pattern, "
+     "it's an old dwarven one."),
+    ("pq_jewelcrafting_6", "pt_th_forge", "jewelcrafting", 52,
+     ("jc_neck_thorium_str_physical", 1, "Heartsblood Garnet Pendant"),
+     "A Pendant for the Hold's Champion",
+     "Timbermaw Hold chooses a champion every few seasons, and the furbolgs mark the choice with a pendant. "
+     "Forgekeeper Dunn Ironpelt has been asked to make this one, and he says his paws are better at hammers than "
+     "settings. He wants a Heartsblood Garnet Pendant made at your own bench. The champion is a very large furbolg "
+     "with very large opinions, so it had better be good.",
+     "Make the chain heavy. Our champion breaks light things without meaning to, and he's sorry every time.",
+     "Heavy chain, deep red stone. The champion will wear it proudly and break something else instead. Here's a "
+     "design of ours."),
+    ("pq_leatherworking_6", "pt_th_hide", "leatherworking", 52, ("p300_le_rugged_chest", 1, "Rugged Vest"),
+     "A Vest for the Tunnel Runners",
+     "The Timbermaw's tunnel runners carry messages through the Hold's passages at a dead run, and Hidewright Tess "
+     "Softpaw says they wear through leather faster than she can cure it. A Rugged Vest is heavy hide, rough on the "
+     "outside and soft on the inside. She wants one made at your own bench for the fastest runner in the Hold, "
+     "who's been running in rags for a month.",
+     "Leave the outside rough. A smooth vest slides on the tunnel walls, and that's how runners fall.",
+     "Rough where it should be and soft where it counts. The runner will be faster in this than out of it. "
+     "Here's a pattern of mine."),
+    ("pq_tailoring_6", "pt_cinderwharf_hide", "tailoring", 52,
+     ("p300_ta_soulcloth_legs", 1, "Soulcloth Leggings"),
+     "Leggings for the Wharf's Priest",
+     "Cinderwharf's priest walks the vents every morning to bless the miners before their shift. Tanner Brog "
+     "Ashpelt says her robes catch fire about once a week, and she's run out of patience and leggings at the same "
+     "time. Soulcloth doesn't burn, and it holds a healer's power well. He wants a pair of Soulcloth Leggings sewn "
+     "at your own needle, and he wants them before she sets fire to anything else.",
+     "Double the hem. The vents lick at the ankles first, and the hem's where the fire starts.",
+     "Double hem, tight weave. She'll walk the vents in these and come back unsinged. Take this pattern for your "
+     "trouble."),
+    ("pq_cooking_6", "pt_au_cook", "cooking", 52, ("fishx_lobster_stew", 3, "Lobster Stew"),
+     "Stew From the Gardens' Pool",
+     "The Gardens' pool in Aurelion holds lobsters that were brought up from the islands six hundred years ago, and "
+     "Cook Hamar Quill says they've been very well fed since. The Aetherians eat them once a year at the Gardens' "
+     "feast. He wants Lobster Stew made at your own fire, because his own has become a tradition and he's tired "
+     "of tradition. Make it and bring it to him.",
+     "Don't overcook the claws. A tough lobster at the feast is remembered for a generation.",
+     "Tender all the way through. The feast will talk about this for years, and I'll take the credit. Here's a "
+     "recipe for you."),
+    ("pq_engineering_6", "pt_cinderwharf_essence", "engineering", 52,
+     ("eng300_thorium_gyro_visor", 1, "Thorium Gyro-Visor"),
+     "A Visor for the Pump Crew",
+     "Tinker Fezzik Coilspring keeps Cinderwharf's pumps running, and he says the vents on this island try to eat "
+     "everything he builds. His pump crew work in steam so thick they can't see their own hands. A Thorium "
+     "Gyro-Visor cuts through it. He wants one from your bench, because his own last one melted. A newcomer on the "
+     "crew asked if it had a heads-up display. Fezzik said it had a head inside it, and that was enough.",
+     "Seal it against the steam. A fogged visor's worse than no visor at all.",
+     "Sealed and clear. The crew will see the pumps for the first time in a month. Here's a schematic, and keep "
+     "it away from the vents."),
+    ("pq_woodworking_6", "pt_th_wood", "woodworking", 52, ("wwx_ebonthorn_staff", 1, "Ebonthorn Staff"),
+     "A Staff for the Shaman's Circle",
+     "Woodwright Brann Oakpaw says the carvers take the best wood for the totems, so he learned on what was left. "
+     "Timbermaw's shaman want an Ebonthorn Staff for the circle, and the carvers are too busy with totems to make "
+     "one. He wants it from your bench. Ebonthorn holds the spirits well, if the grain's followed and the knots "
+     "are left alone. Make it and bring it to him in the Hold.",
+     "Leave the knots. The spirits live in the knots, and they don't like being carved out.",
+     "You left the knots, and the spirits are pleased. The circle will use this for years. Here's a schematic of "
+     "the Hold's."),
+    ("pq_enchanting_6", "pt_gs_cloth", "enchanting", 52, ("ench_lesser_eternal_wand", 1, "Lesser Eternal Wand"),
+     "A Wand That Doesn't Fade",
+     "Weaver Mazala enchants cloth by day and wands by night, and the Great Settlement's casters want a wand that "
+     "doesn't fade. A Lesser Eternal Wand holds its charge for years. She wants one from your bench, because hers "
+     "keep coming out a little crooked and she suspects the canopy's wind. Make it and bring it to her.",
+     "Keep the shaft straight. The canopy wind bends everything, and it doesn't ask first.",
+     "Straight as a needle. The casters will be very pleased, and I'll stop blaming the wind. Here's a formula "
+     "for you."),
+]
+
+
 #: a last line for the descriptions that run short of Kyle's five sentences
 CODA = {
     "pq_blacksmithing_4": "He's left a space on his rack for them, just in case.",
@@ -408,5 +596,15 @@ CODA = {
     "pq_enchanting_3": "He looks at the air around him as if it might answer. So far it never has, and he's not sure "
                        "whether that's a relief.",
     "pq_enchanting_1": "The class meets at dusk, and he's promised them a demonstration.",
+    "pq_blacksmithing_5": "He's already promised the hunter, so he'd rather not be made a liar.",
+    "pq_tailoring_5": "The ogres come at dawn as often as not, and the shaman will want it by then.",
+    "pq_runecrafting_4": "He's set a fresh pot of ink beside the bench, and he isn't touching it himself.",
+    "pq_blacksmithing_6": "Her own hauberks hang along the forge wall, every one of them scorched and still whole.",
+    "pq_jewelcrafting_6": "The choosing's at the next full moon, and the Hold's already arguing about who'll win.",
+    "pq_leatherworking_6": "The runner's waiting by her bench, hopping from foot to foot. Every so often he looks "
+                           "at the tunnel mouth as if a message might come out of it without him.",
+    "pq_tailoring_6": "He keeps a bucket of water by his bench whenever she visits, just in case.",
+    "pq_cooking_6": "The feast is close, and the lobsters seem to know it.",
+    "pq_enchanting_6": "She's tried the last one on a passing bird, and the bird wasn't impressed.",
     "pq_enchanting_4": "Without it the looms sit idle, and an idle loom in Aurelion is something the city notices.",
 }
