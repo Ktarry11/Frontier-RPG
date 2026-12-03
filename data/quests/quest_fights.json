@@ -2677,6 +2677,142 @@
       "objective": "rq_nizar_caravan_road",
       "where": "the Caravan Road, below the Amman camp",
       "recruit": "nizar_chronomancer"
+    },
+    "rq_reka_glasswall": {
+      "zone": "The Abyssal Sands",
+      "at": [
+        123,
+        71
+      ],
+      "radius": 3,
+      "level": 52,
+      "scales": true,
+      "waves": [
+        [
+          "Glasswall Elemental",
+          "Glasswall Elemental"
+        ],
+        [
+          "Hollowing Ooze",
+          "Glasswall Elemental"
+        ],
+        [
+          "Glasswall Elemental",
+          "Limestone Crawler",
+          "Glasswall Elemental"
+        ]
+      ],
+      "intro": "The Glasswall is a cliff of sand turned to glass, clear in places as a window, and the elementals that live in it don't like being chipped. Reka picks out the two clearest pieces with a jeweller's eye, and the wall wakes up.",
+      "between": [
+        "Reka's crow flutters round the elementals' heads, a beat behind the music she's humming, and she corrects its timing out loud.",
+        "An ooze slides out of the base of the cliff. Reka says its follow-through is terrible, and her dead go for it anyway."
+      ],
+      "won": "Reka chips two lenses out of the wall, round and clear, and wraps them in her scarf like eggs. She holds one up to the light and looks at you through it, upside down, and laughs.",
+      "objective": "rq_reka_glasswall",
+      "where": "the Glasswall in the Abyssal Sands",
+      "recruit": "reka_necromancer"
+    },
+    "rq_reka_diggings": {
+      "zone": "The Black Strand",
+      "at": [
+        111,
+        26
+      ],
+      "radius": 3,
+      "level": 53,
+      "scales": true,
+      "waves": [
+        [
+          "Castout Digger",
+          "Castout Digger"
+        ],
+        [
+          "Castout Slagcaller",
+          "Castout Cutthroat"
+        ],
+        [
+          "Hive Resinspitter",
+          "Hive Resinspitter",
+          "Castout Digger"
+        ]
+      ],
+      "intro": "The Castout dwarves in the Diggings have a winch with exactly the right gear in it, small and toothed and beautifully cut, and they won't sell it. Past their diggings the hive's resinspitters leave pools of black lacquer on the rocks. Reka wants both, and she's brought a pot.",
+      "between": [
+        "Reka takes the gear out of the winch while the diggers are still arguing about it, and says, na, that'll do nicely.",
+        "The resinspitters come out of the dark. Reka holds her pot out and catches the black spray, cheerfully, and her dead do the rest."
+      ],
+      "won": "A gear in Reka's pocket, a pot of black lacquer in her hands, still warm, and a very cross dwarf somewhere behind you. She says that's everything, and she's already drawing the first frame in her head.",
+      "objective": "rq_reka_diggings",
+      "where": "the Castout Diggings",
+      "recruit": "reka_necromancer"
+    },
+    "rq_ramiro_tunnels": {
+      "zone": "The Black Strand",
+      "at": [
+        75,
+        98
+      ],
+      "radius": 3,
+      "level": 53,
+      "scales": true,
+      "waves": [
+        [
+          "Blindwater Lurker",
+          "Gloomcap Trampler"
+        ],
+        [
+          "Hive Resinspitter",
+          "Blindwater Lurker"
+        ],
+        [
+          "Gloomcap Trampler",
+          "Blindwater Lurker",
+          "Hive Resinspitter"
+        ]
+      ],
+      "intro": "The old tunnels open off the Last Water, and the timbering is exactly his father's, the same joints, the same wedges. Ramiro puts his hand flat on the rock and listens for a long time. Then he says the mountain's unhappy, and things have been living in his tunnels.",
+      "between": [
+        "Ramiro lifts the rock itself between you and the lurkers, politely, and the tunnel groans. He swears quietly in Spanish and holds the roof up with his other hand.",
+        "Further in, the props are rotten and the ceiling's coming down by inches. Ramiro walks under every one first, listening, and tells you exactly where to step."
+      ],
+      "won": "The tunnel's quiet, and the shrine at the junction is just as he remembered, the old clay figure with its horns, and the offerings still there, dried. Beyond it lies the drift where his shift was working. Ramiro walks into it with his dead lamp held up, out of habit.",
+      "objective": "rq_ramiro_tunnels",
+      "where": "the old Cerro Rico drift below the Last Water",
+      "recruit": "ramiro_primalist"
+    },
+    "rq_elie_gate": {
+      "zone": "Tempest Shallows",
+      "at": [
+        115,
+        83
+      ],
+      "radius": 3,
+      "level": 55,
+      "scales": true,
+      "waves": [
+        [
+          "Gate-Squatter Brawler",
+          "Gate-Squatter Brawler"
+        ],
+        [
+          "Gate-Squatter Ashpreacher",
+          "Rubble Basilisk"
+        ],
+        [
+          "Gate-Squatter Brawler",
+          "Gate-Squatter Ashpreacher",
+          "Gate-Squatter Brawler"
+        ]
+      ],
+      "intro": "The road from the upper halls to the sea runs out through Khaz Varun's Gate, where the squatters camp in the rubble and don't let anybody by for free. Elie stops to heal a squatter's child's cut knee before anything starts, and the child's father attacks anyway.",
+      "between": [
+        "Elie keeps everyone standing with the blood moving under his hands, calm, talking you through it the way he talked nervous patients through a blood draw.",
+        "The ashpreacher brings a basilisk out of the rubble. Elie says, ca va, yalla, gently, and nobody on your side falls."
+      ],
+      "won": "The gate's clear. Elie goes back and finishes the squatter child's knee, properly, with a small joke the child doesn't understand and laughs at anyway. Then he turns toward the smell of salt on the wind, and walks faster.",
+      "objective": "rq_elie_gate",
+      "where": "Khaz Varun's Gate, on the road to the sea",
+      "recruit": "elie_bloodmage"
     }
   }
 }
