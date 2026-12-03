@@ -13649,3 +13649,569 @@ RECRUITS["valeria_cultist"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# ALVARO RUIZ (Venomancer 43, Rootwater Isle). Goal: to tell the bees. His uncle died the week before he came through and he
+# never told the bees, and his grandfather said bees you don't tell will leave; a hive of gentle sap-bees on the island being
+# torn apart by big wasps; you hold the wasps off while he moves the hive. Ending (bonds sworn line: happy): all saved, the
+# queen laying again; the first comb of honey on this world, tasting of the tree; he sits with the bees and tells them
+# everything, his uncle, Marisela, the farm and the pickup; lighter than in three years. Happy.
+# =====================================================================================================================
+RECRUITS["alvaro_venomancer"] = dict(
+    level=43,
+    ask=("Mijo, there's a hive of gentle sap-bees in the Saproot Thicket, and the big wasps are tearing it apart. My uncle died "
+         "the week before I came, and I never told the bees. I want to save this hive, pues. Will you help me hold the wasps "
+         "off?"),
+    after=("All of them saved, and the queen's laying again. I took the first honey on this world out of that hive this morning, "
+           "and it tastes of the tree. Then I sat with the bees and told them everything, my uncle, Marisela, the farm and the "
+           "pickup. I feel lighter than I've felt in three years."),
+    people=[
+        ("rq_tobi_ferraz", "Sap-Tapper Tobi Ferraz", "Rootwater Isle", 112, 30, "human", "male", 5,
+         "Tap the tree gentle and it gives. The Bloodsail tap it like they're robbing a bank, and look what it's got them."),
+    ],
+    fights={
+        "rq_alvaro_hive": dict(
+            zone="Rootwater Isle", sub="The Saproot Thicket", level=43, scales=True,
+            waves=[["Zukk'ash Wasp", "Zukk'ash Wasp"],
+                   ["Zukk'ash Wasp", "Rot-Spore Swarm"],
+                   ["Zukk'ash Wasp", "Zukk'ash Wasp", "Zukk'ash Wasp"]],
+            intro=("The sap-bees' hive hangs in the crook of a great root, gold and humming, and the wasps are on it, big as your "
+                   "hand, tearing the comb open. Alvaro walks straight into the swarm with his sleeves rolled down and his smoker in "
+                   "one hand, talking to the bees in a low voice. He says, stand still if something lands on you, that's the whole "
+                   "trick."),
+            between=["Alvaro's lifting the comb out frame by frame into a hollow log, slow and steady, and the bees are settling on "
+                     "his arms and staying there. The wasps come back for them, and for him.",
+                     "He's found the queen, a long golden bee on the last comb, and he's cupping her in both hands. He says, mira, "
+                     "here she is, beautiful, and the wasps come in angry."],
+            won=("The last wasp falls, and the thicket goes quiet except for the hum. Alvaro sets the hollow log down in a sunny "
+                 "fork of the root with the whole hive inside it, the queen in the middle. He sits down beside it and doesn't say "
+                 "anything for a while."),
+            where="the sap-bees' hive in the Saproot Thicket"),
+    },
+    quests=[
+        dict(id="rq_alvaro_hive", title="The Gentle Bees", giver="rq_tobi_ferraz", turn_in="rq_tobi_ferraz",
+             zone="Rootwater Isle",
+             desc=("Alvaro worked his uncle's eighty hives along a fence in the hills above Cartagena for twenty years, and his wife "
+                   "Marisela sold the honey off the back of a pickup on the coast road. He was standing in the hives at dawn with the "
+                   "smoker in his hand when the light came. His uncle had died the week before, and Alvaro never told the bees. His "
+                   "grandfather always said bees that aren't told the news will leave. Sap-Tapper Ferraz knows the hive he's worried "
+                   "about, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_hive", "the_wasps", "telling_the_bees"]}],
+             accept=("The bee man's asking for help? Sit down out of the sun, newcomer, and I'll tell you about his bees."),
+             done=("He's at the edge of the Saproot Thicket with his smoker lit and a hollow log he's cut for them. He'll move the "
+                   "whole hive if the wasps let him, and they won't. Keep them off him. He's no use to anyone if he loses those bees, "
+                   "and I've grown fond of the honey."),
+             line=("Ask Tobi, mijo, he's seen the wasps at it. I'll go and cut the log for the hive."),
+             topics={
+                 "the_hive": T(
+                     "What's the hive?",
+                     "Sap-bees, little golden ones that live on the tree's sap, and they're the gentlest creatures on this island. They "
+                     "don't sting, unless you count a tickle. Alvaro found the hive in a root crook in the Saproot Thicket his first "
+                     "week here. He's been going to visit it every morning since, like a man visiting his mother."),
+                 "the_wasps": T(
+                     "What about the wasps?",
+                     "Big ones, the size of your hand, come down out of the high boughs this season and found the hive. They tear the "
+                     "comb open for the grubs and the honey, and every day there are fewer bees. Another week and there'll be none at "
+                     "all. Alvaro's not slept for three nights."),
+                 "telling_the_bees": T(
+                     "What's this about telling the bees?",
+                     "An old custom from his family, he says. When somebody dies, you go and tell the bees, or they'll leave. His uncle "
+                     "died the week before he came through, and he never told them, and he's been afraid ever since that he left them "
+                     "without a word. I think saving this hive is how he means to make it right."),
+             }),
+        dict(id="rq_alvaro_wasps", title="Stand Still If Something Lands on You", giver="rq_tobi_ferraz", turn_in="rq_tobi_ferraz",
+             zone="Rootwater Isle",
+             desc=("Alvaro is going to move the sap-bees' hive out of the Saproot Thicket into a hollow log he's cut for them, frame by "
+                   "frame, with the queen in the middle. The wasps from the high boughs are on the hive already, tearing at the comb. "
+                   "Hold them off while he works, and don't swat at the bees. He'll take all the time he needs. Then come back to "
+                   "Ferraz."),
+             objectives=[{"type": "fight", "target": "rq_alvaro_hive", "count": 1,
+                          "label": "Hold the wasps off while Alvaro moves the hive"}],
+             accept=("Go on, newcomer. Stand still if they land on you, he says. I've never managed it myself."),
+             done=("Every bee in that hive moved, and the queen with them, and not a sting on him. He's been sitting beside that log "
+                   "since you left, very quiet. He told me he's going to take the first honey tomorrow. Then he says he's got some "
+                   "news to tell them."),
+             line=("Easy, easy, little ones, I've got you. Keep the big ones off, mijo, and don't swat at anything gold."),
+             topics={}),
+        dict(id="rq_alvaro_news", title="Telling the Bees", giver="rq_tobi_ferraz", turn_in="rq_tobi_ferraz",
+             zone="Rootwater Isle",
+             desc=("The sap-bees are safe in their new log, and the queen is laying again. This morning Alvaro took the first comb of "
+                   "honey from them, the first on this world. Then he sat down beside the hive for an hour and talked to them, very "
+                   "quietly. Tobi Ferraz was close enough to hear some of it. Ask him what happened."),
+             objectives=[{"type": "dialogue", "topics": ["the_honey", "the_news", "alvaro_now"]}],
+             accept=("Sit down, newcomer, and have a taste of this first. Then I'll tell you what he said to them."),
+             done=("He's giving honey to everyone on the island, Bloodsail prisoners included, which the headwoman isn't sure about. "
+                   "He told me the bees listened to every word. I don't know about that. I know he's whistling for the first time since "
+                   "I met him. He gave you his hive tool, I saw, so you'd always have a way into a hive."),
+             line=("Ask Tobi, please, he was there. I've told the bees, and I can't tell it again just yet."),
+             topics={
+                 "the_honey": T(
+                     "How's the honey?",
+                     "Dark, thick, and it tastes of the tree, he says, sap and bark and something like rain. He took one comb, only one, "
+                     "and gave the first spoonful to me. I've eaten a lot of things on this island, newcomer. Nothing ever tasted like "
+                     "that."),
+                 "the_news": T(
+                     "What did he tell the bees?",
+                     "Everything, as far as I could hear. That his uncle had died, back home, and he was sorry they hadn't heard it from "
+                     "him. About his wife Marisela, who laughs at him for talking to bees and then asks what he said. About the farm, "
+                     "the fence, the eighty hives, and selling honey off a pickup on a road by the sea."),
+                 "alvaro_now": T(
+                     "How is Alvaro now?",
+                     "Lighter, he says, lighter than he's felt in three years. He sat up when he'd finished, wiped his face, and went "
+                     "and made coffee for everybody at the landing. He laughed at one of my jokes, and it wasn't a good joke. I think "
+                     "he'd been carrying that a long time."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# CLARA WEISS (Primalist 45, the Lower Boughs). Goal: to read the tree's age. The tree has no rings except where something's
+# hurt it; the oldest wound is in a fallen limb deep in the trunk, down the Knothollow's Heartward Bore; you take her there.
+# Ending (bonds sworn line: happy): every wound counted back to the first, older than any story the trolls tell; written out by
+# hand and read aloud at Mossroof; the elders cry; her grandmother's name at the top of the page as a dedication. Happy.
+# (The count's number is never given; what made the first wound is never said.)
+# =====================================================================================================================
+RECRUITS["clara_primalist"] = dict(
+    level=45,
+    ask=("Sorry, can I ask you something big? This tree only lays a ring where something's hurt it, and the oldest wound is in a "
+         "fallen limb deep in the trunk, at the bottom of the Knothollow. I need to read it. It's dangerous down there. Will you "
+         "take me?"),
+    after=("I counted them, every wound the tree ever took, back to the first, and the first is older than any story the trolls "
+           "tell. I read it aloud at Mossroof and the elders cried. Then I wrote my grandmother's name at the top of the page. I "
+           "should have done that years ago."),
+    people=[
+        ("rq_sefani_ringkeeper", "Ring-Keeper Sefa'ni", "The Lower Boughs", 96, 30, "troll", "female", 3,
+         "My mother kept the tree's stories, and her mother before. The Earthborn with the little drill wants to keep its years."),
+    ],
+    fights={
+        "rq_clara_bore": dict(
+            zone="The Knothollow", sub="The Heartward Bore", level=45, scales=True,
+            waves=[["Borer Grub", "Borer Grub", "Knotrot Swarm"],
+                   ["Knothollow Borer", "Borer Grub"],
+                   ["Hollow Weaver", "Knothollow Borer", "Sapwell Ooze"]],
+            intro=("The Heartward Bore runs down into the trunk's core, and at the bottom of it lies a fallen limb as big as a house, "
+                   "dark and old, swallowed by the tree long ago. Clara kneels beside it with her little hand drill and a box of "
+                   "labelled straws, and starts to core. The things that live in the trunk hear the drill."),
+            between=["Clara pulls out a core the width of a pencil and holds it to her lamp, counting under her breath in German, and "
+                     "writes a number in her notebook. Then she starts the next hole.",
+                     "She's going deeper into the limb with every core, older and older, and her counting's getting slower. She says, "
+                     "na gut, keep going, keep going, mostly to herself."],
+            won=("The bore goes quiet. Clara holds the last core up to her lamp for a long time, the one from the very heart of the "
+                 "limb. Then she writes one more number in her notebook, underlines it twice, and closes the book very gently."),
+            where="the fallen limb at the bottom of the Heartward Bore"),
+    },
+    quests=[
+        dict(id="rq_clara_rings", title="Only Where It Hurt", giver="rq_sefani_ringkeeper", turn_in="rq_sefani_ringkeeper",
+             zone="The Lower Boughs",
+             desc=("Clara read tree rings in a tiny lab under the forestry building in Freiburg, on the edge of the Black Forest, and "
+                   "from a core the width of a pencil she could tell you every dry summer and every fire a tree lived through. This "
+                   "tree has no rings anywhere she's cored it, and she's finally worked out why. It only lays a ring where something's "
+                   "hurt it. The oldest wound is in a fallen limb at the bottom of the Knothollow, deep in the trunk. Ring-Keeper "
+                   "Sefa'ni keeps the tree's stories, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_rings", "the_limb", "clara"]}],
+             accept=("The ring-reader, yes. Sit down, newcomer. We've argued about years for a month, she and I, very happily."),
+             done=("She's packed her drill and her straws and a lamp, and she's waiting for you at the Knothollow mouth. The Heartward "
+                   "Bore is the deepest part, and the borers are thick down there. Take her to the limb, and keep her safe while she "
+                   "counts. I'd like to hear the number."),
+             line=("Ask Sefa'ni, please. She knows the tree's stories, and I'd like to know which wounds she already knows."),
+             topics={
+                 "the_rings": T(
+                     "What's this about the rings?",
+                     "Ordinary trees lay a ring every year, Clara says, so you can count their age like counting days. This tree lays "
+                     "nothing, not a single ring, except where it's been hurt, and then it lays one for each wound. A burn, a broken "
+                     "bough, a storm. Its whole life is written in its scars, she says, and nowhere else."),
+                 "the_limb": T(
+                     "What's the fallen limb?",
+                     "A bough that broke off so long ago the tree grew round it and swallowed it, deep in the trunk at the bottom of the "
+                     "Knothollow. My grandmother's grandmother told stories of it. Clara says the oldest wound must be in there, at its "
+                     "heart, the first one the tree ever took. The borers nest in it now."),
+                 "clara": T(
+                     "What's Clara like?",
+                     "Apologetic about everything, and stubborn about only one thing, which is years. She asks everybody she meets how "
+                     "old things are. She told me her grandmother used to bring her pinecones when she was small and ask how old they "
+                     "were. I think she misses her very much."),
+             }),
+        dict(id="rq_clara_bore", title="The Heartward Bore", giver="rq_sefani_ringkeeper", turn_in="rq_sefani_ringkeeper",
+             zone="The Knothollow",
+             desc=("Clara is going down the Heartward Bore at the bottom of the Knothollow to the fallen limb the tree swallowed long "
+                   "ago, where she thinks its oldest wound lies. She'll core it one hole at a time, deeper and older, counting as she "
+                   "goes. The borers nest in that limb and they'll hear the drill. Keep them off her until she's read the last core. "
+                   "Then bring her back up to Sefa'ni."),
+             objectives=[{"type": "fight", "target": "rq_clara_bore", "count": 1,
+                          "label": "Keep the borers off Clara while she cores the fallen limb"}],
+             accept=("Bring her back, newcomer, and bring the number. I've waited my whole life for it."),
+             done=("She came up with her notebook pressed to her chest and wouldn't tell me the number, not yet. She says she wants to "
+                   "write it out properly first, every wound, and read it aloud at Mossroof tomorrow, in front of the elders. She's "
+                   "asked me to sit beside her while she does."),
+             line=("Sorry, I'll be a while, every core takes time. Keep them off the drill, and I'll keep counting."),
+             topics={}),
+        dict(id="rq_clara_reading", title="Every Wound the Tree Ever Took", giver="rq_sefani_ringkeeper",
+             turn_in="rq_sefani_ringkeeper", zone="The Lower Boughs",
+             desc=("Clara counted every wound in the fallen limb at the heart of the Knothollow, back to the very first. She wrote it "
+                   "all out by hand, overnight, and this morning she read it aloud at Mossroof in front of the elders, with Ring-Keeper "
+                   "Sefa'ni beside her. Half the town came to listen, and the elders sat at the front. Nobody there had ever heard the tree's age. Ask Sefa'ni how it went."),
+             objectives=[{"type": "dialogue", "topics": ["the_reading", "the_first_wound", "the_dedication"]}],
+             accept=("Sit with me, newcomer. I'm still not quite over it, and I've lived a long time."),
+             done=("The elders have asked her to keep the tree's years from now on, beside me, the stories and the scars in one book. "
+                   "She cried, of course, and apologised for crying, of course. She gave you her increment borer, I saw, the little "
+                   "drill. She says she's done cutting into things to know them."),
+             line=("Ask Sefa'ni, please. I read it once out loud, and I don't think I can do it again today."),
+             topics={
+                 "the_reading": T(
+                     "How did the reading go?",
+                     "She stood up in front of the elders with her pages shaking and read every wound in order, a burn, a storm, a "
+                     "bough broken, on and on, for an hour. Some of them matched the stories my mother told me, and the elders gasped "
+                     "every time. Nobody moved, and nobody made a sound. Even the children kept still."),
+                 "the_first_wound": T(
+                     "What about the first wound?",
+                     "Older than any story we tell, older than the first troll who climbed the tree, she says. She read the number "
+                     "aloud at the end, very quietly, and the eldest of the elders cried. I won't say it to you, newcomer. That number "
+                     "belongs to the tree, and she gave it to us."),
+                 "the_dedication": T(
+                     "What did she write at the top?",
+                     "A name, at the top of the first page, where a dedication goes in your Earth books, she says. It was her "
+                     "grandmother's, the one who brought her pinecones. She told me she missed the funeral for a field season and "
+                     "should have written it years ago. She wrote it very carefully."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# RAUL CASTILLO (Barbarian 46, the Great Settlement). Goal: to stop proving himself. In 2019 Diablo Blanco threw him and his
+# bullfighter and best friend Chuy stepped in and took the horn; he's ridden to prove it was worth it ever since; a wild
+# wyvern at the top of the tree nobody can ride; he wants to stay on it. Ending (bonds sworn line: happy): he stays on all
+# the way down to the landing; he doesn't want to celebrate, he wants to call Chuy; that's when he knows he doesn't need to
+# prove anything; he hangs up the big buckle and gives it to you. Happy.
+# =====================================================================================================================
+RECRUITS["raul_barbarian"] = dict(
+    level=46,
+    ask=("There's a wild wyvern up in the Roosts, friend, a big pale one nobody's stayed on for more than a breath. I want to "
+         "ride it. I've got my reasons, and I'll tell you on the way up. Will you be there when I climb on?"),
+    after=("I stayed on, friend, all the way down to the landing, and when I got off I didn't want to celebrate. I wanted to call "
+           "Chuy. That's when I knew I was done proving anything. I'm hanging up the big buckle. You keep it."),
+    people=[
+        ("rq_kazzu_wyvernhand", "Wyvern-Hand Kazzu", "The Upper Boughs", 128, 78, "troll", "male", 2,
+         "That pale one's thrown every rider on the tree, mon. The cowboy says he's been thrown by worse, and we'll soon see."),
+    ],
+    fights={
+        "rq_raul_roost": dict(
+            zone="The Upper Boughs", sub="The Wyvern Roosts", level=46, scales=True,
+            waves=[["Cloudtop Wyvern", "Gale Moth"],
+                   ["Cloudtop Wyvern", "Cloudtop Wyvern"],
+                   ["Stormstruck Wyvern", "Cloudtop Wyvern"]],
+            intro=("The pale wyvern sits on the highest roost with its wings half open, watching Raul come up the bough the way a bull "
+                   "watches the gate. The rest of the roost doesn't like strangers. Raul pulls his hat down, cracks his knuckles, and "
+                   "says, okay, okay, let's go, the way he must have said it a thousand times in a chute."),
+            between=["Raul's watching the pale one, not the fight, the way it shifts its weight, which wing it favours. He says, she "
+                     "goes left, every time, she goes left.",
+                     "The roost's thinning, and the pale wyvern is standing now, tail lashing. Raul tosses his hat to you and says, "
+                     "hold that for me, friend."],
+            won=("The roost is clear, and Raul's on the pale wyvern's back before it knows he's there. It throws itself off the bough "
+                 "into the open air, twisting, and you lose sight of them both in the cloud."),
+            where="the highest roost in the Wyvern Roosts"),
+    },
+    quests=[
+        dict(id="rq_raul_chuy", title="Diablo Blanco", giver="rq_kazzu_wyvernhand", turn_in="rq_kazzu_wyvernhand",
+             zone="The Upper Boughs",
+             desc=("Raul rode the rodeo circuit for fifteen years, every town from Prescott to Cheyenne, a silver buckle for every win "
+                   "and a scar for every loss. In 2019 a bull called Diablo Blanco threw him and came round for him on the ground, and "
+                   "his bullfighter and best friend Chuy stepped in front of it and took the horn. Chuy walked again, but he never "
+                   "fought another bull. Raul has been riding to prove it was worth it ever since. Wyvern-Hand Kazzu knows the pale one "
+                   "in the Roosts, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_wyvern", "the_riders", "raul"]}],
+             accept=("The cowboy wants the pale one? Sit, newcomer, and let me tell you why that's a bad idea."),
+             done=("He's at the foot of the Roosts already, with his hat on and his gloves tied, grinning like a fool. He told me "
+                   "about his friend while I was checking the rope, the one who took the horn. I said it's a lot to put on one ride. "
+                   "He said that's the point. Go up with him."),
+             line=("Ask Kazzu, friend, he knows her. I'll tell you about Chuy on the climb, if you want to hear it."),
+             topics={
+                 "the_wyvern": T(
+                     "What's the pale wyvern like?",
+                     "Big, old, pale as cloud, and the meanest thing on the tree, mon. She roosts on the highest bough in the Roosts and "
+                     "she's thrown every rider who ever climbed on her, most of them inside a breath. Two of them never climbed again. "
+                     "She doesn't hate anybody, she just won't be ridden."),
+                 "the_riders": T(
+                     "Who's tried to ride her?",
+                     "Every young wyvern rider at Highrest who wanted a name, and a few old ones who should have known better. Zakko "
+                     "lasted the longest, three wingbeats, and he limps when it rains. Nobody's tried in a year. Then the cowboy came "
+                     "up the trunk and asked me which one was the worst."),
+                 "raul": T(
+                     "Why does Raul want her?",
+                     "He told me about a friend of his, Chuy, who stepped in front of a bull for him and never fought again. Raul says "
+                     "he's been riding to make that worth it ever since. I said nothing's worth a horn in the side. He said he's "
+                     "starting to think so too."),
+             }),
+        dict(id="rq_raul_roost", title="She Goes Left", giver="rq_kazzu_wyvernhand", turn_in="rq_kazzu_wyvernhand",
+             zone="The Upper Boughs",
+             desc=("Raul is climbing to the highest roost in the Wyvern Roosts to ride the pale wyvern nobody's stayed on for more "
+                   "than a breath. The rest of the roost doesn't like strangers on its bough. Clear them off so he can get close, and "
+                   "hold his hat. Then watch the sky. Kazzu will be waiting at the landing below the Roosts."),
+             objectives=[{"type": "fight", "target": "rq_raul_roost", "count": 1,
+                          "label": "Clear the roost so Raul can reach the pale wyvern"}],
+             accept=("Go on up, newcomer. I'll be at the landing, with the healer, just in case."),
+             done=("She came down out of the cloud and landed light as a leaf right in front of me, and he was still on her, both "
+                   "hands in her mane, laughing. I've worked wyverns all my life. I never saw anything like that, mon, never."),
+             line=("Okay, okay, okay, let's go. Clear me a path to her, friend, and I'll do the rest."),
+             topics={}),
+        dict(id="rq_raul_buckle", title="Hanging Up the Buckle", giver="rq_kazzu_wyvernhand", turn_in="rq_kazzu_wyvernhand",
+             zone="The Upper Boughs",
+             desc=("Raul stayed on the pale wyvern all the way down out of the cloud to the landing, the first rider on the tree who "
+                   "ever has. Half of Highrest was there to see it. He didn't whoop, or wave his hat, or do any of the things the "
+                   "wyvern riders expected. He just sat down on the landing. Ask Kazzu what happened."),
+             objectives=[{"type": "dialogue", "topics": ["the_ride", "the_call", "the_buckle"]}],
+             accept=("Sit down, newcomer. Strangest end to a ride I ever saw, and the best."),
+             done=("He's down at the Roosts every morning now, not riding her, just bringing her fish and talking to her about Arizona. "
+                   "She lets him. He gave you his buckle, I saw, the big silver one. He says he doesn't need to win anything anymore, "
+                   "and he never thought he'd say that and mean it."),
+             line=("Ask Kazzu, friend. I'm still a bit dizzy, and I'll only get it wrong."),
+             topics={
+                 "the_ride": T(
+                     "How was the ride?",
+                     "Long, mon, longer than anyone's ever stayed on anything on this tree. She went up, and down, and through the "
+                     "cloud and out again, twisting, and he stayed on the whole way, all the way to the landing. Then she just stopped "
+                     "fighting and landed, light as a leaf. I think she'd decided he'd earned it."),
+                 "the_call": T(
+                     "What did he do after?",
+                     "Got off, sat down, and didn't celebrate at all, which surprised everybody. He said all he wanted, the second his "
+                     "feet touched, was to call his friend Chuy and tell him. He can't, of course, there's no calling anyone from here. "
+                     "He said that was when he knew he didn't need to prove anything anymore."),
+                 "the_buckle": T(
+                     "What about his buckle?",
+                     "His biggest one, from the national finals, silver with a bull on it. He took it off his belt "
+                     "on the landing and turned it over in his hands for a long time. He says his mother kept every buckle on a shelf "
+                     "in her kitchen with the date underneath. This one's for you, he says."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# FEDERICO LAGOS (Templar 47, the Middle Boughs). Goal: to keep a promise. A list of promises he made at home and couldn't
+# keep, the worst to his son, Saturdays with his grandson Bautista; the Heartwatch trolls and the Settlement's climbers' crew
+# have never had a proper agreement about the ropes and the boughs, and they're close to blood; he writes the tree's first
+# contract and gets both sides to the table, and the rot comes up the bough at the parley. Ending (bonds sworn line: happy):
+# both sides read it aloud, every clause, sign, and he stamps it with his old seal; the first line crossed off his list, not
+# the one about Saturdays, but he's started a letter to his son. Happy. (Nothing about the tree's world changes; it's a paper.)
+# =====================================================================================================================
+RECRUITS["federico_templar"] = dict(
+    level=47,
+    ask=("The Heartwatch trolls and the Settlement's climbers have never had a proper agreement, about the ropes, the boughs, "
+         "who goes where. They're close to blood. I want to write the tree's first contract and have both sides read it aloud. "
+         "Will you help me get them to the table?"),
+    after=("They read it aloud, both sides, every clause, and signed it, and I stamped it with my old seal. Nobody in the world "
+           "will ever accept that stamp, and it's the best work I've ever done. I crossed the first line off my list. I've "
+           "started writing my son a letter about the other one."),
+    people=[
+        ("rq_nuala_quillane", "Crew-Boss Nuala Quillane", "The Middle Boughs", 30, 44, "human", "female", 6,
+         "The trolls cut two of our ropes last week, and we cut one of theirs. That's how wars start, the notary says."),
+        ("rq_vokzi_ropewarden", "Ropewarden Vok'zi", "The Middle Boughs", 34, 50, "troll", "male", 4,
+         "The climbers tie their ropes to our sacred boughs without asking. The notary says we can write that down, and we'll soon see."),
+    ],
+    fights={
+        "rq_federico_parley": dict(
+            zone="The Middle Boughs", sub="The Rotting Bough", level=47, scales=True,
+            waves=[["Blightgrub", "Blightgrub", "Rotspore Cloud"],
+                   ["Rotheart Treant", "Blightgrub"],
+                   ["Rotheart Treant", "Sap-Blight Ooze", "Rotspore Cloud"]],
+            intro=("Federico has set a plank table on the one sound stretch of the Rotting Bough, neutral ground, neither side's, with "
+                   "two copies of the contract and his brass seal laid out square. Ropewarden Vok'zi sits on one side and Crew-Boss "
+                   "Quillane on the other, and neither of them speaks. Then the rot comes up the bough toward the table."),
+            between=["Federico doesn't stand up. He keeps reading the first clause aloud, slowly and clearly, the way he read every "
+                     "deed in Montevideo, while you hold the rot off the table.",
+                     "Vok'zi and Quillane are both on their feet now, fighting the rot side by side without meaning to. Federico, "
+                     "still seated, says, clause four, shared defence of the bough, and both of them laugh."],
+            won=("The bough's clear, and the table's still standing, though one leg's scorched. Federico straightens the papers, "
+                 "squares the seal, and says, shall we continue, as if nothing had happened at all. They both sit back down."),
+            where="the parley table on the Rotting Bough"),
+    },
+    quests=[
+        dict(id="rq_federico_list", title="A List of Promises", giver="rq_vokzi_ropewarden", turn_in="rq_nuala_quillane",
+             zone="The Middle Boughs",
+             desc=("Federico was a notary on Calle Sarandi in Montevideo for nineteen years, with green shutters and a brass seal, and "
+                   "he read every word aloud before anyone signed, because they deserved to know what they were promising. He keeps a "
+                   "list of the promises he made at home and couldn't keep. Up here the Heartwatch trolls and the Settlement's climbers "
+                   "have never had a proper agreement about the ropes and the boughs, and they're close to blood. He wants to write the "
+                   "tree's first contract. Hear Ropewarden Vok'zi's side first, then Crew-Boss Quillane's."),
+             objectives=[{"type": "dialogue", "topics": ["the_trolls_side", "the_ropes", "federico"]}],
+             accept=("The notary sent you? Sit down, newcomer. I'll tell you our side, and you can carry it to the climbers."),
+             done=("So the Ropewarden's told you his side, has he, and I'll bet he made us sound like thieves. We've families to feed, "
+                   "and the only way down this tree is on a rope. All right, then. If the notary can write something both of us can live with, "
+                   "I'll sit at his table. Tell him that."),
+             line=("Listen to both of them, please, all of it, and don't argue with either. That's my job."),
+             topics={
+                 "the_trolls_side": T(
+                     "What's the trolls' side?",
+                     "The climbers tie their ropes to our sacred boughs without asking, mon, boughs our grandmothers prayed on. They cut "
+                     "new paths through the old terraces. They come and go like the tree is theirs. We cut two of their ropes last week "
+                     "to make the point. They cut one of ours back."),
+                 "the_ropes": T(
+                     "Why do the ropes matter so much?",
+                     "Because the ropes are the only way up and down the trunk for anybody who can't fly, troll or climber. A cut rope "
+                     "is a fall, and a fall at this height is a death. Nobody's died yet. The notary says that's the moment to write "
+                     "it down, before somebody does."),
+                 "federico": T(
+                     "What do you make of Federico?",
+                     "He came to Heartwatch, sat down in front of me, and asked me to tell him everything my people want, and he wrote "
+                     "it all down without arguing once. Then he read it back to me, every word, slowly. Nobody ever did that before. I "
+                     "don't trust climbers. I find I trust him."),
+             }),
+        dict(id="rq_federico_parley", title="Neutral Ground", giver="rq_nuala_quillane", turn_in="rq_nuala_quillane",
+             zone="The Middle Boughs",
+             desc=("Federico has set a plank table on the one sound stretch of the Rotting Bough, neutral ground that belongs to neither "
+                   "side, with two copies of the contract and his brass seal. Ropewarden Vok'zi and Crew-Boss Quillane have both agreed "
+                   "to sit at it. The Rotting Bough is no safe place to read a contract, and the rot will come up toward the table. "
+                   "Hold it off while Federico reads, and keep both sides in their seats. He won't stop reading for anything."),
+             objectives=[{"type": "fight", "target": "rq_federico_parley", "count": 1,
+                          "label": "Hold the rot off the parley table on the Rotting Bough"}],
+             accept=("I'll be there, newcomer. Keep the rot off the table and I'll keep my temper."),
+             done=("We fought side by side on that bough, me and the Ropewarden, before either of us had signed a word, and the "
+                   "notary just kept reading. Clause four, shared defence of the bough, he says, as if he'd planned it. Maybe he did. "
+                   "Then we sat back down and finished."),
+             line=("Clause one, the parties to this agreement. Please, both of you, stay seated, my friend has this in hand."),
+             topics={}),
+        dict(id="rq_federico_seal", title="Read Aloud, Every Clause", giver="rq_nuala_quillane",
+             turn_in="rq_nuala_quillane", zone="The Middle Boughs",
+             desc=("Ropewarden Vok'zi and Crew-Boss Quillane both read the contract aloud on the Rotting Bough, every clause, and "
+                   "signed it, and Federico stamped both copies with the brass seal from his office on Calle Sarandi. It's the first "
+                   "agreement anybody's ever made on the tree. Both copies are nailed up, one at Heartwatch and one at the Settlement's lift. Federico has gone back to Heartwatch to write a letter, and he asked not to be disturbed. Ask Quillane "
+                   "what happened at the end."),
+             objectives=[{"type": "dialogue", "topics": ["the_contract", "the_seal", "the_list"]}],
+             accept=("Sit down, newcomer. I've signed a lot of things in my life, but never anything like that."),
+             done=("Vok'zi and I had a drink after, which neither of us expected, and he showed me the boughs his grandmother prayed "
+                   "on, and I understood a bit. The notary gave you his seal, I saw. He said a promise he finally kept deserves a "
+                   "witness."),
+             line=("Ask Nuala, please. I'm writing to my son, and I don't want to lose the sentence."),
+             topics={
+                 "the_contract": T(
+                     "What does the contract say?",
+                     "Which boughs are sacred and need asking, which ropes are shared, who mends them and who pays, and that a cut rope "
+                     "is a matter for both sides and never a weapon. Twelve clauses, and he read every one aloud before we signed, "
+                     "slowly. Then he made us each read them back. It took an hour and I'd sit through it again."),
+                 "the_seal": T(
+                     "What about the seal?",
+                     "His old brass seal from home, from an office with green shutters, he says, where he signed houses and marriages "
+                     "and wills. He pressed it into both copies, very carefully, the way you'd hold a baby. He laughed and said no court "
+                     "in the world would ever accept that stamp. Then he said it was the best work of his life."),
+                 "the_list": T(
+                     "What's this list of his?",
+                     "Promises he made at home and couldn't keep, he told me, written on a folded page he carries everywhere. That night "
+                     "he crossed the first line off it. It wasn't the worst one, he says, the one about Saturdays with his grandson. "
+                     "He's started writing his son a letter about that, though he's no way to send it."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# CONNOR WALSH (Shaman 48, the Upper Boughs). Goal: to be properly afraid of the weather. In 2017 a squall came over and he
+# laughed at it, and a young lad on his boat went over the side because he trusted him; he got him back, just; now three of
+# the Windwardens' scouts are lost in the storm over the Stormsplit and nobody will go after them; he sails into it to bring
+# them home. Ending (bonds sworn line: happy): every one brought back; frightened the whole way, properly, for the first time;
+# it felt right; a letter to the lad's mother he can't send; then the first proper pint on the tree, dreadful, and the trolls
+# loved it. Happy.
+# =====================================================================================================================
+RECRUITS["connor_shaman"] = dict(
+    level=48,
+    ask=("Three of the Windwardens' scouts are lost in the storm over the Stormsplit, and nobody'll go after them. I want to take "
+         "a skiff into it and bring them home. Weather never frightened me, and that nearly killed a lad once. Will you come?"),
+    after=("We brought every one of them back, and I was frightened the whole way, properly frightened, for the first time in my "
+           "life. It felt right. I wrote to that lad's mother that night, though I've no way to send it. Then I brewed the first "
+           "pint on the tree, and it was dreadful, and the trolls loved it."),
+    people=[
+        ("rq_mairead_dunleavy", "Skiff-Master Mairead Dunleavy", "The Upper Boughs", 90, 94, "human", "female", 7,
+         "Another Irish voice up the top of the world, can you credit it? He's from Aran, I'm from Galway. We don't agree on anything."),
+        ("rq_tazi_windscout", "Wind-Scout Tazi", "The Upper Boughs", 86, 90, "troll", "female", 2,
+         "Three days in that storm, mon, three days, and the Irishman came singing through it like it was a fair day."),
+    ],
+    fights={
+        "rq_connor_storm": dict(
+            zone="The Stormsplit", sub="The Side Split", level=48, scales=True,
+            waves=[["Split Wisp", "Trapped Gust"],
+                   ["Trapped Gust", "Trapped Gust", "Split Wisp"],
+                   ["Stormstruck Wyvern", "Split Wisp"]],
+            intro=("The storm over the Stormsplit hasn't stopped in four days, wind howling down the split in the trunk and lightning "
+                   "every few breaths. Connor takes the little skiff straight into it, one hand on the tiller and the other open to "
+                   "the wind. He isn't laughing. You can see his knuckles, white on the tiller."),
+            between=["Connor talks to the wind in Irish, low and steady, and it lets the skiff through a little at a time. He shouts "
+                     "over the gale that he can see a light down the split, a lantern, and things come at the skiff out of the storm.",
+                     "Two of the scouts are aboard, soaked and shaking, and the third is still out there, clinging to a broken bough. "
+                     "Connor turns the skiff into the wind and says, God help us, hold on."],
+            won=("The third scout's in the skiff, and the storm breaks as if somebody's pulled a plug, wind dropping, rain stopping. "
+                 "Connor sits down hard in the stern and laughs, shakily, and then he puts his face in his hands and stays like that "
+                 "for a moment."),
+            where="the storm in the Side Split"),
+    },
+    quests=[
+        dict(id="rq_connor_squall", title="Not Frightened of the Weather", giver="rq_mairead_dunleavy",
+             turn_in="rq_mairead_dunleavy", zone="The Upper Boughs",
+             desc=("Connor fished lobster off Inis Mor, the biggest of the Aran Islands, in a half-decked boat his father built, with a "
+                   "dog called Bran in the bow. His father taught him to read the sky before he could read a book, and weather never "
+                   "frightened him. In 2017 a squall came over and he laughed at it, the way he does, and a young lad on his boat went "
+                   "over the side because he trusted him. Now three of the Windwardens' scouts are lost in the storm over the "
+                   "Stormsplit. Skiff-Master Dunleavy keeps the skiffs, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_storm", "the_scouts", "connor"]}],
+             accept=("Connor wants one of my skiffs in that storm, does he? Sit down, newcomer, and listen first."),
+             done=("I've given him my best skiff, God help me, and he's at the landing with it now, checking every rope twice. He "
+                   "never checks anything twice. He told me what happened to that lad back home. Go with him, and bring my skiff back "
+                   "if you can. Bring the scouts back for certain."),
+             line=("Ask Mairead about it. She's from Galway, so she'll tell you I'm a fool, and she won't be wrong."),
+             topics={
+                 "the_storm": T(
+                     "What's the storm like?",
+                     "Four days now over the Stormsplit, and it hasn't let up for an hour, lightning down the split in the trunk and a "
+                     "wind that'll take the hair off your head. The Windwardens won't fly in it. My skiff hands won't sail in it. I "
+                     "don't blame a single one of them."),
+                 "the_scouts": T(
+                     "Who's lost out there?",
+                     "Three of the Windwardens' young scouts, who went out to chart the split the morning before it blew. A lantern's "
+                     "been seen down in the Side Split each night since, so somebody's alive. Nobody will go and look. Kazra'jin has "
+                     "forbidden anyone to try."),
+                 "connor": T(
+                     "What's Connor like in weather?",
+                     "Fearless, which is the worst thing a sailor can be, and I told him so the day he came up the tree. He laughs at "
+                     "squalls. But he came to me this morning and asked for a skiff without a single joke, and he told me about a lad "
+                     "who went over the side on his boat. He's frightened this time, and that's good."),
+             }),
+        dict(id="rq_connor_storm", title="Into the Side Split", giver="rq_mairead_dunleavy", turn_in="rq_tazi_windscout",
+             zone="The Stormsplit",
+             desc=("Connor is taking Mairead Dunleavy's best skiff straight into the storm over the Stormsplit, down into the Side "
+                   "Split where a lantern's been seen each night. Three of the Windwardens' scouts are somewhere in it. The storm's "
+                   "full of things that come at anything that moves. Keep them off the skiff while he talks it through the wind, and "
+                   "bring the scouts home. Tazi's the one with the lantern."),
+             objectives=[{"type": "fight", "target": "rq_connor_storm", "count": 1,
+                          "label": "Sail into the storm with Connor and bring the scouts out"}],
+             accept=("Bring them home, newcomer, all three. And my skiff, if it isn't too much trouble."),
+             done=("I'm Tazi, the one with the lantern. Three days we sat on that bough in the split, lighting it every night and "
+                   "hoping. Then a skiff came down out of the lightning with a man at the tiller singing in a language I didn't know. "
+                   "He was terrified, mon. He kept coming anyway."),
+             line=("Hold on to something, and keep them off the sail. I'm frightened, so I am, and I'm going anyway."),
+             topics={}),
+        dict(id="rq_connor_pint", title="The First Pint on the Tree", giver="rq_tazi_windscout", turn_in="rq_tazi_windscout",
+             zone="The Upper Boughs",
+             desc=("The storm over the Stormsplit has finally broken. Connor brought all three Windwarden scouts back out of it, and Mairead Dunleavy's skiff "
+                   "too, battered but whole. He was frightened the whole way, he told everyone at the landing, and he said it like a "
+                   "man saying something he'd waited his whole life to say. That night he did two things, and neither was what anyone expected. Wind-Scout Tazi "
+                   "was with him for both, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_fear", "the_letter", "the_pint"]}],
+             accept=("Sit, newcomer, and have a cup of this first. I'll warn you, it's terrible."),
+             done=("Half of Highrest is drinking his pint tonight and pulling faces, and asking for more. He's promised to make it "
+                   "better, and nobody wants him to. He gave you his lobster gauge, I saw, the brass one off "
+                   "his father's boat. He says he measured everything against it once, and he's done measuring the weather."),
+             line=("Ask Tazi, would you? I wrote a letter tonight, and I'm not sure I can talk about it yet."),
+             topics={
+                 "the_fear": T(
+                     "What did he say about being frightened?",
+                     "That he'd never been frightened of weather in his life, not once, and it nearly killed a boy back home. In the "
+                     "split, with the lightning all round, he was terrified the whole way, and he says it felt right, like finally "
+                     "hearing a note in tune. He thanked the storm when it broke. I've never heard anybody do that."),
+                 "the_letter": T(
+                     "Who did he write to?",
+                     "The mother of the boy who went over the side of his boat, years ago, the one he got back, just. He sat by the "
+                     "fire and wrote three pages, very slowly, and crossed out half of it. He has no way to send it. He folded it into "
+                     "his coat anyway, and said she deserved to have it written."),
+                 "the_pint": T(
+                     "What's this about a pint?",
+                     "He's been brewing in a barrel behind the Highrest inn for months, with tree barley and something the shamans "
+                     "gave him, and that night he opened it. He called it the first proper pint on the tree. It's dreadful, mon, "
+                     "truly dreadful. The trolls love it."),
+             }),
+    ],
+)
