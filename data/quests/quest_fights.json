@@ -3153,6 +3153,74 @@
       "objective": "rq_tobias_wall",
       "where": "the eastern wall at Light's Hope",
       "recruit": "tobias_paladin"
+    },
+    "rq_isla_stratholme": {
+      "zone": "Eastern Plaguelands West",
+      "at": [
+        43,
+        11
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Gate Gargoyle",
+          "Gate Gargoyle"
+        ],
+        [
+          "Gate Death Knight",
+          "Gate Gargoyle"
+        ],
+        [
+          "Gate Death Knight",
+          "Gate Gargoyle",
+          "Gate Death Knight"
+        ]
+      ],
+      "intro": "The road east runs right under the walls of Stratholme, where the dead keep the gates, and there's no other way round. Isla stops at the edge of it, breathes out slowly, and says aye, here we go. The gargoyles come off the walls.",
+      "between": [
+        "Isla doesn't hurry. One breath, one bolt, one gargoyle, and then the next breath. She doesn't waste a single one.",
+        "A death knight rides out of the gate. Isla goes very still, the way she'd go still on the hill with a stag below her, and the bolt's in its visor before it's halfway."
+      ],
+      "won": "The road's clear past the walls. Isla collects every bolt she can find, wipes each one, and puts it back in the quiver. Then she looks east along the road toward the old tower, and you can see her not letting herself hope.",
+      "objective": "rq_isla_stratholme",
+      "where": "the road under the walls of Stratholme",
+      "recruit": "isla_witchhunter"
+    },
+    "rq_taras_rupture": {
+      "zone": "Deadwind East",
+      "at": [
+        152,
+        94
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker"
+        ],
+        [
+          "Many-Armed Thing",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ]
+      ],
+      "intro": "The way to the wheel runs through the Rupture, where the ground's gone worst, and Kashtan goes first with his nose down, picking a path nobody else could see. Taras follows exactly in his tracks, counting heads out loud. Then the things that live in the Rupture come up out of it.",
+      "between": [
+        "Kashtan stops dead and won't go on, and Taras stops with him, and a moment later the ground where you'd have stepped bubbles and splits.",
+        "Something with too many arms comes out of the seep. Taras swears in Ukrainian and tells you, very calmly, not to let it touch you, whatever you do."
+      ],
+      "won": "The Rupture's quiet. Taras checks the dosimeter on his collar, gives Kashtan a piece of sausage from his pocket, and counts heads again. Ahead, over the broken ground, the yellow wheel stands against the sky, rusting, not turning.",
+      "objective": "rq_taras_rupture",
+      "where": "the Rupture, on the way to the wheel",
+      "recruit": "taras_witchhunter"
     }
   }
 }
