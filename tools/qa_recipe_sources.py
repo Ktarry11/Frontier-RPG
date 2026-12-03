@@ -130,8 +130,11 @@ def main():
             continue
         pct = taught / total
         print(f"   {prof:16s} {pct:.0%} trainer-taught")
-        if not 0.495 <= pct <= 0.555:
-            fails.append(f"{prof}: {pct:.0%} of its recipes come from the trainer; the band is 50-55%")
+        # Kyle, 2 Dec 2026: "we have a mix of stuff that is learnt from trainers, but most of it is from open world,
+        # auction house maybe, hidden vendors...bosses dungeons, even quest rewards", and of the level 60 patterns
+        # "we can move a lot to the open world". The trainer keeps a real share, no longer half.
+        if not 0.35 <= pct <= 0.555:
+            fails.append(f"{prof}: {pct:.0%} of its recipes come from the trainer; the band is 35-55%")
     if fails:
         print(f"FAIL ({len(fails)})")
         for f in fails:
