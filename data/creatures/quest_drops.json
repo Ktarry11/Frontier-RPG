@@ -3464,6 +3464,14 @@
         "category": "quest",
         "description": "A miner's pick turned to grey stone, haft and all. There's a name cut in the haft.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_bs_scale",
+        "name": "Ash-Dark Scale",
+        "category": "quest",
+        "description": "A thick plate of dark grey scale, rough as pumice on the outside and glassy on the inside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Lantern Sporeling": [
@@ -3473,6 +3481,14 @@
         "category": "quest",
         "description": "Picked before it opened. Still faintly blue.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_bs_lantern_cap",
+        "name": "Lantern Cap",
+        "category": "quest",
+        "description": "A soft round cap of fungus that glows a pale gold, brightest when it's been shaken.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Gloomcap Trampler": [
@@ -3482,6 +3498,14 @@
         "category": "quest",
         "description": "Thick as a hand and damp. It smells of cellar.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_bs_lantern_cap",
+        "name": "Lantern Cap",
+        "category": "quest",
+        "description": "A soft round cap of fungus that glows a pale gold, brightest when it's been shaken.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Blindwater Lurker": [
@@ -3525,6 +3549,14 @@
         "category": "quest",
         "description": "Soft while it's warm. Sets harder than glass.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_bs_resin_sac",
+        "name": "Hive Resin Sac",
+        "category": "quest",
+        "description": "A tough little sac of amber resin, warm and sticky, that sets like stone if it's left in the air.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Hive Reaver": [
@@ -3534,6 +3566,14 @@
         "category": "quest",
         "description": "A back-plate the size of a shield, and lighter.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_bs_resin_sac",
+        "name": "Hive Resin Sac",
+        "category": "quest",
+        "description": "A tough little sac of amber resin, warm and sticky, that sets like stone if it's left in the air.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Hive Swarmer": [
@@ -3954,6 +3994,14 @@
         "category": "quest",
         "description": "A twist of paper full of green scrapings off a snapjaw's shell. It smells like a pond.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sf_lake_hide",
+        "name": "Lakeshore Hide",
+        "category": "quest",
+        "description": "A heavy green hide, cold and slick on one side, that sheds water like a duck's back.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Blighted Wolf": [
@@ -3963,6 +4011,14 @@
         "category": "quest",
         "description": "A stoppered vial of wolf's blood. It's too warm, and there's a green shimmer in it when it moves.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sf_ichor",
+        "name": "Sealed Fel Ichor",
+        "category": "quest",
+        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Ivybound Treant": [
@@ -6148,6 +6204,14 @@
         "category": "quest",
         "description": "A stoppered vial of pale light from a Felwood wisp that hasn't been touched by the corruption. It smells faintly of rain.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sf_wisp_light",
+        "name": "Mote of Wisp-Light",
+        "category": "quest",
+        "description": "A soft pale light that sits in the palm like a warm pebble and doesn't cast a shadow.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Dissolving Stag": [
@@ -6688,6 +6752,14 @@
         "category": "quest",
         "description": "A splinter of the council skiff's crystal, dark now, dragged off the wreck by a Crashfall Scuttler that liked the shine.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ce_ward_crystal",
+        "name": "Spent Ward-Crystal",
+        "category": "quest",
+        "description": "A splinter of cloudy crystal, dead and cold, with a pattern scratched into it too fine to follow by eye.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Cloudfleece Ram": [
@@ -6715,6 +6787,14 @@
         "category": "quest",
         "description": "A lump of crystal that was molten inside a Molten Crystal Elemental and set hard when it fell. It's cloudy and doesn't shine.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ce_slag",
+        "name": "Bright Forge Slag",
+        "category": "quest",
+        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Skymane Lion": [
@@ -6742,6 +6822,14 @@
         "category": "quest",
         "description": "A bead of gold light left where an Anchorlight Wisp came apart. It's warm, and it pulls very slightly toward the First Anchor.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_af_anchorlight",
+        "name": "Anchorlight Mote",
+        "category": "quest",
+        "description": "A bright gold mote that pulls gently toward the nearest chain, wherever you put it down.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Ascendancy Engineer": [
@@ -6769,6 +6857,14 @@
         "category": "quest",
         "description": "A thin plate of stone from the island that fell, cut close with writing, pried out of a Wreck-Rubble Elemental's back.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_af_salvage",
+        "name": "Fourth Anchor Gearing",
+        "category": "quest",
+        "description": "A heavy brass gear as wide as a hand, every tooth still sharp after a thousand years in the cloud.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Ascendancy Warden": [
@@ -7726,6 +7822,14 @@
         "category": "quest",
         "description": "A cinder of blue light left behind by a ward-spark, still flickering in the shape of a rune nobody's drawn in centuries.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ce_ward_crystal",
+        "name": "Spent Ward-Crystal",
+        "category": "quest",
+        "description": "A splinter of cloudy crystal, dead and cold, with a pattern scratched into it too fine to follow by eye.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Haldarr Felsworn": [
@@ -7934,6 +8038,136 @@
         "name": "Barnacled Brass Fitting",
         "category": "quest",
         "description": "A heavy brass hinge or cleat crusted with barnacles. Under the crust it's still bright, because brass doesn't care how long it's been under the sea.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Cloud Serpent": [
+      {
+        "item_id": "cb_ce_songstone",
+        "name": "Songstone",
+        "category": "quest",
+        "description": "A smooth blue pebble that hums very softly when it's held, a note too low to hear and just about low enough to feel.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Skimming Ray": [
+      {
+        "item_id": "cb_ce_songstone",
+        "name": "Songstone",
+        "category": "quest",
+        "description": "A smooth blue pebble that hums very softly when it's held, a note too low to hear and just about low enough to feel.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Forge Guardian": [
+      {
+        "item_id": "cb_ce_slag",
+        "name": "Bright Forge Slag",
+        "category": "quest",
+        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ancestral Smith": [
+      {
+        "item_id": "cb_ce_slag",
+        "name": "Bright Forge Slag",
+        "category": "quest",
+        "description": "A knuckle of glassy slag that never quite stops glowing at the centre, warm in the hand an hour after it's picked up.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Blacksand Scorpion": [
+      {
+        "item_id": "cb_bs_scale",
+        "name": "Ash-Dark Scale",
+        "category": "quest",
+        "description": "A thick plate of dark grey scale, rough as pumice on the outside and glassy on the inside.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Lakeshore Crocolisk": [
+      {
+        "item_id": "cb_sf_lake_hide",
+        "name": "Lakeshore Hide",
+        "category": "quest",
+        "description": "A heavy green hide, cold and slick on one side, that sheds water like a duck's back.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Restless Wisp": [
+      {
+        "item_id": "cb_sf_wisp_light",
+        "name": "Mote of Wisp-Light",
+        "category": "quest",
+        "description": "A soft pale light that sits in the palm like a warm pebble and doesn't cast a shadow.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Border Felhound": [
+      {
+        "item_id": "cb_sf_ichor",
+        "name": "Sealed Fel Ichor",
+        "category": "quest",
+        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Felwood Imp": [
+      {
+        "item_id": "cb_sf_ichor",
+        "name": "Sealed Fel Ichor",
+        "category": "quest",
+        "description": "A stoppered vial of green ichor that slowly climbs the glass when nobody's watching it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Chain-Wind Elemental": [
+      {
+        "item_id": "cb_af_anchorlight",
+        "name": "Anchorlight Mote",
+        "category": "quest",
+        "description": "A bright gold mote that pulls gently toward the nearest chain, wherever you put it down.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dropfield Stalker": [
+      {
+        "item_id": "cb_af_salvage",
+        "name": "Fourth Anchor Gearing",
+        "category": "quest",
+        "description": "A heavy brass gear as wide as a hand, every tooth still sharp after a thousand years in the cloud.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ascendancy Crystal-Weaver": [
+      {
+        "item_id": "cb_af_crystal",
+        "name": "Ascendancy Cut Crystal",
+        "category": "quest",
+        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ascendancy Bomber Construct": [
+      {
+        "item_id": "cb_af_crystal",
+        "name": "Ascendancy Cut Crystal",
+        "category": "quest",
+        "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
         "chance": 0.75,
         "callboard": true
       }
