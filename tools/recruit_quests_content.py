@@ -3740,7 +3740,7 @@ RECRUITS["bakyt_hunter"] = dict(
              line=("Jeldyz goes first. Where she drops, we go. You walk behind me and very quiet, aga. The worgs are "
                    "afraid, and afraid things bite."),
              topics={}),
-        dict(id="rq_bakyt_route", title="The Seventh Generation", giver="tm_tf_hill_shepherd", turn_in="rq_wil",
+        dict(id="rq_bakyt_route", title="The Seventh Generation", giver="rq_wil", turn_in="rq_wil",
              zone="Eastern Hillsbrad",
              desc=("The route is whole for the first time: three legs across the high pasture of Eastern Hillsbrad, from "
                    "Tarren Mill up over the Nethander stead and along the wall to the autumn grass. Bakyt is going to walk "
@@ -4817,5 +4817,498 @@ RECRUITS["owen_cultist"] = dict(
              line=("It's gone very quiet, mind, very quiet. Let's make it tidy, the both of us. Then I'm never coming back "
                    "down here."),
              topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# ANJALI NAIR (Druid 24, Ashenvale West). Goal: a safe copy of her notebook, and a student. Specimens from the worst of
+# the forest's sickness to finish the record; a copy kept at Kael's Bastion, where the elves keep everything; the
+# student, Ilyara, who has to agree. Ending (profile): the Bastion takes a copy for its gallery; Ilyara agrees, and on the
+# first day corrects her spelling of a night elf plant name, and Anjali is delighted. Happy.
+# =====================================================================================================================
+RECRUITS["anjali_druid"] = dict(
+    level=24,
+    ask=("The sickness in the forest is moving faster this season, and I need specimens from the worst of it to finish "
+         "my record. Gently, mind, and slowly. Will you come into the groves with me? I'd value the company, and the "
+         "second pair of eyes."),
+    after=("Ilyara corrected my spelling this morning, a night elf plant name I've had wrong for two years, and I was so "
+           "pleased I made her write it out three times. I'll be read in two hundred years now. Ilyara will still be "
+           "alive to check my footnotes, which is a comfort and a terror."),
+    people=[],
+    fights={
+        "rq_anjali_highlands": dict(
+            zone="Ashenvale West", sub="Ragged Highlands", level=26, scales=True,
+            waves=[["Furbolg Den Watcher", "Furbolg Ravager"],
+                   ["Furbolg Shaman", "Furbolg Ravager", "Furbolg Den Watcher"],
+                   ["Furbolg Ravager", "Furbolg Ravager", "Furbolg Shaman"]],
+            intro=("In the worst of the sick groves the leaves grow in the wrong spiral and the moss is warm to the touch, and "
+                   "the furbolg who live there have gone the same way as the trees. Anjali kneels, takes out her hand lens, "
+                   "and keeps working while you hold them off."),
+            between=["Anjali asks you, quite calmly, what you notice about the ravagers' fur, and then answers herself, and "
+                     "writes it down.",
+                     "The shaman comes chanting through the sick trees with the bark splitting round him, and Anjali seals "
+                     "her last specimen jar before she looks up."],
+            won=("The grove's quiet. Anjali has eleven jars, a pressed leaf from every sick tree in the highlands, and a page "
+                 "of notes on the furbolg that no one has ever written down. She says, gently, that the record's complete."),
+            where="the sick groves of the Ragged Highlands"),
+    },
+    quests=[
+        dict(id="rq_anjali_spreading", title="A Patterned Sickness", giver="maestras_post_sentinel",
+             turn_in="maestras_post_sentinel", zone="Ashenvale West",
+             desc=("Anjali taught botany at a university in Pune for thirty years and filled forty field notebooks, and she was "
+                   "a strict professor and, for one good year, a happy wife. She landed in Ashenvale with her brass hand lens "
+                   "on a cord, and she treated the first year as a field season. Now she keeps the only systematic record of "
+                   "Ashenvale's understory that exists in any language, and she regards it as a draft. The sickness in the "
+                   "forest is patterned, she says, and the night elves know it in their bones without ever having written it "
+                   "down. It's spreading faster this season. Sentinel Maestra has watched it reach the Ragged Highlands."),
+             objectives=[{"type": "dialogue", "topics": ["the_spreading", "the_furbolg", "her_record"]}],
+             accept=("The newcomer with the notebook. My scouts bring her a leaf, she asks them twenty questions about it. "
+                     "What does she need now?"),
+             done=("The highlands, then, and the worst of the groves, where the furbolg have gone wrong. Two of my scouts went "
+                   "up there last week and came back with claw marks and nothing else. If she can tell us how it spreads, "
+                   "we'll know where to stand. I didn't trust her for two years, you know. Now I keep the specimens she asks "
+                   "for in a box by my bed."),
+             line=("Ask her about the pattern, please. And what do you notice, when she talks about it? I'd like to hear "
+                   "what you see."),
+             topics={
+                 "the_spreading": T(
+                     "How is the sickness spreading?",
+                     "From the highlands down, along the streams, the way water goes. Every season it takes a few more trees, "
+                     "and the trees it takes grow wrong, warm and twisted, before they die. This season it's taken three "
+                     "times as many. The newcomer says it's following a pattern, and she drew it for me on a map. I'd never "
+                     "seen it drawn. It frightened me."),
+                 "the_furbolg": T(
+                     "What's happened to the furbolg?",
+                     "They used to leave us be, the furbolg of the highlands. They lived in those groves for a thousand years, "
+                     "and the sickness got into the groves, and then it got into them. Now they attack anything that comes up "
+                     "the slopes. I don't hate them for it. I'd like to know if it can be stopped before it gets into us."),
+                 "her_record": T(
+                     "What is Anjali's record?",
+                     "A notebook as thick as my arm, every plant in the understory of this forest, drawn and named, with where "
+                     "it grows and how it's changing. The elves never needed to write it down, because we remember. She says "
+                     "memory isn't a record, and that one bad season could take it all. She's right, and I don't enjoy "
+                     "admitting it."),
+             }),
+        dict(id="rq_anjali_highlands", title="Specimens from the Worst of It", giver="maestras_post_sentinel",
+             turn_in="maestras_post_sentinel", zone="Ashenvale West",
+             desc=("The sickness has reached the groves of the Ragged Highlands, where the leaves grow in the wrong spiral and "
+                   "the moss is warm to the touch, and the furbolg who live there have gone the way of the trees. Anjali needs "
+                   "a specimen from every sick tree to finish the record. She's going to take them herself, slowly and "
+                   "properly, with her hand lens and her jars. Keep the furbolg off her while she works. She won't hurry, and "
+                   "she'd like you to stop telling her to."),
+             objectives=[{"type": "fight", "target": "rq_anjali_highlands", "count": 1,
+                          "label": "Guard Anjali in the sick groves of the Ragged Highlands"}],
+             accept=("Bring my scouts' respect back with you, would you? They've lost a little of it up there."),
+             done=("Eleven jars, and a page on the furbolg no elf has ever written, and she says the record's complete. She "
+                   "sat on my step for an hour copying the last of it into the notebook in a very small hand. Then she asked "
+                   "me where in this world a book might be kept so that it lasts. I told her the elves at Kael's Bastion keep "
+                   "everything, and that their Codex is older than most of the trees she's been drawing."),
+             line=("Gently, please, and slowly. I'm going to take the leaves and you're going to keep the furbolg off me. Slowly, "
+                   "and properly."),
+             topics={}),
+        dict(id="rq_anjali_copy", title="Somewhere It Will Last", giver="maestras_post_sentinel", turn_in="kb_archivist",
+             zone="Kael's Bastion",
+             desc=("Anjali's notebook is finished: every plant in Ashenvale's understory, how it grows and how the sickness "
+                   "changes it, in forty years of a botanist's discipline. She wants to be read in two hundred years, and that "
+                   "means a copy somewhere safe, in a language that'll survive. She's spent a week making a fair copy by "
+                   "lamplight. The elves at Kael's Bastion keep everything in their Codex galleries. Take the copy to Archivist "
+                   "Nessaly with her, and ask."),
+             objectives=[{"type": "explore", "target": "Kael's Bastion", "near_npc": "kb_archivist", "radius": 4,
+                          "count": 1, "label": "Bring Anjali's copy to Archivist Nessaly"}],
+             accept=("Kael's Bastion, then. Mind the Codex-Master, he likes paperwork more than people."),
+             done=("A record of the Ashenvale understory, in a newcomer's hand, with the sickness drawn as it spreads. I've "
+                   "never seen anything like it, and I've seen everything this gallery holds. The Codex keeps only what's "
+                   "given freely and kept properly, and this is both. It'll go on the shelf in Gallery Two, by the old "
+                   "herbals, and we'll keep it as long as we keep anything. She asked me if she could see the shelf. She stood "
+                   "in front of it a long time."),
+             line=("I'd like to hand it over myself, if you don't mind. Stand beside me, though. I'm more nervous than I "
+                   "was at my viva."),
+             topics={}),
+        dict(id="rq_anjali_student", title="A Student Who Cares", giver="kb_archivist", turn_in="astranaar_grove_singer",
+             zone="Astranaar",
+             desc=("The copy's safe on a shelf in Kael's Bastion. Now Anjali wants the other thing she's hoped for, a student, "
+                   "somebody who cares about the record enough to carry it on after her. She has one in mind: Grove Singer "
+                   "Ilyara Moonbrook, who sings to the grove at Astranaar and has been bringing Anjali specimens for a year "
+                   "without being asked. Ilyara has to agree, though, and Anjali won't ask her alone. Go with her to "
+                   "Astranaar."),
+             objectives=[{"type": "explore", "target": "Astranaar", "near_npc": "astranaar_grove_singer", "radius": 4,
+                          "count": 1, "label": "Go with Anjali to ask Ilyara"}],
+             accept=("Go and ask her student, then. If the girl says yes, the Codex would like a second copy in her hand, in "
+                     "time."),
+             done=("She asked me to be her student, the newcomer, properly, with her hands folded like she was asking for "
+                   "something very large. I said yes before she'd finished. Then I looked at her notebook and told her she'd "
+                   "spelled moonroot wrong on every page for two years, it's two words in our tongue, not one. She was so "
+                   "delighted I thought she'd cry. She made me write it out three times. I've a feeling I'm going to be "
+                   "correcting her footnotes for a very long time."),
+             line=("I'm going to ask her properly, the way my professor asked me. Stand near, please. If she says no, I'd "
+                   "like somebody to walk home with."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# EMRE KAYA (Rogue 25, Eastern Hillsbrad). Goal: to meet the lock that beats him, and to pass on the trade. A door at the
+# very bottom of Durnholde, older than the keep, never opened; a whole night working it, and the question the thing
+# behind the first door asked him; near dawn, it beats him. Ending (profile): he doesn't try anything else, and laughs,
+# the happiest you've seen him; he'll never know what's behind it and doesn't want to; he's opening doors for whoever
+# comes after him; Mae, the Forsaken girl who's been picking his pockets, becomes his apprentice. Still unknown.
+# =====================================================================================================================
+RECRUITS["emre_rogue"] = dict(
+    level=25,
+    ask=("There's a door at the very bottom of Durnholde that's older than the keep. Nobody's ever opened it. I'd like to "
+         "spend a night with it, and I'd like you there to keep things off my back while I listen. Let me do the "
+         "talking with the door, yes?"),
+    after=("Bir kapi kapanir, bir kapi acilir, my mother used to say. One door closes, another opens. I finally met the "
+           "lock that beats me, and I've never been happier in my life. Mae's on her third deadbolt this week. She's "
+           "better than I was at her age, and I'm not going to tell her that for years."),
+    people=[
+        ("rq_mae", "Mae Hollins", "Tarren Mill", 40, 44, "forsaken", "female", 8,
+         "I don't know what you think you saw, I've just got very fast hands, and your purse was nearly falling out anyway, so you're welcome."),
+    ],
+    fights={
+        "rq_emre_durnholde": dict(
+            zone="Eastern Hillsbrad", sub="Durnholde Keep", level=27, scales=True,
+            waves=[["Durnholde Watchman", "Syndicate Bandit"],
+                   ["Syndicate Spellbinder", "Durnholde Watchman", "Syndicate Bandit"],
+                   ["Durnholde Watchman", "Durnholde Watchman", "Syndicate Spellbinder"]],
+            intro=("At the bottom of Durnholde's oldest stair there's a door that was here before anybody built a keep on top "
+                   "of it, and Emre kneels in front of it with his uncle's roll of picks open on the stone. The keep's "
+                   "watchmen hear the first click."),
+            between=["Emre doesn't turn round. He tells you, conversationally, that the lock has seven wards and that he's "
+                     "met five of them before.",
+                     "More of the Syndicate come down the stair with lanterns, and behind you Emre's picks go still, and he "
+                     "starts talking quietly, to you or to the door."],
+            won=("The stair's quiet, and Emre's still kneeling at the door, working. He says he'll be all night, and he asks "
+                 "you to sit down where he can hear you breathing."),
+            where="the bottom of Durnholde's oldest stair"),
+    },
+    quests=[
+        dict(id="rq_emre_mae", title="Very Fast Hands", giver="rq_mae", turn_in="rq_mae", zone="Tarren Mill",
+             desc=("Emre opened locks in the old bazaar quarter of Istanbul from the age of nine, first in his uncle's shop and "
+                   "then his own, and he watched four crafts in his quarter die in his lifetime. He's content here, which makes "
+                   "him odd company among transplants, and he keeps the reason to himself. He reads Durnholde Keep the way a "
+                   "scholar reads a book, which lock came first and which were added after somebody got in. Now he's found a "
+                   "door at the very bottom, older than the keep, that nobody's ever opened. He's not the only one who's been "
+                   "down there. Mae Hollins, a young Forsaken in Tarren Mill, has been following him for a month and picking "
+                   "his pockets, and she knows more than she should."),
+             objectives=[{"type": "dialogue", "topics": ["the_door", "following_him", "about_emre"]}],
+             accept=("Oh, it's you, with the locksmith. I haven't touched his purse today, though yesterday's possible."),
+             done=("Go on, then, the both of you, and mind the third landing, the Syndicate sleep there. I'd come, but he'd only "
+                   "tell me to go home, he always does. He says it like he means it, and then he leaves the back gate of the "
+                   "mill unlocked so I can follow him. He thinks I don't notice. I notice everything. It's my best quality, "
+                   "after the hands."),
+             line=("Ask the girl. She's been following me so long, she probably knows the door better than I do by now. Don't "
+                   "let her near your purse."),
+             topics={
+                 "the_door": T(
+                     "What do you know about the door in Durnholde?",
+                     "It's at the bottom of the oldest stair, under the cells, under everything, and it's not even the same stone as the keep, it's older and darker. It's got a lock in it the size of my head, and seven little holes round "
+                     "it. I sat and watched him look at it for three hours once, and he didn't touch it. He just looked, and "
+                     "smiled, like it was a girl he fancied."),
+                 "following_him": T(
+                     "Why have you been following Emre?",
+                     "Because he's the best at something I've ever seen, and I wanted to know how. He opens a door like he's "
+                     "asking it a question and it's answering him. I came back from dying with nothing, no family, no trade, no "
+                     "memory of what I did before. I'd like to be good at one thing, properly. I've been practising on his "
+                     "pockets, because they're the hardest pockets in Hillsbrad."),
+                 "about_emre": T(
+                     "What do you make of Emre?",
+                     "He's the calmest man in two worlds, and he laughs at things nobody else thinks are funny. He told me once "
+                     "that the trade dies with him if nobody learns it, the way he watched it happen four times back home. He "
+                     "said it like he was talking about the weather. Then he looked at me for a long time, and asked me if I "
+                     "liked puzzles."),
+             }),
+        dict(id="rq_emre_durnholde", title="The Bottom of the Oldest Stair", giver="rq_mae", turn_in="rq_mae",
+             zone="Eastern Hillsbrad",
+             desc=("The door at the bottom of Durnholde is older than the keep, set in a different stone, with a lock the size "
+                   "of a man's head and seven wards round it. Emre has met five of those wards in his life. He's going to "
+                   "spend the whole night with the door, kneeling, listening, and the keep's watchmen and the Syndicate who "
+                   "camp in it won't leave him alone to do it. Go down with him and keep things off his back. Mae says she'll be waiting at the mill gate, and she doesn't look like she means to sleep."),
+             objectives=[{"type": "fight", "target": "rq_emre_durnholde", "count": 1,
+                          "label": "Keep Durnholde off Emre's back while he works the door"}],
+             accept=("Keep him safe down there. I've got plans for him, and he doesn't know about them yet."),
+             done=("He came up at dawn laughing, I've never heard him laugh like that, and he walked straight past me and then "
+                   "turned round and came back. He said, Mae, I met it, the lock that beats me, and then he laughed again. He "
+                   "said he's not going back to try anything else on it, not ever, and he doesn't want to know what's behind "
+                   "it. I asked him if he was ill. He said he'd never been better in his life."),
+             line=("Let me do the talking with the door, yes? You do the talking with everybody else. I'll be all night."),
+             topics={}),
+        dict(id="rq_emre_question", title="Who Are You Opening It For?", giver="rq_mae", turn_in="rq_mae",
+             zone="Tarren Mill",
+             desc=("Emre worked the door at the bottom of Durnholde all night, and sometime after midnight he told you, without "
+                   "turning round, what the thing behind the first door asked him three years ago. Who are you opening it for. "
+                   "He didn't answer then, because he didn't know. Near dawn his picks went still, and he sat back and laughed. "
+                   "The door beat him, and he's happier than you've ever seen him. Now he's back at Tarren Mill, and Mae's "
+                   "waiting by the mill gate, and he's got something to say to her."),
+             objectives=[{"type": "dialogue", "topics": ["the_night", "the_question", "the_answer"]}],
+             accept=("He's coming over here. Why's he coming over here? He's got a face like he's about to tell me off, and he "
+                     "never tells me off."),
+             done=("He asked me to be his apprentice, properly, with his hand out like a merchant closing a deal. He said I'd "
+                   "have to stop picking his pockets, and I said I'd think about it. Then he took me back down to that door, "
+                   "the one that beat him, and put a pick in my hand, and said we'd start there, because I'd never meet a better "
+                   "teacher than a lock nobody can open. He told me the answer to some question, too. He said he's opening "
+                   "doors for whoever comes after him, and that I'm who comes after him."),
+             line=("I'll talk to the girl myself. Stay close, though. I've never asked anybody for anything in my life, and "
+                   "I'd like a witness."),
+             topics={
+                 "the_night": T(
+                     "What happened at the door?",
+                     "He told me he worked it all night, ward by ward, and got five of the seven before midnight, the ones he'd "
+                     "met before. The sixth took him till nearly dawn. The seventh, he said, he couldn't even hear. He put his "
+                     "ear to it and there was nothing, no click, no catch, just the door. He sat back and laughed so loud the "
+                     "Syndicate on the stair woke up."),
+                 "the_question": T(
+                     "What question was he asked?",
+                     "He told me last night. Years ago, early on, he opened a door in some old ruin and the thing behind it asked "
+                     "him a question while his picks were still in the lock. It asked him who he was opening it for. He got the "
+                     "door open and never answered, because he didn't know. He said he's been thinking about it every time he's "
+                     "touched a lock since."),
+                 "the_answer": T(
+                     "Has he found the answer?",
+                     "He says he has. He says he spent his whole life opening doors for his uncle's name and his mother's "
+                     "proverbs, and then for nobody, here, because nobody was left to want anything from him. Last night, with "
+                     "that door, he worked it out. He said he's opening them for whoever comes after him. Then he looked at me."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# SAOIRSE NI BHRAONAIN (Starcaller 25, Shadowfang Keep). Goal: to find out what happened to the girls from the minibus,
+# and to coach again. A trader's word of Irish teenage girls living with a farming family in Hillsbrad; the farm
+# raided, the girls hiding in the hills; four of them holding the rest behind them, sticks in their hands, the way she
+# taught them. Ending (profile): seven of her eleven; the other four never with them; a team again, on the training
+# ground at seven the next morning. Happy.
+# =====================================================================================================================
+RECRUITS["saoirse_starcaller"] = dict(
+    level=25,
+    ask=("Gil says there's a gang of Irish girls up at a farm near Southshore, teenagers, came through together. I've had "
+         "eleven names in my head for three years. I'm going now. You coming, or are you going to stand there?"),
+    after=("Seven of my eleven, and four Sepulcher lads who can't catch to save their lives, on the training ground at seven this morning, complaining. Best day I've had in three years. The other four are out there somewhere, and I'll find them, grand. Pass me that hurl."),
+    people=[],
+    fights={
+        "rq_saoirse_foothills": dict(
+            zone="Western Hillsbrad", sub="The Foothill Pastures", level=27, scales=True,
+            waves=[["Worg Prowler", "Worg Prowler"],
+                   ["Mountain Yeti", "Worg Prowler"],
+                   ["Mountain Yeti", "Mountain Yeti", "Worg Prowler"]],
+            intro=("High in the foothills you find them in a fold of rock, seven girls, the four biggest standing in front of "
+                   "the others with sticks in their hands, feet set, exactly the way she taught them. The worgs have them "
+                   "cornered. Saoirse doesn't say a word. She just gets in front."),
+            between=["A yeti comes down off the snowline after the worgs, and behind you one of the girls shouts Saoirse's "
+                     "name like she can't believe it.",
+                     "The last of them come at the fold together, and Saoirse tells the girls to hold their shape, and they "
+                     "do, sticks up, without a single one breaking."],
+            won=("The hillside's quiet. Seven girls lower their sticks one by one. The tallest of them, Aoife, says, Miss, you "
+                 "missed the bus, and then all seven of them are holding on to Saoirse at once."),
+            where="a fold of rock high in the foothills"),
+    },
+    quests=[
+        dict(id="rq_saoirse_word", title="Eleven Names", giver="tm_tf_hill_shepherd", turn_in="tm_tf_hill_shepherd",
+             zone="Tarren Mill",
+             desc=("Saoirse coached girls' camogie in Kilkenny for twelve years, and she was driving the minibus to an away "
+                   "match at seven in the morning, with eleven girls in the back, when the worlds joined. She landed alone in "
+                   "Silverpine with her sliotar in her pocket, and she doesn't know where the girls landed. That's the part "
+                   "she can't put down. She's checked every list she can reach for eleven names. At the Sepulcher she takes "
+                   "the hits in Shadowfang Keep with a cheerfulness people find unsettling, and coaches four transplant "
+                   "teenagers at seven every morning. Shepherd Gil just mentioned something a trader told him, and she's "
+                   "already packing."),
+             objectives=[{"type": "dialogue", "topics": ["the_girls", "the_farm", "the_raid"]}],
+             accept=("The Irish one? She went white as milk when I said it. Sit down, I'll tell you what I heard, all of it."),
+             done=("Up into the foothills, the boy said, the high pastures past the Southshore road, where the yetis come down "
+                   "in the cold. She's gone already, hasn't she? I can see her from here, going up the road like a hare. Go "
+                   "after her. And tell her the trader said the tall one had a voice on her like a sergeant."),
+             line=("Ask him, and quick. I'll lace my boots. Eleven names, three years, and if one of them's up there, I'm not "
+                   "waiting another hour."),
+             topics={
+                 "the_girls": T(
+                     "What did the trader say about the girls?",
+                     "Irish girls, teenagers, half a dozen or more, came through together the first week and fetched up at the "
+                     "Holloway farm near Southshore. Farmer Tom took them in, and they've been working his fields two years, "
+                     "loud as crows, he said. They play some game with sticks on Sundays that frightens the sheep. The boy said the tallest one shouts like a sergeant."),
+                 "the_farm": T(
+                     "Where's the farm?",
+                     "Tom Holloway's place, on the Southshore road, west of here, apples and barley and a few sheep of mine he "
+                     "bought off me cheap. Good man, Tom, slow to talk. If he took in a gang of foreign girls, he'll have looked "
+                     "after them like his own. He doesn't do anything halfway."),
+                 "the_raid": T(
+                     "Has something happened at the farm?",
+                     "That's the bad part, and I'm sorry to say it. The trader came back through yesterday and said the farm was "
+                     "raided two nights ago, worgs down off the hills and something bigger behind them, and the girls ran up "
+                     "into the foothills to hide. Tom and his wife held the house. Nobody's gone up after the girls."),
+             }),
+        dict(id="rq_saoirse_foothills", title="The Way She Taught Them", giver="hbw_ss_farmer_holloway",
+             turn_in="hbw_ss_farmer_holloway", zone="Western Hillsbrad",
+             desc=("The Holloway farm was raided two nights ago, worgs down off the hills and something bigger behind them, and "
+                   "the Irish girls who live there ran up into the foothills to hide. Nobody's gone up after them. Saoirse is "
+                   "going, and she's reading the ground the way she used to read a pitch, where they'd run, where they'd stop, "
+                   "where they'd make a stand. Track them with her up into the Foothill Pastures, and bring them home to Tom Holloway. She hasn't said a word since Tarren Mill."),
+             objectives=[{"type": "fight", "target": "rq_saoirse_foothills", "count": 1,
+                          "label": "Find the girls in the foothills and bring them home"}],
+             accept=("Mind the snowline, the yetis don't. Bring them back to Tom."),
+             done=("Seven of them, walking in through my gate with your friend in front and every one of them holding on to her "
+                   "somehow. My wife's crying in the kitchen. They told me they held the worgs off with sticks, in a shape, the "
+                   "four big ones in front, and that their coach taught them to stand like that back home. And then their coach "
+                   "walked up the hill. I don't follow half of it. I don't need to."),
+             line=("Quiet now, and look at the ground. They'd run uphill, they'd find a wall, they'd turn round and stand. "
+                   "I taught them to."),
+             topics={}),
+        dict(id="rq_saoirse_team", title="Seven O'Clock", giver="hbw_ss_farmer_holloway",
+             turn_in="hbw_ss_farmer_holloway", zone="Southshore",
+             desc=("Seven of Saoirse's eleven girls are home at the Holloway farm, older and taller and still standing in front "
+                   "of each other. The other four were never with them, and none of the seven knows where they landed. Saoirse "
+                   "has spent the evening at the Holloways' kitchen table with all seven of them talking at once. Tom Holloway "
+                   "has been sitting on the porch the whole time, listening, with his pipe gone out. Talk to Tom."),
+             objectives=[{"type": "dialogue", "topics": ["the_seven", "the_four", "what_now"]}],
+             accept=("Sit with me out here. It's loud in there, loud and happy. I'd forgotten the house could sound like that."),
+             done=("She's taking them to the Sepulcher after the harvest's in, all seven, if they want to go, and they want to "
+                   "go. She says she's got four lads there already who can't catch, and now she's got a team. This morning at "
+                   "seven she had them out in my bottom field, running, complaining, and the sheep scattering. She stood on the "
+                   "side with her arms folded, shouting, and I've never seen anybody look so happy. My wife says we'll miss the noise, and she's right."),
+             line=("I'm going to sit with them a while, if you don't mind. I haven't heard their voices in three years. Let "
+                   "them talk."),
+             topics={
+                 "the_seven": T(
+                     "How are the girls?",
+                     "Older, every one of them, the youngest was twelve when they came and she's fifteen now. They've worked my "
+                     "fields two years and never once complained about the work, only about each other. Aoife, the tall one, "
+                     "kept them together, and drilled them on Sundays with sticks, the way their coach used to. I never knew "
+                     "what for. Now I do."),
+                 "the_four": T(
+                     "What about the four who weren't with them?",
+                     "They don't know. They came through in the bus together, the seven of them, and the other four were in the "
+                     "back seats and weren't there when they woke up. They've looked on every list, same as she has. She asked "
+                     "them every question she could think of tonight, every detail. Then she went quiet for a bit, and then she "
+                     "made them all laugh."),
+                 "what_now": T(
+                     "What happens now?",
+                     "She's asked if they'll go with her to the Sepulcher, after the harvest, and coach with her. They said yes "
+                     "before she'd finished. I'll be sorry to lose them, and I won't stand in their way. She's got a team again, "
+                     "she says. She says it like it's the only thing she's ever wanted, and I think it might be."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# PASANG LAMA (Primalist 27, the Aspen Wilderness). Goal: the highest summit in the Aspen country. He takes you instead
+# of going alone; days of storms and the high slopes' creatures; near the top, a frozen tent on a ledge, a transplant
+# climber who tried first; Pasang knows him. Ending (profile): his cousin Dawa, the youngest of four, died on the ledge a
+# year ago, a day from the top; an hour with him; the summit nobody's stood on, Dawa's prayer flag and Nima's and
+# Lhakpa's names; never alone again, and he starts teaching the young people of the high camps to guide. Sad.
+# =====================================================================================================================
+RECRUITS["pasang_primalist"] = dict(
+    level=27,
+    ask=("Nobody's stood on top of the Rim's high peak. I was going to go alone. I told clients for nineteen years not to "
+         "want that. So, I'm asking you to rope up with me instead, bistarai, slowly. It'll take days."),
+    after=("Dawa's prayer flag is on the top now, with Nima's name and Lhakpa's. Nobody climbs alone on this mountain again, "
+           "not while I'm here. Four young ones from the high camp start with me tomorrow. They're tired already, and they're very good, ramro."),
+    people=[],
+    fights={
+        "rq_pasang_rim": dict(
+            zone="The Aspen Wilderness", sub="The Rim", level=29, scales=True,
+            waves=[["Rimcliff Harpy", "Ashcrown Raven"],
+                   ["Rimcliff Harpy", "Rimcliff Harpy Windcaller", "Ashcrown Raven"],
+                   ["Rimcliff Harpy Windcaller", "Rimcliff Harpy", "Rimcliff Harpy"]],
+            intro=("Three days up, roped together, through two storms, and the harpies of the high rim have been following you "
+                   "since the second camp. On the last steep pitch below the summit ridge they finally come in. Pasang sets "
+                   "his ice axe and doesn't hurry."),
+            between=["The windcallers throw the wind at the rope, and Pasang braces for both of you without a word, the way "
+                     "he must have braced for a hundred clients.",
+                     "The last of them come screaming off the ridge, and Pasang says, very quietly, that he can see a tent on "
+                     "the ledge above."],
+            won=("The ridge goes quiet. On the ledge, a day from the summit, there's a small tent frozen into the rock, and a "
+                 "climber inside it, a year dead. Pasang kneels and opens the flap, and then he sits down in the snow and "
+                 "doesn't get up for an hour."),
+            where="the last pitch below the summit, and the ledge"),
+    },
+    quests=[
+        dict(id="rq_pasang_rope", title="Rope Up", giver="asp_rope_master", turn_in="asp_rope_master",
+             zone="The Aspen Wilderness",
+             desc=("Pasang carried other people's ambition up nineteen mountains over eight thousand metres in Nepal. Two of his "
+                   "cousins, Nima and Lhakpa, died on them, and the clients got the credit for every summit. Here there's a "
+                   "mountain he could climb for himself, the high peak above the Rim that nobody's ever stood on, and he's "
+                   "heard a great deal of talk from people who've been halfway. He was going to go alone, and he knows that's "
+                   "exactly what he spent nineteen years telling clients not to want. Instead, he's asked you to rope up with "
+                   "him. Fizzik Quickline sells rope on the rim and knows every route down off it."),
+             objectives=[{"type": "dialogue", "topics": ["the_peak", "the_routes", "who_tried"]}],
+             accept=("Rope, is it? For the big one? Then you want the good rope, not the cheap rope, and you want to hear the "
+                     "rest of it first."),
+             done=("Sixty fathoms of my best, then, and I'm only charging you for fifty, because I'd like to see somebody come "
+                   "back down from up there for once. Your guide's already sorting it, look, coiling it the way I've never seen "
+                   "anybody coil rope. Who taught him that? Three days up, he says, and three down. Bring my rope back. Bring "
+                   "yourselves back too."),
+             line=("Ask him about the ones who tried. I'd like to know how far they got, and why they turned back. "
+                   "Bistarai, I'll check his rope."),
+             topics={
+                 "the_peak": T(
+                     "Tell me about the high peak above the Rim.",
+                     "Tallest thing in the Aspen country, and maybe the tallest thing on this side of the sea. Snow on top all "
+                     "year, gold aspens up the lower half, and above the aspens it's rock and ice and wind and harpies. The "
+                     "tauren call it the one that doesn't answer. Nobody's ever stood on the top, and not for want of trying."),
+                 "the_routes": T(
+                     "What routes are there up it?",
+                     "There's one route that might go, up the north ridge, three days of climbing, two camps, and a ledge a day "
+                     "below the summit where you can sit out the night if the wind lets you. The other routes are just ways to "
+                     "die faster. Your guide looked at my sketch of the north ridge for two minutes and told me where I'd drawn "
+                     "it wrong. He was right."),
+                 "who_tried": T(
+                     "Who's tried to climb it?",
+                     "A dozen, maybe more, and most turned round at the first camp, which is sense. One went higher. A newcomer, "
+                     "a young fellow, small and quick, from the same country as your guide, I'd guess by his face. Bought rope "
+                     "off me a year ago, said he was going to the top on his own, and wouldn't take advice. He never came back "
+                     "down."),
+             }),
+        dict(id="rq_pasang_rim", title="One Who Doesn't Answer", giver="asp_rope_master", turn_in="asp_camp_elder",
+             zone="The Aspen Wilderness",
+             desc=("The north ridge of the high peak is three days of climbing, two camps, and a ledge a day below the summit, "
+                   "through storms and the harpies of the high rim. Pasang leads every pitch, roped to you, slowly. He judges "
+                   "people by how they act when they're tired, and he hasn't said a word about how you're doing, which you're "
+                   "beginning to think is a compliment. Fizzik said a young newcomer went up a year ago and never came down. "
+                   "Pasang hasn't mentioned it since."),
+             objectives=[{"type": "fight", "target": "rq_pasang_rim", "count": 1,
+                          "label": "Climb the north ridge to the ledge below the summit"}],
+             accept=("That's sixty fathoms of my best rope, so bring it back."),
+             done=("You came down, both of you, which nobody has. Your guide came into my camp and sat by the fire without a "
+                   "word, and then he told me. There was a tent on the ledge, a day from the top, and a young man inside it, a "
+                   "year dead, frozen. His cousin, Dawa, the youngest of four. He tried it alone. Your guide sat with him an hour. "
+                   "Then he went on and stood on the top, he says, with you. He left a little flag there. He'd like to speak to "
+                   "me, he says, about the young ones."),
+             line=("Clip in, and stay three metres behind me. If I say stop, stop. If you're tired, tell me. Nobody climbs "
+                   "tired with me."),
+             topics={}),
+        dict(id="rq_pasang_guides", title="Never Alone", giver="asp_camp_elder", turn_in="asp_camp_elder",
+             zone="The Aspen Wilderness",
+             desc=("Pasang stood on the summit nobody's stood on, with you, and he left his cousin Dawa's prayer flag there and "
+                   "Nima's and Lhakpa's names, and came down. On the way down he said he'll never climb alone again, and he'll "
+                   "never let anyone else climb alone either. Elder Mura Longstand keeps the high camp, where the young tauren "
+                   "are learning to live on the mountain as fast as they can. Pasang wants to ask her something, and he's "
+                   "nervous, which you've never seen. Hear what Mura says."),
+             objectives=[{"type": "dialogue", "topics": ["dawa", "the_summit", "the_young_ones"]}],
+             accept=("Sit by the fire, both of you, and warm up. You've been somewhere nobody's been. Let your hands come back."),
+             done=("He asked me if he could teach our young ones to guide on the mountain, properly, the way they taught him in "
+                   "his own country. Ropes and weather and turning round, he said, especially turning round. I said yes before "
+                   "he'd finished. Four of them start with him tomorrow, before dawn, carrying loads uphill for no reason except "
+                   "to learn how. He told them the first rule is that nobody climbs alone. Then he told them the second rule is "
+                   "the first rule again."),
+             line=("I'm going to ask the elder something. I'm not good at asking. I spent nineteen years being told, so stay "
+                   "close."),
+             topics={
+                 "dawa": T(
+                     "Who was the climber on the ledge?",
+                     "His cousin, Dawa, he told me, the youngest of four cousins, and the only one besides him who ever came "
+                     "through. Two of the others died on the great mountains of their own world, carrying loads for other "
+                     "people. Dawa came here and tried the peak alone, because nobody here would tell him not to. He was a day "
+                     "from the top."),
+                 "the_summit": T(
+                     "What did Pasang do at the summit?",
+                     "He says he stood there a long time with you, and didn't feel what he'd thought he'd feel. He left Dawa's "
+                     "prayer flag tied to a rock, and scratched Nima's and Lhakpa's names beside it, the two who died at home. "
+                     "Then he turned round, because the weather was coming, and a guide always turns round. He says that's the "
+                     "most important thing he knows."),
+                 "the_young_ones": T(
+                     "What does he want for the young ones?",
+                     "He wants to teach them to guide, the way his people did it, so nobody goes up that mountain alone and "
+                     "nobody dies a day from the top. Our people were plains people a very short time ago. We've been learning "
+                     "this mountain by losing people to it. He says that's the worst way to learn, and he'd know."),
+             }),
     ],
 )
