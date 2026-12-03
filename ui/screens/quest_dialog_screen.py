@@ -288,7 +288,17 @@ class QuestDialogScreen(BaseScreen):
                 pygame.draw.line(screen, (90, 170, 255), (rect.x + 8, rect.bottom - 3), (rect.right - 8, rect.bottom - 3), 2)
             f = pygame.font.Font(theme.FONT_BOLD if on else theme.FONT_REGULAR, 16)
             g = f.render(label, True, theme.TEXT_HEADING if on else theme.TEXT_DIM)
-            screen.blit(g, g.get_rect(center=rect.center))
+            icon = self._tab_icon(key)
+            if icon is not None:
+                w = icon.get_width() + 6 + g.get_width()
+                x0 = rect.centerx - w // 2
+                if not on:
+                    icon = icon.copy()
+                    icon.set_alpha(150)
+                screen.blit(icon, (x0, rect.centery - icon.get_height() // 2))
+                screen.blit(g, (x0 + icon.get_width() + 6, rect.centery - g.get_height() // 2))
+            else:
+                screen.blit(g, g.get_rect(center=rect.center))
             self.tab_rects.append((rect, key))
             x += 166
         hrs = int(_cb.hours_left())
@@ -300,6 +310,20 @@ class QuestDialogScreen(BaseScreen):
 
     # ------------------------------------------------------------------------------------------- the callboard
     _BLUE = (90, 170, 255)
+    _TAB_ICONS = {"zone": "cb_tab_world", "craft": "cb_tab_craft", "gather": "cb_tab_gather",
+                  "dungeon": "cb_tab_heroic", "timewalk": "cb_tab_timewalk"}
+    _tab_icon_cache = {}
+
+    def _tab_icon(self, key):
+        """The board tab's little picture (assets/icons/ui/cb_tab_*.png), or None."""
+        if key not in self._tab_icon_cache:
+            path = f"assets/icons/ui/{self._TAB_ICONS.get(key, '')}.png"
+            try:
+                self._tab_icon_cache[key] = pygame.transform.smoothscale(
+                    pygame.image.load(path).convert_alpha(), (24, 24))
+            except Exception:                           # noqa: BLE001 - a tab without its art still works
+                self._tab_icon_cache[key] = None
+        return self._tab_icon_cache[key]
 
     @staticmethod
     def _notice_kind(quest):
