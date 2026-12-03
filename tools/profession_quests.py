@@ -678,6 +678,241 @@ QUESTS += [
 ]
 
 
+# ======================================================================================= jobs with an errand in them
+# A trainer's job that sends you out first: a component off the creatures of a nearby zone, then the craft.
+# Each: (quest id, giver, trade, level, test, (item id, item name, item description, zone, [creatures], count),
+#        title, description, accept, turn-in)
+ERRANDS = [
+    # ------------------------------------------------------------------------------------------- around level 31
+    ("pq_alchemy_e1", "pt_sun_rock_herbs", "alchemy", 31, ("alch_x16r_mending_35", 3, "Strong Draught of Mending"),
+     ("pqi_clear_sap", "Clear Ooze Sap", "A jar of sap wrung out of a Stonetalon ooze, clear as spring water once "
+      "the bark's settled out of it.", "Stonetalon West", ["Sap Ooze"], 6),
+     "Sap for the Menders",
+     "The oozes of western Stonetalon soak up the sap of the old redwoods until they're more sap than ooze. "
+     "Herbalist Nawa Greenmane says that sap, wrung clear, is the best base for a mending draught she's found in "
+     "these peaks. Sun Rock's healers want draughts that close a wound clean. Collect Clear Ooze Sap from the Sap "
+     "Oozes in Stonetalon's west, then brew Strong Draughts of Mending at your own still. Bring both to her, and "
+     "she'll show you why the sap matters.",
+     "Wring the sap through cloth before you jar it. Bark in a draught makes a wounded orc gag, and they've suffered enough.",
+     "The sap's clear, and the draughts are clean. Taste the difference, but only a drop. Here's a recipe that "
+     "starts with sap like this."),
+    ("pq_blacksmithing_e1", "pt_hammerfall_forge", "blacksmithing", 31, ("bs_iron_plate_helm", 1, "Iron Plate Helm"),
+     ("pqi_ogre_band", "Boulderfist Iron Band", "A thick iron band an ogre wore around its arm, hammered out of "
+      "something better. The metal's old and very hard.", "Arathi West", ["Boulderfist Brute", "Boulderfist Ogre"],
+      6),
+     "Iron Off an Ogre's Arm",
+     "The Boulderfist ogres of western Arathi wear iron bands around their arms, and Forge Grokk swears the iron's "
+     "better than anything Hammerfall's mines turn up. He thinks they took it from a dwarven ruin and hammered it "
+     "flat. He wants it back in the forge. Take Boulderfist Iron Bands from the ogres in the western highlands, and "
+     "forge an Iron Plate Helm at your own anvil to show him what you can do with good metal. Bring both to him at "
+     "the wall.",
+     "Ogres don't take their bands off willingly. You'll have to convince them, and they're large.",
+     "Dwarven iron, I was right. The helm's sound, and the bands will make a dozen more. Take this pattern, it's "
+     "the wall's own."),
+    ("pq_jewelcrafting_e1", "pt_freewind_forge", "jewelcrafting", 31,
+     ("jc_ring_gold_spi_healer", 1, "Rime Opal Circle"),
+     ("pqi_saltspite_crystal", "Saltspite Crystal", "A clear salt crystal grown inside an elemental of the salt "
+      "flats. It catches light like a cut stone without ever being cut.", "Southern Thousand Needles",
+      ["Saltspite Elemental"], 5),
+     "Crystals From the Salt Flats",
+     "The salt flats south of Freewind Post grow elementals out of salt and heat, and their hearts are crystals "
+     "clear enough to set in a ring. Forge Kaga has never managed to cut one without shattering it. He wants to see "
+     "whether they can be set whole. Break the Saltspite Elementals of the southern Needles for their crystals, "
+     "and make a Rime Opal Circle at your own bench while you're at it. He'll set one of the crystals himself, if "
+     "you'll let him watch how you do the rest.",
+     "Don't drop them on stone. Salt crystal shatters if you look at it unkindly.",
+     "Whole, every one of them. The ring's good, and now I know how to set these. Here's a design for you, and "
+     "thank you."),
+    ("pq_leatherworking_e1", "pt_freewind_hide", "leatherworking", 31,
+     ("p300_le_dredged_legs", 1, "Dredged Pants"),
+     ("pqi_saltpan_hide", "Saltpan Kodo Hide", "A kodo hide cured by the salt it lay on, stiff and pale and "
+      "nearly waterproof.", "Southern Thousand Needles", ["Saltpan Kodo"], 6),
+     "Salt-Cured Hide",
+     "The kodo of the southern Needles roll in the salt pans to keep the flies off, and their hides come out "
+     "cured before anybody's touched them. Tanner Moonfeather says salt-cured hide is the toughest leather in "
+     "Kalimdor, and it's free if you're willing to argue with a kodo. Take Saltpan Kodo Hides from the herds, and "
+     "make a pair of Dredged Pants at your own bench to show you know what to do with good leather. Bring both to "
+     "her at the post.",
+     "Kodo don't charge often, but they don't stop when they do. Pick your moment.",
+     "Stiff as a board and pale as the flats. The pants are good, and the hides will make a dozen more. Here's a "
+     "pattern of mine."),
+    ("pq_tailoring_e1", "pt_hammerfall_hide", "tailoring", 31, ("p300_ta_frostweave_legs", 1, "Frostweave Leggings"),
+     ("pqi_hex_cloth", "Witherbark Hex-Cloth", "A strip of cloth the Witherbark shadowcasters wind around their "
+      "wrists, stitched with tiny bones. It's colder than it should be.", "Arathi West",
+      ["Witherbark Shadowcaster"], 6),
+     "Cloth That Carries Hexes",
+     "The Witherbark shadowcasters wrap their wrists in cloth that carries their hexes, and Tanner Rokan wants to "
+     "know how they weave it. If she can work out the weave, she says, she can make cloth that turns a hex instead "
+     "of carrying one. Take Witherbark Hex-Cloth from the shadowcasters in western Arathi, and sew a pair of "
+     "Frostweave Leggings at your own needle while you're about it. Bring both back to her at the wall.",
+     "Don't wear the hex-cloth, whatever you do. Carry it in a bag and keep the bag closed.",
+     "Cold as a grave, and it's woven backwards by some very clever trolls. The leggings are fine work. Here's a pattern for "
+     "you."),
+    ("pq_cooking_e1", "pt_hammerfall_hide", "cooking", 31, ("cook_x29_fire_35", 3, "Smoldering Chili"),
+     ("pqi_highland_venison", "Highland Venison", "A haunch of lean highland venison, dark and rich. It's the "
+      "best meat in Arathi, and the ogres know it too.", "Arathi West", ["Highland Stag"], 6),
+     "Chili for the Wall",
+     "Hammerfall's grunts eat whatever comes over the wall, and Tanner Rokan says they've started eating each "
+     "other's rations. She wants Smoldering Chili for the night watch, and she wants it made with highland "
+     "venison, because that's what chili's supposed to be made with. Hunt the Highland Stags of western Arathi "
+     "for their meat, then cook the chili at your own fire. Bring both to her at the wall.",
+     "Hot enough to make a grunt cry. If they don't cry, it isn't chili, it's stew.",
+     "The watch cried, and then they asked for more, which is how you know it's chili. Here's a recipe, and keep the venison coming."),
+    ("pq_engineering_e1", "pt_freewind_essence", "engineering", 31,
+     ("eng_x16_gun_34_hunter_precise", 1, "Steelbore Longrifle"),
+     ("pqi_shredder_gear", "Shredder Drive Gear", "A heavy toothed gear from a Venture Co. shredder's drive, still "
+      "slick with oil. Whoever built it knew their business.", "Stonetalon West", ["Venture Co. Shredder"], 5),
+     "Gears From the Shredders",
+     "The Venture Co. shredders tearing up western Stonetalon run on drive gears better than anything Tinker Nara "
+     "can cast. He'd like some, and he'd like the shredders to stop working at the same time. Break the Venture "
+     "Co. Shredders for their Shredder Drive Gears, then build a Steelbore Longrifle at your own bench to show him "
+     "your hands are steady. A newcomer told him the shredders looked like logging machines from their world. "
+     "Nara said they looked like scrap waiting to happen.",
+     "Hit the legs first. A shredder that can't walk can't saw you in half.",
+     "Good gears, and the rifle's true. The forest's a little quieter, too. Here's a schematic for you."),
+    ("pq_woodworking_e1", "pt_freewind_wood", "woodworking", 31, ("wwx_sapglow_wand", 1, "Sapglow Wand"),
+     ("pqi_bored_redwood", "Beetle-Bored Redwood", "A plug of redwood the bark beetles have hollowed into a "
+      "perfect tube, polished inside by their chewing.", "Stonetalon West", ["Bark Beetle"], 6),
+     "Redwood the Beetles Bore",
+     "The bark beetles of western Stonetalon chew through redwood in perfect straight tunnels, and Woodwright "
+     "Bloodhoof says a wand carved around one of those tunnels carries a spell twice as clean. He never cuts a "
+     "living tree, but the beetles have no such rule. Take Beetle-Bored Redwood from the Bark Beetles in "
+     "Stonetalon's west, and carve a Sapglow Wand at your own bench while you're at it. Bring both to him at the "
+     "post.",
+     "Shake the beetles out before you pack the wood. They keep chewing, and they're not fussy what.",
+     "Straight tunnels, every one. The wand's good, and the next one will be better. Here's a schematic of mine."),
+    ("pq_enchanting_e1", "kb_enchanter", "enchanting", 31, ("ench_bracer_wildheart", 1, "Enchant Bracer: Wildheart"),
+     ("pqi_ring_wisp", "Ring Wisp Essence", "A faint glow caught in a stoppered vial, all that's left of a wisp "
+      "from the Arathi stone rings. It hums at a pitch you feel in your teeth.", "Arathi Central", ["Ring Wisp"],
+      6),
+     "Essence of the Stone Rings",
+     "The old stone rings of central Arathi draw wisps the way a candle draws moths, and Enchanter Vaelios wants "
+     "what they leave behind. Ring Wisp Essence holds an enchantment longer than any dust he knows of. He suspects "
+     "the stones are older than anybody thinks. Catch the Ring Wisps in central Arathi and stopper what's left of "
+     "them, then make an Enchant Bracer: Wildheart at your own bench to prove your hands are steady enough for "
+     "the essence.",
+     "Stopper the vials quickly. Wisp essence wanders off if it's given half a chance.",
+     "Every vial's still humming. The enchantment's good, too. Here's a formula that uses essence like this."),
+    ("pq_runecrafting_e1", "uc_enchanter", "runecrafting", 31, ("rc_rune_atonement_2", 1, "Rune of Atonement"),
+     ("pqi_venom_fetish", "Venomweaver Fetish", "A small fetish of bone and dried snake, painted with runes the "
+      "Witherbark draw for their poisons.", "Arathi Central", ["Witherbark Venomweaver"], 5),
+     "Runes the Trolls Draw",
+     "The Witherbark venomweavers of central Arathi paint runes on their fetishes that Enchantress Maeve Dunmoor "
+     "has never seen anywhere else. She wants to read them. Runecrafting borrows from everybody, she says, and "
+     "the trolls have been drawing runes since before there were Forsaken to steal them. Take Venomweaver "
+     "Fetishes from the trolls, and draw a Rune of Atonement at your own bench while you're at it. Bring both to "
+     "her in the Magic Quarter.",
+     "Don't lick your fingers after you've handled them. The paint's half venom.",
+     "These are older than I thought, and the rune's good. I'll be reading these for weeks. Take this formula "
+     "for your trouble."),
+    # ------------------------------------------------------------------------------------------- around level 50
+    ("pq_alchemy_e2", "pt_th_herbs", "alchemy", 50, ("alch_major_mana", 3, "Major Mana Potion"),
+     ("pqi_moonlit_essence", "Moonlit Wisp Essence", "A stoppered vial of pale light from a Felwood wisp that "
+      "hasn't been touched by the corruption. It smells faintly of rain.", "South Felwood", ["Moonlit Wisp"], 6),
+     "The Clean Light of Felwood",
+     "Not every wisp in Felwood has been corrupted, and Herbwarden Fenna Mossbrow says the clean ones are the most "
+     "precious thing in the forest. Their essence purifies a potion the way nothing else can. The Timbermaw's "
+     "shaman need mana potions that don't carry Felwood's taint with them. Gather Moonlit Wisp Essence from the "
+     "wisps of southern Felwood, then brew Major Mana Potions at your own still. Bring both to her in the Hold.",
+     "Be gentle with the wisps. They've survived the corruption this long, and they don't deserve your boots.",
+     "Clean as rain. The shaman will drink these and feel nothing of Felwood. Here's a recipe that needs essence "
+     "like this."),
+    ("pq_blacksmithing_e2", "pt_th_forge", "blacksmithing", 50, ("blac_x29r_brace_55", 1, "Thorium Battle Brace"),
+     ("pqi_fel_plate", "Fel-Forged Plate Shard", "A jagged shard of a felguard's armour, still warm and faintly "
+      "green. The metal underneath the fel is very good.", "South Felwood", ["Felguard Sentry"], 5),
+     "Plate Off the Felguard",
+     "The felguard sentries in southern Felwood wear plate forged in fires no smith on this world could light. "
+     "Forgekeeper Dunn Ironpelt wants to know what's under the fel. If the metal's as good as he thinks, he can "
+     "burn the corruption out and work what's left. Take Fel-Forged Plate Shards from the Felguard Sentries, and "
+     "make a Thorium Battle Brace at your own anvil while you're at it. Bring both to him in the Hold.",
+     "Wear gloves when you carry them. Fel burns, and it doesn't stop burning just because the felguard's dead.",
+     "Good metal under the green, just as I thought. The brace is fine work. Here's a pattern from the Hold's "
+     "forge."),
+    ("pq_jewelcrafting_e2", "pt_au_gems", "jewelcrafting", 50,
+     ("jc_cut_luminous_cinder_agate", 2, "Luminous Cinder Agate"),
+     ("pqi_crab_crystal", "Crab-Grown Crystal", "A crystal grown on the shell of a crab of the Celestial Expanse, "
+      "clear and faintly blue. The crabs grow them the way other crabs grow barnacles.", "The Celestial Expanse",
+      ["Crystal Crab"], 6),
+     "Crystal Off a Crab's Back",
+     "The crabs of the Celestial Expanse grow crystal on their shells, and Crystalwright Amma Fesk says it's the "
+     "purest crystal in the sky. Aurelion's lifts could run on it for years if anybody bothered to collect it. "
+     "She's decided you'll bother. Take Crab-Grown Crystal from the Crystal Crabs, and cut a pair of Luminous "
+     "Cinder Agates at your own wheel while you're about it. Bring both to her in the city.",
+     "Twist the crystal off, don't pry it. Prised crystal cracks, and the crab gets very upset.",
+     "Clean breaks, every one, and the agates are well cut. The lifts will be very grateful. Here's a design of "
+     "the city's."),
+    ("pq_leatherworking_e2", "pt_gs_hide", "leatherworking", 52,
+     ("p300_le_netherdrake_legs", 1, "Netherdrake Pants"),
+     ("pqi_mistcoil_skin", "Mistcoil Python Skin", "A long shed skin from a python of the Middle Boughs, damp "
+      "with mist and supple as silk.", "The Middle Boughs", ["Mistcoil Python"], 6),
+     "Skins From the Mist",
+     "The pythons of the Middle Boughs live in the mist that clings to the World Tree, and their skins stay "
+     "supple long after they're shed. Hidewright Sen'jo says a lining of mistcoil skin turns ordinary leather "
+     "into something a ranger can sleep in. Take Mistcoil Python Skin from the pythons in the Middle Boughs, and "
+     "make a pair of Netherdrake Pants at your own bench while you're at it. Bring both to him at the "
+     "settlement.",
+     "Mistcoils drop from above. Look up before you step, and don't stop looking up after.",
+     "Supple and still damp, just right. The pants are good, too. Here's a pattern from my own book."),
+    ("pq_tailoring_e2", "pt_gs_cloth", "tailoring", 52, ("p300_ta_soulcloth_back", 1, "Soulcloth Cloak"),
+     ("pqi_lichenwing_silk", "Lichenwing Silk", "A twist of silk spun by a lichenwing moth's caterpillar, green "
+      "and soft and faintly luminous.", "The Middle Boughs", ["Lichenwing Moth"], 6),
+     "Silk From the Lichenwings",
+     "The lichenwing moths of the Middle Boughs spin a silk that glows faintly green, and Weaver Mazala says it "
+     "takes an enchantment better than anything except the Silkwood's own. The Great Settlement's casters want "
+     "cloaks lined with it. Take Lichenwing Silk from the moths, and sew a Soulcloth Cloak at your own needle "
+     "while you're about it. Bring both to her at the settlement.",
+     "Catch them gently. A crushed moth's silk is a ruined silk.",
+     "Soft and still glowing. The cloak's fine work, and I'll line the next one with this. Here's a pattern for "
+     "you."),
+    ("pq_cooking_e2", "pt_au_cook", "cooking", 53, ("fishx_charred_lightning_eel", 3, "Charred Lightning Eel"),
+     ("pqi_falls_eel", "Falls Eel Fillet", "A long fillet of eel from the falls of the Sunward Crown. It still "
+      "tingles faintly when you touch it.", "The Sunward Crown", ["Falls Eel"], 6),
+     "Eels From the Falls",
+     "The eels of the Sunward Crown's falls carry a charge, and Cook Hamar Quill says that charge is what makes "
+     "them worth eating. Charred Lightning Eel is a dish the Aetherians serve once a season, and the season's "
+     "coming. Take Falls Eel Fillets from the eels in the Sunward Crown's pools, then cook the dish at your own "
+     "fire. Bring both to him in Aurelion.",
+     "Gloves, and rubber ones if you've got them. Falls eels bite with more than their teeth.",
+     "Still tingling, and the char's perfect. The season's feast is saved. Here's a recipe of the city's for you."),
+    ("pq_engineering_e2", "pt_gs_gems", "engineering", 53,
+     ("eng_x16_gun_56_hunter_crit", 1, "Thorium Deadeye"),
+     ("pqi_drone_spring", "Gear-Drone Mainspring", "A tightly wound mainspring from a scuttling gear-drone, still "
+      "humming with stored tension. Nobody's sure who built the drones.", "The Middle Boughs",
+      ["Scuttling Gear-Drone"], 5),
+     "Springs From the Drones",
+     "Gear-drones scuttle along the Middle Boughs doing nobody knows what, and Tinkerer Sprazzle says their "
+     "mainsprings are the finest she's ever handled. The sky keeps dropping parts on the Great Settlement, and "
+     "some of those parts walk. Break the Scuttling Gear-Drones for their mainsprings, and build a Thorium Deadeye "
+     "at your own bench while you're at it. Bring both to her at the settlement.",
+     "Don't unwind them. A loose mainspring takes fingers with it.",
+     "Still wound, and the rifle's true. I'll take these apart tonight and find out who made them. Here's a "
+     "schematic for you."),
+    ("pq_woodworking_e2", "pt_gs_wood", "woodworking", 50, ("wwx_frostheart_bow", 1, "Frostheart Longbow"),
+     ("pqi_rotheart_wood", "Rotheart Deadwood", "A length of hard dead wood from a treant the blight finally "
+      "killed. The rot's gone, and what's left is iron hard.", "The Middle Boughs", ["Rotheart Treant"], 5),
+     "Wood the Blight Left",
+     "The Rotheart Treants of the Middle Boughs are dying of the blight, and Carver Hekta says it's a mercy to "
+     "finish them. What's left once the rot's burned out is deadwood as hard as iron, and Hekta never cuts the "
+     "living tree, only what it drops. Take Rotheart Deadwood from the treants, and carve a Frostheart Longbow at "
+     "your own bench while you're at it. Bring both to him at the settlement.",
+     "Burn the rot off before you carry it. Blight spreads, and it doesn't care that it's in a pack.",
+     "Clean deadwood, hard as stone. The bow's good, and the next one will be made of this. Here's a schematic of "
+     "mine."),
+    ("pq_enchanting_e2", "pt_au_cloth", "enchanting", 50,
+     ("ench_weapon_superior_battlemage", 1, "Enchant Weapon: Superior Battlemage"),
+     ("pqi_gold_mote", "Gold Wisp Mote", "A mote of golden light from a wisp of the Sunward Crown, warm as "
+      "sunshine and nearly as hard to hold.", "The Sunward Crown", ["Gold Wisp"], 6),
+     "Motes of the Sunward Crown",
+     "The gold wisps of the Sunward Crown drift through the sunlight and gather it, and Weaver Sennet Clay says "
+     "their motes take an enchantment like nothing else in the sky. Aetherian cloth needs a steady hand, and so do "
+     "wisps. Catch the Gold Wisps for their motes, and make an Enchant Weapon: Superior Battlemage at your own "
+     "bench while you're at it. Bring both to her in Aurelion.",
+     "Hold the motes in a closed fist. They'll drift back toward the sun if you let them.",
+     "Warm as noon, and the enchantment's well made. The looms will glow with this. Here's a formula of the "
+     "city's."),
+]
+
+
 #: a last line for the descriptions that run short of Kyle's five sentences
 CODA = {
     "pq_blacksmithing_4": "He's left a space on his rack for them, just in case.",
@@ -709,6 +944,17 @@ CODA = {
     "pq_cooking_7": "The bell's not far off, and the deep crew don't wait for stragglers.",
     "pq_woodworking_7": "He's got a stack of cracked ones in the corner to prove it.",
     "pq_enchanting_7": "The helm's due any day, and she'd like the enchantment ready before it arrives.",
+    "pq_leatherworking_e1": "She's already cleared a rack for the hides.",
+    "pq_tailoring_e1": "She's kept a bag lined with lead for the purpose, and she'd like it back.",
+    "pq_cooking_e1": "The watch has been promised chili tonight, and they won't take a promise kindly broken.",
+    "pq_woodworking_e1": "He's got a piece of it on his bench already, and it whistles when the wind blows through.",
+    "pq_enchanting_e1": "He's asked three apprentices already, and all three came back with empty vials.",
+    "pq_leatherworking_e2": "He's got a scrap of it on his bench, and it hasn't dried out in a month.",
+    "pq_tailoring_e2": "She's already got a cloak on the table waiting for its lining.",
+    "pq_cooking_e2": "He's been sharpening his knives all week in anticipation.",
+    "pq_woodworking_e2": "He says the tree would want them finished, and he's never been wrong about the tree.",
+    "pq_enchanting_e2": "She keeps a jar of them by her loom, and it's nearly empty.",
+    "pq_engineering_e2": "She's got one in a jar on her bench, and it's still trying to walk.",
     "pq_enchanting_6": "She's tried the last one on a passing bird, and the bird wasn't impressed.",
     "pq_enchanting_4": "Without it the looms sit idle, and an idle loom in Aurelion is something the city notices.",
 }

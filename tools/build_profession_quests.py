@@ -32,12 +32,12 @@ from world.zone_keys import zone_key  # noqa: E402
 OUT = ROOT / "data/quests/profession_quests.json"
 #: experience and copper by level: about the median quest of that level (a craft is a short job, so a little under)
 PAY = {12: (700, 1500), 20: (1300, 3500), 28: (2000, 6000), 35: (2500, 8500), 42: (3000, 11000),
-       52: (4500, 18000), 58: (5500, 22000)}
+       52: (4500, 18000), 58: (5500, 22000), 31: (2200, 7000), 50: (4200, 16000), 53: (4800, 19000)}
 MAX_PER_GIVER = 4
 
 
 class _Hub:
-    HUB_GIVERS = {q[1] for q in PQ.QUESTS}
+    HUB_GIVERS = {q[1] for q in PQ.QUESTS} | {q[1] for q in PQ.ERRANDS}
     STARTER_IDS = {}
 
 
@@ -89,7 +89,27 @@ def main():
     from world.faction_manager import reward_stock
     hidden_stock |= set(reward_stock())
     bad, qs = [], []
-    for qid, giver, trade, level, (rid, n, label), title, desc, accept, done in PQ.QUESTS:
+    # a job with an errand: a component off the creatures of a nearby zone first (tools/profession_quests.ERRANDS)
+    errand_of = {}
+    jobs = list(PQ.QUESTS)
+    for qid, giver, trade, level, test, errand, title, desc, accept, done in PQ.ERRANDS:
+        jobs.append((qid, giver, trade, level, test, title, desc, accept, done))
+        errand_of[qid] = errand
+    enc = json.loads((ROOT / "data/creatures/encounters.json").read_text(encoding="utf-8"))["zones"]
+    hidden_z = set(json.loads((ROOT / "data/world/hidden_zones.json").read_text(encoding="utf-8"))["zones"])
+    rows = []
+    for qid, (iid, iname, idesc, zone, creatures, _c) in errand_of.items():
+        t = enc.get(zone)
+        spawns = set()
+        if t and zone not in hidden_z:
+            spawns = set(t["open_zone"]["creatures"])
+            for sub in (t.get("subzones") or {}).values():
+                spawns |= set(sub["creatures"])
+        for c in creatures:
+            if c not in spawns:
+                bad.append(f"{qid}: {c} doesn't spawn in {zone} (or the zone's hidden)")
+            rows.append((c, iid, iname, idesc, B.RATE))
+    for qid, giver, trade, level, (rid, n, label), title, desc, accept, done in jobs:
         g = npcs.get(giver)
         if g is None or trade not in (g.get("trains_profession") or []):
             bad.append(f"{qid}: {giver} doesn't train {trade}")
@@ -101,12 +121,14 @@ def main():
         skill = r.get("skill_required", 0)
         best = None
         # a world drop first, then an ordinary seller's pattern; a trade whose first ones start late reaches further
-        for sources, reach in (({"drop"}, 45), ({"drop", "vendor"}, 45), ({"drop", "vendor"}, 90)):
+        # (and when a trade's world patterns above the test are all spoken for, one a little below it)
+        for sources, below, reach in (({"drop"}, -5, 45), ({"drop", "vendor"}, -5, 45), ({"drop", "vendor"}, -5, 90),
+                                      ({"drop", "vendor"}, 40, 90)):
             for wid, (p, w) in R.items():
                 sk = w.get("skill_required", 0)
                 if p != trade or w.get("source") not in sources or wid in ex or wid in taken or wid in hidden_stock:
                     continue
-                if w.get("specialisation") or not (skill + 5 <= sk <= skill + reach):
+                if w.get("specialisation") or not (skill - below <= sk <= skill + reach):
                     continue
                 cand = (quality(w), -abs(sk - (skill + 20)), wid)
                 if best is None or cand > best:
@@ -122,7 +144,9 @@ def main():
             desc = desc + " " + PQ.CODA[qid]
         qs.append(dict(quest_id=qid, title=title, giver_npc_id=giver, turn_in_npc_id=giver, zone=zone_key(g["zone"]),
                        level_min=level, level_max=level, description=desc,
-                       objectives=[{"type": "craft", "target": rid, "count": n, "label": label}],
+                       objectives=([{"type": "fetch", "target": errand_of[qid][0], "count": errand_of[qid][5],
+                                     "label": errand_of[qid][1]}] if qid in errand_of else [])
+                       + [{"type": "craft", "target": rid, "count": n, "label": label}],
                        accept_text=accept, turn_in_text=done, next_quest_id=None,
                        requires_trade={"trade": trade, "skill": skill, "level": level, "specialised": "any"},
                        reward_recipe=best[2], reward_exp=xp, reward_gold=cu, unique_item_defs=[]))
@@ -143,13 +167,19 @@ def main():
         if hi or run:
             bad.append(f"{qid}: accept line echoes the description ({'overlap' if hi else 'six-word run'})")
     if not bad:
-        bad += B.audit(qs, [])
+        bad += B.audit(qs, [(r[0], r[1]) for r in rows])
     if bad:
         print(f"\nFAILED ({len(bad)}) - fix the quests, not the check:")
         for b in bad:
             print(f"  - {b}")
         return 1
     OUT.write_text(json.dumps({"quests": qs}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    dd = json.loads(B.DROPS.read_text(encoding="utf-8"))
+    for cre, iid, nm, idesc, ch in rows:
+        have = {r["item_id"]: r for r in dd["drops"].get(cre, [])}
+        have[iid] = {"item_id": iid, "name": nm, "category": "quest", "description": idesc, "chance": ch}
+        dd["drops"][cre] = list(have.values())
+    B.DROPS.write_text(json.dumps(dd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(qs)} profession quests from {len(mine)} trainers, "
           f"{dict(collections.Counter(q['requires_trade']['trade'] for q in qs))}")
     return 0
