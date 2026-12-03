@@ -1373,6 +1373,9 @@ RECRUITS["berat_tinker"] = dict(
     people=[
         ("rq_zeynep_kaplan", "Nurse Zeynep Kaplan", "Crossroads", 50, 62, "human", "female", 10,
          "Sit, show me the arm, and stop being brave about it. Bravery's wasted on a nurse, I've seen everything."),
+        ("rq_emine_yilmaz", "Grandmother Emine Yilmaz", "Crossroads", 34, 46, "human", "female", 21,
+         "Sit down, you're blocking my light. My grandson's a doctor, did you know? Everybody in this market knows, "
+         "because I've told every one of them twice."),
         ("rq_hatice_yilmaz", "Hatice Yilmaz", "Crossroads", 38, 44, "human", "female", 18,
          "Tea's poured, sit down, you're too thin. Everybody who walks into this tea house is too thin, and I'm "
          "fixing it one glass at a time."),
