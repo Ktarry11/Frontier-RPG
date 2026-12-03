@@ -193,3 +193,153 @@ CHAINS["who_paid_the_kolkar"] = dict(
              prefix="Shadowtusk"),
     ],
 )
+
+# =====================================================================================================================
+# PORTER FORTY-ONE (34-37): Kael's Bastion -> Tarren Mill -> Hammerfall -> Boulderfist Hall -> Kael's Bastion.
+# The Codex carries its crystal up the Frostward Descent to Tarren Mill on the backs of hired porters, and writes every
+# porter down by number, never by name. Porter Forty-One hasn't come back, and neither have three crates. He's Davie
+# Rennie, a Glasgow postman, and Tarren Mill's caravan master is the only one who ever asked his name; the Syndicate at
+# Gavin's Naze robbed him on the road and sold the crates to the Boulderfist, and he got as far as Hammerfall's
+# infirmary on a broken ankle. The chain ends with the Codex-Master writing a name in the index for the first time.
+# (Nothing here explains the Underdark; the crystal is only cargo.)
+# =====================================================================================================================
+CHAINS["porter_forty_one"] = dict(
+    people=[
+        ("wc_aelira_sunwhisper", "Shipping-Clerk Aelira Sunwhisper", "Kael's Bastion", 66, 72, "blood_elf", "female", 3,
+         "Every crate that leaves the Bastion has a number, a weight and a porter. I'm the one who has to make them agree."),
+        ("wc_davie_rennie", "Davie Rennie", "Hammerfall", 27, 32, "human", "male", 6,
+         "Aye, it's broken, the ankle. The orc with the bonesaw says I'll walk on it by spring. I'm choosing to believe him."),
+    ],
+    items={
+        "wc_aelira_letter": ("Shipping-Clerk's Inquiry", "A letter in a narrow, careful Thalassian hand, translated "
+                             "underneath into plain Common. It asks after porter forty-one and three missing crates."),
+        "wc_davie_tally": ("Davie's Tally Book", "A postman's pocket book, the cover soft with wear. Every crate Davie "
+                           "ever carried for the Codex is in it, by date and weight, and the last three are underlined."),
+    },
+    fights={
+        "wc_porter_hall": dict(
+            zone="Arathi Central", sub="Boulderfist Hall", level=36, scales=False,
+            waves=[["Boulderfist Mauler", "Boulderfist Mauler"],
+                   ["Boulderfist Shaman", "Boulderfist Mauler"],
+                   ["Boulderfist Mauler", "Boulderfist Shaman", "Boulderfist Mauler"]],
+            intro=("Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A "
+                   "shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the "
+                   "crates turn as one when you come over the rise."),
+            between=["The shaman barks something and the maulers spread out round the crates, as if they've learned exactly "
+                     "what the crystal is worth.",
+                     "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its "
+                     "wrist like a bracelet."],
+            won=("The ogres are down and the crates are still there, two of them full and the third half empty. Each one has "
+                 "the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand."),
+            where="the crates in the lee of Boulderfist Hall"),
+    },
+    quests=[
+        dict(id="wc_porter_number", title="Number Forty-One", giver="wc_aelira_sunwhisper", turn_in="wc_aelira_sunwhisper",
+             zone="Kael's Bastion", level=34,
+             desc=("The Crimson Codex sells crystal to the surface, and it goes up the Frostward Descent to Tarren Mill on the "
+                   "backs of hired porters. Shipping-Clerk Aelira Sunwhisper keeps the manifests. One of her porters, number "
+                   "forty-one, left with three crates a month ago and never signed in at the top. The Codex writes its porters "
+                   "down by number, and Aelira has just realised she doesn't know his name. Ask her about him."),
+             objectives=[{"type": "dialogue", "topics": ["the_porter", "the_route", "the_numbers"],
+                          "label": "Ask Shipping-Clerk Aelira about porter forty-one"}],
+             topics={
+                 "the_porter": T(
+                     "Who is porter forty-one?",
+                     "An Earthborn, a broad man with a careful way of stacking crates, who's carried for us for nearly a year "
+                     "without a single loss. He signed in at the bottom of the Descent with three crates on the ninth, and he "
+                     "never signed in at the top. I've his number and his weights and every date he worked. I haven't got his "
+                     "name, and I've been sitting here for an hour trying to remember if he ever told me."),
+                 "the_route": T(
+                     "What's the porters' route?",
+                     "Up the Frostward Descent on foot, through the ice, and out at the cave mouth above Gavin's Naze. Then "
+                     "down the Alterac road to Tarren Mill, where the caravan master takes the crates and pays the porter. The "
+                     "road past the Naze is Syndicate country. Porters go in pairs as a rule, but forty-one always went alone "
+                     "because he was quicker."),
+                 "the_numbers": T(
+                     "Why does the Codex use numbers?",
+                     "Because a number never changes, and a name can be misspelled, the Codex-Master says, and because the "
+                     "index was built for things, not people. We number the porters the way we number the crates. It made sense "
+                     "on paper. It makes a good deal less sense when one of them goes missing and you can't tell anyone who "
+                     "you're looking for."),
+             },
+             accept=("Sit down, please. I need to say this to somebody who isn't a ledger, and you'll do very well."),
+             done=("Ovid Thane, the caravan master at Tarren Mill, pays the porters at the top of the road. He'll have spoken "
+                   "to forty-one more than any of us ever did. I've written to him, and I'd like you to carry it. Forgive me, "
+                   "I'm not used to asking for people.")),
+        dict(id="wc_porter_letter", title="An Inquiry to Tarren Mill", giver="wc_aelira_sunwhisper",
+             turn_in="hbe_mill_caravan_master", zone="Kael's Bastion", level=34, grant=["wc_aelira_letter"],
+             desc=("Aelira has written to Ovid Thane, the caravan master at Tarren Mill, who takes the Codex's crates at the top "
+                   "of the porters' road and pays the men who carry them. If anybody above ground knows porter forty-one's name, "
+                   "it's Ovid. The way out is the long climb up the Frostward Descent and down past Gavin's Naze to the Mill. "
+                   "Carry her letter up. Keep an eye on the Naze road on the way, since that's where forty-one would have gone "
+                   "missing."),
+             objectives=[{"type": "deliver", "target": "wc_aelira_letter", "count": 1,
+                          "label": "Carry Aelira's letter to Caravan Master Ovid Thane in Tarren Mill"}],
+             accept=("Up the Descent, out at the Naze, down the road to the Mill. Hand it to Ovid himself, please, not the "
+                     "gate. I've asked him a question I should have asked a year ago."),
+             done=("Forty-one, the letter calls him? You mean Davie, Davie Rennie, from Glasgow, a postman before all this, and the only porter who "
+                   "ever asked after my wife. Is that really what they call him down there? Sit down, I've a few things to "
+                   "say about that.")),
+        dict(id="wc_porter_davie", title="Davie Rennie, From Glasgow", giver="hbe_mill_caravan_master",
+             turn_in="wc_davie_rennie", zone="Tarren Mill", level=35,
+             desc=("Porter forty-one has a name. Caravan Master Ovid Thane at Tarren Mill knows him as Davie Rennie, a postman "
+                   "from Glasgow who carried for the Codex for a year and always stopped to talk. Ovid hasn't seen him since the "
+                   "ninth either, but he's heard things on the road that the Codex never would. Carters talk, and Ovid listens. Ask him "
+                   "what he knows, and where Davie might have got to."),
+             objectives=[{"type": "dialogue", "topics": ["davie", "the_naze", "hammerfall"],
+                          "label": "Ask Caravan Master Ovid Thane about Davie"}],
+             topics={
+                 "davie": T(
+                     "What's Davie like?",
+                     "Steady, cheerful and stubborn as a mule, newcomer. He told me he'd carried post up the tenement stairs of "
+                     "Govan for twenty years, and a cave was just a longer close with worse lighting. He knew every carter on this "
+                     "road by name, and their children's names. You don't forget a man like that, unless you write him down as a "
+                     "number."),
+                 "the_naze": T(
+                     "What happened on the Naze road?",
+                     "The Syndicate at Gavin's Naze have been taxing the road again, my carters say, and three weeks back they "
+                     "were boasting about crates of glowing glass they'd sold east, over the wall. Glowing glass is Codex "
+                     "crystal. They wouldn't have taken Davie's crates without a fight. He'd have given them one."),
+                 "hammerfall": T(
+                     "Where would Davie have gone?",
+                     "East, after his crates, if I know him, over Thoradin's Wall and into the Highlands, because he'd never "
+                     "come back to the Codex empty-handed. A Hammerfall rider through here last week said their infirmary had "
+                     "taken in an Earthborn with a broken ankle, found on the Refuge Road, who wouldn't stop talking about "
+                     "boxes. That's Davie, I'd put money on it. Go and see, and tell him Ovid says hello."),
+             },
+             accept=("Sit, newcomer, and have a cup. Forty-one, I ask you. The man's got a name, and I'll tell you all of it."),
+             done=("Ovid sent you? Oh, thank God, somebody's finally come. Aye, I'm Davie, forty-one to the elves. Pull up that "
+                   "stool, pal. I've been lying here a fortnight wondering if anybody down there had even noticed.")),
+        dict(id="wc_porter_crates", title="Three Crates in the Highlands", giver="wc_davie_rennie", turn_in="wc_davie_rennie",
+             zone="Arathi Central", level=36,
+             desc=("Davie Rennie got as far as Hammerfall on a broken ankle, after the Syndicate at Gavin's Naze beat him and "
+                   "took his three crates. He followed them east anyway, over Thoradin's Wall, and watched the Syndicate sell them "
+                   "to the Boulderfist ogres for a sack of silver. Then the ogres saw him. The crates are stacked outside "
+                   "Boulderfist Hall, and the ogres' shamans have started cracking them open. Davie can't walk. He'd like you to "
+                   "finish his delivery."),
+             objectives=[{"type": "fight", "target": "wc_porter_hall", "count": 1,
+                          "label": "Take Davie's crates back from the Boulderfist outside their hall"}],
+             accept=("North of here, the big ugly hall, you can't miss it, there's ogres. Three crates, stencilled, my chalk on "
+                     "the side. Twenty years I never lost a parcel, pal, and I'm not starting now on account of a wee ankle."),
+             done=("Two full and one half empty? Och, that's not bad at all. I'll write the shortfall in the book, honest, so "
+                   "nobody down there thinks I helped myself. Here, take the book back down with you. I want them to see I "
+                   "kept count the whole way.")),
+        dict(id="wc_porter_name", title="A Name in the Index", giver="wc_davie_rennie", turn_in="kb_codex_master",
+             zone="Hammerfall", level=37, grant=["wc_davie_tally"],
+             desc=("Davie's crates are back, two full and one short, and the shortfall is written in his own hand. He can't make "
+                   "the climb down the Frostward Descent until his ankle mends, so he's asked you to take his tally book to the "
+                   "Codex in his place. Shipping-Clerk Aelira says it should go to the Codex-Master herself, because the index "
+                   "is hers. The Codex has never written a porter's name in it. Davie would quite like to be the first."),
+             objectives=[{"type": "deliver", "target": "wc_davie_tally", "count": 1,
+                          "label": "Take Davie's tally book to Codex-Master Ilarien Duskwaking in Kael's Bastion"}],
+             accept=("Tell the lady in charge every crate's accounted for, and tell her my name while you're at it. Davie "
+                     "Rennie, one R in Rennie and two Ns. I've been forty-one long enough."),
+             done=("A year of weights, to the ounce, and the three that went astray accounted for in the same hand. We built "
+                   "the index for things, and I've never once regretted that until today. Look here, I've written Davie Rennie "
+                   "beside forty-one, in ink, and I'll have the rest of the porters' names by the end of the week. Aelira "
+                   "has already started the list."),
+             rewards=[("feet", "armor", "mail", "hunter"), ("shoulder", "armor", "plate", "tank"),
+                      ("head", "armor", "cloth", "healer")],
+             prefix="Postman's"),
+    ],
+)
