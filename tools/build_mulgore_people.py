@@ -218,8 +218,8 @@ def main():
     box_id, key, keeper = MAILBOX
     x, y = MAPS[key].NPC_POSITIONS[box_id]
     box = dict(npc_id=box_id, name="Mailbox", zone=zone_key(MAPS[key].NAME), x=x, y=y,
-               greeting=f"The camp's mailbox, under a tarp against the ash. {keeper} still sorts it, the same as "
-                        "she did back at Taurajo.", facing="down", race="tauren", appearance_variant=0,
+               greeting=f"The camp's mailbox. {keeper} still sorts it, eclipse or no eclipse, the same way she "
+                        "always has.", facing="down", race="tauren", appearance_variant=0,
                is_mailbox=True, prop="assets/tiles/market/props/mailbox_tauren.png")
     if box_id in aby:
         safe_update(aby[box_id], box)
