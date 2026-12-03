@@ -913,6 +913,47 @@ ERRANDS = [
 ]
 
 
+# ------------------------------------------------------------------------------------- runecrafting catches up
+# Kyle: "Yeah we can let runecrafting catch up." Its three old teachers were full, so these come from the two new ones
+# (tools/build_runecrafting_trainers.py).
+QUESTS += [
+    ("pq_runecrafting_6", "pt_freewind_runes", "runecrafting", 35, ("rc_rune_lingering_2", 1, "Rune of Lingering"),
+     "Runes for the Lift Posts",
+     "The posts that hold Freewind's lift ropes are carved with runes that keep the wood from splitting in the "
+     "heat, and Runecarver Sakima Stonehollow recarves them every season. He's fallen behind, because the sun on "
+     "the mesas has been fiercer than anyone remembers. A Rune of Lingering keeps a carving's strength in the wood "
+     "long after the carver's gone. He wants one drawn at your own bench, so he can see whether your hand is "
+     "steady enough to help. If it is, he'll stop working through his meals.",
+     "Draw it slowly and let each line dry. A lingering rune that's rushed doesn't linger long.",
+     "Every line's dry and clean. The posts will hold another season with this on them. Here's a formula I "
+     "carved myself."),
+    ("pq_runecrafting_7", "pt_au_runes", "runecrafting", 52, ("rc_rune_overload_3", 1, "Greater Rune of Overload"),
+     "A Ward That Holds the Surge",
+     "When a storm rolls through Aurelion, the city's crystals drink the lightning, and sometimes they drink too "
+     "much. Runewright Teodra Halvane draws the wards that bleed off the surge before a crystal cracks. A Greater "
+     "Rune of Overload is the heart of those wards. She wants one drawn at your own bench, because the next storm "
+     "is coming and she can't draw them fast enough. A newcomer told her it sounded like a fuse box, and she's "
+     "been trying to work out what a fuse is ever since.",
+     "Close the rune before you lift your hand. An open overload rune's an invitation to the lightning.",
+     "Closed and clean. The next storm will bleed off into this instead of a crystal. Take this formula, it's one "
+     "of the city's."),
+]
+ERRANDS += [
+    ("pq_runecrafting_e2", "pt_au_runes", "runecrafting", 50, ("rc_rune_ink_illusion", 3, "Illusion Rune Ink"),
+     ("pqi_ward_cinder", "Ward-Spark Cinder", "A cinder of blue light left behind by a ward-spark, still flickering "
+      "in the shape of a rune nobody's drawn in centuries.", "The Celestial Expanse", ["Ward-Spark"], 6),
+     "Sparks of the Old Wards",
+     "The ward-sparks of the Celestial Expanse are what's left of wards drawn long before Aurelion rose, and "
+     "Runewright Teodra Halvane says they still remember the shapes they were drawn in. Their cinders flicker in "
+     "runes she's never seen. She wants to read them, and she wants ink good enough to copy them with. Collect "
+     "Ward-Spark Cinders from the sparks in the Expanse, then mix Illusion Rune Ink at your own bench. Bring both "
+     "to her in the city.",
+     "Catch them in the dark of a cloud if you can. In full sun the runes are too faint, and you'll miss them.",
+     "Look at that one, it's a ward I've only read about. The ink's good too. Here's a formula from the city's "
+     "oldest book."),
+]
+
+
 #: a last line for the descriptions that run short of Kyle's five sentences
 CODA = {
     "pq_blacksmithing_4": "He's left a space on his rack for them, just in case.",
