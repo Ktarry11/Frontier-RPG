@@ -16,6 +16,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from world.travel_manager import get_travel_manager, format_copper
+from ui import backdrops as _bd
 
 ROW_H = 62
 ROW_GAP = 8
@@ -372,7 +373,7 @@ class TravelServiceScreen(BaseScreen):
 
     # ------------------------------------------------------------------ drawing
     def render(self, screen):
-        screen.fill((10, 10, 15))
+        _bd.fill(screen, "menu_camp", (10, 10, 15))
         title = self.TITLES.get(self.kind, "Travel")
         if self.kind == "flight" and get_travel_manager().continent_of(self._current_node()) == "eastern_kingdoms":
             title = "Forsaken Bat Handler"

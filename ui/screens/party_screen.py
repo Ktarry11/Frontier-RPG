@@ -34,6 +34,8 @@ from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.recruit_portrait import get_recruit_portrait, get_recruit_face
 from entities.party import FRONT_ROW, BACK_ROW, MAX_PARTY_SIZE, BENCH_XP_RATIO, MAX_BENCH
+from ui import backdrops as _bd
+from ui import theme as _bd_theme
 
 
 ROSTER_X = 20
@@ -378,6 +380,7 @@ class PartyScreen(BaseScreen):
     # ------------------------------------------------------------------
 
     def render(self, screen):
+        _bd.fill(screen, "menu_camp", _bd_theme.SCREEN_BG)
         self._ensure_selection()
         party = self._party()
 

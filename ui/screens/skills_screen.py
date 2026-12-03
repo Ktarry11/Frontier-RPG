@@ -16,6 +16,7 @@ from ui.screens.base_screen import BaseScreen
 from ui.renderer import Renderer
 from entities.consumable import Consumable
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
+from ui import backdrops as _bd
 
 
 class SkillsScreen(BaseScreen):
@@ -622,7 +623,7 @@ class SkillsScreen(BaseScreen):
     
     def render(self, screen):
         """Render skills screen."""
-        screen.fill((20, 20, 30))
+        _bd.fill(screen, "menu_armoury", (20, 20, 30))
         player = self._get_subject()
         groups, tab_order = self._build_tabs(player)
         abilities = groups.get(self.active_tab, [])

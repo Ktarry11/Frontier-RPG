@@ -22,6 +22,7 @@ from core.game_states import GameState
 from entities.coins import coins
 from ui.screens.base_screen import BaseScreen
 from world.quest import QuestStatus, ObjectiveType
+from ui import backdrops as _bd
 
 
 class QuestJournalScreen(BaseScreen):
@@ -329,7 +330,7 @@ class QuestJournalScreen(BaseScreen):
 
     def render(self, screen):
         self._refresh_progress()
-        screen.fill((10, 10, 15))
+        _bd.fill(screen, "menu_desk", (10, 10, 15))
 
         title = "REPUTATION" if self.active_tab == "reputation" else "QUEST JOURNAL"
         if self.selected_faction_id is not None and self.active_tab == "reputation":

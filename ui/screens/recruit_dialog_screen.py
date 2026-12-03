@@ -22,6 +22,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.recruit_portrait import get_recruit_portrait
+from ui import backdrops as _bd
 
 
 class RecruitDialogScreen(BaseScreen):
@@ -202,7 +203,7 @@ class RecruitDialogScreen(BaseScreen):
         self.joined = True
 
     def render(self, screen):
-        screen.fill((10, 10, 15))
+        _bd.fill(screen, "tavern", (10, 10, 15))
 
         self.renderer.draw_text(screen, self.recruit.name, (40, 30), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(

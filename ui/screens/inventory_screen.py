@@ -19,6 +19,8 @@ from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.sprite_loader import get_tile_sprite
 from world.gathering_manager import MATERIAL_TYPE_FOLDERS
+from ui import backdrops as _bd
+from ui import theme as _bd_theme
 
 
 SLOT_LAYOUT = [
@@ -863,6 +865,7 @@ class InventoryScreen(BaseScreen):
         return False
 
     def render(self, screen):
+        _bd.fill(screen, "menu_armoury", _bd_theme.SCREEN_BG)
         subject = self._get_subject()
         bag = self._bag_source(subject)
         # THE GEAR GRID ONLY ON THE GEAR TAB. It was laid out on every tab first, and laying it

@@ -17,6 +17,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import backdrops as _bd
 
 LIST_X, LIST_Y, LIST_W, ROW_H = 20, 90, 430, 50
 PANEL_X = LIST_X + LIST_W + 30
@@ -162,7 +163,7 @@ class SocketScreen(BaseScreen):
     # ------------------------------------------------------------ drawing
     def render(self, screen):
         from world import jewelcrafting as J
-        screen.fill((12, 12, 18))
+        _bd.fill(screen, "craft_arcane", (12, 12, 18))
         title = "SOCKET GEMS" if self.mode == "socket" else "REMOVE GEMS"
         self.renderer.draw_text(screen, title, (20, 20), size="large", color=COLOR_GOLD)
         hint = ("Pick an item, pick a gem, then click a socket." if self.mode == "socket" else

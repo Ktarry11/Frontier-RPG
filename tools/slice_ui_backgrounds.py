@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Slice the 2 x 3 background sheets (claude/ui_background_prompts.md) into ui/backdrops.py's paintings.
+
+    python3 tools/slice_ui_backgrounds.py            # every sheet below that's in tools/icon_sheets/
+    python3 tools/slice_ui_backgrounds.py <sheet.png> <name1> ... <name6>
+
+Each sheet is six 16:9 panels, two across and three down, read left to right, top to bottom. Each panel is trimmed a
+few pixels inside its edge (the generator's panels never land exactly on the grid), scaled to 1280x720 and saved as
+assets/ui/backgrounds/<name>.jpg. A screen picks its painting up the next time it's drawn.
+"""
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "assets" / "ui" / "backgrounds"
+SHEETS = {
+    "ui_callboard_backgrounds.png": ("cb_world", "cb_craft", "cb_gather", "cb_heroic", "cb_timewalk", "cb_quartermaster"),
+    "ui_menu_backgrounds.png": ("menu_desk", "menu_armoury", "menu_shop", "menu_workshop", "menu_archive", "menu_camp"),
+    "ui_shop_backgrounds.png": ("shop_orc", "shop_forsaken", "shop_tribal", "shop_goblin", "shop_dwarf",
+                                "shop_aetherian"),
+    "ui_craft_backgrounds.png": ("craft_forge", "craft_loom", "craft_still", "craft_arcane", "wilds", "tavern"),
+}
+TRIM = 6
+
+
+def slice_sheet(sheet, names):
+    OUT.mkdir(parents=True, exist_ok=True)
+    im = Image.open(sheet).convert("RGB")
+    w, h = im.size
+    for i, name in enumerate(names):
+        r, c = divmod(i, 2)
+        box = (c * w // 2 + TRIM, r * h // 3 + TRIM, (c + 1) * w // 2 - TRIM, (r + 1) * h // 3 - TRIM)
+        im.crop(box).resize((1280, 720), Image.LANCZOS).save(OUT / f"{name}.jpg", quality=90)
+    print(f"{Path(sheet).name}: {len(names)} backgrounds -> {OUT.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 8:
+        slice_sheet(sys.argv[1], sys.argv[2:])
+    else:
+        for fname, names in SHEETS.items():
+            p = ROOT / "tools" / "icon_sheets" / fname
+            if p.exists():
+                slice_sheet(p, names)

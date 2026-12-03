@@ -16,6 +16,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar
+from ui import backdrops as _bd
 
 LEFT, TOP = 24, 96
 LIST_W = 430
@@ -120,7 +121,7 @@ class AtlasScreen(BaseScreen):
     def render(self, screen):
         from world import atlas
         rec = atlas.record()
-        screen.fill((10, 10, 16))
+        _bd.fill(screen, "menu_archive", (10, 10, 16))
         self.renderer.draw_text(screen, "DUNGEON ATLAS", (LEFT, 18), size="large", color=COLOR_GOLD)
         vis = self._visible()
         cleared = sum(1 for d in vis if d["bosses"] and all(rec.has_fought(b) for b in d["bosses"]))

@@ -55,6 +55,7 @@ class _GuildAsTab:
 from ui.renderer import Renderer
 from ui.screens.base_screen import BaseScreen
 from ui.screens.inventory_screen import GEAR_SUBTABS, gear_subtab
+from ui import backdrops as _bd
 
 # SORTING (Kyle, 14 Nov 2026: "Lets make sorting tabs for almost everything bro"). A bank tab is 48 fixed
 # cells, so a filter that HID items would slide every cell along and a click would land on the wrong one.
@@ -361,7 +362,7 @@ class BankScreen(BaseScreen):
         self.renderer.draw_button(screen, self.sort_rect, "Sort", color=(60, 80, 60))
 
     def render(self, screen):
-        screen.fill((16, 16, 20))
+        _bd.fill(screen, "menu_shop", (16, 16, 20))
         bank, party = self._bank()
         player = self.state_manager.player
         if bank is None or player is None:
