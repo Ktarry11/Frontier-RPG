@@ -11,7 +11,11 @@
     "western_plaguelands_south": "Western Plaguelands South",
     "tempest_shallows": "Tempest Shallows",
     "north_felwood": "North Felwood",
-    "western_plaguelands_north": "Western Plaguelands North"
+    "western_plaguelands_north": "Western Plaguelands North",
+    "ascendant_bastions": "The Ascendant Bastions",
+    "deadwind_west": "Deadwind West",
+    "deadwind_east": "Deadwind East",
+    "eastern_plaguelands_west": "Eastern Plaguelands West"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -7794,6 +7798,2656 @@
       "callboard": {
         "tab": "zone",
         "zone": "western_plaguelands_north",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_krell",
+      "title": "Wanted: Battery-Master Ormund Krell",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Dawnspear's captain, with a scorch mark where a shell landed near the board: Battery-Master Ormund Krell runs the Gunline, and his storm artillery has been shelling the wreck every evening for a week. He's hit the infirmary twice. The captain wants his guns silenced and him with them. Go as a group, because the whole Gunline will turn on you. Signed by Captain Isolde Marrane, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Battery-Master Ormund Krell",
+          "count": 1,
+          "zone": "ascendant_bastions",
+          "label": "Kill Battery-Master Ormund Krell on the Gunline"
+        }
+      ],
+      "accept_text": "He stands behind his biggest gun at the Gunline. When the guns swing your way, get behind something, because they won't miss twice.",
+      "turn_in_text": "Not a single shell tonight. The infirmary's patients slept through the night for the first time in a week. The big pouch is yours, from Isolde.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ab_gunline",
+      "title": "Silence the Gunline",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's lookout, who counts every shell: the Gunline fires on anything that moves below it. Storm artillerists work the big guns, arcane bombardiers drop charges from above, the gun constructs drag the shells to the batteries and the gunships circle the Firmament Road. Hurt the crews, and the guns go quiet for a while. Signed by Lookout Fen Arden, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Storm Artillerist",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Storm Artillerists on the Gunline"
+        },
+        {
+          "type": "kill",
+          "target": "Arcane Bombardier",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Arcane Bombardiers over the Gunline"
+        },
+        {
+          "type": "kill",
+          "target": "Gun Construct",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Gun Constructs hauling shells"
+        },
+        {
+          "type": "kill",
+          "target": "Ascendancy Gunship",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Ascendancy Gunships over the Firmament Road"
+        }
+      ],
+      "accept_text": "The Gunline's along the eastern edge of the Bastions. Kill the bombardiers when they land, because they don't land often.",
+      "turn_in_text": "I counted eleven shells tonight instead of forty. That's a good night on the Dawnspear. Marks in the box, from Fen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_slipways",
+      "title": "Sabotage the Slipways",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the deserter lancer, who knows the Slipways better than he'd like to: the Ascendancy's building ships there, and every ship they finish is one more over the tree. The overseers drive the work, the shipwrights fit the hulls, keel constructs lift the timbers and the repair-drones patch whatever anyone breaks. Break more than the drones can patch. Signed by Lancer Tavin Roake, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Overseer",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Yard Overseers on the Slipways"
+        },
+        {
+          "type": "kill",
+          "target": "Ascendancy Shipwright",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Ascendancy Shipwrights fitting hulls"
+        },
+        {
+          "type": "kill",
+          "target": "Keel Construct",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Keel Constructs lifting timbers"
+        },
+        {
+          "type": "kill",
+          "target": "Slipway Repair-Drone",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Slipway Repair-Drones patching the work"
+        }
+      ],
+      "accept_text": "The Slipways are in the north of the Bastions. The drones fix the constructs, so kill the drones first.",
+      "turn_in_text": "One hull's sitting crooked on its blocks, and they'll be a week setting it straight. That's a ship that won't fly this month. Marks in the box, from Tavin.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_storm_cells",
+      "title": "Storm Cells from the Harvest",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Storm-Keeper, who's trying to undo what the Ascendancy does with storms: the harvested storms and lightning elementals carry the cells the Ascendancy harvests them for. Every cell she takes is one less for their guns. She can also study them, which matters more. Bring a pouch of them to any board. Signed by Storm-Keeper Edda Quill.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ab_storm_cell",
+          "count": 8,
+          "label": "Storm cells from Harvested Storms and Lightning Elementals"
+        }
+      ],
+      "accept_text": "The Storm Harvest's out on the western islands. Don't shake the cells, because they don't like it.",
+      "turn_in_text": "Eight cells, and I've let two of the storms go already. They went home, wherever home is. Marks are in the box, from Edda.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_scouting",
+      "title": "The Lookout's Errands",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's lookout again: the Dawnspear needs eyes on the Ascendancy's ground, and the lookout can't leave the mast. Somebody should go and look at the Proving Grounds, the Censor-Archive and the Ascent Causeway, and come back with what they saw. Don't start anything, and only look. Signed by Lookout Fen Arden, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Proving Grounds",
+          "target_x": 51,
+          "target_y": 103
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Censor-Archive",
+          "target_x": 41,
+          "target_y": 35
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Ascent Causeway",
+          "target_x": 160,
+          "target_y": 141
+        }
+      ],
+      "accept_text": "Go quietly and come back the same way. Count lancers, because that's what the captain asks about.",
+      "turn_in_text": "More lancers at the Proving Grounds than last week. That's worth knowing, and the captain will want to hear it tonight. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_dain",
+      "title": "Wanted: Lance-Master Varro Dain",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the deserter lancer, who used to answer to the man he wants dead: Lance-Master Varro Dain trains every lancer the Ascendancy sends against the tree. Kill him, and the next class goes out half-taught. He's the best lancer in the sky, and he knows it. Go as a group, and don't let him get a run up. Signed by Lancer Tavin Roake, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lance-Master Varro Dain",
+          "count": 1,
+          "zone": "ascendant_bastions",
+          "label": "Kill Lance-Master Varro Dain at the Proving Grounds"
+        }
+      ],
+      "accept_text": "He drills his recruits in the middle of the Proving Grounds. When he lowers his lance, get out of the line, because the charge is the whole fight.",
+      "turn_in_text": "The recruits scattered when he fell, and some of them threw their lances down. Tavin's very quiet tonight. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ab_proving",
+      "title": "The Proving Grounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's captain: the Proving Grounds turn out a class of lancers every week, and every class flies straight at the tree. The recruits drill on the grounds, the mounted lancers teach them, the proving constructs take the beating in practice and the sky lancers from the Bastion watch over the lot. Break up the drill. Signed by Captain Isolde Marrane, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lancer Recruit",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Lancer Recruits at the Proving Grounds"
+        },
+        {
+          "type": "kill",
+          "target": "Mounted Sky Lancer",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Mounted Sky Lancers teaching the drill"
+        },
+        {
+          "type": "kill",
+          "target": "Proving Construct",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Proving Constructs on the practice field"
+        },
+        {
+          "type": "kill",
+          "target": "Bastion Sky Lancer",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Bastion Sky Lancers at the Bastion of Ascent"
+        }
+      ],
+      "accept_text": "The grounds are in the middle of the Bastions. The mounted ones charge in pairs, so watch both sides.",
+      "turn_in_text": "This week's class won't fly on time, and the next one's short of teachers. The marks are in the box, from Isolde.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_ashwake",
+      "title": "The Ashwake",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's surgeon, who's treated too many burns from the Ashwake: the ash under the Bastions has come alive, and it's drifting up into the yards. The ash stalkers hunt in the smoke, the smoke jellies drift into anyone breathing, the cinder rays glide over the lot and the ash wisps follow the wind. Thin them, and the surgeon's burn ward might empty. Signed by Surgeon Nell Avary, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ash Stalker",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Ash Stalkers in the Ashwake"
+        },
+        {
+          "type": "kill",
+          "target": "Smoke Jelly",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Smoke Jellies drifting through the Ashwake"
+        },
+        {
+          "type": "kill",
+          "target": "Cinder Ray",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Cinder Rays gliding over the Ashwake"
+        },
+        {
+          "type": "kill",
+          "target": "Forge-Ash Wisp",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Forge-Ash Wisps on the wind"
+        }
+      ],
+      "accept_text": "The Ashwake's to the south. Cover your mouth when the jellies burst.",
+      "turn_in_text": "Only two burns today, and both of them small. That's a quiet day in my ward. Marks in the box, from Nell.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_censor_ink",
+      "title": "Cinder-Script from the Archive",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's magister, who wants to read what the Ascendancy's writing: the censor-inquisitors carry sealed orders in cinder-script, and the cinder-script wisps drift out of the Archive with scraps of it caught in them. The magister can read the script, given enough of it. Bring every scrap to any board. Signed by Magister Orla Thessan, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ab_cinder_script",
+          "count": 6,
+          "label": "Cinder-script from Censor-Inquisitors and Cinder-Script Wisps"
+        }
+      ],
+      "accept_text": "They're at the Censor-Archive, in the west. Don't read the scraps yourself, because they burn out when they're read.",
+      "turn_in_text": "Six scraps, and I've read four of them before they burned. The Archive's been busy. Marks are in the box, from Orla.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_yard_signals",
+      "title": "Lanterns for the Skiffs",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's steward: the Dawnspear's skiffs come home after dark, and they steer by lanterns raised on three high points, the Slipways' crane, the Storm Harvest's tower and the Firmament Road's first post. Somebody should stand at each and raise a lantern for the evening flight. It's dangerous ground. It matters all the same. Signed by Steward Corla Venn, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Raise a lantern at the Slipways",
+          "target_x": 154,
+          "target_y": 182
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Raise a lantern at the Storm Harvest",
+          "target_x": 263,
+          "target_y": 32
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Raise a lantern on the Firmament Road",
+          "target_x": 159,
+          "target_y": 17
+        }
+      ],
+      "accept_text": "Raise it high, hold it for a breath, and go. Don't linger, because the guards see lanterns too.",
+      "turn_in_text": "Every skiff came home on the lanterns, and the last one landed with a cheer from the deck. Marks in the box, from Corla.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_thunderhead",
+      "title": "Wanted: Old Thunderhead",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Storm-Keeper, written very carefully: Old Thunderhead is the oldest storm the Ascendancy ever caught, and they've driven it mad trying to harvest it. It tears the Storm Harvest apart every night and it's killed three of the keeper's people. It can't be freed now. Put it down, and go as a group to do it. Signed by Storm-Keeper Edda Quill.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Thunderhead",
+          "count": 1,
+          "zone": "ascendant_bastions",
+          "label": "Put down Old Thunderhead at the Storm Harvest"
+        }
+      ],
+      "accept_text": "It churns over the middle of the Storm Harvest. When the air goes still, scatter, because the lightning's coming down.",
+      "turn_in_text": "It went out like a candle, and the harvest's towers are quiet. I'll miss it, a little. The big pouch is yours, from Edda.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ab_harvest",
+      "title": "The Storm Harvest",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Storm-Keeper again: the harvest's wild storms don't belong in chains, and they've gone savage in them. The harvested storms lash anyone near the towers, the lightning elementals crackle round the rods, the thunderbirds nest on the towers' tops and the storm callers keep the lot of them angry. Thin them so the keeper can get to the chains. Signed by Storm-Keeper Edda Quill.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Harvested Storm",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Harvested Storms round the towers"
+        },
+        {
+          "type": "kill",
+          "target": "Lightning Elemental",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Lightning Elementals round the rods"
+        },
+        {
+          "type": "kill",
+          "target": "Harvest Thunderbird",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Harvest Thunderbirds on the towers"
+        },
+        {
+          "type": "kill",
+          "target": "Ascendancy Storm Caller",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Ascendancy Storm Callers on the Firmament Road"
+        }
+      ],
+      "accept_text": "The Harvest's on the western islands. Don't touch the rods, whatever they look like.",
+      "turn_in_text": "I got to two of the chains and loosened them. Two storms went home tonight. Marks in the box, from Edda.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_bastion",
+      "title": "The Bastion's Walls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's captain: the Bastion of Ascent sends patrols down the Causeway every morning, and they're getting closer to the wreck. Legionaries hold the walls, sky lancers fly over them, shield drones guard the gates and the construct hounds run the Causeway ahead of the patrols. Push them back to their walls. Signed by Captain Isolde Marrane, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastion Legionary",
+          "count": 4,
+          "zone": "ascendant_bastions",
+          "label": "Bastion Legionaries on the walls"
+        },
+        {
+          "type": "kill",
+          "target": "Bastion Sky Lancer",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Bastion Sky Lancers over the Bastion"
+        },
+        {
+          "type": "kill",
+          "target": "Bastion Shield Drone",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Bastion Shield Drones at the gates"
+        },
+        {
+          "type": "kill",
+          "target": "Causeway Construct Hound",
+          "count": 3,
+          "zone": "ascendant_bastions",
+          "label": "Causeway Construct Hounds on the Causeway"
+        }
+      ],
+      "accept_text": "The Bastion's at the top of the Causeway. The drones shield the legionaries, so break the drones first.",
+      "turn_in_text": "This morning's patrol turned round halfway down the Causeway. That's a first. Marks are in the box, from Isolde.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_drone_cores",
+      "title": "Drone Cores for the Wreck",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's skiffmaster, who keeps the Dawnspear's last skiffs flying on spit and prayer: the shield drones and the repair-drones run on little cores that would keep a skiff in the air for a month. The skiffmaster wants as many as anyone can bring. Bring them to any board, and the wreck will keep flying. Signed for the Dawnspear's skiffs.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ab_drone_core",
+          "count": 8,
+          "label": "Drone cores from Bastion Shield Drones and Slipway Repair-Drones"
+        }
+      ],
+      "accept_text": "The shield drones are at the Bastion, the repair-drones at the Slipways. Pry the cores out whole, because a cracked one's just glass.",
+      "turn_in_text": "Eight cores, and two skiffs that were grounded are flying again. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ab_wreck_rounds",
+      "title": "The Wreck's Outer Posts",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ascendant_bastions",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the wreck's surgeon, who sends a medic round the outer posts every day and has run out of medics: the posts at the Ashwake, at the Gunline's foot and on the Causeway all need their bandages changed and their water checked. Somebody should do the round. It's a long walk. The posts will be very glad to see anyone. Signed by Surgeon Nell Avary, the Dawnspear Wreck.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Visit the outer post at the Ashwake",
+          "target_x": 37,
+          "target_y": 241
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Visit the outer post at the Gunline's foot",
+          "target_x": 255,
+          "target_y": 131
+        },
+        {
+          "type": "explore",
+          "target": "ascendant_bastions",
+          "radius": 8,
+          "count": 1,
+          "label": "Visit the outer post on the Causeway",
+          "target_x": 160,
+          "target_y": 141
+        }
+      ],
+      "accept_text": "Check on each and come back. If anybody's hurt worse than a bandage can fix, send them in.",
+      "turn_in_text": "Every post visited, and only one sent in, with a broken wrist. That's a good round. Marks in the box, from Nell.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ascendant_bastions",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_moggrak",
+      "title": "Wanted: Mog'grak the Twice-Born",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Watch, written by the Deathguard in a careful hand: Mog'grak leads what's left of the Grosh'gok, and he's twice the size he was last month. His brutes have started raiding the road at Deadman's Crossing. The Watch wants him put down before the compound comes out in force. Go as a group, and scrub down at the troughs after. Signed by Deathguard Harrow, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Mog'grak the Twice-Born",
+          "count": 1,
+          "zone": "deadwind_west",
+          "label": "Kill Mog'grak the Twice-Born at Grosh'gok Compound"
+        }
+      ],
+      "accept_text": "He holds the middle of Grosh'gok Compound. When he splits his attention, both halves hit, so keep the healer back.",
+      "turn_in_text": "The compound went quiet the moment he fell, and the road at the Crossing stayed clear all day. The big pouch is yours, from Harrow.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dw_dead_forest",
+      "title": "The Dead Forest",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chief Liquidator, in plain block capitals: the dead forest round the Crossing is crawling, and the liquidators' sample teams can't get to their stakes. Tumour wolves hunt the paths, the pustule boars charge anything in a suit, the crows watch from every branch and the dissolving stags wander into the teams by accident. Thin them so the teams can work. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tumour Wolf",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Tumour Wolves in the Dead Forest"
+        },
+        {
+          "type": "kill",
+          "target": "Pustule Boar",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Pustule Boars charging the teams"
+        },
+        {
+          "type": "kill",
+          "target": "Many-Eyed Crow",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Many-Eyed Crows watching from the branches"
+        },
+        {
+          "type": "kill",
+          "target": "Dissolving Stag",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Dissolving Stags wandering the forest"
+        }
+      ],
+      "accept_text": "The dead forest's all round the middle of the map. Don't let the boars burst on you, and scrub down at the troughs when you're back.",
+      "turn_in_text": "The teams reached every stake today, and every reading's in the book. Marks are in the box, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_widows",
+      "title": "The Widows' Wood",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's apothecary: the widows in the wood have bred again, and the hatchlings are spreading past the fences. The big widows spin over the paths, the hatchlings swarm whatever the webs catch and the broodmothers carry the next lot on their backs. The bats that nest in the webs carry the eggs further. Thin them before the wood's one big web. Signed by Apothecary Lisbeth Vane, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Deadwind Widow",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Deadwind Widows in the Widows' Wood"
+        },
+        {
+          "type": "kill",
+          "target": "Widow Hatchlings",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Widow Hatchlings swarming the webs"
+        },
+        {
+          "type": "kill",
+          "target": "Glowsac Broodmother",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Glowsac Broodmothers carrying eggs"
+        },
+        {
+          "type": "kill",
+          "target": "Fused Bat",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Fused Bats nesting in the webs"
+        }
+      ],
+      "accept_text": "The wood's in the south-west. Burn the egg sacs if you can, and don't stand in the webs.",
+      "turn_in_text": "The fences held, and the hatchlings didn't get past them. That's the wood held for another week. Marks in the box, from Lisbeth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_glowsacs",
+      "title": "Glowsacs for the Laboratory",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Master Apothecary, with a list of what she wants underlined twice: the broodmothers' glowsacs hold the Seep at its strongest, and the widows carry it thinner in their venom. The laboratory needs both to test the next batch of wash. Bring them sealed, and bring them to any board. Signed by Master Apothecary Morwen Ashgrave, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dw_glowsac",
+          "count": 8,
+          "label": "Glowsacs from Glowsac Broodmothers and Deadwind Widows"
+        }
+      ],
+      "accept_text": "They're in the Widows' Wood. Seal every sac in a jar the moment you cut it, and wash after.",
+      "turn_in_text": "Eight sacs, every one sealed properly. The next batch of wash will be stronger for them. Marks in the box, from Morwen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_stakes",
+      "title": "Reading the Stakes",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned at Kenji's survey tent, in neat columns: the liquidators' stakes in the Sickwater, at the Black Tarn and at Coachman's Bend need reading every day, and the survey's short-handed. Somebody should go to each, read the counter on the stake and bring the numbers back. Don't stay near any stake longer than it takes to read it. Signed by Kenji Watanabe, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake in the Sickwater",
+          "target_x": 116,
+          "target_y": 70
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake at the Black Tarn",
+          "target_x": 93,
+          "target_y": 149
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake at Coachman's Bend",
+          "target_x": 138,
+          "target_y": 89
+        }
+      ],
+      "accept_text": "Read, write it down, leave. The counters click faster the longer you stand there, so don't.",
+      "turn_in_text": "The numbers are in the book. Two are worse than yesterday and one's better. Marks are in the box, from Kenji.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_wagon_driver",
+      "title": "Wanted: The Wagon Driver",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Deathguard, who doesn't like this one: the thing at Coachman's Bend drives a wagon that isn't there, down a road that isn't there, and anyone who stands in its way gets run down. Two liquidators have been hurt this month. The Watch wants it stopped. Go as a group, and don't stand in the road. Signed by Deathguard Harrow, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Wagon Driver",
+          "count": 1,
+          "zone": "deadwind_west",
+          "label": "Stop the Wagon Driver at Coachman's Bend"
+        }
+      ],
+      "accept_text": "It drives the bend over and over. When you hear hooves, get off the road.",
+      "turn_in_text": "The bend's quiet. No hooves, no wheels, nothing. The liquidators can walk it again. The big pouch is yours, from Harrow.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dw_plot",
+      "title": "Morgan's Plot",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's apothecary: the dead at Morgan's Plot won't stay down, and the ooze from the graves is seeping toward the road. The risen dig out of the plot every night, the grave oozes follow them, the crows feed on whatever's left and the tumour wolves come for the crows. Clear the plot so the apothecaries can seal it. Signed by Apothecary Lisbeth Vane, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Plot Risen",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Plot Risen at Morgan's Plot"
+        },
+        {
+          "type": "kill",
+          "target": "Grave Ooze",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Grave Oozes seeping from the graves"
+        },
+        {
+          "type": "kill",
+          "target": "Many-Eyed Crow",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Many-Eyed Crows feeding on the plot"
+        },
+        {
+          "type": "kill",
+          "target": "Tumour Wolf",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Tumour Wolves come for the crows"
+        }
+      ],
+      "accept_text": "The plot's in the south-east. Step round the graves, not over them.",
+      "turn_in_text": "The apothecaries sealed four graves today, and nothing came up through the seals. Marks in the box, from Lisbeth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_waters",
+      "title": "The Sickwater and the Tarn",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chief Liquidator: the Sickwater and the Black Tarn are where the Seep pools, and what lives there's getting bigger. The leeches grow longer every week, the tarn horrors walk out of the water at dusk, the fused bats skim it and the stags come down to drink and dissolve. Thin them so the teams can take water samples. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sickwater Leech",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Sickwater Leeches in the Sickwater"
+        },
+        {
+          "type": "kill",
+          "target": "Tarn Horror",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Tarn Horrors at the Black Tarn"
+        },
+        {
+          "type": "kill",
+          "target": "Fused Bat",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Fused Bats skimming the water"
+        },
+        {
+          "type": "kill",
+          "target": "Dissolving Stag",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Dissolving Stags come down to drink"
+        }
+      ],
+      "accept_text": "The Sickwater's in the middle, the Tarn's south of it. Don't wade, whatever you do.",
+      "turn_in_text": "The teams took every sample and came back dry. Dry is how we like them. Marks are in the box, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_ogre_charms",
+      "title": "Grosh'gok Charms",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Master Apothecary: the Grosh'gok shamans wear charms of bone and glowing stone, and the brutes wear copies. The shamans think the charms keep the Seep off them, and the Master Apothecary wants to know if they're right. Bring a few of each. The laboratory will take them apart. Signed by Master Apothecary Morwen Ashgrave, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dw_charm",
+          "count": 6,
+          "label": "Charms from Grosh'gok Sore-Shamans and Grosh'gok Brutes"
+        }
+      ],
+      "accept_text": "They're at the compound and in the ravine, in the north-west. Don't wear one, whatever they say about it.",
+      "turn_in_text": "Six charms, and the stone in them is doing something we didn't expect. That's worth a week of work. Marks in the box, from Morwen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_fence_rounds",
+      "title": "Delgado's Rounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Corporal Delgado, who walks his fence every day and wants a day off: the fence runs from Delgado's post past Deadman's Crossing and down to the Cracked Tunnel, and somebody has to check it for gaps. The corporal would like that somebody to be someone else, just once. Walk it and look for anything that's got through. Signed by Corporal Ray Delgado.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the fence at Delgado's post",
+          "target_x": 51,
+          "target_y": 128
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the fence at Deadman's Crossing",
+          "target_x": 96,
+          "target_y": 66
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the fence by the Cracked Tunnel",
+          "target_x": 37,
+          "target_y": 156
+        }
+      ],
+      "accept_text": "Walk the whole thing and look at the bottom wire, because that's where they get through.",
+      "turn_in_text": "No gaps, and I had a whole afternoon sitting down. You're my favourite person this week. Marks in the box, from Delgado.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_compound_raid",
+      "title": "Hold the Ravine Mouth",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Deathguard, short and urgent: the Grosh'gok are massing at the mouth of Deadwind Ravine for a raid on the Crossing. Brutes, shamans and the maulers they keep on chains, all coming at once. The Watch can't spare the people to meet them. A group of strong arms could hold the ravine mouth instead. Signed by Deathguard Harrow, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cb_dw_ravine_raid",
+          "count": 1,
+          "label": "Hold the mouth of Deadwind Ravine against the Grosh'gok"
+        }
+      ],
+      "accept_text": "The ravine's in the north-west. Hold the narrow part. They come in three pushes, and the maulers come off their chains for the last one.",
+      "turn_in_text": "Not one of them reached the Crossing. The Watch sent nobody, and nobody had to die. The big pouch is yours, from Harrow.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_dw_ravine",
+      "title": "Deadwind Ravine",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chief Liquidator: the ravine's become the Grosh'gok's back door, and the Watch's scouts can't get past it to the compound. Brutes guard the path, two-faces watch both ways at once, the chained maulers are let loose on anyone who gets close and the tunnel slagcrawlers have crept up from the Cracked Tunnel. Clear it so the scouts can work. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grosh'gok Brute",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Grosh'gok Brutes in Deadwind Ravine"
+        },
+        {
+          "type": "kill",
+          "target": "Grosh'gok Two-Face",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Grosh'gok Two-Faces watching the ravine"
+        },
+        {
+          "type": "kill",
+          "target": "Chained Mauler",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Chained Maulers loose in the ravine"
+        },
+        {
+          "type": "kill",
+          "target": "Tunnel Slagcrawler",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Tunnel Slagcrawlers up from the Cracked Tunnel"
+        }
+      ],
+      "accept_text": "The ravine's in the north-west, the tunnel in the east. You can't sneak past the two-faces, so don't try.",
+      "turn_in_text": "The scouts got to the compound wall and back today. First time this month. Marks in the box, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_wildlife",
+      "title": "The Pass's Wild Things",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Kenji at the survey tent, who's counting the mutations: the survey needs fewer of the worst of them near the camp, and more of them counted. The fused bats, the pustule boars, the leeches and the tumour wolves near the Watch are all getting worse. Thin them near the Watch, and the survey can breathe. Signed by Kenji Watanabe, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fused Bat",
+          "count": 4,
+          "zone": "deadwind_west",
+          "label": "Fused Bats round the Black Tarn"
+        },
+        {
+          "type": "kill",
+          "target": "Pustule Boar",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Pustule Boars in the Dead Forest"
+        },
+        {
+          "type": "kill",
+          "target": "Sickwater Leech",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Sickwater Leeches in the Sickwater"
+        },
+        {
+          "type": "kill",
+          "target": "Tumour Wolf",
+          "count": 3,
+          "zone": "deadwind_west",
+          "label": "Tumour Wolves near the Watch"
+        }
+      ],
+      "accept_text": "They're all round the middle of the map. Count them as you go, if you can. Kenji would love that.",
+      "turn_in_text": "You counted them too, which I didn't ask for and very much wanted. Thank you. Marks in the box, from Kenji.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_ooze_samples",
+      "title": "Ooze from the Graves",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's apothecary: the grave oozes at Morgan's Plot and the tarn horrors at the Black Tarn are made of the same thing, and the apothecaries want to know why. Bring samples of both, sealed, to any board. The laboratory will do the rest. Wash after, every time. Signed by Apothecary Lisbeth Vane, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_dw_ooze",
+          "count": 6,
+          "label": "Ooze samples from Grave Oozes and Tarn Horrors"
+        }
+      ],
+      "accept_text": "The oozes are at Morgan's Plot, the horrors at the Black Tarn. Seal the jars tight, because the ooze climbs.",
+      "turn_in_text": "Six jars, and they really are the same thing. That's not good news, but it's news. Marks in the box, from Lisbeth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_dw_names",
+      "title": "The Board of Names",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned for the Board of Names at the Watch: the Watch keeps a board of names for the liquidators lost in the pass, and the families ask for a stone to be left where each one fell. Somebody should carry stones to the Widows' Wood, to Grosh'gok Compound's edge and to Morgan's Plot. It's a quiet job. It's an important one. Signed for the Board of Names, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a stone at the Widows' Wood",
+          "target_x": 155,
+          "target_y": 30
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a stone at Grosh'gok Compound's edge",
+          "target_x": 37,
+          "target_y": 39
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Leave a stone at Morgan's Plot",
+          "target_x": 152,
+          "target_y": 134
+        }
+      ],
+      "accept_text": "Leave each stone where people will see it, and say a name if you know one.",
+      "turn_in_text": "The families have heard, and they're grateful. The board's a little lighter tonight. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_west",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_crow_king",
+      "title": "Wanted: The Crow King",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Deathstalker, pinned with a black feather: the Crow King sits in the Drowned Hollow, and every many-eyed crow in the pass answers to it. The crows watch everything the liquidators do, and they follow the sample teams home. The Deathstalker wants the King dead. Go as a group, and keep your eyes covered. Signed by Deathstalker Vessa Morrow.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Crow King",
+          "count": 1,
+          "zone": "deadwind_east",
+          "label": "Kill the Crow King in the Drowned Hollow"
+        }
+      ],
+      "accept_text": "It perches over the Drowned Hollow's deepest pool. When the crows go silent, cover your eyes, because it's about to look at you.",
+      "turn_in_text": "The crows scattered all over the pass, and none of them are watching the camp tonight. The big pouch is yours, from Vessa.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_de_gorge",
+      "title": "The Sleeping Gorge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chief Liquidator: the road south runs along the gorge floor, and the gorge is waking. Slagcrawlers climb out of the walls, seep wyrms coil in the runoff, flicker hounds blink in and out of the shadows and the three-age wolves hunt the road. Clear it so the supply carts can get through. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gorge Slagcrawler",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Gorge Slagcrawlers on the gorge walls"
+        },
+        {
+          "type": "kill",
+          "target": "Seep Wyrm",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Seep Wyrms in the runoff"
+        },
+        {
+          "type": "kill",
+          "target": "Flicker Hound",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Flicker Hounds in the Sleeping Gorge"
+        },
+        {
+          "type": "kill",
+          "target": "Three-Age Wolf",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Three-Age Wolves hunting the road"
+        }
+      ],
+      "accept_text": "The gorge runs south through the middle of the map. The hounds blink behind you, so keep your back to a wall.",
+      "turn_in_text": "Three carts came through the gorge and only one lost a wheel. That's a good day on that road. Marks in the box, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_stopped",
+      "title": "The Stopped Places",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Kenji at the survey tent, very carefully worded: the Stopped Places are getting bigger, and the things in them are getting out. Shard wraiths flicker at the edges, the many moments step out of themselves, the arcane anomalies wander off and the book flocks have drifted over from Karazhan's grounds. Thin them, so the survey can measure the edges. Signed by Kenji Watanabe, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shard Wraith",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Shard Wraiths at the edges of the Stopped Places"
+        },
+        {
+          "type": "kill",
+          "target": "Many Moments",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Many Moments stepping out of themselves"
+        },
+        {
+          "type": "kill",
+          "target": "Arcane Anomaly",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Arcane Anomalies in the Stopped Places"
+        },
+        {
+          "type": "kill",
+          "target": "Book Flock",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Book Flocks drifting from Karazhan's grounds"
+        }
+      ],
+      "accept_text": "The Stopped Places are east of the gorge. If time goes slow round you, step back out, because you don't want to stop with it.",
+      "turn_in_text": "The edges are where they were yesterday, which I'm going to call good news. Marks in the box, from Kenji.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_shards",
+      "title": "Time-Shards",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Master Apothecary, who doesn't understand time and doesn't like it: the shard wraiths and the many moments leave shards behind when they go, little splinters of a moment that won't finish. Dr. Seitkali wants them for her work, and the Master Apothecary wants them locked away. Either way, they're needed. Bring them to any board. Signed by Master Apothecary Morwen Ashgrave, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_de_shard",
+          "count": 8,
+          "label": "Time-shards from Shard Wraiths and Many Moments"
+        }
+      ],
+      "accept_text": "They're all round the Stopped Places and the Vice. Don't look into the shards for long.",
+      "turn_in_text": "Eight shards, half to the doctor and half to the lead box. Everybody's happy, which never happens. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_bridge",
+      "title": "Across the Broken Bridge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathstalker: the Watch keeps markers on the far side of things, so a lost liquidator can find the way back. The markers at the Broken Bridge, on the Ashen Rise and at the Hanging Slide all need checking. Somebody should walk to each and see that they're still standing. The Deathstalker's busy elsewhere. Signed by Deathstalker Vessa Morrow.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the marker at the Broken Bridge",
+          "target_x": 58,
+          "target_y": 42
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the marker on the Ashen Rise",
+          "target_x": 87,
+          "target_y": 78
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the marker at the Hanging Slide",
+          "target_x": 99,
+          "target_y": 34
+        }
+      ],
+      "accept_text": "If a marker's down, stand it back up. If it's gone, tell me where it was.",
+      "turn_in_text": "All three standing. One had been moved, and I'd like to know who by. Marks in the box, from Vessa.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_three_heads",
+      "title": "Wanted: Old Three-Heads",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Deathguard: Old Three-Heads hunts the Stopped Places, and each of its heads is a different age. One's a cub, one's grown and one's bones. All three bite. It's killed a survey team this month. Put it down, and go as a group. Signed by Deathguard Harrow, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Three-Heads",
+          "count": 1,
+          "zone": "deadwind_east",
+          "label": "Kill Old Three-Heads in the Stopped Places"
+        }
+      ],
+      "accept_text": "It walks the middle of the Stopped Places. Watch all three heads, because they don't take turns.",
+      "turn_in_text": "It's down, and the survey team's buried proper. Kenji's going back out tomorrow. The big pouch is yours, from Harrow.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_de_hollow",
+      "title": "The Drowned Hollow",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's apothecary: the Drowned Hollow's flooded with the Seep, and things are crawling out of it. The mudhorrors drag themselves out of the water, the seep wyrms coil in the shallows, the crows pick at both and the slagcrawlers have come down from the gorge. Clear the Hollow's edge so the apothecaries can take samples. Signed by Apothecary Lisbeth Vane, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollow Mudhorror",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Hollow Mudhorrors out of the water"
+        },
+        {
+          "type": "kill",
+          "target": "Seep Wyrm",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Seep Wyrms in the shallows"
+        },
+        {
+          "type": "kill",
+          "target": "Many-Eyed Crow",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Many-Eyed Crows over the Drowned Hollow"
+        },
+        {
+          "type": "kill",
+          "target": "Gorge Slagcrawler",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Gorge Slagcrawlers down from the gorge"
+        }
+      ],
+      "accept_text": "The Hollow's in the west of the map. Don't go in the water, whatever's in it.",
+      "turn_in_text": "The apothecaries took every sample and came back clean. That's the job done properly. Marks in the box, from Lisbeth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_grounds",
+      "title": "Karazhan's Grounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathstalker, who keeps an eye on the tower: Karazhan stays shut, but its grounds don't. Spectral servants still keep the paths, spectral stablehands lead horses that aren't there, the ballroom phantoms dance out onto the lawn and the violet sentinels guard the lot. They've started wandering toward the Vice. Push them back. Signed by Deathstalker Vessa Morrow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spectral Servant",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Spectral Servants on Karazhan's grounds"
+        },
+        {
+          "type": "kill",
+          "target": "Spectral Stablehand",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Spectral Stablehands on the grounds"
+        },
+        {
+          "type": "kill",
+          "target": "Ballroom Phantom",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Ballroom Phantoms dancing on the lawn"
+        },
+        {
+          "type": "kill",
+          "target": "Violet Sentinel",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Violet Sentinels guarding the grounds"
+        }
+      ],
+      "accept_text": "The grounds are in the south-east, round the tower's foot. Don't try the doors, because they won't open.",
+      "turn_in_text": "They've gone back up the paths to the tower, and the Vice is clear. Marks in the box, from Vessa.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_phantom_lace",
+      "title": "Phantom Lace",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's apothecary again: the ballroom phantoms and the spectral servants wear clothes that aren't quite there, and scraps of it come away when they fall. The lace holds a moment the way a net holds water. The laboratory wants to know how. Bring scraps to any board. Signed by Apothecary Lisbeth Vane, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_de_lace",
+          "count": 6,
+          "label": "Phantom lace from Ballroom Phantoms and Spectral Servants"
+        }
+      ],
+      "accept_text": "They're on Karazhan's grounds. Fold the lace, don't crumple it, or it frays to nothing.",
+      "turn_in_text": "Six scraps, folded properly. Dr. Seitkali's already got one under the glass. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_rim",
+      "title": "The Rim Watch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chief Liquidator: the liquidators keep a watch on the rim, and the watch posts at the Rimfire, at the Vice and at the Sleeping Gorge's head haven't checked in. Somebody should go to each and make sure they're manned. If one's empty, the Chief needs to know right away. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at the Rimfire",
+          "target_x": 39,
+          "target_y": 117
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at the Vice",
+          "target_x": 109,
+          "target_y": 137
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at the gorge's head",
+          "target_x": 68,
+          "target_y": 76
+        }
+      ],
+      "accept_text": "Go to each and say the Chief sent you. They'll know what that means.",
+      "turn_in_text": "All three manned, all three tired. I've sent relief. Marks in the box, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_rupture_hold",
+      "title": "Hold the Fence at the Rupture",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Chief Liquidator, short and to the point: the sample team goes to the Rupture's fence tomorrow, and every time a team goes, things come at it. Bloated walkers, fused masses, the many-armed things. The team needs a group to hold the fence while they work. The Watch would rather not lose another team. Signed by Chief Liquidator Halyna Bondar, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "cb_de_rupture_fence",
+          "count": 1,
+          "label": "Hold the Rupture's fence while the sample team works"
+        }
+      ],
+      "accept_text": "The Rupture's in the middle of the map, under the wheel. Hold the fence. They come in three pushes, and the last one's the worst.",
+      "turn_in_text": "Every jar full and every liquidator home. That's all I wanted. The big pouch is yours, from Halyna.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_de_rupture",
+      "title": "The Rupture's Edge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathguard: the things round the Rupture keep coming further from the glow every week. Bloated walkers lurch toward the fences, the fused masses roll after them, the many-armed things drag themselves along and the flicker hounds run between them all. Push them back to the glow. Signed by Deathguard Harrow, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bloated Walker",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Bloated Walkers at the Rupture's edge"
+        },
+        {
+          "type": "kill",
+          "target": "Fused Mass",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Fused Masses rolling toward the fences"
+        },
+        {
+          "type": "kill",
+          "target": "Many-Armed Thing",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Many-Armed Things dragging themselves along"
+        },
+        {
+          "type": "kill",
+          "target": "Flicker Hound",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Flicker Hounds round the Rupture"
+        }
+      ],
+      "accept_text": "The Rupture's in the middle, under the wheel. Scrub down twice at the troughs after.",
+      "turn_in_text": "They're back by the glow, and the fences are clear. The troughs are busy tonight. Marks in the box, from Harrow.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_rise",
+      "title": "The Ashen Rise",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Kenji at the survey tent: the Ashen Rise is where the survey watches the whole pass from, and the survey can't get up it. Three-age wolves hunt the slope, the flicker hounds come and go, the crows watch from the top and the bridge onlookers stand at the Broken Bridge staring at nothing. Clear the slope so the survey can climb. Signed by Kenji Watanabe, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Three-Age Wolf",
+          "count": 4,
+          "zone": "deadwind_east",
+          "label": "Three-Age Wolves on the Ashen Rise"
+        },
+        {
+          "type": "kill",
+          "target": "Flicker Hound",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Flicker Hounds on the slope"
+        },
+        {
+          "type": "kill",
+          "target": "Many-Eyed Crow",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Many-Eyed Crows on the Rise"
+        },
+        {
+          "type": "kill",
+          "target": "Bridge Onlooker",
+          "count": 3,
+          "zone": "deadwind_east",
+          "label": "Bridge Onlookers at the Broken Bridge"
+        }
+      ],
+      "accept_text": "The Rise is in the north. Don't stand with the onlookers, because they'll stand with you.",
+      "turn_in_text": "The survey got to the top and drew the whole pass in an afternoon. Marks in the box, from Kenji.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_wyrm_scales",
+      "title": "Seep Wyrm Scales",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Master Apothecary: the seep wyrms' scales keep the Seep out, and the mudhorrors grow the same stuff in their hides. If the laboratory can work out how, the liquidators' suits will be twice as good. Bring scales and hide to any board. Signed by Master Apothecary Morwen Ashgrave, Ariden's Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_de_scale",
+          "count": 8,
+          "label": "Scales from Seep Wyrms and hide from Hollow Mudhorrors"
+        }
+      ],
+      "accept_text": "They're in the Drowned Hollow and the gorge. Gloves on, always.",
+      "turn_in_text": "Eight scales, and the first new suit's already being stitched. Marks in the box, from Morwen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_de_vice_run",
+      "title": "Down the Vice",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deadwind_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathstalker, who wants a message carried: the Watch's people at the far end of the pass haven't had word in days. Somebody should go down the Vice, past the Hanging Slide and to the edge of Karazhan's grounds, and tell them the Watch hasn't forgotten them. The Deathstalker would go, but she's needed here. Signed by Deathstalker Vessa Morrow.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry word down the Vice",
+          "target_x": 109,
+          "target_y": 137
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry word past the Hanging Slide",
+          "target_x": 99,
+          "target_y": 34
+        },
+        {
+          "type": "explore",
+          "target": "deadwind_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry word to the edge of Karazhan's grounds",
+          "target_x": 160,
+          "target_y": 153
+        }
+      ],
+      "accept_text": "Say it plainly and come back. They'll want news, so tell them what you know.",
+      "turn_in_text": "They heard it, and they sent back a list of what they need. That's the next job. Marks in the box, from Vessa.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "deadwind_east",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_terror",
+      "title": "Wanted: The Terror of the Dale",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from Light's Hope, sealed with the Chapel's sun: the Terror of the Dale haunts Terrordale, and every patrol the Chapel sends there comes back afraid of its own shadow. Two haven't come back at all. The Chapel wants it destroyed. Go as a group, and go with the Light. Signed by Lightwarden Ysolde Carrow, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Terror of the Dale",
+          "count": 1,
+          "zone": "eastern_plaguelands_west",
+          "label": "Destroy the Terror of the Dale in Terrordale"
+        }
+      ],
+      "accept_text": "It walks the middle of Terrordale. When it screams, hold your ground, because running is what it wants.",
+      "turn_in_text": "The patrol came home from Terrordale laughing, which hasn't happened in a year. The big pouch is yours, from Ysolde.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ew_terrordale",
+      "title": "Terrordale",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's captain: Terrordale's full of the dead, and they're spreading. Spirits drift through the old town, skeletal mages cast from the windows, ghouls dig in the gardens and the frenzied ghouls run the roads out of it. Thin them so the Chapel's patrols can hold the road. Signed by Captain Joss Varden, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Terrordale Spirit",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Terrordale Spirits in the old town"
+        },
+        {
+          "type": "kill",
+          "target": "Terrordale Skeletal Mage",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Terrordale Skeletal Mages at the windows"
+        },
+        {
+          "type": "kill",
+          "target": "Terrordale Ghoul",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Terrordale Ghouls in the gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Frenzied Ghoul",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Frenzied Ghouls on the roads"
+        }
+      ],
+      "accept_text": "Terrordale's in the north-west. The mages cast from cover, so go round, not through.",
+      "turn_in_text": "The patrol held the road all day, and nothing came out of the dale. Marks in the box, from Joss.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_crossing",
+      "title": "Corin's Crossing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's outrider, who rides past the Crossing every day and hates it: the cult runs Corin's Crossing like a market, and plague's what they're selling. Plaguebringers bless the carts, the cart drivers drive them, the abominations guard the lot and the plague hounds run beside the carts. Break up the market. Signed by Outrider Bram Tolliver, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cult Plaguebringer",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Cult Plaguebringers at Corin's Crossing"
+        },
+        {
+          "type": "kill",
+          "target": "Cult Cart Driver",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Cult Cart Drivers driving the carts"
+        },
+        {
+          "type": "kill",
+          "target": "Crossing Abomination",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Crossing Abominations guarding the carts"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Hound",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Plague Hounds running beside the carts"
+        }
+      ],
+      "accept_text": "The Crossing's in the middle of the map. Turn the carts over if you can, because the cult hates that.",
+      "turn_in_text": "Three carts overturned and the cult's shouting at each other. That's a good day. Marks in the box, from Bram.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_fungus",
+      "title": "Samples from the Fungal Vale",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Dr. Sun Li, who studies the fungus in the Vale with real enthusiasm: the plague slimes and the spore-walkers carry the Vale's fungus at its strongest, and the doctor thinks it might eat the plague, given the chance. She needs samples. Bring them sealed to any board. Signed by Dr. Sun Li, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ew_spore",
+          "count": 8,
+          "label": "Fungal samples from Vale Plague Slimes and Spore-Walkers"
+        }
+      ],
+      "accept_text": "The Fungal Vale's in the south. Hold your breath when the spore-walkers burst.",
+      "turn_in_text": "Eight samples, and one of them has eaten a speck of plague under the glass. I'm very excited. Marks in the box, from Sun Li.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_patrol",
+      "title": "The Chapel's Western Patrol",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's corporal: the western patrol runs past the Marris Stead, Plaguewood and Corin's Crossing, and it's three days overdue. Somebody should walk it in the patrol's place and see what's changed. The corporal's got nobody else to send. Signed by Corporal Ines Duarte, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol past the Marris Stead",
+          "target_x": 63,
+          "target_y": 123
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol past Plaguewood",
+          "target_x": 43,
+          "target_y": 44
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol past Corin's Crossing",
+          "target_x": 101,
+          "target_y": 83
+        }
+      ],
+      "accept_text": "Walk it the way the patrol would. Don't stop to fight anything that isn't in the way.",
+      "turn_in_text": "More cultists at the Crossing, fewer spiders at the wood. I'll send the next patrol to the Crossing. Marks in the box, from Ines.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_matriarch",
+      "title": "Wanted: The Plaguewood Matriarch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Chapel's ranger, pinned with a spider's fang the length of a dagger: the Plaguewood Matriarch is the mother of every spider in the wood, and she's laying faster than the Chapel can burn the eggs. Kill her, and the wood starts to empty. Go as a group, and bring fire. Signed by Ranger Faelis Dawnreach, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Plaguewood Matriarch",
+          "count": 1,
+          "zone": "eastern_plaguelands_west",
+          "label": "Kill the Plaguewood Matriarch in Plaguewood"
+        }
+      ],
+      "accept_text": "She's at the heart of Plaguewood. When she rears up, scatter, because her young come out from under her.",
+      "turn_in_text": "The wood's half as busy already, and the eggs we burned today were the last of them. The big pouch is yours, from Faelis.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ew_plaguewood",
+      "title": "Plaguewood",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's huntress: Plaguewood's choked with webs, and the Chapel's rangers can't get through to watch the north. The spiders spin over every path, the crypt fiends burrow under the webs, the gargoyles nest in the dead trees and the carrion grubs eat whatever the spiders leave. Clear a path for the rangers. Signed by Huntress Kaia Lindgren, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Plaguewood Spider",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Plaguewood Spiders in the webs"
+        },
+        {
+          "type": "kill",
+          "target": "Plaguewood Crypt Fiend",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Plaguewood Crypt Fiends under the webs"
+        },
+        {
+          "type": "kill",
+          "target": "Stone-Winged Gargoyle",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Stone-Winged Gargoyles in the dead trees"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Grub",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Carrion Grubs eating what's left"
+        }
+      ],
+      "accept_text": "Plaguewood's in the north. Burn the webs as you go, because they're easier to burn than cut.",
+      "turn_in_text": "The rangers got through to the north edge today and back. First time this season. Marks in the box, from Kaia.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_vale",
+      "title": "The Fungal Vale",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Dr. Sun Li, with a little drawing of a mushroom: the Vale's growing faster than it should, and the things in it are getting out. The plague slimes ooze up the road, the spore-walkers wander off, the grubs breed in the rot and the frenzied ghouls eat everything. Thin them so the doctor can study the Vale in peace. Signed by Dr. Sun Li, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vale Plague Slime",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Vale Plague Slimes oozing up the road"
+        },
+        {
+          "type": "kill",
+          "target": "Spore-Walker",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Spore-Walkers in the Fungal Vale"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Grub",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Carrion Grubs breeding in the rot"
+        },
+        {
+          "type": "kill",
+          "target": "Frenzied Ghoul",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Frenzied Ghouls in the Vale"
+        }
+      ],
+      "accept_text": "The Vale's in the south. Don't eat anything there, no matter how hungry you get.",
+      "turn_in_text": "I spent the whole afternoon in the Vale and nothing tried to eat me, which was wonderful. Marks in the box, from Sun Li.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_bones",
+      "title": "Bones for the Gravewarden",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's gravewarden: the skeletal mages in Terrordale and the ghouls in the dale were people once, and the gravewarden wants to bury what's left of them properly. A finger bone is enough for a grave. Bring them to any board, and the gravewarden will do the rest. Signed by Gravewarden Osric Vey, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ew_bone",
+          "count": 6,
+          "label": "Finger bones from Terrordale Skeletal Mages and Terrordale Ghouls"
+        }
+      ],
+      "accept_text": "They're in Terrordale, in the north-west. Wrap each one, because that's how it's done.",
+      "turn_in_text": "Six graves dug and six names guessed at. They're at rest now. Marks in the box, from Osric.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_light_posts",
+      "title": "The Light's Posts",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lightwarden: the Chapel keeps blessed lanterns on posts along the edge of the dead lands, and the ones at Terrordale's edge, at the Fungal Vale and near the Stratholme Gates have gone dark. Somebody should relight them. The dead don't like the light, and the Chapel likes them to stay away. Signed by Lightwarden Ysolde Carrow, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lantern at Terrordale's edge",
+          "target_x": 27,
+          "target_y": 103
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lantern at the Fungal Vale",
+          "target_x": 109,
+          "target_y": 37
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lantern near the Stratholme Gates",
+          "target_x": 43,
+          "target_y": 11
+        }
+      ],
+      "accept_text": "Light them with the Chapel's flame, which is in the little tin box. Don't go through the gates, because that's another fight.",
+      "turn_in_text": "All three burning, and the dead kept their distance all night. Marks in the box, from Ysolde.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_corin",
+      "title": "Wanted: Cartmaster Corin",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Chapel's outrider, nailed up with a cart pin: Cartmaster Corin runs the cult's carts out of the Crossing, and every cart carries plague to somewhere new. He's never more than a few steps from his abominations. The Chapel wants him dead and his carts burned. Go as a group. Signed by Outrider Bram Tolliver, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Cartmaster Corin",
+          "count": 1,
+          "zone": "eastern_plaguelands_west",
+          "label": "Kill Cartmaster Corin at Corin's Crossing"
+        }
+      ],
+      "accept_text": "He stands on his biggest cart in the middle of the Crossing. Burn the cart under him if you can, because it's full of the plague.",
+      "turn_in_text": "The carts are burning, and the Crossing's emptying out. That's the cult's market closed. The big pouch is yours, from Bram.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ew_gates",
+      "title": "Outside the Gates",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's knight: the ground outside Stratholme's gates is crawling, and the Chapel wants it kept clear. Gate death knights ride the walls, the gargoyles roost on the towers, the plague hounds run the road and the frenzied ghouls come out to feed. Thin them, and keep out of the city itself. Signed by Ser Roland Ashcombe, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gate Death Knight",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Gate Death Knights on the walls"
+        },
+        {
+          "type": "kill",
+          "target": "Gate Gargoyle",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Gate Gargoyles on the towers"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Hound",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Plague Hounds on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Frenzied Ghoul",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Frenzied Ghouls come out to feed"
+        }
+      ],
+      "accept_text": "The gates are in the east. Stay outside them, because inside is another matter entirely.",
+      "turn_in_text": "The road to the gates is clear, and the Chapel's watch can see the walls again. Marks in the box, from Roland.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_stead",
+      "title": "The Marris Stead",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's captain: the Marris Stead was a farm, and now it's a nest of the dead. The farmhands still work the fields, the stead crows peck at anyone passing, the plague hounds sleep in the barns and the gargoyles watch from the roof. Clear the farm so the Chapel can burn it clean. Signed by Captain Joss Varden, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Marris Farmhand",
+          "count": 4,
+          "zone": "eastern_plaguelands_west",
+          "label": "Marris Farmhands in the fields"
+        },
+        {
+          "type": "kill",
+          "target": "Stead Crow",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Stead Crows at the Marris Stead"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Hound",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Plague Hounds in the barns"
+        },
+        {
+          "type": "kill",
+          "target": "Stone-Winged Gargoyle",
+          "count": 3,
+          "zone": "eastern_plaguelands_west",
+          "label": "Stone-Winged Gargoyles on the roof"
+        }
+      ],
+      "accept_text": "The Stead's in the west. Don't go into the house, because that's somebody else's grief.",
+      "turn_in_text": "The fields are clear and the barns are empty. The Chapel burns them tomorrow. Marks in the box, from Joss.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_crypt_silk",
+      "title": "Crypt Silk",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's sapper, who needs fuse cord and can't get any: the crypt fiends and the Plaguewood spiders spin a silk that burns slow and steady, just right for a fuse. The sapper wants a good few spools of it. Bring it to any board. Signed for the Chapel's sappers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ew_silk",
+          "count": 8,
+          "label": "Crypt silk from Plaguewood Crypt Fiends and Plaguewood Spiders"
+        }
+      ],
+      "accept_text": "They're all in Plaguewood, in the north. Keep the spools dry and away from your torch.",
+      "turn_in_text": "Eight spools, and that's a month of fuses. The sappers are already planning something loud. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ew_count",
+      "title": "Counting the Dead Lands",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_west",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's commander, who needs to plan: the Chapel wants to know how thick the dead are this week at Terrordale, at Corin's Crossing and in the Fungal Vale. Somebody should go to each and count. The commander will do the planning. That's the commander's job, after all. Signed for Commander Eligor Dawnbringer, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the dead at Terrordale",
+          "target_x": 27,
+          "target_y": 103
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the dead at Corin's Crossing",
+          "target_x": 101,
+          "target_y": 83
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_west",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the dead in the Fungal Vale",
+          "target_x": 109,
+          "target_y": 37
+        }
+      ],
+      "accept_text": "Count properly, and don't guess. The commander can tell when people guess.",
+      "turn_in_text": "Fewer at the Crossing, more in the dale. That's where the next push goes. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_west",
         "set": 2,
         "slot": 4,
         "group": false,
