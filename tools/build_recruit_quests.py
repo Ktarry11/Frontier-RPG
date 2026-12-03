@@ -193,6 +193,8 @@ def build():
             if q.get("topics") and not dlg:
                 bad.append(f"{w}: topics written but nobody asks them")
             for o in q["objectives"]:
+                if o["type"] in ("kill", "kill_boss") and o["target"] not in creatures:
+                    bad.append(f"{w}: no creature {o['target']} to kill")
                 if o["type"] == "fight" and o["target"] not in rec.get("fights", {}):
                     bad.append(f"{w}: fight {o['target']} not defined")
             lv = max(rec["level"], _zone_band(q["zone"]))
@@ -268,7 +270,14 @@ def build():
         occ |= {(v["x"], v["y"]) for v in vendors if zone_key(str(v.get("zone", ""))) == k}
         occ |= {(p["x"], p["y"]) for p in placed if p["zone"] == k}
         portals = {(px, py) for (z, px, py) in pm._lookup if zone_key(z) == k}
+        if isinstance(x, str):          # placed by subzone: the middle of it, then the nearest free tile
+            mid = _sub_spot(t, x)
+            if mid is None:
+                bad.append(f"{npc_id}: no subzone {x} in {zone}")
+                continue
+            x, y = mid
         if npc_id in have and not free_tile(t, have[npc_id]["x"], have[npc_id]["y"], occ, portals):
+
             spot = (have[npc_id]["x"], have[npc_id]["y"])
         else:
             spot = _near_free(t, x, y, occ, portals)
@@ -290,6 +299,23 @@ def build():
                 if o["type"] == "explore" and zone_key(o["target"]) == zone_key(zone) \
                         and (o.get("target_x"), o.get("target_y")) == (x, y):
                     o["target_x"], o["target_y"] = got
+    for q in quests:
+        for o in q["objectives"]:
+            if o["type"] == "explore" and o.get("near_npc"):   # a spot beside somebody already standing there
+                who = next((r for r in amb["npcs"] if r["npc_id"] == o["near_npc"]), None)
+                if who is None:
+                    bad.append(f"{q['quest_id']}: explore beside nobody called {o['near_npc']}")
+                else:
+                    o["target_x"], o["target_y"] = who["x"], who["y"]
+                del o["near_npc"]
+            if o["type"] == "explore" and o.get("sub"):     # a spot named by its subzone
+                t = _tilemap(zm, o["target"])
+                mid = _sub_spot(t, o["sub"]) if t is not None else None
+                if mid is None:
+                    bad.append(f"{q['quest_id']}: no subzone {o['sub']} in {o['target']}")
+                else:
+                    o["target_x"], o["target_y"] = mid
+                del o["sub"]
     for q in quests:
         for o in q["objectives"]:
             if o["type"] == "explore" and o.get("target_x") is not None:

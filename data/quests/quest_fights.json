@@ -615,6 +615,563 @@
       "objective": "rq_ivan_southfury",
       "where": "the Southfury ford where the bridge is out",
       "recruit": "ivan_warrior"
+    },
+    "rq_lucia_blackthorn": {
+      "zone": "Southern Barrens",
+      "at": [
+        54,
+        103
+      ],
+      "radius": 3,
+      "level": 17,
+      "scales": true,
+      "waves": [
+        [
+          "Razormane Stalker",
+          "Blackthorn Boarhound"
+        ],
+        [
+          "Razormane Skinner",
+          "Razormane Stalker",
+          "Razormane Seer"
+        ],
+        [
+          "Blackthorn Boarhound",
+          "Razormane Skinner",
+          "Razormane Seer"
+        ]
+      ],
+      "intro": "The quilboar who've been cutting off Taurajo's scouts come down off the ridge, and Lucia touches her saint's medal, says something quick to it in Portuguese, and lights up like a lamp.",
+      "between": [
+        "Their boarhounds come round both sides of the road, and Lucia keeps praying out loud the whole time, louder, like she's trying to drown them out.",
+        "A seer up on the rocks starts chanting back at her, and Lucia tells him, very politely, that she can keep this up all day."
+      ],
+      "won": "The ridge goes quiet. Lucia finds two of Taurajo's scouts in the thorns, cut up and furious, and she's already got her hands on the worse one before he can tell her to go away.",
+      "objective": "rq_lucia_blackthorn",
+      "where": "the road under Blackthorn Ridge",
+      "recruit": "lucia_suncleric"
+    },
+    "rq_marcus_crag": {
+      "zone": "Durotar",
+      "at": [
+        31,
+        123
+      ],
+      "radius": 3,
+      "level": 10,
+      "scales": true,
+      "waves": [
+        [
+          "Kolkar Outrunner",
+          "Kolkar Pack Runner"
+        ],
+        [
+          "Kolkar Wrangler",
+          "Kolkar Warrider"
+        ],
+        [
+          "Kolkar Windchaser",
+          "Kolkar Warrider",
+          "Kolkar Outrunner"
+        ]
+      ],
+      "intro": "The highest point in Durotar is the top of Kolkar Crag, and the centaurs who hold it don't care what the barometer says. Marcus sets his notebook on a rock, says sorry to them, and starts.",
+      "between": [
+        "Their wranglers come up the far side while Marcus is still writing, and he finishes the line before he lets go of the pencil.",
+        "A windchaser rides in calling down a gust of its own, and Marcus, delighted, tells you that's a really good reading."
+      ],
+      "won": "Marcus reads the wind on the top of the crag three times, writes the numbers down twice, and goes a little pale. He says it's worse than he thought, and it's coming faster.",
+      "objective": "rq_marcus_crag",
+      "where": "the top of Kolkar Crag",
+      "recruit": "marcus_stormbringer"
+    },
+    "rq_marcus_scuttle": {
+      "zone": "Durotar",
+      "at": [
+        102,
+        148
+      ],
+      "radius": 3,
+      "level": 10,
+      "scales": true,
+      "waves": [
+        [
+          "Coastal Murloc",
+          "Murloc Netcaster"
+        ],
+        [
+          "Murloc Tidehunter",
+          "Saltcrust Crab",
+          "Coastal Murloc"
+        ],
+        [
+          "Drowned Deckhand",
+          "Murloc Oracle",
+          "Murloc Tidehunter"
+        ]
+      ],
+      "intro": "The way to the old shaman's hut is along the tideline, and the murlocs that own the tideline come up out of the surf, gurgling.",
+      "between": [
+        "The surf rolls in higher than it should for the hour, and Marcus notes it out loud between spells, and the crabs come in with it.",
+        "Something drowned walks up out of the shallows with an oracle chanting behind it, and Marcus says sorry, we're in a hurry, and calls down the lightning."
+      ],
+      "won": "The tideline's clear. At the end of it there's a hut of driftwood and whale bone, and an old orc woman sitting in its doorway, watching the sky the same way Marcus does.",
+      "objective": "rq_marcus_scuttle",
+      "where": "the tideline below the old shaman's hut",
+      "recruit": "marcus_stormbringer"
+    },
+    "rq_dan_caravan_route": {
+      "zone": "Southern Barrens",
+      "at": [
+        222,
+        100
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Sunscale Lashtail",
+          "Sunscale Lashtail"
+        ],
+        [
+          "Sunscale Stalker",
+          "Sunscale Lashtail",
+          "Sunscale Stalker"
+        ],
+        [
+          "Sunscale Stalker",
+          "Sunscale Stalker",
+          "Sunscale Lashtail"
+        ]
+      ],
+      "intro": "The caravan's old route runs straight through the raptor grounds, which tells Dan everything about who planned it. The raptors come out of the grass in a line.",
+      "between": [
+        "More of them come in low from the left, and Dan steps into them like he's stepping up to a furnace door.",
+        "The stalkers come last, the big ones, and Dan says right then, and doesn't say anything else."
+      ],
+      "won": "The grass goes quiet. Dan finds an old wagon wheel in the dirt with a caravan's mark burned into it, and stands looking at it for a while.",
+      "objective": "rq_dan_caravan_route",
+      "where": "the old caravan route through the raptor grounds",
+      "recruit": "dan_warrior"
+    },
+    "rq_sondre_open_moor": {
+      "zone": "Arathi East",
+      "at": [
+        47,
+        131
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Shorewrack Hound",
+          "Shorewrack Hound"
+        ],
+        [
+          "Storm Petrel Swarm",
+          "Coastal Erne",
+          "Shorewrack Hound"
+        ],
+        [
+          "Barrow Shade",
+          "Storm Petrel Swarm",
+          "Shorewrack Hound"
+        ]
+      ],
+      "intro": "The storm comes off the sea all at once, with the caravan caught in the open on the moor, and everything that lives out here comes with it. Sondre stops holding back.",
+      "between": [
+        "The wind goes sideways and the birds come down in it like thrown stones. Sondre's hands are crackling, and he puts himself between the wagons and the sea.",
+        "Something rises out of the barrow mounds with the lightning, and Sondre throws everything he has at it, close, closer than he's ever let himself."
+      ],
+      "won": "The storm blows itself out over the moor. Every wagon's standing and every driver's breathing, and Sondre's sitting in the heather with his hands in his lap, laughing and shaking at the same time.",
+      "objective": "rq_sondre_open_moor",
+      "where": "the open moor, in the storm",
+      "recruit": "sondre_stormbringer"
+    },
+    "rq_seb_caravan_road": {
+      "zone": "Northern Tanaris",
+      "at": [
+        151,
+        57
+      ],
+      "radius": 3,
+      "level": 42,
+      "scales": true,
+      "waves": [
+        [
+          "Bonefield Hyena",
+          "Bonefield Hyena"
+        ],
+        [
+          "Dunecrest Raptor",
+          "Thornback Scorpid",
+          "Bonefield Hyena"
+        ],
+        [
+          "Dunecrest Raptor",
+          "Dunecrest Raptor",
+          "Thornback Scorpid"
+        ]
+      ],
+      "intro": "Sebastian's been cooking at every camp between here and the Needles, and the smell has followed you onto the caravan road. So has everything in the desert that's hungry.",
+      "between": [
+        "Raptors come in over the dunes at a run, and Sebastian, cheerful, says they'll do nicely with a bit of salt, before his hands go red.",
+        "The last of them come in from both sides at once, and Sebastian keeps one eye on them and one on the smoke he can see on the horizon."
+      ],
+      "won": "The road goes quiet. Sebastian sniffs the air, turns toward the smoke on the horizon, and says that's a real grill, my friend, that's a parrilla, and starts walking very fast.",
+      "objective": "rq_seb_caravan_road",
+      "where": "the caravan road, near the smoke",
+      "recruit": "sebastian_bloodmage"
+    },
+    "rq_sophia_crossing": {
+      "zone": "Silverpine South",
+      "at": [
+        47,
+        128
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Crag Stalker",
+          "Crag Stalker"
+        ],
+        [
+          "Talon Wraith",
+          "Rotting Ghoul",
+          "Crag Stalker"
+        ],
+        [
+          "Talon Wraith",
+          "Talon Wraith",
+          "Crag Stalker"
+        ]
+      ],
+      "intro": "The pass over Berard's Talon is narrow and high, and the crag stalkers that hunt it come down the rocks toward you. Sophia stops, takes a breath, and doesn't doubt herself this time.",
+      "between": [
+        "Something cold drifts out of the rocks above the pass, and Sophia murmurs the shape of the spell under her breath before she casts it, the way she used to mouth a sentence before she translated it.",
+        "The wraiths of the Talon come together at the top of the pass, and Sophia, very quietly, tells them in three languages to get out of her way."
+      ],
+      "won": "The pass is clear, and from the top of it you can see the sea and the roofs of Southshore below. Sophia touches the blue lanyard round her neck and starts down without a word.",
+      "objective": "rq_sophia_crossing",
+      "where": "the high pass over Berard's Talon",
+      "recruit": "sophia_mage"
+    },
+    "rq_hana_wreck": {
+      "zone": "Ashenvale West",
+      "at": [
+        29,
+        31
+      ],
+      "radius": 3,
+      "level": 24,
+      "scales": true,
+      "waves": [
+        [
+          "Tide-Wrecker Crab",
+          "Murloc Spearfisher"
+        ],
+        [
+          "Naga Coastguard",
+          "Murloc Spearfisher",
+          "Tide-Wrecker Crab"
+        ],
+        [
+          "Naga Tidecaller",
+          "Naga Coastguard",
+          "Tide-Wrecker Crab"
+        ]
+      ],
+      "intro": "The ship's breaking up on the reef in the storm, with sailors in the water. Hana flips her cap backwards, says hold the beach, mate, and goes straight in. The shore crawls with things come to pick the wreck.",
+      "between": [
+        "Hana's dragging the first two in through the surf, one under each arm, and the naga come up the beach to take them off her.",
+        "A tidecaller stands up in the shallows calling the waves higher, and Hana's already back out past the break, going for the last of them."
+      ],
+      "won": "The beach is yours. Hana walks out of the surf with the last sailor over her shoulder, counts every one of them twice, and sits down very suddenly on the black rocks.",
+      "objective": "rq_hana_wreck",
+      "where": "the Zoram coast, where the ship's on the reef",
+      "recruit": "hana_shaman"
+    },
+    "rq_rosa_matriarch": {
+      "zone": "Central Barrens",
+      "at": [
+        202,
+        119
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Barrens Hyena",
+          "Barrens Hyena"
+        ],
+        [
+          "Barrens Hyena",
+          "Boneyard Vulture",
+          "Barrens Hyena"
+        ],
+        [
+          "Barrens Hyena",
+          "Barrens Hyena",
+          "Barrens Hyena"
+        ]
+      ],
+      "intro": "Rosa reached the graveyard four seconds before the pack did, for once, and she's waiting where they planned to be. The first of them come round the kodo bones and find her already there.",
+      "between": [
+        "The flankers come in from downwind exactly where Rosa said they would, and she's already turned to meet them before they're out of the grass.",
+        "The pack's last trick is the one that beat her twice, the rush from both sides at once, and this time she's standing in the one place it doesn't work."
+      ],
+      "won": "The matriarch's in Rosa's sights, scarred and lean and standing on a kodo skull. Rosa lowers her bow, lights the grass between the pack and the road, and shouts until the whole pack runs south and keeps running.",
+      "objective": "rq_rosa_matriarch",
+      "where": "the Kodo Graveyard, ahead of the pack",
+      "recruit": "rosa_hunter"
+    },
+    "rq_pavlo_truce_road": {
+      "zone": "Western Tirisfal",
+      "at": [
+        86,
+        115
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Bleak Worg",
+          "Bleak Worg"
+        ],
+        [
+          "Scarlet Convert",
+          "Scarlet Convert",
+          "Bleak Worg"
+        ],
+        [
+          "Scarlet Convert",
+          "Young Nightcrawler",
+          "Scarlet Convert"
+        ]
+      ],
+      "intro": "Pavlo carries the white truce flag on his shield, and the worgs in the vale don't care what it means. He sets his feet and asks you how long you need him to hold.",
+      "between": [
+        "A handful of the Crusade's newest converts see the flag and charge it anyway, shouting about the dead. Pavlo, quietly, calls them very young.",
+        "The last of the converts come at him together, and Pavlo takes every blow on the shield with the flag on it, and doesn't hit back harder than he has to."
+      ],
+      "won": "The vale's quiet. Pavlo straightens the truce flag on his shield, wipes the mud off it with his sleeve, and walks on toward the outpost very slowly.",
+      "objective": "rq_pavlo_truce_road",
+      "where": "the road through Nightmare Vale, under the truce flag",
+      "recruit": "pavlo_knight"
+    },
+    "rq_haruto_oldest_stones": {
+      "zone": "Silverpine South",
+      "at": [
+        84,
+        94
+      ],
+      "radius": 3,
+      "level": 18,
+      "scales": true,
+      "waves": [
+        [
+          "Feral Worgen",
+          "Worgen Ambusher"
+        ],
+        [
+          "Pyrewood Cultist",
+          "Feral Worgen",
+          "Pyrewood Cultist"
+        ],
+        [
+          "Worgen Ambusher",
+          "Worgen Ambusher",
+          "Pyrewood Cultist"
+        ]
+      ],
+      "intro": "The last stones stand at the edge of burned Pyrewood, in the keep's shadow, their runes nearly worn away. Haruto kneels with his brush roll open and doesn't look up when the worgen come.",
+      "between": [
+        "The cultists of Pyrewood come out of the ash to see who's touching their stones, and Haruto grinds his ink without hurrying.",
+        "The ambushers come last, out of the trees on both sides, and behind you Haruto lays his first stroke with a perfectly steady hand."
+      ],
+      "won": "The ruins are quiet. Haruto has copied every stone but the last. He lifts the chisel to cut the final rune himself, and his hand shakes, and the stroke goes wrong.",
+      "objective": "rq_haruto_oldest_stones",
+      "where": "the oldest stones, at the edge of Pyrewood",
+      "recruit": "haruto_runemaster"
+    },
+    "rq_minh_riverbed": {
+      "zone": "Northern Barrens",
+      "at": [
+        38,
+        97
+      ],
+      "radius": 3,
+      "level": 18,
+      "scales": true,
+      "waves": [
+        [
+          "Hillcrest Stalker",
+          "Stonepeck Vulture"
+        ],
+        [
+          "Witchwing Harpy",
+          "Witchwing Slayer",
+          "Hillcrest Stalker"
+        ],
+        [
+          "Witchwing Windcaller",
+          "Witchwing Slayer",
+          "Witchwing Harpy"
+        ]
+      ],
+      "intro": "Water from some year long gone comes roaring down the dry riverbed, and with it things that were hunting on these hills a decade ago and haven't noticed it's over. Minh takes the left bank and asks you, very calmly, to take the right.",
+      "between": [
+        "The slip widens, and a whole flock of harpies from a spring long past comes through it in mid dive. Minh holds the near side of the slip shut with his hands, shaking.",
+        "The last of them come through as the water starts to run backwards, and Minh tells you he can't hold both sides. He tells you, out loud, that he's trusting you with yours."
+      ],
+      "won": "The water drains back into whatever year it came from, and the riverbed's dry again. Minh sits down on the bank, takes the unopened list out of his coat, and looks at it for a long time.",
+      "objective": "rq_minh_riverbed",
+      "where": "the dry riverbed below the ridge, where the time slips",
+      "recruit": "minh_chronomancer"
+    },
+    "rq_bakyt_high_pass": {
+      "zone": "Eastern Hillsbrad",
+      "at": [
+        126,
+        112
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": true,
+      "waves": [
+        [
+          "Worg Prowler",
+          "Worg Prowler"
+        ],
+        [
+          "Worg Prowler",
+          "Worg Prowler",
+          "Nethander Ogre"
+        ],
+        [
+          "Ogre Maul-Hand",
+          "Nethander Ogre"
+        ]
+      ],
+      "intro": "Jeldyz circles over the high ground and drops toward the stead, and the worgs that have been taking the herders' goats come out of the bracken below her, thin and frightened.",
+      "between": [
+        "The worgs aren't hunting, they're running, and Bakyt says so quietly. The ogres that drove them down off the tops come lumbering after them.",
+        "The ogre who took the high pasture for his own comes last, swinging a maul made from a fence post, and Jeldyz goes for his eyes."
+      ],
+      "won": "The pass is clear. Bakyt crouches and touches the ground for a long while, then stands and says the herds can cross in the spring. Jeldyz comes back to his empty glove.",
+      "objective": "rq_bakyt_high_pass",
+      "where": "the high ground at Nethander Stead",
+      "recruit": "bakyt_hunter"
+    },
+    "rq_matias_vine_road": {
+      "zone": "Northern Stranglethorn",
+      "at": [
+        84,
+        135
+      ],
+      "radius": 3,
+      "level": 30,
+      "scales": true,
+      "waves": [
+        [
+          "Vinecrest Raptor",
+          "Vinecrest Raptor"
+        ],
+        [
+          "Greenpelt Panther",
+          "Coilvine Python",
+          "Vinecrest Raptor"
+        ],
+        [
+          "Thornback Ape",
+          "Greenpelt Panther",
+          "Thornback Ape"
+        ]
+      ],
+      "intro": "The Vine Road from Grom'gol runs straight through the jungle, and the jungle doesn't move for anybody. Matias clicks his father's ticket punch twice and steps to the front.",
+      "between": [
+        "Something heavy moves in the canopy, and the cats drop out of it. Matias says one word, left, and it's exactly the right word.",
+        "Apes come crashing down off the green cut, furious, and Matias holds the front without a sound, the way he held a crowded bus in the rain."
+      ],
+      "won": "The road goes quiet, and through the trees there's smoke and a Chilean flag hung from a pole made of a bamboo cane. Matias stops and looks at it for a while before he goes on.",
+      "objective": "rq_matias_vine_road",
+      "where": "the Vine Road through the jungle",
+      "recruit": "matias_reaper"
+    },
+    "rq_tomas_drowned_docks": {
+      "zone": "Fenris Isle",
+      "at": [
+        46,
+        108
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": true,
+      "waves": [
+        [
+          "Drowned Sailor",
+          "Bilge Rat Swarm"
+        ],
+        [
+          "Waterlogged Wretch",
+          "Drowned Sailor",
+          "Drowned Harpooner"
+        ],
+        [
+          "Drowned Harpooner",
+          "Waterlogged Wretch",
+          "Drowned Sailor"
+        ]
+      ],
+      "intro": "The wrecks at the Drowned Docks are full of good ship's iron, chain and bolts and knees, and full of the crews who never left them. Tomas clips his carabiner to the first wreck's rail and starts cutting.",
+      "between": [
+        "The drowned come up out of the hold as the chain comes free, and Tomas says, cheerfully, that they're tying off worse than the islanders.",
+        "The harpooners climb out of the water onto the wreck's deck, and Tomas tells you to hold that side while he lowers the last load, and not to shout while he does it."
+      ],
+      "won": "The docks go quiet. Tomas has a pile of good iron on the pier, chain and bolts and a ship's knee as thick as his leg, and he's grinning up at the sky like he's already standing on the bridge.",
+      "objective": "rq_tomas_drowned_docks",
+      "where": "the wrecks at the Drowned Docks",
+      "recruit": "tomas_warrior"
+    },
+    "rq_cristobal_fire_line": {
+      "zone": "Southern Barrens",
+      "at": [
+        141,
+        185
+      ],
+      "radius": 3,
+      "level": 21,
+      "scales": true,
+      "waves": [
+        [
+          "Giantbone Hyena",
+          "Giantbone Hyena"
+        ],
+        [
+          "Barrens Kodo",
+          "Aged Kodo"
+        ],
+        [
+          "Bone-Dust Wraith",
+          "Giantbone Hyena",
+          "Giantbone Hyena"
+        ]
+      ],
+      "intro": "The fire's a wall of orange across the Field of Giants, and every living thing on the plain is running ahead of it, straight at the line. Cristobal sets his helmet on straight and laughs.",
+      "between": [
+        "A herd of kodo comes through the smoke at a stampede, mad with fear, and Cristobal shouts at his brigade to hold the break and let them past, not to stop them.",
+        "Something old and dry rises out of the bones as the fire reaches them, and Cristobal calls his own fire into his hands for the first time today and goes to meet it."
+      ],
+      "won": "The fire reaches the break and stops, hissing, and dies down into the bare earth. Cristobal is already running back into the smoke on the far side, because there were herders out there.",
+      "objective": "rq_cristobal_fire_line",
+      "where": "the fire line across the Field of Giants",
+      "recruit": "cristobal_knight"
     }
   }
 }
