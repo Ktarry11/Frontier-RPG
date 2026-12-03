@@ -12395,3 +12395,312 @@ RECRUITS["leif_primalist"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# YIANNIS PAPADAKIS (Paladin 3, the Waking Shore, Amberleaf Glade). Goal: to bring everyone in. The worst storm season since
+# the Conclave took the island; a wreck on the reef off Brinecoil Cove with people clinging to it; nobody will row out in
+# that, so you do, and on the way he tells you about the morning with Manolis; what's come up out of the deep to feed on the
+# wreck fought off while he brings them over the side one at a time, singing. Ending (profile: happy): everyone comes in;
+# by the fire with the arrivals in blankets he sings a mantinada for Manolis, the first out loud in thirty years; then
+# octopus for everybody. Happy.
+# =====================================================================================================================
+RECRUITS["yiannis_paladin"] = dict(
+    level=3,
+    ask=("Ela, my friend, look at the reef. There's a wreck on it, and people holding on, and nobody will row out in this. I'm "
+         "going out there myself. You'll row, yes? I'll sing, you row, and we'll bring them all in."),
+    after=("Everybody came in, every one, and I sang for my brother on that beach, out loud, the first time in thirty years. My "
+           "voice cracked in the middle, and nobody laughed. Then I cooked octopus for forty people. Sit, eat, re, there's plenty."),
+    people=[
+        ("rq_sigrid_lunde", "Bosun Sigrid Lunde", "Amberleaf Glade", "The Waking Shore", None,
+         "human", "female", 8,
+         "Still salt in my ears, sorry. Twenty nine of us on that hull, and a madman in a rowing boat singing at the waves."),
+    ],
+    fights={
+        "rq_yiannis_reef": dict(
+            zone="Amberleaf Glade", sub="Brinecoil Cove", level=4, scales=True,
+            waves=[["Tideshell Crab", "Tideshell Crab"],
+                   ["Brinecoil Siren", "Tideshell Crab"],
+                   ["Brinecoil Siren", "Brinecoil Scout", "Tideshell Crab"]],
+            intro=("The wreck's hung up on the reef off Brinecoil Cove, rolling in the storm, with people clinging to the rigging. "
+                   "Yiannis brings the little boat alongside, singing a couplet to the waves to calm them, and reaches up for the "
+                   "first pair of hands. The things that came up out of the deep for the wreck turn toward the boat."),
+            between=["Yiannis pulls people over the side one at a time, singing to each of them, soft and sing-song, the way you'd "
+                     "talk to a child in the water. You keep the deep off the boat.",
+                     "A siren starts to sing against him. Yiannis laughs, says panagia mou, and sings louder, and his couplet is "
+                     "better than hers."],
+            won=("The last of them is in the boat, soaked and shaking and alive, and the deep has gone back down. Yiannis counts them "
+                 "twice, out loud, and then turns the boat for the beach, still singing, and doesn't stop until the keel's on sand."),
+            where="the wreck on the reef off Brinecoil Cove"),
+    },
+    quests=[
+        dict(id="rq_yiannis_storm", title="Nobody Will Row Out", giver="dh_amberwatch_gate", turn_in="dh_amberwatch_gate",
+             zone="Amberleaf Glade",
+             desc=("Yiannis dived for octopus off Crete from the age of nine, and when he was sixteen he and his younger brother "
+                   "Manolis took the boat out on a morning their father said was too rough, and only Yiannis came back. He woke in "
+                   "the surf of the Waking Shore before the Conclave had a tent up, and the first person he pulled out after that "
+                   "breathed because light came into his hands. He keeps the shore now, and sings to the sea when it's rough. Tonight "
+                   "the lookouts can see a wreck on the reef off Brinecoil Cove. Ask Sentinel Highwind what he's seen."),
+             objectives=[{"type": "dialogue", "topics": ["the_wreck", "the_storm", "yiannis"]}],
+             accept=("The fisherman wants to go out in this? Of course he does. Sit, I'll tell you what we've seen from the wall."),
+             done=("He's already got the little boat down to the water's edge, singing, and he's put a second pair of oars in for "
+                   "you. Nobody else will go. I'll keep a fire burning on the beach so you can find your way back. Bring them all in, "
+                   "if you can."),
+             line=("Ask him, my friend, quickly. I'll go and find the oars. Ela, they won't hold on forever."),
+             topics={
+                 "the_wreck": T(
+                     "What's on the reef?",
+                     "A ship, a merchant hull from somewhere east, run up on the reef off Brinecoil Cove an hour before dark. We can see "
+                     "people in the rigging with the glass, twenty or thirty, holding on. She's breaking up. By morning there'll be "
+                     "nothing to hold on to."),
+                 "the_storm": T(
+                     "How bad is the storm?",
+                     "The worst since the Conclave took the island, waves over the cove wall and wind enough to lift a man. None of our "
+                     "boats will go out in it, and I don't blame them. And the deep comes up for wrecks, the naga say, things that feed. "
+                     "Nobody will row out."),
+                 "yiannis": T(
+                     "Why will Yiannis go?",
+                     "Because that's what he does, every time the sea gives somebody up. He says nobody the sea brings to his shore is "
+                     "ever lost while he's on it. He sings to the waves when they're rough, has done since he was a boy. I've never "
+                     "asked him why."),
+             }),
+        dict(id="rq_yiannis_reef", title="I'll Sing, You Row", giver="dh_amberwatch_gate", turn_in="rq_sigrid_lunde",
+             zone="Amberleaf Glade",
+             desc=("Yiannis has the little boat at the water's edge, with a second pair of oars for you, and nobody else will go out in "
+                   "this. The wreck on the reef off Brinecoil Cove is breaking up, with twenty or thirty people in its rigging, and the "
+                   "deep has come up to feed. On the way out he's going to tell you about the morning with Manolis. Row hard, keep the deep "
+                   "off the boat, and bring them all in. He's never once lost anybody he reached."),
+             objectives=[{"type": "fight", "target": "rq_yiannis_reef", "count": 1,
+                          "label": "Row out to the wreck with Yiannis and bring them in"}],
+             accept=("Bring them in, and bring yourselves in. I'll keep the fire burning till you do."),
+             done=("Twenty nine of us, off that hull, and every one of us on the sand. He sang to each of us as he pulled us over the "
+                   "side, a little rhyme about how we looked, and we laughed in the middle of all that. I'm Sigrid, the bosun. I've "
+                   "been at sea thirty years and I've never seen anything like that man."),
+             line=("Row steady, my friend, and don't look at the waves, look at me. I'll tell you about my brother on the way."),
+             topics={}),
+        dict(id="rq_yiannis_manolis", title="A Mantinada for Manolis", giver="rq_sigrid_lunde", turn_in="rq_sigrid_lunde",
+             zone="Amberleaf Glade",
+             desc=("Everyone came in off the wreck, all twenty nine, and they're on the Waking Shore round a fire, wrapped in blankets. "
+                   "On the way out Yiannis told you about the morning his brother Manolis drowned, when they were boys. Now he's "
+                   "standing by the fire, very quiet, which he never is. Bosun Lunde was sitting closest. Ask her what happened."),
+             objectives=[{"type": "dialogue", "topics": ["the_fire", "the_song", "the_octopus"]}],
+             accept=("Sit by the fire with us. He's just finished, and none of us can talk yet."),
+             done=("He's cooking now, octopus, beaten soft on a stone the way he says his father did it, for all twenty nine of us and "
+                   "half of Amberwatch. Every so often he stops and hums the tune again, and smiles. I'll owe him my life for as long "
+                   "as I've got one. I think he'd rather I came for lunch."),
+             line=("Wait a moment, please. I'm going to sing something, and I've not sung it out loud in thirty years."),
+             topics={
+                 "the_fire": T(
+                     "What happened at the fire?",
+                     "He went quiet, and stood up, and looked out at the reef for a long time. Then he told us all, plainly, that he had "
+                     "a brother called Manolis who the sea took when they were boys, on a morning their father said was too rough. He "
+                     "said he'd never sung for him out loud. Then he started to sing."),
+                 "the_song": T(
+                     "What did he sing?",
+                     "A mantinada, he called it, a little rhyming verse the way they do on his island, made up on the spot. It was for "
+                     "his brother, about two boys and a boat and a grey morning. His voice cracked in the middle of it. Nobody laughed, "
+                     "nobody moved, not one of us."),
+                 "the_octopus": T(
+                     "What's Yiannis doing now?",
+                     "Cooking octopus for everybody, on a flat stone by the fire, beating it soft first the way his father taught him. "
+                     "He's telling jokes about priests, very bad ones. He made one more plate than there are people. He says somebody "
+                     "always turns up."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# HUGO LINDQVIST (Guardian 8, Anchorhold, the Shattered Reaches). Goal: to train the next one. A teenage Earthborn girl from
+# Malmo, Saga, who won't speak and won't put down the stick she holds like a bat; he wants to teach her to defend herself
+# while the scholars want to put her in a book; the night the bridges are overrun she stands in front of the shelters with his
+# spare shield, and you and Hugo hold either side of her. Ending (profile: happy): Saga holds, and next morning she speaks
+# for the first time, mostly to tell Hugo his footwork is terrible; he laughs till he sits down; "is this what coaching feels
+# like?". Happy.
+# =====================================================================================================================
+RECRUITS["hugo_guardian"] = dict(
+    level=8,
+    ask=("Come on, I need your help with something, yes, yes, yes. There's a girl in the settlement, Saga, from Malmo, and she "
+         "won't talk and won't put her stick down. The scholars want to write about her. I want to teach her to stand. Will you help me?"),
+    after=("She told me my footwork's terrible, her first words in a month, and she's right, and I laughed so hard I fell over. "
+           "She's out on the bridges every morning now with the shield. Is this what coaching feels like? Nice one, I'll take it."),
+    people=[
+        ("rq_joss_thursby", "Shieldwright Joss Thursby", "Anchorhold", 86, 36, "human", "male", 4,
+         "Shields mended, straps replaced, dents knocked out while you wait. Hugo's had three off me this month, the big ox."),
+        ("rq_saga_nyqvist", "Saga Nyqvist", "Anchorhold", 84, 40, "human", "female", 1,
+         "Don't stand there, that's the open side. He says always cover the open side. He's right, annoyingly."),
+    ],
+    fights={
+        "rq_hugo_training": dict(
+            zone="The Shattered Reaches", sub="The Spanfall", level=9, scales=True,
+            waves=[["Gale Sprite", "Gale Sprite"],
+                   ["Rift Jackal", "Gale Sprite"],
+                   ["Rift Jackal", "Spanfall Harpy"]],
+            intro=("Out on the Spanfall, where the things from the chasm are small and come one or two at a time, Hugo gives Saga his "
+                   "spare shield and stands her between you and him. She holds her stick in the other hand like a bat. Hugo claps "
+                   "twice, rolls his shoulders, and shouts, come on, here they come."),
+            between=["Hugo calls it like a back line, mine, left side, hold, and Saga watches him and does it a heartbeat late, and "
+                     "then on time.",
+                     "A jackal goes for her open side. Saga turns the shield into it without being told, and Hugo whoops so loudly the "
+                     "harpies scatter."],
+            won=("The Spanfall's quiet. Saga's breathing hard, the shield still up. She hasn't said a word, but she hasn't let go of "
+                 "it either. Hugo grins at you over her head and mouths, yes, yes, yes."),
+            where="the small fights out on the Spanfall"),
+        "rq_hugo_bridges": dict(
+            zone="The Shattered Reaches", sub="The Holdfast", level=10, scales=True,
+            waves=[["Rift Jackal", "Rift Jackal"],
+                   ["Looting Deserter", "Rift Jackal"],
+                   ["Rift Jackal", "Looting Deserter", "Spanfall Harpy"]],
+            intro=("The bridges round the settlement are overrun after dark, jackals up out of the chasm and deserters behind them "
+                   "looting the shelters. Saga's already standing in front of the shelter doors with Hugo's spare shield before anybody "
+                   "tells her, white as chalk. Hugo takes her left side, you take her right."),
+            between=["Saga holds her ground. Hugo shouts, hold, hold, and she does, and the children in the shelter behind her stay quiet.",
+                     "A deserter comes straight at her with a club. Saga takes it on the shield, stumbles, and doesn't go down. Hugo "
+                     "roars something in Swedish that sounds like pride."],
+            won=("The bridges are clear and the shelters untouched, every door shut. Saga lowers the shield very slowly and sits down "
+                 "on the step. Hugo sits down beside her, not saying anything, and bumps her shoulder with his."),
+            where="the shelters at the Holdfast"),
+    },
+    quests=[
+        dict(id="rq_hugo_saga", title="A Stick Like a Bat", giver="rq_joss_thursby", turn_in="rq_joss_thursby",
+             zone="Anchorhold",
+             desc=("Hugo kept goal in Gothenburg, and he was in the air on an eighty ninth minute penalty, with the ball on his "
+                   "fingertips, when the light came. He never found out if he saved it. He was going to retire at the end of the season "
+                   "and coach the youth sides. Here he keeps the broken bridges round the settlement in the Shattered Reaches, at the "
+                   "gap. Now a teenage girl from Malmo called Saga has turned up, who won't speak and won't put down the stick she "
+                   "holds like a bat. Shieldwright Thursby has watched her, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["saga", "the_scholars", "the_shield"]}],
+             accept=("Hugo's taken a shine to the quiet girl, then. Sit down here, I'll tell you what I've seen."),
+             done=("I've cut down a spare shield for her, light, with a short strap, the way Hugo asked. He wants to take her out on the "
+                   "Spanfall where the small things come, and teach her to hold. The scholars want her in a book. He says a book never "
+                   "stopped a jackal. Go with them, will you?"),
+             line=("Ask him, please. I'll just talk about the penalty again, and nobody wants that, not even me."),
+             topics={
+                 "saga": T(
+                     "Who is this girl Saga?",
+                     "A girl, sixteen, seventeen, from Malmo, he says, which is near where he's from. She turned up on a skiff two weeks "
+                     "ago with a stick in her hand she holds like a bat, and she hasn't said a single word since. She sleeps by the gate. "
+                     "She watches Hugo every time he goes out."),
+                 "the_scholars": T(
+                     "What do the scholars want with her?",
+                     "To study her, write her down, put her in their books, the way they did with Hugo when he first came up. They mean "
+                     "well, I suppose. Hugo says she's a person, not a page. He wants to put her in front of a target instead."),
+                 "the_shield": T(
+                     "What's Hugo planning?",
+                     "To teach her to stand, he says, the way he'd teach a young keeper, cover the open side, keep your feet, call it "
+                     "loud. He asked me for a spare shield cut down light. I've never seen him so serious about anything that isn't "
+                     "football. He's drawn her footwork on my workbench in chalk."),
+             }),
+        dict(id="rq_hugo_training", title="Cover the Open Side", giver="rq_joss_thursby", turn_in="rq_joss_thursby",
+             zone="The Shattered Reaches",
+             desc=("Hugo is taking Saga out on the Spanfall with a spare shield, where the things from the chasm are small and come one "
+                   "or two at a time. He's going to teach her to stand, the way he'd teach a young keeper: cover the open side, keep "
+                   "your feet, call it loud. She still hasn't said a word. Stand on her other side, and let Hugo coach. Bring them both "
+                   "back to Thursby."),
+             objectives=[{"type": "fight", "target": "rq_hugo_training", "count": 1,
+                          "label": "Help Hugo train Saga on the Spanfall"}],
+             accept=("Bring my shield back with her behind it, and only small dents, please."),
+             done=("She came back with the shield still on her arm and wouldn't give it back, which I'll count as a good sign. Hugo's "
+                   "talking like he's won a cup. Mind, the bridges have been bad this week, jackals and worse, and the deserters are "
+                   "getting bold. If they come at the shelters, she'll be there, he says. I don't doubt it."),
+             line=("Come on, come on, this is it. Mine, left side, hold. Saga, eyes up, and cover the open side."),
+             topics={}),
+        dict(id="rq_hugo_bridges", title="Hold", giver="rq_joss_thursby", turn_in="rq_saga_nyqvist",
+             zone="The Shattered Reaches",
+             desc=("The bridges round the settlement were overrun after dark, jackals up out of the chasm and deserters behind them, "
+                   "making for the shelters. Saga was already standing in front of the shelter doors with Hugo's spare shield before "
+                   "anybody told her to. Hugo's on her left side. Hold her right, and keep the shelters shut. When it's over, see how "
+                   "she is."),
+             objectives=[{"type": "fight", "target": "rq_hugo_bridges", "count": 1,
+                          "label": "Hold the shelters at the Holdfast with Hugo and Saga"}],
+             accept=("She's out there already, by the shelters. Go, go, take her right side."),
+             done=("Your footwork's fine. His is terrible, I told him so, and he laughed so hard he fell off the step. I'm Saga, by the "
+                   "way. I haven't said that to anybody up here. I'm keeping the shield, he says I can."),
+             line=("Hold, hold, hold. Saga, I'm here, left side, you're not alone, nobody gets past us."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# MATTHIAS KRUGER (Necromancer 10, the Shattered Reaches). Goal: to give the forgotten dead their names. A burial terrace on a
+# sinking island, Aetherian graves from before the houses' records begin, falling into the cloud within days; the carved names
+# copied before it goes, while scavengers who strip the broken islands try to loot it first; the terrace's dead rise on their
+# own to defend themselves, and he chooses to ask, not command, and they fight beside you. Ending (profile: happy): the names
+# saved; the scholars recognise one, the founder of the very house that found him; a place in their archive; Katrin's name on
+# the first page, "for when she gets here". Happy. (The terrace is on the Boneshelf; the house stays unnamed.)
+# =====================================================================================================================
+RECRUITS["matthias_necromancer"] = dict(
+    level=10,
+    ask=("There's a burial terrace out on the Boneshelf, older than any record the houses keep, and the island's sinking. It'll "
+         "be in the cloud in days. I want every name on it copied before it goes. The scavengers want it too. Will you come and "
+         "keep them off while I write?"),
+    after=("I asked them, and they came, and they stood beside us, and then they lay down again when I thanked them. I haven't "
+           "stopped thinking about that. The archive has a desk for me now. The first page of my book says Katrin, for when "
+           "she gets here."),
+    people=[
+        ("rq_tessaly_brackwater", "Archivist Tessaly Brackwater", "Anchorhold", 30, 50, "aetherian", "female", 3,
+         "Every name the Reaches lose, I write down, and so does the Earthborn with the bones. His hand is neater than mine."),
+    ],
+    fights={
+        "rq_matthias_terrace": dict(
+            zone="The Shattered Reaches", sub="The Boneshelf", level=11, scales=True,
+            waves=[["Lowmere Looter", "Lowmere Looter"],
+                   ["Salvage Thug", "Lowmere Looter"],
+                   ["Salvage Thug", "Lowmere Rubblekin", "Lowmere Looter"]],
+            intro=("The burial terrace is cracking at its edge, a stone a minute falling into the cloud, and Matthias is on his knees "
+                   "copying names with chalk and paper as fast as he can. The scavengers come over the far bridge with crowbars and "
+                   "sacks. Then the ground under the graves stirs, and the terrace's dead start to rise on their own."),
+            between=["Matthias looks at the dead standing up out of their graves, and he doesn't command them. He asks them, quietly, "
+                     "politely, in German, and then in the old Aetherian he's been learning. They turn toward the scavengers.",
+                     "A thug goes for the paper in Matthias's hands. One of the terrace's dead steps between them, unbidden, and "
+                     "Matthias says thank you to it, out loud."],
+            won=("The scavengers have run back over the bridge, those who can. The terrace's dead stand among their graves for a "
+                 "moment, then lie down again, one by one, as Matthias thanks each of them. He goes back to copying, faster now, with "
+                 "his hands shaking."),
+            where="the sinking burial terrace on the Boneshelf"),
+    },
+    quests=[
+        dict(id="rq_matthias_names", title="Before It Falls", giver="rq_tessaly_brackwater", turn_in="rq_tessaly_brackwater",
+             zone="The Shattered Reaches",
+             desc=("Matthias reassembled skeletons at a natural history museum in Leipzig, and he was alone in the back room at night "
+                   "fitting the last vertebra into a cave bear's spine when the light came. He woke among the bones of something "
+                   "enormous on a broken island in the Reaches and spent the first morning sorting them. Up here the dead get up when "
+                   "he asks, and he's had to decide what kind of man he is. Now he's found a burial terrace on the Boneshelf, older "
+                   "than the houses' records, on an island that's sinking into the cloud. Copy the names with him before it falls, "
+                   "and keep the scavengers off."),
+             objectives=[{"type": "fight", "target": "rq_matthias_terrace", "count": 1,
+                          "label": "Copy the burial terrace's names with Matthias"}],
+             accept=("Bring me every name, every one. If the island takes the stones, the names are all that's left."),
+             done=("Every name on the terrace, two hundred and twelve, copied in his hand, and the island went into the cloud an hour "
+                   "after you left it. He told me the dead stood up on their own, and that he asked them, and they helped. I've been an "
+                   "archivist for ninety years, and I've never written down a sentence like that. Let me read the names."),
+             line=("Chalk, paper, and keep them off me, please. If the dead get up, let me talk to them first."),
+             topics={}),
+        dict(id="rq_matthias_founder", title="A Name in the Archive", giver="rq_tessaly_brackwater",
+             turn_in="rq_tessaly_brackwater", zone="Anchorhold",
+             desc=("Matthias copied all two hundred and twelve names from the burial terrace on the Boneshelf before the island fell "
+                   "into the cloud. Archivist Brackwater has been reading them all night against every record the houses keep. She "
+                   "stopped at one of them, and sent for him. He's standing at her desk now with his hands behind his back. Ask her "
+                   "what she found."),
+             objectives=[{"type": "dialogue", "topics": ["the_name", "the_house", "katrin"]}],
+             accept=("Come in, both of you. I've found something, and I've read it four times to be sure."),
+             done=("He has a desk in the archive now, beside mine, and a book of his own for the Reaches' dead. He wrote a name on the "
+                   "first page before anything else, very carefully, and I asked him whose. He said Katrin, for when she gets here. "
+                   "I've put it in the record exactly as he wrote it."),
+             line=("Ask her, please. I'd like to hear it from someone who can read the old hand better than I can."),
+             topics={
+                 "the_name": T(
+                     "What did you find?",
+                     "One of the names on that terrace is the founder of a house, the very house whose scholars found Matthias on that "
+                     "broken island and took him in. Ithren Calvaris, it says, carved plain, no titles at all. We've had no record of "
+                     "where the founder lay for longer than the house has kept records. Now we do, for one hour before it fell."),
+                 "the_house": T(
+                     "What will the house do?",
+                     "Give him a place in our archive, a desk and a book of his own, to keep the Reaches' dead and anyone else the sky "
+                     "forgets. That's an honour we don't give Earthborn, and some of the house are muttering. They can mutter all they like. He gave us back "
+                     "our founder."),
+                 "katrin": T(
+                     "Who is Katrin?",
+                     "His partner, from Leipzig, eleven years, he says, and they never married because neither of them saw the point. "
+                     "He told me he wishes they had. He's never once said where she might be. He just keeps writing names."),
+             }),
+    ],
+)
