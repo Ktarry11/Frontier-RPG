@@ -4202,6 +4202,177 @@
       "objective": "rq_valeria_temple",
       "where": "the old sealed sun temple",
       "recruit": "valeria_cultist"
+    },
+    "rq_alvaro_hive": {
+      "zone": "Rootwater Isle",
+      "at": [
+        143,
+        21
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": true,
+      "waves": [
+        [
+          "Zukk'ash Wasp",
+          "Zukk'ash Wasp"
+        ],
+        [
+          "Zukk'ash Wasp",
+          "Rot-Spore Swarm"
+        ],
+        [
+          "Zukk'ash Wasp",
+          "Zukk'ash Wasp",
+          "Zukk'ash Wasp"
+        ]
+      ],
+      "intro": "The sap-bees' hive hangs in the crook of a great root, gold and humming, and the wasps are on it, big as your hand, tearing the comb open. Alvaro walks straight into the swarm with his sleeves rolled down and his smoker in one hand, talking to the bees in a low voice. He says, stand still if something lands on you, that's the whole trick.",
+      "between": [
+        "Alvaro's lifting the comb out frame by frame into a hollow log, slow and steady, and the bees are settling on his arms and staying there. The wasps come back for them, and for him.",
+        "He's found the queen, a long golden bee on the last comb, and he's cupping her in both hands. He says, mira, here she is, beautiful, and the wasps come in angry."
+      ],
+      "won": "The last wasp falls, and the thicket goes quiet except for the hum. Alvaro sets the hollow log down in a sunny fork of the root with the whole hive inside it, the queen in the middle. He sits down beside it and doesn't say anything for a while.",
+      "objective": "rq_alvaro_hive",
+      "where": "the sap-bees' hive in the Saproot Thicket",
+      "recruit": "alvaro_venomancer"
+    },
+    "rq_clara_bore": {
+      "zone": "The Knothollow",
+      "at": [
+        54,
+        88
+      ],
+      "radius": 3,
+      "level": 45,
+      "scales": true,
+      "waves": [
+        [
+          "Borer Grub",
+          "Borer Grub",
+          "Knotrot Swarm"
+        ],
+        [
+          "Knothollow Borer",
+          "Borer Grub"
+        ],
+        [
+          "Hollow Weaver",
+          "Knothollow Borer",
+          "Sapwell Ooze"
+        ]
+      ],
+      "intro": "The Heartward Bore runs down into the trunk's core, and at the bottom of it lies a fallen limb as big as a house, dark and old, swallowed by the tree long ago. Clara kneels beside it with her little hand drill and a box of labelled straws, and starts to core. The things that live in the trunk hear the drill.",
+      "between": [
+        "Clara pulls out a core the width of a pencil and holds it to her lamp, counting under her breath in German, and writes a number in her notebook. Then she starts the next hole.",
+        "She's going deeper into the limb with every core, older and older, and her counting's getting slower. She says, na gut, keep going, keep going, mostly to herself."
+      ],
+      "won": "The bore goes quiet. Clara holds the last core up to her lamp for a long time, the one from the very heart of the limb. Then she writes one more number in her notebook, underlines it twice, and closes the book very gently.",
+      "objective": "rq_clara_bore",
+      "where": "the fallen limb at the bottom of the Heartward Bore",
+      "recruit": "clara_primalist"
+    },
+    "rq_raul_roost": {
+      "zone": "The Upper Boughs",
+      "at": [
+        152,
+        73
+      ],
+      "radius": 3,
+      "level": 46,
+      "scales": true,
+      "waves": [
+        [
+          "Cloudtop Wyvern",
+          "Gale Moth"
+        ],
+        [
+          "Cloudtop Wyvern",
+          "Cloudtop Wyvern"
+        ],
+        [
+          "Stormstruck Wyvern",
+          "Cloudtop Wyvern"
+        ]
+      ],
+      "intro": "The pale wyvern sits on the highest roost with its wings half open, watching Raul come up the bough the way a bull watches the gate. The rest of the roost doesn't like strangers. Raul pulls his hat down, cracks his knuckles, and says, okay, okay, let's go, the way he must have said it a thousand times in a chute.",
+      "between": [
+        "Raul's watching the pale one, not the fight, the way it shifts its weight, which wing it favours. He says, she goes left, every time, she goes left.",
+        "The roost's thinning, and the pale wyvern is standing now, tail lashing. Raul tosses his hat to you and says, hold that for me, friend."
+      ],
+      "won": "The roost is clear, and Raul's on the pale wyvern's back before it knows he's there. It throws itself off the bough into the open air, twisting, and you lose sight of them both in the cloud.",
+      "objective": "rq_raul_roost",
+      "where": "the highest roost in the Wyvern Roosts",
+      "recruit": "raul_barbarian"
+    },
+    "rq_federico_parley": {
+      "zone": "The Middle Boughs",
+      "at": [
+        103,
+        72
+      ],
+      "radius": 3,
+      "level": 47,
+      "scales": true,
+      "waves": [
+        [
+          "Blightgrub",
+          "Blightgrub",
+          "Rotspore Cloud"
+        ],
+        [
+          "Rotheart Treant",
+          "Blightgrub"
+        ],
+        [
+          "Rotheart Treant",
+          "Sap-Blight Ooze",
+          "Rotspore Cloud"
+        ]
+      ],
+      "intro": "Federico has set a plank table on the one sound stretch of the Rotting Bough, neutral ground, neither side's, with two copies of the contract and his brass seal laid out square. Ropewarden Vok'zi sits on one side and Crew-Boss Quillane on the other, and neither of them speaks. Then the rot comes up the bough toward the table.",
+      "between": [
+        "Federico doesn't stand up. He keeps reading the first clause aloud, slowly and clearly, the way he read every deed in Montevideo, while you hold the rot off the table.",
+        "Vok'zi and Quillane are both on their feet now, fighting the rot side by side without meaning to. Federico, still seated, says, clause four, shared defence of the bough, and both of them laugh."
+      ],
+      "won": "The bough's clear, and the table's still standing, though one leg's scorched. Federico straightens the papers, squares the seal, and says, shall we continue, as if nothing had happened at all. They both sit back down.",
+      "objective": "rq_federico_parley",
+      "where": "the parley table on the Rotting Bough",
+      "recruit": "federico_templar"
+    },
+    "rq_connor_storm": {
+      "zone": "The Stormsplit",
+      "at": [
+        30,
+        56
+      ],
+      "radius": 3,
+      "level": 48,
+      "scales": true,
+      "waves": [
+        [
+          "Split Wisp",
+          "Trapped Gust"
+        ],
+        [
+          "Trapped Gust",
+          "Trapped Gust",
+          "Split Wisp"
+        ],
+        [
+          "Stormstruck Wyvern",
+          "Split Wisp"
+        ]
+      ],
+      "intro": "The storm over the Stormsplit hasn't stopped in four days, wind howling down the split in the trunk and lightning every few breaths. Connor takes the little skiff straight into it, one hand on the tiller and the other open to the wind. He isn't laughing. You can see his knuckles, white on the tiller.",
+      "between": [
+        "Connor talks to the wind in Irish, low and steady, and it lets the skiff through a little at a time. He shouts over the gale that he can see a light down the split, a lantern, and things come at the skiff out of the storm.",
+        "Two of the scouts are aboard, soaked and shaking, and the third is still out there, clinging to a broken bough. Connor turns the skiff into the wind and says, God help us, hold on."
+      ],
+      "won": "The third scout's in the skiff, and the storm breaks as if somebody's pulled a plug, wind dropping, rain stopping. Connor sits down hard in the stern and laughs, shakily, and then he puts his face in his hands and stays like that for a moment.",
+      "objective": "rq_connor_storm",
+      "where": "the storm in the Side Split",
+      "recruit": "connor_shaman"
     }
   }
 }
