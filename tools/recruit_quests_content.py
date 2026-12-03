@@ -11099,3 +11099,227 @@ RECRUITS["taras_witchhunter"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# MARIANA TREVINO (Priest 57, Ariden's Watch). Goal: to treat the fallout sickness, and to ring the bell again. A young
+# liquidator, Danylo, badly sick; her log says a course of the Light aimed exactly, every day for three weeks, and a medicine
+# made from something that grows only in the worst ground; the medicine fetched from the worst ground; on the last day he's
+# clear. Ending (profile): a little brass bell a goblin made, rung at the infirmary door, the whole camp cheering; the first
+# time anyone's beaten the fallout sickness, all written down; a letter from a Mexican camp in the Barrens, Beto with a taco
+# stand, saving her a table; a run along the road out of Deadwind where nothing glows. Happy. (The medicine grows at the
+# Black Tarn.)
+# =====================================================================================================================
+RECRUITS["mariana_priest"] = dict(
+    level=57,
+    ask=("A ver, I'll explain first, then we go. Danylo, the young liquidator, has the fallout sickness badly, and my log says it "
+         "can be treated. I need a medicine that only grows at the Black Tarn, in the worst ground in the pass. I'd like you with "
+         "me while I pick it."),
+    after=("He rang the bell, and the whole camp cheered, and I cried in front of the apothecaries, which I'll never live down. "
+           "It's all written in the log now, so anyone can do it. Beto's saving me a table at his stand in the Barrens. I ran this "
+           "morning, all the way out of the pass, and nothing glowed."),
+    people=[
+        ("rq_danylo_hrytsenko", "Danylo Hrytsenko", "Ariden's Watch", 44, 44, "human", "male", 6,
+         "Still a bit wobbly, sorry, the doctor says three more days. Don't let her catch me out of bed."),
+    ],
+    fights={
+        "rq_mariana_tarn": dict(
+            zone="Deadwind West", sub="The Black Tarn", level=59, scales=True,
+            waves=[["Sickwater Leech", "Fused Bat"],
+                   ["Tarn Horror", "Sickwater Leech"],
+                   ["Dissolving Stag", "Tarn Horror", "Fused Bat"]],
+            intro=("Blackcap grows only on the edge of the Black Tarn, where the seep's thickest, a pale fungus like wet paper. Mariana "
+                   "tells you exactly what she's going to do before she does it: kneel, cut, wrap, count. Then she kneels, and the tarn "
+                   "doesn't like it."),
+            between=["Mariana heals you exactly where you're hurt and nowhere else, the Light aimed like a beam, and explains each "
+                     "one as she does it.",
+                     "Something rises out of the tarn with too many eyes. Mariana says, calmly, that's not on any chart I've got, and "
+                     "keeps cutting."],
+            won=("Mariana has eleven caps of blackcap wrapped in waxed cloth, counted twice, and a note of exactly where each one "
+                 "grew. She checks the dosimeter on her collar, writes the reading down, and says that'll do for three weeks."),
+            where="the edge of the Black Tarn"),
+    },
+    quests=[
+        dict(id="rq_mariana_danylo", title="A Ver", giver="aw_tf_infirmary_nurse", turn_in="aw_tf_infirmary_nurse",
+             zone="Ariden's Watch",
+             desc=("Mariana lined up radiation beams to the millimetre at a cancer centre in Monterrey for ten years, and on the last "
+                   "day of a patient's treatment she let them ring a little brass bell by the door. Here she heals with the Light aimed "
+                   "the same way, in the infirmary at Ariden's Watch, and she keeps a log of everything the fallout does to a body. Now "
+                   "a young liquidator called Danylo has the fallout sickness badly, and her log says it can be treated. He's been in the infirmary a week, and getting worse. Nurse Abenova has his chart, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["danylo", "the_treatment", "the_blackcap"]}],
+             accept=("You're going with the doctor? Good, sit down here, and I'll read you the chart. She'll want you to know it."),
+             done=("Blackcap, then, from the Black Tarn, eleven caps, and three weeks of the Light every morning, the same time, the same "
+                   "dose. Nobody's ever tried it. She says the log says it'll work, and she's never once been wrong about a dose. Go "
+                   "and help her pick it, and bring her back."),
+             line=("Ask her for the chart, please. I'd like you to know exactly what we're doing before we do it."),
+             topics={
+                 "danylo": T(
+                     "Who's this Danylo?",
+                     "A young liquidator, nineteen, from Kharkiv, who's been on the wash troughs and the cart since he came. He worked a "
+                     "shift too long in the Rupture a month ago, and now he's got the sickness. His hair's coming out and his blood's "
+                     "going thin. Everybody who's had it this badly has died."),
+                 "the_treatment": T(
+                     "What's the treatment?",
+                     "The Light, aimed exactly at the sick marrow and nowhere else, every morning for three weeks, the same time, the "
+                     "same dose. She's worked it out from her log, two years of notes on every case. And a medicine to go with it, "
+                     "to keep the blood up while the Light works. Nobody's ever put the two together before."),
+                 "the_blackcap": T(
+                     "What's the medicine?",
+                     "Blackcap, a pale fungus that grows only on the edge of the Black Tarn, where the seep's worst. It soaks up the bad "
+                     "and holds it, she says, and boiled right it does the same in the blood. She needs eleven caps. Nobody goes to the "
+                     "Tarn for anything."),
+             }),
+        dict(id="rq_mariana_tarn", title="Eleven Caps", giver="aw_tf_infirmary_nurse", turn_in="aw_tf_infirmary_nurse",
+             zone="Deadwind West",
+             desc=("The medicine Mariana needs for Danylo's treatment is blackcap, a pale fungus that grows only on the edge of the Black "
+                   "Tarn, where the seep is worst. She needs eleven caps, cut and wrapped and counted. The things that live in the tarn "
+                   "don't like visitors. She'll explain exactly what she's doing before she does it. Keep the tarn off her while she cuts."),
+             objectives=[{"type": "fight", "target": "rq_mariana_tarn", "count": 1,
+                          "label": "Gather blackcap at the Black Tarn with Mariana"}],
+             accept=("Eleven caps, counted, and wash at the troughs twice when you're back, because she'll check."),
+             done=("Three weeks, every morning, the same dose, and she never missed one, not even the day the cart came in burning. I "
+                   "watched the colour come back into him day by day. This morning his blood was clean, all of it. She's asked a goblin "
+                   "to make something, and it's just arrived, and she's grinning. Go and see."),
+             line=("Kneel, cut, wrap, count, that's all. If anything comes out of the water, tell me before it reaches me."),
+             topics={}),
+        dict(id="rq_mariana_bell", title="The Bell", giver="aw_tf_infirmary_nurse", turn_in="rq_danylo_hrytsenko",
+             zone="Ariden's Watch",
+             desc=("Mariana treated Danylo every morning for three weeks, the Light aimed exactly and the blackcap boiled right, and "
+                   "this morning his blood came back clean. Nobody has ever beaten the fallout sickness before. She's had a goblin make "
+                   "her a little brass bell, like the one by the door at her cancer centre in Monterrey. Danylo is at the infirmary "
+                   "door with it now. Go and hear him ring it."),
+             objectives=[{"type": "dialogue", "topics": ["the_bell", "the_log", "the_letter"]}],
+             accept=("Go on, get out there, he's waiting till you come before he rings it. The whole camp's waiting."),
+             done=("I rang it, and the whole camp cheered, and the doctor cried in front of the apothecaries, and they pretended not to "
+                   "see. She says I'm the first, and she's written down every bit of it so I won't be the last. A letter came for her "
+                   "today on the supply cart, from the Barrens, from her brother. She went running."),
+             line=("Ring it, Danylo, mijo, as loud as you like. Andale, the whole pass should hear it."),
+             topics={
+                 "the_bell": T(
+                     "What's the bell for?",
+                     "The doctor says that where she worked, back on Earth, when somebody finished their treatment they rang a bell by the "
+                     "door, so everybody knew they'd made it. She had a goblin make this one. She says I'm the first person on this world "
+                     "who's earned it. I'm going to ring it till my arm falls off."),
+                 "the_log": T(
+                     "What happens to her log now?",
+                     "She's written it all out fair, every dose, every morning, every reading, how to boil the blackcap and how much. The "
+                     "apothecaries are copying it for Undercity and the other camps. Anybody with the sickness can be treated now, if "
+                     "somebody follows the notes. She says that was the whole point."),
+                 "the_letter": T(
+                     "What was in the letter?",
+                     "Her brother, Beto, in a Mexican camp in the Barrens, with a taco stand by their gate. The supply carts have been "
+                     "telling stories about a Mexican healer in Deadwind who rings bells, and he guessed. He says he's saving her a table. "
+                     "She read it twice and went out for a run, laughing."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# DALE BREKKE (Reaper 58, Eastern Plaguelands East). Goal: to grow clean wheat in the Eastern Plaguelands. His seed packets
+# say one field in a fold of the eastern hills is very nearly clean; the field cleared row by row and the last blight burned
+# out; planted, and guarded through a season. Ending (profile): it comes up clean, green then gold, the first since the
+# plague; brought in by hand; the Argent Dawn bake bread from it; a supply driver says it's like the bread from the co-op at
+# Southshore, run by a North Dakota woman who knows everybody's business and keeps it to herself; he puts on the cap and
+# takes Joan a loaf; "you're late"; "the row wasn't done". Happy. (The field is by Darrowshire.)
+# =====================================================================================================================
+RECRUITS["dale_reaper"] = dict(
+    level=58,
+    ask=("Well, my seed packets say there's a field by Darrowshire that's very nearly clean, you bet. I've been carrying a packet "
+         "of seed wheat in my pocket three years waiting for one. I'd like to clear it, row by row, and plant. No hurry, mind."),
+    after=("She told me I was late, and I told her the row wasn't done, and she cried and took the loaf. Joan's bought me a new "
+           "cap, so you'd better have the old one. The wheat came up clean. Uff da, I never thought I'd see that here."),
+    people=[
+        ("rq_joan_brekke", "Joan Brekke", "Southshore", 40, 40, "human", "female", 21,
+         "Co-op's open, bread's fresh, and I know what you owe and I won't tell a soul. Wipe your boots, please."),
+    ],
+    fights={
+        "rq_dale_field": dict(
+            zone="Eastern Plaguelands East", sub="Darrowshire", level=59, scales=True,
+            waves=[["Darrowshire Ghoul", "Darrowshire Ghoul"],
+                   ["Darrowshire Spirit", "Darrowshire Ghoul"],
+                   ["Darrowshire Ghoul", "Darrowshire Spirit", "Darrowshire Ghoul"]],
+            intro=("The field's in a fold of the hills by Darrowshire, grey and dead, and Dale walks it row by row, swinging the "
+                   "scythe in long even passes like the last pass of a harvest. The dead that stand in it don't move aside for him."),
+            between=["Dale never hurries, not even now. Each pass of the scythe is the same length as the last, and things fall in "
+                     "rows.",
+                     "Something that was a farmer once comes at him out of the furrows. Dale says, well, that's a deal, and lays it "
+                     "down gently with the rest."],
+            won=("The field's clear. Dale kneels and rubs the soil between his fingers for a long time, then tastes it, and nods. He "
+                 "burns the last blight out of the corner with a torch, slowly, row by row. Then he takes the seed packet out of his "
+                 "shirt pocket, and opens it."),
+            where="the field by Darrowshire"),
+        "rq_dale_season": dict(
+            zone="Eastern Plaguelands East", sub="Blackwood Lake", level=59, scales=True,
+            waves=[["Blackwood Drowned", "Blackwood Snapjaw"],
+                   ["Plague-Rotted Bear", "Blackwood Drowned"],
+                   ["Blackwood Snapjaw", "Plague-Rotted Bear", "Blackwood Drowned"]],
+            intro=("The wheat's coming up green in the fold of the hills, the first green anybody's seen in the east for years, and "
+                   "everything in the dark has noticed. On the worst night of the season they come up out of Blackwood Lake for it, and "
+                   "Dale stands at the edge of his field with the scythe."),
+            between=["Dale stands between the lake and the wheat, and doesn't move, and doesn't hurry, and nothing reaches the "
+                     "green.",
+                     "A bear that's half rotted comes through the reeds. Dale says, uff da, and takes his time about it."],
+            won=("Dawn comes up over the field, and it's standing, every row, green going gold at the tips. Dale walks the edge of it "
+                 "with his cap on, which he only does when the work's done. He doesn't say anything at all."),
+            where="the edge of Dale's field, below Blackwood Lake"),
+    },
+    quests=[
+        dict(id="rq_dale_clean", title="Very Nearly Clean", giver="epl_lh_innkeeper", turn_in="epl_lh_innkeeper",
+             zone="Eastern Plaguelands East",
+             desc=("Dale farmed two thousand acres of wheat outside Minot, North Dakota, land his family had worked for four "
+                   "generations, and he'd just paid off the combine. His wife Joan ran the county co-op and knew everybody's business "
+                   "and kept it all to herself. He came through on the last pass of the harvest with a packet of seed wheat in his "
+                   "shirt pocket, and he's never opened it. Now his soil tests say one field by Darrowshire is very nearly clean. Clear "
+                   "it with him, row by row, and tell Innkeeper Moonfield when it's sown."),
+             objectives=[{"type": "fight", "target": "rq_dale_field", "count": 1,
+                          "label": "Clear the field by Darrowshire with Dale"}],
+             accept=("Dale's going to plant something, out here? Well, God bless him, take him some coffee."),
+             done=("Sown, he says, the whole field, by hand, one handful at a time from that little packet he's carried for three years. "
+                   "He came in for coffee after and sat at the bar and didn't say a word, smiling at the wall. Now it's got to grow, and "
+                   "everything in the east will come for it once it's green. He'll be out there every night."),
+             line=("No hurry, now. One row, then the next. Bad ground, but it's ground, you bet."),
+             topics={}),
+        dict(id="rq_dale_season", title="A Whole Season", giver="epl_lh_innkeeper", turn_in="epl_lh_brother",
+             zone="Eastern Plaguelands East",
+             desc=("Dale's wheat is coming up green in the fold of the hills by Darrowshire, the first green in the east since the "
+                   "plague, and everything in the dark has noticed. On the worst nights they come up out of Blackwood Lake for it. Dale "
+                   "stands at the edge of the field with his scythe every night of the season. Stand there with him on the worst one. "
+                   "If it's still standing at harvest, Brother Hart wants the first sheaf for the chapel."),
+             objectives=[{"type": "fight", "target": "rq_dale_season", "count": 1,
+                          "label": "Guard Dale's wheat through the season"}],
+             accept=("The worst night's coming, the moon says. Stand with him, he'll never ask you to."),
+             done=("He brought it in by hand, every stalk, with the scythe, and threshed it in our yard, and we baked bread from it this "
+                   "morning, the first clean bread in the east since the plague. The whole chapel ate it. One of the supply drivers "
+                   "tasted it and went very quiet. He says he knows where he's tasted bread like this before."),
+             line=("Stand here, by me. They'll come up from the water. We'll take our time with them."),
+             topics={}),
+        dict(id="rq_dale_loaf", title="The Row Wasn't Done", giver="epl_lh_brother", turn_in="rq_joan_brekke",
+             zone="Southshore",
+             desc=("Dale's wheat came up clean, green and then gold, and the Argent Dawn baked bread from it at Light's Hope. A supply "
+                   "driver tasted it and said it was just like the bread from the farmers' co-op at Southshore, which is run by a North "
+                   "Dakota woman who knows everybody's business and keeps all of it to herself. Dale put on his cap and walked out with "
+                   "a loaf under his arm. He didn't say a word to anybody. Go to Southshore and find the co-op."),
+             objectives=[{"type": "dialogue", "topics": ["the_coop", "the_loaf", "late"]}],
+             accept=("Go after him, he's walking, and he won't hurry, not even for this. Take him another loaf in case."),
+             done=("I've bought him a new cap, the old one's a disgrace, and he can stop wearing it in front of my co-op. Three years "
+                   "I've been running this place, waiting, baking the same bread his mother taught me. Now he's in the back, wiping his "
+                   "boots, and I'm out here pretending I'm not crying. Thank you for standing in his field."),
+             line=("Hello there, Joanie. I brought you some bread. Sorry I'm late, the row wasn't done."),
+             topics={
+                 "the_coop": T(
+                     "Is this your co-op?",
+                     "Mine for three years, the farmers' co-op at Southshore, flour and seed and gossip, and I keep all of it to "
+                     "myself. I ran the county co-op back home for twenty years. When I came through I didn't know what else to do, so I "
+                     "did that. Everybody in Hillsbrad owes me something."),
+                 "the_loaf": T(
+                     "What did Dale bring you?",
+                     "A loaf of bread, from wheat he grew in the Eastern Plaguelands, of all the places on two worlds. I tasted it before "
+                     "I looked up, and I knew. It's the same bread his mother taught me to bake, from the same kind of wheat. Hard red "
+                     "spring, out of a packet from a seed company in Fargo."),
+                 "late": T(
+                     "What did you say to him?",
+                     "I told him he was late, the way I've told him every harvest for twenty six years. He said the row wasn't done, the "
+                     "way he always says it. Then I cried, and he stood there holding the bread. He's never once known what to do when "
+                     "I cry."),
+             }),
+    ],
+)
