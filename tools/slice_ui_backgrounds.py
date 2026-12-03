@@ -32,7 +32,17 @@ def slice_sheet(sheet, names):
     for i, name in enumerate(names):
         r, c = divmod(i, 2)
         box = (c * w // 2 + TRIM, r * h // 3 + TRIM, (c + 1) * w // 2 - TRIM, (r + 1) * h // 3 - TRIM)
-        im.crop(box).resize((1280, 720), Image.LANCZOS).save(OUT / f"{name}.jpg", quality=90)
+        panel = im.crop(box)
+        # the generator doesn't always paint 16:9 (Kyle's first two sheets came back 2.25:1): cover the screen
+        # rather than stretch, trimming the long side evenly
+        pw, ph = panel.size
+        if pw / ph > 16 / 9:
+            cw = round(ph * 16 / 9)
+            panel = panel.crop(((pw - cw) // 2, 0, (pw - cw) // 2 + cw, ph))
+        else:
+            ch = round(pw * 9 / 16)
+            panel = panel.crop((0, (ph - ch) // 2, pw, (ph - ch) // 2 + ch))
+        panel.resize((1280, 720), Image.LANCZOS).save(OUT / f"{name}.jpg", quality=90)
     print(f"{Path(sheet).name}: {len(names)} backgrounds -> {OUT.relative_to(ROOT)}")
 
 
