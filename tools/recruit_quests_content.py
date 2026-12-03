@@ -655,3 +655,705 @@ RECRUITS["graham_warlock"] = dict(
              topics={}),
     ],
 )
+
+# =====================================================================================================================
+# DIEGO SALAZAR (Tinker 5, Deathknell). Goal: to finish the beetle, and to open his own workshop. The beetle needs a
+# heart: metal from deep in a dangerous mine, a core from a broken old machine guarded by the things that broke it.
+# Ending (profile): the beetle walks, he cries for his mother for the first time; Luisa came through and is in Ratchet.
+# Happy.
+# =====================================================================================================================
+RECRUITS["diego_tinker"] = dict(
+    level=5,
+    ask=("My friend, you know the beetle, the one I show everybody? I want to tell you what it really is, and then I "
+         "want you to help me finish it. I've been saying nearly finished for eleven months, and it's time I stopped "
+         "saying it."),
+    after=("Snitch put my name on the traders' lists, like he said, and today a letter came. It's from Luisa, my "
+           "sister Luisa, and she's in Ratchet, she's fine, she saw my name on a list and she wrote. I read it six "
+           "times. Sure, sure, I'm crying again, so what."),
+    people=[
+        ("rq_luisa_salazar", "Luisa Salazar", "Ratchet", 36, 50, "human", "female", 8,
+         "I keep the books for three goblin captains, and every one of them thinks he's my favourite. My little "
+         "brother would have loved this town, it's all broken things and loud people."),
+    ],
+    fights={
+        "rq_diego_overrun_claim": dict(
+            zone="Deathknell", sub="The Overrun Claim", level=5, scales=True,
+            waves=[["Claim Spider", "Claim Spider"],
+                   ["Dead Digger", "Dead Digger", "Claim Spider"],
+                   ["Dead Digger", "Claim Spider", "Claim Spider"]],
+            intro=("Diego taps the wall of the old shaft, listening, and says she's in there, my friend, she's right "
+                   "there. The spiders in the timbers hear him too."),
+            between=["Something shuffles up out of the dark below, still carrying a pick, still wearing the "
+                     "Deathknell crew's lamp on its head.",
+                     "More of the dead diggers come up the shaft with the spiders riding the beams above them, and "
+                     "Diego keeps chipping at the vein the whole time."],
+            won=("Diego comes up out of the shaft with a lump of blue grey metal in both hands, laughing, and won't "
+                 "let anybody else carry it."),
+            where="the old claim shaft at Deathknell"),
+        "rq_diego_sludge_fen": dict(
+            zone="Northern Barrens", sub="Sludge Fen", level=14, scales=True,
+            waves=[["Sludge Elemental", "Sludge Elemental"],
+                   ["Pumpjack Guard", "Venture Co. Oil Driller", "Sludge Elemental"],
+                   ["Sludge Elemental", "Sludge Elemental", "Pumpjack Guard"]],
+            intro=("The old pumpjack stands rusted solid in the fen, and the sludge that broke it rises out of the "
+                   "oil around its feet."),
+            between=["The Venture Company's men come running to see who's touching their machine, even though "
+                     "nobody's run it in years.",
+                     "The fen heaves, and more of the sludge pulls itself up the pumpjack's legs while Diego works "
+                     "the governor loose."],
+            won=("Diego lifts the governor out of the pumpjack's heart, a brass drum the size of a fist, and holds "
+                 "it up to his ear for a long time before he says she's still good."),
+            where="the dead pumpjack in the Sludge Fen"),
+    },
+    quests=[
+        dict(id="rq_diego_beetle", title="The Tin Beetle", giver="br_tf_market_goblin", turn_in="br_tf_market_goblin",
+             zone="Brill",
+             desc=("Diego has shown everybody his clockwork beetle, and nobody has ever seen it move. Today he told "
+                   "you what it is. When he was seven, in Maracaibo, his mother bought him a wind up tin beetle from "
+                   "a market stall, and he took it apart the same afternoon to see how it walked. He couldn't get "
+                   "it back together, and he cried for a whole day, and his mother told him he'd fix it when he was "
+                   "older. She died eight months before the Integration. The beetle is that one, rebuilt bigger and "
+                   "better, and the only thing it's missing is a heart, a mainspring that won't ever wear out. "
+                   "Snitch Bramblecog trades goblin parts in Brill's market, and Diego wants you to hear what he "
+                   "says, because he thinks he already knows the answer and he doesn't like it."),
+             objectives=[{"type": "dialogue", "topics": ["a_mainspring", "the_metal", "the_core"]}],
+             accept=("The kid with the screws in his mouth has brought a friend. That usually means he wants "
+                     "something I don't sell."),
+             done=("Metal from the old claim at Deathknell and a governor out of a dead pumpjack, then. That's two "
+                   "things nobody sane goes and gets, and he's going to go and get them, I can tell by the way he's "
+                   "humming. If he pulls it off, I'll eat my hat. I don't own a hat, so I'll buy one first, out of "
+                   "respect."),
+             line=("Let Snitch talk. He loves to talk, and if you let him, he'll tell you what he knows by accident. "
+                   "I'll pretend to look at his gears."),
+             topics={
+                 "a_mainspring": T(
+                     "Do you sell a mainspring that won't wear out?",
+                     "Nobody sells one of those, friend, because nobody makes one. Goblin springs are built to break "
+                     "in a year so you come back and buy another, which is called business. A spring that lasts "
+                     "forever needs two things nobody stocks. You'd want springsteel, which only comes out of the "
+                     "ground in one or two places, and you'd want a proper governor to keep it honest. The kid "
+                     "knows that already, you can see it on his face."),
+                 "the_metal": T(
+                     "Where would springsteel come from?",
+                     "The old claim shaft at Deathknell. Foreman Gresk's crew struck a vein of it, blue grey and "
+                     "springy as a willow, right before the spiders moved in and the crew died and got back up. "
+                     "Now they're down there still digging, and the spiders are down there eating whatever comes "
+                     "close. Gresk won't let anybody near it. He says it's because of the danger, and I think "
+                     "it's because he's embarrassed."),
+                 "the_core": T(
+                     "And the governor?",
+                     "There's an old Venture Company pumpjack out in the Sludge Fen, in the Northern Barrens, the "
+                     "first one they ever built. It ran for twenty years on a goblin governor that never once "
+                     "missed a beat, and then the sludge came up out of the oil and broke it. They never got it "
+                     "back, because the sludge never left. If that governor's still in there, it's the best one on "
+                     "this side of the sea."),
+             }),
+        dict(id="rq_diego_deep_metal", title="Springsteel", giver="br_tf_market_goblin", turn_in="dk_foreman_gresk",
+             zone="Deathknell",
+             desc=("The old claim shaft at Deathknell has a vein of springsteel in it, blue grey and springy as a "
+                   "willow. Foreman Gresk's crew struck it the week the spiders came, and then the crew died, and "
+                   "now they're down there digging still, with the spiders riding the beams over their heads. "
+                   "Diego says he can hear the vein when he taps the wall, the way he used to hear a phone's "
+                   "battery going bad in Maracaibo. Go down the shaft with him and keep the claim's leftovers off "
+                   "him while he chips it loose. Then you'll have to explain yourselves to Foreman Gresk."),
+             objectives=[{"type": "fight", "target": "rq_diego_overrun_claim", "count": 1,
+                          "label": "Get the springsteel out of the old claim"}],
+             accept=("Bring Gresk a lump of it, after. Not to apologise, just so he knows the vein was real."),
+             done=("I told you not to touch the shaft. I told everybody not to touch the shaft, and you went down it "
+                   "and came back up with my vein in a bag. Let me see it. That's the stuff, all right, blue as a "
+                   "bruise. My crew died for that vein, you know, and they're still down there working it. Tell "
+                   "the kid to make something good out of it, or I'll come and take it back."),
+             line=("Hold the light steady for me, my friend. She's shy, this vein, she doesn't like to be rushed, "
+                   "and I want to take her out in one piece."),
+             topics={}),
+        dict(id="rq_diego_governor", title="The Pumpjack's Heart", giver="dk_foreman_gresk",
+             turn_in="br_tf_market_goblin", zone="Northern Barrens",
+             desc=("The first pumpjack the Venture Company ever built still stands in the Sludge Fen in the Northern "
+                   "Barrens. It ran for twenty years on a goblin governor that never missed a beat, until the sludge "
+                   "came up out of the oil and broke it, and the sludge never left. Diego wants that governor. He "
+                   "says a machine that good doesn't die, it just waits, and he talks about the pumpjack like it's an "
+                   "old man in a hospital bed. Go out to the fen with him and hold off the sludge while he opens the "
+                   "machine up. The Venture Company's men still guard it, though nobody's run it in years. Bring the "
+                   "governor back to Snitch in Brill."),
+             objectives=[{"type": "fight", "target": "rq_diego_sludge_fen", "count": 1,
+                          "label": "Take the governor out of the dead pumpjack"}],
+             accept=("The fen's a long way from here, and it smells worse than my crew. Watch your feet."),
+             done=("Well, I'm going to have to buy a hat. That's a Breakwrench governor, first series, and I haven't "
+                   "seen one outside a museum in Undermine. Look at the kid's hands, he's shaking. I'll clear the "
+                   "counter. If he's going to build it, he's going to build it here, where somebody can see."),
+             line=("He's tired, this old pumpjack, my friend, but he's not dead. Keep the sludge off me and I'll "
+                   "get his heart out gently."),
+             topics={}),
+        dict(id="rq_diego_wind_it", title="Wind It", giver="br_tf_market_goblin", turn_in="br_tf_market_goblin",
+             zone="Brill",
+             desc=("Snitch has cleared his counter, and Diego has laid everything out on it in rows: the beetle, the "
+                   "springsteel, the governor, a dozen tiny screws and the little blue spudger from his phone kiosk "
+                   "in Maracaibo. He hasn't hummed once since he started, which you've never seen. Every few minutes he "
+                   "picks up the spudger, turns it over in his fingers and puts it down again without using it. "
+                   "He's building the heart, and it's going to take him most of the evening. Snitch will keep talking whether anybody "
+                   "listens or not, so stay with them, and be there when he winds it."),
+             objectives=[{"type": "dialogue", "topics": ["is_he_all_right", "what_snitch_saw", "a_workshop"]}],
+             accept=("Don't lean on the counter. Don't breathe on the counter. Honestly, just stand over there and "
+                     "watch, like I'm doing."),
+             done=("He wound it, and it walked. It went right across my counter on its little legs, turned round at "
+                   "the edge like it knew, and walked back to him. He laughed, and then he put his head down on the "
+                   "counter and cried, and he kept saying mama, mama, for a long time. I didn't say anything, for "
+                   "once in my life. I'm putting his name on the traders' lists tonight, the ones that go to "
+                   "Ratchet and the Bay. A workshop needs customers, and a man who can do that needs a workshop."),
+             line=("Don't talk to me for a while, my friend, okay? Not because I'm angry. I just need to hear this "
+                   "one properly."),
+             topics={
+                 "is_he_all_right": T(
+                     "Is he all right?",
+                     "He's quiet, and I've never once heard him quiet. Normally he talks to a machine the whole time "
+                     "he works on it, she's tired, she's being difficult, all of that. Tonight he's just looking at "
+                     "the pieces. Every so often he stops and holds the beetle up to the lamp like he's checking it's "
+                     "still there. I'd leave him be, if I were you."),
+                 "what_snitch_saw": T(
+                     "What's he actually doing?",
+                     "He's winding the springsteel into a coil so tight you could set a clock by it, and he's seated "
+                     "it in the governor so the governor lets it out one tick at a time, forever. I've been in this "
+                     "trade forty years, and I've never seen anybody do it by hand. Undermine would pay him a "
+                     "fortune for it. He'd tell them no, and he'd be polite about it, and then he'd go and fix "
+                     "somebody's kettle for free."),
+                 "a_workshop": T(
+                     "Where's he going to work after this?",
+                     "There's an empty shop on the market lane here, two doors down, with a good window and a roof "
+                     "that only leaks on the left. I've already told him it's his if he wants it. He wants a sign "
+                     "in two colours with the letters slightly crooked, he says, because that's how he likes it. "
+                     "I said I'd paint it myself, badly, as a favour."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# AMA BOATENG (Priest 7, Razor Hill). Goal: to find her replacement, and let herself be replaced. The fever taking the
+# children first, the herb she won't send anyone else for, the collapse she hid, Grasha's two days. Ending (profile):
+# "You'll do." Happy. Her father and Kofi stay unknown.
+# =====================================================================================================================
+RECRUITS["ama_priest"] = dict(
+    level=7,
+    ask=("The red fever's come down the road from the Barrens, love, and it takes the children first. There's a herb "
+         "that breaks it, and it only grows on Thunder Ridge. I'm going for it myself, and you're coming with me, "
+         "and we're leaving in ten minutes."),
+    after=("I slept for a day and a half and nobody woke me, because Grasha told them not to. I've never been so "
+           "cross about anything in my life, and I've never felt better. She'll do, you know. She'll do very well."),
+    people=[
+        ("rq_grasha", "Grasha", "Razor Hill", 40, 48, "orc", "female", 5,
+         "If you're bleeding, sit there. If you're not, you're in the way, and I'll thank you to stand somewhere "
+         "else."),
+        ("rq_shenra", "Shenra", "Razor Hill", 44, 49, "orc", "female", 11,
+         "My daughter runs that infirmary now, more or less. The human still thinks she does, and we let her."),
+    ],
+    fights={
+        "rq_ama_thunder_ridge": dict(
+            zone="Durotar", sub="Thunder Ridge", level=8, scales=True,
+            waves=[["Static Hatchling", "Static Hatchling", "Thunder Lizard"],
+                   ["Crackling Thunderhide", "Thunder Lizard"],
+                   ["Ridge Stormbinder", "Crackling Thunderhide"]],
+            intro=("The thunderbloom grows in the scorched rings where lightning's struck, and the lizards that "
+                   "graze it don't share. Ama's already on her knees in the first ring, cutting."),
+            between=["A thunderhide comes over the ridge with the air crackling round it, and Ama doesn't even look "
+                     "up.",
+                     "The storm rolls in properly, and the stormbinder that calls it walks out of the rain toward "
+                     "the last ring."],
+            won=("Ama ties off the last bundle of thunderbloom and stands up too fast. She puts a hand on your arm "
+                 "for a moment, says it's nothing, and starts walking home."),
+            where="the lightning rings on Thunder Ridge"),
+    },
+    quests=[
+        dict(id="rq_ama_fever", title="The Red Fever", giver="pt_razorhill_herbs", turn_in="pt_razorhill_herbs",
+             zone="Razor Hill",
+             desc=("The red fever came down the road from the Barrens five days ago, and it's the bad kind. It takes "
+                   "the children first, and there are eleven of them in Ama's infirmary now, on cots in rows the way "
+                   "she remembers them from a children's ward in London. She's been up for three nights, and the "
+                   "orc women have stopped trying to walk her back to bed. There's a herb that breaks the fever, and "
+                   "Apothecary Kagra knows where it grows. Ama won't send anybody else to fetch it. She's going "
+                   "herself, and she's taking you, and she wants to know exactly what she's walking into before she "
+                   "leaves."),
+             objectives=[{"type": "dialogue", "topics": ["the_fever", "the_herb", "about_ama"]}],
+             accept=("Ama sent you. Of course she did, she's sent everybody somewhere today except herself to bed."),
+             done=("Thunder Ridge, then, in the lightning rings, and cut it at the root or it's no good to you. Bring "
+                   "back as much as you can carry. And watch her on the road, will you? She's been healing every "
+                   "child in that room with her hands for three nights, and she's got that look. My mother had that "
+                   "look, before she fell over in the middle of the harvest."),
+             line=("You ask him. I'm going to check the little ones one more time and tell Grasha what to do while "
+                   "I'm gone. Ten minutes, love."),
+             topics={
+                 "the_fever": T(
+                     "What is the red fever?",
+                     "It comes off the Barrens in a dry year, on the wind or on the caravans, nobody's sure which. "
+                     "The grown ones burn for a week and get up. The little ones burn hotter and faster, and if the "
+                     "fever doesn't break in ten days, it doesn't break. Ama's holding eleven of them with the Light "
+                     "and nothing else. She can't hold them forever, and she knows it better than anybody."),
+                 "the_herb": T(
+                     "What breaks it?",
+                     "Thunderbloom, a grey little flower that only grows in the scorched rings on Thunder Ridge where "
+                     "the lightning's struck. The thunder lizards graze it, and they're not pleased when anybody "
+                     "else does. Steep it in boiled water and it breaks a red fever in a night. I've got none, because "
+                     "the last dry year took all I had and nobody's been up the ridge since."),
+                 "about_ama": T(
+                     "How is Ama holding up?",
+                     "She isn't, that's the trouble. She heals like there's no bottom to it, and there is, and one day "
+                     "she's going to find it. Shenra picked her up off the floor once already, in the first year. "
+                     "Shenra's daughter Grasha has been carrying water for her for a year and watching everything she "
+                     "does. Ama hasn't noticed, or she's pretending not to."),
+             }),
+        dict(id="rq_ama_thunder_ridge", title="Thunderbloom", giver="pt_razorhill_herbs", turn_in="rq_grasha",
+             zone="Durotar",
+             desc=("Thunderbloom grows in the scorched rings on Thunder Ridge, where the lightning's struck, and the "
+                   "thunder lizards that graze it don't share. Ama's going to cut it at the root herself, because "
+                   "she says nobody else will do it properly, and she's probably right. Keep the lizards off her "
+                   "while she works. She's been healing children with her hands for three nights straight, and "
+                   "Kagra's asked you to watch her on the road. If she tells you she's fine, don't believe her."),
+             objectives=[{"type": "fight", "target": "rq_ama_thunder_ridge", "count": 1,
+                          "label": "Cut thunderbloom on Thunder Ridge"}],
+             accept=("Cut it at the root, and keep it dry. Don't let her carry it all."),
+             done=("Put her down there, on the cot by the window, gently. She fell on the road? She's been healing "
+                   "on the walk back, I can see it on her hands, the Light burns them when you take too much. Give "
+                   "me the thunderbloom. I know how to steep it, I've watched her do everything for a year, every "
+                   "single thing. Go and sit with her. I've got eleven children and I'm not losing any of them."),
+             line=("I'm fine, love. I'm tired, that's all, and tired never killed anybody who sat down afterwards. "
+                   "Cut the bloom low and keep moving."),
+             topics={}),
+        dict(id="rq_ama_two_days", title="You'll Do", giver="rq_grasha", turn_in="rq_grasha", zone="Razor Hill",
+             desc=("Ama collapsed on the road home from Thunder Ridge. She'd been healing on the walk, a little at a "
+                   "time, the whole way, and she never said a word about it. She's been asleep on a cot in her own "
+                   "infirmary for two days now, and for those two days the infirmary has been run by Grasha. Grasha "
+                   "is Shenra's daughter, a young orc who's carried water and watched Ama work for a year, and who "
+                   "Ama has never once looked at properly. Eleven children with the red fever, and one healer who "
+                   "won't wake up. Stay, and see how Grasha's doing."),
+             objectives=[{"type": "dialogue", "topics": ["the_children", "how_she_knew", "about_ama"]}],
+             accept=("She's breathing, and she's sleeping, and that's what she needs. Keep your voice down, and "
+                     "don't touch the kettle."),
+             done=("She woke this morning, in daylight, and she knew it was daylight before she opened her eyes. "
+                   "She counted the cots first, all eleven, then she looked at the cups and the cloths and the "
+                   "chart I'd kept on the wall the way she keeps it. Then she looked at me for a long time, longer "
+                   "than she's ever looked at me, and she said, \"You'll do.\" That's all she said. Then she turned "
+                   "over and went back to sleep, and my mother says I'm to let her sleep as long as she likes."),
+             line=("Somebody's talking in a level voice in the next room, and it isn't me, and it's the right voice. "
+                   "That's the last thing I remember thinking, love."),
+             topics={
+                 "the_children": T(
+                     "How are the children?",
+                     "Every one of them's still here. The fever broke in nine of them the first night, with the "
+                     "thunderbloom, and in the other two by this morning. Little Snarl tried to get up and go and "
+                     "fight a demon, so I sat on him, gently. I count them every hour, the way she does. I've got "
+                     "a chart on the wall with their names on it, the way she does too."),
+                 "how_she_knew": T(
+                     "How did you know what to do?",
+                     "I've watched her for a year, every day, from behind the water buckets. She does the worst one "
+                     "first without anybody telling her, she talks to the frightened ones in that flat level voice, "
+                     "and she keeps a biscuit in her pocket for whoever's brave. I did all of it the way she does it. "
+                     "The Light's a little different in me, it comes slower, but it comes. I didn't think I could. "
+                     "I didn't have a choice, so I found out."),
+                 "about_ama": T(
+                     "Is Ama going to be all right?",
+                     "She took more Light through her hands than anybody should, and her body said no for her. My "
+                     "mother says she did the same thing in the first year, and that it took her a week to stand up "
+                     "straight. She'll be all right if she sleeps. I'm going to make sure she sleeps, even if she "
+                     "tells me off for it in her full name voice."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# MARCO ROSSI (Paladin 10, the Undercity). Goal: to stop putting it off. Reading the lists for the first time, Sara's
+# name on a list from a Neapolitan camp at Tarren Mill, the road he won't let you walk ahead of him on, the camp.
+# Ending (profile): Sara, and Matteo hiding behind her legs; Giulia and Carmela still unknown. Happy. (Sara and the
+# boy stay at the camp through the winter here, and Marco goes back and forth, because the world doesn't move people
+# when a quest ends.)
+# =====================================================================================================================
+RECRUITS["marco_paladin"] = dict(
+    level=10,
+    ask=("Ragazzo, I've fixed every lock in the Trade Quarter, and I've never once gone to read the lists. I'm going "
+         "today, before I find another lock. Come and stand next to me while I read them, please."),
+    after=("Matteo held my finger the whole way to the mill and back, and then he fell asleep on my shoulder, and I "
+           "didn't move for an hour. I stopped counting how many times I've held him. Allora, I'll be going to Tarren "
+           "Mill every week now, so you'll have to put up with an old man on the road."),
+    people=[
+        ("rq_lists_quince", "Clerk of Lists Bartholomew Quince", "Undercity", 102, 118, "forsaken", "male", 6,
+         "Every camp's list comes through this desk, copied by hand, and I file them by name. The living read them "
+         "faster than the dead do, and they cry more."),
+        ("rq_sara_rossi", "Sara Rossi", "Tarren Mill", 30, 52, "human", "female", 14,
+         "If you're looking for the Neapolitans, you've found what's left of us. Sit down, there's coffee, and it's "
+         "terrible, and we drink it anyway."),
+    ],
+    fights={
+        "rq_marco_mill_road": dict(
+            zone="Eastern Hillsbrad", sub="Mudsnout Hollow", level=12, scales=True,
+            waves=[["Worg Prowler", "Worg Prowler"],
+                   ["Mudsnout Gnoll", "Mudsnout Gnoll", "Mudsnout Shaman"],
+                   ["Syndicate Bandit", "Syndicate Bandit", "Syndicate Spellbinder"]],
+            intro=("The worgs in the hedgerow have been following you since the bridge, and now they stop "
+                   "pretending. Marco steps in front of you without a word."),
+            between=["The gnolls of the hollow come up out of the ditch, yapping, and Marco plants his feet and "
+                     "doesn't move a step back.",
+                     "Syndicate cutthroats come out of the trees last, the kind who wait for travellers to be tired. "
+                     "Marco tells them quietly that they've picked the wrong ones."],
+            won=("The road goes quiet. Marco wipes his blade, checks the buckle on his shield, and walks on toward "
+                 "the mill without saying anything."),
+            where="the road past Mudsnout Hollow"),
+    },
+    quests=[
+        dict(id="rq_marco_lists", title="The Lists", giver="rq_lists_quince", turn_in="rq_lists_quince",
+             zone="Undercity",
+             desc=("Marco has lived in the Undercity for three years, in two rooms off the Trade Quarter, and he's "
+                   "fixed nearly every lock in it. In all that time he's never once gone to read the lists of the "
+                   "people who came through. He'll tell you he's been busy, and it's true, and it's not why. While "
+                   "he doesn't look, his wife Carmela, his daughters Giulia and Sara and his grandson Matteo are all "
+                   "alive, and he's held Matteo four times. Today he's decided to stop putting it off. Clerk of Lists "
+                   "Bartholomew Quince files every camp's list by name, and Marco has asked you to do the asking, "
+                   "because his voice won't work."),
+             objectives=[{"type": "dialogue", "topics": ["the_lists", "rossi", "about_marco"]}],
+             accept=("So the locksmith has come at last. I wondered when you'd come in, signore, and I'm glad it's today."),
+             done=("Sara Rossi, born in Naples, with one child, Matteo, aged three. Camp of Neapolitans at Tarren "
+                   "Mill, by the millrace, copied out by a caravan master four months ago. I've written it on a card "
+                   "for you, because he won't remember it, they never do. Take it to him. He's been standing very "
+                   "still for a long time."),
+             line=("You ask him. I'll stand here and look at the door, piano, piano. It's a good door."),
+             topics={
+                 "the_lists": T(
+                     "How are the lists kept?",
+                     "Every camp keeps its own, and every caravan that passes copies them out and brings them here. "
+                     "I file them by name, then by city, then by camp, and I cross nobody out until somebody who knew "
+                     "them tells me to. There are forty thousand names in these drawers. The living read them "
+                     "faster than the dead. They stand where you're standing and they cry, or they don't, and the "
+                     "ones who don't are worse."),
+                 "rossi": T(
+                     "Is there anybody called Rossi from Naples?",
+                     "There are a lot of Rossis, signore, it's a common name in your world. From Naples, there are "
+                     "four. There's no Carmela, I'm sorry, and there's no Giulia either. There's one more card, though, and "
+                     "I'm reading it twice to be sure. You'd better tell him to sit down."),
+                 "about_marco": T(
+                     "Why has he never come before?",
+                     "He fixed the lock on this drawer, you know, the first month he was here. He stood right beside "
+                     "the cards with his name in them and fixed the lock and went home. He's done the same for every "
+                     "door in this corridor since. I've seen it before in the ones who were the strong ones at home. "
+                     "As long as they don't look, nobody's gone."),
+             }),
+        dict(id="rq_marco_mill_road", title="Piano, Piano", giver="rq_lists_quince", turn_in="tarren_mill_miller",
+             zone="Eastern Hillsbrad",
+             desc=("Sara Rossi is at Tarren Mill, in a camp of Neapolitans by the millrace, with a boy of three called "
+                   "Matteo. Marco read the card four times and then put it in his waistcoat pocket, next to the half "
+                   "cut key from his shop in Naples. The road through Hillsbrad runs past Mudsnout Hollow, and the "
+                   "gnolls and the Syndicate both prey on travellers there. Marco won't let you walk ahead of him. "
+                   "He's going to walk in front the whole way, and he's not going to discuss it. When you reach the "
+                   "mill, ask Miller Aldous Reed where the Neapolitans keep their camp."),
+             objectives=[{"type": "fight", "target": "rq_marco_mill_road", "count": 1,
+                          "label": "Take the road to Tarren Mill"}],
+             accept=("Mind the Syndicate on the hill road, they like travellers who look like they're in a hurry."),
+             done=("You want the Neapolitans, then. They're down by the millrace, past the wheel, where the smoke is. They came in a year "
+                   "ago with two carts and a lot of shouting, and they've been the loudest thing in Tarren Mill "
+                   "since, which is saying something with the Forsaken next door. They make coffee out of roasted "
+                   "barley because they can't get the real thing, and they complain about it every single morning. "
+                   "There's a young woman with a little boy who helps my sister with the bread. Is that who he's "
+                   "looking for? He's gone very quiet."),
+             line=("I walk in front, ragazzo. It's not up for discussion, and I'd rather not say it twice."),
+             topics={}),
+        dict(id="rq_marco_the_camp", title="The Fifth Time", giver="rq_sara_rossi", turn_in="rq_sara_rossi",
+             zone="Tarren Mill",
+             desc=("The Neapolitan camp is two carts and a ring of tents by the millrace, with washing on a line and "
+                   "a pot of barley coffee on the fire. A young woman is kneading bread on a board, and a small boy "
+                   "with dark curls is under the cart, playing with a stick. Marco has stopped at the edge of the "
+                   "camp, with his hand on the card in his pocket, and he hasn't moved. Sara looks up, and the dough "
+                   "falls off the board. Speak to her."),
+             objectives=[{"type": "dialogue", "topics": ["sara", "matteo", "the_others"]}],
+             accept=("Who's that standing at the edge of the camp? Mamma mia, who is that?"),
+             done=("He knelt down in the street, in the mud, and he didn't reach for him. He just let Matteo look at "
+                   "him for as long as he wanted, the way you'd let a cat decide about you. Matteo looked for a long "
+                   "time from behind my legs, and then he came out and put his hand on Papa's beard. Papa held him "
+                   "that evening, and then again, and then he stopped counting. We'll come to the Undercity when the "
+                   "winter's done, he says he's got half a quarter waiting for us. Until then he'll walk here every "
+                   "week, and Matteo's going to learn to say nonno."),
+             line=("That's Sara, ragazzo. That's my Sara, and that's the boy. Give me one minute, and then I'll walk "
+                   "over there."),
+             topics={
+                 "sara": T(
+                     "Sara, your father's here.",
+                     "I can see him, I'm looking right at him, and he's standing there like a statue in a piazza. I "
+                     "looked for him on every list for two years, and nobody ever had him, because he never put "
+                     "himself on one. Of course he didn't. He was too busy fixing somebody's door. I'm going to "
+                     "shout at him in a minute, and then I'm going to hold on to him."),
+                 "matteo": T(
+                     "Does Matteo know who he is?",
+                     "He was a baby, he was four months old the last time Papa held him. He doesn't remember Naples "
+                     "at all, or his grandfather, or anything except tents and the mill and the Forsaken who give him "
+                     "sweets. I've told him about his nonno who fixes locks. Every night I've told him, so that if we "
+                     "ever found him, the boy would know the name at least."),
+                 "the_others": T(
+                     "What about Giulia and your mother?",
+                     "Giulia was in Rome that week, at a conference for her pharmacy, and I don't know. Mamma was at "
+                     "home, at the haberdashery, and I've never found her on a list, not once. I tell myself that "
+                     "means nothing. Tell Papa we'll look together now, properly, with both of us asking. He won't "
+                     "be able to put it off with me standing beside him."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# CAROLINA SANTOS (Shaman 11, the Echo Isles). Goal: to find her river. The great river through Ashenvale nobody's
+# piloted, its spirits angry at something fouling it upstream, the long night she talks to it. Ending (profile): the
+# river lets her on, she runs a stretch nobody's run and laughs the whole way; a stilt house, and the Darkspear boy
+# who was getting it comes to learn. Happy.
+# =====================================================================================================================
+RECRUITS["carolina_shaman"] = dict(
+    level=11,
+    ask=("There's a river in Ashenvale, a long one, wild, and the elves say nobody's ever piloted it properly. I've "
+         "been dreaming about it for a month, querida. I'd like to go and meet it, and I'd like you there when I do."),
+    after=("I've got a river, a real one, with seasons, and I'm going to spend twenty years learning it and it's "
+           "still going to surprise me. Vovo Raimundo would have laughed himself sick. Zen'kai's coming over from the "
+           "Isles next month to learn it with me."),
+    people=[],
+    fights={
+        "rq_carolina_twilight_barrow": dict(
+            zone="Ashenvale East", sub="Twilight Barrow", level=22, scales=True,
+            waves=[["Twilight Acolyte", "Twilight Acolyte"],
+                   ["Twilight Geomancer", "Buried Revenant"],
+                   ["Twilight Acolyte", "Twilight Geomancer", "Buried Revenant"]],
+            intro=("Behind the barrow the cultists have dug a channel down to the stream, and black water's running "
+                   "out of it into the river. Carolina goes very quiet, and then she goes in."),
+            between=["A geomancer drags something up out of the barrow with his hands in the earth, and the thing "
+                     "climbs out wearing burial wrappings.",
+                     "The last of them stand at the channel's mouth, chanting, with the dead from the barrow on "
+                     "either side."],
+            won=("Carolina kicks the channel's wall in with her heel, and the black water stops. She kneels by the "
+                 "stream with both hands in it for a long time, and tells you it'll run clean by morning."),
+            where="the channel behind the Twilight Barrow"),
+    },
+    quests=[
+        dict(id="rq_carolina_river", title="A River Nobody's Run", giver="as_tf_lake_fisher",
+             turn_in="as_tf_lake_fisher", zone="Astranaar",
+             desc=("Carolina piloted cargo boats on the Amazon for twelve years, through channels two kilometres wide "
+                   "that redraw themselves every season. Her grandfather taught her to feel the bottom through the "
+                   "hull and read a river by the colour of the water and the way the birds sit on the banks. Since "
+                   "the Integration she's lived on the Echo Isles, teaching Darkspear boatmen to read the reefs, and "
+                   "she's been happy there. What she's never had is a river of her own, a long one, with seasons, "
+                   "that she could learn for twenty years and still be surprised by. She's heard there's a wild river "
+                   "running through Ashenvale that nobody's ever piloted. Fisher Dorian Leafbrook has fished "
+                   "Astranaar's lake all his life, and he knows where it goes."),
+             objectives=[{"type": "dialogue", "topics": ["the_river", "whats_wrong", "upstream"]}],
+             accept=("You've the look of somebody who's come about water. Sit on the jetty, then, and keep your feet "
+                     "out of my line."),
+             done=("If you're going up to the barrow, go round by the ridge, not along the bank, they watch the "
+                   "bank. Your friend's been standing at the end of my jetty with her hand in the lake this whole "
+                   "time, you know, like she's taking its pulse. I've never seen a newcomer do that. I've only ever "
+                   "seen my grandmother do it."),
+             line=("Ask him where it runs and how it moves. I'll be at the end of his jetty, saying hello to his "
+                   "lake, because it's only polite."),
+             topics={
+                 "the_river": T(
+                     "Tell me about Ashenvale's great river.",
+                     "It comes down out of the hills in the east, cuts the forest in two and runs to the sea past the "
+                     "Zoram coast, and it's never the same two springs together. The rapids move. The deep pools "
+                     "fill in and open somewhere else. My people have fished it for a thousand years and nobody's ever "
+                     "run it end to end in a boat, because the river doesn't allow it. It isn't a thing, the river. "
+                     "It's somebody, and it decides."),
+                 "whats_wrong": T(
+                     "Is something wrong with it?",
+                     "This year it's gone sour. The fish came down belly up in the spring, the naiads stopped "
+                     "singing at the fords, and the water's got a black skin on it in the mornings. The druids say "
+                     "the river's angry, and I'd believe them. When I put my hand in it last week, it felt like "
+                     "putting my hand on somebody with a fever."),
+                 "upstream": T(
+                     "What's fouling it?",
+                     "Upstream, past the Splintertree road, there's an old barrow where the Twilight cultists dig. "
+                     "They've cut a channel from it down to the stream, and whatever they're pouring out of that "
+                     "barrow runs into the river. The Sentinels can't spare anybody for it. Everybody knows, and "
+                     "nobody goes."),
+             }),
+        dict(id="rq_carolina_upstream", title="Black Water", giver="as_tf_lake_fisher",
+             turn_in="astranaar_grove_warden", zone="Ashenvale East",
+             desc=("The Twilight cultists at the old barrow upstream have cut a channel from their digging down to "
+                   "the stream, and the black water running out of it has turned Ashenvale's river sour. The fish are dying at the fords. Carolina says a river with "
+                   "a fever doesn't talk to anybody, and that she can't ask it anything until it's well. Go up to the "
+                   "Twilight Barrow in Ashenvale East with her and stop whatever's pouring into the water. Then come "
+                   "back to Grove Warden Pennarin in Astranaar, because she wants a druid to tell her if she's done "
+                   "it right."),
+             objectives=[{"type": "fight", "target": "rq_carolina_twilight_barrow", "count": 1,
+                          "label": "Stop the black water at the Twilight Barrow"}],
+             accept=("Round by the ridge, mind. And if you see a naiad on the way, tell her Dorian says sorry."),
+             done=("I felt it from here, you know, an hour ago, when the black water stopped. Like a held breath "
+                   "let go. The river's still angry, and it'll stay angry a while, rivers remember. Your friend wants "
+                   "to sit with it tonight, at the long ford below the falls, and talk to it. I've told her the "
+                   "druids have tried that for a thousand years and it's never once answered us. She laughed and "
+                   "said maybe we've been asking the wrong questions."),
+             line=("Whatever they're putting in my river, querida, I want to see it before I take it out. Then I "
+                   "want to take it out."),
+             topics={}),
+        dict(id="rq_carolina_long_night", title="The Long Night at the Ford", giver="astranaar_grove_warden",
+             turn_in="astranaar_grove_warden", zone="Astranaar",
+             desc=("Carolina has gone down to the long ford below the falls with her grandfather's brass compass in "
+                   "her pocket, and she's been sitting in the shallows since sunset. She's talking to the river. "
+                   "Sometimes she sings, mostly in Portuguese, and sometimes she just sits with her hands in the "
+                   "water and doesn't move for an hour. Grove Warden Pennarin has been keeping watch from the bank, "
+                   "half curious and half sure nothing will happen. Sit with the Warden through the night, and see "
+                   "what the river decides."),
+             objectives=[{"type": "dialogue", "topics": ["whats_she_doing", "the_spirits", "will_it_answer"]}],
+             accept=("Sit, if you're staying, and keep it quiet, please. I don't want to be the one who spoils it, if there's "
+                     "anything to spoil."),
+             done=("At dawn the mist came off the ford, and there was a boat drawn up on the bank that nobody had "
+                   "put there, an old elven skiff that's been rotting in the reeds for years, sound as the day it "
+                   "was made. She got in it like she'd been invited. She took it down the white stretch below the "
+                   "falls, the one that's drowned every elf who ever tried, and she laughed the whole way down. I "
+                   "heard her laughing from here. I've watched this river for six hundred years, and it's never "
+                   "once let anybody on."),
+             line=("Don't wait up for me, querida, but don't go too far either. I'll call if it says anything worth "
+                   "hearing."),
+             topics={
+                 "whats_she_doing": T(
+                     "What's she doing down there?",
+                     "She's introducing herself, as far as I can tell. She told the river her name, and her "
+                     "grandfather's name, and the name of a river in her world that's two kilometres wide. Then she "
+                     "told it about every channel she ever ran on it, one after another, the way you'd tell a new "
+                     "friend about an old one. It's been three hours. She's on the dry season now."),
+                 "the_spirits": T(
+                     "Can the river's spirits hear her?",
+                     "Oh, they can hear her. The water's been moving wrong around her since midnight, curling back on "
+                     "itself in the shallows, the way it does when something's paying attention. The naiads have "
+                     "come down to the ford, all three of them, and they're sitting on the rocks listening. They "
+                     "haven't done that for anybody in my lifetime, and my lifetime is long."),
+                 "will_it_answer": T(
+                     "Will it answer her?",
+                     "I don't know, and I'm not used to not knowing. The druids have asked this river things for a "
+                     "thousand years, and it's always answered us the way a river answers, with floods and droughts "
+                     "and fish. We asked it for things. She's not asking it for anything. She's just telling it who "
+                     "she is and waiting to see what it says."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ESTEBAN RUIZ (Bloodmage 12, Orgrimmar). Goal: to make blood magic answer to rules. The camp bleeding prisoners for
+# their power, the dying man he asks before he saves him, the leader and the eleven clauses taken to Orgrimmar.
+# Ending (profile): Orgrimmar's healers argue three days, change two clauses, add one, and adopt them; he teaches the
+# first class and starts with the prisoner on the Bloodsail ship. Happy.
+# =====================================================================================================================
+RECRUITS["esteban_bloodmage"] = dict(
+    level=12,
+    ask=("There's a camp on the Echo Isles where a man bleeds prisoners and sells what he takes. I'd like to stop him, "
+         "and I'd like to bring him to Orgrimmar with my eleven clauses. I'm asking whether you'll come, and I'll "
+         "accept either answer."),
+    after=("Three young bloodmages sat in front of me this morning, and I told them about the prisoner on the "
+           "Bloodsail ship before I told them anything else. They need to know why the first clause is there. I "
+           "think they understood, and I think one of them will be better at this than I am."),
+    people=[
+        ("rq_healer_ushara", "Healer Ushara", "Orgrimmar", 84, 58, "orc", "female", 13,
+         "The healers' house takes everyone who's bleeding and asks questions after. If you're not bleeding, ask "
+         "your questions quickly."),
+    ],
+    fights={
+        "rq_esteban_troll_camp": dict(
+            zone="Echo Isles", sub="Troll Camps", level=14, scales=True,
+            waves=[["Hex Troll", "Voodoo Troll"],
+                   ["Zalazane Fetish-Carver", "Hex Troll", "Voodoo Troll"],
+                   ["Zalazane Berserker", "Hex Troll", "Zalazane Fetish-Carver"]],
+            intro=("The cages are at the back of the camp, and the hex trolls guarding them see you before you see "
+                   "them. Esteban washes his hands in a rain barrel, and then he goes forward."),
+            between=["The fetish carvers come out of the long hut with blood on their knives, shouting for the "
+                     "human who pays them.",
+                     "A berserker breaks out of the hut last, and behind him a pale man in a red coat runs for the "
+                     "boats."],
+            won=("The camp's quiet. You catch the man in the red coat at the waterline, and Esteban is already "
+                 "kneeling in the cages beside a prisoner who isn't moving."),
+            where="the troll camp where the prisoners are kept"),
+    },
+    quests=[
+        dict(id="rq_esteban_camp", title="The Camp on the Isles", giver="echo_isles_camp_quartermaster",
+             turn_in="echo_isles_camp_quartermaster", zone="Echo Isles",
+             desc=("Esteban was a vascular surgeon in Valparaiso for nineteen years, and he thinks of blood magic the "
+                   "way he thought of a scalpel. It's a procedure, it has a price, and the patient decides whether "
+                   "to pay it. He's written eleven clauses for how it should be done, in a notebook he carries "
+                   "everywhere, and the first one says you ask and you wait for an answer. Somebody on the Echo Isles "
+                   "isn't asking. A human bloodmage has hired Zalazane's hex trolls to take prisoners, and he bleeds "
+                   "them in cages and sells what he takes to anybody who'll pay. Rask'jin keeps the Darkspear camp "
+                   "on the Isles, and he's lost two of his own people to it."),
+             objectives=[{"type": "dialogue", "topics": ["the_camp", "the_man", "the_prisoners"]}],
+             accept=("You come about de cages, mon? Good, because nobody else will, and I'm tired of counting."),
+             done=("You go tonight, den, when de trolls are drinking. Bring my people home if dey're still breathing, "
+                   "and if de red coat runs, catch him, because Orgrimmar will want him alive. Your doctor's been "
+                   "sharpening a little knife and washing his hands for an hour. He's very calm, mon, and it's "
+                   "frightening."),
+             line=("Please ask him how many, and how long they've been held. I'd like the numbers before I see "
+                   "them."),
+             topics={
+                 "the_camp": T(
+                     "Tell me about the camp.",
+                     "On de north side of de Isles, past de old altar, Zalazane's hex trolls have a camp wit' cages "
+                     "at de back. Dey take whoever dey catch on de beach, trolls, fishermen, newcomers off de boats. "
+                     "Dey used to sell dem as slaves. Now dey sell dem to one man, and he does de rest. You can hear "
+                     "it at night from my side of de water."),
+                 "the_man": T(
+                     "Who's the man?",
+                     "Pale man in a red coat, calls himself Ansel Mardrake, a bloodmage from de north. He bleeds de "
+                     "prisoners slow, so dey last, and he puts what he takes in little glass bottles and sells it on "
+                     "de Ratchet boat. Power in a bottle, he calls it. De buyers don't ask where it came from, and he "
+                     "don't tell dem."),
+                 "the_prisoners": T(
+                     "How many prisoners are there?",
+                     "Seven, last I counted from de reeds. Two of dem are my cousins, Zen'tabra and Kojo, taken three "
+                     "weeks ago when dey were mending nets. Dey were alive four days ago. One of de others is a "
+                     "newcomer, a young man who keeps singing to de rest of dem at night, to keep dem going. I don't "
+                     "know what de song is."),
+             }),
+        dict(id="rq_esteban_cages", title="May I?", giver="echo_isles_camp_quartermaster",
+             turn_in="echo_isles_camp_quartermaster", zone="Echo Isles",
+             desc=("Ansel Mardrake's camp sits on the north side of the Echo Isles, with Zalazane's hex trolls "
+                   "guarding seven prisoners in cages at the back. Rask'jin's two cousins are in there, and a young "
+                   "newcomer who sings to the others at night. Break the camp, free the prisoners, and catch Mardrake "
+                   "alive if he runs, because Esteban intends to take him to Orgrimmar to be judged. Esteban says "
+                   "he'll do whatever's needed for the prisoners once the fighting's over. He also says he won't do "
+                   "anything to any of them without asking first, and he'd like you to remember that he said so."),
+             objectives=[{"type": "fight", "target": "rq_esteban_troll_camp", "count": 1,
+                          "label": "Break the camp and free the prisoners"}],
+             accept=("Tonight, when dey're drinking. Bring dem home."),
+             done=("Six of dem walked out, and de seventh was de singer, and he was nearly gone. Your doctor knelt "
+                   "in de mud next to him and said, may I, I can save you, but it will cost you, and it will cost me, "
+                   "and I won't do it unless you tell me yes. De boy could hardly breathe, mon. He said yes, and your "
+                   "doctor said thank you, and den he did something wit' his hands I never want to see again. De boy "
+                   "is sleeping in my hut now, breathing like a baby. And de red coat's tied up in my canoe, and he "
+                   "won't stop talking."),
+             line=("When it's over, the prisoners first, then him. I'll need light, clean water and a minute to ask "
+                   "each one what they want."),
+             topics={}),
+        dict(id="rq_esteban_clauses", title="The Eleven Clauses", giver="rq_healer_ushara",
+             turn_in="rq_healer_ushara", zone="Orgrimmar",
+             desc=("Esteban has brought Ansel Mardrake to Orgrimmar in chains, along with a crate of the little glass "
+                   "bottles and a ledger of every buyer. He's also brought his notebook. Healer Ushara runs the "
+                   "healers' house in the Valley of Spirits, and the Warchief's justice will deal with Mardrake. "
+                   "What Esteban wants from Ushara is something else. He wants Orgrimmar's healers to read his "
+                   "eleven clauses and decide whether blood magic in this city should answer to them. Hear what "
+                   "Ushara has to say."),
+             objectives=[{"type": "dialogue", "topics": ["mardrake", "the_clauses", "the_first_clause"]}],
+             accept=("The newcomer doctor and his notebook. He's been sitting outside my door since dawn with his "
+                     "hands folded, and it's very hard to ignore."),
+             done=("We argued for three days, all of us, and some of it was loud. We changed two of his clauses "
+                   "and we added one of our own, about children, and he thanked us for that one in particular. "
+                   "Then we adopted them, all twelve, for every bloodmage who wants to work inside these walls. He's "
+                   "teaching the first three himself, starting tomorrow. I asked him what he'd teach them first, "
+                   "and he said he'd tell them about a prisoner on a Bloodsail ship. He didn't tell me any more than "
+                   "that, and I didn't ask."),
+             line=("Whatever she decides about the clauses, I'll accept it. I'd like her to decide it properly, "
+                   "with the others, and not today."),
+             topics={
+                 "mardrake": T(
+                     "What will happen to Mardrake?",
+                     "The Warchief's justice will see him, and the bottles, and the names in that ledger. He'll be "
+                     "made to explain himself, and he'll explain himself badly, because he thinks a prisoner's blood "
+                     "belongs to whoever holds the knife. Half the buyers in his ledger are in Orgrimmar. I suspect "
+                     "this city's going to have a few uncomfortable mornings."),
+                 "the_clauses": T(
+                     "What do you make of his clauses?",
+                     "They're eleven rules for using blood on a living body, written like a surgeon writes. Name the "
+                     "price before you begin. Take no more than you said. Stop when they tell you to stop, even if "
+                     "you're nearly finished. Write down what you took and what it did. We've had bloodmages in "
+                     "Orgrimmar for years and nobody's ever written anything down. I've read them four times."),
+                 "the_first_clause": T(
+                     "Why does the first clause matter so much to him?",
+                     "The first clause says you ask, and you wait for the answer, and if there's no answer, you "
+                     "don't. Every other clause is about how much and how long. That one's about whether. I asked "
+                     "him why it comes first, and he said he learned it on a ship, and that he learned it too late "
+                     "for the man who taught him. He doesn't talk about it."),
+             }),
+    ],
+)
