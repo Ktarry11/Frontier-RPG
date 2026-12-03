@@ -1380,6 +1380,145 @@
       "objective": "rq_owen_descent",
       "where": "the deepest workings of the Azurelode Mine",
       "recruit": "owen_cultist"
+    },
+    "rq_anjali_highlands": {
+      "zone": "Ashenvale West",
+      "at": [
+        159,
+        44
+      ],
+      "radius": 3,
+      "level": 26,
+      "scales": true,
+      "waves": [
+        [
+          "Furbolg Den Watcher",
+          "Furbolg Ravager"
+        ],
+        [
+          "Furbolg Shaman",
+          "Furbolg Ravager",
+          "Furbolg Den Watcher"
+        ],
+        [
+          "Furbolg Ravager",
+          "Furbolg Ravager",
+          "Furbolg Shaman"
+        ]
+      ],
+      "intro": "In the worst of the sick groves the leaves grow in the wrong spiral and the moss is warm to the touch, and the furbolg who live there have gone the same way as the trees. Anjali kneels, takes out her hand lens, and keeps working while you hold them off.",
+      "between": [
+        "Anjali asks you, quite calmly, what you notice about the ravagers' fur, and then answers herself, and writes it down.",
+        "The shaman comes chanting through the sick trees with the bark splitting round him, and Anjali seals her last specimen jar before she looks up."
+      ],
+      "won": "The grove's quiet. Anjali has eleven jars, a pressed leaf from every sick tree in the highlands, and a page of notes on the furbolg that no one has ever written down. She says, gently, that the record's complete.",
+      "objective": "rq_anjali_highlands",
+      "where": "the sick groves of the Ragged Highlands",
+      "recruit": "anjali_druid"
+    },
+    "rq_emre_durnholde": {
+      "zone": "Eastern Hillsbrad",
+      "at": [
+        115,
+        76
+      ],
+      "radius": 3,
+      "level": 27,
+      "scales": true,
+      "waves": [
+        [
+          "Durnholde Watchman",
+          "Syndicate Bandit"
+        ],
+        [
+          "Syndicate Spellbinder",
+          "Durnholde Watchman",
+          "Syndicate Bandit"
+        ],
+        [
+          "Durnholde Watchman",
+          "Durnholde Watchman",
+          "Syndicate Spellbinder"
+        ]
+      ],
+      "intro": "At the bottom of Durnholde's oldest stair there's a door that was here before anybody built a keep on top of it, and Emre kneels in front of it with his uncle's roll of picks open on the stone. The keep's watchmen hear the first click.",
+      "between": [
+        "Emre doesn't turn round. He tells you, conversationally, that the lock has seven wards and that he's met five of them before.",
+        "More of the Syndicate come down the stair with lanterns, and behind you Emre's picks go still, and he starts talking quietly, to you or to the door."
+      ],
+      "won": "The stair's quiet, and Emre's still kneeling at the door, working. He says he'll be all night, and he asks you to sit down where he can hear you breathing.",
+      "objective": "rq_emre_durnholde",
+      "where": "the bottom of Durnholde's oldest stair",
+      "recruit": "emre_rogue"
+    },
+    "rq_saoirse_foothills": {
+      "zone": "Western Hillsbrad",
+      "at": [
+        92,
+        27
+      ],
+      "radius": 3,
+      "level": 27,
+      "scales": true,
+      "waves": [
+        [
+          "Worg Prowler",
+          "Worg Prowler"
+        ],
+        [
+          "Mountain Yeti",
+          "Worg Prowler"
+        ],
+        [
+          "Mountain Yeti",
+          "Mountain Yeti",
+          "Worg Prowler"
+        ]
+      ],
+      "intro": "High in the foothills you find them in a fold of rock, seven girls, the four biggest standing in front of the others with sticks in their hands, feet set, exactly the way she taught them. The worgs have them cornered. Saoirse doesn't say a word. She just gets in front.",
+      "between": [
+        "A yeti comes down off the snowline after the worgs, and behind you one of the girls shouts Saoirse's name like she can't believe it.",
+        "The last of them come at the fold together, and Saoirse tells the girls to hold their shape, and they do, sticks up, without a single one breaking."
+      ],
+      "won": "The hillside's quiet. Seven girls lower their sticks one by one. The tallest of them, Aoife, says, Miss, you missed the bus, and then all seven of them are holding on to Saoirse at once.",
+      "objective": "rq_saoirse_foothills",
+      "where": "a fold of rock high in the foothills",
+      "recruit": "saoirse_starcaller"
+    },
+    "rq_pasang_rim": {
+      "zone": "The Aspen Wilderness",
+      "at": [
+        129,
+        46
+      ],
+      "radius": 3,
+      "level": 29,
+      "scales": true,
+      "waves": [
+        [
+          "Rimcliff Harpy",
+          "Ashcrown Raven"
+        ],
+        [
+          "Rimcliff Harpy",
+          "Rimcliff Harpy Windcaller",
+          "Ashcrown Raven"
+        ],
+        [
+          "Rimcliff Harpy Windcaller",
+          "Rimcliff Harpy",
+          "Rimcliff Harpy"
+        ]
+      ],
+      "intro": "Three days up, roped together, through two storms, and the harpies of the high rim have been following you since the second camp. On the last steep pitch below the summit ridge they finally come in. Pasang sets his ice axe and doesn't hurry.",
+      "between": [
+        "The windcallers throw the wind at the rope, and Pasang braces for both of you without a word, the way he must have braced for a hundred clients.",
+        "The last of them come screaming off the ridge, and Pasang says, very quietly, that he can see a tent on the ledge above."
+      ],
+      "won": "The ridge goes quiet. On the ledge, a day from the summit, there's a small tent frozen into the rock, and a climber inside it, a year dead. Pasang kneels and opens the flap, and then he sits down in the snow and doesn't get up for an hour.",
+      "objective": "rq_pasang_rim",
+      "where": "the last pitch below the summit, and the ledge",
+      "recruit": "pasang_primalist"
     }
   }
 }
