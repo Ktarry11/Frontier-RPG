@@ -59,6 +59,20 @@ BOARD_TOWNS = {
     "Lastlight": "ll_innkeeper",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
+#: each board's own last line, so no two boards read the same
+BOARD_LOCAL = {
+    "Orgrimmar": "Someone's carved a grunt's rude opinion of the Alliance into the frame.",
+    "Undercity": "The paper's gone a little damp down here, and the ink's run on the oldest notices.",
+    "Aurelion": "The frame is gilded, because of course it is, and the pins are silver.",
+    "Moonglade": "A druid has politely asked, on a small card, that nobody pin anything to the tree behind it.",
+    "The Pale Watch": "Frost has crept in under the notices, and they crackle when the wind gets at them.",
+    "Talrendis Landing": "A goblin's price list has been nailed over the top corner, and nobody's moved it.",
+    "Timbermaw Hold": "The furbolgs have tied a knotted cord to the frame for every notice they've posted.",
+    "Ariden's Watch": "The wood's scorched along one side, and somebody's patched it with a scrap of tabard.",
+    "Cinderwharf": "Ash settles on the notices as fast as anyone brushes it off.",
+    "Light's Hope Chapel": "A chaplain has blessed the board, and pinned a note saying so.",
+    "Lastlight": "A lamp hangs over it so the night shift can read the notices too.",
+}
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
                   "on the front, and every board in the world shows the same.")
 QUARTERMASTERS = {
@@ -526,7 +540,7 @@ def boards(bad):
             bad.append(f"board: no free tile in {town}")
             continue
         placed.append({"npc_id": nid, "name": "Callboard", "zone": k, "x": spot[0], "y": spot[1],
-                       "greeting": BOARD_GREETING, "prop": BOARD_PROP, "facing": "down", "is_callboard": True,
+                       "greeting": BOARD_GREETING + " " + BOARD_LOCAL[town], "prop": BOARD_PROP, "facing": "down", "is_callboard": True,
                        "callboard": True})
     qms = []
     for town, (vid, name, race, gender, var, anchor, greet) in QUARTERMASTERS.items():
