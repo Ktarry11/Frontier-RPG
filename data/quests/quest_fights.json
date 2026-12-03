@@ -2813,6 +2813,142 @@
       "objective": "rq_elie_gate",
       "where": "Khaz Varun's Gate, on the road to the sea",
       "recruit": "elie_bloodmage"
+    },
+    "rq_bruno_andorhal": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        56,
+        117
+      ],
+      "radius": 3,
+      "level": 55,
+      "scales": true,
+      "waves": [
+        [
+          "Scarlet Outrider",
+          "Scarlet Outrider"
+        ],
+        [
+          "Scarlet Field Chaplain",
+          "Scarlet Outrider"
+        ],
+        [
+          "Scarlet Outrider",
+          "Scarlet Field Chaplain",
+          "Scarlet Outrider"
+        ]
+      ],
+      "intro": "The Scarlet unit is drawn up on the road outside the settlement, torches lit, and at its head is a young man with a boxer's shoulders. Bruno walks out alone, hands open, and asks Kleber to walk away with him, the way Bruno did. Kleber says no. Then his men come.",
+      "between": [
+        "Bruno fights like the bell's about to go, all in, and grins at the outriders, and the grin doesn't reach his eyes this time.",
+        "The chaplain calls the Light down against him. Bruno takes it full in the chest, shakes his head like a man taking a good punch, and keeps walking."
+      ],
+      "won": "The unit's broken and the settlement's standing. Kleber stays, the last one, and squares up to Bruno the way Bruno taught him, chin down, hands high. They fight, and Bruno wins, and Kleber doesn't get up, and Bruno kneels on the road beside him and stays there.",
+      "objective": "rq_bruno_andorhal",
+      "where": "the road outside the settlement by Andorhal",
+      "recruit": "bruno_templar"
+    },
+    "rq_joaquin_northridge": {
+      "zone": "Western Plaguelands North",
+      "at": [
+        41,
+        59
+      ],
+      "radius": 3,
+      "level": 56,
+      "scales": true,
+      "waves": [
+        [
+          "Scarlet Lumberjack",
+          "Scarlet Sawyer"
+        ],
+        [
+          "Scarlet Woodsman Archer",
+          "Scarlet Lumberjack"
+        ],
+        [
+          "Scarlet Sawyer",
+          "Scarlet Woodsman Archer",
+          "Scarlet Lumberjack"
+        ]
+      ],
+      "intro": "The Crusade keeps its cell records in a locked shed at the back of the Northridge camp, away from Hearthglen's fires. Joaquin walks in through the gate the way a teacher walks into a classroom, quietly, and asks the first Scarlet he sees where the records are kept. The man reaches for an axe.",
+      "between": [
+        "Joaquin fights with his hands and heals with them too, steadily, and he never raises his voice once.",
+        "The archers come down off the stacks. Joaquin takes an arrow meant for you, pulls it out, closes the wound, and asks you, gently, to keep going."
+      ],
+      "won": "The shed's open. Joaquin goes through the ledgers by lamplight, one by one, with his finger under every line, until he finds the page. He reads it twice. Then he closes the ledger, and puts it under his arm, and says he knows where the boy's mother is.",
+      "objective": "rq_joaquin_northridge",
+      "where": "the records shed at the Northridge camp",
+      "recruit": "joaquin_suncleric"
+    },
+    "rq_astrid_crater": {
+      "zone": "North Felwood",
+      "at": [
+        47,
+        85
+      ],
+      "radius": 3,
+      "level": 56,
+      "scales": true,
+      "waves": [
+        [
+          "Crater Imp",
+          "Felbrand Hellhound"
+        ],
+        [
+          "Felbrand Felguard",
+          "Crater Imp"
+        ],
+        [
+          "Felbrand Infernal",
+          "Felbrand Hellhound",
+          "Crater Imp"
+        ]
+      ],
+      "intro": "The night the stars line up, Astrid lies on her back on the crater rim in the snow, the way she lay in the snow outside Kiruna for twelve winters, with her notebook open on her chest. The fel comes up out of the crater in force, just as she said it would.",
+      "between": [
+        "Astrid doesn't move from her back. She looses arrows from the ground without looking away from the sky, and every one finds something.",
+        "An infernal comes down out of the dark like a falling star, the wrong kind. Astrid swears in Swedish at the light it makes, and tells you to hurry, it's ruining the exposure."
+      ],
+      "won": "At midnight the crater's quiet, and the sky over Felwood lights up in great slow curtains of green and violet, moving like cloth in wind. Astrid sits up. She's crying, which she never does, and drawing as fast as she can, and laughing, all at once.",
+      "objective": "rq_astrid_crater",
+      "where": "the rim of Felbrand Crater, under the aurora",
+      "recruit": "astrid_starcaller"
+    },
+    "rq_luka_storm_run": {
+      "zone": "Tempest Shallows",
+      "at": [
+        183,
+        104
+      ],
+      "radius": 3,
+      "level": 56,
+      "scales": true,
+      "waves": [
+        [
+          "Shallows Snapper",
+          "Bargebreaker Crab"
+        ],
+        [
+          "Wreckpicker Murloc",
+          "Wreckpicker Murloc"
+        ],
+        [
+          "Bargebreaker Crab",
+          "Shallows Snapper",
+          "Wreckpicker Murloc"
+        ]
+      ],
+      "intro": "Luka takes the little supply boat out of the harbour into the teeth of the storm, and then he does something nobody's seen: he calls the storm down around the boat, close, and steers straight through the middle of it, where it's calm. On the far side a merchant ship's going down by the head, and the shallows are full of things come for the wreck.",
+      "between": [
+        "Luka holds the tiller with one hand and the storm with the other, swearing at the weather in Croatian, and brings the boat alongside the sinking ship as neat as a ferry at a quay.",
+        "The wreckpickers come up the side of the boat for the sailors in the water. Luka tells you to keep them off the crew and he'll keep the sea off everybody."
+      ],
+      "won": "Every sailor off the sinking ship is aboard, soaked and shaking, and the last one up the side is a tall, clumsy young man who swims like a terrible water polo player. Luka looks at him for a long moment, and lets go of the storm, and the tiller, and both of them sit down in the bottom of the boat.",
+      "objective": "rq_luka_storm_run",
+      "where": "the storm over the Tempest Shallows",
+      "recruit": "luka_stormbringer"
     }
   }
 }
