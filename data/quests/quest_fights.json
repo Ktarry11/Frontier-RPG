@@ -3797,6 +3797,140 @@
       "objective": "rq_matthias_terrace",
       "where": "the sinking burial terrace on the Boneshelf",
       "recruit": "matthias_necromancer"
+    },
+    "rq_ines_glade": {
+      "zone": "The Gilded Canopy",
+      "at": [
+        58,
+        142
+      ],
+      "radius": 3,
+      "level": 12,
+      "scales": true,
+      "waves": [
+        [
+          "Blight Grub",
+          "Blight Grub"
+        ],
+        [
+          "Gnawed Rotbark",
+          "Blight Grub"
+        ],
+        [
+          "Gnawer Root-Borer",
+          "Gnawed Rotbark",
+          "Blight Grub"
+        ]
+      ],
+      "intro": "Ines kneels in the keepers' glade with the seed in her palm, says something to it in Spanish, and presses it into the dark earth. Then she pours the water over it, very slowly. Before the water's soaked in, the ground at the edge of the glade starts to heave, and things come up out of the broken roots.",
+      "between": [
+        "A green shoot is up already, as long as your hand, and Ines is talking to it the whole time. Keep whatever's coming up out of the roots away from it.",
+        "The shoot has leaves now, small and glossy, ordinary orange leaves. Ines laughs out loud and nearly cries, and the roots heave again."
+      ],
+      "won": "The glade goes quiet near dawn. In the middle of it stands a young orange tree, waist high, then shoulder high, then no higher, the size an orange tree should be. Ines puts both hands on its bark and doesn't say anything at all.",
+      "objective": "rq_ines_glade",
+      "where": "the old keepers' glade on the Rootward",
+      "recruit": "ines_druid"
+    },
+    "rq_lukas_workings": {
+      "zone": "The Old Workings",
+      "at": [
+        41,
+        10
+      ],
+      "radius": 3,
+      "level": 12,
+      "scales": true,
+      "waves": [
+        [
+          "Workings Mite",
+          "Workings Mite"
+        ],
+        [
+          "Splitstone Tunneler",
+          "Workings Mite"
+        ],
+        [
+          "Splitstone Lamp-Man",
+          "Splitstone Tunneler",
+          "Flooded Shardling"
+        ]
+      ],
+      "intro": "The Back Gallery's half fallen in, timbers snapped, and the air tastes of dust and old water. Lukas holds the beacon out in front of him in his gloved hand, and the little screen ticks, and ticks again, and then shows a number. He doesn't say anything. Something moves in the dark between you and the signal.",
+      "between": [
+        "The number on the beacon drops, forty metres, thirty five. Lukas walks toward it as steadily as if he were on a slope at night, and you keep the galleries off him.",
+        "The beacon reads twenty metres. Lukas stops, takes one breath, and keeps going. His starlight shows the gallery wall, and the rockfall, and a little heap of stones laid on purpose."
+      ],
+      "won": "The gallery's quiet. Lukas kneels at the heap of stones, a cairn somebody built carefully, and the beacon in his hand and the one tucked between the stones are both ticking, very softly, the same signal. He switches his own off first, then reaches for the other.",
+      "objective": "rq_lukas_workings",
+      "where": "the fallen Back Gallery of the Old Workings",
+      "recruit": "lukas_starcaller"
+    },
+    "rq_andres_approach": {
+      "zone": "The Gilded Canopy",
+      "at": [
+        28,
+        74
+      ],
+      "radius": 3,
+      "level": 13,
+      "scales": true,
+      "waves": [
+        [
+          "Vine Strangler",
+          "Ivy Lurker"
+        ],
+        [
+          "Sanctuary Shade",
+          "Vine Strangler"
+        ],
+        [
+          "Moss Golem",
+          "Sanctuary Shade"
+        ]
+      ],
+      "intro": "The Strangled Sanctuary closes over you, marble walls under living vine, and the deeper you go the quieter Andres gets. He walks ahead the way a guard walks a wing, checking every doorway, one hand on the keys at his belt. The vines start to move.",
+      "between": [
+        "Andres fights with his back to a wall, calm and short, and every so often he stops and listens to something you can't hear. Then he says, not yet, out loud, and keeps walking.",
+        "The shrine's close now, you can see the dark stone of it in the roots. Andres's knuckles are white on the keys. He tells you, very calmly, to keep your eyes on him."
+      ],
+      "won": "The way to the shrine is clear. Andres stands at the edge of it, very still, and says the voice is shouting now. He asks you, sir, ma'am, to remember what he said.",
+      "objective": "rq_andres_approach",
+      "where": "the deep vines of the Strangled Sanctuary",
+      "recruit": "andres_felsworn"
+    },
+    "rq_andres_shrine": {
+      "zone": "The Gilded Canopy",
+      "at": [
+        28,
+        74
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Fel Imp",
+          "Fel Imp"
+        ],
+        [
+          "Felstalker",
+          "Fel Imp"
+        ],
+        [
+          "Felguard Legionnaire",
+          "Fel Imp"
+        ]
+      ],
+      "intro": "At the old Kharad shrine Andres goes down on one knee, and for a long moment he says nothing at all. Then he says no, quite clearly, to somebody who isn't you. The thing inside him doesn't wait for permission. It tears loose in a rush of green fire and starts to take a shape, and the hanging villages are just beyond the trees.",
+      "between": [
+        "Andres is on his feet again, between the thing and the path to the villages, and he talks to it the way he'd talk a man down off a railing, steady and fair and not up for debate.",
+        "The shape is almost whole now, enormous, and it's laughing in his voice. Andres says, enough, and pulls, and you feel it go thin."
+      ],
+      "won": "The fire goes back into Andres all at once, like a door slamming. He stays standing, which surprises you, and then he sits down hard on the shrine's step and puts his face in his hands. When he looks up, he's calm again.",
+      "objective": "rq_andres_shrine",
+      "where": "the old Kharad shrine in the roots of the Strangled Sanctuary",
+      "recruit": "andres_felsworn"
     }
   }
 }
