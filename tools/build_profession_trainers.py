@@ -188,7 +188,7 @@ def main():
             nvar = len(g.variants) if g and g.variants else 1
             nid = f"pt_{slug}_{pkey}"
             new_npcs.append({"npc_id": nid,
-                             "name": f"{title} {names[(i * 5 + len(slug) * 2) % len(names)]}",
+                             "name": bct.NAME_OVERRIDES.get(nid) or f"{title} {names[(i * 5 + len(slug) * 2) % len(names)]}",
                              "zone": zone_field, "x": tile[0], "y": tile[1], "greeting": greet,
                              "gender": g.gender_id if g else "male", "race": race,
                              "appearance_variant": (i * 3 + len(slug)) % nvar, "facing": "down",

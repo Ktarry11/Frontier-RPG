@@ -162,16 +162,16 @@ NPC_POSITIONS = {
     "hammerfall_commander":        (52, 29),   # Overlord Gath'rok, outside the war hall
     "hammerfall_tauren_envoy":     (45, 24),   # High Envoy Tamka Stillwater, at the totem court
     "hammerfall_tauren_herbalist": (58, 25),   # Herbalist Nahto Greenhoof, the other side of it
-    "ct_hammerfall":               (46, 50),   # Trainer Naruk - class trainer, on the muster yard
+    "ct_hammerfall":               (46, 50),   # Trainer Gorzhul - class trainer, on the muster yard
     "hammerfall_sergeant":         (57, 59),   # Sergeant Mok Blackstone, drilling on the yard
     # the Forsaken quarter, north-west
     "hammerfall_apothecary":       (25, 29),   # Apothecary Dellwyn Voss
     "hammerfall_deathguard":       (31, 35),   # Deathguard Olen, on the lane in
-    "pt_hammerfall_herbs":         (23, 27),   # Apothecary Vashka - herbalism, at the apothecary door
+    "pt_hammerfall_herbs":         (23, 27),   # Apothecary Mirsha - herbalism, at the apothecary door
     # the war yard, west
     "hammerfall_weaponsmith":      (27, 53),   # Weaponsmith Krol Anvilbrand, at the war forge
-    "pt_hammerfall_forge":         (21, 58),   # Forge Grokk - blacksmithing
-    "pt_hammerfall_essence":       (33, 60),   # Tinker Grokk - enchanting, by the armoury
+    "pt_hammerfall_forge":         (21, 58),   # Forge Durnak - blacksmithing
+    "pt_hammerfall_essence":       (33, 60),   # Tinker Ruggar - engineering, by the armoury
     # market row, east
     "hammerfall_quartermaster":    (72, 54),   # Quartermaster Urga Ironhand
     "hammerfall_general_goods":    (82, 58),   # Trader Molg
@@ -181,8 +181,8 @@ NPC_POSITIONS = {
     "hammerfall_windrider_master": (89, 28),   # Wind Rider Master Dreka, at the roost
     # the yards, south
     "hammerfall_innkeeper":        (74, 71),   # Innkeeper Grettha
-    "pt_hammerfall_hide":          (25, 72),   # Tanner Rokan - leatherworking
-    "pt_hammerfall_wood":          (33, 76),   # Woodwright Naruk - the timber yard
+    "pt_hammerfall_hide":          (25, 72),   # Tanner Kelza - leatherworking
+    "pt_hammerfall_wood":          (33, 76),   # Woodwright Zharuk - the timber yard
 }
 CHESTS = [(16, 24), (94, 24), (18, 78), (86, 66)]
 FORGE = (25, 54)      # the working anvil, at the war forge door (data/npcs/forges.json: hammerfall_forge)
