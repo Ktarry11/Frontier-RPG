@@ -7,7 +7,11 @@
     "celestial_expanse": "The Celestial Expanse",
     "black_strand": "The Black Strand",
     "south_felwood": "South Felwood",
-    "anchorfields": "The Anchorfields"
+    "anchorfields": "The Anchorfields",
+    "western_plaguelands_south": "Western Plaguelands South",
+    "tempest_shallows": "Tempest Shallows",
+    "north_felwood": "North Felwood",
+    "western_plaguelands_north": "Western Plaguelands North"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -5138,6 +5142,2658 @@
       "callboard": {
         "tab": "zone",
         "zone": "anchorfields",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_andor",
+      "title": "Wanted: Magistrate Andor",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Bulwark, stamped by the High Executor herself: Magistrate Andor ran Andorhal when it was a town, and he runs it still, from the town hall, with an army of the dead. Every patrol the Bulwark sends into Andorhal comes back short. The High Executor wants the magistrate destroyed. Go as a group, because the whole town will come at you. Signed by High Executor Marla Venn, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Magistrate Andor",
+          "count": 1,
+          "zone": "western_plaguelands_south",
+          "label": "Destroy Magistrate Andor in Andorhal"
+        }
+      ],
+      "accept_text": "He keeps to the middle of Andorhal. His necromancers raise the fallen as fast as you drop them, so kill them first.",
+      "turn_in_text": "Andorhal's quieter than it's been in years, and the next patrol came back whole. The High Executor's pleased, and the big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_andorhal",
+      "title": "The Streets of Andorhal",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathguard captain, in a soldier's blunt hand: Andorhal's streets are full, and the Bulwark's patrols can't get past the first square. Skeletons walk every road, abominations block the alleys, necromancers raise more from the cellars and the archers shoot from the rooftops. Thin the lot of them and the patrols can push further in. Signed by Deathguard Captain Ludo Vance, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Andorhal Skeleton",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Andorhal Skeletons in the streets"
+        },
+        {
+          "type": "kill",
+          "target": "Andorhal Abomination",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Andorhal Abominations blocking the alleys"
+        },
+        {
+          "type": "kill",
+          "target": "Andorhal Necromancer",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Andorhal Necromancers raising the dead"
+        },
+        {
+          "type": "kill",
+          "target": "Andorhal Skeletal Archer",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Andorhal Skeletal Archers on the rooftops"
+        }
+      ],
+      "accept_text": "Andorhal's in the middle of the Plaguelands. Keep to the walls, out of sight of the rooftops.",
+      "turn_in_text": "We pushed three streets in today, the furthest anyone's got since the spring. The marks are in the box, from Ludo.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_fields",
+      "title": "The Farms Are Lost",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's scout, who's been out to the farms and doesn't want to go back: Felstone Field and Dalson's Tears were farms once, and now they're the Scourge's. Cultists stir the cauldrons at Felstone, ghouls walk both fields, and the skeletons at Dalson's guard the barns. Thin them before the cauldrons poison any more of the ground. Signed by Scout Agata Wrobel, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Felstone Cultist",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Felstone Cultists at Felstone Field"
+        },
+        {
+          "type": "kill",
+          "target": "Felstone Ghoul",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Felstone Ghouls in Felstone Field"
+        },
+        {
+          "type": "kill",
+          "target": "Dalson's Ghoul",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Dalson's Ghouls at Dalson's Tears"
+        },
+        {
+          "type": "kill",
+          "target": "Dalson's Skeleton",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Dalson's Skeletons guarding the barns"
+        }
+      ],
+      "accept_text": "Felstone's west of the road, Dalson's a little further on. Don't breathe near the cauldrons, and don't drink anything you find there.",
+      "turn_in_text": "The cauldrons are cold for now, and Felstone's well isn't green any more. That's a start. Marks in the box, from Agata.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_bone_dust",
+      "title": "Bone Dust for the Apothecaries",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's apothecary, who's very clear about what he wants: the skeletons on Sorrow Hill and the wandering ones on the roads both carry plague-dust in their bones. The apothecaries need it to make the next batch of the cure, which is the only thing keeping the Bulwark's soldiers on their feet. Bring a good few vials of it. Signed by Apothecary Dorian Vesk, the Bulwark.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_bone_dust",
+          "count": 8,
+          "label": "Plague-dust from Wandering Skeletons and Andorhal Skeletons"
+        }
+      ],
+      "accept_text": "Sorrow Hill's to the south, and the wanderers are everywhere. Cork every vial as you go, and keep them away from your face.",
+      "turn_in_text": "Eight vials, and that's a full batch of the cure. Two dozen soldiers will be back on the wall tomorrow. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_watch_points",
+      "title": "Watch Points of the South",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the High Executor's clerk: the Bulwark needs to know what's moving in the south, and nobody's looked in a week. Somebody should stand on Sorrow Hill, at Uther's Tomb and on the shore of Darrowmere Lake, and come back with what they saw. The Bulwark can't plan without it. The pay's in marks, through the board. Signed for High Executor Marla Venn, the Bulwark.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Look out from Sorrow Hill",
+          "target_x": 101,
+          "target_y": 128
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Look out from Uther's Tomb",
+          "target_x": 114,
+          "target_y": 143
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Look out over Darrowmere Lake",
+          "target_x": 144,
+          "target_y": 128
+        }
+      ],
+      "accept_text": "Look and come back. If the cult's moving, the High Executor will want to know tonight.",
+      "turn_in_text": "Nothing at the tomb, a lot at the lake. That tells us where to send the next patrol. Marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_mother",
+      "title": "Wanted: Mother of the Haunt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Bulwark's chaplain, in a careful, sad hand: the thing the cult calls Mother of the Haunt lives at the bottom of the Writhing Haunt, and every banshee in the south answers to her. The chaplain's lost two acolytes to her singing. Put her to rest, and the banshees will scatter. Go in a group, and stop your ears. Signed by Chaplain Odile Marchand, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Mother of the Haunt",
+          "count": 1,
+          "zone": "western_plaguelands_south",
+          "label": "Put Mother of the Haunt to rest at the Writhing Haunt"
+        }
+      ],
+      "accept_text": "She's at the heart of the Writhing Haunt. When she starts to sing, get out of earshot, because it's worse than it sounds.",
+      "turn_in_text": "The banshees scattered the moment she was gone, just as I hoped. I've lit a candle for my two. The big pouch is yours, from Odile.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_haunt",
+      "title": "The Writhing Haunt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's surgeon, who's treated too many people coming back from the Haunt: the cult's tenders keep the Haunt's dead fed, the banshees wail at anyone who comes near and the crypt fiends burrow under the ground round it. The vultures circle overhead, waiting. Thin the lot of them and the surgeon's beds might empty for once. Signed by Surgeon Halbert Grey, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Haunt Banshee",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Haunt Banshees at the Writhing Haunt"
+        },
+        {
+          "type": "kill",
+          "target": "Writhing Crypt Fiend",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Writhing Crypt Fiends round the Haunt"
+        },
+        {
+          "type": "kill",
+          "target": "Haunt Cult Tender",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Haunt Cult Tenders at the Writhing Haunt"
+        },
+        {
+          "type": "kill",
+          "target": "Plaguewing Vulture",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Plaguewing Vultures over the Plaguelands"
+        }
+      ],
+      "accept_text": "The Haunt's to the east of the road. The fiends come up out of the ground, so listen for digging.",
+      "turn_in_text": "Not a single patient from the Haunt today. I sat down for the first time in a week. The marks are in the box, from Halbert.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_caer_darrow",
+      "title": "Shades of Caer Darrow",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Flamekeeper, who keeps the Bulwark's fires and wants Caer Darrow burned clean: the island's shades walk the old town, the ghouls dig in the gardens and the lakewalkers climb out of Darrowmere to join them. The snapjaws on the shore bite anyone crossing over. Clear a path to the island and the Flamekeeper will do the rest. Signed by Flamekeeper Rory Callahan, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Caer Darrow Shade",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Caer Darrow Shades in the old town"
+        },
+        {
+          "type": "kill",
+          "target": "Caer Darrow Ghoul",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Caer Darrow Ghouls in the gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Drowned Lakewalker",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Drowned Lakewalkers out of Darrowmere"
+        },
+        {
+          "type": "kill",
+          "target": "Darrowmere Snapjaw",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Darrowmere Snapjaws on the shore"
+        }
+      ],
+      "accept_text": "Caer Darrow's the island in Darrowmere Lake. Stay off the main gate, because that's another matter entirely.",
+      "turn_in_text": "My fires burned bright on the island tonight, and nothing came out of the water to put them out. Marks are in the box, from Rory.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_cauldron_reagent",
+      "title": "Cauldron Reagents",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's apothecary again: the cult's cauldron lords and necrolytes carry the reagents that brew the plague. If the apothecaries can study them, they can brew the cure faster. The cauldron lords at Felstone carry the strongest of it, and the necrolytes at Dalson's carry the rest. Bring it sealed, and bring it soon. Signed by Apothecary Dorian Vesk, the Bulwark.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_reagent",
+          "count": 6,
+          "label": "Cauldron reagents from Felstone Cauldron Lords and Cauldron Necrolytes"
+        }
+      ],
+      "accept_text": "The cauldron lords are at Felstone Field, the necrolytes at Dalson's Tears. Seal the jars before you carry them, or you'll regret it.",
+      "turn_in_text": "Six jars, sealed properly. We'll have the next batch of the cure a day early. The marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_patrol",
+      "title": "The Bulwark's Long Patrol",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Deathguard captain: the long patrol runs from the Bulwark Gate to Felstone Field and on to Dalson's Tears, and it hasn't run in three days. Somebody should walk it in the patrol's place and see what's changed. The Bulwark can't hold what it doesn't watch. The marks come through the board, as always. Signed by Deathguard Captain Ludo Vance, the Bulwark.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Start the patrol at the Bulwark Gate",
+          "target_x": 12,
+          "target_y": 84
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol to Felstone Field",
+          "target_x": 39,
+          "target_y": 42
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol to Dalson's Tears",
+          "target_x": 89,
+          "target_y": 37
+        }
+      ],
+      "accept_text": "Walk it the way the patrol does. If the farms are burning, come back faster.",
+      "turn_in_text": "Nothing new at Felstone, two new cauldrons at Dalson's. That's what I'll send them for next. Marks in the box, from Ludo.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_darrowjaw",
+      "title": "Wanted: Old Darrowjaw",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Bulwark's scout, pinned with a tooth as long as a finger: Old Darrowjaw is the biggest snapjaw in Darrowmere, and the plague's made it bigger. It's dragged three of the Bulwark's scouts into the lake. The scout wants it dead, and she's not going near it on her own again. Go as a group. Signed by Scout Agata Wrobel, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Darrowjaw",
+          "count": 1,
+          "zone": "western_plaguelands_south",
+          "label": "Kill Old Darrowjaw in Darrowmere Lake"
+        }
+      ],
+      "accept_text": "It lies in the shallows on the north shore of the lake. When it snaps, step back, because it doesn't let go.",
+      "turn_in_text": "The scouts swam across the shallows this morning to prove a point, which was stupid, but they came back. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_lake",
+      "title": "Darrowmere's Shore",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Flamekeeper: the shore of Darrowmere Lake is where the Bulwark draws its clean water, and right now it's crawling. The lakewalkers climb out at dusk, the snapjaws lie in the reeds, the vultures pick at whatever's left and the plague-ridden wolves come down to drink. Clear it so the carriers can get through. Signed by Flamekeeper Rory Callahan, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Lakewalker",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Drowned Lakewalkers on Darrowmere's shore"
+        },
+        {
+          "type": "kill",
+          "target": "Darrowmere Snapjaw",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Darrowmere Snapjaws in the reeds"
+        },
+        {
+          "type": "kill",
+          "target": "Plaguewing Vulture",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Plaguewing Vultures over the lake"
+        },
+        {
+          "type": "kill",
+          "target": "Plague-Ridden Wolf",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Plague-Ridden Wolves come to drink"
+        }
+      ],
+      "accept_text": "The lake's in the south-east. Fill nothing from it yourself, because it's not clean until the apothecaries say so.",
+      "turn_in_text": "The carriers came back with full barrels and no bites. The apothecaries will clean it tonight. Marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_roads",
+      "title": "The Plaguelands Roads",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the High Executor's clerk, who'd like the roads open: every road out of the Bulwark is watched by something. Wandering skeletons walk them, plague-ridden wolves hunt the edges, the diseased bears come out of the trees and the Scarlet outriders ride them looking for anyone they don't like. Clear the roads so the Bulwark's carts can run. Signed for High Executor Marla Venn, the Bulwark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wandering Skeleton",
+          "count": 4,
+          "zone": "western_plaguelands_south",
+          "label": "Wandering Skeletons on the roads"
+        },
+        {
+          "type": "kill",
+          "target": "Plague-Ridden Wolf",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Plague-Ridden Wolves at the roadside"
+        },
+        {
+          "type": "kill",
+          "target": "Diseased Black Bear",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Diseased Black Bears out of the trees"
+        },
+        {
+          "type": "kill",
+          "target": "Scarlet Outrider",
+          "count": 3,
+          "zone": "western_plaguelands_south",
+          "label": "Scarlet Outriders riding through Andorhal"
+        }
+      ],
+      "accept_text": "They're all over the south. The outriders charge, so step aside and hit them when they turn.",
+      "turn_in_text": "Two carts went through to Andorhal's edge and back without losing a wheel. That's the road open. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_scarlet_orders",
+      "title": "Scarlet Orders",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's spymaster, who never signs with a name: the Scarlet riders in Andorhal carry orders sealed in red wax, and the field chaplains carry the copies. The Bulwark wants them all. Whatever the Scarlets are planning in Andorhal, the High Executor wants to know before they do it. Bring the orders to any board. Signed for the Bulwark's watchers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_orders",
+          "count": 6,
+          "label": "Sealed orders from Scarlet Outriders and Scarlet Field Chaplains"
+        }
+      ],
+      "accept_text": "They ride through Andorhal, mostly round the edges. Don't break the seals, because the watchers want them whole.",
+      "turn_in_text": "Six sets of orders, every seal whole. The watchers have been reading since noon and haven't stopped swearing. Marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_cure_posts",
+      "title": "Carrying the Cure",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_south",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Bulwark's surgeon: the cure has to reach the soldiers posted out in the field, and the runners are all down with the plague themselves. Somebody should carry it to Sorrow Hill, to the watchers at Uther's Tomb and to the patrol at Andorhal's edge. The vials are light. The road isn't. Signed by Surgeon Halbert Grey, the Bulwark.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry the cure to Sorrow Hill",
+          "target_x": 101,
+          "target_y": 128
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry the cure to Uther's Tomb",
+          "target_x": 114,
+          "target_y": 143
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry the cure to Andorhal's edge",
+          "target_x": 56,
+          "target_y": 117
+        }
+      ],
+      "accept_text": "Hand them over and come back. Don't stop to fight anything you don't have to.",
+      "turn_in_text": "Every post got its cure, and nobody's dropping in the field tonight. That's your doing. Marks in the box, from Halbert.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_south",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_barge_eater",
+      "title": "Wanted: The Barge-Eater",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Landing's bosun, in big letters with the word EATER underlined three times: the Barge-Eater has sunk two barges this month, and the third crew only got off by swimming. It's a crab the size of a hut, and it thinks the shallows are its own. The Landing wants it gone before the next barge goes out. Go as a group, and bring something heavy. Signed by Bosun Grekka Sparfall, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Barge-Eater",
+          "count": 1,
+          "zone": "tempest_shallows",
+          "label": "Kill the Barge-Eater in the Tempest Shallows"
+        }
+      ],
+      "accept_text": "It sits in the deep water off the Shallows. When it burrows, move, because it comes up underneath.",
+      "turn_in_text": "The next barge went out and came back with its keel on. The whole Landing cheered. The big pouch is yours, from Grekka.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ts_shallows",
+      "title": "Clear the Shallows",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's tidewalker, who knows every rock in the Shallows: the barges can't get in or out without something trying to sink them. Snappers bite the hulls, bargebreaker crabs climb aboard, and the wreckpicker murlocs strip anything that gets stuck. The basilisks have come down off the gate to sun on the rocks. Clear the channel and the barges can run. Signed by Tidewalker Jex, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shallows Snapper",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Shallows Snappers in the channel"
+        },
+        {
+          "type": "kill",
+          "target": "Bargebreaker Crab",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Bargebreaker Crabs on the barges"
+        },
+        {
+          "type": "kill",
+          "target": "Wreckpicker Murloc",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Wreckpicker Murlocs stripping the wrecks"
+        },
+        {
+          "type": "kill",
+          "target": "Rubble Basilisk",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Rubble Basilisks sunning on the rocks"
+        }
+      ],
+      "accept_text": "The Shallows are off the Landing. Wade where it's shallow, and keep out of the dark water.",
+      "turn_in_text": "Two barges in and out on one tide, which hasn't happened since the summer. Marks are in the box, from Jex.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_green_belt",
+      "title": "The Green Belt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's prospector, who'd like to dig in peace: the Green Belt is where the good ore is, and it's guarded by everything that lives in it. Raptors hunt the clearings, the panthers drop out of the canopy and the gorillas throw rocks at anyone who comes near. The scorpions have crawled down off the slope to join them. Clear a path to the seams. Signed by Prospector Hesta Ironwick, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Greenbelt Raptor",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Greenbelt Raptors in the clearings"
+        },
+        {
+          "type": "kill",
+          "target": "Canopy Panther",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Canopy Panthers in the Green Belt"
+        },
+        {
+          "type": "kill",
+          "target": "Ashfur Gorilla",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Ashfur Gorillas throwing rocks"
+        },
+        {
+          "type": "kill",
+          "target": "Ashscree Scorpion",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Ashscree Scorpions on the Scoured Slope"
+        }
+      ],
+      "accept_text": "The Belt's the jungle above the Landing. Look up as often as you look ahead, because the panthers drop.",
+      "turn_in_text": "I got two full sacks out of the seams today without a single raptor in sight. That'll pay for the week. Marks in the box, from Hesta.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_wreck_brass",
+      "title": "Brass from the Wrecks",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's shipwright, who's out of fittings: the wreckpicker murlocs strip the old wrecks of their brass, and the bargebreaker crabs carry bits of it in their shells. The shipwright would like it back, because there's no other brass on this coast. Bring as much as you can. Any board will take it. Signed by Shipwright Rozz Keelhaul, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ts_brass",
+          "count": 8,
+          "label": "Wreck brass from Wreckpicker Murlocs and Bargebreaker Crabs"
+        }
+      ],
+      "accept_text": "They're all in the Shallows. The murlocs hoard it in little piles, so check round the rocks.",
+      "turn_in_text": "Eight good fittings, and the barge that sank last week is half rebuilt already. Marks are in the box, from Rozz.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_survey",
+      "title": "The Surveyor's Stakes",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's surveyor, who's very precise: the stakes on the Green Belt, on the Scoured Slope and at Khaz Varun's Gate tell the Landing how far the ash is moving, and they need reading. Read each stake and bring back the number. The surveyor will do the sums. It's a long walk between them. Signed by Surveyor Pim Brackwhistle, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake on the Green Belt",
+          "target_x": 134,
+          "target_y": 58
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake on the Scoured Slope",
+          "target_x": 113,
+          "target_y": 25
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Read the stake at Khaz Varun's Gate",
+          "target_x": 115,
+          "target_y": 83
+        }
+      ],
+      "accept_text": "Read them from the front, not from the side. You'd be amazed how many people get that wrong.",
+      "turn_in_text": "The ash has moved two hands down the slope since last week. I'll tell the bosun. Marks are in the box, from Pim.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_sootwing",
+      "title": "Wanted: Sootwing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the gatewatch, with a scorch mark across it: Sootwing is a young dragon off the Scoured Slope, and it's grown big enough to raid the Landing's stores. It burned the cookhouse roof last week. The Landing wants it brought down before it gets any bigger. Go as a group, because it doesn't land for long. Signed by Gatewatch Bron Emberhold, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sootwing",
+          "count": 1,
+          "zone": "tempest_shallows",
+          "label": "Kill Sootwing on the Scoured Slope"
+        }
+      ],
+      "accept_text": "It nests at the top of the Scoured Slope. When it breathes in deep, get behind a rock.",
+      "turn_in_text": "The cook's rebuilt the roof and swears it'll stay up this time. The big pouch is yours, from Bron.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ts_slope",
+      "title": "The Scoured Slope",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the gatewatch, who watches the slope all day: the Scoured Slope is waking up. Flame spirits rise out of the vents, the scorpions crawl over the scree and the ash-wing whelps chase anything that moves. The basilisks have come up from the gate to feed on the heat. Thin them before they come down to the Landing. Signed by Gatewatch Bron Emberhold, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cinderslope Flame Spirit",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Cinderslope Flame Spirits rising from the vents"
+        },
+        {
+          "type": "kill",
+          "target": "Ashscree Scorpion",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Ashscree Scorpions on the scree"
+        },
+        {
+          "type": "kill",
+          "target": "Ashwing Whelp",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Ashwing Whelps on the Scoured Slope"
+        },
+        {
+          "type": "kill",
+          "target": "Rubble Basilisk",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Rubble Basilisks at Khaz Varun's Gate"
+        }
+      ],
+      "accept_text": "The slope's above the Landing, to the east. Don't stand on the vents, because they're never as cold as they look.",
+      "turn_in_text": "The slope's quieter tonight, and nothing came down to the Landing. That's what I wanted. Marks in the box, from Bron.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_gate",
+      "title": "The Squatters at the Gate",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's prospector again: the squatters at Khaz Varun's Gate rob every digger who goes up there. The brawlers break heads, the ashpreachers stir them up with sermons and the basilisks they keep as guards turn anyone slow to stone. The whelps from the slope nest on the gate's walls. Break them up so the diggers can get past. Signed by Prospector Hesta Ironwick, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gate-Squatter Brawler",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Gate-Squatter Brawlers at Khaz Varun's Gate"
+        },
+        {
+          "type": "kill",
+          "target": "Gate-Squatter Ashpreacher",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Gate-Squatter Ashpreachers at the gate"
+        },
+        {
+          "type": "kill",
+          "target": "Rubble Basilisk",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Rubble Basilisks guarding the gate"
+        },
+        {
+          "type": "kill",
+          "target": "Ashwing Whelp",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Ashwing Whelps on the gate's walls"
+        }
+      ],
+      "accept_text": "The gate's up the slope, at the mountain's foot. Shut the preachers up first, because the brawlers fight harder while they're talking.",
+      "turn_in_text": "Three diggers went past the gate today and none of them came back robbed. The marks are in the box, from Hesta.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_panther_pelts",
+      "title": "Pelts from the Belt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's cook, who also does the tanning, because nobody else will: the canopy panthers and the ashfur gorillas both have pelts that keep the ash out. The Landing's crews need new hoods before the next ashfall. Bring some of both. The board will pay you for them. Signed by the Landing's cookhouse.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ts_pelt",
+          "count": 8,
+          "label": "Pelts from Canopy Panthers and Ashfur Gorillas"
+        }
+      ],
+      "accept_text": "They're both in the Green Belt. Skin them quick, before the ash gets into the fur.",
+      "turn_in_text": "Eight good pelts, and the crews will have hoods by the next ashfall. Marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_beacons",
+      "title": "Lighting the Beacons",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the bosun: the Landing keeps beacons lit for the barges, and the ash keeps putting them out. Somebody should relight the beacon at the Landing, the one out in the Shallows and the one on the Green Belt's point. Without them, the barges come in blind. The bosun would do it, but the dock can't spare anyone. Signed by Bosun Grekka Sparfall, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the beacon at Ashclaim Landing",
+          "target_x": 83,
+          "target_y": 63
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the beacon out in the Shallows",
+          "target_x": 183,
+          "target_y": 104
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the beacon on the Green Belt",
+          "target_x": 134,
+          "target_y": 58
+        }
+      ],
+      "accept_text": "Light them from the windward side, or the ash blows them straight out again.",
+      "turn_in_text": "All three burning, and the evening barge came in straight as a line. Marks in the box, from Grekka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_borrik",
+      "title": "Wanted: Borrik the Unhoused",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the gatewatch, signed twice for emphasis: Borrik the Unhoused leads the squatters at Khaz Varun's Gate, and he's sworn that no Landing digger will pass the gate while he lives. He's made good on it so far. The Landing wants him gone. Go as a group, because his brawlers are loyal. Signed by Gatewatch Bron Emberhold, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Borrik the Unhoused",
+          "count": 1,
+          "zone": "tempest_shallows",
+          "label": "Defeat Borrik the Unhoused at Khaz Varun's Gate"
+        }
+      ],
+      "accept_text": "He holds court in the middle of the gate. When he stamps, the rubble falls, so watch the walls above you.",
+      "turn_in_text": "The squatters broke up the moment he fell, and the diggers walked straight through. The big pouch is yours, from Bron.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ts_jungle",
+      "title": "Deep in the Green Belt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's botanist, who's come to study the jungle and can't get past its edge: the Green Belt's beasts don't like visitors. The raptors hunt in packs, the gorillas guard their groves, the panthers stalk the paths and the crabs have come up from the Shallows into the streams. Thin them so the botanist can work. Signed for the Landing's botanist.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Greenbelt Raptor",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Greenbelt Raptors in the Green Belt"
+        },
+        {
+          "type": "kill",
+          "target": "Ashfur Gorilla",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Ashfur Gorillas guarding their groves"
+        },
+        {
+          "type": "kill",
+          "target": "Canopy Panther",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Canopy Panthers stalking the paths"
+        },
+        {
+          "type": "kill",
+          "target": "Bargebreaker Crab",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Bargebreaker Crabs up from the Shallows"
+        }
+      ],
+      "accept_text": "The Belt's above the Landing. Leave the flowers alone, because the botanist wants them whole.",
+      "turn_in_text": "The botanist's been sketching all day and hasn't once been chased. That's a first for this jungle. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_shore",
+      "title": "The Landing's Shore",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the shipwright: the shore by the Landing's become a hunting ground. Murlocs come up the beach at night, the snappers lie in the shallows by the slipway, the crabs pull the timber off the stacks and the raptors have come down out of the Belt to see what's for supper. Clear the shore so the slipway can work. Signed by Shipwright Rozz Keelhaul, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wreckpicker Murloc",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Wreckpicker Murlocs up the beach"
+        },
+        {
+          "type": "kill",
+          "target": "Shallows Snapper",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Shallows Snappers by the slipway"
+        },
+        {
+          "type": "kill",
+          "target": "Bargebreaker Crab",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Bargebreaker Crabs on the timber stacks"
+        },
+        {
+          "type": "kill",
+          "target": "Greenbelt Raptor",
+          "count": 3,
+          "zone": "tempest_shallows",
+          "label": "Greenbelt Raptors down from the Belt"
+        }
+      ],
+      "accept_text": "Work the shore near the Landing and out into the Shallows. Keep the timber stacks between you and the raptors.",
+      "turn_in_text": "The slipway's working, and we laid a new keel this afternoon. Marks are in the box, from Rozz.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_embers",
+      "title": "Living Embers",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Landing's medic, who has a use for everything: the flame spirits on the slope leave living embers when they go out, and the ash-wing whelps carry them in their throats. An ember in a jar keeps a sickroom warm for a week. The medic's out, and the nights are cold. Bring a few to any board. Signed for the Landing's infirmary.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ts_ember",
+          "count": 6,
+          "label": "Living embers from Cinderslope Flame Spirits and Ashwing Whelps"
+        }
+      ],
+      "accept_text": "They're all on the Scoured Slope. Carry them in something that won't burn, which rules out most bags.",
+      "turn_in_text": "Six embers, and the sickroom's warm for the first time this week. The patients are grateful. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ts_ash_line",
+      "title": "Where the Ash Falls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "tempest_shallows",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the surveyor: the Landing wants to know where the last ashfall landed thickest, so it knows where not to build. Walk out to the Scoured Slope, to Khaz Varun's Gate and down into the Shallows, and see how deep it lies. The surveyor's guessing it's worst at the gate. It would be nice to know for sure. Signed by Surveyor Pim Brackwhistle, Ashclaim Landing.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Measure the ash on the Scoured Slope",
+          "target_x": 113,
+          "target_y": 25
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Measure the ash at Khaz Varun's Gate",
+          "target_x": 115,
+          "target_y": 83
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Measure the ash in the Shallows",
+          "target_x": 183,
+          "target_y": 104
+        }
+      ],
+      "accept_text": "Push a stick in and see how far it goes. Then tell me, and I'll do the rest.",
+      "turn_in_text": "Worst on the slope, not at the gate, so I was wrong, and that's useful too. Marks are in the box, from Pim.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "tempest_shallows",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_pyrrhax",
+      "title": "Wanted: Pyrrhax the Fallen Star",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from Talonbranch Glade, singed at one corner: Pyrrhax came down in the night like a falling star and made the crater his own. The felguards and infernals in Felbrand Crater answer to him, and the fel's spreading from it every day. Talonbranch wants him destroyed. Go as a group, and go ready for fire. Signed by Captain Elanya Swiftbrook, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Pyrrhax the Fallen Star",
+          "count": 1,
+          "zone": "north_felwood",
+          "label": "Destroy Pyrrhax the Fallen Star in Felbrand Crater"
+        }
+      ],
+      "accept_text": "He burns at the bottom of Felbrand Crater. When the ground glows round you, move, because something's about to fall on it.",
+      "turn_in_text": "The crater's stopped glowing, and the fel's pulled back a little. The Glade owes you for this. The big pouch is yours, from Elanya.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_nf_crater",
+      "title": "The Crater's Demons",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's scout, who's been watching the crater from a tree for three days: Felbrand Crater's full of demons, and more come out every night. Felguards hold the rim, hellhounds hunt the slopes, infernals crash about in the bottom and the imps run messages between them all. Thin them before they march on the Glade. Signed by Scout Barrowpaw, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Felbrand Felguard",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Felbrand Felguards on the crater's rim"
+        },
+        {
+          "type": "kill",
+          "target": "Felbrand Hellhound",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Felbrand Hellhounds on the slopes"
+        },
+        {
+          "type": "kill",
+          "target": "Felbrand Infernal",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Felbrand Infernals in the crater"
+        },
+        {
+          "type": "kill",
+          "target": "Crater Imp",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Crater Imps running messages"
+        }
+      ],
+      "accept_text": "The crater's in the middle of North Felwood. The hellhounds eat magic, so don't rely on it near them.",
+      "turn_in_text": "They didn't march tonight, and I'd put that down to you. The marks are in the box, from Barrowpaw.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_felpaw",
+      "title": "The Deadwood at Felpaw",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Timbermaw gatewarden, in careful Common: the Deadwood at Felpaw Village were Timbermaw once, and the fel's made them something else. Their warriors raid the gate, the den watchers guard the village, the pathfinders scout for weak spots and the shamans call the fel down on anyone they catch. The Hold grieves for them, but they have to be stopped. Signed by Gatewarden Thornclaw, Timbermaw Gate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Deadwood Warrior",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Deadwood Warriors at Felpaw Village"
+        },
+        {
+          "type": "kill",
+          "target": "Deadwood Den Watcher",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Deadwood Den Watchers guarding the village"
+        },
+        {
+          "type": "kill",
+          "target": "Deadwood Pathfinder",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Deadwood Pathfinders scouting the woods"
+        },
+        {
+          "type": "kill",
+          "target": "Deadwood Shaman",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Deadwood Shamans calling the fel down"
+        }
+      ],
+      "accept_text": "Felpaw's in the north of North Felwood, near the gate. The shamans heal the others, so kill them first.",
+      "turn_in_text": "The raids stopped today. The Hold is sad and grateful, both at once. Marks in the box, from Thornclaw.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_ooze",
+      "title": "Ooze from Bloodvenom Falls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's druid, who's studying how the fel spreads through water: the seepage oozes at Bloodvenom Falls carry the poison in its purest form, and the fel-rotted bears that drink there carry it in their blood. The druid wants samples of both. Bring them sealed, and bring them to any board. Signed by Druid Arathel Greenvale, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_nf_ooze",
+          "count": 8,
+          "label": "Fel samples from Seepage Oozes and Fel-Rotted Bears"
+        }
+      ],
+      "accept_text": "The falls are in the south of North Felwood. Don't touch the water, whatever happens.",
+      "turn_in_text": "Eight samples, and I've already found the thing in them I was looking for. This might help. Marks in the box, from Arathel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_watchtrees",
+      "title": "The Watch-Trees",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's captain: Talonbranch keeps scouts in three old trees, at Irontree Woods, above Bloodvenom Falls and near the Timbermaw Gate, and none of them has sent word in two days. Somebody should go and check on each. If a tree's empty, that's bad news. Bring it back either way. Signed by Captain Elanya Swiftbrook, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch-tree in Irontree Woods",
+          "target_x": 42,
+          "target_y": 36
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch-tree above Bloodvenom Falls",
+          "target_x": 105,
+          "target_y": 116
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch-tree by the Timbermaw Gate",
+          "target_x": 94,
+          "target_y": 8
+        }
+      ],
+      "accept_text": "Call up to them before you climb. They're nervous, and they've got bows.",
+      "turn_in_text": "All three trees still manned, and all three just hungry. I've sent food. Marks in the box, from Elanya.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_grimpelt",
+      "title": "Wanted: Chieftain Grimpelt",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Timbermaw, tied to the board with a knotted cord: Chieftain Grimpelt leads the Deadwood at Felpaw, and it was his choice to drink the fel. The Hold's elders want him put down, so his tribe has no one to follow. He's big, and his den watchers don't leave his side. Go as a group. Signed by Gatewarden Thornclaw, Timbermaw Gate.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Chieftain Grimpelt",
+          "count": 1,
+          "zone": "north_felwood",
+          "label": "Kill Chieftain Grimpelt at Felpaw Village"
+        }
+      ],
+      "accept_text": "He sits at the heart of Felpaw Village. When he roars, the whole village comes, so be ready.",
+      "turn_in_text": "The Deadwood scattered into the woods without him. Some of them might even come home one day. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_nf_jadefire",
+      "title": "Jadefire Glen",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's scout: the satyrs in Jadefire Glen have been busy, and none of it's good. The rogues and tricksters lay traps on every path, the shadowstalkers come at night and the hellcallers are calling something big. Thin them before they finish whatever they're calling. Signed by Scout Barrowpaw, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Jadefire Rogue",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Jadefire Rogues in Jadefire Glen"
+        },
+        {
+          "type": "kill",
+          "target": "Jadefire Trickster",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jadefire Tricksters laying traps"
+        },
+        {
+          "type": "kill",
+          "target": "Jadefire Shadowstalker",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jadefire Shadowstalkers in the glen"
+        },
+        {
+          "type": "kill",
+          "target": "Jadefire Hellcaller",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jadefire Hellcallers at their circles"
+        }
+      ],
+      "accept_text": "The glen's in the west. Watch the paths for tripwires, because the tricksters love a tripwire.",
+      "turn_in_text": "Two of their circles are broken, and whatever they were calling stayed where it was. The marks are in the box, from Barrowpaw.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_irontree",
+      "title": "The Rot in Irontree",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's druid, who loves Irontree Woods more than anywhere: the woods are rotting from the inside. The warpwood treants walk where they shouldn't, the fel-rotted bears break everything they touch, the stags have gone mad and the plaguefang wolves hunt anything weak. Thin the worst of them, and the druid can start the healing. Signed by Druid Arathel Greenvale, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warpwood Treant",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Warpwood Treants in Irontree Woods"
+        },
+        {
+          "type": "kill",
+          "target": "Fel-Rotted Bear",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Fel-Rotted Bears in Irontree Woods"
+        },
+        {
+          "type": "kill",
+          "target": "Jadefire Stag",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jadefire Stags gone mad"
+        },
+        {
+          "type": "kill",
+          "target": "Plaguefang Wolf",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Plaguefang Wolves hunting the woods"
+        }
+      ],
+      "accept_text": "Irontree's in the north-east. The treants are slow, but they hit like falling trees, because that's what they are.",
+      "turn_in_text": "I walked the woods this evening and heard birds for the first time in a month. Thank you for that. Marks in the box, from Arathel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_council_letters",
+      "title": "Shadow Council Letters",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's captain, who wants to know who's giving the orders: the Shadow Council's acolytes and warlocks at Jaedenar carry letters, and the hound handlers carry the replies. Talonbranch wants them all. Somebody in Jaedenar is answering to somebody else, and the captain wants to know who. Bring the letters to any board. Signed by Captain Elanya Swiftbrook, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_nf_letters",
+          "count": 6,
+          "label": "Letters from Shadow Council Acolytes, Warlocks and Hound Handlers"
+        }
+      ],
+      "accept_text": "They're all in Jaedenar, in the south-west. Stay out of the cave, because that's another job.",
+      "turn_in_text": "Six letters, and the druid's already broken the first cipher. We'll know more by morning. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_supply_run",
+      "title": "Supplies to the Gate",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's supply keeper: the Timbermaw at the gate are short of everything, and the Glade has supplies to spare. Somebody should carry a pack to Talonbranch's own store first, then to the Timbermaw Gate and to the scouts at Felbrand Crater's edge. The packs are heavy. The thanks will be heavier. Signed for the Glade's stores.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Pick up the supplies at Talonbranch Glade",
+          "target_x": 95,
+          "target_y": 34
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry supplies to the Timbermaw Gate",
+          "target_x": 94,
+          "target_y": 8
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "Carry supplies to the scouts at Felbrand Crater",
+          "target_x": 47,
+          "target_y": 85
+        }
+      ],
+      "accept_text": "Pick them up at the Glade, drop them at the gate and the crater. Don't stop for anything.",
+      "turn_in_text": "The Timbermaw sent back a basket of honey, which is their way of saying thank you. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_ironbark",
+      "title": "Wanted: Ironbark the Blighted",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Glade's druid, written in green ink, which the druid says is important: Ironbark was the oldest treant in Irontree Woods, and the blight has turned him. He's killing the woods he used to guard. The druid wants him put to rest, because he can't be saved. Go as a group, and go gently. Signed by Druid Arathel Greenvale, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ironbark the Blighted",
+          "count": 1,
+          "zone": "north_felwood",
+          "label": "Put Ironbark the Blighted to rest in Irontree Woods"
+        }
+      ],
+      "accept_text": "He walks the heart of Irontree Woods. When his roots go into the ground, get off them, because they'll hold you fast.",
+      "turn_in_text": "He's at rest, and the druid planted a seed where he fell. That's how it's done. The big pouch is yours, from Arathel.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_nf_falls",
+      "title": "Bloodvenom Falls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's medic, who's treated too many people coming back from the falls: Bloodvenom Falls is poisoning everything downstream. The oozes crawl out of the water, the fel-rotted bears drink from it and turn mean, the plaguefang wolves hunt the bank and the warpwood treants have rooted along it. Clear the bank so the druid can work on the water. Signed for the Glade's infirmary.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seepage Ooze",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Seepage Oozes out of the falls"
+        },
+        {
+          "type": "kill",
+          "target": "Fel-Rotted Bear",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Fel-Rotted Bears at Bloodvenom Falls"
+        },
+        {
+          "type": "kill",
+          "target": "Plaguefang Wolf",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Plaguefang Wolves on the bank"
+        },
+        {
+          "type": "kill",
+          "target": "Warpwood Treant",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Warpwood Treants rooted along the water"
+        }
+      ],
+      "accept_text": "The falls are in the south. Wash your hands after, and wash them twice.",
+      "turn_in_text": "The druid's down at the water now, working. I've no new patients from the falls today. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_jaedenar",
+      "title": "The Grounds of Jaedenar",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's captain again: the Shadow Council holds the grounds outside Jaedenar, and they're arming. Acolytes train in the yard, warlocks summon in the ruins, the hound handlers walk their beasts round the edges and the jadefire felsworn guard the lot. Thin them before they're ready to march. Signed by Captain Elanya Swiftbrook, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shadow Council Acolyte",
+          "count": 4,
+          "zone": "north_felwood",
+          "label": "Shadow Council Acolytes in the yard"
+        },
+        {
+          "type": "kill",
+          "target": "Shadow Council Warlock",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Shadow Council Warlocks in the ruins"
+        },
+        {
+          "type": "kill",
+          "target": "Jaedenar Hound Handler",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jaedenar Hound Handlers round the edges"
+        },
+        {
+          "type": "kill",
+          "target": "Jadefire Felsworn",
+          "count": 3,
+          "zone": "north_felwood",
+          "label": "Jadefire Felsworn guarding Jaedenar"
+        }
+      ],
+      "accept_text": "Jaedenar's in the south-west. Stay on the grounds and out of the cave, because that's a different fight.",
+      "turn_in_text": "They've pulled back inside, which means they're not ready, and now they know we know. Marks in the box, from Elanya.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_satyr_horns",
+      "title": "Satyr Horns",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Timbermaw gatewarden: satyr horns carry the fel the way a cup carries water, and the Hold's shamans burn them to cleanse the ground they're buried in. The jadefire rogues and the hellcallers carry the biggest horns. Bring a good few to any board. The Hold will thank you for them. Signed by Gatewarden Thornclaw, Timbermaw Gate.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_nf_horn",
+          "count": 6,
+          "label": "Horns from Jadefire Rogues and Jadefire Hellcallers"
+        }
+      ],
+      "accept_text": "They're in Jadefire Glen, in the west. Wrap the horns in cloth, because they don't like being held.",
+      "turn_in_text": "Six horns, and the shamans burned them at dawn. The ground by the gate's already cleaner. Marks in the box, from Thornclaw.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_nf_fel_reach",
+      "title": "How Far the Fel Reaches",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "north_felwood",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Glade's druid: the druid wants to know how far the fel's reached this week, and that means walking to the places it's worst. Go to Felbrand Crater, to Jadefire Glen and to Jaedenar's grounds, and see how green the ground is at each. The druid will know what the colour means. Bring it back quickly. Signed by Druid Arathel Greenvale, Talonbranch Glade.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "See how far the fel reaches at Felbrand Crater",
+          "target_x": 47,
+          "target_y": 85
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "See how far the fel reaches in Jadefire Glen",
+          "target_x": 32,
+          "target_y": 151
+        },
+        {
+          "type": "explore",
+          "target": "north_felwood",
+          "radius": 8,
+          "count": 1,
+          "label": "See how far the fel reaches at Jaedenar",
+          "target_x": 26,
+          "target_y": 107
+        }
+      ],
+      "accept_text": "Look at the grass, not the trees. The grass shows it first.",
+      "turn_in_text": "Greener at the crater, a little better in the glen. So it's moving east, which is useful to know. Marks in the box, from Arathel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "north_felwood",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_harrow",
+      "title": "Wanted: Foreman Harrow",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Pale Watch, pinned with a nail through a Scarlet tabard: Foreman Harrow runs the Scarlet lumber camp at Northridge, and the timber goes straight into Scarlet barricades. His woodsmen have shot at the Watch's patrols for weeks. The captain wants him stopped. Go as a group, because the whole camp fights for him. Signed by Watch Captain Lena Fischer, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Foreman Harrow",
+          "count": 1,
+          "zone": "western_plaguelands_north",
+          "label": "Kill Foreman Harrow at Northridge Lumber Camp"
+        }
+      ],
+      "accept_text": "He runs the camp from the sawpit in the middle. Watch for his archers in the treeline.",
+      "turn_in_text": "The saws stopped this afternoon, and nobody shot at the patrol on the way home. The big pouch is yours, from Lena.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_wn_northridge",
+      "title": "The Northridge Camp",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's scout, who's spent a week in a ditch watching the camp: the Scarlets at Northridge cut timber day and night. Lumberjacks fell the trees, sawyers cut them, woodsman archers guard the lot from the treeline, and the rotting worgs prowl the camp's edge for scraps. Hurt the camp, and the barricades stop going up. Signed by Scout Mateo Brandt, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scarlet Lumberjack",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Lumberjacks at Northridge"
+        },
+        {
+          "type": "kill",
+          "target": "Scarlet Sawyer",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Sawyers in the sawpits"
+        },
+        {
+          "type": "kill",
+          "target": "Scarlet Woodsman Archer",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Woodsman Archers in the treeline"
+        },
+        {
+          "type": "kill",
+          "target": "Rotting Worg",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Rotting Worgs prowling the camp's edge"
+        }
+      ],
+      "accept_text": "Northridge is in the north of the map. Go for the archers first, because they'll pin you otherwise.",
+      "turn_in_text": "Half the camp's packing up, and the other half is arguing about it. That's a good day's work. Marks in the box, from Mateo.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_withering",
+      "title": "Gahrron's Withering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's sister of the Light, in a steady hand: the farm at Gahrron's Withering is the cult's now, and the ground's dying all round it. The ghouls tend the fields, the cultists stir the sludge and the sludge crawls out of the cauldrons on its own. The plague bats carry it further every night. Thin them so the ground can rest. Signed by Sister Amalie Crane, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Withering Ghoul",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Withering Ghouls in the fields"
+        },
+        {
+          "type": "kill",
+          "target": "Withering Cultist",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Withering Cultists at the cauldrons"
+        },
+        {
+          "type": "kill",
+          "target": "Cauldron Sludge",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Cauldron Sludge crawling out of the cauldrons"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Bat",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Plague Bats carrying the plague"
+        }
+      ],
+      "accept_text": "The Withering's in the east. Don't step in the sludge, because it doesn't come off.",
+      "turn_in_text": "The ground's still dying, but slower. I'll go and bless it tomorrow, now that I can get there. Marks in the box, from Amalie.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_worg_hides",
+      "title": "Worg Hides for the Woodwright",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's woodwright, who also makes the Watch's shields: rotting worg hide stiffens like boiled leather when it's dried, and the blighted stags' hides are nearly as tough. The woodwright wants enough to face a new row of shields for the wall. Bring some of each. The board will pay. Signed by Woodwright Jonah Lind, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_wn_hide",
+          "count": 8,
+          "label": "Hides from Rotting Worgs and Blighted Stags"
+        }
+      ],
+      "accept_text": "They're all over the north. Salt them before you bring them in, if you can.",
+      "turn_in_text": "Eight hides, and that's a full row of shields. The wall looks a lot better already. Marks in the box, from Jonah.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_patrol",
+      "title": "The Watch's Rounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's clerk, who keeps the rounds book: the rounds go from the Pale Watch Gate to Northridge's edge and on to the Thondroril, and they haven't been walked since the medic needed the patrol. Somebody should walk them and sign the book. It's dull work, but somebody has to do it. Signed by Clerk Wendel Ashby, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Start the rounds at the Pale Watch Gate",
+          "target_x": 87,
+          "target_y": 112
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the rounds to Northridge's edge",
+          "target_x": 41,
+          "target_y": 59
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the rounds to the Thondroril",
+          "target_x": 163,
+          "target_y": 73
+        }
+      ],
+      "accept_text": "Walk them in that order, because that's how the book's laid out, and I won't rewrite it.",
+      "turn_in_text": "Signed, dated and in the right order. You've no idea how rare that is. Marks in the box, from Wendel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_gahrron",
+      "title": "Wanted: Gahrron the Withered",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Watch's sister of the Light, which she wrote with a candle burning beside it: Gahrron farmed the Withering when it was green, and the cult raised him to tend it dead. He walks his old fields still, and the plague follows him. The sister wants him put to rest. Go as a group, and go with the Light. Signed by Sister Amalie Crane, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gahrron the Withered",
+          "count": 1,
+          "zone": "western_plaguelands_north",
+          "label": "Put Gahrron the Withered to rest at Gahrron's Withering"
+        }
+      ],
+      "accept_text": "He walks his fields at the Withering. When he swings the scythe wide, step back, because it's still sharp.",
+      "turn_in_text": "He's at rest, and I said the words for him at his own gate. The big pouch is yours, from Amalie.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_wn_thondroril",
+      "title": "The Thondroril",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's angler, who'd like to fish in peace: the river's become a hunting ground. Snapjaws lie in the shallows, riverbank ghouls dig along the banks, the plague bats skim the water and the skeletal wanderers wade in from the road. Clear the river so the Watch can eat fish again. Signed for the Pale Watch's mess.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Thondroril Snapjaw",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Thondroril Snapjaws in the shallows"
+        },
+        {
+          "type": "kill",
+          "target": "Riverbank Ghoul",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Riverbank Ghouls along the banks"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Bat",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Plague Bats skimming the water"
+        },
+        {
+          "type": "kill",
+          "target": "Skeletal Wanderer",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Skeletal Wanderers wading in from the road"
+        }
+      ],
+      "accept_text": "The Thondroril runs along the east of the map. The snapjaws hide under the banks, so look before you step.",
+      "turn_in_text": "Fish for supper, and nobody got bitten catching it. The mess is delighted. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_wilds",
+      "title": "The Plagued Wilds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's field medic, who's treated too many bites: the wilds between the Watch and the river are crawling. Rotting worgs hunt in packs, the blighted stags charge on sight, the skeletal wanderers walk every path and the plague bats bite anyone sleeping out. Thin them, and the medic's tent might empty. Signed by Field Medic Noah Kowal, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rotting Worg",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Rotting Worgs hunting the wilds"
+        },
+        {
+          "type": "kill",
+          "target": "Blighted Stag",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Blighted Stags charging on sight"
+        },
+        {
+          "type": "kill",
+          "target": "Skeletal Wanderer",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Skeletal Wanderers on the paths"
+        },
+        {
+          "type": "kill",
+          "target": "Plague Bat",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Plague Bats in the wilds"
+        }
+      ],
+      "accept_text": "They're all over the north of the map. Clean any bite you get straight away, and come and see me if it goes green.",
+      "turn_in_text": "Two patients today, both minor. That's the best day I've had since I got here. Marks in the box, from Noah.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_sludge",
+      "title": "Samples from the Withering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's field medic again: to treat the plague, the medic needs to know what's in it, and the cauldron sludge and the withering cultists carry it at its strongest. Bring samples sealed, and keep them away from your skin. The medic will do the rest. Signed by Field Medic Noah Kowal, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_wn_sample",
+          "count": 6,
+          "label": "Plague samples from Cauldron Sludge and Withering Cultists"
+        }
+      ],
+      "accept_text": "They're all at Gahrron's Withering. Seal every vial the moment you fill it.",
+      "turn_in_text": "Six samples, sealed properly. I'll have something new to try on the next patient. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_signals",
+      "title": "The Signal Fires",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch captain: the Watch keeps signal fires along its edge, so a patrol in trouble can call for help. The ones at Northridge's edge, at Gahrron's Withering and by the Thondroril have all gone out. Somebody should relight them. A patrol without a fire is a patrol on its own. Signed by Watch Captain Lena Fischer, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the signal fire at Northridge's edge",
+          "target_x": 41,
+          "target_y": 59
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the signal fire at Gahrron's Withering",
+          "target_x": 128,
+          "target_y": 82
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the signal fire by the Thondroril",
+          "target_x": 163,
+          "target_y": 73
+        }
+      ],
+      "accept_text": "Light them high and bright. If somebody's put them out on purpose, tell me who.",
+      "turn_in_text": "All three burning, and we can see them from the wall. The patrols will sleep better. Marks in the box, from Lena.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_old_thondroril",
+      "title": "Wanted: Old Thondroril",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Watch's angler, with a drawing of a very large snapjaw that's mostly mouth: Old Thondroril has lived in the river longer than the Watch has stood, and the plague's made it mean. It's taken two of the Watch's fishing boats this season. Kill it, and the river's safe. Go as a group. Signed for the Pale Watch's mess.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Thondroril",
+          "count": 1,
+          "zone": "western_plaguelands_north",
+          "label": "Kill Old Thondroril in the Thondroril"
+        }
+      ],
+      "accept_text": "It lies in the deepest pool of the river. When it pulls you under, swim hard, because it won't let go on its own.",
+      "turn_in_text": "The boats are back on the water, and we'll be eating fish all week. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_wn_scarlets",
+      "title": "Scarlets in the Woods",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's scout: the Scarlets have spread out from Northridge into the woods. Lumberjacks cut new camps, sawyers follow them, woodsman archers watch the paths and the rotting worgs follow all of them for the scraps. Push them back to the camp. Signed by Scout Mateo Brandt, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scarlet Woodsman Archer",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Woodsman Archers watching the paths"
+        },
+        {
+          "type": "kill",
+          "target": "Scarlet Lumberjack",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Lumberjacks cutting new camps"
+        },
+        {
+          "type": "kill",
+          "target": "Scarlet Sawyer",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Scarlet Sawyers following them"
+        },
+        {
+          "type": "kill",
+          "target": "Rotting Worg",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Rotting Worgs following for scraps"
+        }
+      ],
+      "accept_text": "They're in the woods round Northridge. The archers are in the trees, so look up.",
+      "turn_in_text": "They've pulled back to the camp, and the woods are ours again. The marks are in the box, from Mateo.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_river_rot",
+      "title": "The River Rot",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's sister of the Light: the rot along the Thondroril has spread to the fields nearby. Riverbank ghouls crawl up out of the mud, withering ghouls come over from the farm, the cauldron sludge seeps down to the water and the snapjaws feed on all of it. Clear it, and the sister can bless the water. Signed by Sister Amalie Crane, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Riverbank Ghoul",
+          "count": 4,
+          "zone": "western_plaguelands_north",
+          "label": "Riverbank Ghouls in the mud"
+        },
+        {
+          "type": "kill",
+          "target": "Withering Ghoul",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Withering Ghouls come over from the farm"
+        },
+        {
+          "type": "kill",
+          "target": "Cauldron Sludge",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Cauldron Sludge seeping toward the water"
+        },
+        {
+          "type": "kill",
+          "target": "Thondroril Snapjaw",
+          "count": 3,
+          "zone": "western_plaguelands_north",
+          "label": "Thondroril Snapjaws feeding on the rot"
+        }
+      ],
+      "accept_text": "Start at the Withering and follow the rot down to the river. Wash your hands when you're done.",
+      "turn_in_text": "I blessed the water this evening, and it's clearer already. Thank you. Marks in the box, from Amalie.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_timber",
+      "title": "Scarlet Timber",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's woodwright, who's short of good wood: the Scarlet lumberjacks and sawyers at Northridge carry cut planks, seasoned and ready. The woodwright would very much like them for the Watch's wall instead of the Scarlets'. Bring as many as you can carry. Any board will take them. Signed by Woodwright Jonah Lind, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_wn_plank",
+          "count": 8,
+          "label": "Seasoned planks from Scarlet Lumberjacks and Scarlet Sawyers"
+        }
+      ],
+      "accept_text": "They're at Northridge. Take the planks, leave the axes, because the axes are rubbish.",
+      "turn_in_text": "Eight good planks, and the wall's got a new walkway. The Scarlets paid for it, which I enjoy. Marks in the box, from Jonah.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_wn_counting",
+      "title": "Counting the North",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "western_plaguelands_north",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Watch's clerk, who needs numbers: the captain wants to know how the north looks this week, and the clerk wants it written down properly. Go to the Thondroril, to Gahrron's Withering and to the Pale Watch Gate, and count what you see. The clerk will write it up. The captain will read it, eventually. Signed by Clerk Wendel Ashby, the Pale Watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Count what's moving at the Thondroril",
+          "target_x": 163,
+          "target_y": 73
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Count what's moving at Gahrron's Withering",
+          "target_x": 128,
+          "target_y": 82
+        },
+        {
+          "type": "explore",
+          "target": "western_plaguelands_north",
+          "radius": 8,
+          "count": 1,
+          "label": "Count what's moving at the Pale Watch Gate",
+          "target_x": 87,
+          "target_y": 112
+        }
+      ],
+      "accept_text": "Count properly, and don't round up. The captain hates it when the numbers are round.",
+      "turn_in_text": "Numbers that aren't round, written down in the right columns. You'd make a good clerk. Marks in the box, from Wendel.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "western_plaguelands_north",
         "set": 2,
         "slot": 4,
         "group": false,
