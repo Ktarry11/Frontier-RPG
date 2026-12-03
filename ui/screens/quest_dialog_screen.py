@@ -1172,9 +1172,9 @@ class QuestDialogScreen(BaseScreen):
         """The bottom-pinned reward block: XP/gold/rep, then the real gear
         cards. Never clipped and never scrolled - this is the part the
         player is deciding on."""
-        reward_lines = [f"Reward: {quest.reward_exp} XP"] if quest.reward_exp else ["Reward:"]
+        reward_lines = [f"Reward: {quest.reward_exp} XP"] if quest.reward_exp else []
         if quest.reward_gold:
-            reward_lines.append(coins(quest.reward_gold))
+            reward_lines.append(coins(quest.reward_gold) if reward_lines else f"Reward: {coins(quest.reward_gold)}")
         # REPUTATION IS A REWARD AND BELONGS HERE. It was only ever mentioned after the fact, in
         # the green confirmation line, so you could not see it while deciding whether the quest
         # was worth doing - Kyle: "It should fall under the 'reward' section if we can. So we can
@@ -1420,7 +1420,7 @@ class QuestDialogScreen(BaseScreen):
             # not just correct under the hood.
             reward_lines.append(f"(base {quest.reward_exp}, scaled for your level)")
         if quest.reward_gold:
-            reward_lines.append(f"+ {coins(quest.reward_gold)}")
+            reward_lines.append(f"+ {coins(quest.reward_gold)}" if reward_lines else f"Reward: {coins(quest.reward_gold)}")
         if quest.gear_reward_gear_level is not None:
             reward_lines.append("+ choice of gear")
         marks = (getattr(quest, "callboard", None) or {}).get("marks")
