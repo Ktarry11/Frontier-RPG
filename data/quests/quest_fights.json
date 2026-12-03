@@ -4100,6 +4100,108 @@
       "objective": "rq_florian_rift",
       "where": "the deepest sealed vault",
       "recruit": "florian_runemaster"
+    },
+    "rq_samir_rim": {
+      "zone": "The Coffer Ring",
+      "at": [
+        26,
+        101
+      ],
+      "radius": 3,
+      "level": 22,
+      "scales": true,
+      "waves": [
+        [
+          "Squall Wraith",
+          "Squall Wraith"
+        ],
+        [
+          "Gnawer Rimclimber",
+          "Squall Wraith"
+        ],
+        [
+          "Gnawer Rimclimber",
+          "Rim Spitter",
+          "Chewed Rock Elemental"
+        ]
+      ],
+      "intro": "The storm's still roaring over the Gnawed Rim, rain coming sideways, the wind making a sound like somebody talking just out of earshot. Samir stands at the edge with his head tilted, a hand cupped to one ear the way he'd hold a headset. Then he hears it, and his face changes. Things come up over the Rim out of the rain.",
+      "between": [
+        "Samir's lightning cracks across the Rim, and in the quiet after the thunder the wind says something, three letters and a number. He says, very calmly, that's the callsign, and keeps listening.",
+        "He's answering it now, in the flat clear voice of a controller, cleared to land, runway two six, wind calm. The wind says it back to him, word for word, in his own voice."
+      ],
+      "won": "The storm goes quiet all at once, the way storms up here do, and the voice on the wind stops in the middle of a word. Samir stands at the edge of the Rim a long time, listening to nothing. Then he takes his hand from his ear.",
+      "objective": "rq_samir_rim",
+      "where": "the edge of the Gnawed Rim in the storm",
+      "recruit": "samir_stormbringer"
+    },
+    "rq_valeria_approach": {
+      "zone": "The Crownlands",
+      "at": [
+        129,
+        31
+      ],
+      "radius": 3,
+      "level": 22,
+      "scales": true,
+      "waves": [
+        [
+          "Estate Hunting Lynx",
+          "Sunwing Falcon"
+        ],
+        [
+          "Gilded Hart",
+          "Estate Hunting Lynx"
+        ],
+        [
+          "Gilded Hart",
+          "Estate Hunting Lynx",
+          "Sunwing Falcon"
+        ]
+      ],
+      "intro": "The old sun temple sits at the edge of the heartlands, past the foot of the Crown Stair, its doors sealed with gold. Everything that lives near it has gone strange, wide-eyed and wild. Valeria walks toward it with her head tilted, listening, and hums under her breath.",
+      "between": [
+        "Valeria's muttering at the whispers, low and dry, telling them to wait their turn. Then she stops and says, there, did you hear her, that's the tune.",
+        "The temple's gold doors are close now, and they're not quite shut. Valeria says hombre, por favor, to something that isn't you, and keeps walking."
+      ],
+      "won": "The way to the temple is clear, and its doors stand open a hand's width, with warm light and a woman's humming coming through the gap. Valeria straightens her long coat and says, very quietly, we're live.",
+      "objective": "rq_valeria_approach",
+      "where": "the foot of the Crown Stair",
+      "recruit": "valeria_cultist"
+    },
+    "rq_valeria_temple": {
+      "zone": "The Crownlands",
+      "at": [
+        186,
+        40
+      ],
+      "radius": 3,
+      "level": 23,
+      "scales": true,
+      "waves": [
+        [
+          "Plinth Wisp",
+          "Plinth Wisp"
+        ],
+        [
+          "Marble Hound",
+          "Plinth Wisp"
+        ],
+        [
+          "Monument Sentinel",
+          "Marble Hound",
+          "Plinth Wisp"
+        ]
+      ],
+      "intro": "Inside the old sun temple the air hums, and in the middle of the floor sits a woman in Earth clothes, her eyes open and empty, humming the tune from Valeria's last call. The whispers have raised the temple's old stone to guard her. Valeria sits down on the floor facing her, the way she'd sit at a microphone, and starts to talk.",
+      "between": [
+        "Valeria's voice doesn't change at all, warm and dry and patient, three in the morning. She's asking the woman her name, and what she can see, and whether she'd like a cup of something. You keep the stone off them both.",
+        "The woman stops humming for a moment and frowns, as if she's heard a voice she knows on a radio in another room. Valeria smiles and says, there you are, I've been looking for you, and the stone comes again."
+      ],
+      "won": "The last of the temple's stone falls still, and the humming stops. The woman blinks, and looks at Valeria, and says her name is Ana, and that she rang a radio show once at two in the morning. Valeria takes her hand and says she knows, she was there.",
+      "objective": "rq_valeria_temple",
+      "where": "the old sealed sun temple",
+      "recruit": "valeria_cultist"
     }
   }
 }

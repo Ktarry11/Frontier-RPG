@@ -9851,6 +9851,200 @@
       "reward_gold": 6525,
       "unique_item_defs": [],
       "completes_bond": "florian_runemaster"
+    },
+    {
+      "quest_id": "rq_samir_callsign",
+      "title": "A Callsign on the Wind",
+      "giver_npc_id": "cr_rim_watcher",
+      "turn_in_npc_id": "cr_rim_watcher",
+      "zone": "coffer_ring",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "For twelve years Samir was an air traffic controller in the tower at Amman's main airport, where nothing exciting happening is the whole point. He was talking a flight down onto the runway when the light came, a hundred and eighty people aboard, and the screen went white in the middle of his sentence. He's never known whether they landed. In last night's storm he heard a voice on the wind reading out that flight's callsign, from out on the Gnawed Rim. Watcher Brennock keeps the Rim, so ask him what he heard.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_voice",
+            "the_rim",
+            "samir"
+          ]
+        }
+      ],
+      "accept_text": "The tower man, out at the Rim in last night's storm? Sit, newcomer, and I'll tell you what I heard.",
+      "turn_in_text": "He's at the Rim road with his coat buttoned to the neck, waiting for you, and the storm's still up. I'll not tell him what to believe, and I'll not go out there myself. Keep the climbers off him while he listens. Bring him back in, whatever he hears.",
+      "next_quest_id": "rq_samir_rim",
+      "recruit": "samir_stormbringer",
+      "with_recruit": "samir_stormbringer",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_samir_rim",
+      "title": "Cleared to Land",
+      "giver_npc_id": "cr_rim_watcher",
+      "turn_in_npc_id": "rq_bryony_kittredge",
+      "zone": "coffer_ring",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Samir is going out to the edge of the Gnawed Rim while the storm's still up, to listen for the voice reading out his last flight's callsign. Things climb up over the Rim out of the rain, and he can't fight and listen at the same time. Keep them off him while he hears whatever's there. When it's over, bring him back to Farbeacon. Lamplighter Kittredge will have the lamp lit for you both.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_samir_rim",
+          "count": 1,
+          "label": "Keep the Rim off Samir while he listens"
+        }
+      ],
+      "accept_text": "Go on, then. Bring him back in, newcomer, whatever the wind tells him.",
+      "turn_in_text": "He came in with you soaked to the bone and sat by my lamp for an hour without saying a word. Then he asked me for tea, and paper, and wrote something down, very neatly, the way he writes his weather logs. He says it was his own voice in the end. Sit with us a while.",
+      "next_quest_id": "rq_samir_inshallah",
+      "recruit": "samir_stormbringer",
+      "with_recruit": "samir_stormbringer",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_samir_inshallah",
+      "title": "Inshallah",
+      "giver_npc_id": "rq_bryony_kittredge",
+      "turn_in_npc_id": "rq_bryony_kittredge",
+      "zone": "coffer_ring",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Samir stood at the edge of the Gnawed Rim in the storm and heard the voice on the wind reading out his last flight's callsign, and answered it, and heard his own words come back. Then the storm calmed and the voice stopped. He's at Farbeacon now, by Lamplighter Kittredge's lamp, writing something down. He hasn't said much yet. Ask Bryony how he is.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_wind",
+            "the_flight",
+            "what_he_believes"
+          ]
+        }
+      ],
+      "accept_text": "He's writing it all down, the way he always does. Sit with me, newcomer, and I'll tell you what he told me.",
+      "turn_in_text": "He tore the page out when he'd finished and folded it into his coat, and asked me what the clouds would do tomorrow, and we talked weather for an hour like nothing had happened. He says his boys play football on Fridays. He's coaching a team of Farbeacon children now, badly. They love him.",
+      "next_quest_id": null,
+      "recruit": "samir_stormbringer",
+      "with_recruit": "samir_stormbringer",
+      "reward_exp": 2340,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "completes_bond": "samir_stormbringer"
+    },
+    {
+      "quest_id": "rq_valeria_tune",
+      "title": "The Same Tune",
+      "giver_npc_id": "rq_corwen_selby",
+      "turn_in_npc_id": "rq_corwen_selby",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Valeria hosted La Hora Bruja, a paranormal call-in show on a little Madrid station from midnight to three, for eight years, and she never believed a word her callers told her. She was on air with a woman who said she could hear the sky humming when the light came, and the line went dead. She's been listening for that caller ever since. Now she hears a woman's voice under the whispers, humming the same tune, from an old sealed sun temple where wardens have gone missing. Sun-Warden Selby has lost three of his, so ask him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_temple",
+            "the_wardens",
+            "valeria"
+          ]
+        }
+      ],
+      "accept_text": "The Earthborn who hears voices? Sit, newcomer, though I'll warn you I don't trust her one bit.",
+      "turn_in_text": "She's at the foot of the Crown Stair already with her notebook, head on one side, humming. I said she couldn't go in, and she told me very politely that I was being an idiot. I've decided to let her try. Bring my wardens back, if they're in there.",
+      "next_quest_id": "rq_valeria_approach",
+      "recruit": "valeria_cultist",
+      "with_recruit": "valeria_cultist",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_valeria_approach",
+      "title": "We're Live",
+      "giver_npc_id": "rq_corwen_selby",
+      "turn_in_npc_id": "rq_corwen_selby",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Valeria is following the humming to the old sealed sun temple past the foot of the Crown Stair, where three wardens have gone in and not come out. Everything near the temple has gone wide-eyed and wild. Get her to its doors with her head clear. She'll be talking back to the whispers the whole way, so don't mind it. Selby will wait for word at his post.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_valeria_approach",
+          "count": 1,
+          "label": "Get Valeria to the doors of the old sun temple"
+        }
+      ],
+      "accept_text": "Keep her safe, newcomer. I don't trust her, and I'd still rather she came back.",
+      "turn_in_text": "A boy ran back to me from the Stair with her message. The doors are open a hand's width, she says, and there's a woman humming inside, and she's going in. He said she straightened her coat first, like somebody going on stage.",
+      "next_quest_id": "rq_valeria_temple",
+      "recruit": "valeria_cultist",
+      "with_recruit": "valeria_cultist",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_valeria_temple",
+      "title": "La Hora Bruja",
+      "giver_npc_id": "rq_corwen_selby",
+      "turn_in_npc_id": "rq_ana_toledo",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Inside the old sun temple a woman in Earth clothes is sitting on the floor with empty eyes, humming the tune from Valeria's last call. The whispers have raised the temple's stone to keep her. Valeria is going to sit down in front of her and talk her back, the way she talked callers through the night. Keep the stone off them until she's done, then see the woman safely to Aurelion's gate. She'll need someone beside her.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_valeria_temple",
+          "count": 1,
+          "label": "Hold the temple while Valeria talks the woman back"
+        }
+      ],
+      "accept_text": "Go in with her, newcomer. If there's a woman in there, bring her out.",
+      "turn_in_text": "I'm Ana, Ana Toledo, from Usera. I rang La Hora Bruja at two in the morning because I could hear the sky humming and nobody else believed me. She didn't either, not really, but she was kind about it. And then she came and found me.",
+      "next_quest_id": "rq_valeria_dawn",
+      "recruit": "valeria_cultist",
+      "with_recruit": "valeria_cultist",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_valeria_dawn",
+      "title": "The Best Show Nobody Heard",
+      "giver_npc_id": "rq_ana_toledo",
+      "turn_in_npc_id": "rq_ana_toledo",
+      "zone": "crownlands",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "The woman in the sun temple was Ana, Valeria's last caller, alive, trapped there since the light came with the whispers in her head. Valeria talked her back out of them, the way she used to talk callers through the night, and walked her to Aurelion's north gate at dawn. Ana's sitting on the gate steps now with Valeria's coat round her shoulders. She's very tired and very glad. Ask her about it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_call",
+            "the_temple_inside",
+            "valeria_now"
+          ]
+        }
+      ],
+      "accept_text": "Sit with me, please. She's gone to find us churros, which apparently exist up here. I'm not going anywhere.",
+      "turn_in_text": "She came back with churros and two cups of chocolate so thick the spoon stood up, and we ate them on the gate steps while the sun came up over Aurelion. She says it was the best show she ever did, and nobody heard it but you. She gave you her headphones, I saw. She says she doesn't need them to hear anymore.",
+      "next_quest_id": null,
+      "recruit": "valeria_cultist",
+      "with_recruit": "valeria_cultist",
+      "reward_exp": 2340,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "completes_bond": "valeria_cultist"
     }
   ],
   "topics": {
@@ -12569,6 +12763,62 @@
         "label": "How is he taking it?",
         "response": "He's not sleeping, and he won't stop talking, faster even than usual, and he's tried every door handle between here and the Quad twice. He talks about Jonas now, which he never did. Jonas burns the coffee, apparently. He's got a little brass apricot on his pick ring that he keeps touching."
       }
+    },
+    "rq_samir_callsign": {
+      "the_voice": {
+        "label": "What did you hear?",
+        "response": "A voice on the wind, in the middle of the storm, saying letters and numbers I didn't understand, over and over. Samir did understand them, he went white, and then he went out to the Rim in the rain. He says it's the callsign of the flight he was bringing down when he came here. I don't know what that means."
+      },
+      "the_rim": {
+        "label": "What's out on the Gnawed Rim?",
+        "response": "Broken stone, chewed edges, the drop, and the things that climb up out of it, which I won't pretend to understand. Storms up here make sounds on the Rim, everyone knows that, like voices just out of earshot. But I've watched this Rim twenty years, and I never heard words before. I didn't sleep after."
+      },
+      "samir": {
+        "label": "How is Samir taking it?",
+        "response": "Calmly, which is how he takes everything, and that frightened me more than if he'd shouted. He asked me what time I heard it and how long it lasted and which way the wind was, like a man writing a report. Then he asked me to find you. He wants a witness, I think."
+      }
+    },
+    "rq_samir_inshallah": {
+      "the_wind": {
+        "label": "What did he hear in the end?",
+        "response": "His own voice, he says, his own last words to that flight, cleared to land, runway two six, played back to him by the wind over the Rim. Whether it was the storm, or them, or something out there that listens and repeats, he doesn't know. He won't guess. He says controllers don't guess."
+      },
+      "the_flight": {
+        "label": "What about the flight?",
+        "response": "A hundred and eighty people, coming down onto his runway, the night the light came. The screen went white in the middle of his sentence, and the frequency went silent, and he never heard if they touched down. He's carried that every day since. He told me their callsign, very quietly, so I'd know it too."
+      },
+      "what_he_believes": {
+        "label": "What does Samir believe now?",
+        "response": "That they landed safely, inshallah, every one of them, on a runway somewhere, the way he'd told them to. He says he's decided to believe it, the way you decide to trust a forecast. It's the only belief that lets him keep working, he says. I think it's a very brave thing to choose."
+      }
+    },
+    "rq_valeria_tune": {
+      "the_temple": {
+        "label": "What's the sun temple?",
+        "response": "An old house of the sun at the edge of the heartlands, past the foot of the Crown Stair, sealed with gold long before my time. It's been quiet for centuries. Since the sky broke, it hums at night, and everything round it has gone strange. We keep wardens on it for that reason."
+      },
+      "the_wardens": {
+        "label": "What happened to your wardens?",
+        "response": "Three of them went in, one after another, a month apart, each to bring out the last, and none of them came back. The doors were shut each time, and nobody saw them open. I won't send a fourth. I'd sooner seal it with stone and forget it."
+      },
+      "valeria": {
+        "label": "Why don't you trust Valeria?",
+        "response": "Because she hears voices, newcomer, old ones, and she says some of what they tell her matches records my house has kept secret for centuries. That isn't comfortable to know. But she's the only one who'll go near that temple. She says there's a woman in it."
+      }
+    },
+    "rq_valeria_dawn": {
+      "the_call": {
+        "label": "What do you remember of the call?",
+        "response": "Ringing the show at two in the morning from my kitchen in Usera, because I could hear the sky humming and my husband said I was mad. Valeria let me talk for ten minutes, and she was kind, and she didn't laugh. Then the light came in the middle of her answer. I woke up in that temple, humming."
+      },
+      "the_temple_inside": {
+        "label": "What was it like in the temple?",
+        "response": "Like a dream you can't wake from, with voices in it that aren't yours, old ones, telling you to keep humming. I don't know how long I was there, and I don't want to. Then I heard a voice I knew, from the radio, asking my name. I'd know that voice anywhere."
+      },
+      "valeria_now": {
+        "label": "How is Valeria?",
+        "response": "Happier than I've ever heard her, and I listened to her show for years, so I'd know. She hasn't said a single clever thing all morning. She keeps looking at me as if I might disappear. She says that every caller she laughed at kindly might have been telling the truth, and she's going to start listening properly."
+      }
     }
   },
   "recruits": {
@@ -13582,6 +13832,25 @@
         "rq_florian_lock": "Ask her, she's got the old records. I'd only tell you about the lock, and I'd never stop.",
         "rq_florian_guardians": "And here comes the old man of the vaults, look at the rust on him. Na geh, behind you, watch out.",
         "rq_florian_rift": "That's not home. That isn't home at all. Keep it off me, I'm closing it, I'm closing what I opened."
+      }
+    },
+    "samir_stormbringer": {
+      "ask": "Last night, in the storm, I heard a voice on the wind reading out a callsign, the flight I was talking down when the light came. It came from the Gnawed Rim. The storm's still up. I need to go out there and listen, and I'd like you with me.",
+      "after": "It was the wind, playing my own last words back to me, and then the storm calmed and the voice stopped. I don't know what it was. I've decided to believe they landed safely, inshallah. It's the only belief that lets me keep working.",
+      "lines": {
+        "rq_samir_callsign": "Ask the watcher, please. He was out there too, and I need to know I'm not the only one who heard it.",
+        "rq_samir_rim": "Quiet, please, just for a moment. There, did you hear it? Three letters and a number. That's the callsign.",
+        "rq_samir_inshallah": "Ask Bryony, please. I've written it down, but I can't say it out loud twice."
+      }
+    },
+    "valeria_cultist": {
+      "ask": "Mira, I can hear a woman's voice under the whispers now, humming the same tune as my last caller, from an old sealed sun temple near the Crown Stair. Guards have been going missing there. I think it's her. Venga, come with me?",
+      "after": "Her name's Ana, and she's alive, and we walked into Aurelion at dawn. I talked her out of it the way I used to talk callers through the night. It was the best show I ever did, and nobody heard it but you. That's the right audience.",
+      "lines": {
+        "rq_valeria_tune": "Ask the warden, cielo. He doesn't like me, which makes him honest, and that's useful.",
+        "rq_valeria_approach": "Don't mind me talking, it isn't to you. Keep the animals off, and I'll keep the voices busy.",
+        "rq_valeria_temple": "Hola, hola, it's Valeria, you're on the air. Take your time, I'm not going anywhere. What's your name?",
+        "rq_valeria_dawn": "Ask Ana, please. It's her story, and for once I'd like to be the one listening."
       }
     }
   }

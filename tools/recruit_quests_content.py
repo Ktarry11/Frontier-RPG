@@ -13395,3 +13395,257 @@ RECRUITS["florian_runemaster"] = dict(
              topics={}),
     ],
 )
+
+# =====================================================================================================================
+# SAMIR HADDADIN (Stormbringer 22, the Coffer Ring). Goal: to know whether the flight landed. In last night's storm a voice on
+# the wind read out the callsign of the flight he was talking down when the light came, a hundred and eighty people aboard,
+# from the Gnawed Rim; he goes out to listen while the storm's still up. Ending (bonds sworn line: unknown): nothing there but
+# the wind playing his own last words back; the storm calms and the voice stops; he doesn't know if it was them, the storm,
+# or something that listens up here; he chooses to believe they landed safely, inshallah. Unknown. (What listens on the Rim
+# is never said.)
+# =====================================================================================================================
+RECRUITS["samir_stormbringer"] = dict(
+    level=22,
+    ask=("Last night, in the storm, I heard a voice on the wind reading out a callsign, the flight I was talking down when the "
+         "light came. It came from the Gnawed Rim. The storm's still up. I need to go out there and listen, and I'd like you "
+         "with me."),
+    after=("It was the wind, playing my own last words back to me, and then the storm calmed and the voice stopped. I don't know "
+           "what it was. I've decided to believe they landed safely, inshallah. It's the only belief that lets me keep working."),
+    people=[
+        ("rq_bryony_kittredge", "Lamplighter Bryony Kittredge", "The Coffer Ring", 104, 24, "human", "female", 7,
+         "Samir taught me to read the clouds the way he read his screens back home. He's never once raised his voice in a storm."),
+    ],
+    fights={
+        "rq_samir_rim": dict(
+            zone="The Coffer Ring", sub="The Gnawed Rim", level=22, scales=True,
+            waves=[["Squall Wraith", "Squall Wraith"],
+                   ["Gnawer Rimclimber", "Squall Wraith"],
+                   ["Gnawer Rimclimber", "Rim Spitter", "Chewed Rock Elemental"]],
+            intro=("The storm's still roaring over the Gnawed Rim, rain coming sideways, the wind making a sound like somebody "
+                   "talking just out of earshot. Samir stands at the edge with his head tilted, a hand cupped to one ear the way he'd "
+                   "hold a headset. Then he hears it, and his face changes. Things come up over the Rim out of the rain."),
+            between=["Samir's lightning cracks across the Rim, and in the quiet after the thunder the wind says something, three "
+                     "letters and a number. He says, very calmly, that's the callsign, and keeps listening.",
+                     "He's answering it now, in the flat clear voice of a controller, cleared to land, runway two six, wind calm. The "
+                     "wind says it back to him, word for word, in his own voice."],
+            won=("The storm goes quiet all at once, the way storms up here do, and the voice on the wind stops in the middle of a "
+                 "word. Samir stands at the edge of the Rim a long time, listening to nothing. Then he takes his hand from his ear."),
+            where="the edge of the Gnawed Rim in the storm"),
+    },
+    quests=[
+        dict(id="rq_samir_callsign", title="A Callsign on the Wind", giver="cr_rim_watcher", turn_in="cr_rim_watcher",
+             zone="The Coffer Ring",
+             desc=("For twelve years Samir was an air traffic controller in the tower at Amman's main airport, where nothing exciting "
+                   "happening is the whole point. He was talking a flight down onto the runway when the light came, a hundred and "
+                   "eighty people aboard, and the screen went white in the middle of his sentence. He's never known whether they "
+                   "landed. In last night's storm he heard a voice on the wind reading out that flight's callsign, from out on the "
+                   "Gnawed Rim. Watcher Brennock keeps the Rim, so ask him what he heard."),
+             objectives=[{"type": "dialogue", "topics": ["the_voice", "the_rim", "samir"]}],
+             accept=("The tower man, out at the Rim in last night's storm? Sit, newcomer, and I'll tell you what I heard."),
+             done=("He's at the Rim road with his coat buttoned to the neck, waiting for you, and the storm's still up. I'll not tell "
+                   "him what to believe, and I'll not go out there myself. Keep the climbers off him while he listens. Bring him back "
+                   "in, whatever he hears."),
+             line=("Ask the watcher, please. He was out there too, and I need to know I'm not the only one who heard it."),
+             topics={
+                 "the_voice": T(
+                     "What did you hear?",
+                     "A voice on the wind, in the middle of the storm, saying letters and numbers I didn't understand, over and over. "
+                     "Samir did understand them, he went white, and then he went out to the Rim in the rain. He says it's the callsign "
+                     "of the flight he was bringing down when he came here. I don't know what that means."),
+                 "the_rim": T(
+                     "What's out on the Gnawed Rim?",
+                     "Broken stone, chewed edges, the drop, and the things that climb up out of it, which I won't pretend to "
+                     "understand. Storms up here make sounds on the Rim, everyone knows that, like voices just out of earshot. But "
+                     "I've watched this Rim twenty years, and I never heard words before. I didn't sleep after."),
+                 "samir": T(
+                     "How is Samir taking it?",
+                     "Calmly, which is how he takes everything, and that frightened me more than if he'd shouted. He asked me what time "
+                     "I heard it and how long it lasted and which way the wind was, like a man writing a report. Then he asked me to "
+                     "find you. He wants a witness, I think."),
+             }),
+        dict(id="rq_samir_rim", title="Cleared to Land", giver="cr_rim_watcher", turn_in="rq_bryony_kittredge",
+             zone="The Coffer Ring",
+             desc=("Samir is going out to the edge of the Gnawed Rim while the storm's still up, to listen for the voice reading out "
+                   "his last flight's callsign. Things climb up over the Rim out of the rain, and he can't fight and listen at the same "
+                   "time. Keep them off him while he hears whatever's there. When it's over, bring him back to Farbeacon. Lamplighter "
+                   "Kittredge will have the lamp lit for you both."),
+             objectives=[{"type": "fight", "target": "rq_samir_rim", "count": 1,
+                          "label": "Keep the Rim off Samir while he listens"}],
+             accept=("Go on, then. Bring him back in, newcomer, whatever the wind tells him."),
+             done=("He came in with you soaked to the bone and sat by my lamp for an hour without saying a word. Then he asked me for "
+                   "tea, and paper, and wrote something down, very neatly, the way he writes his weather logs. He says it was his own "
+                   "voice in the end. Sit with us a while."),
+             line=("Quiet, please, just for a moment. There, did you hear it? Three letters and a number. That's the callsign."),
+             topics={}),
+        dict(id="rq_samir_inshallah", title="Inshallah", giver="rq_bryony_kittredge", turn_in="rq_bryony_kittredge",
+             zone="The Coffer Ring",
+             desc=("Samir stood at the edge of the Gnawed Rim in the storm and heard the voice on the wind reading out his last "
+                   "flight's callsign, and answered it, and heard his own words come back. Then the storm calmed and the voice stopped. "
+                   "He's at Farbeacon now, by Lamplighter Kittredge's lamp, writing something down. He hasn't said much yet. Ask Bryony how he is."),
+             objectives=[{"type": "dialogue", "topics": ["the_wind", "the_flight", "what_he_believes"]}],
+             accept=("He's writing it all down, the way he always does. Sit with me, newcomer, and I'll tell you what he told me."),
+             done=("He tore the page out when he'd finished and folded it into his coat, and asked me what the clouds would do "
+                   "tomorrow, and we talked weather for an hour like nothing had happened. He says his boys play football on Fridays. "
+                   "He's coaching a team of Farbeacon children now, badly. They love him."),
+             line=("Ask Bryony, please. I've written it down, but I can't say it out loud twice."),
+             topics={
+                 "the_wind": T(
+                     "What did he hear in the end?",
+                     "His own voice, he says, his own last words to that flight, cleared to land, runway two six, played back to him by "
+                     "the wind over the Rim. Whether it was the storm, or them, or something out there that listens and repeats, he "
+                     "doesn't know. He won't guess. He says controllers don't guess."),
+                 "the_flight": T(
+                     "What about the flight?",
+                     "A hundred and eighty people, coming down onto his runway, the night the light came. The screen went white in the "
+                     "middle of his sentence, and the frequency went silent, and he never heard if they touched down. He's carried "
+                     "that every day since. He told me their callsign, very quietly, so I'd know it too."),
+                 "what_he_believes": T(
+                     "What does Samir believe now?",
+                     "That they landed safely, inshallah, every one of them, on a runway somewhere, the way he'd told them to. He says "
+                     "he's decided to believe it, the way you decide to trust a forecast. It's the only belief that lets him keep "
+                     "working, he says. I think it's a very brave thing to choose."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# VALERIA SANZ (Cultist 22, the Crownlands). Goal: to find the voice from her last call. A woman's voice under the whispers,
+# humming the tune from her last call, from an old sealed sun temple at the edge of the heartlands where Aetherian guards have
+# gone missing; inside, the whispers have taken an Earthborn woman trapped since the Integration, and you fight through what
+# they've raised to reach her. Ending (profile: happy): the woman is Ana, the caller, alive; Valeria talks her out of the
+# whispers the way she talked callers through the night; they walk into Aurelion at dawn; the best show she ever did, and
+# nobody heard it. Happy. (What whispers is never named or explained.)
+# =====================================================================================================================
+RECRUITS["valeria_cultist"] = dict(
+    level=22,
+    ask=("Mira, I can hear a woman's voice under the whispers now, humming the same tune as my last caller, from an old sealed "
+         "sun temple near the Crown Stair. Guards have been going missing there. I think it's her. Venga, come with me?"),
+    after=("Her name's Ana, and she's alive, and we walked into Aurelion at dawn. I talked her out of it the way I used to talk "
+           "callers through the night. It was the best show I ever did, and nobody heard it but you. That's the right audience."),
+    people=[
+        ("rq_corwen_selby", "Sun-Warden Corwen Selby", "The Crownlands", 168, 34, "aetherian", "male", 4,
+         "Three of my wardens went into the old temple, and none came out. The Earthborn witch is the only one who'll go near it."),
+        ("rq_ana_toledo", "Ana Toledo", "The Crownlands", 112, 236, "human", "female", 3,
+         "I heard the sky humming, back in Madrid, and I rang a radio show about it at two in the morning. She was kind to me."),
+    ],
+    fights={
+        "rq_valeria_approach": dict(
+            zone="The Crownlands", sub="The Crown Stair Foot", level=22, scales=True,
+            waves=[["Estate Hunting Lynx", "Sunwing Falcon"],
+                   ["Gilded Hart", "Estate Hunting Lynx"],
+                   ["Gilded Hart", "Estate Hunting Lynx", "Sunwing Falcon"]],
+            intro=("The old sun temple sits at the edge of the heartlands, past the foot of the Crown Stair, its doors sealed with "
+                   "gold. Everything that lives near it has gone strange, wide-eyed and wild. Valeria walks toward it with her head "
+                   "tilted, listening, and hums under her breath."),
+            between=["Valeria's muttering at the whispers, low and dry, telling them to wait their turn. Then she stops and says, "
+                     "there, did you hear her, that's the tune.",
+                     "The temple's gold doors are close now, and they're not quite shut. Valeria says hombre, por favor, to something "
+                     "that isn't you, and keeps walking."],
+            won=("The way to the temple is clear, and its doors stand open a hand's width, with warm light and a woman's humming coming "
+                 "through the gap. Valeria straightens her long coat and says, very quietly, we're live."),
+            where="the foot of the Crown Stair"),
+        "rq_valeria_temple": dict(
+            zone="The Crownlands", near=(186, 40), level=23, scales=True,
+            waves=[["Plinth Wisp", "Plinth Wisp"],
+                   ["Marble Hound", "Plinth Wisp"],
+                   ["Monument Sentinel", "Marble Hound", "Plinth Wisp"]],
+            intro=("Inside the old sun temple the air hums, and in the middle of the floor sits a woman in Earth clothes, her eyes "
+                   "open and empty, humming the tune from Valeria's last call. The whispers have raised the temple's old stone to "
+                   "guard her. Valeria sits down on the floor facing her, the way she'd sit at a microphone, and starts to talk."),
+            between=["Valeria's voice doesn't change at all, warm and dry and patient, three in the morning. She's asking the woman "
+                     "her name, and what she can see, and whether she'd like a cup of something. You keep the stone off them both.",
+                     "The woman stops humming for a moment and frowns, as if she's heard a voice she knows on a radio in another room. "
+                     "Valeria smiles and says, there you are, I've been looking for you, and the stone comes again."],
+            won=("The last of the temple's stone falls still, and the humming stops. The woman blinks, and looks at Valeria, and says "
+                 "her name is Ana, and that she rang a radio show once at two in the morning. Valeria takes her hand and says she "
+                 "knows, she was there."),
+            where="the old sealed sun temple"),
+    },
+    quests=[
+        dict(id="rq_valeria_tune", title="The Same Tune", giver="rq_corwen_selby", turn_in="rq_corwen_selby",
+             zone="The Crownlands",
+             desc=("Valeria hosted La Hora Bruja, a paranormal call-in show on a little Madrid station from midnight to three, for "
+                   "eight years, and she never believed a word her callers told her. She was on air with a woman who said she could "
+                   "hear the sky humming when the light came, and the line went dead. She's been listening for that caller ever since. "
+                   "Now she hears a woman's voice under the whispers, humming the same tune, from an old sealed sun temple where "
+                   "wardens have gone missing. Sun-Warden Selby has lost three of his, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_temple", "the_wardens", "valeria"]}],
+             accept=("The Earthborn who hears voices? Sit, newcomer, though I'll warn you I don't trust her one bit."),
+             done=("She's at the foot of the Crown Stair already with her notebook, head on one side, humming. I said she couldn't go "
+                   "in, and she told me very politely that I was being an idiot. I've decided to let her try. Bring my wardens back, "
+                   "if they're in there."),
+             line=("Ask the warden, cielo. He doesn't like me, which makes him honest, and that's useful."),
+             topics={
+                 "the_temple": T(
+                     "What's the sun temple?",
+                     "An old house of the sun at the edge of the heartlands, past the foot of the Crown Stair, sealed with gold long "
+                     "before my time. It's been quiet for centuries. Since the sky broke, it hums at night, and everything round it has "
+                     "gone strange. We keep wardens on it for that reason."),
+                 "the_wardens": T(
+                     "What happened to your wardens?",
+                     "Three of them went in, one after another, a month apart, each to bring out the last, and none of them came back. "
+                     "The doors were shut each time, and nobody saw them open. I won't send a fourth. I'd sooner seal it with stone and "
+                     "forget it."),
+                 "valeria": T(
+                     "Why don't you trust Valeria?",
+                     "Because she hears voices, newcomer, old ones, and she says some of what they tell her matches records my house "
+                     "has kept secret for centuries. That isn't comfortable to know. But she's the only one who'll go near that temple. "
+                     "She says there's a woman in it."),
+             }),
+        dict(id="rq_valeria_approach", title="We're Live", giver="rq_corwen_selby", turn_in="rq_corwen_selby",
+             zone="The Crownlands",
+             desc=("Valeria is following the humming to the old sealed sun temple past the foot of the Crown Stair, where three "
+                   "wardens have gone in and not come out. Everything near the temple has gone wide-eyed and wild. Get her to its "
+                   "doors with her head clear. She'll be talking back to the whispers the whole way, so don't mind it. Selby will wait for word at his post."),
+             objectives=[{"type": "fight", "target": "rq_valeria_approach", "count": 1,
+                          "label": "Get Valeria to the doors of the old sun temple"}],
+             accept=("Keep her safe, newcomer. I don't trust her, and I'd still rather she came back."),
+             done=("A boy ran back to me from the Stair with her message. The doors are open a hand's width, she says, and there's a "
+                   "woman humming inside, and she's going in. He said she straightened her coat first, like somebody going on stage."),
+             line=("Don't mind me talking, it isn't to you. Keep the animals off, and I'll keep the voices busy."),
+             topics={}),
+        dict(id="rq_valeria_temple", title="La Hora Bruja", giver="rq_corwen_selby", turn_in="rq_ana_toledo",
+             zone="The Crownlands",
+             desc=("Inside the old sun temple a woman in Earth clothes is sitting on the floor with empty eyes, humming the tune from "
+                   "Valeria's last call. The whispers have raised the temple's stone to keep her. Valeria is going to sit down in front "
+                   "of her and talk her back, the way she talked callers through the night. Keep the stone off them until she's done, "
+                   "then see the woman safely to Aurelion's gate. She'll need someone beside her."),
+             objectives=[{"type": "fight", "target": "rq_valeria_temple", "count": 1,
+                          "label": "Hold the temple while Valeria talks the woman back"}],
+             accept=("Go in with her, newcomer. If there's a woman in there, bring her out."),
+             done=("I'm Ana, Ana Toledo, from Usera. I rang La Hora Bruja at two in the morning because I could hear the sky humming "
+                   "and nobody else believed me. She didn't either, not really, but she was kind about it. And then she came and found "
+                   "me."),
+             line=("Hola, hola, it's Valeria, you're on the air. Take your time, I'm not going anywhere. What's your name?"),
+             topics={}),
+        dict(id="rq_valeria_dawn", title="The Best Show Nobody Heard", giver="rq_ana_toledo", turn_in="rq_ana_toledo",
+             zone="The Crownlands",
+             desc=("The woman in the sun temple was Ana, Valeria's last caller, alive, trapped there since the light came with the "
+                   "whispers in her head. Valeria talked her back out of them, the way she used to talk callers through the night, and "
+                   "walked her to Aurelion's north gate at dawn. Ana's sitting on the gate steps now with Valeria's coat round her "
+                   "shoulders. She's very tired and very glad. Ask her about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_call", "the_temple_inside", "valeria_now"]}],
+             accept=("Sit with me, please. She's gone to find us churros, which apparently exist up here. I'm not going anywhere."),
+             done=("She came back with churros and two cups of chocolate so thick the spoon stood up, and we ate them on the gate steps "
+                   "while the sun came up over Aurelion. She says it was the best show she ever did, and nobody heard it but you. She "
+                   "gave you her headphones, I saw. She says she doesn't need them to hear anymore."),
+             line=("Ask Ana, please. It's her story, and for once I'd like to be the one listening."),
+             topics={
+                 "the_call": T(
+                     "What do you remember of the call?",
+                     "Ringing the show at two in the morning from my kitchen in Usera, because I could hear the sky humming and my "
+                     "husband said I was mad. Valeria let me talk for ten minutes, and she was kind, and she didn't laugh. Then the "
+                     "light came in the middle of her answer. I woke up in that temple, humming."),
+                 "the_temple_inside": T(
+                     "What was it like in the temple?",
+                     "Like a dream you can't wake from, with voices in it that aren't yours, old ones, telling you to keep humming. I "
+                     "don't know how long I was there, and I don't want to. Then I heard a voice I knew, from the radio, asking my "
+                     "name. I'd know that voice anywhere."),
+                 "valeria_now": T(
+                     "How is Valeria?",
+                     "Happier than I've ever heard her, and I listened to her show for years, so I'd know. She hasn't said a single "
+                     "clever thing all morning. She keeps looking at me as if I might disappear. She says that every caller she laughed "
+                     "at kindly might have been telling the truth, and she's going to start listening properly."),
+             }),
+    ],
+)
