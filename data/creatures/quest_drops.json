@@ -2128,6 +2128,13 @@
         "category": "quest",
         "description": "Off the rim of a sheet you can see the sky in.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_saltspite_crystal",
+        "name": "Saltspite Crystal",
+        "category": "quest",
+        "description": "A clear salt crystal grown inside an elemental of the salt flats. It catches light like a cut stone without ever being cut.",
+        "chance": 0.75
       }
     ],
     "Dryhollow Basilisk": [
@@ -3276,6 +3283,13 @@
         "category": "quest",
         "description": "Trolls bury these facing out. This one faced in.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_hex_cloth",
+        "name": "Witherbark Hex-Cloth",
+        "category": "quest",
+        "description": "A strip of cloth the Witherbark shadowcasters wind around their wrists, stitched with tiny bones. It's colder than it should be.",
+        "chance": 0.75
       }
     ],
     "Bound Sentinel": [
@@ -3985,6 +3999,13 @@
         "category": "quest",
         "description": "A black axe-head as wide as your chest. The edge is still warm.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_fel_plate",
+        "name": "Fel-Forged Plate Shard",
+        "category": "quest",
+        "description": "A jagged shard of a felguard's armour, still warm and faintly green. The metal underneath the fel is very good.",
+        "chance": 0.75
       }
     ],
     "Greywood Nightsaber": [
@@ -4247,6 +4268,13 @@
         "name": "Shredder Drive Gear",
         "category": "quest",
         "description": "A toothed gear as wide as a dinner plate, with sawdust packed in the teeth.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "pqi_shredder_gear",
+        "name": "Shredder Drive Gear",
+        "category": "quest",
+        "description": "A heavy toothed gear from a Venture Co. shredder's drive, still slick with oil. Whoever built it knew their business.",
         "chance": 0.75
       }
     ],
@@ -5764,6 +5792,13 @@
         "category": "quest",
         "description": "Whole, and it has to stay that way until Shelna has weighed it.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_venom_fetish",
+        "name": "Venomweaver Fetish",
+        "category": "quest",
+        "description": "A small fetish of bone and dried snake, painted with runes the Witherbark draw for their poisons.",
+        "chance": 0.75
       }
     ],
     "Deadwood Warrior": [
@@ -6065,6 +6100,13 @@
         "name": "Caught Wisp-Light",
         "category": "quest",
         "description": "A soft white light that settles in your palm and doesn't burn. It dims when you're frightened and brightens when you're not.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "pqi_moonlit_essence",
+        "name": "Moonlit Wisp Essence",
+        "category": "quest",
+        "description": "A stoppered vial of pale light from a Felwood wisp that hasn't been touched by the corruption. It smells faintly of rain.",
         "chance": 0.75
       }
     ],
@@ -6414,6 +6456,13 @@
         "category": "quest",
         "description": "Wing dust from a Lichenwing Moth, grey-green and fine as ash. Burned on a coal, it smells of rain.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_lichenwing_silk",
+        "name": "Lichenwing Silk",
+        "category": "quest",
+        "description": "A twist of silk spun by a lichenwing moth's caterpillar, green and soft and faintly luminous.",
+        "chance": 0.75
       }
     ],
     "Scuttling Gear-Drone": [
@@ -6423,6 +6472,13 @@
         "category": "quest",
         "description": "A small toothed wheel of bronze, still warm. Every tooth is cut exactly the same.",
         "chance": 0.75
+      },
+      {
+        "item_id": "pqi_drone_spring",
+        "name": "Gear-Drone Mainspring",
+        "category": "quest",
+        "description": "A tightly wound mainspring from a scuttling gear-drone, still humming with stored tension. Nobody's sure who built the drones.",
+        "chance": 0.75
       }
     ],
     "Rotheart Treant": [
@@ -6431,6 +6487,13 @@
         "name": "Rotted Heartwood Splinter",
         "category": "quest",
         "description": "A splinter of heartwood gone soft and dark, threaded through with pale white strands.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "pqi_rotheart_wood",
+        "name": "Rotheart Deadwood",
+        "category": "quest",
+        "description": "A length of hard dead wood from a treant the blight finally killed. The rot's gone, and what's left is iron hard.",
         "chance": 0.75
       }
     ],
@@ -7514,6 +7577,105 @@
         "name": "Kundaraz Inlay Stone",
         "category": "quest",
         "description": "A small cut stone prised out of a troll's armour, faceted by hand in a style nobody's used in a thousand years. It still throws light like new.",
+        "chance": 0.75
+      }
+    ],
+    "Sap Ooze": [
+      {
+        "item_id": "pqi_clear_sap",
+        "name": "Clear Ooze Sap",
+        "category": "quest",
+        "description": "A jar of sap wrung out of a Stonetalon ooze, clear as spring water once the bark's settled out of it.",
+        "chance": 0.75
+      }
+    ],
+    "Boulderfist Brute": [
+      {
+        "item_id": "pqi_ogre_band",
+        "name": "Boulderfist Iron Band",
+        "category": "quest",
+        "description": "A thick iron band an ogre wore around its arm, hammered out of something better. The metal's old and very hard.",
+        "chance": 0.75
+      }
+    ],
+    "Boulderfist Ogre": [
+      {
+        "item_id": "pqi_ogre_band",
+        "name": "Boulderfist Iron Band",
+        "category": "quest",
+        "description": "A thick iron band an ogre wore around its arm, hammered out of something better. The metal's old and very hard.",
+        "chance": 0.75
+      }
+    ],
+    "Saltpan Kodo": [
+      {
+        "item_id": "pqi_saltpan_hide",
+        "name": "Saltpan Kodo Hide",
+        "category": "quest",
+        "description": "A kodo hide cured by the salt it lay on, stiff and pale and nearly waterproof.",
+        "chance": 0.75
+      }
+    ],
+    "Highland Stag": [
+      {
+        "item_id": "pqi_highland_venison",
+        "name": "Highland Venison",
+        "category": "quest",
+        "description": "A haunch of lean highland venison, dark and rich. It's the best meat in Arathi, and the ogres know it too.",
+        "chance": 0.75
+      }
+    ],
+    "Bark Beetle": [
+      {
+        "item_id": "pqi_bored_redwood",
+        "name": "Beetle-Bored Redwood",
+        "category": "quest",
+        "description": "A plug of redwood the bark beetles have hollowed into a perfect tube, polished inside by their chewing.",
+        "chance": 0.75
+      }
+    ],
+    "Ring Wisp": [
+      {
+        "item_id": "pqi_ring_wisp",
+        "name": "Ring Wisp Essence",
+        "category": "quest",
+        "description": "A faint glow caught in a stoppered vial, all that's left of a wisp from the Arathi stone rings. It hums at a pitch you feel in your teeth.",
+        "chance": 0.75
+      }
+    ],
+    "Crystal Crab": [
+      {
+        "item_id": "pqi_crab_crystal",
+        "name": "Crab-Grown Crystal",
+        "category": "quest",
+        "description": "A crystal grown on the shell of a crab of the Celestial Expanse, clear and faintly blue. The crabs grow them the way other crabs grow barnacles.",
+        "chance": 0.75
+      }
+    ],
+    "Mistcoil Python": [
+      {
+        "item_id": "pqi_mistcoil_skin",
+        "name": "Mistcoil Python Skin",
+        "category": "quest",
+        "description": "A long shed skin from a python of the Middle Boughs, damp with mist and supple as silk.",
+        "chance": 0.75
+      }
+    ],
+    "Falls Eel": [
+      {
+        "item_id": "pqi_falls_eel",
+        "name": "Falls Eel Fillet",
+        "category": "quest",
+        "description": "A long fillet of eel from the falls of the Sunward Crown. It still tingles faintly when you touch it.",
+        "chance": 0.75
+      }
+    ],
+    "Gold Wisp": [
+      {
+        "item_id": "pqi_gold_mote",
+        "name": "Gold Wisp Mote",
+        "category": "quest",
+        "description": "A mote of golden light from a wisp of the Sunward Crown, warm as sunshine and nearly as hard to hold.",
         "chance": 0.75
       }
     ]

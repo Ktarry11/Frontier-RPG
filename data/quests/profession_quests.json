@@ -2107,6 +2107,709 @@
       "reward_exp": 5500,
       "reward_gold": 22000,
       "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_alchemy_e1",
+      "title": "Sap for the Menders",
+      "giver_npc_id": "pt_sun_rock_herbs",
+      "turn_in_npc_id": "pt_sun_rock_herbs",
+      "zone": "sun_rock_retreat",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The oozes of western Stonetalon soak up the sap of the old redwoods until they're more sap than ooze. Herbalist Nawa Greenmane says that sap, wrung clear, is the best base for a mending draught she's found in these peaks. Sun Rock's healers want draughts that close a wound clean. Collect Clear Ooze Sap from the Sap Oozes in Stonetalon's west, then brew Strong Draughts of Mending at your own still. Bring both to her, and she'll show you why the sap matters.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_clear_sap",
+          "count": 6,
+          "label": "Clear Ooze Sap"
+        },
+        {
+          "type": "craft",
+          "target": "alch_x16r_mending_35",
+          "count": 3,
+          "label": "Strong Draught of Mending"
+        }
+      ],
+      "accept_text": "Wring the sap through cloth before you jar it. Bark in a draught makes a wounded orc gag, and they've suffered enough.",
+      "turn_in_text": "The sap's clear, and the draughts are clean. Taste the difference, but only a drop. Here's a recipe that starts with sap like this.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 170,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "alch_x16r_mending_40",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_blacksmithing_e1",
+      "title": "Iron Off an Ogre's Arm",
+      "giver_npc_id": "pt_hammerfall_forge",
+      "turn_in_npc_id": "pt_hammerfall_forge",
+      "zone": "hammerfall",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Boulderfist ogres of western Arathi wear iron bands around their arms, and Forge Grokk swears the iron's better than anything Hammerfall's mines turn up. He thinks they took it from a dwarven ruin and hammered it flat. He wants it back in the forge. Take Boulderfist Iron Bands from the ogres in the western highlands, and forge an Iron Plate Helm at your own anvil to show him what you can do with good metal. Bring both to him at the wall.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_ogre_band",
+          "count": 6,
+          "label": "Boulderfist Iron Band"
+        },
+        {
+          "type": "craft",
+          "target": "bs_iron_plate_helm",
+          "count": 1,
+          "label": "Iron Plate Helm"
+        }
+      ],
+      "accept_text": "Ogres don't take their bands off willingly. You'll have to convince them, and they're large.",
+      "turn_in_text": "Dwarven iron, I was right. The helm's sound, and the bands will make a dozen more. Take this pattern, it's the wall's own.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 175,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "blac_x29r_brace_40",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_jewelcrafting_e1",
+      "title": "Crystals From the Salt Flats",
+      "giver_npc_id": "pt_freewind_forge",
+      "turn_in_npc_id": "pt_freewind_forge",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The salt flats south of Freewind Post grow elementals out of salt and heat, and their hearts are crystals clear enough to set in a ring. Forge Kaga has never managed to cut one without shattering it. He wants to see whether they can be set whole. Break the Saltspite Elementals of the southern Needles for their crystals, and make a Rime Opal Circle at your own bench while you're at it. He'll set one of the crystals himself, if you'll let him watch how you do the rest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_saltspite_crystal",
+          "count": 5,
+          "label": "Saltspite Crystal"
+        },
+        {
+          "type": "craft",
+          "target": "jc_ring_gold_spi_healer",
+          "count": 1,
+          "label": "Rime Opal Circle"
+        }
+      ],
+      "accept_text": "Don't drop them on stone. Salt crystal shatters if you look at it unkindly.",
+      "turn_in_text": "Whole, every one of them. The ring's good, and now I know how to set these. Here's a design for you, and thank you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 175,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "jewe_x29r_waking_40",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_leatherworking_e1",
+      "title": "Salt-Cured Hide",
+      "giver_npc_id": "pt_freewind_hide",
+      "turn_in_npc_id": "pt_freewind_hide",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The kodo of the southern Needles roll in the salt pans to keep the flies off, and their hides come out cured before anybody's touched them. Tanner Moonfeather says salt-cured hide is the toughest leather in Kalimdor, and it's free if you're willing to argue with a kodo. Take Saltpan Kodo Hides from the herds, and make a pair of Dredged Pants at your own bench to show you know what to do with good leather. Bring both to her at the post. She's already cleared a rack for the hides.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_saltpan_hide",
+          "count": 6,
+          "label": "Saltpan Kodo Hide"
+        },
+        {
+          "type": "craft",
+          "target": "p300_le_dredged_legs",
+          "count": 1,
+          "label": "Dredged Pants"
+        }
+      ],
+      "accept_text": "Kodo don't charge often, but they don't stop when they do. Pick your moment.",
+      "turn_in_text": "Stiff as a board and pale as the flats. The pants are good, and the hides will make a dozen more. Here's a pattern of mine.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 175,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "lw_rugged_leather_boots",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_tailoring_e1",
+      "title": "Cloth That Carries Hexes",
+      "giver_npc_id": "pt_hammerfall_hide",
+      "turn_in_npc_id": "pt_hammerfall_hide",
+      "zone": "hammerfall",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Witherbark shadowcasters wrap their wrists in cloth that carries their hexes, and Tanner Rokan wants to know how they weave it. If she can work out the weave, she says, she can make cloth that turns a hex instead of carrying one. Take Witherbark Hex-Cloth from the shadowcasters in western Arathi, and sew a pair of Frostweave Leggings at your own needle while you're about it. Bring both back to her at the wall. She's kept a bag lined with lead for the purpose, and she'd like it back.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_hex_cloth",
+          "count": 6,
+          "label": "Witherbark Hex-Cloth"
+        },
+        {
+          "type": "craft",
+          "target": "p300_ta_frostweave_legs",
+          "count": 1,
+          "label": "Frostweave Leggings"
+        }
+      ],
+      "accept_text": "Don't wear the hex-cloth, whatever you do. Carry it in a bag and keep the bag closed.",
+      "turn_in_text": "Cold as a grave, and it's woven backwards by some very clever trolls. The leggings are fine work. Here's a pattern for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 175,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "tai_silk_agint_vest",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_cooking_e1",
+      "title": "Chili for the Wall",
+      "giver_npc_id": "pt_hammerfall_hide",
+      "turn_in_npc_id": "pt_hammerfall_hide",
+      "zone": "hammerfall",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Hammerfall's grunts eat whatever comes over the wall, and Tanner Rokan says they've started eating each other's rations. She wants Smoldering Chili for the night watch, and she wants it made with highland venison, because that's what chili's supposed to be made with. Hunt the Highland Stags of western Arathi for their meat, then cook the chili at your own fire. Bring both to her at the wall. The watch has been promised chili tonight, and they won't take a promise kindly broken.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_highland_venison",
+          "count": 6,
+          "label": "Highland Venison"
+        },
+        {
+          "type": "craft",
+          "target": "cook_x29_fire_35",
+          "count": 3,
+          "label": "Smoldering Chili"
+        }
+      ],
+      "accept_text": "Hot enough to make a grunt cry. If they don't cry, it isn't chili, it's stew.",
+      "turn_in_text": "The watch cried, and then they asked for more, which is how you know it's chili. Here's a recipe, and keep the venison coming.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "cooking",
+        "skill": 170,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "cook_x16_tea_40",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_engineering_e1",
+      "title": "Gears From the Shredders",
+      "giver_npc_id": "pt_freewind_essence",
+      "turn_in_npc_id": "pt_freewind_essence",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Venture Co. shredders tearing up western Stonetalon run on drive gears better than anything Tinker Nara can cast. He'd like some, and he'd like the shredders to stop working at the same time. Break the Venture Co. Shredders for their Shredder Drive Gears, then build a Steelbore Longrifle at your own bench to show him your hands are steady. A newcomer told him the shredders looked like logging machines from their world. Nara said they looked like scrap waiting to happen.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_shredder_gear",
+          "count": 5,
+          "label": "Shredder Drive Gear"
+        },
+        {
+          "type": "craft",
+          "target": "eng_x16_gun_34_hunter_precise",
+          "count": 1,
+          "label": "Steelbore Longrifle"
+        }
+      ],
+      "accept_text": "Hit the legs first. A shredder that can't walk can't saw you in half.",
+      "turn_in_text": "Good gears, and the rifle's true. The forest's a little quieter, too. Here's a schematic for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 165,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "eng_trinket_tidewrights_astrolabe",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_woodworking_e1",
+      "title": "Redwood the Beetles Bore",
+      "giver_npc_id": "pt_freewind_wood",
+      "turn_in_npc_id": "pt_freewind_wood",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The bark beetles of western Stonetalon chew through redwood in perfect straight tunnels, and Woodwright Bloodhoof says a wand carved around one of those tunnels carries a spell twice as clean. He never cuts a living tree, but the beetles have no such rule. Take Beetle-Bored Redwood from the Bark Beetles in Stonetalon's west, and carve a Sapglow Wand at your own bench while you're at it. Bring both to him at the post. He's got a piece of it on his bench already, and it whistles when the wind blows through.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_bored_redwood",
+          "count": 6,
+          "label": "Beetle-Bored Redwood"
+        },
+        {
+          "type": "craft",
+          "target": "wwx_sapglow_wand",
+          "count": 1,
+          "label": "Sapglow Wand"
+        }
+      ],
+      "accept_text": "Shake the beetles out before you pack the wood. They keep chewing, and they're not fussy what.",
+      "turn_in_text": "Straight tunnels, every one. The wand's good, and the next one will be better. Here's a schematic of mine.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 175,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "ww_duskwood_staff",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_enchanting_e1",
+      "title": "Essence of the Stone Rings",
+      "giver_npc_id": "kb_enchanter",
+      "turn_in_npc_id": "kb_enchanter",
+      "zone": "kaels_bastion",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The old stone rings of central Arathi draw wisps the way a candle draws moths, and Enchanter Vaelios wants what they leave behind. Ring Wisp Essence holds an enchantment longer than any dust he knows of. He suspects the stones are older than anybody thinks. Catch the Ring Wisps in central Arathi and stopper what's left of them, then make an Enchant Bracer: Wildheart at your own bench to prove your hands are steady enough for the essence. He's asked three apprentices already, and all three came back with empty vials.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_ring_wisp",
+          "count": 6,
+          "label": "Ring Wisp Essence"
+        },
+        {
+          "type": "craft",
+          "target": "ench_bracer_wildheart",
+          "count": 1,
+          "label": "Enchant Bracer: Wildheart"
+        }
+      ],
+      "accept_text": "Stopper the vials quickly. Wisp essence wanders off if it's given half a chance.",
+      "turn_in_text": "Every vial's still humming. The enchantment's good, too. Here's a formula that uses essence like this.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "enchanting",
+        "skill": 160,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "ench_boots_greater_spirit",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_runecrafting_e1",
+      "title": "Runes the Trolls Draw",
+      "giver_npc_id": "uc_enchanter",
+      "turn_in_npc_id": "uc_enchanter",
+      "zone": "undercity",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Witherbark venomweavers of central Arathi paint runes on their fetishes that Enchantress Maeve Dunmoor has never seen anywhere else. She wants to read them. Runecrafting borrows from everybody, she says, and the trolls have been drawing runes since before there were Forsaken to steal them. Take Venomweaver Fetishes from the trolls, and draw a Rune of Atonement at your own bench while you're at it. Bring both to her in the Magic Quarter.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_venom_fetish",
+          "count": 5,
+          "label": "Venomweaver Fetish"
+        },
+        {
+          "type": "craft",
+          "target": "rc_rune_atonement_2",
+          "count": 1,
+          "label": "Rune of Atonement"
+        }
+      ],
+      "accept_text": "Don't lick your fingers after you've handled them. The paint's half venom.",
+      "turn_in_text": "These are older than I thought, and the rune's good. I'll be reading these for weeks. Take this formula for your trouble.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 172,
+        "level": 31,
+        "specialised": "any"
+      },
+      "reward_recipe": "rc_capstone_frost_hybrid_2",
+      "reward_exp": 2200,
+      "reward_gold": 7000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_alchemy_e2",
+      "title": "The Clean Light of Felwood",
+      "giver_npc_id": "pt_th_herbs",
+      "turn_in_npc_id": "pt_th_herbs",
+      "zone": "timbermaw_hold",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Not every wisp in Felwood has been corrupted, and Herbwarden Fenna Mossbrow says the clean ones are the most precious thing in the forest. Their essence purifies a potion the way nothing else can. The Timbermaw's shaman need mana potions that don't carry Felwood's taint with them. Gather Moonlit Wisp Essence from the wisps of southern Felwood, then brew Major Mana Potions at your own still. Bring both to her in the Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_moonlit_essence",
+          "count": 6,
+          "label": "Moonlit Wisp Essence"
+        },
+        {
+          "type": "craft",
+          "target": "alch_major_mana",
+          "count": 3,
+          "label": "Major Mana Potion"
+        }
+      ],
+      "accept_text": "Be gentle with the wisps. They've survived the corruption this long, and they don't deserve your boots.",
+      "turn_in_text": "Clean as rain. The shaman will drink these and feel nothing of Felwood. Here's a recipe that needs essence like this.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 270,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "alch_x16r_mending_60",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_blacksmithing_e2",
+      "title": "Plate Off the Felguard",
+      "giver_npc_id": "pt_th_forge",
+      "turn_in_npc_id": "pt_th_forge",
+      "zone": "timbermaw_hold",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The felguard sentries in southern Felwood wear plate forged in fires no smith on this world could light. Forgekeeper Dunn Ironpelt wants to know what's under the fel. If the metal's as good as he thinks, he can burn the corruption out and work what's left. Take Fel-Forged Plate Shards from the Felguard Sentries, and make a Thorium Battle Brace at your own anvil while you're at it. Bring both to him in the Hold.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_fel_plate",
+          "count": 5,
+          "label": "Fel-Forged Plate Shard"
+        },
+        {
+          "type": "craft",
+          "target": "blac_x29r_brace_55",
+          "count": 1,
+          "label": "Thorium Battle Brace"
+        }
+      ],
+      "accept_text": "Wear gloves when you carry them. Fel burns, and it doesn't stop burning just because the felguard's dead.",
+      "turn_in_text": "Good metal under the green, just as I thought. The brace is fine work. Here's a pattern from the Hold's forge.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 270,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_bl_plate_spi_healer_wrist_60",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_jewelcrafting_e2",
+      "title": "Crystal Off a Crab's Back",
+      "giver_npc_id": "pt_au_gems",
+      "turn_in_npc_id": "pt_au_gems",
+      "zone": "aurelion",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The crabs of the Celestial Expanse grow crystal on their shells, and Crystalwright Amma Fesk says it's the purest crystal in the sky. Aurelion's lifts could run on it for years if anybody bothered to collect it. She's decided you'll bother. Take Crab-Grown Crystal from the Crystal Crabs, and cut a pair of Luminous Cinder Agates at your own wheel while you're about it. Bring both to her in the city.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_crab_crystal",
+          "count": 6,
+          "label": "Crab-Grown Crystal"
+        },
+        {
+          "type": "craft",
+          "target": "jc_cut_luminous_cinder_agate",
+          "count": 2,
+          "label": "Luminous Cinder Agate"
+        }
+      ],
+      "accept_text": "Twist the crystal off, don't pry it. Prised crystal cracks, and the crab gets very upset.",
+      "turn_in_text": "Clean breaks, every one, and the agates are well cut. The lifts will be very grateful. Here's a design of the city's.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 270,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "jc_black_diamond_crab",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_leatherworking_e2",
+      "title": "Skins From the Mist",
+      "giver_npc_id": "pt_gs_hide",
+      "turn_in_npc_id": "pt_gs_hide",
+      "zone": "great_settlement",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The pythons of the Middle Boughs live in the mist that clings to the World Tree, and their skins stay supple long after they're shed. Hidewright Sen'jo says a lining of mistcoil skin turns ordinary leather into something a ranger can sleep in. Take Mistcoil Python Skin from the pythons in the Middle Boughs, and make a pair of Netherdrake Pants at your own bench while you're at it. Bring both to him at the settlement. He's got a scrap of it on his bench, and it hasn't dried out in a month.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_mistcoil_skin",
+          "count": 6,
+          "label": "Mistcoil Python Skin"
+        },
+        {
+          "type": "craft",
+          "target": "p300_le_netherdrake_legs",
+          "count": 1,
+          "label": "Netherdrake Pants"
+        }
+      ],
+      "accept_text": "Mistcoils drop from above. Look up before you step, and don't stop looking up after.",
+      "turn_in_text": "Supple and still damp, just right. The pants are good, too. Here's a pattern from my own book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 280,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_le_leather_str_physical_shoulder_60",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_tailoring_e2",
+      "title": "Silk From the Lichenwings",
+      "giver_npc_id": "pt_gs_cloth",
+      "turn_in_npc_id": "pt_gs_cloth",
+      "zone": "great_settlement",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The lichenwing moths of the Middle Boughs spin a silk that glows faintly green, and Weaver Mazala says it takes an enchantment better than anything except the Silkwood's own. The Great Settlement's casters want cloaks lined with it. Take Lichenwing Silk from the moths, and sew a Soulcloth Cloak at your own needle while you're about it. Bring both to her at the settlement. She's already got a cloak on the table waiting for its lining.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_lichenwing_silk",
+          "count": 6,
+          "label": "Lichenwing Silk"
+        },
+        {
+          "type": "craft",
+          "target": "p300_ta_soulcloth_back",
+          "count": 1,
+          "label": "Soulcloth Cloak"
+        }
+      ],
+      "accept_text": "Catch them gently. A crushed moth's silk is a ruined silk.",
+      "turn_in_text": "Soft and still glowing. The cloak's fine work, and I'll line the next one with this. Here's a pattern for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 285,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_ta_leather_agi_int_hybrid_back_60",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_cooking_e2",
+      "title": "Eels From the Falls",
+      "giver_npc_id": "pt_au_cook",
+      "turn_in_npc_id": "pt_au_cook",
+      "zone": "aurelion",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "The eels of the Sunward Crown's falls carry a charge, and Cook Hamar Quill says that charge is what makes them worth eating. Charred Lightning Eel is a dish the Aetherians serve once a season, and the season's coming. Take Falls Eel Fillets from the eels in the Sunward Crown's pools, then cook the dish at your own fire. Bring both to him in Aurelion. He's been sharpening his knives all week in anticipation.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_falls_eel",
+          "count": 6,
+          "label": "Falls Eel Fillet"
+        },
+        {
+          "type": "craft",
+          "target": "fishx_charred_lightning_eel",
+          "count": 3,
+          "label": "Charred Lightning Eel"
+        }
+      ],
+      "accept_text": "Gloves, and rubber ones if you've got them. Falls eels bite with more than their teeth.",
+      "turn_in_text": "Still tingling, and the char's perfect. The season's feast is saved. Here's a recipe of the city's for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "cooking",
+        "skill": 285,
+        "level": 53,
+        "specialised": "any"
+      },
+      "reward_recipe": "cook_x16_stew_59",
+      "reward_exp": 4800,
+      "reward_gold": 19000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_engineering_e2",
+      "title": "Springs From the Drones",
+      "giver_npc_id": "pt_gs_gems",
+      "turn_in_npc_id": "pt_gs_gems",
+      "zone": "great_settlement",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "Gear-drones scuttle along the Middle Boughs doing nobody knows what, and Tinkerer Sprazzle says their mainsprings are the finest she's ever handled. The sky keeps dropping parts on the Great Settlement, and some of those parts walk. Break the Scuttling Gear-Drones for their mainsprings, and build a Thorium Deadeye at your own bench while you're at it. Bring both to her at the settlement. She's got one in a jar on her bench, and it's still trying to walk.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_drone_spring",
+          "count": 5,
+          "label": "Gear-Drone Mainspring"
+        },
+        {
+          "type": "craft",
+          "target": "eng_x16_gun_56_hunter_crit",
+          "count": 1,
+          "label": "Thorium Deadeye"
+        }
+      ],
+      "accept_text": "Don't unwind them. A loose mainspring takes fingers with it.",
+      "turn_in_text": "Still wound, and the rifle's true. I'll take these apart tonight and find out who made them. Here's a schematic for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 275,
+        "level": 53,
+        "specialised": "any"
+      },
+      "reward_recipe": "eng_x16_shot_55",
+      "reward_exp": 4800,
+      "reward_gold": 19000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_woodworking_e2",
+      "title": "Wood the Blight Left",
+      "giver_npc_id": "pt_gs_wood",
+      "turn_in_npc_id": "pt_gs_wood",
+      "zone": "great_settlement",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The Rotheart Treants of the Middle Boughs are dying of the blight, and Carver Hekta says it's a mercy to finish them. What's left once the rot's burned out is deadwood as hard as iron, and Hekta never cuts the living tree, only what it drops. Take Rotheart Deadwood from the treants, and carve a Frostheart Longbow at your own bench while you're at it. Bring both to him at the settlement. He says the tree would want them finished, and he's never been wrong about the tree.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_rotheart_wood",
+          "count": 5,
+          "label": "Rotheart Deadwood"
+        },
+        {
+          "type": "craft",
+          "target": "wwx_frostheart_bow",
+          "count": 1,
+          "label": "Frostheart Longbow"
+        }
+      ],
+      "accept_text": "Burn the rot off before you carry it. Blight spreads, and it doesn't care that it's in a pack.",
+      "turn_in_text": "Clean deadwood, hard as stone. The bow's good, and the next one will be made of this. Here's a schematic of mine.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 268,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "ww300_frostheart_pages",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_enchanting_e2",
+      "title": "Motes of the Sunward Crown",
+      "giver_npc_id": "pt_au_cloth",
+      "turn_in_npc_id": "pt_au_cloth",
+      "zone": "aurelion",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The gold wisps of the Sunward Crown drift through the sunlight and gather it, and Weaver Sennet Clay says their motes take an enchantment like nothing else in the sky. Aetherian cloth needs a steady hand, and so do wisps. Catch the Gold Wisps for their motes, and make an Enchant Weapon: Superior Battlemage at your own bench while you're at it. Bring both to her in Aurelion. She keeps a jar of them by her loom, and it's nearly empty.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pqi_gold_mote",
+          "count": 6,
+          "label": "Gold Wisp Mote"
+        },
+        {
+          "type": "craft",
+          "target": "ench_weapon_superior_battlemage",
+          "count": 1,
+          "label": "Enchant Weapon: Superior Battlemage"
+        }
+      ],
+      "accept_text": "Hold the motes in a closed fist. They'll drift back toward the sun if you let them.",
+      "turn_in_text": "Warm as noon, and the enchantment's well made. The looms will glow with this. Here's a formula of the city's.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "enchanting",
+        "skill": 268,
+        "level": 50,
+        "specialised": "any"
+      },
+      "reward_recipe": "ench_gloves_major_battlemage",
+      "reward_exp": 4200,
+      "reward_gold": 16000,
+      "unique_item_defs": []
     }
   ]
 }
