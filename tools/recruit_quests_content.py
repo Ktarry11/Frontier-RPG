@@ -41,6 +41,9 @@ RECRUITS["kesten_the_catalogued"] = dict(
     after=("I said it out loud on the road from Brill, and you heard me. My name was Andres Tamm. I'd still like to "
            "be Kesten, if that's all right with you. It means something to me now that it didn't when I chose it."),
     people=[
+        ("rq_agnes_pike", "Weaver Agnes Brockhurst", "Brill", 64, 52, "forsaken", "female", 3,
+         "The woman upstairs mends half the coats in Brill and I weave the other half. Between us, nobody in this town "
+         "has any excuse to go about in rags."),
         ("rq_mari_kask", "Mari Kask", "Brill", 66, 50, "human", "female", 9,
          "Sit if you're staying. The chair's the one thing in this room I didn't have to mend myself, and I'm proud "
          "of the rest of it anyway."),
@@ -183,6 +186,9 @@ RECRUITS["adrian_templar"] = dict(
            "passed me the bread. I've been thinking about it all day, and I'll probably think about it tomorrow as "
            "well."),
     people=[
+        ("rq_paco_ibarra", "Paco Lozano", "Astranaar", 63, 84, "human", "male", 8,
+         "Cards at the fire on Fridays, Earth rules, which means everybody cheats and nobody minds. Bring coppers, "
+         "not gold, we're not animals."),
         ("rq_dolores_vidal", "Dolores Vidal", "Astranaar", 66, 82, "human", "female", 12,
          "Pull up a crate if you like. We keep the fire going for anybody who came through the way we did, and for a "
          "few who didn't."),
@@ -671,6 +677,9 @@ RECRUITS["diego_tinker"] = dict(
            "sister Luisa, and she's in Ratchet, she's fine, she saw my name on a list and she wrote. I read it six "
            "times. Sure, sure, I'm crying again, so what."),
     people=[
+        ("rq_captain_fizzwick", "Captain Fizzwick Sprue", "Ratchet", 40, 52, "goblin", "male", 2,
+         "Best medic I ever hired set my arm on this dock and called me a soft lad. Never found another one like her, "
+         "and I've looked."),
         ("rq_luisa_salazar", "Luisa Salazar", "Ratchet", 36, 50, "human", "female", 8,
          "I keep the books for three goblin captains, and every one of them thinks he's my favourite. My little "
          "brother would have loved this town, it's all broken things and loud people."),
@@ -975,6 +984,9 @@ RECRUITS["marco_paladin"] = dict(
         ("rq_lists_quince", "Clerk of Lists Bartholomew Quince", "Undercity", 102, 118, "forsaken", "male", 6,
          "Every camp's list comes through this desk, copied by hand, and I file them by name. The living read them "
          "faster than the dead do, and they cry more."),
+        ("rq_hettie_reed", "Hettie Bramwell", "Tarren Mill", 32, 48, "human", "female", 6,
+         "Bread for the living, bread for the Forsaken who like the smell, and bread for the Neapolitans, who tell me "
+         "every morning it's wrong. They're right, and they eat it anyway."),
         ("rq_sara_rossi", "Sara Rossi", "Tarren Mill", 30, 52, "human", "female", 14,
          "If you're looking for the Neapolitans, you've found what's left of us. Sit down, there's coffee, and it's "
          "terrible, and we drink it anyway."),
@@ -1434,7 +1446,7 @@ RECRUITS["berat_tinker"] = dict(
                      "forty in that notebook and that half of them owe him a favour. I've never once heard a newcomer "
                      "say a thing like that and mean it. He means it."),
              }),
-        dict(id="rq_berat_gold_road", title="The Medics' Wagons", giver="xr_tf_healer_aide",
+        dict(id="rq_berat_gold_road", title="The Medics' Wagons", giver="rq_zeynep_kaplan",
              turn_in="rq_zeynep_kaplan", zone="Northern Barrens",
              desc=("Berat's letters went out to every medic in his notebook, and eleven of them have answered. They're "
                    "coming in from Ratchet in three wagons, down the Gold Road, with every bandage and splint they "
@@ -2127,7 +2139,7 @@ RECRUITS["lucia_suncleric"] = dict(
                      "gives something without asking is a different story. Their scouts keep coming back from the "
                      "south cut to pieces. Their healer can't keep up."),
              }),
-        dict(id="rq_lucia_blackthorn", title="The Long Way Round", giver="xr_tf_healer_aide",
+        dict(id="rq_lucia_blackthorn", title="The Long Way Round", giver="taurajo_healer",
              turn_in="taurajo_healer", zone="Southern Barrens",
              desc=("The road south from the Crossroads to Camp Taurajo runs under Blackthorn Ridge, and the quilboar "
                    "there have been ambushing the camp's scouts all season. Morrowhoof said to take the long way round. "
@@ -4121,5 +4133,689 @@ RECRUITS["cristobal_knight"] = dict(
                      "every evening at the fire. I've told him the traders go everywhere. Somebody, somewhere, will know "
                      "her."),
              }),
+    ],
+)
+
+# =====================================================================================================================
+# CALLUM REID (Venomancer 20, Southern Barrens). Goal: to reach the bottom of the Caverns and meet what lives there. All
+# the way down the Wailing Caverns, past everything; a great serpent at the bottom, old and enormous and sick with the
+# dream-sickness, half mad with it; it bites him and he survives, and understands. Ending (profile): it can't be
+# healed; he asks you to hold it while he does it quickly, the way he would for a sanctuary animal; an hour talking to
+# it afterwards; he keeps going back in, quieter. Sad.
+# =====================================================================================================================
+RECRUITS["callum_venomancer"] = dict(
+    level=20,
+    ask=("Mate, I want to go all the way down the Wailing Caverns, past everything, right to the very bottom, and meet "
+         "whatever lives there. I promised the Crossroads I'd never bring anything out alive again. I didn't promise "
+         "I wouldn't go and say hello."),
+    after=("Most interesting thing I've ever met, and I'm the one who had to do it. I sat with her an hour after, same "
+           "as I sat with every animal I ever lost at the sanctuary. I'll still go down there. I'll just be a bit "
+           "quieter about it, I reckon."),
+    people=[],
+    fights={},
+    quests=[
+        dict(id="rq_callum_promise", title="All the Way Down", giver="xr_tf_healer_aide", turn_in="xr_tf_healer_aide",
+             zone="Crossroads",
+             desc=("Callum kept reptiles at a sanctuary in Queensland for sixteen years, taipans and death adders mostly, "
+                   "and he'll roll up his sleeves to show you the scars from every one that got him. Here he spent eighteen "
+                   "months poisoning himself on purpose until nothing in the Barrens could kill him with a bite, and he goes "
+                   "into the Wailing Caverns regularly and comes out reliably. The one time he brought something out alive, "
+                   "the Crossroads made him promise never to do it again. Now he wants to go all the way to the bottom and "
+                   "meet whatever lives there. Aide Morrowhoof made him make the promise, and she'd like a word first."),
+             objectives=[{"type": "dialogue", "topics": ["the_promise", "the_caverns", "the_sickness"]}],
+             accept=("He's going down there again, isn't he? All the way this time, by the look on his face. Sit, I'm not "
+                     "letting either of you go without hearing this."),
+             done=("Go on, then, and keep your word to me, both of you. Nothing comes out of that cave alive on a lead. If "
+                   "you find what's at the bottom, and if it's sick the way the druids say everything down there is, you "
+                   "may have to make a hard choice. He's the gentlest creature I've met with that many scars. I'd rather "
+                   "he didn't make that choice alone."),
+             line=("Ask her what she's heard about the bottom. I'll be over here talking to my scorpion, he gets nervous "
+                   "before a big trip."),
+             topics={
+                 "the_promise": T(
+                     "What did Callum promise the Crossroads?",
+                     "Last spring he came up out of the Caverns with a deviate raptor on a rope, a young one, because he said "
+                     "it was lost and frightened and he could calm it down. It calmed down in the middle of the Crossroads "
+                     "market and ate a goblin's cart. Nobody was hurt, but it was close. I made him swear on his scorpion "
+                     "never to bring anything up out of there alive again."),
+                 "the_caverns": T(
+                     "What's at the bottom of the Wailing Caverns?",
+                     "Nobody knows for sure, because nobody's come back from the very bottom to tell us. The druids of the "
+                     "Fang went down there to heal the land, and the land made them into what they are now. The tauren tell "
+                     "stories of a great serpent, older than the caves, that sleeps at the bottom and dreams. The stories are "
+                     "old. They're not happy stories."),
+                 "the_sickness": T(
+                     "What's the dream-sickness?",
+                     "Something in the Caverns gets into you when you sleep there, into your dreams, and you wake up wrong, "
+                     "and then you don't wake up. It's what turned the druids. It's in the animals too, every deviate thing "
+                     "in there's sick with it, half mad, which is why they're so dangerous. If a great serpent's been dreaming down there in it for a hundred years, I don't like to think what it's become."),
+             }),
+        dict(id="rq_callum_descent", title="Past Everything", giver="sb_thornwatch", turn_in="xr_tf_healer_aide",
+             zone="Wailing Caverns",
+             desc=("The Wailing Caverns go down a long way, and everything in them is sick with the dream: the deviate "
+                   "raptors, the pythons, and the Druids of the Fang who went down to heal the land and were changed by it. "
+                   "Callum wants to reach the bottom, and he wants to get past everything on the way without killing more "
+                   "than he has to. Lady Anacondra and Lord Cobrahn hold the deep passages, and they won't let anybody by. "
+                   "Get him past them, all the way down, to where the tauren say the great serpent sleeps. Callum's been humming the whole way down, which he says calms the pythons."),
+             objectives=[{"type": "kill", "target": "Lady Anacondra", "count": 1, "zone": "wailing_caverns"},
+                         {"type": "kill", "target": "Lord Cobrahn", "count": 1, "zone": "wailing_caverns"},
+                         {"type": "kill", "target": "Druid of the Fang", "count": 4, "zone": "wailing_caverns"}],
+             accept=("Mind the druids, they don't know they're sick. That's what makes them so hard to talk to."),
+             done=("You came up, both of you, and you look like you've seen something. He says you got past the druids and "
+                   "into the deep water, and that there's a passage at the very bottom you didn't go into yet, because "
+                   "something enormous was breathing in it. He came straight up here to tell me, because he promised he'd "
+                   "tell me first. He's going back down. I can see it. I'm not going to try to stop him."),
+             line=("Quiet as you can, mate. These things aren't evil, they're sick and they're frightened, and we're "
+                   "enormous. Only the ones that won't let us past."),
+             topics={}),
+        dict(id="rq_callum_great_serpent", title="The Thing at the Bottom", giver="sb_thornwatch",
+             turn_in="xr_tf_healer_aide", zone="Wailing Caverns",
+             desc=("At the very bottom of the Wailing Caverns, in a passage full of black water, something enormous has been "
+                   "breathing for a hundred years. The tauren call it the great serpent, older than the caves, and it's "
+                   "been dreaming in the sickness the whole time. Callum's going in to meet it. He's rolled down his "
+                   "sleeves for once, and he's checked his snake hook three times, and he's told you that if it bites him "
+                   "you're not to do anything stupid. He's not going in to kill it. He's going in to understand it, and "
+                   "then he'll decide."),
+             objectives=[{"type": "kill", "target": "Dreadfang", "count": 1, "zone": "wailing_caverns",
+                          "label": "Hold the great serpent at the bottom of the Caverns for Callum"}],
+             accept=("Bring him back up, whatever happens down there. Promise me that."),
+             done=("He came up carrying nothing, and he sat on my step for an hour without saying anything, which I've never "
+                   "seen him do. Then he told me. It was a serpent as long as the Crossroads, older than anything, sick with "
+                   "the dream right through, in agony and half mad. It bit him, and he lived, barely, and while it had hold "
+                   "of him he understood it. It couldn't be healed. He asked you to hold it while he did it quickly, the way "
+                   "he'd have done for an animal at his sanctuary. Then he sat with it an hour in the dark, talking to it."),
+             line=("If she bites me, let her. I'll be fine, probably. Don't kill her unless I ask. I need to understand "
+                   "her first, mate, that's the whole point."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# GIORGI BERIDZE (Primalist 21, Tarren Mill). Goal: a herd, and to stop walking down to nothing. Tarren Mill's sheep
+# keep being taken from the hills; he clears the hills and the mill gives him the flock for the summer. Ending
+# (profile): in autumn, on the right day, he brings the flock down with the bell untied and ringing; nobody's waiting;
+# every autumn he'll ring it, so if they're near, they'll hear. Still unknown.
+# =====================================================================================================================
+RECRUITS["giorgi_primalist"] = dict(
+    level=21,
+    ask=("The mill's sheep go missing from the hills, one a night. No blood, no wool on the thorns. Something takes them. "
+         "I clear the hills, I keep the flock up there all summer, I keep it safe. Reed will listen if you ask him with "
+         "me."),
+    after=("I'll bring them down every autumn, on the right day, with the bell ringing. If Nino and the girls are anywhere "
+           "near, they'll hear it. It's a good bell, it carries. I'm still listening."),
+    people=[],
+    fights={
+        "rq_giorgi_rustlers": dict(
+            zone="Eastern Hillsbrad", sub="Gavin's Naze", level=23, scales=True,
+            waves=[["Syndicate Bandit", "Syndicate Bandit"],
+                   ["Syndicate Spellbinder", "Syndicate Bandit", "Syndicate Bandit"],
+                   ["Syndicate Spellbinder", "Syndicate Spellbinder", "Syndicate Bandit"]],
+            intro=("The trail of cut fences and quiet hoofprints ends at the Syndicate camp on Gavin's Naze, where eleven "
+                   "of Tarren Mill's sheep are penned behind a wagon, waiting to be driven to Durnholde. Giorgi stands up "
+                   "out of the bracken and doesn't hide."),
+            between=["The Syndicate's men come out from the wagons with their knives, and Giorgi says, slowly, that the "
+                     "sheep are going home.",
+                     "Their spellbinders try to put the flock to sleep and scatter it at once, and Giorgi whistles, once, "
+                     "and every sheep in the pen turns to face him."],
+            won=("The camp's broken. Giorgi opens the pen and walks out first, and the sheep follow him in a line down the "
+                 "hill without anybody driving them, like they've been waiting for him all along."),
+            where="the Syndicate's camp on Gavin's Naze"),
+    },
+    quests=[
+        dict(id="rq_giorgi_missing_sheep", title="No Blood on the Thorns", giver="tarren_mill_miller",
+             turn_in="tarren_mill_miller", zone="Tarren Mill",
+             desc=("Giorgi kept sheep on the high pastures above Kazbegi in the Caucasus, half the year alone in the mountains "
+                   "and half at home with his wife Nino and their two girls in the village below. He landed in the hills "
+                   "above Hillsbrad with the lead ewe's bell in his hand, and the flock and the dog were gone. He's knotted "
+                   "the bell to his belt so it can't ring, and every autumn on roughly the right day he walks down to lower "
+                   "ground for no reason anybody can see. He wants a herd, and nobody takes him seriously. Now Tarren Mill's "
+                   "sheep are disappearing from the hills one a night, and Miller Aldous Reed is beside himself."),
+             objectives=[{"type": "dialogue", "topics": ["the_losses", "the_trail", "giorgis_offer"]}],
+             accept=("The shepherd with the bell he never rings. He's been up on my hill reading the grass all week."),
+             done=("Go and find them, then, and if he brings my sheep home, I'll give him the whole flock to keep for the "
+                   "summer, on the high pasture, the way he's been asking. The Forsaken won't go up there, and my sister's "
+                   "lads are useless with sheep. He's never once asked me for anything else, you know, in three years. He "
+                   "just asks for the flock, every spring, very politely, and every spring I say no."),
+             line=("You ask him, please. When I ask, he hears a foreigner who talks slow. When you ask, he hears a question."),
+             topics={
+                 "the_losses": T(
+                     "What's been happening to the sheep?",
+                     "One a night for a month, then two, then four last night, all from the high fold. No blood, no wool on "
+                     "the thorns, no tracks of anything that eats sheep. They're just gone in the morning, and the fold's "
+                     "gate is shut. My sister thinks it's the dead. The dead in this town have better things to do."),
+                 "the_trail": T(
+                     "Is there any trail to follow?",
+                     "Your shepherd went up at dawn and came back with a cut fence post and a face like thunder. He says the "
+                     "fences are cut, not broken, and that there are hoofprints going away from the fold in a line, quiet, "
+                     "like sheep that are being driven by somebody who knows how. He says it's people, not beasts. He says "
+                     "it like he's known it a long time."),
+                 "giorgis_offer": T(
+                     "What is Giorgi offering?",
+                     "He says if he clears the hills of whoever's doing it, he'll take my flock up to the high pasture himself "
+                     "for the summer and keep it safe, every last ewe. He's asked me that every spring for three years, and "
+                     "I've always said no, because who gives a flock to a man nobody knows? I've been watching him on that "
+                     "hill all week, though. I've never seen anybody read grass like that."),
+             }),
+        dict(id="rq_giorgi_rustlers", title="Driven by Somebody Who Knows How", giver="tarren_mill_miller",
+             turn_in="tarren_mill_miller", zone="Eastern Hillsbrad",
+             desc=("The fences on Tarren Mill's high fold were cut, not broken, and the sheep were driven away in a quiet line "
+                   "by somebody who knew how. Giorgi followed the trail at dawn across the hills to Gavin's Naze, where the "
+                   "Syndicate keeps a camp, and he came back sure. They're taking the mill's sheep to sell at Durnholde, a "
+                   "few at a time so nobody notices. Go up to the Naze with him and bring the flock home. He says the sheep "
+                   "will follow him if he can get to them."),
+             objectives=[{"type": "fight", "target": "rq_giorgi_rustlers", "count": 1,
+                          "label": "Bring Tarren Mill's sheep home from Gavin's Naze"}],
+             accept=("The Syndicate, of all people. I'd have sworn they only stole things that didn't bleat."),
+             done=("Eleven of my sheep, home, walking down the hill behind him in a line like they were his own, and not a "
+                   "dog among them. I've never seen anything like it. He didn't drive them, he just walked, and they came. "
+                   "The flock's his for the summer, the whole high pasture, I said so and I meant it. He took them up this "
+                   "morning. He's untied that bell of his from his belt, and he hung it on my lead ewe."),
+             line=("They follow the one who walks first. Clear me a path to the pen, and I'll walk them home. Slowly, "
+                   "so nobody falls."),
+             topics={}),
+        dict(id="rq_giorgi_autumn", title="The Right Day", giver="tarren_mill_miller", turn_in="tarren_mill_miller",
+             zone="Eastern Hillsbrad",
+             desc=("Giorgi kept the mill's flock on the high pasture all summer, and not one ewe was lost. Now the autumn's "
+                   "come, and on the right day, the day he's walked down to lower ground every year for three years, he's "
+                   "bringing the flock down for the first time. The old bell from Kazbegi hangs on the lead ewe's neck, "
+                   "untied, ringing. In Kazbegi, Nino and the girls would be waiting at the bottom of the path. Walk the "
+                   "flock down to Tarren Mill with him."),
+             objectives=[{"type": "explore", "target": "Eastern Hillsbrad", "sub": "Tarren Mill", "radius": 6,
+                          "count": 1, "label": "Bring the flock down to Tarren Mill with Giorgi"}],
+             accept=("He's coming down today, then. I could hear that bell from the mill an hour ago."),
+             done=("He brought every one of them down, fat and well, with that bell ringing so you could hear it across the "
+                   "valley. He stood at the bottom of the path a long time afterwards, looking back up the hill. There was "
+                   "nobody there to meet him, and I think he knew there wouldn't be. Then he told me that every autumn he'll "
+                   "bring the flock down on this day and ring the bell, so that if his family's anywhere near, they'll hear "
+                   "it. The flock's his, for as long as he wants it. I'd like him to stay."),
+             line=("Listen to it, how far it goes. In Kazbegi you could hear this bell from the village. Walk down with "
+                   "me, slowly."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# CAMILLE ROUSSEL (Ranger 22, the Wailing Caverns). Goal: to find out what happened to Theo, though she'd never say it
+# that way. A goblin trader complains about a French courier for a rival company who won't take a message he hasn't
+# read; the road he's mapped as well; an ambush in the Barrens. Ending (profile): it's Theo, alive and just as
+# annoying; the swapped shift, and he laughs and says he was always going to take the Part-Dieu road; they argue about
+# the fastest route to the Crossroads the whole way back. Happy.
+# =====================================================================================================================
+RECRUITS["camille_ranger"] = dict(
+    level=22,
+    ask=("Kravel's whining about some French courier who works for a rival outfit, delivers faster than anybody and won't "
+         "carry a message he hasn't read, yes? I want to see this courier. Just to see. Don't make a face, putain, I "
+         "can see you making it."),
+    after=("He says the Gold Road's faster than the Southfury crossing, and he's wrong, and I'm going to prove it every "
+           "single week until one of us dies of old age. Don't tell anybody I'm happy, yes? I've got a reputation, "
+           "allez."),
+    people=[
+        ("rq_theo_roussel", "Courier Theo Roussel", "Crossroads", 46, 34, "human", "male", 7,
+         "Is there a package for you? If not, then out of my way, I've got eleven stops and the goblins time me with a sand glass, so allez, allez."),
+    ],
+    fights={
+        "rq_camille_ambush": dict(
+            zone="Central Barrens", sub="Raider's Rest Oasis", level=24, scales=True,
+            waves=[["Bandit Outrider", "Bandit Cutthroat"],
+                   ["Raider's Rest Smuggler", "Bandit Cutthroat", "Bandit Outrider"],
+                   ["Bandit Bombardier", "Bandit Cutthroat", "Bandit Cutthroat"]],
+            intro=("A courier's bicycle is lying on its side in the road by the oasis, its wheel still spinning, and the "
+                   "bandits have a lanky young man on his knees by the water. Camille stops dead, and then she's off the "
+                   "road and running before you've seen his face."),
+            between=["More of them come out from behind the smugglers' wagons, and Camille is shouting at the courier in "
+                     "French, and he's shouting back at her, and they're both furious.",
+                     "A bombardier lights a fuse on the rocks above, and Camille puts an arrow through it without breaking "
+                     "stride, swearing the whole time."],
+            won=("The bandits scatter into the grass. The courier gets up off his knees, looks at Camille, and says, in "
+                 "French, very calmly, that she's late."),
+            where="the road by Raider's Rest Oasis, where the courier's been ambushed"),
+    },
+    quests=[
+        dict(id="rq_camille_courier", title="He Reads Every Message", giver="razorhill_goblin_trader",
+             turn_in="razorhill_goblin_trader", zone="Razor Hill",
+             desc=("Camille was a bike courier in Lyon for nine years, the fastest in the city, twenty two minutes from the "
+                   "Croix-Rousse to Villeurbanne on a fixed gear she'd built twice. Her little brother Theo rode for the "
+                   "same company. On the morning of the Integration he was riding the Part-Dieu road, because she'd swapped "
+                   "shifts with him the night before so she could sleep in. She's said this out loud twice and regretted it "
+                   "both times. She's never looked for him on the lists. Kravel Coinsnatch, Razor Hill's goblin trader, "
+                   "has been complaining all week about a French courier, and Camille has gone very quiet."),
+             objectives=[{"type": "dialogue", "topics": ["the_courier", "his_habits", "his_road"]}],
+             accept=("Oh, now she wants to talk to me. All year she's ignored me, and now there's a Frenchman in it, she's "
+                     "all ears."),
+             done=("He rides the Southfury crossing down past Raider's Rest, twice a week, every week, and he's due through "
+                   "there today, if the bandits at the oasis haven't caught up with him yet, which between you and me "
+                   "they've been trying to. I'd go now, if I were her. I'm only saying it because he owes me a sand glass."),
+             line=("You ask him, yes? I'm busy drawing a map. Don't look at me, I'm drawing a map."),
+             topics={
+                 "the_courier": T(
+                     "Tell me about this French courier.",
+                     "Tall, skinny, mouth on him like a dockhand, rides some kind of two wheeled contraption he built out of a "
+                     "cart axle and spite. Works for the Steamwheedle's rival, out of Ratchet. Delivers faster than anybody in "
+                     "the Barrens, including me, which is a disgrace, and I've told him so. Rides like the road owes him money."),
+                 "his_habits": T(
+                     "What's this about reading messages?",
+                     "He won't carry a letter he hasn't read, won't do it, not for any money. Says he needs to know it's not a "
+                     "threat or a death notice before he carries it, because he's had to carry one of each and won't ever do "
+                     "it blind again. Very bad for business. Half my clients only use him because he's honest about it. "
+                     "Your friend went white as paper when I told her that part."),
+                 "his_road": T(
+                     "Which road does he ride?",
+                     "Ratchet to the Crossroads by the Southfury crossing and down past Raider's Rest Oasis, which nobody sane "
+                     "does, because the bandits at the oasis eat couriers. He says it's the fastest road in the Barrens. Your "
+                     "friend's been riding exactly the same road for a year, I've seen her map of it. She says it's the fastest "
+                     "too. That's not a coincidence, is it?"),
+             }),
+        dict(id="rq_camille_ambush", title="The Fastest Road", giver="razorhill_goblin_trader", turn_in="rq_theo_roussel",
+             zone="Central Barrens",
+             desc=("The French courier rides the Southfury crossing past Raider's Rest Oasis twice a week, because it's the "
+                   "fastest road in the Barrens, and the bandits at the oasis have been trying to catch him for a month. "
+                   "Camille rides exactly the same road, and she's mapped every stone of it, and she's never once met him "
+                   "on it. She hasn't said his name out loud. She's gone off down the road so fast you'll have to run to keep "
+                   "up. If the bandits have caught him, get him out."),
+             objectives=[{"type": "fight", "target": "rq_camille_ambush", "count": 1,
+                          "label": "Get the courier out of the ambush at Raider's Rest"}],
+             accept=("Go, go, before she leaves you behind. And tell the Frenchman he owes me a sand glass."),
+             done=("You're late, Camille. Three years, and you're late, of course you are, you were always late, you swapped "
+                   "a shift so you could sleep in and now look at you. Who's this, your friend? You have friends? Allez, "
+                   "help me get my bicycle up, the wheel's out of true and I'm not letting her touch it. She'll say she "
+                   "trued it better than me, and she'll be right, and I'll never hear the end of it."),
+             line=("Keep up, yes? I'm not waiting. If that's him, I'm not waiting for anybody, putain."),
+             topics={}),
+        dict(id="rq_camille_swapped_shift", title="The Part-Dieu Road", giver="rq_theo_roussel",
+             turn_in="rq_theo_roussel", zone="Crossroads",
+             desc=("Theo Roussel is alive. He landed somewhere else entirely, became a courier again because what else would "
+                   "he do, and for three years he's been reading every message he carries for exactly the reason Camille "
+                   "reads hers. They've walked his bicycle all the way back to the Crossroads arguing about spokes. Now "
+                   "they're sitting on the edge of the well, and Camille has gone quiet again, and Theo keeps looking at her "
+                   "sideways. Talk to Theo."),
+             objectives=[{"type": "dialogue", "topics": ["the_landing", "the_messages", "the_shift"]}],
+             accept=("Sit down, my sister's friend. She's about to say something serious, I can tell, she's got her serious "
+                     "face on, the one she uses for flat tyres."),
+             done=("She told me about the shift. She told me she swapped it to sleep in, and that she thought she'd killed me "
+                   "on the Part-Dieu road, and that she's thought it every day for three years. I laughed at her, I'm sorry, I "
+                   "did. I was always going to take the Part-Dieu road, it's the best road in Lyon, I'd have swapped with her "
+                   "myself if she'd asked. Then we argued about the fastest way back to the Crossroads, which is the Gold "
+                   "Road, and she's wrong. She hasn't stopped smiling. Don't tell her I told you."),
+             line=("I'm going to tell him something. Don't watch, yes? Look at the sky or something. It's very interesting, "
+                   "the sky."),
+             topics={
+                 "the_landing": T(
+                     "Where did you land, Theo?",
+                     "On a beach near Ratchet, still on my bicycle, still pedalling, into the sea. I rode out again, soaking, "
+                     "and the goblins on the dock laughed so much one of them offered me a job. I've been carrying things for "
+                     "goblins ever since. It's exactly the same as Lyon, except the clients are greener and the hills are "
+                     "worse."),
+                 "the_messages": T(
+                     "Why do you read every message?",
+                     "The first winter I carried a letter for a woman that told her her husband was dead. I didn't know what "
+                     "it said, and I handed it to her and watched her read it, and then I had to ride away. I swore I'd never "
+                     "carry one blind again. Camille says she does the same, exactly the same, for the same reason. We never "
+                     "talked about anything, the two of us, and it turns out we didn't need to."),
+                 "the_shift": T(
+                     "What happened with the swapped shift?",
+                     "She swapped my shift so she could sleep in, the night before, and I took the Part-Dieu road that morning, "
+                     "and then the world ended. She's carried that like a sack of stones for three years, she just told me. I "
+                     "never once thought of it. I always took the Part-Dieu road if I could get it. It's the best road in Lyon, "
+                     "everybody knows that."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# LIAM HARTIGAN (Sun Cleric 23, Ashenvale East). Goal: a crew that can do it without him. A wave of corruption worse than
+# anything before, and for once he asks for help; three villagers trained on his four-line protocol; the two kids
+# missing into the corrupted forest, and this time he lets you come. Ending (profile): the crew handled it; the girl
+# asleep against his arm, his first night's sleep in three years; he takes the children in; the protocol, five lines
+# now, one about not going in alone. Happy.
+# =====================================================================================================================
+RECRUITS["liam_suncleric"] = dict(
+    level=23,
+    ask=("Mate, it's coming through the village again, the corruption, and it's worse than anything I've seen. I can't do "
+         "it on my own this time. That's hard to say out loud, so I'll only say it once. Will you come?"),
+    after=("Five lines now, the protocol. The fifth one says nobody goes in alone, and I wrote it about myself. Kurz and "
+           "Ishka are asleep in the next room. I slept last night, mate, the whole night, sitting up against a wall. "
+           "First time since 2019."),
+    people=[
+        ("rq_elder_morgha", "Elder Varza", "Ashenvale East", "Warsong Lumber Camp", None, "orc", "female", 3,
+         "The demon blood's still coming out of some of us, slow, like a splinter. The newcomer with the sun in his "
+         "hands sits with the ones it's worst in."),
+    ],
+    fights={
+        "rq_liam_wastes": dict(
+            zone="Ashenvale East", sub="The Demon Wastes", level=25, scales=True,
+            waves=[["Fel Imp", "Fel Imp"],
+                   ["Felstalker", "Demonspawn Grunt", "Fel Imp"],
+                   ["Felstalker", "Felstalker", "Demonspawn Grunt"]],
+            intro=("The corruption comes up out of the Demon Wastes like smoke, and the things that live in it come with it, "
+                   "straight for the village. Behind you, three villagers Liam trained this morning are kneeling over the "
+                   "sick with shaking hands."),
+            between=["Liam holds the line with the sun in both hands and doesn't once look back at his crew. He's told them "
+                     "what to do, and he's trusting them to do it.",
+                     "The felstalkers come last, and Liam calls out a protocol line to the village without turning round, "
+                     "and somebody behind you calls it back, steady."],
+            won=("The corruption falls back into the Wastes. Liam turns round to the village for the first time, and every "
+                 "sick villager is breathing, and his crew is still kneeling there, working. Then somebody shouts that the "
+                 "children are gone."),
+            where="the edge of the Demon Wastes, between the corruption and the village"),
+        "rq_liam_kids": dict(
+            zone="Ashenvale East", sub="Satyr's Throne", level=25, scales=True,
+            waves=[["Satyr Trickster", "Satyr Trickster"],
+                   ["Satyr Soulstealer", "Satyr Trickster"],
+                   ["Satyr Ravager", "Satyr Soulstealer"]],
+            intro=("The children's footprints go into the corrupted forest toward the satyrs' ground, and the tricksters "
+                   "have been leading them deeper with voices that sound like their mother's. Liam goes in, and for once he "
+                   "says come on, mate, and means it."),
+            between=["A soulstealer has the boy by the arm, and Liam's voice drops lower and slower, the crisis voice, as he "
+                     "tells the boy to look at him and nobody else.",
+                     "The ravager comes out of the dark between you and the girl, and Liam puts himself in front of her "
+                     "without thinking, and lets you take the other side."],
+            won=("The forest goes quiet. Liam carries the girl, and the boy walks holding your hand and doesn't let go once "
+                 "the whole way back."),
+            where="the satyrs' ground in the corrupted forest"),
+    },
+    quests=[
+        dict(id="rq_liam_wave", title="Four Lines", giver="rq_elder_morgha", turn_in="rq_elder_morgha",
+             zone="Ashenvale East",
+             desc=("Liam fought bushfires and then drove ambulances in New South Wales for seventeen summers, and in 2019 the "
+                   "fires took two of his crew and something in him with them. He hasn't slept through a night since. Here "
+                   "the sun answers him the way a good crew does, and he works the village by the Warsong camp, where the "
+                   "demon blood burns out of the orcs slowly and nobody has a protocol for it. He's written one. It's four "
+                   "lines long and wrong in at least one place, and it's the only one there is. Now a wave of corruption is "
+                   "coming, worse than anything, and for once he's asked for help. Elder Varza will tell you what's coming."),
+             objectives=[{"type": "dialogue", "topics": ["the_wave", "the_protocol", "the_children"]}],
+             accept=("You're the one he asked. He's never once asked anybody for anything in fourteen months, so I'd like "
+                     "to look at you properly."),
+             done=("Three of ours have stood up to learn his four lines this morning: my nephew Durg, old Tasha, and the "
+                   "smith's girl, who faints at blood but says she'll get over it. He drilled them for an hour, calm as "
+                   "anything, and then he went white and sat down by himself. I think teaching them was harder than the "
+                   "fighting will be. Stand with him at the edge of the Wastes. He'll want to look forward, not back."),
+             line=("Ask her about the wave, would you? I'll get the three volunteers lined up. They're terrified, and "
+                   "honestly, mate, so am I."),
+             topics={
+                 "the_wave": T(
+                     "What's coming tonight?",
+                     "The corruption rises out of the Demon Wastes every season, like a tide, and it brings the old fever back "
+                     "into the ones it touches. This season it's higher than I've ever seen it, and it's coming tonight. "
+                     "There are twenty in the village with the blood still in them. Last season he had six to sit with, and "
+                     "he did it alone, and it nearly broke him."),
+                 "the_protocol": T(
+                     "What's his protocol?",
+                     "Four lines, scratched on a board by the well. Keep them warm, keep them talking, keep the light on the "
+                     "chest, and never let them sleep till the fever turns. He says one of the lines is wrong and he doesn't "
+                     "know which. It's the only thing anybody's ever written down for us. Our own shamans only ever told us "
+                     "to pray."),
+                 "the_children": T(
+                     "Who are the children he looks after?",
+                     "Kurz and Ishka, brother and sister, eight and six. Their mother didn't come out of the corruption last "
+                     "winter, and he sat with her till the end. He's been bringing them their supper every night since, and "
+                     "teaching the boy card tricks, and plaiting the girl's hair badly. Everybody in this camp can see what's "
+                     "happened, except him."),
+             }),
+        dict(id="rq_liam_wastes", title="The Crew", giver="rq_elder_morgha", turn_in="rq_elder_morgha",
+             zone="Ashenvale East",
+             desc=("The corruption is rising out of the Demon Wastes tonight, higher than anybody's ever seen it, and twenty "
+                   "villagers have the old fever coming back into them. Liam has trained three of them on his four lines this "
+                   "morning: Durg, old Tasha and the smith's girl who faints at blood. They'll treat the sick, and Liam will "
+                   "hold the line at the edge of the Wastes with you, and he won't look back at them once, because that's how "
+                   "you trust a crew. The smith's girl has been sick twice already, and she's still there. Hold the line, and let them work."),
+             objectives=[{"type": "fight", "target": "rq_liam_wastes", "count": 1,
+                          "label": "Hold the edge of the Demon Wastes while Liam's crew works"}],
+             accept=("Go on, then. The three of them are at the well with their hands shaking. They'll steady once it starts."),
+             done=("Every one of the twenty is breathing, and the crew did it, all of it, and the smith's girl didn't faint "
+                   "once. But Kurz and Ishka are gone. They slipped out while everybody was busy, and their tracks go into the "
+                   "forest toward the satyrs, where the voices are. The children say they hear their mother out there some "
+                   "nights. He's already pulling his boots back on. This time he looked at you before he went."),
+             line=("I'm not looking back, mate. They know what to do. If I look back, they'll think I don't believe they "
+                   "can."),
+             topics={}),
+        dict(id="rq_liam_kids", title="Not Alone", giver="rq_elder_morgha", turn_in="rq_elder_morgha",
+             zone="Ashenvale East",
+             desc=("Kurz and Ishka slipped out of the village while everybody was fighting the corruption, and their tracks "
+                   "go into the corrupted forest toward the satyrs' ground, where the tricksters call in voices that sound like "
+                   "people you've lost. The children have been hearing their mother out there for weeks. Liam has gone in alone "
+                   "after people a hundred times. This time he turned round at the edge of the trees and asked you to come. Go "
+                   "in with him and bring them home."),
+             objectives=[{"type": "fight", "target": "rq_liam_kids", "count": 1,
+                          "label": "Bring Kurz and Ishka home from the satyrs' ground"}],
+             accept=("Bring them home. All four of you."),
+             done=("You brought them home, and the crew had the whole village settled by the time you came back. Ishka fell "
+                   "asleep against his arm by the fire, and he didn't move all night, not once, sitting up against the wall "
+                   "with his eyes shut. I've never once seen him sleep. In the morning we asked him to take the children in. "
+                   "He said yes before I'd finished asking. Then he went to the board by the well and scratched a fifth line on "
+                   "his protocol. It says nobody goes in alone."),
+             line=("Come on, mate. With me, this time. I've gone in on my own enough times to know I shouldn't."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# ORLANDO RIVERA (Witch Doctor 23, the Shadowpine Altar). Goal: to find out if he can get home. The Puerto Rican trader
+# in Booty Bay who told him the island came through, with more to say; it came through whole, far across a sea no ship
+# has crossed; the farthest point any ship will sail, and the sea turns you back and nearly sinks you. Ending (profile):
+# he can't get home; the rail; he takes the next building he's offered and his hands don't shake; Casa Rivera, an empty
+# chair for Don Beni, and everybody who sits in it is family. Sad.
+# =====================================================================================================================
+RECRUITS["orlando_witchdoctor"] = dict(
+    level=23,
+    ask=("Papi, I found him, the trader who told me the island came through. He's in Booty Bay, and the message he sent "
+         "says he's got more to tell me. I'd like you there when he tells it, because I've got a feeling about it."),
+    after=("Casa Rivera, I'm calling it, after Mami's house in Santurce. There's a chair in the corner for Don Beni, and "
+           "nobody sits in it but whoever needs it most. Everybody who sits in my chairs is family now, papi. It's the "
+           "only family I can reach, so I'm keeping all of them."),
+    people=[
+        ("rq_wilfredo_ocasio", "Trader Wilfredo Ocasio", "Booty Bay", 44, 30, "human", "male", 12,
+         "Coffee from the south, salt from the north, and gossip from everywhere, at a fair price. Sit, have a cafecito, "
+         "you look like somebody who's crossed water to get here."),
+    ],
+    fights={
+        "rq_orlando_far_sea": dict(
+            zone="Southern Stranglethorn", sub="The Drowned Coast", level=40, scales=True,
+            waves=[["Saltscale Salvager", "Saltscale Salvager"],
+                   ["Saltscale Reaver", "Saltscale Siren", "Saltscale Salvager"],
+                   ["Saltscale Siren", "Saltscale Reaver", "Saltscale Reaver"]],
+            intro=("At the farthest point Wilfredo's captain will sail, the sea turns black and starts to climb, and the "
+                   "things that sink ships come up over the rails. Orlando stands at the bow with his razor in his teeth and "
+                   "the spirits in his hands."),
+            between=["The ship heels over in a wave as tall as a house, and the reavers climb aboard with it. Orlando "
+                     "shouts at the captain to keep going, and the captain shouts back that he can't.",
+                     "A siren sings from the water, and the whole crew turns toward her. Orlando sings louder, a bolero, "
+                     "badly, and the crew turns back."],
+            won=("The ship limps back toward the coast, half its rigging gone, with the sea still climbing behind it. "
+                 "Orlando stands at the stern rail looking at the place where the horizon was, and doesn't move."),
+            where="the farthest point a ship will sail, where the sea turns back"),
+    },
+    quests=[
+        dict(id="rq_orlando_trader", title="The Island Came Through", giver="rq_wilfredo_ocasio",
+             turn_in="rq_wilfredo_ocasio", zone="Booty Bay",
+             desc=("Orlando cut hair in Santurce for eleven years, in a shop where the neighbourhood came to talk, and his whole "
+                   "family lived within four streets of it: his mother, his sister Yari, Don Beni who came in for a cut every "
+                   "week whether he needed one or not. He landed on Fenris Isle with his pearl handled razor in his sleeve, and "
+                   "he was running a chair in a tent within a month. He's always said his family's fine, because a Puerto "
+                   "Rican trader once told him the island came through whole. It's thin, and everybody lets him have it. Now "
+                   "he's found the trader, in Booty Bay, and the trader says he's got more to tell."),
+             objectives=[{"type": "dialogue", "topics": ["the_island", "the_sea", "the_voyage"]}],
+             accept=("You must be the barber, sientate, sit down. I've been waiting a year for you to come and find me, and I've been "
+                     "dreading it a little, I'll be honest."),
+             done=("My captain will take you as far as he'll go, which is the farthest anybody goes, and then he'll turn round, "
+                   "because he wants to live, and so do I. I told your barber that, and he just smiled and said he'd like to "
+                   "see it with his own eyes. I know that smile. My father had it, the day he bought a boat he couldn't afford."),
+             line=("You ask him, papi, I'll only cry. I've been crying since I read his message, and I haven't even heard "
+                   "anything yet."),
+             topics={
+                 "the_island": T(
+                     "Did Puerto Rico really come through?",
+                     "Whole, mi hermano, the whole island, from Rincon to Fajardo, I saw it with my own eyes from the deck of a "
+                     "ship. The lights of San Juan at night, the hills, the smoke from the kitchens. People on the beaches waving. "
+                     "We got close enough to hear a radio playing salsa across the water. I've never told anybody that last "
+                     "part, because nobody would believe me."),
+                 "the_sea": T(
+                     "Why has nobody reached it?",
+                     "Because the sea between here and the island's full of things that sink ships, and it doesn't let anybody "
+                     "through. Storms out of a clear sky. Water that climbs. Things that come up over the rails at night. My "
+                     "ship got closer than any other has, and we lost half the crew getting back. No ship's tried since. No "
+                     "captain will."),
+                 "the_voyage": T(
+                     "Can anyone take him there?",
+                     "My captain will take him as far as the line, the farthest point any ship sails, where the water turns "
+                     "black. Past that, nobody goes. Your barber wants to try anyway, he says he has to see it, the place where "
+                     "the sea stops letting you. I understand him. I wish I didn't."),
+             }),
+        dict(id="rq_orlando_far_sea", title="Where the Sea Turns Back", giver="rq_wilfredo_ocasio",
+             turn_in="rq_wilfredo_ocasio", zone="Southern Stranglethorn",
+             desc=("Wilfredo's captain has agreed to sail out to the farthest point any ship will go, past the Drowned Coast, "
+                   "where the water turns black and starts to climb. Beyond it, somewhere, is the whole island of Puerto Rico, "
+                   "lights and hills and kitchens, and Orlando's family in it. Nobody's ever got through. Orlando insists on "
+                   "trying, because he says he has to see the place where the sea stops letting you. Sail with him, and keep "
+                   "the ship afloat when the sea pushes back."),
+             objectives=[{"type": "fight", "target": "rq_orlando_far_sea", "count": 1,
+                          "label": "Keep the ship afloat at the farthest point"}],
+             accept=("Hold on to something, the both of you, and don't listen to anything that sings."),
+             done=("We made it back, just, and I'll be patching that ship till spring. My captain says he's never seen the sea "
+                   "climb like that, and he's seen it twice. Your barber stood at the stern the whole way home, looking back. He "
+                   "didn't say a word. Not to me, not to the crew, not even to the spirits he talks to. Go and stand with him at "
+                   "the rail. I'd go myself, but I've already stood where he's standing."),
+             line=("I've got to see it, papi. Just once, with my own eyes, the place where I can't go any further. Then "
+                   "I'll know."),
+             topics={}),
+        dict(id="rq_orlando_the_rail", title="Casa Rivera", giver="rq_wilfredo_ocasio", turn_in="rq_wilfredo_ocasio",
+             zone="Booty Bay",
+             desc=("The ship's back in Booty Bay with half its rigging gone, and Orlando has been standing at the end of the "
+                   "pier for an hour, looking out at the sea. His family is probably alive, all of them, on an island he can "
+                   "never reach. He hasn't cried, which isn't like him. Wilfredo has brought two cups of coffee down the pier "
+                   "and stopped halfway, unsure whether to go on. Talk to Wilfredo."),
+             objectives=[{"type": "dialogue", "topics": ["the_rail", "his_family", "what_now"]}],
+             accept=("Take one of these cups to him, would you? I can't bring myself to. I keep thinking he'll ask me if I'm sure about what I "
+                     "saw."),
+             done=("He drank the coffee and gave me the cup back and said thank you, very politely, and then he said he was "
+                   "going back to Fenris Isle to take the next building anybody offered him. He's been offered six, he told me, "
+                   "and turned every one down, because taking a building meant he wasn't going home. He held his hands out and "
+                   "looked at them, and they weren't shaking. He's going to call it Casa Rivera, after his mother's house, and "
+                   "keep a chair in the corner empty for an old man called Don Beni."),
+             line=("Give me a minute at the rail, papi. Just a minute. I want to look at it properly before I turn round."),
+             topics={
+                 "the_rail": T(
+                     "How's Orlando holding up?",
+                     "Very still, which frightens me more than if he was shouting. He's got his hand on his razor in his sleeve, "
+                     "the way a man touches a rosary. When the ship turned, he didn't fight the captain. He just went to the "
+                     "stern and held the rail and watched. I think he knew before we sailed. I think he needed to see it."),
+                 "his_family": T(
+                     "Is his family really alive?",
+                     "Probably, all of them. The island came through whole, and the people I saw on the beaches were living, "
+                     "cooking, playing radios. His mother, his sister, his old regulars, they're very likely all there, alive "
+                     "and well and thinking about him. That's the hardest part, isn't it? They're probably fine, and they're just somewhere "
+                     "nobody can get to."),
+                 "what_now": T(
+                     "What will he do now?",
+                     "I asked him that, and he said he'd been offered six buildings on Fenris Isle for a shop, and he'd turned "
+                     "every one of them down, because taking one meant admitting he wasn't going home. He said that the "
+                     "next one he's offered, he'll take. He said it calmly, like a man deciding what to have for dinner. I believed him."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# OWEN PRYCE (Cultist 24, the Azurelode Mine). Goal: to find out what the voice wants. It finally gives him more than
+# hints: the deepest part of the mine, and something sealed to open; on the way down it offers him his mother, singing,
+# knowing him again; his hand on the seal. Ending (profile): he tells it no, out loud, and asks you to help make the seal
+# stronger; the voice goes silent forever and it's the loneliest he's ever been; he gives his record of everything it
+# said to the Forsaken apothecaries. Sad. What's behind the seal is never named.
+# =====================================================================================================================
+RECRUITS["owen_cultist"] = dict(
+    level=24,
+    ask=("It's given me more than hints, now then, for the first time in three years. It wants me to go to the deepest "
+         "part of the mine and open something. I'd like you to come down with me, mind. I'd like somebody there who "
+         "isn't in my head."),
+    after=("It's quiet in here now, all the way down. Nobody's said a word to me in my own head for a week, and it's the "
+           "loneliest I've ever been, and I'm ashamed of that. I promised myself I'd always say the worst thing first, so "
+           "there it is. I'll miss it. I'd rather talk to you."),
+    people=[],
+    fights={
+        "rq_owen_descent": dict(
+            zone="Western Hillsbrad", sub="Azurelode Mine", level=26, scales=True,
+            waves=[["Azurelode Kobold", "Kobold Tunneler"],
+                   ["Giant Spider", "Azurelode Kobold", "Kobold Tunneler"],
+                   ["Syndicate Prospector", "Kobold Tunneler", "Kobold Tunneler"]],
+            intro=("The deeper you go into the Azurelode workings, the heavier the air gets, and the kobolds down here dig "
+                   "toward the same place Owen's walking, with their eyes shut. He stops sometimes, mid sentence, "
+                   "listening."),
+            between=["Owen tells you quietly that it's offering him his mother now, singing in the chapel at home, knowing "
+                     "who he is. He keeps walking, and his voice doesn't change.",
+                     "The last of the diggers come out of a side tunnel, and behind them the passage ends at a wall of old "
+                     "stone with something cut into it that hurts to look at."],
+            won=("At the bottom of the mine there's a seal in the rock, old and cracked. Owen puts his hand flat on it. For a "
+                 "long time he doesn't move. Then he says no, out loud, to nobody you can see, and takes his hand away."),
+            where="the deepest workings of the Azurelode Mine"),
+    },
+    quests=[
+        dict(id="rq_owen_voice", title="More Than Hints", giver="hbw_mine_surveyor", turn_in="hbw_mine_surveyor",
+             zone="Western Hillsbrad",
+             desc=("Owen drove a lorry through the Welsh nights for eight years, talking into his CB radio to nobody, after his "
+                   "mother went into a home and forgot who he was. He landed in Hillsbrad with the handset still in his fist, "
+                   "and in his first week he went into the Azurelode Mine for shelter. In the dark something answered when he "
+                   "talked to himself, and it's been talking to him ever since. For three years it's given him hints. Now it's "
+                   "told him plainly: go to the deepest part of the mine and open what's sealed there. Surveyor Pell Iversen "
+                   "mapped those workings before they flooded, and Owen would like to see the map before he goes down."),
+             objectives=[{"type": "dialogue", "topics": ["the_deep_workings", "the_seal", "about_owen"]}],
+             accept=("So you're Owen's friend. He's never brought anybody up here before. He usually just nods at me and goes back down."),
+             done=("Take the copy of the lower sheet, then. If you're going down to that wall, go together and come back "
+                   "together, and if he starts walking toward it with his eyes shut, you stop him, whatever he tells you. I "
+                   "like him. He's the most honest man I've met on this side of the sea. He told me the worst thing about "
+                   "himself the first day I met him, before he told me his name."),
+             line=("You look at the map, and I'll look at the wall. It's very quiet up here, isn't it? It's never quiet "
+                   "down there."),
+             topics={
+                 "the_deep_workings": T(
+                     "What's in the deepest workings?",
+                     "The old Azurelode crews followed the silver down further than any mine in the valley, and then the water "
+                     "came in and they stopped. I mapped everything before it flooded. The deepest levels are dry again now, "
+                     "for some reason nobody can explain, and the kobolds have moved in. They dig toward one place, all of "
+                     "them, all the time, and they don't eat while they do it."),
+                 "the_seal": T(
+                     "Is there something sealed down there?",
+                     "On my lower sheet there's a wall at the very bottom, the end of the last gallery, that the old crew "
+                     "didn't cut. It's older than the mine, and there are marks on it I didn't draw, because they gave me a "
+                     "headache when I tried. The crew foreman wrote one line in his book about it: don't. That's the whole "
+                     "entry."),
+                 "about_owen": T(
+                     "What do you make of Owen?",
+                     "He's been living down there three years, deeper than anybody, in air that makes most people sick, and "
+                     "he comes up once a week for bread and to talk to me. He stops in the middle of sentences, listening to "
+                     "something. He told me once that eight years of talking to nobody was good preparation for talking to "
+                     "something. I've thought about that a great deal."),
+             }),
+        dict(id="rq_owen_descent", title="The Deepest Gallery", giver="hbw_mine_surveyor", turn_in="hbw_mine_surveyor",
+             zone="Western Hillsbrad",
+             desc=("A wall older than the mine stands at the bottom of the Azurelode workings, with marks on it that hurt to look "
+                   "at, and the voice in Owen's head wants him to open it. The kobolds in the deep workings dig toward it with "
+                   "their eyes shut. Owen's going down. He's told you that whatever the voice offers him on the way, he'll tell "
+                   "you, out loud, because he's always said the worst thing first. Go down with him and get him to the wall. "
+                   "What he does at the wall is up to him."),
+             objectives=[{"type": "fight", "target": "rq_owen_descent", "count": 1,
+                          "label": "Get Owen to the seal at the bottom of the mine"}],
+             accept=("Together down, together up. I'll be at the mouth of the mine until you come out."),
+             done=("He said no to it. He told me, he put his hand on it, and it offered him his mother, singing, knowing him, "
+                   "and he said no, out loud. Then he came up and asked me what it would take to make that wall stronger, "
+                   "properly, so nothing could dig through it. The kobolds are tunnelling round it, I said, from the side. "
+                   "He's going back down to stop them. He asked me to give you this sheet of the side galleries, and to tell "
+                   "you he's sorry for asking twice."),
+             line=("It's talking to me now, louder than it ever has. I'll tell you everything it says. Keep walking, "
+                   "now then, and don't let me stop."),
+             topics={}),
+        dict(id="rq_owen_seal", title="Tidy", giver="hbw_mine_surveyor", turn_in="hbw_southpoint_apothecary",
+             zone="Western Hillsbrad",
+             desc=("Owen told the voice no, and now he wants the seal at the bottom of the mine made stronger, so nothing can "
+                   "ever open it. The kobold tunnelers have been digging round it from the side galleries, eyes shut, for "
+                   "longer than anybody knew. Stop them, every one you can find, and collapse their tunnels behind them. Owen's carrying a notebook he hasn't let anybody see. When it's done, he has something to take to the Forsaken apothecary at Southpoint Tower."),
+             objectives=[{"type": "kill", "target": "Kobold Tunneler", "count": 6, "zone": "western_hillsbrad",
+                          "label": "Stop the tunnelers digging round the seal"}],
+             accept=("Six of them at least, by my count of the side galleries. Mind the roof, it's older than it looks."),
+             done=("He walked up from the mine and put a notebook on my table, three years of it, every word the voice ever "
+                   "said to him, in a lorry driver's handwriting, with dates. He said somebody should have the route, so the "
+                   "next one who hears it knows where it leads. Then he said it had gone silent the moment the last tunnel "
+                   "came down, completely, not even a whisper. He said it was the loneliest he's ever been, and that he was ashamed of "
+                   "missing it, and that he was telling me because he always says the worst thing first."),
+             line=("It's gone very quiet, mind, very quiet. Let's make it tidy, the both of us. Then I'm never coming back "
+                   "down here."),
+             topics={}),
     ],
 )

@@ -1073,7 +1073,7 @@
       "zone": "Northern Stranglethorn",
       "at": [
         84,
-        135
+        136
       ],
       "radius": 3,
       "level": 30,
@@ -1172,6 +1172,214 @@
       "objective": "rq_cristobal_fire_line",
       "where": "the fire line across the Field of Giants",
       "recruit": "cristobal_knight"
+    },
+    "rq_giorgi_rustlers": {
+      "zone": "Eastern Hillsbrad",
+      "at": [
+        125,
+        28
+      ],
+      "radius": 3,
+      "level": 23,
+      "scales": true,
+      "waves": [
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit"
+        ],
+        [
+          "Syndicate Spellbinder",
+          "Syndicate Bandit",
+          "Syndicate Bandit"
+        ],
+        [
+          "Syndicate Spellbinder",
+          "Syndicate Spellbinder",
+          "Syndicate Bandit"
+        ]
+      ],
+      "intro": "The trail of cut fences and quiet hoofprints ends at the Syndicate camp on Gavin's Naze, where eleven of Tarren Mill's sheep are penned behind a wagon, waiting to be driven to Durnholde. Giorgi stands up out of the bracken and doesn't hide.",
+      "between": [
+        "The Syndicate's men come out from the wagons with their knives, and Giorgi says, slowly, that the sheep are going home.",
+        "Their spellbinders try to put the flock to sleep and scatter it at once, and Giorgi whistles, once, and every sheep in the pen turns to face him."
+      ],
+      "won": "The camp's broken. Giorgi opens the pen and walks out first, and the sheep follow him in a line down the hill without anybody driving them, like they've been waiting for him all along.",
+      "objective": "rq_giorgi_rustlers",
+      "where": "the Syndicate's camp on Gavin's Naze",
+      "recruit": "giorgi_primalist"
+    },
+    "rq_camille_ambush": {
+      "zone": "Central Barrens",
+      "at": [
+        225,
+        215
+      ],
+      "radius": 3,
+      "level": 24,
+      "scales": true,
+      "waves": [
+        [
+          "Bandit Outrider",
+          "Bandit Cutthroat"
+        ],
+        [
+          "Raider's Rest Smuggler",
+          "Bandit Cutthroat",
+          "Bandit Outrider"
+        ],
+        [
+          "Bandit Bombardier",
+          "Bandit Cutthroat",
+          "Bandit Cutthroat"
+        ]
+      ],
+      "intro": "A courier's bicycle is lying on its side in the road by the oasis, its wheel still spinning, and the bandits have a lanky young man on his knees by the water. Camille stops dead, and then she's off the road and running before you've seen his face.",
+      "between": [
+        "More of them come out from behind the smugglers' wagons, and Camille is shouting at the courier in French, and he's shouting back at her, and they're both furious.",
+        "A bombardier lights a fuse on the rocks above, and Camille puts an arrow through it without breaking stride, swearing the whole time."
+      ],
+      "won": "The bandits scatter into the grass. The courier gets up off his knees, looks at Camille, and says, in French, very calmly, that she's late.",
+      "objective": "rq_camille_ambush",
+      "where": "the road by Raider's Rest Oasis, where the courier's been ambushed",
+      "recruit": "camille_ranger"
+    },
+    "rq_liam_wastes": {
+      "zone": "Ashenvale East",
+      "at": [
+        160,
+        170
+      ],
+      "radius": 3,
+      "level": 25,
+      "scales": true,
+      "waves": [
+        [
+          "Fel Imp",
+          "Fel Imp"
+        ],
+        [
+          "Felstalker",
+          "Demonspawn Grunt",
+          "Fel Imp"
+        ],
+        [
+          "Felstalker",
+          "Felstalker",
+          "Demonspawn Grunt"
+        ]
+      ],
+      "intro": "The corruption comes up out of the Demon Wastes like smoke, and the things that live in it come with it, straight for the village. Behind you, three villagers Liam trained this morning are kneeling over the sick with shaking hands.",
+      "between": [
+        "Liam holds the line with the sun in both hands and doesn't once look back at his crew. He's told them what to do, and he's trusting them to do it.",
+        "The felstalkers come last, and Liam calls out a protocol line to the village without turning round, and somebody behind you calls it back, steady."
+      ],
+      "won": "The corruption falls back into the Wastes. Liam turns round to the village for the first time, and every sick villager is breathing, and his crew is still kneeling there, working. Then somebody shouts that the children are gone.",
+      "objective": "rq_liam_wastes",
+      "where": "the edge of the Demon Wastes, between the corruption and the village",
+      "recruit": "liam_suncleric"
+    },
+    "rq_liam_kids": {
+      "zone": "Ashenvale East",
+      "at": [
+        137,
+        76
+      ],
+      "radius": 3,
+      "level": 25,
+      "scales": true,
+      "waves": [
+        [
+          "Satyr Trickster",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Soulstealer",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Ravager",
+          "Satyr Soulstealer"
+        ]
+      ],
+      "intro": "The children's footprints go into the corrupted forest toward the satyrs' ground, and the tricksters have been leading them deeper with voices that sound like their mother's. Liam goes in, and for once he says come on, mate, and means it.",
+      "between": [
+        "A soulstealer has the boy by the arm, and Liam's voice drops lower and slower, the crisis voice, as he tells the boy to look at him and nobody else.",
+        "The ravager comes out of the dark between you and the girl, and Liam puts himself in front of her without thinking, and lets you take the other side."
+      ],
+      "won": "The forest goes quiet. Liam carries the girl, and the boy walks holding your hand and doesn't let go once the whole way back.",
+      "objective": "rq_liam_kids",
+      "where": "the satyrs' ground in the corrupted forest",
+      "recruit": "liam_suncleric"
+    },
+    "rq_orlando_far_sea": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        165,
+        118
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Saltscale Salvager",
+          "Saltscale Salvager"
+        ],
+        [
+          "Saltscale Reaver",
+          "Saltscale Siren",
+          "Saltscale Salvager"
+        ],
+        [
+          "Saltscale Siren",
+          "Saltscale Reaver",
+          "Saltscale Reaver"
+        ]
+      ],
+      "intro": "At the farthest point Wilfredo's captain will sail, the sea turns black and starts to climb, and the things that sink ships come up over the rails. Orlando stands at the bow with his razor in his teeth and the spirits in his hands.",
+      "between": [
+        "The ship heels over in a wave as tall as a house, and the reavers climb aboard with it. Orlando shouts at the captain to keep going, and the captain shouts back that he can't.",
+        "A siren sings from the water, and the whole crew turns toward her. Orlando sings louder, a bolero, badly, and the crew turns back."
+      ],
+      "won": "The ship limps back toward the coast, half its rigging gone, with the sea still climbing behind it. Orlando stands at the stern rail looking at the place where the horizon was, and doesn't move.",
+      "objective": "rq_orlando_far_sea",
+      "where": "the farthest point a ship will sail, where the sea turns back",
+      "recruit": "orlando_witchdoctor"
+    },
+    "rq_owen_descent": {
+      "zone": "Western Hillsbrad",
+      "at": [
+        37,
+        60
+      ],
+      "radius": 3,
+      "level": 26,
+      "scales": true,
+      "waves": [
+        [
+          "Azurelode Kobold",
+          "Kobold Tunneler"
+        ],
+        [
+          "Giant Spider",
+          "Azurelode Kobold",
+          "Kobold Tunneler"
+        ],
+        [
+          "Syndicate Prospector",
+          "Kobold Tunneler",
+          "Kobold Tunneler"
+        ]
+      ],
+      "intro": "The deeper you go into the Azurelode workings, the heavier the air gets, and the kobolds down here dig toward the same place Owen's walking, with their eyes shut. He stops sometimes, mid sentence, listening.",
+      "between": [
+        "Owen tells you quietly that it's offering him his mother now, singing in the chapel at home, knowing who he is. He keeps walking, and his voice doesn't change.",
+        "The last of the diggers come out of a side tunnel, and behind them the passage ends at a wall of old stone with something cut into it that hurts to look at."
+      ],
+      "won": "At the bottom of the mine there's a seal in the rock, old and cracked. Owen puts his hand flat on it. For a long time he doesn't move. Then he says no, out loud, to nobody you can see, and takes his hand away.",
+      "objective": "rq_owen_descent",
+      "where": "the deepest workings of the Azurelode Mine",
+      "recruit": "owen_cultist"
     }
   }
 }
