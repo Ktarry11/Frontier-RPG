@@ -1659,6 +1659,177 @@
       "objective": "rq_imelda_green_cut",
       "where": "the Green Cut, the last stretch before the arena",
       "recruit": "imelda_primalist"
+    },
+    "rq_ileana_orchard": {
+      "zone": "Silverpine North",
+      "at": [
+        42,
+        131
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Orchard Shambler",
+          "Windfall Wasp"
+        ],
+        [
+          "Corrupted Treant",
+          "Orchard Shambler"
+        ],
+        [
+          "Corrupted Treant",
+          "Windfall Wasp",
+          "Windfall Wasp"
+        ]
+      ],
+      "intro": "The luthier said the old maples in Malden's Orchard grew slow and straight for a hundred years before the plague came, and that the heartwood's still sound. Ileana picks out the tree she wants in ten seconds, and the orchard wakes up.",
+      "between": [
+        "Ileana tells you your footwork is a disgrace, and then freezes the shambler behind you solid before it can take your head off.",
+        "A treant pulls itself out of the ground under the maple she wants, and Ileana says, coldly, that it's standing on her violin."
+      ],
+      "won": "The orchard's quiet. Ileana cuts a billet of heartwood from the old maple, taps it with her knuckle, listens, and says it'll do, which is the most enthusiastic thing she's said all year.",
+      "objective": "rq_ileana_orchard",
+      "where": "the old maples of Malden's Orchard",
+      "recruit": "ileana_necromancer"
+    },
+    "rq_ileana_farthing": {
+      "zone": "Silverpine North",
+      "at": [
+        43,
+        28
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Farthing Hound",
+          "Farthing Hound"
+        ],
+        [
+          "Risen Farmhand",
+          "Farthing Hound",
+          "Risen Farmhand"
+        ],
+        [
+          "Risen Farmhand",
+          "Risen Farmhand",
+          "Farthing Hound"
+        ]
+      ],
+      "intro": "Olsen's Farthing kept draft horses once, and the luthier wants white tail hair from them for the bow and gut for the strings, and he says the farthing still has what he needs in its old tack room. The dead who work the farthing don't want it disturbed.",
+      "between": [
+        "Ileana says the farmhands are holding their forks like amateurs, and then she does something cold and precise that takes two of them off your back at once.",
+        "The last of the hounds come out of the barn, and Ileana counts the rhythm of their charge out loud, in Romanian, and steps aside on the beat."
+      ],
+      "won": "The farthing's quiet. Ileana comes out of the old tack room with a hank of white horsehair and a coil of gut wrapped in cloth, and tells you you've saved her life once today, so she's only one ahead.",
+      "objective": "rq_ileana_farthing",
+      "where": "the old tack room at Olsen's Farthing",
+      "recruit": "ileana_necromancer"
+    },
+    "rq_rhys_blackneedle": {
+      "zone": "The Aspen Wilderness",
+      "at": [
+        150,
+        78
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Blackneedle Wolf",
+          "Blackneedle Wolf"
+        ],
+        [
+          "Timber Bear",
+          "Goldwood Lynx"
+        ],
+        [
+          "Blackneedle Wolf",
+          "Timber Bear",
+          "Blackneedle Wolf"
+        ]
+      ],
+      "intro": "Tegan comes back from her scouting low and fast, and lands on Rhys's glove with her feathers up. He goes very quiet and says wolves, mind, ahead and left. He's quite right.",
+      "between": [
+        "Tegan circles over the rise calling, and Rhys reads her like a map, telling you where the bear's coming from before you can see it.",
+        "The pack comes again from the trees, and Rhys whistles Tegan up out of harm's way before he draws, talking to her the whole time in Welsh."
+      ],
+      "won": "The rise is quiet. Tegan drops onto Rhys's glove and he feeds her from his pouch, telling her she's a good girl, tidy, very tidy. Then he looks down into the meadow beyond, where there's a ring of old tents.",
+      "objective": "rq_rhys_blackneedle",
+      "where": "Blackneedle Rise, above the meadow",
+      "recruit": "rhys_ranger"
+    },
+    "rq_eino_green_cut": {
+      "zone": "Northern Stranglethorn",
+      "at": [
+        92,
+        84
+      ],
+      "radius": 3,
+      "level": 34,
+      "scales": true,
+      "waves": [
+        [
+          "Zul'Marosh Stonehand",
+          "Zul'Marosh Stonehand"
+        ],
+        [
+          "Zul'Marosh Vinespeaker",
+          "Zul'Marosh Stairwarden"
+        ],
+        [
+          "Zul'Marosh Stonehand",
+          "Zul'Marosh Stairwarden",
+          "Zul'Marosh Vinespeaker"
+        ]
+      ],
+      "intro": "Eino and Juha are nose to nose by the saw pit, shouting in Finnish, when the drums start in the trees. The trolls of Zul'Marosh come out of the jungle at the camp from three sides, and the brothers turn round at the same moment, the same way, with the same axe grip.",
+      "between": [
+        "A vinespeaker calls the creepers down over the saw pit. Eino cuts through them without a word, and Juha's right behind him, finishing the job.",
+        "The last of the trolls come at the felled timber stacks. The brothers take one side each, back to back, and neither of them says anything at all."
+      ],
+      "won": "The camp's quiet except for the goblins counting their saws. Eino and Juha stand in the mud, breathing hard, not looking at each other. Then Juha says something in Finnish, very quietly, and Eino nods once.",
+      "objective": "rq_eino_green_cut",
+      "where": "The Green Cut, by the saw pit",
+      "recruit": "eino_barbarian"
+    },
+    "rq_driss_spring": {
+      "zone": "The Shimmering Flats",
+      "at": [
+        170,
+        105
+      ],
+      "radius": 3,
+      "level": 35,
+      "scales": true,
+      "waves": [
+        [
+          "Mound Sentinel",
+          "Hive Spitter"
+        ],
+        [
+          "Mirage Basilisk",
+          "Flats Tunneler"
+        ],
+        [
+          "Mound Sentinel",
+          "Mirage Basilisk",
+          "Hive Spitter"
+        ]
+      ],
+      "intro": "Out in the Deep Pan, where the heat comes up off the salt like a wall, Driss kneels and puts his palm flat on the crust. He says a few words in his own language and waits. Then he points, and digs, and there's water under the salt, clear and cold. The things that have been drinking from it alone come up out of the mounds.",
+      "between": [
+        "Driss calls the lightning down on the sentinels without raising his voice, the way a man calls his camels home in the evening.",
+        "A basilisk slides out of the shimmer where there wasn't anything a moment ago. Driss says the desert will teach it, and the desert does."
+      ],
+      "won": "The Deep Pan goes still. Driss fills a waterskin at the spring and gives it to you before he drinks himself. Then he marks the place with a cairn of salt blocks, and says thank you, in his own language, to the ground.",
+      "objective": "rq_driss_spring",
+      "where": "the Deep Pan, at the spring under the salt",
+      "recruit": "driss_shaman"
     }
   }
 }
