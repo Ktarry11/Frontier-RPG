@@ -3051,6 +3051,108 @@
       "objective": "rq_emiliano_drakes",
       "where": "the drakes of the Emberdeep Approach",
       "recruit": "emiliano_pyromancer"
+    },
+    "rq_mohammed_promenade": {
+      "zone": "East Azshara",
+      "at": [
+        140,
+        110
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": true,
+      "waves": [
+        [
+          "Promenade Noble",
+          "Drowned Hound"
+        ],
+        [
+          "Promenade Handmaiden",
+          "Promenade Noble"
+        ],
+        [
+          "Drowned Hound",
+          "Promenade Noble",
+          "Promenade Handmaiden"
+        ]
+      ],
+      "intro": "The Drowned Promenade is exactly as he's dreamed it, white stone running down into the sea, and the queen's court walking it, drowned and courteous and terrible. Mohammed stops at the top and goes very pale. Then he says the travellers are in the third arcade on the left, behind the fountain, and walks straight down toward it.",
+      "between": [
+        "Mohammed sees the court move a breath before it moves, and tells you so, calmly, the way he'd warn a guest about a loose stair.",
+        "A drowned noble bows to him, exactly as one does in the dream. Mohammed bows back, out of habit, and then says ayb, very firmly, and doesn't let it touch you."
+      ],
+      "won": "Behind the fountain, in the third arcade on the left, a family of travellers is huddled against the wall, soaked and frightened, exactly where he said. The mother looks up at Mohammed and says his name, and then she asks him, shakily, if he's still making the tea.",
+      "objective": "rq_mohammed_promenade",
+      "where": "the third arcade of the Drowned Promenade",
+      "recruit": "mohammed_chronomancer"
+    },
+    "rq_tobias_quarry": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        110,
+        58
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": true,
+      "waves": [
+        [
+          "Scar Bone Construct",
+          "Plague-Rotted Bear"
+        ],
+        [
+          "Scar Bone Construct",
+          "Scar Bone Construct"
+        ],
+        [
+          "Plague-Rotted Bear",
+          "Scar Bone Construct",
+          "Plague-Rotted Bear"
+        ]
+      ],
+      "intro": "The old quarry at the Pestilent Scar still has good grey stone in its face, the best in the east, and the Scourge have been building things out of the bones of the dead who worked it. Tobias chooses the blocks by knocking on them with his mallet and listening, humming low, and the constructs come for the noise.",
+      "between": [
+        "Tobias stands in front of the cart like a wall, and nothing gets past him to the stone. He says genau, very quietly, each time one breaks against him.",
+        "More constructs come up out of the scar. Tobias puts down a block he's carrying, very carefully, so as not to chip it, and then he picks up his hammer."
+      ],
+      "won": "The cart's loaded, eleven grey blocks, every one chosen and knocked and listened to. Tobias runs his hand over the top block, nods, and says that'll hold. Then he starts pulling the cart himself, toward the chapel, without waiting.",
+      "objective": "rq_tobias_quarry",
+      "where": "the old quarry at the Pestilent Scar",
+      "recruit": "tobias_paladin"
+    },
+    "rq_tobias_wall": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        128,
+        74
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": true,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Terrordale Ghoul",
+          "Scar Bone Construct"
+        ],
+        [
+          "Darrowshire Ghoul",
+          "Terrordale Ghoul",
+          "Darrowshire Ghoul"
+        ]
+      ],
+      "intro": "Three days and nights Tobias rebuilt the eastern wall without sleeping, stone by stone, and on the fourth night the Scourge come. They come at the new wall in a tide, and Tobias stands on top of it with his hammer and the Light, singing bass under his breath.",
+      "between": [
+        "The ghouls throw themselves at the new stone, and it doesn't move. Tobias says, very quietly, that's good mortar.",
+        "A construct batters at the wall's corner. Tobias drops down in front of it and holds it there, a wall in front of a wall, until it breaks."
+      ],
+      "won": "The tide breaks and goes back east. The wall's holding, every stone. Tobias climbs down, walks along the foot of it among the fallen, checking the mortar out of habit. Then he stops beside one of them, a dead thing in a mason's apron, and kneels, and doesn't get up.",
+      "objective": "rq_tobias_wall",
+      "where": "the eastern wall at Light's Hope",
+      "recruit": "tobias_paladin"
     }
   }
 }
