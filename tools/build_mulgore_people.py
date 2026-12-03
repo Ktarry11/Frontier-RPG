@@ -53,9 +53,12 @@ ART_OF = {
     "et_aelyra": "es_arch_druid", "et_banker": "org_banker",
 }
 
+#: SOME OF THE CAMP CAME WITH IT (Kyle, 2 Dec 2026: "Ensure camp T and eclipsed T have same named vendors when
+#: applicable - they are technically 'same'... dont do a perfect overlap though"). The innkeeper and the quartermaster
+#: are Camp Taurajo's own, Innkeeper Mahkra and Hela Windhoof; everybody else here is their own person.
 #: vendor_id -> (map, name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
 VENDORS = {
-    "et_quartermaster": ("camp", "Quartermaster Tooga Redmane", "tauren", F, 9, "down", 60, True,
+    "et_quartermaster": ("camp", "Hela Windhoof", "tauren", F, 9, "down", 60, True,
                          ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone",
                           "flux_strong", "high_table_feast", "meal_ember_glazed_ribs", "drink_starfall_wine",
                           "beast_lure_greater"],
@@ -118,7 +121,7 @@ AMBIENT = {
                          "it doesn't lift. Report to Elder Longtread at the roundhouse, and keep your weapon close "
                          "inside the wall."),
     # ---------------------------------------------------------------- the camp's services
-    "et_innkeeper": ("camp", "Innkeeper Wahanka", "tauren", F, 5, "down",
+    "et_innkeeper": ("camp", "Innkeeper Mahkra", "tauren", F, 5, "down",
                      "There's a fire and a bedroll, and that's the whole inn. Nobody sleeps well under the eclipse, "
                      "but you'll sleep. I'll bind your hearth here if you're staying."),
     "et_banker": ("camp", "MerchantTusk", "troll", M, 3, "down",
@@ -147,7 +150,7 @@ AMBIENT = {
                    "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
                    "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
 }
-MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Wahanka")
+MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 
 def load(p):
