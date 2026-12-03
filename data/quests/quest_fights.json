@@ -3221,6 +3221,108 @@
       "objective": "rq_taras_rupture",
       "where": "the Rupture, on the way to the wheel",
       "recruit": "taras_witchhunter"
+    },
+    "rq_mariana_tarn": {
+      "zone": "Deadwind West",
+      "at": [
+        93,
+        149
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Sickwater Leech",
+          "Fused Bat"
+        ],
+        [
+          "Tarn Horror",
+          "Sickwater Leech"
+        ],
+        [
+          "Dissolving Stag",
+          "Tarn Horror",
+          "Fused Bat"
+        ]
+      ],
+      "intro": "Blackcap grows only on the edge of the Black Tarn, where the seep's thickest, a pale fungus like wet paper. Mariana tells you exactly what she's going to do before she does it: kneel, cut, wrap, count. Then she kneels, and the tarn doesn't like it.",
+      "between": [
+        "Mariana heals you exactly where you're hurt and nowhere else, the Light aimed like a beam, and explains each one as she does it.",
+        "Something rises out of the tarn with too many eyes. Mariana says, calmly, that's not on any chart I've got, and keeps cutting."
+      ],
+      "won": "Mariana has eleven caps of blackcap wrapped in waxed cloth, counted twice, and a note of exactly where each one grew. She checks the dosimeter on her collar, writes the reading down, and says that'll do for three weeks.",
+      "objective": "rq_mariana_tarn",
+      "where": "the edge of the Black Tarn",
+      "recruit": "mariana_priest"
+    },
+    "rq_dale_field": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        35,
+        123
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Darrowshire Spirit",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Spirit",
+          "Darrowshire Ghoul"
+        ]
+      ],
+      "intro": "The field's in a fold of the hills by Darrowshire, grey and dead, and Dale walks it row by row, swinging the scythe in long even passes like the last pass of a harvest. The dead that stand in it don't move aside for him.",
+      "between": [
+        "Dale never hurries, not even now. Each pass of the scythe is the same length as the last, and things fall in rows.",
+        "Something that was a farmer once comes at him out of the furrows. Dale says, well, that's a deal, and lays it down gently with the rest."
+      ],
+      "won": "The field's clear. Dale kneels and rubs the soil between his fingers for a long time, then tastes it, and nods. He burns the last blight out of the corner with a torch, slowly, row by row. Then he takes the seed packet out of his shirt pocket, and opens it.",
+      "objective": "rq_dale_field",
+      "where": "the field by Darrowshire",
+      "recruit": "dale_reaper"
+    },
+    "rq_dale_season": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        86,
+        52
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Blackwood Drowned",
+          "Blackwood Snapjaw"
+        ],
+        [
+          "Plague-Rotted Bear",
+          "Blackwood Drowned"
+        ],
+        [
+          "Blackwood Snapjaw",
+          "Plague-Rotted Bear",
+          "Blackwood Drowned"
+        ]
+      ],
+      "intro": "The wheat's coming up green in the fold of the hills, the first green anybody's seen in the east for years, and everything in the dark has noticed. On the worst night of the season they come up out of Blackwood Lake for it, and Dale stands at the edge of his field with the scythe.",
+      "between": [
+        "Dale stands between the lake and the wheat, and doesn't move, and doesn't hurry, and nothing reaches the green.",
+        "A bear that's half rotted comes through the reeds. Dale says, uff da, and takes his time about it."
+      ],
+      "won": "Dawn comes up over the field, and it's standing, every row, green going gold at the tips. Dale walks the edge of it with his cap on, which he only does when the work's done. He doesn't say anything at all.",
+      "objective": "rq_dale_season",
+      "where": "the edge of Dale's field, below Blackwood Lake",
+      "recruit": "dale_reaper"
     }
   }
 }
