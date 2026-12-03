@@ -3459,6 +3459,40 @@
       "objective": "rq_valentina_ridge",
       "where": "the high ridge above Jadefire Glen",
       "recruit": "valentina_starcaller"
+    },
+    "rq_tarek_well": {
+      "zone": "Ashenvale East",
+      "at": [
+        137,
+        76
+      ],
+      "radius": 3,
+      "level": 28,
+      "scales": true,
+      "waves": [
+        [
+          "Satyr Trickster",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Soulstealer",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Ravager",
+          "Satyr Soulstealer",
+          "Satyr Trickster"
+        ]
+      ],
+      "intro": "The spring Tarek chose for the fourth well rises below the Satyr's Throne, the cleanest water in east Ashenvale, and the satyrs have been fouling the ground around it for spite. Tarek walks the site with his notebook, marks where the shaft goes, and then puts the notebook away and takes up his shield.",
+      "between": [
+        "Tarek fights the way he builds, careful, measured, every step chosen, and he keeps himself between the satyrs and the spring.",
+        "A soulstealer tries to foul the water with something dark. Tarek says no, very quietly, and the Templar oath comes up off him like heat."
+      ],
+      "won": "The site's clean. Tarek kneels by the spring, tastes it, and writes a number in his notebook. Then he starts marking out the shaft with stakes and string, one after another, and doesn't look up for an hour. He says it keeps his hands busy while he waits for a letter.",
+      "objective": "rq_tarek_well",
+      "where": "the spring below the Satyr's Throne",
+      "recruit": "tarek_templar"
     }
   }
 }
