@@ -3931,6 +3931,175 @@
       "objective": "rq_andres_shrine",
       "where": "the old Kharad shrine in the roots of the Strangled Sanctuary",
       "recruit": "andres_felsworn"
+    },
+    "rq_nadim_roots": {
+      "zone": "The Gilded Canopy",
+      "at": [
+        99,
+        67
+      ],
+      "radius": 3,
+      "level": 15,
+      "scales": true,
+      "waves": [
+        [
+          "Gold-Crest Boar",
+          "Pollen Wisp"
+        ],
+        [
+          "Gold Sapling",
+          "Gold Sapling",
+          "Pollen Wisp"
+        ],
+        [
+          "Gold-Crest Boar",
+          "Gold-Crest Boar",
+          "Gold Sapling"
+        ]
+      ],
+      "intro": "The way down to the Sunmother's heart runs through her roots, a tunnel of living gold wood that smells of smoke where it shouldn't. Everything that lives down here has gone sick and wild with it. Nadim checks his hands, one and then the other, the way he does every morning, and walks in.",
+      "between": [
+        "Nadim stops at a scorched root as thick as a house wall and lays his palm on it, frowning like a doctor reading a chart. He says, deeper, much deeper, and you keep the maddened things off him.",
+        "The smell of old burning gets stronger with every step. Nadim mutters in Arabic and then, in English, that he's smelled this before, in a port, and he'd rather not again."
+      ],
+      "won": "The roots open out ahead into a hollow, dark and huge, and at the heart of it something glows a dull, sick red. Nadim goes very still, then rolls up his sleeves. He tells you this is going to take a while.",
+      "objective": "rq_nadim_roots",
+      "where": "the Sunmother's roots",
+      "recruit": "nadim_pyromancer"
+    },
+    "rq_nadim_heart": {
+      "zone": "The Gilded Canopy",
+      "at": [
+        96,
+        60
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Blight Grub",
+          "Blight Grub"
+        ],
+        [
+          "Gnawed Rotbark",
+          "Blight Grub"
+        ],
+        [
+          "Bark Hulk",
+          "Gnawed Rotbark"
+        ]
+      ],
+      "intro": "In the hollow at the Sunmother's core the burn is a wound in the wood the size of a room, still smouldering after who knows how long. Nadim puts both hands flat against it, and his fire comes up gold, not red. The rot feels it, and everything it's called starts crawling toward him out of the dark.",
+      "between": [
+        "Nadim doesn't look round once. He talks to the tree under his breath, the way he'd talk to a patient on his ward, in Arabic and French and English, and the wound under his hands is closing a finger's width at a time.",
+        "He's sweating, shaking, and the fire's still gold. He tells you, very calmly, ten more minutes, the way a nurse says it to a frightened family."
+      ],
+      "won": "The last of the rot's creatures crumbles, and under Nadim's hands the burn closes over with new wood, pale and smooth. He takes his hands away and stares at them. Then he sits down on the floor of the hollow and laughs, and keeps laughing, until he's crying a little too.",
+      "objective": "rq_nadim_heart",
+      "where": "the hollow at the Sunmother's heart",
+      "recruit": "nadim_pyromancer"
+    },
+    "rq_rafael_flight": {
+      "zone": "The Lenswold",
+      "at": [
+        100,
+        83
+      ],
+      "radius": 3,
+      "level": 18,
+      "scales": true,
+      "waves": [
+        [
+          "Garden Clockwork Owl",
+          "Garden Clockwork Owl"
+        ],
+        [
+          "Topiary Sentinel",
+          "Garden Clockwork Owl"
+        ],
+        [
+          "Orrery Arm Construct",
+          "Topiary Sentinel",
+          "Garden Clockwork Owl"
+        ]
+      ],
+      "intro": "Rafael sets the courier down on a sundial in the Orrery Gardens, opens the little panel in its chest, and touches two wires together. It hums, a sound nobody's heard in centuries, and its wings shiver. Every piece of old clockwork in the gardens hears it too, and turns its head.",
+      "between": [
+        "The courier's warming up, one wing beating, then the other. Rafael's on his knees beside it, talking to it in Portuguese, the way he'd talk to a drone on a start line. Keep the gardens off them.",
+        "Both wings are beating now, and it lifts an inch off the sundial and settles again. Rafael shouts, quase, almost, almost, and the gardens come again."
+      ],
+      "won": "The courier lifts off the sundial, wobbles once, rights itself, and climbs into the open sky over the Lenswold. Rafael stands with his hands on his head, watching it go, not breathing.",
+      "objective": "rq_rafael_flight",
+      "where": "the sundial in the Orrery Gardens",
+      "recruit": "rafael_tinker"
+    },
+    "rq_florian_guardians": {
+      "zone": "The Specimen Vaults",
+      "at": [
+        46,
+        41
+      ],
+      "radius": 3,
+      "level": 18,
+      "scales": true,
+      "waves": [
+        [
+          "Containment Construct",
+          "Vault Homunculus"
+        ],
+        [
+          "Specimen Hound",
+          "Containment Construct"
+        ],
+        [
+          "Glass Mantis",
+          "Containment Construct",
+          "Vault Homunculus"
+        ]
+      ],
+      "intro": "The deep vaults go down and down, and every door Florian opens he narrates out loud like a football match, and he opens every one of them. The guardians the old scholars sealed in with the deepest vault wake up as he passes. He grins, says na geh, and draws his blade.",
+      "between": [
+        "Florian steps through the space between one place and another, appears behind a construct, and laughs. Then he glances at the vault door ahead and stops laughing for a moment.",
+        "The last of the old seals are on that door, and Florian's already looking at the lock, picks turning across his knuckles. He says, very quietly, that it's the same, it's exactly the same."
+      ],
+      "won": "The guardians are down, and the way to the last door is clear. Florian kneels in front of the lock with his picks, and his hands are shaking, which you've never seen. He says it's the lock on his front door in Ottakring, pin for pin.",
+      "objective": "rq_florian_guardians",
+      "where": "the deep stacks of the Specimen Vaults",
+      "recruit": "florian_runemaster"
+    },
+    "rq_florian_rift": {
+      "zone": "The Specimen Vaults",
+      "at": [
+        63,
+        17
+      ],
+      "radius": 3,
+      "level": 19,
+      "scales": true,
+      "waves": [
+        [
+          "Plumb-Line Wisp",
+          "Plumb-Line Wisp"
+        ],
+        [
+          "Rift-Wall Crawler",
+          "Plumb-Line Wisp"
+        ],
+        [
+          "Rift-Wall Crawler",
+          "Rift-Wall Crawler"
+        ]
+      ],
+      "intro": "The last pin sets with a click Florian's waited his whole life for, and the door swings open. Behind it isn't a stairwell or a flat. It's a rift, torn and unstable, pulling at the dust and the lamps and at you, and something old on the far side is trying to come through. Florian goes white and says, no, that's not home.",
+      "between": [
+        "Florian's working the door's lock backwards, the runes round it flaring, and talking to himself in German the whole time. Things come out of the rift at him, and you keep them off.",
+        "The rift's pulling harder. Florian could step through it, you can both see that he could, and he doesn't. He says, close, close, verdammt, close, and keeps working."
+      ],
+      "won": "The last rune flares and the door slams on the rift, and the vault goes silent. Florian leans his forehead against the shut door, his picks still in the lock. He stays like that for a long time.",
+      "objective": "rq_florian_rift",
+      "where": "the deepest sealed vault",
+      "recruit": "florian_runemaster"
     }
   }
 }
