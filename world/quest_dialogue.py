@@ -254,6 +254,7 @@ _ZONE_TOPIC_MODULES = (
     "mulgore",
     "specialisations",
     "recruits",
+    "world_chains",
 )
 
 for _mod_name in _ZONE_TOPIC_MODULES:
