@@ -13037,3 +13037,361 @@ RECRUITS["andres_felsworn"] = dict(
              topics={}),
     ],
 )
+
+# =====================================================================================================================
+# NADIM SAAB (Pyromancer 15, Loftwood, the Gilded Canopy). Goal: to find out if his fire can heal the trees. The oldest
+# tree in the Canopy, the Sunmother, older than the Aetherians, the keepers say, is dying of a burn deep in its heart that
+# nobody can reach; into the hollow at its core through roots full of maddened creatures; there he heals it while the things
+# the rot has called come for him. Ending (profile: happy): the heart closes; next morning new golden leaves for the first
+# time in years; the keepers name him "the one who mends with fire"; he'll make his mother say it at his wedding. Happy.
+# (The Rootmother and her Hollow stay the zone's finale; this is the Sunmother's own heart.)
+# =====================================================================================================================
+RECRUITS["nadim_pyromancer"] = dict(
+    level=15,
+    ask=("Habibi, the Sunmother is dying from a burn deep in her heart that nobody can reach. Fire did that to her, and I think "
+         "fire can mend it. I need to get into the hollow at her core, through roots full of sick and angry things. Will you "
+         "help me get in there?"),
+    after=("Her heart closed, and you saw the leaves this morning, gold, the first new ones in years. The keepers gave me a name "
+           "in their language, the one who mends with fire. My mother's going to say it at my wedding, whenever that is, so "
+           "yalla, don't look at me like that."),
+    people=[
+        ("rq_ferrant_quennell", "Root-Keeper Ferrant Quennell", "The Gilded Canopy", 96, 66, "aetherian", "male", 3,
+         "I've tended the Sunmother's roots for sixty years. Lately I tend them the way you sit with the dying."),
+    ],
+    fights={
+        "rq_nadim_roots": dict(
+            zone="The Gilded Canopy", sub="The Sunmother", level=15, scales=True,
+            waves=[["Gold-Crest Boar", "Pollen Wisp"],
+                   ["Gold Sapling", "Gold Sapling", "Pollen Wisp"],
+                   ["Gold-Crest Boar", "Gold-Crest Boar", "Gold Sapling"]],
+            intro=("The way down to the Sunmother's heart runs through her roots, a tunnel of living gold wood that smells of smoke "
+                   "where it shouldn't. Everything that lives down here has gone sick and wild with it. Nadim checks his hands, one "
+                   "and then the other, the way he does every morning, and walks in."),
+            between=["Nadim stops at a scorched root as thick as a house wall and lays his palm on it, frowning like a doctor reading "
+                     "a chart. He says, deeper, much deeper, and you keep the maddened things off him.",
+                     "The smell of old burning gets stronger with every step. Nadim mutters in Arabic and then, in English, that he's "
+                     "smelled this before, in a port, and he'd rather not again."],
+            won=("The roots open out ahead into a hollow, dark and huge, and at the heart of it something glows a dull, sick red. "
+                 "Nadim goes very still, then rolls up his sleeves. He tells you this is going to take a while."),
+            where="the Sunmother's roots"),
+        "rq_nadim_heart": dict(
+            zone="The Gilded Canopy", near=(96, 60), level=16, scales=True,
+            waves=[["Blight Grub", "Blight Grub"],
+                   ["Gnawed Rotbark", "Blight Grub"],
+                   ["Bark Hulk", "Gnawed Rotbark"]],
+            intro=("In the hollow at the Sunmother's core the burn is a wound in the wood the size of a room, still smouldering after "
+                   "who knows how long. Nadim puts both hands flat against it, and his fire comes up gold, not red. The rot feels it, "
+                   "and everything it's called starts crawling toward him out of the dark."),
+            between=["Nadim doesn't look round once. He talks to the tree under his breath, the way he'd talk to a patient on his "
+                     "ward, in Arabic and French and English, and the wound under his hands is closing a finger's width at a time.",
+                     "He's sweating, shaking, and the fire's still gold. He tells you, very calmly, ten more minutes, the way a nurse "
+                     "says it to a frightened family."],
+            won=("The last of the rot's creatures crumbles, and under Nadim's hands the burn closes over with new wood, pale and "
+                 "smooth. He takes his hands away and stares at them. Then he sits down on the floor of the hollow and laughs, and "
+                 "keeps laughing, until he's crying a little too."),
+            where="the hollow at the Sunmother's heart"),
+    },
+    quests=[
+        dict(id="rq_nadim_burn", title="A Burn Nobody Can Reach", giver="rq_ferrant_quennell", turn_in="rq_ferrant_quennell",
+             zone="The Gilded Canopy",
+             desc=("Nadim was a nurse on the burns unit of a hospital in Beirut, and he worked thirty hours straight the night of the "
+                   "port explosion in 2020. He was changing a dressing on a little boy's arm when the light came, and he woke in the "
+                   "Canopy with gauze in his hands. Up here his hands catch fire, and the fire mends instead of burns. The Sunmother, "
+                   "the oldest tree in the Canopy, is dying from a burn deep in her heart, and Nadim thinks fire can mend what fire did. "
+                   "Root-Keeper Quennell tends her roots, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_sunmother", "the_burn", "nadim"]}],
+             accept=("The fire-healer wants to go into her heart? Sit with me, newcomer, and I'll tell you what's down there."),
+             done=("He's waiting at the root gate with a bag of water skins and clean cloth, because he says you always bring dressings, "
+                   "even to a tree. The roots are full of sick things, maddened by the burn. Get him to her heart. If anybody's fire can "
+                   "do this, it's his."),
+             line=("Ask the root-keeper, habibi. He knows her better than anyone, and I need to know what I'm walking into."),
+             topics={
+                 "the_sunmother": T(
+                     "What is the Sunmother?",
+                     "The oldest tree in the Canopy, the one Loftwood is built around, and the keepers say she was here before any "
+                     "Aetherian ever came to this island. Every other tree in the forest grew from her seed, the old songs say. She's "
+                     "been dropping her leaves for years. This spring she didn't put out a single new one."),
+                 "the_burn": T(
+                     "What's wrong with her?",
+                     "A burn, deep in her heart, at the hollow in the core of her roots, old and still smouldering. We don't know what "
+                     "caused it, lightning or something worse, and nobody's been able to reach it. Every keeper who's gone into the "
+                     "roots has come back hurt. The things down there have gone mad from it."),
+                 "nadim": T(
+                     "Why does Nadim think he can help?",
+                     "Because his fire mends, and he spent his life on Earth healing burns, he says, more than he could count. He "
+                     "healed a scorched sky-beast with it the day the temple keepers found him, and everyone screamed, him included. "
+                     "He says fire did this to her, and fire can undo it. I've stopped telling him what can't be done."),
+             }),
+        dict(id="rq_nadim_roots", title="Down Through the Roots", giver="rq_ferrant_quennell", turn_in="rq_ferrant_quennell",
+             zone="The Gilded Canopy",
+             desc=("The way to the Sunmother's heart runs down through her roots, and every creature living down there has gone sick "
+                   "and wild from the burn. Nadim's going in with water and clean cloth, because you always bring dressings. Get him "
+                   "down to the hollow at her core in one piece, with his hands steady. Root-Keeper Quennell will keep the gate. He'll keep a lamp burning for you both."),
+             objectives=[{"type": "fight", "target": "rq_nadim_roots", "count": 1,
+                          "label": "Get Nadim down through the Sunmother's roots"}],
+             accept=("Bring him back up to me, newcomer, whatever happens down there."),
+             done=("He sent word up the root gate by one of my keepers: he's found the burn, and it's worse than he thought, and "
+                   "he's going to try anyway. He said to tell you to come back down quickly. Something in the dark has started to "
+                   "move toward him."),
+             line=("Stay close, and if something comes at my hands, take it, please. My hands are the only tools I've got."),
+             topics={}),
+        dict(id="rq_nadim_heart", title="The One Who Mends with Fire", giver="rq_ferrant_quennell",
+             turn_in="rq_ferrant_quennell", zone="The Gilded Canopy",
+             desc=("Nadim has reached the hollow at the Sunmother's heart, where a burn the size of a room is still smouldering in "
+                   "the wood. He's going to put his hands on it and try to close it with his fire, and it's going to take a long time. "
+                   "The rot has felt him, and everything it's called is crawling toward him out of the dark. Keep them off him until "
+                   "he's done. Then bring word back up to Quennell."),
+             objectives=[{"type": "fight", "target": "rq_nadim_heart", "count": 1,
+                          "label": "Hold the hollow while Nadim heals the Sunmother's heart"}],
+             accept=("Go down to him quickly. He can't do this and watch his own back at the same time."),
+             done=("Look up, newcomer, look at her. New leaves this morning, gold, all down the high boughs, the first in years. The "
+                   "keepers met at dawn and gave him a name in the old tongue that means the one who mends with fire. He says his "
+                   "mother will have to learn to say it. He gave you his scissors, I saw. He said the dressing's finished."),
+             line=("Ten more minutes, habibi, I promise. Keep them off my hands, that's all I'm asking of you."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# RAFAEL MENDES (Tinker 17, Lowstair, the Lenswold). Goal: to prove the scholars wrong. An ancient sky-courier in a sealed
+# loft, a winged construct that carried messages between the islands, dead for centuries; the scholars say it can't be fixed;
+# parts from the Lenswold's own old constructs; its first flight in centuries, with the Orrery Gardens' clockwork drawn by
+# its hum. Ending (bonds sworn line: happy): it flies its old route over the Lenswold and straight back into his hands; a
+# workshop with his name over the door; the player writes the first message. Happy.
+# =====================================================================================================================
+RECRUITS["rafael_tinker"] = dict(
+    level=17,
+    ask=("Listen, I found a sky-courier in a sealed loft, a winged construct that carried messages between the islands, dead for "
+         "centuries. The scholars say it can't be fixed. I say they've never fixed a phone at a bus station. Help me get the "
+         "parts?"),
+    after=("It flew, did you see it? Its old route over the whole Lenswold and straight back into my hands, like a pigeon coming "
+           "home! They gave me a workshop with my name over the door. And the first message it ever carried in centuries was "
+           "yours."),
+    people=[
+        ("rq_abel_tasker", "Loftwarden Abel Tasker", "Lowstair", 26, 30, "aetherian", "male", 4,
+         "Nobody's opened the old courier loft in three hundred years. Then a newcomer picked the seal with a phone tool."),
+    ],
+    fights={
+        "rq_rafael_flight": dict(
+            zone="The Lenswold", sub="The Orrery Gardens", level=18, scales=True,
+            waves=[["Garden Clockwork Owl", "Garden Clockwork Owl"],
+                   ["Topiary Sentinel", "Garden Clockwork Owl"],
+                   ["Orrery Arm Construct", "Topiary Sentinel", "Garden Clockwork Owl"]],
+            intro=("Rafael sets the courier down on a sundial in the Orrery Gardens, opens the little panel in its chest, and touches "
+                   "two wires together. It hums, a sound nobody's heard in centuries, and its wings shiver. Every piece of old "
+                   "clockwork in the gardens hears it too, and turns its head."),
+            between=["The courier's warming up, one wing beating, then the other. Rafael's on his knees beside it, talking to it in "
+                     "Portuguese, the way he'd talk to a drone on a start line. Keep the gardens off them.",
+                     "Both wings are beating now, and it lifts an inch off the sundial and settles again. Rafael shouts, quase, almost, "
+                     "almost, and the gardens come again."],
+            won=("The courier lifts off the sundial, wobbles once, rights itself, and climbs into the open sky over the Lenswold. "
+                 "Rafael stands with his hands on his head, watching it go, not breathing."),
+            where="the sundial in the Orrery Gardens"),
+    },
+    quests=[
+        dict(id="rq_rafael_courier", title="Dead for Centuries", giver="rq_abel_tasker", turn_in="rq_abel_tasker",
+             zone="Lowstair",
+             desc=("Rafael fixed phones in a stall by the bus station in Porto Alegre for eight years, and at night he built racing "
+                   "drones in his mother's garage out of scrap. He left university because his family needed the money, and he's "
+                   "regretted it every day since. Now he's found an ancient sky-courier in a loft nobody's opened for three hundred "
+                   "years, a winged construct that once carried messages between the islands. The scholars say it can't be fixed. "
+                   "Loftwarden Tasker keeps the old loft, so ask him."),
+             objectives=[{"type": "dialogue", "topics": ["the_courier", "the_scholars", "the_parts"]}],
+             accept=("The phone-mender wants to raise the dead courier? Sit down, newcomer, and I'll tell you what he found."),
+             done=("He's drawn every part it needs on the back of a lecture notice, with arrows, and he's underlined three of them "
+                   "twice. The old constructs in the Orrery Gardens are built from the same work, he says, and they don't need their "
+                   "parts as much as the courier does. Bring him what he's asked for."),
+             line=("Ask him, please. I'll start taking it apart. Carefully, don't make that face, I've done this before."),
+             topics={
+                 "the_courier": T(
+                     "What is the courier?",
+                     "A winged construct the size of a hawk, brass and glass and old runes, built to carry messages between the islands "
+                     "when the sky was whole. There were hundreds once, the records say, flying the same routes every day for "
+                     "centuries. This is the last one anybody's seen. It's been sitting dead on its perch in the loft since before my "
+                     "grandmother's grandmother."),
+                 "the_scholars": T(
+                     "What do the scholars say?",
+                     "That it can't be fixed, that the craft that built it died out ages ago, that the runes are dead and nobody can wake them. "
+                     "Three of them told him so in the Quad, quite loudly. He listened very politely and then asked if any of them had "
+                     "ever fixed a phone. None of them knew what a phone was."),
+                 "the_parts": T(
+                     "What does he need?",
+                     "Gears and wing struts and a lens to see by, he says, all of it the old work, the same as the clockwork in the "
+                     "Orrery Gardens. The owls and the orrery arms out there are built from the same craft, and half of them have gone "
+                     "wild anyway. He wants their parts. I can't say I'll miss the owls."),
+             }),
+        dict(id="rq_rafael_parts", title="Gears, Struts and a Lens", giver="rq_abel_tasker", turn_in="rq_abel_tasker",
+             zone="The Lenswold",
+             desc=("Rafael's sky-courier needs gears, wing struts and a lens, and the only place that old work still exists is in the "
+                   "clockwork of the Orrery Gardens, where half the constructs have gone wild. He's drawn every part on the back of a "
+                   "lecture notice, with arrows. Bring down the garden owls and the orrery arms, and salvage what he needs. Take it "
+                   "all back to Loftwarden Tasker's loft. Rafael will be waiting at the bench."),
+             objectives=[{"type": "kill", "target": "Garden Clockwork Owl", "count": 4, "zone": "lenswold",
+                          "label": "Salvage gears from Garden Clockwork Owls"},
+                         {"type": "kill", "target": "Orrery Arm Construct", "count": 3, "zone": "lenswold",
+                          "label": "Salvage wing struts from Orrery Arm Constructs"}],
+             accept=("Mind the orrery arms, newcomer. They swing harder than they look."),
+             done=("He's had the courier in pieces on my bench for two days and he's barely slept, and it's all going back together "
+                   "with your gears in it. Last night one of its eyes lit, very faintly, for a moment. He shouted so loudly half of "
+                   "Lowstair came running. He wants to try it in the open, in the gardens, at dawn."),
+             line=("The owls have the small gears, and the orrery arms have the struts. Bring me both, and I'll do the rest."),
+             topics={}),
+        dict(id="rq_rafael_flight", title="First Flight in Centuries", giver="rq_abel_tasker", turn_in="rq_abel_tasker",
+             zone="The Lenswold",
+             desc=("Rafael has put the sky-courier back together with the parts you salvaged, and last night one of its eyes lit. "
+                   "He's taking it out to a sundial in the Orrery Gardens at dawn to wake it properly, out in the open sky. The hum it "
+                   "makes will carry, and the gardens' wild clockwork will come for it. Keep them off while it warms up, and watch it "
+                   "fly. Then go back to Tasker's loft."),
+             objectives=[{"type": "fight", "target": "rq_rafael_flight", "count": 1,
+                          "label": "Guard the sky-courier's first flight in the Orrery Gardens"}],
+             accept=("Go and watch it fly, newcomer. I'll wait at the loft, in case it remembers the way."),
+             done=("It came in through the loft window an hour after you, on its own, the way it must have done a thousand times "
+                   "three hundred years ago, and landed on its perch. Then it turned round and flew straight into his hands. I've "
+                   "never seen a grown man cry so happily. The Provost's already signed the papers for his workshop."),
+             line=("Quase, quase, almost there. Keep them off it, please, one more minute, and it'll fly."),
+             topics={}),
+        dict(id="rq_rafael_message", title="The First Message", giver="rq_abel_tasker", turn_in="rq_abel_tasker",
+             zone="Lowstair",
+             desc=("The sky-courier flew its old route over the whole Lenswold and came home to the loft, and then straight into "
+                   "Rafael's hands. The scholars who said it couldn't be fixed have been up to the loft one at a time, very quietly. "
+                   "The Provost has given Rafael a workshop with his name over the door. He's asked you to come up to the loft before "
+                   "the courier's next flight. Ask Tasker what he wants."),
+             objectives=[{"type": "dialogue", "topics": ["the_workshop", "the_scholars_now", "the_message"]}],
+             accept=("Come up, newcomer, he's been waiting for you all morning. He won't let anyone else near the courier."),
+             done=("Your message went out over the Lenswold in the courier's chest an hour ago, the first one in three hundred years, "
+                   "and came back with a reply from Reader Ambry at the Athenaeum, who couldn't believe it. Rafael's already planning "
+                   "routes to Loftwood and Low Hoist. He says next he'll build a second one, from scratch."),
+             line=("Come up, come up, it's ready. I want you to be the first, before anybody else."),
+             topics={
+                 "the_workshop": T(
+                     "What about his workshop?",
+                     "The Provost gave it to him this morning, the old instrument room off the Quad, with RAFAEL MENDES painted over the "
+                     "door in proper letters. He stood in front of it for a long time with his hands in his pockets. He said his "
+                     "grandmother would have told the whole street. I told him to write to her."),
+                 "the_scholars_now": T(
+                     "What do the scholars say now?",
+                     "Not much, which is a nice change, newcomer. The three who told him it couldn't be done came up to the loft one at "
+                     "a time, very quietly, to look at it, and one of them asked him to teach a class. He said he'd think about it. "
+                     "He's going to say yes, he told me, but not too quickly."),
+                 "the_message": T(
+                     "What does he want from me?",
+                     "He wants you to write the first message it carries, the first in three hundred years, before anybody else's. He "
+                     "says you got the gears, so it's yours. Write whatever you like, and he'll seal it in the courier's chest himself. "
+                     "He's been polishing the brass all morning, waiting for you."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# FLORIAN WEBER (Runemaster 18, Lowstair, the Lenswold). Goal: to find a door home. In the deepest sealed vault, Specimen
+# Nine's, an old Aetherian joining-door whose lock reads exactly like the lock on his and Jonas's flat; past the guardians
+# the scholars sealed in with it; behind it a rift, unstable, pulling, something old trying to come through; you hold it
+# while he closes what he opened. Ending (profile: sad): it went somewhere far worse, and he shut it with his own hands
+# knowing it might have been his only door; on the vault steps he talks about Jonas, all of it; he'll keep looking. Sad.
+# (Nothing behind the rift is named or described beyond "far worse"; the Undercroft is never visited.)
+# =====================================================================================================================
+RECRUITS["florian_runemaster"] = dict(
+    level=18,
+    ask=("Servus, my friend, listen to this. There's a door in the deepest sealed vault with a lock that reads exactly like the one on our flat in "
+         "Vienna, mine and Jonas's. I think it goes home. I need to open it, and I'd really like you there when I do. Come with "
+         "me?"),
+    after=("It didn't go home. It went somewhere much worse, and I shut it with my own hands, knowing it might have been my only "
+           "door. I'm all right, mostly. I'll keep looking, because that's what I do. Thank you for standing there while I closed "
+           "it."),
+    people=[
+        ("rq_hesper_cardew", "Vault-Clerk Hesper Cardew", "Lowstair", 22, 66, "aetherian", "female", 6,
+         "I keep the list of every sealed door in the Lenswold. The Viennese boy keeps crossing things off it."),
+    ],
+    fights={
+        "rq_florian_guardians": dict(
+            zone="The Specimen Vaults", sub="The Stacks", level=18, scales=True,
+            waves=[["Containment Construct", "Vault Homunculus"],
+                   ["Specimen Hound", "Containment Construct"],
+                   ["Glass Mantis", "Containment Construct", "Vault Homunculus"]],
+            intro=("The deep vaults go down and down, and every door Florian opens he narrates out loud like a football match, and "
+                   "he opens every one of them. The guardians the old scholars sealed in with the deepest vault wake up as he passes. "
+                   "He grins, says na geh, and draws his blade."),
+            between=["Florian steps through the space between one place and another, appears behind a construct, and laughs. Then he "
+                     "glances at the vault door ahead and stops laughing for a moment.",
+                     "The last of the old seals are on that door, and Florian's already looking at the lock, picks turning across his "
+                     "knuckles. He says, very quietly, that it's the same, it's exactly the same."],
+            won=("The guardians are down, and the way to the last door is clear. Florian kneels in front of the lock with his picks, "
+                 "and his hands are shaking, which you've never seen. He says it's the lock on his front door in Ottakring, pin for "
+                 "pin."),
+            where="the deep stacks of the Specimen Vaults"),
+        "rq_florian_rift": dict(
+            zone="The Specimen Vaults", sub="Specimen Nine's Vault", level=19, scales=True,
+            waves=[["Plumb-Line Wisp", "Plumb-Line Wisp"],
+                   ["Rift-Wall Crawler", "Plumb-Line Wisp"],
+                   ["Rift-Wall Crawler", "Rift-Wall Crawler"]],
+            intro=("The last pin sets with a click Florian's waited his whole life for, and the door swings open. Behind it isn't a "
+                   "stairwell or a flat. It's a rift, torn and unstable, pulling at the dust and the lamps and at you, and something "
+                   "old on the far side is trying to come through. Florian goes white and says, no, that's not home."),
+            between=["Florian's working the door's lock backwards, the runes round it flaring, and talking to himself in German the "
+                     "whole time. Things come out of the rift at him, and you keep them off.",
+                     "The rift's pulling harder. Florian could step through it, you can both see that he could, and he doesn't. He says, "
+                     "close, close, verdammt, close, and keeps working."],
+            won=("The last rune flares and the door slams on the rift, and the vault goes silent. Florian leans his forehead against "
+                 "the shut door, his picks still in the lock. He stays like that for a long time."),
+            where="the deepest sealed vault"),
+    },
+    quests=[
+        dict(id="rq_florian_lock", title="The Same Lock", giver="rq_hesper_cardew", turn_in="rq_hesper_cardew",
+             zone="Lowstair",
+             desc=("Florian was a locksmith in Vienna with his own little shop in Ottakring, out at all hours for people locked out of "
+                   "their lives. He was kneeling at a stranger's door in a stairwell in Favoriten at two in the morning when the light "
+                   "came, and the door opened under his picks onto a terrace up here. He's never shaken the feeling he opened something "
+                   "he shouldn't have. Now there's a door in the deepest of the sealed vaults with a lock that reads, to him, exactly "
+                   "like the one on his and Jonas's flat. Vault-Clerk Cardew keeps the list of sealed doors, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_door", "the_lock", "florian"]}],
+             accept=("The locksmith's found his door, has he? Sit down, newcomer. I've been dreading this one."),
+             done=("I've signed the seal off for him, and I wish I hadn't had to. He's at the Specimen Vaults' gate now with his picks "
+                   "and his blade, grinning, and the grin's wrong. The old scholars sealed guardians in with that door. Go with him. "
+                   "And if it isn't home, help him shut it."),
+             line=("Ask her, she's got the old records. I'd only tell you about the lock, and I'd never stop."),
+             topics={
+                 "the_door": T(
+                     "What's behind the door?",
+                     "Nobody knows, newcomer, which is the problem. The records say the old Aetherians built doors that joined places "
+                     "far apart, and that this one was sealed in the deepest vault with guardians round it, long ago. They don't say "
+                     "where it leads. They say it was sealed for a reason, and they underline it."),
+                 "the_lock": T(
+                     "What's special about the lock?",
+                     "He says it reads, to him, exactly like the lock on his flat in Vienna, pin for pin, the same as the one he locked "
+                     "every morning. The runes on our old doors read like locks to him, you see. He's convinced it opens onto home. I "
+                     "don't know how to tell him it might not."),
+                 "florian": T(
+                     "How is he taking it?",
+                     "He's not sleeping, and he won't stop talking, faster even than usual, and he's tried every door handle between "
+                     "here and the Quad twice. He talks about Jonas now, which he never did. Jonas burns the coffee, apparently. He's "
+                     "got a little brass apricot on his pick ring that he keeps touching."),
+             }),
+        dict(id="rq_florian_guardians", title="Past the Guardians", giver="rq_hesper_cardew",
+             turn_in="rq_hesper_cardew", zone="The Specimen Vaults",
+             desc=("Florian is going down into the Specimen Vaults to the deepest sealed vault, where his door is waiting. The old "
+                   "scholars sealed guardians in with it, constructs and worse, and they'll wake when he passes. He narrates every lock "
+                   "he opens like a football match, and he's opening all of them. Get him past the guardians to the last door. Then "
+                   "send word back to Cardew."),
+             objectives=[{"type": "fight", "target": "rq_florian_guardians", "count": 1,
+                          "label": "Get Florian past the vault guardians"}],
+             accept=("Keep him safe down there, newcomer. He goes in first, always, and he never looks behind him."),
+             done=("Word came up from the vaults with one of the porters. He's at the last door, kneeling at the lock, and it's the "
+                   "same one, pin for pin, he says. He's going to open it. I've told the porters to stand ready at the gate, and I don't "
+                   "quite know what for."),
+             line=("And here comes the old man of the vaults, look at the rust on him. Na geh, behind you, watch out."),
+             topics={}),
+        dict(id="rq_florian_rift", title="Knowing Which Doors to Leave Shut", giver="rq_hesper_cardew",
+             turn_in="rq_hesper_cardew", zone="The Specimen Vaults",
+             desc=("Florian is at the last door in the deepest sealed vault, his picks in a lock that reads exactly like the one on his "
+                   "flat in Vienna. He's going to open it, and he believes it goes home. If it doesn't, the old scholars sealed it for "
+                   "a reason, and he'll have to shut it again. Stand with him while he finds out. Then bring him back up to Cardew."),
+             objectives=[{"type": "fight", "target": "rq_florian_rift", "count": 1,
+                          "label": "Hold the rift while Florian closes it"}],
+             accept=("Bring him back up, whatever's behind it. Please bring him back up."),
+             done=("He came up the vault steps with you, and sat down on the bottom one, and talked to me about Jonas for an hour. The "
+                   "pastry chef, the apricot cake, the dog they hadn't got yet, all of it. He shut it himself, he says, knowing it might "
+                   "have been his only door. Then he asked me for the list of sealed doors, because he'll keep looking."),
+             line=("That's not home. That isn't home at all. Keep it off me, I'm closing it, I'm closing what I opened."),
+             topics={}),
+    ],
+)
