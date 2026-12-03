@@ -3391,6 +3391,74 @@
       "objective": "rq_faris_falls",
       "where": "the source at Bloodvenom Falls",
       "recruit": "faris_shaman"
+    },
+    "rq_marisol_road": {
+      "zone": "Silverpine South",
+      "at": [
+        40,
+        35
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Blightfed Hog",
+          "Barn Ghoul"
+        ],
+        [
+          "Zombie Bear",
+          "Barn Ghoul"
+        ],
+        [
+          "Barn Ghoul",
+          "Blightfed Hog",
+          "Barn Ghoul"
+        ]
+      ],
+      "intro": "The road south to the Forsaken outpost runs past the Bucklebree farm, where the dead stock still wander. Marisol walks it very upright, talking the whole way, telling you exactly what she'll do if anything bites you. Then something does.",
+      "between": [
+        "Marisol narrates while she heals you, calm and low: I'm closing this now, it'll sting, keep talking to me.",
+        "A bear that died a long time ago comes out of the barn. Marisol goes silent, which is worse than anything she could say, and the shadow does the rest."
+      ],
+      "won": "The farm's quiet. Marisol checks your pulse without asking, takes out her reading glasses, writes something in a little notebook, and folds them away again. Then she looks down the road toward the outpost and stops talking for the first time all day.",
+      "objective": "rq_marisol_road",
+      "where": "the road past Bucklebree Farm",
+      "recruit": "marisol_priest"
+    },
+    "rq_valentina_ridge": {
+      "zone": "North Felwood",
+      "at": [
+        32,
+        151
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": true,
+      "waves": [
+        [
+          "Jadefire Rogue",
+          "Jadefire Imp"
+        ],
+        [
+          "Jadefire Trickster",
+          "Jadefire Shadowstalker"
+        ],
+        [
+          "Jadefire Hellcaller",
+          "Jadefire Rogue",
+          "Jadefire Imp"
+        ]
+      ],
+      "intro": "Seven nights on the ridge above Jadefire Glen, Valentina lies on her back with her board on her knees and her red torch on its cord, drawing the last of the sky, star by star. On the seventh night, the clearest, the satyrs of the glen come up the ridge in force.",
+      "between": [
+        "Valentina fights the way she guided, quick and sure-footed in the dark, and she never lets anybody point a light at her.",
+        "A meteor goes over in the middle of it. Valentina stops dead, says que lindo, and then remembers the satyr in front of her."
+      ],
+      "won": "The ridge is quiet, and the last corner of the chart is drawn in pencil, every star. Valentina holds the board up against the sky and checks it twice. Then she says she needs Astrid's notebook, the whole northern sky, and three days.",
+      "objective": "rq_valentina_ridge",
+      "where": "the high ridge above Jadefire Glen",
+      "recruit": "valentina_starcaller"
     }
   }
 }

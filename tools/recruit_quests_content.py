@@ -11535,3 +11535,230 @@ RECRUITS["faris_shaman"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# MARISOL QUINTERO (Priest 13, Silverpine North, out of the Sepulcher). Goal: to find Andres, and to get her ward. A Forsaken
+# courier on the forest road knows her name: a man told him to look out for a nurse called Marisol; the man carries messages
+# for the Forsaken and rides faster than anyone; found at a Forsaken outpost; it's Andres, Forsaken, died when the worlds
+# joined and raised. Ending (profile, Kyle's call: sad): he remembers her and the corridor, says he deserved it and was
+# always going to crash; she can't patch him, there's nothing to patch; he comes to see her now and then, a little less of
+# him each time; the quartermaster gives her the building, because Andres asked; the ward opens with four beds. Sad.
+# (Andres is placed by first name; the Sepulcher's quartermaster is new.)
+# =====================================================================================================================
+RECRUITS["marisol_priest"] = dict(
+    level=13,
+    ask=("I'm going to tell you something, and then I'm going to ask you something, so keep listening. A Forsaken courier on "
+         "the road knows my name, and says a rider told him to look out for me. I'd like to find that rider. Come with me, and "
+         "talk to me on the way, mijo."),
+    after=("Four beds, a roof, and a door that shuts, and the quartermaster stamped the paper himself, because Andres asked him "
+           "to. He comes by now and then, and each time there's a little less of him, and I narrate the whole visit so I don't "
+           "hear it. Sit down, I'm going to check your pulse."),
+    people=[
+        ("rq_hollis_crabbe", "Courier Hollis Crabbe", "The Sepulcher", 40, 24, "forsaken", "male", 3,
+         "Letters for the Sepulcher, letters for Tarren Mill, letters for whoever's still breathing. Sign here, if you've "
+         "got a hand."),
+        ("rq_andres_rider", "Andres the Rider", "Silverpine South", 84, 14, "forsaken", "male", 6,
+         "I ride, I deliver, I don't stop. If you've got something for Undercity, it'll be there before the bats."),
+        ("rq_edric_pellwright", "Quartermaster Edric Pellwright", "The Sepulcher", 46, 22, "forsaken", "male", 5,
+         "Requisitions in triplicate, signed by somebody with authority. Whose authority are you under? I thought as much."),
+    ],
+    fights={
+        "rq_marisol_road": dict(
+            zone="Silverpine South", sub="Bucklebree Farm", level=14, scales=True,
+            waves=[["Blightfed Hog", "Barn Ghoul"],
+                   ["Zombie Bear", "Barn Ghoul"],
+                   ["Barn Ghoul", "Blightfed Hog", "Barn Ghoul"]],
+            intro=("The road south to the Forsaken outpost runs past the Bucklebree farm, where the dead stock still wander. Marisol "
+                   "walks it very upright, talking the whole way, telling you exactly what she'll do if anything bites you. Then "
+                   "something does."),
+            between=["Marisol narrates while she heals you, calm and low: I'm closing this now, it'll sting, keep talking to me.",
+                     "A bear that died a long time ago comes out of the barn. Marisol goes silent, which is worse than anything she "
+                     "could say, and the shadow does the rest."],
+            won=("The farm's quiet. Marisol checks your pulse without asking, takes out her reading glasses, writes something in a "
+                 "little notebook, and folds them away again. Then she looks down the road toward the outpost and stops talking for "
+                 "the first time all day."),
+            where="the road past Bucklebree Farm"),
+    },
+    quests=[
+        dict(id="rq_marisol_courier", title="A Nurse Called Marisol", giver="rq_hollis_crabbe", turn_in="rq_hollis_crabbe",
+             zone="Silverpine North",
+             desc=("Marisol was an emergency nurse in Bogota for nine years, three of them on nights, and she raised her little "
+                   "brother Andres after their parents died. He was a motorcycle courier, fast and careless, and she patched him up "
+                   "twice. The second time she shouted at him in the corridor for ten minutes in front of everyone, and it was the "
+                   "last time she saw him. Here she works the forest road out of the Sepulcher, and she's spent eleven months asking "
+                   "the quartermaster for a building to make a ward. Now Courier Crabbe says somebody asked him to look out for her."),
+             objectives=[{"type": "dialogue", "topics": ["the_rider", "the_message", "the_outpost"]}],
+             accept=("You're with the nurse? She's the one, then. Sit, I'll tell you what the rider said, word for word."),
+             done=("He's at the outpost south of the old Bucklebree farm, most nights, when he isn't riding. Fastest rider the Forsaken "
+                   "have got, I'll say that. Your nurse stopped talking when I told her, and I've never seen her stop talking. Go with "
+                   "her, the road past the farm's not kind."),
+             line=("Ask him, please. I'm going to stand here and take my glasses out and put them away again, so keep talking."),
+             topics={
+                 "the_rider": T(
+                     "Who told you to look for Marisol?",
+                     "A rider, one of ours, a Forsaken, carries messages from the Sepulcher to the south faster than anybody living or "
+                     "dead. He stopped me on the road a month back. He said if I ever met a nurse called Marisol, small, upright, talks "
+                     "while she works, I was to tell him. I didn't think I'd meet her."),
+                 "the_message": T(
+                     "What did the rider say?",
+                     "Just that, to tell him if I found her, and where she was. He said it like it mattered more than any letter he'd "
+                     "ever carried. He's newcomer dead, you can tell, he talks like them. He told me his name, but he said she'd know "
+                     "him without it."),
+                 "the_outpost": T(
+                     "Where can we find him?",
+                     "South, past the Bucklebree farm, at the Deathguard post on the road. He sleeps there, if the dead sleep, between "
+                     "rides. The farm on the way's full of dead stock that never lay down. Mind the bear, it's the worst of them."),
+             }),
+        dict(id="rq_marisol_road", title="Keep Talking to Me", giver="rq_hollis_crabbe", turn_in="rq_andres_rider",
+             zone="Silverpine South",
+             desc=("The rider who asked after Marisol waits at the Deathguard post on the road south, past the old Bucklebree farm. The "
+                   "farm is full of dead stock that never lay down. Marisol is walking it very upright, talking the whole way, telling "
+                   "you exactly what she'll do if anything bites you. Get her to the outpost. Find the rider."),
+             objectives=[{"type": "fight", "target": "rq_marisol_road", "count": 1,
+                          "label": "Get Marisol past the Bucklebree farm"}],
+             accept=("Mind the bear, and mind her. She'll talk the whole way, and you'll be glad of it."),
+             done=("Mari, it's me. Don't look at me like that, I know what I look like. I died when it happened, I think, on the bike, "
+                   "and they raised me, and I've been riding for them ever since. I remember everything. I remember the corridor."),
+             line=("I'm going to keep talking, so you know I'm here. If I stop, it's because something's wrong."),
+             topics={}),
+        dict(id="rq_marisol_ward", title="Four Beds", giver="rq_andres_rider", turn_in="rq_edric_pellwright",
+             zone="The Sepulcher",
+             desc=("The rider was Andres, Marisol's brother, Forsaken now: he died on his bike when the worlds joined, and was raised, "
+                   "and he's carried messages for the Forsaken ever since. He remembers her, and the corridor. She sat with him a long "
+                   "time at the outpost, and she couldn't patch him, because there's nothing to patch. When she got back to the "
+                   "Sepulcher, the quartermaster sent for her. Ask him why."),
+             objectives=[{"type": "dialogue", "topics": ["the_building", "andres", "the_ward"]}],
+             accept=("Go and see the quartermaster. He's been waiting for her all morning, with a stamp in his hand."),
+             done=("Four beds, a roof, a door that shuts, and my stamp on the paper, in triplicate. She asked me whose authority I was "
+                   "giving it under, and I said hers. That's the first time I've seen her face change. The ward opens tomorrow."),
+             line=("Mari, I deserved it, the shouting. I was always going to crash one day. Go on, they need you."),
+             topics={
+                 "the_building": T(
+                     "Why are you giving her the building?",
+                     "Because I was asked to, by somebody who's carried every message I've sent south for two years and never once lost "
+                     "one. He came to my office the night before last and stood there till I listened. He said his sister needs four beds "
+                     "and a roof. I didn't know he had a sister."),
+                 "andres": T(
+                     "What did Andres tell you?",
+                     "That she was a nurse, the best, and she'd been asking me for that building for eleven months while I asked whose "
+                     "authority she was under. He said she raised him. He said he owed her ten minutes in a corridor, whatever that "
+                     "means. Then he got back on his horse."),
+                 "the_ward": T(
+                     "What happens now?",
+                     "The ward opens tomorrow, the old chapel annex, four beds, clean sheets, a stove, and her in charge. Injured people "
+                     "off the forest road can lie down for a week instead of being patched up in the mud. He says he'll come and see her "
+                     "now and then. I hope he does, for as long as he can."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# VALENTINA SOTO (Starcaller 58, Moonglade). Goal: to finish the chart, and to find Earth's sun. The last part of the sky
+# only visible from the highest ridge above Moonglade on the clearest nights; a week up there, keeping watch while she draws;
+# on the last night it's finished; three days checking it against Astrid's northern notebook. Ending (profile, Kyle's call:
+# sad): Earth's sun isn't there, not too far to see, not in this sky at all; she cries like the first night; then names the
+# brightest four stars in the south the Southern Cross anyway, because somebody should, and teaches it to every visitor; her
+# mother will be looking up somewhere and will want to know which way is south. Sad. (The ridge is above Jadefire Glen.)
+# =====================================================================================================================
+RECRUITS["valentina_starcaller"] = dict(
+    level=58,
+    ask=("Look up, really look, po. The last piece of the sky can only be seen from the high ridge above Jadefire Glen, on the "
+         "clearest nights, and I need a week of them. Things come up that ridge in the dark. Will you keep watch while I draw?"),
+    after=("It's not there, the sun, our sun, not too far to see, not in this sky at all. I cried like the first night. Then I "
+           "named four stars in the south the Southern Cross anyway, because somebody should, and now every visitor learns it. "
+           "My mother will want to know which way is south, cachai."),
+    people=[],
+    fights={
+        "rq_valentina_ridge": dict(
+            zone="North Felwood", sub="Jadefire Glen", level=59, scales=True,
+            waves=[["Jadefire Rogue", "Jadefire Imp"],
+                   ["Jadefire Trickster", "Jadefire Shadowstalker"],
+                   ["Jadefire Hellcaller", "Jadefire Rogue", "Jadefire Imp"]],
+            intro=("Seven nights on the ridge above Jadefire Glen, Valentina lies on her back with her board on her knees and her red "
+                   "torch on its cord, drawing the last of the sky, star by star. On the seventh night, the clearest, the satyrs of "
+                   "the glen come up the ridge in force."),
+            between=["Valentina fights the way she guided, quick and sure-footed in the dark, and she never lets anybody point a light "
+                     "at her.",
+                     "A meteor goes over in the middle of it. Valentina stops dead, says que lindo, and then remembers the satyr in "
+                     "front of her."],
+            won=("The ridge is quiet, and the last corner of the chart is drawn in pencil, every star. Valentina holds the board up "
+                 "against the sky and checks it twice. Then she says she needs Astrid's notebook, the whole northern sky, and three "
+                 "days."),
+            where="the high ridge above Jadefire Glen"),
+    },
+    quests=[
+        dict(id="rq_valentina_chart", title="The Last Piece of Sky", giver="mg_arch_watcher", turn_in="mg_arch_watcher",
+             zone="Moonglade",
+             desc=("Valentina guided night sky tours in the Atacama desert in three languages, finding the Southern Cross first for "
+                   "every group and crying a little whenever somebody saw the Milky Way for the first time. The first night here she "
+                   "didn't recognise a single star, and she sat down and cried, and then she started drawing new charts. Now half this "
+                   "world's sky is pinned to a board by the lake, and she wants to know if Earth's sun is up there, and she's afraid "
+                   "of the answer. She's two courses short of an astronomy degree, she says, and this would be the thesis. Dreamwatcher Lethiel knows where the last piece of sky can be seen, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_chart", "the_ridge", "the_sun"]}],
+             accept=("Valentina wants to finish it, then. Sit with me by the water, and I'll tell you what she's asked of me."),
+             done=("Then go with her to the ridge, and keep watch, seven nights if it takes seven. The satyrs of the glen climb that "
+                   "ridge in the dark, and she'll be on her back looking up the whole time. Bring her back with the chart finished. And "
+                   "be gentle with her, after, whatever it says."),
+             line=("Ask her, please. I'll only start explaining the constellations, and we'll be here till dawn, po."),
+             topics={
+                 "the_chart": T(
+                     "What's Valentina's chart?",
+                     "The whole sky over this world, drawn by hand, star by star, on a board by the lake, with her own names for the "
+                     "constellations in pencil. Half of it's done. The druids have given her everything we know, which is less than "
+                     "she's drawn. I've never seen a chart like it."),
+                 "the_ridge": T(
+                     "Where's the last piece of sky?",
+                     "The southernmost stars can only be seen from the high ridge above Jadefire Glen in North Felwood, on the clearest "
+                     "nights of the year. There are seven of them coming, all at once, which happens rarely. The ridge is the satyrs' "
+                     "ground. They don't like visitors in the dark."),
+                 "the_sun": T(
+                     "What's she hoping to find?",
+                     "Her own sun, the one her world went round, she says. If it's up there, somewhere, a little yellow star in the "
+                     "right place, then her world is out there too, in a way. She's never once said she expects to find it. She's "
+                     "never once stopped looking either."),
+             }),
+        dict(id="rq_valentina_ridge", title="Seven Clear Nights", giver="mg_arch_watcher", turn_in="mg_arch_watcher",
+             zone="North Felwood",
+             desc=("The last piece of the sky can only be seen from the high ridge above Jadefire Glen, on the clearest nights of the "
+                   "year, and seven of them are coming together. Valentina will be on her back on the ridge, drawing, for all seven. The "
+                   "satyrs of the glen climb the ridge in the dark. Keep watch while she draws. Bring her and the chart back to "
+                   "Dreamwatcher Lethiel."),
+             objectives=[{"type": "fight", "target": "rq_valentina_ridge", "count": 1,
+                          "label": "Keep watch on the ridge while Valentina draws"}],
+             accept=("Seven nights, and keep your lights covered, she'll swear at you if you don't. Bring her back."),
+             done=("The chart's finished, the whole sky, and she's spent three days checking it against a notebook the Swede in Felwood "
+                   "sent down, the northern sky, star by star. She's been very quiet since this morning. She's out on the pier now, with "
+                   "her pencil. Go and sit with her, then come and tell me she's all right."),
+             line=("Red torch only, please, and if you see a meteor, tell me. Bacan, here we go, seven nights."),
+             topics={}),
+        dict(id="rq_valentina_cross", title="Which Way Is South", giver="mg_arch_watcher", turn_in="mg_arch_watcher",
+             zone="Moonglade",
+             desc=("Valentina finished her chart, the whole sky over this world, and spent three days checking it star by star against "
+                   "Astrid's northern notebook, every star that could be Earth's sun. She's been very quiet since this morning. Now "
+                   "she's out on the pier with her pencil and the board, and visitors are gathering round her. Dreamwatcher Lethiel "
+                   "watched it all from the shore. Ask her what happened."),
+             objectives=[{"type": "dialogue", "topics": ["the_sun_not", "the_cross", "south"]}],
+             accept=("Come and stand on the shore with me. She's teaching, and I don't want to interrupt."),
+             done=("She's still out on the pier, with the visitors, pointing south with her red torch and telling them the names. She "
+                   "cried this morning, the way she says she cried the first night, and then she picked up her pencil. I've added her "
+                   "cross to our own charts, under her name for it. The druids will teach it now too."),
+             line=("Look, look, there, the four bright ones in the south. Somebody has to name them, so I will."),
+             topics={
+                 "the_sun_not": T(
+                     "Did she find Earth's sun?",
+                     "No, and she's sure now. She checked every star the right colour and the right brightness, every single one, against "
+                     "both charts, three days. None of them is hers. It isn't too far away to see, she says, it simply isn't in this sky "
+                     "at all."),
+                 "the_cross": T(
+                     "What did she do then?",
+                     "She cried, out on the pier, for a long time, and I let her. Then she took her pencil and named the four brightest "
+                     "stars in the southern sky the Southern Cross, after the one at home. She says somebody should. She's been teaching "
+                     "it to every visitor since."),
+                 "south": T(
+                     "Why does she want a Southern Cross?",
+                     "She says her mother will be looking up somewhere, at this same sky, not knowing a single star, the way Valentina "
+                     "didn't. Her mother will want to know which way is south. Now there's a way to tell, and anybody who learns it from "
+                     "Valentina can teach it on. She says that's how the old ones started too."),
+             }),
+    ],
+)
