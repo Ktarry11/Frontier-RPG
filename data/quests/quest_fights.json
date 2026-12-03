@@ -4612,6 +4612,40 @@
       "objective": "rq_tariq_weights",
       "where": "the rubble of the Golem Fields",
       "recruit": "tariq_bloodmage"
+    },
+    "wc_kolkar_landing": {
+      "zone": "Northern Barrens",
+      "at": [
+        232,
+        223
+      ],
+      "radius": 3,
+      "level": 15,
+      "scales": false,
+      "waves": [
+        [
+          "Southsea Brigand",
+          "Southsea Brigand"
+        ],
+        [
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ],
+        [
+          "Kolkar Raider",
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ]
+      ],
+      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
+      "between": [
+        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
+        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
+      ],
+      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
+      "objective": "wc_kolkar_landing",
+      "where": "the Southsea landing on the Merchant Coast",
+      "chain": "who_paid_the_kolkar"
     }
   }
 }
