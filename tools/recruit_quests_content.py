@@ -10621,3 +10621,255 @@ RECRUITS["emiliano_pyromancer"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# MOHAMMED SALEH (Chronomancer 56, Talrendis Landing). Goal: to walk the Drowned Promenade awake. The dream changes: the
+# same white street, but now a group of travellers walks it and doesn't come back, and he's sure it'll happen; to the
+# Promenade awake for the first time; exactly as in the dream; the travellers found trapped and got out because he knew
+# where to look. Ending (profile): a family of Jordanian divers who stayed at his guesthouse four years ago and remember his
+# tea; Layla puts them up and he makes breakfast; that night the white street is empty and quiet, and he sleeps through
+# for the first time in two years; the dreams are just dreams now, mostly, and he'll help Layla with the laundry. Happy.
+# =====================================================================================================================
+RECRUITS["mohammed_chronomancer"] = dict(
+    level=56,
+    ask=("Tfaddal, sit, you look tired. The dream's changed, habibi. Same white street into the sea, but now there are "
+         "travellers walking it, and they don't come back. I'm sure it's going to happen, and soon. I'd like to go to the "
+         "Promenade awake, for the first time, and find them."),
+    after=("I slept all night, can you believe it, right through to the call to prayer. The white street was empty in the dream, "
+           "and quiet, and nobody walked it. Rania still takes her tea with two sugars, four years on. I'm helping Layla with the "
+           "laundry now, God help me, it's a promise."),
+    people=[
+        ("rq_rania_qasem", "Rania Qasem", "Talrendis Landing", 40, 40, "human", "female", 16,
+         "Four years ago we stayed at a guesthouse in Aqaba where a man made the best tea on the Red Sea. You won't believe "
+         "who's pouring it now."),
+    ],
+    fights={
+        "rq_mohammed_promenade": dict(
+            zone="East Azshara", sub="The Drowned Promenade", level=58, scales=True,
+            waves=[["Promenade Noble", "Drowned Hound"],
+                   ["Promenade Handmaiden", "Promenade Noble"],
+                   ["Drowned Hound", "Promenade Noble", "Promenade Handmaiden"]],
+            intro=("The Drowned Promenade is exactly as he's dreamed it, white stone running down into the sea, and the queen's "
+                   "court walking it, drowned and courteous and terrible. Mohammed stops at the top and goes very pale. Then he says "
+                   "the travellers are in the third arcade on the left, behind the fountain, and walks straight down toward it."),
+            between=["Mohammed sees the court move a breath before it moves, and tells you so, calmly, the way he'd warn a guest "
+                     "about a loose stair.",
+                     "A drowned noble bows to him, exactly as one does in the dream. Mohammed bows back, out of habit, and then "
+                     "says ayb, very firmly, and doesn't let it touch you."],
+            won=("Behind the fountain, in the third arcade on the left, a family of travellers is huddled against the wall, soaked "
+                 "and frightened, exactly where he said. The mother looks up at Mohammed and says his name, and then she asks him, "
+                 "shakily, if he's still making the tea."),
+            where="the third arcade of the Drowned Promenade"),
+    },
+    quests=[
+        dict(id="rq_mohammed_dream", title="The White Street", giver="tl_farseer", turn_in="tl_farseer",
+             zone="Talrendis Landing",
+             desc=("Mohammed ran a twelve room guesthouse for divers in Aqaba with his sister Layla for fifteen years, with a rooftop "
+                   "where the guests ate breakfast looking across the Red Sea at Sinai. He remembered every guest's name and how they "
+                   "took their tea. He and Layla came through together, and here she keeps the inn at Talrendis Landing. Every night "
+                   "he dreams of a white street running into the sea, with the queen's court walking it, and Farseer Windcaller told "
+                   "him the dreams are true. Now the dream has changed, and he's frightened, so ask the farseer about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_dream", "the_travellers", "the_promenade"]}],
+             accept=("The innkeeper's brother has dreamed again. Sit by my fire, and I'll tell you what he told me at dawn."),
+             done=("Then go with him to the Promenade, awake, the way he's always wanted and always feared. If the dream's true, and "
+                   "his always are, there are travellers on that white street who won't come back without him. He knows where they'll "
+                   "be. Trust him on it."),
+             line=("Ask him, please. I'll only tell it like a story over breakfast, and he'll want it plainer."),
+             topics={
+                 "the_dream": T(
+                     "What has Mohammed dreamed?",
+                     "The same dream as always, the white street running down into the sea at the Drowned Promenade, with the dead "
+                     "court of the queen walking it. Only now, he says, there are travellers on it, living ones, walking down toward "
+                     "the water. They don't come back. He woke shouting, and Layla came running."),
+                 "the_travellers": T(
+                     "Who are the travellers?",
+                     "A family, he says, a mother and father and two grown children, newcomers, lost on the coast road and gone down "
+                     "the wrong stairs. He saw them clearly, their faces and their clothes. He's sure it's going to happen, soon, if it "
+                     "hasn't already. His dreams have been right four times out of four."),
+                 "the_promenade": T(
+                     "What's the Drowned Promenade?",
+                     "The old processional way of the drowned city, white stone, running down from the risen district into the sea on "
+                     "the east coast. The queen's court still walks it, dead and courteous, and anybody they catch walks with them. "
+                     "Mohammed's dreamed it every night for two years. He's never been there awake."),
+             }),
+        dict(id="rq_mohammed_promenade", title="The Third Arcade", giver="tl_farseer", turn_in="tl_innkeeper",
+             zone="East Azshara",
+             desc=("The Drowned Promenade runs down into the sea on the east coast of Azshara, white stone, with the queen's dead court "
+                   "still walking it. Mohammed has dreamed it every night for two years, and now he's dreamed a family of travellers "
+                   "trapped there. He's never been there awake, and he knows exactly where they'll be. Go down with him and get them "
+                   "out. Bring everybody back to Layla's inn at Talrendis Landing."),
+             objectives=[{"type": "fight", "target": "rq_mohammed_promenade", "count": 1,
+                          "label": "Find the travellers on the Drowned Promenade with Mohammed"}],
+             accept=("Bring my brother back, please, and anybody he finds. I'll make up the beds. I always make up the beds."),
+             done=("You brought them, all four, and my brother, and he's in my kitchen making tea for everyone as if it's the old "
+                   "roof in Aqaba. They stayed with us there, four years ago, can you believe it, the Qasems, divers from Amman. Rania "
+                   "remembered his tea before she remembered his name. Go and sit with them, I'll bring breakfast."),
+             line=("The third arcade on the left, behind the fountain. I know it, I've walked it a thousand times asleep."),
+             topics={}),
+        dict(id="rq_mohammed_breakfast", title="Two Sugars", giver="tl_innkeeper", turn_in="rq_rania_qasem",
+             zone="Talrendis Landing",
+             desc=("The travellers Mohammed found on the Drowned Promenade were the Qasems, a family of divers from Amman who stayed "
+                   "at his guesthouse in Aqaba four years ago. Layla has put them up at the inn, and Mohammed has been making them "
+                   "breakfast all morning on the roof, the way he used to. Rania Qasem remembered his tea before she remembered his "
+                   "name. Go and sit with her. She's saved you a glass of tea."),
+             objectives=[{"type": "dialogue", "topics": ["aqaba", "the_tea", "the_dream_after"]}],
+             accept=("Go up to the roof, they're all up there. I've never seen him so happy, or so tired."),
+             done=("He slept last night, Layla says, right through, for the first time in two years. He told us at breakfast the white "
+                   "street was empty in his dream, quiet, nobody on it at all. Then he got up and helped Layla with the laundry, without "
+                   "being asked, and she nearly dropped the basket. Thank you, for going down there with him."),
+             line=("Ahlan wa sahlan, the Qasems, at my table again. Two sugars, Rania, I haven't forgotten."),
+             topics={
+                 "aqaba": T(
+                     "You stayed at his guesthouse?",
+                     "Four years ago, two weeks, diving the reef, all four of us. Breakfast every morning on his roof looking over the "
+                     "water at Sinai, and he knew our names on the first day and never forgot them. We wrote in his guest book. He says "
+                     "he still remembers what we wrote."),
+                 "the_tea": T(
+                     "What about the tea?",
+                     "Sweet, with sage, the best on the Red Sea, two sugars for me, and he remembered after four years and everything that's "
+                     "happened. I cried into it. He brought me a second glass without asking, the way he always did. Nobody leaves without "
+                     "a second glass."),
+                 "the_dream_after": T(
+                     "How's Mohammed now?",
+                     "He slept through the night, his sister says, for the first time in two years. He told us at breakfast that the white "
+                     "street in his dream was empty now, and quiet. He says the dreams are just dreams, mostly. He looked ten years younger "
+                     "saying it."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# TOBIAS KELLER (Paladin 56, Light's Hope Chapel). Goal: to find his crew, and to make Light's Hope's walls hold. Scourge
+# massing to attack, and the eastern wall won't hold; the right stone from a quarry deep in Scourge country, fought for and
+# hauled back; the wall rebuilt in three days without sleep; the attack; the wall holds. Ending (profile): among the
+# Scourge that broke against it, things that had been men, one in a stonemason's apron with the Cologne works crest, and
+# three more; his crew came through together into the Plaguelands and the Scourge took them; laid to rest in the chapel yard;
+# twelve little faces carved into the cornerstone; "that wall will stand a thousand years, and now he knows why". Sad.
+# =====================================================================================================================
+RECRUITS["tobias_paladin"] = dict(
+    level=56,
+    ask=("The Scourge are massing to the east, and the eastern wall won't hold, na ja, I've checked it twice. I can make it "
+         "hold, with the right stone. The stone's in the old quarry at the Pestilent Scar. Will you come and help me haul it?"),
+    after=("Twelve faces on the cornerstone now, and room for a thirteenth, mine, when it's time. The wall will stand a thousand "
+           "years, and I know why now. My choir has eleven in it since the battle. We sing on the wall on Sundays, for them."),
+    people=[],
+    fights={
+        "rq_tobias_quarry": dict(
+            zone="Eastern Plaguelands East", sub="The Pestilent Scar", level=58, scales=True,
+            waves=[["Scar Bone Construct", "Plague-Rotted Bear"],
+                   ["Scar Bone Construct", "Scar Bone Construct"],
+                   ["Plague-Rotted Bear", "Scar Bone Construct", "Plague-Rotted Bear"]],
+            intro=("The old quarry at the Pestilent Scar still has good grey stone in its face, the best in the east, and the "
+                   "Scourge have been building things out of the bones of the dead who worked it. Tobias chooses the blocks by "
+                   "knocking on them with his mallet and listening, humming low, and the constructs come for the noise."),
+            between=["Tobias stands in front of the cart like a wall, and nothing gets past him to the stone. He says genau, very "
+                     "quietly, each time one breaks against him.",
+                     "More constructs come up out of the scar. Tobias puts down a block he's carrying, very carefully, so as not to "
+                     "chip it, and then he picks up his hammer."],
+            won=("The cart's loaded, eleven grey blocks, every one chosen and knocked and listened to. Tobias runs his hand over the "
+                 "top block, nods, and says that'll hold. Then he starts pulling the cart himself, toward the chapel, without waiting."),
+            where="the old quarry at the Pestilent Scar"),
+        "rq_tobias_wall": dict(
+            zone="Eastern Plaguelands East", sub="Light's Hope Gate", level=58, scales=True,
+            waves=[["Darrowshire Ghoul", "Darrowshire Ghoul"],
+                   ["Terrordale Ghoul", "Scar Bone Construct"],
+                   ["Darrowshire Ghoul", "Terrordale Ghoul", "Darrowshire Ghoul"]],
+            intro=("Three days and nights Tobias rebuilt the eastern wall without sleeping, stone by stone, and on the fourth night "
+                   "the Scourge come. They come at the new wall in a tide, and Tobias stands on top of it with his hammer and the "
+                   "Light, singing bass under his breath."),
+            between=["The ghouls throw themselves at the new stone, and it doesn't move. Tobias says, very quietly, that's good "
+                     "mortar.",
+                     "A construct batters at the wall's corner. Tobias drops down in front of it and holds it there, a wall in front "
+                     "of a wall, until it breaks."],
+            won=("The tide breaks and goes back east. The wall's holding, every stone. Tobias climbs down, walks along the foot of it "
+                 "among the fallen, checking the mortar out of habit. Then he stops beside one of them, a dead thing in a mason's "
+                 "apron, and kneels, and doesn't get up."),
+            where="the eastern wall at Light's Hope"),
+    },
+    quests=[
+        dict(id="rq_tobias_wall_check", title="The Eastern Wall", giver="epl_lh_sapper", turn_in="epl_lh_sapper",
+             zone="Eastern Plaguelands East",
+             desc=("Tobias worked on the crew repairing Cologne Cathedral for sixteen years, twelve men who ate lunch together on the "
+                   "roof, replacing stones carved by men who died in the middle ages. He carved a little hidden face into every stone "
+                   "he set, and his crew knew and never told. He came through alone into the Plaguelands, and the Argent Dawn took him "
+                   "in because he could fix a wall. Now the Scourge are massing to the east, and he says the chapel's eastern wall "
+                   "won't hold. Ruth Calloway, the chapel's sapper, agrees with him."),
+             objectives=[{"type": "dialogue", "topics": ["the_wall", "the_stone", "tobias"]}],
+             accept=("The mason's sent you about the east wall? That's good, so sit down here, and let me show you the cracks."),
+             done=("So that's it, grey stone from the old quarry at the Pestilent Scar, eleven blocks, and three days to set them. The "
+                   "Scourge will be at the wall in four. He says he won't need to sleep. I believe he means it. Go and haul with him."),
+             line=("Ask her about the cracks, please. I'll only tap the wall and look sad, and that won't help."),
+             topics={
+                 "the_wall": T(
+                     "What's wrong with the eastern wall?",
+                     "It was thrown up in a hurry in the first year, rubble and bad mortar, and it's been cracking ever since. One good "
+                     "push from a crowd of ghouls and it comes down. The Scourge are massing in the east right now. We've got four days, "
+                     "maybe five."),
+                 "the_stone": T(
+                     "What stone does Tobias need?",
+                     "Good grey stone, dense, from the old quarry at the Pestilent Scar, the only stone in the east fit to build a wall "
+                     "that'll take a siege. Eleven blocks, he says, chosen by him. The Scourge have been using the quarry's dead to make "
+                     "their bone things. You'll be hauling under their noses."),
+                 "tobias": T(
+                     "What's Tobias like?",
+                     "Quiet, careful, says very little and all of it true. He'll take an hour over one stone and it'll still be there in "
+                     "a hundred years. He's started a choir here with three people in it, and sings bass on the scaffold. I've seen him "
+                     "carve something on the back of a stone, once, and he made me promise not to look."),
+             }),
+        dict(id="rq_tobias_quarry", title="Eleven Grey Blocks", giver="epl_lh_sapper", turn_in="epl_lh_sapper",
+             zone="Eastern Plaguelands East",
+             desc=("The stone Tobias needs for the eastern wall is in the old quarry at the Pestilent Scar, deep in Scourge country, "
+                   "where the Scourge make constructs from the bones of the dead who worked it. He needs eleven blocks of good grey "
+                   "stone, and he'll choose every one by knocking on it and listening. Keep the constructs off him and the cart. He says a wall's only as good as what it's made of. Haul it back to Light's Hope."),
+             objectives=[{"type": "fight", "target": "rq_tobias_quarry", "count": 1,
+                          "label": "Haul stone from the Pestilent Scar with Tobias"}],
+             accept=("Eleven blocks, and don't chip them. He'll know, and he'll be very quiet at you about it."),
+             done=("Eleven blocks, not a chip on them, and he's already laying the first course. He hasn't sat down since you got back "
+                   "and I don't think he will till it's done. The Scourge are three days out. Be here when they come, he'll want you on "
+                   "the wall."),
+             line=("I'll choose them. You keep the bone things off the cart, please. Genau, that one, listen to it ring."),
+             topics={}),
+        dict(id="rq_tobias_wall", title="The Wall Holds", giver="epl_lh_sapper", turn_in="epl_lh_brother",
+             zone="Eastern Plaguelands East",
+             desc=("Tobias rebuilt the eastern wall at Light's Hope in three days and nights without sleeping, eleven grey blocks from "
+                   "the Pestilent Scar, every joint exact. On the fourth night the Scourge come for it, in a tide. He'll be on top of "
+                   "the wall with his hammer and the Light. Stand on it with him and hold. When it's over, Brother Hart will see to the "
+                   "fallen."),
+             objectives=[{"type": "fight", "target": "rq_tobias_wall", "count": 1,
+                          "label": "Hold the eastern wall at Light's Hope with Tobias"}],
+             accept=("Up on the wall with him, and don't come down till it's over. He says it'll hold, and I believe him."),
+             done=("The wall held, every stone, and the Scourge broke on it and went back east. Among the dead at its foot were things "
+                   "that had been men. One wore a stonemason's apron, with a crest on it I didn't know, and Tobias knew it. He's found "
+                   "three more since, the same apron. He's asked me for a corner of the chapel yard."),
+             line=("Up you come, and stand where I put you. It'll hold, I promise you, I built it."),
+             topics={}),
+        dict(id="rq_tobias_faces", title="Twelve Faces", giver="epl_lh_brother", turn_in="epl_lh_brother",
+             zone="Eastern Plaguelands East",
+             desc=("Among the Scourge that broke against Tobias's wall were four things that had been men, in stonemasons' aprons with "
+                   "the crest of the Cologne Cathedral works. His crew came through together, into the Plaguelands, and the Scourge "
+                   "took them. He laid them to rest in the chapel yard himself. Brother Hart was with him. Ask him what Tobias did "
+                   "next."),
+             objectives=[{"type": "dialogue", "topics": ["the_crew", "the_cornerstone", "the_choir"]}],
+             accept=("Come to the yard, quietly. He's finished the carving, and he's sitting by it."),
+             done=("He says the wall will stand a thousand years, and now he knows why. I believe him. He asked me to keep a space on "
+                   "the cornerstone, beside the twelve, for a thirteenth face, his, when it's time, and I said I would. Thank you for "
+                   "standing on the wall. He'll never say it, so I'm saying it."),
+             line=("Sit with me a while, please. I'm not finished, and I'd like company while I work."),
+             topics={
+                 "the_crew": T(
+                     "Who were the men in the aprons?",
+                     "His crew, from the cathedral in Cologne, four of the twelve. They came through together into the Plaguelands, he "
+                     "thinks, all twelve, and the Scourge took them in the first winter. He knew the crest on the aprons from across the "
+                     "field. He buried the four in the yard, and said the names of all twelve."),
+                 "the_cornerstone": T(
+                     "What did he carve?",
+                     "Twelve little faces, one for each of his crew, on the cornerstone of the eastern wall, the one they couldn't break. "
+                     "He carved them all night by lamplight, small and hidden, the way he carved a face into every stone he ever set. "
+                     "Each one's different. He told me which was which."),
+                 "the_choir": T(
+                     "How's Tobias now?",
+                     "Quiet, quieter than ever, and steady. His choir's grown since the battle, eleven of us now, and we sing on the wall "
+                     "on Sundays, deep and low, for the twelve. He sings bass. He's the best singer we have and he'll never admit it."),
+             }),
+    ],
+)
