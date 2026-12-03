@@ -235,6 +235,8 @@ def _play():
     keys = CB.market_keys()
     if not keys or CB.market_boost(next(iter(keys))) <= 1.0 or CB.market_boost("m:not_a_thing") != 1.0:
         bad.append("today's orders don't move the auction house")
+    if any(q.get_scaled_exp_reward(lv) for q in qm.quests.values() if CB.info(q) for lv in (1, 30, 60)):
+        bad.append("a callboard daily pays XP at some level (the scaling floor gave 1 XP)")
     from world.faction_manager import get_faction_manager
     if any(get_faction_manager().quest_reward(q)[1] for q in qm.quests.values() if CB.info(q)):
         bad.append("a callboard daily pays faction standing")
