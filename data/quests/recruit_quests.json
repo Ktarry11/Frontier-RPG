@@ -9097,6 +9097,228 @@
       "reward_gold": 2715,
       "unique_item_defs": [],
       "completes_bond": "leif_primalist"
+    },
+    {
+      "quest_id": "rq_yiannis_storm",
+      "title": "Nobody Will Row Out",
+      "giver_npc_id": "dh_amberwatch_gate",
+      "turn_in_npc_id": "dh_amberwatch_gate",
+      "zone": "amberleaf_glade",
+      "level_min": 3,
+      "level_max": 3,
+      "description": "Yiannis dived for octopus off Crete from the age of nine, and when he was sixteen he and his younger brother Manolis took the boat out on a morning their father said was too rough, and only Yiannis came back. He woke in the surf of the Waking Shore before the Conclave had a tent up, and the first person he pulled out after that breathed because light came into his hands. He keeps the shore now, and sings to the sea when it's rough. Tonight the lookouts can see a wreck on the reef off Brinecoil Cove. Ask Sentinel Highwind what he's seen.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_wreck",
+            "the_storm",
+            "yiannis"
+          ]
+        }
+      ],
+      "accept_text": "The fisherman wants to go out in this? Of course he does. Sit, I'll tell you what we've seen from the wall.",
+      "turn_in_text": "He's already got the little boat down to the water's edge, singing, and he's put a second pair of oars in for you. Nobody else will go. I'll keep a fire burning on the beach so you can find your way back. Bring them all in, if you can.",
+      "next_quest_id": "rq_yiannis_reef",
+      "recruit": "yiannis_paladin",
+      "with_recruit": "yiannis_paladin",
+      "reward_exp": 260,
+      "reward_gold": 800,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_yiannis_reef",
+      "title": "I'll Sing, You Row",
+      "giver_npc_id": "dh_amberwatch_gate",
+      "turn_in_npc_id": "rq_sigrid_lunde",
+      "zone": "amberleaf_glade",
+      "level_min": 3,
+      "level_max": 3,
+      "description": "Yiannis has the little boat at the water's edge, with a second pair of oars for you, and nobody else will go out in this. The wreck on the reef off Brinecoil Cove is breaking up, with twenty or thirty people in its rigging, and the deep has come up to feed. On the way out he's going to tell you about the morning with Manolis. Row hard, keep the deep off the boat, and bring them all in. He's never once lost anybody he reached.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_yiannis_reef",
+          "count": 1,
+          "label": "Row out to the wreck with Yiannis and bring them in"
+        }
+      ],
+      "accept_text": "Bring them in, and bring yourselves in. I'll keep the fire burning till you do.",
+      "turn_in_text": "Twenty nine of us, off that hull, and every one of us on the sand. He sang to each of us as he pulled us over the side, a little rhyme about how we looked, and we laughed in the middle of all that. I'm Sigrid, the bosun. I've been at sea thirty years and I've never seen anything like that man.",
+      "next_quest_id": "rq_yiannis_manolis",
+      "recruit": "yiannis_paladin",
+      "with_recruit": "yiannis_paladin",
+      "reward_exp": 260,
+      "reward_gold": 800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_yiannis_manolis",
+      "title": "A Mantinada for Manolis",
+      "giver_npc_id": "rq_sigrid_lunde",
+      "turn_in_npc_id": "rq_sigrid_lunde",
+      "zone": "amberleaf_glade",
+      "level_min": 3,
+      "level_max": 3,
+      "description": "Everyone came in off the wreck, all twenty nine, and they're on the Waking Shore round a fire, wrapped in blankets. On the way out Yiannis told you about the morning his brother Manolis drowned, when they were boys. Now he's standing by the fire, very quiet, which he never is. Bosun Lunde was sitting closest. Ask her what happened.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_fire",
+            "the_song",
+            "the_octopus"
+          ]
+        }
+      ],
+      "accept_text": "Sit by the fire with us. He's just finished, and none of us can talk yet.",
+      "turn_in_text": "He's cooking now, octopus, beaten soft on a stone the way he says his father did it, for all twenty nine of us and half of Amberwatch. Every so often he stops and hums the tune again, and smiles. I'll owe him my life for as long as I've got one. I think he'd rather I came for lunch.",
+      "next_quest_id": null,
+      "recruit": "yiannis_paladin",
+      "with_recruit": "yiannis_paladin",
+      "reward_exp": 390,
+      "reward_gold": 1200,
+      "unique_item_defs": [],
+      "completes_bond": "yiannis_paladin"
+    },
+    {
+      "quest_id": "rq_hugo_saga",
+      "title": "A Stick Like a Bat",
+      "giver_npc_id": "rq_joss_thursby",
+      "turn_in_npc_id": "rq_joss_thursby",
+      "zone": "anchorhold",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Hugo kept goal in Gothenburg, and he was in the air on an eighty ninth minute penalty, with the ball on his fingertips, when the light came. He never found out if he saved it. He was going to retire at the end of the season and coach the youth sides. Here he keeps the broken bridges round the settlement in the Shattered Reaches, at the gap. Now a teenage girl from Malmo called Saga has turned up, who won't speak and won't put down the stick she holds like a bat. Shieldwright Thursby has watched her, so ask him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "saga",
+            "the_scholars",
+            "the_shield"
+          ]
+        }
+      ],
+      "accept_text": "Hugo's taken a shine to the quiet girl, then. Sit down here, I'll tell you what I've seen.",
+      "turn_in_text": "I've cut down a spare shield for her, light, with a short strap, the way Hugo asked. He wants to take her out on the Spanfall where the small things come, and teach her to hold. The scholars want her in a book. He says a book never stopped a jackal. Go with them, will you?",
+      "next_quest_id": "rq_hugo_training",
+      "recruit": "hugo_guardian",
+      "with_recruit": "hugo_guardian",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_hugo_training",
+      "title": "Cover the Open Side",
+      "giver_npc_id": "rq_joss_thursby",
+      "turn_in_npc_id": "rq_joss_thursby",
+      "zone": "shattered_reaches",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Hugo is taking Saga out on the Spanfall with a spare shield, where the things from the chasm are small and come one or two at a time. He's going to teach her to stand, the way he'd teach a young keeper: cover the open side, keep your feet, call it loud. She still hasn't said a word. Stand on her other side, and let Hugo coach. Bring them both back to Thursby.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_hugo_training",
+          "count": 1,
+          "label": "Help Hugo train Saga on the Spanfall"
+        }
+      ],
+      "accept_text": "Bring my shield back with her behind it, and only small dents, please.",
+      "turn_in_text": "She came back with the shield still on her arm and wouldn't give it back, which I'll count as a good sign. Hugo's talking like he's won a cup. Mind, the bridges have been bad this week, jackals and worse, and the deserters are getting bold. If they come at the shelters, she'll be there, he says. I don't doubt it.",
+      "next_quest_id": "rq_hugo_bridges",
+      "recruit": "hugo_guardian",
+      "with_recruit": "hugo_guardian",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_hugo_bridges",
+      "title": "Hold",
+      "giver_npc_id": "rq_joss_thursby",
+      "turn_in_npc_id": "rq_saga_nyqvist",
+      "zone": "shattered_reaches",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "The bridges round the settlement were overrun after dark, jackals up out of the chasm and deserters behind them, making for the shelters. Saga was already standing in front of the shelter doors with Hugo's spare shield before anybody told her to. Hugo's on her left side. Hold her right, and keep the shelters shut. When it's over, see how she is.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_hugo_bridges",
+          "count": 1,
+          "label": "Hold the shelters at the Holdfast with Hugo and Saga"
+        }
+      ],
+      "accept_text": "She's out there already, by the shelters. Go, go, take her right side.",
+      "turn_in_text": "Your footwork's fine. His is terrible, I told him so, and he laughed so hard he fell off the step. I'm Saga, by the way. I haven't said that to anybody up here. I'm keeping the shield, he says I can.",
+      "next_quest_id": null,
+      "recruit": "hugo_guardian",
+      "with_recruit": "hugo_guardian",
+      "reward_exp": 930,
+      "reward_gold": 3600,
+      "unique_item_defs": [],
+      "completes_bond": "hugo_guardian"
+    },
+    {
+      "quest_id": "rq_matthias_names",
+      "title": "Before It Falls",
+      "giver_npc_id": "rq_tessaly_brackwater",
+      "turn_in_npc_id": "rq_tessaly_brackwater",
+      "zone": "shattered_reaches",
+      "level_min": 10,
+      "level_max": 10,
+      "description": "Matthias reassembled skeletons at a natural history museum in Leipzig, and he was alone in the back room at night fitting the last vertebra into a cave bear's spine when the light came. He woke among the bones of something enormous on a broken island in the Reaches and spent the first morning sorting them. Up here the dead get up when he asks, and he's had to decide what kind of man he is. Now he's found a burial terrace on the Boneshelf, older than the houses' records, on an island that's sinking into the cloud. Copy the names with him before it falls, and keep the scavengers off.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_matthias_terrace",
+          "count": 1,
+          "label": "Copy the burial terrace's names with Matthias"
+        }
+      ],
+      "accept_text": "Bring me every name, every one. If the island takes the stones, the names are all that's left.",
+      "turn_in_text": "Every name on the terrace, two hundred and twelve, copied in his hand, and the island went into the cloud an hour after you left it. He told me the dead stood up on their own, and that he asked them, and they helped. I've been an archivist for ninety years, and I've never written down a sentence like that. Let me read the names.",
+      "next_quest_id": "rq_matthias_founder",
+      "recruit": "matthias_necromancer",
+      "with_recruit": "matthias_necromancer",
+      "reward_exp": 680,
+      "reward_gold": 2550,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_matthias_founder",
+      "title": "A Name in the Archive",
+      "giver_npc_id": "rq_tessaly_brackwater",
+      "turn_in_npc_id": "rq_tessaly_brackwater",
+      "zone": "anchorhold",
+      "level_min": 10,
+      "level_max": 10,
+      "description": "Matthias copied all two hundred and twelve names from the burial terrace on the Boneshelf before the island fell into the cloud. Archivist Brackwater has been reading them all night against every record the houses keep. She stopped at one of them, and sent for him. He's standing at her desk now with his hands behind his back. Ask her what she found.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_name",
+            "the_house",
+            "katrin"
+          ]
+        }
+      ],
+      "accept_text": "Come in, both of you. I've found something, and I've read it four times to be sure.",
+      "turn_in_text": "He has a desk in the archive now, beside mine, and a book of his own for the Reaches' dead. He wrote a name on the first page before anything else, very carefully, and I asked him whose. He said Katrin, for when she gets here. I've put it in the record exactly as he wrote it.",
+      "next_quest_id": null,
+      "recruit": "matthias_necromancer",
+      "with_recruit": "matthias_necromancer",
+      "reward_exp": 1020,
+      "reward_gold": 3825,
+      "unique_item_defs": [],
+      "completes_bond": "matthias_necromancer"
     }
   ],
   "topics": {
@@ -11633,6 +11855,62 @@
         "label": "What's Leif doing now?",
         "response": "He took out that old measuring tape of his, the steel one with a name scratched on the back, and looked at it a long time. Then he said he won't need to measure trees any more. He's going to mind them instead. He put the tape away in his pocket after."
       }
+    },
+    "rq_yiannis_storm": {
+      "the_wreck": {
+        "label": "What's on the reef?",
+        "response": "A ship, a merchant hull from somewhere east, run up on the reef off Brinecoil Cove an hour before dark. We can see people in the rigging with the glass, twenty or thirty, holding on. She's breaking up. By morning there'll be nothing to hold on to."
+      },
+      "the_storm": {
+        "label": "How bad is the storm?",
+        "response": "The worst since the Conclave took the island, waves over the cove wall and wind enough to lift a man. None of our boats will go out in it, and I don't blame them. And the deep comes up for wrecks, the naga say, things that feed. Nobody will row out."
+      },
+      "yiannis": {
+        "label": "Why will Yiannis go?",
+        "response": "Because that's what he does, every time the sea gives somebody up. He says nobody the sea brings to his shore is ever lost while he's on it. He sings to the waves when they're rough, has done since he was a boy. I've never asked him why."
+      }
+    },
+    "rq_yiannis_manolis": {
+      "the_fire": {
+        "label": "What happened at the fire?",
+        "response": "He went quiet, and stood up, and looked out at the reef for a long time. Then he told us all, plainly, that he had a brother called Manolis who the sea took when they were boys, on a morning their father said was too rough. He said he'd never sung for him out loud. Then he started to sing."
+      },
+      "the_song": {
+        "label": "What did he sing?",
+        "response": "A mantinada, he called it, a little rhyming verse the way they do on his island, made up on the spot. It was for his brother, about two boys and a boat and a grey morning. His voice cracked in the middle of it. Nobody laughed, nobody moved, not one of us."
+      },
+      "the_octopus": {
+        "label": "What's Yiannis doing now?",
+        "response": "Cooking octopus for everybody, on a flat stone by the fire, beating it soft first the way his father taught him. He's telling jokes about priests, very bad ones. He made one more plate than there are people. He says somebody always turns up."
+      }
+    },
+    "rq_hugo_saga": {
+      "saga": {
+        "label": "Who is this girl Saga?",
+        "response": "A girl, sixteen, seventeen, from Malmo, he says, which is near where he's from. She turned up on a skiff two weeks ago with a stick in her hand she holds like a bat, and she hasn't said a single word since. She sleeps by the gate. She watches Hugo every time he goes out."
+      },
+      "the_scholars": {
+        "label": "What do the scholars want with her?",
+        "response": "To study her, write her down, put her in their books, the way they did with Hugo when he first came up. They mean well, I suppose. Hugo says she's a person, not a page. He wants to put her in front of a target instead."
+      },
+      "the_shield": {
+        "label": "What's Hugo planning?",
+        "response": "To teach her to stand, he says, the way he'd teach a young keeper, cover the open side, keep your feet, call it loud. He asked me for a spare shield cut down light. I've never seen him so serious about anything that isn't football. He's drawn her footwork on my workbench in chalk."
+      }
+    },
+    "rq_matthias_founder": {
+      "the_name": {
+        "label": "What did you find?",
+        "response": "One of the names on that terrace is the founder of a house, the very house whose scholars found Matthias on that broken island and took him in. Ithren Calvaris, it says, carved plain, no titles at all. We've had no record of where the founder lay for longer than the house has kept records. Now we do, for one hour before it fell."
+      },
+      "the_house": {
+        "label": "What will the house do?",
+        "response": "Give him a place in our archive, a desk and a book of his own, to keep the Reaches' dead and anyone else the sky forgets. That's an honour we don't give Earthborn, and some of the house are muttering. They can mutter all they like. He gave us back our founder."
+      },
+      "katrin": {
+        "label": "Who is Katrin?",
+        "response": "His partner, from Leipzig, eleven years, he says, and they never married because neither of them saw the point. He told me he wishes they had. He's never once said where she might be. He just keeps writing names."
+      }
     }
   },
   "recruits": {
@@ -12565,6 +12843,32 @@
         "rq_leif_burn": "Ask her, yep. I'll just look at the trees. I'd rather look at the trees, pretty much always.",
         "rq_leif_climb": "Watch the canopy, not me. If anything moves up there, shout, and I'll do the rest, you bet.",
         "rq_leif_travis": "Sit down a minute. I'm going to tell you something, and I'm going to take my time about it."
+      }
+    },
+    "yiannis_paladin": {
+      "ask": "Ela, my friend, look at the reef. There's a wreck on it, and people holding on, and nobody will row out in this. I'm going out there myself. You'll row, yes? I'll sing, you row, and we'll bring them all in.",
+      "after": "Everybody came in, every one, and I sang for my brother on that beach, out loud, the first time in thirty years. My voice cracked in the middle, and nobody laughed. Then I cooked octopus for forty people. Sit, eat, re, there's plenty.",
+      "lines": {
+        "rq_yiannis_storm": "Ask him, my friend, quickly. I'll go and find the oars. Ela, they won't hold on forever.",
+        "rq_yiannis_reef": "Row steady, my friend, and don't look at the waves, look at me. I'll tell you about my brother on the way.",
+        "rq_yiannis_manolis": "Wait a moment, please. I'm going to sing something, and I've not sung it out loud in thirty years."
+      }
+    },
+    "hugo_guardian": {
+      "ask": "Come on, I need your help with something, yes, yes, yes. There's a girl in the settlement, Saga, from Malmo, and she won't talk and won't put her stick down. The scholars want to write about her. I want to teach her to stand. Will you help me?",
+      "after": "She told me my footwork's terrible, her first words in a month, and she's right, and I laughed so hard I fell over. She's out on the bridges every morning now with the shield. Is this what coaching feels like? Nice one, I'll take it.",
+      "lines": {
+        "rq_hugo_saga": "Ask him, please. I'll just talk about the penalty again, and nobody wants that, not even me.",
+        "rq_hugo_training": "Come on, come on, this is it. Mine, left side, hold. Saga, eyes up, and cover the open side.",
+        "rq_hugo_bridges": "Hold, hold, hold. Saga, I'm here, left side, you're not alone, nobody gets past us."
+      }
+    },
+    "matthias_necromancer": {
+      "ask": "There's a burial terrace out on the Boneshelf, older than any record the houses keep, and the island's sinking. It'll be in the cloud in days. I want every name on it copied before it goes. The scavengers want it too. Will you come and keep them off while I write?",
+      "after": "I asked them, and they came, and they stood beside us, and then they lay down again when I thanked them. I haven't stopped thinking about that. The archive has a desk for me now. The first page of my book says Katrin, for when she gets here.",
+      "lines": {
+        "rq_matthias_names": "Chalk, paper, and keep them off me, please. If the dead get up, let me talk to them first.",
+        "rq_matthias_founder": "Ask her, please. I'd like to hear it from someone who can read the old hand better than I can."
       }
     }
   }

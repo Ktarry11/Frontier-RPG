@@ -3662,6 +3662,141 @@
       "objective": "rq_leif_hollow",
       "where": "the oldest tree in the Red Hollow",
       "recruit": "leif_primalist"
+    },
+    "rq_yiannis_reef": {
+      "zone": "Amberleaf Glade",
+      "at": [
+        122,
+        101
+      ],
+      "radius": 3,
+      "level": 4,
+      "scales": true,
+      "waves": [
+        [
+          "Tideshell Crab",
+          "Tideshell Crab"
+        ],
+        [
+          "Brinecoil Siren",
+          "Tideshell Crab"
+        ],
+        [
+          "Brinecoil Siren",
+          "Brinecoil Scout",
+          "Tideshell Crab"
+        ]
+      ],
+      "intro": "The wreck's hung up on the reef off Brinecoil Cove, rolling in the storm, with people clinging to the rigging. Yiannis brings the little boat alongside, singing a couplet to the waves to calm them, and reaches up for the first pair of hands. The things that came up out of the deep for the wreck turn toward the boat.",
+      "between": [
+        "Yiannis pulls people over the side one at a time, singing to each of them, soft and sing-song, the way you'd talk to a child in the water. You keep the deep off the boat.",
+        "A siren starts to sing against him. Yiannis laughs, says panagia mou, and sings louder, and his couplet is better than hers."
+      ],
+      "won": "The last of them is in the boat, soaked and shaking and alive, and the deep has gone back down. Yiannis counts them twice, out loud, and then turns the boat for the beach, still singing, and doesn't stop until the keel's on sand.",
+      "objective": "rq_yiannis_reef",
+      "where": "the wreck on the reef off Brinecoil Cove",
+      "recruit": "yiannis_paladin"
+    },
+    "rq_hugo_training": {
+      "zone": "The Shattered Reaches",
+      "at": [
+        104,
+        23
+      ],
+      "radius": 3,
+      "level": 9,
+      "scales": true,
+      "waves": [
+        [
+          "Gale Sprite",
+          "Gale Sprite"
+        ],
+        [
+          "Rift Jackal",
+          "Gale Sprite"
+        ],
+        [
+          "Rift Jackal",
+          "Spanfall Harpy"
+        ]
+      ],
+      "intro": "Out on the Spanfall, where the things from the chasm are small and come one or two at a time, Hugo gives Saga his spare shield and stands her between you and him. She holds her stick in the other hand like a bat. Hugo claps twice, rolls his shoulders, and shouts, come on, here they come.",
+      "between": [
+        "Hugo calls it like a back line, mine, left side, hold, and Saga watches him and does it a heartbeat late, and then on time.",
+        "A jackal goes for her open side. Saga turns the shield into it without being told, and Hugo whoops so loudly the harpies scatter."
+      ],
+      "won": "The Spanfall's quiet. Saga's breathing hard, the shield still up. She hasn't said a word, but she hasn't let go of it either. Hugo grins at you over her head and mouths, yes, yes, yes.",
+      "objective": "rq_hugo_training",
+      "where": "the small fights out on the Spanfall",
+      "recruit": "hugo_guardian"
+    },
+    "rq_hugo_bridges": {
+      "zone": "The Shattered Reaches",
+      "at": [
+        67,
+        61
+      ],
+      "radius": 3,
+      "level": 10,
+      "scales": true,
+      "waves": [
+        [
+          "Rift Jackal",
+          "Rift Jackal"
+        ],
+        [
+          "Looting Deserter",
+          "Rift Jackal"
+        ],
+        [
+          "Rift Jackal",
+          "Looting Deserter",
+          "Spanfall Harpy"
+        ]
+      ],
+      "intro": "The bridges round the settlement are overrun after dark, jackals up out of the chasm and deserters behind them looting the shelters. Saga's already standing in front of the shelter doors with Hugo's spare shield before anybody tells her, white as chalk. Hugo takes her left side, you take her right.",
+      "between": [
+        "Saga holds her ground. Hugo shouts, hold, hold, and she does, and the children in the shelter behind her stay quiet.",
+        "A deserter comes straight at her with a club. Saga takes it on the shield, stumbles, and doesn't go down. Hugo roars something in Swedish that sounds like pride."
+      ],
+      "won": "The bridges are clear and the shelters untouched, every door shut. Saga lowers the shield very slowly and sits down on the step. Hugo sits down beside her, not saying anything, and bumps her shoulder with his.",
+      "objective": "rq_hugo_bridges",
+      "where": "the shelters at the Holdfast",
+      "recruit": "hugo_guardian"
+    },
+    "rq_matthias_terrace": {
+      "zone": "The Shattered Reaches",
+      "at": [
+        26,
+        101
+      ],
+      "radius": 3,
+      "level": 11,
+      "scales": true,
+      "waves": [
+        [
+          "Lowmere Looter",
+          "Lowmere Looter"
+        ],
+        [
+          "Salvage Thug",
+          "Lowmere Looter"
+        ],
+        [
+          "Salvage Thug",
+          "Lowmere Rubblekin",
+          "Lowmere Looter"
+        ]
+      ],
+      "intro": "The burial terrace is cracking at its edge, a stone a minute falling into the cloud, and Matthias is on his knees copying names with chalk and paper as fast as he can. The scavengers come over the far bridge with crowbars and sacks. Then the ground under the graves stirs, and the terrace's dead start to rise on their own.",
+      "between": [
+        "Matthias looks at the dead standing up out of their graves, and he doesn't command them. He asks them, quietly, politely, in German, and then in the old Aetherian he's been learning. They turn toward the scavengers.",
+        "A thug goes for the paper in Matthias's hands. One of the terrace's dead steps between them, unbidden, and Matthias says thank you to it, out loud."
+      ],
+      "won": "The scavengers have run back over the bridge, those who can. The terrace's dead stand among their graves for a moment, then lie down again, one by one, as Matthias thanks each of them. He goes back to copying, faster now, with his hands shaking.",
+      "objective": "rq_matthias_terrace",
+      "where": "the sinking burial terrace on the Boneshelf",
+      "recruit": "matthias_necromancer"
     }
   }
 }
