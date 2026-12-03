@@ -8416,6 +8416,174 @@
       "reward_gold": 25650,
       "unique_item_defs": [],
       "completes_bond": "faris_shaman"
+    },
+    {
+      "quest_id": "rq_marisol_courier",
+      "title": "A Nurse Called Marisol",
+      "giver_npc_id": "rq_hollis_crabbe",
+      "turn_in_npc_id": "rq_hollis_crabbe",
+      "zone": "silverpine_north",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Marisol was an emergency nurse in Bogota for nine years, three of them on nights, and she raised her little brother Andres after their parents died. He was a motorcycle courier, fast and careless, and she patched him up twice. The second time she shouted at him in the corridor for ten minutes in front of everyone, and it was the last time she saw him. Here she works the forest road out of the Sepulcher, and she's spent eleven months asking the quartermaster for a building to make a ward. Now Courier Crabbe says somebody asked him to look out for her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_rider",
+            "the_message",
+            "the_outpost"
+          ]
+        }
+      ],
+      "accept_text": "You're with the nurse? She's the one, then. Sit, I'll tell you what the rider said, word for word.",
+      "turn_in_text": "He's at the outpost south of the old Bucklebree farm, most nights, when he isn't riding. Fastest rider the Forsaken have got, I'll say that. Your nurse stopped talking when I told her, and I've never seen her stop talking. Go with her, the road past the farm's not kind.",
+      "next_quest_id": "rq_marisol_road",
+      "recruit": "marisol_priest",
+      "with_recruit": "marisol_priest",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_marisol_road",
+      "title": "Keep Talking to Me",
+      "giver_npc_id": "rq_hollis_crabbe",
+      "turn_in_npc_id": "rq_andres_rider",
+      "zone": "silverpine_south",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "The rider who asked after Marisol waits at the Deathguard post on the road south, past the old Bucklebree farm. The farm is full of dead stock that never lay down. Marisol is walking it very upright, talking the whole way, telling you exactly what she'll do if anything bites you. Get her to the outpost. Find the rider.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_marisol_road",
+          "count": 1,
+          "label": "Get Marisol past the Bucklebree farm"
+        }
+      ],
+      "accept_text": "Mind the bear, and mind her. She'll talk the whole way, and you'll be glad of it.",
+      "turn_in_text": "Mari, it's me. Don't look at me like that, I know what I look like. I died when it happened, I think, on the bike, and they raised me, and I've been riding for them ever since. I remember everything. I remember the corridor.",
+      "next_quest_id": "rq_marisol_ward",
+      "recruit": "marisol_priest",
+      "with_recruit": "marisol_priest",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_marisol_ward",
+      "title": "Four Beds",
+      "giver_npc_id": "rq_andres_rider",
+      "turn_in_npc_id": "rq_edric_pellwright",
+      "zone": "sepulcher",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "The rider was Andres, Marisol's brother, Forsaken now: he died on his bike when the worlds joined, and was raised, and he's carried messages for the Forsaken ever since. He remembers her, and the corridor. She sat with him a long time at the outpost, and she couldn't patch him, because there's nothing to patch. When she got back to the Sepulcher, the quartermaster sent for her. Ask him why.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_building",
+            "andres",
+            "the_ward"
+          ]
+        }
+      ],
+      "accept_text": "Go and see the quartermaster. He's been waiting for her all morning, with a stamp in his hand.",
+      "turn_in_text": "Four beds, a roof, a door that shuts, and my stamp on the paper, in triplicate. She asked me whose authority I was giving it under, and I said hers. That's the first time I've seen her face change. The ward opens tomorrow.",
+      "next_quest_id": null,
+      "recruit": "marisol_priest",
+      "with_recruit": "marisol_priest",
+      "reward_exp": 1290,
+      "reward_gold": 4950,
+      "unique_item_defs": [],
+      "completes_bond": "marisol_priest"
+    },
+    {
+      "quest_id": "rq_valentina_chart",
+      "title": "The Last Piece of Sky",
+      "giver_npc_id": "mg_arch_watcher",
+      "turn_in_npc_id": "mg_arch_watcher",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Valentina guided night sky tours in the Atacama desert in three languages, finding the Southern Cross first for every group and crying a little whenever somebody saw the Milky Way for the first time. The first night here she didn't recognise a single star, and she sat down and cried, and then she started drawing new charts. Now half this world's sky is pinned to a board by the lake, and she wants to know if Earth's sun is up there, and she's afraid of the answer. She's two courses short of an astronomy degree, she says, and this would be the thesis. Dreamwatcher Lethiel knows where the last piece of sky can be seen, so ask her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_chart",
+            "the_ridge",
+            "the_sun"
+          ]
+        }
+      ],
+      "accept_text": "Valentina wants to finish it, then. Sit with me by the water, and I'll tell you what she's asked of me.",
+      "turn_in_text": "Then go with her to the ridge, and keep watch, seven nights if it takes seven. The satyrs of the glen climb that ridge in the dark, and she'll be on her back looking up the whole time. Bring her back with the chart finished. And be gentle with her, after, whatever it says.",
+      "next_quest_id": "rq_valentina_ridge",
+      "recruit": "valentina_starcaller",
+      "with_recruit": "valentina_starcaller",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_valentina_ridge",
+      "title": "Seven Clear Nights",
+      "giver_npc_id": "mg_arch_watcher",
+      "turn_in_npc_id": "mg_arch_watcher",
+      "zone": "north_felwood",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The last piece of the sky can only be seen from the high ridge above Jadefire Glen, on the clearest nights of the year, and seven of them are coming together. Valentina will be on her back on the ridge, drawing, for all seven. The satyrs of the glen climb the ridge in the dark. Keep watch while she draws. Bring her and the chart back to Dreamwatcher Lethiel.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_valentina_ridge",
+          "count": 1,
+          "label": "Keep watch on the ridge while Valentina draws"
+        }
+      ],
+      "accept_text": "Seven nights, and keep your lights covered, she'll swear at you if you don't. Bring her back.",
+      "turn_in_text": "The chart's finished, the whole sky, and she's spent three days checking it against a notebook the Swede in Felwood sent down, the northern sky, star by star. She's been very quiet since this morning. She's out on the pier now, with her pencil. Go and sit with her, then come and tell me she's all right.",
+      "next_quest_id": "rq_valentina_cross",
+      "recruit": "valentina_starcaller",
+      "with_recruit": "valentina_starcaller",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_valentina_cross",
+      "title": "Which Way Is South",
+      "giver_npc_id": "mg_arch_watcher",
+      "turn_in_npc_id": "mg_arch_watcher",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Valentina finished her chart, the whole sky over this world, and spent three days checking it star by star against Astrid's northern notebook, every star that could be Earth's sun. She's been very quiet since this morning. Now she's out on the pier with her pencil and the board, and visitors are gathering round her. Dreamwatcher Lethiel watched it all from the shore. Ask her what happened.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sun_not",
+            "the_cross",
+            "south"
+          ]
+        }
+      ],
+      "accept_text": "Come and stand on the shore with me. She's teaching, and I don't want to interrupt.",
+      "turn_in_text": "She's still out on the pier, with the visitors, pointing south with her red torch and telling them the names. She cried this morning, the way she says she cried the first night, and then she picked up her pencil. I've added her cross to our own charts, under her name for it. The druids will teach it now too.",
+      "next_quest_id": null,
+      "recruit": "valentina_starcaller",
+      "with_recruit": "valentina_starcaller",
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "unique_item_defs": [],
+      "completes_bond": "valentina_starcaller"
     }
   ],
   "topics": {
@@ -10756,6 +10924,62 @@
         "label": "What about the date palm?",
         "response": "It's sprouted, by the lake, a little green spear. He says it'll fruit in about eight years, if the water stays right. The boys will be grown men by then. He says we'll eat the first dates together, all of us, on a Friday."
       }
+    },
+    "rq_marisol_courier": {
+      "the_rider": {
+        "label": "Who told you to look for Marisol?",
+        "response": "A rider, one of ours, a Forsaken, carries messages from the Sepulcher to the south faster than anybody living or dead. He stopped me on the road a month back. He said if I ever met a nurse called Marisol, small, upright, talks while she works, I was to tell him. I didn't think I'd meet her."
+      },
+      "the_message": {
+        "label": "What did the rider say?",
+        "response": "Just that, to tell him if I found her, and where she was. He said it like it mattered more than any letter he'd ever carried. He's newcomer dead, you can tell, he talks like them. He told me his name, but he said she'd know him without it."
+      },
+      "the_outpost": {
+        "label": "Where can we find him?",
+        "response": "South, past the Bucklebree farm, at the Deathguard post on the road. He sleeps there, if the dead sleep, between rides. The farm on the way's full of dead stock that never lay down. Mind the bear, it's the worst of them."
+      }
+    },
+    "rq_marisol_ward": {
+      "the_building": {
+        "label": "Why are you giving her the building?",
+        "response": "Because I was asked to, by somebody who's carried every message I've sent south for two years and never once lost one. He came to my office the night before last and stood there till I listened. He said his sister needs four beds and a roof. I didn't know he had a sister."
+      },
+      "andres": {
+        "label": "What did Andres tell you?",
+        "response": "That she was a nurse, the best, and she'd been asking me for that building for eleven months while I asked whose authority she was under. He said she raised him. He said he owed her ten minutes in a corridor, whatever that means. Then he got back on his horse."
+      },
+      "the_ward": {
+        "label": "What happens now?",
+        "response": "The ward opens tomorrow, the old chapel annex, four beds, clean sheets, a stove, and her in charge. Injured people off the forest road can lie down for a week instead of being patched up in the mud. He says he'll come and see her now and then. I hope he does, for as long as he can."
+      }
+    },
+    "rq_valentina_chart": {
+      "the_chart": {
+        "label": "What's Valentina's chart?",
+        "response": "The whole sky over this world, drawn by hand, star by star, on a board by the lake, with her own names for the constellations in pencil. Half of it's done. The druids have given her everything we know, which is less than she's drawn. I've never seen a chart like it."
+      },
+      "the_ridge": {
+        "label": "Where's the last piece of sky?",
+        "response": "The southernmost stars can only be seen from the high ridge above Jadefire Glen in North Felwood, on the clearest nights of the year. There are seven of them coming, all at once, which happens rarely. The ridge is the satyrs' ground. They don't like visitors in the dark."
+      },
+      "the_sun": {
+        "label": "What's she hoping to find?",
+        "response": "Her own sun, the one her world went round, she says. If it's up there, somewhere, a little yellow star in the right place, then her world is out there too, in a way. She's never once said she expects to find it. She's never once stopped looking either."
+      }
+    },
+    "rq_valentina_cross": {
+      "the_sun_not": {
+        "label": "Did she find Earth's sun?",
+        "response": "No, and she's sure now. She checked every star the right colour and the right brightness, every single one, against both charts, three days. None of them is hers. It isn't too far away to see, she says, it simply isn't in this sky at all."
+      },
+      "the_cross": {
+        "label": "What did she do then?",
+        "response": "She cried, out on the pier, for a long time, and I let her. Then she took her pencil and named the four brightest stars in the southern sky the Southern Cross, after the one at home. She says somebody should. She's been teaching it to every visitor since."
+      },
+      "south": {
+        "label": "Why does she want a Southern Cross?",
+        "response": "She says her mother will be looking up somewhere, at this same sky, not knowing a single star, the way Valentina didn't. Her mother will want to know which way is south. Now there's a way to tell, and anybody who learns it from Valentina can teach it on. She says that's how the old ones started too."
+      }
     }
   },
   "recruits": {
@@ -11616,6 +11840,24 @@
         "rq_faris_taste": "Ask her about the well, please. I'll only talk to the water, and she'll think I'm ignoring her.",
         "rq_faris_falls": "Peace, peace, I'm going in now. Keep the bears off me, habibi, and I'll keep the water.",
         "rq_faris_boat": "Hussein, Ammar, come here, both of you. Look how tall. Haidar, habibi, peace be with you."
+      }
+    },
+    "marisol_priest": {
+      "ask": "I'm going to tell you something, and then I'm going to ask you something, so keep listening. A Forsaken courier on the road knows my name, and says a rider told him to look out for me. I'd like to find that rider. Come with me, and talk to me on the way, mijo.",
+      "after": "Four beds, a roof, and a door that shuts, and the quartermaster stamped the paper himself, because Andres asked him to. He comes by now and then, and each time there's a little less of him, and I narrate the whole visit so I don't hear it. Sit down, I'm going to check your pulse.",
+      "lines": {
+        "rq_marisol_courier": "Ask him, please. I'm going to stand here and take my glasses out and put them away again, so keep talking.",
+        "rq_marisol_road": "I'm going to keep talking, so you know I'm here. If I stop, it's because something's wrong.",
+        "rq_marisol_ward": "Mari, I deserved it, the shouting. I was always going to crash one day. Go on, they need you."
+      }
+    },
+    "valentina_starcaller": {
+      "ask": "Look up, really look, po. The last piece of the sky can only be seen from the high ridge above Jadefire Glen, on the clearest nights, and I need a week of them. Things come up that ridge in the dark. Will you keep watch while I draw?",
+      "after": "It's not there, the sun, our sun, not too far to see, not in this sky at all. I cried like the first night. Then I named four stars in the south the Southern Cross anyway, because somebody should, and now every visitor learns it. My mother will want to know which way is south, cachai.",
+      "lines": {
+        "rq_valentina_chart": "Ask her, please. I'll only start explaining the constellations, and we'll be here till dawn, po.",
+        "rq_valentina_ridge": "Red torch only, please, and if you see a meteor, tell me. Bacan, here we go, seven nights.",
+        "rq_valentina_cross": "Look, look, there, the four bright ones in the south. Somebody has to name them, so I will."
       }
     }
   }
