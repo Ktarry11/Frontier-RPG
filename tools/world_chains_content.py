@@ -498,3 +498,185 @@ CHAINS["crown_and_lance"] = dict(
              prefix="Quarry-Warden's"),
     ],
 )
+
+# =====================================================================================================================
+# THE ROLL OF THUNDER BLUFF, in two parts, Linken's-Sword style.
+# Part one, THE CROSSED-OFF PAGE (47-48): Freewind Post -> Camp Mojache -> the High Wilderness -> Camp Taurajo. The
+# Rememberer at Freewind holds the names of everyone who was in Thunder Bluff when it fell, and says them through as the
+# dead. Nobody has ever held his roll against the lists of the living: Brann Tallgrass's at Mojache, Longtread's at
+# Taurajo, Hamuul's from Moonglade. Opens once the Rememberer has his five salt-crew names (fw_the_drowned).
+# Part two, ONE ROLL (57-58): Moonglade -> Freewind. Opens once part one is done and Elder Mahala's totem is raised
+# (mg_moonwell_water_for_the_totems). Mahala reads the joined roll aloud at the raised totem, living and dead together,
+# and the Rememberer strikes the living off his roll of the dead. (Cairne is only named as missing, as everywhere else;
+# nothing is said of Mulgore beyond what every tauren already knows.)
+# =====================================================================================================================
+CHAINS["crossed_off_page"] = dict(
+    people=[],
+    items={
+        "wc_rememberer_roll": ("A Copy of the Rememberer's Roll", "Forty pages in a slow, heavy hand: every name the "
+                               "Rememberer holds, lodge by lodge, the way he says them through each season."),
+        "wc_joined_pages": ("Brann's Joined Pages", "Brann Tallgrass's list of the living laid beside the Rememberer's "
+                            "roll of the dead, name against name. Wherever one appears on both, he's drawn a line."),
+    },
+    fights={},
+    quests=[
+        dict(id="wc_roll_rememberer", title="Everyone Who Was in the City", giver="fw_rememberer",
+             turn_in="fw_rememberer", zone="Freewind Post", level=47, requires=["fw_the_drowned"],
+             desc=("The Rememberer holds the name of everyone who was in Thunder Bluff when the ground took it, lodge by lodge, "
+                   "and says them through once a season as the dead. It takes most of a night. Since the salt crews' five came "
+                   "home to him, he's been unable to stop thinking about a question nobody has asked. Nobody has ever held his "
+                   "roll against the lists of the living, kept at Mojache and Taurajo and Moonglade. Sit with him and hear it."),
+             objectives=[{"type": "dialogue", "topics": ["the_roll", "the_living", "what_if"],
+                          "label": "Hear the Rememberer's question"}],
+             topics={
+                 "the_roll": T(
+                     "What is the roll?",
+                     "Every name, in the order the lodges stood on the rises, the way my grandmother taught me to hold a lodge's "
+                     "line. I learned the city's names the year after it fell, from anybody who could tell me one. I say them "
+                     "through once a season as the dead, because nobody else will. It's the only work I've ever been good at."),
+                 "the_living": T(
+                     "Who keeps the lists of the living?",
+                     "Brann Tallgrass, at Camp Mojache in Feralas, keeps everyone who walked in out of the Needles. Elder "
+                     "Longtread at Camp Taurajo keeps another, and a third came down from Moonglade with Hamuul's hand on it. I "
+                     "know they exist. I've never asked to see them."),
+                 "what_if": T(
+                     "Why haven't you asked?",
+                     "Because if a name on my roll is on theirs too, then I've been saying a living person through as dead, "
+                     "every season, for three years. That's a terrible thing to have done to somebody. It's also the best thing "
+                     "I could possibly find out. I've been too much of a coward to look, and I'm done being one."),
+             },
+             accept=("Sit down with me, please. I'm going to ask you something, and I've put off asking it for three years."),
+             done=("I've had my roll copied, every page, slowly, so there's no mistake. Take it to Brann at Mojache and ask him "
+                   "to lay it beside his. If he draws a line through any of mine, I want to know which.")),
+        dict(id="wc_roll_brann", title="Forty Pages for Brann", giver="fw_rememberer", turn_in="moj_brann",
+             zone="Freewind Post", level=47, grant=["wc_rememberer_roll"],
+             desc=("The Rememberer has had his roll of Thunder Bluff's dead copied out, forty pages, and wants it laid beside "
+                   "Brann Tallgrass's list of the living at Camp Mojache, in Feralas. Brann keeps everyone who walked in out of the "
+                   "Needles, and a second page for the names he's crossed off. If any of the Rememberer's dead are on Brann's "
+                   "living, he wants to know. He'd rather know the worst than keep saying it wrong. Carry the copy west to Mojache."),
+             objectives=[{"type": "deliver", "target": "wc_rememberer_roll", "count": 1,
+                          "label": "Take the Rememberer's roll to Brann Tallgrass at Camp Mojache"}],
+             accept=("Mind the pages, the ink takes a long time to dry up here. And tell Brann I'm sorry it took me so long."),
+             done=("Forty pages, in his hand? I've wanted this for three years and never dared ask him. Give me a day with it "
+                   "and the fire. No, give me a night. I'll start now.")),
+        dict(id="wc_roll_cords", title="What the Grimtotem Took", giver="moj_brann", turn_in="moj_brann",
+             zone="Camp Mojache", level=47,
+             desc=("Brann Tallgrass has laid the Rememberer's roll beside his list, and drawn lines through the names on both. "
+                   "There are more than he expected. There are also gaps, refugees he knows walked out of the Needles and never "
+                   "reached Mojache. The Grimtotem at their compound in the High Wilderness have been stopping travellers on "
+                   "the forest road and taking their lodge cords, the knotted cords every tauren carries with their line in them. "
+                   "Brann wants those cords back, because they're names."),
+             objectives=[{"type": "kill", "target": "Grimtotem Usurper",
+                          "alt_targets": ["Grimtotem Bonecaller", "Grimtotem Pathfinder", "Grimtotem Earthbreaker"],
+                          "count": 8, "zone": "The High Wilderness",
+                          "label": "Take the lodge cords back from the Grimtotem at their compound"},
+                         {"type": "explore", "target": "The High Wilderness", "sub": "Grimtotem Compound", "radius": 8,
+                          "count": 1, "label": "Search the Grimtotem compound for the cords they've hung up"}],
+             accept=("The compound is east of here, in the High Wilderness. They hang the cords on a pole by the fire, like "
+                     "scalps. Bring every one you can find."),
+             done=("You found thirty-one cords. I can read the knots on twenty of them, and nine of those are on the Rememberer's roll, "
+                   "and none of them reached me, so they're his to keep. I'll add them tonight, properly. The rest of the lines "
+                   "I've drawn go to Longtread.")),
+        dict(id="wc_roll_longtread", title="The Joined Pages", giver="moj_brann", turn_in="taurajo_elder",
+             zone="Camp Mojache", level=48, grant=["wc_joined_pages"],
+             desc=("Brann has laid his list of the living against the Rememberer's roll of the dead, and drawn a line wherever a "
+                   "name is on both. Forty-four of the Rememberer's dead walked into Mojache alive. Elder Longtread at Camp "
+                   "Taurajo holds the third list, and the one Hamuul sent down from Moonglade, and he keeps Cairne's seat. The "
+                   "joined pages belong with him before they go anywhere else. Carry them east to Taurajo."),
+             objectives=[{"type": "deliver", "target": "wc_joined_pages", "count": 1,
+                          "label": "Take Brann's joined pages to Elder Longtread at Camp Taurajo"}],
+             accept=("Forty-four names, and every one of them has been said through as dead at Freewind for three years. Take "
+                     "it to Longtread. He'll know what to do with the rest."),
+             done=("Forty-four from Brann, and with Hamuul's list beside them, another eleven. Fifty-five people that the "
+                   "Rememberer has been mourning. I'll keep a copy with the seat. Elder Mahala at Moonglade has raised one totem "
+                   "for those who were carried out, and this belongs beside it. When you're ready to go up the mountain, I'll "
+                   "have sent word ahead."),
+             rewards=[("back", "armor", None, "traveller"), ("feet", "armor", "leather", "feral"),
+                      ("wrist", "armor", "mail", "mail_caster")],
+             prefix="Lodge-Cord"),
+    ],
+)
+
+CHAINS["one_roll"] = dict(
+    people=[],
+    items={
+        "wc_one_roll": ("The One Roll of Thunder Bluff", "Every name of the city in one book: the living and the dead "
+                        "together, as Elder Mahala read them at the raised totem, with fifty-five lines drawn in red."),
+    },
+    fights={},
+    quests=[
+        dict(id="wc_one_reading", title="At the Raised Totem", giver="mg_tauren_elder", turn_in="mg_tauren_elder",
+             zone="Moonglade", level=57, requires=["wc_roll_longtread", "mg_moonwell_water_for_the_totems"],
+             desc=("Elder Longtread sent the joined pages up the mountain to Elder Mahala Dawnhorn, who raised one totem in "
+                   "Moonglade for the tauren who were carried out of Thunder Bluff. Last night, by the totem, she read the whole "
+                   "roll aloud, living and dead together, the first time anyone has. Half of Moonglade's tauren came to listen. "
+                   "Some of them heard their own names. Ask her about the reading."),
+             objectives=[{"type": "dialogue", "topics": ["the_reading", "the_names", "the_rememberer"],
+                          "label": "Ask Elder Mahala about the reading at the totem"}],
+             topics={
+                 "the_reading": T(
+                     "How did the reading go?",
+                     "I read it lodge by lodge, the old way, from the top of the first rise to the foot of the last, and it took "
+                     "until dawn. When I came to a name with a red line through it, I said it twice, once for the dead and once "
+                     "for the living. Nobody made a sound the whole night. The young ones held the old ones' hands."),
+                 "the_names": T(
+                     "What happened with the names?",
+                     "Three of the people listening heard their own names said as dead, and then said again as living. One of "
+                     "them laughed so hard he had to sit down in the grass. Another wept, and her daughter, who'd come up the "
+                     "mountain with Hamuul, held her. I've never seen a promise and a grave sit so close together."),
+                 "the_rememberer": T(
+                     "What about the Rememberer?",
+                     "He's been saying fifty-five living people through as dead every season, and he'll take that hard, because "
+                     "he takes everything hard. He should hear it from somebody who sat by the fire. I've had the whole roll "
+                     "written out clean, the one roll, every name. Take it down to him at Freewind."),
+             },
+             accept=("Sit by the totem with me. I haven't slept, and I don't want to yet. Ask me anything."),
+             done=("The book's bound, with the red lines kept in, because they matter. Carry it to Freewind for me. It's his "
+                   "roll before it's anybody's, and he should be the first to hold all of it.")),
+        dict(id="wc_one_freewind", title="Every Name of the City", giver="mg_tauren_elder", turn_in="fw_rememberer",
+             zone="Moonglade", level=57, grant=["wc_one_roll"],
+             desc=("Elder Mahala has had the joined roll of Thunder Bluff bound into one book, the living and the dead together, "
+                   "with fifty-five red lines drawn through names the Rememberer has been saying through as dead. She kept the red lines in on purpose. It's his roll "
+                   "before it's anyone's, she says, and he should be the first to hold all of it. Carry it down the mountain to "
+                   "Freewind Post. Give it to him yourself, and stay while he reads it."),
+             objectives=[{"type": "deliver", "target": "wc_one_roll", "count": 1,
+                          "label": "Take the one roll to the Rememberer at Freewind Post"}],
+             accept=("Go gently with him. He'll want to read every red line before he says a word to you."),
+             done=("I said fifty-five living people through as dead, every season, for three years, and every "
+                   "one of them was somewhere, eating and sleeping and missing someone. Give me a little while. I'd like to "
+                   "read their names as living before I do anything else.")),
+        dict(id="wc_one_season", title="Said Through as Living", giver="fw_rememberer", turn_in="fw_rememberer",
+             zone="Freewind Post", level=58,
+             desc=("The Rememberer has read every red line in the one roll, slowly, the way he does everything. Fifty-five people "
+                   "he's mourned for three years are alive. He's been sitting with the book in his lap since, and he's decided "
+                   "how this season's saying-through will go. He'd like you to hear it from him before anyone else does. Sit with "
+                   "him."),
+             objectives=[{"type": "dialogue", "topics": ["fifty_five", "this_season", "the_book"],
+                          "label": "Hear how the Rememberer will say the names this season"}],
+             topics={
+                 "fifty_five": T(
+                     "How do you feel about the fifty-five?",
+                     "Ashamed, for about an hour, and then something I don't have a good word for. Every one of them is a person "
+                     "I said goodbye to, a season at a time, and they were never gone. I'm going to write to each of them, if they "
+                     "can be reached. I owe them an apology, and I'd like to hear their voices."),
+                 "this_season": T(
+                     "How will you say the names this season?",
+                     "All of them, the whole city, lodge by lodge, the way I always have, but not as the dead. I'll say every name "
+                     "as a person of Thunder Bluff, living or dead, because both are true of the city. The ones with red lines "
+                     "I'll say last, so everybody listening gets to end the night on them. It'll take longer than ever."),
+                 "the_book": T(
+                     "What will you do with the book?",
+                     "Keep it, and keep it open, so anybody who walks up the ramp can find their line in it. Every list in the "
+                     "world that's got a tauren name in it should end up in here, Brann's, Longtread's, Hamuul's, whatever comes "
+                     "next. When the High Chieftain comes home, it's the first thing he'll read, Longtread says. I'd like it to be "
+                     "complete by then."),
+             },
+             accept=("Sit down, please. I've decided something, and I'd like a witness who isn't a tauren."),
+             done=("Thank you for carrying it all this way, up and down the mountains and over the Barrens. It's the most "
+                   "important thing I'll ever hold. Come back at the end of the season, if you can, and hear the names said "
+                   "through. You're in the book now too, as the one who carried it."),
+             rewards=[("neck", "armor", None, "healer"), ("hands", "armor", "plate", "tank"),
+                      ("chest", "armor", "leather", "hunter")],
+             prefix="Rememberer's"),
+    ],
+)
