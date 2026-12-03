@@ -11762,3 +11762,210 @@ RECRUITS["valentina_starcaller"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# TAREK MANSOUR (Templar, Splintertree Post). Goal: to find out what happened to Omar. On his trip to the lists a new name,
+# Nadia, Omar's sister, in a camp of Cairo transplants far to the south; he writes to her; waiting is hard, so he sinks the
+# fourth well, the site cleared of corrupted things and guarded while he works; Nadia writes back. Ending (profile, Kyle's
+# calls settled 19 Nov: sad): Omar got his class out into the school yard when it happened, and didn't make it out himself;
+# Tarek cuts Omar's name into the lining of the fourth well, under the waterline, where nobody will ever read it, and stops
+# going down to the lists. Sad. (The well site is below the Satyr's Throne in Ashenvale.)
+# =====================================================================================================================
+RECRUITS["tarek_templar"] = dict(
+    level=26,
+    ask=("Have you eaten? Sit down, then. There's a new name on the Cairo list in Astranaar, Nadia Hassan. That's Omar's sister. I'd "
+         "like you to come with me while I read it properly, and then I'm going to write to her."),
+    after=("Omar's name is in the lining of the fourth well, under the waterline, where nobody will ever read it. The water's "
+           "clean, and it'll stay clean for ten years at least, I've done the sums twice. I don't go down to the lists any more. "
+           "Have you eaten? You look like you haven't."),
+    people=[],
+    fights={
+        "rq_tarek_well": dict(
+            zone="Ashenvale East", sub="Satyr's Throne", level=28, scales=True,
+            waves=[["Satyr Trickster", "Satyr Trickster"],
+                   ["Satyr Soulstealer", "Satyr Trickster"],
+                   ["Satyr Ravager", "Satyr Soulstealer", "Satyr Trickster"]],
+            intro=("The spring Tarek chose for the fourth well rises below the Satyr's Throne, the cleanest water in east Ashenvale, "
+                   "and the satyrs have been fouling the ground around it for spite. Tarek walks the site with his notebook, marks "
+                   "where the shaft goes, and then puts the notebook away and takes up his shield."),
+            between=["Tarek fights the way he builds, careful, measured, every step chosen, and he keeps himself between the satyrs "
+                     "and the spring.",
+                     "A soulstealer tries to foul the water with something dark. Tarek says no, very quietly, and the Templar oath "
+                     "comes up off him like heat."],
+            won=("The site's clean. Tarek kneels by the spring, tastes it, and writes a number in his notebook. Then he starts marking "
+                 "out the shaft with stakes and string, one after another, and doesn't look up for an hour. He says it keeps his hands "
+                 "busy while he waits for a letter."),
+            where="the spring below the Satyr's Throne"),
+    },
+    quests=[
+        dict(id="rq_tarek_nadia", title="A New Name", giver="splintertree_innkeeper", turn_in="as_tf_hall_scribe",
+             zone="Astranaar",
+             desc=("Tarek was a water engineer in Cairo for fourteen years, and for six of them he loved Omar, a chemistry teacher who "
+                   "laughed at everything, and nobody could know. When somebody made a phone call, Tarek left within a week, for Berlin, "
+                   "and he's carried the guilt of leaving Omar behind ever since. Here he keeps Splintertree's water clean, and he's "
+                   "sunk three wells, one failed. Every month he walks to Astranaar to read the Cairo lists. This month there's a new "
+                   "name, Nadia Hassan, Omar's sister, so read it with him at Scribe Ilthara's desk."),
+             objectives=[{"type": "dialogue", "topics": ["the_name", "the_camp", "the_letter"]}],
+             accept=("The water man's going to the lists again? Take some bread for the road. He never eats when he's going there."),
+             done=("There, I've written down the camp and the courier for you both. He wrote his letter right here at my desk, three "
+                   "pages, very carefully, and then he tore it up and wrote one page instead. It's gone south with this morning's "
+                   "courier. He asked me how long a letter takes to Tanaris and back. I told him a month, if he's lucky."),
+             line=("You ask her, please. I'm going to stand here and read the name again. I've read it four times."),
+             topics={
+                 "the_name": T(
+                     "What's the new name on the Cairo list?",
+                     "Nadia Hassan, from Heliopolis, in Cairo, a pharmacist, on the list from a camp in the south that only reached us "
+                     "this month. Living, the list says. Your friend went very still when he saw the surname. Then he told me she's "
+                     "Omar's sister, and he sat down on my steps."),
+                 "the_camp": T(
+                     "Where is Nadia?",
+                     "In a camp of Cairo people in Tanaris, near Steamwheedle Port, a long way south, two hundred or so. They came through "
+                     "together, many of them, and walked to the coast. Couriers go down that way every fortnight. A letter could reach "
+                     "her."),
+                 "the_letter": T(
+                     "What will Tarek write?",
+                     "He hasn't said, and I haven't asked. He's asked me for paper and ink and a quiet corner, and he's been sitting "
+                     "there with the pen in his hand for an hour. He's got an old red pen in his pocket he won't write with. He says "
+                     "it's nearly dry, and it isn't his."),
+             }),
+        dict(id="rq_tarek_well", title="The Fourth Well", giver="as_tf_hall_scribe", turn_in="splintertree_innkeeper",
+             zone="Ashenvale East",
+             desc=("Tarek's letter to Nadia went south to Tanaris, and an answer will take a month, if it comes. Waiting is hard, so he's "
+                   "going to sink the fourth well, the one he's been planning since the third failed, at a clean spring below the "
+                   "Satyr's Throne. The satyrs have been fouling the ground around it. Clear the site with him, then stand guard while "
+                   "he works. When it's dug, tell Innkeeper Rukka at Splintertree, who's been feeding him."),
+             objectives=[{"type": "fight", "target": "rq_tarek_well", "count": 1,
+                          "label": "Clear the well site below the Satyr's Throne with Tarek"}],
+             accept=("A well, while he waits? That's him all over. Go and help, the scribe will keep his letters for him."),
+             done=("Dug, lined and drawing, the fourth well, and the water tastes like water, which is more than the other three. He "
+                   "did the stone and the timber himself and wouldn't let my lads lift a thing wrong. He's eaten twice this week, "
+                   "which is a record. And a letter came for him this morning, from the south. He hasn't opened it."),
+             line=("Clear first, then I measure, then we build. Have you eaten? Good, because this'll take a while."),
+             topics={}),
+        dict(id="rq_tarek_letter", title="Under the Waterline", giver="splintertree_innkeeper",
+             turn_in="splintertree_innkeeper", zone="Splintertree Post",
+             desc=("Nadia Hassan wrote back. Tarek carried the letter round unopened for a day, the way he carries everything that "
+                   "matters, and then he read it by the fourth well. Afterwards he went down into the shaft with a chisel and was down "
+                   "there a long time. He's back at Splintertree now, sitting at Rukka's table, and he's asked her to tell you. Ask her what the letter said."),
+             objectives=[{"type": "dialogue", "topics": ["the_letter", "omar", "the_well"]}],
+             accept=("Sit down, eat something, and I'll tell you. He asked me to, because he can't say it twice."),
+             done=("He's stopped going down to the lists, he says, and I believe him. He's teaching two of my lads to keep the wells "
+                   "clean themselves, so they won't need him, which is what he always wanted. He still asks everybody if they've eaten. "
+                   "I've started asking him back."),
+             line=("Tell them, Rukka, please. I've said it once, by the well, and that was enough for me."),
+             topics={
+                 "the_letter": T(
+                     "What did Nadia write?",
+                     "That Omar was at his school when it happened, with a class of fifteen year olds. When the ground started to go, he "
+                     "got every one of them out into the yard, every single one, Nadia says, the children told her so. Then he went back "
+                     "in for the last one. He didn't come out himself."),
+                 "omar": T(
+                     "How did Tarek take it?",
+                     "He read it twice, by the well, standing up. Then he sat down on the edge of the shaft and laughed, once, and said "
+                     "that was Omar all over, he'd have gone back in for the class register too. Then he stopped laughing. He sat there "
+                     "till it got dark."),
+                 "the_well": T(
+                     "What did he do in the well?",
+                     "He went down into the shaft with a chisel and cut Omar's name into the stone lining, under the waterline, where "
+                     "nobody will ever read it. He says it's the only place he could think of that lasts. The water covers it now. He "
+                     "drew the first bucket himself, and drank it."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# NEIL HARTLEY (Felsworn 58, Ariden's Watch). Goal: to find out what the fallout is and how long it will last. A sample from
+# the deepest part of the Exclusion Zone, the Reactor Hall, where nobody's been with a jar; in with a plan for every step,
+# readings taken himself; a month on the samples, all written down. Ending (profile, not on hold per Kyle 28 Nov: sad): the
+# worst answer, the fallout isn't decaying, the readings exactly what they were the day it arrived, and they'll never
+# change; no half-life; Deadwind will need a camp for as long as anyone lives here; he'd planned to go and find Gillian when
+# the work was done, and the work will never be done; a thousand-year plan with a procedure for every step; he stays; the
+# sign by the pyre: "Don't stand here. Ever. Neil."; he still writes to Gillian by every cart. Sad. (Why it doesn't decay is
+# never said.)
+# =====================================================================================================================
+RECRUITS["neil_felsworn"] = dict(
+    level=58,
+    ask=("Now then, marra. I need a sample from the Reactor Hall, the deepest part of the Zone, where nobody's been with a jar. "
+         "I've written a plan for every step, fourteen pages, and you're on page two. Bring a strong stomach and read the plan."),
+    after=("No half-life, no decay, the same readings as the day it came, and they'll stay that way. So the camp stays too, for a "
+           "thousand years if need be, and I've written the procedure for every one of them. I'm not going anywhere. I still write "
+           "to Gillian by every cart."),
+    people=[
+        ("rq_ellen_thwaite", "Sample Keeper Ellen Thwaite", "Ariden's Watch", 48, 44, "human", "female", 14,
+         "Jars on the left, readings on the right, and nobody touches the racks without gloves. Neil's rules, and they're good ones."),
+    ],
+    fights={},
+    quests=[
+        dict(id="rq_neil_plan", title="Fourteen Pages", giver="rq_ellen_thwaite", turn_in="rq_ellen_thwaite",
+             zone="Ariden's Watch",
+             desc=("Neil spent twenty years decommissioning Sellafield, dry, unflappable and pedantic about safety, with a wife, "
+                   "Gillian, who did the crossword in pen, and a list of fells they climbed on Sundays. Here fel fire came out of his "
+                   "hands, and he put it out, filled in a report and tried again. He labels every jar of fallout at the liquidators' "
+                   "camp, and he keeps a sign by the pyre that nobody reads. Now he wants to know what the fallout is and how long it "
+                   "will last, and for that he needs a sample from the Reactor Hall. Sample Keeper Thwaite has read his plan."),
+             objectives=[{"type": "dialogue", "topics": ["the_question", "the_hall", "the_plan"]}],
+             accept=("You're on page two of Neil's plan, then. Sit down, I'll read you the important bits, he underlined them."),
+             done=("Right, then, gloves, jars, the dosimeter, and his plan in your pocket, with page two folded down. He's going all the "
+                   "way to the bottom of the Reactor Hall, past the things that live there, to take the readings himself. Do exactly "
+                   "what the plan says. He wrote it for you specifically."),
+             line=("Ask her, marra. I'll only start explaining half-lives, and she'll throw a jar at me."),
+             topics={
+                 "the_question": T(
+                     "What does Neil want to know?",
+                     "What the fallout is, properly, and how long it lasts, which nobody's asked the right way yet. Every jar on these "
+                     "racks has a date and a reading, two years of them. He says the readings don't look right to him. He won't say "
+                     "what he thinks until he's got the sample."),
+                 "the_hall": T(
+                     "What's the Reactor Hall?",
+                     "The deepest part of the Exclusion Zone, under the wheel, down past the Foot, where the worst of it comes from. "
+                     "Nobody's been down there with a jar, or come back with one. There are things living there that shouldn't be. He "
+                     "needs a sample from the very bottom."),
+                 "the_plan": T(
+                     "What's in Neil's plan?",
+                     "Fourteen pages, every step numbered, every danger given a figure, what to do if, and what to do if that goes wrong. "
+                     "You're on page two, carrying the jars and keeping things off him while he reads the meters. Page fourteen's what to "
+                     "do if he doesn't come back. He made me read it twice."),
+             }),
+        dict(id="rq_neil_reactor", title="A Jar From the Bottom", giver="rq_ellen_thwaite", turn_in="rq_ellen_thwaite",
+             zone="Deadwind East",
+             desc=("Neil needs a sample from the very bottom of the Reactor Hall, under the wheel, the deepest part of the Exclusion "
+                   "Zone, where the worst of the fallout comes from. Nobody's been down there with a jar. Whatever lives at the bottom "
+                   "will have to be dealt with before he can take his readings. He's written a plan for every step, and you're on page "
+                   "two. Bring the jars back to Sample Keeper Thwaite."),
+             objectives=[{"type": "kill", "target": "The Stopped Man", "count": 1, "zone": "exclusion_zone:_the_reactor_hall",
+                          "label": "Reach the bottom of the Reactor Hall with Neil"}],
+             accept=("Jars sealed, gloves on, and come back the same number you went. Page fourteen stays in my drawer."),
+             done=("Eleven jars, sealed, every one labelled in his hand with the place and the reading, and you both came back, so page "
+                   "fourteen stays in the drawer. He's set up at the racks and he's going to work on them for a month, he says, writing "
+                   "everything down. I've never seen him so quiet. He looked at the first reading and went a funny colour."),
+             line=("Page two, marra, read it. Now then, here's a number for you, and it isn't a good one."),
+             topics={}),
+        dict(id="rq_neil_answer", title="No Half-Life", giver="rq_ellen_thwaite", turn_in="rq_ellen_thwaite",
+             zone="Ariden's Watch",
+             desc=("Neil worked on the samples from the Reactor Hall for a month, every reading checked and checked again, every result "
+                   "written down. He's got the answer now. He hasn't told anybody yet, except Sample Keeper Thwaite, who saw his face. "
+                   "He's out by the pyre, with a pot of paint and his sign. Ask Thwaite what he found."),
+             objectives=[{"type": "dialogue", "topics": ["the_answer", "gillian", "the_sign"]}],
+             accept=("Sit down with me. It's the worst answer there is, he says, and he's been calm about it, which is worse."),
+             done=("He's written the plan for the camp to keep going for a thousand years, with a procedure for every step, every "
+                   "generation, and he's signed it. He says somebody has to, and he's the one who did the sums. He's staying here for good. He wrote "
+                   "to Gillian again this morning, by the cart, the same as always."),
+             line=("It's all right, marra. I've done the sums three times, and they come out the same every time. That's the problem."),
+             topics={
+                 "the_answer": T(
+                     "What did Neil find?",
+                     "The fallout isn't decaying, not at all. The readings from the Hall are exactly what our first jars said the day it "
+                     "came, to the decimal, and his figures say they'll never change. There's no half-life. Deadwind will need a camp for "
+                     "as long as anyone lives here."),
+                 "gillian": T(
+                     "What does that mean for Neil?",
+                     "He'd been planning, quietly, to go and look for his wife when the work here was done, he told me. Gillian, who did "
+                     "the crossword in pen. Now he knows the work will never be done. He said it the way he'd read out a meter."),
+                 "the_sign": T(
+                     "What's he doing at the pyre?",
+                     "Painting a new sign, very carefully, with a ruler. It used to say how long to stand there. Now it says, don't stand "
+                     "here, ever, and his name under it. Nobody reads it. He says he'll keep updating it anyway, for as long as it takes, "
+                     "which is forever."),
+             }),
+    ],
+)
