@@ -7928,6 +7928,132 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
       "_materials_from": "m60_path_je_leather_str_physical_trinket_60"
+    },
+    "spc_cut_spc_flawless_potent_cinder_agate": {
+      "name": "Flawless Potent Cinder Agate",
+      "inputs": {
+        "gem_cinder_agate": 2
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_potent_cinder_agate"
+      },
+      "source": "trainer",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
+    },
+    "spc_cut_spc_flawless_inscribed_cinder_agate": {
+      "name": "Flawless Inscribed Cinder Agate",
+      "inputs": {
+        "gem_cinder_agate": 2
+      },
+      "skill_required": 280,
+      "skill_range": [
+        280,
+        290,
+        300,
+        310
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_inscribed_cinder_agate"
+      },
+      "source": "drop",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
+    },
+    "spc_cut_spc_flawless_glinting_cinder_agate": {
+      "name": "Flawless Glinting Cinder Agate",
+      "inputs": {
+        "gem_cinder_agate": 2
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_glinting_cinder_agate"
+      },
+      "source": "vendor",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
+    },
+    "spc_cut_spc_flawless_luminous_cinder_agate": {
+      "name": "Flawless Luminous Cinder Agate",
+      "inputs": {
+        "gem_cinder_agate": 2
+      },
+      "skill_required": 285,
+      "skill_range": [
+        285,
+        295,
+        305,
+        315
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_luminous_cinder_agate"
+      },
+      "source": "drop",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
+    },
+    "spc_cut_spc_flawless_prismatic_elementium_prism": {
+      "name": "Flawless Elementium Prism",
+      "inputs": {
+        "gem_elementium_prism": 2
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_prismatic_elementium_prism"
+      },
+      "source": "vendor",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
+    },
+    "spc_cut_spc_flawless_prismatic_prismatic_shard": {
+      "name": "Flawless Prismatic Shard",
+      "inputs": {
+        "gem_prismatic_shard": 2
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "output": {
+        "kind": "material",
+        "material_id": "cut_spc_flawless_prismatic_prismatic_shard"
+      },
+      "source": "trainer",
+      "specialisation": "gem_cutter",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "tool": "jewelers_kit"
     }
   }
 }
