@@ -19693,6 +19693,44 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
       "_materials_from": "m60_path_bl_mail_int_caster_shoulder_60"
+    },
+    "kit_frostforged_silver": {
+      "name": "Frostforged Silver Upgrade Kit",
+      "skill_required": 300,
+      "skill_range": [
+        305,
+        315,
+        325,
+        335
+      ],
+      "source": "trainer",
+      "inputs": {
+        "bar_frostforged_silver": 12,
+        "flux_strong": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_frostforged_silver"
+      }
+    },
+    "kit_sylvanite": {
+      "name": "Sylvanite Upgrade Kit",
+      "skill_required": 300,
+      "skill_range": [
+        305,
+        315,
+        325,
+        335
+      ],
+      "source": "trainer",
+      "inputs": {
+        "bar_sylvanite": 12,
+        "flux_strong": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_sylvanite"
+      }
     }
   }
 }
