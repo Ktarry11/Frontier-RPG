@@ -71,6 +71,9 @@ class LeatherworkingManager:
         skill = character.profession_skills.get("leatherworking", 0)
         if skill < recipe.get("skill_required", 0):
             return False
+        from world.specialisations import allowed
+        if not allowed(character, "leatherworking", recipe)[0]:
+            return False
         return character.has_materials(recipe["inputs"])
 
     def craft(self, character, recipe_id):
@@ -94,6 +97,9 @@ class LeatherworkingManager:
         output = self._generate_output(recipe_id, recipe)
         if output is None:
             return None
+        # the specialist's perk (world/specialisations.py): better gear, or now and then a second material
+        from world.specialisations import finish
+        extra = finish(character, "leatherworking", recipe, output)
 
         from entities.item import Item
         if isinstance(output, Item):
@@ -102,6 +108,8 @@ class LeatherworkingManager:
                 return None
         else:
             character.add_material(output)
+            if extra:
+                character.add_material(self._generate_output(recipe_id, recipe))
 
         self._skill_up(character, recipe)
         self._award_craft_xp(character, recipe)

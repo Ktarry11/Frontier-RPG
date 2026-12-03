@@ -522,6 +522,11 @@ class ProfessionsScreen(BaseScreen):
         """One trade: its name and rank, the numbers on the right, and a slim bar underneath."""
         cap = subject.profession_cap(prof_key) if subject is not None else sum(TIER_SKILL_CAPS.values())
         tier = profession_manager.tier_name(subject.profession_tiers.get(prof_key, 0)) if subject is not None else ""
+        # the specialisation, beside the rank ("Artisan  Armorsmith"; world/specialisations.py)
+        from world import specialisations as _spec
+        _sid = _spec.of(subject, prof_key) if subject is not None else None
+        if _sid:
+            tier = f"{tier}  {_spec.spec(_sid)['name']}"
         cur = min(current_skill, cap)
         done = cap > 0 and cur >= cap
         pygame.draw.rect(screen, self.CARD_FILL, rect, border_radius=6)
@@ -686,6 +691,12 @@ class ProfessionsScreen(BaseScreen):
         self.renderer.draw_text(screen, f"{tier} {label if profession != 'woodcutting' else 'Woodcutting'}:  skill {skill} / {cap}",
                                 (PANEL_X, PANEL_Y), color=COLOR_WHITE)
         y = PANEL_Y + 30
+        from world import specialisations as _spec
+        _sid = _spec.of(player, profession)
+        if _sid:
+            _s = _spec.spec(_sid)
+            self.renderer.draw_text(screen, f"{_s['name']}: {_s['perk_text']}", (PANEL_X, y), color=(220, 196, 120))
+            y += 30
         if station == "sawmill":
             if self._at_sawmill():
                 self.renderer.draw_text(screen, "At a Sawmill - ready to saw.", (PANEL_X, y), color=(140, 220, 160))
