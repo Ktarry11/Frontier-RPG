@@ -9569,6 +9569,288 @@
       "reward_gold": 4950,
       "unique_item_defs": [],
       "completes_bond": "andres_felsworn"
+    },
+    {
+      "quest_id": "rq_nadim_burn",
+      "title": "A Burn Nobody Can Reach",
+      "giver_npc_id": "rq_ferrant_quennell",
+      "turn_in_npc_id": "rq_ferrant_quennell",
+      "zone": "gilded_canopy",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Nadim was a nurse on the burns unit of a hospital in Beirut, and he worked thirty hours straight the night of the port explosion in 2020. He was changing a dressing on a little boy's arm when the light came, and he woke in the Canopy with gauze in his hands. Up here his hands catch fire, and the fire mends instead of burns. The Sunmother, the oldest tree in the Canopy, is dying from a burn deep in her heart, and Nadim thinks fire can mend what fire did. Root-Keeper Quennell tends her roots, so ask him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sunmother",
+            "the_burn",
+            "nadim"
+          ]
+        }
+      ],
+      "accept_text": "The fire-healer wants to go into her heart? Sit with me, newcomer, and I'll tell you what's down there.",
+      "turn_in_text": "He's waiting at the root gate with a bag of water skins and clean cloth, because he says you always bring dressings, even to a tree. The roots are full of sick things, maddened by the burn. Get him to her heart. If anybody's fire can do this, it's his.",
+      "next_quest_id": "rq_nadim_roots",
+      "recruit": "nadim_pyromancer",
+      "with_recruit": "nadim_pyromancer",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_nadim_roots",
+      "title": "Down Through the Roots",
+      "giver_npc_id": "rq_ferrant_quennell",
+      "turn_in_npc_id": "rq_ferrant_quennell",
+      "zone": "gilded_canopy",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "The way to the Sunmother's heart runs down through her roots, and every creature living down there has gone sick and wild from the burn. Nadim's going in with water and clean cloth, because you always bring dressings. Get him down to the hollow at her core in one piece, with his hands steady. Root-Keeper Quennell will keep the gate. He'll keep a lamp burning for you both.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_nadim_roots",
+          "count": 1,
+          "label": "Get Nadim down through the Sunmother's roots"
+        }
+      ],
+      "accept_text": "Bring him back up to me, newcomer, whatever happens down there.",
+      "turn_in_text": "He sent word up the root gate by one of my keepers: he's found the burn, and it's worse than he thought, and he's going to try anyway. He said to tell you to come back down quickly. Something in the dark has started to move toward him.",
+      "next_quest_id": "rq_nadim_heart",
+      "recruit": "nadim_pyromancer",
+      "with_recruit": "nadim_pyromancer",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_nadim_heart",
+      "title": "The One Who Mends with Fire",
+      "giver_npc_id": "rq_ferrant_quennell",
+      "turn_in_npc_id": "rq_ferrant_quennell",
+      "zone": "gilded_canopy",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Nadim has reached the hollow at the Sunmother's heart, where a burn the size of a room is still smouldering in the wood. He's going to put his hands on it and try to close it with his fire, and it's going to take a long time. The rot has felt him, and everything it's called is crawling toward him out of the dark. Keep them off him until he's done. Then bring word back up to Quennell.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_nadim_heart",
+          "count": 1,
+          "label": "Hold the hollow while Nadim heals the Sunmother's heart"
+        }
+      ],
+      "accept_text": "Go down to him quickly. He can't do this and watch his own back at the same time.",
+      "turn_in_text": "Look up, newcomer, look at her. New leaves this morning, gold, all down the high boughs, the first in years. The keepers met at dawn and gave him a name in the old tongue that means the one who mends with fire. He says his mother will have to learn to say it. He gave you his scissors, I saw. He said the dressing's finished.",
+      "next_quest_id": null,
+      "recruit": "nadim_pyromancer",
+      "with_recruit": "nadim_pyromancer",
+      "reward_exp": 1500,
+      "reward_gold": 5437,
+      "unique_item_defs": [],
+      "completes_bond": "nadim_pyromancer"
+    },
+    {
+      "quest_id": "rq_rafael_courier",
+      "title": "Dead for Centuries",
+      "giver_npc_id": "rq_abel_tasker",
+      "turn_in_npc_id": "rq_abel_tasker",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Rafael fixed phones in a stall by the bus station in Porto Alegre for eight years, and at night he built racing drones in his mother's garage out of scrap. He left university because his family needed the money, and he's regretted it every day since. Now he's found an ancient sky-courier in a loft nobody's opened for three hundred years, a winged construct that once carried messages between the islands. The scholars say it can't be fixed. Loftwarden Tasker keeps the old loft, so ask him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_courier",
+            "the_scholars",
+            "the_parts"
+          ]
+        }
+      ],
+      "accept_text": "The phone-mender wants to raise the dead courier? Sit down, newcomer, and I'll tell you what he found.",
+      "turn_in_text": "He's drawn every part it needs on the back of a lecture notice, with arrows, and he's underlined three of them twice. The old constructs in the Orrery Gardens are built from the same work, he says, and they don't need their parts as much as the courier does. Bring him what he's asked for.",
+      "next_quest_id": "rq_rafael_parts",
+      "recruit": "rafael_tinker",
+      "with_recruit": "rafael_tinker",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_rafael_parts",
+      "title": "Gears, Struts and a Lens",
+      "giver_npc_id": "rq_abel_tasker",
+      "turn_in_npc_id": "rq_abel_tasker",
+      "zone": "lenswold",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Rafael's sky-courier needs gears, wing struts and a lens, and the only place that old work still exists is in the clockwork of the Orrery Gardens, where half the constructs have gone wild. He's drawn every part on the back of a lecture notice, with arrows. Bring down the garden owls and the orrery arms, and salvage what he needs. Take it all back to Loftwarden Tasker's loft. Rafael will be waiting at the bench.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Clockwork Owl",
+          "count": 4,
+          "zone": "lenswold",
+          "label": "Salvage gears from Garden Clockwork Owls"
+        },
+        {
+          "type": "kill",
+          "target": "Orrery Arm Construct",
+          "count": 3,
+          "zone": "lenswold",
+          "label": "Salvage wing struts from Orrery Arm Constructs"
+        }
+      ],
+      "accept_text": "Mind the orrery arms, newcomer. They swing harder than they look.",
+      "turn_in_text": "He's had the courier in pieces on my bench for two days and he's barely slept, and it's all going back together with your gears in it. Last night one of its eyes lit, very faintly, for a moment. He shouted so loudly half of Lowstair came running. He wants to try it in the open, in the gardens, at dawn.",
+      "next_quest_id": "rq_rafael_flight",
+      "recruit": "rafael_tinker",
+      "with_recruit": "rafael_tinker",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_rafael_flight",
+      "title": "First Flight in Centuries",
+      "giver_npc_id": "rq_abel_tasker",
+      "turn_in_npc_id": "rq_abel_tasker",
+      "zone": "lenswold",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Rafael has put the sky-courier back together with the parts you salvaged, and last night one of its eyes lit. He's taking it out to a sundial in the Orrery Gardens at dawn to wake it properly, out in the open sky. The hum it makes will carry, and the gardens' wild clockwork will come for it. Keep them off while it warms up, and watch it fly. Then go back to Tasker's loft.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_rafael_flight",
+          "count": 1,
+          "label": "Guard the sky-courier's first flight in the Orrery Gardens"
+        }
+      ],
+      "accept_text": "Go and watch it fly, newcomer. I'll wait at the loft, in case it remembers the way.",
+      "turn_in_text": "It came in through the loft window an hour after you, on its own, the way it must have done a thousand times three hundred years ago, and landed on its perch. Then it turned round and flew straight into his hands. I've never seen a grown man cry so happily. The Provost's already signed the papers for his workshop.",
+      "next_quest_id": "rq_rafael_message",
+      "recruit": "rafael_tinker",
+      "with_recruit": "rafael_tinker",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_rafael_message",
+      "title": "The First Message",
+      "giver_npc_id": "rq_abel_tasker",
+      "turn_in_npc_id": "rq_abel_tasker",
+      "zone": "lowstair",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "The sky-courier flew its old route over the whole Lenswold and came home to the loft, and then straight into Rafael's hands. The scholars who said it couldn't be fixed have been up to the loft one at a time, very quietly. The Provost has given Rafael a workshop with his name over the door. He's asked you to come up to the loft before the courier's next flight. Ask Tasker what he wants.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_workshop",
+            "the_scholars_now",
+            "the_message"
+          ]
+        }
+      ],
+      "accept_text": "Come up, newcomer, he's been waiting for you all morning. He won't let anyone else near the courier.",
+      "turn_in_text": "Your message went out over the Lenswold in the courier's chest an hour ago, the first one in three hundred years, and came back with a reply from Reader Ambry at the Athenaeum, who couldn't believe it. Rafael's already planning routes to Loftwood and Low Hoist. He says next he'll build a second one, from scratch.",
+      "next_quest_id": null,
+      "recruit": "rafael_tinker",
+      "with_recruit": "rafael_tinker",
+      "reward_exp": 1740,
+      "reward_gold": 7200,
+      "unique_item_defs": [],
+      "completes_bond": "rafael_tinker"
+    },
+    {
+      "quest_id": "rq_florian_lock",
+      "title": "The Same Lock",
+      "giver_npc_id": "rq_hesper_cardew",
+      "turn_in_npc_id": "rq_hesper_cardew",
+      "zone": "lowstair",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "Florian was a locksmith in Vienna with his own little shop in Ottakring, out at all hours for people locked out of their lives. He was kneeling at a stranger's door in a stairwell in Favoriten at two in the morning when the light came, and the door opened under his picks onto a terrace up here. He's never shaken the feeling he opened something he shouldn't have. Now there's a door in the deepest of the sealed vaults with a lock that reads, to him, exactly like the one on his and Jonas's flat. Vault-Clerk Cardew keeps the list of sealed doors, so ask her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_door",
+            "the_lock",
+            "florian"
+          ]
+        }
+      ],
+      "accept_text": "The locksmith's found his door, has he? Sit down, newcomer. I've been dreading this one.",
+      "turn_in_text": "I've signed the seal off for him, and I wish I hadn't had to. He's at the Specimen Vaults' gate now with his picks and his blade, grinning, and the grin's wrong. The old scholars sealed guardians in with that door. Go with him. And if it isn't home, help him shut it.",
+      "next_quest_id": "rq_florian_guardians",
+      "recruit": "florian_runemaster",
+      "with_recruit": "florian_runemaster",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_florian_guardians",
+      "title": "Past the Guardians",
+      "giver_npc_id": "rq_hesper_cardew",
+      "turn_in_npc_id": "rq_hesper_cardew",
+      "zone": "specimen_vaults",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "Florian is going down into the Specimen Vaults to the deepest sealed vault, where his door is waiting. The old scholars sealed guardians in with it, constructs and worse, and they'll wake when he passes. He narrates every lock he opens like a football match, and he's opening all of them. Get him past the guardians to the last door. Then send word back to Cardew.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_florian_guardians",
+          "count": 1,
+          "label": "Get Florian past the vault guardians"
+        }
+      ],
+      "accept_text": "Keep him safe down there, newcomer. He goes in first, always, and he never looks behind him.",
+      "turn_in_text": "Word came up from the vaults with one of the porters. He's at the last door, kneeling at the lock, and it's the same one, pin for pin, he says. He's going to open it. I've told the porters to stand ready at the gate, and I don't quite know what for.",
+      "next_quest_id": "rq_florian_rift",
+      "recruit": "florian_runemaster",
+      "with_recruit": "florian_runemaster",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_florian_rift",
+      "title": "Knowing Which Doors to Leave Shut",
+      "giver_npc_id": "rq_hesper_cardew",
+      "turn_in_npc_id": "rq_hesper_cardew",
+      "zone": "specimen_vaults",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "Florian is at the last door in the deepest sealed vault, his picks in a lock that reads exactly like the one on his flat in Vienna. He's going to open it, and he believes it goes home. If it doesn't, the old scholars sealed it for a reason, and he'll have to shut it again. Stand with him while he finds out. Then bring him back up to Cardew.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_florian_rift",
+          "count": 1,
+          "label": "Hold the rift while Florian closes it"
+        }
+      ],
+      "accept_text": "Bring him back up, whatever's behind it. Please bring him back up.",
+      "turn_in_text": "He came up the vault steps with you, and sat down on the bottom one, and talked to me about Jonas for an hour. The pastry chef, the apricot cake, the dog they hadn't got yet, all of it. He shut it himself, he says, knowing it might have been his only door. Then he asked me for the list of sealed doors, because he'll keep looking.",
+      "next_quest_id": null,
+      "recruit": "florian_runemaster",
+      "with_recruit": "florian_runemaster",
+      "reward_exp": 1740,
+      "reward_gold": 6525,
+      "unique_item_defs": [],
+      "completes_bond": "florian_runemaster"
     }
   ],
   "topics": {
@@ -12231,6 +12513,62 @@
         "label": "Why does he trust you?",
         "response": "Because when he first came to the Canopy he asked my leave before he set foot in our sanctuary, the only newcomer who ever has. He guards our hanging villages now, and he's never once raised his voice to a keeper. He doesn't lie, either. That's rarer than you'd think."
       }
+    },
+    "rq_nadim_burn": {
+      "the_sunmother": {
+        "label": "What is the Sunmother?",
+        "response": "The oldest tree in the Canopy, the one Loftwood is built around, and the keepers say she was here before any Aetherian ever came to this island. Every other tree in the forest grew from her seed, the old songs say. She's been dropping her leaves for years. This spring she didn't put out a single new one."
+      },
+      "the_burn": {
+        "label": "What's wrong with her?",
+        "response": "A burn, deep in her heart, at the hollow in the core of her roots, old and still smouldering. We don't know what caused it, lightning or something worse, and nobody's been able to reach it. Every keeper who's gone into the roots has come back hurt. The things down there have gone mad from it."
+      },
+      "nadim": {
+        "label": "Why does Nadim think he can help?",
+        "response": "Because his fire mends, and he spent his life on Earth healing burns, he says, more than he could count. He healed a scorched sky-beast with it the day the temple keepers found him, and everyone screamed, him included. He says fire did this to her, and fire can undo it. I've stopped telling him what can't be done."
+      }
+    },
+    "rq_rafael_courier": {
+      "the_courier": {
+        "label": "What is the courier?",
+        "response": "A winged construct the size of a hawk, brass and glass and old runes, built to carry messages between the islands when the sky was whole. There were hundreds once, the records say, flying the same routes every day for centuries. This is the last one anybody's seen. It's been sitting dead on its perch in the loft since before my grandmother's grandmother."
+      },
+      "the_scholars": {
+        "label": "What do the scholars say?",
+        "response": "That it can't be fixed, that the craft that built it died out ages ago, that the runes are dead and nobody can wake them. Three of them told him so in the Quad, quite loudly. He listened very politely and then asked if any of them had ever fixed a phone. None of them knew what a phone was."
+      },
+      "the_parts": {
+        "label": "What does he need?",
+        "response": "Gears and wing struts and a lens to see by, he says, all of it the old work, the same as the clockwork in the Orrery Gardens. The owls and the orrery arms out there are built from the same craft, and half of them have gone wild anyway. He wants their parts. I can't say I'll miss the owls."
+      }
+    },
+    "rq_rafael_message": {
+      "the_workshop": {
+        "label": "What about his workshop?",
+        "response": "The Provost gave it to him this morning, the old instrument room off the Quad, with RAFAEL MENDES painted over the door in proper letters. He stood in front of it for a long time with his hands in his pockets. He said his grandmother would have told the whole street. I told him to write to her."
+      },
+      "the_scholars_now": {
+        "label": "What do the scholars say now?",
+        "response": "Not much, which is a nice change, newcomer. The three who told him it couldn't be done came up to the loft one at a time, very quietly, to look at it, and one of them asked him to teach a class. He said he'd think about it. He's going to say yes, he told me, but not too quickly."
+      },
+      "the_message": {
+        "label": "What does he want from me?",
+        "response": "He wants you to write the first message it carries, the first in three hundred years, before anybody else's. He says you got the gears, so it's yours. Write whatever you like, and he'll seal it in the courier's chest himself. He's been polishing the brass all morning, waiting for you."
+      }
+    },
+    "rq_florian_lock": {
+      "the_door": {
+        "label": "What's behind the door?",
+        "response": "Nobody knows, newcomer, which is the problem. The records say the old Aetherians built doors that joined places far apart, and that this one was sealed in the deepest vault with guardians round it, long ago. They don't say where it leads. They say it was sealed for a reason, and they underline it."
+      },
+      "the_lock": {
+        "label": "What's special about the lock?",
+        "response": "He says it reads, to him, exactly like the lock on his flat in Vienna, pin for pin, the same as the one he locked every morning. The runes on our old doors read like locks to him, you see. He's convinced it opens onto home. I don't know how to tell him it might not."
+      },
+      "florian": {
+        "label": "How is he taking it?",
+        "response": "He's not sleeping, and he won't stop talking, faster even than usual, and he's tried every door handle between here and the Quad twice. He talks about Jonas now, which he never did. Jonas burns the coffee, apparently. He's got a little brass apricot on his pick ring that he keeps touching."
+      }
     }
   },
   "recruits": {
@@ -13216,6 +13554,34 @@
         "rq_andres_voice": "Ask the keeper, sir. She knows the shrine, and I'd rather you heard it from someone who isn't me.",
         "rq_andres_approach": "Behind me, please, and keep your eyes on me, not on the vines. If I stop answering you, that's your signal.",
         "rq_andres_shrine": "I'm saying no. Whatever it does now, it doesn't get past us to the villages. Hold the path with me."
+      }
+    },
+    "nadim_pyromancer": {
+      "ask": "Habibi, the Sunmother is dying from a burn deep in her heart that nobody can reach. Fire did that to her, and I think fire can mend it. I need to get into the hollow at her core, through roots full of sick and angry things. Will you help me get in there?",
+      "after": "Her heart closed, and you saw the leaves this morning, gold, the first new ones in years. The keepers gave me a name in their language, the one who mends with fire. My mother's going to say it at my wedding, whenever that is, so yalla, don't look at me like that.",
+      "lines": {
+        "rq_nadim_burn": "Ask the root-keeper, habibi. He knows her better than anyone, and I need to know what I'm walking into.",
+        "rq_nadim_roots": "Stay close, and if something comes at my hands, take it, please. My hands are the only tools I've got.",
+        "rq_nadim_heart": "Ten more minutes, habibi, I promise. Keep them off my hands, that's all I'm asking of you."
+      }
+    },
+    "rafael_tinker": {
+      "ask": "Listen, I found a sky-courier in a sealed loft, a winged construct that carried messages between the islands, dead for centuries. The scholars say it can't be fixed. I say they've never fixed a phone at a bus station. Help me get the parts?",
+      "after": "It flew, did you see it? Its old route over the whole Lenswold and straight back into my hands, like a pigeon coming home! They gave me a workshop with my name over the door. And the first message it ever carried in centuries was yours.",
+      "lines": {
+        "rq_rafael_courier": "Ask him, please. I'll start taking it apart. Carefully, don't make that face, I've done this before.",
+        "rq_rafael_parts": "The owls have the small gears, and the orrery arms have the struts. Bring me both, and I'll do the rest.",
+        "rq_rafael_flight": "Quase, quase, almost there. Keep them off it, please, one more minute, and it'll fly.",
+        "rq_rafael_message": "Come up, come up, it's ready. I want you to be the first, before anybody else."
+      }
+    },
+    "florian_runemaster": {
+      "ask": "Servus, my friend, listen to this. There's a door in the deepest sealed vault with a lock that reads exactly like the one on our flat in Vienna, mine and Jonas's. I think it goes home. I need to open it, and I'd really like you there when I do. Come with me?",
+      "after": "It didn't go home. It went somewhere much worse, and I shut it with my own hands, knowing it might have been my only door. I'm all right, mostly. I'll keep looking, because that's what I do. Thank you for standing there while I closed it.",
+      "lines": {
+        "rq_florian_lock": "Ask her, she's got the old records. I'd only tell you about the lock, and I'd never stop.",
+        "rq_florian_guardians": "And here comes the old man of the vaults, look at the rust on him. Na geh, behind you, watch out.",
+        "rq_florian_rift": "That's not home. That isn't home at all. Keep it off me, I'm closing it, I'm closing what I opened."
       }
     }
   }
