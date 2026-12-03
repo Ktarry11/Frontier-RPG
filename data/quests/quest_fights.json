@@ -199,6 +199,214 @@
       "objective": "rq_graham_slow_patrol",
       "where": "Sorrow Hill, where the patrol is dying",
       "recruit": "graham_warlock"
+    },
+    "rq_diego_overrun_claim": {
+      "zone": "Deathknell",
+      "at": [
+        21,
+        21
+      ],
+      "radius": 3,
+      "level": 5,
+      "scales": true,
+      "waves": [
+        [
+          "Claim Spider",
+          "Claim Spider"
+        ],
+        [
+          "Dead Digger",
+          "Dead Digger",
+          "Claim Spider"
+        ],
+        [
+          "Dead Digger",
+          "Claim Spider",
+          "Claim Spider"
+        ]
+      ],
+      "intro": "Diego taps the wall of the old shaft, listening, and says she's in there, my friend, she's right there. The spiders in the timbers hear him too.",
+      "between": [
+        "Something shuffles up out of the dark below, still carrying a pick, still wearing the Deathknell crew's lamp on its head.",
+        "More of the dead diggers come up the shaft with the spiders riding the beams above them, and Diego keeps chipping at the vein the whole time."
+      ],
+      "won": "Diego comes up out of the shaft with a lump of blue grey metal in both hands, laughing, and won't let anybody else carry it.",
+      "objective": "rq_diego_overrun_claim",
+      "where": "the old claim shaft at Deathknell",
+      "recruit": "diego_tinker"
+    },
+    "rq_diego_sludge_fen": {
+      "zone": "Northern Barrens",
+      "at": [
+        236,
+        68
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Sludge Elemental",
+          "Sludge Elemental"
+        ],
+        [
+          "Pumpjack Guard",
+          "Venture Co. Oil Driller",
+          "Sludge Elemental"
+        ],
+        [
+          "Sludge Elemental",
+          "Sludge Elemental",
+          "Pumpjack Guard"
+        ]
+      ],
+      "intro": "The old pumpjack stands rusted solid in the fen, and the sludge that broke it rises out of the oil around its feet.",
+      "between": [
+        "The Venture Company's men come running to see who's touching their machine, even though nobody's run it in years.",
+        "The fen heaves, and more of the sludge pulls itself up the pumpjack's legs while Diego works the governor loose."
+      ],
+      "won": "Diego lifts the governor out of the pumpjack's heart, a brass drum the size of a fist, and holds it up to his ear for a long time before he says she's still good.",
+      "objective": "rq_diego_sludge_fen",
+      "where": "the dead pumpjack in the Sludge Fen",
+      "recruit": "diego_tinker"
+    },
+    "rq_ama_thunder_ridge": {
+      "zone": "Durotar",
+      "at": [
+        53,
+        56
+      ],
+      "radius": 3,
+      "level": 8,
+      "scales": true,
+      "waves": [
+        [
+          "Static Hatchling",
+          "Static Hatchling",
+          "Thunder Lizard"
+        ],
+        [
+          "Crackling Thunderhide",
+          "Thunder Lizard"
+        ],
+        [
+          "Ridge Stormbinder",
+          "Crackling Thunderhide"
+        ]
+      ],
+      "intro": "The thunderbloom grows in the scorched rings where lightning's struck, and the lizards that graze it don't share. Ama's already on her knees in the first ring, cutting.",
+      "between": [
+        "A thunderhide comes over the ridge with the air crackling round it, and Ama doesn't even look up.",
+        "The storm rolls in properly, and the stormbinder that calls it walks out of the rain toward the last ring."
+      ],
+      "won": "Ama ties off the last bundle of thunderbloom and stands up too fast. She puts a hand on your arm for a moment, says it's nothing, and starts walking home.",
+      "objective": "rq_ama_thunder_ridge",
+      "where": "the lightning rings on Thunder Ridge",
+      "recruit": "ama_priest"
+    },
+    "rq_marco_mill_road": {
+      "zone": "Eastern Hillsbrad",
+      "at": [
+        27,
+        46
+      ],
+      "radius": 3,
+      "level": 12,
+      "scales": true,
+      "waves": [
+        [
+          "Worg Prowler",
+          "Worg Prowler"
+        ],
+        [
+          "Mudsnout Gnoll",
+          "Mudsnout Gnoll",
+          "Mudsnout Shaman"
+        ],
+        [
+          "Syndicate Bandit",
+          "Syndicate Bandit",
+          "Syndicate Spellbinder"
+        ]
+      ],
+      "intro": "The worgs in the hedgerow have been following you since the bridge, and now they stop pretending. Marco steps in front of you without a word.",
+      "between": [
+        "The gnolls of the hollow come up out of the ditch, yapping, and Marco plants his feet and doesn't move a step back.",
+        "Syndicate cutthroats come out of the trees last, the kind who wait for travellers to be tired. Marco tells them quietly that they've picked the wrong ones."
+      ],
+      "won": "The road goes quiet. Marco wipes his blade, checks the buckle on his shield, and walks on toward the mill without saying anything.",
+      "objective": "rq_marco_mill_road",
+      "where": "the road past Mudsnout Hollow",
+      "recruit": "marco_paladin"
+    },
+    "rq_carolina_twilight_barrow": {
+      "zone": "Ashenvale East",
+      "at": [
+        185,
+        111
+      ],
+      "radius": 3,
+      "level": 22,
+      "scales": true,
+      "waves": [
+        [
+          "Twilight Acolyte",
+          "Twilight Acolyte"
+        ],
+        [
+          "Twilight Geomancer",
+          "Buried Revenant"
+        ],
+        [
+          "Twilight Acolyte",
+          "Twilight Geomancer",
+          "Buried Revenant"
+        ]
+      ],
+      "intro": "Behind the barrow the cultists have dug a channel down to the stream, and black water's running out of it into the river. Carolina goes very quiet, and then she goes in.",
+      "between": [
+        "A geomancer drags something up out of the barrow with his hands in the earth, and the thing climbs out wearing burial wrappings.",
+        "The last of them stand at the channel's mouth, chanting, with the dead from the barrow on either side."
+      ],
+      "won": "Carolina kicks the channel's wall in with her heel, and the black water stops. She kneels by the stream with both hands in it for a long time, and tells you it'll run clean by morning.",
+      "objective": "rq_carolina_twilight_barrow",
+      "where": "the channel behind the Twilight Barrow",
+      "recruit": "carolina_shaman"
+    },
+    "rq_esteban_troll_camp": {
+      "zone": "Echo Isles",
+      "at": [
+        127,
+        55
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Hex Troll",
+          "Voodoo Troll"
+        ],
+        [
+          "Zalazane Fetish-Carver",
+          "Hex Troll",
+          "Voodoo Troll"
+        ],
+        [
+          "Zalazane Berserker",
+          "Hex Troll",
+          "Zalazane Fetish-Carver"
+        ]
+      ],
+      "intro": "The cages are at the back of the camp, and the hex trolls guarding them see you before you see them. Esteban washes his hands in a rain barrel, and then he goes forward.",
+      "between": [
+        "The fetish carvers come out of the long hut with blood on their knives, shouting for the human who pays them.",
+        "A berserker breaks out of the hut last, and behind him a pale man in a red coat runs for the boats."
+      ],
+      "won": "The camp's quiet. You catch the man in the red coat at the waterline, and Esteban is already kneeling in the cages beside a prisoner who isn't moving.",
+      "objective": "rq_esteban_troll_camp",
+      "where": "the troll camp where the prisoners are kept",
+      "recruit": "esteban_bloodmage"
     }
   }
 }
