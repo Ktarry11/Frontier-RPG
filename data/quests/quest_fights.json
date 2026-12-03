@@ -2135,6 +2135,548 @@
       "objective": "rq_hector_lucha_night",
       "where": "the ring in the Gurbashi Arena",
       "recruit": "hector_witchdoctor"
+    },
+    "rq_ziad_shrine": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        150,
+        79
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Kundaraz Vinecutter",
+          "Kundaraz Terrace-Watch"
+        ],
+        [
+          "Kundaraz Stoneshaper",
+          "Stonecourt Gorilla"
+        ],
+        [
+          "Kundaraz Vinecutter",
+          "Kundaraz Stoneshaper",
+          "Kundaraz Terrace-Watch"
+        ]
+      ],
+      "intro": "The shrine sits at the top of the old terraces of Zul'Kundaraz, and the trolls who still hold the ruins don't want anyone climbing them. Ziad goes up fast, the way he does everything, and the fel burns green in his hands for what he says will be the last time.",
+      "between": [
+        "Ziad counts the trolls out loud before he moves, the way he used to count the wounded at a crash, and then he moves.",
+        "A stoneshaper brings a gorilla down the terraces at you. Ziad laughs and says the fel's going to miss this part, and so is he."
+      ],
+      "won": "The terraces are clear, and the shrine's in front of you, a ring of carved stones with a fire in the middle. Ziad sits down in it without being told. The witch doctor comes up the steps behind you, and starts to sing.",
+      "objective": "rq_ziad_shrine",
+      "where": "the shrine at the top of Zul'Kundaraz",
+      "recruit": "ziad_felsworn"
+    },
+    "rq_ziad_raid": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        20,
+        162
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Cutthroat"
+        ],
+        [
+          "Bloodsail Cannoneer",
+          "Bloodsail Bosun"
+        ],
+        [
+          "Bloodsail Cutthroat",
+          "Bloodsail Reaver",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "On the road back from the shrine there's smoke over Jaguero Spit, and screaming. The Bloodsail have come ashore at the Brazilian camp, and there are people down on the sand. Ziad's running before you've seen it, and there's no green in his hands now, nothing at all.",
+      "between": [
+        "Ziad drags a fisherman out from under a burning net and keeps going. He's counting under his breath, in Arabic, very fast.",
+        "More pirates come up off the boats. Ziad doesn't fight them. He's on his knees in the sand with his hands on somebody, and he trusts you to keep them off him."
+      ],
+      "won": "The Bloodsail are back on their boats, and the camp's on fire in three places, and there are a dozen people down. Ziad stands in the middle of them with nothing in his hands and does the arithmetic, fast and correctly, the way he used to.",
+      "objective": "rq_ziad_raid",
+      "where": "the Brazilian camp at Jaguero Spit",
+      "recruit": "ziad_felsworn"
+    },
+    "rq_ratih_raceway": {
+      "zone": "The Shimmering Flats",
+      "at": [
+        113,
+        52
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Dustwheel Scrapper",
+          "Dustwheel Scrapper"
+        ],
+        [
+          "Dustwheel Boilerman",
+          "Dustwheel Wheelman"
+        ],
+        [
+          "Dustwheel Scrapper",
+          "Dustwheel Wheelman",
+          "Dustwheel Boilerman"
+        ]
+      ],
+      "intro": "The tracks end at a pit under the old raceway stands, hidden under canvas the colour of salt. There are cages in it, full of animals, and crates of rifles stamped for nobody. Ratih goes completely still. Then the Dustwheel crew who own it come up out of the pit with their wrenches out.",
+      "between": [
+        "Ratih doesn't say a word. She puts an arrow through a scrapper's hand before he's got his gun up, and another through his knee.",
+        "The rest of the crew come off the stands in a stolen racer. Ratih tells you, very quietly, to step left, and the racer goes past where you were."
+      ],
+      "won": "The camp's broken. Ratih opens every cage, one by one, and lets the animals go, and watches each of them out of sight. Then she counts the rifle crates, writes it all down in a small book, and looks at the page for a long time.",
+      "objective": "rq_ratih_raceway",
+      "where": "the hidden pit under the old raceway stands",
+      "recruit": "ratih_ranger"
+    },
+    "rq_fiona_drowned_coast": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        165,
+        118
+      ],
+      "radius": 3,
+      "level": 41,
+      "scales": true,
+      "waves": [
+        [
+          "Kundaraz Tidecaller",
+          "Kundaraz Terrace-Watch"
+        ],
+        [
+          "Saltscale Reaver",
+          "Kundaraz Tidecaller"
+        ],
+        [
+          "Kundaraz Terrace-Watch",
+          "Kundaraz Tidecaller",
+          "Saltscale Siren"
+        ]
+      ],
+      "intro": "Fiona's catalogue says there should be a cave mouth here, behind the third rock from the point, with cord marks on the stone where the taken were tied. There is one, and there are. She's writing it down when the tidecallers come up out of the surf.",
+      "between": [
+        "Fiona stands in front, as immovable as a sea wall, and says aye, that's consistent, to nobody in particular.",
+        "The cult brings the naga up out of the water with them. Fiona notes it in her head, you can see her do it, and then she gets on with the fighting."
+      ],
+      "won": "The cave's empty now except for the cord marks and a tidecaller's altar. Fiona draws all of it, to scale, and takes rubbings of the marks. Then she reads back what she's written twice. She says it's confirmed, and she doesn't sound happy about it.",
+      "objective": "rq_fiona_drowned_coast",
+      "where": "the cave mouth on the Drowned Coast",
+      "recruit": "fiona_witchhunter"
+    },
+    "rq_khalid_nest": {
+      "zone": "Southern Thousand Needles",
+      "at": [
+        113,
+        95
+      ],
+      "radius": 3,
+      "level": 41,
+      "scales": true,
+      "waves": [
+        [
+          "Galak Outrider",
+          "Galak Outrider"
+        ],
+        [
+          "Galak Windcatcher",
+          "Dustmane Hyena"
+        ],
+        [
+          "Galak Outrider",
+          "Galak Windcatcher",
+          "Galak Wrangler"
+        ]
+      ],
+      "intro": "The nest is a ring of sticks the size of a wagon wheel on a ledge of the Needle's Eye, with one grey chick in it and an enormous bird standing over it. On the third night the Galak come up the needle with nets and ropes. Khalid strings his bow without hurrying and says, very quietly, that they're early.",
+      "between": [
+        "The mother bird comes off the ledge in a stoop that shakes the rock, and a Galak and his net go over the edge together.",
+        "The last raiders get a rope over the nest. The mother bird goes for them, and a spear finds her, and Khalid says something in Arabic that you don't need translated."
+      ],
+      "won": "The Galak are gone, and the great bird is lying on the ledge beside her nest, dead, with a spear in her. The grey chick is screaming. Khalid kneels by the mother a long while with his hand on her feathers, and then he takes off his jacket, wraps the chick in it, and holds it against his chest.",
+      "objective": "rq_khalid_nest",
+      "where": "the nest on the Needle's Eye",
+      "recruit": "khalid_hunter"
+    },
+    "rq_karim_bonefields": {
+      "zone": "Northern Tanaris",
+      "at": [
+        99,
+        83
+      ],
+      "radius": 3,
+      "level": 42,
+      "scales": true,
+      "waves": [
+        [
+          "Bonefield Hyena",
+          "Bonefield Hyena"
+        ],
+        [
+          "Sunbleached Basilisk",
+          "Carrion Vulture of Tanaris"
+        ],
+        [
+          "Bonefield Hyena",
+          "Dunecrest Raptor",
+          "Bonefield Hyena"
+        ]
+      ],
+      "intro": "Out in the Bonefields Karim stops, lets his plumb bob hang from his fingers, and watches it swing. He says something ahead is wrong, quite calmly, and the hyenas come out of the bones a moment later.",
+      "between": [
+        "Karim stands in front, with the green light coming off him, and the hyenas go for him and not for you, which seems to be the point.",
+        "A basilisk comes out of the glare. Karim measures its distance by eye, says forty metres, and he's right."
+      ],
+      "won": "The Bonefields are quiet again. Karim walks on without a word and stops at the edge of a great glassy scar in the sand, a kilometre across, where the ground melted when the worlds joined. He sets up his tripod at the edge and starts to measure, very carefully, the way he would anywhere.",
+      "objective": "rq_karim_bonefields",
+      "where": "the hub scar beyond the Bonefields",
+      "recruit": "karim_felsworn"
+    },
+    "rq_osvaldo_vantch": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        89,
+        149
+      ],
+      "radius": 3,
+      "level": 42,
+      "scales": true,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Cannoneer"
+        ],
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Cutthroat"
+        ],
+        [
+          "Captain Orlee Vantch",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "Captain Orlee Vantch keeps his ship anchored in the Bloodsail Shallows, and the bond that owns the pianist is in his cabin. He knows Osvaldo on sight, his old hired fire, and he laughs and asks if he's come back for work. Osvaldo doesn't answer. He just lifts his hand, and the fire comes.",
+      "between": [
+        "Osvaldo burns the deck out from under the swabs without a word, flat faced, the way he used to burn ships for the man in front of him.",
+        "The bosun comes at you with a hook. Osvaldo swears, very flatly, and the bosun goes over the side on fire."
+      ],
+      "won": "Vantch is down, and his cabin's open, and the bond's on his desk, signed by a man named Ruben Beltran for a debt he couldn't pay. Osvaldo reads the name twice, and then he burns the paper in his hand until there's nothing left of it but ash on his fingers.",
+      "objective": "rq_osvaldo_vantch",
+      "where": "Captain Vantch's ship in the Bloodsail Shallows",
+      "recruit": "osvaldo_warlock"
+    },
+    "rq_bashir_rotvine": {
+      "zone": "Northern Stranglethorn",
+      "at": [
+        164,
+        114
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": true,
+      "waves": [
+        [
+          "Fenrot Creeper",
+          "Sourwater Ooze"
+        ],
+        [
+          "Bloatspawn Toad",
+          "Zul'Marosh Vinespeaker"
+        ],
+        [
+          "Fenrot Creeper",
+          "Sourwater Ooze",
+          "Fenrot Creeper"
+        ]
+      ],
+      "intro": "The second place on the list is a hut in the middle of Rotvine Fen, where a trader said a young newcomer woman had lived alone for a season, two years ago. Bashir snaps his chalk line across the path before he goes in. The fen doesn't want him to.",
+      "between": [
+        "Bashir hunts the rot along the grain, slowly and correctly, the way he'd take apart an old wall, and he won't be hurried by any of it.",
+        "A vinespeaker calls the fen up around him. Bashir says this isn't how it's done, quite calmly, and undoes it."
+      ],
+      "won": "The hut is empty, and has been for a long time. There's a cot, a cold stove, and nothing with a name on it. Bashir searches it twice, correctly, and reports that there's no sign of her. Then he crosses the second place off the list.",
+      "objective": "rq_bashir_rotvine",
+      "where": "the hut in Rotvine Fen",
+      "recruit": "bashir_witchhunter"
+    },
+    "rq_pieter_collapse": {
+      "zone": "Northern Tanaris",
+      "at": [
+        97,
+        45
+      ],
+      "radius": 3,
+      "level": 44,
+      "scales": true,
+      "waves": [
+        [
+          "Gadgetzan Scrapjaw",
+          "Gadgetzan Scrapjaw"
+        ],
+        [
+          "Thornback Scorpid",
+          "Gadgetzan Scrapjaw"
+        ],
+        [
+          "Gadgetzan Scrapjaw",
+          "Thornback Scorpid",
+          "Gadgetzan Scrapjaw"
+        ]
+      ],
+      "intro": "The pit comes down in the middle of the afternoon shift, with a sound like a ship's hull going, and a cloud of dust over the whole ruin. There are men and goblins under it. Pieter's down the ladder before the dust has settled, counting, and the scavengers that live in the old ruins come for the noise.",
+      "between": [
+        "Pieter digs with one hand and holds a beam up with his shield, shouting at you to keep two points of contact and keep the scrapjaws off the wounded.",
+        "The collapse shifts again. Pieter gets three goblins out from under it in one go and counts them out loud, seven, eight, nine."
+      ],
+      "won": "Nine out, alive, lying in the sand at the top of the pit. Pieter counts them twice. Then he goes back to the edge and calls down into the dark for a long time, for one more name, and nobody answers.",
+      "objective": "rq_pieter_collapse",
+      "where": "the collapsed pit in the Gadgetzan ruins",
+      "recruit": "pieter_guardian"
+    },
+    "rq_gianluca_bean": {
+      "zone": "Central Stranglethorn",
+      "at": [
+        47,
+        63
+      ],
+      "radius": 3,
+      "level": 44,
+      "scales": true,
+      "waves": [
+        [
+          "Drumhide Gorilla",
+          "Drumhide Gorilla"
+        ],
+        [
+          "Greenwater Adder",
+          "Nightpelt Panther"
+        ],
+        [
+          "Drumhide Gorilla",
+          "Drumhide Gorilla",
+          "Nightpelt Panther"
+        ]
+      ],
+      "intro": "The bean bushes grow wild under the waterfall in the Veilfall Basin, heavy with red cherries, exactly where the goblin's map said, which surprises everybody. The gorillas who eat the cherries are less pleased to see you. Gianluca rates the bushes eight out of ten on sight, raises his shield, and keeps talking.",
+      "between": [
+        "Gianluca tells a gorilla, in great detail, about the bar he's going to build, and the gorilla seems as baffled by it as everyone else always is.",
+        "A panther comes out of the ferns. Gianluca stands in front of you, still talking, and rates its technique a four."
+      ],
+      "won": "The basin's quiet but for the waterfall. Gianluca fills both his packs with cherries, then his hat, then your hat, and then he sits down in the ferns and chews one raw and says nothing at all for a full minute, which nobody has ever seen.",
+      "objective": "rq_gianluca_bean",
+      "where": "the wild bean bushes under the waterfall in the Veilfall Basin",
+      "recruit": "gianluca_guardian"
+    },
+    "rq_camila_sandscour": {
+      "zone": "Northern Tanaris",
+      "at": [
+        205,
+        54
+      ],
+      "radius": 3,
+      "level": 45,
+      "scales": true,
+      "waves": [
+        [
+          "Thornback Scorpid",
+          "Thornback Scorpid"
+        ],
+        [
+          "Sunbleached Basilisk",
+          "Thornback Scorpid"
+        ],
+        [
+          "Sandscour Scorpid",
+          "Thornback Scorpid"
+        ]
+      ],
+      "intro": "Camila sits on a rock above the dunes for two hours without moving, with a scorpid on her shoulder, watching the sand. Then the sand moves. She stands up slowly, pushes her glasses up into her hair, and tells you to stand still, and not to kill the big one, whatever happens.",
+      "between": [
+        "Camila takes the small scorpids off the field one by one, quick and precise, and never once steps on one she doesn't have to.",
+        "A basilisk comes into it from the glare. Camila says orale, very quietly, and waits for exactly the right moment, and it's the right moment."
+      ],
+      "won": "The Sandscour is down, alive, wrapped tight in Camila's netting and very angry about it. She kneels by its tail with a jar and a pair of long tweezers and milks it, calmly, the way she did ten thousand times in Durango. Then she holds the jar up to the light and says she's got enough for a camp.",
+      "objective": "rq_camila_sandscour",
+      "where": "the dunes on the Steamwheedle Approach",
+      "recruit": "camila_venomancer"
+    },
+    "rq_elias_shore": {
+      "zone": "Northern Tanaris",
+      "at": [
+        203,
+        83
+      ],
+      "radius": 3,
+      "level": 46,
+      "scales": true,
+      "waves": [
+        [
+          "Drownbell Deckhand",
+          "Drownbell Deckhand"
+        ],
+        [
+          "Drownbell Powdermonkey",
+          "Sunstone Elemental"
+        ],
+        [
+          "Drownbell Deckhand",
+          "Drownbell Powdermonkey",
+          "Drownbell Deckhand"
+        ]
+      ],
+      "intro": "The stone for the shelter comes off the old sea wall on the Drownbell Shore, and the timber's driftwood from the wrecks. Elias is loading the first cart, humming bachata, when the drowned crew of the Drownbell come up the beach to see who's taking their wall.",
+      "between": [
+        "Elias stands in front of the cart and the people loading it, with an air of mild apology, as if he's sorry to be in the way, and nothing gets past him.",
+        "The powdermonkeys light their fuses. Elias checks on you in the little mirror in his gauntlet without turning round, and then raises the Light like a wall."
+      ],
+      "won": "The beach is quiet. Elias loads the last of the stone and the best of the timber, checks the cart's axle out of habit, and says there's enough for four walls, a roof and a stove. Then he looks at the sky over the sea, and says the weather's turning.",
+      "objective": "rq_elias_shore",
+      "where": "the old sea wall on the Drownbell Shore",
+      "recruit": "elias_suncleric"
+    },
+    "rq_kiet_first_hole": {
+      "zone": "The Abyssal Sands",
+      "at": [
+        40,
+        35
+      ],
+      "radius": 3,
+      "level": 48,
+      "scales": true,
+      "waves": [
+        [
+          "Southsea Swabbie",
+          "Southsea Swabbie"
+        ],
+        [
+          "Southsea Netcaster",
+          "Southsea Rigger"
+        ],
+        [
+          "Southsea Swabbie",
+          "Southsea Netcaster",
+          "Southsea Rigger"
+        ]
+      ],
+      "intro": "Kiet's routes get you to the First Hole an hour ahead of the raiders, and the refugee caravan's camped at the edge of it, cooking, with no idea. There's no time to move it. The raiders come over the rise with their torches lit, and Kiet steps out of the shadow of a wagon where nobody saw him standing.",
+      "between": [
+        "Kiet is never where the raiders look. A torch goes out, and then another, and nobody saw what did it.",
+        "The netcasters try for the wagons with the children in them. Kiet hums something under his breath to fill the quiet, and gets there first."
+      ],
+      "won": "The raiders are gone back over the rise, those who can still walk. The caravan's safe, every wagon. An old woman with a cart of sweets comes out from behind it, looks straight at Kiet, and says his name.",
+      "objective": "rq_kiet_first_hole",
+      "where": "the edge of the First Hole",
+      "recruit": "kiet_rogue"
+    },
+    "rq_rui_wreck_timber": {
+      "zone": "Northern Tanaris",
+      "at": [
+        203,
+        83
+      ],
+      "radius": 3,
+      "level": 48,
+      "scales": true,
+      "waves": [
+        [
+          "Southsea Swabbie",
+          "Hulk Rat"
+        ],
+        [
+          "Southsea Rigger",
+          "Southsea Netcaster"
+        ],
+        [
+          "Southsea Swabbie",
+          "Southsea Rigger",
+          "Southsea Powdermonkey"
+        ]
+      ],
+      "intro": "The best ship's timber on the coast is in the wrecks below the Lashings, oak and pine from a dozen hulls, and the Southsea crew who strip the wrecks think it's theirs. Rui apologises to them before anything starts. They don't accept.",
+      "between": [
+        "Rui heals you from behind, very effectively, and looks miserable about every bit of it, and says sorry each time.",
+        "The powdermonkeys try for the timber with a lit keg. Rui throws himself on it and pinches the fuse out with his fingers, and then apologises to you for the smell."
+      ],
+      "won": "The beach is clear. Rui picks through the wreck timber for an hour, knocking on every plank and listening, the way his father taught him, and chooses eleven. Then he sits down by them and runs his net needle along the grain of the best one, and for once he doesn't say sorry.",
+      "objective": "rq_rui_wreck_timber",
+      "where": "the wrecks below the Lashings",
+      "recruit": "rui_cultist"
+    },
+    "rq_stelios_risen": {
+      "zone": "The Abyssal Sands",
+      "at": [
+        88,
+        125
+      ],
+      "radius": 3,
+      "level": 50,
+      "scales": true,
+      "waves": [
+        [
+          "Sunken Drover",
+          "Sunken Drover"
+        ],
+        [
+          "Saltbone Revenant",
+          "Sunken Drover"
+        ],
+        [
+          "Saltbone Revenant",
+          "Sunken Drover",
+          "Saltbone Revenant"
+        ]
+      ],
+      "intro": "The fever camp stands empty on the edge of the Long Collapse, and its dead are wandering the sand around it in the heat, slowly, in the clothes they died in. Stelios adjusts his half-moon glasses, opens his register, and says good afternoon to them. They don't answer.",
+      "between": [
+        "Stelios lays each one down as it falls, straightens its clothes, and checks its pockets, very gently, reading out what he finds: a ring, a letter, a ticket to Lyon.",
+        "More of the risen come up out of the Collapse. Stelios tells them, courteously, that he'll be with them shortly, and he is."
+      ],
+      "won": "The sand's quiet. Thirty eight of the camp's dead lie in a row, straightened, their hands folded. Stelios goes down the row with his register and his wife's brass date stamp, and names every one he can, and says kalo taxidi to each of them, in Greek.",
+      "objective": "rq_stelios_risen",
+      "where": "the fever camp on the edge of the Long Collapse",
+      "recruit": "stelios_necromancer"
+    },
+    "rq_nizar_caravan_road": {
+      "zone": "Northern Tanaris",
+      "at": [
+        151,
+        57
+      ],
+      "radius": 3,
+      "level": 50,
+      "scales": true,
+      "waves": [
+        [
+          "Dunecrest Raptor",
+          "Dunecrest Raptor"
+        ],
+        [
+          "Bonefield Hyena",
+          "Thornback Scorpid"
+        ],
+        [
+          "Dunecrest Raptor",
+          "Bonefield Hyena",
+          "Dunecrest Raptor"
+        ]
+      ],
+      "intro": "The Caravan Road runs north through hard country, raptors and hyenas and the sun, and Nizar walks it very straight, with his father's watch running backwards in his waistcoat. He explains the order of the fight to you before it starts, like a proof. Then the raptors come.",
+      "between": [
+        "Nizar slows the world around the raptors, precisely, and tells you that you now have three seconds more than they do.",
+        "The hyenas come from two sides. Nizar says that isn't rigorous of them, and holds the order of things together from the back."
+      ],
+      "won": "The road's clear. Nizar takes out his watch, looks at it running backwards, winds it, and puts it away. Then he walks on toward the camp on the hill without a word, a little faster than before.",
+      "objective": "rq_nizar_caravan_road",
+      "where": "the Caravan Road, below the Amman camp",
+      "recruit": "nizar_chronomancer"
     }
   }
 }
