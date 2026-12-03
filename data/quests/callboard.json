@@ -15,7 +15,10 @@
     "ascendant_bastions": "The Ascendant Bastions",
     "deadwind_west": "Deadwind West",
     "deadwind_east": "Deadwind East",
-    "eastern_plaguelands_west": "Eastern Plaguelands West"
+    "eastern_plaguelands_west": "Eastern Plaguelands West",
+    "ashen_reach": "The Ashen Reach",
+    "eastern_plaguelands_east": "Eastern Plaguelands East",
+    "fading_firmament": "The Fading Firmament"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -10448,6 +10451,1995 @@
       "callboard": {
         "tab": "zone",
         "zone": "eastern_plaguelands_west",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_vessira",
+      "title": "Wanted: Wreck-Captain Vess'ira",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Thane's hall, stamped in red wax: Wreck-Captain Vess'ira leads the naga raiders on the Scoured Coast, and she's taken four of Cinderwharf's boats this season. The harbour can't afford a fifth. The Thane wants her gone. Go as a group, because her raiders fight to the last. Signed by Thane Durgan Ashhold, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Wreck-Captain Vess'ira",
+          "count": 1,
+          "zone": "ashen_reach",
+          "label": "Kill Wreck-Captain Vess'ira on the Scoured Coast"
+        }
+      ],
+      "accept_text": "She holds the wrecks in the middle of the Scoured Coast. When the tide pulls back, get to high ground, because it comes back hard.",
+      "turn_in_text": "The raiders scattered without her, and two boats went out this morning without a single raid. The big pouch is yours, from the Thane.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ar_coast",
+      "title": "The Scoured Coast",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the harbourmaster, who's had enough: the coast road from the harbour is crawling. The crabs come up out of the surf, the naga raiders strip the wrecks, the steamvent oozes boil up through the sand and the gorillas come down out of the tar to see what's going on. Clear the road so the carts can run. Signed by Harbourmaster Skezz Mooringline, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scourcoast Crab",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Scourcoast Crabs on the Scoured Coast"
+        },
+        {
+          "type": "kill",
+          "target": "Stormscale Naga Raider",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Stormscale Naga Raiders stripping the wrecks"
+        },
+        {
+          "type": "kill",
+          "target": "Steamvent Ooze",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Steamvent Oozes boiling up through the sand"
+        },
+        {
+          "type": "kill",
+          "target": "Tarfoot Gorilla",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Tarfoot Gorillas down out of the tar"
+        }
+      ],
+      "accept_text": "The coast's south of the harbour. Don't step on the vents, because the oozes come out of them.",
+      "turn_in_text": "The carts ran the coast road twice today without a scratch. The harbour's happy. Marks in the box, from Skezz.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_flats",
+      "title": "The Cinder Flats",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the deedkeeper, who has claims to survey and can't get to them: the Cinder Flats are full of things that bite and burn. Fire elementals drift over the scoria, the basilisks sun themselves on the rocks, the sulphur raptors hunt in packs and the crag elementals lumber in from the Emberdeep side. Thin them so the claims can be walked. Signed by Deedkeeper Thora Runebrand, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scoria Fire Elemental",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Scoria Fire Elementals on the Cinder Flats"
+        },
+        {
+          "type": "kill",
+          "target": "Ashplain Basilisk",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Ashplain Basilisks on the rocks"
+        },
+        {
+          "type": "kill",
+          "target": "Sulphur Raptor",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Sulphur Raptors hunting the Flats"
+        },
+        {
+          "type": "kill",
+          "target": "Crag Earth Elemental",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Crag Earth Elementals from the Emberdeep side"
+        }
+      ],
+      "accept_text": "The Flats are in the middle of the Reach. Don't look the basilisks in the eye, whatever you do.",
+      "turn_in_text": "Three claims walked and staked today. The ledgers are very happy with you. Marks in the box, from Thora.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_vent_glass",
+      "title": "Vent Glass for the Forge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Cinderwharf's forgemaster: the flame spirits at the Emberdeep Approach and the scoria elementals on the Flats leave a black glass behind when they go out. It's the best quench the forge has ever had. Bring a good few pieces to any board, and the forge will thank you. Signed by Forgemaster Ulfa Hammerdeep, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ar_vent_glass",
+          "count": 8,
+          "label": "Vent glass from Ventborn Flame Spirits and Scoria Fire Elementals"
+        }
+      ],
+      "accept_text": "The flame spirits are at the Emberdeep Approach, the elementals on the Flats. Let the glass cool before you bag it.",
+      "turn_in_text": "Eight pieces, and the quench has never been better. Marks in the box, from Ulfa.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_claims",
+      "title": "Walking the Claims",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the underwriter, who insures every claim in the Reach and trusts none of them: somebody should walk out to the Cinder Flats, the Emberdeep Approach and the Scoured Coast and see whether the claim stakes are where the ledger says. Nobody trusts a stake they haven't seen. The underwriter pays in marks through the board. Signed by Underwriter Nix Brackwhistle, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the claim stakes on the Cinder Flats",
+          "target_x": 127,
+          "target_y": 81
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the claim stakes at the Emberdeep Approach",
+          "target_x": 117,
+          "target_y": 123
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the claim stakes on the Scoured Coast",
+          "target_x": 54,
+          "target_y": 82
+        }
+      ],
+      "accept_text": "Look at the stakes and come back. If one's moved, I want to know who moved it.",
+      "turn_in_text": "Two right, one moved ten yards east. Somebody's going to have a very uncomfortable meeting. Marks in the box, from Nix.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_karrath",
+      "title": "Wanted: Karrath the Ventlord",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the forgemaster, scorched at the edges: Karrath the Ventlord rules the Emberdeep Approach, and every vent in the Reach answers to him. He's been pushing the flame spirits toward the Works. The forge wants him put out. Go as a group, and bring water. Signed by Forgemaster Ulfa Hammerdeep, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Karrath the Ventlord",
+          "count": 1,
+          "zone": "ashen_reach",
+          "label": "Put out Karrath the Ventlord at the Emberdeep Approach"
+        }
+      ],
+      "accept_text": "He burns at the head of the Approach. When the vents round him flare, step off them.",
+      "turn_in_text": "The vents went quiet the moment he went out, and the Works stopped sweating. The big pouch is yours, from Ulfa.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ar_approach",
+      "title": "The Emberdeep Approach",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Thane's hall: the Approach is the road to the deep seams, and it's not safe to walk. Flame spirits rise out of the vents, crag elementals block the road, the young drakes dive at anything that shines and the raptors hunt the stragglers. Clear the road so the miners can get through. Signed for Thane Durgan Ashhold, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ventborn Flame Spirit",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Ventborn Flame Spirits at the Emberdeep Approach"
+        },
+        {
+          "type": "kill",
+          "target": "Crag Earth Elemental",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Crag Earth Elementals on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Calderaborn Drake",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Calderaborn Drakes diving at the miners"
+        },
+        {
+          "type": "kill",
+          "target": "Sulphur Raptor",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Sulphur Raptors hunting the stragglers"
+        }
+      ],
+      "accept_text": "The Approach is in the north of the Reach. Stay out of the cave itself, because that's another job.",
+      "turn_in_text": "The miners got through to the deep seams today and came back with full carts. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_tar",
+      "title": "The Tar Pits",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the harbourmaster again: the tar between the coast and the Flats has gone busy. The tarfoot gorillas wallow in it, the basilisks lie on the edges, the oozes boil up through it and the crabs crawl in from the shore. The harbour needs the tar for its hulls. Clear it so the tar-cutters can work. Signed by Harbourmaster Skezz Mooringline, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tarfoot Gorilla",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Tarfoot Gorillas wallowing in the tar"
+        },
+        {
+          "type": "kill",
+          "target": "Ashplain Basilisk",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Ashplain Basilisks on the edges"
+        },
+        {
+          "type": "kill",
+          "target": "Steamvent Ooze",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Steamvent Oozes boiling up"
+        },
+        {
+          "type": "kill",
+          "target": "Scourcoast Crab",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Scourcoast Crabs in from the shore"
+        }
+      ],
+      "accept_text": "The tar's between the coast and the Flats. Don't step in it, because you won't step out.",
+      "turn_in_text": "The tar-cutters filled two barrels and nobody got stuck. That's a good day. Marks in the box, from Skezz.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_drake_scales",
+      "title": "Drake Scales",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Cinderwharf's armourers: the calderaborn drakes have scales that don't burn, and the crag elementals carry slabs of stone that don't crack. The armourers want both for the new heat shields. Bring them to any board. Signed for the armourers of Cinderwharf.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ar_scale",
+          "count": 8,
+          "label": "Scales from Calderaborn Drakes and slabs from Crag Earth Elementals"
+        }
+      ],
+      "accept_text": "They're both at the Emberdeep Approach. Wear gloves, because the scales stay hot for hours.",
+      "turn_in_text": "Eight scales, and the first heat shield's already on the anvil. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_harbour_lights",
+      "title": "The Harbour Lights",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the harbourmaster: the harbour keeps lights burning at the Gate, at the Works and out on the coast, so the boats can find their way home through the ash. They've all gone out in the last ashfall. Somebody should relight them. The boats come in at dusk. Signed by Harbourmaster Skezz Mooringline, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the light at Cinderwharf Gate",
+          "target_x": 175,
+          "target_y": 99
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the light at the Ashclaim Works",
+          "target_x": 78,
+          "target_y": 122
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the light on the Scoured Coast",
+          "target_x": 54,
+          "target_y": 82
+        }
+      ],
+      "accept_text": "Light them from the windward side, or the ash puts them straight out.",
+      "turn_in_text": "Every boat came home on the lights tonight. Marks in the box, from Skezz.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_scoria",
+      "title": "Wanted: Old Scoria",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the deedkeeper, with a burnt hole through the middle: Old Scoria is the biggest fire elemental on the Cinder Flats, and it's burned three claims to slag this month. The ledgers can't take a fourth. Put it out. Go as a group, and keep moving. Signed by Deedkeeper Thora Runebrand, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Scoria",
+          "count": 1,
+          "zone": "ashen_reach",
+          "label": "Put out Old Scoria on the Cinder Flats"
+        }
+      ],
+      "accept_text": "It drifts over the middle of the Flats. When it swells up, back away, because it's about to burst.",
+      "turn_in_text": "The Flats are cooler without it, and the claims are safe. The big pouch is yours, from Thora.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ar_wilds",
+      "title": "The Reach's Wild Things",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Thane's hall: the beasts of the Reach have got bold since the ash started falling heavier. The raptors run the roads, the basilisks lie across them, the gorillas throw rocks from the ridges and the drakes dive at the carts. Thin them and the carts can run on time. Signed for Thane Durgan Ashhold, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sulphur Raptor",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Sulphur Raptors on the roads"
+        },
+        {
+          "type": "kill",
+          "target": "Ashplain Basilisk",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Ashplain Basilisks across the roads"
+        },
+        {
+          "type": "kill",
+          "target": "Tarfoot Gorilla",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Tarfoot Gorillas on the ridges"
+        },
+        {
+          "type": "kill",
+          "target": "Calderaborn Drake",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Calderaborn Drakes diving at the carts"
+        }
+      ],
+      "accept_text": "They're all over the Reach. The raptors hunt in threes, so when you see one, look for two more.",
+      "turn_in_text": "Every cart on time today, which has never happened. The Thane wants to know your name. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_naga",
+      "title": "The Naga Raiders",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the underwriter, who's paid out on four boats and won't pay out on a fifth: the naga raiders are coming further up the coast every week. The raiders lead, the crabs follow them in, the oozes boil up wherever they've churned the sand and the flame spirits drift down from the vents to join the fight. Push them back. Signed by Underwriter Nix Brackwhistle, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stormscale Naga Raider",
+          "count": 4,
+          "zone": "ashen_reach",
+          "label": "Stormscale Naga Raiders on the coast"
+        },
+        {
+          "type": "kill",
+          "target": "Scourcoast Crab",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Scourcoast Crabs following them in"
+        },
+        {
+          "type": "kill",
+          "target": "Steamvent Ooze",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Steamvent Oozes in the churned sand"
+        },
+        {
+          "type": "kill",
+          "target": "Ventborn Flame Spirit",
+          "count": 3,
+          "zone": "ashen_reach",
+          "label": "Ventborn Flame Spirits drifting down from the vents"
+        }
+      ],
+      "accept_text": "They're on the Scoured Coast, south of the harbour. Fight them on dry sand, never in the surf.",
+      "turn_in_text": "They've pulled back past the second wreck. That's a lot of insurance I don't have to pay. Marks in the box, from Nix.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_naga_pearls",
+      "title": "Naga Pearls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the underwriter again: the naga raiders carry black pearls, and the crabs on the coast swallow the ones they drop. The pearls pay for the boats the raiders sank. Bring them to any board, and the harbour gets its boats back sooner. Signed by Underwriter Nix Brackwhistle, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ar_pearl",
+          "count": 6,
+          "label": "Black pearls from Stormscale Naga Raiders and Scourcoast Crabs"
+        }
+      ],
+      "accept_text": "They're on the Scoured Coast. Check the crabs, because they swallow more than you'd think.",
+      "turn_in_text": "Six pearls, and that's half a boat paid for. Marks in the box, from Nix.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ar_works_rounds",
+      "title": "The Works' Rounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ashen_reach",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the forgemaster: the Ashclaim Works keeps watchmen on the roads out to the Flats and the Approach, and they need their rounds walked while the watch is short. Go to the Works, then out to the Flats and the Approach, and see that nothing's moved. The forgemaster's too busy to go herself. Signed by Forgemaster Ulfa Hammerdeep, Cinderwharf.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Start the rounds at the Ashclaim Works",
+          "target_x": 78,
+          "target_y": 122
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the rounds out to the Cinder Flats",
+          "target_x": 127,
+          "target_y": 81
+        },
+        {
+          "type": "explore",
+          "target": "ashen_reach",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the rounds out to the Emberdeep Approach",
+          "target_x": 117,
+          "target_y": 123
+        }
+      ],
+      "accept_text": "Walk them the way the watch does, and wave at the Works when you're done.",
+      "turn_in_text": "Nothing moved, which is how I like it. Marks in the box, from Ulfa.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "ashen_reach",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_varenne",
+      "title": "Wanted: Abbot Varenne",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from Light's Hope, sealed by the commander: Abbot Varenne leads the Scarlets at Tyr's Hand, and he's sent his crusaders against the Chapel's patrols three times this month. The Chapel has enough enemies without the Scarlets. The commander wants the abbot stopped. Go as a group, because his whole abbey fights for him. Signed by Commander Eligor Dawnbringer, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Abbot Varenne",
+          "count": 1,
+          "zone": "eastern_plaguelands_east",
+          "label": "Defeat Abbot Varenne at Tyr's Hand"
+        }
+      ],
+      "accept_text": "He holds the abbey square at Tyr's Hand. His marksmen cover him, so take them first.",
+      "turn_in_text": "The crusaders pulled back inside the walls, and the patrols came home whole. The big pouch is yours, from the commander.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ee_tyrs_hand",
+      "title": "Tyr's Hand",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's knight: the Scarlets at Tyr's Hand patrol the road outside their walls, and they don't care who they catch. Crusaders hold the gates, abbots bless them, marksmen shoot from the walls and the houndmasters run their dogs along the road. Thin them so the Chapel's carts can pass. Signed by Ser Roland Ashcombe, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Crusader",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Crusaders at the gates"
+        },
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Abbot",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Abbots blessing the crusaders"
+        },
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Marksman",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Marksmen on the walls"
+        },
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Houndmaster",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Houndmasters on the road"
+        }
+      ],
+      "accept_text": "Tyr's Hand is in the south-east. The abbots heal, so silence them first.",
+      "turn_in_text": "The carts passed Tyr's Hand twice today, and nobody fired a shot. Marks in the box, from Roland.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_scar",
+      "title": "The Pestilent Scar",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Archmage at the Chapel: the Pestilent Scar is spreading, and the things that walk out of it are getting bigger. Bone constructs stride across it, plague-rotted bears wander out of it, the carrion bats swarm over it and the blighted warhorses run wild round its edges. Thin them so the Archmage can measure the Scar. Signed by Archmage Lysander Hale, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scar Bone Construct",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Scar Bone Constructs on the Pestilent Scar"
+        },
+        {
+          "type": "kill",
+          "target": "Plague-Rotted Bear",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Plague-Rotted Bears wandering out of the Scar"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Bat",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Carrion Bats swarming over the Scar"
+        },
+        {
+          "type": "kill",
+          "target": "Blighted Warhorse",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blighted Warhorses round the Scar's edges"
+        }
+      ],
+      "accept_text": "The Scar's in the middle of the map. Don't go down the mines, because that's another job.",
+      "turn_in_text": "I measured the Scar's edge this afternoon, and it hasn't moved since last week, which is good news. Marks in the box, from Lysander.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_scourgestone",
+      "title": "Bone Shards for the Archmage",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Archmage again: the bone constructs from the Scar carry shards of the plague's own bone, and the plague-rotted bears carry splinters of it in their hides. The Archmage turns them into wards for the Chapel's walls. Bring a good few to any board. Signed by Archmage Lysander Hale, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ee_bone_shard",
+          "count": 8,
+          "label": "Bone shards from Scar Bone Constructs and Plague-Rotted Bears"
+        }
+      ],
+      "accept_text": "They're all round the Pestilent Scar. Carry them wrapped, and don't let them touch your skin.",
+      "turn_in_text": "Eight shards, and the Chapel's walls have four new wards tonight. Marks in the box, from Lysander.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_patrol",
+      "title": "The Eastern Patrol",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's sergeant, who's short of volunteers: the eastern patrol runs from Light's Hope Gate to Crown Guard Tower and on to Blackwood Lake, and it's been two days since anyone walked it. Somebody should walk it and see what's changed. The sergeant would go, but she's got a yard full of recruits. Signed by Sergeant Marisol Reyes, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Start the patrol at Light's Hope Gate",
+          "target_x": 128,
+          "target_y": 74
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol to Crown Guard Tower",
+          "target_x": 53,
+          "target_y": 74
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the patrol to Blackwood Lake",
+          "target_x": 86,
+          "target_y": 52
+        }
+      ],
+      "accept_text": "Walk it the way the patrol does. If anything's on fire, come back quicker.",
+      "turn_in_text": "Nothing on fire, and the tower's still standing, which is all I wanted. Marks in the box, from Marisol.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_zulmashar",
+      "title": "Wanted: Zul'Mashar the Last",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Chapel's ranger: Zul'Mashar the Last leads what's left of the Mossflayer trolls, and he's taken to raiding the Chapel's foragers. The ranger wants him stopped before he takes anyone else. Go as a group, because the whole of Zul'Mashar fights for him. Signed by Ranger Faelis Dawnreach, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Zul'Mashar the Last",
+          "count": 1,
+          "zone": "eastern_plaguelands_east",
+          "label": "Defeat Zul'Mashar the Last at Zul'Mashar"
+        }
+      ],
+      "accept_text": "He holds the top of Zul'Mashar, in the north-east. His shadowhunters hex anyone in reach, so stay spread.",
+      "turn_in_text": "The raids stopped, and the foragers came home with full baskets. The big pouch is yours, from Faelis.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ee_mossflayers",
+      "title": "The Mossflayers",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's ranger again: the Mossflayer trolls at Zul'Mashar have started coming down into the woods, and they don't come down friendly. Warriors lead the raids, shadowhunters hex from the trees, scouts watch the paths and the carrion bats follow them for the leftovers. Push them back up the hill. Signed by Ranger Faelis Dawnreach, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mossflayer Warrior",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Mossflayer Warriors at Zul'Mashar"
+        },
+        {
+          "type": "kill",
+          "target": "Mossflayer Shadowhunter",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Mossflayer Shadowhunters in the trees"
+        },
+        {
+          "type": "kill",
+          "target": "Mossflayer Scout",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Mossflayer Scouts on the paths"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Bat",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Carrion Bats following the raids"
+        }
+      ],
+      "accept_text": "Zul'Mashar's in the north-east. The scouts run for help, so don't let them run.",
+      "turn_in_text": "They've gone back up the hill, and the woods are quiet. Marks in the box, from Faelis.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_lake",
+      "title": "Blackwood Lake",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lightwarden: Blackwood Lake has dead in it, and they walk out at night. The drowned crawl up the banks, the snapjaws lie in the shallows, the carrion bats skim the water and the blighted warhorses come down to drink. Clear the shore so the Lightwarden can bless the water. Signed by Lightwarden Ysolde Carrow, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blackwood Drowned",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blackwood Drowned on the banks"
+        },
+        {
+          "type": "kill",
+          "target": "Blackwood Snapjaw",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blackwood Snapjaws in the shallows"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Bat",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Carrion Bats over the water"
+        },
+        {
+          "type": "kill",
+          "target": "Blighted Warhorse",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blighted Warhorses come to drink"
+        }
+      ],
+      "accept_text": "The lake's in the middle of the map. Stay on the bank, because the drowned pull.",
+      "turn_in_text": "I blessed the water at dusk, and nothing came out of it tonight. Marks in the box, from Ysolde.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_ranger_badges",
+      "title": "The Lost Rangers",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's ranger, in a slow careful hand: the restless rangers at Quel'Lithien Lodge were the lodge's own once, and they still wear their badges. The ranger would like the badges back, so their names go on the Chapel's wall. The carrion bats round the lodge carry a few they've stolen too. Bring them to any board. Signed by Ranger Faelis Dawnreach, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ee_badge",
+          "count": 6,
+          "label": "Ranger badges from Restless Lodge Rangers and Carrion Bats"
+        }
+      ],
+      "accept_text": "The lodge is in the north. Put the rangers to rest gently, because they were good people.",
+      "turn_in_text": "Six badges, and six names on the wall. Thank you. Marks in the box, from Faelis.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_lodge_watch",
+      "title": "The Ranger's Rounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's ranger again: the ranger keeps watch posts at Quel'Lithien Lodge, at Zul'Mashar's foot and on the edge of the Pestilent Scar, and none of them has signalled in two days. Somebody should go to each and check. The ranger's needed at the Chapel. Signed by Ranger Faelis Dawnreach, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at Quel'Lithien Lodge",
+          "target_x": 92,
+          "target_y": 15
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at Zul'Mashar's foot",
+          "target_x": 146,
+          "target_y": 20
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the watch post at the Pestilent Scar",
+          "target_x": 110,
+          "target_y": 58
+        }
+      ],
+      "accept_text": "Go to each and look for the ranger's mark. If it's gone, the post's gone.",
+      "turn_in_text": "All three marks still there. The rangers are just short of signal powder, which I can fix. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_drowner",
+      "title": "Wanted: The Blackwood Drowner",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Lightwarden, written in the Chapel's blue ink: the Blackwood Drowner is the thing at the bottom of the lake that pulls the drowned under and sends them back out. Two of the Chapel's volunteers went into the water after it. The Lightwarden wants it destroyed. Go as a group, and don't go in the water. Signed by Lightwarden Ysolde Carrow, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Blackwood Drowner",
+          "count": 1,
+          "zone": "eastern_plaguelands_east",
+          "label": "Destroy the Blackwood Drowner at Blackwood Lake"
+        }
+      ],
+      "accept_text": "It rises in the middle of the lake when someone's near the shore. Stay on the bank and make it come to you.",
+      "turn_in_text": "It's gone, and our two volunteers came up out of the water and lay still. We buried them today. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ee_crown_guard",
+      "title": "Round Crown Guard Tower",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's captain: Crown Guard Tower is where the Chapel's carts rest on the long road, and the ground round it has gone bad. Blighted warhorses run wild, carrion bats roost in the tower, plague-rotted bears come in from the trees and the bone constructs from the Scar wander over. Clear it so the carts can stop safely. Signed by Captain Joss Varden, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blighted Warhorse",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blighted Warhorses round Crown Guard Tower"
+        },
+        {
+          "type": "kill",
+          "target": "Carrion Bat",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Carrion Bats roosting in the tower"
+        },
+        {
+          "type": "kill",
+          "target": "Plague-Rotted Bear",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Plague-Rotted Bears in from the trees"
+        },
+        {
+          "type": "kill",
+          "target": "Scar Bone Construct",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Scar Bone Constructs wandering over"
+        }
+      ],
+      "accept_text": "The tower's in the west of the map. The warhorses charge in a line, so step aside.",
+      "turn_in_text": "The carts rested at the tower tonight, and nobody lost a horse. Marks in the box, from Joss.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_scarlet_road",
+      "title": "The Scarlet Road",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's knight again: the Scarlets have started patrolling north of Tyr's Hand, and they're stopping the Chapel's carts. Crusaders ride the road, marksmen watch from the hills, houndmasters set their dogs on anyone who runs and the warhorses they've lost run wild alongside. Push them back to their walls. Signed by Ser Roland Ashcombe, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Crusader",
+          "count": 4,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Crusaders on the road"
+        },
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Marksman",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Marksmen on the hills"
+        },
+        {
+          "type": "kill",
+          "target": "Tyr's Hand Houndmaster",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Tyr's Hand Houndmasters with their dogs"
+        },
+        {
+          "type": "kill",
+          "target": "Blighted Warhorse",
+          "count": 3,
+          "zone": "eastern_plaguelands_east",
+          "label": "Blighted Warhorses running wild"
+        }
+      ],
+      "accept_text": "They're on the road north of Tyr's Hand. The dogs come first, so be ready for them.",
+      "turn_in_text": "They've gone back behind their walls, and the carts ran clear all day. Marks in the box, from Roland.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_scarlet_seals",
+      "title": "Scarlet Seals",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Chapel's commander: the Scarlet abbots carry sealed letters from somewhere further east, and the crusaders carry the copies. The commander wants them. If the Scarlets are planning something, the Chapel needs to know before they do it. Bring them to any board. Signed by Commander Eligor Dawnbringer, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ee_seal",
+          "count": 6,
+          "label": "Sealed letters from Tyr's Hand Abbots and Tyr's Hand Crusaders"
+        }
+      ],
+      "accept_text": "They're at Tyr's Hand. Don't break the seals, because the commander wants to.",
+      "turn_in_text": "Six letters, every seal whole. The commander's been reading them since noon. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ee_wards",
+      "title": "Setting the Wards",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Archmage: the Chapel sets wards on the edges of the worst ground to slow the plague's spread, and three of them need setting again, at the Pestilent Scar, at Blackwood Lake and at Tyr's Hand's outer wall. Somebody should carry the ward-stones out and set them. The Archmage has made the stones already. Signed by Archmage Lysander Hale, Light's Hope Chapel.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Set the ward at the Pestilent Scar",
+          "target_x": 110,
+          "target_y": 58
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Set the ward at Blackwood Lake",
+          "target_x": 86,
+          "target_y": 52
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Set the ward at Tyr's Hand's outer wall",
+          "target_x": 134,
+          "target_y": 125
+        }
+      ],
+      "accept_text": "Set each stone flat on the ground, face up. The ward does the rest.",
+      "turn_in_text": "All three wards are holding, and I can feel them from the Chapel. Marks in the box, from Lysander.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "eastern_plaguelands_east",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_varek_toll",
+      "title": "Wanted: Siegemaster Varek Toll",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from Lastlight's magistrate, pinned with a shell splinter: Siegemaster Varek Toll runs the Ascendancy's Siege Line, and his guns have been walking closer to Lastlight every night. The magistrate wants him gone before they reach the town. Go as a group, because the whole Siege Line will turn on you. Signed by Magistrate Ilse Varrow, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Siegemaster Varek Toll",
+          "count": 1,
+          "zone": "fading_firmament",
+          "label": "Kill Siegemaster Varek Toll on the Siege Line"
+        }
+      ],
+      "accept_text": "He stands behind the guns in the middle of the Siege Line. His lancers come at you first, so be ready for them.",
+      "turn_in_text": "The guns went quiet, and Lastlight slept through the night. The big pouch is yours, from Ilse.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ff_siege_line",
+      "title": "The Siege Line",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the road warden, who walks closer to the guns than anyone should: the Siege Line's creeping forward. Legionaries dig in, artillerists work the guns, the vanguard lancers fly over and the bombardier constructs drop charges on anyone in the open. Hurt them, and the line stops creeping for a day. Signed by Warden Kael Ostry, the Firmament road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Siege Legionary",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Siege Legionaries digging in"
+        },
+        {
+          "type": "kill",
+          "target": "Siege Artillerist",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Siege Artillerists at the guns"
+        },
+        {
+          "type": "kill",
+          "target": "Vanguard Sky Lancer",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Vanguard Sky Lancers over the Siege Line"
+        },
+        {
+          "type": "kill",
+          "target": "Bombardier Construct",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Bombardier Constructs dropping charges"
+        }
+      ],
+      "accept_text": "The Siege Line's east of Lastlight. Keep moving under the bombardiers.",
+      "turn_in_text": "The line didn't move tonight. That's the first night in a week. Marks in the box, from Kael.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_coldforges",
+      "title": "The Coldforges",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lastlight scholar who studies the forges: the Ascendancy's stripping the Coldforges for parts. Salvagers carry off anything that shines, cold slag golems stomp round the dead fires, salvage drones fly the parts away and the dusk kestrels nest in the empty chimneys. Stop the stripping so the scholar can study what's left. Signed by Scholar Rhun Adaire, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ascendancy Salvager",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Ascendancy Salvagers at the Coldforges"
+        },
+        {
+          "type": "kill",
+          "target": "Cold Slag Golem",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Cold Slag Golems round the dead fires"
+        },
+        {
+          "type": "kill",
+          "target": "Salvage Drone",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Salvage Drones flying the parts away"
+        },
+        {
+          "type": "kill",
+          "target": "Dusk Kestrel",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Dusk Kestrels in the empty chimneys"
+        }
+      ],
+      "accept_text": "The Coldforges are in the north. The drones run when they're hit, so finish them quickly.",
+      "turn_in_text": "They've stopped stripping for now, and I got a whole day in the forges. Marks in the box, from Rhun.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_garden_seeds",
+      "title": "Seeds from the Greyfall Gardens",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the gardener, who keeps the last green growing: the moths in the Greyfall Gardens carry seeds in their fur, and the pale stags carry them in their coats. The gardener wants every seed that's still alive. They might grow, given the chance. Bring them to any board. Signed by Gardener Yllen Moss.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ff_seed",
+          "count": 8,
+          "label": "Living seeds from Greyfall Moths and Pale Stags"
+        }
+      ],
+      "accept_text": "They're all in the Greyfall Gardens. Shake the seeds loose gently, because they're tired.",
+      "turn_in_text": "Eight seeds, and two of them sprouted the moment they touched soil. That's hope, of a sort. Marks in the box, from Yllen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_lamps",
+      "title": "The Lamps of Lastlight",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the town's lamplighter: Lastlight keeps lamps burning on the roads out of town, so anyone coming home can find the way. The lamps at the Road's End, the Emptied Quarter and the Greyfall Gardens have gone out. Somebody should relight them. It's what Lastlight does. Signed for the lamplighters of Lastlight.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lamp at the Road's End",
+          "target_x": 124,
+          "target_y": 235
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lamp at the Emptied Quarter",
+          "target_x": 61,
+          "target_y": 147
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Relight the lamp at the Greyfall Gardens",
+          "target_x": 59,
+          "target_y": 97
+        }
+      ],
+      "accept_text": "Light them and leave them. They'll burn till morning.",
+      "turn_in_text": "All three lamps burning, and two skiffs came home by them tonight. Marks in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_dask_corrow",
+      "title": "Wanted: Foreman Dask Corrow",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Lastlight scholar, written in a hurry: Foreman Dask Corrow runs the Ascendancy's salvage at the Coldforges, and he's ordered the old forge-heart cut out and carried off. If it goes, the forges are gone for good. The scholar wants him stopped. Go as a group, because his salvagers fight for their pay. Signed by Scholar Rhun Adaire, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Foreman Dask Corrow",
+          "count": 1,
+          "zone": "fading_firmament",
+          "label": "Stop Foreman Dask Corrow at the Coldforges"
+        }
+      ],
+      "accept_text": "He oversees the work in the middle of the Coldforges. His golems guard him, so break them first.",
+      "turn_in_text": "The forge-heart's still where it belongs, and his crews have gone home. The big pouch is yours, from Rhun.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ff_quarter",
+      "title": "The Emptied Quarter",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the magistrate: the Emptied Quarter was a neighbourhood once, and the Ascendancy's scavengers are picking it clean. The quarter's old sentinels still guard the empty streets, the crawlers nest in the cellars, the scavengers loot whatever's left and the fading wisps drift through the windows. Clear it so Lastlight's salvagers can take what's theirs first. Signed by Magistrate Ilse Varrow, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ascendancy Scavenger",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Ascendancy Scavengers in the Emptied Quarter"
+        },
+        {
+          "type": "kill",
+          "target": "Quarter Sentinel",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Quarter Sentinels on the empty streets"
+        },
+        {
+          "type": "kill",
+          "target": "Quarter Crawler",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Quarter Crawlers in the cellars"
+        },
+        {
+          "type": "kill",
+          "target": "Fading Wisp",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Fading Wisps drifting through the windows"
+        }
+      ],
+      "accept_text": "The Quarter's west of Lastlight. The sentinels don't know the city's gone, so don't blame them.",
+      "turn_in_text": "Our salvagers got there first today, and they came back with a cart of good things. Marks in the box, from Ilse.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_breaking",
+      "title": "The Breaking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the skiffmaster, who flies over the Breaking every day: the islands at the Breaking are coming apart, and the things there are getting in the skiffs' way. Unmoored stones drift into the flight paths, hollow storms blow the skiffs off course, drift eels coil round the hulls and the dusk kestrels dive at the pilots. Thin them so the skiffs can fly. Signed by Skiffmaster Dorran Vale, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Unmoored Stone",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Unmoored Stones in the flight paths"
+        },
+        {
+          "type": "kill",
+          "target": "Hollow Storm",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Hollow Storms at the Breaking"
+        },
+        {
+          "type": "kill",
+          "target": "Drift Eel",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Drift Eels round the hulls"
+        },
+        {
+          "type": "kill",
+          "target": "Dusk Kestrel",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Dusk Kestrels diving at the pilots"
+        }
+      ],
+      "accept_text": "The Breaking's in the south. Watch your footing, because some of the ground's moving.",
+      "turn_in_text": "Every skiff flew the Breaking today and came home. Marks in the box, from Dorran.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_forge_cinders",
+      "title": "Forge Cinders",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lastlight scholar again: the waking forge-guardians at the Threefold Forge carry cinders from fires that went out long ago, and the hearth-bound storms carry them too. The scholar thinks the cinders could light a forge again. Bring them to any board. Signed by Scholar Rhun Adaire, Lastlight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ff_cinder",
+          "count": 6,
+          "label": "Old cinders from Waking Forge-Guardians and Hearth-Bound Storms"
+        }
+      ],
+      "accept_text": "They're at the Threefold Forge. Carry the cinders in a tin, because they still remember being fire.",
+      "turn_in_text": "Six cinders, and one of them caught when I blew on it. Just for a moment, but it caught. Marks in the box, from Rhun.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_archive_errand",
+      "title": "The Archivist's Errand",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the archivist from the House of Long Memory: the House wants the names of the places that are left written down before they're gone. Somebody should walk to the Coldforges, the Dead Engines and the Last Green, and come back and tell the archivist what's still standing. She'll write it all down. Signed by Archivist Theodora Quell, the House of Long Memory.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "See what still stands at the Coldforges",
+          "target_x": 89,
+          "target_y": 52
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "See what still stands at the Dead Engines",
+          "target_x": 240,
+          "target_y": 74
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "See what still stands at the Last Green",
+          "target_x": 25,
+          "target_y": 29
+        }
+      ],
+      "accept_text": "Look at everything, and remember it. I'll want details.",
+      "turn_in_text": "Three more pages in the book, and none of them blank. Thank you. Marks in the box, from Theodora.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_driftmother",
+      "title": "Wanted: Old Driftmother",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the skiffmaster, with a sketch of a very large eel: Old Driftmother is the eel that lives in the Breaking, and she's started pulling skiffs down. Three pilots have had to jump this month. The skiffmaster wants her gone. Go as a group, because she's bigger than any skiff. Signed by Skiffmaster Dorran Vale, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Driftmother",
+          "count": 1,
+          "zone": "fading_firmament",
+          "label": "Kill Old Driftmother at the Breaking"
+        }
+      ],
+      "accept_text": "She coils in the middle of the Breaking. When she wraps round a stone, get off it.",
+      "turn_in_text": "The skiffs flew the Breaking without a scratch today. The pilots are buying. The big pouch is yours, from Dorran.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ff_engines",
+      "title": "The Dead Engines",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lastlight scholar: the Dead Engines are waking up wrong. Dead-crystal golems walk off their mounts, the broken constructs stagger about, the void-touched drifters float round the engines and the fading wisps drift in to watch. Thin them so the scholar can look at the engines without being knocked over. Signed by Scholar Rhun Adaire, Lastlight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dead-Crystal Golem",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Dead-Crystal Golems at the Dead Engines"
+        },
+        {
+          "type": "kill",
+          "target": "Broken Construct",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Broken Constructs staggering about"
+        },
+        {
+          "type": "kill",
+          "target": "Void-Touched Drifter",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Void-Touched Drifters round the engines"
+        },
+        {
+          "type": "kill",
+          "target": "Fading Wisp",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Fading Wisps drifting in"
+        }
+      ],
+      "accept_text": "The Dead Engines are in the middle of the Firmament. The golems are slow, so take the drifters first.",
+      "turn_in_text": "I spent the whole afternoon with the engines and nothing knocked me over. Marks in the box, from Rhun.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_gardens",
+      "title": "The Greyfall Gardens",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the gardener: the Greyfall Gardens are dying, and what's left in them has gone strange. The moths eat the last leaves, the ash puffballs smother anything green, the pale stags trample the beds and the greenwatch sprites from the Last Green have started fighting everyone. Thin them so the gardener can save what's left. Signed by Gardener Yllen Moss.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Greyfall Moth",
+          "count": 4,
+          "zone": "fading_firmament",
+          "label": "Greyfall Moths eating the last leaves"
+        },
+        {
+          "type": "kill",
+          "target": "Ash Puffball",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Ash Puffballs smothering the beds"
+        },
+        {
+          "type": "kill",
+          "target": "Pale Stag",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Pale Stags trampling the Gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Greenwatch Sprite",
+          "count": 3,
+          "zone": "fading_firmament",
+          "label": "Greenwatch Sprites at the Last Green"
+        }
+      ],
+      "accept_text": "The Gardens are north of Lastlight. Mind where you step, because some of the beds are still growing.",
+      "turn_in_text": "I saved two beds today, and one of them has a flower on it. Marks in the box, from Yllen.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_column_orders",
+      "title": "Orders from the Column",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the magistrate: the Ascendancy's column at the Road's End carries orders from the Moorage, and the storm callers carry the copies. The magistrate wants to know what's coming for Lastlight before it comes. Bring the orders to any board. Signed by Magistrate Ilse Varrow, Lastlight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ff_orders",
+          "count": 6,
+          "label": "Sealed orders from Column Legionaries and Column Storm Callers"
+        }
+      ],
+      "accept_text": "They're at the Road's End, east of town. Don't open the tubes, because some of them are trapped.",
+      "turn_in_text": "Six sets of orders, and we know where they're going next. Lastlight will be ready. Marks in the box, from Ilse.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ff_road_watch",
+      "title": "The Road Warden's Rounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "fading_firmament",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the road warden: the warden keeps markers on the Firmament road so the skiffs and the walkers know which way is safe, and three of them need checking, at the Siege Line, the Road's End and the Threefold Forge. Somebody should walk to each and see they're still pointing the right way. The warden's needed at the gate. Signed by Warden Kael Ostry, the Firmament road.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the road marker at the Siege Line",
+          "target_x": 243,
+          "target_y": 153
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the road marker at the Road's End",
+          "target_x": 124,
+          "target_y": 235
+        },
+        {
+          "type": "explore",
+          "target": "fading_firmament",
+          "radius": 8,
+          "count": 1,
+          "label": "Check the road marker at the Threefold Forge",
+          "target_x": 164,
+          "target_y": 22
+        }
+      ],
+      "accept_text": "If a marker's been turned, turn it back. If it's gone, tell me where it was.",
+      "turn_in_text": "Two right, one turned the wrong way. Somebody did that on purpose. Marks in the box, from Kael.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "fading_firmament",
         "set": 2,
         "slot": 4,
         "group": false,
