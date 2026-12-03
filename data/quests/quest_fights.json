@@ -4646,6 +4646,40 @@
       "objective": "wc_kolkar_landing",
       "where": "the Southsea landing on the Merchant Coast",
       "chain": "who_paid_the_kolkar"
+    },
+    "wc_porter_hall": {
+      "zone": "Arathi Central",
+      "at": [
+        42,
+        43
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ]
+      ],
+      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
+      "between": [
+        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
+        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
+      ],
+      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
+      "objective": "wc_porter_hall",
+      "where": "the crates in the lee of Boulderfist Hall",
+      "chain": "porter_forty_one"
     }
   }
 }

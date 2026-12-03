@@ -251,6 +251,217 @@
           "icon_id": "gear_inv_bracer_02"
         }
       ]
+    },
+    {
+      "quest_id": "wc_porter_number",
+      "title": "Number Forty-One",
+      "giver_npc_id": "wc_aelira_sunwhisper",
+      "turn_in_npc_id": "wc_aelira_sunwhisper",
+      "zone": "kaels_bastion",
+      "level_min": 34,
+      "level_max": 34,
+      "description": "The Crimson Codex sells crystal to the surface, and it goes up the Frostward Descent to Tarren Mill on the backs of hired porters. Shipping-Clerk Aelira Sunwhisper keeps the manifests. One of her porters, number forty-one, left with three crates a month ago and never signed in at the top. The Codex writes its porters down by number, and Aelira has just realised she doesn't know his name. Ask her about him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_porter",
+            "the_route",
+            "the_numbers"
+          ],
+          "label": "Ask Shipping-Clerk Aelira about porter forty-one"
+        }
+      ],
+      "accept_text": "Sit down, please. I need to say this to somebody who isn't a ledger, and you'll do very well.",
+      "turn_in_text": "Ovid Thane, the caravan master at Tarren Mill, pays the porters at the top of the road. He'll have spoken to forty-one more than any of us ever did. I've written to him, and I'd like you to carry it. Forgive me, I'm not used to asking for people.",
+      "next_quest_id": "wc_porter_letter",
+      "reward_exp": 2560,
+      "reward_gold": 10200,
+      "world_chain": "porter_forty_one"
+    },
+    {
+      "quest_id": "wc_porter_letter",
+      "title": "An Inquiry to Tarren Mill",
+      "giver_npc_id": "wc_aelira_sunwhisper",
+      "turn_in_npc_id": "hbe_mill_caravan_master",
+      "zone": "kaels_bastion",
+      "level_min": 34,
+      "level_max": 34,
+      "description": "Aelira has written to Ovid Thane, the caravan master at Tarren Mill, who takes the Codex's crates at the top of the porters' road and pays the men who carry them. If anybody above ground knows porter forty-one's name, it's Ovid. The way out is the long climb up the Frostward Descent and down past Gavin's Naze to the Mill. Carry her letter up. Keep an eye on the Naze road on the way, since that's where forty-one would have gone missing.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_aelira_letter",
+          "count": 1,
+          "label": "Carry Aelira's letter to Caravan Master Ovid Thane in Tarren Mill"
+        }
+      ],
+      "accept_text": "Up the Descent, out at the Naze, down the road to the Mill. Hand it to Ovid himself, please, not the gate. I've asked him a question I should have asked a year ago.",
+      "turn_in_text": "Forty-one, the letter calls him? You mean Davie, Davie Rennie, from Glasgow, a postman before all this, and the only porter who ever asked after my wife. Is that really what they call him down there? Sit down, I've a few things to say about that.",
+      "next_quest_id": "wc_porter_davie",
+      "reward_exp": 2560,
+      "reward_gold": 10200,
+      "world_chain": "porter_forty_one",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_aelira_letter",
+            "name": "Shipping-Clerk's Inquiry",
+            "description": "A letter in a narrow, careful Thalassian hand, translated underneath into plain Common. It asks after porter forty-one and three missing crates.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_porter_davie",
+      "title": "Davie Rennie, From Glasgow",
+      "giver_npc_id": "hbe_mill_caravan_master",
+      "turn_in_npc_id": "wc_davie_rennie",
+      "zone": "tarren_mill",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Porter forty-one has a name. Caravan Master Ovid Thane at Tarren Mill knows him as Davie Rennie, a postman from Glasgow who carried for the Codex for a year and always stopped to talk. Ovid hasn't seen him since the ninth either, but he's heard things on the road that the Codex never would. Carters talk, and Ovid listens. Ask him what he knows, and where Davie might have got to.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "davie",
+            "the_naze",
+            "hammerfall"
+          ],
+          "label": "Ask Caravan Master Ovid Thane about Davie"
+        }
+      ],
+      "accept_text": "Sit, newcomer, and have a cup. Forty-one, I ask you. The man's got a name, and I'll tell you all of it.",
+      "turn_in_text": "Ovid sent you? Oh, thank God, somebody's finally come. Aye, I'm Davie, forty-one to the elves. Pull up that stool, pal. I've been lying here a fortnight wondering if anybody down there had even noticed.",
+      "next_quest_id": "wc_porter_crates",
+      "reward_exp": 2520,
+      "reward_gold": 10200,
+      "world_chain": "porter_forty_one"
+    },
+    {
+      "quest_id": "wc_porter_crates",
+      "title": "Three Crates in the Highlands",
+      "giver_npc_id": "wc_davie_rennie",
+      "turn_in_npc_id": "wc_davie_rennie",
+      "zone": "arathi_central",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "Davie Rennie got as far as Hammerfall on a broken ankle, after the Syndicate at Gavin's Naze beat him and took his three crates. He followed them east anyway, over Thoradin's Wall, and watched the Syndicate sell them to the Boulderfist ogres for a sack of silver. Then the ogres saw him. The crates are stacked outside Boulderfist Hall, and the ogres' shamans have started cracking them open. Davie can't walk. He'd like you to finish his delivery.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_porter_hall",
+          "count": 1,
+          "label": "Take Davie's crates back from the Boulderfist outside their hall"
+        }
+      ],
+      "accept_text": "North of here, the big ugly hall, you can't miss it, there's ogres. Three crates, stencilled, my chalk on the side. Twenty years I never lost a parcel, pal, and I'm not starting now on account of a wee ankle.",
+      "turn_in_text": "Two full and one half empty? Och, that's not bad at all. I'll write the shortfall in the book, honest, so nobody down there thinks I helped myself. Here, take the book back down with you. I want them to see I kept count the whole way.",
+      "next_quest_id": "wc_porter_name",
+      "reward_exp": 2600,
+      "reward_gold": 10500,
+      "world_chain": "porter_forty_one"
+    },
+    {
+      "quest_id": "wc_porter_name",
+      "title": "A Name in the Index",
+      "giver_npc_id": "wc_davie_rennie",
+      "turn_in_npc_id": "kb_codex_master",
+      "zone": "hammerfall",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "Davie's crates are back, two full and one short, and the shortfall is written in his own hand. He can't make the climb down the Frostward Descent until his ankle mends, so he's asked you to take his tally book to the Codex in his place. Shipping-Clerk Aelira says it should go to the Codex-Master herself, because the index is hers. The Codex has never written a porter's name in it. Davie would quite like to be the first.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_davie_tally",
+          "count": 1,
+          "label": "Take Davie's tally book to Codex-Master Ilarien Duskwaking in Kael's Bastion"
+        }
+      ],
+      "accept_text": "Tell the lady in charge every crate's accounted for, and tell her my name while you're at it. Davie Rennie, one R in Rennie and two Ns. I've been forty-one long enough.",
+      "turn_in_text": "A year of weights, to the ounce, and the three that went astray accounted for in the same hand. We built the index for things, and I've never once regretted that until today. Look here, I've written Davie Rennie beside forty-one, in ink, and I'll have the rest of the porters' names by the end of the week. Aelira has already started the list.",
+      "next_quest_id": null,
+      "reward_exp": 4020,
+      "reward_gold": 16200,
+      "world_chain": "porter_forty_one",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_davie_tally",
+            "name": "Davie's Tally Book",
+            "description": "A postman's pocket book, the cover soft with wear. Every crate Davie ever carried for the Codex is in it, by date and weight, and the last three are underlined.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Postman's Greaves",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 141,
+          "required_level": 37,
+          "sell_price": 4920,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Postman's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 259,
+          "required_level": 37,
+          "sell_price": 6055,
+          "identity": "tank",
+          "icon_id": "gear_inv_shoulder_03"
+        },
+        {
+          "name": "Postman's Hood",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 54,
+          "required_level": 37,
+          "sell_price": 6055,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_53"
+        }
+      ]
     }
   ],
   "topics": {
@@ -280,6 +491,34 @@
       "the_shadowtusk_mask": {
         "label": "Why did you stop at that one?",
         "response": "Four tusks on da brow, see? Dat's da Shadowtusk line, and dere's only one of dem left dat I know of. He crossed to da mainland before da camp was built and never came back, because his leg went bad on da crossing. Tal'rashi, in Razor Hill. Dis is his grandmother's mask."
+      }
+    },
+    "wc_porter_number": {
+      "the_porter": {
+        "label": "Who is porter forty-one?",
+        "response": "An Earthborn, a broad man with a careful way of stacking crates, who's carried for us for nearly a year without a single loss. He signed in at the bottom of the Descent with three crates on the ninth, and he never signed in at the top. I've his number and his weights and every date he worked. I haven't got his name, and I've been sitting here for an hour trying to remember if he ever told me."
+      },
+      "the_route": {
+        "label": "What's the porters' route?",
+        "response": "Up the Frostward Descent on foot, through the ice, and out at the cave mouth above Gavin's Naze. Then down the Alterac road to Tarren Mill, where the caravan master takes the crates and pays the porter. The road past the Naze is Syndicate country. Porters go in pairs as a rule, but forty-one always went alone because he was quicker."
+      },
+      "the_numbers": {
+        "label": "Why does the Codex use numbers?",
+        "response": "Because a number never changes, and a name can be misspelled, the Codex-Master says, and because the index was built for things, not people. We number the porters the way we number the crates. It made sense on paper. It makes a good deal less sense when one of them goes missing and you can't tell anyone who you're looking for."
+      }
+    },
+    "wc_porter_davie": {
+      "davie": {
+        "label": "What's Davie like?",
+        "response": "Steady, cheerful and stubborn as a mule, newcomer. He told me he'd carried post up the tenement stairs of Govan for twenty years, and a cave was just a longer close with worse lighting. He knew every carter on this road by name, and their children's names. You don't forget a man like that, unless you write him down as a number."
+      },
+      "the_naze": {
+        "label": "What happened on the Naze road?",
+        "response": "The Syndicate at Gavin's Naze have been taxing the road again, my carters say, and three weeks back they were boasting about crates of glowing glass they'd sold east, over the wall. Glowing glass is Codex crystal. They wouldn't have taken Davie's crates without a fight. He'd have given them one."
+      },
+      "hammerfall": {
+        "label": "Where would Davie have gone?",
+        "response": "East, after his crates, if I know him, over Thoradin's Wall and into the Highlands, because he'd never come back to the Codex empty-handed. A Hammerfall rider through here last week said their infirmary had taken in an Earthborn with a broken ankle, found on the Refuge Road, who wouldn't stop talking about boxes. That's Davie, I'd put money on it. Go and see, and tell him Ovid says hello."
       }
     }
   }
