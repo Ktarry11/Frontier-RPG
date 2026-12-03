@@ -8,7 +8,7 @@ Builds, from tools/callboard_content.py and the game's own data:
   * the ZONE dailies, written by hand, set by set (one group quest and four others per set of five);
   * the CRAFTING dailies, two low and two high recipes for each crafting trade, off the recipe books;
   * the DUNGEON dailies, one per dungeon with a heroic: its last boss down on a heroic run (world/atlas catalogue);
-  * the boards in every 55-60 town and the capitals, drawn as the notice-board prop;
+  * the boards in every 55-60 town, the capitals and the 50-54 hubs, each in its own people's style once its art is in;
   * the Callboard Mark (a material, like the Frontier Mark) and its icons;
   * a Callboard Quartermaster in Orgrimmar, the Undercity and Aurelion, trading marks for heirlooms, mounts, forms,
     titles and tomes from the Collection, and the upgrade kits research and rework spend. No endgame gear.
@@ -57,6 +57,19 @@ BOARD_TOWNS = {
     "The Pale Watch": "wpln_pf_innkeeper", "Talrendis Landing": "tl_innkeeper", "Timbermaw Hold": "th_innkeeper",
     "Ariden's Watch": "dw_innkeeper", "Cinderwharf": "cw_innkeeper", "Light's Hope Chapel": "epl_lh_innkeeper",
     "Lastlight": "ll_innkeeper",
+    # Kyle, 3 Dec 2026: "we can have the callboard in some spots so we can keep variety....same notice, yes":
+    # the 50-54 hubs get one too
+    "The Bulwark": "wpl_bulwark_innkeeper", "Onyxhollow": "oh_innkeeper", "Halcyon Rest": "hr_innkeeper",
+    "Keelstone": "kl_innkeeper", "Dawnspear Wreck": "dw_steward",
+}
+#: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
+#: is in assets/buildings/, it stands as the Talrendis notice board.
+BOARD_ART = {
+    "Orgrimmar": "orc", "Undercity": "forsaken", "Aurelion": "aetherian", "Moonglade": "druid",
+    "The Pale Watch": "frontier", "Talrendis Landing": "goblin", "Timbermaw Hold": "furbolg",
+    "Ariden's Watch": "liquidator", "Cinderwharf": "dwarf", "Light's Hope Chapel": "argent", "Lastlight": "lastlight",
+    "The Bulwark": "forsaken", "Onyxhollow": "dwarf", "Halcyon Rest": "aetherian", "Keelstone": "warden",
+    "Dawnspear Wreck": "wreck",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -72,6 +85,11 @@ BOARD_LOCAL = {
     "Cinderwharf": "Ash settles on the notices as fast as anyone brushes it off.",
     "Light's Hope Chapel": "A chaplain has blessed the board, and pinned a note saying so.",
     "Lastlight": "A lamp hangs over it so the night shift can read the notices too.",
+    "The Bulwark": "Someone's scratched a tally of the Bulwark's dead down one post, and kept it going.",
+    "Onyxhollow": "The frame's iron, bolted to the rock, and the pins are old nails.",
+    "Halcyon Rest": "A skiff's broken oar has been nailed across the top to hold the roof on.",
+    "Keelstone": "A length of old anchor chain hangs off one corner, polished by everyone who touches it.",
+    "Dawnspear Wreck": "It's a hatch cover off the ship, propped up on two spars and covered in notices.",
 }
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
                   "on the front, and every board in the world shows the same.")
@@ -514,11 +532,18 @@ def _world_once():
     return _WORLD[0]
 
 
+def _board_art(town):
+    art = f"assets/buildings/cb_board_{BOARD_ART.get(town, '')}.png"
+    return art if (ROOT / art).exists() else BOARD_PROP
+
+
 def boards(bad):
     zm, pm = _world_once()
     amb = json.loads(AMBIENT.read_text(encoding="utf-8"))
     vendors = json.loads(VENDORS.read_text(encoding="utf-8"))["vendors"]
     by_id = {r["npc_id"]: r for r in amb["npcs"]}
+    for v in vendors:
+        by_id.setdefault(v.get("vendor_id"), v)
     placed = []
     for town, anchor in BOARD_TOWNS.items():
         t = B._tilemap(zm, town)
@@ -540,7 +565,7 @@ def boards(bad):
             bad.append(f"board: no free tile in {town}")
             continue
         placed.append({"npc_id": nid, "name": "Callboard", "zone": k, "x": spot[0], "y": spot[1],
-                       "greeting": BOARD_GREETING + " " + BOARD_LOCAL[town], "prop": BOARD_PROP, "facing": "down", "is_callboard": True,
+                       "greeting": BOARD_GREETING + " " + BOARD_LOCAL[town], "prop": _board_art(town), "facing": "down", "is_callboard": True,
                        "callboard": True})
     qms = []
     for town, (vid, name, race, gender, var, anchor, greet) in QUARTERMASTERS.items():
