@@ -69,14 +69,25 @@ class QuestFightRunner:
                 return fid
         return None
 
-    def start(self, fight_id, creature_manager):
+    def start(self, fight_id, creature_manager, party=None):
         self.fight_id, self.wave = fight_id, 0
+        # "scales": true (the recruits' personal quests, world/recruit_quests.py): a recruit becomes a Friend at any
+        # level, so their fight meets the party where it is, never below its own level
+        self.party_level = None
+        if party is not None and fights()[fight_id].get("scales"):
+            try:
+                from combat.difficulty import party_average_level
+                self.party_level = int(party_average_level(party))
+            except Exception:
+                self.party_level = None
         return self.enemies(creature_manager)
 
     def enemies(self, creature_manager):
         f = fights()[self.fight_id]
         zone = f.get("zone")
         level = f.get("level")
+        if getattr(self, "party_level", None) and level:
+            level = max(level, self.party_level)
         out = []
         for name in f["waves"][self.wave]:
             m = creature_manager.spawn_creature(name, level=level, zone_name=zone)

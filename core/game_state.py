@@ -430,6 +430,12 @@ class GameStateManager:
         quest_data = data.get("quests")
         if quest_data:
             get_quest_manager().load_from_dict(quest_data)
+        # a save already past Friend with somebody gets their personal quest now (world/recruit_quests.py)
+        try:
+            from world import recruit_quests
+            recruit_quests.sync()
+        except Exception as e:
+            print(f"[GameState] recruit quests sync skipped: {e}")
 
         # Travel state (hearth bind, flight nodes, riding, mounts) - same fresh-singleton-then-apply pattern as
         # quests; a pre-v7 save has no "travel" block and simply loads with the defaults.

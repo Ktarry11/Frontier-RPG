@@ -165,6 +165,12 @@ class QuestManager:
         # specialisations.switch_cost, checked before anything is handed over).
         quest.requires_trade = q_def.get("requires_trade")
         quest.grants_specialisation = q_def.get("grants_specialisation")
+        # Recruits' personal quests (world/recruit_quests.py): whose quest it is, the chain's opener, who has to be
+        # with you to hand it in, and the last one marks the bond goal_done so they can swear.
+        quest.recruit = q_def.get("recruit")
+        quest.recruit_first = bool(q_def.get("recruit_first"))
+        quest.with_recruit = q_def.get("with_recruit")
+        quest.completes_bond = q_def.get("completes_bond")
         return quest
 
     # ---------- Giver-facing queries (what does this NPC have to offer right now) ----------
@@ -194,6 +200,8 @@ class QuestManager:
         for quest_id in self.quests_by_giver.get(npc_id, []):
             quest = self.quests[quest_id]
             if quest.status == QuestStatus.NOT_STARTED and self._is_unlocked(quest_id):
+                if getattr(quest, "recruit", None):
+                    continue        # a recruit's quest is theirs to ask for (world/recruit_quests.py), nobody else's
                 if player_level is not None and quest.level_min > player_level + self.VISIBLE_AHEAD:
                     continue
                 result.append(quest)
@@ -383,6 +391,12 @@ class QuestManager:
             return False
         # a specialisation switch is paid for before anything is handed over
         self.last_error = None
+        if getattr(quest, "with_recruit", None):
+            from world import recruit_quests as RQ
+            if not RQ.with_party(quest, party):
+                from world.bond_manager import get_bond_manager
+                self.last_error = f"{get_bond_manager().name_of(quest.with_recruit)} needs to be with you for this."
+                return False
         grant = getattr(quest, "grants_specialisation", None)
         if grant:
             from world import specialisations as S
@@ -459,6 +473,12 @@ class QuestManager:
             self.specialisation_message = msg
 
         quest.status = QuestStatus.COMPLETED
+        if getattr(quest, "recruit", None):
+            from world import recruit_quests as RQ
+            RQ.advance(quest)
+        if getattr(quest, "completes_bond", None):
+            from world import recruit_quests as RQ
+            RQ.complete(quest.completes_bond)
         if getattr(quest, "repeatable", False):
             quest.status = QuestStatus.NOT_STARTED
             for objective in quest.objectives:
