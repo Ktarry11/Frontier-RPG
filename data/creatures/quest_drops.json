@@ -3787,6 +3787,14 @@
         "description": "A sheet of sharkskin pricked with holes. Held to the light it shows a coastline and a line running through the reefs.",
         "chance": 0.22,
         "starts_quest_id": "tmp_the_tide_chart"
+      },
+      {
+        "item_id": "cb_ar_pearl",
+        "name": "Black Pearl",
+        "category": "quest",
+        "description": "A pearl as black as wet ash, with a faint green sheen when it catches the light.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scourcoast Crab": [
@@ -3803,6 +3811,14 @@
         "category": "quest",
         "description": "A ship's fitting gone green under its barnacles. The casting's too fine for goblin work.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ar_pearl",
+        "name": "Black Pearl",
+        "category": "quest",
+        "description": "A pearl as black as wet ash, with a faint green sheen when it catches the light.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Steamvent Ooze": [
@@ -3830,6 +3846,14 @@
         "category": "quest",
         "description": "A brittle yellow crust that stinks of eggs. It leaves gold dust on your fingers.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ar_vent_glass",
+        "name": "Vent Glass",
+        "category": "quest",
+        "description": "A shard of black glass, still warm, with a faint red glow deep in the middle.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Tarfoot Gorilla": [
@@ -3848,6 +3872,14 @@
         "category": "quest",
         "description": "Black glass with a skin of bubbles. It's still warm in the middle.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ar_scale",
+        "name": "Fireproof Scale",
+        "category": "quest",
+        "description": "A dark red scale, hot to the touch and hard as iron, that won't blacken in a forge fire.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Sulphur Crawler": [
@@ -3876,6 +3908,14 @@
         "description": "An Ashclaim carter's lantern, slumped down one side. The brass number plate has survived.",
         "chance": 0.22,
         "starts_quest_id": "tmp_lantern_nineteen"
+      },
+      {
+        "item_id": "cb_ar_vent_glass",
+        "name": "Vent Glass",
+        "category": "quest",
+        "description": "A shard of black glass, still warm, with a faint red glow deep in the middle.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Resin Weaver": [
@@ -4921,6 +4961,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ee_badge",
+        "name": "Tarnished Ranger Badge",
+        "category": "quest",
+        "description": "A small silver leaf on a pin, tarnished black, with a name scratched on the back.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Riverbank Ghoul": [
@@ -4952,6 +5000,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ee_bone_shard",
+        "name": "Plague Bone Shard",
+        "category": "quest",
+        "description": "A shard of dark grey bone, cold as ice, which the Light turns white when it's blessed.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Skeletal Wanderer": [
@@ -5500,6 +5556,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ee_seal",
+        "name": "Scarlet Sealed Letter",
+        "category": "quest",
+        "description": "A letter folded tight and sealed in red wax with a flame, the paper thin and good.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Tyr's Hand Abbot": [
@@ -5512,6 +5576,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ee_seal",
+        "name": "Scarlet Sealed Letter",
+        "category": "quest",
+        "description": "A letter folded tight and sealed in red wax with a flame, the paper thin and good.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Tyr's Hand Marksman": [
@@ -5725,6 +5797,14 @@
         "category": "quest",
         "description": "A lump of fat cut from the parts of a bear the rot hadn't reached. It'll burn clean in a lamp, if nothing else.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ee_bone_shard",
+        "name": "Plague Bone Shard",
+        "category": "quest",
+        "description": "A shard of dark grey bone, cold as ice, which the Light turns white when it's blessed.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Mere Wisp": [
@@ -7218,6 +7298,14 @@
         "category": "quest",
         "description": "A stone off a Waking Forge-Guardian's shoulder, cut with Kharad runes too big to read close up.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ff_cinder",
+        "name": "Old Forge Cinder",
+        "category": "quest",
+        "description": "A cinder the size of a thumb, cold on the outside and faintly warm at its heart.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Ascendancy Scavenger": [
@@ -8608,6 +8696,76 @@
         "name": "Sealed Fungal Sample",
         "category": "quest",
         "description": "A jar of pale grey fungus that spreads very slowly across the inside of the glass.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Crag Earth Elemental": [
+      {
+        "item_id": "cb_ar_scale",
+        "name": "Fireproof Scale",
+        "category": "quest",
+        "description": "A dark red scale, hot to the touch and hard as iron, that won't blacken in a forge fire.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Carrion Bat": [
+      {
+        "item_id": "cb_ee_badge",
+        "name": "Tarnished Ranger Badge",
+        "category": "quest",
+        "description": "A small silver leaf on a pin, tarnished black, with a name scratched on the back.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Greyfall Moth": [
+      {
+        "item_id": "cb_ff_seed",
+        "name": "Living Seed",
+        "category": "quest",
+        "description": "A tiny grey seed with the faintest green at its tip, which is more than most seeds up here can say.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Pale Stag": [
+      {
+        "item_id": "cb_ff_seed",
+        "name": "Living Seed",
+        "category": "quest",
+        "description": "A tiny grey seed with the faintest green at its tip, which is more than most seeds up here can say.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hearth-Bound Storm": [
+      {
+        "item_id": "cb_ff_cinder",
+        "name": "Old Forge Cinder",
+        "category": "quest",
+        "description": "A cinder the size of a thumb, cold on the outside and faintly warm at its heart.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Column Legionary": [
+      {
+        "item_id": "cb_ff_orders",
+        "name": "Column Orders",
+        "category": "quest",
+        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Column Storm Caller": [
+      {
+        "item_id": "cb_ff_orders",
+        "name": "Column Orders",
+        "category": "quest",
+        "description": "A slim sealed tube of brass, holding a single page of orders in a tidy Ascendancy hand.",
         "chance": 0.75,
         "callboard": true
       }
