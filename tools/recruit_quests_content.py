@@ -1357,3 +1357,699 @@ RECRUITS["esteban_bloodmage"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# BERAT YILMAZ (Tinker 12, Brill). Goal: to find his family. The sickness at the Crossroads and every medic on his
+# list, the Turkish nurse who knows the carpet Yilmazes from Karsiyaka, the tea house. Ending (profile): most of the
+# family came through together; his mother slaps him and won't let go; one brother didn't make it. Happy.
+# =====================================================================================================================
+RECRUITS["berat_tinker"] = dict(
+    level=12,
+    ask=("Abi, the Crossroads has a sickness and its healers are drowning, and I've got forty medics in this notebook "
+         "who owe me a favour. I'm calling in every one of them today. Come and help me get them there, will you?"),
+    after=("Forty people at Sunday breakfast, far too much food, my grandmother telling every orc in the market I'm a "
+           "doctor. I cried into the borek, canim, and nobody even noticed, because everybody else was crying too. "
+           "I've got a door with my name on it now, and Mehmet's name is on the wall inside."),
+    people=[
+        ("rq_zeynep_kaplan", "Nurse Zeynep Kaplan", "Crossroads", 50, 62, "human", "female", 10,
+         "Sit, show me the arm, and stop being brave about it. Bravery's wasted on a nurse, I've seen everything."),
+        ("rq_hatice_yilmaz", "Hatice Yilmaz", "Crossroads", 38, 44, "human", "female", 18,
+         "Tea's poured, sit down, you're too thin. Everybody who walks into this tea house is too thin, and I'm "
+         "fixing it one glass at a time."),
+    ],
+    fights={
+        "rq_berat_gold_road": dict(
+            zone="Northern Barrens", sub="Gold Road", level=14, scales=True,
+            waves=[["Road Bandit", "Road Bandit"],
+                   ["Bandit Cutthroat", "Road Bandit", "Bandit Outrider"],
+                   ["Bandit Outrider", "Bandit Cutthroat", "Bandit Cutthroat"]],
+            intro=("The medics' wagons are halfway down the Gold Road when the bandits come out of the long grass, "
+                   "thinking a cart full of bandages means a cart full of coin."),
+            between=["More of them ride in from the south on stolen zhevra, and Berat shouts at the medics to get "
+                     "under the wagons and keep their hands safe.",
+                     "The outriders circle back for one more try, and Berat, laughing, tells them they've picked the "
+                     "worst wagons in the Barrens to rob."],
+            won=("The bandits scatter into the grass. Berat counts the medics twice, checks every one of their hands, "
+                 "and waves the wagons on toward the Crossroads."),
+            where="the Gold Road, where the medics' wagons are"),
+    },
+    quests=[
+        dict(id="rq_berat_sickness", title="Everybody on the List", giver="xr_tf_healer_aide",
+             turn_in="xr_tf_healer_aide", zone="Crossroads",
+             desc=("Berat had a new dental surgery in Izmir, a bank loan, and a family so big and so loud that he was "
+                   "never alone for a single day. Here he's been alone for three years, and he's dealt with it by "
+                   "knowing everybody. He keeps a thick notebook of every medic he's ever met, from Earth or from "
+                   "here, and he adds a name every week. Now a sickness has broken out at the Crossroads, the "
+                   "healers there are drowning, and Berat's going to call in every name in the book. Aide "
+                   "Morrowhoof has been binding wounds and holding heads at the Crossroads for nine days without "
+                   "proper sleep. Find out from her what they need, so Berat knows who to send for."),
+             objectives=[{"type": "dialogue", "topics": ["the_sickness", "what_they_need", "how_many"]}],
+             accept=("Whatever you've come for, say it while I'm walking, because I can't stop walking."),
+             done=("Bring them, then, every one of them, and tell them to come by the Gold Road, it's quickest. The "
+                   "bandits on that road have got bold this year, so if your friend's medics are coming in carts, "
+                   "somebody had better go and meet them. He's sitting on my step writing letters as fast as he can "
+                   "move his pencil, and he's sent a runner to Ratchet already. I don't know who he is, but I'd like "
+                   "to keep him."),
+             line=("Find out what kind of sickness and how many beds, abi. I'll start writing to people while you "
+                   "ask, because I write faster than I listen."),
+             topics={
+                 "the_sickness": T(
+                     "What's the sickness?",
+                     "It came in with a caravan from the south nine days ago. Fever and a cough that won't stop, then "
+                     "the chest fills up, and the old ones and the very young go first. Thirty-one people in the "
+                     "healers' tents now, orc and tauren and goblin and a few newcomers. We've lost four. We'd have "
+                     "lost more without the shaman, and the shaman's not slept either."),
+                 "what_they_need": T(
+                     "What do you need most?",
+                     "Hands, more than anything. Hands that know what they're doing, and that won't faint at the "
+                     "smell, and that'll sit up at night with somebody who's frightened. We've got enough herbs, and "
+                     "the shaman's got enough Light for the worst cases. What we haven't got is enough people who "
+                     "know how to use any of it properly."),
+                 "how_many": T(
+                     "How many medics would help?",
+                     "A dozen would turn it, if they're good. Six would keep us standing. Your friend says he's got "
+                     "forty in that notebook and that half of them owe him a favour. I've never once heard a newcomer "
+                     "say a thing like that and mean it. He means it."),
+             }),
+        dict(id="rq_berat_gold_road", title="The Medics' Wagons", giver="xr_tf_healer_aide",
+             turn_in="rq_zeynep_kaplan", zone="Northern Barrens",
+             desc=("Berat's letters went out to every medic in his notebook, and eleven of them have answered. They're "
+                   "coming in from Ratchet in three wagons, down the Gold Road, with every bandage and splint they "
+                   "could carry. The bandits on that road have grown bold this year, and a wagon full of supplies "
+                   "looks a lot like a wagon full of coin. Ride out and meet the wagons with Berat, and see them "
+                   "safely in. When they reach the Crossroads, the head nurse among them will want to know where "
+                   "to start."),
+             objectives=[{"type": "fight", "target": "rq_berat_gold_road", "count": 1,
+                          "label": "See the medics' wagons safely down the Gold Road"}],
+             accept=("Go and meet them. And tell whoever's in charge of them that I'll kiss them on both cheeks, if "
+                     "they want."),
+             done=("So you're a Yilmaz? You're one of the carpet Yilmazes, from Karsiyaka? Your grandmother sold my mother a kilim when I "
+                   "was nine, and argued about the price for an hour, and then gave her a better one for less. I'd "
+                   "know that nose anywhere, I'm sorry, it's your grandmother's nose. Sit down a minute before you "
+                   "fall down. There's something I've got to tell you before we start on the sick."),
+             line=("If anybody touches my medics, abi, I'm going to be very rude to them. Keep the bandits busy and "
+                   "I'll keep the doctors' hands safe."),
+             topics={}),
+        dict(id="rq_berat_karsiyaka", title="The Carpet Yilmazes", giver="rq_zeynep_kaplan",
+             turn_in="rq_hatice_yilmaz", zone="Crossroads",
+             desc=("Nurse Zeynep Kaplan came from Izmir, on the other side of the bay from Karsiyaka, and she grew up "
+                   "buying carpets from Berat's grandmother. She's been working the Crossroads road for a year. She "
+                   "looked at Berat when she climbed down off the wagon, and she knew him by his grandmother's nose "
+                   "before he'd said a word. Now she's sat him down on an upturned crate in the middle of the "
+                   "sickness, with thirty-one patients waiting, because she says this can't wait either. Hear what "
+                   "she has to tell him."),
+             objectives=[{"type": "dialogue", "topics": ["the_family", "where_they_are", "who_is_missing"]}],
+             accept=("Hold his hand, would you? He's going to need somebody to, and I need mine for the sick."),
+             done=("He walked in and I dropped the tray. Every glass, abi, every single one, and nobody cared, "
+                   "because by then the whole family was shouting and the orc guards came running in thinking "
+                   "somebody was being murdered. I slapped him for not finding us sooner, and then I couldn't let go "
+                   "of him, and I still can't, look, I'm holding his sleeve. His grandmother's told the whole market "
+                   "he's a doctor. Mehmet should be here. Sit down, both of you, there's tea, and I'm not asking."),
+             line=("Abi, I can't hear properly, everything's very loud and very far away at the same time. You "
+                   "listen for me, okay?"),
+             topics={
+                 "the_family": T(
+                     "What do you know about his family?",
+                     "The carpet Yilmazes came through together, most of them, because it was a Sunday and they were "
+                     "all at the big breakfast at the grandmother's house. Forty people at one table, the whole of "
+                     "Karsiyaka knew about those breakfasts. They landed in a field in the Barrens all together, "
+                     "shouting at each other about whose fault it was. I met them on the road the first year."),
+                 "where_they_are": T(
+                     "Where are they now?",
+                     "Here, abi, they're here. They've got a carpet stall and a tea house in the Crossroads market, two "
+                     "streets from where you're sitting, and his mother pours tea for every orc caravan that comes "
+                     "through. They've been here for two years. I've drunk tea there a hundred times and never once "
+                     "thought to ask if they'd lost a son who was a dentist."),
+                 "who_is_missing": T(
+                     "Is anybody missing?",
+                     "His brother Mehmet didn't make it. He was hurt in the landing and he died in the first winter, "
+                     "and they buried him on the hill above the market where he can see the road. His father's older "
+                     "now, older than three years should make him, and he sits outside the tea house most days. "
+                     "Everybody else is there. Tell him all of it, but tell him the good part first."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# SILAS VANCE (Rogue 14, Ratchet). Goal: to stop being the man who watches and says nothing. The sailor's young
+# Belgian at Booty Bay, the coin you don't let him flip, the crew about to sell Jens out, and Silas stepping in.
+# Ending (profile): on the pier he tells Jens about the cameras; Jens always knew, and isn't angry now; a beer; Jens
+# comes back to Ratchet; Silas takes a cut of a pier without flipping for it. Happy.
+# =====================================================================================================================
+RECRUITS["silas_rogue"] = dict(
+    level=14,
+    ask=("Maggie Hart says there's a young Belgian at Booty Bay, quick with numbers and in trouble with the wrong "
+         "crew. I've got a coin here that says I don't go. Don't let me flip it, mate. I mean that, for once."),
+    after=("Grizzik gave me a cut of the middle pier and I said yes before I'd even thought about the coin. Jens "
+           "says I looked like a man jumping off a roof. He's not wrong. Here, you have this, I don't trust myself "
+           "with it any more."),
+    people=[],
+    fights={
+        "rq_silas_pier_three": dict(
+            zone="Booty Bay", near=(45, 34), level=40, scales=True,
+            waves=[["Southsea Brigand", "Southsea Brigand"],
+                   ["Raider's Rest Smuggler", "Southsea Cannoneer", "Southsea Brigand"],
+                   ["Bloodsail Cutthroat", "Raider's Rest Smuggler", "Raider's Rest Smuggler"]],
+            intro=("The Cutwater crew have Jens by the arms at the end of the pier, waiting for the Baron's men. "
+                   "Silas stops reading the room, for once in his life, and walks straight down the planks."),
+            between=["The crew's hired muscle comes off the moored boat with cudgels, shouting that this is none of "
+                     "his business. Silas tells them it's been his business for about six years.",
+                     "The crew's captain comes last with two of his own, and Silas puts himself between them and "
+                     "Jens without even looking back."],
+            won=("The crew go into the water one after another. Jens is standing at the end of the pier, rubbing "
+                 "his wrists and staring at Silas like he's seen a ghost."),
+            where="the end of the third pier"),
+    },
+    quests=[
+        dict(id="rq_silas_belgian", title="A Belgian at Booty Bay", giver="rt_tf_az_sailor",
+             turn_in="rt_tf_az_sailor", zone="Ratchet",
+             desc=("Silas spent five years in the port of Antwerp watching manifests and camera feeds, and the docks "
+                   "had an arrangement where everybody took a little. He never joined in, and he never reported it. "
+                   "Jens did join in, and he was the young man Silas worked beside. Silas saw it coming on the "
+                   "cameras for months and said nothing to anyone, and Jens went to prison for two years. They "
+                   "hadn't spoken since the trial. Now Bosun Maggie Hart, back from the Booty Bay run, says there's "
+                   "a young Belgian working the tally there, quick with numbers and in trouble with the wrong crew. "
+                   "Silas has his two euro coin out already, and he's asked you not to let him flip it."),
+             objectives=[{"type": "dialogue", "topics": ["the_belgian", "his_trouble", "the_coin"]}],
+             accept=("You're the one Silas keeps talking about, so sit yourself down. If it's about the lad at the Bay, I'll tell you what I saw, and you "
+                     "can decide what it's worth."),
+             done=("Go on, then, and take the morning boat, it's quicker than the coast road. Tell Brek on the dock "
+                   "that Maggie sent you, he owes me for a crate of oranges. And Silas, put that coin away before I "
+                   "throw it in the harbour, I've watched you flip it for three years and I've never once seen you "
+                   "happy about how it landed."),
+             line=("Ask her what she saw, mate, all of it. I'll stand here and look at the boats and not flip "
+                   "anything."),
+             topics={
+                 "the_belgian": T(
+                     "Tell me about this Belgian.",
+                     "Tall lad, fair hair, mid twenties, works the tally on the third pier for a crew called the "
+                     "Cutwaters. Talks Dutch to himself when he's counting, the same way Silas swears in it. Quick, "
+                     "too quick, the kind who sees the numbers don't add up and can't stop himself saying so. I "
+                     "heard somebody call him Jens. Silas went a funny colour when I said it."),
+                 "his_trouble": T(
+                     "What kind of trouble is he in?",
+                     "The Cutwaters have been skimming the Baron's cargo, a little at a time, and the Baron's started "
+                     "counting. When the Baron starts counting, somebody has to be the thief. The crew's been "
+                     "telling everybody who'll listen that the Belgian keeps the books, so it must be him. That kind "
+                     "of talk only goes one way in Booty Bay."),
+                 "the_coin": T(
+                     "Silas wants to flip his coin about it.",
+                     "Course he does, he flips that coin about what to have for breakfast. Heads he goes, tails he "
+                     "doesn't, and either way it isn't him that decided, so it isn't his fault. I've known a lot of "
+                     "sailors like that, and every one of them ended up alone on a pier somewhere wondering why. "
+                     "Don't you let him flip it."),
+             }),
+        dict(id="rq_silas_booty_bay", title="The Cutwater Crew", giver="bootybay_dockmaster",
+             turn_in="bootybay_dockmaster", zone="Booty Bay",
+             desc=("Booty Bay has three piers and one crane, and everybody wants the middle pier. The Cutwater crew "
+                   "work the third, and their tally clerk is a young Belgian called Jens. Silas has come off the "
+                   "morning boat and stopped at the end of the jetty, reading the whole bay the way he used to read "
+                   "a camera feed, without going any closer. Dockmaster Brek owes Maggie Hart for a crate of "
+                   "oranges, and he knows everything that happens on his piers. Find out from him how bad it is, "
+                   "and how long there is."),
+             objectives=[{"type": "dialogue", "topics": ["jens", "the_crew", "tonight"]}],
+             accept=("Maggie sent you? Then I owe her for the oranges and you get the truth, and I'd rather pay in "
+                     "oranges."),
+             done=("End of the third pier, at the change of the tide. If your friend's going to do something, he'd "
+                   "better do it before the Baron's men get there, because after that it's the Baron's business and "
+                   "nobody else's. I'll be looking the other way, which is what I'm good at. So is he, by the look "
+                   "of him, though he looks like he's trying to stop."),
+             line=("I know that walk, the one on the third pier, counting crates under his breath. That's him, "
+                   "mate. Go and ask the dockmaster before I talk myself out of it."),
+             topics={
+                 "jens": T(
+                     "What do you know about Jens?",
+                     "Best tally clerk in the bay, and the worst liar. He came in a year ago with nothing, and the "
+                     "Cutwaters took him on because he can add up a hold in his head. He's honest, that's his "
+                     "trouble, and he's told the captain twice that the numbers are wrong. You don't tell a "
+                     "Cutwater captain that twice. He keeps to himself and he doesn't drink, except one beer on "
+                     "Fridays."),
+                 "the_crew": T(
+                     "What are the Cutwaters doing?",
+                     "Skimming, same as every crew in the bay, a crate here and a barrel there. They got greedy this "
+                     "season and took from the Baron's own cargo, and the Baron's started counting. So they need "
+                     "somebody to hand over. They've picked the honest one with the books, because the books have "
+                     "his handwriting on them."),
+                 "tonight": T(
+                     "How long does he have?",
+                     "Tonight, at the change of the tide, end of the third pier. The crew'll hold him there and the "
+                     "Baron's men will come and take him, and nobody will ever see him again. Everybody on these "
+                     "docks knows it's coming. Everybody's going to watch and say nothing, because that's how you "
+                     "stay alive in Booty Bay."),
+             }),
+        dict(id="rq_silas_steps_in", title="Not Watching This Time", giver="bootybay_dockmaster",
+             turn_in="ratchet_dock_worker", zone="Booty Bay",
+             desc=("At the change of the tide the Cutwater crew will hold Jens at the end of the third pier for the "
+                   "Baron's men, and everybody on the docks will watch and say nothing. Six years ago in Antwerp, "
+                   "Silas watched it coming on a screen for months and said nothing too. This time he isn't going to "
+                   "watch. Go down the third pier with him and get Jens out before the Baron's men arrive. Then take "
+                   "the boat home to Ratchet, where the goblin on the middle pier has been paying Silas for three "
+                   "years to keep quiet about what he notices."),
+             objectives=[{"type": "fight", "target": "rq_silas_pier_three", "count": 1,
+                          "label": "Get Jens off the third pier"}],
+             accept=("I'm looking the other way, so be quick about it."),
+             done=("So you're back, and you've brought the kid, and Silas has stopped looking at the exits for the "
+                   "first time since I've known him. They sat on the end of my pier half the night with a beer each, "
+                   "and Silas told him something that took a long time. The kid said he always knew, and he'd have "
+                   "done it anyway, and he isn't angry any more. Then Silas asked me for a cut of the middle pier, "
+                   "flat out, no coin. I gave it him before he could change his mind, and the kid's doing my tally "
+                   "starting tomorrow."),
+             line=("I've watched this happen before, mate, on a screen, for months. I'm not watching it again. "
+                   "Stay close, and don't let me stop halfway."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# RYAN MURPHY (Warlock 12, the Echo Isles). Goal: to stop hiding from his son. His name on the lists at last, the
+# demon that tries to bend its contract and the contract he breaks, the letter, Orgrimmar. Ending (profile): Conor is
+# glad he's alive, has been fine without him, and doesn't want a father now. Sad. The letters don't come back.
+# =====================================================================================================================
+RECRUITS["ryan_warlock"] = dict(
+    level=12,
+    ask=("I've been on the Echo Isles three years and I've never once put my name on a list, because a man who isn't "
+         "on a list can't be found by his son and told no. I'm going to put it on today. Come and watch me do it, "
+         "so I can't back out."),
+    after=("That was the most honest thing anybody's ever said to me, and the boy turned out better than me without "
+           "any help at all. I'll write to him every month. He won't answer, and that's his right, but the letters "
+           "won't come back either, and I've decided that's something."),
+    people=[
+        ("rq_conor_murphy", "Medic Conor Murphy", "Orgrimmar", 70, 66, "human", "male", 3,
+         "If it's not bleeding and it's not broken, it can wait till the end of the line. I'm not being rude, it's "
+         "just a long line."),
+    ],
+    fights={
+        "rq_ryan_broken_contract": dict(
+            zone="Central Barrens", sub="Dreadmist Peak", level=16, scales=True,
+            waves=[["Dreadmist Imp", "Dreadmist Imp"],
+                   ["Dreadmist Cultist", "Dreadmist Warlock"],
+                   ["Voidwalker Minion", "Dreadmist Warlock", "Dreadmist Imp"]],
+            intro=("Ryan tears the contract in half at the top of the peak and drops the pieces in the fire. The "
+                   "demon's servants arrive before the paper's finished burning."),
+            between=["The cultists who've been feeding the same demon come up the path, furious, because a broken "
+                     "contract means somebody's going to have to pay the difference.",
+                     "The air folds over itself, and the demon's own voidwalker steps out of it to collect, with a "
+                     "warlock behind it holding the other copy of the terms."],
+            won=("The peak's quiet, and the fire's gone out. Ryan sits down on a rock, lights a cigarette with a "
+                 "shaking hand, and says that was the most expensive thing he's ever walked away from."),
+            where="the top of Dreadmist Peak"),
+    },
+    quests=[
+        dict(id="rq_ryan_name_on_the_list", title="Conor Murphy, Your Father Is on the Echo Isles",
+             giver="rq_lists_quince", turn_in="rq_lists_quince", zone="Undercity",
+             desc=("Ryan was a trader in Boston, the kind who wore a gold watch because he'd decided he was the kind of "
+                   "man who wore one. He left his son Conor when the boy was small, and he's spent the years since "
+                   "telling himself that a father who stayed away was doing the boy a kindness. In three years here "
+                   "he's never put his own name on a list, though he reads every one. A man who isn't on a list can't "
+                   "be found, and can't be told no. Today he's going to write his name down with a note for Conor. "
+                   "Clerk of Lists Bartholomew Quince files every camp's list in the Undercity, and copies of his "
+                   "notes go out on every caravan."),
+             objectives=[{"type": "dialogue", "topics": ["how_notes_travel", "conor", "the_wording"]}],
+             accept=("Another one who's read the lists for years and never written in them. Sit down, sir, and take "
+                     "the good pen."),
+             done=("It's written, and it's filed, and the copies go out on the morning caravans, north and south "
+                   "and across the sea. Conor Murphy, your father is on the Echo Isles, and is well, and would like "
+                   "to hear from you if you'd like to write. He crossed out three other versions before that one. "
+                   "Now there's nothing to do but wait, and in my experience, waiting is when people do foolish "
+                   "things."),
+             line=("You do the talking with the clerk, I'll do the writing. I'm good with contracts and terrible at "
+                   "letters, which tells you everything about me."),
+             topics={
+                 "how_notes_travel": T(
+                     "How does a note reach somebody?",
+                     "A note goes on the card under your name, and every time a caravan copies my drawers out for "
+                     "another camp, your note goes with it. In a season it reaches every hub from the Bulwark to the "
+                     "Shimmering Flats. If he reads lists, and most of the young ones do, he'll see it. What he does "
+                     "with it afterwards is up to him, and I'd advise you to remember that."),
+                 "conor": T(
+                     "Is there a Conor Murphy on the lists?",
+                     "There are three, sir, and he's asked me not to look, so I won't tell him which. One of them is "
+                     "twenty two and works as a medic with a Horde unit, according to a card from Orgrimmar. I'll "
+                     "tell you that much because you asked, and you can decide whether to tell him. I think he'd "
+                     "rather the boy found him than the other way round."),
+                 "the_wording": T(
+                     "How should he word the note?",
+                     "Short, and with nothing in it the boy has to answer. They always want to explain, and explaining "
+                     "is for afterwards, if there's ever an afterwards. Where you are, that you're well, that you'd like "
+                     "to hear from him if he'd like to write. No apologies on a list card, sir. An apology's a letter, "
+                     "and it needs somebody to send it to."),
+             }),
+        dict(id="rq_ryan_broken_contract", title="Breach of Terms", giver="rq_lists_quince",
+             turn_in="echo_isles_camp_quartermaster", zone="Central Barrens",
+             desc=("While Ryan waits for an answer, the demon he's under contract to decides to renegotiate. Ryan's "
+                   "power comes from a contract he reads twice every morning, and it's always been clear that what "
+                   "he takes, he pays for himself. Now the demon wants the Dreadmist cultists in the Barrens to start "
+                   "paying it in other people, and it wants Ryan to look the other way. He could keep his word to the "
+                   "demon and let people be hurt, or break his word and pay for it. He's breaking it, at the top of "
+                   "Dreadmist Peak, where its other servants gather. Stand with him when he does, and then go back to "
+                   "the Echo Isles."),
+             objectives=[{"type": "fight", "target": "rq_ryan_broken_contract", "count": 1,
+                          "label": "Stand with Ryan when he breaks the contract"}],
+             accept=("Mind the stairs going out. Nobody ever does, when they're in a hurry."),
+             done=("You come back looking like you've been through de fire, both of you. Sit, mon, sit. A letter "
+                   "came for you on de Ratchet boat while you were gone, sealed with army wax, and de boy who brought "
+                   "it said it was from Orgrimmar. Your friend's been staring at it for ten minutes and he hasn't "
+                   "opened it. I think you'd better read it to him."),
+             line=("I read every contract twice, mate, and I've never once broken one. This is going to cost me, and "
+                   "I'd like a witness to the fact that I paid it."),
+             topics={}),
+        dict(id="rq_ryan_conor", title="Conor", giver="rq_conor_murphy", turn_in="rq_conor_murphy",
+             zone="Orgrimmar",
+             desc=("The letter said three lines: that Conor had seen the note, that he'd be in Orgrimmar with his "
+                   "unit this month, and that he'd meet his father at the medics' tents if his father wanted to come. "
+                   "Ryan read it a dozen times on the way and checked his watch every time, which is what he does "
+                   "when he's lying, though he wasn't. Conor Murphy is twenty two, tall and steady, and he's working "
+                   "his way down a line of wounded grunts with a bag over his shoulder. Ryan has stopped at the end "
+                   "of the line. Speak to Conor."),
+             objectives=[{"type": "dialogue", "topics": ["you_came", "the_years", "what_he_wants"]}],
+             accept=("Hang on, I'll be with you when this one's splinted. Hold that end of the bandage, would you?"),
+             done=("I'm glad he's alive, I mean that. I listened to all of it, every word he had, and I think he's "
+                   "been saving it for years. I've been fine without him, though, and I've got a unit and a job and "
+                   "people who count on me. I don't want a father now, I'm sorry, I don't. I shook his hand and told "
+                   "him so, and he didn't argue, which surprised me. Tell him he can write if he likes. I can't "
+                   "promise I'll answer, but I won't send them back."),
+             line=("That's him, the tall one with the bag. He's got his mother's way of standing. Give me a minute "
+                   "and then walk over with me."),
+             topics={
+                 "you_came": T(
+                     "Your father's here.",
+                     "I know, I saw him at the end of the line, checking his watch. He looks older than I thought he "
+                     "would and smaller, which is a strange thing to think about your own father. I came because I "
+                     "said I would. I'd like to finish this line first, if he doesn't mind waiting, because these "
+                     "lads have waited longer."),
+                 "the_years": T(
+                     "Do you remember him?",
+                     "Barely, a man in a good suit in a doorway, smelling of aftershave, always going somewhere. Mam "
+                     "never said a bad word about him, which I think was harder for her than saying a lot of them. I "
+                     "used to wait for a birthday card, and then I stopped waiting, and then I was fine. I'm a medic "
+                     "now, and I've got a unit, and I'm good at it."),
+                 "what_he_wants": T(
+                     "What do you want from him?",
+                     "Honestly, nothing, and I don't say that to hurt him. I wanted him to be alive, and he is, and "
+                     "I'm glad. I don't need him to make it up to me, because there's nothing to make up any more, I "
+                     "grew up without it. I'd rather he heard that from me straight than spent years waiting the way "
+                     "I did."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# AMBER WHITEHORSE (Druid 15, Central Barrens). Goal: to bring one oasis all the way back. The worst oasis, the one
+# everybody's given up on; the corrupted spring feeding it from below; then the slow part, a whole season of waiting.
+# Ending (profile): reeds, lilies, birds; her student does half the work; an elder asks her to do the next one. Happy.
+# =====================================================================================================================
+RECRUITS["amber_druid"] = dict(
+    level=15,
+    ask=("I'm going to fix the Forgotten Pools. The whole thing, start to finish, the one everybody's given up on. "
+         "It's going to take a season, and I'd like you there for the fast part and the slow part both. Mostly the "
+         "slow part, if I'm honest."),
+    after=("Birds came to the Pools this morning, a whole flock of them, and Tala counted them without being asked. "
+           "Thirty years I spent on the Oregon coast and never once finished a basin. I finished one. I'm going to "
+           "sit here and look at it for a while."),
+    people=[],
+    fights={
+        "rq_amber_poisoned_spring": dict(
+            zone="Central Barrens", sub="The Forgotten Pools", level=17, scales=True,
+            waves=[["Pool Murloc", "Murloc Flesheater"],
+                   ["Water Elemental", "Drowned Pilgrim"],
+                   ["Water Elemental", "Water Elemental", "Drowned Pilgrim"]],
+            intro=("Amber follows the rot down to where the spring comes up out of the rock, black and oily, and "
+                   "the things that have been living off it come out of the water."),
+            between=["The water itself stands up, sick and grey, and the drowned come wading up out of the deep pool "
+                     "behind it.",
+                     "The spring heaves one more time, and everything it's been feeding comes up together. Amber "
+                     "doesn't hurry, even now."],
+            won=("Amber kneels by the spring and puts her soil knife into the crack it comes out of, very slowly. "
+                 "Something lets go underground, and the water runs clear for the first time in years."),
+            where="the spring under the Forgotten Pools"),
+    },
+    quests=[
+        dict(id="rq_amber_worst_oasis", title="The One Nobody Wants", giver="cb_waterkeeper", turn_in="cb_waterkeeper",
+             zone="Central Barrens",
+             desc=("Amber spent her working life on the Oregon coast restoring tidal marsh, always three years into a "
+                   "thirty year job, always losing the grant before the basin came back. She never once saw one "
+                   "through. Here she's got power and time together, and for two years she's been working the "
+                   "Barrens oases one at a time, slowly, while the tauren and the druids watch to see if she knows "
+                   "what she's doing. Now she's chosen the worst of them, the Forgotten Pools, where the rot keeps "
+                   "coming back no matter what anybody does. Waterkeeper Sanu Goldenhoof has looked after the "
+                   "Barrens' water all his life. She'd like you to ask him what he knows, because she says he'll "
+                   "talk longer to somebody who isn't her."),
+             objectives=[{"type": "dialogue", "topics": ["the_pools", "why_given_up", "the_rot"]}],
+             accept=("The druid from the coast of your world sent you, didn't she? She does that, sends people to ask "
+                     "me things, and then she listens from behind the well."),
+             done=("Go down to the spring, then, if she's set on it, and mind the drowned, they don't know they're "
+                   "dead. I'll tell you something I haven't told her. I gave up on those Pools twenty years ago, "
+                   "and I've been ashamed of it every day since. If she brings them back, I'll walk out there and "
+                   "drink from them myself, in front of the whole Barrens."),
+             line=("He'll tell you more than he'll tell me, he thinks I'm in a hurry, and I'm really not. I'll be behind the "
+                   "well, not listening."),
+             topics={
+                 "the_pools": T(
+                     "What were the Forgotten Pools like?",
+                     "When I was a calf they were the sweetest water between the Crossroads and the sea. Seven pools "
+                     "stepping down through the rocks, reeds to your shoulder, birds so thick on the water you could "
+                     "hardly see it. The caravans planned whole journeys round them. Pilgrims came to drink there "
+                     "before they went to the Shrine. Now nobody goes, and the pilgrims who went are still there, in "
+                     "the deep pool."),
+                 "why_given_up": T(
+                     "Why did everyone give up on them?",
+                     "Because every time we cleaned them, the rot came back by the next season. The druids cleared "
+                     "them three times in my life, and once they grew a whole grove round the edge in a single "
+                     "afternoon. It was beautiful. It was dead by the autumn, and the water was black again. After "
+                     "the third time, we stopped wasting our strength on them."),
+                 "the_rot": T(
+                     "Where does the rot come from?",
+                     "From below, I've always thought. The Pools are fed by a spring that comes up out of the rock at "
+                     "the bottom, and whatever's wrong is in that spring, not in the pools. The druids cleaned the "
+                     "water and never once went down to where it comes from. She's the first who's asked me that "
+                     "question. I suppose that's the difference."),
+             }),
+        dict(id="rq_amber_poisoned_spring", title="Where the Water Comes From", giver="cb_waterkeeper",
+             turn_in="cb_waterkeeper", zone="Central Barrens",
+             desc=("The druids cleaned the Forgotten Pools three times and never once went down to the spring that "
+                   "feeds them, where the water comes up out of the rock at the bottom. Amber says that's like "
+                   "bailing a boat without looking for the hole. Whatever's poisoning the spring has been feeding "
+                   "things for years, and they won't want it stopped. Go down to the spring under the Pools with her "
+                   "and clear it. She'll do the clearing, you keep everything off her while she does, and she won't "
+                   "be rushed."),
+             objectives=[{"type": "fight", "target": "rq_amber_poisoned_spring", "count": 1,
+                          "label": "Clear the spring under the Forgotten Pools"}],
+             accept=("Mind the drowned in the deep pool. They were pilgrims once, and they still think they're on the "
+                     "way to somewhere."),
+             done=("It's clear, I can see it from here, the water coming down the steps clear, and I haven't seen that "
+                   "since I was young. The druids would have grown a forest round it by now and called it done. "
+                   "She's sitting on a rock with her hands in her lap, doing nothing, and I asked her when she'd "
+                   "start, and she said she had. She says the rest is a season, and that she's not going anywhere. "
+                   "She says you're not going anywhere either."),
+             line=("Go slow, and don't waste anything. I want that spring to stay fixed this time, and fixed means "
+                   "patient."),
+             topics={}),
+        dict(id="rq_amber_a_season", title="The Slow Part", giver="cb_waterkeeper", turn_in="cb_waterkeeper",
+             zone="Central Barrens",
+             desc=("The spring runs clear, and now Amber does the part she's waited thirty years to do. She doesn't "
+                   "grow a grove in an afternoon. She plants reeds by hand, one plug at a time, with her student Tala "
+                   "beside her, and then she sits and watches them for days. She'd like you to wait with her, a "
+                   "whole season, from the first green shoot to whatever comes after. Sanu walks out to the Pools "
+                   "every evening to see, and he talks to whoever's sitting there. Wait the season out, and hear "
+                   "what he says."),
+             objectives=[{"type": "dialogue", "topics": ["the_waiting", "the_student", "what_the_elders_say"]}],
+             accept=("Sit down, if you're staying. You'll be sitting a while, and the rocks are warmer on this side."),
+             done=("Reeds first, she said, and the reeds came. Then the water lilies, then the frogs, and then one "
+                   "morning the birds, all at once, so many you couldn't see the water. Tala did half of it herself, "
+                   "slowly and correctly, without anybody telling her, and Amber pretended not to notice and smiled "
+                   "the whole time. The elders came out from the Crossroads to look. One of them asked her to do the "
+                   "next oasis. She said she'd need a few years, and the elder said that was fine. I drank from the "
+                   "Pools in front of all of them."),
+             line=("This is the part, my friend. Nobody ever stays for this part. Sit down, get comfortable, and "
+                   "don't touch anything."),
+             topics={
+                 "the_waiting": T(
+                     "Why does she wait so long?",
+                     "She says the druids always do the fast thing because they can, and the fast thing never holds. "
+                     "She plants a reed and waits to see what the water does with it, and then she plants the next "
+                     "one where the water wants it, not where she wants it. I asked her if she gets bored. She said "
+                     "she spent thirty years being made to hurry by people with money, and she's never been less "
+                     "bored in her life."),
+                 "the_student": T(
+                     "Who's the girl working beside her?",
+                     "That's Tala, a young tauren from a herding family east of the Crossroads, who walked over "
+                     "one morning to watch and attached herself to Amber the first week. Amber's been trying to teach her restraint, which is "
+                     "a hard thing to teach anybody who can make a tree grow by asking it. For a year the girl kept "
+                     "doing too much. This season she's doing exactly enough. I don't think Amber's told her yet."),
+                 "what_the_elders_say": T(
+                     "What do the tauren elders make of it?",
+                     "They've watched her for two years, the way we watch anybody who says they can help the land. "
+                     "Watching is how we decide. They've been out to the Pools three times this season, standing at "
+                     "the edge with their hands behind their backs, saying nothing. That's a very good sign. If they "
+                     "didn't think much of her, they wouldn't bother coming at all."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# IVAN PETROV (Warrior 15, Ragefire Chasm). Goal: to run a route. A fixed schedule from Orgrimmar to the Crossroads
+# for one month on a bet; the raiders, the beasts and the bridge that's out; on the last run a Russian woman with two
+# girls at the stop. Ending (profile): Natasha, Sonya and Katya; the bet paid; Ivan's road, never late. Happy.
+# =====================================================================================================================
+RECRUITS["ivan_warrior"] = dict(
+    level=15,
+    ask=("Urgha Redmane says nobody can run a fixed schedule from Orgrimmar to the Crossroads. I say I can, every "
+         "day, on time, for a month, and she's bet me a year's wages I'll fail in a week. I'd like you on the "
+         "wagon."),
+    after=("Sonya's taller than Natasha now, and Katya still holds my sleeve when we cross the bridge. I stopped the "
+           "wagon exactly at the marker, you saw. Thirty years I drove Route 13 and never missed a stop, and I'm not "
+           "going to start missing them now."),
+    people=[
+        ("rq_urgha_redmane", "Caravan Boss Urgha Redmane", "Orgrimmar", 44, 92, "orc", "female", 9,
+         "Wagons leave when they're loaded and get there when they get there. Anybody who tells you different is "
+         "selling something, or he's Russian."),
+        ("rq_natasha_petrova", "Natasha Petrova", "Crossroads", 58, 40, "human", "female", 16,
+         "We're only waiting for the wagon. My girls say it's late, and I tell them wagons here are always late, "
+         "and they say not this one."),
+    ],
+    fights={
+        "rq_ivan_far_watch": dict(
+            zone="Northern Barrens", sub="Far Watch Post", level=17, scales=True,
+            waves=[["Kolkar Raider", "Kolkar Raider"],
+                   ["Kolkar Scoutrider", "Kolkar Raider", "Kolkar Drudge"],
+                   ["Kolkar Scoutrider", "Kolkar Scoutrider", "Kolkar Raider"]],
+            intro=("The centaur raiders who've hit the last three wagons come over the rise at Far Watch, whooping, "
+                   "and Ivan sets the brake, checks the time, and gets down."),
+            between=["Their scoutriders circle the wagon, looking for the soft side, and Ivan tells you there isn't "
+                     "one and plants his feet.",
+                     "The raiders make one last run at the wagon, all of them together, and Ivan doesn't take a step "
+                     "back from the wheel."],
+            won=("The centaurs scatter into the grass. Ivan climbs back up, checks the time again, and says you're "
+                 "four minutes behind and he'll make it up on the flat."),
+            where="the road past Far Watch Post"),
+        "rq_ivan_southfury": dict(
+            zone="Central Barrens", sub="Southfury Banks", level=17, scales=True,
+            waves=[["Riverbank Snapper", "Riverbank Snapper"],
+                   ["Sunscale Screecher", "Pool Murloc", "Pool Murloc"],
+                   ["Riverbank Snapper", "Sunscale Screecher", "Riverbank Snapper"]],
+            intro=("The ford where the bridge used to stand is full of snappers that think the river's theirs, and "
+                   "Ivan's already wading in with a rope over his shoulder."),
+            between=["The murlocs come up out of the reeds, furious about the rope, and the screechers dive at "
+                     "anybody holding it.",
+                     "The biggest snappers come up last from the deep water, and Ivan ties the rope off without "
+                     "looking at them."],
+            won=("The ford's clear and the rope's across. Ivan stands in the river up to his waist, checking the "
+                 "knots, and says the bridge will be up by the next run if somebody brings timber."),
+            where="the Southfury ford where the bridge is out"),
+    },
+    quests=[
+        dict(id="rq_ivan_the_bet", title="Route Thirteen", giver="rq_urgha_redmane", turn_in="rq_urgha_redmane",
+             zone="Orgrimmar",
+             desc=("Ivan drove a tram on Route 13 in Novosibirsk for nearly thirty years, through snow that would "
+                   "stop a city, and he never once missed a stop. His wife Natasha and his daughters Sonya and Katya "
+                   "were somewhere in that city when the worlds joined, and he's never found them on a list. He "
+                   "talks about them in the present tense every day. Here he directs Orgrimmar's traffic at the worst "
+                   "hour, because nobody else will, and the orcs do what he says. What he wants is a route, a fixed "
+                   "schedule kept on time, every time. Caravan Boss Urgha Redmane runs the wagons out of Orgrimmar's "
+                   "gate, and Ivan's just made her a bet."),
+             objectives=[{"type": "dialogue", "topics": ["the_bet", "the_road", "the_timetable"]}],
+             accept=("You're with the Russian? Then you know he's mad, and you came anyway, which makes you mad too."),
+             done=("One month, every day, leaving at first light and in the Crossroads by dusk. If he does it, I'll "
+                   "pay him a year's wages and paint his name on the wagon. If he doesn't, he directs my traffic for "
+                   "free till winter. He's already nailed a timetable to my gate, look, with the stops on it. I've "
+                   "never seen anybody so happy about losing a bet he hasn't lost yet."),
+             line=("Let her talk, she enjoys it. I'll be checking the wagon's axles, because somebody should, and "
+                   "nobody here ever does."),
+             topics={
+                 "the_bet": T(
+                     "What exactly is the bet?",
+                     "He says he can run a wagon from my gate to the Crossroads and back on a fixed schedule, leaving "
+                     "at the same hour every day, for one whole month, and never be late. I told him nobody's ever "
+                     "done it and nobody ever will, because the Barrens won't let you. He said that's what they told "
+                     "him about the winter of nineteen ninety something. So now we've got a bet."),
+                 "the_road": T(
+                     "What's wrong with the road?",
+                     "Everything, friend, it's the Barrens. Centaur raiders at Far Watch hitting every third wagon, "
+                     "and the bridge over the Southfury's been down since the spring floods, so you ford it and pray "
+                     "the snappers are asleep. Wagons get there in three days or five or not at all. Nobody runs it "
+                     "the same way twice, because the road doesn't let you."),
+                 "the_timetable": T(
+                     "Why does a timetable matter so much to him?",
+                     "I asked him that. He said if a thing comes at the same time every day, people can plan their "
+                     "lives round it, and that's the kindest thing a driver can do for a city. Then he said his girls "
+                     "used to wait for his tram at the stop by their school and wave. He didn't say anything else "
+                     "after that, and I didn't ask."),
+             }),
+        dict(id="rq_ivan_far_watch", title="Every Third Wagon", giver="rq_urgha_redmane",
+             turn_in="xr_tf_earth_engineer", zone="Northern Barrens",
+             desc=("Ivan's schedule has held for nine days, and it's held because he's fought for every one of them. "
+                   "The centaur raiders at Far Watch hit every third wagon on the road, and they've worked out his "
+                   "timetable as well as anybody, because it's nailed to the gate. He's not going to change it. He "
+                   "says a schedule you change for the raiders isn't a schedule, it's a suggestion. Ride the morning "
+                   "run with him, and when the raiders come at Far Watch, break them. Then he'd like to talk to the "
+                   "engineer at the Crossroads about the bridge."),
+             objectives=[{"type": "fight", "target": "rq_ivan_far_watch", "count": 1,
+                          "label": "Break the raiders at Far Watch"}],
+             accept=("Nine days and he hasn't missed once. I'm starting to worry about my money."),
+             done=("You're the ones keeping that wagon on time? Good, because the whole Crossroads sets its day by it "
+                   "now, the orcs come out to the stop to watch it come in. Your driver's asked me about the bridge "
+                   "over the Southfury. I built water systems in Lagos for fifteen years, and I've had the drawings "
+                   "for a new one since the floods. Nobody's ever cleared the ford long enough for me to get a rope "
+                   "across."),
+             line=("They know the timetable, so they know where we'll be. Good, then I know where they'll be. Hold "
+                   "the left side, I'll hold the wheel."),
+             topics={}),
+        dict(id="rq_ivan_southfury", title="The Bridge That's Out", giver="xr_tf_earth_engineer",
+             turn_in="xr_tf_earth_engineer", zone="Central Barrens",
+             desc=("The bridge over the Southfury went down in the spring floods, and every wagon since has had to "
+                   "ford the river and hope the snappers are asleep. Femi Adeyemi built water systems in Lagos and "
+                   "he's had the drawings for a new bridge since the floods, but nobody's ever cleared the ford long "
+                   "enough to get a rope across. Ivan's going to wade in with the rope himself. He says he's crossed worse ice on foot to get a tram running in January, and he isn't afraid of a river. Keep the river's "
+                   "residents off him while he ties it off, and then come back to Femi so the timber can go out on "
+                   "the next run."),
+             objectives=[{"type": "fight", "target": "rq_ivan_southfury", "count": 1,
+                          "label": "Get a rope across the Southfury ford"}],
+             accept=("Tie it to the big rock on the far bank, not the tree, the tree's rotten. I've been wanting to "
+                     "say that to somebody for six months."),
+             done=("The rope's across, so the timber goes out tomorrow and the bridge goes up the day after, and the "
+                   "wagon won't lose a minute at the river ever again. Your driver's twenty days in and hasn't been "
+                   "late once. There's a woman who's been sitting at the Crossroads stop every evening this week with "
+                   "two girls, waiting for the wagon from Orgrimmar. She talks to the girls in Russian. I haven't "
+                   "told him, because I wasn't sure, and I didn't want to be wrong."),
+             line=("A bridge is just a schedule for a river, my friend. Keep the snappers busy and I'll give this "
+                   "one a timetable."),
+             topics={}),
+        dict(id="rq_ivan_last_run", title="The Last Run of the Month", giver="rq_natasha_petrova",
+             turn_in="rq_natasha_petrova", zone="Crossroads",
+             desc=("It's the thirtieth day, and the last run of the month, and the wagon from Orgrimmar comes into the "
+                   "Crossroads at dusk exactly on time, the way it has every day since the bet. There's a crowd of "
+                   "orcs at the stop to watch it come in. At the front of them stands a woman with fair hair going "
+                   "grey and two girls, one nearly as tall as her mother, both of them waving. Ivan stops the wagon "
+                   "exactly at the marker, sets the brake, and doesn't move. Speak to the woman at the stop."),
+             objectives=[{"type": "dialogue", "topics": ["who_she_is", "the_girls", "how_she_knew"]}],
+             accept=("Is that him on the wagon? Don't tell me yet. Let me look first."),
+             done=("He got down off the wagon very slowly, like an old man, and he didn't say anything, not one "
+                   "word, for a long time. He just stood there with the girls holding on to him from both sides and "
+                   "me holding on to the front. Then he checked his watch, and he said, on time, and I hit him, and "
+                   "we both laughed till we cried. The girls want to finish the season at the camp school before we "
+                   "move into the city, so he's going to bring them home on his own wagon. Ivan's road, the orcs are "
+                   "calling it already."),
+             line=("That's Natasha, and that's Sonya, and that's Katya, and they're both so much taller. Give me a minute before I "
+                   "get down, please."),
+             topics={
+                 "who_she_is": T(
+                     "Who are you?",
+                     "Natasha Petrova, from Novosibirsk, from the flats on Krasny Prospekt, and that man on that wagon "
+                     "is my husband. We've been living at a camp in the Barrens for two years, and every list I ever "
+                     "read had no Ivan Petrov on it. Then a caravan guard told me there was a big Russian running the "
+                     "Orgrimmar road on time, every day, never late. I knew who it was before he'd finished talking."),
+                 "the_girls": T(
+                     "Are these his daughters?",
+                     "Sonya's fourteen now and Katya's eleven, and they've both grown so much he won't know them. Every "
+                     "evening this week they've come down to the stop to wave at the wagon, the way they waved at his "
+                     "tram outside their school. Katya made a sign. It says Route 13 on it, in Russian and in Orcish, "
+                     "because she wanted the orcs to understand too."),
+                 "how_she_knew": T(
+                     "How did you know it was him?",
+                     "A wagon in the Barrens that comes at the same time every day? Nobody else in two worlds would do "
+                     "that. Ivan drove the same route for nearly thirty years and never once missed a stop, not in "
+                     "snow, not in anything. If a thing was on time, it was him. I told the girls that if their papa "
+                     "was alive, he'd be keeping a timetable somewhere."),
+             }),
+    ],
+)

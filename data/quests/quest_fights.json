@@ -407,6 +407,214 @@
       "objective": "rq_esteban_troll_camp",
       "where": "the troll camp where the prisoners are kept",
       "recruit": "esteban_bloodmage"
+    },
+    "rq_berat_gold_road": {
+      "zone": "Northern Barrens",
+      "at": [
+        154,
+        159
+      ],
+      "radius": 3,
+      "level": 14,
+      "scales": true,
+      "waves": [
+        [
+          "Road Bandit",
+          "Road Bandit"
+        ],
+        [
+          "Bandit Cutthroat",
+          "Road Bandit",
+          "Bandit Outrider"
+        ],
+        [
+          "Bandit Outrider",
+          "Bandit Cutthroat",
+          "Bandit Cutthroat"
+        ]
+      ],
+      "intro": "The medics' wagons are halfway down the Gold Road when the bandits come out of the long grass, thinking a cart full of bandages means a cart full of coin.",
+      "between": [
+        "More of them ride in from the south on stolen zhevra, and Berat shouts at the medics to get under the wagons and keep their hands safe.",
+        "The outriders circle back for one more try, and Berat, laughing, tells them they've picked the worst wagons in the Barrens to rob."
+      ],
+      "won": "The bandits scatter into the grass. Berat counts the medics twice, checks every one of their hands, and waves the wagons on toward the Crossroads.",
+      "objective": "rq_berat_gold_road",
+      "where": "the Gold Road, where the medics' wagons are",
+      "recruit": "berat_tinker"
+    },
+    "rq_silas_pier_three": {
+      "zone": "Booty Bay",
+      "at": [
+        45,
+        34
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Southsea Brigand",
+          "Southsea Brigand"
+        ],
+        [
+          "Raider's Rest Smuggler",
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ],
+        [
+          "Bloodsail Cutthroat",
+          "Raider's Rest Smuggler",
+          "Raider's Rest Smuggler"
+        ]
+      ],
+      "intro": "The Cutwater crew have Jens by the arms at the end of the pier, waiting for the Baron's men. Silas stops reading the room, for once in his life, and walks straight down the planks.",
+      "between": [
+        "The crew's hired muscle comes off the moored boat with cudgels, shouting that this is none of his business. Silas tells them it's been his business for about six years.",
+        "The crew's captain comes last with two of his own, and Silas puts himself between them and Jens without even looking back."
+      ],
+      "won": "The crew go into the water one after another. Jens is standing at the end of the pier, rubbing his wrists and staring at Silas like he's seen a ghost.",
+      "objective": "rq_silas_pier_three",
+      "where": "the end of the third pier",
+      "recruit": "silas_rogue"
+    },
+    "rq_ryan_broken_contract": {
+      "zone": "Central Barrens",
+      "at": [
+        48,
+        36
+      ],
+      "radius": 3,
+      "level": 16,
+      "scales": true,
+      "waves": [
+        [
+          "Dreadmist Imp",
+          "Dreadmist Imp"
+        ],
+        [
+          "Dreadmist Cultist",
+          "Dreadmist Warlock"
+        ],
+        [
+          "Voidwalker Minion",
+          "Dreadmist Warlock",
+          "Dreadmist Imp"
+        ]
+      ],
+      "intro": "Ryan tears the contract in half at the top of the peak and drops the pieces in the fire. The demon's servants arrive before the paper's finished burning.",
+      "between": [
+        "The cultists who've been feeding the same demon come up the path, furious, because a broken contract means somebody's going to have to pay the difference.",
+        "The air folds over itself, and the demon's own voidwalker steps out of it to collect, with a warlock behind it holding the other copy of the terms."
+      ],
+      "won": "The peak's quiet, and the fire's gone out. Ryan sits down on a rock, lights a cigarette with a shaking hand, and says that was the most expensive thing he's ever walked away from.",
+      "objective": "rq_ryan_broken_contract",
+      "where": "the top of Dreadmist Peak",
+      "recruit": "ryan_warlock"
+    },
+    "rq_amber_poisoned_spring": {
+      "zone": "Central Barrens",
+      "at": [
+        81,
+        86
+      ],
+      "radius": 3,
+      "level": 17,
+      "scales": true,
+      "waves": [
+        [
+          "Pool Murloc",
+          "Murloc Flesheater"
+        ],
+        [
+          "Water Elemental",
+          "Drowned Pilgrim"
+        ],
+        [
+          "Water Elemental",
+          "Water Elemental",
+          "Drowned Pilgrim"
+        ]
+      ],
+      "intro": "Amber follows the rot down to where the spring comes up out of the rock, black and oily, and the things that have been living off it come out of the water.",
+      "between": [
+        "The water itself stands up, sick and grey, and the drowned come wading up out of the deep pool behind it.",
+        "The spring heaves one more time, and everything it's been feeding comes up together. Amber doesn't hurry, even now."
+      ],
+      "won": "Amber kneels by the spring and puts her soil knife into the crack it comes out of, very slowly. Something lets go underground, and the water runs clear for the first time in years.",
+      "objective": "rq_amber_poisoned_spring",
+      "where": "the spring under the Forgotten Pools",
+      "recruit": "amber_druid"
+    },
+    "rq_ivan_far_watch": {
+      "zone": "Northern Barrens",
+      "at": [
+        257,
+        131
+      ],
+      "radius": 3,
+      "level": 17,
+      "scales": true,
+      "waves": [
+        [
+          "Kolkar Raider",
+          "Kolkar Raider"
+        ],
+        [
+          "Kolkar Scoutrider",
+          "Kolkar Raider",
+          "Kolkar Drudge"
+        ],
+        [
+          "Kolkar Scoutrider",
+          "Kolkar Scoutrider",
+          "Kolkar Raider"
+        ]
+      ],
+      "intro": "The centaur raiders who've hit the last three wagons come over the rise at Far Watch, whooping, and Ivan sets the brake, checks the time, and gets down.",
+      "between": [
+        "Their scoutriders circle the wagon, looking for the soft side, and Ivan tells you there isn't one and plants his feet.",
+        "The raiders make one last run at the wagon, all of them together, and Ivan doesn't take a step back from the wheel."
+      ],
+      "won": "The centaurs scatter into the grass. Ivan climbs back up, checks the time again, and says you're four minutes behind and he'll make it up on the flat.",
+      "objective": "rq_ivan_far_watch",
+      "where": "the road past Far Watch Post",
+      "recruit": "ivan_warrior"
+    },
+    "rq_ivan_southfury": {
+      "zone": "Central Barrens",
+      "at": [
+        276,
+        29
+      ],
+      "radius": 3,
+      "level": 17,
+      "scales": true,
+      "waves": [
+        [
+          "Riverbank Snapper",
+          "Riverbank Snapper"
+        ],
+        [
+          "Sunscale Screecher",
+          "Pool Murloc",
+          "Pool Murloc"
+        ],
+        [
+          "Riverbank Snapper",
+          "Sunscale Screecher",
+          "Riverbank Snapper"
+        ]
+      ],
+      "intro": "The ford where the bridge used to stand is full of snappers that think the river's theirs, and Ivan's already wading in with a rope over his shoulder.",
+      "between": [
+        "The murlocs come up out of the reeds, furious about the rope, and the screechers dive at anybody holding it.",
+        "The biggest snappers come up last from the deep water, and Ivan ties the rope off without looking at them."
+      ],
+      "won": "The ford's clear and the rope's across. Ivan stands in the river up to his waist, checking the knots, and says the bridge will be up by the next run if somebody brings timber.",
+      "objective": "rq_ivan_southfury",
+      "where": "the Southfury ford where the bridge is out",
+      "recruit": "ivan_warrior"
     }
   }
 }
