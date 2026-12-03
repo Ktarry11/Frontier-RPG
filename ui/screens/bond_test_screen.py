@@ -21,6 +21,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_DARK_GRAY
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import backdrops as _bd
 
 EVENTS = [
     ("quest", "Hand in a quest"),
@@ -251,7 +252,7 @@ class BondTestScreen(BaseScreen):
     # ------------------------------------------------------------ drawing
     def render(self, screen):
         from world.bond_manager import STAGE_NAMES, THRESHOLDS, STAGES
-        screen.fill((12, 12, 18))
+        _bd.fill(screen, "tavern", (12, 12, 18))
         self.rects = []
         bm = self._bm()
         self.renderer.draw_text(screen, "Friendship Test", (30, 24), size="large", color=COLOR_GOLD)

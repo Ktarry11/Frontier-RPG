@@ -1,5 +1,5 @@
 """
-Static Valley of Trials title backdrop, with drifting embers.
+The title backdrop: the Valley of Trials (pinned, with drifting embers) and the rotating painted scenes after it.
 
 Kyle, 5 Nov 2026, after seeing the moving version in the real game: "the title
 screen is broken as the parallax is messed up... Let's do it stationary of the
@@ -142,23 +142,82 @@ def _cut_cool_pixels(surface, threshold=0.55):
     return surface
 
 
+#: The rotating title scenes (Kyle, 3 Dec 2026: "the loading screen is a parrallex. Can we rotate a few loading
+#: screens"). Each is four layers in assets/backgrounds/title/<key>/, sliced from one sheet by
+#: tools/slice_title_scenes.py (claude/ui_background_prompts.md): the sky, then three keyed layers front to back.
+#: The Valley of Trials stays as it was, pinned (Kyle, 5 Nov 2026); the new ones are painted as layers, so they're
+#: allowed a slow, small sway by depth, scaled up just enough that no edge ever shows.
+SCENE_LAYERS = ("1_sky.png", "2_far.png", "3_mid.png", "4_near.png")
+SCENE_DEPTH = (0.0, 0.25, 0.55, 1.0)
+#: (key, what drifts over it): "embers", "dust", "ash", "motes", "spores", "leaves"
+SCENES = (
+    ("barrens", "dust"),
+    ("plaguelands", "ash"),
+    ("sky", "motes"),
+    ("deadwind", "spores"),
+    ("azshara", "leaves"),
+)
+PARTICLES = {
+    #  colour, count, size range, velocity (px/s), alpha
+    "dust": ((235, 200, 150), 70, (1, 3), ((6, 18), (-4, 2)), 150),
+    "ash": ((190, 190, 175), 90, (1, 3), ((-6, 6), (8, 22)), 140),
+    "motes": ((255, 245, 210), 60, (1, 3), ((-4, 4), (-10, -3)), 200),
+    "spores": ((200, 230, 110), 70, (1, 3), ((-5, 5), (-12, -4)), 170),
+    "leaves": ((205, 90, 40), 45, (2, 4), ((10, 26), (10, 24)), 220),
+}
+#: how far the nearest layer sways, in pixels, and how slowly
+SWAY_PX = 10
+SWAY_PERIOD = 18.0
+_LAST = [None]
+
+
+def available_scenes(root=None):
+    """The scenes whose four layers are all in place, plus the Valley of Trials if it is."""
+    base = root or TITLE_DIR
+    out = []
+    if os.path.exists(os.path.join(base, LAYERS[0][0])):
+        out.append("valley_of_trials")
+    for key, _p in SCENES:
+        if all(os.path.exists(os.path.join(base, key, f)) for f in SCENE_LAYERS):
+            out.append(key)
+    return out
+
+
 class ParallaxBackdrop:
-    """The Valley of Trials vista: pinned, with drifting embers.
+    """The title backdrop: one of the rotating scenes, a new one each time the title comes up.
 
-    Name kept so MenuScreen and anything else referring to it keeps working;
-    there is no parallax left in it.
+    The Valley of Trials is pinned, with drifting embers (Kyle, 5 Nov 2026). Every other scene is four painted layers
+    with a slow sway by depth and something drifting over it.
 
-    Degrades rather than failing - a missing layer is skipped, and with no
-    layers at all draw() paints a flat dusk and the menu still works.
+    Degrades rather than failing: a missing layer is skipped, and with no layers at all draw() paints a flat dusk
+    and the menu still works.
     """
 
-    def __init__(self, root=None):
+    def __init__(self, root=None, scene=None):
         self.root = root or TITLE_DIR
-        self.layers = []          # [(surface, drift_x, drift_y), ...]
+        self.layers = []          # [(surface, drift_x, drift_y, depth), ...]
+        self.particles = []
+        self.particle_kind = None
         self.elapsed = 0.0
-        self._load()
+        self.scene = None
+        self.reroll(scene)
 
-    def _load(self):
+    def reroll(self, scene=None):
+        """Pick a scene (not the one shown last time, when there's a choice) and load it."""
+        import random
+        choices = available_scenes(self.root)
+        if scene is None:
+            pool = [c for c in choices if c != _LAST[0]] or choices
+            scene = random.choice(pool) if pool else "valley_of_trials"
+        _LAST[0] = scene
+        self.scene = scene
+        self.layers, self.particles, self.particle_kind = [], [], None
+        if scene == "valley_of_trials":
+            self._load_valley()
+        else:
+            self._load_scene(scene)
+
+    def _load_valley(self):
         for filename, dx, dy in LAYERS:
             path = os.path.join(self.root, filename)
             if not os.path.exists(path):
@@ -179,7 +238,30 @@ class ParallaxBackdrop:
             # for drift; without drift that margin is just wasted memory and
             # pixels cropped off every edge.
             surf = pygame.transform.smoothscale(surf, (SCREEN_WIDTH, SCREEN_HEIGHT))
-            self.layers.append((surf, dx, dy))
+            self.layers.append((surf, dx, dy, 0.0))
+
+    def _load_scene(self, key):
+        import random
+        pad = SWAY_PX * 2 + 4
+        size = (SCREEN_WIDTH + pad, SCREEN_HEIGHT + pad)
+        for filename, depth in zip(SCENE_LAYERS, SCENE_DEPTH):
+            path = os.path.join(self.root, key, filename)
+            try:
+                raw = pygame.image.load(path)
+            except (pygame.error, FileNotFoundError):
+                continue
+            surf = raw.convert() if filename == SCENE_LAYERS[0] else raw.convert_alpha()
+            if filename != SCENE_LAYERS[0] and _is_magenta_backed(surf):
+                surf = _key_magenta(raw)
+            self.layers.append((pygame.transform.smoothscale(surf, size), 0.0, 0.0, depth))
+        kind = dict(SCENES).get(key)
+        if kind in PARTICLES:
+            self.particle_kind = kind
+            colour, count, (lo, hi), ((vx0, vx1), (vy0, vy1)), alpha = PARTICLES[kind]
+            for _ in range(count):
+                self.particles.append([random.uniform(0, SCREEN_WIDTH), random.uniform(0, SCREEN_HEIGHT),
+                                       random.uniform(vx0, vx1), random.uniform(vy0, vy1),
+                                       random.randint(lo, hi), random.uniform(0, 6.28)])
 
     @property
     def loaded(self):
@@ -187,13 +269,24 @@ class ParallaxBackdrop:
 
     def update(self, dt):
         self.elapsed += dt
+        for p in self.particles:
+            p[0] = (p[0] + p[2] * dt) % SCREEN_WIDTH
+            p[1] = (p[1] + p[3] * dt) % SCREEN_HEIGHT
 
     def draw(self, screen):
+        import math
         if not self.layers:
             screen.fill((42, 22, 48))
             return
 
-        for surf, dx, dy in self.layers:
+        sway = math.sin(self.elapsed * 2 * math.pi / SWAY_PERIOD)
+        for surf, dx, dy, depth in self.layers:
+            if surf.get_width() != SCREEN_WIDTH:
+                # a layered scene: centred, swaying by depth
+                ox = -(surf.get_width() - SCREEN_WIDTH) // 2 + int(round(sway * SWAY_PX * depth))
+                oy = -(surf.get_height() - SCREEN_HEIGHT) // 2 + int(round(sway * SWAY_PX * depth * 0.3))
+                screen.blit(surf, (ox, oy))
+                continue
             if dx == 0.0 and dy == 0.0:
                 screen.blit(surf, (0, 0))
                 continue
@@ -207,3 +300,12 @@ class ParallaxBackdrop:
             screen.blit(surf, (x + SCREEN_WIDTH, y))
             screen.blit(surf, (x, y + SCREEN_HEIGHT))
             screen.blit(surf, (x + SCREEN_WIDTH, y + SCREEN_HEIGHT))
+
+        if self.particles:
+            colour, _n, _s, _v, alpha = PARTICLES[self.particle_kind]
+            dot = pygame.Surface((10, 10), pygame.SRCALPHA)
+            for x, y, _vx, _vy, size, phase in self.particles:
+                a = int(alpha * (0.6 + 0.4 * math.sin(self.elapsed * 1.3 + phase)))
+                dot.fill((0, 0, 0, 0))
+                pygame.draw.circle(dot, (*colour, a), (5, 5), size)
+                screen.blit(dot, (int(x) - 5, int(y) - 5))

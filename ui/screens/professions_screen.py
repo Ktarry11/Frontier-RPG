@@ -38,6 +38,8 @@ from world.upgrade_manager import (get_kit_for_item, can_upgrade, upgrade_item, 
                                    MAX_UPGRADE_COUNT, UPGRADE_TAGS)
 from world.attachment_manager import (ATTACHMENTS, is_attachable, attachments_for_item,
                                       attach, attachment_label)
+from ui import backdrops as _bd
+from ui import theme as _bd_theme
 
 
 #: Display order and label for each known gathering profession. A
@@ -457,6 +459,7 @@ class ProfessionsScreen(BaseScreen):
         return tabs
 
     def render(self, screen):
+        _bd.fill(screen, _bd.TRADE_STATION.get(self.active_tab, "menu_workshop"), _bd_theme.SCREEN_BG)
         subject = self._get_subject()
 
         player = self.state_manager.player

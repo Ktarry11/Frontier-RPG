@@ -19,6 +19,8 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, BUTTON_WIDTH, BUTTON_HEIGHT, BUT
 from config import COLOR_WHITE, COLOR_DARK_GRAY, COLOR_GOLD, COLOR_LIGHT_GRAY, get_exp_needed_for_level, PRESTIGE_LEVEL
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
+from ui import backdrops as _bd
+from ui import theme as _bd_theme
 
 
 #: THREE-COLUMN LAYOUT, defined once. __init__ places buttons against these
@@ -130,6 +132,7 @@ class CharacterSheetScreen(BaseScreen):
 
     def render(self, screen):
         """Draw character sheet."""
+        _bd.fill(screen, "menu_armoury", _bd_theme.SCREEN_BG)
         player = self.state_manager.player
         stats = player.get_stat_sheet()
 

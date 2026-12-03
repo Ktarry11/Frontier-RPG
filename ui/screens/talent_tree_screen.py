@@ -5,6 +5,7 @@ Shows hex grid, tier requirements, spendable points, and tooltips.
 import pygame
 from enum import Enum
 from math import sqrt, cos, sin, pi
+from ui import backdrops as _bd
 
 
 
@@ -433,7 +434,7 @@ class TalentTreeScreen:
             return
         
         # Draw background
-        surface.fill(self.color_bg)
+        _bd.fill(surface, "menu_armoury", self.color_bg)
 
         # Recompute layout if it has not been fitted for this tree yet
         # (e.g. the tree was set directly rather than via set_current_tree).

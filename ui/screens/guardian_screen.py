@@ -12,6 +12,7 @@ effect across multiple fights until the player explicitly toggles it off.
 import pygame
 from ui.screens.base_screen import BaseScreen
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD, COLOR_GREEN, COLOR_RED, COLOR_DARK_GRAY
+from ui import backdrops as _bd
 
 
 class GuardianScreen(BaseScreen):
@@ -41,7 +42,7 @@ class GuardianScreen(BaseScreen):
         self._message = (msg, COLOR_GREEN if success else COLOR_RED)
 
     def render(self, screen):
-        screen.fill((15, 15, 20))
+        _bd.fill(screen, "wilds", (15, 15, 20))
         char = self.character or getattr(self.state_manager, "player", None)
 
         self.renderer.draw_text(screen, "Earthen Guardian", (40, 30), size="large", color=COLOR_GOLD)

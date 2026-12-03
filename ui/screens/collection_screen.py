@@ -17,6 +17,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
+from ui import backdrops as _bd
 
 TOP = 190
 CARD_W, CARD_H, CARD_GAP = 590, 80, 8
@@ -321,7 +322,7 @@ class CollectionScreen(BaseScreen):
 
     def render(self, screen):
         from world import collection as C
-        screen.fill((10, 10, 16))
+        _bd.fill(screen, "menu_archive", (10, 10, 16))
         everything = C.entries()
         have = sum(1 for e in everything if C.learned(e["id"]))
         self.renderer.draw_text(screen, "COLLECTION", (LEFT, 20), size="large", color=COLOR_GOLD)

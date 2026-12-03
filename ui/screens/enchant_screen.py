@@ -14,6 +14,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT, COLOR_WHITE, COLOR_GOLD
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
+from ui import backdrops as _bd
 
 LIST_X, LIST_Y, LIST_W, ROW_H = 20, 100, 430, 50
 PANEL_X = LIST_X + LIST_W + 30
@@ -166,7 +167,7 @@ class EnchantScreen(BaseScreen):
     # ------------------------------------------------------------ drawing
     def render(self, screen):
         from world import enchanting as E
-        screen.fill((12, 12, 18))
+        _bd.fill(screen, "craft_arcane", (12, 12, 18))
         self.renderer.draw_text(screen, "ENCHANTING", (20, 20), size="large", color=COLOR_GOLD)
         for mode, rect in self.tab_rects.items():
             on = mode == self.mode
