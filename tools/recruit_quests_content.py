@@ -6343,3 +6343,1077 @@ RECRUITS["driss_shaman"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# THIAGO MACEDO (Paladin 33, Grom'gol). Goal: to reach Julio. The last stage south to Booty Bay, where the list was; the
+# list's old and Julio's moved on; through bad country to a camp of Brazilians on the coast; Julio, alive, a fisherman.
+# Ending (profile): the three streets came through together and landed somewhere bad in the first winter, and Julio's the
+# only one who made it; Thiago on the sand, and for once somebody sits with him; "you're not dying today", promised; a
+# month teaching the fishermen to carry the injured. Sad.
+# =====================================================================================================================
+RECRUITS["thiago_paladin"] = dict(
+    level=33,
+    ask=("Hey, hey, look at me. Eleven months walking south in stages, and Booty Bay's the last one, where Julio's name was "
+         "on the list. I'd like you to come with me for it. I don't know why I'm nervous, uai, it's certain."),
+    after=("I sat on that sand a long time, and you sat with me, and nobody's done that for me before. I'm grateful, meu "
+           "irmao. Every fisherman at that camp can carry a hurt man properly now, which is something. Julio's coming to "
+           "Grom'gol at the new moon, and I'm cooking."),
+    people=[
+        ("rq_rosangela_teixeira", "Dona Rosangela Teixeira", "Southern Stranglethorn", "Jaguero Spit", None,
+         "human", "female", 21,
+         "Wipe your feet, there's sand enough in here already. You look hungry, and there's always beans on the fire."),
+        ("rq_julio_macedo", "Julio Macedo", "Southern Stranglethorn", "Jaguero Spit", None,
+         "human", "male", 7,
+         "Mind the nets, they bite worse than the crabs. Fish are running well this week, if you're buying."),
+        ("rq_gloria_nunes", "Gloria Nunes", "Booty Bay", "The Fish Market", None,
+         "human", "female", 8,
+         "Grouper, snapper, and a crab that tried to take my thumb this morning. It's all fresh, querido, and I caught "
+         "half of it myself."),
+    ],
+    fights={
+        "rq_thiago_cape_road": dict(
+            zone="Southern Stranglethorn", sub="The Cape Road", level=38, scales=True,
+            waves=[["Capecrest Raptor", "Capecrest Raptor"],
+                   ["Kundaraz Vinecutter", "Blackpelt Panther"],
+                   ["Bloodsail Swab", "Bloodsail Swab", "Capecrest Raptor"]],
+            intro=("The Cape Road runs south along the coast through the worst country in Stranglethorn. Thiago walks in the "
+                   "middle of it, the way he always walks in the middle of a party, where he can reach either end. Then the "
+                   "raptors come out of the ferns."),
+            between=["A troll vinecutter drops out of the canopy onto the road, and Thiago steps in front of you without "
+                     "thinking about it, the way he'd catch a patient falling.",
+                     "Bloodsail swabs come up from the shallows with their knives out, and Thiago says nossa senhora under "
+                     "his breath and lights the road up with the Light."],
+            won=("The road's clear. Thiago checks your shoulder, your knee and your posture, one after the other, before he "
+                 "lets you walk on. Then he looks south down the coast at the smoke from a camp's cooking fires, and goes very "
+                 "quiet."),
+            where="the Cape Road, on the way down the coast"),
+    },
+    quests=[
+        dict(id="rq_thiago_list", title="The Last Stage South", giver="gromgol_field_medic",
+             turn_in="bb_tf_counting_clerk", zone="Booty Bay",
+             desc=("Thiago was a physiotherapist in Belo Horizonte, the middle child of five in a family that lived on the same "
+                   "three streets and ate Sunday lunch for thirty. He's never been alone a day in his life until this world. "
+                   "Eleven months ago he saw his cousin Julio's name on a list at Booty Bay, and he's been walking south in "
+                   "stages ever since, in no hurry, because he's decided it's certain. This is the last stage. Go with him to "
+                   "Booty Bay and ask Clerk Tallywhit, who keeps the lists, about Julio Macedo."),
+             objectives=[{"type": "dialogue", "topics": ["the_list", "julio", "the_coast"]}],
+             accept=("Thiago's going down there? He's sat with every hurt grunt in this camp, and he's taught half my runners to carry a "
+                     "stretcher. Go with him. Make sure somebody looks after him for once."),
+             done=("There, I've written it down for you, every word, the camp and the road. Mind the Cape Road, it's bad country, "
+                   "raptors and trolls and Bloodsail scum in the shallows. Your big friend's standing there smiling at me like "
+                   "I've given him a present. I hope I have. Lists go stale fast in this town, that's all."),
+             line=("You ask him, and I'll stand here. If I ask, I'll talk for an hour and the man's got a queue."),
+             topics={
+                 "the_list": T(
+                     "Is Julio Macedo on your list?",
+                     "Let me look, then. There he is, Julio Macedo, from Belo Horizonte, on the list from the first spring. That "
+                     "list's nearly two years old, though, and folk don't stay put in Booty Bay unless they've got money or "
+                     "debts. I've got a note in the margin, so give me a moment to read my own writing."),
+                 "julio": T(
+                     "Where's Julio now?",
+                     "My note says he moved south with a lot of Brazilians, down the coast to a camp at Jaguero Spit, past the Cape "
+                     "Road. They fish, mostly, and sell to the market here when the road's open. Somebody from that camp was in "
+                     "two months back selling grouper, so the camp's still there, at least. That's more than I can say for most of my lists."),
+                 "the_coast": T(
+                     "How do we get to the camp?",
+                     "Out the tunnel and south on the Cape Road, along the coast, through country I wouldn't walk without a "
+                     "reason. Raptors in the ferns, trolls in the trees, and Bloodsail swabs in the shallows hoping for a "
+                     "purse. The camp's at the end of the spit. Ask for Dona Rosangela, she runs it."),
+             }),
+        dict(id="rq_thiago_cape_road", title="Bad Country", giver="bb_tf_counting_clerk",
+             turn_in="rq_rosangela_teixeira", zone="Southern Stranglethorn",
+             desc=("Julio Macedo moved south from Booty Bay with a camp of Brazilians, down the coast past the Cape Road to "
+                   "Jaguero Spit, where they fish. The road is the worst country in Stranglethorn, with raptors in the ferns, "
+                   "trolls in the trees and Bloodsail pirates in the shallows. Thiago walks it the way he walks everything, "
+                   "smiling, certain, in the middle where he can reach everybody. Get him to the camp at the end of the spit. Dona Rosangela runs it, and she'll know Julio."),
+             objectives=[{"type": "fight", "target": "rq_thiago_cape_road", "count": 1,
+                          "label": "Get down the Cape Road with Thiago"}],
+             accept=("Don't let him stop to strap every raptor's knee on the way, if you can help it."),
+             done=("Brazilians, both of you? Well, one of you, and the big one's from Minas, I'd know that accent at the bottom "
+                   "of the sea. You're after Julio Macedo? He's ours, he's out on the boats and back by sundown. Sit down, eat, you're thin. "
+                   "No, I'll let Julio tell you. Some things a person should hear from family."),
+             line=("Stay close to me, and nobody's dying today. That I promise, and I don't promise things."),
+             topics={}),
+        dict(id="rq_thiago_julio", title="Not Dying Today", giver="rq_rosangela_teixeira", turn_in="rq_julio_macedo",
+             zone="Southern Stranglethorn",
+             desc=("Julio Macedo came in from the boats at sundown, saw his cousin on the sand, dropped his nets and ran. Thiago "
+                   "caught him and lifted him clean off the ground, and Julio cried like a boy. Now they're sitting together by "
+                   "the water, and Julio's been talking quietly for a long time, and Thiago's stopped smiling. Dona Rosangela "
+                   "says you should go and sit with them. Hear what Julio has to tell."),
+             objectives=[{"type": "dialogue", "topics": ["three_streets", "the_first_winter", "thiago"]}],
+             accept=("Go and sit with them, querido. He's told plenty of people in this camp the same news, and it's never "
+                     "once been easy."),
+             done=("He sat on the sand a long time, and you sat there with him, and he let you, which I've never seen him let "
+                   "anybody do. Then he looked at me and told me I'm not dying today, and that this one he promises. He's "
+                   "staying a month, he says, to teach every fisherman here how to carry a hurt man without breaking him. I "
+                   "lost all of them, and I've got him back. I'll take that, God help me."),
+             line=("Hey, Julio, look at me. It's all right, whatever it is. Tell me, I'm listening."),
+             topics={
+                 "three_streets": T(
+                     "What happened to the family?",
+                     "We came through together, all three streets, Tia Neide and the grandparents and his sisters and everybody. "
+                     "You'd think that was lucky, and for a week it was. We landed in the hills somewhere north of here, high and "
+                     "cold, with nothing, and winter came on fast. I'm telling him slowly, because he's the one who always "
+                     "carried everyone."),
+                 "the_first_winter": T(
+                     "Who made it through?",
+                     "It was only me. His father went in the first month, carrying the old people up out of a flood. His mother kept us "
+                     "all fed until she couldn't, and the girls stayed with her. The grandparents went quietly, both in one "
+                     "night. I walked out in the spring by myself, and I put all their names on a list in Booty Bay so somebody "
+                     "would know."),
+                 "thiago": T(
+                     "How's Thiago taking it?",
+                     "He hasn't said anything, which isn't him, he's never been quiet a day in his life. He's just sitting on the "
+                     "sand with his big hands in his lap, looking at the water. You stay there with him. He's sat with "
+                     "everybody, my cousin, all his life, and I don't think anybody's ever once sat with him."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# JUN-SEO PARK (Reaper 34, Central Stranglethorn). Goal: to find out about his parents, and to learn to live slowly.
+# North toward the far hub where the Busan lists are, as far as the road goes; an ambush where his body moves before he
+# does and saves you, which frightens him more than the ambush; the end of the road at the edge of the ice. Ending
+# (profile): nobody can cross yet; an hour carving on purpose, slowly; a small lumpy bird for his mother; home to the
+# hoist, a little less bad at it. Still unknown. (The ice is told: winter pack ice off Tirisfal's north coast.)
+# =====================================================================================================================
+RECRUITS["junseo_reaper"] = dict(
+    level=34,
+    ask=("The Busan lists are at the far hub, in the north, past the ice. I'd like to go north, as far as the road goes, and see. Will you come with me? It won't be easier than the factory, but it'll be different."),
+    after=("Here, look at this one. It's a bird, I think, or it's trying to be. I sat on that shore an hour and didn't "
+           "hurry once, and that's the first hour like that I've had in my life. Gwaenchana, it's still bad, but it's slower "
+           "bad now."),
+    people=[
+        ("rq_grezzle_ratchetjaw", "Hoistboss Grezzle Ratchetjaw", "Central Stranglethorn", "The Snapjaw Marsh", None,
+         "goblin", "male", 3,
+         "Crates up, crates down, and don't stand under anything. The hoist's got a mind of its own and it's a mean one."),
+        ("rq_edwin_crale", "Lamplighter Edwin Crale", "Eastern Tirisfal", "The North Coast", None,
+         "forsaken", "male", 5,
+         "Mind the rocks by the water. The lamp's for the boats that don't come any more, but I light it all the same."),
+    ],
+    fights={
+        "rq_junseo_road_north": dict(
+            zone="Eastern Tirisfal", sub="Scarlet Watch Post", level=34, scales=True,
+            waves=[["Scarlet Zealot", "Scarlet Bowman"],
+                   ["Scarlet Preacher", "Scarlet Zealot"],
+                   ["Scarlet Zealot", "Scarlet Bowman", "Scarlet Preacher"]],
+            intro=("On the north road past the zeppelin landing a Scarlet patrol comes out of the trees, and an arrow's in the "
+                   "air at your back before you've seen the bowman. Jun-seo moves before he's thought about it. He's between you and it, and the arrow's in "
+                   "two pieces on the road, and you never saw him decide to."),
+            between=["Jun-seo fights the way he worked the welding line, the same two motions, fast and exact. He looks down at "
+                     "his own hands between blows as though they belong to somebody else.",
+                     "The last of the patrol comes on shouting about the Light. Jun-seo says hwaiting, very quietly, to himself, "
+                     "and his body does the rest."],
+            won=("It's over, and Jun-seo sits down on the road, which he never does first. His hands are shaking. He says he "
+                 "didn't choose any of that, not one movement, and it saved you, and that frightens him more than the arrows "
+                 "did. After a while he gets up, and you walk on north."),
+            where="the north road in Tirisfal, by the Scarlet watch post"),
+    },
+    quests=[
+        dict(id="rq_junseo_north", title="As Far as the Road Goes", giver="rq_grezzle_ratchetjaw",
+             turn_in="gromgol_berth_master", zone="Grom'gol",
+             desc=("Jun-seo welded ships on a Busan production line for nine years, night shift, the same two motions ten "
+                   "thousand times a night, and sent money home to his parents every month. Here his body moves faster than he "
+                   "decides, and he runs a goblin cargo hoist, two motions, ten thousand times. The lists for Busan are at a hub "
+                   "far in the north, past the ice, and he's never let himself work out what that means. Now he wants to go "
+                   "north, as far as the road goes, and he's asked you to come. Ask Berth-Master Zekka at Grom'gol how far that "
+                   "is."),
+             objectives=[{"type": "dialogue", "topics": ["the_north", "the_ice", "the_road"]}],
+             accept=("Taking time off, you? Huh, I didn't know you knew how, pal. Go on, the hoist'll still be mean when you "
+                     "get back."),
+             done=("So that's the road, then. The zeppelin to the Undercity, the north road through Tirisfal, and the coast at "
+                   "the end of it, where the old lamplighter keeps his light. Mind the Scarlets on that road, they shoot first "
+                   "and preach after. Your quiet friend asked me how many hours it was, exactly, and then he wrote it down."),
+             line=("Ask her, please. I'm not good at asking for things. I'm better at carrying them."),
+             topics={
+                 "the_north": T(
+                     "How far north can you get?",
+                     "As far as Tirisfal, on my ships, and then the north road runs up through the forest to the coast. That's "
+                     "the edge of everything we've got a map of. Past it there's sea, and in winter there's ice, more ice than "
+                     "anybody's ever seen. Folks say the far hubs are on the other side of it."),
+                 "the_ice": T(
+                     "What's the ice like?",
+                     "Every winter since the worlds joined, the sea freezes out from the north coast and it doesn't stop. Pack ice "
+                     "to the horizon, grinding and cracking, and white fog over it. A few people have tried to walk out on it, "
+                     "and nobody's walked back. I'd not try it, pal, and I'm a goblin, so I'd try nearly anything."),
+                 "the_road": T(
+                     "What's the road like?",
+                     "Ride my zeppelin north to the tower by the Undercity, then walk the road up past the Scarlet watch post to "
+                     "the coast. The Scarlets don't like newcomers and they like the dead even less. At the end there's an old "
+                     "Forsaken who keeps a lamp lit for boats that don't come. He'll show you the ice."),
+             }),
+        dict(id="rq_junseo_road_north", title="Before He Decides", giver="gromgol_berth_master",
+             turn_in="rq_edwin_crale", zone="Eastern Tirisfal",
+             desc=("The road north runs from the zeppelin tower by the Undercity up through the forests of Tirisfal, past the "
+                   "Scarlet watch post, to the coast. The Scarlets shoot first and preach after, and they don't care much for "
+                   "newcomers. Jun-seo walks it quietly, at his own pace, which he's trying very hard to keep slow. Get him to the "
+                   "north coast, where Lamplighter Crale keeps his lamp, and watch out for the Scarlet patrols. They've a watch post right on the road."),
+             objectives=[{"type": "fight", "target": "rq_junseo_road_north", "count": 1,
+                          "label": "Walk the north road through Tirisfal with Jun-seo"}],
+             accept=("Safe road, then, and mind the zealots. I'll have a berth open for you both coming back."),
+             done=("You've come up the north road, then, past the zealots, and your friend's walking like a man who's had a "
+                   "fright. I've seen that walk on soldiers. He's asked me to show him the ice, so I'll show him. Come down to the "
+                   "rocks, both of you, and mind your footing."),
+             line=("I'll walk slowly. If I go fast, tell me, please. I'm trying to be slow at something."),
+             topics={}),
+        dict(id="rq_junseo_ice", title="The Edge of the Ice", giver="rq_edwin_crale", turn_in="rq_edwin_crale",
+             zone="Eastern Tirisfal",
+             desc=("Past the lamplighter's rocks, the sea off the north coast of Tirisfal freezes every winter, and the pack ice "
+                   "runs north into fog farther than anyone has walked and come back. The far hub, and the Busan lists, are "
+                   "somewhere on the other side. Nobody can cross it yet. Jun-seo has walked down to the shore by himself and "
+                   "he's standing very still. Go down and stand with him."),
+             objectives=[{"type": "explore", "target": "Eastern Tirisfal", "sub": "The North Coast", "radius": 6,
+                          "count": 1, "label": "Stand at the edge of the ice with Jun-seo"}],
+             accept=("Go and stand with him. I've watched a good few people stand on those rocks and look north, and none of "
+                     "them liked doing it alone."),
+             done=("He stood there a long while looking at the ice, and then he sat down on a rock, took out a knife and a bit of "
+                   "wood, and started carving, slow as anything, on purpose, for an hour. I've never seen a living man sit so "
+                   "still. It's a bird, he says, a lumpy one, for his mother, for whenever he can get it to her. Then he thanked "
+                   "me for the lamp and said he's going home to his hoist. I'll keep it lit."),
+             line=("Wait here a little, please. I want to look at it properly, without hurrying, for once."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# SKYE DONNELLY (Pyromancer 34, the Drowning Floor). Goal: to find what's setting the Drowning Floor alight, and to train a
+# brigade that works. Fires in the standing water of the sump, getting worse, with the flood four months out to carry
+# burning oil into the canyons; the cause deep in the cave, feeding on the fire and spreading it; a fire she isn't sure
+# she can put out. Ending (profile): four volunteers hold the line above as trained; the fire goes where she meant and
+# dies when she says; shaking and laughing and swearing on a wet rock; all six turn up for training. Happy.
+# (Matched to the cave as built: Yearmaw in the sump, an oil seep in the standing water.)
+# =====================================================================================================================
+RECRUITS["skye_pyromancer"] = dict(
+    level=34,
+    ask=("Right, mate, briefing. Something down in the Drowning Floor's lighting up the oil in the sump, and when the flood "
+         "comes it'll carry the lot into the canyons. I need you, and I need my volunteers to turn up. She'll be right, "
+         "probably."),
+    after=("All six of them turned up to training, on time, with their kit, and Hoka brought a cake. Best turnout in "
+           "the history of firefighting, mate, and I'm not even joking. I sat on that rock and shook for an hour after the "
+           "burn, and I'm not ashamed of it."),
+    people=[
+        ("rq_hoka_dustrunner", "Volunteer Hoka Dustrunner", "Freewind Post", "The Long Mesa", None,
+         "tauren", "male", 11,
+         "Skye says to check the wind before anything else, so I've checked it. It's coming from the east, and nothing's "
+         "burning yet."),
+    ],
+    fights={},
+    quests=[
+        dict(id="rq_skye_briefing", title="One Sentence Briefing", giver="rq_hoka_dustrunner", turn_in="rq_hoka_dustrunner",
+             zone="Freewind Post",
+             desc=("Skye fought bushfires with a volunteer brigade outside Ballarat for eleven summers, and she talks about fire "
+                   "the way other people talk about a cranky dog. Here she found out in her first week that she could start one, "
+                   "and that frightened her more than anything she'd ever fought. She keeps a rule about it that she tells nobody. "
+                   "Now there's fire in the standing water of the Drowning Floor's sump, getting worse every week, and she's "
+                   "building a brigade to deal with it. Hoka Dustrunner is one of her six volunteers, and he's got the details."),
+             objectives=[{"type": "dialogue", "topics": ["the_fires", "the_brigade", "the_rule"]}],
+             accept=("You're the one Skye's bringing down? Good, she said you'd turn up, and she says that's the hardest part "
+                     "of firefighting."),
+             done=("That's the plan, then, and Skye says it's the whole briefing. Four of us hold the line at the top of the "
+                   "Sump, where she shows us, with wet blankets and sand and the drill she's been making us do every Tuesday. "
+                   "You go down with her and deal with whatever's in the water. I'm frightened, if you want the truth. So is she, "
+                   "and she says that's how you know you're paying attention."),
+             line=("Stand upwind of Hoka and let him tell it. He knows the drill better than I do, and I wrote the bloody "
+                   "thing."),
+             topics={
+                 "the_fires": T(
+                     "What's burning down there?",
+                     "There's oil seeping up through the floor of the Sump, where the water stands all year, and it's catching "
+                     "light. Something down there moves through the burning oil and drags it round the bays, Skye says, like it "
+                     "likes it. When the flood comes in four months, all that oil goes out into the canyons on the water, burning. Nobody downstream would know what hit them."),
+                 "the_brigade": T(
+                     "Who's in the brigade?",
+                     "Six of us, two tauren, a goblin, an orc and two newcomers, and usually four turn up, which Skye says is "
+                     "going extremely well. She trains us every Tuesday on the Long Mesa. We dig fire lines, we beat out grass "
+                     "fires, and we practise carrying each other. She's never once shouted at anybody for being late, only for "
+                     "not coming."),
+                 "the_rule": T(
+                     "Does Skye have a rule?",
+                     "She told me once, late, after a burn, and then she told me not to tell anybody, so I'll only tell you. She "
+                     "never starts a fire she couldn't put out herself. She's kept it since her first week here. To clean out "
+                     "that seep she'd have to burn the whole Sump at once, and she's not sure she can put that out."),
+             }),
+        dict(id="rq_skye_sump", title="A Fire She Can't Promise", giver="rq_hoka_dustrunner",
+             turn_in="rq_hoka_dustrunner", zone="Southern Thousand Needles",
+             desc=("Down in the Drowning Floor, in the Sump at the very bottom, there's oil burning on the standing water, and the "
+                   "thing that lives in the Sump is dragging it through the bays. Skye means to kill the thing, then burn off the "
+                   "whole seep at once, in one fire, so there's nothing left for the flood to carry. It's the first fire she's "
+                   "ever started that she isn't sure she can put out. Four of her volunteers will hold the line at the top of the "
+                   "Sump while she does it. Go down with her, deal with what's in the water, and stand beside her for the burn."),
+             objectives=[{"type": "kill", "target": "Yearmaw", "count": 1, "zone": "the_drowning_floor",
+                          "label": "Kill the thing in the Sump"},
+                         {"type": "explore", "target": "The Drowning Floor", "sub": "The Sump", "radius": 6,
+                          "count": 1, "label": "Stand beside Skye in the Sump for the burn"}],
+             accept=("We'll be at the top of the Sump with the blankets and the sand, all four of us, I promise. Tell her we "
+                     "turned up."),
+             done=("We held the line, all four of us, just like Tuesdays. The fire came up the Sump right where she said it "
+                   "would, it ate the oil, and it went out when she said so, all at once, like she'd told it to sit. She's down "
+                   "there now on a wet rock, shaking and laughing and swearing all at the same time. Then she called us the best "
+                   "brigade in two worlds. I think she meant it."),
+             line=("Quiet now, mate. When I say go, you get behind me, and you don't come out till I say so. Okay, here we go."),
+             topics={}),
+        dict(id="rq_skye_turnout", title="Six for Six", giver="rq_hoka_dustrunner", turn_in="rq_hoka_dustrunner",
+             zone="Freewind Post",
+             desc=("The seep in the Drowning Floor is burnt out, and when the flood comes it'll carry nothing but water. Skye's "
+                   "back on the Long Mesa at Freewind Post for the Tuesday training day, which she's been calling the most "
+                   "important day of the week since before anybody turned up to it. Hoka says something's happened at training "
+                   "and you need to see it. He's grinning like a fool about it. Go and find out from him what's going on."),
+             objectives=[{"type": "dialogue", "topics": ["the_turnout", "the_burn", "the_kettle"]}],
+             accept=("Come up to the Long Mesa, it's Tuesday. You'll want to see this."),
+             done=("She's still counting us, every ten minutes, like she thinks somebody's going to vanish. Six for six. She's "
+                   "made tea for everybody in a kettle she got off a goblin, and she says it's the shed in Ballarat all over "
+                   "again, except nothing's burning. That's the whole of what she wanted, I think. Thanks for turning up, mate, "
+                   "she says it's the hardest part."),
+             line=("Don't say anything, mate, you'll jinx it. I'm just going to count them again."),
+             topics={
+                 "the_turnout": T(
+                     "How many turned up?",
+                     "All six of us, for the first time since she started the brigade, every single one, on time and with our kit. "
+                     "Skye counted us three times, then sat down on the ground and laughed until she cried. She says it's the best "
+                     "turnout in the history of firefighting, and she says she's not joking. She isn't, either."),
+                 "the_burn": T(
+                     "How's Skye after the burn?",
+                     "She shook for an hour on that rock, and then she slept fourteen hours. This morning she told me she broke her "
+                     "rule and she's glad she did, because the fire went where she meant and died when she said. She says she's "
+                     "more firefighter than fire, after all. She was worried about that, I think, for a long time."),
+                 "the_kettle": T(
+                     "What's she doing now?",
+                     "Making tea, for all six of us, in a dented kettle on a little stove, and telling stories about a shed in "
+                     "Ballarat where her old crew sat out the nights when nothing burned. She keeps clicking that dead torch on "
+                     "her belt and laughing at herself. It's a good day, a very good one. I'd like more of them."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ENZO MARCHETTI (Cultist 34, Scarlet Monastery Grounds). Goal: to beat the best blade on this world, and to find out if
+# he could have done it alone. The Scarlet champion accepts a formal duel before witnesses from both sides; you stand
+# second; he wins with the voice in his arm, and it isn't close; then one more bout, against the young Scarlet defector
+# he's trained, with only his own skill. Ending (profile): the boy beats him, fairly; fourth again, and this time he knows
+# why; he tells the boy he'll be better than Enzo ever was, and picks the voice back up, because he has people to protect.
+# "It isn't peace. It's knowing." Sad.
+# =====================================================================================================================
+RECRUITS["enzo_cultist"] = dict(
+    level=34,
+    ask=("The Scarlets' champion has accepted my challenge, uaglio, a formal bout, witnesses from both sides, the whole "
+         "theatre. I'd like you as my second. You watch the feet, and you watch their seconds' hands."),
+    after=("Rowan's better than I was at his age, and better than me now, without help. I told him so, and I meant it. "
+           "Then I picked the voice back up, because there are people I've got to keep alive. That isn't peace, my friend, "
+           "it's knowing, which is a different thing and much less comfortable."),
+    people=[
+        ("rq_rowan_aldwick", "Rowan Aldwick", "Scarlet Monastery Grounds", "Scarlet Monastery Grounds", None,
+         "human", "male", 2,
+         "Feet first, then the blade, that's what he says. I left the Crusade a year ago, and he's the only one who'd train "
+         "a deserter."),
+        ("rq_ida_thornwick", "Deathguard Ida Thornwick", "Scarlet Monastery Grounds", "Scarlet Monastery Grounds", None,
+         "forsaken", "female", 4,
+         "The Undercity sent me to watch the walls, and I watch them. Stay off the road when the gates open."),
+    ],
+    fights={
+        "rq_enzo_duel": dict(
+            zone="Scarlet Monastery Grounds", sub="Scarlet Monastery Grounds", level=38, scales=True,
+            waves=[["Scarlet Champion"],
+                   ["Scarlet Gallant", "Scarlet Myrmidon"],
+                   ["Scarlet Gallant", "Scarlet Soldier", "Scarlet Myrmidon"]],
+            intro=("Witnesses stand along the road from both sides, Forsaken by the trees and Scarlets by the gate. The "
+                   "champion salutes, and Enzo salutes back, perfectly, the way he was taught in Naples at eight years old. "
+                   "Then the voice moves in his arm, and you can see it move."),
+            between=["The champion's down in three passes, and it isn't close. His seconds don't wait for the referee. They draw "
+                     "and come at Enzo from both sides, and that's your job.",
+                     "More of them come off the gate shouting about cheating and the Light. Enzo laughs, says mannaggia, and "
+                     "keeps his feet exactly where they should be."],
+            won=("The road's quiet. The Scarlet witnesses carry their champion inside without a word, and the Forsaken by the "
+                 "trees nod to Enzo, one by one. He wipes his blade and looks at his own arm for a long time. Then he says it "
+                 "wasn't close, and he doesn't sound pleased."),
+            where="the road outside the Scarlet Monastery gate"),
+    },
+    quests=[
+        dict(id="rq_enzo_second", title="The Second", giver="rq_ida_thornwick", turn_in="rq_ida_thornwick",
+             zone="Scarlet Monastery Grounds",
+             desc=("Enzo fenced sabre for Naples from the age of eight and came fourth at the Olympic trials twice, which he'll "
+                   "tell you is the worst place there is. Here the Scarlets wanted his blade, and he turned them down after he saw "
+                   "what they do. Then something in the dark offered him more, and didn't lie about the price. Now the Crusade's "
+                   "champion has accepted his challenge to a formal duel outside the gate, with witnesses from both sides, and he "
+                   "wants you as his second. Deathguard Thornwick is standing witness for the Forsaken, and the Scarlets will "
+                   "be watching from the gate."),
+             objectives=[{"type": "fight", "target": "rq_enzo_duel", "count": 1,
+                          "label": "Stand second to Enzo at the duel"}],
+             accept=("You're his second? Then watch the gate as well as the duel. I've never once seen the Crusade lose a fair "
+                     "fight with good grace."),
+             done=("I've stood witness at a good many things since I died, and I've never seen a man of theirs go down that "
+                   "fast. Three passes, and their seconds broke the rules before he'd hit the ground. Your friend's sitting on "
+                   "the wall now, looking at his sword arm as though somebody else lent it to him. He's asked for the defector "
+                   "boy. He says there's one more bout to fight."),
+             line=("Watch his feet, not his blade, and watch their seconds. If they move before the referee, uaglio, you move "
+                   "too."),
+             topics={}),
+        dict(id="rq_enzo_the_boy", title="Without the Voice", giver="rq_ida_thornwick", turn_in="rq_rowan_aldwick",
+             zone="Scarlet Monastery Grounds",
+             desc=("Enzo won his duel with the Scarlet champion, with the dark voice in his arm, and it wasn't close. Now he wants "
+                   "one more bout, in front of the same witnesses, against Rowan Aldwick, a young Scarlet deserter he's been "
+                   "training in secret for a year. This time he's turned the voice away, and he'll fight with only what he "
+                   "learned in Naples. He's asked you to watch, and to tell him the truth afterwards. Go and talk to Rowan."),
+             objectives=[{"type": "dialogue", "topics": ["the_bout", "the_touch", "enzo"]}],
+             accept=("He wants you to watch the next one. He says you'll know what you're looking at, and you won't lie to him "
+                     "after."),
+             done=("He shook my hand in front of everybody and told me I'll be better than he ever was. Then he walked over to "
+                   "the wall on his own, and sat there for a long time. When he came back he looked older, and he told me it was "
+                   "fourth place, the same as at home, except this time he knows exactly why. I don't know what he means. I don't "
+                   "think I want to."),
+             line=("No voice this time, only my feet and my hand and what my old maestro beat into me. Jamme, let's see."),
+             topics={
+                 "the_bout": T(
+                     "How did the bout go?",
+                     "Five touches to win, the way he taught me, on the same road, with the same witnesses. He was quick, quicker "
+                     "than anybody in the Crusade, and his footwork's the best I've ever seen. He went up four to two. Then he "
+                     "started to tire and I didn't, because I'm nineteen, and that's all it was."),
+                 "the_touch": T(
+                     "Who won the bout?",
+                     "I did, five to four, a clean touch on the last pass, a cut to the arm he'd taught me himself. The witnesses "
+                     "didn't say anything at all. He stepped back and saluted me properly before I'd even understood. I've "
+                     "never been so sorry to win anything in my life."),
+                 "enzo": T(
+                     "How's Enzo now?",
+                     "He's at the wall, with that white glove out of his belt, turning it over in his hands. He told me, before the "
+                     "bout, that he needed to know if he could have done any of it alone. Now he knows he couldn't, not quite. "
+                     "I'd go and sit with him, if I were you."),
+             }),
+        dict(id="rq_enzo_knowing", title="Fourth Again", giver="rq_rowan_aldwick", turn_in="rq_ida_thornwick",
+             zone="Scarlet Monastery Grounds",
+             desc=("Rowan Aldwick beat Enzo five touches to four, fairly, in front of witnesses from both sides, and Enzo saluted him "
+                   "before the boy understood he'd won. Then he went and sat on the wall by himself with his old fencing glove in "
+                   "his hands. He's been there since. Deathguard Thornwick has watched him from her post all afternoon, and she's "
+                   "seen what he did when he stood up. Hear it from her."),
+             objectives=[{"type": "dialogue", "topics": ["the_wall", "the_voice", "knowing"]}],
+             accept=("Go and ask the Deathguard, she's seen it all from her post. I can't watch him right now."),
+             done=("He's gone back to his hut to sharpen his blade, the way he does every night, and the voice went with him. "
+                   "He told me the Crusade will come for the boy and for half the people on this road, and that fourth won't keep "
+                   "any of them alive. I think he's right. He says he's made his peace with knowing, and I've been dead long "
+                   "enough to tell you that isn't peace. It's only knowing, and he'll carry it."),
+             line=("Don't look at me like that, my friend. Give me a minute, and then ask her, and I'll tell you if she's "
+                   "right."),
+             topics={
+                 "the_wall": T(
+                     "What did Enzo do on the wall?",
+                     "Sat there with that white glove in his hands for most of an hour, turning it over and over, never putting it "
+                     "on. Then he tucked it back in his belt. He talked to himself in his own tongue, quietly, and I couldn't make "
+                     "out a word of it. It sounded like an argument he was losing."),
+                 "the_voice": T(
+                     "Did he give up the voice?",
+                     "No, he took it back, standing up off that wall, and I felt it go into him from twenty yards away. He came over "
+                     "and told me why, which he didn't have to do. The Crusade will come for that boy, and for half the people on "
+                     "this road, and he says he can't afford to be fourth when they do. I didn't argue with him."),
+                 "knowing": T(
+                     "What does he say now?",
+                     "That he's made his peace with knowing he couldn't have done it alone. That he'd rather know than wonder. That "
+                     "the boy will be better than him one day, and that's how it should go. He said it all very calmly, like a man "
+                     "reading out the score of a bout he lost."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# ALONSO VEGA (Pyromancer 35, Central Stranglethorn). Goal: to build his kiln, and to know. A woman from Puebla passes
+# through Booty Bay, who was at the same market that morning; the market square came through into deep water and almost
+# nobody got out, and she saw Lupe at her stall until the end; a day without speaking; then the kiln. Ending (profile):
+# built together stone by stone in the troll ruins; four hours, exactly right; a blue and white plate in the pattern
+# Lupe sold best, hung on the kiln wall; a young troll apprentice; he says "market" out loud and doesn't change the
+# subject. Sad.
+# =====================================================================================================================
+RECRUITS["alonso_pyromancer"] = dict(
+    level=35,
+    ask=("A trader told me there's a woman from Puebla in Booty Bay, mijo, selling tiles. From Puebla, of all the places "
+         "in two worlds. I'd like to go and buy something from her, and I'd like you to come with me. Give me a little "
+         "room on the way."),
+    after=("Lupe ran the stall at the market in Puebla, and she could sell a cracked plate to a bishop and make him thank "
+           "her. There, I said it, market, and I'm still standing. Zanji fired her first pot yesterday, and it cracked, and "
+           "she cried, and I told her mine all cracked for a year. Orale, she'll be better than me."),
+    people=[
+        ("rq_esperanza_tlaxcala", "Esperanza Tlaxcala", "Booty Bay", "The Fish Market", None,
+         "human", "female", 18,
+         "Tiles from home, or as near as I can make them here. The blue's not right yet, but it's getting closer."),
+        ("rq_zanji_kilnwatcher", "Zanji", "Central Stranglethorn", "Gurbashi Flats", None,
+         "troll", "female", 3,
+         "Da old man says step back from da fire, so I step back. Den I watch real close."),
+    ],
+    fights={
+        "rq_alonso_kiln": dict(
+            zone="Central Stranglethorn", sub="Gurbashi Flats", level=37, scales=True,
+            waves=[["Gurbashi Gatekeeper", "Gurbashi Beast-Drover"],
+                   ["Gurbashi Drum-Caller", "Bloodvine Raptor"],
+                   ["Gurbashi Gatekeeper", "Gurbashi Drum-Caller", "Gurbashi Beast-Drover"]],
+            intro=("The kiln's half built, stone on stone in the old troll fire pit, and Alonso's mixing clay for the mortar "
+                   "with his sleeves rolled up, when the Gurbashi come down out of the ruins. They don't like strangers in "
+                   "their old pit. Alonso puts down his trowel very carefully and tells you to give him more room than that."),
+            between=["Alonso's fire goes exactly where he means it, never an inch wider, and he shouts at you in Spanish for "
+                     "standing too close to it.",
+                     "A drum-caller starts beating up the rest of the ruins. Alonso says the kiln's going to be finished tonight "
+                     "whether the trolls like it or not, and he says it like a promise to somebody."],
+            won=("The ruins go quiet. Alonso picks his trowel back up, checks the courses for cracks, and finds none. A thin "
+                 "young troll girl comes out from behind a broken idol, where she's plainly been watching for a long time, and "
+                 "picks up a stone, and hands it to him. He takes it."),
+            where="the old troll fire pit in the Gurbashi Flats"),
+    },
+    quests=[
+        dict(id="rq_alonso_puebla", title="Tiles from Puebla", giver="rq_zanji_kilnwatcher",
+             turn_in="rq_esperanza_tlaxcala", zone="Booty Bay",
+             desc=("Alonso ran the kiln at his family's Talavera workshop in Puebla for twenty two years, four hours of heat a "
+                   "firing, and every year's work turning on getting it right. His wife Lupe sold the pottery on a stall at the "
+                   "market, and she was at the market when the worlds joined. He's said the word perhaps twice in three years. "
+                   "Now a woman from Puebla is selling tiles in Booty Bay's fish market, and Alonso wants to go and meet her. He "
+                   "says it's to buy tiles, and you can see on his face that it isn't."),
+             objectives=[{"type": "dialogue", "topics": ["puebla", "that_morning", "lupe"]}],
+             accept=("Da old man's going to Booty Bay? He never leaves da fire. You go with him, mon, an' bring him back."),
+             done=("He hasn't said a word since I told him. He's just standing there holding one of my tiles, the blue and white "
+                   "one, the old pattern. I'm sorry, and I'm glad I could tell him, both at once. Take him home, please, wherever "
+                   "home is for him now. Tell him he can keep the tile."),
+             line=("You ask her, mijo. My Spanish is fine, my nerve's not."),
+             topics={
+                 "puebla": T(
+                     "You're from Puebla?",
+                     "Born and raised, two streets from the cathedral, and I painted tiles for the shops on the square for thirty "
+                     "years. I knew the Vega workshop, everybody did. Their kiln smelled of oranges, from the wood they burned. "
+                     "I'd never met the man who fired it until today."),
+                 "that_morning": T(
+                     "Were you at the market that morning?",
+                     "I was, early, setting out my tiles, and it was a Saturday and busy. When it happened, the whole square came "
+                     "through together, stalls and people and all, into deep water, a lake or a sea. I was at the edge, and a "
+                     "fisherman's boat was close, and that's the only reason. Almost nobody else got out."),
+                 "lupe": T(
+                     "Did you see Lupe Vega?",
+                     "Lupe, with the pottery stall by the fountain, who could sell anything to anybody? I saw her. She was standing "
+                     "at her stall right up to the end, holding on to it, telling the people near her to grab the boxes and float. "
+                     "I'm so sorry. She was laughing at somebody a minute before. That's how I want to remember her."),
+             }),
+        dict(id="rq_alonso_kiln", title="Stone by Stone", giver="rq_esperanza_tlaxcala", turn_in="rq_zanji_kilnwatcher",
+             zone="Central Stranglethorn",
+             desc=("Alonso didn't speak for a day after Booty Bay. Then he came to you with his sleeves rolled up and asked you to "
+                   "help him build the kiln, the one he's been putting off for two years because building it means he's "
+                   "staying and Lupe isn't coming. He's chosen the old troll fire pit in the Gurbashi Flats, the hottest stone "
+                   "in Stranglethorn, and the Gurbashi who still prowl the ruins won't be happy about it. Help him build it, "
+                   "stone by stone, and keep the trolls off while the mortar sets. He says he'll need about a night."),
+             objectives=[{"type": "fight", "target": "rq_alonso_kiln", "count": 1,
+                          "label": "Build the kiln with Alonso in the Gurbashi Flats"}],
+             accept=("He's going to build his kiln, then. Good, God bless him, it's a sin to have hands like his and nothing to "
+                     "fire."),
+             done=("Da kiln's built, an' it's beautiful, mon, round like an egg. He let me carry stones da whole night an' he "
+                   "never once told me to go away. He's lighting it at sunrise, an' he says it's four hours exactly, no more an' "
+                   "no less. I'm going to watch it all. You come too, he say."),
+             line=("Pass me the stones, and keep the trolls out of my mortar, and give me room. Andale, before the light goes."),
+             topics={}),
+        dict(id="rq_alonso_firing", title="Four Hours, Exactly Right", giver="rq_zanji_kilnwatcher",
+             turn_in="rq_zanji_kilnwatcher", zone="Central Stranglethorn",
+             desc=("Alonso lit his new kiln at sunrise and has fired it for four hours, exactly, the way his grandfather and "
+                   "father did in Puebla. The young troll girl Zanji, who's been watching him from the ruins for a year, sat "
+                   "by him through every minute of it. Now the kiln's cooling, and he's opened it, and taken out the first "
+                   "piece. Nobody's heard a sound from him since. Go and ask Zanji what came out of the fire."),
+             objectives=[{"type": "dialogue", "topics": ["the_plate", "the_apprentice", "the_market"]}],
+             accept=("He's opening it now, mon. Come quick, an' stand where he says, he's very fussy about da heat."),
+             done=("He hung da plate on da kiln wall, where da sun hit it in da morning. Den he sat down an' talked to you about "
+                   "his wife for a long time, about da market an' her stall an' her laughing at da customers, an' he never once "
+                   "changed da subject. I never heard him talk so much. He cried a little an' he said da smoke did it. I let him "
+                   "say dat."),
+             line=("Stay right there, both of you, and don't touch anything, it's hotter than it looks. Here she comes."),
+             topics={
+                 "the_plate": T(
+                     "What came out of the kiln?",
+                     "A plate, blue an' white, with flowers round da edge an' a little bird in da middle. He say it's da pattern "
+                     "his wife sold best at her stall, back home. It came out perfect, not one crack. He held it up to da light "
+                     "for a long time without saying anything at all."),
+                 "the_apprentice": T(
+                     "Are you his apprentice now?",
+                     "He say I am, since dis morning. I watched him from da broken idols for a whole year, every night, an' he "
+                     "knew da whole time. He just waited for me to come an' carry a stone. Now I got my own goggles an' my own "
+                     "clay an' a whole lot of rules about stepping back."),
+                 "the_market": T(
+                     "How is he?",
+                     "He say da word today, market, out loud, three times, an' he didn't stop or change da subject even once. He "
+                     "told me about his wife, Lupe, an' how she could sell anything to anybody. I tink dat's da first time he "
+                     "said her name to anybody here. It's sad, but he look lighter for it."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# VUK JOVANOVIC (Knight of Xoroth 35, Rocky Pass). Goal: he won't say; it's Mila. Word goes round the Aspen country of a
+# Serbian cook at the pass with the best beans on this world, and he grumbles; a caravan of settlers is attacked in the
+# cleft and he holds the line, better than he's ever fought; a girl climbs down from the last wagon and follows the
+# smell of beans to his fire. Ending (profile): Mila, twelve, with Jelena behind her; she sits down at his fire without
+# asking; the second bowl filled; the double six on the table, and he lets her have it. Happy. (No escort: the caravan is
+# attacked at his fire in the cleft, and you hold it there.)
+# =====================================================================================================================
+RECRUITS["vuk_knight"] = dict(
+    level=35,
+    ask=("People are talking about my beans all over the Aspen country, bre, which is ridiculous, they're only beans. "
+         "There's a settlers' caravan coming over the pass in a few days and they'll want feeding. Ajde, you can peel "
+         "onions badly and stand next to me."),
+    after=("She took the double six, the little thief, the same as always. Jelena says I've got fat, which is a lie, and "
+           "Mila says my beans are worse than they were, which is also a lie. The second bowl's full every night now. Eat, "
+           "you're too thin, and that's an order."),
+    people=[
+        ("rq_branko_rasic", "Passkeeper Branko Rasic", "Rocky Pass", "The Mouth", None,
+         "human", "male", 15,
+         "Caravans up, caravans down, and the quilboar in the middle. Sit by the big man's fire if you want to live long and "
+         "eat well."),
+        ("rq_jelena_jovanovic", "Jelena Jovanovic", "Rocky Pass", "The Mouth", None,
+         "human", "female", 9,
+         "We came a long way on a rumour about beans. Don't laugh at us. It's the best decision I ever made."),
+    ],
+    fights={
+        "rq_vuk_cleft": dict(
+            zone="Rocky Pass", sub="The Narrows", level=37, scales=True,
+            waves=[["Pass-Climber Quilboar", "Pass-Climber Quilboar"],
+                   ["Thornweald Geomancer", "Ridge-Wind Harpy"],
+                   ["Pass-Climber Quilboar", "Thornweald Geomancer", "Snowcrest Windcaller"]],
+            intro=("The settlers' caravan is pulled up by Vuk's fire in the Narrows, with the beans on and the bowls out, when "
+                   "the quilboar come down the cleft from both ends at once. Vuk swears in Serbian, puts the lid on the pot, "
+                   "and picks up his axe. He plants himself between the wagons and the quilboar like a door."),
+            between=["Vuk swings his axe the way a bad cook swings a ladle, badly, and nothing gets past him "
+                     "anyway. He shouts at the settlers to get under the wagons and keep their children down.",
+                     "Harpies come off the cliffs at the last wagon. Vuk goes back for it without a word and stands over it, "
+                     "and the dark power of his order comes up off him like heat off a stove."],
+            won=("The cleft's quiet. Vuk leans on his axe, breathing hard, and says that's the best he's ever fought, and that "
+                 "it still wasn't very good. Then a girl climbs down from the last wagon, sniffs the air, and walks straight "
+                 "past everybody to his fire."),
+            where="the Narrows in Rocky Pass, at Vuk's fire"),
+    },
+    quests=[
+        dict(id="rq_vuk_beans", title="Talk of Beans", giver="rq_branko_rasic", turn_in="rq_branko_rasic",
+             zone="Rocky Pass",
+             desc=("Vuk ran a kafana in Novi Sad, by the Danube, a kitchen and a card table and forty regulars who came for the "
+                   "beans. He shared his daughter Mila with his ex-wife on alternate weeks, and it wasn't his week when the "
+                   "worlds joined. He lost two years after that, and came back through a cooking pot. Now everyone in the Aspen "
+                   "country is talking about the cook at Rocky Pass, and Vuk's furious about it. Ask Passkeeper Rasic what "
+                   "people are saying."),
+             objectives=[{"type": "dialogue", "topics": ["the_talk", "the_caravan", "the_second_bowl"]}],
+             accept=("You're the one Vuk lets near his pot? You're braver than most. Come and sit, I'll tell you what the whole "
+                     "country's saying about him."),
+             done=("So that's the talk, and that's the caravan. They're coming up through the Narrows tomorrow, forty people, "
+                   "and the quilboar know it as well as we do. Vuk's already soaking enough beans for a regiment and complaining "
+                   "about all of it. Stand by him, will you, when they come. He's a better cook than he is a fighter, and he "
+                   "knows it, and it makes him brave in a stupid way."),
+             line=("Ask him what they're saying, if you have to, bre. I'll be over here, not listening, and stirring."),
+             topics={
+                 "the_talk": T(
+                     "What are people saying about Vuk?",
+                     "That there's a Serbian cook at Rocky Pass whose beans are the best on this world, and that's not much of an "
+                     "exaggeration. Every caravan that comes over the pass tells the next one. Traders come a day out of their "
+                     "way to eat at his fire, and he insults every single one of them. They come back anyway."),
+                 "the_caravan": T(
+                     "What's this caravan?",
+                     "Settlers, newcomers mostly, coming up from a camp in the lowlands to the new farms on the far side of the "
+                     "pass. Forty people, eleven wagons, a lot of children. The Narrows are the worst of it, where the quilboar "
+                     "come down the cleft from both ends. I've asked Vuk to hold the fire there, and he said yes before I'd "
+                     "finished."),
+                 "the_second_bowl": T(
+                     "Why does Vuk set out two bowls?",
+                     "He's done it every meal for as long as I've known him. A second bowl, filled with nothing, by his own, and "
+                     "that domino of his on the table beside it. I asked him once, and he looked at me like I'd spat in his pot. "
+                     "I never asked again, and I'd not advise you to either."),
+             }),
+        dict(id="rq_vuk_cleft", title="The Door in the Narrows", giver="rq_branko_rasic", turn_in="rq_jelena_jovanovic",
+             zone="Rocky Pass",
+             desc=("The settlers' caravan is coming up through the Narrows, forty people and eleven wagons, and the quilboar of the "
+                   "pass know it. Vuk has his fire lit and his beans on in the worst stretch of the cleft, where the caravan will "
+                   "stop, and he means to hold it there with his axe, which he's much worse with than a ladle. Hold the Narrows "
+                   "with him, and keep the quilboar off the wagons. There are a lot of children on that caravan. When it's done, look for whoever needs looking for."),
+             objectives=[{"type": "fight", "target": "rq_vuk_cleft", "count": 1,
+                          "label": "Hold the Narrows with Vuk"}],
+             accept=("Good luck, and keep him alive. I'd starve without him, and so would half the pass."),
+             done=("You're the one who stood with him. Thank you, from all of us on that wagon. I'm Jelena, his wife, or I was, "
+                   "and it's a long story. Look over there, at the fire. That's our daughter, Mila. She smelled the beans from "
+                   "half a mile back and she said, Mama, that's Tata's, and we didn't believe her."),
+             line=("Behind me, all of you, and the children under the wagons. Ajde, you ugly pigs, come and taste it."),
+             topics={}),
+        dict(id="rq_vuk_double_six", title="The Double Six", giver="rq_jelena_jovanovic",
+             turn_in="rq_jelena_jovanovic", zone="Rocky Pass",
+             desc=("A girl climbed down from the last wagon after the fight, followed the smell of beans to Vuk's fire, and sat "
+                   "down at it without asking. It's Mila, twelve now, with her mother Jelena behind her. They've been in a camp "
+                   "in the lowlands for three years and came over the pass on a rumour about a Serbian cook. Vuk hasn't said a "
+                   "word yet. Jelena's watching them from beside the wagon, and she'll tell you what she's seeing."),
+             objectives=[{"type": "dialogue", "topics": ["the_fire", "the_bowl", "the_domino"]}],
+             accept=("Come and stand with me and watch. I don't want to go any closer yet. It's theirs, this part."),
+             done=("He put it on the table and pushed it across to her with one finger, and she took it, and they both laughed at "
+                   "the same moment, the same laugh. Three years, and that's all it took to fix. I'm not going back to that camp, "
+                   "and neither's she, so he'll have to feed us. Thank you for keeping him alive in that cleft. You've no idea "
+                   "what you've given back."),
+             line=("Don't talk to me right now. Talk to her mother, please. I need a minute with my girl."),
+             topics={
+                 "the_fire": T(
+                     "What happened at the fire?",
+                     "She walked past everybody, past the wagons and the fighting and the dead quilboar, and sat down at his fire "
+                     "the way she used to sit at the card table in the kafana after closing. She didn't ask. He looked up from the "
+                     "pot and dropped his spoon. Neither of them's said a word since."),
+                 "the_bowl": T(
+                     "What's Vuk doing now?",
+                     "He's filled the second bowl, the one he's been setting out empty for three years, the passkeeper says. He "
+                     "filled it slowly, all the way to the top, and put it in front of her. She's eating it. He's watching her eat "
+                     "like it's the most important thing he's ever seen."),
+                 "the_domino": T(
+                     "What's Mila saying?",
+                     "She's just asked him if he's still got the double six, from the kafana set, the one she always wanted when "
+                     "they played dominoes after closing. He's taken off his glove, and there it is. I don't think he's ever once "
+                     "let her have it without a fight. He's pushing it across the table to her now."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# GUNNAR SIGURDSSON (Barbarian 35, Hammerfall). Goal: the barley, and a beer worthy of the ancestor feast. Wild barley
+# high on the Arathi moor around ruins full of things nobody wants to meet; the field defended through the season from
+# raiders and beasts; the first batch, his best ever, and the ancestor feast. Ending (profile): asked to name his dead,
+# he names his father and sings the first verse of his father's choir song, badly, and the barbarians join the second
+# without the words; the orcs stop pretending; Grettha admits it's better than hers, once, quietly. Happy.
+# =====================================================================================================================
+RECRUITS["gunnar_barbarian"] = dict(
+    level=35,
+    ask=("Skal, elskan, sit down and try this, and then tell me it isn't terrible, because it is. The barley in Hammerfall "
+         "isn't fit for pigs. There's wild barley growing up on the Ring Road, round the old stones, and I need the seed. "
+         "Will you come and fetch it with me?"),
+    after=("I sang for my father, in front of everybody, and I sang it terribly, and they all joined in. Seventeen years I "
+           "never sang it. Grettha says my stout's better than hers, and she said it once, quietly, and I'm never letting her "
+           "forget it. Skal, my friend, drink up."),
+    people=[],
+    fights={
+        "rq_gunnar_ring_road": dict(
+            zone="Arathi Central", sub="The Ring Road", level=36, scales=True,
+            waves=[["Ring Wisp", "Ring Wisp"],
+                   ["Bound Sentinel", "Witherbark Berserker"],
+                   ["Bound Sentinel", "Ring Wisp", "Bound Sentinel"]],
+            intro=("The wild barley's growing exactly where Gunnar said it would, gold and thin and tough, in the shelter of the "
+                   "old standing stones on the Ring Road. He's down on his knees picking seed heads into his hat when the stones "
+                   "start to hum, and the things bound to them wake up."),
+            between=["Gunnar roars a toast to his ancestors and to yours, and charges a sentinel with his hat still full of "
+                     "barley in one hand.",
+                     "A troll comes up out of the heather to see what the noise is. Gunnar tells it, very loudly, that it's "
+                     "barley, and that it can't have any."],
+            won=("The stones go quiet. Gunnar sits down in the heather and counts his seed heads, every one, and then he laughs "
+                 "and says there's enough for a field. He tucks his hat inside his shirt like it's a baby."),
+            where="the Ring Road, among the old standing stones"),
+        "rq_gunnar_field": dict(
+            zone="Arathi Central", sub="The Refuge Road", level=36, scales=True,
+            waves=[["Highland Elk", "Highland Elk"],
+                   ["Boulderfist Mauler", "Witherbark Berserker"],
+                   ["Boulderfist Mauler", "Boulderfist Mauler", "Witherbark Berserker"]],
+            intro=("The barley's standing tall and gold in Gunnar's field by the Refuge Road, a week from harvest. Everything on "
+                   "the moor knows it, and first it's the elk, and then it's the ogres, and then it's the trolls."),
+            between=["Gunnar chases an elk out of the barley with a shovel, shouting in Icelandic, and comes back looking very "
+                     "pleased with himself.",
+                     "The ogres come for the barley in a crowd. Gunnar plants himself in the middle of his field and says "
+                     "they'll have to drink it first, and he isn't serving."],
+            won=("The field's standing, nearly all of it. Gunnar walks up and down the rows, touching the heads, and says it's "
+                 "the best barley he's ever seen, on two worlds. Then he says it's time to brew."),
+            where="Gunnar's barley field by the Refuge Road"),
+    },
+    quests=[
+        dict(id="rq_gunnar_seed", title="Barley from the Stones", giver="hammerfall_innkeeper",
+             turn_in="hammerfall_innkeeper", zone="Arathi Central",
+             desc=("Gunnar brewed beer in Akureyri, in the north of Iceland, from a shed behind his uncle's garage to a brewery "
+                   "with a queue out the door on Fridays. Here he swaps recipes with Innkeeper Grettha at Hammerfall and loses "
+                   "most of the arguments. The barley in Hammerfall's stores isn't fit for pigs, he says, and he's heard there's "
+                   "wild barley growing on the Ring Road, around the old standing stones, where things are bound to the stones "
+                   "that nobody wants to meet. He wants the seed. Go with him and help him pick it."),
+             objectives=[{"type": "fight", "target": "rq_gunnar_ring_road", "count": 1,
+                          "label": "Gather the wild barley on the Ring Road with Gunnar"}],
+             accept=("He's after that moor barley again? Fine, go with him, and keep him from getting killed for a hatful of "
+                     "weeds. If it turns out any good, I'll eat my own apron."),
+             done=("Show me, then. Huh, that's barley, all right, proper barley, tough as an old grunt. I'll not say it's good "
+                   "until I've tasted what he makes of it. He wants to plant it by the Refuge Road, and the whole moor will be "
+                   "after it the moment it's up. You'll be standing guard, I expect."),
+             line=("Keep your eyes on the stones, and keep your hands off my barley. Jaeja, let's go and be heroes about grass."),
+             topics={}),
+        dict(id="rq_gunnar_field", title="A Field Worth Fighting For", giver="hammerfall_innkeeper",
+             turn_in="hammerfall_innkeeper", zone="Arathi Central",
+             desc=("Gunnar planted the wild barley from the Ring Road in a field by the Refuge Road, and he's tended it all season "
+                   "like a newborn. Now it's a week from harvest, tall and gold, and everything on the Arathi moor wants it, from "
+                   "the elk to the Boulderfist ogres to the trolls of Witherbark. He means to stand in the middle of it until it's "
+                   "in. He's given the field a name, which he won't tell anybody. Stand there with him and keep the field."),
+             objectives=[{"type": "fight", "target": "rq_gunnar_field", "count": 1,
+                          "label": "Defend Gunnar's barley field by the Refuge Road"}],
+             accept=("A week, he says, and then it's in. Keep the ogres off it, and I might let him use my copper."),
+             done=("He's harvested it, every stalk, and it's in my malt house now, and he won't let anybody near it but him. He's "
+                   "brewing tonight, and he says it'll be ready for the ancestor feast at the dark of the moon. The barbarians "
+                   "are already talking about it. If it's any good, I'll be very annoyed."),
+             line=("Nobody touches my barley, not the elk, not the ogres, nobody. Skal, and here they come."),
+             topics={}),
+        dict(id="rq_gunnar_feast", title="Name Your Dead", giver="hammerfall_innkeeper", turn_in="hammerfall_innkeeper",
+             zone="Hammerfall",
+             desc=("Gunnar's first batch from the moor barley is ready, and the barbarians and the Hammerfall orcs are holding an "
+                   "ancestor feast in the War Hall to taste it. At an ancestor feast the clan sings for its dead, and everyone is "
+                   "asked to name theirs. Gunnar's father was a fisherman who sang in the Akureyri men's choir and went down "
+                   "with his boat in a winter storm, and Gunnar never cried at the funeral. He's never named him in front of "
+                   "anybody. Grettha watched it all, so ask her what happened at the feast."),
+             objectives=[{"type": "dialogue", "topics": ["the_naming", "the_song", "the_stout"]}],
+             accept=("Come to the feast, and stay to the end. Whatever he does, don't laugh at him, or I'll put you out "
+                     "myself."),
+             done=("Better than mine, I said, once, quietly, and I'll not say it again as long as I live, and he heard it, the "
+                   "big lump. He's been grinning at me all night. The grunts are on their third barrel and they've stopped "
+                   "pretending they don't love it. He sat by the fire with that brass stick of his after and told you about his "
+                   "father, and he didn't once stop to make a joke of it."),
+             line=("Stand by me when they ask, will you? I don't know if I can do this, elskan, but I'm going to try."),
+             topics={
+                 "the_naming": T(
+                     "What happened when they asked Gunnar to name his dead?",
+                     "He stood up, the size of a door, with the whole hall quiet, and he said his father's name, Sigurdur, a "
+                     "fisherman from Akureyri, lost at sea. Then he stood there a long time without saying anything else. I've "
+                     "never seen him without words. Then he started to sing."),
+                 "the_song": T(
+                     "What did he sing?",
+                     "A song his father sang in a choir, back home, in their own language. He sang it badly, I'll be honest, his "
+                     "voice was all over the place and he was crying halfway through. On the second verse the barbarians joined "
+                     "in, every one of them, and none of them knew a single word. It was the best singing I've heard in this hall."),
+                 "the_stout": T(
+                     "How's the beer?",
+                     "Better than mine, which I'll say this once and never again, so remember it. Dark as a moonless night and "
+                     "smooth as you like, with something of the moor in it. The orcs have stopped pretending they don't like his "
+                     "beer, the whole lot of them, and they're queueing. He's insufferable about it already."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# KOUROSH BEHZADI (Mage 36, the Crystalline Underdark). Goal: to finish his work and have somebody read it, and, unsaid,
+# to be told the figure was wrong. The lattice is changing, about to become dangerous to everyone near it, and he has to
+# prove it; the last measurements at the heart of the lattice, under attack from things the change has woken; it's right,
+# and people leave in time. Ending (profile): on a crystal ledge, the figure, thirty one percent; never checked, never
+# will; the first volume handed to you, his first reader. Still unknown. (The Lumen stays unexplained: he measures what
+# the lattice does, not why.)
+# =====================================================================================================================
+RECRUITS["kourosh_mage"] = dict(
+    level=36,
+    ask=("The lattice is changing, jan, and if my numbers are right it'll be dangerous to everybody near it within a month. "
+         "Nobody will move on my say so, quite reasonably. I need one last set of measurements from the heart of it. The odds "
+         "of an interesting afternoon are about ninety percent."),
+    after=("Thirty one percent. That's the chance my mother survived, properly priced, in my second year. I've never checked, "
+           "and I never will, because as long as I don't, the thirty one percent is still alive. You're the first person "
+           "who's read my notes. Be honest about the third chapter, it's weak."),
+    people=[],
+    fights={
+        "rq_kourosh_lattice": dict(
+            zone="The Crystalline Underdark", sub="The Lattice", level=38, scales=True,
+            waves=[["Lattice Sentry", "Crystalback Skitterer"],
+                   ["Shard Diviner", "Lattice Sentry"],
+                   ["Lattice Sentry", "Shard Diviner", "Lattice Sentry"]],
+            intro=("At the heart of the lattice the crystal is ringing, a note just below hearing that you feel in your teeth. "
+                   "Kourosh sets down his case, clicks his silver pencil twice, and starts writing. The sentries of the lattice "
+                   "turn toward him all at once."),
+            between=["Kourosh doesn't stop writing. He tells you the sentry on the left has a sixty percent chance of going for "
+                     "him first, and it does.",
+                     "The crystal flares as the diviners come, and Kourosh reads a figure off it and writes it down, and says "
+                     "that's the one he needed, and could you possibly keep them off him for another four minutes."],
+            won=("The lattice is quiet except for the ringing. Kourosh closes his notebook, puts the pencil back in his collar, "
+                 "and says it's worse than he thought, by about eleven percent. He doesn't look frightened. He looks like a man "
+                 "who's been proved right and wishes he hadn't been."),
+            where="the heart of the Lattice"),
+    },
+    quests=[
+        dict(id="rq_kourosh_proof", title="Nobody Moves on a Hunch", giver="ud_archive_overseer",
+             turn_in="ud_archive_overseer", zone="The Crystalline Underdark",
+             desc=("Kourosh priced mortality for a Tehran insurer for twelve years, and he finds arcane magic restful, because for "
+                   "once the numbers hold still. Down here he's been characterising what the crystal lattice does to arcane "
+                   "magic, longhand, in a case of notebooks nobody's read. Now his figures say the lattice is changing, and "
+                   "that within a month it'll be dangerous to everyone near it. Nobody will move on his say so, and he says "
+                   "that's quite reasonable. Overseer Greyquill will want to hear what proof would look like."),
+             objectives=[{"type": "dialogue", "topics": ["the_change", "the_proof", "the_notebooks"]}],
+             accept=("Behzadi's sent you? He's sent me eleven memoranda this week, each more polite than the last. Sit down, "
+                     "I'll hear him out through you."),
+             done=("Very well, then. One set of measurements from the heart of the Lattice, under load, and if they match his "
+                   "curve I'll clear the whole Shardfields, the harvesters and my diggers too. If they don't, he owes me an "
+                   "apology and a month of quiet. Watch his back, will you? The sentries don't like being measured."),
+             line=("Ask him, please. I'm told I'm persuasive in writing and insufferable in person. It's probably true."),
+             topics={
+                 "the_change": T(
+                     "What's changing in the lattice?",
+                     "He says the crystal's resonance has been rising for six weeks, a little every day, and that it's started to "
+                     "pull the arcane out of anyone working near it. My harvesters have had headaches, and two have fainted. I'd "
+                     "put that down to bad air. He's put it on a graph, and the graph goes somewhere I don't like."),
+                 "the_proof": T(
+                     "What proof would you accept?",
+                     "Readings from the heart of the Lattice, where the resonance is strongest, taken while the sentries are "
+                     "active, because that's when it peaks. If they fall on his curve, he's right, and I move everybody. Nobody's "
+                     "ever taken readings in there and walked out. He tells me the odds of that are better than they sound."),
+                 "the_notebooks": T(
+                     "Have you read his notes?",
+                     "He offered me the first volume once, months ago, and I changed the subject, and I've been sorry since. He "
+                     "told me later he'd written down the date. I think he writes everything down, including who won't read him. "
+                     "Nobody else has read a word of it, so far as I know."),
+             }),
+        dict(id="rq_kourosh_lattice", title="Under Load", giver="ud_archive_overseer", turn_in="ud_archive_overseer",
+             zone="The Crystalline Underdark",
+             desc=("Overseer Greyquill will clear the Shardfields if Kourosh's readings from the heart of the Lattice fall on his "
+                   "curve. The readings have to be taken while the lattice sentries are active, because that's when the "
+                   "resonance peaks, and nobody's ever taken readings in there and walked out. Kourosh puts the odds of that "
+                   "at better than they sound. Keep the sentries off him while he writes. Bring the figures to Greyquill."),
+             objectives=[{"type": "fight", "target": "rq_kourosh_lattice", "count": 1,
+                          "label": "Keep the Lattice off Kourosh while he measures"}],
+             accept=("Bring me numbers, not stories. If they're the numbers he says they'll be, I'll be moving a lot of people "
+                     "in a hurry."),
+             done=("They fall on his curve, every one, and eleven percent above it at the top. I've sent the runners already. "
+                   "The harvesters are out of the Shardfields by tonight, and my diggers by morning, and nobody's arguing. He was "
+                   "right, and I'll write him the apology myself, though he won't want it. He's gone up to sit on a ledge in the "
+                   "Hollow Dawn, and he asked if you'd go and sit with him."),
+             line=("Stand there, please, exactly there, and keep them off me for about six minutes. I'll tell you the odds "
+                   "after."),
+             topics={}),
+        dict(id="rq_kourosh_ledge", title="Thirty One Percent", giver="ud_archive_overseer", turn_in="ud_dawn_watch",
+             zone="The Crystalline Underdark",
+             desc=("Kourosh's figures were right, and the Shardfields are clearing, and nobody's been hurt. He's gone up to a "
+                   "crystal ledge in the Hollow Dawn, above the camp, and he's sitting there with his case of notebooks on his "
+                   "knees. He asked for you by name. He says there's a number he's never told anybody, and something he wants "
+                   "you to read. Go and sit with him, and then let Watcher Mornstride know you're both all right."),
+             objectives=[{"type": "explore", "target": "The Crystalline Underdark", "sub": "The Hollow Dawn", "radius": 6,
+                          "count": 1, "label": "Sit with Kourosh on the crystal ledge"}],
+             accept=("Go up and sit with him. He's been up there an hour, and he hasn't written anything, which worries me more "
+                     "than the lattice did."),
+             done=("He came down with you and stopped by my post, which he's never done, and he told me the camp's clear. He "
+                   "looked lighter. You're carrying one of his notebooks, I see, the first volume, the one he never lets anybody "
+                   "touch. Read it, will you? He'll be watching to see if you do, and he'll probably write down the date."),
+             line=("Sit here with me a little, on the ledge. I'm going to tell you a number, and then I'm going to give you "
+                   "something to read."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# HECTOR SALINAS (Witch Doctor 36, the Gurbashi Arena). Goal: a real lucha show in the arena, and to find his family. The
+# goblin promoters agree to a lucha night if he can fill the stands; opponents worth fighting, and posters everywhere with
+# El Relampago de Plata on them; on the night, a full arena and the show of his life. Ending (profile): two boys in
+# homemade masks and a woman crying and laughing in the front row; Rocio saw a poster in Booty Bay and knew the mask
+# because she sewed it; he takes off his mask in the ring for the first time in his life and puts it on Tono's face.
+# Happy.
+# =====================================================================================================================
+RECRUITS["hector_witchdoctor"] = dict(
+    level=36,
+    ask=("Carnal, listen, El Relampago de Plata is going to put on a real show in this arena, with rules, and a ring, and a "
+         "crowd that cheers instead of waiting for blood. The goblins say yes if I can fill the stands. You're going to help "
+         "me fill them, and it's going to be legendary."),
+    after=("He doesn't need a mask any more, the old man, because he's got his name back. Tono wears it now, and Beto is "
+           "furious, so I've promised him the next one, and Rocio's already sewing it. You saw my face before almost anybody "
+           "on this world, carnal. That makes you family."),
+    people=[
+        ("rq_razzle_gimbletooth", "Promoter Razzle Gimbletooth", "Gurbashi Arena", "Gurbashi Arena", None,
+         "goblin", "male", 2,
+         "Blood sells, pal, blood always sells. But a full house sells better, and I'm a businessman before I'm anything."),
+        ("rq_rocio_salinas", "Rocio Salinas", "Gurbashi Arena", "Gurbashi Arena", None,
+         "human", "female", 12,
+         "I've a needle and thread in every pocket, and I've sewn masks for a living. Sit down, the show's not over yet."),
+    ],
+    fights={
+        "rq_hector_lucha_night": dict(
+            zone="Gurbashi Arena", sub="The House Floor", level=38, scales=True,
+            waves=[["Gurbashi Gatekeeper", "Gurbashi Drum-Caller"],
+                   ["Mosh'Ogg Brute", "Mosh'Ogg Mauler"],
+                   ["Gurbashi Gatekeeper", "Mosh'Ogg Brute", "Gurbashi Beast-Drover"]],
+            intro=("The arena's full, every seat, goblins and trolls and orcs and newcomers packed shoulder to shoulder, and "
+                   "Razzle's never seen anything like it. Hector crosses himself, steps into the ring right foot first, and "
+                   "raises both arms. The crowd roars his name. Then the challengers come through the gate, and it's a show."),
+            between=["Hector flies off the ropes onto a troll with the spirits trailing behind him like silver flames, and the "
+                     "whole arena comes up out of its seats.",
+                     "The ogres climb into the ring together, which is against the rules, and Hector tells the crowd so, very "
+                     "loudly, and then he makes them pay for it, beautifully."],
+            won=("The last challenger's flat on the sand and the crowd's on its feet, roaring, stamping, throwing things. Hector "
+                 "stands in the middle of the ring with his arms up, soaking in every second of it. Then he looks down at the "
+                 "front row and stops moving completely."),
+            where="the ring in the Gurbashi Arena"),
+    },
+    quests=[
+        dict(id="rq_hector_promoter", title="Lucha Night", giver="rq_razzle_gimbletooth",
+             turn_in="rq_razzle_gimbletooth", zone="Gurbashi Arena",
+             desc=("For fifteen years Hector wrestled at Arena Mexico on Friday nights as El Relampago de Plata, the Silver "
+                   "Lightning, in a black mask with silver flames his wife Rocio sewed by hand, and nobody outside his family ever "
+                   "saw his face. Here a witch doctor taught him that a mask is a spirit's face, and he said he'd known it his "
+                   "whole life. He hasn't found Rocio or his boys, Tono and Beto. Now he wants to put on a real lucha show in the "
+                   "Gurbashi Arena, with rules and a ring, and Promoter Gimbletooth says he'll hear the terms. Hear them for "
+                   "Hector, because he's too excited to listen."),
+             objectives=[{"type": "dialogue", "topics": ["the_terms", "the_stands", "the_poster"]}],
+             accept=("The big masked fella sent you? Sit down, sit down, I like a man with a manager. Let's talk numbers."),
+             done=("So that's the deal, pal, rules and a ring and his name in lights, and a full house or he pays for the sand. "
+                   "Get those posters up in Booty Bay and Grom'gol, where folk with money and time pass through. I've had a "
+                   "hundred printed already with his face on, well, his mask on. If this works I'll make a fortune, and if it "
+                   "doesn't, I've lost some paper."),
+             line=("You talk to the goblin, carnal, you're the manager now. El Relampago de Plata doesn't negotiate, he "
+                   "poses."),
+             topics={
+                 "the_terms": T(
+                     "What are the terms?",
+                     "One night, a proper ring, rules, a referee, the works. No blood, no deaths, nobody eaten, which my regular "
+                     "crowd won't believe until they see it. He picks the challengers, I take the gate, and he gets a third. If the "
+                     "stands aren't full, he pays for the sand, and sand's dear."),
+                 "the_stands": T(
+                     "How do we fill the stands?",
+                     "Posters, pal, posters everywhere people pass with money in their pocket and nothing to do on a Friday night. "
+                     "Booty Bay's the big one, half the world goes through that harbour. Grom'gol's the other, every grunt and "
+                     "newcomer on the zeppelin. Get them up where folk can see them and the rest takes care of itself."),
+                 "the_poster": T(
+                     "What's on the poster?",
+                     "Him, in that mask, black with the silver flames, arms up, the way he stands when he wants applause, which is "
+                     "always. El Relampago de Plata, Lucha Night, Gurbashi Arena, in letters as tall as a goblin. I'll admit it's "
+                     "the best poster I've ever paid for. He sat for the painter for six hours and never once took the mask off."),
+             }),
+        dict(id="rq_hector_posters", title="El Relampago de Plata, One Night Only", giver="rq_razzle_gimbletooth",
+             turn_in="rq_razzle_gimbletooth", zone="Booty Bay",
+             desc=("Razzle Gimbletooth has printed a hundred posters of El Relampago de Plata in his mask, arms up, in letters as "
+                   "tall as a goblin. Lucha Night only happens if the stands are full, and the stands only fill if people see the "
+                   "posters. Booty Bay's harbour and Grom'gol's zeppelin berths are where the most people with money and time "
+                   "pass through. Hector's insisted on putting up every poster himself, posing beside each one. Get them up in "
+                   "both places, then go back to the promoter."),
+             objectives=[{"type": "explore", "target": "Booty Bay", "near_npc": "bootybay_harbourmaster", "radius": 4,
+                          "count": 1, "label": "Put up posters by the Booty Bay harbour"},
+                         {"type": "explore", "target": "Grom'gol", "near_npc": "gromgol_berth_master", "radius": 4,
+                          "count": 1, "label": "Put up posters by the Grom'gol berths"}],
+             accept=("Every board, every post, every wall that'll take a nail. And keep him moving, he'll stop to sign "
+                     "autographs for anybody."),
+             done=("They're up, every one, and folk are already talking. I've had trolls from Grom'gol asking for seats and pirates "
+                   "from Booty Bay asking if they can bet. I've sold out the front row twice, so I'm having a second front row "
+                   "built. The night's set for the dark of the moon. Tell him to stretch that knee of his."),
+             line=("Wait, wait, carnal, let El Relampago de Plata pose by this one. For the people, you understand."),
+             topics={}),
+        dict(id="rq_hector_lucha_night", title="The Show of His Life", giver="rq_razzle_gimbletooth",
+             turn_in="rq_rocio_salinas", zone="Gurbashi Arena",
+             desc=("Lucha Night is here, and the Gurbashi Arena is full for the first time in anyone's memory, every seat, with "
+                   "goblins and trolls and orcs and newcomers packed in shoulder to shoulder. Hector has picked his challengers "
+                   "from the Gurbashi and the Mosh'Ogg, the best he could find, and he's going to wrestle the show of his life. "
+                   "He wants you in his corner, and in the ring when the ogres break the rules, because they will. Give the crowd "
+                   "a show. When it's over, look at the front row."),
+             objectives=[{"type": "fight", "target": "rq_hector_lucha_night", "count": 1,
+                          "label": "Fight Lucha Night with Hector"}],
+             accept=("Full house, pal, full house, I could kiss him. Get in that ring and make it worth their money."),
+             done=("You're the one in his corner, I know, I watched you. I'm Rocio, his wife. I saw a poster on a wall in Booty "
+                   "Bay three weeks ago and I knew the mask from across the street, because I sewed it, every stitch. The boys "
+                   "and I walked all the way. Look at him, he's still standing up there like he can't believe it, and neither can "
+                   "I."),
+             line=("Right foot first, the mask in the left hand, and cross yourself, carnal, for luck. Now we give them a show!"),
+             topics={}),
+        dict(id="rq_hector_mask", title="His Name Back", giver="rq_rocio_salinas", turn_in="rq_rocio_salinas",
+             zone="Gurbashi Arena",
+             desc=("In the front row at Lucha Night, wearing homemade masks, were two boys and a woman crying and laughing at the "
+                   "same time. Rocio saw a poster in Booty Bay and knew the mask, because she sewed it, and she brought Tono and "
+                   "Beto all the way to Stranglethorn on foot. Hector climbed down out of the ring and hasn't let go of any of "
+                   "them since. Now he's taking them back into the ring, in front of the whole arena. Rocio will tell you what "
+                   "he's doing."),
+             objectives=[{"type": "dialogue", "topics": ["the_boys", "the_ring", "the_face"]}],
+             accept=("Stay and watch, please. He's about to do something he's never done, and he'll want you to see it."),
+             done=("Fifteen years I sewed that mask, and I never once thought I'd see him take it off in front of a crowd. The "
+                   "arena went mad, completely mad, the goblins are still shouting. Tono won't take it off to eat, and Beto's "
+                   "sulking, so I'll be sewing him one tonight. My husband says he doesn't need a mask any more. I think he's "
+                   "right, for once."),
+             line=("Rocio, mi amor, let me look at you. And the boys, look at the boys, carnal, look how big they are."),
+             topics={
+                 "the_boys": T(
+                     "Are those his sons?",
+                     "Tono and Beto, twelve and ten now, and they've worn those homemade masks every day for three years because "
+                     "their father wore one. They practised falling on the road the whole way here, the way he taught them. Beto's "
+                     "got his knee bandaged from it. They both say they're going to be luchadores, and I've stopped arguing."),
+                 "the_ring": T(
+                     "What's Hector doing?",
+                     "He's taken the boys up into the ring, one on each side, in front of the whole arena, and the crowd's gone "
+                     "quiet. He's standing in the middle with his hand on his mask. He's never once taken it off in public, not in "
+                     "fifteen years, not even for a photograph. I think he's going to now."),
+                 "the_face": T(
+                     "Did he take off his mask?",
+                     "He took it off, slowly, in front of everybody, and he looked out at the crowd with his own face for the first "
+                     "time in his life. Then he knelt down and put the mask on Tono, very carefully, and tied it the way I showed "
+                     "him. The crowd went completely mad. He looked at me and he was crying, the big fool, and so was I."),
+             }),
+    ],
+)
