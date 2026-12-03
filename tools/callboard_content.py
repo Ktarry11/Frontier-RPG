@@ -814,3 +814,7 @@ BUNDLE_DONE = [
     "That's the whole bundle, and it's right down to the last one. Somebody's going to sleep easier tonight. Your "
     "marks are waiting under the board.",
 ]
+
+
+# The other zones, in batches (each module adds to ZONES).
+from tools import callboard_zones_a, callboard_zones_b  # noqa: E402,F401
