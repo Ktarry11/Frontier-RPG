@@ -104,6 +104,10 @@ def _rewards(q, lv, used):
         r = budget_ratio(d)
         if r is not None and not 0.65 <= r <= 1.45:
             fit_to_curve(d)
+        # then onto the line the whole game is held to (tools/curve_pass.py: stats 0.90-1.10, armour and damage exact)
+        import curve_pass as CP
+        CP.fit_stats(d)
+        CP.fix_armour(d)
         bad += G.audit_item("quest", rid, d)
         d.pop("flavor_text", None)
         d["required_level"] = lv
