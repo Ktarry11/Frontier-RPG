@@ -2949,6 +2949,108 @@
       "objective": "rq_luka_storm_run",
       "where": "the storm over the Tempest Shallows",
       "recruit": "luka_stormbringer"
+    },
+    "rq_zofia_farmhouse": {
+      "zone": "Western Plaguelands North",
+      "at": [
+        128,
+        82
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": true,
+      "waves": [
+        [
+          "Withering Cultist",
+          "Withering Ghoul"
+        ],
+        [
+          "Cauldron Sludge",
+          "Withering Cultist"
+        ],
+        [
+          "Withering Ghoul",
+          "Withering Cultist",
+          "Withering Ghoul"
+        ]
+      ],
+      "intro": "The farmhouse in Gahrron's Withering looks like any farmhouse, with smoke from the chimney and a pot on the fire, and a sign on the gate promising food and medicine to anybody hungry. Zofia tears the sign off the gate without slowing down. The Cult's people come out of the barn, and their dead come with them.",
+      "between": [
+        "Zofia uses what the Cult taught her with grim efficiency, against the people who taught it, and swears in Polish the whole time.",
+        "The dead workers come out of the fields, shuffling, with their tools. Zofia looks at every face as it comes, quickly, the way you check a crowd for somebody."
+      ],
+      "won": "The Cult's people are dead and the barn's open. Inside, sitting at a table, is an old woman in a grey dress, dead and raised, shuffling a deck of cards over and over without knowing why. Zofia stops in the doorway. She says one word, babcia, very quietly, and the old woman doesn't look up.",
+      "objective": "rq_zofia_farmhouse",
+      "where": "the Cult's farmhouse in Gahrron's Withering",
+      "recruit": "zofia_cultist"
+    },
+    "rq_santiago_cinder_flats": {
+      "zone": "The Ashen Reach",
+      "at": [
+        127,
+        81
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": true,
+      "waves": [
+        [
+          "Scoria Fire Elemental",
+          "Sulphur Raptor"
+        ],
+        [
+          "Ashplain Basilisk",
+          "Scoria Fire Elemental"
+        ],
+        [
+          "Scoria Fire Elemental",
+          "Sulphur Raptor",
+          "Scoria Fire Elemental"
+        ]
+      ],
+      "intro": "Out on the Cinder Flats the scoria stone runs in veins through the ash, black and glassy, and the elementals grow out of the same veins. Santiago kneels by the best of it with a chisel, tracing lines on it with his finger before he cuts. The runes on his arms start to burn as the ground wakes up.",
+      "between": [
+        "Santiago fights with burning runed blades, flashy and precise, every cut a clean line, and he grins while he does it.",
+        "A basilisk comes out of the ash haze. Santiago talks you through the burn it leaves, gently, the way he'd talk a first timer through a needle."
+      ],
+      "won": "The Flats are quiet. Santiago prises out a slab of scoria the size of a book, black as night with a grain like silk, and holds it up to the light. He says it's perfect, pues, perfect, and he kisses it.",
+      "objective": "rq_santiago_cinder_flats",
+      "where": "the scoria veins on the Cinder Flats",
+      "recruit": "santiago_runemaster"
+    },
+    "rq_emiliano_drakes": {
+      "zone": "The Ashen Reach",
+      "at": [
+        117,
+        123
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": true,
+      "waves": [
+        [
+          "Calderaborn Drake",
+          "Ventborn Flame Spirit"
+        ],
+        [
+          "Calderaborn Drake",
+          "Crag Earth Elemental"
+        ],
+        [
+          "Calderaborn Drake",
+          "Calderaborn Drake",
+          "Ventborn Flame Spirit"
+        ]
+      ],
+      "intro": "The drakes of the Emberdeep Approach breathe fire gold and scarlet, and Emiliano wants to see it from close enough to learn it, which is very close indeed. He walks straight up to the first one with his arms out, like he's stepping into a ring. The drake obliges.",
+      "between": [
+        "Emiliano stands in the drake's breath a heartbeat longer than anybody sane would, watching how it shapes the flame, and comes out grinning with his hands unburned.",
+        "A second drake comes down off the crags. Emiliano tells it, out loud, that its timing's terrible and its colour's beautiful, and he learns from both."
+      ],
+      "won": "The Approach goes quiet. Emiliano breathes out, slowly, and the fire that comes out of him is gold and scarlet, in the shape of a little dragon that turns once in the air and goes out. He laughs so hard he has to sit down.",
+      "objective": "rq_emiliano_drakes",
+      "where": "the drakes of the Emberdeep Approach",
+      "recruit": "emiliano_pyromancer"
     }
   }
 }

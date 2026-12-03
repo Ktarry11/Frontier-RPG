@@ -7364,6 +7364,343 @@
       "reward_gold": 23400,
       "unique_item_defs": [],
       "completes_bond": "luka_stormbringer"
+    },
+    {
+      "quest_id": "rq_zofia_where",
+      "title": "She Says Where",
+      "giver_npc_id": "wpln_pf_sister",
+      "turn_in_npc_id": "wpln_pf_sister",
+      "zone": "western_plaguelands_north",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Zofia answered insurance calls in Lodz for eight years, people shouting at her about things she couldn't fix, while she studied accounting at night, two exams from finishing. She came through in the first winter with her grandmother, Babcia Halina, who'd raised her and cheated at cards every game. They were starving, and the Cult of the Damned offered Zofia power and her grandmother food and medicine. Zofia said yes for both of them. Sister Crane at the Pale Watch has heard the rest from Zofia, the parts she'll say, so ask her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_bargain",
+            "the_farmhouse",
+            "zofia"
+          ]
+        }
+      ],
+      "accept_text": "She's finally told you where it is, then. Sit with me, and I'll tell you what she told me. Not the first year, she won't have that told.",
+      "turn_in_text": "Gahrron's Withering, the farmhouse with the sign on the gate, still taking them in. Our scouts have watched it a season and never seen anybody come out who went in hungry. Go with her, and stand where she can see you. She'll want to do the burning herself.",
+      "next_quest_id": "rq_zofia_farmhouse",
+      "recruit": "zofia_cultist",
+      "with_recruit": "zofia_cultist",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_zofia_farmhouse",
+      "title": "Shuffling",
+      "giver_npc_id": "wpln_pf_sister",
+      "turn_in_npc_id": "wpln_pf_sister",
+      "zone": "western_plaguelands_north",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "The Cult house where Zofia and her grandmother were taken in is a farmhouse in Gahrron's Withering, with a sign on the gate offering food and medicine to anybody hungry. It's still taking them in, and putting them to work, alive or not. Zofia means to burn it to the ground. The Cult's people and their raised dead will be waiting. Go in with her, and stand where she can see you.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_zofia_farmhouse",
+          "count": 1,
+          "label": "Burn the Cult's farmhouse with Zofia"
+        }
+      ],
+      "accept_text": "Stand where she can see you, all the way in. And whatever's in there, let her decide what to do with it.",
+      "turn_in_text": "She brought the old woman out of the barn herself, and laid her down in the field, and put her to rest with her own hands and what the Cult taught her. The old woman went still holding the cards. Then Zofia burned the farmhouse, and the barn, and the sign, and stood there till it was all ash. Her grandmother didn't die in their care. They raised her and kept her working, three years.",
+      "next_quest_id": "rq_zofia_aces",
+      "recruit": "zofia_cultist",
+      "with_recruit": "zofia_cultist",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_zofia_aces",
+      "title": "Five Aces",
+      "giver_npc_id": "wpln_pf_sister",
+      "turn_in_npc_id": "wpln_pf_sister",
+      "zone": "western_plaguelands_north",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Babcia Halina didn't die in the Cult's care. They raised her and kept her working at the farmhouse in Gahrron's Withering for three years, shuffling cards at a table without knowing why. Zofia laid her to rest herself, and burned the farmhouse to ash. She came back to the Pale Watch with the deck of cards in her coat. Sister Crane has been sitting with her. Ask her how Zofia is.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_rest",
+            "the_deck",
+            "the_laugh"
+          ]
+        }
+      ],
+      "accept_text": "Come in, quietly. She's at my table with the cards. She asked for you.",
+      "turn_in_text": "She's asleep at last, in the chair, with the deck in her lap. She told me she's going to finish her accounting course, and burn every Cult house in the north, in that order or the other. I believe her about both. Thank you for standing where she could see you. She'd never say it herself.",
+      "next_quest_id": null,
+      "recruit": "zofia_cultist",
+      "with_recruit": "zofia_cultist",
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [],
+      "completes_bond": "zofia_cultist"
+    },
+    {
+      "quest_id": "rq_sherif_sickness",
+      "title": "Half an Antidote",
+      "giver_npc_id": "bs_geologist",
+      "turn_in_npc_id": "bs_geologist",
+      "zone": "black_strand",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Sherif fumigated apartment blocks and restaurants in Cairo for fifteen years in his father's pest control business, and once a storeroom of the Egyptian Museum, where the beetles were eating a crate marked don't open. He was engaged to Mariam, a pharmacist he met fumigating her shop, and the wedding was set for the spring. Here venom listens to him, and he says it's the same job. Now a sickness from the hive's stings is spreading through the camps on the Black Strand. Noor Haddad has been tracking the cases, so ask her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sickness",
+            "the_catalogue",
+            "the_hive_mother"
+          ]
+        }
+      ],
+      "accept_text": "The bug man wants the numbers? Sit down, I've got them all, and none of them are good.",
+      "turn_in_text": "Right, then, it's the Hive-Mother, at the bottom of the hive, past everything else. Nobody's been down that far and come back. He says the venom will tell him the cure, if he can get it fresh. He's packed three glass jars and a sandwich, and he's smiling. I don't understand him at all.",
+      "next_quest_id": "rq_sherif_deepest",
+      "recruit": "omar_venomancer",
+      "with_recruit": "omar_venomancer",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_sherif_deepest",
+      "title": "Just a Very Big Wasp",
+      "giver_npc_id": "bs_geologist",
+      "turn_in_npc_id": "bs_geologist",
+      "zone": "black_strand",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Sherif's catalogue says the cure for the hive sickness is in the venom of Hive-Mother Ahn'thera, at the very bottom of the Royal Hive, past everything else that lives there. Nobody has been down that far and come back up. He's packed three glass jars and a sandwich. He wants the venom fresh, from the source. Go down with him, and bring the jars back to Noor Haddad full.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive-Mother Ahn'thera",
+          "count": 1,
+          "zone": "the_royal_hive",
+          "label": "Take venom from Hive-Mother Ahn'thera with Sherif"
+        }
+      ],
+      "accept_text": "Three jars, full, and the both of you, please. In that order, he says, and I'm not sure he's joking.",
+      "turn_in_text": "Three jars full and the both of you back, and I didn't think I'd see either. He made the antidote at my bench in a night and it works, the first two cases are already better. The healers from the south arrived at the Bottom Step this morning to collect it for the camps. Their leader's looking at his work right now, and he's gone a very strange colour.",
+      "next_quest_id": "rq_sherif_spring",
+      "recruit": "omar_venomancer",
+      "with_recruit": "omar_venomancer",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_sherif_spring",
+      "title": "It's Always Spring Somewhere",
+      "giver_npc_id": "bs_geologist",
+      "turn_in_npc_id": "rq_mariam_fawzy",
+      "zone": "black_strand",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Sherif made the antidote for the hive sickness in a night, from the Hive-Mother's venom, and it works. A party of healers came up from the south to collect it for the camps, and they're at the Bottom Step. Their leader is a woman with a pharmacist's bag. She's just told Sherif, in front of everybody, which part of his antidote is wrong. Go and meet her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_antidote",
+            "the_notes",
+            "the_wedding"
+          ]
+        }
+      ],
+      "accept_text": "Go on down to the Bottom Step. You'll want to see his face, I promise you.",
+      "turn_in_text": "We fixed it together in an afternoon, the way I told him to fix the chemicals in my shop the day we met. He's been laughing on and off ever since, and it's very unprofessional, and I don't care. Two years I sent notes to every hub asking for a pest controller who'd be near things that sting. Of course he was in a wasp's nest.",
+      "next_quest_id": null,
+      "recruit": "omar_venomancer",
+      "with_recruit": "omar_venomancer",
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [],
+      "completes_bond": "omar_venomancer"
+    },
+    {
+      "quest_id": "rq_santiago_design",
+      "title": "A Rune Nobody's Cut",
+      "giver_npc_id": "ar_works_assayer",
+      "turn_in_npc_id": "ar_works_assayer",
+      "zone": "ashen_reach",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Santiago tattooed people in a shop in Laureles, in Medellin, for nine years, with a waiting list that ran for months, and he put his little brother Julian through a good school in Bogota on it. Here runes started showing up in his work within a month, and his arms are proof he worked out how. He's filled three notebooks trying to design a rune nobody's cut before, and now he's close: a rune of finding, to point the way to someone you've lost. Assayer Halfweight knows every stone on the Reach. Ask her which one will hold it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_rune",
+            "the_stone",
+            "santiago"
+          ]
+        }
+      ],
+      "accept_text": "The tattooed lad's after stone again? Sit down here, and I'll tell you what I told him, and he won't like it.",
+      "turn_in_text": "Scoria, then, from the Cinder Flats, the black glassy stuff with the silk grain, in the worst of the Flats where the elementals breed. Nothing else on the Reach will take a line that fine and hold it. Bring me a slab and I'll dress it for him. He says he'll cut it in one night, and I don't doubt him.",
+      "next_quest_id": "rq_santiago_cinder_flats",
+      "recruit": "santiago_runemaster",
+      "with_recruit": "santiago_runemaster",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_santiago_cinder_flats",
+      "title": "Scoria",
+      "giver_npc_id": "ar_works_assayer",
+      "turn_in_npc_id": "ar_works_assayer",
+      "zone": "ashen_reach",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "The only stone on the Ashen Reach that'll hold a rune of finding is scoria, black and glassy with a grain like silk, and it grows in veins in the worst of the Cinder Flats, where the fire elementals breed out of the same rock. Santiago needs a slab the size of a book. He'll choose it himself, tracing lines on it before he cuts. Keep the Flats off him while he does. Bring the slab back to Assayer Halfweight.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_santiago_cinder_flats",
+          "count": 1,
+          "label": "Cut scoria from the Cinder Flats with Santiago"
+        }
+      ],
+      "accept_text": "A slab the size of a book, no cracks, and don't drop it. I'll know if you've dropped it.",
+      "turn_in_text": "A beautiful slab, and I dressed it for him, and he cut it last night, all night, one line after another, without a single mistake I could see. At dawn it started to glow. He held it in his hands and said his brother's name, and it pointed. Then he sat down very suddenly. Go and see him, please.",
+      "next_quest_id": "rq_santiago_finding",
+      "recruit": "santiago_runemaster",
+      "with_recruit": "santiago_runemaster",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_santiago_finding",
+      "title": "A Line He Can't Take Back",
+      "giver_npc_id": "ar_works_assayer",
+      "turn_in_npc_id": "ar_works_assayer",
+      "zone": "ashen_reach",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Santiago cut the rune of finding into the scoria in a single night, one perfect line after another, and at dawn it glowed. He held it and said his brother's name, and it pointed. Then he sat down very suddenly, and he hasn't said much since. Assayer Halfweight was with him when it happened. Ask her where it pointed.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "where_it_pointed",
+            "the_forearm",
+            "the_design"
+          ]
+        }
+      ],
+      "accept_text": "Come to the works, he's still there. He's not sure if it's good news, and neither am I.",
+      "turn_in_text": "He's given me the design, all three notebooks of it, for the smiths, so anybody who's lost somebody can cut one and look. Three people have asked already. He says it's the best thing he's ever drawn, and that it isn't his any more, and that he likes that. I've never seen a man give something away so happily and look so sad.",
+      "next_quest_id": null,
+      "recruit": "santiago_runemaster",
+      "with_recruit": "santiago_runemaster",
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [],
+      "completes_bond": "santiago_runemaster"
+    },
+    {
+      "quest_id": "rq_emiliano_circus",
+      "title": "The Main Slot",
+      "giver_npc_id": "rq_zazzi_bellweather",
+      "turn_in_npc_id": "rq_zazzi_bellweather",
+      "zone": "cinderwharf",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Emiliano breathed fire at the traffic lights by the zocalo in Oaxaca for eleven years, two minutes a red light, for coins from car windows, and helped his mother raise his four sisters on it. Every year he auditioned for the travelling circus, and every year they said next year. Here the fire took to him at once, dragon coloured, and he's never once burned himself. Now a goblin circus with a real tent has come to Cinderwharf. Ringmistress Bellweather has an offer, so hear it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_offer",
+            "dragonfire",
+            "emiliano"
+          ]
+        }
+      ],
+      "accept_text": "The fire boy's manager, are you? Sit, sit down, sugar, let's talk about the main slot.",
+      "turn_in_text": "So that's the deal, dragonfire or nothing. There are drakes on the Emberdeep Approach that breathe it gold and scarlet, and if he can get close enough to learn it without getting cooked, the main slot's his. I've already had the posters painted with his name on, because I'm an optimist. They're going up and down the coast.",
+      "next_quest_id": "rq_emiliano_drakes",
+      "recruit": "emiliano_pyromancer",
+      "with_recruit": "emiliano_pyromancer",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_emiliano_drakes",
+      "title": "Gold and Scarlet",
+      "giver_npc_id": "rq_zazzi_bellweather",
+      "turn_in_npc_id": "rq_zazzi_bellweather",
+      "zone": "ashen_reach",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "The drakes on the Emberdeep Approach breathe fire gold and scarlet, and Emiliano needs to see it closely enough to learn it for Zazzi Bellweather's main slot. Closely enough, in his words, means very close indeed. He's going to walk straight up to them with his arms out. Keep the rest of the Approach off him while he studies. Then bring him back to the circus in one piece.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_emiliano_drakes",
+          "count": 1,
+          "label": "Study the drakes' fire on the Emberdeep Approach with Emiliano"
+        }
+      ],
+      "accept_text": "Bring him back with his eyebrows, sugar. The posters show eyebrows.",
+      "turn_in_text": "He walked into my tent this morning and breathed a little dragon, gold and scarlet, turning in the air, and my whole crew screamed. The main slot's his, tomorrow night, and we've sold every seat. The posters went all the way down the coast, to every camp. Get a seat in the front, you've earned it.",
+      "next_quest_id": "rq_emiliano_front_row",
+      "recruit": "emiliano_pyromancer",
+      "with_recruit": "emiliano_pyromancer",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_emiliano_front_row",
+      "title": "The Front Row",
+      "giver_npc_id": "rq_zazzi_bellweather",
+      "turn_in_npc_id": "rq_elvira_vargas",
+      "zone": "cinderwharf",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Emiliano's show was last night, the main slot, under a full tent. He walked out into the ring and breathed a dragon's fire in the shape of a dragon, and the tent screamed. In the front row, cheering louder than anyone, were a woman and four young women. Zazzi Bellweather says you should meet them. Find Dona Elvira Vargas.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_poster",
+            "the_show",
+            "careful"
+          ]
+        }
+      ],
+      "accept_text": "Go and say hello to the front row, sugar. They've been crying since the interval.",
+      "turn_in_text": "We're going with the circus, all of us, the girls and me, in a wagon behind his. Somebody's got to keep him fed. He sent money home every week for three years, he says, on every ship, to nobody. I'll take it all now, every coin, and he can start again. Thank you for bringing my boy back from those dragons with his eyebrows.",
+      "next_quest_id": null,
+      "recruit": "emiliano_pyromancer",
+      "with_recruit": "emiliano_pyromancer",
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [],
+      "completes_bond": "emiliano_pyromancer"
     }
   ],
   "topics": {
@@ -9396,6 +9733,118 @@
         "label": "What's Luka going to do now?",
         "response": "Sail his new boat north to the camp, the Ashclaim gave it to him like they promised. Three days up the coast, and he's already planned the course and read the sky for all of them. He's going to walk into that konoba and sit at the table by the window. I've never seen him so frightened of anything."
       }
+    },
+    "rq_zofia_where": {
+      "the_bargain": {
+        "label": "What happened in the first winter?",
+        "response": "She and her grandmother were starving in the snow, and the old woman was sick. The Cult found them and offered Zofia power, so she'd never be powerless again, and her grandmother food and medicine. She said yes, for both of them. She's never once pretended it was anything but a choice."
+      },
+      "the_farmhouse": {
+        "label": "Where's the Cult house?",
+        "response": "A farmhouse in Gahrron's Withering, in the north, with a sign on the gate offering food and medicine to anybody hungry. It's where the Cult took Zofia and her grandmother in. It's still doing it, she says, taking in starving newcomers, putting them to work, alive or not. Our scouts have counted the smoke from its chimney every day for a season."
+      },
+      "zofia": {
+        "label": "What happened to her grandmother?",
+        "response": "She left Andorhal alone, at night, a year after, with three of their books. They'd told her the winter before that her grandmother died in their care, of the sickness. She believes it. She's never let herself look any harder at it than that."
+      }
+    },
+    "rq_zofia_aces": {
+      "the_rest": {
+        "label": "How did she lay her grandmother to rest?",
+        "response": "With her own hands, in the field outside the barn, and with the power the Cult gave her, the same power, turned the other way. She talked to the old woman in Polish the whole time, quietly, like she was tucking her in. The old woman went still holding the cards. Zofia didn't take them out of her hands."
+      },
+      "the_deck": {
+        "label": "What about the cards?",
+        "response": "She took them after, the deck, and she's been shuffling it at my table ever since. An hour ago she counted it, out of habit, she says, and found five aces in it, five of them. Her grandmother cheated at cards her whole life, every game, and she taught Zofia to cheat back. Zofia counted it twice more to be sure."
+      },
+      "the_laugh": {
+        "label": "How's Zofia now?",
+        "response": "She laughed when she found the fifth ace, really laughed, for the first time since I've known her. She said the old witch cheated at the last hand, even then. And then she stopped laughing, all at once. I held her hand till she let go of mine."
+      }
+    },
+    "rq_sherif_sickness": {
+      "the_sickness": {
+        "label": "What's the sickness?",
+        "response": "A sting from the hive's wasps goes bad after a day, fever, swelling, then the blood starts to thicken. Twelve cases on the Strand this month, and three dead, two of them children. Nothing we've got touches it. The healers from the south have been sent for."
+      },
+      "the_catalogue": {
+        "label": "What does Sherif's catalogue say?",
+        "response": "He's catalogued every creature in the first chambers of the hive, every sting, every venom, like a survey. He says all the wasps' venom comes from the same source, the queen at the bottom, the Hive-Mother. A poison you understand is half an antidote, he keeps saying. I've started saying it too."
+      },
+      "the_hive_mother": {
+        "label": "What's at the bottom of the hive?",
+        "response": "The Hive-Mother, Ahn'thera, at the very bottom, past the warden and the brood nurse and the tunnel king. Nobody's reached her and come back up. He needs her venom fresh, from the source. He says it's just a very big wasp."
+      }
+    },
+    "rq_sherif_spring": {
+      "the_antidote": {
+        "label": "What was wrong with his antidote?",
+        "response": "Too much of the venom and not enough of the binder, so it works, but it'll make half of them sick for a week. I told him so, in front of everybody, the way I told him not to put his chemicals near my stock in Cairo. He looked at me and started laughing. He couldn't stop."
+      },
+      "the_notes": {
+        "label": "How did you end up here?",
+        "response": "Two years in the camps in the south, as their pharmacist, and every month I sent a note to every hub. Looking for Sherif Gamal, pest controller, Cairo, probably somewhere near things that sting. When they asked for healers for a hive sickness, I volunteered before they'd finished asking. I didn't even pack properly."
+      },
+      "the_wedding": {
+        "label": "Is the wedding still on?",
+        "response": "He asked me that ten minutes ago, with venom on his hands, in front of the whole camp. The spring wedding, he said, is it still on. I told him it's always spring somewhere. He took that as yes, which it was."
+      }
+    },
+    "rq_santiago_design": {
+      "the_rune": {
+        "label": "What's a rune of finding?",
+        "response": "He's drawn it for me forty times, a spiral of lines that closes on itself, very fine work. He says if you cut it right and hold the name of somebody you've lost in your head, it'll glow and point the way to them. Nobody's ever cut one, he says. I'd say nobody's ever been mad enough to try."
+      },
+      "the_stone": {
+        "label": "Which stone will hold it?",
+        "response": "Scoria, from the Cinder Flats, black and glassy with a grain like silk, the only stone on the Reach that'll take a line that fine without cracking. It grows in veins in the worst ground out there, where the fire elementals come out of the same veins. You'll need a good slab, the size of a book. I'll dress it myself when you bring it."
+      },
+      "santiago": {
+        "label": "Who's he hoping to find?",
+        "response": "His little brother, Julian, he says, at a school in Bogota when the worlds joined, a long way from their mother. He paid for that school with nine years of tattoos and never once complained, his cousin told him, and he told me. He doesn't talk about the brother much. He draws, mostly."
+      }
+    },
+    "rq_santiago_finding": {
+      "where_it_pointed": {
+        "label": "Where did the rune point?",
+        "response": "Far away, off the edge of every map anybody has, out past the sea and the ice and whatever's beyond them. It glowed bright for a breath, pointing out over the water, and then it faded, slowly, like a coal going out. That's not nothing, he says. It means he's somewhere."
+      },
+      "the_forearm": {
+        "label": "What did Santiago do then?",
+        "response": "He took his needle and cut the rune of finding into his own forearm, right there at my bench, a new line among all the others. He says it'll glow if he ever gets close to his brother, wherever that is. It took him four hours and he never flinched once. He talked to me the whole time, about his brother."
+      },
+      "the_design": {
+        "label": "What's he doing with the design?",
+        "response": "Giving it away, to the Ashclaim's smiths, so anybody can cut a rune of finding for the people they've lost. He says nobody should have to cut it alone in the dark the way he did. The first woman who used one found her husband, three camps away. Santiago cried harder about that than about his own."
+      }
+    },
+    "rq_emiliano_circus": {
+      "the_offer": {
+        "label": "What's the offer?",
+        "response": "The main slot, sugar, the big finish, under the big top, every night we're in town and every town after. Full billing, his name on the posters, a share of the gate. All he has to do is bring me something nobody's seen, ever. I've seen a lot."
+      },
+      "dragonfire": {
+        "label": "What does dragonfire mean?",
+        "response": "A fire act with real dragonfire in it, the gold and scarlet kind, shaped, the way a drake breathes it. Not lamp oil, not a trick. He says he can learn it if he watches a drake breathe close enough. I told him that's how most people die."
+      },
+      "emiliano": {
+        "label": "What do you make of Emiliano?",
+        "response": "Cocky, fast, a born talker, and he lit my forge from across the yard on a bet. He's got the best patter I've heard on a human. He sends money home on every ship that leaves this port, every week, and he doesn't know where home is. I like him."
+      }
+    },
+    "rq_emiliano_front_row": {
+      "the_poster": {
+        "label": "How did you find him?",
+        "response": "My second girl, Lupita, saw a circus poster on a wall in our camp down the coast, with a fire breather on it and a name in big letters. She screamed so loud the whole camp came running. She dragged all of us here, four days on the road. I didn't believe it till he walked into the ring."
+      },
+      "the_show": {
+        "label": "How was the show?",
+        "response": "He breathed a dragon, gold and red, in the shape of a dragon, flying round the tent, and everybody screamed, and I screamed loudest. Eleven years he did tricks at a traffic light for coins. Last night three hundred people paid to see him. My boy, in a real tent."
+      },
+      "careful": {
+        "label": "What did you say to him?",
+        "response": "I told him he should have been careful, the way I've told him every day since he was fourteen. He showed me his hands, both of them, and said he was. Not a mark on them, eleven years and dragons. I cried anyway, mothers do."
+      }
     }
   },
   "recruits": {
@@ -10147,6 +10596,42 @@
         "rq_luka_offer": "Ask her about the boat, please. I'll only ask about the lines, and she'll think I'm being rude about her boat.",
         "rq_luka_storm_run": "Hold on, and stay low. Ajme, here's the bura. Polako, polako, we go through the middle.",
         "rq_luka_konoba": "Marko, sit, sit down with me, you're dripping on my new boat. Ajme, look at you."
+      }
+    },
+    "zofia_cultist": {
+      "ask": "No, I'll tell you the place now. A farmhouse in Gahrron's Withering, still taking in starving newcomers, still using them. That's where they took me and Babcia, the first winter. I'm going to burn it down, and I'd like you there so nobody talks down to me while I do it.",
+      "after": "Five aces in that deck, can you believe it, five. She cheated at the last hand, the old witch, even then. I keep the cards in my coat. The farmhouse is ash, and I'm going to finish my accounting course, and I'm not joking about either.",
+      "lines": {
+        "rq_zofia_where": "Ask her, please. I'll stand over here and not listen, and if she says anything about the first year, she's lying.",
+        "rq_zofia_farmhouse": "Don't talk to me in there. Kurwa, I mean it, not one word, whatever happens.",
+        "rq_zofia_aces": "Sit down, no, sit, please. I want to show you something about these cards."
+      }
+    },
+    "omar_venomancer": {
+      "ask": "There's a sickness going round the Strand camps from the hive's stings, ya basha, and nobody can treat it. My catalogue says the answer's in the venom of the Hive-Mother, right at the bottom. Don't swat at anything on the way down, it only annoys them.",
+      "after": "She told me my antidote was wrong, in front of everybody, and she was right, and I nearly died laughing. We fixed it together in an afternoon. I asked her if the spring wedding's still on, and she said it's always spring somewhere. Maalesh, I'm the happiest man under the ground.",
+      "lines": {
+        "rq_sherif_sickness": "Ask her for the cases, please. I want to hear the numbers before I hear the stories.",
+        "rq_sherif_deepest": "Don't swat, don't panic, don't breathe too loud. It's the same job, ya basha, the bugs are just bigger.",
+        "rq_sherif_spring": "Mariam, Mariam, ya habibti, it's you, of course it's you, you're telling me I'm wrong."
+      }
+    },
+    "santiago_runemaster": {
+      "ask": "Parce, I'm close to a new rune, a rune of finding, one that points at somebody you've lost. I need a stone good enough to cut it into, and only one kind will hold it, out on the Cinder Flats, in the worst of it. Come and help me get it, and then watch me work.",
+      "after": "It's on my arm now, the rune of finding, the newest line I've got, and it'll glow if I ever get close to him. The smiths have the design, and three people have already used it, and one of them found her husband. Julian's out there somewhere, and I've decided that means alive, pues.",
+      "lines": {
+        "rq_santiago_design": "Ask her about the stone, parce. I'll only start drawing on her table, and she hates that.",
+        "rq_santiago_cinder_flats": "Every line's a line you can't take back, parce, so don't rush me. Bacano, here they come.",
+        "rq_santiago_finding": "It pointed, parce, it pointed. Ask her where, please, I can't say it right yet."
+      }
+    },
+    "emiliano_pyromancer": {
+      "ask": "Orale, carnal, there's a goblin circus in Cinderwharf with a real tent, and the ringmistress says the main slot's mine if I can show her dragonfire, real dragonfire, the gold kind. So I need to go and look at a drake breathing, very closely. You'll come, it'll be a show.",
+      "after": "Mama said I should've been careful, and I showed her my hands, and she cried anyway. The girls are learning to juggle, badly, and the wagon's a disaster. I'm in a real tent, carnal, every night, and they pay to get in. Clap, would you? I like it when you clap.",
+      "lines": {
+        "rq_emiliano_circus": "Let her talk, carnal, I'll do my hands thing if she needs convincing. Watch, no burns.",
+        "rq_emiliano_drakes": "Watch this, carnal, and don't try it at home. I'm going to stand in it and look.",
+        "rq_emiliano_front_row": "Mama, Mama, and the girls, all of them, ay, carnal, I can't see, there's smoke in my eyes."
       }
     }
   }
