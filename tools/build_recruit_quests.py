@@ -231,9 +231,14 @@ def build():
             if t is None:
                 bad.append(f"{rid} fight {fid}: no zone {f['zone']}")
                 continue
-            at = tuple(f["at"]) if f.get("at") else _sub_spot(t, f["sub"])
+            if f.get("at"):
+                at = tuple(f["at"])
+            elif f.get("near"):
+                at = _near_free(t, f["near"][0], f["near"][1], set(), set())
+            else:
+                at = _sub_spot(t, f["sub"])
             if at is None or not t.is_walkable(*at):
-                bad.append(f"{rid} fight {fid}: no walkable spot in {f.get('sub') or f.get('at')}")
+                bad.append(f"{rid} fight {fid}: no walkable spot in {f.get('sub') or f.get('at') or f.get('near')}")
                 continue
             fights[fid] = {"zone": f["zone"], "at": list(at), "radius": 3, "level": f["level"],
                            "scales": bool(f.get("scales")), "waves": f["waves"], "intro": f["intro"],
