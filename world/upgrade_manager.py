@@ -164,6 +164,15 @@ MATERIAL_KITS = {
     "upgrade_kit_thistledown": "thistledown",
 }
 
+# AND EVERY MATERIAL LEFT WITHOUT ONE (Kyle, 2 Dec 2026: "We 100% need kits"): the Master tier and the rest, written
+# by tools/build_missing_kits.py into data/professions/extra_kits.json and merged in here, so the table above stays
+# the hand-written part and the generated part can be rebuilt.
+try:
+    MATERIAL_KITS.update(json.loads((Path(__file__).resolve().parent.parent / "data" / "professions" /
+                                     "extra_kits.json").read_text(encoding="utf-8")).get("kits", {}))
+except (OSError, ValueError):
+    pass
+
 
 def _rarity_order():
     """The real rarity ladder, in real low->high order, read directly

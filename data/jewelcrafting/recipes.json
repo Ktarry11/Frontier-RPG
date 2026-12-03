@@ -7654,7 +7654,7 @@
         "stat_template": "int_caster",
         "item_level": 55,
         "rarity": "rare",
-        "material_tier": null,
+        "material_tier": "truesilver",
         "identity": "caster",
         "flavor": "",
         "item": {
@@ -8054,6 +8054,44 @@
       "specialisation": "gem_cutter",
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "tool": "jewelers_kit"
+    },
+    "kit_gold": {
+      "name": "Gold Upgrade Kit",
+      "skill_required": 150,
+      "skill_range": [
+        155,
+        165,
+        175,
+        185
+      ],
+      "source": "trainer",
+      "inputs": {
+        "bar_gold": 4,
+        "flux_strong": 1
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_gold"
+      }
+    },
+    "kit_silver": {
+      "name": "Silver Upgrade Kit",
+      "skill_required": 85,
+      "skill_range": [
+        90,
+        100,
+        110,
+        120
+      ],
+      "source": "trainer",
+      "inputs": {
+        "bar_silver": 4,
+        "flux_strong": 1
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_silver"
+      }
     }
   }
 }
