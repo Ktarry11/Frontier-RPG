@@ -3610,6 +3610,14 @@
         "category": "quest",
         "description": "A small tarred boot with a brass toe. It's been chewed.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ts_brass",
+        "name": "Wreck Brass Fitting",
+        "category": "quest",
+        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Ashfur Gorilla": [
@@ -3619,6 +3627,14 @@
         "category": "quest",
         "description": "A wad of grey bark, chewed soft. The gorillas pack it on their burns.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ts_pelt",
+        "name": "Ash-Proof Pelt",
+        "category": "quest",
+        "description": "A thick dark pelt with fur so close the ash just slides off it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Shallows Snapper": [
@@ -3659,6 +3675,14 @@
         "description": "A hardbound book swollen with sea water. The writing is in ink, in a language the dwarves and goblins don't read.",
         "chance": 0.22,
         "starts_quest_id": "tmp_the_ships_log"
+      },
+      {
+        "item_id": "cb_ts_brass",
+        "name": "Wreck Brass Fitting",
+        "category": "quest",
+        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Gate-Squatter Brawler": [
@@ -4103,6 +4127,14 @@
         "category": "quest",
         "description": "A clot of the Bloodvenom's poison, green and slow, sealed in wax so it can't touch the skin.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_nf_ooze",
+        "name": "Sealed Fel Sample",
+        "category": "quest",
+        "description": "A stoppered flask of thick green fluid, faintly warm, which smells of rotting leaves.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Warpwood Treant": [
@@ -4518,6 +4550,14 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_bone_dust",
+        "name": "Vial of Plague-Dust",
+        "category": "quest",
+        "description": "A small corked vial of grey dust that clings to the glass and never quite settles.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Blackwood Drowned": [
@@ -4573,6 +4613,14 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_reagent",
+        "name": "Sealed Cauldron Reagent",
+        "category": "quest",
+        "description": "A wax-sealed jar of thick green paste that bubbles very slowly, all on its own.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Crossing Abomination": [
@@ -4702,6 +4750,14 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_reagent",
+        "name": "Sealed Cauldron Reagent",
+        "category": "quest",
+        "description": "A wax-sealed jar of thick green paste that bubbles very slowly, all on its own.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Felstone Cultist": [
@@ -4986,6 +5042,14 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_bone_dust",
+        "name": "Vial of Plague-Dust",
+        "category": "quest",
+        "description": "A small corked vial of grey dust that clings to the glass and never quite settles.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Withering Cultist": [
@@ -4998,6 +5062,14 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_wn_sample",
+        "name": "Sealed Plague Sample",
+        "category": "quest",
+        "description": "A stoppered vial of grey-green fluid that clouds the glass from the inside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Withering Ghoul": [
@@ -5221,6 +5293,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_orders",
+        "name": "Sealed Scarlet Orders",
+        "category": "quest",
+        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Field Chaplain": [
@@ -5240,6 +5320,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ws_orders",
+        "name": "Sealed Scarlet Orders",
+        "category": "quest",
+        "description": "A folded letter sealed in red wax, with a flame pressed into the seal and nothing written on the outside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Lumberjack": [
@@ -5259,6 +5347,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_wn_plank",
+        "name": "Seasoned Plank",
+        "category": "quest",
+        "description": "A straight plank of good oak, dried properly and stamped with a Scarlet mark that's easy to plane off.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Sawyer": [
@@ -5278,6 +5374,14 @@
         "amount": 1,
         "icon_id": "qi_signet",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_wn_plank",
+        "name": "Seasoned Plank",
+        "category": "quest",
+        "description": "A straight plank of good oak, dried properly and stamped with a Scarlet mark that's easy to plane off.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scarlet Woodsman Archer": [
@@ -5484,6 +5588,14 @@
         "category": "quest",
         "description": "A jar of green sludge that crawled out of the Withering's cauldron. It presses against the lid.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_wn_sample",
+        "name": "Sealed Plague Sample",
+        "category": "quest",
+        "description": "A stoppered vial of grey-green fluid that clouds the glass from the inside.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Blighted Stag": [
@@ -5493,6 +5605,14 @@
         "category": "quest",
         "description": "A tine of antler, sound under the grime. It'll carve, if you've got a good knife.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_wn_hide",
+        "name": "Plagued Hide",
+        "category": "quest",
+        "description": "A grey hide, tough as a boot sole, that needs a week of salting before anyone will touch it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Plaguewood Spider": [
@@ -8168,6 +8288,106 @@
         "name": "Ascendancy Cut Crystal",
         "category": "quest",
         "description": "A long thin crystal cut to a perfect point, which hums a single note when it's tapped.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Canopy Panther": [
+      {
+        "item_id": "cb_ts_pelt",
+        "name": "Ash-Proof Pelt",
+        "category": "quest",
+        "description": "A thick dark pelt with fur so close the ash just slides off it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Cinderslope Flame Spirit": [
+      {
+        "item_id": "cb_ts_ember",
+        "name": "Living Ember",
+        "category": "quest",
+        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ashwing Whelp": [
+      {
+        "item_id": "cb_ts_ember",
+        "name": "Living Ember",
+        "category": "quest",
+        "description": "A coal that never stops glowing, warm right through the jar it's kept in.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Fel-Rotted Bear": [
+      {
+        "item_id": "cb_nf_ooze",
+        "name": "Sealed Fel Sample",
+        "category": "quest",
+        "description": "A stoppered flask of thick green fluid, faintly warm, which smells of rotting leaves.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shadow Council Acolyte": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shadow Council Warlock": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jaedenar Hound Handler": [
+      {
+        "item_id": "cb_nf_letters",
+        "name": "Shadow Council Letter",
+        "category": "quest",
+        "description": "A folded letter in a cramped hand, written in a cipher that changes every few lines.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jadefire Rogue": [
+      {
+        "item_id": "cb_nf_horn",
+        "name": "Jadefire Horn",
+        "category": "quest",
+        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Jadefire Hellcaller": [
+      {
+        "item_id": "cb_nf_horn",
+        "name": "Jadefire Horn",
+        "category": "quest",
+        "description": "A curled black horn, warm to the touch, with green light deep in the grain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Rotting Worg": [
+      {
+        "item_id": "cb_wn_hide",
+        "name": "Plagued Hide",
+        "category": "quest",
+        "description": "A grey hide, tough as a boot sole, that needs a week of salting before anyone will touch it.",
         "chance": 0.75,
         "callboard": true
       }
