@@ -158,6 +158,13 @@ class QuestManager:
         # Scourge, the Pale Flame's from killing the Crusade). A repeatable quest goes back to NOT_STARTED when it's
         # turned in, so it is never a chain's predecessor (tools/qa_repeatable_quests.py holds that).
         quest.repeatable = bool(q_def.get("repeatable"))
+        # CRAFTING SPECIALISATIONS (world/specialisations.py; Kyle, 2 Dec 2026: "unlock at 225, yes", "can switch
+        # for gold + quest"). requires_trade: {"trade", "skill", "specialised"} - offered only to someone with the
+        # trade at that skill, and either not yet specialised in it (False) or specialised in something else (True).
+        # grants_specialisation: {"trade", "spec"} - turning the quest in makes you that specialist (a switch costs
+        # specialisations.switch_cost, checked before anything is handed over).
+        quest.requires_trade = q_def.get("requires_trade")
+        quest.grants_specialisation = q_def.get("grants_specialisation")
         return quest
 
     # ---------- Giver-facing queries (what does this NPC have to offer right now) ----------
@@ -249,10 +256,32 @@ class QuestManager:
         from world.faction_manager import get_faction_manager
         if not get_faction_manager().quest_requirement_met(quest_id):
             return False
+        if quest is not None and getattr(quest, "requires_trade", None) and not self._trade_ok(quest):
+            return False
         predecessor = self._find_predecessor(quest_id)
         if predecessor is None:
             return True
         return predecessor.status == QuestStatus.COMPLETED
+
+    #: whose trades a specialisation quest is checked against: the character at the quest giver, set by the quest
+    #: dialog and the overworld's quest markers (quests themselves are the party's, a trade is one character's)
+    viewer = None
+
+    def _trade_ok(self, quest):
+        req = quest.requires_trade
+        who = self.viewer
+        if who is None or not who.knows_profession(req["trade"]):
+            return False
+        if who.profession_skills.get(req["trade"], 0) < req.get("skill", 0):
+            return False
+        if getattr(who, "level", 1) < req.get("level", 0):
+            return False
+        from world import specialisations as S
+        have = S.of(who, req["trade"])
+        if req.get("specialised"):
+            target = (quest.grants_specialisation or {}).get("spec")
+            return bool(have) and have != target
+        return have is None
 
     def _find_predecessor(self, quest_id):
         for quest in self.quests.values():
@@ -332,6 +361,15 @@ class QuestManager:
         quest = self.quests.get(quest_id)
         if quest is None or quest.status != QuestStatus.READY_TO_TURN_IN:
             return False
+        # a specialisation switch is paid for before anything is handed over
+        self.last_error = None
+        grant = getattr(quest, "grants_specialisation", None)
+        if grant:
+            from world import specialisations as S
+            if S.of(player, grant["trade"]) and S.of(player, grant["trade"]) != grant["spec"]:
+                if party is None or getattr(party, "copper", 0) < S.switch_cost(player):
+                    self.last_error = f"Switching costs {S.switch_cost(player) // 10000} gold."
+                    return False
 
         from entities.loot_item import remove_loot_items
         for objective in quest.objectives:
@@ -387,6 +425,12 @@ class QuestManager:
         # departure_message are, for the dialog UI to render after this returns.
         from world.faction_manager import get_faction_manager
         self.faction_gain = get_faction_manager().award_for_quest(quest)
+
+        self.specialisation_message = None
+        if grant:
+            from world import specialisations as S
+            ok, msg = S.choose(player, grant["trade"], grant["spec"], party)
+            self.specialisation_message = msg
 
         quest.status = QuestStatus.COMPLETED
         if getattr(quest, "repeatable", False):

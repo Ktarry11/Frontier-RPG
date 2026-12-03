@@ -50,8 +50,17 @@ def findings():
         for t in ("blacksmithing", "alchemy", "engineering"):
             c.known_professions = list(set(getattr(c, "known_professions", []) or []) | {t})
             c.profession_skills[t] = skill
-        c.gold = 10 ** 7
         return c
+
+    class Purse:                           # the party's shared purse (entities/party.py)
+        def __init__(self, copper):
+            self.copper = copper
+
+        def remove_currency(self, n):
+            if self.copper >= n:
+                self.copper -= n
+                return True
+            return False
 
     # 2
     c = smith(skill=224)
@@ -61,11 +70,14 @@ def findings():
     if S.choose(c, "blacksmithing", "armorsmith")[0]:
         bad.append("a level 39 became an Armorsmith")
     c = smith()
-    g0 = c.gold
-    if not S.choose(c, "blacksmithing", "armorsmith")[0] or c.gold != g0:
+    purse = Purse(10 ** 7)
+    g0 = purse.copper
+    if not S.choose(c, "blacksmithing", "armorsmith", purse)[0] or purse.copper != g0:
         bad.append("the first choice failed or cost gold")
-    ok, _ = S.choose(c, "blacksmithing", "weaponsmith")
-    if not ok or c.gold != g0 - S.switch_cost(c) or c.profession_skills["blacksmithing"] != 225:
+    if S.choose(c, "blacksmithing", "weaponsmith", Purse(5))[0]:
+        bad.append("a switch went through on an empty purse")
+    ok, _ = S.choose(c, "blacksmithing", "weaponsmith", purse)
+    if not ok or purse.copper != g0 - S.switch_cost(c) or c.profession_skills["blacksmithing"] != 225:
         bad.append("a switch didn't charge its cost or lost skill")
 
     # 3
@@ -79,7 +91,7 @@ def findings():
     real = RM.get_recipe_info
     RM.get_recipe_info = lambda r, _real=real: ("blacksmithing", rec) if r == rid else _real(r)
     c = smith()
-    S.choose(c, "blacksmithing", "weaponsmith")
+    S.choose(c, "blacksmithing", "weaponsmith", Purse(10 ** 7))
     if c.learn_recipe(rid, "blacksmithing", 0)[0]:
         bad.append("a Weaponsmith learned an Armorsmith's recipe")
     c.known_recipes.add(rid)
@@ -87,7 +99,7 @@ def findings():
         c.add_material_by_id(mid, n * 3) if hasattr(c, "add_material_by_id") else None
     if bm.can_craft(c, rid):
         bad.append("a Weaponsmith can craft an Armorsmith's recipe")
-    S.choose(c, "blacksmithing", "armorsmith")
+    S.choose(c, "blacksmithing", "armorsmith", Purse(10 ** 7))
     c.known_recipes.discard(rid)
     if not c.learn_recipe(rid, "blacksmithing", 0)[0]:
         bad.append("an Armorsmith couldn't learn an Armorsmith's recipe")
