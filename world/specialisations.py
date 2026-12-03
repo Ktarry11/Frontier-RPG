@@ -105,7 +105,7 @@ def choose(character, trade, spec_id, party=None):
     if not hasattr(character, "profession_specs") or character.profession_specs is None:
         character.profession_specs = {}
     character.profession_specs[trade] = spec_id
-    return True, f"You are now a {spec(spec_id)['name']}."
+    return True, f"You've taken up {spec(spec_id)['name']}."
 
 
 # ---------------------------------------------------------------------------------------------- perks
