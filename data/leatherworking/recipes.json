@@ -18431,6 +18431,234 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
       "_materials_from": "m60_manticore_gauntlets"
+    },
+    "kit_bloodtanned": {
+      "name": "Bloodtanned Upgrade Kit",
+      "skill_required": 287,
+      "skill_range": [
+        292,
+        302,
+        312,
+        322
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_bloodtanned": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_bloodtanned"
+      }
+    },
+    "kit_chimera": {
+      "name": "Chimera Upgrade Kit",
+      "skill_required": 300,
+      "skill_range": [
+        305,
+        315,
+        325,
+        335
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_chimera": 20,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_chimera"
+      }
+    },
+    "kit_dredged": {
+      "name": "Dredged Upgrade Kit",
+      "skill_required": 160,
+      "skill_range": [
+        165,
+        175,
+        185,
+        195
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_dredged": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_dredged"
+      }
+    },
+    "kit_duskfang": {
+      "name": "Duskfang Upgrade Kit",
+      "skill_required": 277,
+      "skill_range": [
+        282,
+        292,
+        302,
+        312
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_duskfang": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_duskfang"
+      }
+    },
+    "kit_emberscale": {
+      "name": "Emberscale Upgrade Kit",
+      "skill_required": 255,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_emberscale": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_emberscale"
+      }
+    },
+    "kit_frostscale": {
+      "name": "Frostscale Upgrade Kit",
+      "skill_required": 255,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_frostscale": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_frostscale"
+      }
+    },
+    "kit_hydra": {
+      "name": "Hydra Upgrade Kit",
+      "skill_required": 210,
+      "skill_range": [
+        215,
+        225,
+        235,
+        245
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_hydra": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_hydra"
+      }
+    },
+    "kit_manticore": {
+      "name": "Manticore Upgrade Kit",
+      "skill_required": 300,
+      "skill_range": [
+        305,
+        315,
+        325,
+        335
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_manticore": 20,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_manticore"
+      }
+    },
+    "kit_mossback": {
+      "name": "Mossback Upgrade Kit",
+      "skill_required": 255,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_mossback": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_mossback"
+      }
+    },
+    "kit_netherdrake": {
+      "name": "Netherdrake Upgrade Kit",
+      "skill_required": 270,
+      "skill_range": [
+        275,
+        285,
+        295,
+        305
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_netherdrake": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_netherdrake"
+      }
+    },
+    "kit_pristine": {
+      "name": "Pristine Upgrade Kit",
+      "skill_required": 225,
+      "skill_range": [
+        230,
+        240,
+        250,
+        260
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_pristine": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_pristine"
+      }
+    },
+    "kit_savage": {
+      "name": "Savage Upgrade Kit",
+      "skill_required": 240,
+      "skill_range": [
+        245,
+        255,
+        265,
+        275
+      ],
+      "source": "trainer",
+      "inputs": {
+        "leather_savage": 10,
+        "thread_silken": 2
+      },
+      "output": {
+        "kind": "material",
+        "material_id": "upgrade_kit_savage"
+      }
     }
   }
 }
