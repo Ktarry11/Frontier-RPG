@@ -3675,6 +3675,362 @@
       "reward_gold": 12150,
       "unique_item_defs": [],
       "completes_bond": "pasang_primalist"
+    },
+    {
+      "quest_id": "rq_nico_note",
+      "title": "Ask for the Woman Who Swears",
+      "giver_npc_id": "farwatch_officer",
+      "turn_in_npc_id": "farwatch_officer",
+      "zone": "northern_barrens",
+      "level_min": 27,
+      "level_max": 27,
+      "description": "Nicolas rode a motorbike ambulance through Lima's traffic for nine years, and for six of them his partner was Gladys Huaman, ten years older, a former nurse with a filthy mouth and the fastest hands he's ever seen. She trained him from nothing and swore at him every day, and he loved her like an older sister. When the worlds joined they were two streets apart, racing to the same call. He's checked every hub he's reached and keeps a list of the ones he hasn't. Far Watch Post is the last on his list, because the road east is bad. Outrider Kelsara keeps the board there.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_board",
+            "the_note",
+            "the_camp"
+          ]
+        }
+      ],
+      "accept_text": "Another newcomer for the board. They come in, read it, go quiet, go out. Go on, read it, it's all there is.",
+      "turn_in_text": "Mor'shan, then, and quickly. If she's the one in the note, she's the healer they all talk about, and the centaurs hit that camp yesterday and they're still hitting it. The grunts who came back from there say she wouldn't leave the wounded. Your friend's already walking. He read the note and folded it and walked out the gate without saying thank you, which isn't like him.",
+      "next_quest_id": "rq_nico_morshan",
+      "recruit": "nicolas_bloodmage",
+      "with_recruit": "nicolas_bloodmage",
+      "reward_exp": 1960,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_nico_morshan",
+      "title": "Toward It",
+      "giver_npc_id": "farwatch_officer",
+      "turn_in_npc_id": "rq_gladys_huaman",
+      "zone": "northern_barrens",
+      "level_min": 27,
+      "level_max": 27,
+      "description": "The centaurs hit the war camp at Mor'shan yesterday, and they're still hitting it. Everybody who can run is running out, and the healer every grunt in the north Barrens knows, the newcomer woman who swears, is pinned behind a wagon with the wounded and won't leave them. Nicolas and Gladys used to ride toward what everybody else was running away from. He's going in. Go with him.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_nico_morshan",
+          "count": 1,
+          "label": "Get to the wounded at Mor'shan with Nicolas"
+        }
+      ],
+      "accept_text": "Go on, then. And if she is who he thinks she is, tell her Far Watch could use her too.",
+      "turn_in_text": "Three years it's taken you, three years, you slow, beautiful idiot, and you walk in here like you're late for a shift. I pinned a note at every board between here and the sea, did you know that? Every single one. You were always the slow one, always, so come here. Now hold this grunt's leg and don't you dare faint, we've got six of them to get out and you're going to do it the way I taught you.",
+      "next_quest_id": "rq_nico_crew",
+      "recruit": "nicolas_bloodmage",
+      "with_recruit": "nicolas_bloodmage",
+      "reward_exp": 1960,
+      "reward_gold": 8100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_nico_crew",
+      "title": "A Crew of Two",
+      "giver_npc_id": "rq_gladys_huaman",
+      "turn_in_npc_id": "rq_gladys_huaman",
+      "zone": "northern_barrens",
+      "level_min": 27,
+      "level_max": 27,
+      "description": "Gladys Huaman is alive, older and greyer and swearing at everyone, and she and Nicolas got all six wounded out of Mor'shan together, the way they used to work a crash on the Panamericana. Now the camp's quiet, and she's sitting on the wagon's tailboard with a cup of something strong, and Nicolas is sitting next to her not saying anything, which she's complaining about. Every few minutes she reaches over and straightens his collar without looking. He lets her, every time. Talk to Gladys.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_landing",
+            "the_notes",
+            "the_crew"
+          ]
+        }
+      ],
+      "accept_text": "Sit down, sit. You're the one who brought him? Then you're the one I've got to thank, and I hate thanking people.",
+      "turn_in_text": "We're a crew again, he says, and he says it like I might say no. I've told him he'll have to get a new kit, because his is a disgrace. I told him he's going to be my partner till one of us dies, and that it'll probably be him, because he's slow. He laughed, the idiot. Look after him when I'm not there, will you? He always was the slow one. He was always the best one too, and I'll deny I said that.",
+      "next_quest_id": null,
+      "recruit": "nicolas_bloodmage",
+      "with_recruit": "nicolas_bloodmage",
+      "reward_exp": 2940,
+      "reward_gold": 12150,
+      "unique_item_defs": [],
+      "completes_bond": "nicolas_bloodmage"
+    },
+    {
+      "quest_id": "rq_iker_lists",
+      "title": "Ninety Names",
+      "giver_npc_id": "arathi_wall_warden",
+      "turn_in_npc_id": "arathi_wall_warden",
+      "zone": "arathi_west",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "Iker coached pelota and taught games at a school in Lekeitio on the Basque coast, loud, relentless and loved, and the whole school was in session the day the worlds joined, all ninety kids. He landed alone in Arathi in the rain with his grandfather's black txapela on his head, and he doesn't know where any of them landed, or his partner Unai, or his mother. He's written all ninety names down from memory. Now he wants to go through every list in reach, properly, all at once: the war hall at Hammerfall, the Undercity's drawers, the cabinet at Astranaar. Warden Ada Rook has known him since he arrived, and she'll be waiting when you come back.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Hammerfall",
+          "radius": 5,
+          "count": 1,
+          "label": "Read the lists in Hammerfall's war hall with Iker",
+          "target_x": 65,
+          "target_y": 39
+        },
+        {
+          "type": "explore",
+          "target": "Undercity",
+          "radius": 5,
+          "count": 1,
+          "label": "Read Quince's drawers in the Undercity with Iker",
+          "target_x": 102,
+          "target_y": 118
+        },
+        {
+          "type": "explore",
+          "target": "Astranaar",
+          "radius": 5,
+          "count": 1,
+          "label": "Read the cabinet at Astranaar with Iker",
+          "target_x": 59,
+          "target_y": 14
+        }
+      ],
+      "accept_text": "Go on, the both of you, and keep him fed. He forgets to eat when he's got a list in his hands.",
+      "turn_in_text": "There was nothing, not one of the ninety, anywhere? I'm so sorry, Iker. Sit down, you're shaking. Listen to me, there's something I should have told you before and I didn't think it mattered. Two years ago, on the Stromgarde road, I saw a string of children walking with a couple of grown ones, singing in a tongue I didn't know, sharp and fast. They were heading for the ruins. I never saw them come back.",
+      "next_quest_id": "rq_iker_stromgarde",
+      "recruit": "iker_guardian",
+      "with_recruit": "iker_guardian",
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_iker_stromgarde",
+      "title": "The Stromgarde Road",
+      "giver_npc_id": "arathi_wall_warden",
+      "turn_in_npc_id": "arathi_stromgarde_antiquarian",
+      "zone": "arathi_west",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "Two years ago Warden Ada Rook saw a string of children on the Stromgarde road with a couple of grown ones, singing in a sharp, fast language she didn't know, heading for the ruins. She never saw them come back. Iker is already on the road, singing his school's song as loud as he can, in case anybody who knows the words is near enough to hear it. The Syndicate squat in Stromgarde's ruins now. Go in with him and search them, and ask Antiquarian Vesh, who's been digging under Stromgarde for two years, whether she remembers any children.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_iker_stromgarde",
+          "count": 1,
+          "label": "Search the ruins of Stromgarde with Iker"
+        }
+      ],
+      "accept_text": "Go and look, and come back, the pair of you. I'll be at my gap.",
+      "turn_in_text": "Children, two years ago? No, and I've been here every day of those two years, digging under the inner keep. I'd have noticed children, they're very noisy and they touch everything. The Syndicate were here before me, and they don't keep children. If the little ones came this way, they went on past the ruins, or they went somewhere the road doesn't go. Your friend's standing in the courtyard and he hasn't moved for a long time.",
+      "next_quest_id": "rq_iker_fronton",
+      "recruit": "iker_guardian",
+      "with_recruit": "iker_guardian",
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_iker_fronton",
+      "title": "Somebody Loud",
+      "giver_npc_id": "arathi_stromgarde_antiquarian",
+      "turn_in_npc_id": "arathi_wall_warden",
+      "zone": "arathi_west",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "There's no answer. Not one of the ninety on any list, not Unai, not his mother, and the children on the Stromgarde road walked past the ruins and out of anybody's memory. Iker stood in the courtyard for a long time, silent, which nobody who knows him has ever seen. Then he turned round and started walking back to Arathi. He's asked Warden Ada Rook if she's got a barn with a good flat wall. Go back with him.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Arathi West",
+          "radius": 5,
+          "count": 1,
+          "label": "Walk back to Ada Rook's farm with Iker",
+          "target_x": 12,
+          "target_y": 118
+        }
+      ],
+      "accept_text": "Go back with him, would you? I don't think he should walk that road quiet.",
+      "turn_in_text": "He built it against my barn, a fronton, he calls it, stone by stone, with the farmhands carrying. Took a week. Now there are twelve farm kids out there every evening hitting a ball against my barn with their hands, badly, and he's shouting at all of them, come on, come on, and they love him. He told me he's going to coach every kid he can reach. He said some of his ninety are out there being coached by somebody, and he hopes that somebody's loud. He keeps the list of names in his pocket.",
+      "next_quest_id": null,
+      "recruit": "iker_guardian",
+      "with_recruit": "iker_guardian",
+      "reward_exp": 3180,
+      "reward_gold": 13050,
+      "unique_item_defs": [],
+      "completes_bond": "iker_guardian"
+    },
+    {
+      "quest_id": "rq_mateo_map",
+      "title": "A Map That Is Also a Clock",
+      "giver_npc_id": "fw_caravan_master",
+      "turn_in_npc_id": "fw_caravan_master",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Mateo kept the instruments running at a mountaintop observatory above the Elqui valley in Chile for seventeen years. Technician, not astronomer, and he'll correct you. He went up the mountain every month, two weeks up and two down, while his wife Paula held everything together and his daughters Antonia and Josefa thought it was boring. He landed under the wrong stars and spent his first winter learning them from scratch. Now he's finished a map of this sky, and he's realised caravans could use it to cross the Needles at night. Caravan-Master Bohl runs four caravans a week up the Freewind ramp.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_map",
+            "the_caravans",
+            "bohl"
+          ]
+        }
+      ],
+      "accept_text": "The star man. He's been talking at me about navigation for a week, and I've understood one word in five.",
+      "turn_in_text": "Fine, I'll give his copies to every caravan I send out, and they can try it on the night crossings. He's made twenty, by hand, in that red light of his. If it gets even one of my caravans in on time, I'll buy him a telescope, whatever a telescope is. He told me. I didn't follow it. He was very happy telling me, though.",
+      "next_quest_id": "rq_mateo_windward",
+      "recruit": "mateo_starcaller",
+      "with_recruit": "mateo_starcaller",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_mateo_windward",
+      "title": "By His Own Stars",
+      "giver_npc_id": "fw_caravan_master",
+      "turn_in_npc_id": "rq_paula_rojas",
+      "zone": "southern_thousand_needles",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "One of Bohl's caravans took Mateo's map on a night crossing, and a sandstorm came down on the Windward Road, and the caravan never arrived. Bohl's drivers won't go out after it in the dark. Mateo will, navigating by his own stars, because he says if the map's good, it'll find the caravan, and if it isn't, he wants to know. The Galak centaurs ride the Windward Road at night. Go out with him.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_mateo_windward",
+          "count": 1,
+          "label": "Find the lost caravan on the Windward Road"
+        }
+      ],
+      "accept_text": "Bring my wagons home. Bring the star man home too. I've grown used to him.",
+      "turn_in_text": "It's you, Mateo Rojas, look at you, look at your hair, you look like you've been living on a mountain. We've been following a map, did you know that? A goblin trader sold me a copy of a star map in Ratchet, and said some mad Chilean on the Needles had drawn it, and I knew. I knew from the handwriting on the edge, you write your sevens like your father did. The girls didn't believe me, so come here and show them.",
+      "next_quest_id": "rq_mateo_look_up",
+      "recruit": "mateo_starcaller",
+      "with_recruit": "mateo_starcaller",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_mateo_look_up",
+      "title": "Look Up",
+      "giver_npc_id": "rq_paula_rojas",
+      "turn_in_npc_id": "rq_paula_rojas",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Paula, Antonia and Josefa came through together, and they've been living at a camp in the Barrens, and when Paula heard about a mad Chilean on the Needles who maps the sky, she knew. They followed his own map across the desert without knowing the map was his. Now they're at Freewind, and the girls are taller than Mateo remembers, and they keep looking at him sideways like they're checking he's real. Josefa's holding his sleeve and pretending she isn't. Talk to Paula.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_girls",
+            "the_map",
+            "the_mountain"
+          ]
+        }
+      ],
+      "accept_text": "Sit, please, you're his friend. He's been introducing you as the person who looked up. I don't know what that means, and I'm not going to ask.",
+      "turn_in_text": "He took them up the goblin tower last night, both of them, the way he always wanted to take them up the mountain, and made them look up. Josefa said the stars here are actually quite good. Antonia said the tower was too cold, and then she stayed up till four in the morning asking him the names of things. Neither of them was bored, not once. I stood at the bottom and listened to the three of them talking, and I cried, and I didn't let any of them see.",
+      "next_quest_id": null,
+      "recruit": "mateo_starcaller",
+      "with_recruit": "mateo_starcaller",
+      "reward_exp": 3300,
+      "reward_gold": 13500,
+      "unique_item_defs": [],
+      "completes_bond": "mateo_starcaller"
+    },
+    {
+      "quest_id": "rq_imelda_bout",
+      "title": "A Fight With Rules",
+      "giver_npc_id": "fwp_tf_caravan_orc",
+      "turn_in_npc_id": "fwp_tf_caravan_orc",
+      "zone": "freewind_post",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Imelda sold fish in the market at Navotas in the mornings and boxed in a gym above a tyre shop in the evenings, and her mother called it a phase for nineteen years. Her mother saw her fight once, early, and walked out after the first round. Here Imelda found her fists can heal, and two summers ago her mother turned up at Freewind on a goblin barge, having asked after her in four languages the whole way down the coast. She still calls it a phase. Imelda wants a proper fight, with rules and a count and somebody keeping time, and her mother in the crowd. Caravan Guard Dorka has heard something about the Gurbashi Arena.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_arena",
+            "the_champion",
+            "her_mother"
+          ]
+        }
+      ],
+      "accept_text": "The fish woman with the healing fists. She's been hitting my practice post every morning for a year, and it's started to splinter.",
+      "turn_in_text": "Go and tell her yes, then, and tell the bout-keeper at the arena that Dorka of Freewind vouches for her. The road to Stranglethorn's long, and the last stretch through the jungle's the worst, so somebody had better go ahead of her mother's wagon. If she wins, I want to hear about every round. If she loses, I want to hear about it too.",
+      "next_quest_id": "rq_imelda_green_cut",
+      "recruit": "imelda_primalist",
+      "with_recruit": "imelda_primalist",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_imelda_green_cut",
+      "title": "The Green Cut",
+      "giver_npc_id": "fwp_tf_caravan_orc",
+      "turn_in_npc_id": "rq_bout_keeper",
+      "zone": "northern_stranglethorn",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Imelda's mother has agreed to come and watch, after a long silence and a longer argument in Tagalog. She's travelling by caravan wagon with a shawl over her head, complaining about the heat and the food and the boat. The road from Grom'gol to the Gurbashi Arena runs through the Green Cut, the worst stretch of jungle, and Imelda wants it cleared before the wagon gets there. Go ahead of the wagon with her and clear the Cut, then find the bout-keeper at the arena. Her mother has told her twice that the jungle's a sign.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_imelda_green_cut",
+          "count": 1,
+          "label": "Clear the Green Cut ahead of her mother's wagon"
+        }
+      ],
+      "accept_text": "Mind the apes in the Cut. They throw things, and they're very accurate.",
+      "turn_in_text": "Dorka's fighter, is it? Small, mon, very small, and Grukk's da size of a door. But I've seen your friend's hands, and dey glow when she hits, and I like dat. Ten rounds, a count, a timekeeper, rules. Tomorrow at noon. And da little lady in da shawl, she can sit in da front row, I'll keep it for her. She's already told me da arena's dirty, and she's right.",
+      "next_quest_id": "rq_imelda_ten_rounds",
+      "recruit": "imelda_primalist",
+      "with_recruit": "imelda_primalist",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_imelda_ten_rounds",
+      "title": "It Was Never a Phase",
+      "giver_npc_id": "rq_bout_keeper",
+      "turn_in_npc_id": "rq_bout_keeper",
+      "zone": "gurbashi_arena",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "Ten rounds, with a count and a timekeeper, in the great broken stone bowl of the Gurbashi Arena, against Grukk Ironjaw, who's the size of a door and has broken the jaw of everybody he's beaten. The crowd's the loudest Stranglethorn's heard in years. Imelda's mother is in the front row in her shawl, with her hands folded in her lap, not looking at the ring until the bell. You're in Imelda's corner. When it's over, Bout-Keeper Rhaza will want a word.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_fight",
+            "the_ninth",
+            "her_mother"
+          ]
+        }
+      ],
+      "accept_text": "Stand in her corner, and give her water between da rounds. Dat's all a corner's for, mon, water and lies.",
+      "turn_in_text": "Her mother stood up in da ninth round and shouted, in her own tongue, and da whole arena went quiet to hear it, and den your friend put Grukk down for da count. After, in da tunnel, da little old lady took her daughter's hands and wrapped dem for her, slow, too loose, and said something. Your friend told me later what it was. She said it was never a phase. Your friend cried harder dan Grukk did, and Grukk cried a lot. Best night dis arena's had in a hundred years.",
+      "next_quest_id": null,
+      "recruit": "imelda_primalist",
+      "with_recruit": "imelda_primalist",
+      "reward_exp": 3900,
+      "reward_gold": 15750,
+      "unique_item_defs": [],
+      "completes_bond": "imelda_primalist"
     }
   ],
   "topics": {
@@ -4699,6 +5055,90 @@
         "label": "What does he want for the young ones?",
         "response": "He wants to teach them to guide, the way his people did it, so nobody goes up that mountain alone and nobody dies a day from the top. Our people were plains people a very short time ago. We've been learning this mountain by losing people to it. He says that's the worst way to learn, and he'd know."
       }
+    },
+    "rq_nico_note": {
+      "the_board": {
+        "label": "What's on the board at Far Watch?",
+        "response": "Notes from newcomers for other newcomers, three years of them, pinned on top of each other. Names, towns, where they've gone. Most people who pin a note never come back to see if anybody answered it. I take the old ones down only when they fall off. There's one at the bottom your friend's been staring at."
+      },
+      "the_note": {
+        "label": "What does the note say?",
+        "response": "It says Arce, Comas, ask for the woman who swears at the healers. That's all, in a hand that pressed so hard it tore the paper. It's been there two years, maybe more, faded, nearly gone. Your friend touched it like it might bite. Then he laughed, once, and said that's her, that's exactly her."
+      },
+      "the_camp": {
+        "label": "Where's the woman who swears at the healers?",
+        "response": "There's only one healer in the north Barrens every grunt knows, and that's the newcomer woman at the Mor'shan war camp, grey hair, mouth like a sergeant, hands like lightning. The healers there say she shouts at them all day and they've never been better at their jobs. The centaurs hit Mor'shan yesterday. She's still in there with the wounded."
+      }
+    },
+    "rq_nico_crew": {
+      "the_landing": {
+        "label": "Where did you land, Gladys?",
+        "response": "In the Barrens, on my knees, with a stranger's blood on my hands from the call we were both racing to. I never found out if that one lived. The orcs found me patching up one of theirs with my scarf a week later and took me home. I've been at Mor'shan ever since, shouting at their healers, and they've never once told me to stop."
+      },
+      "the_notes": {
+        "label": "Did you leave notes for him?",
+        "response": "At every board I could reach, two years ago, the same note. Arce, Comas, ask for the woman who swears at the healers. I knew he'd understand it and nobody else would. Then I stopped, because I couldn't stand pinning another one. Turns out he was reading boards in the other direction the whole time."
+      },
+      "the_crew": {
+        "label": "What happens to the two of you now?",
+        "response": "We ride together again, or walk, since there's no bike. Two people going toward whatever everybody else is running from, the way we did for six years. He'll want to bring his bloody magic into it, and I'll swear at him for it, and he'll do it anyway. That's how it works."
+      }
+    },
+    "rq_mateo_map": {
+      "the_map": {
+        "label": "What's Mateo's star map?",
+        "response": "A great sheet of every star in this sky, drawn by hand, with lines and circles and numbers, and the seasons marked round the edge. He says it's a calendar and a clock and a compass all at once. He held it up to the sky last night and showed me where the road to the Shimmering Flats lies by the stars. I've driven that road forty years and never once looked up."
+      },
+      "the_caravans": {
+        "label": "Why would caravans use it?",
+        "response": "Because the day crossings are murder in the heat, and the night crossings get lost. My drivers follow the road, and when the road's buried by a sandstorm, they stop and wait and lose a day, or don't stop and lose a wagon. He says with his map a driver can cross the Needles in the dark and never lose the way. If he's right, it changes everything."
+      },
+      "bohl": {
+        "label": "What do you make of Mateo?",
+        "response": "Harmless, my drivers said, when he first came, and the goblins on the flats let him climb their towers to look up all night. He talks more than anybody I've met, and every second thing is about the sky. Twice a year he walks into Freewind with two names folded in his pocket, reads the whole list at the hub, and walks back without saying a word. On the way out he talks about the stars. On the way back he doesn't."
+      }
+    },
+    "rq_mateo_look_up": {
+      "the_girls": {
+        "label": "How are Antonia and Josefa?",
+        "response": "Seventeen and fifteen now, and taller than me, and furious with their father for taking three years, and so relieved they can't stop touching his sleeve. They used to say the mountain was boring, every month, when he went up. He used to agree with them, and go anyway. I think they've forgiven him for that, mostly."
+      },
+      "the_map": {
+        "label": "How did you find his map?",
+        "response": "A goblin trader in Ratchet was selling copies of a star map for crossing the desert at night. I looked at it and knew the handwriting on the edge, the way he makes his sevens. The trader said some mad Chilean on the Needles drew it. We joined the first caravan going to Freewind and followed his stars across the dark, the girls holding the map, without either of them knowing their father drew it."
+      },
+      "the_mountain": {
+        "label": "Is he going to keep looking at the sky?",
+        "response": "Of course he is, he's Mateo. He chose the sky over us for seventeen years, two weeks of every month, and I let him, because it made him happy and because I'm stubborn too. He says he's been thinking for three years about which one he really wanted. I told him he doesn't have to choose any more. We'll just all go up the tower together."
+      }
+    },
+    "rq_imelda_bout": {
+      "the_arena": {
+        "label": "What's happening at the Gurbashi Arena?",
+        "response": "Most nights it's blood and money and no rules at all, whoever's left standing. But once a season the old bout-keeper there, Rhaza, runs a fight with rules in it, a count, a timekeeper, ten rounds, the way the old trolls used to fight before the arena went bad. She needs a fighter worth it. I told her about your friend. She laughed, and then she asked how far away Freewind is."
+      },
+      "the_champion": {
+        "label": "Who would Imelda fight?",
+        "response": "Grukk Ironjaw, an orc out of Grom'gol, who's won every fight with rules for three seasons and broken the jaw of everybody he's beaten. Big, slow and very hard to knock down. Your friend's small and fast and hits like a falling rock. I'd pay to see it. Most of Stranglethorn would."
+      },
+      "her_mother": {
+        "label": "Will her mother come?",
+        "response": "The little old lady at the Post who calls it a phase? She'll come, if your friend asks her right. She came halfway across this world on a barge to find her daughter, asking every goblin she met. A trip to Stranglethorn won't frighten her. It's what she'll see at the end of it that frightens her, I think."
+      }
+    },
+    "rq_imelda_ten_rounds": {
+      "the_fight": {
+        "label": "How did the fight go?",
+        "response": "Grukk had her down in da second and da fourth, and both times she got up before da count of six and laughed at him. She's quick, mon, very quick, and every time she hit him, her hands glowed, and some of his cuts closed up after, which confused him very badly. By da seventh he couldn't find her. By da eighth he was slowing. Da crowd stopped shouting for him in da eighth."
+      },
+      "the_ninth": {
+        "label": "What happened in the ninth round?",
+        "response": "In da ninth her mother stood up. Da little lady in da shawl, who hadn't looked at da ring once till da fifth, stood up out of her seat and shouted, one word, over and over, and da whole arena turned round to look. Your friend heard it. I saw her hear it. Three punches after dat, Grukk went down, and he stayed down, and I counted him out."
+      },
+      "her_mother": {
+        "label": "What did her mother say?",
+        "response": "In da tunnel, after, she wrapped her daughter's hands, which she'd never done in her life, slow and too loose, da way somebody does it who's only watched. Your friend let her. Den she said something quiet, and your friend's face went to pieces. I asked her later what it was. She said, 'Nay said it was never a phase."
+      }
     }
   },
   "recruits": {
@@ -5069,6 +5509,42 @@
         "rq_pasang_rope": "Ask him about the ones who tried. I'd like to know how far they got, and why they turned back. Bistarai, I'll check his rope.",
         "rq_pasang_rim": "Clip in, and stay three metres behind me. If I say stop, stop. If you're tired, tell me. Nobody climbs tired with me.",
         "rq_pasang_guides": "I'm going to ask the elder something. I'm not good at asking. I spent nineteen years being told, so stay close."
+      }
+    },
+    "nicolas_bloodmage": {
+      "ask": "Oe, pata, there's one hub east of here I've never checked, at Far Watch, because the road's bad. I'm going today. Promise me something first: if I go down, don't drag me. Then come with me.",
+      "after": "She says I was always the slow one, and she's right, causa, three years slow. We got every one of the wounded out, the two of us, the way we used to on the bike. She'd left a note at every hub too. We just kept missing each other's boards. A crew of two again, chevere.",
+      "lines": {
+        "rq_nico_note": "Ask her about the board, pata. I'll read it. I've read a hundred boards. I'm very fast at it now.",
+        "rq_nico_morshan": "Toward it, pata, not away. That's the job. Stay behind me and I'll take what comes at us.",
+        "rq_nico_crew": "I'm just going to sit next to her for a bit, pata. She'll complain, and I'll let her. I've missed it."
+      }
+    },
+    "iker_guardian": {
+      "ask": "Come on, come on, I've got ninety names in my pocket, every kid from my school, written from memory, and I'm going through every list in reach today. Hammerfall, the Undercity, Astranaar, all of them. You keep score, I'll read!",
+      "after": "The fronton's up against Ada's barn, stone by stone, and twelve farm kids are hitting a ball against it badly and shouting. Somebody's coaching my ninety, somewhere. I hope they're loud. I hope they're louder than me, come on!",
+      "lines": {
+        "rq_iker_lists": "Hammerfall first, then the Undercity, then Astranaar, come on! You keep count, I'll read. If I go quiet, shout at me, come on.",
+        "rq_iker_stromgarde": "They'd sing it back if they heard it. Every one of them knows it, I made them sing it every morning, so come on!",
+        "rq_iker_fronton": "Ada's got a barn. I'm going to need stone, and a lot of farmhands, and a ball. Come on, there's kids here who need coaching."
+      }
+    },
+    "mateo_starcaller": {
+      "ask": "It's finished, the map of this sky, every star, every season. And it's not just a map, you see, it's a clock and a compass. Caravans could cross the Needles at night by it, the way the old navigators did at home. Come and help me give it away?",
+      "after": "Josefa says the stars here are actually quite good. Antonia says the tower's too cold and then stays up till four in the morning. Paula says I'm still impossible. Look up, will you, tonight? There's a comet coming in the east, and I'd like to show you.",
+      "lines": {
+        "rq_mateo_map": "You ask him what his drivers need, and I'll explain the rest. I'll try to explain only some of the rest. That's a promise.",
+        "rq_mateo_windward": "The storm's moved the road, but it hasn't moved the sky. That's the whole point. Follow me, and look up every so often.",
+        "rq_mateo_look_up": "I'm going to be quiet now, for once. I'd like to listen to them talk. They've got such grown up voices."
+      }
+    },
+    "imelda_primalist": {
+      "ask": "Dorka says the Gurbashi Arena will run a real bout, rules, a count, a timekeeper, if somebody finds a fighter worth it. Ay, I'm worth it. And 'Nay's coming to watch, the whole way to Stranglethorn. You're coming too, sige?",
+      "after": "'Nay went in her sleep, at Freewind, in the winter. She was tired from the road, and she'd seen what she came to see. I wrap my hands the way she wrapped them in the arena now, too loose. I'm not going to fix it, so don't tell me to.",
+      "lines": {
+        "rq_imelda_bout": "You ask her, sige. I'll keep hitting the post. If I stop hitting it, I'll start hoping, and I don't like hoping.",
+        "rq_imelda_green_cut": "Clear it before 'Nay gets here, ay? I don't want her seeing a single monkey. She'll only say it's a sign.",
+        "rq_imelda_ten_rounds": "Water between rounds, and nothing else. Don't tell me I'm winning. Don't tell me where 'Nay's looking."
       }
     }
   }
