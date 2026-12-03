@@ -259,6 +259,38 @@
       "vendor_price": 0,
       "sell_price": 700,
       "buff_category": null
+    },
+    {
+      "consumable_id": "spc_potion_concentrated_healing",
+      "name": "Concentrated Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "Restores 1500 health, more as you level. Thick and red.",
+      "effect_value": 1500,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 50,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 910,
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_potion_masters_healing",
+      "name": "Master's Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "Restores 1750 health, more as you level. The best a potion can do.",
+      "effect_value": 1750,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 980,
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ],
   "mana_potions": [
@@ -521,6 +553,38 @@
       "vendor_price": 0,
       "sell_price": 700,
       "buff_category": null
+    },
+    {
+      "consumable_id": "spc_potion_concentrated_mana",
+      "name": "Concentrated Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "Restores 1500 mana, more as you level. It fizzes on the tongue.",
+      "effect_value": 1500,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 50,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 980,
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_potion_masters_mana",
+      "name": "Master's Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "Restores 1750 mana, more as you level. The best a potion can do.",
+      "effect_value": 1750,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 980,
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ],
   "elixirs": [
@@ -3785,6 +3849,189 @@
       "stat_bonuses": {
         "arcane_resistance": 25
       }
+    },
+    {
+      "consumable_id": "spc_elixir_striking_serpent",
+      "name": "Elixir of the Striking Serpent",
+      "consumable_type": "elixir",
+      "description": "Quick as a snake-killer: +24 Agility and +12 Crit Rating for 1 hour. Battle elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 203,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "agility": 24,
+        "crit_chance_physical": 12
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_elixir_giants",
+      "name": "Elixir of Giants",
+      "consumable_type": "elixir",
+      "description": "You feel a head taller: +24 Strength and +10 Stamina for 1 hour. Battle elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 203,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 24,
+        "stamina": 10
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_elixir_arcane_mind",
+      "name": "Elixir of the Arcane Mind",
+      "consumable_type": "elixir",
+      "description": "The world goes sharp at the edges: +46 Spell Power and +8 Intellect for 1 hour. Battle elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 52,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 224,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 46,
+        "intellect": 8
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_elixir_sages",
+      "name": "Elixir of the Sages",
+      "consumable_type": "elixir",
+      "description": "Clear and calm: +22 Intellect and +22 Spirit for 1 hour. Guardian elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 52,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 224,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_elixir_stonewall",
+      "name": "Elixir of the Stonewall",
+      "consumable_type": "elixir",
+      "description": "Your skin goes grey and hard: +32 Stamina and +12 Defense Rating for 1 hour. Guardian elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 245,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 32,
+        "defense_rating": 12
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_flask_distilled_might",
+      "name": "Flask of Distilled Might",
+      "consumable_type": "elixir",
+      "description": "+50 Strength and +20 Stamina for 2 hours, and it lasts through death. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 2100,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "strength": 50,
+        "stamina": 20
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_flask_starlight",
+      "name": "Flask of Starlight",
+      "consumable_type": "elixir",
+      "description": "+80 Spell Power and +10 Intellect for 2 hours, and it lasts through death. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 2100,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "spell_power": 80,
+        "intellect": 10
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_flask_lifebloom",
+      "name": "Flask of Lifebloom",
+      "consumable_type": "elixir",
+      "description": "+170 Healing Power and +15 Spirit for 2 hours, and it lasts through death. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 2100,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "healing_power": 170,
+        "spirit": 15
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_potion_chromatic_protection",
+      "name": "Chromatic Protection Potion",
+      "consumable_type": "elixir",
+      "description": "+30 to every resistance for 1 hour. Guardian elixir.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 56,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 315,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "fire_resistance": 30,
+        "frost_resistance": 30,
+        "nature_resistance": 30,
+        "shadow_resistance": 30,
+        "arcane_resistance": 30
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ],
   "food": [
@@ -4724,6 +4971,123 @@
       "sell_price": 236,
       "damage_school": "shadow",
       "_source": "16 Nov 2026 crafting expansion (tools/build_crafting_expansion_nov16.py)"
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_sapper",
+      "name": "Goblin Sapper Charge",
+      "consumable_type": "explosive",
+      "description": "A box of powder with a very short fuse. Hits every enemy for 470 fire damage (more as you level). Uses your turn.",
+      "effect_value": 470,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 46,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 1050,
+      "damage_school": "fire",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_cryo",
+      "name": "Goblin Cryo-Bomb",
+      "consumable_type": "explosive",
+      "description": "It's cold, then it's very cold. Hits every enemy for 500 frost damage (more as you level). Uses your turn.",
+      "effect_value": 500,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 50,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 330,
+      "damage_school": "frost",
+      "apply_effect_targets": {
+        "effect_id": "bomb_x16_frost_54_stagger",
+        "name": "Staggered",
+        "effect_type": "debuff",
+        "duration": 1,
+        "is_stun": true
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_rocket",
+      "name": "Goblin Rocket Barrage",
+      "consumable_type": "explosive",
+      "description": "Six rockets, roughly pointed. Hits every enemy for 540 fire damage (more as you level). Uses your turn.",
+      "effect_value": 540,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 54,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 330,
+      "damage_school": "fire",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_shock",
+      "name": "Goblin Shock Canister",
+      "consumable_type": "explosive",
+      "description": "Lightning in a can. Hits every enemy for 560 nature damage (more as you level). Uses your turn.",
+      "effect_value": 560,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 56,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 330,
+      "damage_school": "nature",
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_mega",
+      "name": "Goblin Mega-Charge",
+      "consumable_type": "explosive",
+      "description": "Far too much powder. Hits every enemy for 600 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "effect_value": 600,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 1260,
+      "damage_school": "fire",
+      "apply_effect_targets": {
+        "effect_id": "bomb_dark_iron_stagger",
+        "name": "Staggered",
+        "effect_type": "debuff",
+        "duration": 1,
+        "is_stun": true
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_bomb_goblin_demolition",
+      "name": "Goblin Demolition Charge",
+      "consumable_type": "explosive",
+      "description": "It brings down walls, and whatever's standing near them. Hits every enemy for 650 fire damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "effect_value": 650,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "sell_price": 1575,
+      "damage_school": "fire",
+      "apply_effect_targets": {
+        "effect_id": "spc_demolition_stagger",
+        "name": "Staggered",
+        "effect_type": "debuff",
+        "duration": 1,
+        "is_stun": true
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ],
   "gadgets": [
@@ -5202,6 +5566,141 @@
         "armor": 84
       },
       "_source": "16 Nov 2026 crafting expansion (tools/build_crafting_expansion_nov16.py)"
+    },
+    {
+      "consumable_id": "spc_gadget_battle_goggles",
+      "name": "Gnomish Battle Goggles",
+      "consumable_type": "gadget",
+      "description": "Strap them on: +22 Hit Rating and +22 Crit Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 277,
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "hit_rating": 22,
+        "crit_chance_physical": 22
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_gadget_mind_amplifier",
+      "name": "Gnomish Mind Amplifier",
+      "consumable_type": "gadget",
+      "description": "A brass halo with a hum: +40 Spell Power and +18 Spell Crit Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 52,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 277,
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "spell_power": 40,
+        "crit_chance_spell": 18
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_gadget_aegis_plating",
+      "name": "Gnomish Aegis Plating",
+      "consumable_type": "gadget",
+      "description": "Bolt it on: +320 Armor and +18 Stamina for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 55,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 277,
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "armor": 320,
+        "stamina": 18
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_gadget_cloaking_field",
+      "name": "Gnomish Cloaking Field",
+      "consumable_type": "gadget",
+      "description": "You flicker in and out: +60 Dodge Rating for 2 turns.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 50,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 266,
+      "apply_effect": {
+        "effect_id": "spc_cloaking_field",
+        "name": "Cloaking Field",
+        "effect_type": "buff",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": 60
+        }
+      },
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_gadget_shield_projector",
+      "name": "Gnomish Shield Projector",
+      "consumable_type": "gadget",
+      "description": "A shimmering wall springs up in front of you: you take 35% less damage for 2 turns.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 54,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 266,
+      "apply_effect": {
+        "effect_id": "spc_shield_projector",
+        "name": "Projected Shield",
+        "effect_type": "buff",
+        "duration": 2,
+        "stat_mods": {
+          "damage_taken_pct": -0.35
+        }
+      },
+      "buff_category": null,
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_gadget_overclock",
+      "name": "Gnomish Overclocker",
+      "consumable_type": "gadget",
+      "description": "Everything runs a bit too fast, including you: +80 Haste for 3 turns.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "sell_price": 277,
+      "buff_category": null,
+      "apply_effect": {
+        "effect_id": "spc_overclock",
+        "name": "Overclocked",
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "haste": 80
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ],
   "ammos": [
@@ -10902,6 +11401,47 @@
       "cleanse": [
         "bleed"
       ]
+    },
+    {
+      "consumable_id": "spc_cure_panacea",
+      "name": "Panacea",
+      "consumable_type": "cure",
+      "description": "Clears every poison and every disease from whoever drinks it. Tastes of nothing at all.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 48,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 206,
+      "buff_category": null,
+      "cleanse": [
+        "poison",
+        "disease"
+      ],
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
+    },
+    {
+      "consumable_id": "spc_cure_greater_panacea",
+      "name": "Greater Panacea",
+      "consumable_type": "cure",
+      "description": "Clears every poison, disease and curse from whoever drinks it.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 58,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "sell_price": 260,
+      "buff_category": null,
+      "cleanse": [
+        "poison",
+        "disease",
+        "curse"
+      ],
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+      "vendor_price": 0
     }
   ]
 }

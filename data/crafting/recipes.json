@@ -4672,6 +4672,495 @@
             320,
             330
           ]
+        },
+        "spc_elixir_striking_serpent": {
+          "name": "Elixir of the Striking Serpent",
+          "inputs": {
+            "herb_purple_lotus": 3,
+            "herb_fadeleaf": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 235,
+          "skill_range": [
+            235,
+            245,
+            255,
+            265
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_elixir_striking_serpent"
+          },
+          "source": "trainer",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_elixir_giants": {
+          "name": "Elixir of Giants",
+          "inputs": {
+            "herb_purple_lotus": 3,
+            "herb_fadeleaf": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 235,
+          "skill_range": [
+            235,
+            245,
+            255,
+            265
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_elixir_giants"
+          },
+          "source": "drop",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_elixir_arcane_mind": {
+          "name": "Elixir of the Arcane Mind",
+          "inputs": {
+            "herb_blindweed": 3,
+            "herb_khadgar": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 255,
+          "skill_range": [
+            255,
+            265,
+            275,
+            285
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_elixir_arcane_mind"
+          },
+          "source": "vendor",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_elixir_sages": {
+          "name": "Elixir of the Sages",
+          "inputs": {
+            "herb_blindweed": 3,
+            "herb_khadgar": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 255,
+          "skill_range": [
+            255,
+            265,
+            275,
+            285
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_elixir_sages"
+          },
+          "source": "drop",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_elixir_stonewall": {
+          "name": "Elixir of the Stonewall",
+          "inputs": {
+            "herb_dreamfoil": 3,
+            "herb_purple_lotus": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_elixir_stonewall"
+          },
+          "source": "vendor",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_flask_distilled_might": {
+          "name": "Flask of Distilled Might",
+          "inputs": {
+            "herb_black_lotus": 2,
+            "herb_icecap": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_flask_distilled_might"
+          },
+          "source": "trainer",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_flask_starlight": {
+          "name": "Flask of Starlight",
+          "inputs": {
+            "herb_black_lotus": 2,
+            "herb_dreamfoil": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_flask_starlight"
+          },
+          "source": "drop",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_flask_lifebloom": {
+          "name": "Flask of Lifebloom",
+          "inputs": {
+            "herb_black_lotus": 2,
+            "herb_dreamfoil": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_flask_lifebloom"
+          },
+          "source": "vendor",
+          "specialisation": "elixir_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_potion_concentrated_healing": {
+          "name": "Concentrated Healing Potion",
+          "inputs": {
+            "herb_golden_sansam": 3,
+            "herb_sungrass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_potion_concentrated_healing"
+          },
+          "source": "trainer",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_potion_concentrated_mana": {
+          "name": "Concentrated Mana Potion",
+          "inputs": {
+            "herb_dreamfoil": 3,
+            "herb_blindweed": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_potion_concentrated_mana"
+          },
+          "source": "drop",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_potion_masters_healing": {
+          "name": "Master's Healing Potion",
+          "inputs": {
+            "herb_golden_sansam": 2,
+            "herb_icecap": 2,
+            "herb_sungrass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_potion_masters_healing"
+          },
+          "source": "vendor",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_potion_masters_mana": {
+          "name": "Master's Mana Potion",
+          "inputs": {
+            "herb_dreamfoil": 2,
+            "herb_icecap": 2,
+            "herb_blindweed": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_potion_masters_mana"
+          },
+          "source": "drop",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_cure_panacea": {
+          "name": "Panacea",
+          "inputs": {
+            "herb_purple_lotus": 3,
+            "herb_briarthorn": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 235,
+          "skill_range": [
+            235,
+            245,
+            255,
+            265
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_cure_panacea"
+          },
+          "source": "vendor",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_cure_greater_panacea": {
+          "name": "Greater Panacea",
+          "inputs": {
+            "herb_dreamfoil": 3,
+            "herb_briarthorn": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_cure_greater_panacea"
+          },
+          "source": "trainer",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_potion_chromatic_protection": {
+          "name": "Chromatic Protection Potion",
+          "inputs": {
+            "herb_dreamfoil": 3,
+            "herb_stranglekelp": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 275,
+          "skill_range": [
+            275,
+            285,
+            295,
+            305
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_potion_chromatic_protection"
+          },
+          "source": "drop",
+          "specialisation": "potion_master",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_truesilver": {
+          "name": "Transmute: Dark Iron to Truesilver",
+          "inputs": {
+            "bar_dark_iron": 2,
+            "herb_sungrass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 230,
+          "skill_range": [
+            230,
+            240,
+            250,
+            260
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "bar_truesilver"
+          },
+          "source": "trainer",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_ashen_steel": {
+          "name": "Transmute: Thorium to Ashen Steel",
+          "inputs": {
+            "bar_thorium": 2,
+            "herb_golden_sansam": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 255,
+          "skill_range": [
+            255,
+            265,
+            275,
+            285
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "bar_ashen_steel"
+          },
+          "source": "drop",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_opal_diamond": {
+          "name": "Transmute: Opal to Skyglass Diamond",
+          "inputs": {
+            "gem_large_opal": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 255,
+          "skill_range": [
+            255,
+            265,
+            275,
+            285
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "gem_azure_diamond"
+          },
+          "source": "vendor",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_arcanite_refined": {
+          "name": "Transmute: Refined Arcanite",
+          "inputs": {
+            "bar_thorium": 2,
+            "crystal_arcane": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 275,
+          "skill_range": [
+            275,
+            285,
+            295,
+            305
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "bar_arcanite"
+          },
+          "source": "drop",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_transmute_icecap": {
+          "name": "Transmute: Dreamfoil to Icecap",
+          "inputs": {
+            "herb_dreamfoil": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 280,
+          "skill_range": [
+            280,
+            290,
+            300,
+            310
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "herb_icecap"
+          },
+          "source": "vendor",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_elementium": {
+          "name": "Transmute: Elementium",
+          "inputs": {
+            "bar_arcanite": 1,
+            "bar_thorium": 2,
+            "crystal_arcane": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "bar_elementium"
+          },
+          "source": "trainer",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_transmute_black_lotus": {
+          "name": "Transmute: Black Lotus",
+          "inputs": {
+            "herb_golden_sansam": 4,
+            "herb_dreamfoil": 2,
+            "crystal_arcane": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "material",
+            "material_id": "herb_black_lotus"
+          },
+          "source": "drop",
+          "specialisation": "transmuter",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
         }
       }
     },
@@ -39654,6 +40143,278 @@
           },
           "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
           "_materials_from": "m60_frostforged_crossbow"
+        },
+        "spc_bomb_goblin_sapper": {
+          "name": "Goblin Sapper Charge",
+          "inputs": {
+            "bar_truesilver": 2,
+            "part_unstable_trigger": 1,
+            "crystal_voidglass": 2
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_sapper"
+          },
+          "source": "trainer",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_bomb_goblin_cryo": {
+          "name": "Goblin Cryo-Bomb",
+          "inputs": {
+            "bar_thorium": 2,
+            "crystal_voidglass": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_cryo"
+          },
+          "source": "drop",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 3
+        },
+        "spc_bomb_goblin_rocket": {
+          "name": "Goblin Rocket Barrage",
+          "inputs": {
+            "bar_thorium": 2,
+            "crystal_voidglass": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 265,
+          "skill_range": [
+            265,
+            275,
+            285,
+            295
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_rocket"
+          },
+          "source": "vendor",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 3
+        },
+        "spc_bomb_goblin_shock": {
+          "name": "Goblin Shock Canister",
+          "inputs": {
+            "bar_thorium": 2,
+            "crystal_voidglass": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 275,
+          "skill_range": [
+            275,
+            285,
+            295,
+            305
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_shock"
+          },
+          "source": "drop",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 3
+        },
+        "spc_bomb_goblin_mega": {
+          "name": "Goblin Mega-Charge",
+          "inputs": {
+            "bar_dark_iron": 2,
+            "part_unstable_trigger": 1,
+            "part_iron_casing": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_mega"
+          },
+          "source": "vendor",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_bomb_goblin_demolition": {
+          "name": "Goblin Demolition Charge",
+          "inputs": {
+            "bar_arcanite": 2,
+            "crystal_arcane": 1,
+            "part_unstable_trigger": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_bomb_goblin_demolition"
+          },
+          "source": "trainer",
+          "specialisation": "goblin",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 2
+        },
+        "spc_gadget_battle_goggles": {
+          "name": "Gnomish Battle Goggles",
+          "inputs": {
+            "bar_mithril": 3,
+            "part_precision_sight": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 235,
+          "skill_range": [
+            235,
+            245,
+            255,
+            265
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_battle_goggles"
+          },
+          "source": "trainer",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_gadget_mind_amplifier": {
+          "name": "Gnomish Mind Amplifier",
+          "inputs": {
+            "bar_mithril": 3,
+            "part_precision_sight": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 255,
+          "skill_range": [
+            255,
+            265,
+            275,
+            285
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_mind_amplifier"
+          },
+          "source": "drop",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_gadget_aegis_plating": {
+          "name": "Gnomish Aegis Plating",
+          "inputs": {
+            "bar_mithril": 3,
+            "part_precision_sight": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 270,
+          "skill_range": [
+            270,
+            280,
+            290,
+            300
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_aegis_plating"
+          },
+          "source": "vendor",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "spc_gadget_cloaking_field": {
+          "name": "Gnomish Cloaking Field",
+          "inputs": {
+            "bar_iron": 2,
+            "part_gear_assembly": 1,
+            "part_azure_coil": 1
+          },
+          "skill_required": 245,
+          "skill_range": [
+            245,
+            255,
+            265,
+            275
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_cloaking_field"
+          },
+          "source": "drop",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 1
+        },
+        "spc_gadget_shield_projector": {
+          "name": "Gnomish Shield Projector",
+          "inputs": {
+            "bar_iron": 2,
+            "part_gear_assembly": 1,
+            "part_azure_coil": 1
+          },
+          "skill_required": 265,
+          "skill_range": [
+            265,
+            275,
+            285,
+            295
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_shield_projector"
+          },
+          "source": "vendor",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
+          "count": 1
+        },
+        "spc_gadget_overclock": {
+          "name": "Gnomish Overclocker",
+          "inputs": {
+            "bar_mithril": 3,
+            "part_precision_sight": 1,
+            "part_void_regulator": 1
+          },
+          "skill_required": 285,
+          "skill_range": [
+            285,
+            295,
+            305,
+            315
+          ],
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "spc_gadget_overclock"
+          },
+          "source": "trainer",
+          "specialisation": "gnomish",
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
         }
       }
     },
