@@ -117,6 +117,9 @@ def _play():
                     if o.target not in fights():
                         bad.append(f"{qid}: fight {o.target} missing")
                     qm.record_fight_won(o.target)
+                elif o.objective_type in (ObjectiveType.KILL, ObjectiveType.KILL_BOSS):
+                    for _ in range(o.count):
+                        qm.record_kill(o.target, o.zone, is_boss=o.objective_type == ObjectiveType.KILL_BOSS)
                 elif o.objective_type == ObjectiveType.EXPLORE:
                     qm.record_position_reached(o.target, o.target_x, o.target_y)
             if not q.is_complete():
