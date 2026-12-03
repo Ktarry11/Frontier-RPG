@@ -4373,6 +4373,245 @@
       "objective": "rq_connor_storm",
       "where": "the storm in the Side Split",
       "recruit": "connor_shaman"
+    },
+    "rq_oliver_keel": {
+      "zone": "The Keel",
+      "at": [
+        45,
+        78
+      ],
+      "radius": 3,
+      "level": 52,
+      "scales": true,
+      "waves": [
+        [
+          "Keel-Crystal Shard",
+          "Keel-Crystal Shard"
+        ],
+        [
+          "Chainwell Crawler",
+          "Keel-Crystal Shard"
+        ],
+        [
+          "Ballast Golem",
+          "Keel-Crystal Shard",
+          "Chainwell Crawler"
+        ]
+      ],
+      "intro": "The Crystal Keel glows from inside, a forest of pale crystal in the dark, and the light of it makes your eyes water. Oliver kneels at the clearest growth he can find with a little cutting wheel and a loupe, squinting, and says sorry to the crystal before he starts. The Keel doesn't like being cut.",
+      "between": [
+        "Oliver's cutting a blank the size of a coin, slow and careful, checking it against the light every few strokes and muttering numbers, minus two, minus two and a quarter. Keep the Keel off him.",
+        "He's got one good blank, and he wants a second, for the other eye. He says, sorry, sorry, one more, I'm nearly there, and the crystal shards come again."
+      ],
+      "won": "The Keel goes quiet. Oliver holds two small crystal blanks up to his lamp and turns them slowly, looking through each one at the far wall. Then he wraps them in a clean cloth, very gently, and puts them in his breast pocket.",
+      "objective": "rq_oliver_keel",
+      "where": "the Crystal Keel",
+      "recruit": "oliver_suncleric"
+    },
+    "rq_etienne_stormbank": {
+      "zone": "The Sunward Crown",
+      "at": [
+        241,
+        205
+      ],
+      "radius": 3,
+      "level": 49,
+      "scales": true,
+      "waves": [
+        [
+          "Bolt-Born Elemental",
+          "Bolt-Born Elemental"
+        ],
+        [
+          "Stormbank Elemental",
+          "Bolt-Born Elemental"
+        ],
+        [
+          "Stormbank Elemental",
+          "Stormbank Thunderbird",
+          "Bolt-Born Elemental"
+        ]
+      ],
+      "intro": "You followed the scorch marks from the cracked pond back across the Cloud Shelf to the Stormbank, and there they are, little storms come loose and drifting, crackling as they go. Every night they've been wandering over the pond and splitting the ice. Etienne pulls his toque down over his ears and says, okay, les boys, game on.",
+      "between": [
+        "Etienne freezes the air in front of a bolt-born elemental and it shatters like a puck through a pane of glass. He whoops, and his knee clicks, and he swears about it in French.",
+        "The bigger ones are coming now, thunder rolling. Etienne grins at you and shouts, line change, line change, your turn, go, go."
+      ],
+      "won": "The Stormbank's quiet, the loose storms broken up and blown away over the cloud. Etienne leans on his staff like a hockey stick, breathing hard, rubbing his knee. He says the ice will hold tonight. He's sure of it.",
+      "objective": "rq_etienne_stormbank",
+      "where": "the loose storms of the Stormbank",
+      "recruit": "etienne_mage"
+    },
+    "rq_mauricio_goldenwood": {
+      "zone": "The Sunward Crown",
+      "at": [
+        67,
+        56
+      ],
+      "radius": 3,
+      "level": 49,
+      "scales": true,
+      "waves": [
+        [
+          "Gilded Moth",
+          "Gilded Moth",
+          "Gold Wisp"
+        ],
+        [
+          "Sunlit Stag",
+          "Gold Wisp"
+        ],
+        [
+          "Sunlit Stag",
+          "Gilded Moth",
+          "Gold Wisp"
+        ]
+      ],
+      "intro": "The Goldenwood's floor is thick with sun-blooms, orange-gold and ruffled, close enough to marigolds that Mauricio stops dead and takes his hat off. He kneels and starts cutting them into a basket, armful after armful, humming a song his wife sang at services. The wood's creatures don't care for the cutting.",
+      "between": [
+        "Mauricio works steadily, a basket on each arm, and talks the whole time about how you lay a path of petals from the door to the altar so the dead can find their way. Keep the wood off him.",
+        "Both baskets are full and he's started on a third. He says, one more, friend, the path must be long, and the stags lower their heads."
+      ],
+      "won": "The Goldenwood settles. Mauricio stands among the cut stems with three baskets full of gold, and holds a single bloom up to the light for a while. Then he tucks it into his hatband and says, now we can begin.",
+      "objective": "rq_mauricio_goldenwood",
+      "where": "the sun-blooms of the Goldenwood",
+      "recruit": "mauricio_reaper"
+    },
+    "rq_facundo_golem": {
+      "zone": "The Celestial Expanse",
+      "at": [
+        109,
+        163
+      ],
+      "radius": 3,
+      "level": 50,
+      "scales": true,
+      "waves": [
+        [
+          "Ward-Spark",
+          "Ward-Spark"
+        ],
+        [
+          "Golem-Field Rubble",
+          "Ward-Spark"
+        ],
+        [
+          "Kharad Sentinel",
+          "Golem-Field Rubble",
+          "Ward-Spark"
+        ]
+      ],
+      "intro": "The great golem stands alone in the Fields, shuddering, and you can hear its core from twenty paces, a ragged tick that skips and catches like a heart in trouble. Facundo climbs its leg with his loupe in his eye and his tools in his teeth and opens the plate on its chest. The old wards round the Fields wake when he touches it.",
+      "between": [
+        "Facundo's talking to the core under his breath in Spanish, counting, uno, dos, tres, and his hands are moving faster than you can follow. A little gear drops past you and he says, leave it, leave it, keep them off me.",
+        "The ticking's steadier now, but not yet right. He winds something back, just a little, and for a breath everything round him moves slower, and the wards come again."
+      ],
+      "won": "The last ward falls. Above you the core ticks once, slow and even, and again, and again, like a good heart. The golem stops shuddering, and very slowly, very gently, it kneels, and lies down in the grass, and goes still.",
+      "objective": "rq_facundo_golem",
+      "where": "the shuddering golem on the Golem Fields",
+      "recruit": "facundo_chronomancer"
+    },
+    "rq_renata_cliff": {
+      "zone": "The Celestial Expanse",
+      "at": [
+        66,
+        205
+      ],
+      "radius": 3,
+      "level": 51,
+      "scales": true,
+      "waves": [
+        [
+          "Crashfall Scuttler",
+          "Crashfall Scuttler"
+        ],
+        [
+          "Ward-Spark",
+          "Crashfall Scuttler"
+        ],
+        [
+          "Crashfall Scuttler",
+          "Crashfall Scuttler",
+          "Ward-Spark"
+        ]
+      ],
+      "intro": "Renata wants the whole run clear before she rigs it, from Crashfall down to the lip of the Last Falls, every rock checked, every handhold tested. The scuttlers in the crash rubble don't want company. Renata tightens her red bandana and says, okay, safety pass, nobody touches my line.",
+      "between": [
+        "Renata's checking a rope anchor while she fights, one hand on the knot and one on her knife. She says the anchor is good, then checks it again anyway.",
+        "The run's nearly clear, and the edge of the Last Falls is right there, the cloud far below. Renata looks over it and grins, and then goes very quiet, the way pros do before a take."
+      ],
+      "won": "The run's clear, every anchor checked twice, Renata's line coiled at the lip of the Last Falls. She hands you a little red flag on a stick. She says, when I go, you watch the Whale Shallows, and if I don't come up by the count of sixty, you wave it and shout.",
+      "objective": "rq_renata_cliff",
+      "where": "the run down from Crashfall to the Last Falls",
+      "recruit": "renata_rogue"
+    },
+    "rq_isabela_forge": {
+      "zone": "The Celestial Expanse",
+      "at": [
+        33,
+        139
+      ],
+      "radius": 3,
+      "level": 52,
+      "scales": true,
+      "waves": [
+        [
+          "Molten Crystal Elemental",
+          "Molten Crystal Elemental"
+        ],
+        [
+          "Forge Guardian",
+          "Molten Crystal Elemental"
+        ],
+        [
+          "Forge Guardian",
+          "Ancestral Smith",
+          "Molten Crystal Elemental"
+        ]
+      ],
+      "intro": "The heart of the Silent Forge still burns after however many centuries, white at its core, hot enough that the air ripples. Isabela pulls her sleeves up past the old scars on her arms, sets the crystal in a clay crucible, and pushes it into the white. The Forge's guardians wake to the work, as if they'd been waiting.",
+      "between": [
+        "The crystal's glowing, softening at the edges. Isabela turns the crucible with a long iron, singing to it in Portuguese, and says, nossa, it's going, it's going, keep them away from my fire.",
+        "She's got the crystal on the end of her pipe now, a slumped gold blob, and she's blowing, cheeks round, turning it all the time. She can't stop, she says, not now, not for anything."
+      ],
+      "won": "The Forge goes quiet. On the end of Isabela's pipe hangs a globe of crystal, gold and clear, still glowing faintly. She sets it down in the sand very gently, and it gives out a long low note as it cools. Isabela stares at it, and then starts laughing.",
+      "objective": "rq_isabela_forge",
+      "where": "the heart of the Silent Forge",
+      "recruit": "isabela_mage"
+    },
+    "rq_tariq_weights": {
+      "zone": "The Celestial Expanse",
+      "at": [
+        109,
+        163
+      ],
+      "radius": 3,
+      "level": 52,
+      "scales": true,
+      "waves": [
+        [
+          "Golem-Field Rubble",
+          "Golem-Field Rubble"
+        ],
+        [
+          "Golem-Field Rubble",
+          "Ward-Spark"
+        ],
+        [
+          "Golem-Field Rubble",
+          "Golem-Field Rubble",
+          "Ward-Spark"
+        ]
+      ],
+      "intro": "The rubble of the old golems lies all over the Fields, round stones and broken limbs of good dense crystal-stone, and Tariq says they're the best weights in the sky. Some of the rubble isn't as dead as it looks. Tariq rolls his shoulders slowly and says, shwaya shwaya, we take only what we can carry.",
+      "between": [
+        "Tariq lifts a stone the size of a sheep onto the cart without changing his breathing, and while he does it he tells you about the market at Karrada, the day of the bomb, very quietly.",
+        "He's telling you about the blood bank now, the six hours, until they sent him home. He stops, and sets down a stone, and says, there's time, I'll finish this later, and the rubble stirs again."
+      ],
+      "won": "The cart is full of good round stones, and the rubble round it has gone still. Tariq sits down on the cart's edge, breathing slowly, and finishes telling you about Hamid. Then he pours you tea from a flask, and doesn't say thank you, and doesn't need to.",
+      "objective": "rq_tariq_weights",
+      "where": "the rubble of the Golem Fields",
+      "recruit": "tariq_bloodmage"
     }
   }
 }
