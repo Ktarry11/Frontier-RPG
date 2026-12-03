@@ -30,7 +30,8 @@ HOW EACH PIECE IS MADE, the way WoW's crafted collections are (build_crafted_gea
 WHERE THE RECIPES COME FROM (Kyle, 2 Dec: "we have a mix of stuff that is learnt from trainers, but most of it is
 from open world, auction house maybe, hidden vendors...bosses dungeons, even quest rewards" and "People should be
 rewarded for exploring!"): below 60, a third from trainers, the rest from world drops (which also reach the auction
-house) and town vendors; the level 60 epics never from a trainer, from heroic bosses, world drops and vendors.
+house) and town vendors. At 60 (Kyle: "we can move a lot to the open world"), a Master blue is a world drop or a
+vendor's three times in five and taught the other two; a Master epic drops only from a heroic boss.
 tools/build_recipe_vendors.py puts the vendor ones on a counter; the recipe-hunting pass adds hidden sellers, caches,
 rares and quests on top.
 """
@@ -101,7 +102,8 @@ PROFILES = {
                     "Heavy as any warplate, and it hums when the stars come out."]},
     # Balance Druid: a leather caster
     ("leather", "int_caster"): {
-        "idents": ["nature", "caster"],
+        # intellect, not spirit (Kyle, 2 Dec 2026: "Swap evergrove to int, yes")
+        "idents": ["caster", "caster_crit"],
         "bands": ["Thornleaf", "Wildmoon", "Starhide", "Dreamhide", "Stormfeather", "Evergrove"],
         "trinket": ("Seed", "spell_power"),
         "flavour": ["It smells of rain on old leaves, whatever the weather.",
@@ -508,7 +510,9 @@ def main():
             item["proc"] = proc_for(P["trinket"][1], L)
         out["item"] = item
         if master:
-            source = "heroic" if epic else "trainer"
+            # a Master blue is found in the world more often than it's taught (Kyle, 2 Dec 2026: "we can move a lot
+            # to the open world"); the epic still drops only from a heroic boss
+            source = "heroic" if epic else ["drop", "trainer", "drop", "vendor", "drop"][n_master.get(prof, 0) % 5]
         else:
             source = ["trainer", "drop", "drop", "vendor", "trainer", "drop"][n_here % 6]
         rid = f"{'m60_' if master else ''}path_{trade[:2]}_{armor}_{tmpl}_{slot}_{L}"
