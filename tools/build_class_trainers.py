@@ -85,6 +85,28 @@ ZONE_FIELD = {"The Sepulcher": "sepulcher", "Hammerfall": "hammerfall"}
 DRY = "--dry-run" in sys.argv
 
 
+#: names the formula below would duplicate: it picks by len(slug), and "crossroads" and "hammerfall" are both ten
+#: letters, so every Hammerfall trainer came out a twin of the Crossroads one (Kyle, 2 Dec 2026: "Sure lets rename
+#: them"). Both this builder and build_profession_trainers.py read it.
+NAME_OVERRIDES = {
+    "ct_hammerfall": "Trainer Gorzhul",
+    "pt_hammerfall_herbs": "Apothecary Mirsha",
+    "pt_hammerfall_forge": "Forge Durnak",
+    "pt_hammerfall_hide": "Tanner Kelza",
+    "pt_hammerfall_essence": "Tinker Ruggar",
+    "pt_hammerfall_wood": "Woodwright Zharuk",
+    # the same collision in the starting zones: the Valley of Trials' trainers were Orgrimmar's twins, and
+    # Deathknell's were Undercity's
+    "ct_vot": "Trainer Ushka",
+    "pt_vot_forge": "Forge Grelda",
+    "pt_vot_herbs": "Apothecary Moktar",
+    "pt_vot_wood": "Woodwright Brogha",
+    "pt_deathknell_herbs": "Apothecary Isadora",
+    "pt_deathknell_forge": "Forge Corwick",
+    "pt_deathknell_wood": "Woodwright Selwyn",
+}
+
+
 def flood(z, start):
     seen = {start}
     q = deque([start])
@@ -170,7 +192,7 @@ def main():
         genders = [g for g in (opt.genders if opt else [])] or []
         i = len(slug)
         nid = f"ct_{slug}"
-        name = f"Trainer {pool[(i * 3) % len(pool)]}"
+        name = NAME_OVERRIDES.get(nid) or f"Trainer {pool[(i * 3) % len(pool)]}"
         g = genders[i % len(genders)] if genders else None
         gender = g.gender_id if g else "male"
         nvar = len(g.variants) if g and g.variants else 1

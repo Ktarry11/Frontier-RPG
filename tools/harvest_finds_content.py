@@ -169,16 +169,16 @@ STARTERS = [
          desc="Fadeleaf turns see-through within an hour of picking. This one went half clear and then stopped, as "
               "if it got stuck partway.",
          q1=dict(title="Stuck Halfway", to=VASHKA, lvl=(35, 39),
-                 desc="A fadeleaf has stopped fading halfway. Apothecary Vashka at Hammerfall works fadeleaf into "
+                 desc="A fadeleaf has stopped fading halfway. Apothecary Mirsha at Hammerfall works fadeleaf into "
                       "her scouts' potions.",
                  accept="Fadeleaf goes clear as glass within an hour of picking, and this one's been half clear since "
-                        "you pulled it. It's stuck partway. Vashka at Hammerfall works fadeleaf into the potions that make a "
+                        "you pulled it. It's stuck partway. Mirsha at Hammerfall works fadeleaf into the potions that make a "
                         "scout hard to see, so she'll know what it's meant to do.",
                  done="It's stuck halfway, and I've never seen that. A fadeleaf that won't finish fading would make a potion "
                       "that hides half of you, which is worse than useless. Dellwyn's been writing about something "
                       "like this for months."),
          q2=dict(title="Halfway Down the Jar", obj=("deliver", DELLWYN), lvl=(37, 41),
-                 desc="Vashka wants Apothecary Dellwyn Voss to set the leaf beside his jars of water from the Sunken "
+                 desc="Mirsha wants Apothecary Dellwyn Voss to set the leaf beside his jars of water from the Sunken "
                       "Mere.",
                  accept="Dellwyn Voss, our apothecary, has been writing about the Sunken Mere for months, because his "
                         "water samples from it stopped settling halfway down the jar. He'll want this leaf beside "
