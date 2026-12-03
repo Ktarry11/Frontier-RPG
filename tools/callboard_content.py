@@ -817,4 +817,4 @@ BUNDLE_DONE = [
 
 
 # The other zones, in batches (each module adds to ZONES).
-from tools import callboard_zones_a, callboard_zones_b, callboard_zones_c, callboard_zones_d  # noqa: E402,F401
+from tools import callboard_zones_a, callboard_zones_b, callboard_zones_c, callboard_zones_d, callboard_zones_e  # noqa: E402,F401
