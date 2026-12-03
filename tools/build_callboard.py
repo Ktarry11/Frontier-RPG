@@ -144,6 +144,26 @@ def _encounter_index():
 
 
 FIGHTS = ROOT / "data/quests/quest_fights.json"
+#: the gather notices' items and their icons (tools/slice_callboard_art.py; several share one, recoloured)
+ITEM_ICONS = {
+    "cb_bs_scale": "scale", "cb_bs_lantern_cap": "lantern_cap", "cb_bs_resin_sac": "resin_sac",
+    "cb_ts_brass": "brass_fitting", "cb_ts_pelt": "hide_dark", "cb_ar_pearl": "pearl", "cb_ar_vent_glass": "vent_glass",
+    "cb_ar_scale": "scale_red", "cb_sf_lake_hide": "hide_green", "cb_sf_ichor": "vial_green",
+    "cb_nf_ooze": "vial_green_dark", "cb_ws_bone_dust": "vial_dust", "cb_ws_reagent": "sealed_jar",
+    "cb_ew_silk": "silk_spool", "cb_ee_badge": "ranger_badge", "cb_ee_bone_shard": "bone_shard",
+    "cb_ew_spore": "sealed_jar_pale", "cb_ew_bone": "finger_bone", "cb_wn_sample": "sealed_jar_plague",
+    "cb_ws_orders": "scarlet_letter", "cb_wn_plank": "plank", "cb_ee_seal": "scarlet_letter", "cb_wn_hide": "hide_grey",
+    "cb_wa_pelt": "hide_russet", "cb_ca_scale": "scale_blue", "cb_ca_pearl": "pearl_storm",
+    "cb_ea_brass": "brass_fitting", "cb_ea_silver": "highborne_silver", "cb_dw_ooze": "lead_jar_grey",
+    "cb_dw_charm": "bone_charm", "cb_sf_wisp_light": "mote", "cb_ce_ward_crystal": "ward_crystal",
+    "cb_ce_slag": "forge_slag", "cb_af_anchorlight": "mote_gold", "cb_af_salvage": "gear",
+    "cb_ab_cinder_script": "cinder_script", "cb_ab_storm_cell": "storm_cell", "cb_ff_cinder": "ember_tin_dim",
+    "cb_wa_brand": "fel_brand", "cb_wa_essence": "wisp_jar", "cb_ca_fel_ash": "ash_pouch", "cb_ea_core": "arcane_core",
+    "cb_ce_songstone": "songstone", "cb_af_crystal": "cut_crystal", "cb_ts_ember": "ember_tin",
+    "cb_nf_letters": "cipher_letter", "cb_nf_horn": "jadefire_horn", "cb_ab_drone_core": "drone_core",
+    "cb_dw_glowsac": "lead_jar", "cb_de_shard": "time_shard", "cb_de_lace": "phantom_lace", "cb_de_scale": "scale_pale",
+    "cb_ff_seed": "living_seed", "cb_ff_orders": "brass_tube",
+}
 
 
 def zone_dailies(bad, gold, exp, fights):
@@ -223,10 +243,13 @@ def zone_dailies(bad, gold, exp, fights):
                                            "where": f["where"], "callboard": True}
                 for iid, (nm, desc, sources) in d.get("items", {}).items():
                     bad += B._text_problems(f"{w} item {iid}", desc)
+                    icon = "cb_" + ITEM_ICONS.get(iid, "")
+                    if iid not in ITEM_ICONS or not (ROOT / "assets/icons/quest_items" / f"{icon}.png").exists():
+                        bad.append(f"{w}: {iid} has no icon (ITEM_ICONS)")
                     for c in sources:
                         if c not in creatures:
                             bad.append(f"{w}: {c} can't drop {iid}, it doesn't exist")
-                        drops.setdefault(c, []).append({"item_id": iid, "name": nm, "category": "quest",
+                        drops.setdefault(c, []).append({"item_id": iid, "name": nm, "category": "quest", "icon_id": icon,
                                                         "description": desc, "chance": 0.75, "callboard": True})
                 first_zone = next((o.get("zone") or o.get("target") for o in objs
                                    if o["type"] in ("kill", "kill_boss", "explore")), zkey)
