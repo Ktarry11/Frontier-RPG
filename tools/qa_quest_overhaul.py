@@ -164,6 +164,9 @@ def main():
     # Every crafted piece has an upgrade kit (Kyle: "We 100% need kits"; tools/qa_upgrade_kits.py)
     from qa_upgrade_kits import findings as kit_findings
     bad += [f"upgrade kits: {x}" for x in kit_findings()]
+    # Reworking found gear: research, two reworks, the reroll (Kyle, 2 Dec 2026; tools/qa_rework.py)
+    from qa_rework import findings as rework_findings
+    bad += [f"rework: {x}" for x in rework_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings

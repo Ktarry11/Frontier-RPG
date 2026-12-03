@@ -307,7 +307,12 @@ def upgrade_tag(item):
     "Superior Superior Chestguard". Keeping the tag out of the name
     sidesteps the collision completely.
     """
-    return UPGRADE_TAGS.get(getattr(item, "upgrade_count", 0))
+    tag = UPGRADE_TAGS.get(getattr(item, "upgrade_count", 0))
+    if tag is None and getattr(item, "rework_count", 0):
+        # a found piece reworked by a trade (world/rework.py) shows its state on the same line of the card
+        from world.rework import rework_tag
+        tag = rework_tag(item)
+    return tag
 
 
 def _grant_rarity_stats(item, new_rarity):
