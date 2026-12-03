@@ -198,6 +198,28 @@ def findings():
     qm.viewer = smith()
     if not qm._is_unlocked("spq_weaponsmith_switch"):
         bad.append("a second smith can't choose once the party's chain is spent")
+
+    # 7 the trainers' profession quests (tools/build_profession_quests.py): any crafter of the trade at the skill
+    pq = "pq_blacksmithing_3"
+    if pq not in qm.quests:
+        return bad + [f"{pq} is missing"]
+    qm.viewer = fresh                          # an Armorsmith by now
+    if not qm._is_unlocked(pq):
+        bad.append("a specialised smith isn't offered the trainers' blacksmithing quest")
+    qm.viewer = smith()
+    if not qm._is_unlocked(pq):
+        bad.append("an unspecialised smith isn't offered the trainers' blacksmithing quest")
+    qm.viewer = smith(skill=100)
+    if qm._is_unlocked(pq):
+        bad.append("a smith below the quest's skill is offered it")
+    with contextlib.redirect_stdout(io.StringIO()):
+        nobody = Character("QA", "Warrior")
+        for _ in range(39):
+            nobody.level_up()
+    qm.viewer = nobody
+    if qm._is_unlocked(pq):
+        bad.append("somebody with no blacksmithing is offered a blacksmithing quest")
+    qm.viewer = None
     return bad
 
 

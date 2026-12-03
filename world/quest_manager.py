@@ -276,6 +276,8 @@ class QuestManager:
             return False
         if getattr(who, "level", 1) < req.get("level", 0):
             return False
+        if req.get("specialised") == "any":
+            return True                     # a trainer's job: any crafter of the trade, specialised or not
         from world import specialisations as S
         have = S.of(who, req["trade"])
         if req.get("specialised"):
