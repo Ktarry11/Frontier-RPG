@@ -104,6 +104,12 @@ def recipe_lines(item, subject=None, show_state=True):
         if subject is not None:
             met = subject.knows_profession(profession) and subject.profession_skills.get(profession, 0) >= skill
         lines.append((f"Requires {profession.replace('_', ' ').title()} ({skill})", GREY if met else RED))
+        if data.get("specialisation"):
+            # an exclusive recipe (world/specialisations.py)
+            from world import specialisations as _spec
+            _s = _spec.spec(data["specialisation"]) or {}
+            _ok = subject is None or _spec.of(subject, profession) == data["specialisation"]
+            lines.append((f"Requires {_s.get('name', data['specialisation'])}", GREY if _ok else RED))
         if subject is not None and show_state and not subject.knows_recipe(recipe_id):
             if not subject.knows_profession(profession):
                 lines.append((f"You have not learned {profession.replace('_', ' ').title()}.", RED))

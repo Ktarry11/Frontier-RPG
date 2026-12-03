@@ -396,6 +396,8 @@ class Character(StatusEffectMixin):
         # available_recipes() in every crafting manager filters against this set rather than auto-granting all
         # recipes at the current skill tier — players must actively discover and learn each one.
         self.known_recipes: set = set()
+        # crafting specialisations, trade -> specialisation id (world/specialisations.py)
+        self.profession_specs: dict = {}
         
         # Buff slots (Phase 6) - 1 guardian, 1 battle, 1 food buff active at a time
         self.guardian_buff = None  # (consumable, remaining_duration)
@@ -4650,6 +4652,7 @@ class Character(StatusEffectMixin):
             "profession_skills": dict(self.profession_skills),
             "known_professions": list(self.known_professions),
             "known_recipes": list(self.known_recipes),
+            "profession_specs": dict(self.profession_specs or {}),
             "soul_runes": list(getattr(self, "soul_runes", None) or [None] * 4),
             "profession_tiers": dict(self.profession_tiers),
             "codices": int(getattr(self, "codices", 0) or 0),
@@ -4822,6 +4825,7 @@ class Character(StatusEffectMixin):
         # Recipe discovery (save v9). Older saves had no known_recipes — treat all trainer-source recipes at or
         # below the character's current skill as already known (graceful migration: existing characters keep access
         # to everything they could already craft).
+        char.profession_specs = dict(data.get("profession_specs") or {})
         if "known_recipes" in data:
             char.known_recipes = set(data["known_recipes"])
         else:
@@ -5291,6 +5295,12 @@ class Character(StatusEffectMixin):
             return False, f"Requires {profession.title()} skill {skill_required} (you have {current})."
         if not self.knows_profession(profession):
             return False, f"You haven't learned {profession.title()}."
+        # a specialisation's exclusive recipe (world/specialisations.py)
+        from world.recipe_manager import get_recipe_info
+        from world.specialisations import allowed
+        ok, why = allowed(self, profession, get_recipe_info(recipe_id)[1] or {})
+        if not ok:
+            return False, why
         self.known_recipes.add(recipe_id)
         return True, "Recipe learned."
 
