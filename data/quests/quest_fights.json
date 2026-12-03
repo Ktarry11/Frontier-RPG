@@ -3493,6 +3493,175 @@
       "objective": "rq_tarek_well",
       "where": "the spring below the Satyr's Throne",
       "recruit": "tarek_templar"
+    },
+    "rq_pedro_mistrim": {
+      "zone": "The White Expanse",
+      "at": [
+        159,
+        129
+      ],
+      "radius": 3,
+      "level": 6,
+      "scales": true,
+      "waves": [
+        [
+          "Cloud Crawler",
+          "Chasm Skitter"
+        ],
+        [
+          "Mist Lurker",
+          "Cloud Crawler"
+        ],
+        [
+          "Vapour Wraith",
+          "Mist Lurker"
+        ]
+      ],
+      "intro": "At the very edge of the Mistrim, where the grass stops and the cloud begins, Pedro sets his little pot on three stones and brews what the spirit wants, humming frevo under his breath. The steam rises and doesn't blow away. It takes the shape of an old woman with a headscarf, and she turns to face the cloud, because something's coming out of it.",
+      "between": [
+        "Pedro heals you calmly and fussily, like a nurse on a busy ward, and keeps glancing at the steam woman, who stands between him and the cloud.",
+        "Something thin and cold comes up out of the mist. The steam woman lifts one hand, the way Pedro says his grandmother lifted hers to stop a bus, and it hesitates long enough for you."
+      ],
+      "won": "The cloud goes quiet. Pedro turns to the steam woman with his mouth open to ask her something, and she smiles at him exactly the way his grandmother did, and the steam settles into the grass and is gone. He stands there holding the empty pot for a long time.",
+      "objective": "rq_pedro_mistrim",
+      "where": "the edge of the Mistrim, where the islands drop into cloud",
+      "recruit": "pedro_witchdoctor"
+    },
+    "rq_rhodri_cove": {
+      "zone": "Amberleaf Glade",
+      "at": [
+        122,
+        101
+      ],
+      "radius": 3,
+      "level": 5,
+      "scales": true,
+      "waves": [
+        [
+          "Tideshell Crab",
+          "Brinecoil Scout"
+        ],
+        [
+          "Brinecoil Scout",
+          "Brinecoil Siren"
+        ],
+        [
+          "Brinecoil Scout",
+          "Brinecoil Siren",
+          "Tideshell Crab"
+        ]
+      ],
+      "intro": "The good stone for Amberwatch's wall is down at Brinecoil Cove, cut and stacked by somebody a thousand years ago, and the naga scouts have been watching it. Rhodri loads the cart singing a hymn he only half remembers, and the scouts come up out of the surf.",
+      "between": [
+        "Rhodri stands between the cart and the naga like a prop at a scrum, and doesn't move an inch, and his voice goes very calm.",
+        "A siren starts to sing. Rhodri sings louder, badly, out of tune, and it seems to put her off."
+      ],
+      "won": "The cove's clear. Rhodri finishes loading the cart, checks every strap twice, and then sits on the tailboard and tells you about the night of the raid, quietly, looking at the sea.",
+      "objective": "rq_rhodri_cove",
+      "where": "the old stone stacks at Brinecoil Cove",
+      "recruit": "rhodri_knight"
+    },
+    "rq_rhodri_tide": {
+      "zone": "Amberleaf Glade",
+      "at": [
+        74,
+        88
+      ],
+      "radius": 3,
+      "level": 6,
+      "scales": true,
+      "waves": [
+        [
+          "Brinecoil Scout",
+          "Brinecoil Scout"
+        ],
+        [
+          "Brinecoil Siren",
+          "Brinecoil Scout"
+        ],
+        [
+          "Brinecoil Scout",
+          "Brinecoil Siren",
+          "Brinecoil Scout"
+        ]
+      ],
+      "intro": "The spring tide comes in after dark, and the naga come up the cove road with it, straight at Amberwatch's new gate. Rhodri stands in it with his shield, very still, and you can see the fire coming up through him. He looks at you once, and nods.",
+      "between": [
+        "The fire comes out of him in a long steady line, and it goes exactly where he points it, past the scaffold, past the rangers, into the naga and nowhere else.",
+        "A siren goes for the young ranger on the wall. Rhodri roars, and the fire goes with him, and stops a hand's width short of the lad."
+      ],
+      "won": "The tide goes out and takes the naga with it. The gate's holding, and the wall, and nobody's fallen, not one. Rhodri stands in the gateway breathing hard, looking at his hands, and then he starts to laugh, and can't stop.",
+      "objective": "rq_rhodri_tide",
+      "where": "Amberwatch's gate, on the night of the spring tide",
+      "recruit": "rhodri_knight"
+    },
+    "rq_marcelo_quarry": {
+      "zone": "The White Expanse",
+      "at": [
+        32,
+        122
+      ],
+      "radius": 3,
+      "level": 6,
+      "scales": true,
+      "waves": [
+        [
+          "Crystal-Mite",
+          "Crystal-Mite"
+        ],
+        [
+          "Waking Shard",
+          "Glassback Boar"
+        ],
+        [
+          "Waking Shard",
+          "Crystal-Mite",
+          "Glassback Boar"
+        ]
+      ],
+      "intro": "The quarry ledge on the Glasswater Terraces has started cracking away from the rest of the Expanse, a little more every week. The Aetherian builders are cutting the last good slabs when the ground lurches and a slab the size of a cart tips toward them. Marcelo drops his hammer and gets his shoulder under it, and the shards in the rock wake up.",
+      "between": [
+        "Marcelo holds the slab with his back and swears at it in Chilean, very loudly, and then apologises to the Aetherians for the language.",
+        "A shard wakes up right under his feet. Marcelo says okay, that one's coming down, and kicks it to pieces without letting go of the slab."
+      ],
+      "won": "The builders are clear, every one, and the slab comes down where nobody is. Marcelo sits on it, laughing and shaking and rubbing his knuckles. Then he says, quietly, that it's good stone, and it'll do.",
+      "objective": "rq_marcelo_quarry",
+      "where": "the cracking quarry ledge on the Glasswater Terraces",
+      "recruit": "marcelo_barbarian"
+    },
+    "rq_leif_hollow": {
+      "zone": "Duskfall Woods",
+      "at": [
+        33,
+        100
+      ],
+      "radius": 3,
+      "level": 8,
+      "scales": true,
+      "waves": [
+        [
+          "Wildmana Sprite",
+          "Leafweaver Spider"
+        ],
+        [
+          "Wildmana Sprite",
+          "Wildmana Sprite"
+        ],
+        [
+          "Wildmana Elemental",
+          "Leafweaver Spider",
+          "Wildmana Sprite"
+        ]
+      ],
+      "intro": "Leif goes up the oldest red tree in the Hollow the way he went up Douglas firs on the Oregon coast, slow and sure, with a rope round the trunk, and you stand at the bottom watching the canopy and shouting. Near the top he stops. Something's in there, a nest fat on the old magic leaking up out of the ground, and it comes out of the trunk at him.",
+      "between": [
+        "Leif hangs on with his knees and calls the wood itself against them, and the bark closes over the sprites like a hand.",
+        "Something drops off a branch toward him. You shout, the way a ground man should, and he moves, and it misses."
+      ],
+      "won": "The nest's gone, burned out by the tree's own sap, and the old magic's stopped leaking up the trunk. Leif comes down slowly, hand over hand, and sits with his back against the old tree's bark. He doesn't say anything for a while. Then he starts to talk about Travis.",
+      "objective": "rq_leif_hollow",
+      "where": "the oldest tree in the Red Hollow",
+      "recruit": "leif_primalist"
     }
   }
 }
