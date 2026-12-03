@@ -7,7 +7,8 @@ Kyle, 18 Nov 2026: "I'll ALWAYS want crafting to be competitive to raiding/Dunge
 Artisan trainers at level 60, and new gear for each profession (tools/build_master_crafting.py, docs/master_crafting.md).
 Checks, through the real data and code:
   1. Master is a tier: cap 325 at level 60, after Artisan; a trainer offers it to a level 60 at 300 and not to a 59
-  2. every gear trade has blues (rare 66, worn at 60, trainer-taught) and epics (epic 68, worn at 60, dropped by
+  2. every gear trade has blues (rare 66, worn at 60, taught by the trainer or found in the world: Kyle, 2 Dec 2026,
+     "we can move a lot to the open world") and epics (epic 68, worn at 60, dropped by
      heroic bosses), all at skill 300-325 and on the item curve
   3. every Master recipe is made of level 60's materials, and everything it needs can be had: the raw ten from
      heroics, processed at skill 325 or under
@@ -102,7 +103,8 @@ def main():
         by_trade.setdefault(prof, {"rare": 0, "epic": 0})[it.get("rarity")] = \
             by_trade.setdefault(prof, {"rare": 0, "epic": 0}).get(it.get("rarity"), 0) + 1
         if it.get("rarity") == "rare":
-            check(it.get("item_level") == 66 and it.get("required_level") == 60 and r.get("source") == "trainer",
+            check(it.get("item_level") == 66 and it.get("required_level") == 60
+                  and r.get("source") in ("trainer", "drop", "vendor", "quest"),
                   f"{rid}: blue {it.get('item_level')} worn at {it.get('required_level')} from {r.get('source')}")
         else:
             check(it.get("rarity") == "epic" and it.get("item_level") == 68 and it.get("required_level") == 60
