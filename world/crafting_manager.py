@@ -74,6 +74,9 @@ class CraftingManager:
             return False
         if not self.has_tool(character, r):
             return False
+        from world.specialisations import allowed
+        if not allowed(character, profession, r)[0]:
+            return False
         return character.has_materials(r["inputs"])
 
     @staticmethod
@@ -107,6 +110,10 @@ class CraftingManager:
             # can_craft and the list both said no; the click used to go ahead anyway
             from world.recipe_manager import not_learned_text
             return False, not_learned_text(r, profession), None
+        from world.specialisations import allowed
+        ok_spec, why = allowed(character, profession, r)
+        if not ok_spec:
+            return False, why, None
         if r.get("station") == "sawmill" and not at_station:
             return False, "You must be at a Sawmill to saw planks.", None
         if not self.has_tool(character, r):
@@ -127,14 +134,21 @@ class CraftingManager:
             return False, "That recipe is broken (no output).", None
         for mid, qty in r["inputs"].items():
             character.consume_material(mid, qty)
+        # the specialist's perk (world/specialisations.py): better gear, or now and then a second potion or bolt
+        from world.specialisations import finish
+        extra = finish(character, profession, r, product) if out["kind"] != "prospect" else 0
 
         if out["kind"] == "prospect":
             for m in product:
                 character.add_material(m)
         elif out["kind"] == "material":
             character.add_material(product)
+            if extra:
+                character.add_material(self._make_output(r))
         elif out["kind"] == "consumable":
             character.add_consumable(product)
+            if extra:
+                character.add_consumable(self._make_output(r))
         else:
             if not character.add_to_inventory(product):
                 return False, "Your bags are full.", None
@@ -153,6 +167,8 @@ class CraftingManager:
         if out["kind"] == "prospect":
             found = ", ".join(f"{m.name}" + (f" x{m.quantity}" if m.quantity > 1 else "") for m in product)
             return True, f"Prospected: {found}.", product
+        if extra:
+            return True, f"Crafted {self.output_name(r)}, and one more besides.", product
         return True, f"Crafted {self.output_name(r)}.", product
 
     def _award_craft_xp(self, character, recipe):

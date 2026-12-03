@@ -75,6 +75,9 @@ class BlacksmithingManager:
         skill = character.profession_skills.get("blacksmithing", 0)
         if skill < recipe.get("skill_required", 0):
             return False
+        from world.specialisations import allowed
+        if not allowed(character, "blacksmithing", recipe)[0]:
+            return False
         return character.has_materials(recipe["inputs"])
 
     def craft(self, character, recipe_id):
@@ -130,6 +133,9 @@ class BlacksmithingManager:
         output = self._generate_output(recipe_id, recipe)
         if output is None:
             return None
+        # the specialist's perk (world/specialisations.py): better gear, or now and then a second material
+        from world.specialisations import finish
+        extra = finish(character, "blacksmithing", recipe, output)
 
         from entities.item import Item
         if isinstance(output, Item):

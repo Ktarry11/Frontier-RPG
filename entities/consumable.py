@@ -272,6 +272,9 @@ class Consumable:
             entry = get_consumable_manager().consumables_db.get(self.consumable_id) or {}
             school = entry.get("damage_school", "fire")
             dmg = self.bomb_damage(getattr(character, "level", 1))
+            # Goblin Engineering hits harder (world/specialisations.py)
+            from world.specialisations import bomb_multiplier
+            dmg = int(round(dmg * bomb_multiplier(character)))
             hits = []
             for foe in foes:
                 foe._unavoidable_hit = True          # a blast can't be dodged, parried or blocked
@@ -306,6 +309,10 @@ class Consumable:
                 spec.pop("on_target", None)
                 spec.setdefault("real_time_seconds", None)
                 spec.setdefault("source_name", self.name)
+                # Gnomish Engineering: a gadget's effect lasts longer (world/specialisations.py)
+                from world.specialisations import gadget_extra_turns
+                if spec.get("duration"):
+                    spec["duration"] = int(spec["duration"]) + gadget_extra_turns(character)
                 character.apply_status_effect(StatusEffect(**spec))
                 parts.append(f"{spec.get('name', self.name)} for {spec.get('duration', 1)} turns")
             if entry.get("resets_hearth"):

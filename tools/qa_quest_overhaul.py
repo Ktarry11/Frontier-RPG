@@ -154,6 +154,9 @@ def main():
     if not _pf.owns_lantern(_w, now=1e9):
         bad.append("the Pathfinder's Lantern in a consumables bag doesn't light anything")
     _pf.forget()
+    # Crafting specialisations (world/specialisations.py; Kyle, 2 Dec 2026: "unlock at 225, yes")
+    from qa_specialisations import findings as spec_findings
+    bad += [f"specialisations: {x}" for x in spec_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
