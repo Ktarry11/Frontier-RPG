@@ -10184,3 +10184,440 @@ RECRUITS["luka_stormbringer"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# ZOFIA NOWAK (Cultist 55, Western Plaguelands North). Goal: to burn the Cult house where she and her grandmother were
+# taken in. She finally says where: a farmhouse in the north of the Plaguelands, still in use, where the Cult takes in
+# starving transplants; fought into it, past the dead they've raised to work; one is an old woman with Babcia Halina's
+# face, mindless, shuffling cards. Ending (profile): her grandmother didn't die in the Cult's care, she was raised and kept
+# working; Zofia lays her to rest with her own hands and the Cult's power, and the old woman goes still holding the cards;
+# the farmhouse burned; she keeps the deck; five aces, her grandmother cheated at the last hand; she laughs, and then she
+# doesn't. Sad. (The farmhouse is in Gahrron's Withering.)
+# =====================================================================================================================
+RECRUITS["zofia_cultist"] = dict(
+    level=55,
+    ask=("No, I'll tell you the place now. A farmhouse in Gahrron's Withering, still taking in starving newcomers, still "
+         "using them. That's where they took me and Babcia, the first winter. I'm going to burn it down, and I'd like you "
+         "there so nobody talks down to me while I do it."),
+    after=("Five aces in that deck, can you believe it, five. She cheated at the last hand, the old witch, even then. I keep "
+           "the cards in my coat. The farmhouse is ash, and I'm going to finish my accounting course, and I'm not joking about "
+           "either."),
+    people=[],
+    fights={
+        "rq_zofia_farmhouse": dict(
+            zone="Western Plaguelands North", sub="Gahrron's Withering", level=57, scales=True,
+            waves=[["Withering Cultist", "Withering Ghoul"],
+                   ["Cauldron Sludge", "Withering Cultist"],
+                   ["Withering Ghoul", "Withering Cultist", "Withering Ghoul"]],
+            intro=("The farmhouse in Gahrron's Withering looks like any farmhouse, with smoke from the chimney and a pot on the "
+                   "fire, and a sign on the gate promising food and medicine to anybody hungry. Zofia tears the sign off the gate "
+                   "without slowing down. The Cult's people come out of the barn, and their dead come with them."),
+            between=["Zofia uses what the Cult taught her with grim efficiency, against the people who taught it, and swears in "
+                     "Polish the whole time.",
+                     "The dead workers come out of the fields, shuffling, with their tools. Zofia looks at every face as it comes, "
+                     "quickly, the way you check a crowd for somebody."],
+            won=("The Cult's people are dead and the barn's open. Inside, sitting at a table, is an old woman in a grey dress, "
+                 "dead and raised, shuffling a deck of cards over and over without knowing why. Zofia stops in the doorway. She "
+                 "says one word, babcia, very quietly, and the old woman doesn't look up."),
+            where="the Cult's farmhouse in Gahrron's Withering"),
+    },
+    quests=[
+        dict(id="rq_zofia_where", title="She Says Where", giver="wpln_pf_sister", turn_in="wpln_pf_sister",
+             zone="Western Plaguelands North",
+             desc=("Zofia answered insurance calls in Lodz for eight years, people shouting at her about things she couldn't fix, "
+                   "while she studied accounting at night, two exams from finishing. She came through in the first winter with her "
+                   "grandmother, Babcia Halina, who'd raised her and cheated at cards every game. They were starving, and the Cult of "
+                   "the Damned offered Zofia power and her grandmother food and medicine. Zofia said yes for both of them. Sister "
+                   "Crane at the Pale Watch has heard the rest from Zofia, the parts she'll say, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_bargain", "the_farmhouse", "zofia"]}],
+             accept=("She's finally told you where it is, then. Sit with me, and I'll tell you what she told me. Not the first "
+                     "year, she won't have that told."),
+             done=("Gahrron's Withering, the farmhouse with the sign on the gate, still taking them in. Our scouts have watched it a "
+                   "season and never seen anybody come out who went in hungry. Go with her, and stand where she can see you. She'll "
+                   "want to do the burning herself."),
+             line=("Ask her, please. I'll stand over here and not listen, and if she says anything about the first year, she's lying."),
+             topics={
+                 "the_bargain": T(
+                     "What happened in the first winter?",
+                     "She and her grandmother were starving in the snow, and the old woman was sick. The Cult found them and offered "
+                     "Zofia power, so she'd never be powerless again, and her grandmother food and medicine. She said yes, for both of "
+                     "them. She's never once pretended it was anything but a choice."),
+                 "the_farmhouse": T(
+                     "Where's the Cult house?",
+                     "A farmhouse in Gahrron's Withering, in the north, with a sign on the gate offering food and medicine to anybody "
+                     "hungry. It's where the Cult took Zofia and her grandmother in. It's still doing it, she says, taking in starving "
+                     "newcomers, putting them to work, alive or not. Our scouts have counted the smoke from its chimney every day for a season."),
+                 "zofia": T(
+                     "What happened to her grandmother?",
+                     "She left Andorhal alone, at night, a year after, with three of their books. They'd told her the winter before "
+                     "that her grandmother died in their care, of the sickness. She believes it. She's never let herself look any "
+                     "harder at it than that."),
+             }),
+        dict(id="rq_zofia_farmhouse", title="Shuffling", giver="wpln_pf_sister", turn_in="wpln_pf_sister",
+             zone="Western Plaguelands North",
+             desc=("The Cult house where Zofia and her grandmother were taken in is a farmhouse in Gahrron's Withering, with a sign "
+                   "on the gate offering food and medicine to anybody hungry. It's still taking them in, and putting them to work, "
+                   "alive or not. Zofia means to burn it to the ground. The Cult's people and their raised dead will be waiting. Go "
+                   "in with her, and stand where she can see you."),
+             objectives=[{"type": "fight", "target": "rq_zofia_farmhouse", "count": 1,
+                          "label": "Burn the Cult's farmhouse with Zofia"}],
+             accept=("Stand where she can see you, all the way in. And whatever's in there, let her decide what to do with it."),
+             done=("She brought the old woman out of the barn herself, and laid her down in the field, and put her to rest with her "
+                   "own hands and what the Cult taught her. The old woman went still holding the cards. Then Zofia burned the "
+                   "farmhouse, and the barn, and the sign, and stood there till it was all ash. Her grandmother didn't die in their "
+                   "care. They raised her and kept her working, three years."),
+             line=("Don't talk to me in there. Kurwa, I mean it, not one word, whatever happens."),
+             topics={}),
+        dict(id="rq_zofia_aces", title="Five Aces", giver="wpln_pf_sister", turn_in="wpln_pf_sister",
+             zone="Western Plaguelands North",
+             desc=("Babcia Halina didn't die in the Cult's care. They raised her and kept her working at the farmhouse in Gahrron's "
+                   "Withering for three years, shuffling cards at a table without knowing why. Zofia laid her to rest herself, and "
+                   "burned the farmhouse to ash. She came back to the Pale Watch with the deck of cards in her coat. Sister Crane has "
+                   "been sitting with her. Ask her how Zofia is."),
+             objectives=[{"type": "dialogue", "topics": ["the_rest", "the_deck", "the_laugh"]}],
+             accept=("Come in, quietly. She's at my table with the cards. She asked for you."),
+             done=("She's asleep at last, in the chair, with the deck in her lap. She told me she's going to finish her accounting "
+                   "course, and burn every Cult house in the north, in that order or the other. I believe her about both. Thank you "
+                   "for standing where she could see you. She'd never say it herself."),
+             line=("Sit down, no, sit, please. I want to show you something about these cards."),
+             topics={
+                 "the_rest": T(
+                     "How did she lay her grandmother to rest?",
+                     "With her own hands, in the field outside the barn, and with the power the Cult gave her, the same power, turned "
+                     "the other way. She talked to the old woman in Polish the whole time, quietly, like she was tucking her in. The "
+                     "old woman went still holding the cards. Zofia didn't take them out of her hands."),
+                 "the_deck": T(
+                     "What about the cards?",
+                     "She took them after, the deck, and she's been shuffling it at my table ever since. An hour ago she counted it, "
+                     "out of habit, she says, and found five aces in it, five of them. Her grandmother cheated at cards her whole life, every game, and she taught Zofia to cheat back. Zofia counted it twice more to be sure."),
+                 "the_laugh": T(
+                     "How's Zofia now?",
+                     "She laughed when she found the fifth ace, really laughed, for the first time since I've known her. She said the "
+                     "old witch cheated at the last hand, even then. And then she stopped laughing, all at once. I held her hand till "
+                     "she let go of mine."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# SHERIF GAMAL (Venomancer 55, the Royal Hive). Goal: to find Mariam. A sickness from the hive's stings spreading through
+# the nearby camps, untreatable; his catalogue has the answer if he can get a sample from the deepest chamber; deep into
+# the hive; the sample out, the antidote made, and a party of healers from the south to collect it. Ending (profile): the
+# woman leading them, with a pharmacist's bag, tells him exactly which part of his antidote is wrong, and she's right:
+# Mariam, two years in the camps, sending notes asking after a pest controller who'd be near things that sting; they fix
+# it together; "is the spring wedding still on?"; "it's always spring somewhere". Happy. (The sample is from Hive-Mother
+# Ahn'thera; the camps are the Black Strand's.)
+# =====================================================================================================================
+RECRUITS["omar_venomancer"] = dict(
+    level=55,
+    ask=("There's a sickness going round the Strand camps from the hive's stings, ya basha, and nobody can treat it. My "
+         "catalogue says the answer's in the venom of the Hive-Mother, right at the bottom. Don't swat at anything on the way "
+         "down, it only annoys them."),
+    after=("She told me my antidote was wrong, in front of everybody, and she was right, and I nearly died laughing. We fixed it "
+           "together in an afternoon. I asked her if the spring wedding's still on, and she said it's always spring somewhere. "
+           "Maalesh, I'm the happiest man under the ground."),
+    people=[
+        ("rq_mariam_fawzy", "Mariam Fawzy", "The Black Strand", "The Bottom Step", None,
+         "human", "female", 15,
+         "Pharmacist, and in charge, and that's not up for discussion. Give me your arm and tell me what bit you."),
+    ],
+    fights={},
+    quests=[
+        dict(id="rq_sherif_sickness", title="Half an Antidote", giver="bs_geologist", turn_in="bs_geologist",
+             zone="The Black Strand",
+             desc=("Sherif fumigated apartment blocks and restaurants in Cairo for fifteen years in his father's pest control "
+                   "business, and once a storeroom of the Egyptian Museum, where the beetles were eating a crate marked don't open. "
+                   "He was engaged to Mariam, a pharmacist he met fumigating her shop, and the wedding was set for the spring. Here "
+                   "venom listens to him, and he says it's the same job. Now a sickness from the hive's stings is spreading through "
+                   "the camps on the Black Strand. Noor Haddad has been tracking the cases, so ask her."),
+             objectives=[{"type": "dialogue", "topics": ["the_sickness", "the_catalogue", "the_hive_mother"]}],
+             accept=("The bug man wants the numbers? Sit down, I've got them all, and none of them are good."),
+             done=("Right, then, it's the Hive-Mother, at the bottom of the hive, past everything else. Nobody's been down that far "
+                   "and come back. He says the venom will tell him the cure, if he can get it fresh. He's packed three glass jars and "
+                   "a sandwich, and he's smiling. I don't understand him at all."),
+             line=("Ask her for the cases, please. I want to hear the numbers before I hear the stories."),
+             topics={
+                 "the_sickness": T(
+                     "What's the sickness?",
+                     "A sting from the hive's wasps goes bad after a day, fever, swelling, then the blood starts to thicken. Twelve "
+                     "cases on the Strand this month, and three dead, two of them children. Nothing we've got touches it. The healers "
+                     "from the south have been sent for."),
+                 "the_catalogue": T(
+                     "What does Sherif's catalogue say?",
+                     "He's catalogued every creature in the first chambers of the hive, every sting, every venom, like a survey. He "
+                     "says all the wasps' venom comes from the same source, the queen at the bottom, the Hive-Mother. A poison you "
+                     "understand is half an antidote, he keeps saying. I've started saying it too."),
+                 "the_hive_mother": T(
+                     "What's at the bottom of the hive?",
+                     "The Hive-Mother, Ahn'thera, at the very bottom, past the warden and the brood nurse and the tunnel king. Nobody's "
+                     "reached her and come back up. He needs her venom fresh, from the source. He says it's just a very big wasp."),
+             }),
+        dict(id="rq_sherif_deepest", title="Just a Very Big Wasp", giver="bs_geologist", turn_in="bs_geologist",
+             zone="The Black Strand",
+             desc=("Sherif's catalogue says the cure for the hive sickness is in the venom of Hive-Mother Ahn'thera, at the very "
+                   "bottom of the Royal Hive, past everything else that lives there. Nobody has been down that far and come back "
+                   "up. He's packed three glass jars and a sandwich. He wants the venom fresh, from the source. Go down with him, and "
+                   "bring the jars back to Noor Haddad full."),
+             objectives=[{"type": "kill", "target": "Hive-Mother Ahn'thera", "count": 1, "zone": "the_royal_hive",
+                          "label": "Take venom from Hive-Mother Ahn'thera with Sherif"}],
+             accept=("Three jars, full, and the both of you, please. In that order, he says, and I'm not sure he's joking."),
+             done=("Three jars full and the both of you back, and I didn't think I'd see either. He made the antidote at my bench in a "
+                   "night and it works, the first two cases are already better. The healers from the south arrived at the Bottom Step "
+                   "this morning to collect it for the camps. Their leader's looking at his work right now, and he's gone a very "
+                   "strange colour."),
+             line=("Don't swat, don't panic, don't breathe too loud. It's the same job, ya basha, the bugs are just bigger."),
+             topics={}),
+        dict(id="rq_sherif_spring", title="It's Always Spring Somewhere", giver="bs_geologist", turn_in="rq_mariam_fawzy",
+             zone="The Black Strand",
+             desc=("Sherif made the antidote for the hive sickness in a night, from the Hive-Mother's venom, and it works. A party of "
+                   "healers came up from the south to collect it for the camps, and they're at the Bottom Step. Their leader is a "
+                   "woman with a pharmacist's bag. She's just told Sherif, in front of everybody, which part of his antidote is "
+                   "wrong. Go and meet her."),
+             objectives=[{"type": "dialogue", "topics": ["the_antidote", "the_notes", "the_wedding"]}],
+             accept=("Go on down to the Bottom Step. You'll want to see his face, I promise you."),
+             done=("We fixed it together in an afternoon, the way I told him to fix the chemicals in my shop the day we met. He's been "
+                   "laughing on and off ever since, and it's very unprofessional, and I don't care. Two years I sent notes to every hub "
+                   "asking for a pest controller who'd be near things that sting. Of course he was in a wasp's nest."),
+             line=("Mariam, Mariam, ya habibti, it's you, of course it's you, you're telling me I'm wrong."),
+             topics={
+                 "the_antidote": T(
+                     "What was wrong with his antidote?",
+                     "Too much of the venom and not enough of the binder, so it works, but it'll make half of them sick for a week. "
+                     "I told him so, in front of everybody, the way I told him not to put his chemicals near my stock in Cairo. He "
+                     "looked at me and started laughing. He couldn't stop."),
+                 "the_notes": T(
+                     "How did you end up here?",
+                     "Two years in the camps in the south, as their pharmacist, and every month I sent a note to every hub. Looking for "
+                     "Sherif Gamal, pest controller, Cairo, probably somewhere near things that sting. When they asked for healers for "
+                     "a hive sickness, I volunteered before they'd finished asking. I didn't even pack properly."),
+                 "the_wedding": T(
+                     "Is the wedding still on?",
+                     "He asked me that ten minutes ago, with venom on his hands, in front of the whole camp. The spring wedding, he "
+                     "said, is it still on. I told him it's always spring somewhere. He took that as yes, which it was."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# SANTIAGO RIOS (Runemaster 56, the Ashen Reach). Goal: to design a new rune, and to find his brother. Close to a rune of
+# finding that could point the way to someone lost; a rare stone from the Reach's worst ground to cut it into; one perfect
+# line after another for a whole night; it glows and points, and he tries it for Julian. Ending (profile): it points far
+# away, off the edge of every map, and fades; Julian is out there, nowhere anybody can reach; he decides that means alive;
+# the rune cut into his own forearm, a line he can't take back, to glow if he ever gets close; the design given to the
+# Ashclaim's smiths so others can look for their lost. Still unknown. (The stone is scoria from the Cinder Flats.)
+# =====================================================================================================================
+RECRUITS["santiago_runemaster"] = dict(
+    level=56,
+    ask=("Parce, I'm close to a new rune, a rune of finding, one that points at somebody you've lost. I need a stone good "
+         "enough to cut it into, and only one kind will hold it, out on the Cinder Flats, in the worst of it. Come and "
+         "help me get it, and then watch me work."),
+    after=("It's on my arm now, the rune of finding, the newest line I've got, and it'll glow if I ever get close to him. The "
+           "smiths have the design, and three people have already used it, and one of them found her husband. Julian's out "
+           "there somewhere, and I've decided that means alive, pues."),
+    people=[],
+    fights={
+        "rq_santiago_cinder_flats": dict(
+            zone="The Ashen Reach", sub="The Cinder Flats", level=58, scales=True,
+            waves=[["Scoria Fire Elemental", "Sulphur Raptor"],
+                   ["Ashplain Basilisk", "Scoria Fire Elemental"],
+                   ["Scoria Fire Elemental", "Sulphur Raptor", "Scoria Fire Elemental"]],
+            intro=("Out on the Cinder Flats the scoria stone runs in veins through the ash, black and glassy, and the elementals "
+                   "grow out of the same veins. Santiago kneels by the best of it with a chisel, tracing lines on it with his "
+                   "finger before he cuts. The runes on his arms start to burn as the ground wakes up."),
+            between=["Santiago fights with burning runed blades, flashy and precise, every cut a clean line, and he grins while "
+                     "he does it.",
+                     "A basilisk comes out of the ash haze. Santiago talks you through the burn it leaves, gently, the way he'd "
+                     "talk a first timer through a needle."],
+            won=("The Flats are quiet. Santiago prises out a slab of scoria the size of a book, black as night with a grain like "
+                 "silk, and holds it up to the light. He says it's perfect, pues, perfect, and he kisses it."),
+            where="the scoria veins on the Cinder Flats"),
+    },
+    quests=[
+        dict(id="rq_santiago_design", title="A Rune Nobody's Cut", giver="ar_works_assayer", turn_in="ar_works_assayer",
+             zone="The Ashen Reach",
+             desc=("Santiago tattooed people in a shop in Laureles, in Medellin, for nine years, with a waiting list that ran for "
+                   "months, and he put his little brother Julian through a good school in Bogota on it. Here runes started showing up "
+                   "in his work within a month, and his arms are proof he worked out how. He's filled three notebooks trying to design "
+                   "a rune nobody's cut before, and now he's close: a rune of finding, to point the way to someone you've lost. "
+                   "Assayer Halfweight knows every stone on the Reach. Ask her which one will hold it."),
+             objectives=[{"type": "dialogue", "topics": ["the_rune", "the_stone", "santiago"]}],
+             accept=("The tattooed lad's after stone again? Sit down here, and I'll tell you what I told him, and he won't like it."),
+             done=("Scoria, then, from the Cinder Flats, the black glassy stuff with the silk grain, in the worst of the Flats where "
+                   "the elementals breed. Nothing else on the Reach will take a line that fine and hold it. Bring me a slab and I'll "
+                   "dress it for him. He says he'll cut it in one night, and I don't doubt him."),
+             line=("Ask her about the stone, parce. I'll only start drawing on her table, and she hates that."),
+             topics={
+                 "the_rune": T(
+                     "What's a rune of finding?",
+                     "He's drawn it for me forty times, a spiral of lines that closes on itself, very fine work. He says if you cut it "
+                     "right and hold the name of somebody you've lost in your head, it'll glow and point the way to them. Nobody's ever "
+                     "cut one, he says. I'd say nobody's ever been mad enough to try."),
+                 "the_stone": T(
+                     "Which stone will hold it?",
+                     "Scoria, from the Cinder Flats, black and glassy with a grain like silk, the only stone on the Reach that'll take "
+                     "a line that fine without cracking. It grows in veins in the worst ground out there, where the fire elementals "
+                     "come out of the same veins. You'll need a good slab, the size of a book. I'll dress it myself when you bring it."),
+                 "santiago": T(
+                     "Who's he hoping to find?",
+                     "His little brother, Julian, he says, at a school in Bogota when the worlds joined, a long way from their mother. "
+                     "He paid for that school with nine years of tattoos and never once complained, his cousin told him, and he "
+                     "told me. He doesn't talk about the brother much. He draws, mostly."),
+             }),
+        dict(id="rq_santiago_cinder_flats", title="Scoria", giver="ar_works_assayer", turn_in="ar_works_assayer",
+             zone="The Ashen Reach",
+             desc=("The only stone on the Ashen Reach that'll hold a rune of finding is scoria, black and glassy with a grain like "
+                   "silk, and it grows in veins in the worst of the Cinder Flats, where the fire elementals breed out of the same "
+                   "rock. Santiago needs a slab the size of a book. He'll choose it himself, tracing lines on it before he cuts. "
+                   "Keep the Flats off him while he does. Bring the slab back to Assayer Halfweight."),
+             objectives=[{"type": "fight", "target": "rq_santiago_cinder_flats", "count": 1,
+                          "label": "Cut scoria from the Cinder Flats with Santiago"}],
+             accept=("A slab the size of a book, no cracks, and don't drop it. I'll know if you've dropped it."),
+             done=("A beautiful slab, and I dressed it for him, and he cut it last night, all night, one line after another, without "
+                   "a single mistake I could see. At dawn it started to glow. He held it in his hands and said his brother's name, and "
+                   "it pointed. Then he sat down very suddenly. Go and see him, please."),
+             line=("Every line's a line you can't take back, parce, so don't rush me. Bacano, here they come."),
+             topics={}),
+        dict(id="rq_santiago_finding", title="A Line He Can't Take Back", giver="ar_works_assayer",
+             turn_in="ar_works_assayer", zone="The Ashen Reach",
+             desc=("Santiago cut the rune of finding into the scoria in a single night, one perfect line after another, and at dawn "
+                   "it glowed. He held it and said his brother's name, and it pointed. Then he sat down very suddenly, and he hasn't "
+                   "said much since. Assayer Halfweight was with him when it happened. Ask her where it pointed."),
+             objectives=[{"type": "dialogue", "topics": ["where_it_pointed", "the_forearm", "the_design"]}],
+             accept=("Come to the works, he's still there. He's not sure if it's good news, and neither am I."),
+             done=("He's given me the design, all three notebooks of it, for the smiths, so anybody who's lost somebody can cut one "
+                   "and look. Three people have asked already. He says it's the best thing he's ever drawn, and that it isn't his any "
+                   "more, and that he likes that. I've never seen a man give something away so happily and look so sad."),
+             line=("It pointed, parce, it pointed. Ask her where, please, I can't say it right yet."),
+             topics={
+                 "where_it_pointed": T(
+                     "Where did the rune point?",
+                     "Far away, off the edge of every map anybody has, out past the sea and the ice and whatever's beyond them. It "
+                     "glowed bright for a breath, pointing out over the water, and then it faded, slowly, like a coal going out. "
+                     "That's not nothing, he says. It means he's somewhere."),
+                 "the_forearm": T(
+                     "What did Santiago do then?",
+                     "He took his needle and cut the rune of finding into his own forearm, right there at my bench, a new line among all "
+                     "the others. He says it'll glow if he ever gets close to his brother, wherever that is. It took him four hours and "
+                     "he never flinched once. He talked to me the whole time, about his brother."),
+                 "the_design": T(
+                     "What's he doing with the design?",
+                     "Giving it away, to the Ashclaim's smiths, so anybody can cut a rune of finding for the people they've lost. He "
+                     "says nobody should have to cut it alone in the dark the way he did. The first woman who used one found her "
+                     "husband, three camps away. Santiago cried harder about that than about his own."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# EMILIANO VARGAS (Pyromancer 56, Cinderwharf). Goal: a real show, in a real tent. A goblin circus comes through
+# Cinderwharf, and the ringmaster will give him the main slot if he brings something nobody's seen: a fire act with real
+# dragonfire; somewhere dangerous to study a dragonkin's flame closely enough to learn it; on the night, the tent full.
+# Ending (profile): he breathes dragonfire in the shape of a dragon and the tent screams; in the front row a woman and four
+# young women cheering louder than anyone; a sister saw a poster in a camp down the coast; "you should've been careful",
+# "I was"; he joins the circus with his family in the wagon behind. Happy. (The drakes are on the Emberdeep Approach.)
+# =====================================================================================================================
+RECRUITS["emiliano_pyromancer"] = dict(
+    level=56,
+    ask=("Orale, carnal, there's a goblin circus in Cinderwharf with a real tent, and the ringmistress says the main slot's "
+         "mine if I can show her dragonfire, real dragonfire, the gold kind. So I need to go and look at a drake breathing, very closely. "
+         "You'll come, it'll be a show."),
+    after=("Mama said I should've been careful, and I showed her my hands, and she cried anyway. The girls are learning to "
+           "juggle, badly, and the wagon's a disaster. I'm in a real tent, carnal, every night, and they pay to get in. Clap, "
+           "would you? I like it when you clap."),
+    people=[
+        ("rq_zazzi_bellweather", "Ringmistress Zazzi Bellweather", "Cinderwharf", 40, 40, "goblin", "female", 8,
+         "Roll up, roll up, the greatest show under any sky! Tickets are a silver, sugar, and that's a bargain."),
+        ("rq_elvira_vargas", "Dona Elvira Vargas", "Cinderwharf", 44, 40, "human", "female", 19,
+         "Tamales, if anybody's hungry, and I've got four daughters to sell them, so don't argue. Sit and eat."),
+    ],
+    fights={
+        "rq_emiliano_drakes": dict(
+            zone="The Ashen Reach", sub="The Emberdeep Approach", level=58, scales=True,
+            waves=[["Calderaborn Drake", "Ventborn Flame Spirit"],
+                   ["Calderaborn Drake", "Crag Earth Elemental"],
+                   ["Calderaborn Drake", "Calderaborn Drake", "Ventborn Flame Spirit"]],
+            intro=("The drakes of the Emberdeep Approach breathe fire gold and scarlet, and Emiliano wants to see it from close "
+                   "enough to learn it, which is very close indeed. He walks straight up to the first one with his arms out, "
+                   "like he's stepping into a ring. The drake obliges."),
+            between=["Emiliano stands in the drake's breath a heartbeat longer than anybody sane would, watching how it shapes the "
+                     "flame, and comes out grinning with his hands unburned.",
+                     "A second drake comes down off the crags. Emiliano tells it, out loud, that its timing's terrible and its "
+                     "colour's beautiful, and he learns from both."],
+            won=("The Approach goes quiet. Emiliano breathes out, slowly, and the fire that comes out of him is gold and scarlet, in "
+                 "the shape of a little dragon that turns once in the air and goes out. He laughs so hard he has to sit down."),
+            where="the drakes of the Emberdeep Approach"),
+    },
+    quests=[
+        dict(id="rq_emiliano_circus", title="The Main Slot", giver="rq_zazzi_bellweather", turn_in="rq_zazzi_bellweather",
+             zone="Cinderwharf",
+             desc=("Emiliano breathed fire at the traffic lights by the zocalo in Oaxaca for eleven years, two minutes a red light, "
+                   "for coins from car windows, and helped his mother raise his four sisters on it. Every year he auditioned for the "
+                   "travelling circus, and every year they said next year. Here the fire took to him at once, dragon coloured, and "
+                   "he's never once burned himself. Now a goblin circus with a real tent has come to Cinderwharf. Ringmistress "
+                   "Bellweather has an offer, so hear it."),
+             objectives=[{"type": "dialogue", "topics": ["the_offer", "dragonfire", "emiliano"]}],
+             accept=("The fire boy's manager, are you? Sit, sit down, sugar, let's talk about the main slot."),
+             done=("So that's the deal, dragonfire or nothing. There are drakes on the Emberdeep Approach that breathe it gold and "
+                   "scarlet, and if he can get close enough to learn it without getting cooked, the main slot's his. I've already had "
+                   "the posters painted with his name on, because I'm an optimist. They're going up and down the coast."),
+             line=("Let her talk, carnal, I'll do my hands thing if she needs convincing. Watch, no burns."),
+             topics={
+                 "the_offer": T(
+                     "What's the offer?",
+                     "The main slot, sugar, the big finish, under the big top, every night we're in town and every town after. "
+                     "Full billing, his name on the posters, a share of the gate. All he has to do is bring me something nobody's "
+                     "seen, ever. I've seen a lot."),
+                 "dragonfire": T(
+                     "What does dragonfire mean?",
+                     "A fire act with real dragonfire in it, the gold and scarlet kind, shaped, the way a drake breathes it. Not lamp "
+                     "oil, not a trick. He says he can learn it if he watches a drake breathe close enough. I told him that's how most "
+                     "people die."),
+                 "emiliano": T(
+                     "What do you make of Emiliano?",
+                     "Cocky, fast, a born talker, and he lit my forge from across the yard on a bet. He's got the best patter I've "
+                     "heard on a human. He sends money home on every ship that leaves this port, every week, and he doesn't know "
+                     "where home is. I like him."),
+             }),
+        dict(id="rq_emiliano_drakes", title="Gold and Scarlet", giver="rq_zazzi_bellweather",
+             turn_in="rq_zazzi_bellweather", zone="The Ashen Reach",
+             desc=("The drakes on the Emberdeep Approach breathe fire gold and scarlet, and Emiliano needs to see it closely enough "
+                   "to learn it for Zazzi Bellweather's main slot. Closely enough, in his words, means very close indeed. He's going to "
+                   "walk straight up to them with his arms out. Keep the rest of the Approach off him while he studies. Then bring "
+                   "him back to the circus in one piece."),
+             objectives=[{"type": "fight", "target": "rq_emiliano_drakes", "count": 1,
+                          "label": "Study the drakes' fire on the Emberdeep Approach with Emiliano"}],
+             accept=("Bring him back with his eyebrows, sugar. The posters show eyebrows."),
+             done=("He walked into my tent this morning and breathed a little dragon, gold and scarlet, turning in the air, and my whole "
+                   "crew screamed. The main slot's his, tomorrow night, and we've sold every seat. The posters went all the way down "
+                   "the coast, to every camp. Get a seat in the front, you've earned it."),
+             line=("Watch this, carnal, and don't try it at home. I'm going to stand in it and look."),
+             topics={}),
+        dict(id="rq_emiliano_front_row", title="The Front Row", giver="rq_zazzi_bellweather", turn_in="rq_elvira_vargas",
+             zone="Cinderwharf",
+             desc=("Emiliano's show was last night, the main slot, under a full tent. He walked out into the ring and breathed a "
+                   "dragon's fire in the shape of a dragon, and the tent screamed. In the front row, cheering louder than anyone, "
+                   "were a woman and four young women. Zazzi Bellweather says you should meet them. Find Dona Elvira Vargas."),
+             objectives=[{"type": "dialogue", "topics": ["the_poster", "the_show", "careful"]}],
+             accept=("Go and say hello to the front row, sugar. They've been crying since the interval."),
+             done=("We're going with the circus, all of us, the girls and me, in a wagon behind his. Somebody's got to keep him fed. "
+                   "He sent money home every week for three years, he says, on every ship, to nobody. I'll take it all now, every coin, "
+                   "and he can start again. Thank you for bringing my boy back from those dragons with his eyebrows."),
+             line=("Mama, Mama, and the girls, all of them, ay, carnal, I can't see, there's smoke in my eyes."),
+             topics={
+                 "the_poster": T(
+                     "How did you find him?",
+                     "My second girl, Lupita, saw a circus poster on a wall in our camp down the coast, with a fire breather on it and a "
+                     "name in big letters. She screamed so loud the whole camp came running. She dragged all of us here, four days on "
+                     "the road. I didn't believe it till he walked into the ring."),
+                 "the_show": T(
+                     "How was the show?",
+                     "He breathed a dragon, gold and red, in the shape of a dragon, flying round the tent, and everybody screamed, and I "
+                     "screamed loudest. Eleven years he did tricks at a traffic light for coins. Last night three hundred people paid to "
+                     "see him. My boy, in a real tent."),
+                 "careful": T(
+                     "What did you say to him?",
+                     "I told him he should have been careful, the way I've told him every day since he was fourteen. He showed me his "
+                     "hands, both of them, and said he was. Not a mark on them, eleven years and dragons. I cried anyway, mothers do."),
+             }),
+    ],
+)
