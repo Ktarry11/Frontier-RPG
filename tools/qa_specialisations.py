@@ -62,6 +62,12 @@ def findings():
                 return True
             return False
 
+        def add_currency(self, n):
+            self.copper += n
+
+        def award_experience(self, n):
+            pass
+
     # 2
     c = smith(skill=224)
     if S.choose(c, "blacksmithing", "armorsmith")[0]:
@@ -152,6 +158,46 @@ def findings():
         back = Character.from_dict(data)
     if S.of(back, "blacksmithing") != "armorsmith":
         bad.append("a save loses the specialisation")
+
+    # 6 the masters' quests (tools/build_specialisation_quests.py): who's offered what, and a whole chain played
+    from world.quest_manager import QuestManager, QuestStatus
+    with contextlib.redirect_stdout(io.StringIO()):
+        qm = QuestManager()
+    need = [f"spq_{sid}_{k}" for sid in S.all_specs() for k in ("test", "errand", "choice", "switch")]
+    missing = [q for q in need if q not in qm.quests]
+    if missing:
+        return bad + [f"masters' quests missing: {missing[:4]}"]
+    fresh = smith()
+    qm.viewer = fresh
+    if not qm._is_unlocked("spq_armorsmith_test") or qm._is_unlocked("spq_armorsmith_switch"):
+        bad.append("an unspecialised smith isn't offered the chain, or is offered the switch")
+    qm.viewer = smith(skill=224)
+    if qm._is_unlocked("spq_armorsmith_test"):
+        bad.append("a smith at 224 is offered the chain")
+    qm.viewer = fresh
+    qm.quests["spq_armorsmith_test"].status = QuestStatus.ACTIVE
+    if qm._is_unlocked("spq_weaponsmith_test"):
+        bad.append("taking one blacksmithing chain leaves another open")
+    choice = qm.quests["spq_armorsmith_choice"]
+    choice.status = QuestStatus.READY_TO_TURN_IN
+    for o in choice.objectives:
+        o.progress = getattr(o, "count", 1)
+        if hasattr(o, "topics_asked"):
+            o.topics_asked = list(o.topics)
+    with contextlib.redirect_stdout(io.StringIO()):
+        wrong = smith()
+        wrong.profession_skills["blacksmithing"] = 100
+        if qm.turn_in_quest("spq_armorsmith_choice", wrong, Purse(10 ** 7)):
+            bad.append("the choosing was spent on a character who can't take it")
+        qm.turn_in_quest("spq_armorsmith_choice", fresh, Purse(10 ** 7))
+    if S.of(fresh, "blacksmithing") != "armorsmith":
+        bad.append("turning in the choosing doesn't make you an Armorsmith")
+    qm.viewer = fresh
+    if not qm._is_unlocked("spq_weaponsmith_switch") or qm._is_unlocked("spq_armorsmith_switch"):
+        bad.append("an Armorsmith isn't offered the way to Weaponsmith, or is offered Armorsmith again")
+    qm.viewer = smith()
+    if not qm._is_unlocked("spq_weaponsmith_switch"):
+        bad.append("a second smith can't choose once the party's chain is spent")
     return bad
 
 

@@ -279,8 +279,16 @@ class QuestManager:
         from world import specialisations as S
         have = S.of(who, req["trade"])
         if req.get("specialised"):
+            # a switch: offered to a specialist of another kind, and to an unspecialised crafter only once every
+            # first-choice chain of the trade is spent (quests are the party's, a trade is one character's, so a
+            # second smith in the party would otherwise never get to choose)
             target = (quest.grants_specialisation or {}).get("spec")
-            return bool(have) and have != target
+            if have == target:
+                return False
+            if have:
+                return True
+            return any(getattr(self.quests.get(q), "status", None) == QuestStatus.COMPLETED
+                       for q in req.get("after") or ())
         return have is None
 
     def _find_predecessor(self, quest_id):
@@ -366,6 +374,12 @@ class QuestManager:
         grant = getattr(quest, "grants_specialisation", None)
         if grant:
             from world import specialisations as S
+            ok, why = S.can_choose(player, grant["trade"], grant["spec"])
+            if not ok:
+                # the quest is the party's and the specialisation one character's: never spend it on someone who
+                # can't take it (the dialog shows the reason)
+                self.last_error = why
+                return False
             if S.of(player, grant["trade"]) and S.of(player, grant["trade"]) != grant["spec"]:
                 if party is None or getattr(party, "copper", 0) < S.switch_cost(player):
                     self.last_error = f"Switching costs {S.switch_cost(player) // 10000} gold."
@@ -437,6 +451,8 @@ class QuestManager:
             quest.status = QuestStatus.NOT_STARTED
             for objective in quest.objectives:
                 objective.progress = 0
+                if hasattr(objective, "topics_asked"):
+                    objective.topics_asked = []
 
         # Asher Coleman leaves the party permanently the moment this
         # specific quest is turned in (Kyle, 2026-09-07: "after the

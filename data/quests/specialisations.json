@@ -1,0 +1,2422 @@
+{
+  "quests": [
+    {
+      "quest_id": "spq_armorsmith_test",
+      "title": "The Girdle Test",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Master Smith Durzak Embermaul doesn't take students who can't close a buckle. He wants a Bloodiron Girdle from your own anvil, and he'll judge it by whether it bends when a grown orc sits down in it. A girdle looks like a small piece, but it carries the weight of everything bolted above it. Armour that sags at the waist lets a blade in under the ribs, and he's buried warriors who learned that the slow way. The forge here is hot enough for bloodiron if you keep the bellows going. Make it, then bring it to him.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs300_bloodiron_waist",
+          "count": 1,
+          "label": "Bloodiron Girdle"
+        }
+      ],
+      "accept_text": "Bloodiron first, then armour. A girdle shows me your rivets, and rivets don't lie about who made them.",
+      "turn_in_text": "Good rivets, and the plates overlap the right way. You'd be surprised how many smiths put them on backwards and wonder why their customers bleed. Now let's see if you can learn from somebody else's mistakes.",
+      "next_quest_id": "spq_armorsmith_errand",
+      "excludes_quests": [
+        "spq_weaponsmith_test",
+        "spq_spellforger_test"
+      ],
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_armorsmith_errand",
+      "title": "What the Ogres Wear",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The Gordunni ogres in the High Wilderness strip plate off the dead and hammer it onto themselves, and they hit hard enough to test every seam. Durzak wants that plate. Every dent in it's a lesson somebody paid for, and an armorsmith reads a broken breastplate the way a scout reads tracks. Brutes and maulers wear the heaviest of it around the Gordunni Outpost. Pull Dented Ogre Plate off them and carry it back to Orgrimmar. The master will lay it out on the floor by the forge and walk you through every place it gave way.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_ogre_plate",
+          "count": 6,
+          "label": "Dented Ogre Plate"
+        }
+      ],
+      "accept_text": "Don't bring me the clean pieces. I want the ones that look like a kodo stood on them.",
+      "turn_in_text": "Look at this one. The blow came in from the side, and the rivet line opened like a seam on a sack. Every piece of plate you ever make, you'll think about where it opens.",
+      "next_quest_id": "spq_armorsmith_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_armorsmith_choice",
+      "title": "The Armorsmith's Oath",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "The plate is laid out in rows on the forge floor, and Durzak has sat down beside it. He isn't going to hand you the trade's secrets without talking first. An armorsmith gives up the swords and the clever work, he says, and spends a life making sure other people come home. Ask him what that costs and what it gives back. When you're done, he'll ask whether you'll take it up.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Take a seat. Nobody becomes an armorsmith standing up, and you're going to have questions.",
+      "turn_in_text": "Then it's done. You're an armorsmith, and these are the first plans I give every one of mine. Make it heavier than you think it needs to be, then make it lighter until it fits.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "armorsmith"
+      },
+      "reward_recipe": "spx_armorsmith_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_armorsmith_switch",
+      "title": "The Armorsmith's Way Back",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You've worked another path at the anvil, and now you want the shield wall back. Durzak will take you, but only if you bring him fresh plate off the Gordunni in the High Wilderness and prove you still read a dent properly. Coming back costs gold, the same as leaving did. He doesn't pretend that's fair. It just keeps smiths from changing their minds every season. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_ogre_plate",
+          "count": 3,
+          "label": "Dented Ogre Plate"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Back for the plate, are you? Bring me ogre steel and we'll talk about whether you meant it.",
+      "turn_in_text": "Welcome back to the wall. Your old plans are good again, and so are your rivets.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "armorsmith"
+      },
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_armorsmith_choice",
+          "spq_weaponsmith_choice",
+          "spq_spellforger_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_weaponsmith_test",
+      "title": "A Plain Blade",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Durzak hands every would-be weaponsmith the same first job, and it's an insult on purpose. He wants an Iron Claymore, the sword apprentices make in their second season. There's nothing to hide behind in a plain blade, he says. If the edge wanders or the tang's too thin, he'll know it from across the room. Make it straight, make it true, and carry it to him by the Orgrimmar forge. He'll swing it once before he says anything at all.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs_iron_2h_sword",
+          "count": 1,
+          "label": "Iron Claymore"
+        }
+      ],
+      "accept_text": "You heard me right, a claymore. Yes, the beginner's sword. Make me a beginner's sword with no beginner in it.",
+      "turn_in_text": "It's dead straight. The balance sits a hand above the guard, which is where it belongs. Most smiths your age can't make something this plain without making it bad.",
+      "next_quest_id": "spq_weaponsmith_errand",
+      "excludes_quests": [
+        "spq_armorsmith_test",
+        "spq_spellforger_test"
+      ],
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_weaponsmith_errand",
+      "title": "The Thrower's Balance",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The Sandfury trolls of Northern Tanaris throw axes that come back around if they miss, and nobody in Orgrimmar has worked out how. Durzak wants to know. A weaponsmith learns as much from an enemy's weapon as from his own, and the Sandfury have been perfecting this one for longer than the city has stood. Their axethrowers carry the heads loose in their belts around Zul'Farrak's ruins. Bring back Sandfury Axe Heads and he'll cut one open to see where the weight hides.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_sandfury_axehead",
+          "count": 6,
+          "label": "Sandfury Axe Head"
+        }
+      ],
+      "accept_text": "Watch their hands when they throw. If you've seen the trick before you take the axe, tell me that too.",
+      "turn_in_text": "Lead, poured into a hollow behind the beard of the blade. It's clever, and it's cruel too, because it makes the edge brittle after a season. That's the trade in one axe head.",
+      "next_quest_id": "spq_weaponsmith_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_weaponsmith_choice",
+      "title": "The Weaponsmith's Oath",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Durzak has the Sandfury axe heads cut open on the bench beside a claymore he made when he was young. A weaponsmith, he says, makes the thing that ends the argument, and that's never a small thing to make. He'll talk you through what the path gives up and what it asks. Then he'll ask whether you want to spend your life on the edge. He's sharpened a knife while he waits, and he hasn't looked at it once.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Pull up a stool. Before I teach you to make killing easier, you'll hear why I still do it.",
+      "turn_in_text": "Then you're a weaponsmith. These plans are your first sword of the trade, and every edge you put on it will bite a little deeper than anybody else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "weaponsmith"
+      },
+      "reward_recipe": "spx_weaponsmith_main_hand_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_weaponsmith_switch",
+      "title": "The Weaponsmith's Way Back",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "Another path took you from the edge, and now you want it back. Durzak's price is the same as ever: Sandfury axe heads from Northern Tanaris, and gold for the guild's books. A weaponsmith who forgets how a blade balances shouldn't be making them, so he checks before he lets you near his plans again. The trip's short if you still know how the trolls throw. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_sandfury_axehead",
+          "count": 3,
+          "label": "Sandfury Axe Head"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Back to swords? Bring me Sandfury steel, and show me you haven't forgotten where the weight goes.",
+      "turn_in_text": "There's the hand I remember. Your edges are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "weaponsmith"
+      },
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_armorsmith_choice",
+          "spq_weaponsmith_choice",
+          "spq_spellforger_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellforger_test",
+      "title": "Silver That Listens",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Durzak keeps one corner of the forge for a smaller fire, and that's where spellforgers learn. Their work is plate and mail for casters, warded and runed so it carries a spell instead of fighting it. The first test is a Runed Truesilver Rod, the same rod enchanters use, because a smith who can't make silver hold a rune won't make armour that does. A newcomer from your world once told him it was like wiring a house. He didn't understand a word of it, but he liked her rods. Make one and bring it to him.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs_runed_truesilver_rod",
+          "count": 1,
+          "label": "Runed Truesilver Rod"
+        }
+      ],
+      "accept_text": "Truesilver's soft and proud. Push it too hard and the runes slide right off.",
+      "turn_in_text": "The runes sit flat and they've taken the heat without wandering. That's good work. Plate's harder, but this is where it starts.",
+      "next_quest_id": "spq_spellforger_errand",
+      "excludes_quests": [
+        "spq_armorsmith_test",
+        "spq_weaponsmith_test"
+      ],
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellforger_errand",
+      "title": "Light That Stays",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The Sunstone elementals that walk the Bonefields of Northern Tanaris are made of stone that drinks sunlight and keeps it. Spellforgers want the cores. Ground into the flux, a Sunstone Core lets a rune hold its shape in steel that would otherwise reject it. Durzak has used the last of his, and the caravans won't bring more while the road's this dangerous. Break a few elementals open and bring him their cores, still warm.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_sunstone_core",
+          "count": 5,
+          "label": "Sunstone Core"
+        }
+      ],
+      "accept_text": "Don't drop them in water. One of my apprentices did, and we were finding glass in the forge for a month.",
+      "turn_in_text": "Still warm, all of them. You can feel the light trying to get out. That's what a spellforger works with: things that want to be something else.",
+      "next_quest_id": "spq_spellforger_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellforger_choice",
+      "title": "The Spellforger's Oath",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Durzak has set the Sunstone cores in a ring around the small fire, and their light makes the corner look like a temple. A spellforger, he says, works for the casters who hold the line behind the warriors, the shaman and the paladins and the ones in mail who heal. He'll tell you what that asks of a smith, and why most of them turn it down. Then he'll ask whether you're one of the few. The cores hum faintly when the fire flares, as if they're listening too.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit where the light's good. You'll want to see my face when I tell you why I chose this.",
+      "turn_in_text": "It's done now. You're a spellforger. These plans are your first warded plate, and the light in it will carry better for you than for anyone else.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "spellforger"
+      },
+      "reward_recipe": "spx_spellforger_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellforger_switch",
+      "title": "The Spellforger's Way Back",
+      "giver_npc_id": "spm_smith",
+      "turn_in_npc_id": "spm_smith",
+      "zone": "orgrimmar",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the small fire for other work, and now you want the runes back. Durzak asks for fresh Sunstone cores from Northern Tanaris and the guild's fee in gold. Runes are jealous of the hands that make them, he says, and the cores remind them of you. It's a short trip if you remember where the elementals walk. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_sunstone_core",
+          "count": 3,
+          "label": "Sunstone Core"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Missed the light, did you? Fetch me cores and we'll see if the runes still know you.",
+      "turn_in_text": "They know you. The small fire's yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "blacksmithing",
+        "spec": "spellforger"
+      },
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_armorsmith_choice",
+          "spq_weaponsmith_choice",
+          "spq_spellforger_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_scaleworker_test",
+      "title": "Boots That Bend",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Hidewright Nahima Dawnmane teaches mail the old tauren way, scale by scale on a leather backing. She wants to see Hydra Boots from your own needle first. Mail boots are the hardest piece to get right, she says, because the ankle has to bend a thousand times a day and the scales mustn't gap when it does. Make a pair that walks. Bring them to her at Freewind Post and she'll put them on and climb the lift ropes to see.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_le_hydra_feet",
+          "count": 1,
+          "label": "Hydra Boots"
+        }
+      ],
+      "accept_text": "Overlap your scales like roof shingles. Rain runs off a roof, and arrows don't do much better.",
+      "turn_in_text": "They walk, and the ankle doesn't gap. That's what I wanted. I climbed the whole rope in them, and my feet didn't argue once.",
+      "next_quest_id": "spq_scaleworker_errand",
+      "excludes_quests": [
+        "spq_tribal_test",
+        "spq_elemental_test"
+      ],
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_scaleworker_errand",
+      "title": "Scales the Sun Made",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The basilisks of Northern Tanaris lie in the sun so long their scales harden like fired clay. Nahima calls them the best mail the desert gives away free. A Sun-Hardened Scale rings when you tap it, and it turns a blade without the weight of iron. Hunt the Sunbleached Basilisks along the Caravan Road and the Bonefields and bring back their scales. Don't look them in the eye for long, she adds, and she isn't joking.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_basilisk_scale",
+          "count": 8,
+          "label": "Sun-Hardened Scale"
+        }
+      ],
+      "accept_text": "Their stare slows you. Keep moving and keep your eyes on their feet, and don't look at their faces.",
+      "turn_in_text": "Listen to that ring. A scaleworker can hear a good scale before she sees it, and every one of these sings.",
+      "next_quest_id": "spq_scaleworker_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_scaleworker_choice",
+      "title": "The Scaleworker's Way",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Nahima has the basilisk scales laid out on a hide in the sun, sorted by the note they ring. A scaleworker, she says, makes the armour that hunters and shaman live in, light enough to run and hard enough to stand. She'll talk through what the path asks and what it gives back. Then she'll ask whether you want to spend your days listening to scales. Some of the scales still ring when the wind moves the hide.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit on the hide, it's warm. Mail's a quiet craft, and we should start this quietly.",
+      "turn_in_text": "Then you're a scaleworker. Here's the first pattern I give anyone who chooses it, and every scale you set will hold a little harder than another crafter's would.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "scaleworker"
+      },
+      "reward_recipe": "spx_scaleworker_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_scaleworker_switch",
+      "title": "The Scaleworker's Way Back",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You put the scales down for other leather, and now you're back at Freewind Post asking for them. Nahima wants fresh Sun-Hardened Scales from the basilisks of Northern Tanaris, and the gold the guild asks of anyone who changes paths. She says a scaleworker's ear goes dull without practice. The basilisks will sharpen it. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_basilisk_scale",
+          "count": 4,
+          "label": "Sun-Hardened Scale"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Your ear's gone dull. Go and listen to some basilisks and come back when it rings.",
+      "turn_in_text": "That's the ear I remember. The scales are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "scaleworker"
+      },
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_scaleworker_choice",
+          "spq_tribal_choice",
+          "spq_elemental_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_tribal_test",
+      "title": "The Stonebound Vest",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Tribal leatherwork is older than Thunder Bluff, Nahima says, older than the tauren themselves. It's leather made for druids and hunters who live in it, worked with charms and knots that remember the animal it came from. She wants to see a Stonebound Vest from your own hands before she teaches you any of that. A tribal crafter needs to know plain leather first. Make one, and bring it to her at Freewind Post.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "lw_stonebound_vest",
+          "count": 1,
+          "label": "Stonebound Vest"
+        }
+      ],
+      "accept_text": "Work the hide with the grain, never against it. The animal knew which way it bent, and you don't yet.",
+      "turn_in_text": "You worked with the grain all the way through. That's rarer than you'd think. Some crafters fight the leather their whole lives.",
+      "next_quest_id": "spq_tribal_errand",
+      "excludes_quests": [
+        "spq_scaleworker_test",
+        "spq_elemental_test"
+      ],
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_tribal_errand",
+      "title": "The Ironfur's Mane",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The great bears of the High Wilderness grow a mane so coarse the Woodpaw gnolls use it for bowstring. Nahima wants it for knots. A tribal crafter stitches charms into the seams of every piece, and the charms only hold if the knot does. Hunt the Ironfur Bears in the Aspen Descent and the Lower Wilds and cut away their manes. She'll teach you the first knot when you're back, the one her grandmother taught her on the plains of Mulgore.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_ironfur_mane",
+          "count": 6,
+          "label": "Ironfur Mane"
+        }
+      ],
+      "accept_text": "Thank the bear when it's done. It sounds foolish until you've worked leather from a bear you didn't thank.",
+      "turn_in_text": "Coarse and dark, just as it should be. Hold it like this, and loop it twice. That's the first knot. Your hands will remember it before your head does.",
+      "next_quest_id": "spq_tribal_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_tribal_choice",
+      "title": "The Tribal Way",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Nahima has knotted a strand of ironfur mane into a charm and hung it on the post above her. Tribal work, she says, is a promise between the crafter, the animal and the person who'll wear it. She'll explain what it asks of you and why the old ways still matter in a world that keeps changing under everyone's feet. Then she'll ask whether you'll carry them. A pot of tea is steeping on the coals beside her, and she's poured two cups.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit under the charm. My grandmother said a promise made under a knot doesn't slip.",
+      "turn_in_text": "It's done, and the knot held. You're a tribal leatherworker. Here's your first pattern, and the leather will give you a little more of itself than it gives anyone else.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "tribal"
+      },
+      "reward_recipe": "spx_tribal_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_tribal_switch",
+      "title": "The Tribal Way Back",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the old ways for other work, and now you want them back. Nahima will take you, but she wants fresh ironfur mane from the High Wilderness, and the guild's fee in gold. A knot you haven't tied in a season comes undone, she says. Retie it before you ask the leather to remember you. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_ironfur_mane",
+          "count": 3,
+          "label": "Ironfur Mane"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Your knots have gone loose. Bring me mane and we'll tie them tight again.",
+      "turn_in_text": "Tight as ever. The old ways are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "tribal"
+      },
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_scaleworker_choice",
+          "spq_tribal_choice",
+          "spq_elemental_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elemental_test",
+      "title": "A Cloak Against the Weather",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Elemental leatherworkers make armour that turns fire, frost and storm. Nahima says it starts with a cloak, because a cloak is what everyone reaches for when the weather turns. She wants a Hydra Cloak from your needle, cut wide enough to wrap and tight enough to keep the wind out. A newcomer once showed her a rain jacket from your world, made of something like glass spun into thread. She's still annoyed she can't make one. Bring the cloak to her at Freewind Post.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_le_hydra_back",
+          "count": 1,
+          "label": "Hydra Cloak"
+        }
+      ],
+      "accept_text": "Wide at the hem and tight at the throat. Weather comes in from the bottom and the top, and it doesn't knock.",
+      "turn_in_text": "Tight at the throat, wide at the hem. If I stood in a storm in this, I'd stay dry from the shoulders down. That's all a cloak owes anybody.",
+      "next_quest_id": "spq_elemental_errand",
+      "excludes_quests": [
+        "spq_scaleworker_test",
+        "spq_tribal_test"
+      ],
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elemental_errand",
+      "title": "Salt From the Sinks",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The kodo that wander the Abyssal Sands fall into the sinkholes more often than they should, and the salt at the bottom cures their hides where they lie. Nahima says salt-cured hide is the best base an elemental crafter can ask for, because it barely takes heat and it shrugs off cold. Hunt the Pitfall Kodo across the Sands and bring back their Salt-Cured Kodo Hides. Watch your feet out there. The ground falls in without warning.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_salt_hide",
+          "count": 6,
+          "label": "Salt-Cured Kodo Hide"
+        }
+      ],
+      "accept_text": "Test every step before you trust it. The Sands eat the careless, and they're not fussy about kodo or people.",
+      "turn_in_text": "Hold your torch to it. See how it barely warms? That's salt and sun and a long fall. Put a ward on leather like this and fire just gives up.",
+      "next_quest_id": "spq_elemental_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elemental_choice",
+      "title": "The Elemental Way",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Nahima has stretched one of the salt-cured hides on a frame over the fire, and it isn't scorching. An elemental crafter, she says, makes the armour people wear into places that should kill them. She'll talk through what that asks and why it's lonely work. Then she'll ask whether you want to spend your life arguing with the weather. The wind's picking up over the mesas, which she seems to think is a good sign.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit by the frame. Watch the hide while we talk, and you'll see why I chose this.",
+      "turn_in_text": "Then you're an elemental leatherworker. Here's your first pattern, and every piece you make will turn the weather a little harder than it should.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "elemental"
+      },
+      "reward_recipe": "spx_elemental_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elemental_switch",
+      "title": "The Elemental Way Back",
+      "giver_npc_id": "spm_hide",
+      "turn_in_npc_id": "spm_hide",
+      "zone": "freewind_post",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You put down the weather-work for other leather, and you're back at Freewind Post wanting it again. Nahima asks for fresh salt-cured hides from the kodo of the Abyssal Sands and the guild's fee in gold. A crafter who's lost the feel for wards should get it back on leather that forgives mistakes. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_salt_hide",
+          "count": 3,
+          "label": "Salt-Cured Kodo Hide"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Missed the storms, did you? Bring me hides from the Sands and we'll see.",
+      "turn_in_text": "Your wards are as good as they were. The weather's yours to argue with again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "leatherworking",
+        "spec": "elemental"
+      },
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_scaleworker_choice",
+          "spq_tribal_choice",
+          "spq_elemental_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_moonweaver_test",
+      "title": "Cloth Before Craft",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Weavemistress Perrine Mortlake says a moonweaver is a tailor who respects the bolt more than the garment. Their gift is cloth itself, more of it and finer, from the same thread. She wants two Bolts of Runecloth woven by your own hand before she'll teach you anything. A bolt shows every lazy pass of the shuttle, she says, and she means to see yours. Bring them to her among the market weavers of Undercity.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "tail_bolt_runecloth",
+          "count": 2,
+          "label": "Bolt of Runecloth"
+        }
+      ],
+      "accept_text": "Keep your tension even from edge to edge. A bolt that puckers is a bolt that's lying to you.",
+      "turn_in_text": "Even tension, and the edges run true. The dead taught me patience, but I didn't expect it from somebody still breathing.",
+      "next_quest_id": "spq_moonweaver_errand",
+      "excludes_quests": [
+        "spq_shadowweaver_test",
+        "spq_spellweaver_test"
+      ],
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_moonweaver_errand",
+      "title": "Silk Under the Canopy",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The spiders of the Silkwood on the World Tree's lower boughs spin a thread that catches what little moonlight reaches them and keeps it. Perrine has wanted that silk for years, and the Undercity's merchants won't climb for it. Hunt the Silkwood Weavers in the Lower Boughs and bring back skeins of Silkwood Thread. Moonweavers start with thread like this, she says, because it shows you what cloth could be if it tried. The webs there catch the light long after the sun's gone from the canopy.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_silkwood_thread",
+          "count": 8,
+          "label": "Silkwood Thread"
+        }
+      ],
+      "accept_text": "The webs are sticky and the drops are long. Mind both, or you'll be the one wrapped in silk.",
+      "turn_in_text": "In the dark it's like holding a candle. Imagine a robe of this. That's what a moonweaver dreams about, and some of us live to make one.",
+      "next_quest_id": "spq_moonweaver_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_moonweaver_choice",
+      "title": "The Moonweaver's Choice",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Perrine has hung a skein of the silk over a lamp she's blown out, and it glows on its own. A moonweaver, she says, gives up the dramatic robes and spends a life on the cloth underneath them. She'll tell you what that's worth and why so few tailors want it. Then she'll ask whether you'll take it. The market's noise has died away behind the stall's curtain, and the silk is the only light in it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit by the silk. It's the only light I need, and I'd rather talk by it.",
+      "turn_in_text": "It's done now. You're a moonweaver. Here's your first pattern, and every bolt you weave will stretch a little further than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "moonweaver"
+      },
+      "reward_recipe": "spx_moonweaver_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_moonweaver_switch",
+      "title": "The Moonweaver's Way Back",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the bolt for other tailoring, and now you want the moonlight back. Perrine asks for fresh Silkwood thread from the Lower Boughs and the guild's fee in gold. She doesn't trust a moonweaver who hasn't touched good silk in a season. The spiders will remind your hands. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_silkwood_thread",
+          "count": 4,
+          "label": "Silkwood Thread"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Your fingers have forgotten. Climb back into the Silkwood and let the spiders teach them what they've lost.",
+      "turn_in_text": "There it is. The bolt's yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "moonweaver"
+      },
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_moonweaver_choice",
+          "spq_shadowweaver_choice",
+          "spq_spellweaver_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_shadowweaver_test",
+      "title": "A Hood for the Dark",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Shadowweavers make cloth for warlocks and priests of the shadow, and Perrine Mortlake is the best of them in Undercity. Her first test is a Shadowsilk Hood. A hood frames a caster's face, she says, and a caster who works in shadow needs one that hides as much as it shows. Make it, and make the hem fall right. Then bring it to her at the market weavers.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_ta_shadowsilk_head",
+          "count": 1,
+          "label": "Shadowsilk Hood"
+        }
+      ],
+      "accept_text": "Cut the cowl deep. Nobody who works with shadow wants their eyes seen while they're doing it.",
+      "turn_in_text": "Deep enough that I couldn't see your eyes when you held it up. That's the first thing a shadowweaver learns.",
+      "next_quest_id": "spq_shadowweaver_errand",
+      "excludes_quests": [
+        "spq_moonweaver_test",
+        "spq_spellweaver_test"
+      ],
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_shadowweaver_errand",
+      "title": "Shrouds From the Salt",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Something in the Abyssal Sands wakes the dead who fell into its sinkholes, and they walk back out in their shrouds, crusted with salt. Perrine wants those shrouds. Cloth that's been worn by the dead, she says, holds shadow the way a sponge holds water. Hunt the Saltbone Revenants across the Sands and bring back their Grave-Salt Shrouds. She's not sentimental about it. They were cloth before they were shrouds, and they'll be cloth again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_grave_salt_shroud",
+          "count": 6,
+          "label": "Grave-Salt Shroud"
+        }
+      ],
+      "accept_text": "They won't thank you for it, but they won't need it either. Bring me every scrap you can.",
+      "turn_in_text": "Cold as a crypt, all of them. I was buried in something like this once, so I know good grave-cloth when I touch it.",
+      "next_quest_id": "spq_shadowweaver_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_shadowweaver_choice",
+      "title": "The Shadowweaver's Choice",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Perrine has laid the shrouds out on her table, and the lamps on either side of it burn a little lower than they should. A shadowweaver, she says, makes the cloth that lets people walk into the dark and come back. She'll tell you what that asks and what it does to a tailor over time. Then she'll ask whether you want it. Whatever was buried in those shrouds, it isn't anything she fears.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit, and don't mind the lamps. They always dim when the good cloth's out.",
+      "turn_in_text": "Then you're a shadowweaver. Here's your first pattern, and the shadow in every piece you make will answer a little faster than it should.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "shadowweaver"
+      },
+      "reward_recipe": "spx_shadowweaver_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_shadowweaver_switch",
+      "title": "The Shadowweaver's Way Back",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the dark cloth for other tailoring, and now you want it back. Perrine asks for fresh shrouds from the revenants of the Abyssal Sands and the guild's fee in gold. Shadow forgets a tailor who walks away, she says, and grave-cloth is the quickest way to remind it. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_grave_salt_shroud",
+          "count": 3,
+          "label": "Grave-Salt Shroud"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "The dark's forgotten you. Go and bring me something that was buried, and it'll remember.",
+      "turn_in_text": "The dark remembers you. The shadow's yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "shadowweaver"
+      },
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_moonweaver_choice",
+          "spq_shadowweaver_choice",
+          "spq_spellweaver_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellweaver_test",
+      "title": "The Starweave Robe",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Spellweavers make robes for mages, cloth that carries fire, frost and arcane without burning, freezing or fraying. Perrine wants a Starweave Robe to start, the robe every apprentice mage dreams of owning. A robe is all seams, she says, and every seam is somewhere a spell can leak. Sew it tight, and bring it to her at the market weavers of Undercity. Starweave's fine enough to see through when it's held to a lamp, so every stitch will show.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_ta_starweave_chest",
+          "count": 1,
+          "label": "Starweave Robe"
+        }
+      ],
+      "accept_text": "Double every seam that crosses the heart. That's where a caster's power runs hottest.",
+      "turn_in_text": "Doubled across the heart. You listened, which is more than the last three did. This would hold a fireball's backwash without a scorch.",
+      "next_quest_id": "spq_spellweaver_errand",
+      "excludes_quests": [
+        "spq_moonweaver_test",
+        "spq_shadowweaver_test"
+      ],
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellweaver_errand",
+      "title": "Dust That Rises",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The glimmerwing moths of the Lower Boughs carry a dust on their wings that floats upward instead of falling. Perrine says it's arcane in its purest form, and spellweavers work it into their thread so the cloth carries spells instead of fighting them. Catch the Glimmerwing Moths along the boughs and shake the dust from their wings into a jar. Keep the lid on tight, she adds. It escapes if you let it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_glimmerwing_dust",
+          "count": 8,
+          "label": "Glimmerwing Dust"
+        }
+      ],
+      "accept_text": "Hold the jar upside down when you catch it. You'll understand when you see the dust move.",
+      "turn_in_text": "It's pressing on the lid, can you feel it? That's what a spell feels like to the cloth, and a spellweaver's job is to make the cloth welcome it.",
+      "next_quest_id": "spq_spellweaver_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellweaver_choice",
+      "title": "The Spellweaver's Choice",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Perrine has opened the jar a crack, and a thread of shimmering dust is rising toward the ceiling. A spellweaver, she says, makes the cloth that mages trust with their lives. She'll tell you what that asks, and why the best spellweavers rarely cast a spell of their own. Then she'll ask whether you'll take it up. She's kept the robe you sewed hanging behind her, and you notice she's mended nothing on it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Watch the dust while we talk. It's the most honest thing in this room.",
+      "turn_in_text": "It's done now. You're a spellweaver. Here's your first pattern, and every robe you make will carry a spell a little further than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "spellweaver"
+      },
+      "reward_recipe": "spx_spellweaver_chest_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_spellweaver_switch",
+      "title": "The Spellweaver's Way Back",
+      "giver_npc_id": "spm_weave",
+      "turn_in_npc_id": "spm_weave",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the mages' cloth for other work, and now you want it back. Perrine asks for fresh glimmerwing dust from the Lower Boughs and the guild's fee in gold. She says a spellweaver who's been away needs to feel arcane pressing on the lid again before she lets them near her patterns. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_glimmerwing_dust",
+          "count": 4,
+          "label": "Glimmerwing Dust"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Bring me a jar of dust. If it pushes on the lid, you're still a spellweaver.",
+      "turn_in_text": "It's pushing on the lid. The robes are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "tailoring",
+        "spec": "spellweaver"
+      },
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_moonweaver_choice",
+          "spq_shadowweaver_choice",
+          "spq_spellweaver_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elixir_master_test",
+      "title": "Purple Lotus, Three Times",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Distiller Alaric Wymond says an elixir master is an alchemist who can make the same thing perfectly, over and over, until it becomes something more. He wants three Elixirs of the Purple Lotus from your own still. One good elixir is luck, he says, and three is craft. Bring them to him in the apothecaries' quarter of Undercity, and he'll hold them up to the green light to see whether they match. He's set three empty vials on the bench beside the green lamp, waiting for yours.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_elixir_purple_lotus",
+          "count": 3,
+          "label": "Elixir of the Purple Lotus"
+        }
+      ],
+      "accept_text": "Three, and they should be the same colour. If one's darker, you rushed it.",
+      "turn_in_text": "Same colour, all three. You'd be amazed how rare that is. The Society's apprentices can't manage two.",
+      "next_quest_id": "spq_elixir_master_errand",
+      "excludes_quests": [
+        "spq_potion_master_test",
+        "spq_transmuter_test"
+      ],
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elixir_master_errand",
+      "title": "Sap of the World Tree",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The oozes of the World Tree's Lower Boughs drink its sap until they're more sap than ooze. Alaric says Amberdrip Sap is the finest base for an elixir he's ever tasted, and he's tasted a great many things he shouldn't have. It holds an effect for hours instead of minutes. Hunt the Amberdrip Oozes along the boughs and bring back their sap, sealed. Don't eat it, he adds, however good it smells.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_amber_sap",
+          "count": 6,
+          "label": "Amberdrip Sap"
+        }
+      ],
+      "accept_text": "It'll smell like honey, but it isn't honey. Seal the jars before the smell gets into your head.",
+      "turn_in_text": "Honey and lightning. A drop of this in an elixir and the effect clings to the blood like a tick. That's the whole art of the elixir master, in a jar.",
+      "next_quest_id": "spq_elixir_master_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elixir_master_choice",
+      "title": "The Elixir Master's Choice",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Alaric has a single drop of the sap suspended in a flask of clear water, and it hasn't spread at all. An elixir master, he says, makes the things people drink before a fight, not after. He'll explain what the path asks and why he gave up plague-work for it. Then he'll ask whether you'll take it. Somewhere behind him a still is ticking as it cools.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit, and don't touch the flask. It's been perfectly still for an hour and I'd like it to stay that way.",
+      "turn_in_text": "Then you're an elixir master. Here's your first recipe, and your stills will give up a little more than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "elixir_master"
+      },
+      "reward_recipe": "spc_elixir_striking_serpent",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_elixir_master_switch",
+      "title": "The Elixir Master's Way Back",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the elixirs for other alchemy, and now you want them back. Alaric asks for fresh Amberdrip Sap from the Lower Boughs and the guild's fee in gold. An elixir master's hand needs to remember patience, he says, and the oozes are patient things. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_amber_sap",
+          "count": 3,
+          "label": "Amberdrip Sap"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Patience goes first when you're away. The oozes will teach it back to you.",
+      "turn_in_text": "Still as the flask. The elixirs are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "elixir_master"
+      },
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_elixir_master_choice",
+          "spq_potion_master_choice",
+          "spq_transmuter_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_potion_master_test",
+      "title": "A Draught for the Wounded",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Alaric Wymond says a potion master is the alchemist people thank afterward. Potions are for the moment after the blade lands, when there's no time for anything but drinking. He wants three Greater Draughts of Mending from your still. A newcomer from your world told him once about bags of salt water they hang beside the wounded there. He thought it was the most sensible thing he'd ever heard. Bring him the draughts in Undercity.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_x16r_mending_45",
+          "count": 3,
+          "label": "Greater Draught of Mending"
+        }
+      ],
+      "accept_text": "Mending first, because it's the one people need most and thank least.",
+      "turn_in_text": "Clear and strong. Somebody will drink one of these on the worst day of their life and never know your name. That's the trade.",
+      "next_quest_id": "spq_potion_master_errand",
+      "excludes_quests": [
+        "spq_elixir_master_test",
+        "spq_transmuter_test"
+      ],
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_potion_master_errand",
+      "title": "Bitter Before Better",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Every cure starts with the poison, Alaric says, and the thornback scorpids of Northern Tanaris carry the bitterest one he knows. A Thornback Venom Sac boiled down and turned is the base of the strongest healing draught a potion master can make. Hunt the Thornback Scorpids along the Caravan Road and bring back their venom sacs, unbroken. Carry antivenom, he adds. He's lost two apprentices to sacs that weren't as unbroken as they looked.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_scorpid_venom",
+          "count": 6,
+          "label": "Thornback Venom Sac"
+        }
+      ],
+      "accept_text": "Cut wide around the sac. If it bursts on your hands, drink the antivenom before you've finished swearing.",
+      "turn_in_text": "Taut, every one, and you can smell how bitter they are. That bitterness turns into the sweetest healing draught you'll ever brew. A potion master's whole life is turning bad into good.",
+      "next_quest_id": "spq_potion_master_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_potion_master_choice",
+      "title": "The Potion Master's Choice",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Alaric has a venom sac in one flask and a finished healing draught in the other, and he's set them side by side. A potion master, he says, makes the thing that keeps people alive when everything else has failed. He'll tell you what that asks and why it never gets easier. Then he'll ask whether you'll take it. The bitter smell of the venom hangs over the quarter, and nobody passing seems to notice it any more.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Look at both flasks while we talk. The one became the other, and that's what you'll be choosing.",
+      "turn_in_text": "It's done now. You're a potion master. Here's your first recipe, and your stills will give you a little more of every potion than they give anyone else.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "potion_master"
+      },
+      "reward_recipe": "spc_potion_concentrated_healing",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_potion_master_switch",
+      "title": "The Potion Master's Way Back",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the healing draughts for other alchemy, and now you want them back. Alaric asks for fresh thornback venom from Northern Tanaris and the guild's fee in gold. A potion master who's been away needs to remember how bitter the start is, he says, before the sweet end means anything. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_scorpid_venom",
+          "count": 3,
+          "label": "Thornback Venom Sac"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Go and get bitten, figuratively. Bring me venom and we'll make it sweet again.",
+      "turn_in_text": "Bitter to sweet, as always. The potions are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "potion_master"
+      },
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_elixir_master_choice",
+          "spq_potion_master_choice",
+          "spq_transmuter_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_transmuter_test",
+      "title": "Poison Into Nothing",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Transmuters make one thing into another, and Alaric says the smallest transmutation is an antivenom: poison into nothing at all. He wants three Strong Anti-Venoms from your still. If you can turn a venom harmless, he says, you've already done the hardest part of transmutation without knowing it. Bring them to him in the apothecaries' quarter, and he'll explain what you've really been doing all this time. He says most alchemists never notice they're doing it, and that's why most never become transmuters.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_x29r_antivenom_45",
+          "count": 3,
+          "label": "Strong Anti-Venom"
+        }
+      ],
+      "accept_text": "You've made these before. This time, watch what happens in the flask instead of the clock.",
+      "turn_in_text": "Did you see the moment the colour went? That was a transmutation. You've been doing it for years and calling it something smaller.",
+      "next_quest_id": "spq_transmuter_errand",
+      "excludes_quests": [
+        "spq_elixir_master_test",
+        "spq_potion_master_test"
+      ],
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_transmuter_errand",
+      "title": "Sand Into Glass",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The elementals of the Glasswall in the Abyssal Sands are made of sand their own heat has turned to glass, and they keep turning as they walk. Alaric wants their shards. A Glasswall Shard is a transmutation that hasn't finished, he says, and studying one shows you where the change happens. Break the Glasswall Elementals and bring back their shards. Wrap them well, because they're sharp and they don't stay the same shape.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_glasswall_shard",
+          "count": 5,
+          "label": "Glasswall Shard"
+        }
+      ],
+      "accept_text": "Wrap them in cloth and don't look away for long. They move when you're not watching.",
+      "turn_in_text": "Look, this one was green when you came in. Now it's amber. That's what a transmuter watches for, the edge where one thing becomes another.",
+      "next_quest_id": "spq_transmuter_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_transmuter_choice",
+      "title": "The Transmuter's Choice",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Alaric has set a Glasswall shard in a dish, and it's turned three colours since you sat down. A transmuter, he says, makes the materials every other crafter needs and gets thanked by none of them. He'll talk through what that asks and why it's the strangest corner of alchemy. Then he'll ask whether you'll take it up. He doesn't seem to blink while he watches it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Watch the shard. If you choose this, you'll spend your life watching things like it.",
+      "turn_in_text": "Then you're a transmuter. Here's your first recipe, and the things you make will come out of the flask a little more generously than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "transmuter"
+      },
+      "reward_recipe": "spc_transmute_truesilver",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_transmuter_switch",
+      "title": "The Transmuter's Way Back",
+      "giver_npc_id": "spm_distil",
+      "turn_in_npc_id": "spm_distil",
+      "zone": "undercity",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the transmutations for other alchemy, and now you want them back. Alaric asks for fresh Glasswall shards from the Abyssal Sands and the guild's fee in gold. A transmuter who's been away needs to see the change happen again, he says, before he trusts their flasks. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_glasswall_shard",
+          "count": 3,
+          "label": "Glasswall Shard"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Bring me shards that are still turning. If you see it happen, you're still a transmuter.",
+      "turn_in_text": "You saw it. The flasks are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "alchemy",
+        "spec": "transmuter"
+      },
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_elixir_master_choice",
+          "spq_potion_master_choice",
+          "spq_transmuter_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goblin_test",
+      "title": "Things That Go Boom",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Chief Engineer Pazzle Coilgrin runs both schools of engineering out of one workshop, and she says the goblin school starts with a bomb. She wants three Mithril Frag Bombs from your bench, made to go off when they should and not a second before. Goblin engineering is the art of controlled disaster, she says, and the important word is controlled. Bring them to her at Steamwheedle Port, carefully. The fire bucket by her bench has been used recently, and nobody's refilled it.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "eng_bomb_mithril",
+          "count": 3,
+          "label": "Mithril Frag Bomb"
+        }
+      ],
+      "accept_text": "Don't run with them. Don't drop them. Don't let anyone with a pipe near the bench.",
+      "turn_in_text": "Three bombs, three good fuses, and nobody lost an eyebrow. That's a better start than I had, and I had two eyebrows less by the end of my first week.",
+      "next_quest_id": "spq_goblin_errand",
+      "excludes_quests": [
+        "spq_gnomish_test"
+      ],
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goblin_errand",
+      "title": "Somebody Else's Powder",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The Drownbell pirates along the Northern Tanaris coast have been stealing blasting powder from every warehouse in Steamwheedle Port, and Pazzle wants it back. Not because it's stolen, she adds, but because it's the best powder in Kalimdor and she paid for it. Their powdermonkeys and deckhands carry it in waxed pouches along the Drownbell Shore. Bring back the Drownbell Blasting Powder, and try not to get shot by a cannon full of it. She's offered a bonus for every pouch that comes back without a hole in it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_drownbell_powder",
+          "count": 8,
+          "label": "Drownbell Blasting Powder"
+        }
+      ],
+      "accept_text": "If they light a fuse, run. If they light two, run faster, and don't run the same way twice.",
+      "turn_in_text": "It's still dry. Those pirates kept it better than my own warehouse did. A goblin engineer doesn't care whose powder it was, only whether it goes bang.",
+      "next_quest_id": "spq_goblin_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goblin_choice",
+      "title": "The Goblin Choice",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Pazzle has a pouch of the recovered powder on the bench, and she's measuring it into a sapper charge while she talks. Goblin engineering, she says, is for people who'd rather solve a problem in one loud second than in a quiet week. She'll explain what that gives up and why the gnomes think she's mad. Then she'll ask whether you'll pick her side of the workshop. Every so often she glances at the fire bucket, as if checking it's still there.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit on that crate, not the red one. The red one's full of something I haven't named yet.",
+      "turn_in_text": "Then you're a goblin engineer. Here's your first schematic, and every bomb you build will hit a little harder than it has any right to.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "engineering",
+        "spec": "goblin"
+      },
+      "reward_recipe": "spc_bomb_goblin_sapper",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goblin_switch",
+      "title": "The Goblin Way Back",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You crossed the workshop to the gnomes, and now you want to come back. Pazzle asks for fresh blasting powder off the Drownbell pirates in Northern Tanaris, and the guild's fee in gold. She says a goblin engineer who's spent a season being careful needs to remember what a big bang feels like. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_drownbell_powder",
+          "count": 4,
+          "label": "Drownbell Blasting Powder"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Been tinkering quietly, have you? Go and steal some powder back and we'll see.",
+      "turn_in_text": "That grin's the right one. The bombs are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "engineering",
+        "spec": "goblin"
+      },
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_goblin_choice",
+          "spq_gnomish_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gnomish_test",
+      "title": "Spectacles That Spin",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Pazzle teaches gnomish engineering at the other end of her workshop, and she admits it's the cleverer school. Gnomish work is gadgets that keep working, she says, things that tick on for minutes where a goblin's bomb lasts a second. She wants Gyroscopic Spectacles from your bench to start. A newcomer from your world called them smart glasses and then laughed at a joke nobody else understood. Bring the spectacles to her at Steamwheedle Port.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "eng_x16_goggles_cloth_42",
+          "count": 1,
+          "label": "Gyroscopic Spectacles"
+        }
+      ],
+      "accept_text": "Balance the gyros before you seal the case. Unbalanced, they'll spin your eyes right out of your head.",
+      "turn_in_text": "Balanced and quiet. Put them on and turn your head. See how the world stays still? That's gnomish work.",
+      "next_quest_id": "spq_gnomish_errand",
+      "excludes_quests": [
+        "spq_goblin_test"
+      ],
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gnomish_errand",
+      "title": "What Gadgetzan Left",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Gadgetzan's been a dead city since the spring the wells failed, and the scrapjaws that nest in its counting houses have been chewing on the best gnomish machinery in Kalimdor ever since. Pazzle wants the gyros. A Gadgetzan Gyro Assembly is built to a standard nobody's matched since, and she wants her students to take one apart. Hunt the Gadgetzan Scrapjaws in the ruins and bring back what they've been chewing on. She'd go herself, she says, if the scrapjaws didn't remember her.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_gyro_assembly",
+          "count": 6,
+          "label": "Gadgetzan Gyro Assembly"
+        }
+      ],
+      "accept_text": "Shake out the teeth before you bring them in. Scrapjaws don't let go of anything, even after they're dead.",
+      "turn_in_text": "It's still spinning. Somebody built this to outlast the town, and it did. Gnomish engineering isn't about the moment. It's about the long run.",
+      "next_quest_id": "spq_gnomish_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gnomish_choice",
+      "title": "The Gnomish Choice",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Pazzle has one of the Gadgetzan gyros spinning on the bench in front of her, and it hasn't slowed since you sat down. Gnomish engineering, she says, is for people who'd rather build a thing once and have it work forever. She'll tell you what that gives up and why the goblins laugh at it. Then she'll ask whether you'll pick that end of the workshop. The bench on the gnomish side is tidier than the goblin one, and she admits it's on purpose.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Watch the gyro while we talk. If it stops, I've been talking too long.",
+      "turn_in_text": "It's done now. You're a gnomish engineer. Here's your first schematic, and everything you build will tick on a little longer than it should.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "engineering",
+        "spec": "gnomish"
+      },
+      "reward_recipe": "spc_gadget_battle_goggles",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gnomish_switch",
+      "title": "The Gnomish Way Back",
+      "giver_npc_id": "spm_engineer",
+      "turn_in_npc_id": "spm_engineer",
+      "zone": "steamwheedle_port",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You crossed the workshop to the goblins, and now you want the gadgets back. Pazzle asks for fresh gyro assemblies from the ruins of Gadgetzan and the guild's fee in gold. A gnomish engineer who's been blowing things up needs to remember what patience feels like, she says. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_gyro_assembly",
+          "count": 3,
+          "label": "Gadgetzan Gyro Assembly"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Too many bangs. Go and find something in Gadgetzan that's still ticking.",
+      "turn_in_text": "Still ticking, and so are you. The gadgets are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "engineering",
+        "spec": "gnomish"
+      },
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_goblin_choice",
+          "spq_gnomish_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_bowyer_test",
+      "title": "The Bloodroot Crossbow",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Master Woodwright Aerendil Thornvale says a bowyer makes things that reach, and the first thing they learn to reach with is a crossbow. He wants a Bloodroot Crossbow from your own bench. A crossbow forgives a weak arm but never a weak stock, he says, and bloodroot shows every flaw. Make it, and bring it to him in Astranaar. He'll shoot it once across the lake before he says a word.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_wo_bloodroot_crossbow",
+          "count": 1,
+          "label": "Bloodroot Crossbow"
+        }
+      ],
+      "accept_text": "Follow the grain of the stock all the way to the lath. Wood that's cut across its grain splits.",
+      "turn_in_text": "Across the lake and into the post. The stock didn't flex at all. Good wood, and you didn't waste it.",
+      "next_quest_id": "spq_bowyer_errand",
+      "excludes_quests": [
+        "spq_carver_test"
+      ],
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_bowyer_errand",
+      "title": "A String That Sings",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The pythons that hang from the World Tree's Lower Boughs grow a spine sinew that night elf bowyers have prized since before the Sundering. Aerendil wants it for strings. A bow is only as good as what pulls it, he says, and nothing pulls like Bough Python Sinew. Hunt the Bough Pythons along the boughs and bring back their sinew. Watch above you as well as ahead. They drop rather than strike.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_python_sinew",
+          "count": 6,
+          "label": "Bough Python Sinew"
+        }
+      ],
+      "accept_text": "Look up before you step. A python on a branch overhead is the last thing a lot of hunters didn't see.",
+      "turn_in_text": "Listen when I pluck it. That note is a bowyer's whole craft. Every bow you string with this will send an arrow further than its wood deserves.",
+      "next_quest_id": "spq_bowyer_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_bowyer_choice",
+      "title": "The Bowyer's Choice",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Aerendil has strung a bare stave with the python sinew and hung it on the wall, and it hums when the wind comes off the lake. A bowyer, he says, makes the weapons that end a fight before it starts. He'll tell you what that asks and why his people have trusted it for ten thousand years. Then he'll ask whether you'll take it up. Out on the lake a heron lifts off the water, and the stave hums again.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit where you can hear the stave. It'll say more than I do, if you let it.",
+      "turn_in_text": "Then you're a bowyer. Here's your first schematic, and every bow you make will reach a little further than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "woodworking",
+        "spec": "bowyer"
+      },
+      "reward_recipe": "spx_bowyer_ranged_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_bowyer_switch",
+      "title": "The Bowyer's Way Back",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the bows for other woodwork, and now you want them back. Aerendil asks for fresh python sinew from the Lower Boughs and the guild's fee in gold. A bowyer who's been away has forgotten the note a good string makes, he says, and the pythons will play it for you again. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_python_sinew",
+          "count": 3,
+          "label": "Bough Python Sinew"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Bring me sinew, and pluck it for me. If you hear the note, you're still a bowyer.",
+      "turn_in_text": "You heard it. The bows are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "woodworking",
+        "spec": "bowyer"
+      },
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_bowyer_choice",
+          "spq_carver_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_carver_test",
+      "title": "A Wand of Bloodwood",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Carvers make the staves, wands and focuses that casters hold, and Aerendil Thornvale says a carver's first lesson is the wand. A wand is a stave with nowhere to hide, he says, so every flaw in the carving shows in the spell. He wants a Bloodwood Wand from your own knife. Make it, and bring it to him in Astranaar. Bloodwood's the colour of old blood and nearly as stubborn, so take your time.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_wo_bloodwood_wand",
+          "count": 1,
+          "label": "Bloodwood Wand"
+        }
+      ],
+      "accept_text": "Carve with the grain and never across it. Magic follows the grain, the way water won't leave its river bed.",
+      "turn_in_text": "With the grain all the way through. A spell would run down this like rain down a gutter. You've got steady hands.",
+      "next_quest_id": "spq_carver_errand",
+      "excludes_quests": [
+        "spq_bowyer_test"
+      ],
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_carver_errand",
+      "title": "Heartwood the Beetles Find",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The bark-borer beetles of Rootwater Isle chew straight through the outer wood of the island's great roots to get at the heartwood, and they always find the best of it. Aerendil wants what they've cut loose. Borer-Cut Heartwood carries a spell along its grain better than any wood he's ever carved, and the beetles do the hard work of finding it. Hunt the Bark-Borer Beetles across the isle and bring back the heartwood they're carrying. Aerendil would go himself, but the isle's trolls have never welcomed his people.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_borer_heartwood",
+          "count": 6,
+          "label": "Borer-Cut Heartwood"
+        }
+      ],
+      "accept_text": "The beetles bite. It's a small bite, but there are a great many beetles.",
+      "turn_in_text": "Feel how smooth it is? The beetles polish it as they chew. A staff of this would hum in a caster's hand.",
+      "next_quest_id": "spq_carver_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_carver_choice",
+      "title": "The Carver's Choice",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Aerendil has carved a small rune into a plug of the heartwood, and it's glowing faintly on his bench. A carver, he says, makes the things casters trust with their power. He'll tell you what that asks and why so few woodworkers take it. Then he'll ask whether you will. The glow brightens when he speaks and fades when he stops.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Watch the rune while we talk. A carver's work is a conversation between the wood and the spell.",
+      "turn_in_text": "It's done now. You're a carver. Here's your first schematic, and every stave you make will carry a spell a little better than anyone else's.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "woodworking",
+        "spec": "carver"
+      },
+      "reward_recipe": "spx_carver_main_hand_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_carver_switch",
+      "title": "The Carver's Way Back",
+      "giver_npc_id": "spm_wood",
+      "turn_in_npc_id": "spm_wood",
+      "zone": "astranaar",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the staves for other woodwork, and now you want them back. Aerendil asks for fresh heartwood from the beetles of Rootwater Isle and the guild's fee in gold. A carver who's been away needs to feel a spell run along the grain again, he says. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_borer_heartwood",
+          "count": 3,
+          "label": "Borer-Cut Heartwood"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Bring me heartwood. If you feel it hum, you're still a carver.",
+      "turn_in_text": "It hums for you. The staves are yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "woodworking",
+        "spec": "carver"
+      },
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_bowyer_choice",
+          "spq_carver_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gem_cutter_test",
+      "title": "Two Opals",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Joris Vermeulen cut diamonds in Antwerp for twenty years before the Integration dropped him in Booty Bay. He says a gem cutter is the only jeweller who matters, and the rest are just people who glue stones onto rings. He wants two Luminous Fire Opals cut by your own hand. In Antwerp, he says, an apprentice cut a thousand practice stones before they touched a real one. He'll settle for two good opals here. Bring them to his shop by the vault.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "jc_cut_luminous_fire_opal",
+          "count": 2,
+          "label": "Luminous Fire Opal"
+        }
+      ],
+      "accept_text": "Two, and I'll be looking at the facets with a loupe. On Earth that was a little glass. Here it's a lens that glows.",
+      "turn_in_text": "The facets are even. On Earth I'd have charged a man a month's wages for an opal cut like this. You've got the eye, and you can't teach the eye.",
+      "next_quest_id": "spq_gem_cutter_errand",
+      "excludes_quests": [
+        "spq_goldsmith_test"
+      ],
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gem_cutter_errand",
+      "title": "A Thousand Years of Cutting",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The trolls of Zul'Kundaraz in Southern Stranglethorn wear stones set into their armour, cut in a style Joris swears is better than anything Antwerp ever produced. He's desperate to study them. The Kundaraz Terrace-Watch and Stoneshapers carry the best of them. Prise Kundaraz Inlay Stones out of their armour and bring them back to Booty Bay. He wants to know how a people with no diamond wheel cut a stone this well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_kundaraz_inlay",
+          "count": 6,
+          "label": "Kundaraz Inlay Stone"
+        }
+      ],
+      "accept_text": "Don't scratch them when you prise them out. I want to see the facets exactly as the trolls left them.",
+      "turn_in_text": "Look at this pavilion. No wheel, no machine, just patience and a harder stone. My old master in Antwerp would have wept. I nearly am.",
+      "next_quest_id": "spq_gem_cutter_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gem_cutter_choice",
+      "title": "The Gem Cutter's Choice",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Joris has one of the troll stones under his lens, and he hasn't looked up from it since you came in. A gem cutter, he says, spends a life getting more out of a stone than anybody thought was in it. He'll talk through what that asks and what he left behind on Earth to keep doing it. Then he'll ask whether you'll take it up. The shop's shutters are half closed against the harbour glare, and the lens throws a small bright spot on the wall.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit down there. I'll look at you in a minute. This stone deserves my eyes more than you do right now.",
+      "turn_in_text": "Then you're a gem cutter. Here's your first design, and every stone you cut will give up a little more than it gives anyone else.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "jewelcrafting",
+        "spec": "gem_cutter"
+      },
+      "reward_recipe": "spc_cut_spc_flawless_potent_cinder_agate",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_gem_cutter_switch",
+      "title": "The Gem Cutter's Way Back",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the wheel for other jewelcraft, and now you want it back. Joris asks for fresh inlay stones from the Kundaraz trolls in Southern Stranglethorn and the guild's fee in gold. He says the eye goes first when you stop cutting, and those troll stones are the best way he knows to train it back. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_kundaraz_inlay",
+          "count": 3,
+          "label": "Kundaraz Inlay Stone"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Your eye's gone lazy. Go and look at some troll stones and remember what good looks like.",
+      "turn_in_text": "There's the eye. The wheel's yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "jewelcrafting",
+        "spec": "gem_cutter"
+      },
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_gem_cutter_choice",
+          "spq_goldsmith_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goldsmith_test",
+      "title": "The Star Ruby Band",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Joris says a goldsmith is the jeweller who makes the setting, and the setting is what turns a stone into something you can wear. He wants a Star Ruby Band from your own bench. On Earth he worked beside goldsmiths for twenty years and never once saw one rush a ring. He doesn't intend to see it here either. Bring the band to his shop by the vault in Booty Bay.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "jc_ring_mithril_agi_physical",
+          "count": 1,
+          "label": "Star Ruby Band"
+        }
+      ],
+      "accept_text": "The band's the hard part, not the ruby. A ring that doesn't sit round is a ring nobody wears twice.",
+      "turn_in_text": "Perfectly round, and the claws hold the ruby without hiding it. In Antwerp they'd have hired you. Here I'm going to work you half to death instead.",
+      "next_quest_id": "spq_goldsmith_errand",
+      "excludes_quests": [
+        "spq_gem_cutter_test"
+      ],
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 225,
+        "level": 40,
+        "specialised": false
+      },
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goldsmith_errand",
+      "title": "Gold From the Wrecks",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The Saltscale naga off Southern Stranglethorn's coast pull gold fittings off the ships that sink there and hammer them into their armour. Joris says the gold is centuries old and finer than anything mined today, and the naga are ruining it. He wants it back before it's hammered flat. Hunt the Saltscale Salvagers along the Drowned Coast and bring back their Salvaged Gold Fittings. Bring it before the naga melt it down for something worse.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_naga_gold",
+          "count": 8,
+          "label": "Salvaged Gold Fitting"
+        }
+      ],
+      "accept_text": "Old gold's soft. Carry it in cloth so it doesn't scratch, or I'll be polishing for a week.",
+      "turn_in_text": "Look at the colour. That's gold from before anybody here was born, and probably before anybody on Earth was either. A goldsmith's job is to give it a second life.",
+      "next_quest_id": "spq_goldsmith_choice",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goldsmith_choice",
+      "title": "The Goldsmith's Choice",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Joris has melted one of the old gold fittings down and poured it into a ring mould, and it's cooling on the bench. A goldsmith, he says, makes the rings and chains and trinkets that people pass to their children. He'll talk through what that asks and what it meant to him in a world where nobody he made anything for is still alive. Then he'll ask whether you'll take it up. Outside, the harbour's bells are ringing for a ship coming in.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_path",
+            "the_cost",
+            "the_master"
+          ]
+        }
+      ],
+      "accept_text": "Sit and watch it cool. Gold tells you when it's ready, if you're patient enough to listen.",
+      "turn_in_text": "It's done now. You're a goldsmith. Here's your first design, and every ring you make will carry a little more than its gold should.",
+      "next_quest_id": null,
+      "grants_specialisation": {
+        "trade": "jewelcrafting",
+        "spec": "goldsmith"
+      },
+      "reward_recipe": "spx_goldsmith_ring_45_0",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "spq_goldsmith_switch",
+      "title": "The Goldsmith's Way Back",
+      "giver_npc_id": "spm_jewel",
+      "turn_in_npc_id": "spm_jewel",
+      "zone": "booty_bay",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "You left the gold for other jewelcraft, and now you want it back. Joris asks for fresh gold fittings from the Saltscale naga in Southern Stranglethorn and the guild's fee in gold. A goldsmith who's been away needs to feel old gold under their hands again, he says, before he trusts them with new. Nothing you learned on the other path is lost, though its plans will wait until you return to it. The master will hear you out once the errand's done, and then the choice is yours again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "spq_naga_gold",
+          "count": 4,
+          "label": "Salvaged Gold Fitting"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_return"
+          ]
+        }
+      ],
+      "accept_text": "Bring me some old gold and let me watch you hold it. I'll know if you're ready.",
+      "turn_in_text": "You hold it the right way. The gold's yours again.",
+      "next_quest_id": null,
+      "repeatable": true,
+      "grants_specialisation": {
+        "trade": "jewelcrafting",
+        "spec": "goldsmith"
+      },
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 225,
+        "level": 40,
+        "specialised": true,
+        "after": [
+          "spq_gem_cutter_choice",
+          "spq_goldsmith_choice"
+        ]
+      },
+      "reward_exp": 1580,
+      "reward_gold": 0,
+      "unique_item_defs": []
+    }
+  ]
+}
