@@ -76,7 +76,7 @@ QUESTS = [
      "Take this pattern for your trouble."),
     ("pq_blacksmithing_3", "pt_hammerfall_forge", "blacksmithing", 28, ("bs_iron_shield", 1, "Iron Tower Shield"),
      "A Shield for the Wall",
-     "Hammerfall's wall faces the Arathi Highlands and everything in them, and Forge Grokk says the grunts on top of "
+     "Hammerfall's wall faces the Arathi Highlands and everything in them, and Forge Durnak says the grunts on top of "
      "it go through shields faster than bread. The ogres throw boulders, and the boulders win. He wants an Iron "
      "Tower Shield from your anvil, tall enough to hide a grunt and strong enough to stop a rock. A shield's the "
      "simplest piece a smith makes, he says, and that's why a bad one is unforgivable. Forge it and bring it to "
@@ -158,9 +158,9 @@ QUESTS = [
     ("pq_leatherworking_3", "pt_hammerfall_hide", "leatherworking", 28, ("p300_le_heavy_chest", 1, "Heavy Vest"),
      "Leather for the Raptor Riders",
      "Hammerfall's raptor riders range out into the Arathi Highlands to warn the wall when the ogres move. Tanner "
-     "Rokan says the riders want leather, not plate, because plate tires a raptor in an hour. She needs a Heavy Vest "
+     "Kelza says the riders want leather, not plate, because plate tires a raptor in an hour. She needs a Heavy Vest "
      "made at your own bench, heavy enough to turn an ogre's club and light enough that a raptor doesn't notice. A "
-     "newcomer on the wall once called it body armour and asked where the ceramic plates went. Rokan still doesn't "
+     "newcomer on the wall once called it body armour and asked where the ceramic plates went. Kelza still doesn't "
      "know what that means.",
      "Heavy but not stiff. A rider has to twist in the saddle, and the vest's got to twist with them.",
      "It twists, and it'll turn a club. The riders will fight over who gets it. Take this pattern before I change "
@@ -400,7 +400,7 @@ QUESTS += [
      ("alch_x16r_shadow_protection_40", 3, "Shadow Protection Potion"),
      "Against the Witherbark Hexes",
      "The Witherbark trolls in the Arathi hills curse anything that walks past their totems, and Hammerfall's "
-     "scouts walk past them every day. Apothecary Vashka has watched too many come home grey in the face and "
+     "scouts walk past them every day. Apothecary Mirsha has watched too many come home grey in the face and "
      "shaking. A Shadow Protection Potion won't stop a hex, she says, but it'll keep one from settling in the "
      "bones. She's out of them, and the next patrol leaves at dusk. Brew a batch at your own still and bring it to "
      "her at the wall.",
@@ -421,9 +421,9 @@ QUESTS += [
      ("jc_ring_mithril_str_physical", 1, "Star Ruby Signet"),
      "A Signet for the Wall Captain",
      "Hammerfall's wall captain has held the post through every ogre siege of the last few years, and the garrison wants to give her "
-     "something for it. Forge Grokk has been asked to make it, and he's honest enough to say his rings come out "
+     "something for it. Forge Durnak has been asked to make it, and he's honest enough to say his rings come out "
      "looking like bolts. He wants a Star Ruby Signet from your bench instead. A newcomer in the garrison told "
-     "him that soldiers on their world get medals for this sort of thing. Grokk thinks a ring is better, because "
+     "him that soldiers on their world get medals for this sort of thing. Durnak thinks a ring is better, because "
      "you can punch an ogre with it.",
      "Make the setting strong. She'll wear it in a fight, and that's where rings get tested.",
      "Strong enough to punch an ogre, and pretty enough that she won't want to. The garrison will be proud. Take "
@@ -440,7 +440,7 @@ QUESTS += [
     ("pq_tailoring_5", "pt_hammerfall_hide", "tailoring", 35, ("p300_ta_emberweave_head", 1, "Emberweave Hood"),
      "A Hood for the Wall Shaman",
      "Hammerfall's shaman stand on the wall calling fire down on the ogres, and the wind off the hills blows the "
-     "sparks straight back into their faces. Tanner Rokan says she's tired of patching singed eyebrows. An "
+     "sparks straight back into their faces. Tanner Kelza says she's tired of patching singed eyebrows. An "
      "Emberweave Hood shrugs off sparks and keeps the heat where it belongs. She wants one sewn at your own needle "
      "for the senior shaman, who's lost both eyebrows twice this season.",
      "Make the brim wide. Sparks come in sideways on the wall, and they don't care whose face they land on.",
@@ -458,10 +458,10 @@ QUESTS += [
     ("pq_engineering_5", "pt_hammerfall_essence", "engineering", 35,
      ("eng_x16_gun_40_strength_crit", 1, "Dwarven Handcannon"),
      "A Cannon for the Wall",
-     "The ogres of the Arathi Highlands are too big for crossbows, Tinker Grokk says, and the grunts on "
+     "The ogres of the Arathi Highlands are too big for crossbows, Tinker Ruggar says, and the grunts on "
      "Hammerfall's wall have started asking for something louder. A Dwarven Handcannon is exactly that. He'd "
      "rather not ask a dwarf how to build one, so he wants one from your bench instead. A newcomer on the wall "
-     "said it reminded him of something called a shotgun, and asked whether it had a safety. Grokk said the "
+     "said it reminded him of something called a shotgun, and asked whether it had a safety. Ruggar said the "
      "safety was pointing it the other way.",
      "Reinforce the barrel. A handcannon that bursts makes for a very short conversation, and it's usually the last.",
      "The barrel's sound, and it kicks like a kodo. The grunts are going to love this. Take this schematic, "
@@ -469,7 +469,7 @@ QUESTS += [
     ("pq_woodworking_5", "pt_hammerfall_wood", "woodworking", 35,
      ("p300_wo_thornveil_bow", 1, "Thornveil Longbow"),
      "A Longbow for the Highland Scouts",
-     "Hammerfall's scouts range out into the Arathi Highlands, and Woodwright Naruk says they want bows that "
+     "Hammerfall's scouts range out into the Arathi Highlands, and Woodwright Zharuk says they want bows that "
      "reach further than the ogres can throw. A Thornveil Longbow does that, if the wood's seasoned right and the "
      "string's set true. He wants one from your bench, so he can see whether a stranger's hands are as good as "
      "his. He's not expecting much. Prove him wrong, and bring it to him at the wall.",
@@ -701,7 +701,7 @@ ERRANDS = [
       "something better. The metal's old and very hard.", "Arathi West", ["Boulderfist Brute", "Boulderfist Ogre"],
       6),
      "Iron Off an Ogre's Arm",
-     "The Boulderfist ogres of western Arathi wear iron bands around their arms, and Forge Grokk swears the iron's "
+     "The Boulderfist ogres of western Arathi wear iron bands around their arms, and Forge Durnak swears the iron's "
      "better than anything Hammerfall's mines turn up. He thinks they took it from a dwarven ruin and hammered it "
      "flat. He wants it back in the forge. Take Boulderfist Iron Bands from the ogres in the western highlands, and "
      "forge an Iron Plate Helm at your own anvil to show him what you can do with good metal. Bring both to him at "
@@ -741,7 +741,7 @@ ERRANDS = [
       "wrists, stitched with tiny bones. It's colder than it should be.", "Arathi West",
       ["Witherbark Shadowcaster"], 6),
      "Cloth That Carries Hexes",
-     "The Witherbark shadowcasters wrap their wrists in cloth that carries their hexes, and Tanner Rokan wants to "
+     "The Witherbark shadowcasters wrap their wrists in cloth that carries their hexes, and Tanner Kelza wants to "
      "know how they weave it. If she can work out the weave, she says, she can make cloth that turns a hex instead "
      "of carrying one. Take Witherbark Hex-Cloth from the shadowcasters in western Arathi, and sew a pair of "
      "Frostweave Leggings at your own needle while you're about it. Bring both back to her at the wall.",
@@ -752,7 +752,7 @@ ERRANDS = [
      ("pqi_highland_venison", "Highland Venison", "A haunch of lean highland venison, dark and rich. It's the "
       "best meat in Arathi, and the ogres know it too.", "Arathi West", ["Highland Stag"], 6),
      "Chili for the Wall",
-     "Hammerfall's grunts eat whatever comes over the wall, and Tanner Rokan says they've started eating each "
+     "Hammerfall's grunts eat whatever comes over the wall, and Tanner Kelza says they've started eating each "
      "other's rations. She wants Smoldering Chili for the night watch, and she wants it made with highland "
      "venison, because that's what chili's supposed to be made with. Hunt the Highland Stags of western Arathi "
      "for their meat, then cook the chili at your own fire. Bring both to her at the wall.",
