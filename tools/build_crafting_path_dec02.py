@@ -34,6 +34,10 @@ house) and town vendors. At 60 (Kyle: "we can move a lot to the open world"), a 
 vendor's three times in five and taught the other two; a Master epic drops only from a heroic boss.
 tools/build_recipe_vendors.py puts the vendor ones on a counter; the recipe-hunting pass adds hidden sellers, caches,
 rares and quests on top.
+
+RUN ORDER: tools/build_crafting_path_dec02.py, then tools/build_specialisation_recipes.py, then
+tools/build_recipe_vendors.py. Each steers its icons around the other's, so the first round after a change can move
+a few icons; a second round is steady (checked 2 Dec 2026).
 """
 import json
 import sys
@@ -358,7 +362,8 @@ def main():
 
     # the holes, measured without this tool's own recipes (or a second run would find nothing to fill)
     gear, _ = crafted_gear()
-    gear = [g for g in gear if g["name"] not in own_names]
+    # ...and without specialisations' exclusives, which only one specialist can make: the general path is everyone's
+    gear = [g for g in gear if g["name"] not in own_names and not g.get("spec")]
     specs = {k: v for k, v in json.loads((ROOT / "data/items/spec_gear.json").read_text()).items()
              if not k.startswith("_")}
     cwm = json.loads((ROOT / "data/items/weapon_types.json").read_text())["class_weapon_map"]

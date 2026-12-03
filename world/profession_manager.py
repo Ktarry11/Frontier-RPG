@@ -213,6 +213,10 @@ def recipe_offers(character, profession):
             continue
         if r.get("skill_required", 0) > skill:
             continue
+        # a specialisation's exclusive is only offered to that specialist (world/specialisations.py)
+        from world.specialisations import allowed
+        if not allowed(character, profession, r)[0]:
+            continue
         out.append(dict(recipe_id=rid, name=r.get("name", rid), skill=r.get("skill_required", 0),
                         cost=_rep(recipe_price(r))))
     return sorted(out, key=lambda o: (o["cost"], o["skill"], o["name"]))

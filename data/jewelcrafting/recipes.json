@@ -7015,8 +7015,9 @@
     "m60_path_je_plate_str_int_hybrid_finger_60": {
       "name": "Dawnsworn Band",
       "inputs": {
-        "bar_frostforged_silver": 2,
-        "gem_glacier_sapphire": 2
+        "bar_sylvanite": 3,
+        "gem_sylvan_emerald": 2,
+        "gem_glacier_sapphire": 1
       },
       "skill_required": 310,
       "skill_range": [
@@ -7033,7 +7034,7 @@
         "stat_template": "str_int_hybrid",
         "item_level": 68,
         "rarity": "epic",
-        "material_tier": "frostforged_silver",
+        "material_tier": "sylvanite",
         "identity": "earthen",
         "flavor": "The oath's engraved inside, where only the wearer reads it.",
         "fixed_item_level": true,
@@ -7062,7 +7063,7 @@
         }
       },
       "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
-      "_materials_from": "m60_path_je_leather_agi_int_hybrid_finger_60"
+      "_materials_from": "m60_spx_goldsmith_ring_60_6"
     },
     "m60_path_je_plate_str_int_hybrid_neck_60": {
       "name": "Dawnsworn Pendant",
@@ -7181,7 +7182,7 @@
         }
       },
       "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
-      "_materials_from": "m60_path_je_leather_agi_int_hybrid_finger_60"
+      "_materials_from": "m60_spx_goldsmith_trinket_60_9"
     },
     "m60_path_je_mail_spi_healer_trinket_60": {
       "name": "Tidemother's Shell",
@@ -7316,7 +7317,7 @@
         }
       },
       "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
-      "_materials_from": "m60_path_je_plate_str_int_hybrid_trinket_60"
+      "_materials_from": "m60_spx_goldsmith_trinket_60_9"
     },
     "m60_path_je_mail_agi_physical_neck_60": {
       "name": "Apex Stalker's Pendant",
@@ -7369,6 +7370,564 @@
       },
       "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
       "_materials_from": "m60_path_je_leather_agi_int_hybrid_neck_60"
+    },
+    "spx_goldsmith_ring_45_0": {
+      "name": "Goldspun Spellband",
+      "inputs": {
+        "setting_ring_mithril": 1,
+        "bar_mithril": 1,
+        "gem_aquamarine": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "trainer",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "int_caster",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "caster_crit",
+        "flavor": "",
+        "item": {
+          "name": "Goldspun Spellband",
+          "slot": "ring",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 7024,
+          "flavor_text": "",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "jc_ring_mithril_spi_healer"
+    },
+    "spx_goldsmith_neck_45_1": {
+      "name": "Goldspun Warchain",
+      "inputs": {
+        "setting_necklace_truesilver": 1,
+        "bar_truesilver": 1,
+        "gem_black_diamond": 2
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "drop",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "str_physical",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "truesilver",
+        "identity": "strength",
+        "flavor": "",
+        "item": {
+          "name": "Goldspun Warchain",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 7024,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "jc_neck_truesilver_str_physical"
+    },
+    "spx_goldsmith_ring_45_2": {
+      "name": "Goldspun Mending Band",
+      "inputs": {
+        "setting_ring_mithril": 1,
+        "bar_mithril": 1,
+        "gem_aquamarine": 1
+      },
+      "skill_required": 225,
+      "skill_range": [
+        225,
+        235,
+        245,
+        255
+      ],
+      "source": "vendor",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "spi_healer",
+        "item_level": 48,
+        "rarity": "rare",
+        "material_tier": "mithril",
+        "identity": "high_healer",
+        "flavor": "",
+        "item": {
+          "name": "Goldspun Mending Band",
+          "slot": "ring",
+          "item_level": 48,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 7024,
+          "flavor_text": "",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "spx_goldsmith_ring_45_0"
+    },
+    "spx_goldsmith_neck_52_3": {
+      "name": "Filigree Fang Pendant",
+      "inputs": {
+        "setting_necklace_truesilver": 1,
+        "bar_truesilver": 1,
+        "gem_blue_sapphire": 1
+      },
+      "skill_required": 260,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "drop",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "agi_physical",
+        "item_level": 55,
+        "rarity": "rare",
+        "material_tier": "truesilver",
+        "identity": "agility",
+        "flavor": "",
+        "item": {
+          "name": "Filigree Fang Pendant",
+          "slot": "neck",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 9348,
+          "flavor_text": "",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "jc_neck_truesilver_spi_healer"
+    },
+    "spx_goldsmith_ring_52_4": {
+      "name": "Filigree Bulwark Ring",
+      "inputs": {
+        "setting_ring_truesilver": 1,
+        "bar_truesilver": 1,
+        "gem_blue_sapphire": 2
+      },
+      "skill_required": 260,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "vendor",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "str_physical",
+        "item_level": 55,
+        "rarity": "rare",
+        "material_tier": "truesilver",
+        "identity": "tank_any",
+        "flavor": "",
+        "item": {
+          "name": "Filigree Bulwark Ring",
+          "slot": "ring",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 10,
+            "dodge_rating": 7
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 9348,
+          "flavor_text": "",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "jc_ring_truesilver_spi_healer"
+    },
+    "spx_goldsmith_trinket_52_5": {
+      "name": "Filigree Orrery Charm",
+      "inputs": {
+        "gem_aquamarine": 3,
+        "gem_huge_emerald": 1,
+        "bar_truesilver": 3
+      },
+      "skill_required": 260,
+      "skill_range": [
+        260,
+        270,
+        280,
+        290
+      ],
+      "source": "trainer",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "armor_type": null,
+        "stat_template": "int_caster",
+        "item_level": 55,
+        "rarity": "rare",
+        "material_tier": null,
+        "identity": "caster",
+        "flavor": "",
+        "item": {
+          "name": "Filigree Orrery Charm",
+          "slot": "trinket",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 10906,
+          "flavor_text": "",
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_talisman_07",
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "path_trinket_sp",
+              "name": "Gathered Power",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "spell_power": 38
+              },
+              "on_target": false
+            },
+            "describe": "Your damaging spells have a chance to grant 38 spell power for 3 turns."
+          }
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "jc_aquamarine_heron"
+    },
+    "m60_spx_goldsmith_ring_60_6": {
+      "name": "Masterwork Signet of Oaths",
+      "inputs": {
+        "bar_sylvanite": 3,
+        "gem_sylvan_emerald": 2,
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "trainer",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "str_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "crusader",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Masterwork Signet of Oaths",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "crusader",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "m60_signet_of_frost"
+    },
+    "m60_spx_goldsmith_neck_60_7": {
+      "name": "Masterwork Choker of Grace",
+      "inputs": {
+        "bar_sylvanite": 3,
+        "gem_sylvan_emerald": 2,
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "armor_type": null,
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Masterwork Choker of Grace",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "m60_sylvan_torc"
+    },
+    "m60_spx_goldsmith_ring_60_8": {
+      "name": "Masterwork Cutthroat Band",
+      "inputs": {
+        "bar_sylvanite": 3,
+        "gem_sylvan_emerald": 2,
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "heroic",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "armor_type": null,
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "rogue_crit",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Masterwork Cutthroat Band",
+          "slot": "ring",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25300,
+          "flavor_text": "",
+          "identity": "rogue_crit",
+          "icon_id": "t0_stormbringer_chest"
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "m60_signet_of_frost"
+    },
+    "m60_spx_goldsmith_trinket_60_9": {
+      "name": "Masterwork Warlord's Seal",
+      "inputs": {
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 320,
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "trainer",
+      "specialisation": "goldsmith",
+      "output": {
+        "kind": "armor",
+        "slot": "trinket",
+        "armor_type": null,
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostforged_silver",
+        "identity": "strength",
+        "flavor": "",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "item": {
+          "name": "Masterwork Warlord's Seal",
+          "slot": "trinket",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 15994,
+          "flavor_text": "",
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_talisman_13",
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 15,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "path_trinket_ap",
+              "name": "Quickened",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "attack_power": 55
+              },
+              "on_target": false
+            },
+            "describe": "Your critical hits have a chance to grant 55 attack power for 3 turns."
+          }
+        }
+      },
+      "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+      "_materials_from": "m60_path_je_leather_str_physical_trinket_60"
     }
   }
 }

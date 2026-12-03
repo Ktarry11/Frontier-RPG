@@ -14527,11 +14527,1573 @@
               "sell_price": 12567,
               "flavor_text": "",
               "identity": "high_healer",
-              "icon_id": "gear_inv_belt_15"
+              "icon_id": "gear_inv_belt_35"
             }
           },
           "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
           "_materials_from": "m60_dreamsilk_sash"
+        },
+        "spx_moonweaver_chest_45_0": {
+          "name": "Moonsilk Vestments",
+          "inputs": {
+            "bolt_starweave": 8,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "trainer",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "starweave",
+            "identity": "high_healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonsilk Vestments",
+              "slot": "chest",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 9,
+                "spirit": 7
+              },
+              "secondary_stats": {
+                "healing_power": 37
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_chest_cloth_28"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_starweave_chest"
+        },
+        "spx_moonweaver_legs_45_1": {
+          "name": "Moonsilk Trousers",
+          "inputs": {
+            "bolt_bloodsilk": 7,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "drop",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonsilk Trousers",
+              "slot": "legs",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 9,
+                "intellect": 7
+              },
+              "secondary_stats": {
+                "healing_power": 37
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_wow_legs_cloth_08"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_bloodsilk_legs"
+        },
+        "spx_moonweaver_back_45_2": {
+          "name": "Moonsilk Shawl",
+          "inputs": {
+            "bolt_shadowsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "vendor",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "shadowsilk",
+            "identity": "high_healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonsilk Shawl",
+              "slot": "back",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 6,
+                "spirit": 4
+              },
+              "secondary_stats": {
+                "healing_power": 23
+              },
+              "armor_value": 48,
+              "required_level": 46,
+              "sell_price": 6439,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_wow_back_cape_25"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_shadowsilk_back"
+        },
+        "spx_moonweaver_head_52_3": {
+          "name": "Moonglow Circlet",
+          "inputs": {
+            "bolt_bloodsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonglow Circlet",
+              "slot": "head",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 9,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "healing_power": 36
+              },
+              "armor_value": 76,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_wow_head_desecrated_clothhelm"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_bloodsilk_head"
+        },
+        "spx_moonweaver_hands_52_4": {
+          "name": "Moonglow Gloves",
+          "inputs": {
+            "bolt_felcloth": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "vendor",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "felcloth",
+            "identity": "high_healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonglow Gloves",
+              "slot": "hands",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 7,
+                "spirit": 6
+              },
+              "secondary_stats": {
+                "healing_power": 29
+              },
+              "armor_value": 62,
+              "required_level": 53,
+              "sell_price": 10127,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_wow_hands_desecrated_clothglove"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_felcloth_hands"
+        },
+        "spx_moonweaver_feet_52_5": {
+          "name": "Moonglow Slippers",
+          "inputs": {
+            "bolt_bloodsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "trainer",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "spirit_healer",
+            "flavor": "",
+            "item": {
+              "name": "Moonglow Slippers",
+              "slot": "feet",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 9,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 25
+              },
+              "armor_value": 62,
+              "required_level": 53,
+              "sell_price": 10127,
+              "flavor_text": "",
+              "identity": "spirit_healer",
+              "icon_id": "gear_wow_feet_cloth_19_2"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_bloodsilk_feet"
+        },
+        "m60_spx_moonweaver_chest_60_6": {
+          "name": "Moonshadow Robe",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Moonshadow Robe",
+              "slot": "chest",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 13,
+                "spirit": 10
+              },
+              "secondary_stats": {
+                "healing_power": 54
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_chest_cloth_19"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_chronoweave_vestments"
+        },
+        "m60_spx_moonweaver_legs_60_7": {
+          "name": "Moonshadow Trousers",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "vendor",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Moonshadow Trousers",
+              "slot": "legs",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 13,
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "healing_power": 54
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_wow_legs_cloth_16_1"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_chronoweave_trousers"
+        },
+        "m60_spx_moonweaver_head_60_8": {
+          "name": "Moonshadow Circlet",
+          "inputs": {
+            "bolt_chronoweave": 8,
+            "bolt_dreamsilk": 3,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "heroic",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Moonshadow Circlet",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 15,
+                "spirit": 12
+              },
+              "secondary_stats": {
+                "healing_power": 64
+              },
+              "armor_value": 122,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "t0_mage_head__cryotherapist"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_chronoweave_cowl"
+        },
+        "m60_spx_moonweaver_shoulder_60_9": {
+          "name": "Moonshadow Mantle",
+          "inputs": {
+            "bolt_dreamsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "moonweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "armor_type": "cloth",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "healer",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Moonshadow Mantle",
+              "slot": "shoulder",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 10,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 46
+              },
+              "armor_value": 91,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_inv_shoulder_04"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamsilk_mantle"
+        },
+        "spx_shadowweaver_chest_45_0": {
+          "name": "Gloamweave Robe",
+          "inputs": {
+            "bolt_starweave": 8,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "trainer",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "starweave",
+            "identity": "shadow",
+            "flavor": "",
+            "item": {
+              "name": "Gloamweave Robe",
+              "slot": "chest",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 41
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "shadow",
+              "icon_id": "gear_inv_chest_cloth_21"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_starweave_chest"
+        },
+        "spx_shadowweaver_legs_45_1": {
+          "name": "Gloamweave Pants",
+          "inputs": {
+            "bolt_bloodsilk": 7,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "drop",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "fel",
+            "flavor": "",
+            "item": {
+              "name": "Gloamweave Pants",
+              "slot": "legs",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "stamina": 13,
+                "intellect": 7
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 43
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "fel",
+              "icon_id": "gear_wow_legs_cloth_79"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_moonweaver_legs_45_1"
+        },
+        "spx_shadowweaver_hands_45_2": {
+          "name": "Gloamweave Gloves",
+          "inputs": {
+            "bolt_starweave": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "vendor",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "starweave",
+            "identity": "dark_haste",
+            "flavor": "",
+            "item": {
+              "name": "Gloamweave Gloves",
+              "slot": "hands",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 13
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 23,
+                "haste": 8
+              },
+              "armor_value": 54,
+              "required_level": 46,
+              "sell_price": 7609,
+              "flavor_text": "",
+              "identity": "dark_haste",
+              "icon_id": "gear_inv_gauntlets_05"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_starweave_hands"
+        },
+        "spx_shadowweaver_head_52_3": {
+          "name": "Nightshroud Cowl",
+          "inputs": {
+            "bolt_bloodsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "void",
+            "flavor": "",
+            "item": {
+              "name": "Nightshroud Cowl",
+              "slot": "head",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 13,
+                "stamina": 8
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 38
+              },
+              "armor_value": 76,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "void",
+              "icon_id": "gear_wow_head_119"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_moonweaver_head_52_3"
+        },
+        "spx_shadowweaver_shoulder_52_4": {
+          "name": "Nightshroud Mantle",
+          "inputs": {
+            "bolt_felcloth": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "vendor",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "felcloth",
+            "identity": "shadow",
+            "flavor": "",
+            "item": {
+              "name": "Nightshroud Mantle",
+              "slot": "shoulder",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 39
+              },
+              "armor_value": 76,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "shadow",
+              "icon_id": "gear_inv_shoulder_14"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_felcloth_shoulder"
+        },
+        "spx_shadowweaver_feet_52_5": {
+          "name": "Nightshroud Slippers",
+          "inputs": {
+            "bolt_bloodsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "trainer",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "death",
+            "flavor": "",
+            "item": {
+              "name": "Nightshroud Slippers",
+              "slot": "feet",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "spell_power": 26,
+                "spell_penetration": 10
+              },
+              "armor_value": 62,
+              "required_level": 53,
+              "sell_price": 10127,
+              "flavor_text": "",
+              "identity": "death",
+              "icon_id": "gear_wow_feet_cloth_19_2"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_moonweaver_feet_52_5"
+        },
+        "m60_spx_shadowweaver_chest_60_6": {
+          "name": "Umbral Shadoweave Robe",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Umbral Shadoweave Robe",
+              "slot": "chest",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 59
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "shadow",
+              "icon_id": "gear_inv_chest_cloth_12"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_chest_60_6"
+        },
+        "m60_spx_shadowweaver_legs_60_7": {
+          "name": "Umbral Shadoweave Pants",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "vendor",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "void",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Umbral Shadoweave Pants",
+              "slot": "legs",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19,
+                "stamina": 13
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 58
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "void",
+              "icon_id": "gear_wow_legs_cloth_28"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_legs_60_7"
+        },
+        "m60_spx_shadowweaver_head_60_8": {
+          "name": "Umbral Shadoweave Cowl",
+          "inputs": {
+            "bolt_chronoweave": 8,
+            "bolt_dreamsilk": 3,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "heroic",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "fel",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Umbral Shadoweave Cowl",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "stamina": 22,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 69
+              },
+              "armor_value": 122,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "",
+              "identity": "fel",
+              "icon_id": "t0_runemaster_head__caster"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_chronoweave_cowl"
+        },
+        "m60_spx_shadowweaver_shoulder_60_9": {
+          "name": "Umbral Shadoweave Mantle",
+          "inputs": {
+            "bolt_dreamsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "shadowweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "dark_haste",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Umbral Shadoweave Mantle",
+              "slot": "shoulder",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 46,
+                "haste": 13
+              },
+              "armor_value": 91,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "",
+              "identity": "dark_haste",
+              "icon_id": "gear_inv_shoulder_29"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_shoulder_60_9"
+        },
+        "spx_spellweaver_chest_45_0": {
+          "name": "Spellfire Robe",
+          "inputs": {
+            "bolt_starweave": 8,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "trainer",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "starweave",
+            "identity": "fire",
+            "flavor": "",
+            "item": {
+              "name": "Spellfire Robe",
+              "slot": "chest",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "fire_spell_power": 41
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "fire",
+              "icon_id": "gear_inv_chest_cloth_25"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_starweave_chest"
+        },
+        "spx_spellweaver_legs_45_1": {
+          "name": "Rimeweave Pants",
+          "inputs": {
+            "bolt_bloodsilk": 7,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "drop",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "frost",
+            "flavor": "",
+            "item": {
+              "name": "Rimeweave Pants",
+              "slot": "legs",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "frost_spell_power": 41
+              },
+              "armor_value": 78,
+              "required_level": 46,
+              "sell_price": 11706,
+              "flavor_text": "",
+              "identity": "frost",
+              "icon_id": "gear_wow_legs_desecrated_clothpants"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_moonweaver_legs_45_1"
+        },
+        "spx_spellweaver_hands_45_2": {
+          "name": "Starthread Gloves",
+          "inputs": {
+            "bolt_starweave": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "vendor",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "starweave",
+            "identity": "arcane_crit",
+            "flavor": "",
+            "item": {
+              "name": "Starthread Gloves",
+              "slot": "hands",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 24,
+                "crit_chance_spell": 8
+              },
+              "armor_value": 54,
+              "required_level": 46,
+              "sell_price": 7609,
+              "flavor_text": "",
+              "identity": "arcane_crit",
+              "icon_id": "gear_inv_gauntlets_02"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_shadowweaver_hands_45_2"
+        },
+        "spx_spellweaver_head_52_3": {
+          "name": "Spellfire Hood",
+          "inputs": {
+            "bolt_bloodsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "bloodsilk",
+            "identity": "fire",
+            "flavor": "",
+            "item": {
+              "name": "Spellfire Hood",
+              "slot": "head",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "fire_spell_power": 39
+              },
+              "armor_value": 76,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "fire",
+              "icon_id": "gear_wow_head_156"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "spx_moonweaver_head_52_3"
+        },
+        "spx_spellweaver_shoulder_52_4": {
+          "name": "Rimeweave Mantle",
+          "inputs": {
+            "bolt_felcloth": 5,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "vendor",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "felcloth",
+            "identity": "frost",
+            "flavor": "",
+            "item": {
+              "name": "Rimeweave Mantle",
+              "slot": "shoulder",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "frost_spell_power": 39
+              },
+              "armor_value": 76,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "frost",
+              "icon_id": "gear_inv_shoulder_09"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_felcloth_shoulder"
+        },
+        "spx_spellweaver_waist_52_5": {
+          "name": "Starthread Sash",
+          "inputs": {
+            "bolt_soulcloth": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "trainer",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "soulcloth",
+            "identity": "arcane",
+            "flavor": "",
+            "item": {
+              "name": "Starthread Sash",
+              "slot": "waist",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 32
+              },
+              "armor_value": 62,
+              "required_level": 53,
+              "sell_price": 8569,
+              "flavor_text": "",
+              "identity": "arcane",
+              "icon_id": "gear_inv_belt_03"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_ta_soulcloth_waist"
+        },
+        "m60_spx_spellweaver_chest_60_6": {
+          "name": "Archweaver's Robe",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Archweaver's Robe",
+              "slot": "chest",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "spell_power": 41,
+                "crit_chance_spell": 17
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_chest_cloth_30"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_chest_60_6"
+        },
+        "m60_spx_spellweaver_legs_60_7": {
+          "name": "Archweaver's Pants",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "vendor",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "fire",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Archweaver's Pants",
+              "slot": "legs",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "fire_spell_power": 59
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "",
+              "identity": "fire",
+              "icon_id": "gear_wow_legs_cloth_07_1"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_legs_60_7"
+        },
+        "m60_spx_spellweaver_head_60_8": {
+          "name": "Archweaver's Hood",
+          "inputs": {
+            "bolt_chronoweave": 8,
+            "bolt_dreamsilk": 3,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "heroic",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "frost",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Archweaver's Hood",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 25
+              },
+              "secondary_stats": {
+                "frost_spell_power": 70
+              },
+              "armor_value": 122,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "",
+              "identity": "frost",
+              "icon_id": "gear_inv_mask_02"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_chronoweave_cowl"
+        },
+        "m60_spx_spellweaver_shoulder_60_9": {
+          "name": "Archweaver's Mantle",
+          "inputs": {
+            "bolt_dreamsilk": 6,
+            "thread_silken": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "spellweaver",
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "armor_type": "cloth",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "arcane_crit",
+            "flavor": "",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Archweaver's Mantle",
+              "slot": "shoulder",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 43,
+                "crit_chance_spell": 14
+              },
+              "armor_value": 91,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "",
+              "identity": "arcane_crit",
+              "icon_id": "gear_inv_shoulder_28"
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_spx_moonweaver_shoulder_60_9"
         }
       }
     },
@@ -28902,6 +30464,1217 @@
           },
           "_source": "2 Dec 2026 crafting path (tools/build_crafting_path_dec02.py)",
           "_materials_from": "m60_voidwood_libram"
+        },
+        "spx_bowyer_ranged_45_0": {
+          "name": "Heartstring Longbow",
+          "inputs": {
+            "plank_bloodwood": 7,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "trainer",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "bloodwood",
+            "identity": "hunter_crit",
+            "flavor": "",
+            "weapon_type": "bow",
+            "item": {
+              "name": "Heartstring Longbow",
+              "slot": "ranged",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 6
+              },
+              "secondary_stats": {
+                "attack_power": 16,
+                "crit_chance_physical": 6
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 9365,
+              "flavor_text": "",
+              "identity": "hunter_crit",
+              "icon_id": "gear_wow_bow_bow_13",
+              "weapon_damage_min": 72,
+              "weapon_damage_max": 98,
+              "attack_speed": 2.8,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_wo_bloodwood_bow"
+        },
+        "spx_bowyer_ranged_45_1": {
+          "name": "Ironwood Arbalest",
+          "inputs": {
+            "plank_felbark": 7,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "drop",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "felbark",
+            "identity": "hunter_precise",
+            "flavor": "",
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Ironwood Arbalest",
+              "slot": "ranged",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 6
+              },
+              "secondary_stats": {
+                "attack_power": 17,
+                "hit_rating": 6
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 9365,
+              "flavor_text": "",
+              "identity": "hunter_precise",
+              "icon_id": "gear_wow_crossbow_crossbow_13",
+              "weapon_damage_min": 72,
+              "weapon_damage_max": 98,
+              "attack_speed": 2.4,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_wo_felbark_crossbow"
+        },
+        "spx_bowyer_main_hand_45_2": {
+          "name": "Thornshaft Spear",
+          "inputs": {
+            "plank_felbark": 8,
+            "resin": 1,
+            "stick_lacquered": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "vendor",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "felbark",
+            "identity": "assassin",
+            "flavor": "",
+            "weapon_type": "polearm",
+            "item": {
+              "name": "Thornshaft Spear",
+              "slot": "main_hand",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 43
+              },
+              "secondary_stats": {
+                "attack_power": 29,
+                "hit_rating": 11
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 14633,
+              "flavor_text": "",
+              "identity": "assassin",
+              "icon_id": "gear_wow_polearm_halberd20",
+              "weapon_damage_min": 115,
+              "weapon_damage_max": 156,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_wo_felbark_polearm"
+        },
+        "spx_bowyer_ranged_52_3": {
+          "name": "Windcutter Recurve",
+          "inputs": {
+            "plank_frostheart": 7,
+            "stick_banded": 1,
+            "fiber_corded": 2,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "frostheart",
+            "identity": "hunter_precise",
+            "flavor": "",
+            "weapon_type": "bow",
+            "item": {
+              "name": "Windcutter Recurve",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 7
+              },
+              "secondary_stats": {
+                "attack_power": 19,
+                "hit_rating": 7
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "hunter_precise",
+              "icon_id": "gear_wow_bow_bow_55",
+              "weapon_damage_min": 82,
+              "weapon_damage_max": 111,
+              "attack_speed": 2.8,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_frostheart_bow"
+        },
+        "spx_bowyer_ranged_52_4": {
+          "name": "Stagbone Repeater",
+          "inputs": {
+            "plank_emberwood": 7,
+            "stick_banded": 1,
+            "fiber_braided": 2,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "vendor",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "emberwood",
+            "identity": "hunter_crit",
+            "flavor": "",
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Stagbone Repeater",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 7
+              },
+              "secondary_stats": {
+                "attack_power": 19,
+                "crit_chance_physical": 7
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "hunter_crit",
+              "icon_id": "gear_wow_crossbow_crossbow_15",
+              "weapon_damage_min": 82,
+              "weapon_damage_max": 111,
+              "attack_speed": 2.4,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_emberwood_crossbow"
+        },
+        "spx_bowyer_main_hand_52_5": {
+          "name": "Wildthorn Pike",
+          "inputs": {
+            "plank_starleaf": 8,
+            "resin": 1,
+            "stick_banded": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "trainer",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "starleaf",
+            "identity": "rogue_crit",
+            "flavor": "",
+            "weapon_type": "polearm",
+            "item": {
+              "name": "Wildthorn Pike",
+              "slot": "main_hand",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 48
+              },
+              "secondary_stats": {
+                "attack_power": 32,
+                "crit_chance_physical": 13
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 19476,
+              "flavor_text": "",
+              "identity": "rogue_crit",
+              "icon_id": "gear_wow_polearm_halberd21",
+              "weapon_damage_min": 130,
+              "weapon_damage_max": 176,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "p300_wo_starleaf_polearm"
+        },
+        "m60_spx_bowyer_main_hand_60_6": {
+          "name": "Hunt-Lord's Spear",
+          "inputs": {
+            "plank_dreamwillow": 12,
+            "plank_voidwood": 4,
+            "fiber_warded": 2,
+            "resin": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "assassin",
+            "flavor": "",
+            "weapon_type": "polearm",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Hunt-Lord's Spear",
+              "slot": "main_hand",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 62
+              },
+              "secondary_stats": {
+                "attack_power": 43,
+                "hit_rating": 16
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 28561,
+              "flavor_text": "",
+              "identity": "assassin",
+              "icon_id": "gear_wow_polearm_halberd_21",
+              "weapon_damage_min": 154,
+              "weapon_damage_max": 208,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamwillow_greatstaff"
+        },
+        "m60_spx_bowyer_ranged_60_7": {
+          "name": "Skyfall Greatbow",
+          "inputs": {
+            "plank_dreamwillow": 8,
+            "plank_voidwood": 3,
+            "fiber_warded": 1,
+            "resin": 1,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "vendor",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_crit",
+            "flavor": "",
+            "weapon_type": "bow",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Skyfall Greatbow",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 9
+              },
+              "secondary_stats": {
+                "attack_power": 23,
+                "crit_chance_physical": 9
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "",
+              "identity": "hunter_crit",
+              "icon_id": "gear_wow_bow_bow_39",
+              "weapon_damage_min": 97,
+              "weapon_damage_max": 131,
+              "attack_speed": 2.8,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamwillow_warbow"
+        },
+        "m60_spx_bowyer_ranged_60_8": {
+          "name": "Deadeye Arbalest",
+          "inputs": {
+            "plank_dreamwillow": 12,
+            "plank_voidwood": 4,
+            "fiber_warded": 2,
+            "resin": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "heroic",
+          "specialisation": "bowyer",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_precise",
+            "flavor": "",
+            "weapon_type": "crossbow",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Deadeye Arbalest",
+              "slot": "ranged",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 13
+              },
+              "secondary_stats": {
+                "attack_power": 34,
+                "hit_rating": 13
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "",
+              "identity": "hunter_precise",
+              "icon_id": "gear_inv_weapon_crossbow_09",
+              "weapon_damage_min": 129,
+              "weapon_damage_max": 174,
+              "attack_speed": 2.4,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamwillow_greatstaff"
+        },
+        "spx_carver_main_hand_45_0": {
+          "name": "Rune-Etched Staff",
+          "inputs": {
+            "plank_felbark": 8,
+            "stick_lacquered": 1,
+            "resin": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "trainer",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "felbark",
+            "identity": "caster",
+            "flavor": "",
+            "weapon_type": "staff",
+            "item": {
+              "name": "Rune-Etched Staff",
+              "slot": "main_hand",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 26
+              },
+              "secondary_stats": {
+                "spell_power": 60
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 14633,
+              "flavor_text": "",
+              "identity": "caster",
+              "icon_id": "gear_inv_staff_06",
+              "weapon_damage_min": 47,
+              "weapon_damage_max": 63,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_felbark_staff"
+        },
+        "spx_carver_ranged_45_1": {
+          "name": "Charwood Wand",
+          "inputs": {
+            "plank_felbark": 5,
+            "stick_lacquered": 1,
+            "resin": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "drop",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "felbark",
+            "identity": "fire",
+            "flavor": "",
+            "weapon_type": "wand",
+            "item": {
+              "name": "Charwood Wand",
+              "slot": "ranged",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "fire_spell_power": 25
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 9365,
+              "flavor_text": "",
+              "identity": "fire",
+              "icon_id": "gear_inv_wand_03",
+              "weapon_damage_min": 72,
+              "weapon_damage_max": 98,
+              "attack_speed": 1.9,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_felbark_wand"
+        },
+        "spx_carver_off_hand_45_2": {
+          "name": "Carved Psalter",
+          "inputs": {
+            "plank_bloodwood": 4,
+            "pages_vellum": 2,
+            "resin": 1
+          },
+          "skill_required": 225,
+          "skill_range": [
+            225,
+            235,
+            245,
+            255
+          ],
+          "source": "vendor",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "armor_type": null,
+            "stat_template": "spi_healer",
+            "item_level": 48,
+            "rarity": "rare",
+            "material_tier": "bloodwood",
+            "identity": "healer",
+            "flavor": "",
+            "weapon_type": "tome",
+            "item": {
+              "name": "Carved Psalter",
+              "slot": "off_hand",
+              "item_level": 48,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "tome",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 6,
+                "intellect": 5
+              },
+              "secondary_stats": {
+                "healing_power": 29
+              },
+              "armor_value": 0,
+              "required_level": 46,
+              "sell_price": 7024,
+              "flavor_text": "",
+              "identity": "healer",
+              "icon_id": "gear_wow_tome_book_06",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_bloodwood_codex"
+        },
+        "spx_carver_main_hand_52_3": {
+          "name": "Lifegrove Staff",
+          "inputs": {
+            "plank_frostheart": 8,
+            "stick_banded": 1,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "frostheart",
+            "identity": "high_healer",
+            "flavor": "",
+            "weapon_type": "staff",
+            "item": {
+              "name": "Lifegrove Staff",
+              "slot": "main_hand",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 19,
+                "spirit": 15
+              },
+              "secondary_stats": {
+                "healing_power": 83
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 19476,
+              "flavor_text": "",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_staff_05",
+              "weapon_damage_min": 53,
+              "weapon_damage_max": 71,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_frostheart_staff"
+        },
+        "spx_carver_ranged_52_4": {
+          "name": "Moonbark Idol",
+          "inputs": {
+            "plank_frostheart": 4,
+            "fiber_corded": 1,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "vendor",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "frostheart",
+            "identity": "nature",
+            "flavor": "",
+            "weapon_type": "idol",
+            "item": {
+              "name": "Moonbark Idol",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 14
+              },
+              "secondary_stats": {
+                "nature_spell_power": 22
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "nature",
+              "icon_id": "gear_wow_idol_idolofhealth",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 8,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "path_trinket_sp",
+                  "name": "Gathered Power",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "spell_power": 38
+                  },
+                  "on_target": false
+                },
+                "describe": "Your damaging spells have a chance to grant 38 spell power for 3 turns."
+              }
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_frostheart_claw_idol"
+        },
+        "spx_carver_ranged_52_5": {
+          "name": "Stormheart Totem",
+          "inputs": {
+            "plank_frostheart": 4,
+            "fiber_corded": 1,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "trainer",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "frostheart",
+            "identity": "storm",
+            "flavor": "",
+            "weapon_type": "totem",
+            "item": {
+              "name": "Stormheart Totem",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "nature_spell_power": 17,
+                "haste": 5
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "storm",
+              "icon_id": "gear_inv_wand_09",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 8,
+                "icd": 5,
+                "apply_effect": {
+                  "effect_id": "path_trinket_sp",
+                  "name": "Gathered Power",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "spell_power": 38
+                  },
+                  "on_target": false
+                },
+                "describe": "Your damaging spells have a chance to grant 38 spell power for 3 turns."
+              }
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_frostheart_tide_totem"
+        },
+        "spx_carver_ranged_52_6": {
+          "name": "Libram of the Carved Saint",
+          "inputs": {
+            "plank_moonpetal": 3,
+            "pages_vellum": 3,
+            "resin": 1
+          },
+          "skill_required": 260,
+          "skill_range": [
+            260,
+            270,
+            280,
+            290
+          ],
+          "source": "drop",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "moonpetal",
+            "identity": "plate_healer",
+            "flavor": "",
+            "weapon_type": "libram",
+            "item": {
+              "name": "Libram of the Carved Saint",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "healing_power": 29
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12464,
+              "flavor_text": "",
+              "identity": "plate_healer",
+              "icon_id": "gear_wow_libram_libramofhope",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 10,
+                "icd": 4,
+                "apply_effect": {
+                  "effect_id": "path_trinket_hp",
+                  "name": "Welling Grace",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_power": 38
+                  },
+                  "on_target": false
+                },
+                "describe": "Your healing spells have a chance to grant 38 healing power for 3 turns."
+              }
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "wwx_moonpetal_libram_of_mercy"
+        },
+        "m60_spx_carver_main_hand_60_7": {
+          "name": "Elderwood Spellstaff",
+          "inputs": {
+            "plank_dreamwillow": 12,
+            "plank_voidwood": 4,
+            "fiber_warded": 2,
+            "resin": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "arcane_crit",
+            "flavor": "",
+            "weapon_type": "staff",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Elderwood Spellstaff",
+              "slot": "main_hand",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 88,
+                "crit_chance_spell": 29
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 28561,
+              "flavor_text": "",
+              "identity": "arcane_crit",
+              "icon_id": "gear_inv_staff_32",
+              "weapon_damage_min": 62,
+              "weapon_damage_max": 84,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamwillow_greatstaff"
+        },
+        "m60_spx_carver_ranged_60_8": {
+          "name": "Elderwood Wand",
+          "inputs": {
+            "plank_voidwood": 7,
+            "fiber_warded": 1,
+            "stick_ironbound": 1,
+            "resin": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "vendor",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "voidwood",
+            "identity": "shadow",
+            "flavor": "",
+            "weapon_type": "wand",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Elderwood Wand",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 36
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "",
+              "identity": "shadow",
+              "icon_id": "gear_wow_wand_draenei_a_02",
+              "weapon_damage_min": 97,
+              "weapon_damage_max": 131,
+              "attack_speed": 1.9,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_voidwood_wand"
+        },
+        "m60_spx_carver_off_hand_60_9": {
+          "name": "Elderwood Grimoire",
+          "inputs": {
+            "plank_voidwood": 7,
+            "fiber_warded": 1,
+            "stick_ironbound": 1,
+            "resin": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "heroic",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "off_hand",
+            "armor_type": null,
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "voidwood",
+            "identity": "caster_crit",
+            "flavor": "",
+            "weapon_type": "tome",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Elderwood Grimoire",
+              "slot": "off_hand",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "tome",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "spell_power": 46,
+                "crit_chance_spell": 18
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 25300,
+              "flavor_text": "",
+              "identity": "caster_crit",
+              "icon_id": "gear_wow_tome_book_08",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_voidwood_codex"
+        },
+        "m60_spx_carver_main_hand_60_10": {
+          "name": "Elderwood Warstaff",
+          "inputs": {
+            "plank_dreamwillow": 12,
+            "plank_voidwood": 4,
+            "fiber_warded": 2,
+            "resin": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "specialisation": "carver",
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "armor_type": null,
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "bear_weapon",
+            "flavor": "",
+            "weapon_type": "staff",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "item": {
+              "name": "Elderwood Warstaff",
+              "slot": "main_hand",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 57,
+                "stamina": 46
+              },
+              "secondary_stats": {
+                "dodge_rating": 9
+              },
+              "armor_value": 81,
+              "required_level": 60,
+              "sell_price": 28561,
+              "flavor_text": "",
+              "identity": "bear_weapon",
+              "icon_id": "gear_inv_staff_04",
+              "weapon_damage_min": 62,
+              "weapon_damage_max": 84,
+              "attack_speed": 3.6,
+              "block_value": 0
+            }
+          },
+          "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_recipes.py)",
+          "_materials_from": "m60_dreamwillow_greatstaff"
         }
       }
     },
