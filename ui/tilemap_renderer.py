@@ -172,6 +172,8 @@ class TilemapRenderer:
         glyph = "!" if indicator.endswith("exclaim") else "?"
         # "green_exclaim" = flight master (see OverworldScreen / travel_manager); gold/grey are quest markers.
         color = (80, 220, 100) if indicator.startswith("green") else ((255, 215, 0) if is_gold else (140, 140, 140))
+        if indicator.startswith("blue"):
+            color = (90, 170, 255)          # a daily (world/callboard.py): blue, the way WoW marks them
 
         cx = sprite_x + self.tile_size // 2
         cy = sprite_top_y - 12

@@ -748,12 +748,13 @@ class MapScreen(BaseScreen):
                 mark = qm.get_indicator_for_npc(nid, level) if nid else None
                 # Kyle, 29 Nov 2026: "Let's also have an ! On quest givers like we have? For turn ins": the gold
                 # "!" the NPC wears overhead when they've a quest for you at your level, on the map too
-                if mark not in ("gold_question", "gold_exclaim"):
+                if mark not in ("gold_question", "gold_exclaim", "blue_question", "blue_exclaim"):
                     continue
                 if secrets.is_hidden_tile(tilemap.name, npc.x, npc.y):
                     continue
                 qx, qy = self._tile_to_screen(tilemap, rect, npc.x, npc.y)
-                self._draw_turn_in_mark(screen, qx, qy - 14, glyph="?" if mark == "gold_question" else "!")
+                self._draw_turn_in_mark(screen, qx, qy - 14, glyph="?" if mark.endswith("question") else "!",
+                                        color=(90, 170, 255) if mark.startswith("blue") else None)
                 if mark == "gold_question":
                     self._turn_in_marks.append(nid)
         except Exception as exc:                                        # a marker must never cost the map
@@ -890,11 +891,11 @@ class MapScreen(BaseScreen):
     MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
                       "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20}
 
-    def _draw_turn_in_mark(self, screen, cx, cy, radius=9, glyph="?"):
+    def _draw_turn_in_mark(self, screen, cx, cy, radius=9, glyph="?", color=None):
         """A gold "?" (ready to turn in) or "!" (a quest to take) on a dark disc with a gold ring: the overhead
         markers, map-sized."""
         getattr(self, "_seen", set()).add("turn_in" if glyph == "?" else "quest")
-        gold = (255, 214, 92)
+        gold = color or (255, 214, 92)
         pygame.draw.circle(screen, (20, 20, 20), (cx, cy), radius)
         pygame.draw.circle(screen, gold, (cx, cy), radius, 2)
         from ui import theme

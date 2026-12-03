@@ -1,0 +1,312 @@
+"""Callboards: level 60 dailies on a board in every 55-60 town (Kyle, 3 Dec 2026).
+
+Kyle's rules:
+  * every 55-60 town has a board, and every board shows the same thing;
+  * five tabs: Open World, Crafting, Gathering, Heroics and Timewalking. A notice says which zone it's for; you
+    don't pick a zone, you pick notices;
+  * ZONES: each endgame zone has about fifteen dailies in sets; a day shows one set of five per zone: one group
+    quest (an elite, so a rare) and four others: kill quests over four or five kinds of enemy across the zone's
+    subzones, gathering from several kinds, and "go here" quests;
+  * CRAFTING: three or four on offer a day, a mix of high and low recipes ("make 6 linen tunics", "make 2 runecloth
+    headbands"), and some orders want two things made. You can hold every one of them at once ("for crafting it won't
+    always be just 1 either");
+  * GATHERING: the same for raw goods (ore, herbs, leather, fish, wood), low and high, handed over at the board;
+  * HEROICS: "complete heroic Scholomance": the last boss down on a heroic run; you take one of them;
+  * TIMEWALKING: the tab is there for timewalking runs (#164); it's empty until those exist;
+  * a daily you've taken never vanishes from your journal when the board turns over, but while you hold it you can't
+    take another one like it (the same zone and slot, another copy of the same order, another heroic daily);
+  * pay is gold and Callboard Marks, no reputation. Marks buy levelling gear for alts, heirlooms, mounts and
+    cosmetics, upgrade kits and research at the Callboard Quartermasters; never high-end gear.
+
+THE DAY is the market's (world/market/market.py): 24 market hours, the same day heroics lock on. A board shows the
+same thing all day, from a fixed seed, and turns over at the next market day.
+
+THE DATA is data/quests/callboard.json (tools/build_callboard.py): ordinary quests with giver and turn-in
+"callboard", repeatable, each with a "callboard" block: {"tab": "zone"|"craft"|"gather"|"dungeon"|"timewalk", "zone": key, "set": n,
+"slot": n, "marks": n}. Every board NPC (npc_id "callboard_<town>") answers for "callboard".
+"""
+import json
+import random
+import zlib
+from pathlib import Path
+
+GIVER = "callboard"
+DAY_HOURS = 24.0
+CRAFT_SHOWN = 4
+GATHER_SHOWN = 4
+DUNGEON_SHOWN = 2
+TABS = (("zone", "Open World"), ("craft", "Crafting"), ("gather", "Gathering"), ("dungeon", "Heroics"),
+        ("timewalk", "Timewalking"))
+#: the tabs where you hold one daily at a time and are locked to the one you picked that day
+ONE_A_DAY = ("dungeon", "timewalk")
+MARK = "callboard_mark"
+#: Kyle, 3 Dec 2026: "we could usually repeat the daily about 3 to 4 times per day"
+REPEATS = 3
+
+_PATH = Path(__file__).resolve().parent.parent / "data" / "quests" / "callboard.json"
+_DATA = None
+#: a test (or the QA) can pin the clock here; otherwise the live party's market clock is read
+CLOCK_OVERRIDE = None
+
+
+def data():
+    global _DATA
+    if _DATA is None:
+        try:
+            _DATA = json.loads(_PATH.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _DATA = {"quests": [], "zones": {}}
+    return _DATA
+
+
+def is_board(npc_id):
+    return isinstance(npc_id, str) and (npc_id == GIVER or npc_id.startswith("callboard_"))
+
+
+def giver_key(npc_id):
+    """Every board answers for the one giver."""
+    return GIVER if is_board(npc_id) else npc_id
+
+
+def clock():
+    if CLOCK_OVERRIDE is not None:
+        return float(CLOCK_OVERRIDE)
+    try:
+        from world.market.market import _LIVE, market_of
+        party = _LIVE.get("party")
+        return float(market_of(party).clock) if party is not None else 0.0
+    except Exception:                                   # noqa: BLE001 - a board must open whatever the market does
+        return 0.0
+
+
+def day():
+    return int(clock() // DAY_HOURS)
+
+
+def hours_left():
+    return DAY_HOURS - (clock() % DAY_HOURS)
+
+
+def info(quest):
+    return getattr(quest, "callboard", None) or {}
+
+
+def _by(tab):
+    return [q for q in data().get("quests", []) if (q.get("callboard") or {}).get("tab") == tab]
+
+
+def today(on_day=None):
+    """The quest ids every board shows today."""
+    d = day() if on_day is None else on_day
+    out = set()
+    zone_sets = {}
+    for q in _by("zone"):
+        cb = q["callboard"]
+        zone_sets.setdefault(cb["zone"], set()).add(cb["set"])
+    pick = {}
+    for zone, sets in zone_sets.items():
+        sets = sorted(sets)
+        pick[zone] = sets[(d + zlib.crc32(zone.encode("utf-8"))) % len(sets)]
+    for q in _by("zone"):
+        cb = q["callboard"]
+        if pick.get(cb["zone"]) == cb["set"]:
+            out.add(q["quest_id"])
+    rng = random.Random(zlib.crc32(f"callboard:{d}".encode("utf-8")))
+    for tab, shown in (("craft", CRAFT_SHOWN), ("gather", GATHER_SHOWN)):
+        rows = _by(tab)
+        low = [q["quest_id"] for q in rows if q["callboard"].get("band") == "low" and not q["callboard"].get("bundle")]
+        high = [q["quest_id"] for q in rows if q["callboard"].get("band") == "high" and not q["callboard"].get("bundle")]
+        half = shown // 2
+        out.update(rng.sample(low, min(half, len(low))))
+        out.update(rng.sample(high, min(shown - min(half, len(low)), len(high))))
+        # one big bundle a day on each of these tabs, on top of the regular orders
+        bundles = [q["quest_id"] for q in rows if q["callboard"].get("bundle")]
+        if bundles:
+            out.add(rng.choice(bundles))
+    dungeon = [q["quest_id"] for q in _by("dungeon")]
+    out.update(rng.sample(dungeon, min(DUNGEON_SHOWN, len(dungeon))))
+    return out
+
+
+def _held(qm, pred):
+    from world.quest import QuestStatus
+    for q in qm.quests.values():
+        if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN) and info(q) and pred(info(q)):
+            return True
+    return False
+
+
+def times_today(qm, quest_id, on_day=None):
+    """How many times this daily has been handed in today."""
+    d = day() if on_day is None else on_day
+    rec = (getattr(qm, "daily_done", {}) or {}).get(quest_id)
+    if isinstance(rec, (list, tuple)) and len(rec) == 2 and int(rec[0]) == d:
+        return int(rec[1])
+    return 0
+
+
+def why_not(qm, quest):
+    """Why a callboard daily can't be taken right now, or None if it can."""
+    cb = info(quest)
+    if not cb:
+        return None
+    d = day()
+    if quest.quest_id not in today(d):
+        return "That isn't on the board today."
+    if times_today(qm, quest.quest_id, d) >= REPEATS:
+        return f"You've done that one {REPEATS} times today. The board turns over at the next market day."
+    tab = cb.get("tab")
+    if tab == "zone":
+        if _held(qm, lambda o: o.get("tab") == "zone" and o.get("zone") == cb.get("zone")
+                 and o.get("slot") == cb.get("slot")):
+            return "You're still holding one like it. Finish or abandon it first."
+    elif tab in ONE_A_DAY:
+        if _held(qm, lambda o: o.get("tab") == tab):
+            return f"You already hold a {dict(TABS)[tab].lower()} daily. Finish or abandon it first."
+        # you take one of the day's offers: once you've done one, it's that one for the rest of the day
+        others = {q["quest_id"] for q in _by(tab)} - {quest.quest_id}
+        if any(times_today(qm, i, d) for i in others):
+            return f"You've picked today's {dict(TABS)[tab].lower()} daily already. The board turns over at the next market day."
+    return None
+
+
+def on_turned_in(qm, quest, player):
+    """Count the daily done for today and pay its marks."""
+    cb = info(quest)
+    if not cb:
+        return 0
+    if not hasattr(qm, "daily_done") or qm.daily_done is None:
+        qm.daily_done = {}
+    d = day()
+    qm.daily_done[quest.quest_id] = [d, times_today(qm, quest.quest_id, d) + 1]
+    n = int(cb.get("marks", 0))
+    if n and player is not None:
+        mat = mark(n)
+        if mat is not None and hasattr(player, "add_material"):
+            player.add_material(mat)
+    return n
+
+
+def mark(count=1):
+    """Callboard Marks, as a material ready for Character.add_material, or None."""
+    from world.gathering_manager import get_gathering_node_manager
+    mat = get_gathering_node_manager().make_material_instance(MARK)
+    if mat is not None:
+        mat.quantity = count
+    return mat
+
+
+def zone_name(key):
+    return (data().get("zones") or {}).get(key, key)
+
+
+# ------------------------------------------------------------------------------------------------- hand-ins
+# Crafting and gathering orders are filled with the things themselves, made or bought (Kyle, 3 Dec 2026: anyone can
+# take any order, and "the dailies should impact the market"). An order's target says what counts:
+#   "mat:<material_id>"   a material (ore, herb, bar, bolt, leather, fish, wood, an upgrade kit)
+#   "con:<consumable_id>" a consumable (a potion, a meal, a stone)
+#   "gear:<item name>"    a crafted piece, matched by name, so a piece off the auction house counts too
+PREFIXES = ("mat:", "con:", "gear:")
+
+
+def is_goods(target):
+    return isinstance(target, str) and target.startswith(PREFIXES)
+
+
+def _gear_matches(item, name):
+    from entities.consumable import Consumable
+    from entities.loot_item import LootItem
+    return (not isinstance(item, (Consumable, LootItem)) and getattr(item, "name", None) == name
+            and not getattr(item, "soulbound_to_quest", False))
+
+
+def held(player, target):
+    """How many of an order's goods this character carries (bags only; nothing worn counts)."""
+    if player is None or not is_goods(target):
+        return 0
+    kind, _, key = target.partition(":")
+    if kind == "mat":
+        return int(player.get_material_quantity(key)) if hasattr(player, "get_material_quantity") else 0
+    if kind == "con":
+        return sum(int(getattr(c, "quantity", 1) or 1) for c in (getattr(player, "consumables", None) or [])
+                   if getattr(c, "consumable_id", None) == key) + \
+            sum(int(getattr(c, "quantity", 1) or 1) for c in (getattr(player, "inventory", None) or [])
+                if getattr(c, "consumable_id", None) == key)
+    return sum(1 for it in (getattr(player, "inventory", None) or []) if _gear_matches(it, key))
+
+
+def take(player, target, n):
+    """Hand n of an order's goods over. All or nothing: False (and nothing taken) if they aren't all there."""
+    if held(player, target) < n:
+        return False
+    kind, _, key = target.partition(":")
+    if kind == "mat":
+        return bool(player.consume_material(key, n))
+    if kind == "con":
+        left = n
+        for bag in (getattr(player, "consumables", None), getattr(player, "inventory", None)):
+            for c in list(bag or []):
+                if left <= 0:
+                    break
+                if getattr(c, "consumable_id", None) != key:
+                    continue
+                q = int(getattr(c, "quantity", 1) or 1)
+                use = min(q, left)
+                left -= use
+                if use >= q:
+                    bag.remove(c)
+                else:
+                    c.quantity = q - use
+        return left <= 0
+    left = n
+    for it in list(player.inventory):
+        if left <= 0:
+            break
+        if _gear_matches(it, key):
+            player.inventory.remove(it)
+            left -= 1
+    return left <= 0
+
+
+# ------------------------------------------------------------------------------------------------- the market
+#: today's orders sell for this much more on the auction house, and settle back when the board turns over
+MARKET_BOOST = 1.35
+_KEYS = {}
+
+
+def _market_key(target, recipe_of=None):
+    kind, _, key = target.partition(":")
+    if kind == "mat":
+        return "m:" + key
+    if kind == "con":
+        return "c:" + key
+    rid = (recipe_of or {}).get(key)
+    return ("g:crafted_" + rid) if rid else None
+
+
+def market_keys(on_day=None):
+    """The auction house keys of everything today's crafting and gathering orders ask for."""
+    d = day() if on_day is None else on_day
+    if d in _KEYS:
+        return _KEYS[d]
+    names = (data().get("gear_recipes") or {})
+    ids = today(d)
+    out = set()
+    for q in data().get("quests", []):
+        if q["quest_id"] not in ids or (q.get("callboard") or {}).get("tab") not in ("craft", "gather"):
+            continue
+        for o in q.get("objectives", []):
+            if is_goods(o.get("target")):
+                k = _market_key(o["target"], names)
+                if k:
+                    out.add(k)
+    _KEYS.clear()
+    _KEYS[d] = out
+    return out
+
+
+def market_boost(ikey):
+    try:
+        return MARKET_BOOST if ikey in market_keys() else 1.0
+    except Exception:                                   # noqa: BLE001 - prices must never fail over a board
+        return 1.0
