@@ -219,6 +219,15 @@ def findings():
     qm.viewer = nobody
     if qm._is_unlocked(pq):
         bad.append("somebody with no blacksmithing is offered a blacksmithing quest")
+    # 8 nothing shows more than five levels above the party (Kyle: "a lvl 5 party cant see past lvl 10 quests")
+    hi = qm.quests["pq_blacksmithing_6"]                     # level 52
+    qm.viewer = smith(skill=300)
+    shown = lambda lvl: hi in qm.get_offerable_quests(hi.giver_npc_id, lvl)      # noqa: E731
+    if shown(46) or not shown(47):
+        bad.append("a level 52 quest shows at 46 or hides at 47")
+    if qm.get_indicator_for_npc(hi.giver_npc_id, 40) not in (None, "gold_exclaim") \
+            and not any(q.level_min <= 45 for q in qm.get_offerable_quests(hi.giver_npc_id, 40)):
+        bad.append("a giver whose quests are all far above the party still shows a marker")
     qm.viewer = None
     return bad
 

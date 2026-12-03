@@ -169,23 +169,33 @@ class QuestManager:
 
     # ---------- Giver-facing queries (what does this NPC have to offer right now) ----------
 
-    def get_offerable_quests(self, npc_id):
+    #: how far above the party a quest may be and still show (Kyle, 2 Dec 2026: "a lvl 5 party cant see past lvl 10
+    #: quests"). Within it a quest shows with the grey "!"; beyond it, it doesn't show at all.
+    VISIBLE_AHEAD = 5
+
+    def get_offerable_quests(self, npc_id, player_level=None):
         """Quests this NPC can currently START offering - NOT_STARTED
         quests whose chain prerequisite (if any) is already COMPLETED.
         A chained quest (next_quest_id points at it) won't appear here
         until its predecessor is turned in - see _is_unlocked.
 
-        Deliberately NOT level-gated here - a quest below the player's
-        level range still shows up (so the NPC's exclamation mark and
-        the journal both display it), just visually marked as
-        unavailable via is_quest_available_to_player. Level gating only
-        blocks the actual accept_quest() call, not visibility - Kyle's
-        spec calls for a grey marker on a too-low-level quest, which
-        requires the quest to still be visible, not hidden."""
+        A quest a little above the player still shows up (so the NPC's
+        exclamation mark and the journal both display it), visually
+        marked as unavailable via is_quest_available_to_player, since
+        Kyle's spec calls for a grey marker on a too-low-level quest.
+        Level gating blocks the actual accept_quest() call."""
+        # NOT EVERY QUEST, THOUGH (Kyle, 2 Dec 2026: "for quests that people cant do, we dont want them visible.
+        # prevents a trainer from having like 50 grey ! on them"). A quest more than VISIBLE_AHEAD levels above the
+        # party doesn't show at all, and a trade quest only shows to a crafter who can take it (_trade_ok). The
+        # level is the caller's, or the character at the giver (viewer) when the caller doesn't say.
+        if player_level is None and self.viewer is not None:
+            player_level = getattr(self.viewer, "level", None)
         result = []
         for quest_id in self.quests_by_giver.get(npc_id, []):
             quest = self.quests[quest_id]
             if quest.status == QuestStatus.NOT_STARTED and self._is_unlocked(quest_id):
+                if player_level is not None and quest.level_min > player_level + self.VISIBLE_AHEAD:
+                    continue
                 result.append(quest)
         return result
 
@@ -274,8 +284,8 @@ class QuestManager:
             return False
         if who.profession_skills.get(req["trade"], 0) < req.get("skill", 0):
             return False
-        if getattr(who, "level", 1) < req.get("level", 0):
-            return False
+        # the level isn't checked here: like any quest, one a few levels ahead shows with the grey "!" and its
+        # level_min stops the accept (get_offerable_quests hides anything further off)
         if req.get("specialised") == "any":
             return True                     # a trainer's job: any crafter of the trade, specialised or not
         from world import specialisations as S
@@ -749,7 +759,7 @@ class QuestManager:
         if self.get_in_progress_dialogue_quests(npc_id):
             return "gold_exclaim"
 
-        offerable = self.get_offerable_quests(npc_id)
+        offerable = self.get_offerable_quests(npc_id, player_level)
         if not offerable:
             return None
         # If ANY offerable quest is actually available at the player's

@@ -1208,6 +1208,595 @@
       "reward_exp": 2000,
       "reward_gold": 6000,
       "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_alchemy_5",
+      "title": "Against the Witherbark Hexes",
+      "giver_npc_id": "pt_hammerfall_herbs",
+      "turn_in_npc_id": "pt_hammerfall_herbs",
+      "zone": "hammerfall",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The Witherbark trolls in the Arathi hills curse anything that walks past their totems, and Hammerfall's scouts walk past them every day. Apothecary Vashka has watched too many come home grey in the face and shaking. A Shadow Protection Potion won't stop a hex, she says, but it'll keep one from settling in the bones. She's out of them, and the next patrol leaves at dusk. Brew a batch at your own still and bring it to her at the wall.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_x16r_shadow_protection_40",
+          "count": 3,
+          "label": "Shadow Protection Potion"
+        }
+      ],
+      "accept_text": "Brew it dark and drink it cold. If it glows, you've done something wrong and I don't want to know what.",
+      "turn_in_text": "Dark as a cave and cold as one too. The scouts will carry these past the totems tonight. Here's a recipe that won't be in any trainer's book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 195,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "alch_x16r_sorcery_45",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_blacksmithing_5",
+      "title": "Pauldrons for the Harpy Hunters",
+      "giver_npc_id": "pt_freewind_forge",
+      "turn_in_npc_id": "pt_freewind_forge",
+      "zone": "freewind_post",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Harpies dive at the shoulders, Forge Kaga says, and the hunters of Freewind Post have the scars to prove it. He wants a set of Felslag Pauldrons from your anvil, broad enough to turn a talon and shaped so a diving harpy slides off instead of catching hold. Felslag's a stubborn metal, and he's curious whether a stranger's hammer can tame it. If it can, the pauldrons go to the hunter who was carried back up the lift last week. He's already promised the hunter, so he'd rather not be made a liar.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs300_felslag_shoulder",
+          "count": 1,
+          "label": "Felslag Pauldrons"
+        }
+      ],
+      "accept_text": "Curve the top outward. A harpy that can't get a grip can't lift you off the mesa.",
+      "turn_in_text": "Curved right, and a talon would skate off it. The hunter's going to be very glad of these. Here's a pattern from my own book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 195,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "bs_mithril_gauntlets",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_jewelcrafting_5",
+      "title": "A Signet for the Wall Captain",
+      "giver_npc_id": "pt_hammerfall_forge",
+      "turn_in_npc_id": "pt_hammerfall_forge",
+      "zone": "hammerfall",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Hammerfall's wall captain has held the post through every ogre siege of the last few years, and the garrison wants to give her something for it. Forge Grokk has been asked to make it, and he's honest enough to say his rings come out looking like bolts. He wants a Star Ruby Signet from your bench instead. A newcomer in the garrison told him that soldiers on their world get medals for this sort of thing. Grokk thinks a ring is better, because you can punch an ogre with it.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "jc_ring_mithril_str_physical",
+          "count": 1,
+          "label": "Star Ruby Signet"
+        }
+      ],
+      "accept_text": "Make the setting strong. She'll wear it in a fight, and that's where rings get tested.",
+      "turn_in_text": "Strong enough to punch an ogre, and pretty enough that she won't want to. The garrison will be proud. Take this design for your trouble.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 195,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "jc_cut_wicked_fire_opal",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_leatherworking_5",
+      "title": "A Helm for the Rope Climbers",
+      "giver_npc_id": "pt_freewind_hide",
+      "turn_in_npc_id": "pt_freewind_hide",
+      "zone": "freewind_post",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The rope climbers of Freewind Post scale the mesas to fix the lift lines, and Tanner Moonfeather says rocks fall on them all day long. A Fiendish Helm is heavy leather, hardened until it rings. She wants one made at your own bench, because her own climbers have stopped trusting hers since one split on a falling stone. Make it and bring it to her. She'll drop a rock on it herself before she hands it over.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_le_fiendish_head",
+          "count": 1,
+          "label": "Fiendish Helm"
+        }
+      ],
+      "accept_text": "Harden it twice. The first time makes it stiff, and the second time makes it honest, so don't skip it.",
+      "turn_in_text": "I dropped the rock, and it rang like a bell. The climbers will fight over this one. Here's a pattern of mine to say thank you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 185,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "lw_undercity_shade_vest",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_tailoring_5",
+      "title": "A Hood for the Wall Shaman",
+      "giver_npc_id": "pt_hammerfall_hide",
+      "turn_in_npc_id": "pt_hammerfall_hide",
+      "zone": "hammerfall",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Hammerfall's shaman stand on the wall calling fire down on the ogres, and the wind off the hills blows the sparks straight back into their faces. Tanner Rokan says she's tired of patching singed eyebrows. An Emberweave Hood shrugs off sparks and keeps the heat where it belongs. She wants one sewn at your own needle for the senior shaman, who's lost both eyebrows twice this season. The ogres come at dawn as often as not, and the shaman will want it by then.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_ta_emberweave_head",
+          "count": 1,
+          "label": "Emberweave Hood"
+        }
+      ],
+      "accept_text": "Make the brim wide. Sparks come in sideways on the wall, and they don't care whose face they land on.",
+      "turn_in_text": "Wide brim, tight weave. The shaman can keep her eyebrows this time. Here's a pattern, and don't tell her I laughed.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 185,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "tai_undercity_darkrobe",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_cooking_5",
+      "title": "Hotpot for the Night Watch",
+      "giver_npc_id": "pt_sun_rock_hide",
+      "turn_in_npc_id": "pt_sun_rock_hide",
+      "zone": "sun_rock_retreat",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Sun Rock Retreat's night watch stands at the top of the switchback all night, where the wind off the peaks cuts through fur and hide. Tanner Ohanzee feeds them, and he says they've stopped thanking him for his skewers. They want something hot. A Stockade Hotpot stays warm in the pot for hours, and it fills a tauren right to the horns. Make a batch at your own fire and bring it to him before the watch climbs up.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "cookx_stockade_hotpot",
+          "count": 3,
+          "label": "Stockade Hotpot"
+        }
+      ],
+      "accept_text": "Plenty of root vegetables. A hotpot without them's just soup with ideas.",
+      "turn_in_text": "Steaming, and there's enough root in it to plant a field. The watch will stop complaining for at least a night. Here's a recipe of mine for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "cooking",
+        "skill": 200,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "cookx_arcanist_s_plate",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_engineering_5",
+      "title": "A Cannon for the Wall",
+      "giver_npc_id": "pt_hammerfall_essence",
+      "turn_in_npc_id": "pt_hammerfall_essence",
+      "zone": "hammerfall",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The ogres of the Arathi Highlands are too big for crossbows, Tinker Grokk says, and the grunts on Hammerfall's wall have started asking for something louder. A Dwarven Handcannon is exactly that. He'd rather not ask a dwarf how to build one, so he wants one from your bench instead. A newcomer on the wall said it reminded him of something called a shotgun, and asked whether it had a safety. Grokk said the safety was pointing it the other way.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "eng_x16_gun_40_strength_crit",
+          "count": 1,
+          "label": "Dwarven Handcannon"
+        }
+      ],
+      "accept_text": "Reinforce the barrel. A handcannon that bursts makes for a very short conversation, and it's usually the last.",
+      "turn_in_text": "The barrel's sound, and it kicks like a kodo. The grunts are going to love this. Take this schematic, you've earned it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 195,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "eng_x16_shot_46",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_woodworking_5",
+      "title": "A Longbow for the Highland Scouts",
+      "giver_npc_id": "pt_hammerfall_wood",
+      "turn_in_npc_id": "pt_hammerfall_wood",
+      "zone": "hammerfall",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "Hammerfall's scouts range out into the Arathi Highlands, and Woodwright Naruk says they want bows that reach further than the ogres can throw. A Thornveil Longbow does that, if the wood's seasoned right and the string's set true. He wants one from your bench, so he can see whether a stranger's hands are as good as his. He's not expecting much. Prove him wrong, and bring it to him at the wall.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_wo_thornveil_bow",
+          "count": 1,
+          "label": "Thornveil Longbow"
+        }
+      ],
+      "accept_text": "Season the stave a full day. Thornveil fights you if it's green, and it usually wins.",
+      "turn_in_text": "Seasoned and true. I'm not often wrong, but I'm glad to be this time. Here's a schematic for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 190,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "ww_marshwillow_bow",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_enchanting_5",
+      "title": "Wards for the Deathguard's Cloaks",
+      "giver_npc_id": "uc_enchanter",
+      "turn_in_npc_id": "uc_enchanter",
+      "zone": "undercity",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The Deathguard ride out of Undercity into lands where the Scourge's casters throw shadow at anything that moves. Enchantress Maeve Dunmoor wards their cloaks, and she's got a stack of cloaks and no time. She wants a pair of Greater Warding enchantments made at your own bench. The dead don't fear much, she says, but they do fear being unmade twice. Bring the enchantments to her in the Magic Quarter.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "ench_cloak_greater_warding",
+          "count": 2,
+          "label": "Enchant Cloak: Greater Warding"
+        }
+      ],
+      "accept_text": "Make them strong. A ward that fails halfway through a fight's worse than no ward at all.",
+      "turn_in_text": "Strong as old stone. The Deathguard will ride out warded tonight. Take this formula, I won't need it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "enchanting",
+        "skill": 182,
+        "level": 35,
+        "specialised": "any"
+      },
+      "reward_recipe": "ench_bracer_greater_agility",
+      "reward_exp": 2500,
+      "reward_gold": 8500,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_runecrafting_4",
+      "title": "Runes Against the Hexes",
+      "giver_npc_id": "org_enchanter",
+      "turn_in_npc_id": "org_enchanter",
+      "zone": "orgrimmar",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Voren Glimmerhand says the hexes coming out of the troll ruins have grown stronger since the Integration, and Orgrimmar's healers can't keep up. A Fine Hexbreaker Rune drawn on a warrior's armour shrugs off the worst of them. He wants a pair from your bench, drawn clean. Runecrafting at this level is a different art, he says, and he wants to see whether you've grown into it or only grown older. He's set a fresh pot of ink beside the bench, and he isn't touching it himself.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "rune_x29r_hexbreaker_45",
+          "count": 2,
+          "label": "Fine Hexbreaker Rune"
+        }
+      ],
+      "accept_text": "Draw slowly and don't breathe on the ink. Hexbreaker ink is fussy about breath.",
+      "turn_in_text": "Clean lines, and the ink took. You've grown into it after all. Here's a formula I don't give to many.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 220,
+        "level": 42,
+        "specialised": "any"
+      },
+      "reward_recipe": "rc_capstone_surge_2",
+      "reward_exp": 3000,
+      "reward_gold": 11000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_alchemy_6",
+      "title": "Burns From the Vents",
+      "giver_npc_id": "pt_cinderwharf_herbs",
+      "turn_in_npc_id": "pt_cinderwharf_herbs",
+      "zone": "cinderwharf",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The vents of Khaz Varun breathe fire without warning, and Herbalist Zinnia Sporewick says Cinderwharf's miners come back burned more days than not. A Mighty Draught of Mending closes a burn before it scars. She brews them as fast as she can, and the vents are winning. She wants a batch from your own still to keep the infirmary stocked through the next shift. Bring it to her on the wharf.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_x16r_mending_55",
+          "count": 3,
+          "label": "Mighty Draught of Mending"
+        }
+      ],
+      "accept_text": "Cool it before you bottle it. Hot mending on a burn's a cruel joke.",
+      "turn_in_text": "Cool and clear. The infirmary will get through the shift now. Here's a recipe from the island, and it's a good one.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 270,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "alch_x29r_antivenom_58",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_blacksmithing_6",
+      "title": "A Hauberk for the Vent Wardens",
+      "giver_npc_id": "pt_cinderwharf_forge",
+      "turn_in_npc_id": "pt_cinderwharf_forge",
+      "zone": "cinderwharf",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The vent wardens of Cinderwharf walk into places where the ground's on fire, and Forgemaster Ulfa Hammerdeep armours them. Ashen steel takes heat better than anything else she's worked. She wants an Ashen Steel Hauberk from your anvil, because the island's ore is better than anything on the mainland and she wants to see what a mainlander makes of it. Forge it and bring it to her. Her own hauberks hang along the forge wall, every one of them scorched and still whole.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs300_ashen_steel_chest",
+          "count": 1,
+          "label": "Ashen Steel Hauberk"
+        }
+      ],
+      "accept_text": "Quench it in the island's own water. Mainland water makes ashen steel brittle, and nobody knows why.",
+      "turn_in_text": "Quenched right, and it'll turn a vent's breath. You've got a feel for the island's ore. Take this pattern, it's an old dwarven one.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 270,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_bl_plate_str_int_hybrid_wrist_60",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_jewelcrafting_6",
+      "title": "A Pendant for the Hold's Champion",
+      "giver_npc_id": "pt_th_forge",
+      "turn_in_npc_id": "pt_th_forge",
+      "zone": "timbermaw_hold",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Timbermaw Hold chooses a champion every few seasons, and the furbolgs mark the choice with a pendant. Forgekeeper Dunn Ironpelt has been asked to make this one, and he says his paws are better at hammers than settings. He wants a Heartsblood Garnet Pendant made at your own bench. The champion is a very large furbolg with very large opinions, so it had better be good. The choosing's at the next full moon, and the Hold's already arguing about who'll win.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "jc_neck_thorium_str_physical",
+          "count": 1,
+          "label": "Heartsblood Garnet Pendant"
+        }
+      ],
+      "accept_text": "Make the chain heavy. Our champion breaks light things without meaning to, and he's sorry every time.",
+      "turn_in_text": "Heavy chain, deep red stone. The champion will wear it proudly and break something else instead. Here's a design of ours.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 275,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "jc_blue_sapphire_owl",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_leatherworking_6",
+      "title": "A Vest for the Tunnel Runners",
+      "giver_npc_id": "pt_th_hide",
+      "turn_in_npc_id": "pt_th_hide",
+      "zone": "timbermaw_hold",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The Timbermaw's tunnel runners carry messages through the Hold's passages at a dead run, and Hidewright Tess Softpaw says they wear through leather faster than she can cure it. A Rugged Vest is heavy hide, rough on the outside and soft on the inside. She wants one made at your own bench for the fastest runner in the Hold, who's been running in rags for a month. The runner's waiting by her bench, hopping from foot to foot. Every so often he looks at the tunnel mouth as if a message might come out of it without him.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_le_rugged_chest",
+          "count": 1,
+          "label": "Rugged Vest"
+        }
+      ],
+      "accept_text": "Leave the outside rough. A smooth vest slides on the tunnel walls, and that's how runners fall.",
+      "turn_in_text": "Rough where it should be and soft where it counts. The runner will be faster in this than out of it. Here's a pattern of mine.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 265,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_le_mail_agi_int_hybrid_shoulder_60",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_tailoring_6",
+      "title": "Leggings for the Wharf's Priest",
+      "giver_npc_id": "pt_cinderwharf_hide",
+      "turn_in_npc_id": "pt_cinderwharf_hide",
+      "zone": "cinderwharf",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Cinderwharf's priest walks the vents every morning to bless the miners before their shift. Tanner Brog Ashpelt says her robes catch fire about once a week, and she's run out of patience and leggings at the same time. Soulcloth doesn't burn, and it holds a healer's power well. He wants a pair of Soulcloth Leggings sewn at your own needle, and he wants them before she sets fire to anything else. He keeps a bucket of water by his bench whenever she visits, just in case.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_ta_soulcloth_legs",
+          "count": 1,
+          "label": "Soulcloth Leggings"
+        }
+      ],
+      "accept_text": "Double the hem. The vents lick at the ankles first, and the hem's where the fire starts.",
+      "turn_in_text": "Double hem, tight weave. She'll walk the vents in these and come back unsinged. Take this pattern for your trouble.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 275,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "p300_bolt_sunthread",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_cooking_6",
+      "title": "Stew From the Gardens' Pool",
+      "giver_npc_id": "pt_au_cook",
+      "turn_in_npc_id": "pt_au_cook",
+      "zone": "aurelion",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "The Gardens' pool in Aurelion holds lobsters that were brought up from the islands six hundred years ago, and Cook Hamar Quill says they've been very well fed since. The Aetherians eat them once a year at the Gardens' feast. He wants Lobster Stew made at your own fire, because his own has become a tradition and he's tired of tradition. Make it and bring it to him. The feast is close, and the lobsters seem to know it.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "fishx_lobster_stew",
+          "count": 3,
+          "label": "Lobster Stew"
+        }
+      ],
+      "accept_text": "Don't overcook the claws. A tough lobster at the feast is remembered for a generation.",
+      "turn_in_text": "Tender all the way through. The feast will talk about this for years, and I'll take the credit. Here's a recipe for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "cooking",
+        "skill": 270,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "cook_x16_wine_59",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_engineering_6",
+      "title": "A Visor for the Pump Crew",
+      "giver_npc_id": "pt_cinderwharf_essence",
+      "turn_in_npc_id": "pt_cinderwharf_essence",
+      "zone": "cinderwharf",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Tinker Fezzik Coilspring keeps Cinderwharf's pumps running, and he says the vents on this island try to eat everything he builds. His pump crew work in steam so thick they can't see their own hands. A Thorium Gyro-Visor cuts through it. He wants one from your bench, because his own last one melted. A newcomer on the crew asked if it had a heads-up display. Fezzik said it had a head inside it, and that was enough.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "eng300_thorium_gyro_visor",
+          "count": 1,
+          "label": "Thorium Gyro-Visor"
+        }
+      ],
+      "accept_text": "Seal it against the steam. A fogged visor's worse than no visor at all.",
+      "turn_in_text": "Sealed and clear. The crew will see the pumps for the first time in a month. Here's a schematic, and keep it away from the vents.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 270,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "engx_scope_arcanite",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_woodworking_6",
+      "title": "A Staff for the Shaman's Circle",
+      "giver_npc_id": "pt_th_wood",
+      "turn_in_npc_id": "pt_th_wood",
+      "zone": "timbermaw_hold",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Woodwright Brann Oakpaw says the carvers take the best wood for the totems, so he learned on what was left. Timbermaw's shaman want an Ebonthorn Staff for the circle, and the carvers are too busy with totems to make one. He wants it from your bench. Ebonthorn holds the spirits well, if the grain's followed and the knots are left alone. Make it and bring it to him in the Hold.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "wwx_ebonthorn_staff",
+          "count": 1,
+          "label": "Ebonthorn Staff"
+        }
+      ],
+      "accept_text": "Leave the knots. The spirits live in the knots, and they don't like being carved out.",
+      "turn_in_text": "You left the knots, and the spirits are pleased. The circle will use this for years. Here's a schematic of the Hold's.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 272,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "wwx_limbs_stormoak",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_enchanting_6",
+      "title": "A Wand That Doesn't Fade",
+      "giver_npc_id": "pt_gs_cloth",
+      "turn_in_npc_id": "pt_gs_cloth",
+      "zone": "great_settlement",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Weaver Mazala enchants cloth by day and wands by night, and the Great Settlement's casters want a wand that doesn't fade. A Lesser Eternal Wand holds its charge for years. She wants one from your bench, because hers keep coming out a little crooked and she suspects the canopy's wind. Make it and bring it to her. She's tried the last one on a passing bird, and the bird wasn't impressed.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "ench_lesser_eternal_wand",
+          "count": 1,
+          "label": "Lesser Eternal Wand"
+        }
+      ],
+      "accept_text": "Keep the shaft straight. The canopy wind bends everything, and it doesn't ask first.",
+      "turn_in_text": "Straight as a needle. The casters will be very pleased, and I'll stop blaming the wind. Here's a formula for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "enchanting",
+        "skill": 270,
+        "level": 52,
+        "specialised": "any"
+      },
+      "reward_recipe": "ench_weapon_crusader",
+      "reward_exp": 4500,
+      "reward_gold": 18000,
+      "unique_item_defs": []
     }
   ]
 }

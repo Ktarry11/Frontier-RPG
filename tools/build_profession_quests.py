@@ -31,7 +31,8 @@ from world.zone_keys import zone_key  # noqa: E402
 
 OUT = ROOT / "data/quests/profession_quests.json"
 #: experience and copper by level: about the median quest of that level (a craft is a short job, so a little under)
-PAY = {12: (700, 1500), 20: (1300, 3500), 28: (2000, 6000), 42: (3000, 11000)}
+PAY = {12: (700, 1500), 20: (1300, 3500), 28: (2000, 6000), 35: (2500, 8500), 42: (3000, 11000),
+       52: (4500, 18000)}
 MAX_PER_GIVER = 4
 
 
