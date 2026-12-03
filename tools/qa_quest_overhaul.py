@@ -170,6 +170,9 @@ def main():
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
+    # World chains: quest chains that leave their zone and build to something (tools/qa_world_chains.py)
+    from qa_world_chains import findings as world_chain_findings
+    bad += [f"world chains: {x}" for x in world_chain_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
