@@ -1796,7 +1796,7 @@ class OverworldScreen(BaseScreen):
                 _px, _py = self.zone_manager.get_player_pos()
                 _fid = _fights().check(zone.name, _px, _py) if not self.zone_manager.is_in_cave() else None
                 if _fid:
-                    foes = _fights().start(_fid, self.zone_manager.creature_manager)
+                    foes = _fights().start(_fid, self.zone_manager.creature_manager, self.state_manager.get_party())
                     if foes:
                         if _fights().line():
                             self._notify(_fights().line(), (240, 190, 120), duration=5.0)

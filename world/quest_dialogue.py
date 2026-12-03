@@ -253,6 +253,7 @@ _ZONE_TOPIC_MODULES = (
     "tempest",
     "mulgore",
     "specialisations",
+    "recruits",
 )
 
 for _mod_name in _ZONE_TOPIC_MODULES:
