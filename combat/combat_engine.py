@@ -1641,6 +1641,11 @@ class CombatEngine:
             # be found. Rolled per enemy, same as every other drop here.
             from entities.recipe_drops import roll_recipe
             scroll_id = roll_recipe(enemy)
+            # and a rare's or a boss's own pattern (world/recipe_finds.py), which only it carries
+            from world.recipe_finds import roll_creature
+            own = roll_creature(enemy, heroic=bool(self.heroic))
+            if own:
+                scroll_id = own
             if scroll_id:
                 from world.recipe_manager import make_recipe_scroll
                 scroll = make_recipe_scroll(scroll_id)
