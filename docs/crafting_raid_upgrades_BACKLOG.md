@@ -1,6 +1,14 @@
 # Backlog: upgrading found gear with your profession
 
-**Status: backlog only.** Kyle, 16 Nov 2026: "This can be added to backlog, doesn't need to be done now as plaguelands
+**Status: BUILT 2 Dec 2026** as reworking (`world/rework.py`, the professions screen's Rework tab, `tools/qa_rework.py`).
+Kyle's calls that day: "2 upgrades per item, 2ilvl then 2ilvl. Anything can be added within cost....rerolls are fine. 1
+item per research, not whole family. We 100% need kits". So: take two spare copies apart to learn a piece; then two
+reworks, each adding two item levels' worth of one stat you pick (boosted or new, priced on the item curve); a reroll
+takes them off for the price of one; the cost is the trade's own upgrade kits of the piece's band (two from item level
+60 up) plus gold. Every crafted piece got a kit the same day (`tools/build_missing_kits.py`). The history below is how
+it was settled.
+
+Kyle, 16 Nov 2026: "This can be added to backlog, doesn't need to be done now as plaguelands
 and Dungeons are priorities. We can hammer out details. It's a good way to merge raids and crafting."
 
 ## The idea (from Kyle's crafting friend, 16 Nov)
