@@ -60,6 +60,145 @@
       "won": "The last of them falls at the gate, and the whole wall roars. Elder Longtread is waiting for you.",
       "objective": "mq_hold_the_wall",
       "where": "the west gate of Eclipsed Taurajo"
+    },
+    "rq_kesten_sorting_house": {
+      "zone": "Eastern Tirisfal",
+      "at": [
+        14,
+        112
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": true,
+      "waves": [
+        [
+          "Rattlecage Skeleton",
+          "Rattlecage Skeleton"
+        ],
+        [
+          "Wretched Zombie",
+          "Rattlecage Skeleton",
+          "Lordaeron Remnant"
+        ],
+        [
+          "Lordaeron Remnant",
+          "Lordaeron Remnant",
+          "Wretched Zombie"
+        ]
+      ],
+      "intro": "The skeletons at the shelves stop and turn toward Kesten, the way they'd have turned for their clerk. Then they see you, and they put down their pages.",
+      "between": [
+        "More of them come out of the side rooms carrying armfuls of nothing, still filing it, and drop it all to come at you.",
+        "The doorkeeper comes last, a Lordaeron soldier in a rotten tabard, still holding its intake list in both hands."
+      ],
+      "won": "The crypt goes quiet. Kesten takes a volume bound in grey hide off the lowest shelf, checks the spine twice, and doesn't open it here.",
+      "objective": "rq_kesten_sorting_house",
+      "where": "the sorting house under the Ruins of Lordaeron",
+      "recruit": "kesten_the_catalogued"
+    },
+    "rq_adrian_night_run": {
+      "zone": "Ashenvale West",
+      "at": [
+        146,
+        162
+      ],
+      "radius": 3,
+      "level": 24,
+      "scales": true,
+      "waves": [
+        [
+          "Nightsaber Stalker",
+          "Nightsaber Stalker"
+        ],
+        [
+          "Forest Spider",
+          "Forest Spider",
+          "Ashenvale Wraith"
+        ],
+        [
+          "Corrupted Treant",
+          "Nightsaber Stalker"
+        ]
+      ],
+      "intro": "Adrian finds the place where the patrol's tracks scatter, and the nightsabers that scattered them come out of the ferns.",
+      "between": [
+        "Something heavy moves in the canopy, and the spiders that nest above the trail come down on their threads with the wraith drifting after them.",
+        "The roots under the trail heave, and the treant that's grown across the place where Jaime fell pulls itself free."
+      ],
+      "won": "Under the treant's roots there's a satchel with a broken strap. Inside are a few tools, a pack of cards and a brass token stamped with the Astranaar inn's mark.",
+      "objective": "rq_adrian_night_run",
+      "where": "the Night Run, where Jaime fell",
+      "recruit": "adrian_templar"
+    },
+    "rq_freja_the_crust": {
+      "zone": "The Shimmering Flats",
+      "at": [
+        68,
+        90
+      ],
+      "radius": 3,
+      "level": 35,
+      "scales": true,
+      "waves": [
+        [
+          "Saltcrust Skitterer",
+          "Saltcrust Skitterer"
+        ],
+        [
+          "Crustback Scorpid",
+          "Glasswing Darter"
+        ],
+        [
+          "Pan-Crawler Drone",
+          "Pan-Crawler Drone",
+          "Crustback Scorpid"
+        ]
+      ],
+      "intro": "Halfway across the crust the salt starts to crack and lift, and the skitterers that live under it come up into the heat.",
+      "between": [
+        "A scorpid shoulders out of the salt behind you, and the darters that follow it everywhere come shimmering in low.",
+        "The ground hums, and the drones from the nearest mound come out to see what all the noise is about."
+      ],
+      "won": "The flats go still and white again. Freja doesn't even look back, and Saltwheel's tower is right there on the edge of the salt.",
+      "objective": "rq_freja_the_crust",
+      "where": "the open crust between the Needles and Saltwheel",
+      "recruit": "freja_priest"
+    },
+    "rq_graham_slow_patrol": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        101,
+        128
+      ],
+      "radius": 3,
+      "level": 52,
+      "scales": true,
+      "waves": [
+        [
+          "Plague-Ridden Wolf",
+          "Plague-Ridden Wolf",
+          "Plaguewing Vulture"
+        ],
+        [
+          "Wandering Skeleton",
+          "Wandering Skeleton",
+          "Andorhal Skeleton"
+        ],
+        [
+          "Diseased Black Bear",
+          "Plague-Ridden Wolf",
+          "Plaguewing Vulture"
+        ]
+      ],
+      "intro": "Graham kneels by the patrol and takes the nearest one's hand. The wolves have smelled the dying from the road, and they come up the hill.",
+      "between": [
+        "Bones climb out of the old graves on Sorrow Hill, drawn by the same thing the wolves were, and Graham doesn't look up.",
+        "A bear comes last, sick to the eyes, with the vultures circling above it. Behind you Graham's talking softly, the way he talks to people who are going."
+      ],
+      "won": "The hill is quiet. Graham stays where he is until the last of the patrol has gone, and then he closes their eyes, writes their three names on the back of his hand, and gets up.",
+      "objective": "rq_graham_slow_patrol",
+      "where": "Sorrow Hill, where the patrol is dying",
+      "recruit": "graham_warlock"
     }
   }
 }

@@ -213,6 +213,11 @@ class BondManager:
                 get_conversations().on_stage(b.rid, b.stage_key)
             except Exception:
                 pass
+            try:
+                from world import recruit_quests
+                recruit_quests.on_stage(b.rid, b.stage_key)
+            except Exception:
+                pass
             if b.stage_key == "sworn":
                 self._give_keepsake(b)
                 self._give_sworn_skill(b)

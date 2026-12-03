@@ -167,6 +167,9 @@ def main():
     # Reworking found gear: research, two reworks, the reroll (Kyle, 2 Dec 2026; tools/qa_rework.py)
     from qa_rework import findings as rework_findings
     bad += [f"rework: {x}" for x in rework_findings()]
+    # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
+    from qa_recruit_quests import findings as recruit_quest_findings
+    bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
