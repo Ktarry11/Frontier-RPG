@@ -11323,3 +11323,215 @@ RECRUITS["dale_reaper"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# WES DAHLBERG (Warrior 58, Ariden's Watch). Goal: to map the Exclusion Zone properly, and to find his girls. Every
+# boundary marked from the oldest records; the edges walked, marking the ground, Kashtan helping; at the far edge what the
+# records called the first camp, people who came through into Deadwind in the first weeks, buried by the first liquidators.
+# Ending (profile): graves marked with what people had; a softball glove nailed to one, Jenna Dahlberg, Washington, catcher;
+# she came through alone and didn't know what the green ground was; he's checked suits a mile from her grave for two years;
+# the map finished in his neatest hand with the first camp and her name; he stays at the fence; he still hopes Kelsey's out
+# there; he doesn't buy the boat. Sad. (The first camp is at Deadman's Crossing.)
+# =====================================================================================================================
+RECRUITS["wes_warrior"] = dict(
+    level=58,
+    ask=("I'm going to map the Zone, every boundary, by the book, from the oldest records we've got. That means walking the "
+         "edges, all of them, with the ground marked as we go. Taras says Kashtan can come. I'd like a partner, and I'd like it "
+         "to be you. Copy that, partner?"),
+    after=("The map's done, every boundary, every warning, and the first camp's on it, with her name, in my best hand. Nobody "
+           "else's kid walks onto that ground without a suit, not while I'm at this fence. I still hope Kelsey's out there "
+           "somewhere. I'm not buying the boat."),
+    people=[
+        ("rq_rutger_hals", "Mapkeeper Rutger Hals", "Ariden's Watch", 46, 40, "human", "male", 11,
+         "Every map of the pass we've got, and none of them agree. If you're going out, tell me where, and come back."),
+    ],
+    fights={
+        "rq_wes_crossing": dict(
+            zone="Deadwind West", sub="Morgan's Plot", level=59, scales=True,
+            waves=[["Plot Risen", "Grave Ooze"],
+                   ["Plot Risen", "Many-Eyed Crow"],
+                   ["Plot Risen", "Grave Ooze", "Plot Risen"]],
+            intro=("The oldest records end at Morgan's Plot, the far western edge of the Zone, and Wes walks it with his shield up and "
+                   "his marking stakes on his back, reading the ground. Kashtan stops at the edge of the plot and won't go further. "
+                   "The dead in it get up."),
+            between=["Wes holds the line the way he holds the fence, by the procedure, eyes on, never a step out of place.",
+                     "Kashtan barks once at a mound. Wes says copy that, to the dog, and plants his shield in front of it before the "
+                     "ground opens."],
+            won=("The plot's quiet. Past it, at the crossing, are graves, forty or fifty, very old by Deadwind's standards, marked with "
+                 "whatever people had: a boot, a spoon, a sign. Wes walks the rows slowly, reading each one for the map. Then he stops "
+                 "at one with a softball glove nailed to the post, and he doesn't move."),
+            where="the first camp's graves at Deadman's Crossing"),
+    },
+    quests=[
+        dict(id="rq_wes_records", title="By the Book", giver="rq_rutger_hals", turn_in="rq_rutger_hals",
+             zone="Deadwind West",
+             desc=("Wes worked the Hanford tank farms in Washington for twenty years, cleaning up nuclear waste in a suit, by the "
+                   "procedure, and never once had an incident. His wife died when their girls were small, and he raised Kelsey and "
+                   "Jenna alone, with lunches packed the night before and every softball game attended. Both girls were away at "
+                   "college when the worlds joined. Here he checks suits at the quarantine fence, and nobody's been hurt going past "
+                   "since he started. Now he means to map the whole Zone, starting at its edges, so walk the first of them with him."),
+             objectives=[{"type": "explore", "target": "Deadwind West", "sub": "Delgado's Fence", "radius": 6,
+                          "count": 1, "label": "Mark the boundary at Delgado's Fence with Wes"},
+                         {"type": "explore", "target": "Deadwind East", "sub": "The Rimfire", "radius": 6,
+                          "count": 1, "label": "Mark the boundary at the Rimfire"}],
+             accept=("Wes is finally doing it, then. Bring me every mark, every reading. I'll have the master sheet ready."),
+             done=("Two edges marked, every stake where he said it should be, and readings neater than anything I've got in this tent. "
+                   "That leaves the far west, where the oldest records stop, past Morgan's Plot. The first liquidators' notes call it "
+                   "the first camp, and say nothing else. He wants to go tomorrow."),
+             line=("Stay a step behind me and step where I step. Kashtan's on point. Eyes on, copy that."),
+             topics={}),
+        dict(id="rq_wes_crossing", title="The First Camp", giver="rq_rutger_hals", turn_in="rq_rutger_hals",
+             zone="Deadwind West",
+             desc=("The oldest records the liquidators have end at the far western edge of the Zone, past Morgan's Plot, at a place "
+                   "the first liquidators called the first camp, and nothing more. It's the last boundary on Wes's map. The dead in the "
+                   "plot don't stay down. Walk it with him, and mark whatever you find. Bring every reading back to Mapkeeper Hals."),
+             objectives=[{"type": "fight", "target": "rq_wes_crossing", "count": 1,
+                          "label": "Reach the first camp past Morgan's Plot with Wes"}],
+             accept=("Every reading, he says, and every name if there are names. Mind the plot."),
+             done=("Graves, then, the first camp, people who came through in the first weeks, before anybody knew what the green "
+                   "ground was. The first liquidators buried them, and wrote nothing down. He came back with every name he could read, "
+                   "in order. He hasn't said a word since. There's one he wrote twice."),
+             line=("Copy that, I'll take the front. You take the readings, please, neat as you can."),
+             topics={}),
+        dict(id="rq_wes_catcher", title="Catcher", giver="rq_rutger_hals", turn_in="rq_rutger_hals",
+             zone="Ariden's Watch",
+             desc=("The first camp at Deadman's Crossing is graves, forty or fifty, people who came through into Deadwind in the first "
+                   "weeks and walked onto the green ground not knowing. The first liquidators buried them and marked them with whatever "
+                   "they'd carried. Wes came back with every name and wrote one of them twice. Mapkeeper Hals has the list. Ask him "
+                   "about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_glove", "the_map", "the_fence"]}],
+             accept=("Come in, sit. He's at the fence, checking suits. He asked me to tell you, because he can't."),
+             done=("The map's on my wall now, the finest map of the pass anybody's made, every boundary, every warning, and the first "
+                   "camp on it, every name. Hers is in his best hand. He's back at the fence, checking every suit twice, the same as "
+                   "always. He says nobody else's kid walks onto that ground without one."),
+             line=("Tell them, Rutger. I'll be at the fence. I've got suits to check, and I'd like to keep checking them."),
+             topics={
+                 "the_glove": T(
+                     "What was on the grave?",
+                     "A softball catcher's glove, nailed to the post, and a name written on a board by somebody who knew her, Jenna "
+                     "Dahlberg, Washington, catcher. Whoever buried her knew that much. She came through into Deadwind alone, in the "
+                     "first weeks, and didn't know what the green ground was. Nobody did, then."),
+                 "the_map": T(
+                     "What's on the map now?",
+                     "Every boundary of the Zone, marked and staked and checked twice, every warning, every bad patch, in the neatest "
+                     "hand I've ever seen. The first camp's on it, at the crossing, with all the names he could read. Hers is first. He "
+                     "lettered it last."),
+                 "the_fence": T(
+                     "How's Wes holding up?",
+                     "Back at the fence, checking suits, the way he's done every day for two years, a mile from where she was. His voice "
+                     "doesn't change. He told me he still hopes his other girl, Kelsey, is out there somewhere. He's stopped talking about "
+                     "the boat."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# FARIS AL-TAMIMI (Shaman 58, Moonglade). Goal: to make the date stone grow. The stream that feeds the lake running wrong,
+# something upstream in Felwood spoiling it; followed up through the corruption to the source; he cleanses the spring
+# himself, talking to it, until it runs clean. Ending (profile): the clean water reaches the lake and three days later the
+# stone sprouts; the druids give him ground by the water; a letter from Astranaar from Haidar, he and the boys together and
+# looking for two years; they come to Moonglade; a flat boat and the names of all the birds here; the palm will fruit in
+# eight years and they'll eat the first dates together on a Friday. Happy. (The spoiled source is Bloodvenom Falls.)
+# =====================================================================================================================
+RECRUITS["faris_shaman"] = dict(
+    level=58,
+    ask=("Peace be with you. The stream that feeds the lake is running wrong, I can taste it, something upstream in Felwood is "
+         "spoiling it. I'd like to follow it up to the source and ask it what's wrong. Will you walk with me?"),
+    after=("It sprouted, three days after the water came clean, a little green spear out of the stone from my pocket. The boys "
+           "know the names of eleven birds here already, and Ammar argues about every one. In eight years we'll eat the first "
+           "dates together, on a Friday, inshallah."),
+    people=[
+        ("rq_haidar_altamimi", "Haidar Al-Tamimi", "Moonglade", 50, 50, "human", "male", 13,
+         "Peace be with you. My boys are somewhere by the water with their uncle, shouting at birds. That's how you'll find them."),
+    ],
+    fights={
+        "rq_faris_falls": dict(
+            zone="North Felwood", sub="Bloodvenom Falls", level=59, scales=True,
+            waves=[["Seepage Ooze", "Seepage Ooze"],
+                   ["Fel-Rotted Bear", "Plaguefang Wolf"],
+                   ["Seepage Ooze", "Fel-Rotted Bear", "Seepage Ooze"]],
+            intro=("The stream runs down out of Felwood clean enough until Bloodvenom Falls, where it comes over the rocks green and "
+                   "thick. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a sick friend "
+                   "where it hurts. The ooze in the pool hears him too."),
+            between=["Faris keeps you standing with the water itself, cool and steady, and he never stops talking to the spring, not "
+                     "once.",
+                     "A rotted bear comes down the bank. Faris says, gently, that the water first, and the rest after, and calls the "
+                     "stream up around it."],
+            won=("The falls are quiet. Faris walks into the pool up to his knees and stands there, talking, turning his grandfather's "
+                 "beads, for a long time. Slowly the water around him clears, and then the whole pool, and then the falls run clean "
+                 "down toward Moonglade."),
+            where="the source at Bloodvenom Falls"),
+    },
+    quests=[
+        dict(id="rq_faris_taste", title="The Water First", giver="mg_moonwell_keeper", turn_in="mg_moonwell_keeper",
+             zone="Moonglade",
+             desc=("Faris grew dates on his family's ninety palms on the Shatt al-Arab outside Basra, where the Tigris and the "
+                   "Euphrates meet, and his grandfather taught him to look after the water first, because the palms look after "
+                   "themselves. He took his nephews Hussein and Ammar out on the river in a flat boat and taught them every bird. Here "
+                   "the water spirits took to him at once, and Moonglade's lake is the first water he trusts. He's been trying to grow a "
+                   "palm from the last date stone in his pocket, and now he says the stream is running wrong. The moonwell keeper agrees."),
+             objectives=[{"type": "dialogue", "topics": ["the_stream", "the_source", "faris"]}],
+             accept=("Faris tasted it too, then. Sit by the well with me and I'll tell you what we've found."),
+             done=("Bloodvenom Falls, then, in Felwood, where the stream comes over the rocks, and something there has fouled the source. "
+                   "The druids would go, but he asked first, and he asked the water first, he says. Go with him. If anybody can talk a "
+                   "spring clean, I think it's him."),
+             line=("Ask her about the well, please. I'll only talk to the water, and she'll think I'm ignoring her."),
+             topics={
+                 "the_stream": T(
+                     "What's wrong with the stream?",
+                     "It's tasted wrong for a fortnight, bitter, and the fish at the inflow have gone. The moonwell's dimming a little "
+                     "where it feeds from the lake. The druids say it's coming from upstream. Faris said so a week before any of us "
+                     "noticed."),
+                 "the_source": T(
+                     "Where's the source?",
+                     "Up in North Felwood, at Bloodvenom Falls, where the stream comes over the rocks before it runs down to us. The fel "
+                     "has gotten into the pool at the top, and the things living in it. Whatever lives there now spoils everything below it. Nobody goes there willingly."),
+                 "faris": T(
+                     "What's Faris trying to grow?",
+                     "A date palm, from a stone he had in his pocket the morning he came through, the last date from his family's trees. "
+                     "He waters it from the lake every morning and talks to it. It hasn't sprouted, not in two years. He says the water "
+                     "has to be right first."),
+             }),
+        dict(id="rq_faris_falls", title="Asking the Spring", giver="mg_moonwell_keeper", turn_in="mg_moonwell_keeper",
+             zone="North Felwood",
+             desc=("Something at Bloodvenom Falls in North Felwood has fouled the source of the stream that feeds Moonglade's lake, and "
+                   "the fel has gotten into the pool and the things that live in it. Faris means to walk into the pool himself and talk "
+                   "to the spring until it runs clean, the way his grandfather talked to the river. Keep the falls off him while he does it, however long it takes. He won't hurry the water. Then come back and tell the moonwell keeper."),
+             objectives=[{"type": "fight", "target": "rq_faris_falls", "count": 1,
+                          "label": "Cleanse the spring at Bloodvenom Falls with Faris"}],
+             accept=("Bring him back, and bring back word of the water. I'll watch the inflow."),
+             done=("The water came down clean this morning, clear as glass, and the fish were back at the inflow by noon. Three days "
+                   "later his stone sprouted, a little green spear, right where he'd planted it by the lake. The archdruid gave him the "
+                   "ground for as long as he wants it. And a letter came today, from Astranaar."),
+             line=("Peace, peace, I'm going in now. Keep the bears off me, habibi, and I'll keep the water."),
+             topics={}),
+        dict(id="rq_faris_boat", title="The Names of the Birds", giver="rq_haidar_altamimi", turn_in="rq_haidar_altamimi",
+             zone="Moonglade",
+             desc=("The spring at Bloodvenom Falls runs clean, and three days later Faris's date stone sprouted by the lake. Then a "
+                   "letter came from Astranaar, from his brother Haidar: he and the boys came through together, and they've been looking "
+                   "for Faris for two years. They've come to Moonglade. Faris is down by the water with Hussein and Ammar, building "
+                   "something. Talk to Haidar."),
+             objectives=[{"type": "dialogue", "topics": ["astranaar", "the_boat", "eight_years"]}],
+             accept=("Peace be with you. You're the one who went to the falls with him. Sit, sit with me, please."),
+             done=("He's out on the lake now in the boat, with both of them, and I can hear Ammar arguing with him about a heron from "
+                   "here. Two years we looked for him, and he was beside a lake, of course he was, talking to it. Thank you for walking "
+                   "with him. He'd never say it."),
+             line=("Hussein, Ammar, come here, both of you. Look how tall. Haidar, habibi, peace be with you."),
+             topics={
+                 "astranaar": T(
+                     "Where have you been?",
+                     "In Astranaar, two years, the three of us, working the woods for the elves. We asked every trader who passed if they'd "
+                     "seen a date farmer from Basra who talks to water. A druid passing through said there was one at Moonglade. I wrote "
+                     "that night."),
+                 "the_boat": T(
+                     "What's Faris building?",
+                     "A flat boat, like the one we had on the river at home, from reeds and timber the druids gave him. He's building it "
+                     "with the boys, and he won't let them hammer anything crooked. Tomorrow he's taking them out to teach them the names of "
+                     "the birds here. He's had two years to learn them."),
+                 "eight_years": T(
+                     "What about the date palm?",
+                     "It's sprouted, by the lake, a little green spear. He says it'll fruit in about eight years, if the water stays "
+                     "right. The boys will be grown men by then. He says we'll eat the first dates together, all of us, on a Friday."),
+             }),
+    ],
+)

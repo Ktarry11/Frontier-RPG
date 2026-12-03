@@ -8238,6 +8238,184 @@
       "reward_gold": 25650,
       "unique_item_defs": [],
       "completes_bond": "dale_reaper"
+    },
+    {
+      "quest_id": "rq_wes_records",
+      "title": "By the Book",
+      "giver_npc_id": "rq_rutger_hals",
+      "turn_in_npc_id": "rq_rutger_hals",
+      "zone": "deadwind_west",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Wes worked the Hanford tank farms in Washington for twenty years, cleaning up nuclear waste in a suit, by the procedure, and never once had an incident. His wife died when their girls were small, and he raised Kelsey and Jenna alone, with lunches packed the night before and every softball game attended. Both girls were away at college when the worlds joined. Here he checks suits at the quarantine fence, and nobody's been hurt going past since he started. Now he means to map the whole Zone, starting at its edges, so walk the first of them with him.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Deadwind West",
+          "radius": 6,
+          "count": 1,
+          "label": "Mark the boundary at Delgado's Fence with Wes",
+          "target_x": 51,
+          "target_y": 128
+        },
+        {
+          "type": "explore",
+          "target": "Deadwind East",
+          "radius": 6,
+          "count": 1,
+          "label": "Mark the boundary at the Rimfire",
+          "target_x": 39,
+          "target_y": 117
+        }
+      ],
+      "accept_text": "Wes is finally doing it, then. Bring me every mark, every reading. I'll have the master sheet ready.",
+      "turn_in_text": "Two edges marked, every stake where he said it should be, and readings neater than anything I've got in this tent. That leaves the far west, where the oldest records stop, past Morgan's Plot. The first liquidators' notes call it the first camp, and say nothing else. He wants to go tomorrow.",
+      "next_quest_id": "rq_wes_crossing",
+      "recruit": "wes_warrior",
+      "with_recruit": "wes_warrior",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_wes_crossing",
+      "title": "The First Camp",
+      "giver_npc_id": "rq_rutger_hals",
+      "turn_in_npc_id": "rq_rutger_hals",
+      "zone": "deadwind_west",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The oldest records the liquidators have end at the far western edge of the Zone, past Morgan's Plot, at a place the first liquidators called the first camp, and nothing more. It's the last boundary on Wes's map. The dead in the plot don't stay down. Walk it with him, and mark whatever you find. Bring every reading back to Mapkeeper Hals.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_wes_crossing",
+          "count": 1,
+          "label": "Reach the first camp past Morgan's Plot with Wes"
+        }
+      ],
+      "accept_text": "Every reading, he says, and every name if there are names. Mind the plot.",
+      "turn_in_text": "Graves, then, the first camp, people who came through in the first weeks, before anybody knew what the green ground was. The first liquidators buried them, and wrote nothing down. He came back with every name he could read, in order. He hasn't said a word since. There's one he wrote twice.",
+      "next_quest_id": "rq_wes_catcher",
+      "recruit": "wes_warrior",
+      "with_recruit": "wes_warrior",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_wes_catcher",
+      "title": "Catcher",
+      "giver_npc_id": "rq_rutger_hals",
+      "turn_in_npc_id": "rq_rutger_hals",
+      "zone": "aridens_watch",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The first camp at Deadman's Crossing is graves, forty or fifty, people who came through into Deadwind in the first weeks and walked onto the green ground not knowing. The first liquidators buried them and marked them with whatever they'd carried. Wes came back with every name and wrote one of them twice. Mapkeeper Hals has the list. Ask him about it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_glove",
+            "the_map",
+            "the_fence"
+          ]
+        }
+      ],
+      "accept_text": "Come in, sit. He's at the fence, checking suits. He asked me to tell you, because he can't.",
+      "turn_in_text": "The map's on my wall now, the finest map of the pass anybody's made, every boundary, every warning, and the first camp on it, every name. Hers is in his best hand. He's back at the fence, checking every suit twice, the same as always. He says nobody else's kid walks onto that ground without one.",
+      "next_quest_id": null,
+      "recruit": "wes_warrior",
+      "with_recruit": "wes_warrior",
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "unique_item_defs": [],
+      "completes_bond": "wes_warrior"
+    },
+    {
+      "quest_id": "rq_faris_taste",
+      "title": "The Water First",
+      "giver_npc_id": "mg_moonwell_keeper",
+      "turn_in_npc_id": "mg_moonwell_keeper",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Faris grew dates on his family's ninety palms on the Shatt al-Arab outside Basra, where the Tigris and the Euphrates meet, and his grandfather taught him to look after the water first, because the palms look after themselves. He took his nephews Hussein and Ammar out on the river in a flat boat and taught them every bird. Here the water spirits took to him at once, and Moonglade's lake is the first water he trusts. He's been trying to grow a palm from the last date stone in his pocket, and now he says the stream is running wrong. The moonwell keeper agrees.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_stream",
+            "the_source",
+            "faris"
+          ]
+        }
+      ],
+      "accept_text": "Faris tasted it too, then. Sit by the well with me and I'll tell you what we've found.",
+      "turn_in_text": "Bloodvenom Falls, then, in Felwood, where the stream comes over the rocks, and something there has fouled the source. The druids would go, but he asked first, and he asked the water first, he says. Go with him. If anybody can talk a spring clean, I think it's him.",
+      "next_quest_id": "rq_faris_falls",
+      "recruit": "faris_shaman",
+      "with_recruit": "faris_shaman",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_faris_falls",
+      "title": "Asking the Spring",
+      "giver_npc_id": "mg_moonwell_keeper",
+      "turn_in_npc_id": "mg_moonwell_keeper",
+      "zone": "north_felwood",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Something at Bloodvenom Falls in North Felwood has fouled the source of the stream that feeds Moonglade's lake, and the fel has gotten into the pool and the things that live in it. Faris means to walk into the pool himself and talk to the spring until it runs clean, the way his grandfather talked to the river. Keep the falls off him while he does it, however long it takes. He won't hurry the water. Then come back and tell the moonwell keeper.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_faris_falls",
+          "count": 1,
+          "label": "Cleanse the spring at Bloodvenom Falls with Faris"
+        }
+      ],
+      "accept_text": "Bring him back, and bring back word of the water. I'll watch the inflow.",
+      "turn_in_text": "The water came down clean this morning, clear as glass, and the fish were back at the inflow by noon. Three days later his stone sprouted, a little green spear, right where he'd planted it by the lake. The archdruid gave him the ground for as long as he wants it. And a letter came today, from Astranaar.",
+      "next_quest_id": "rq_faris_boat",
+      "recruit": "faris_shaman",
+      "with_recruit": "faris_shaman",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_faris_boat",
+      "title": "The Names of the Birds",
+      "giver_npc_id": "rq_haidar_altamimi",
+      "turn_in_npc_id": "rq_haidar_altamimi",
+      "zone": "moonglade",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The spring at Bloodvenom Falls runs clean, and three days later Faris's date stone sprouted by the lake. Then a letter came from Astranaar, from his brother Haidar: he and the boys came through together, and they've been looking for Faris for two years. They've come to Moonglade. Faris is down by the water with Hussein and Ammar, building something. Talk to Haidar.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "astranaar",
+            "the_boat",
+            "eight_years"
+          ]
+        }
+      ],
+      "accept_text": "Peace be with you. You're the one who went to the falls with him. Sit, sit with me, please.",
+      "turn_in_text": "He's out on the lake now in the boat, with both of them, and I can hear Ammar arguing with him about a heron from here. Two years we looked for him, and he was beside a lake, of course he was, talking to it. Thank you for walking with him. He'd never say it.",
+      "next_quest_id": null,
+      "recruit": "faris_shaman",
+      "with_recruit": "faris_shaman",
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "unique_item_defs": [],
+      "completes_bond": "faris_shaman"
     }
   ],
   "topics": {
@@ -10536,6 +10714,48 @@
         "label": "What did you say to him?",
         "response": "I told him he was late, the way I've told him every harvest for twenty six years. He said the row wasn't done, the way he always says it. Then I cried, and he stood there holding the bread. He's never once known what to do when I cry."
       }
+    },
+    "rq_wes_catcher": {
+      "the_glove": {
+        "label": "What was on the grave?",
+        "response": "A softball catcher's glove, nailed to the post, and a name written on a board by somebody who knew her, Jenna Dahlberg, Washington, catcher. Whoever buried her knew that much. She came through into Deadwind alone, in the first weeks, and didn't know what the green ground was. Nobody did, then."
+      },
+      "the_map": {
+        "label": "What's on the map now?",
+        "response": "Every boundary of the Zone, marked and staked and checked twice, every warning, every bad patch, in the neatest hand I've ever seen. The first camp's on it, at the crossing, with all the names he could read. Hers is first. He lettered it last."
+      },
+      "the_fence": {
+        "label": "How's Wes holding up?",
+        "response": "Back at the fence, checking suits, the way he's done every day for two years, a mile from where she was. His voice doesn't change. He told me he still hopes his other girl, Kelsey, is out there somewhere. He's stopped talking about the boat."
+      }
+    },
+    "rq_faris_taste": {
+      "the_stream": {
+        "label": "What's wrong with the stream?",
+        "response": "It's tasted wrong for a fortnight, bitter, and the fish at the inflow have gone. The moonwell's dimming a little where it feeds from the lake. The druids say it's coming from upstream. Faris said so a week before any of us noticed."
+      },
+      "the_source": {
+        "label": "Where's the source?",
+        "response": "Up in North Felwood, at Bloodvenom Falls, where the stream comes over the rocks before it runs down to us. The fel has gotten into the pool at the top, and the things living in it. Whatever lives there now spoils everything below it. Nobody goes there willingly."
+      },
+      "faris": {
+        "label": "What's Faris trying to grow?",
+        "response": "A date palm, from a stone he had in his pocket the morning he came through, the last date from his family's trees. He waters it from the lake every morning and talks to it. It hasn't sprouted, not in two years. He says the water has to be right first."
+      }
+    },
+    "rq_faris_boat": {
+      "astranaar": {
+        "label": "Where have you been?",
+        "response": "In Astranaar, two years, the three of us, working the woods for the elves. We asked every trader who passed if they'd seen a date farmer from Basra who talks to water. A druid passing through said there was one at Moonglade. I wrote that night."
+      },
+      "the_boat": {
+        "label": "What's Faris building?",
+        "response": "A flat boat, like the one we had on the river at home, from reeds and timber the druids gave him. He's building it with the boys, and he won't let them hammer anything crooked. Tomorrow he's taking them out to teach them the names of the birds here. He's had two years to learn them."
+      },
+      "eight_years": {
+        "label": "What about the date palm?",
+        "response": "It's sprouted, by the lake, a little green spear. He says it'll fruit in about eight years, if the water stays right. The boys will be grown men by then. He says we'll eat the first dates together, all of us, on a Friday."
+      }
     }
   },
   "recruits": {
@@ -11378,6 +11598,24 @@
         "rq_dale_clean": "No hurry, now. One row, then the next. Bad ground, but it's ground, you bet.",
         "rq_dale_season": "Stand here, by me. They'll come up from the water. We'll take our time with them.",
         "rq_dale_loaf": "Hello there, Joanie. I brought you some bread. Sorry I'm late, the row wasn't done."
+      }
+    },
+    "wes_warrior": {
+      "ask": "I'm going to map the Zone, every boundary, by the book, from the oldest records we've got. That means walking the edges, all of them, with the ground marked as we go. Taras says Kashtan can come. I'd like a partner, and I'd like it to be you. Copy that, partner?",
+      "after": "The map's done, every boundary, every warning, and the first camp's on it, with her name, in my best hand. Nobody else's kid walks onto that ground without a suit, not while I'm at this fence. I still hope Kelsey's out there somewhere. I'm not buying the boat.",
+      "lines": {
+        "rq_wes_records": "Stay a step behind me and step where I step. Kashtan's on point. Eyes on, copy that.",
+        "rq_wes_crossing": "Copy that, I'll take the front. You take the readings, please, neat as you can.",
+        "rq_wes_catcher": "Tell them, Rutger. I'll be at the fence. I've got suits to check, and I'd like to keep checking them."
+      }
+    },
+    "faris_shaman": {
+      "ask": "Peace be with you. The stream that feeds the lake is running wrong, I can taste it, something upstream in Felwood is spoiling it. I'd like to follow it up to the source and ask it what's wrong. Will you walk with me?",
+      "after": "It sprouted, three days after the water came clean, a little green spear out of the stone from my pocket. The boys know the names of eleven birds here already, and Ammar argues about every one. In eight years we'll eat the first dates together, on a Friday, inshallah.",
+      "lines": {
+        "rq_faris_taste": "Ask her about the well, please. I'll only talk to the water, and she'll think I'm ignoring her.",
+        "rq_faris_falls": "Peace, peace, I'm going in now. Keep the bears off me, habibi, and I'll keep the water.",
+        "rq_faris_boat": "Hussein, Ammar, come here, both of you. Look how tall. Haidar, habibi, peace be with you."
       }
     }
   }
