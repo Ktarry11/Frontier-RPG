@@ -649,7 +649,7 @@
     {
       "quest_id": "rq_marco_mill_road",
       "title": "Piano, Piano",
-      "giver_npc_id": "rq_lists_quince",
+      "giver_npc_id": "tarren_mill_miller",
       "turn_in_npc_id": "tarren_mill_miller",
       "zone": "eastern_hillsbrad",
       "level_min": 22,
@@ -1069,7 +1069,7 @@
     {
       "quest_id": "rq_ryan_broken_contract",
       "title": "Breach of Terms",
-      "giver_npc_id": "rq_lists_quince",
+      "giver_npc_id": "echo_isles_camp_quartermaster",
       "turn_in_npc_id": "echo_isles_camp_quartermaster",
       "zone": "central_barrens",
       "level_min": 12,
@@ -1314,6 +1314,1488 @@
       "reward_gold": 5437,
       "unique_item_defs": [],
       "completes_bond": "ivan_warrior"
+    },
+    {
+      "quest_id": "rq_lucia_dawn_song",
+      "title": "They Sing to the Sun",
+      "giver_npc_id": "xr_tf_healer_aide",
+      "turn_in_npc_id": "xr_tf_healer_aide",
+      "zone": "crossroads",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Lucia had a two chair salon in Goiania with pink tiles and a radio that only got one station. On Sundays she sang at church with her grandmother, Dona Zuleide, who kept a list of everybody on their street and lit a candle for each of them. Here she sits by the Crossroads inn with a stool and a bowl of water, cutting hair and healing cuts, and she prays out loud every day on her own. Light comes when she does. Nobody's ever sung with her. A tauren caravan guard told her yesterday that the people of Camp Taurajo sing to the sun every dawn, all of them together. Aide Morrowhoof is tauren, and Lucia wants to know everything before she goes.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_dawn_song",
+            "the_camp",
+            "strangers"
+          ]
+        }
+      ],
+      "accept_text": "The hairdresser who prays. She's been looking at me all morning like I'm a hymn book. What is it she wants to know?",
+      "turn_in_text": "Go, then, but go the long way round Blackthorn Ridge if you've any sense, the quilboar have been ambushing Taurajo's scouts all season. If she wants the camp to trust her, she won't do it by asking. Earthsong Mara keeps their healers' tent, and she's run off her hooves. Your friend's already packing her scissors.",
+      "next_quest_id": "rq_lucia_blackthorn",
+      "recruit": "lucia_suncleric",
+      "with_recruit": "lucia_suncleric",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_lucia_blackthorn",
+      "title": "The Long Way Round",
+      "giver_npc_id": "xr_tf_healer_aide",
+      "turn_in_npc_id": "taurajo_healer",
+      "zone": "southern_barrens",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The road south from the Crossroads to Camp Taurajo runs under Blackthorn Ridge, and the quilboar there have been ambushing the camp's scouts all season. Morrowhoof said to take the long way round. Lucia heard that two of Taurajo's scouts went out three days ago and never came back, and now she's going the short way on purpose, because that's where they'll be if they're alive. She's praying out loud already. Clear the ridge road with her, find the scouts, and bring them in to Earthsong Mara at the camp.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_lucia_blackthorn",
+          "count": 1,
+          "label": "Clear the ridge road and find Taurajo's scouts"
+        }
+      ],
+      "accept_text": "The long way, I said. She's not going the long way, is she? No, of course she isn't.",
+      "turn_in_text": "Two of my scouts, carried in by a human woman who never stopped talking the whole time she healed them, and she didn't ask for a single thing. They told me she cut the thorns out of Hantu's leg and sang to him in her own tongue while she did it. I've got eleven more in my tent and two hands. If she wants to help, there's a bowl and a cloth by every cot, and I won't stop her. Stay with her. She'll need somebody to bring water.",
+      "next_quest_id": "rq_lucia_the_wounded",
+      "recruit": "lucia_suncleric",
+      "with_recruit": "lucia_suncleric",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_lucia_the_wounded",
+      "title": "A Bowl and a Cloth by Every Cot",
+      "giver_npc_id": "taurajo_healer",
+      "turn_in_npc_id": "tj_tf_grandmother",
+      "zone": "camp_taurajo",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Earthsong Mara's healers' tent at Camp Taurajo holds thirteen wounded now, scouts and herders cut up by the quilboar and the centaurs, and Mara has two hands. Lucia didn't ask whether she could help. She rolled up her sleeves and took the first cot. Three days later she's still going, healing and cleaning and cutting the hair of anybody who'll sit still for it, talking the whole time. The camp has noticed, and the camp is careful. Earthsong Mara will tell you what it's been saying, and then Grandmother Weshi would like a word.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_tent",
+            "what_the_camp_says",
+            "the_old_ones"
+          ]
+        }
+      ],
+      "accept_text": "Three days and she hasn't slept more than an hour at a time. I know that look, I wear it.",
+      "turn_in_text": "She asked me my name, and then my mother's, and then my mother's mother's, and she wrote all of them down on a little folded paper with somebody else's names on it, from her world. She said there was a candle for every one. I was born in the city that fell, child, and I've buried most of everybody who walked out with me. Nobody's asked me their names in a long while. Tell her to be at the drum circle before the sun tomorrow. She's to stand next to me.",
+      "next_quest_id": "rq_lucia_the_dawn",
+      "recruit": "lucia_suncleric",
+      "with_recruit": "lucia_suncleric",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_lucia_the_dawn",
+      "title": "Dawn at Camp Taurajo",
+      "giver_npc_id": "tj_tf_grandmother",
+      "turn_in_npc_id": "tj_tf_grandmother",
+      "zone": "camp_taurajo",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "It's the last hour before dawn at Camp Taurajo, and the whole camp is walking out to the drum circle, quietly, in the cold. Grandmother Weshi is already there, leaning on her stick, with a space beside her that she's keeping for Lucia. Lucia has her saint's medal in one hand and Dona Zuleide's candle list in the other, and for once in her life she isn't saying anything at all. The drummers are already sitting down, and the sky over the hills is going from black to grey. Walk out to the drum circle with her, and stand where Weshi tells you.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Camp Taurajo",
+          "target_x": 25,
+          "target_y": 26,
+          "radius": 4,
+          "count": 1,
+          "label": "Walk out to the drum circle before dawn"
+        }
+      ],
+      "accept_text": "Quietly, now, the sun's listening. You stand behind her, child, and she stands next to me.",
+      "turn_in_text": "We sang it up, the way we've sung it every morning since before the city fell. She didn't know the words, and it didn't matter. She sang in her own tongue, something about the light, and her voice went up under ours and held there, and the sun came over the hills and answered both of us. I've never seen a stranger cry at the dawn song before. Half the camp cried with her. I've told her she's to come back every dawn she can, and that I'll tell her the names of the city's dead, one morning at a time, for her candles.",
+      "next_quest_id": null,
+      "recruit": "lucia_suncleric",
+      "with_recruit": "lucia_suncleric",
+      "reward_exp": 1500,
+      "reward_gold": 5437,
+      "unique_item_defs": [],
+      "completes_bond": "lucia_suncleric"
+    },
+    {
+      "quest_id": "rq_marcus_notes",
+      "title": "Pressure's Dropping",
+      "giver_npc_id": "razorhill_elder_orc",
+      "turn_in_npc_id": "razorhill_elder_orc",
+      "zone": "razor_hill",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Marcus forecast weather in Toronto for fifteen years, and he learned there to be ignored politely. He'd write a warning, people would thank him, and then they'd do nothing until it was too late. Here the storms answer him when he calls, and for the first time in his life he can do something about the sky. For nine days the pressure's been dropping on the Durotar coast in a pattern he saw once before, the week before the worst storm of his career. He thinks it'll hit the coast road and Razor Hill in days. Grandmother Ulaka is the oldest orc in Razor Hill, and when she talks the town listens. Marcus would like you to show her his notes, because he says he's very bad at being believed.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_notes",
+            "what_it_takes",
+            "the_old_shaman"
+          ]
+        }
+      ],
+      "accept_text": "The polite newcomer with the notebook. He's been standing at the edge of my yard all morning, apologising to the clouds.",
+      "turn_in_text": "Bring me the crag's numbers and Ghanna's word, then, and I'll put both in front of the whole hill myself. I'll tell you something, though. I've seen three great storms on this coast in my life. The sky the day before the last one looked like the sky this morning, and I'd forgotten that until he made me look up. Go quickly, both of you.",
+      "next_quest_id": "rq_marcus_crag",
+      "recruit": "marcus_stormbringer",
+      "with_recruit": "marcus_stormbringer",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_marcus_crag",
+      "title": "Readings from the Crag",
+      "giver_npc_id": "razorhill_elder_orc",
+      "turn_in_npc_id": "razorhill_elder_orc",
+      "zone": "durotar",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Grandmother Ulaka says Razor Hill believes what it can see from a height. The highest point in Durotar is the top of Kolkar Crag, and the Kolkar centaurs who hold it won't care that Marcus has come to read the wind. He needs a full set of readings from the summit: wind, pressure and the shape of the clouds over the sea. His handheld weather meter died in the first month, so he'll read the wind with his own magic instead. Keep the centaurs off him while he works, and bring the numbers back to Ulaka.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_marcus_crag",
+          "count": 1,
+          "label": "Take Marcus's readings from the top of Kolkar Crag"
+        }
+      ],
+      "accept_text": "The crag, then. Mind the Kolkar, they ride fast and they don't like anybody higher than they are.",
+      "turn_in_text": "Worse than he thought and coming faster, you say. I can see it in him, he's stopped apologising. That frightens me more than his numbers do. Now go and get Ghanna, quickly, because the hill won't move on a newcomer's word and mine together, not all of it. It'll move on hers.",
+      "next_quest_id": "rq_marcus_seer",
+      "recruit": "marcus_stormbringer",
+      "with_recruit": "marcus_stormbringer",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_marcus_seer",
+      "title": "The Oldest Shaman on the Coast",
+      "giver_npc_id": "razorhill_elder_orc",
+      "turn_in_npc_id": "rq_seer_ghanna",
+      "zone": "durotar",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Seer Ghanna has read the weather off the Durotar coast for sixty years, from a driftwood hut on the Scuttle Coast past the murlocs. She doesn't like visitors, and she likes newcomers less. If she says a storm's coming, every orc on the coast will believe it. Marcus has his readings from the crag in his notebook, and he's been rehearsing what he'll say to her all the way down the beach. Get him through the murlocs to her door.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_marcus_scuttle",
+          "count": 1,
+          "label": "Get Marcus through to Seer Ghanna's hut"
+        }
+      ],
+      "accept_text": "Tell Ghanna I sent you, and tell her I said she was right about the year of the red tide. She likes that.",
+      "turn_in_text": "Show me what you saw. No, not the numbers, I can't read your numbers. Show me with your hands, where the wind's going. Yes, round, like that, the wrong way round. I've seen the sea do this twice before, the water climbing higher on every tide when there's no moon to pull it. You're right, newcomer. It's coming in three nights, and it's coming for the coast road. I'll go to Razor Hill myself.",
+      "next_quest_id": "rq_marcus_the_storm",
+      "recruit": "marcus_stormbringer",
+      "with_recruit": "marcus_stormbringer",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_marcus_the_storm",
+      "title": "Some",
+      "giver_npc_id": "rq_seer_ghanna",
+      "turn_in_npc_id": "rq_seer_ghanna",
+      "zone": "durotar",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Ghanna walked into Razor Hill with Marcus beside her and told the whole hill a storm was coming. Razor Hill nailed down its roofs, filled its cisterns and brought its herds in behind the walls. The camps along the coast road didn't listen. They'd lived through storms before, they said, and they weren't going to run from a newcomer's notebook. Three nights later the storm came off the sea exactly when Marcus said it would. He spent the whole night in the water on the coast road. It's morning now, and Ghanna has walked out to find him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_night",
+            "the_boy",
+            "the_notes"
+          ]
+        }
+      ],
+      "accept_text": "Sit by me, out of the wind, what's left of it. He's down there still, on the road, looking at where the camps were.",
+      "turn_in_text": "He gave me the notes, every page, and the little drawings of the sky with the arrows going round. I asked if I could keep them, so the young ones learn the pattern before the next one comes, and he put them in my hands and didn't say a word. He won't talk today, I think. Let him not talk. Razor Hill stood because he was right early, and the coast road fell because nobody else believed him in time. That's a heavy thing for a gentle man, and he's going to carry it whether we tell him to or not.",
+      "next_quest_id": null,
+      "recruit": "marcus_stormbringer",
+      "with_recruit": "marcus_stormbringer",
+      "reward_exp": 930,
+      "reward_gold": 3600,
+      "unique_item_defs": [],
+      "completes_bond": "marcus_stormbringer"
+    },
+    {
+      "quest_id": "rq_dan_lists",
+      "title": "Dawson and Okafor",
+      "giver_npc_id": "rq_lists_quince",
+      "turn_in_npc_id": "rq_lists_quince",
+      "zone": "undercity",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Dan was a steelworker in Sheffield until the works shut, and then for four years he wasn't anything, and it nearly finished him. His little sister Jade came round every Sunday and made him eat. She's the reason he got through it, and he's never told her. She was working as a paramedic in Leeds, and she'd married a lad called Craig Dawson the year before, so she'll be a Dawson on the lists. Dan has got to the D's at the Orgrimmar hub about forty times. Clerk of Lists Bartholomew Quince keeps every camp's list in the Undercity, and Dan wants to go through all of them, both names, properly, with somebody else reading too.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "dawson",
+            "okafor",
+            "a_paramedic"
+          ]
+        }
+      ],
+      "accept_text": "Another one for the D's. Sit, sir, and I'll bring the whole drawer, and we'll go slowly.",
+      "turn_in_text": "There's a woman in Ratchet who keeps the books for three goblin captains, a Luisa Salazar, and her books go back to the first year. If a paramedic worked those docks and left with a caravan, it'll be in her ledgers. That's the best I can give you. Your friend's said thank you four times, very quietly, and he's put the card in his boot.",
+      "next_quest_id": "rq_dan_ratchet",
+      "recruit": "dan_warrior",
+      "with_recruit": "dan_warrior",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_dan_ratchet",
+      "title": "The Books at Ratchet",
+      "giver_npc_id": "rq_luisa_salazar",
+      "turn_in_npc_id": "rq_luisa_salazar",
+      "zone": "ratchet",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Two years ago a young Englishwoman, a medic and a very good one, worked the Ratchet docks for a month and then went south with a caravan. That's all Quince's margins said, and it's more than Dan has had in three years. Luisa Salazar keeps the books for three goblin captains in Ratchet, and her ledgers go back to the first year. Dan's standing on the dock looking at every face that goes past, in case. Ask Luisa what her books say.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_medic",
+            "the_caravan",
+            "where_it_went"
+          ]
+        }
+      ],
+      "accept_text": "Quince sent you? He sends me the lost ones, and I always look. Give me a minute with the old ledgers.",
+      "turn_in_text": "The caravan's route sheet has three stops on it, and the last one's a camp in the Southern Barrens that the Thornwatch rangers will know, past the raptor grounds. That was two years ago, and I don't know if it's still there. Tell your friend I'm sorry it isn't more. I know what it's like to look for a name on every list there is. I'd like him to find his.",
+      "next_quest_id": "rq_dan_caravan_route",
+      "recruit": "dan_warrior",
+      "with_recruit": "dan_warrior",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_dan_caravan_route",
+      "title": "The Dustroad Caravan",
+      "giver_npc_id": "rq_luisa_salazar",
+      "turn_in_npc_id": "sb_thornwatch",
+      "zone": "southern_barrens",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The Dustroad caravan went south two years ago with a load of salt and lamp oil and an English medic who called goblins soft lads. Its route ran straight through the raptor grounds in the Southern Barrens, which Dan says tells him everything about whoever planned it. Follow the route with him. Thornwatch Ranger Oggra keeps watch on the road south of Camp Taurajo, and she'll know the camp at the end of it if anybody does. Dan hasn't said a word since Ratchet that wasn't about the road.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_dan_caravan_route",
+          "count": 1,
+          "label": "Follow the caravan's old route through the raptor grounds"
+        }
+      ],
+      "accept_text": "Mind the raptors, the both of you. Nobody sensible goes that way.",
+      "turn_in_text": "The Dustroad lot? I remember them, they came through here two summers back and I told them not to take the raptor road, and they took it. They were making for the old trading camp out past the Field of Giants, where the kodo bones are. Nobody's camped there since that summer. I went out once and found it empty, with the fires cold. I'm sorry, big man. I'll walk you out there if you want.",
+      "next_quest_id": "rq_dan_empty_camp",
+      "recruit": "dan_warrior",
+      "with_recruit": "dan_warrior",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_dan_empty_camp",
+      "title": "Where the Trail Stops",
+      "giver_npc_id": "sb_thornwatch",
+      "turn_in_npc_id": "sb_thornwatch",
+      "zone": "southern_barrens",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The Dustroad caravan was making for an old trading camp out past the Field of Giants, among the kodo bones, and nobody's camped there since that summer. Oggra went out once and found the fires cold. Dan wants to see it himself. He hasn't said much since Ratchet, and on the walk out he says even less. Go with him to the empty camp.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Southern Barrens",
+          "radius": 5,
+          "count": 1,
+          "label": "Walk out to the empty camp with Dan",
+          "target_x": 141,
+          "target_y": 185
+        }
+      ],
+      "accept_text": "Out past the bones, then. I'll come as far as the ridge, and then I'll leave you two be.",
+      "turn_in_text": "He stood in the middle of it a long time, by the cold fire, with his hands in his pockets. There was nothing there, no graves, no wreck, just a camp that somebody left. Then he said she's a paramedic, she's tough, and she's out there somewhere doing the job, and that'll have to do. He asked me for a scrap of paper and wrote a note to leave at every hub, under both names. He didn't cry, not that I saw. He just said right then, and turned round and walked back to you lot.",
+      "next_quest_id": null,
+      "recruit": "dan_warrior",
+      "with_recruit": "dan_warrior",
+      "reward_exp": 1740,
+      "reward_gold": 6525,
+      "unique_item_defs": [],
+      "completes_bond": "dan_warrior"
+    },
+    {
+      "quest_id": "rq_sondre_bergen",
+      "title": "Some of Them Are from Bergen",
+      "giver_npc_id": "br_tf_hall_clerk",
+      "turn_in_npc_id": "br_tf_hall_clerk",
+      "zone": "brill",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Sondre taught sailing on the Hardangerfjord for four summers and was studying marine biology in Bergen when the worlds joined. He was twenty four. His parents and his sister Ingrid were in Bergen that week, and he still talks about them in the present tense. His first year here wasn't fine. There was a barn, and the storm in his hands got away from him, and nobody died, and he's been afraid of his own power ever since. Now a caravan trader has left word at Brill's Town Hall about a settlement of Norwegians on the Arathi coast, some of them from Bergen. Clerk Josiah Pell took the message down, and Sondre would like to hear it read out properly.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_message",
+            "the_settlement",
+            "the_road"
+          ]
+        }
+      ],
+      "accept_text": "The polite young man from the crypt, with the hands that hum. Sit, I've got your message here, and I've read it to myself twice already.",
+      "turn_in_text": "Take the copy, then, and take the road east with a caravan if you can find one, it's safer. The Arathi moors are open country, and the weather comes off that sea without asking anybody's permission. Your friend went very still when I said the word book. I've seen that stillness in this hall a great many times.",
+      "next_quest_id": "rq_sondre_storm",
+      "recruit": "sondre_stormbringer",
+      "with_recruit": "sondre_stormbringer",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_sondre_storm",
+      "title": "Without Any Distance",
+      "giver_npc_id": "br_tf_hall_clerk",
+      "turn_in_npc_id": "rq_solveig_bratland",
+      "zone": "arathi_east",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "You've joined a salt caravan heading for the Arathi coast, four wagons and a dozen drivers, and for three days the weather has held. Sondre has watched the sky the whole time. He says he can feel it building over the sea, the way he used to feel a squall coming down the fjord, and he's kept stepping away from the wagons when his hands start to crackle. On the open moor the storm finally comes. There's nowhere to shelter, and the only thing between the caravan and the sea is Sondre, with no distance at all. Stand with him, and get everybody through to Saltspur Landing.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_sondre_open_moor",
+          "count": 1,
+          "label": "Get the caravan through the storm on the moor"
+        }
+      ],
+      "accept_text": "Keep to the convoy, and keep your hood up. The sea out there has opinions.",
+      "turn_in_text": "You came through that? We watched it from the landing, the whole sky going white over the moor, and we thought nobody on that road would be left. The drivers say a young man held the wind off them with his bare hands, standing right in among the wagons. Come in, both of you, get by the stove. There's fish soup, and there's always fish soup. When you've eaten, he'll want the book, and I'll bring it.",
+      "next_quest_id": "rq_sondre_book",
+      "recruit": "sondre_stormbringer",
+      "with_recruit": "sondre_stormbringer",
+      "reward_exp": 2680,
+      "reward_gold": 10800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_sondre_book",
+      "title": "The Book at Saltspur Landing",
+      "giver_npc_id": "rq_solveig_bratland",
+      "turn_in_npc_id": "rq_solveig_bratland",
+      "zone": "arathi_east",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "Solveig Bratland keeps a book in a wooden box by the stove at Saltspur Landing. In the front are the names of everybody from Bergen who came through and is living, and in the back are the names of everybody who came through and didn't make it. She writes in both parts in the same careful hand. Sondre has eaten his soup and washed his bowl, which is what he does, and now he's sitting very straight with the box on the table in front of him. Speak to Solveig.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_book",
+            "haugen",
+            "what_happened"
+          ]
+        }
+      ],
+      "accept_text": "Let him sit with it as long as he likes. Nobody here will hurry him. We've all sat where he's sitting.",
+      "turn_in_text": "He read it, the whole page, and then he read it again with his finger under every word, the way a careful person reads. He sat with it till the stove burned down, and I didn't put more wood on. This morning he made the fire before anybody was up. He told me his mother taught geography and his father taught music, and Ingrid wanted to be a vet. He said taught, and wanted, and then he stopped and listened to himself say it. He'll be all right, I think, though it won't be soon.",
+      "next_quest_id": null,
+      "recruit": "sondre_stormbringer",
+      "with_recruit": "sondre_stormbringer",
+      "reward_exp": 4020,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "completes_bond": "sondre_stormbringer"
+    },
+    {
+      "quest_id": "rq_seb_tanaris",
+      "title": "A Grill in the Desert",
+      "giver_npc_id": "br_tf_farmer",
+      "turn_in_npc_id": "br_tf_farmer",
+      "zone": "brill",
+      "level_min": 8,
+      "level_max": 8,
+      "description": "Sebastian ran a busy grill kitchen in Buenos Aires and every Saturday cooked asado for twenty, his whole family, without ever once sitting down. He landed among the Forsaken in Western Tirisfal with his grandmother Nelida's chimichurri recipe in his wallet, and the dead don't eat much, which was the hardest thing he's ever had to accept. He hasn't found one of his twenty people on any list, and he doesn't talk about it. He talks about food instead. Farmer Hiram Doyle grows grey pumpkins that taste of nothing, and Sebastian's been trying to cook him something he can taste. Yesterday Hiram mentioned something a caravan told him, and Sebastian dropped a whole tray.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_camp",
+            "the_grill",
+            "the_road"
+          ]
+        }
+      ],
+      "accept_text": "Your friend dropped a tray of my pumpkins, you know. I don't mind, they don't taste of anything. He's been pacing my field since.",
+      "turn_in_text": "Go on, then, the both of you, and don't let him stop at every campfire on the way, though he will. He made me a stew last week, out of these pumpkins, and I tasted it. I tasted it, for the first time since I came back, and Clara cried into her apron. If those people in the desert are his, they're lucky, and if they're not, they will be, once he's cooked for them.",
+      "next_quest_id": "rq_seb_caravan_road",
+      "recruit": "sebastian_bloodmage",
+      "with_recruit": "sebastian_bloodmage",
+      "reward_exp": 620,
+      "reward_gold": 2400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_seb_caravan_road",
+      "title": "He Cooks for Every Camp",
+      "giver_npc_id": "br_tf_farmer",
+      "turn_in_npc_id": "rq_ruben_ojeda",
+      "zone": "northern_tanaris",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "The road to Tanaris is long, and Sebastian has cooked at every camp along it, because he can't help himself. He grilled for a goblin road crew in the Barrens, made soup for a tauren family in the Needles and fed a whole salt caravan on the Shimmering Flats out of one pot. Now you're on the old caravan road in Northern Tanaris, and there's smoke on the horizon that he swears is a proper parrilla. The smell of his cooking has been following you for days, and so have the desert's hungry things. Get him to the smoke.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_seb_caravan_road",
+          "count": 1,
+          "label": "Get Sebastian down the caravan road to the camp"
+        }
+      ],
+      "accept_text": "Don't let him stop at every campfire. He will anyway. Bring me back the recipe, whatever it is.",
+      "turn_in_text": "Who's this, then, with the red hands and the face like he's seen a ghost? From Buenos Aires? Sit, sit, che, there's meat on the fire and wine that isn't really wine. We're the Ojedas, from Mataderos, my wife and my kids and my wife's whole family, and we've run this grill since the first week. Cruz, you said? Give me a minute, I'll get my wife, she knows everybody.",
+      "next_quest_id": "rq_seb_strangers",
+      "recruit": "sebastian_bloodmage",
+      "with_recruit": "sebastian_bloodmage",
+      "reward_exp": 3190,
+      "reward_gold": 12300,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_seb_strangers",
+      "title": "An Empty Chair",
+      "giver_npc_id": "rq_ruben_ojeda",
+      "turn_in_npc_id": "rq_ruben_ojeda",
+      "zone": "northern_tanaris",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "The Ojedas are from Buenos Aires, from Mataderos, and they've run their grill in the Tanaris desert since the first week of the Integration. There are thirty of them in the camp, loud and warm and arguing about football. Sebastian is standing by their fire with his hands at his sides, waiting. Ruben Ojeda has gone to fetch his wife, because she knows everybody, and he's come back with her and a bundle of creased lists. Hear what they've got to say.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_cruz_family",
+            "the_lists",
+            "stay_the_night"
+          ]
+        }
+      ],
+      "accept_text": "Sit down before you fall down, che. My wife's coming, and she never forgets a face or a name.",
+      "turn_in_text": "We didn't know them, and I'm sorry for it. He took it standing up, and then he asked if he could use the fire. We said yes, and he cooked for all thirty of us until the stars came out, and he made a chimichurri from a little card in his wallet that made my mother in law cry. Then he sat down to eat with us, and my wife says that was the strangest part, the way he sat like he'd never done it before. He left at dawn. He said he was going home to open a grill and stop waiting.",
+      "next_quest_id": null,
+      "recruit": "sebastian_bloodmage",
+      "with_recruit": "sebastian_bloodmage",
+      "reward_exp": 4785,
+      "reward_gold": 18450,
+      "unique_item_defs": [],
+      "completes_bond": "sebastian_bloodmage"
+    },
+    {
+      "quest_id": "rq_sophia_list",
+      "title": "Her Mother's Name",
+      "giver_npc_id": "rq_lists_quince",
+      "turn_in_npc_id": "rq_lists_quince",
+      "zone": "undercity",
+      "level_min": 11,
+      "level_max": 11,
+      "description": "Sophia was a conference interpreter in Brussels for fourteen years, the invisible voice in the headset, and very good at it. Her father is Portuguese and her mother is Greek, from Thessaloniki, and her father was diagnosed with dementia when she was thirty nine. Her mother looked after him, and Sophia flew home every month. When the worlds joined, Greece and Belgium came down on different sides of a mountain range, and she's worked out what that means more carefully than she's admitted to anyone. Now a Greek trader has left a list at Clerk Quince's desk, from a settlement of people from Thessaloniki on the far side of the mountains. Quince sent word that her mother's name is on it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_list",
+            "the_settlement",
+            "her_father"
+          ]
+        }
+      ],
+      "accept_text": "You must be the interpreter. Sit down, madam. I've got the list out already, and I've put a marker in it so you don't have to look for long.",
+      "turn_in_text": "Southshore, then, on the coast below the mountains, and the pass over Berard's Talon is the only way across that doesn't take a month. She's written down every word I've said, in a notebook, in two languages, which I find oddly touching. Go carefully, the two of you. That pass doesn't care how clever anybody is.",
+      "next_quest_id": "rq_sophia_crossing",
+      "recruit": "sophia_mage",
+      "with_recruit": "sophia_mage",
+      "reward_exp": 740,
+      "reward_gold": 2600,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_sophia_crossing",
+      "title": "The Crossing",
+      "giver_npc_id": "rq_eleni_dias",
+      "turn_in_npc_id": "rq_eleni_dias",
+      "zone": "silverpine_south",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Her parents are on the far side of the mountains, on the coast below Southshore, and the only way across that doesn't take a month is the high pass over Berard's Talon. For two years Sophia was competent and assumed she wasn't, and she's still frightened of how strong her magic is. She's decided she's not going to be frightened on this road. Cross the pass with her, and get her down to the coast. At the bottom there's a house with a coffee pot always on the stove.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_sophia_crossing",
+          "count": 1,
+          "label": "Cross the pass over Berard's Talon"
+        }
+      ],
+      "accept_text": "Go carefully, madam. I'd like to hear how it ends, whichever way.",
+      "turn_in_text": "Is that you, Sophia? Sophia mou, koukla mou, is it you? Come here, come here, let me look at you. I didn't think, I didn't dare think. Three years I've read every list for your name and you weren't on any of them, because you'd never put yourself on a list, would you, you'd think you were bothering somebody. Your father's outside, in the sun. Go slowly with him, my love. Go very slowly.",
+      "next_quest_id": "rq_sophia_her_father",
+      "recruit": "sophia_mage",
+      "with_recruit": "sophia_mage",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_sophia_her_father",
+      "title": "A Polite Visitor",
+      "giver_npc_id": "rq_eleni_dias",
+      "turn_in_npc_id": "rq_eleni_dias",
+      "zone": "southshore",
+      "level_min": 20,
+      "level_max": 20,
+      "description": "Eleni Dias is thin and tired and so glad to see her daughter that she couldn't speak for a long time, and then couldn't stop. Joao Dias is sitting on a chair outside the house in the sun, with a blanket over his knees, watching the boats. He was polite to Sophia when she walked up. He was polite to her the way he'd be polite to any visitor, and he asked her if she'd come to see his wife. Sophia has decided to stay a week. Sit with Eleni while she does.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "joao",
+            "the_week",
+            "the_last_day"
+          ]
+        }
+      ],
+      "accept_text": "Sit with me, would you? She's out there with him again. I can't watch, and I can't not watch.",
+      "turn_in_text": "She's going back with you, she says, because her work's on your side of the mountains, and she's right, it is. She's going to write to me every week, she says, and she will, she's always done exactly what she says. On the last morning he looked at her a long time and called her Eleni. That's my name. She said thank you, papa, and kissed his head. I think she knows it was the best he had to give her. Bring her back to me, when you can.",
+      "next_quest_id": null,
+      "recruit": "sophia_mage",
+      "with_recruit": "sophia_mage",
+      "reward_exp": 1950,
+      "reward_gold": 7275,
+      "unique_item_defs": [],
+      "completes_bond": "sophia_mage"
+    },
+    {
+      "quest_id": "rq_hana_lists",
+      "title": "No Tamihanas",
+      "giver_npc_id": "as_tf_hall_scribe",
+      "turn_in_npc_id": "as_tf_hall_scribe",
+      "zone": "astranaar",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Hana was a surf lifeguard at Port Waikato for fourteen summers, in a red and yellow cap that the sun has faded nearly pink. Her parents, her little brothers and her uncle Rawiri were all at the beach for her birthday the morning the worlds joined, and she was on patrol a hundred metres down the sand. She hasn't seen any of them since. She's been putting off the big lists at Astranaar for three years, because while she doesn't look, everybody's still on the beach. Scribe Ilthara keeps the Sentinels' records and every newcomer list that comes into Ashenvale. Hana's asked you to stand next to her and do the asking.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_lists",
+            "tamihana",
+            "new_zealand"
+          ]
+        }
+      ],
+      "accept_text": "The young shaman with the faded cap. Sit, both of you. The newcomer lists are in the long cabinet, and I know them better than I'd like.",
+      "turn_in_text": "I'm so sorry, there was nothing. I read every one twice, and she read them a third time over my shoulder. She's gone out to stand by the lake, and she's looking at the water the way she always does, counting. She said she's going on to the coast anyway, to look at the sea, because it's what she does when she can't do anything else. There's a storm coming in off the ocean tonight. You'd better go with her.",
+      "next_quest_id": "rq_hana_wreck",
+      "recruit": "hana_shaman",
+      "with_recruit": "hana_shaman",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_hana_wreck",
+      "title": "Between the Flags",
+      "giver_npc_id": "as_tf_hall_scribe",
+      "turn_in_npc_id": "astranaar_sentinel_liaison",
+      "zone": "ashenvale_west",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Hana went on to the Zoram coast anyway, because she always feels better near the sea, and the storm came in off the ocean the way Scribe Ilthara said it would. There's a ship breaking up on the reef, a goblin trader with its sails in rags, and there are sailors in the water. Nobody on that ship can swim. Hana's already got her cap on backwards and her boots off. Hold the beach while she goes in for the crew, because everything on that coast that feeds on wrecks is coming down to the water. Afterwards, the Sentinels will want to know what happened.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_hana_wreck",
+          "count": 1,
+          "label": "Hold the beach while Hana goes in for the crew"
+        }
+      ],
+      "accept_text": "The coast in a storm. Keep away from the water, both of you. She won't, will she?",
+      "turn_in_text": "Nine goblin sailors carried up off the Zoram coast this morning, every one alive, and the Sentinels on the bluffs watched the whole thing. They say the newcomer girl went into the surf eleven times. They say she shouted at the sailors to stop struggling, the same way, every time, short and loud, and that they did what she said. Our scouts have pulled people off that reef before. They've never pulled off everyone. Go and sit with her.",
+      "next_quest_id": "rq_hana_black_rocks",
+      "recruit": "hana_shaman",
+      "with_recruit": "hana_shaman",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_hana_black_rocks",
+      "title": "Somewhere",
+      "giver_npc_id": "astranaar_sentinel_liaison",
+      "turn_in_npc_id": "astranaar_sentinel_liaison",
+      "zone": "astranaar",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Every sailor came off the reef alive, and Hana carried most of them. Afterwards she sat down on the black rocks above the tideline with a blanket round her shoulders, and she hasn't moved much since. The goblins brought her a mug of something hot, and she's holding it without drinking it. Sentinel Shalasyr came down from the bluffs with the morning patrol, and she's been watching Hana the way the Sentinels watch anybody they've decided to keep. Talk to the Sentinel about what happens now.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sailors",
+            "hana",
+            "the_coast"
+          ]
+        }
+      ],
+      "accept_text": "She's still on the rocks. I've told my scouts to leave her be. She's earned the rocks.",
+      "turn_in_text": "She came up from the rocks about midday and said, out loud, to nobody, that her family's somewhere, and that she's not going to find out where by standing still. Then she asked me if the Sentinels wanted somebody to teach the coast patrol to swim, and I said yes before she'd finished asking. She's keeping her own list now, every name of her family, so she'll know them when they turn up. She'll check the big lists every season. I think she'll be checking them for a long time.",
+      "next_quest_id": null,
+      "recruit": "hana_shaman",
+      "with_recruit": "hana_shaman",
+      "reward_exp": 2340,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "completes_bond": "hana_shaman"
+    },
+    {
+      "quest_id": "rq_rosa_bounty",
+      "title": "She Knows What a Caravan Is",
+      "giver_npc_id": "cb_caravan_master",
+      "turn_in_npc_id": "cb_caravan_master",
+      "zone": "central_barrens",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Rosa guided safaris in the Tanzanian bush for eight years, and she learned there that a predator isn't cruel and hunger isn't personal. Here the animals think, and her first year was the worst of her life, because she was outclassed by quilboar, of all things. She's better now, mostly. But a hyena matriarch has been taking caravans on the Crossroads road all season, and she's made a fool of Rosa twice. Caravan-Master Dogan Ironcart has put a bounty on her head, and Rosa's going back for her. She'd like you to hear what Dogan knows, because she says she's too angry to listen properly.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_matriarch",
+            "the_bounty",
+            "the_two_times"
+          ]
+        }
+      ],
+      "accept_text": "The tracker again? Twice she's gone out, and twice that hyena's walked rings round her. Come to collect, or come to be embarrassed?",
+      "turn_in_text": "Bring me her ears and the bounty's yours, that's the deal, and I've got four caravan masters who'll add to it. The pack beds down near the Kodo Graveyard, my outriders say. Your tracker's sitting on my water barrel with her eyes shut, not moving at all. I asked her what she was doing and she said she was being a hyena. I'll never understand newcomers.",
+      "next_quest_id": "rq_rosa_matriarch",
+      "recruit": "rosa_hunter",
+      "with_recruit": "rosa_hunter",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_rosa_matriarch",
+      "title": "Four Seconds Ahead",
+      "giver_npc_id": "cb_caravan_master",
+      "turn_in_npc_id": "cb_caravan_master",
+      "zone": "central_barrens",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Twice Rosa tracked the matriarch, and twice the matriarch led her in a circle or came at her from behind. This time she's not tracking. She's sat on Dogan's water barrel for an hour with her eyes shut, working out where a clever, hungry hyena would want to be tomorrow, and then she's going to be there first. The pack beds down near the Kodo Graveyard. Go with her, keep very quiet, and be ready when the pack finds out it's been outthought.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_rosa_matriarch",
+          "count": 1,
+          "label": "Get ahead of the matriarch's pack"
+        }
+      ],
+      "accept_text": "Her ears, mind. Not a story about her ears.",
+      "turn_in_text": "You let her go? You had her, and you let her go? A hundred and thirty gold, and you set fire to the grass instead! My outriders say the whole pack ran south past the Field of Giants and hasn't come back, and the road's been clean for six days, and that's the only reason I'm not throwing you out. Four caravan masters want their bounty money back. Your tracker says hunger isn't personal. I said neither is a bounty, and she laughed at me.",
+      "next_quest_id": "rq_rosa_the_sea",
+      "recruit": "rosa_hunter",
+      "with_recruit": "rosa_hunter",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_rosa_the_sea",
+      "title": "The First Time",
+      "giver_npc_id": "cb_caravan_master",
+      "turn_in_npc_id": "rt_tf_az_sailor",
+      "zone": "ratchet",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "The road's clean, the pack's gone south, and four caravan masters are furious with Rosa for not collecting the bounty. She doesn't care in the slightest. She grew up in Madrid, spent eight years in the Tanzanian bush and three years in the Barrens, and she's never once seen the sea, not properly, not up close. She's walking to Ratchet, which is the nearest bit of coast, and she says she's going to take her boots off. Walk down to the water with her.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Ratchet",
+          "radius": 6,
+          "count": 1,
+          "label": "Walk down to the water at Ratchet with Rosa",
+          "target_x": 66,
+          "target_y": 14
+        }
+      ],
+      "accept_text": "Go and look at your sea, then. And tell her the next time a beast needs killing, I'm calling somebody else.",
+      "turn_in_text": "Is that your friend, the one in the water up to her knees with her boots in her hand? She walked straight down the beach past my boat, dropped her pack, and just kept going in. Then she started laughing, and she hasn't stopped. A sailor asked her if she was all right, and she told him she'd been owed this for thirty eight years. I've been at sea since I was twelve, and I'd forgotten what it looks like the first time. Thanks for reminding me.",
+      "next_quest_id": null,
+      "recruit": "rosa_hunter",
+      "with_recruit": "rosa_hunter",
+      "reward_exp": 1380,
+      "reward_gold": 5925,
+      "unique_item_defs": [],
+      "completes_bond": "rosa_hunter"
+    },
+    {
+      "quest_id": "rq_pavlo_report",
+      "title": "An Engineer, Rising Fast",
+      "giver_npc_id": "sep_tf_keep_scribe",
+      "turn_in_npc_id": "sep_tf_keep_scribe",
+      "zone": "sepulcher",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Pavlo taught history to fourteen year olds in Lviv for sixteen years, the same four wars every spring, and he knows how ordinary people end up doing terrible things. His wife Oksana died when their son Andriy was fifteen, and Pavlo raised the boy alone. They argued about history at dinner every night. Andriy was studying engineering in Krakow when the worlds joined, and Pavlo has looked for him on every list since. Now a Pale Flame scout's report has come through the Sepulcher, and Scribe Hester Vale has read it twice. Pavlo would like you to hear it with him, because he says his hands won't hold the paper still.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_report",
+            "the_crusade",
+            "a_truce"
+          ]
+        }
+      ],
+      "accept_text": "The big gentle one who holds the south road. Sit down, sir, before I read this to you. I'd rather you were sitting for it.",
+      "turn_in_text": "I'll write you a truce letter under the Commander's seal, for whatever a Forsaken seal is worth to those people. They've honoured truces before for prisoner exchanges, mostly, though not always. He's been sitting with his tea flask in both hands this whole time, and he hasn't drunk from it once. I've seen the living do that when they're very frightened, and trying not to be.",
+      "next_quest_id": "rq_pavlo_truce_road",
+      "recruit": "pavlo_knight",
+      "with_recruit": "pavlo_knight",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_pavlo_truce_road",
+      "title": "Under a White Flag",
+      "giver_npc_id": "sep_tf_keep_scribe",
+      "turn_in_npc_id": "rq_andriy_hryn",
+      "zone": "western_tirisfal",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Pavlo has the Sepulcher's truce letter in his jacket and a white flag tied across his shield. The road to the Crusade's outpost in Western Tirisfal runs through Nightmare Vale, where the worgs hunt and where the Crusade's newest converts haven't always learned what a white flag means. Pavlo won't put the flag down, and he won't hit anybody harder than he has to while it's on his shield. Get him through the vale to the outpost, and ask for Andriy by name. Pavlo's been quiet the whole way from the Sepulcher, and he's carrying the flag very carefully.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_pavlo_truce_road",
+          "count": 1,
+          "label": "Get Pavlo through Nightmare Vale under the truce flag"
+        }
+      ],
+      "accept_text": "Carry it openly, and ask for him by name. And come back, sir. The children would miss you.",
+      "turn_in_text": "Is that you, Papa, is it really you? I thought you were dead, I was certain, the brothers said the dead walk in Silverpine and I prayed for you every night. Look at you, you're huge, you're carrying a shield. Under truce, yes, of course, I'll sit with you as long as they allow. There's so much I want to tell you, Papa. The Crusade saved my life.",
+      "next_quest_id": "rq_pavlo_andriy",
+      "recruit": "pavlo_knight",
+      "with_recruit": "pavlo_knight",
+      "reward_exp": 920,
+      "reward_gold": 3950,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_pavlo_andriy",
+      "title": "How Ordinary People",
+      "giver_npc_id": "rq_andriy_hryn",
+      "turn_in_npc_id": "rq_andriy_hryn",
+      "zone": "western_tirisfal",
+      "level_min": 14,
+      "level_max": 14,
+      "description": "Andriy Hryn is twenty six now, in Scarlet tabard and engineer's apron, with his mother's eyes and his father's broken way of laughing. He's alive, and he's well, and he's so glad to see his father that he can't sit still. The brothers at the outpost gate have given them two hours under the white flag. Pavlo has sat down on a log across from his son, the way he used to sit across a dinner table from him, and he's put his tea flask down between them. Speak to Andriy.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "what_happened",
+            "why_the_crusade",
+            "come_home"
+          ]
+        }
+      ],
+      "accept_text": "Sit with us, please, you're his friend. He's going to argue with me, I can tell, he's got his history face on.",
+      "turn_in_text": "Two hours, and he used everything, every war he ever taught me, every speech, every list of names. He told me how the good men in the books always believed they were the good men. I listened to every word, I promise you I did, he's my father. But he's wrong about this. I hugged him, and I told him I love him, and I do. Then I went back inside, because the bell was ringing. Look after him. He walks like an old man now, and he never used to.",
+      "next_quest_id": null,
+      "recruit": "pavlo_knight",
+      "with_recruit": "pavlo_knight",
+      "reward_exp": 1380,
+      "reward_gold": 5925,
+      "unique_item_defs": [],
+      "completes_bond": "pavlo_knight"
+    },
+    {
+      "quest_id": "rq_haruto_hand",
+      "title": "Only When I'm Tired",
+      "giver_npc_id": "sp_pyre_cipher_clerk",
+      "turn_in_npc_id": "sp_pyre_cipher_clerk",
+      "zone": "silverpine_south",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Haruto practised calligraphy in Kanazawa for thirty one years, and his master didn't praise him once for the first eleven. Here an old tauren carver called Hrunn taught him runework for a year, then died of his wounds, and Haruto finished the rest alone from notes. Now he copies the standing stones of Silverpine before the dark from the keep wears their runes away, and his copies will be the only record that exists. This morning he told you his right hand has started to shake. Cipher-Clerk Avery Lusk was sent from the Undercity to copy every marking in the south, and Haruto would like to know what he's found near the keep.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_oldest_stones",
+            "the_fading",
+            "his_copies"
+          ]
+        }
+      ],
+      "accept_text": "Master Nakamura's friend. He doesn't bring friends, so you'll forgive me for staring. What does he need?",
+      "turn_in_text": "I'll lend you my rubbings of the approach, though they're poor next to his. Take him in the morning, when he's rested, if you can. I've watched him work for a year, and I've never once seen his hand do anything it didn't mean to. Last week I did, for a moment. I didn't say anything, and I'm not going to.",
+      "next_quest_id": "rq_haruto_oldest_stones",
+      "recruit": "haruto_runemaster",
+      "with_recruit": "haruto_runemaster",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_haruto_oldest_stones",
+      "title": "The Last Stroke",
+      "giver_npc_id": "sp_pyre_cipher_clerk",
+      "turn_in_npc_id": "rq_edrin",
+      "zone": "silverpine_south",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "The seven oldest stones stand at the edge of burned Pyrewood, in the shadow of the keep, and their runes have a year left, perhaps two. Haruto means to copy all seven and cut the last rune of his reference into the seventh himself, as his master would have. He's brought his brush roll and a chisel, and he's rested, and he's told you nothing more about his hand. Keep Pyrewood's things off him while he works. Afterwards, his student Edrin is waiting back at the camp.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_haruto_oldest_stones",
+          "count": 1,
+          "label": "Guard Haruto at the oldest stones"
+        }
+      ],
+      "accept_text": "Go in the morning. And whatever happens with his hand, don't look at it while he's working.",
+      "turn_in_text": "He came back with the copies of six stones, perfect, and a seventh with one stroke gone wrong in it, a little crooked line where his hand shook. He gave me the chisel and the copy and said cut it. So I cut it, while he watched, and it was right. He said it was very good. He's never said that to anybody, not once, Master Hrunn's notes say he never heard it either. Then he turned away from me, but I could see his shoulders.",
+      "next_quest_id": "rq_haruto_reference",
+      "recruit": "haruto_runemaster",
+      "with_recruit": "haruto_runemaster",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_haruto_reference",
+      "title": "Good Enough",
+      "giver_npc_id": "rq_edrin",
+      "turn_in_npc_id": "rq_edrin",
+      "zone": "silverpine_south",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Edrin is a young Forsaken who's been Haruto's student for a year, and he cut the last rune of the reference into the seventh stone while his master watched. Haruto praised him for it, which he has never done for anyone, and then turned away. Now Haruto's sitting by the fire with his right hand folded inside his left, drinking tea in silence, and Edrin keeps looking at him and then at the reference on the table. The reference is six hundred pages in Haruto's hand, and it isn't finished. Talk to Edrin, who's been waiting for somebody to ask.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_reference",
+            "his_hand",
+            "the_students"
+          ]
+        }
+      ],
+      "accept_text": "Sit down, if you like. He won't mind. He's been very quiet, quieter than usual, which is very quiet.",
+      "turn_in_text": "He gave it to us tonight, the whole reference, to me and to Sorrel, and he said we're to finish it, every rune form that's left, and that he'll check our work until his hand won't hold a brush. He said four students would be better, and that he'd take two more if they were good enough. I think he means it. I think he's frightened, and I've never seen him frightened. Then he asked me to leave you two by the fire. He said there was something he'd waited twenty years to say out loud.",
+      "next_quest_id": null,
+      "recruit": "haruto_runemaster",
+      "with_recruit": "haruto_runemaster",
+      "reward_exp": 1500,
+      "reward_gold": 5437,
+      "unique_item_defs": [],
+      "completes_bond": "haruto_runemaster"
+    },
+    {
+      "quest_id": "rq_marta_pump",
+      "title": "The Main Pump",
+      "giver_npc_id": "nb_assayer",
+      "turn_in_npc_id": "nb_assayer",
+      "zone": "northern_barrens",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Marta fixed industrial sewing machines in a plant in Lodz for nineteen years, diagnosing them by the sound, and in all that time the managers called her by her first name and nothing else. Her husband Tomasz worked the other shift for fifteen of those years, and he sang badly in the kitchen every morning while she pretended to hate it. He was on his way to work when the worlds joined. Now she keeps the pumps and carts of the Boulder Lode Mine running for a third of what the goblins charge, and the main pump, deep in the lower levels, is dying. Assayer Brindle Tock reads the rig gauges and has threatened her twice and sent her work three times. Hear what he says about it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_pump",
+            "the_lower_levels",
+            "about_marta"
+          ]
+        }
+      ],
+      "accept_text": "The Polish one sent you? Course she did. She thinks I can't read my own gauges, and she's right, which is worse.",
+      "turn_in_text": "Clear the deep workings, then, the Company's overseer and that rock thing that's been chewing the pipes, and let her at the pump. If she fixes it, I'll eat my own gauges. And tell her there's a workshop by the pumps that's been empty since the last mechanic ran off screaming. I'm not offering it to her, you understand. I'm just saying it exists.",
+      "next_quest_id": "rq_marta_lower_levels",
+      "recruit": "marta_tinker",
+      "with_recruit": "marta_tinker",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_marta_lower_levels",
+      "title": "Somebody Has to Clear It First",
+      "giver_npc_id": "nb_assayer",
+      "turn_in_npc_id": "nb_assayer",
+      "zone": "boulder_lode_mine",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "The main pump sits in the deepest workings of the Boulder Lode Mine, and the water's climbing toward it a little more every day. The Venture Company's overseer thinks the deep workings are his, and a rock elemental that woke when they blasted too deep has been chewing the pipes for a month. Marta's going down with her toolbag and her brass oil can. Clear the way, and stand by her at the pump while she listens to it. She says it's going to take her an hour and that she doesn't want to be talked to for any of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Venture Co. Overseer",
+          "count": 1,
+          "zone": "boulder_lode_mine"
+        },
+        {
+          "type": "kill",
+          "target": "Cavern Rock Elemental",
+          "count": 1,
+          "zone": "boulder_lode_mine"
+        },
+        {
+          "type": "explore",
+          "target": "Boulder Lode Mine",
+          "target_x": 34,
+          "target_y": 14,
+          "radius": 3,
+          "count": 1,
+          "label": "Stand by Marta at the main pump"
+        }
+      ],
+      "accept_text": "Mind the water, it's deeper than it looks. And if she fixes it, don't tell her I was surprised.",
+      "turn_in_text": "It's running again, I can hear it from up here, like it's new, which it isn't, it's older than me. She took it apart in the dark, up to her knees in water, and put it back together with a bent nail and something she pulled off the overseer's lamp. Fine, I said it existed, the workshop, and now it's hers. Bench, tools, window, and a hook for a sign. She asked me if she could put her whole name on the sign, and I didn't understand the question.",
+      "next_quest_id": "rq_marta_hubs",
+      "recruit": "marta_tinker",
+      "with_recruit": "marta_tinker",
+      "reward_exp": 1000,
+      "reward_gold": 3625,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_marta_hubs",
+      "title": "One More Time",
+      "giver_npc_id": "nb_assayer",
+      "turn_in_npc_id": "as_tf_hall_scribe",
+      "zone": "northern_barrens",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Marta has the workshop by the pumps, with a bench and a window and a hook for a sign. She hasn't put the sign up yet. Before she does, she wants to go to every hub she can reach and read the lists one more time, for Tomasz and for their boys, Kuba and Piotr. She's checked the Polish lists every season for three years. This time she wants somebody with her, because she says she's tired of reading them on her own. Go with her to the lists at the Crossroads, at Ratchet and at Astranaar.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Crossroads",
+          "radius": 5,
+          "count": 1,
+          "label": "Read the lists at the Crossroads with Marta",
+          "target_x": 52,
+          "target_y": 65
+        },
+        {
+          "type": "explore",
+          "target": "Ratchet",
+          "radius": 5,
+          "count": 1,
+          "label": "Read the lists at Ratchet with Marta",
+          "target_x": 36,
+          "target_y": 50
+        },
+        {
+          "type": "explore",
+          "target": "Astranaar",
+          "radius": 5,
+          "count": 1,
+          "label": "Read the lists at Astranaar with Marta",
+          "target_x": 59,
+          "target_y": 14
+        }
+      ],
+      "accept_text": "Go on, then. And tell her the pump hasn't missed a beat since. She'll pretend she doesn't care.",
+      "turn_in_text": "Nothing, I'm afraid, not on any list I keep. No Tomasz Kowalski, no Kuba, no Piotr, not here and not on the copies from the other hubs either. She stood at my cabinet a long time after I'd finished, with her hand on the drawer. Then she said her husband always sang in the kitchen, badly, and that he'd sing in any kitchen, wherever he is. She said she's going to stop waiting at the door. She asked me for paper and wrote a note for every hub, under her own whole name, saying where she'll be.",
+      "next_quest_id": null,
+      "recruit": "marta_tinker",
+      "with_recruit": "marta_tinker",
+      "reward_exp": 1500,
+      "reward_gold": 5437,
+      "unique_item_defs": [],
+      "completes_bond": "marta_tinker"
+    },
+    {
+      "quest_id": "rq_minh_list",
+      "title": "A Full Day Unopened",
+      "giver_npc_id": "nb_sludge_inspector",
+      "turn_in_npc_id": "nb_sludge_inspector",
+      "zone": "northern_barrens",
+      "level_min": 16,
+      "level_max": 16,
+      "description": "Minh was an air traffic controller in Ho Chi Minh City for twenty years, in a dark room, with forty aircraft at a time in his care. He was in the middle of a handover when the worlds joined, and he'd just said you have control. His daughter Linh is a violinist who went to study in Melbourne, and before she left she gave him a tuning fork, so he'd always have her A. Here he keeps a watch over a dry riverbed in the Northern Barrens where time slips, a rota of one that nobody asked for. Salvager Nix Cogsprocket brought him a list yesterday, from a camp of Australians that includes people from Melbourne. Minh's held it for a full day without opening it. Ask Nix where it came from.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_list",
+            "minh",
+            "the_riverbed"
+          ]
+        }
+      ],
+      "accept_text": "You're with the time man? He's still holding that list, isn't he. He's been holding it since noon yesterday like it's going to go off.",
+      "turn_in_text": "Look, I'll level with you. I don't know what's on it, I didn't read it, I'm a salvager, not a busybody. Go and sit on that ridge with him. The riverbed's been doing something new this week, water coming down it that isn't there, and things in the water, and I don't like any of it. He's been up there alone for three years. Somebody should be with him when he opens it.",
+      "next_quest_id": "rq_minh_riverbed",
+      "recruit": "minh_chronomancer",
+      "with_recruit": "minh_chronomancer",
+      "reward_exp": 1080,
+      "reward_gold": 4100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_minh_riverbed",
+      "title": "You Have Control",
+      "giver_npc_id": "nb_sludge_inspector",
+      "turn_in_npc_id": "rq_kazra",
+      "zone": "northern_barrens",
+      "level_min": 16,
+      "level_max": 16,
+      "description": "The time slip in the dry riverbed below Minh's ridge is growing every night, and now whole stretches of some other year are coming through it, water and beasts and harpies in mid dive. Minh has held that riverbed alone for three years, and he's never once let anybody else take a side. Tonight he can't hold both. Take the right bank while he holds the left, and keep whatever comes through off him while he closes it. He's training two young orc shamans to help him, and one of them is waiting on the ridge to see if he comes back.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_minh_riverbed",
+          "count": 1,
+          "label": "Hold the right bank while Minh closes the slip"
+        }
+      ],
+      "accept_text": "Go on up. And if he says he's fine, he isn't. He always says he's fine.",
+      "turn_in_text": "You came back, the both of you. I watched from up here and I couldn't help, he made me promise to stay on the ridge. He's never let anybody hold a side before, not me, not Thokk, nobody. He's sitting by the fire now with the list in his hands, and he's opened the first fold. Sit with him, please. I'll keep the watch.",
+      "next_quest_id": "rq_minh_opens_it",
+      "recruit": "minh_chronomancer",
+      "with_recruit": "minh_chronomancer",
+      "reward_exp": 1080,
+      "reward_gold": 4100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_minh_opens_it",
+      "title": "The A Note",
+      "giver_npc_id": "rq_kazra",
+      "turn_in_npc_id": "rq_kazra",
+      "zone": "northern_barrens",
+      "level_min": 16,
+      "level_max": 16,
+      "description": "The riverbed's closed, and Minh is sitting by the fire on his ridge with the list from the Southern Cross camp open on his knees. He's read it once already. He's reading it again, with his finger under every line, the way he used to check a flight strip. The tuning fork is in his other hand. Kazra, the young orc shaman he's been training, is keeping the watch for him, and keeps looking back at the fire. Talk to her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_list",
+            "the_fork",
+            "the_watch"
+          ]
+        }
+      ],
+      "accept_text": "Keep your voice down, please. He's reading it again. I don't think he knows I can see his face from here.",
+      "turn_in_text": "He didn't say anything for a very long time. Then he took the fork off his neck, and struck it on his knee, and held it up, and we all listened to the note until it was gone. After that he stood up and asked me and Thokk if we'd keep the watch tomorrow, the whole day, without him. He's never asked that. We said yes. He went down to the river in the morning and sat on a rock all day, and nothing went wrong, and that was the worst thing and the best thing, he said.",
+      "next_quest_id": null,
+      "recruit": "minh_chronomancer",
+      "with_recruit": "minh_chronomancer",
+      "reward_exp": 1620,
+      "reward_gold": 6150,
+      "unique_item_defs": [],
+      "completes_bond": "minh_chronomancer"
+    },
+    {
+      "quest_id": "rq_bakyt_third_leg",
+      "title": "The Third Leg",
+      "giver_npc_id": "tm_tf_hill_shepherd",
+      "turn_in_npc_id": "tm_tf_hill_shepherd",
+      "zone": "tarren_mill",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Bakyt took herds up to the high pastures of the Tian Shan for forty years, the sixth generation of his family to walk that route. His sons went to Bishkek and wouldn't take it on, and his first eagle, Ak-Kanat, died the year before the worlds joined. He landed in the Hillsbrad hills with his eagle glove on his hand, empty. Now he has a young eagle called Jeldyz, and he's mapped a route of his own across the high pasture of Eastern Hillsbrad, spring and autumn, walked often enough that somebody could follow it after him. Two legs are done. The third crosses high ground where something has been taking the herders' animals. Shepherd Gil keeps a flock out of Tarren Mill, and he knows what's been lost.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_losses",
+            "the_high_ground",
+            "about_bakyt"
+          ]
+        }
+      ],
+      "accept_text": "The old man with the eagle sent you up? He doesn't send people, he goes himself. You must be a friend.",
+      "turn_in_text": "Go up by the stead, then, and take that bird of his, she sees further than any of us. If he's right and something's driving the worgs down, I'd like to know what's up there before it comes down after them. Mind you take Wil's flock round the long way while you're gone. The lad's been following the old man about for a year, and he'd follow him up there if nobody stopped him.",
+      "next_quest_id": "rq_bakyt_high_pass",
+      "recruit": "bakyt_hunter",
+      "with_recruit": "bakyt_hunter",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_bakyt_high_pass",
+      "title": "Jeldyz",
+      "giver_npc_id": "tm_tf_hill_shepherd",
+      "turn_in_npc_id": "tm_tf_hill_shepherd",
+      "zone": "eastern_hillsbrad",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "The worgs taking the herders' animals aren't hunting, Bakyt says, they're running, and something worse up on the high ground has driven them down. The third leg of his route crosses that high ground, at the old Nethander stead, and he won't call it a route until it's crossable. Go up with him and Jeldyz. Let the eagle find them, follow where she drops, and clear the pass so the herds can cross in the spring. Bakyt's put his old empty glove in his coat, and the new one on his hand.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_bakyt_high_pass",
+          "count": 1,
+          "label": "Clear the high pass with Bakyt and Jeldyz"
+        }
+      ],
+      "accept_text": "Go round by the stones, not the stream, the stream's soft up there. And bring that bird back in one piece.",
+      "turn_in_text": "Ogres, then, driving the worgs down off the tops, I knew it was something. And the pass is clear? The old man says the herds can cross in spring, and if he says it, they can. He came down the hill and the first thing he did was go and find Wil, and the second was to tell the lad to fetch his boots. They're going to walk the whole route tomorrow, all three legs, the old man says. The lad's beside himself.",
+      "next_quest_id": "rq_bakyt_route",
+      "recruit": "bakyt_hunter",
+      "with_recruit": "bakyt_hunter",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_bakyt_route",
+      "title": "The Seventh Generation",
+      "giver_npc_id": "tm_tf_hill_shepherd",
+      "turn_in_npc_id": "rq_wil",
+      "zone": "eastern_hillsbrad",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "The route is whole for the first time: three legs across the high pasture of Eastern Hillsbrad, from Tarren Mill up over the Nethander stead and along the wall to the autumn grass. Bakyt is going to walk all of it, and he's taking Wil, a young orphan herder from Tarren Mill who's been following him about for a year. His father gave him the Tian Shan route by walking it beside him until he could do it blind. He's going to give this one the same way. Walk it with them.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Eastern Hillsbrad",
+          "radius": 6,
+          "count": 1,
+          "label": "Walk the first leg from Tarren Mill",
+          "target_x": 65,
+          "target_y": 30
+        },
+        {
+          "type": "explore",
+          "target": "Eastern Hillsbrad",
+          "radius": 6,
+          "count": 1,
+          "label": "Walk the second leg over the high pass",
+          "target_x": 126,
+          "target_y": 112
+        },
+        {
+          "type": "explore",
+          "target": "Eastern Hillsbrad",
+          "radius": 6,
+          "count": 1,
+          "label": "Walk the third leg along the wall",
+          "target_x": 136,
+          "target_y": 142
+        }
+      ],
+      "accept_text": "Off you go, the three of you. Wil, put your boots on the right feet this time.",
+      "turn_in_text": "We walked all of it, the whole route, and he made me walk in front for the last leg, and he didn't say anything when I went the wrong way, he just waited till I worked it out. At the end he gave me a glove, a new one he'd made, and said he'd teach me to hunt with an eagle when I'm ready, which I'm not yet. Then he said it isn't the seventh generation of Asanovs, it's the seventh generation of the route. I didn't understand him. I think I do now.",
+      "next_quest_id": null,
+      "recruit": "bakyt_hunter",
+      "with_recruit": "bakyt_hunter",
+      "reward_exp": 2340,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "completes_bond": "bakyt_hunter"
+    },
+    {
+      "quest_id": "rq_matias_letter",
+      "title": "A Letter in the Script",
+      "giver_npc_id": "durotar_beltelf_merchant",
+      "turn_in_npc_id": "durotar_beltelf_merchant",
+      "zone": "durotar",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Matias punched tickets on the Santiago buses from the age of nineteen, and his father had driven them before him. Matias thought the job was beneath him, said so, and they didn't speak for two years. His father died of a heart attack in 2019, and Matias found out by phone at the end of a shift. He landed in Durotar with his father's brass ticket punch on his belt, and for most of the first year he didn't speak at all. Since then he's been learning this world's script from Sylthressa Windmourne, a trader who charges him nothing and corrects him constantly. He's finished the letter he's been writing to his father. He wants you to read it with Sylthressa there, because she'll know if it's right.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_letter",
+            "what_it_says",
+            "sending_it"
+          ]
+        }
+      ],
+      "accept_text": "The quiet one's finally finished it, then. He's been carrying it about for a week, folding and unfolding it. Sit down, I'll fetch my lenses.",
+      "turn_in_text": "It makes sense, every word of it, and the grammar's better than half my customers'. I told him so, and he went red to the ears. He says he's heard of a camp of his people across the sea, in the jungle south of Grom'gol, with a list of everyone from his city. Take the zeppelin from Orgrimmar. And watch him on the Vine Road, he goes first and he doesn't look behind him.",
+      "next_quest_id": "rq_matias_vine_road",
+      "recruit": "matias_reaper",
+      "with_recruit": "matias_reaper",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_matias_vine_road",
+      "title": "Across the Sea",
+      "giver_npc_id": "durotar_beltelf_merchant",
+      "turn_in_npc_id": "rq_isidora_contreras",
+      "zone": "northern_stranglethorn",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "There's a camp of Chileans across the sea in Northern Stranglethorn, in the jungle south of Grom'gol, and Sylthressa says they keep a list of everyone from Santiago. Matias's mother and his little brother Benjamin were in Santiago when the worlds joined. He hasn't found them on any list in three years. He's taken the zeppelin with you, said almost nothing the whole way over, and now he's walking the Vine Road at the front, clicking his father's punch. Get him through the jungle to the camp.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_matias_vine_road",
+          "count": 1,
+          "label": "Get Matias down the Vine Road to the Chilean camp"
+        }
+      ],
+      "accept_text": "Watch him on the road, he never looks behind him. Bring him back to me, I've got verbs to teach him.",
+      "turn_in_text": "Another one from home, by the look of him, I can always tell, it's in how you stand. Bienvenido, sit, sit, have tea. You've come for the list, haven't you? Everybody who walks out of that jungle comes for the list. Tell me your name and where you're from, and give me a moment to bring it out.",
+      "next_quest_id": "rq_matias_list",
+      "recruit": "matias_reaper",
+      "with_recruit": "matias_reaper",
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_matias_list",
+      "title": "The Second List",
+      "giver_npc_id": "rq_isidora_contreras",
+      "turn_in_npc_id": "rq_isidora_contreras",
+      "zone": "northern_stranglethorn",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "Isidora Contreras keeps the Chilean camp's book: everyone from Santiago who's come through the camp, and a second list at the back of everyone the first winter took. Matias gave her his name and his mother's and his brother's, Puente Alto, and then he sat down on a crate with his hands between his knees. He's clicked his father's ticket punch twice, the way he does before a fight. She's gone to fetch the book. Stay with them.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "fuentes",
+            "the_winter",
+            "the_letter"
+          ]
+        }
+      ],
+      "accept_text": "I've found the page. Sit with him, por favor. I'll tell it plainly, it's kinder.",
+      "turn_in_text": "He sat outside the camp all night, by himself, and nobody bothered him, because everybody here has sat out there at least once. In the morning he asked me for a pen, and he wrote another page on his father's letter, for all three of them now. Then he put it in the cooking fire and watched it go. He said there's nowhere to send it, and that it's the only way he knows how to send it anyway. At breakfast he talked more than I've heard him talk. He said there's nobody left to save the words for.",
+      "next_quest_id": null,
+      "recruit": "matias_reaper",
+      "with_recruit": "matias_reaper",
+      "reward_exp": 3180,
+      "reward_gold": 13050,
+      "unique_item_defs": [],
+      "completes_bond": "matias_reaper"
+    },
+    {
+      "quest_id": "rq_tomas_bridge",
+      "title": "Something That Stays Up",
+      "giver_npc_id": "fenris_pier_warden",
+      "turn_in_npc_id": "fenris_pier_warden",
+      "zone": "fenris_isle",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "Tomas spent eighteen years up in the grid of Prague's concert halls, hanging tons of lights and speakers over thousands of people, and nothing he rigged ever fell. He arrived in this world forty feet up, in the air over Fenris Isle, and landed in a tree, and he'll tell you about it once per trip. Here he fixes whatever scaffolding he can reach, because people build fast and tie off badly. For three years he's never stayed anywhere this long, and he's started to like it. Now he wants to build a proper bridge from the island to the shore, one that stays up. Pier-Warden Hask has watched the last three fall.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_old_bridges",
+            "why_they_fall",
+            "what_he_needs"
+          ]
+        }
+      ],
+      "accept_text": "You've come with the rigger, then. He's been staring at my pier for a week, like it owes him money. What does he want?",
+      "turn_in_text": "Iron from the Drowned Docks, then, and he wants timber from the dead pines on the north shore, which I'll have hauled for him if he gets the iron. If he can put a bridge across that channel that's still standing in the spring, I'll walk across it first, and I'll do it without holding the rail. I've never seen anybody so happy about a pile of rope.",
+      "next_quest_id": "rq_tomas_drowned_docks",
+      "recruit": "tomas_warrior",
+      "with_recruit": "tomas_warrior",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_tomas_drowned_docks",
+      "title": "Good Ship's Iron",
+      "giver_npc_id": "fenris_pier_warden",
+      "turn_in_npc_id": "fenris_pier_warden",
+      "zone": "fenris_isle",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The only iron on Fenris Isle heavy enough for a real bridge is in the wrecks at the Drowned Docks: chain, bolts, and the knees of a ship's frame as thick as a man's leg. The drowned crews still keep their posts on those wrecks, and they don't let anything leave. Tomas is going to cut the iron free himself, with his carabiner clipped to the rail. He gives instructions before the work and never during, and he's given them already. Keep the drowned off him while he works.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_tomas_drowned_docks",
+          "count": 1,
+          "label": "Get the iron out of the Drowned Docks"
+        }
+      ],
+      "accept_text": "The Drowned Docks. Rather you than me. Bring it back to the pier, and I'll have the timber waiting.",
+      "turn_in_text": "That's ship's iron, all right, and plenty of it. The timber's on the pier, the north shore pines, seasoned grey. He started setting pilings the minute you got back, deep, deeper than I've ever seen anybody set them, and he's been at it nine days. It's finished tonight, he says. There's a storm coming in off the lake tonight as well, and he's delighted about it. He says it'll save him testing it.",
+      "next_quest_id": "rq_tomas_storm",
+      "recruit": "tomas_warrior",
+      "with_recruit": "tomas_warrior",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_tomas_storm",
+      "title": "Without Looking Down",
+      "giver_npc_id": "fenris_pier_warden",
+      "turn_in_npc_id": "fenris_pier_warden",
+      "zone": "fenris_isle",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The bridge is finished, timber and iron, set on pilings deeper than anybody on Fenris Isle has ever set them, and on the night it's finished the storm comes in off the lake the way Hask said it would. The wind's pulling the roofs off the island's sheds. Tomas is sitting on the pier in the rain with his back to a post, watching his bridge, and he hasn't moved for an hour. The lantern on the far end of the bridge is swinging like a pendulum. Wait out the storm with Hask.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_storm",
+            "the_bridge",
+            "tomas"
+          ]
+        }
+      ],
+      "accept_text": "Sit, if you can sit in this. He's been out there an hour. He says he'll know if anything goes before it goes.",
+      "turn_in_text": "It held, every piling, every joint, the whole night through. This morning the fisherfolk walked across it to the shore without looking down, not once, and a child ran the whole length of it, and nobody shouted at her. He sat under it with a beer and said it was the first thing he'd ever built that would still be there when he left. Then he said he wasn't leaving. He looked surprised to hear it, like somebody else had said it. I walked across it first, as promised, without holding the rail.",
+      "next_quest_id": null,
+      "recruit": "tomas_warrior",
+      "with_recruit": "tomas_warrior",
+      "reward_exp": 1740,
+      "reward_gold": 6525,
+      "unique_item_defs": [],
+      "completes_bond": "tomas_warrior"
+    },
+    {
+      "quest_id": "rq_cristobal_dry_season",
+      "title": "Six Weeks Early",
+      "giver_npc_id": "taurajo_hunter_1",
+      "turn_in_npc_id": "taurajo_hunter_1",
+      "zone": "camp_taurajo",
+      "level_min": 19,
+      "level_max": 19,
+      "description": "Cristobal fought wildfires in the hills above Valparaiso for twelve years, and in 2024 he spent four days on the line above his mother's house while the city burned below. He landed in the Barrens in the middle of a grass fire, in his yellow helmet, and he was the only one who walked out of it. Now the fire is inside him, and he uses it to light people's camps and to teach a dozen young tauren at Camp Taurajo how to cut a firebreak. The dry season has come six weeks early. Windrunner Kala has been out on the plains to the south, and she's come back smelling of smoke.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_fire",
+            "the_wind",
+            "the_brigade"
+          ]
+        }
+      ],
+      "accept_text": "You're with the fire man. Good, he'll want to hear this from somebody who's seen it, and he'll want it fast.",
+      "turn_in_text": "Tell him the Field of Giants, then, and tell him today, not tomorrow. He'll want his young ones cutting the break by noon, I'd bet my bow on it. The camp's afraid of fire, you understand. A lot of us came here because of fire, one way and another. He's the only reason anybody here sleeps in the dry season.",
+      "next_quest_id": "rq_cristobal_fire_line",
+      "recruit": "cristobal_knight",
+      "with_recruit": "cristobal_knight",
+      "reward_exp": 1320,
+      "reward_gold": 5450,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_cristobal_fire_line",
+      "title": "Hold the Line",
+      "giver_npc_id": "taurajo_hunter_1",
+      "turn_in_npc_id": "taurajo_elder",
+      "zone": "southern_barrens",
+      "level_min": 19,
+      "level_max": 19,
+      "description": "The firestorm is coming across the Southern Barrens toward Camp Taurajo, half a day wide on a north wind, and it'll reach the Field of Giants by morning. Cristobal and his twelve young tauren have cut a break across the field overnight, bare earth as wide as a road. Now they've got to hold it, while everything running ahead of the fire comes straight at them. Some of the herders are still on the wrong side. Hold the line with the brigade, and go back in with Cristobal when he goes.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_cristobal_fire_line",
+          "count": 1,
+          "label": "Hold the fire line across the Field of Giants"
+        }
+      ],
+      "accept_text": "The Field of Giants by morning. Go, and bring the young ones home.",
+      "turn_in_text": "Taurajo still stands. I watched from the roundhouse all day, the smoke coming up over the hills, and then it stopped coming. They tell me the line held. They tell me that for the last hour, while the newcomer was back in the smoke pulling herders out, the young ones held it on their own, with nobody telling them what to do. Six herders and forty kodo came home. The fire man came back black from head to foot, laughing. He's asked to speak with me.",
+      "next_quest_id": "rq_cristobal_brigade",
+      "recruit": "cristobal_knight",
+      "with_recruit": "cristobal_knight",
+      "reward_exp": 1320,
+      "reward_gold": 5450,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_cristobal_brigade",
+      "title": "Without Him",
+      "giver_npc_id": "taurajo_elder",
+      "turn_in_npc_id": "taurajo_elder",
+      "zone": "camp_taurajo",
+      "level_min": 19,
+      "level_max": 19,
+      "description": "Camp Taurajo is standing, every tent, every pen, because a break cut overnight held a firestorm on the Field of Giants. For the last hour of it Cristobal wasn't even on the line. He was back in the smoke pulling herders out, and twelve young tauren held the fire on their own. Elder Longtread has called him to the roundhouse, and he's standing there now, black with soot, with his helmet under his arm, more nervous than he was in the fire. Hear what the elder has to say.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_brigade",
+            "the_camp",
+            "his_mother"
+          ]
+        }
+      ],
+      "accept_text": "Come in, both of you, and sit. He's never once been inside the roundhouse, you know. He says he's not the type.",
+      "turn_in_text": "I told him what I've told nobody since we left the old city. That we came here because of fire, one way and another, and that for three dry seasons we've slept because of him. I told him his brigade will be Taurajo's own now, and that we'll send them to train the young ones at the Crossroads and Freewind if he'll go with them. He cried, and laughed while he did it. Then he asked me if anybody here had a sack. He says he has three years of letters to send his mother, if he ever finds out where she is.",
+      "next_quest_id": null,
+      "recruit": "cristobal_knight",
+      "with_recruit": "cristobal_knight",
+      "reward_exp": 1980,
+      "reward_gold": 8175,
+      "unique_item_defs": [],
+      "completes_bond": "cristobal_knight"
     }
   ],
   "topics": {
@@ -1722,6 +3204,412 @@
         "label": "How did you know it was him?",
         "response": "A wagon in the Barrens that comes at the same time every day? Nobody else in two worlds would do that. Ivan drove the same route for nearly thirty years and never once missed a stop, not in snow, not in anything. If a thing was on time, it was him. I told the girls that if their papa was alive, he'd be keeping a timetable somewhere."
       }
+    },
+    "rq_lucia_dawn_song": {
+      "the_dawn_song": {
+        "label": "Tell me about the dawn song at Camp Taurajo.",
+        "response": "Every morning, just before the sun clears the hills, the whole camp comes out to the drum circle and sings it up. It's an old song, older than the city we lost, and nobody stands outside it who's inside the camp. The sun hears it, we say. I haven't sung it since I came to the Crossroads, and I miss it more than I miss my own bed."
+      },
+      "the_camp": {
+        "label": "What's Camp Taurajo like now?",
+        "response": "Full of people who lost a city and are holding on to everything that's left. Every kodo in the pens has a dead tauren's name. The drums beat every evening so the spirits of our dead know where we are. They're kind there, kinder than anywhere, but they're tired, and they're careful with anybody they don't know."
+      },
+      "strangers": {
+        "label": "Will they let an outsider sing with them?",
+        "response": "Not because she asks, no. Since we lost the city, the camp's closed itself up like a fist, and strangers who come asking for things get given tea and sent on. But a stranger who comes and gives something without asking is a different story. Their scouts keep coming back from the south cut to pieces. Their healer can't keep up."
+      }
+    },
+    "rq_lucia_the_wounded": {
+      "the_tent": {
+        "label": "How's the tent been these three days?",
+        "response": "Better than it's been all season. Nobody's died since she came, and two of mine who should have are sitting up and complaining. She heals with that sunlight of hers, and then she sits and talks to them, about her mother's bakery and her grandmother's saints and a radio that only got one station. They don't understand half of it. They listen anyway."
+      },
+      "what_the_camp_says": {
+        "label": "What has the camp been saying about her?",
+        "response": "At first, that she'd want something, because strangers always do. Then that she was strange, because she wanted nothing. Then the children started following her round with combs. Little Rundu had his mane braided like a warrior's and wouldn't take it out to sleep. Yesterday the elders came and watched her work for an hour without saying anything. That's how we decide."
+      },
+      "the_old_ones": {
+        "label": "Why does Grandmother Weshi want to see her?",
+        "response": "Weshi's the oldest of us, she was born in the city before it fell, and she leads the dawn song. She sat by one of my cots last night while Lucia was praying over it. Your friend prays in her own tongue, out loud, every time, and her prayers have a tune to them. Weshi says it's a song for the sun, whatever language it's in."
+      }
+    },
+    "rq_marcus_notes": {
+      "the_notes": {
+        "label": "What do his notes say?",
+        "response": "Pages of numbers, little drawings of the sky, arrows going round in circles. He says the pressure's falling the way it falls before a great storm, and that it'll come off the sea inside a week and hit the coast road first. He drew me the coast with the water over the road. I don't read numbers, child, but I read faces, and his is frightened."
+      },
+      "what_it_takes": {
+        "label": "What would make Razor Hill believe him?",
+        "response": "There are two things. Our people believe what they can see from a height, so take his little instruments to the top of Kolkar Crag, the highest point in Durotar, and get his numbers from there. And they believe the sea's oldest shaman, if she'll speak. If those two agree with him, the hill will move. If they don't, nothing will move it."
+      },
+      "the_old_shaman": {
+        "label": "Who's the coast's oldest shaman?",
+        "response": "Ghanna, who lives on the Scuttle Coast in a hut of driftwood, past the murlocs, because she says people talk too much and the sea doesn't. She's read the weather off that water for sixty years. She doesn't like visitors and she likes newcomers even less. If she says a storm's coming, every orc on this coast will start nailing down their roofs."
+      }
+    },
+    "rq_marcus_the_storm": {
+      "the_night": {
+        "label": "What happened in the night?",
+        "response": "The sea came up over the coast road like it had somewhere to be. Razor Hill held, every roof, every wall, every herd behind it, because it was ready. The camps on the road weren't ready. Nine families, mostly gone by morning, and he'd named three of those camps by name on his drawing. He knew exactly where the water would go, and it went there."
+      },
+      "the_boy": {
+        "label": "Did he save anyone?",
+        "response": "He went into the water at midnight and he didn't come out until dawn. He brought out an old fisherman and two women, and then a boy, Garok, maybe seven, tangled in a net under the wreck of a hut. The boy's alive and asleep at Razor Hill with half the town sitting round him. Your friend carried him the whole way up the hill and wouldn't let anybody take him."
+      },
+      "the_notes": {
+        "label": "What will you do with his notes?",
+        "response": "Keep them, if he'll let me. I've read this sea sixty years with my eyes and my bones, and when I die, my eyes and my bones go with me. His notes stay. The next time the pressure drops like that, some young shaman will open them and know what's coming in time. I'd like his name on the front, so they know who saw it first."
+      }
+    },
+    "rq_dan_lists": {
+      "dawson": {
+        "label": "Is there a Jade Dawson on any list?",
+        "response": "There are eleven Dawsons, sir, from that island of yours, and none of them is a Jade. There's a Craig Dawson from Leeds on a card from the Bulwark, which made your friend sit down. He's a soldier, and the card says he's looking for his wife too. So she isn't with her husband, wherever she is. I'm sorry to be the one telling him."
+      },
+      "okafor": {
+        "label": "What about Okafor?",
+        "response": "There are two of those. A Marcus Okafor from Toronto, in Durotar, who forecasts the weather and is no relation, he's asked me that twice himself. And your friend, Daniel, from Sheffield. No Jade Okafor anywhere. If she's looking for him under his own name, she hasn't put a note on his card."
+      },
+      "a_paramedic": {
+        "label": "Any mention of a paramedic from England?",
+        "response": "Not on a list, no. But I do keep the caravan masters' gossip in the margins, because people turn up in gossip long before they turn up on lists. There's a note from Ratchet, two years old. A young Englishwoman, a medic of some kind, very good, worked the docks for a month and then went south with a caravan. Nobody wrote down her name."
+      }
+    },
+    "rq_dan_ratchet": {
+      "the_medic": {
+        "label": "Do your books mention an English medic?",
+        "response": "Here, in Captain Fizzwick's book, two years back. A medic hired for a month to patch up his dock crew, paid in silver and a crate of bandages. He's written her down as the English one, no name, because Fizzwick never writes names, only what people cost. Underneath he's written, best money I ever spent, she set my arm and called me a soft lad."
+      },
+      "the_caravan": {
+        "label": "Which caravan did she leave with?",
+        "response": "The Dustroad caravan, a mixed lot of traders going south with a load of salt and lamp oil. They needed a medic for the road, and they offered her twice what Fizzwick paid. She went with them at the end of the month. I've got their route sheet here, because they owed one of my captains money and he kept it as a promise."
+      },
+      "where_it_went": {
+        "label": "Where did the caravan go?",
+        "response": "South through the Barrens, through the raptor grounds, which is a stupid way to go, to a camp where they meant to trade the salt. After that there's nothing. No more payments, no more letters, nothing to any of my captains. That happens on the Barrens roads more than anybody likes to say."
+      }
+    },
+    "rq_sondre_bergen": {
+      "the_message": {
+        "label": "What does the trader's message say?",
+        "response": "I wrote it down as he said it. A settlement of Northmen from the newcomers' world, on the Arathi coast at Saltspur Landing, fishing and salting and doing well enough. Some from a city called Bergen, he said, and a woman there called Solveig keeps a book of everybody from that city who came through. He was going the other way, so he left the word here, for anyone it was meant for."
+      },
+      "the_settlement": {
+        "label": "What's the settlement at Saltspur Landing like?",
+        "response": "Cold, wet and stubborn, the trader said, like the people. They came through on a ferry together, most of them, and they found a coast that reminded them of home and wouldn't leave it. They built boats before they built houses. They take in anybody from their own country who finds them, he said, and feed them fish soup until they can't move."
+      },
+      "the_road": {
+        "label": "How far is the road?",
+        "response": "A long way, east through Hillsbrad and over the Arathi highlands to the sea. It's open moor most of the way, with nowhere to shelter when the weather turns, and it turns quickly out there. The caravans run it in convoy for exactly that reason. I'd go with one, if I were you, and I'd keep an eye on the sky."
+      }
+    },
+    "rq_sondre_book": {
+      "the_book": {
+        "label": "Tell me about the book.",
+        "response": "We started it the first winter, when people kept coming up the coast asking about their own. Every name anybody brings me goes in, with where they landed and who saw them, if anybody did. The living in the front, the dead in the back, the same ink for both. Three hundred and eleven names. I'd give anything for the back part to be shorter."
+      },
+      "haugen": {
+        "label": "Is there anyone called Haugen?",
+        "response": "There are three. Knut Haugen and Marit Haugen, both teachers at the school in Fyllingsdalen, and their daughter Ingrid, nineteen. They're in the back part of the book, all three of them, in my hand. I'm so sorry. I'll tell him myself, if you'd like me to, or you can, but somebody should tell him before he reads it."
+      },
+      "what_happened": {
+        "label": "What happened to them?",
+        "response": "They landed together, the three of them, which is more than most families got. They came down in a bad place in the first week, in the ruins north of the Plaguelands, where the dead were still walking then. A fisherman from Askoy saw them there and got away, and he told me. It was quick, he said, and they were together. Tell him that part, it's true."
+      }
+    },
+    "rq_seb_tanaris": {
+      "the_camp": {
+        "label": "What did the caravan say about the camp?",
+        "response": "A goblin caravan came up from the south selling salt, and the driver said there's a camp of newcomers in the Tanaris desert, by the old caravan road, all from a country called Argentina. Thirty of them or more, he said, loud as a fairground. He said they argue about football at night and you can hear it from the dunes. Your friend's face did something I've never seen it do."
+      },
+      "the_grill": {
+        "label": "Tell me about the grill.",
+        "response": "There's a family among them from Buenos Aires who run a grill, out in the open, over a pit, with meat on crosses round the fire. The driver said he'd never eaten anything like it and he's been trying to get back there for a year. When I told your friend that, he said a name, a family name, under his breath, and then he dropped the tray. He's not dropped a thing in all the months I've known him, and I've watched him juggle hot coals for the children."
+      },
+      "the_road": {
+        "label": "How far is it to Tanaris?",
+        "response": "As far as you can go and still be on this side of the sea. South through the Barrens, down the Needles, and out into the desert past the Shimmering Flats. There are camps the whole way, goblins and tauren and newcomers. He'll want to cook at every one of them, I'd bet a field on it, and I wouldn't try to stop him."
+      }
+    },
+    "rq_seb_strangers": {
+      "the_cruz_family": {
+        "label": "Do you know the Cruz family?",
+        "response": "Cruz, from where? From the grill on Avenida Rivadavia, the big family, twenty of them? No, che, I'm sorry, we never knew them. Buenos Aires is a big city, bigger than you'd think if you've never been. My wife knows half of Mataderos and she's never heard the name either. I wish I could tell him different."
+      },
+      "the_lists": {
+        "label": "Have you seen any lists with the name Cruz?",
+        "response": "We've got lists from three other camps of ours, Argentines all over this world, one in the Barrens, one on the coast and one up north by the cold. We've read every name a hundred times looking for our own. My wife's going through them again now, slowly, for Cruz. She's shaking her head, look. None of them have his people on them."
+      },
+      "stay_the_night": {
+        "label": "Can he stay the night?",
+        "response": "Stay the night? He'll stay the week if he wants, there's always room at an Argentine fire, you know that. Look at him, he's already looking at my grill like it owes him money. If he wants to cook, let him cook. I've got a feeling he cooks better when he's sad than most people do when they're happy."
+      }
+    },
+    "rq_sophia_list": {
+      "the_list": {
+        "label": "What does the list say?",
+        "response": "It's a list of everyone from the city of Thessaloniki in a settlement on the coast below Southshore, copied out by a Greek trader who's been running coffee up from the south. Two hundred and six names. One of them is Eleni Dias, born in Thessaloniki, aged sixty eight, living, with her husband. I've read it four times to be sure, madam, and it's her."
+      },
+      "the_settlement": {
+        "label": "Where is the settlement?",
+        "response": "On the far side of the mountains from here, south of the Alterac peaks, on the coast just below Southshore. They came through together, the trader says, a whole neighbourhood of them, and they went to the sea because that's what people from Thessaloniki do. They grow tomatoes in a place nobody thought would take them, and they argue about everything. The trader says the coffee's the best on this side of the sea, which is why he goes."
+      },
+      "her_father": {
+        "label": "Does it say anything about her husband?",
+        "response": "With her husband, it says, and nothing more, because the lists never say more. Living, the list says, for both of them. She asked me if it says anything about how he is, and I told her the truth, which is that it doesn't. She wrote that down as well. I don't think she knows she did."
+      }
+    },
+    "rq_sophia_her_father": {
+      "joao": {
+        "label": "How is Joao?",
+        "response": "He's well in his body, better than me, he eats and he walks to the harbour every morning. He's lost the last thirty years, more or less. He knows me some days, and other days I'm a kind lady who brings him coffee. He thinks Sophia's still a little girl at school in Lisbon. He talks about her all the time, to anybody, how clever she is, how many languages. He told her about herself this morning, for an hour, and she listened to all of it."
+      },
+      "the_week": {
+        "label": "How has the week been?",
+        "response": "She sits with him every morning in the sun and reads to him, Portuguese poems his mother liked, and he says what lovely Portuguese you speak, where did you learn it. In the afternoons she helps me in the garden and doesn't say anything, and in the evenings she writes in that notebook of hers. Last night I heard her crying through the wall. In the morning she was up before me with the coffee made."
+      },
+      "the_last_day": {
+        "label": "What will she do when the week's over?",
+        "response": "Go back over the mountains with you, because she has to, and because I've told her to. Her life's over there now, her work, the grammar she's writing that she won't let me read. There's nothing for her to do here but watch him not know her. I'd rather she lived. I'd rather she wrote to me every week and lived."
+      }
+    },
+    "rq_hana_lists": {
+      "the_lists": {
+        "label": "Which lists do you keep here?",
+        "response": "Every list of newcomers anybody's ever carried into Ashenvale, and copies of a great many more. They come from the hubs, from the camps, from caravans and ships. I file them by the land they came from, because that's how newcomers look for each other. There are more than nine hundred lists in that cabinet. I wish there were fewer people who needed them."
+      },
+      "tamihana": {
+        "label": "Is there anyone called Tamihana?",
+        "response": "There isn't, I'm afraid. I've read every list from every camp of people from her islands that anybody knows about, eleven camps, and there isn't a single Tamihana on any of them. Not her mother, not her father, not her brothers, not her uncle. Not even somebody with the same name who isn't hers. I'm sorry, truly. That's a hard thing to tell someone."
+      },
+      "new_zealand": {
+        "label": "How many people from New Zealand came through?",
+        "response": "Eleven camps that we know of, mostly on the coasts, because she says her people go to the sea the way some go to temples. A few thousand names in all. There'll be camps nobody's found yet. The lists only ever know about the people who walked somewhere with a pen. She wrote down the camps she hasn't heard of yet, so she can look for them."
+      }
+    },
+    "rq_hana_black_rocks": {
+      "the_sailors": {
+        "label": "How are the sailors?",
+        "response": "Cold, bruised, swallowed half the sea between them, and alive, all nine. The captain's a goblin who hasn't stopped talking since they put him down, and every second word is about the girl. He's offered her a share of his next cargo, his ship when it's fixed and his first child, in that order. She told him to learn to swim."
+      },
+      "hana": {
+        "label": "How's Hana holding up?",
+        "response": "Tired in the arms, the way you'd expect, and quieter than I've ever seen her. She went to the lists yesterday and found nothing, and then she went into the sea eleven times for strangers. I think she's working something out on those rocks. I've seen recruits do it after their first real battle, sitting very still while the world rearranges itself."
+      },
+      "the_coast": {
+        "label": "Will she stay on this coast?",
+        "response": "I hope so. Every season the reefs off Zoram take a ship or two, and our scouts are good on the bluffs and useless in the water. She knows the sea like a druid knows a grove. If she wants a place on this coast, she can have one, and I'll argue with anybody who says otherwise. I think she does want one, though she hasn't said it yet."
+      }
+    },
+    "rq_rosa_bounty": {
+      "the_matriarch": {
+        "label": "Tell me about the matriarch.",
+        "response": "Big female, scarred across the face, leads a pack of a dozen. She hits caravans on the Crossroads road and nowhere else, and only the ones with meat in them. She knows what a caravan is, that's the problem. She knows the drivers, the guards and which wagon the food rides in. My outriders swear she can count."
+      },
+      "the_bounty": {
+        "label": "What's the bounty?",
+        "response": "Fifty gold for her ears, from me, and another twenty each from four caravan masters who are sick of losing salt pork. A hundred and thirty gold, which is more than I've paid for any beast in this Barrens. And I'll pay it gladly, because she's costing me twice that every month in meat and nerves. I've got drivers who won't take the Crossroads road at all any more."
+      },
+      "the_two_times": {
+        "label": "What happened the two times Rosa went after her?",
+        "response": "First time, your tracker followed her trail for two days and the trail led her in a circle back to my water barrel, while the pack took a caravan on the far side of the road. Second time she set an ambush, and the pack came at the ambush from behind. She's good, your tracker. But that hyena's always four seconds ahead of her, and four seconds is the whole game out here."
+      }
+    },
+    "rq_pavlo_report": {
+      "the_report": {
+        "label": "What does the scout's report say?",
+        "response": "It's a Pale Flame scout's report from the Tirisfal border. She says the Scarlet Crusade has a new engineer at its outpost in Western Tirisfal, a young man from your world, from a country called Ukraine. He's built them a gate that holds and a well that doesn't foul. She says he's rising fast and that the brothers call him Andriy. She wrote the name down twice, to be sure."
+      },
+      "the_crusade": {
+        "label": "What's the Scarlet Crusade like now?",
+        "response": "They believe every one of us should be burned, and they mean it kindly, which is the worst of it. They take in the lost and frightened and give them a reason and an enemy. Newcomers have joined them, more than you'd think. They're very good at finding people who've lost everything and telling them it was somebody's fault."
+      },
+      "a_truce": {
+        "label": "Can we meet him under a truce?",
+        "response": "The Crusade has met the Sepulcher under a white flag before, three times, for prisoners. They keep their word when they give it, I'll say that for them, though their converts don't always know the rules yet. If you carry a flag openly and ask for him by name at the outpost, they'll most likely let him come out and talk. I wouldn't promise more than that."
+      }
+    },
+    "rq_pavlo_andriy": {
+      "what_happened": {
+        "label": "What happened to you after the Integration?",
+        "response": "I landed in Tirisfal in the middle of the dead, Papa's friend, the walking dead, and they came for me and I ran. For a week I hid in a ditch eating roots, and the dead walked past every night. Then the brothers found me. They fed me and washed me and gave me a bed and a reason to get up. They never once asked what I was before. They just asked if I could help."
+      },
+      "why_the_crusade": {
+        "label": "Why did you join the Crusade?",
+        "response": "Because they were right about what I saw in that ditch, and because they gave me a reason to live when everything else was gone. Mama's dead, Papa was dead, Krakow was gone, everything I'd studied for was gone. The Crusade said the dead were the enemy and the living were worth saving. I believe that. I build their walls, and the walls keep people alive."
+      },
+      "come_home": {
+        "label": "Will you come home with your father?",
+        "response": "He's asking me that, isn't he, with everything he's got. I love him, I love him more than anybody alive, but I can't go and live among the dead. He holds the road at a Forsaken fortress, he says, and teaches their children. I don't understand how he can. I'm not going to leave the only people who saved me, not even for him."
+      }
+    },
+    "rq_haruto_hand": {
+      "the_oldest_stones": {
+        "label": "Where are the oldest stones?",
+        "response": "At the edge of Pyrewood, in the shadow of the keep, where the village burned. There are seven, older than any of the others by a long way, older than the village or the keep. I've only dared go close twice, because Pyrewood isn't safe, and the things that walk there don't like being looked at. I copied two. They're the oldest runes in Silverpine, and I can't read a single one."
+      },
+      "the_fading": {
+        "label": "Why are the runes fading?",
+        "response": "Whatever lives in that keep leaks out into the ground, and the stones drink it, and the runes wear away a little more every season. The ones near the keep fade fastest because they're closest. I give them a year, perhaps two. After that there'll be nothing left to copy, and nobody will ever know what they said."
+      },
+      "his_copies": {
+        "label": "What do you make of Haruto's copies?",
+        "response": "They're better than the stones, if I'm honest, and I don't say that lightly. Every stroke is exactly where the carver put it, with the depth marked and the weathering noted. Loremaster Sennarath wept when I sent her one. He's building a reference of every rune form he's ever seen. If he finishes it, the discipline survives him. If he doesn't, I don't think anyone else could."
+      }
+    },
+    "rq_haruto_reference": {
+      "the_reference": {
+        "label": "What's in the reference?",
+        "response": "Every rune form he's ever seen, cut or copied, on six hundred pages in his own hand, with the stroke order and the depth and what each one does when you cut it into stone. Master Hrunn's notes are in it too, where Hrunn left gaps. He says there are forty forms missing. He says it's incomplete in ways he could list for you, and then he lists them."
+      },
+      "his_hand": {
+        "label": "Did you know about his hand?",
+        "response": "I'd seen it, a month ago, when he was tired, and I didn't say anything, because you don't. He's never made a careless stroke in my sight. When it went wrong today, he didn't say anything at all, he just held out the chisel. It's going to get worse, isn't it? He knows that. I think that's why he gave it to me."
+      },
+      "the_students": {
+        "label": "Can you and Sorrel finish it?",
+        "response": "With him checking every line, perhaps. He says I hold the chisel like a spoon, and Sorrel cuts too deep, and both of those things are true. But he's never said we couldn't do it. When he doesn't think you can, he simply doesn't teach you any more. He's teaching us harder than ever, so I suppose he thinks we can."
+      }
+    },
+    "rq_marta_pump": {
+      "the_pump": {
+        "label": "What's wrong with the main pump?",
+        "response": "Everything, and it's been wrong for a month. It keeps the lower workings dry, and every day it pumps a little less, and the water climbs a little higher. Two of my mechanics went down to look at it, and one came back. The other one's still running, last I heard, somewhere near Ratchet. I've written it off. Another season and the bottom of the Lode's a lake."
+      },
+      "the_lower_levels": {
+        "label": "What's down in the lower levels?",
+        "response": "The Venture Company's overseer, for one, who thinks the deep workings are his because he dug them, and his miners who agree with him. And a rock elemental that woke up when they blasted too deep and has been chewing on my pipes ever since like they're biscuits. Nobody goes down there without a reason, and a pump isn't a reason to most people. She's the first who's ever asked to go."
+      },
+      "about_marta": {
+        "label": "What do you make of Marta?",
+        "response": "She undercuts me by a third and does it properly, which is very bad for business. She listens to a machine for ten seconds and tells you what's broken, and she's never once been wrong. She swears in a language nobody here speaks. Every single morning she stands at the mine door for a minute before she goes in, like she's waiting for somebody, and then she goes in."
+      }
+    },
+    "rq_minh_list": {
+      "the_list": {
+        "label": "Where did the list come from?",
+        "response": "Salvaged it off a caravan that went into the Sludge Fen, poor souls, nobody survived it. In the strong box there was a bundle of lists from all over, being carried to the hubs. One of them's from a camp of Australians on the Ashenvale coast, the one they call Southern Cross. A lot of them from a city called Melbourne. I remembered the time man asking every trader on this road about Melbourne, so I brought it to him."
+      },
+      "minh": {
+        "label": "How did he take it?",
+        "response": "He thanked me, very properly, the way he does, and asked me to put it on the table. Then he looked at it. He didn't pick it up for an hour. When he did, he put it in his coat and went back up to his ridge, and he's been up there since, watching his riverbed. He hasn't opened it. I'd know, he folds everything into exact squares."
+      },
+      "the_riverbed": {
+        "label": "What's happening in the riverbed?",
+        "response": "It's been strange as long as I've known it. Water running an hour from some year long gone, a caravan arriving before it set out, that sort of thing, and Minh stops anybody walking into it. This week it's worse. There've been animals in the water that shouldn't be there, harpies from some other season, and the hole the water comes out of is getting bigger every night."
+      }
+    },
+    "rq_minh_opens_it": {
+      "the_list": {
+        "label": "What does the list say?",
+        "response": "He showed me, after. Everybody from the Southern Cross camp, living, and then a second part, for the first winter, for the ones who didn't see the spring. There's a name in the second part. Linh Tran, Melbourne, aged twenty three, violinist. The camp's healer wrote a line by it. She played for them every night until she couldn't."
+      },
+      "the_fork": {
+        "label": "What's the fork he's holding?",
+        "response": "A tuning fork, steel, on a cord round his neck. His daughter gave it to him when she went away to study, so he'd have her note with him always, he says. A, the note the whole orchestra tunes to. He touches it every morning before he looks at the river. I never asked what it was. I thought it was a weapon."
+      },
+      "the_watch": {
+        "label": "Who keeps the watch now?",
+        "response": "Me and Thokk, when he lets us, which is never. He's trained us for a year, one to look and one to doubt the first, and he's never once left us alone with it. He says a handover goes wrong when the man handing over isn't sure of the one taking it. I think he's sure of us. I think he's just never been sure he was allowed to stop."
+      }
+    },
+    "rq_bakyt_third_leg": {
+      "the_losses": {
+        "label": "What's been taking the herders' animals?",
+        "response": "Worgs, on the face of it. Eleven goats this season, and four sheep, and a dog that went after them. But the worgs never used to come down this far, not in all my years, and they're thin and they run the wrong way. The old man looked at the tracks and said something to his bird in his own tongue. Then he said they weren't hunting at all, they were running from something."
+      },
+      "the_high_ground": {
+        "label": "What's up on the high ground?",
+        "response": "The old Nethander stead, up past where the grass gives out, that the ogres took years back. Nobody herds up there any more. The old man wants his third leg to cross it, because it's the only way over to the autumn grass on the far side. He says a route with a gap in it isn't a route, it's a wish."
+      },
+      "about_bakyt": {
+        "label": "What do the herders think of Bakyt?",
+        "response": "When he turned up, we thought he was a mad old foreigner with a bird. Within a week he'd worked out how we move the flocks, and within a month we were asking him where to move them. He's never been wrong about the weather yet. He makes everybody drink tea before he'll talk to them, every time. We've all got used to it."
+      }
+    },
+    "rq_matias_letter": {
+      "the_letter": {
+        "label": "May I read the letter?",
+        "response": "Here, read it slowly, his hand's careful but small. He's written it four times. The first three he burned himself, he says, because they were angry. This one isn't. It took him a year of lessons to be able to write it at all, and he never once told me what it was for. I only found out last week."
+      },
+      "what_it_says": {
+        "label": "What does it say?",
+        "response": "It says, Papa, I was wrong about the buses. It says he punches the ticket twice before every fight the way his father did at the start of every shift, and that it's the only thing that makes him brave. It says he's sorry he didn't call. It says he hopes his father didn't die thinking his son hated him, because he never did, not for a single day. That's most of it."
+      },
+      "sending_it": {
+        "label": "Where will he send it?",
+        "response": "Nowhere, and he knows it. His father died before the worlds joined, so there's no list, no hub, no camp that will ever have his name. He said he wanted to write it anyway. I asked him why, and he said because the words had to go somewhere, and he'd been keeping them for six years."
+      }
+    },
+    "rq_matias_list": {
+      "fuentes": {
+        "label": "Is there anyone called Fuentes from Puente Alto?",
+        "response": "There are two, in the back of the book, in my handwriting. Carmen Fuentes, sixty one, and Benjamin Fuentes, twenty eight, from Puente Alto, both of them. They came through together, and they reached the camp together in the first autumn. I'm so sorry. I remember them, I remember them both."
+      },
+      "the_winter": {
+        "label": "What happened to them?",
+        "response": "The first winter was very bad, the fever went through the camp and took forty of us. Carmen nursed people until she caught it, and Benjamin nursed her, and then he caught it too. They died in the same week. Benjamin talked about his big brother on the buses, the quiet one, every day. He was sure his brother was alive somewhere, standing at the front of something."
+      },
+      "the_letter": {
+        "label": "What will Matias do now?",
+        "response": "I don't know, and I'd never presume to say. He asked me if there was anywhere he could sit on his own, and I said the whole jungle's yours, mijo, but stay where we can see the fire. He's got a letter in his hand that he hasn't let go of since he sat down. I think he'll need tonight, and I think you should let him have it."
+      }
+    },
+    "rq_tomas_bridge": {
+      "the_old_bridges": {
+        "label": "What happened to the old bridges?",
+        "response": "Three bridges to the shore in my time, and every one of them in the water within a year. The first the worgen pulled down. The second rotted, because they built it from green wood. The third just fell in a storm one night, with a cart on it. Since then it's the ferry or nothing, and the ferry goes when the lake lets it."
+      },
+      "why_they_fall": {
+        "label": "Why do they keep falling?",
+        "response": "Your rigger says it's because everybody here builds fast and ties off like they're wrapping a present. He walked the wreck of the third one at low water and came back laughing, then swearing in his own tongue. He says the pilings were set too shallow and the joints were held with rope that should have been iron. I've no reason to think he's wrong."
+      },
+      "what_he_needs": {
+        "label": "What does he need to do it properly?",
+        "response": "Iron, and plenty of it, chain and bolts and the heavy knees from a ship's frame. There's only one place on this island with that much iron, and that's the wrecks at the Drowned Docks, where the drowned crews still keep their posts. Nobody goes there. Then timber, seasoned, which the dead pines on the north shore have plenty of."
+      }
+    },
+    "rq_tomas_storm": {
+      "the_storm": {
+        "label": "How bad is the storm?",
+        "response": "The worst I've seen in two years. It's taken the roof off the net shed and half the boats are on the beach. The lake's come up over the low end of the pier. The last bridge went down in a storm smaller than this, with a cart on it, and the driver's name's on a stone up by the chapel."
+      },
+      "the_bridge": {
+        "label": "Is the bridge holding?",
+        "response": "So far, it is, and I've been watching the lantern on the far end all night. It sways, it creaks, it groans like an old ship, and every time it does your rigger smiles. He says a bridge that doesn't move in a wind is a bridge that breaks. I've decided to believe him, because I've no other choice."
+      },
+      "tomas": {
+        "label": "How is Tomas?",
+        "response": "Soaked, and happier than I've ever seen anybody look in a storm. He's clipped himself to a post with that little metal ring of his, and every now and then he rolls his bad shoulder and says something to the bridge in his own tongue. I think he's talking to it, the way you'd talk to a horse. He's stayed on this island three years, you know, and he still talks like he's about to leave."
+      }
+    },
+    "rq_cristobal_dry_season": {
+      "the_fire": {
+        "label": "Where's the fire?",
+        "response": "South, past the Field of Giants, where the grass is high and dry as tinder. It started two days ago, lightning on the hills, and nobody was there to stop it while it was small. Now it's half a day wide and moving. I watched it eat a whole herd's grazing in an hour. I've never seen grass burn like that."
+      },
+      "the_wind": {
+        "label": "Which way is the wind blowing?",
+        "response": "North, toward us, and it's been north for three days. If it holds, the fire reaches the Field of Giants tomorrow and Taurajo the day after. There's nothing between the field and the camp but grass and the herders' tents. Some of the herders are still out there with their kodo, and they don't know."
+      },
+      "the_brigade": {
+        "label": "Is his brigade ready?",
+        "response": "Twelve young ones, the oldest barely full grown, who've spent a season cutting practice breaks and laughing at his terrible singing. They've never held a real fire. He says they're ready, and he says it loudly, which is how he says everything. I've seen his face when he thinks nobody's looking, though."
+      }
+    },
+    "rq_cristobal_brigade": {
+      "the_brigade": {
+        "label": "How did the brigade do?",
+        "response": "They held, every one of them. When he went back into the smoke, they wanted to follow him, every one of them, and the oldest girl, Ayita, told them no, the line first, the way he taught them. They held the break for an hour with wet hides and axes while the fire stood up on the other side taller than the roundhouse. Not one of them ran."
+      },
+      "the_camp": {
+        "label": "What does the camp think of him now?",
+        "response": "We were afraid of fire before we came here, and he knows why, though he's never once asked. The first season he arrived, the children ran when he lit his hands. Now they follow him round asking him to do it again. After yesterday, the whole camp would follow him into a fire, and he'd tell them not to."
+      },
+      "his_mother": {
+        "label": "Has he ever found his mother?",
+        "response": "He writes to her every week, and he's never been able to send a single letter. He keeps them all in a chest in his tent. He talks about her cooking, her house on a hill, her telling him to be careful, every evening at the fire. I've told him the traders go everywhere. Somebody, somewhere, will know her."
+      }
     }
   },
   "recruits": {
@@ -1854,6 +3742,153 @@
         "rq_ivan_far_watch": "They know the timetable, so they know where we'll be. Good, then I know where they'll be. Hold the left side, I'll hold the wheel.",
         "rq_ivan_southfury": "A bridge is just a schedule for a river, my friend. Keep the snappers busy and I'll give this one a timetable.",
         "rq_ivan_last_run": "That's Natasha, and that's Sonya, and that's Katya, and they're both so much taller. Give me a minute before I get down, please."
+      }
+    },
+    "lucia_suncleric": {
+      "ask": "Querido, a tauren guard told me the people at Camp Taurajo sing to the sun every single morning. A whole camp, singing, every dawn! Three years I've prayed on my own at this crossroads. I want to hear it, and I want you to come with me.",
+      "after": "I've got a door now, a real one that shuts, and a mirror that isn't a bucket. On the wall there's a candle for everybody on Vovo Zuleide's list, and one for every tauren of the old city whose name Grandmother Weshi has told me so far. She's told me forty. Nossa, I'm going to need a bigger wall.",
+      "lines": {
+        "rq_lucia_dawn_song": "You ask her, querido, I'll only start talking and not stop. I'm going to pack my scissors. You never know who needs a haircut.",
+        "rq_lucia_blackthorn": "If the scouts are still out there, querido, they're on that road and they're frightened. Meu Deus, let's go the short way.",
+        "rq_lucia_the_wounded": "Pass me that bowl, would you? And the scissors. This one's been growing his mane since before the city fell, and he's going to look so handsome.",
+        "rq_lucia_the_dawn": "Don't say anything to me, querido, I can't talk. Nossa, I can't believe I can't talk. Just stand with me."
+      }
+    },
+    "marcus_stormbringer": {
+      "ask": "Sorry, have you got a minute? Pressure's been dropping for nine days, and I've seen this pattern before, back home, the week before the worst storm of my career. It's coming at the coast in days, not weeks. Nobody's going to listen to a newcomer's numbers, so I need your help to make them.",
+      "after": "I was right early again, and this time it changed some things. Razor Hill stood, and little Garok's alive. I'm going to have to learn to live with some, I think. Ghanna's got my notes now, so the next one won't need a newcomer to see it coming.",
+      "lines": {
+        "rq_marcus_notes": "Sorry, could you show her? I'll only explain the isobars and she'll stop listening, everybody does. Just tell her what's coming.",
+        "rq_marcus_crag": "Front's coming in from the south east, I can feel it on the back of my neck. Keep them busy for four minutes, sorry, five.",
+        "rq_marcus_seer": "Sorry, sorry, I'm going to have to get a bit rude with these murlocs. The surf's too high for this hour, and I'd like to tell her why.",
+        "rq_marcus_the_storm": "Sorry, I can't, not yet. Just give me a minute. I'll be all right in a minute."
+      }
+    },
+    "dan_warrior": {
+      "ask": "Our Jade married a lad called Dawson, so she's a Dawson on the lists now. I've got to the D's about forty times on my own. I'd like to go through every list I can reach, properly, Dawson and Okafor both, and I'd like a hand with it, if you've got one spare.",
+      "after": "I've left notes at every hub I could reach, under both names, saying where I am. She's a paramedic, she's tough, she's out there doing the job somewhere. I've stopped trying to build the old crew back. I've got a crew, and you know who I mean. I still check the D's.",
+      "lines": {
+        "rq_dan_lists": "You read one drawer and I'll read the other. I'm not fast at reading, me, but I'm thorough.",
+        "rq_dan_ratchet": "Ask her careful, mate. If she says something, I'd like to hear it from you first, not over your shoulder.",
+        "rq_dan_caravan_route": "If she came this way, she'd have been patching people up the whole road. Right then, let's see where it goes.",
+        "rq_dan_empty_camp": "I'll just have a look round, if that's all right. On my own, for a minute."
+      }
+    },
+    "sondre_stormbringer": {
+      "ask": "A trader says there's a settlement of Norwegians on the Arathi coast, and that some of them are from Bergen. It's a long road, and a cold one, and I'm going. Would you come with me? I'd like somebody there who isn't afraid of what I can do.",
+      "after": "My parents were teachers, both of them. Ingrid was going to be a vet. I'm saying it the right way now, the way the book says it. And I held off a storm for a whole caravan, so I think I can probably manage a barn.",
+      "lines": {
+        "rq_sondre_bergen": "Would you ask him? I'd like to hear it from somebody else first, the whole thing, before I let myself think about it.",
+        "rq_sondre_storm": "If I tell you to get down, get down, and don't wait to ask why. I'm going to be very close to you, and I'm sorry.",
+        "rq_sondre_book": "I'm going to read it now. Would you stay at the table? You don't have to say anything at all."
+      }
+    },
+    "sebastian_bloodmage": {
+      "ask": "Che, Hiram says a caravan told him there's a camp of Argentines in Tanaris, with a family from Buenos Aires running a grill. A grill, my friend! It's somebody I know, I know it is. Come with me, and I'll feed you the whole way there.",
+      "after": "I'm opening the grill in Brill, the one I keep talking about. First Sunday, asado for twenty: you, the others, the Doyles, the three Forsaken who come every week. And then I'm going to sit down at my own table for the first time in my life. There'll be an empty chair, every Sunday, in case.",
+      "lines": {
+        "rq_seb_tanaris": "You ask him, my friend. I'll just stand here and try not to drop anything else. Dale, ask him everything.",
+        "rq_seb_caravan_road": "That smoke, my friend, that's not a campfire, that's a parrilla. I'd know it with my eyes shut. Dale, let's go.",
+        "rq_seb_strangers": "They're from home, my friend, they're from Mataderos, I used to buy chorizo there. Ask them for me, please. I can't ask them, my mouth won't work."
+      }
+    },
+    "sophia_mage": {
+      "ask": "A Greek trader left a list at Quince's desk, from a settlement of people from Thessaloniki on the far side of the mountains. My mother's name is on it. I'd like to go, and I'd rather not cross the mountains on my own. Would you come?",
+      "after": "On the last morning my father called me Eleni, which is my mother's name. I've decided to take it as the best he can give me, and I think it was. I write to her every week now. The grammar's at sixty pages, and I've stopped apologising for it.",
+      "lines": {
+        "rq_sophia_list": "Would you ask him to read it out? I'll write it down. I write things down when I don't trust my own ears, and I don't trust them today.",
+        "rq_sophia_crossing": "I'm not going to doubt myself on this road. If I start to, tell me, and I'll stop. I mean that.",
+        "rq_sophia_her_father": "He's polite to me, like a waiter. I used to translate for people who were polite to me like that. I'm going to sit with him anyway."
+      }
+    },
+    "hana_shaman": {
+      "ask": "Mate, the big lists go up at Astranaar, from every camp anybody knows about, the Kiwi camps too. I've been putting it off. I'm done putting it off. Come with me, and then we'll go and look at the coast, because I always feel better near the sea.",
+      "after": "Nine sailors, and not one of them could swim, can you believe that? I'm teaching them now. I've written my own list, every name in my whanau, Mum and Dad and the boys and Uncle Rawiri, so I'll know them when they turn up. They're out there somewhere, and I'm just not going to find out where by standing still.",
+      "lines": {
+        "rq_hana_lists": "You read them, mate. I'll stand here. If you find a Tamihana, any Tamihana, just say it out loud, alright?",
+        "rq_hana_wreck": "Stay out of the water, mate, I mean it. If anybody else goes in, I've got one more to pull out. Hold the beach and keep the crabs off them.",
+        "rq_hana_black_rocks": "I'm alright, mate. I'm just sitting here. Give me a bit, and then I'll get up, I promise."
+      }
+    },
+    "rosa_hunter": {
+      "ask": "Dogan's put a bounty on the hyena matriarch who's been taking the Crossroads caravans. She's beaten me twice, joder, twice. I'm going after her again, and this time I'm going to think like her. Come with me, pole pole, and keep quiet.",
+      "after": "I've seen the sea now, you were there, and I'm still not over it. Eight years guiding in Tanzania and I never once went to the coast. I'm owed one more thing, I've decided. The far side of the mountain, someday.",
+      "lines": {
+        "rq_rosa_bounty": "Ask him how she hit the last three caravans, exactly, in order, with every detail he's got. I'm going to sit over here and not shout at anybody.",
+        "rq_rosa_matriarch": "Pole pole, both of you. Don't talk, don't rustle, don't think too loud. She'll hear you thinking.",
+        "rq_rosa_the_sea": "I'm going in, and I don't care how cold it is. Hold my binoculars, and don't you dare laugh at me. Fine, laugh, I'm laughing too."
+      }
+    },
+    "pavlo_knight": {
+      "ask": "A Pale Flame scout's report says there's a young Ukrainian in the Scarlet Crusade, an engineer, rising fast. Andriy studied engineering in Krakow. I'd like to go and see him under a truce flag, and I'd like somebody with me who'll stop me if I try to carry him home.",
+      "after": "I went to the two children who stopped coming and asked them why. One was frightened of the road, and one thought history was for people who'd won. We talked about it for an hour. All six were there this morning, and I taught them harder than I've ever taught anybody.",
+      "lines": {
+        "rq_pavlo_report": "Would you ask her to read it from the beginning? I'd like to hear all of it in order, the way you'd read a primary source.",
+        "rq_pavlo_truce_road": "If anything comes at us, I'll hold it. That's all I'm good for these days, so let me be good at it.",
+        "rq_pavlo_andriy": "I'm going to try, and I'm going to use everything I know. If I fail, it won't be for not trying hard enough. Stay close to me while I do it."
+      }
+    },
+    "haruto_runemaster": {
+      "ask": "My right hand has started to shake. Only a little, and only when I'm tired. I haven't told my students. The oldest stones are near the keep, and they must be copied before they fade. Will you take me there?",
+      "after": "His name was Kenji Mori. He was a potter in Kyoto, and for twenty years I took the train to his workshop every month and never once said aloud what he was to me. I'm saying it now, to you, because I've decided not to waste any more time. That was careless of me, for twenty years.",
+      "lines": {
+        "rq_haruto_hand": "Please ask him. I'd rather not explain why I'm in a hurry. I'll wait by the fence and correct Edrin's grip.",
+        "rq_haruto_oldest_stones": "Do not watch my hand, please. Watch the trees. If anything comes, tell me once, early, and I'll put the brush down.",
+        "rq_haruto_reference": "Edrin did well. I said so, and I meant it. Let me sit for a while, please. I've got something to tell you, afterwards, and I'd like to tell it properly."
+      }
+    },
+    "marta_tinker": {
+      "ask": "The main pump's dying, deep down, and the goblins have given up on it. I can fix it, I can hear exactly what's wrong, but somebody has to clear the lower levels first. That's you, then. Come on, I haven't got all day.",
+      "after": "The sign's up, it says Kowalska, Mechanic, with my whole name, not just Marta like the managers in Lodz. Tomasz always sang in the kitchen, badly, every morning. He'll be singing in some kitchen, wherever he is. I've stopped waiting at the door. I still listen, though, kurwa, of course I still listen.",
+      "lines": {
+        "rq_marta_pump": "You ask him, please. If I ask, I'll swear at him, and then he'll sulk, and then nothing gets fixed for a week. Go on and ask him.",
+        "rq_marta_lower_levels": "Quiet now, please. She's telling me where it hurts. Keep the rocks and the Company off me for an hour and don't say a word.",
+        "rq_marta_hubs": "Three hubs, then. If they're not on any of them, I'm putting up the sign anyway. Don't argue with me about it."
+      }
+    },
+    "minh_chronomancer": {
+      "ask": "Nix has brought me a list from a camp of Australians, and some of them are from Melbourne. I haven't opened it. I'm going to hold it until I'm ready. While I do, the riverbed's slipping worse than I've ever seen it. I'd be grateful for a second pair of hands on the ridge.",
+      "after": "I took a whole day off. Kazra and Thokk kept the watch, and nothing went wrong, nothing at all. That's the worst part, and it's the best part. I struck Linh's fork this morning and listened to the A until it was gone. I'm going to do it every morning, I think, for a while.",
+      "lines": {
+        "rq_minh_list": "Would you ask him? I'm going to stay up on the ridge. I've got the list in my coat, and I'm not ready, and I don't want to explain why I'm not.",
+        "rq_minh_riverbed": "I'm going to hold the left side. I need you to hold the right, and I need to trust that you will. You have control, as we used to say.",
+        "rq_minh_opens_it": "Please don't talk to me for a while. I'm going to read it again, properly, from the top. I always read twice."
+      }
+    },
+    "bakyt_hunter": {
+      "ask": "Kel, come and sit, drink tea first, and then I ask. My route has two legs. The third crosses the high ground, and something takes the herders' animals there. I go to find it. You come, aga? Jeldyz says you walk well.",
+      "after": "The route is whole now, three legs, spring and autumn. Wil walks it with his eyes closed, almost. It isn't the seventh generation of Asanovs, but it's the seventh generation of the route, and that's what matters. Jakshy, that's good. Drink your tea.",
+      "lines": {
+        "rq_bakyt_third_leg": "You ask him, I listen. My English is for trading, not for asking. Jeldyz and I watch the hills.",
+        "rq_bakyt_high_pass": "Jeldyz goes first. Where she drops, we go. You walk behind me and very quiet, aga. The worgs are afraid, and afraid things bite.",
+        "rq_bakyt_route": "Wil walks beside me, not behind. You walk behind us both. Kel, we go slow, the first time is for remembering."
+      }
+    },
+    "matias_reaper": {
+      "ask": "I've finished it, the letter, in the script, the way Sylthressa taught me. I'd like you to read it. You're the one I trust, and I need to know if it makes sense. Then there's a camp of Chileans across the sea, ya, and I'm going.",
+      "after": "I talk more now, you've noticed, weon. There's nobody left to save the words for. Papa's letter went up with the smoke, all three of them in it, and I think that's the only post it'll ever get. I'm finished starting shifts.",
+      "lines": {
+        "rq_matias_letter": "Read it with her, please. She'll tell you where I got it wrong. I want it to be right, for him.",
+        "rq_matias_vine_road": "I'll go first. I always go first, cachai? From the front you can see everybody. Stay close behind me.",
+        "rq_matias_list": "Ask her, please. My English isn't working today, and my Spanish isn't either."
+      }
+    },
+    "tomas_warrior": {
+      "ask": "Every bridge to this island falls down, because everybody here ties off like they're wrapping a present. I'm going to build one that stays up. I'll need iron and good timber from places nobody wants to go, and a crew. You're the crew, ahoj.",
+      "after": "It held, all night, in that storm, and this morning people walked across it without looking down. That's the best thing anybody can say to a rigger. It's the first thing I ever built that'll still be there when I leave. Except I'm not leaving, I think. Funny, hearing myself say that.",
+      "lines": {
+        "rq_tomas_bridge": "You ask him what went wrong with the old ones. I'll look at his pier. Somebody's tied it off with a granny knot, look at that.",
+        "rq_tomas_drowned_docks": "Hold that side, and don't shout while I'm lowering. Shouting's how people get hurt. I'll tell you when it's safe.",
+        "rq_tomas_storm": "Listen to her. That's a good sound, that creak, she's taking the load. I'll worry when she goes quiet."
+      }
+    },
+    "cristobal_knight": {
+      "ask": "Hermano, the dry season's come six weeks early and the grass to the south is like paper. When it goes, it goes toward Taurajo, and it'll go any day now, po. My brigade's ready, mostly. I need one more pair of hands on the line.",
+      "after": "A Chilean trader came up from the sea with a letter, hermano. My mother's alive, she's at a camp across the water, and she's heard about a crazy Chilean fighting fires in the Barrens. She says be careful. Three years of letters I sent her, all at once, in a sack. She's going to kill me.",
+      "lines": {
+        "rq_cristobal_dry_season": "Ask her where it's burning and which way the wind's going, hermano. I'll get the brigade's tools out, they always leave the axes in a heap.",
+        "rq_cristobal_fire_line": "Hermano, when I go back in, the brigade holds without me. That's the whole point. Don't let them follow me, cachai?",
+        "rq_cristobal_brigade": "He wants to talk to me in there, hermano? I'd rather go back in the fire. Come with me, cachai, I won't know what to say."
       }
     }
   }
