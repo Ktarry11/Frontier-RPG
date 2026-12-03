@@ -4894,6 +4894,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ew_silk",
+        "name": "Spool of Crypt Silk",
+        "category": "quest",
+        "description": "A tight spool of grey silk that smoulders slowly and evenly when it's lit, like a good fuse should.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Restless Lodge Ranger": [
@@ -4982,6 +4990,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ew_spore",
+        "name": "Sealed Fungal Sample",
+        "category": "quest",
+        "description": "A jar of pale grey fungus that spreads very slowly across the inside of the glass.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Stone-Winged Gargoyle": [
@@ -5006,6 +5022,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ew_bone",
+        "name": "Finger Bone",
+        "category": "quest",
+        "description": "A small yellowed bone, wrapped in a strip of clean linen for the gravewarden's sake.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Terrordale Skeletal Mage": [
@@ -5018,6 +5042,14 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "cb_ew_bone",
+        "name": "Finger Bone",
+        "category": "quest",
+        "description": "A small yellowed bone, wrapped in a strip of clean linen for the gravewarden's sake.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Terrordale Spirit": [
@@ -5622,6 +5654,14 @@
         "category": "quest",
         "description": "A hank of grey silk from a Plaguewood spider. It's stronger than rope and sticky to the touch.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ew_silk",
+        "name": "Spool of Crypt Silk",
+        "category": "quest",
+        "description": "A tight spool of grey silk that smoulders slowly and evenly when it's lit, like a good fuse should.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Plague Hound": [
@@ -6209,6 +6249,14 @@
         "category": "quest",
         "description": "A greasy lump skimmed off a grave ooze. It smells of candles and something worse.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_dw_ooze",
+        "name": "Sealed Ooze Sample",
+        "category": "quest",
+        "description": "A lead-lined jar of grey ooze that presses against the lid as if it wants out.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Pustule Boar": [
@@ -6254,6 +6302,14 @@
         "category": "quest",
         "description": "A carved chunk of old wood painted with an ogre's handprint, small, like a child's.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_dw_charm",
+        "name": "Grosh'gok Charm",
+        "category": "quest",
+        "description": "A string of knuckle bones round a lump of glowing stone, knotted together with something that used to be gut.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Funnel Widow": [
@@ -7030,6 +7086,14 @@
         "category": "quest",
         "description": "A shard of an old stone plate, cut close with writing, that a Censor-Inquisitor was carrying to the braziers.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ab_cinder_script",
+        "name": "Scrap of Cinder-Script",
+        "category": "quest",
+        "description": "A curl of thin grey ash with glowing letters on it, which fade a little every time it's read.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Mounted Sky Lancer": [
@@ -7066,6 +7130,14 @@
         "category": "quest",
         "description": "A flask of rain wrung out of a Harvested Storm. It fizzes a little, and it's the cleanest water on the Bastions.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ab_storm_cell",
+        "name": "Storm Cell",
+        "category": "quest",
+        "description": "A glass sphere with a tiny storm trapped inside it, flickering whenever it's turned over.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Cinder Ray": [
@@ -7093,6 +7165,14 @@
         "category": "quest",
         "description": "A crystal grown inside a Lightning Elemental, so full of charge it hums against your palm.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_ab_storm_cell",
+        "name": "Storm Cell",
+        "category": "quest",
+        "description": "A glass sphere with a tiny storm trapped inside it, flickering whenever it's turned over.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Fading Wisp": [
@@ -8388,6 +8468,146 @@
         "name": "Plagued Hide",
         "category": "quest",
         "description": "A grey hide, tough as a boot sole, that needs a week of salting before anyone will touch it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Cinder-Script Wisp": [
+      {
+        "item_id": "cb_ab_cinder_script",
+        "name": "Scrap of Cinder-Script",
+        "category": "quest",
+        "description": "A curl of thin grey ash with glowing letters on it, which fade a little every time it's read.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Bastion Shield Drone": [
+      {
+        "item_id": "cb_ab_drone_core",
+        "name": "Drone Core",
+        "category": "quest",
+        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Slipway Repair-Drone": [
+      {
+        "item_id": "cb_ab_drone_core",
+        "name": "Drone Core",
+        "category": "quest",
+        "description": "A palm-sized crystal in a brass cage, humming faintly and warm to the touch.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Glowsac Broodmother": [
+      {
+        "item_id": "cb_dw_glowsac",
+        "name": "Sealed Glowsac",
+        "category": "quest",
+        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Deadwind Widow": [
+      {
+        "item_id": "cb_dw_glowsac",
+        "name": "Sealed Glowsac",
+        "category": "quest",
+        "description": "A pale sac sealed in a lead-lined jar, glowing a sick yellow-green through the little window in the lid.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Grosh'gok Brute": [
+      {
+        "item_id": "cb_dw_charm",
+        "name": "Grosh'gok Charm",
+        "category": "quest",
+        "description": "A string of knuckle bones round a lump of glowing stone, knotted together with something that used to be gut.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Tarn Horror": [
+      {
+        "item_id": "cb_dw_ooze",
+        "name": "Sealed Ooze Sample",
+        "category": "quest",
+        "description": "A lead-lined jar of grey ooze that presses against the lid as if it wants out.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Shard Wraith": [
+      {
+        "item_id": "cb_de_shard",
+        "name": "Time-Shard",
+        "category": "quest",
+        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Many Moments": [
+      {
+        "item_id": "cb_de_shard",
+        "name": "Time-Shard",
+        "category": "quest",
+        "description": "A splinter of something clear and sharp, inside which a single drop of rain falls and falls and never lands.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ballroom Phantom": [
+      {
+        "item_id": "cb_de_lace",
+        "name": "Scrap of Phantom Lace",
+        "category": "quest",
+        "description": "A scrap of grey lace you can see through, which weighs nothing and still somehow drags at the hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Spectral Servant": [
+      {
+        "item_id": "cb_de_lace",
+        "name": "Scrap of Phantom Lace",
+        "category": "quest",
+        "description": "A scrap of grey lace you can see through, which weighs nothing and still somehow drags at the hand.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Seep Wyrm": [
+      {
+        "item_id": "cb_de_scale",
+        "name": "Seep-Proof Scale",
+        "category": "quest",
+        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Hollow Mudhorror": [
+      {
+        "item_id": "cb_de_scale",
+        "name": "Seep-Proof Scale",
+        "category": "quest",
+        "description": "A dull grey scale, thin as paper and stiff as tin, which the Seep slides off like rain.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Vale Plague Slime": [
+      {
+        "item_id": "cb_ew_spore",
+        "name": "Sealed Fungal Sample",
+        "category": "quest",
+        "description": "A jar of pale grey fungus that spreads very slowly across the inside of the glass.",
         "chance": 0.75,
         "callboard": true
       }
