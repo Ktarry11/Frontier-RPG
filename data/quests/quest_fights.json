@@ -4714,6 +4714,42 @@
       "objective": "wc_crown_tithe",
       "where": "the tally-master's desk in the Tithe Yards",
       "chain": "crown_and_lance"
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        30,
+        153
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
     }
   }
 }

@@ -37,7 +37,8 @@ class QuestJournalScreen(BaseScreen):
         self.close_button = pygame.Rect(SCREEN_WIDTH - 140, 20, 110, 40)
         self.back_button = pygame.Rect(20, 20, 110, 40)
 
-        self.active_tab = "active"  # "active" | "completed" | "reputation"
+        self.active_tab = "active"  # "active" | "dailies" | "completed" | "reputation"
+        self.dailies_tab_button = None
         self.active_tab_button = pygame.Rect(20, 70, 160, 36)
         self.completed_tab_button = pygame.Rect(190, 70, 160, 36)
         self.reputation_tab_button = pygame.Rect(360, 70, 160, 36)
@@ -217,6 +218,12 @@ class QuestJournalScreen(BaseScreen):
                 self.scroll_offset = 0
                 self.selected_faction_id = None  # switching tabs starts scrolled to top, not carrying over a stale offset from the other tab's list length
             return
+        if getattr(self, "dailies_tab_button", None) is not None and self.dailies_tab_button.collidepoint(mouse_pos):
+            if self.active_tab != "dailies":
+                self.active_tab = "dailies"
+                self.scroll_offset = 0
+                self.selected_faction_id = None
+            return
         if self.completed_tab_button.collidepoint(mouse_pos):
             if self.active_tab != "completed":
                 self.active_tab = "completed"
@@ -267,6 +274,17 @@ class QuestJournalScreen(BaseScreen):
     def _zone_label(zone):
         return (zone or "elsewhere").replace("_", " ").title()
 
+    def _group_of(self, q):
+        """A quest's section: its zone, but a callboard order sits under its tab (Crafting, Gathering, Heroics)."""
+        cb = getattr(q, "callboard", None) or {}
+        if cb and cb.get("tab") != "zone":
+            from world import callboard as _cb
+            return dict(_cb.TABS).get(cb.get("tab"), "Callboard")
+        if cb:
+            from world import callboard as _cb
+            return _cb.zone_name(cb.get("zone"))
+        return self._zone_label(getattr(q, "zone", ""))
+
     def _here(self):
         try:
             z = self.state_manager.zone_manager.current_zone
@@ -278,7 +296,7 @@ class QuestJournalScreen(BaseScreen):
         saved = getattr(self.quest_mgr, "journal_sections", {}).get(self.active_tab, {})
         if zone_label in saved:
             return saved[zone_label]
-        return self.active_tab == "active" or zone_label == self._here()
+        return self.active_tab in ("active", "dailies") or zone_label == self._here()
 
     def _toggle_section(self, zone_label, open_=None):
         qm = self.quest_mgr
@@ -291,7 +309,7 @@ class QuestJournalScreen(BaseScreen):
         """[(zone label, [quests])], current zone first, then by the lowest quest level in each zone."""
         groups = {}
         for q in self._current_list():
-            groups.setdefault(self._zone_label(getattr(q, "zone", "")), []).append(q)
+            groups.setdefault(self._group_of(q), []).append(q)
         here = self._here()
         for qs in groups.values():
             qs.sort(key=lambda q: (getattr(q, "quest_level", 0), q.title))
@@ -299,9 +317,12 @@ class QuestJournalScreen(BaseScreen):
                                                       min(getattr(q, "quest_level", 0) for q in kv[1]), kv[0]))
 
     def _current_list(self):
+        # dailies (world/callboard.py) get their own tab (Kyle, 3 Dec 2026), and stay off the other two
         if self.active_tab == "active":
-            return self.quest_mgr.get_active_quests()
-        return self.quest_mgr.get_completed_quests()
+            return [q for q in self.quest_mgr.get_active_quests() if not getattr(q, "callboard", None)]
+        if self.active_tab == "dailies":
+            return [q for q in self.quest_mgr.get_active_quests() if getattr(q, "callboard", None)]
+        return [q for q in self.quest_mgr.get_completed_quests() if not getattr(q, "callboard", None)]
 
     def update(self, dt):
         pass
@@ -358,7 +379,8 @@ class QuestJournalScreen(BaseScreen):
         self.faction_row_rects = []
 
         if not quests:
-            msg = "No active quests." if self.active_tab == "active" else "No completed quests yet."
+            msg = ("No dailies taken. The callboards in every 55-60 town have today's." if self.active_tab == "dailies"
+                   else "No active quests." if self.active_tab == "active" else "No completed quests yet.")
             self.renderer.draw_text(screen, msg, (20, 140), color=(150, 150, 150))
             self._list_viewport = pygame.Rect(0, 0, 0, 0)
             self._list_content_height = 0
@@ -416,7 +438,7 @@ class QuestJournalScreen(BaseScreen):
                 self.renderer.draw_text_shadow(screen, zone_label, (head.x + 32, head.y + 5), self.renderer.bold(16),
                                                color=(236, 214, 158))
                 ready = sum(1 for q in quests_in if q.status == QuestStatus.READY_TO_TURN_IN) \
-                    if self.active_tab == "active" else 0
+                    if self.active_tab in ("active", "dailies") else 0
                 note = f"{len(quests_in)} quest{'s' if len(quests_in) != 1 else ''}"
                 if ready:
                     note += f"  -  {ready} ready to turn in"
@@ -439,7 +461,7 @@ class QuestJournalScreen(BaseScreen):
                     # Title takes the quest's con colour, as WoW's own log does; "Ready to turn in" wins.
                     band = difficulty.band_for(quest.quest_level, party_level)
                     title_color = difficulty.BAND_COLORS[band]
-                    if self.active_tab == "active" and quest.status == QuestStatus.READY_TO_TURN_IN:
+                    if self.active_tab in ("active", "dailies") and quest.status == QuestStatus.READY_TO_TURN_IN:
                         title_color = COLOR_GOLD
                     self.renderer.draw_text(screen, quest.title, (row_rect.x + 12, row_rect.y + 8), color=title_color)
 
@@ -451,7 +473,7 @@ class QuestJournalScreen(BaseScreen):
                                             color=difficulty.BAND_COLORS[band], font_size=16)
 
                     # Second line: the objective (the zone is the section header now)
-                    if self.active_tab == "active":
+                    if self.active_tab in ("active", "dailies"):
                         summary = self._objective_summary(quest)
                         status_note = "  (ready to turn in)" if quest.status == QuestStatus.READY_TO_TURN_IN else ""
                         self.renderer.draw_text(screen, summary + status_note, (row_rect.x + 12, row_rect.y + 32),
@@ -468,11 +490,12 @@ class QuestJournalScreen(BaseScreen):
 
     def _render_tabs(self, screen):
         """The serif tab strip (Renderer.draw_tabs), whose rects become the three tab buttons' hit areas."""
-        rects = dict(self.renderer.draw_tabs(screen, (("active", "Active"), ("completed", "Completed"),
-                                                      ("reputation", "Reputation")),
+        rects = dict(self.renderer.draw_tabs(screen, (("active", "Active"), ("dailies", "Dailies"),
+                                                      ("completed", "Completed"), ("reputation", "Reputation")),
                                              self.active_tab, 20, 78, width=SCREEN_WIDTH - 40))
         self.active_tab_button = rects["active"]
         self.completed_tab_button = rects["completed"]
+        self.dailies_tab_button = rects["dailies"]
         self.reputation_tab_button = rects["reputation"]
 
     #: Standing colours, Hostile red through Exalted gold. Keyed by tier id so a faction that is only ever

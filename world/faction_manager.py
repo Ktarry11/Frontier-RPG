@@ -232,6 +232,9 @@ class FactionManager:
         did not need touching and a new quest in the cluster earns Codex standing by existing. The named
         capstones and the boss rate are the only per-quest knobs.
         """
+        # callboard dailies pay gold and marks, never standing (Kyle, 3 Dec 2026: "no faction rep")
+        if getattr(quest, "callboard", None) or (isinstance(quest, dict) and quest.get("callboard")):
+            return None, 0
         qid = getattr(quest, "quest_id", None) or (quest.get("quest_id") if isinstance(quest, dict) else None)
         zone = getattr(quest, "zone", None) or (quest.get("zone") if isinstance(quest, dict) else None)
 

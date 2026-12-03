@@ -1,0 +1,661 @@
+#!/usr/bin/env python3
+"""
+Callboards: level 60 dailies (world/callboard.py has Kyle's rules). Idempotent.
+
+    SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python3 tools/build_callboard.py [--check]
+
+Builds, from tools/callboard_content.py and the game's own data:
+  * the ZONE dailies, written by hand, set by set (one group quest and four others per set of five);
+  * the CRAFTING dailies, two low and two high recipes for each crafting trade, off the recipe books;
+  * the DUNGEON dailies, one per dungeon with a heroic: its last boss down on a heroic run (world/atlas catalogue);
+  * the boards in every 55-60 town and the capitals, drawn as the notice-board prop;
+  * the Callboard Mark (a material, like the Frontier Mark) and its icons;
+  * a Callboard Quartermaster in Orgrimmar, the Undercity and Aurelion, trading marks for heirlooms, mounts, forms,
+    titles and tomes from the Collection, and the upgrade kits research and rework spend. No endgame gear.
+Writes data/quests/callboard.json, the fetch items' drops (data/creatures/quest_drops.json, marked "callboard"), the
+boards (data/npcs/ambient_npcs.json, marked "callboard"), the quartermasters (data/npcs/vendors.json) and the mark
+(data/gathering/materials.json).
+"""
+import collections
+import json
+import os
+import random
+import statistics
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
+os.chdir(ROOT)
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+
+import build_recruit_quests as B                      # noqa: E402
+from tools import callboard_content as C              # noqa: E402
+from world.zone_keys import zone_key                  # noqa: E402
+
+OUT = ROOT / "data/quests/callboard.json"
+DROPS = ROOT / "data/creatures/quest_drops.json"
+AMBIENT = ROOT / "data/npcs/ambient_npcs.json"
+VENDORS = ROOT / "data/npcs/vendors.json"
+MATS = ROOT / "data/gathering/materials.json"
+LEVEL = 60
+MARK = "callboard_mark"
+MARK_DEF = {"name": "Callboard Mark", "material_type": "reagent", "profession": "trade_goods", "tier": "endgame",
+            "description": ("A stamped tin token, warm from a quartermaster's hands, paid out at every callboard for "
+                            "a day's work done. The Callboard Quartermasters in Orgrimmar, the Undercity and Aurelion "
+                            "trade for nothing else."),
+            "stack_limit": 1000, "vendor_price": 0, "sell_price": 0, "icon_id": MARK}
+#: marks a daily pays
+MARKS = {"zone": 2, "group": 5, "craft": 3, "pair": 5, "gather": 3, "dungeon": 6,
+         # the bundles: one a day on each of the Crafting and Gathering tabs, worth a lot more
+         "master_craft": 15, "jack": 18, "mixed": 15, "master_gather": 12, "provisioner": 15}
+#: every 55-60 town, and the three capitals (Kyle: "every 55-60 town"; never Eclipsed Taurajo)
+BOARD_TOWNS = {
+    "Orgrimmar": "org_innkeeper", "Undercity": None, "Aurelion": "au_innkeeper", "Moonglade": "mg_innkeeper",
+    "The Pale Watch": "wpln_pf_innkeeper", "Talrendis Landing": "tl_innkeeper", "Timbermaw Hold": "th_innkeeper",
+    "Ariden's Watch": "dw_innkeeper", "Cinderwharf": "cw_innkeeper", "Light's Hope Chapel": "epl_lh_innkeeper",
+    "Lastlight": "ll_innkeeper",
+}
+BOARD_PROP = "assets/buildings/tl_notice_board.png"
+BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
+                  "on the front, and every board in the world shows the same.")
+QUARTERMASTERS = {
+    "Orgrimmar": ("cbq_orgrimmar", "Callboard Quartermaster Hrazka", "orc", "female", 4, "org_innkeeper",
+                  "Marks for work done, and I'll trade them for anything on this shelf. Gear for your young ones, a "
+                  "mount for yourself, a title if you're vain. Nothing that'd win a war, mind."),
+    "Undercity": ("cbq_undercity", "Callboard Quartermaster Edwin Marrowby", "forsaken", "male", 2, None,
+                  "The Dark Lady's clerks count the marks, and I hand out what they buy. It's heirlooms, mostly, "
+                  "because the dead have a lot of nephews."),
+    "Aurelion": ("cbq_aurelion", "Callboard Quartermaster Ilvane Sorrow", "aetherian", "female", 5, "au_innkeeper",
+                 "The houses pay for the board's work in marks, and the marks buy from me. Collectors' things, "
+                 "mostly, and kits for the workshops."),
+}
+#: what the quartermasters sell besides the Collection: the 58 and 62 band kits research and rework spend
+KITS = {"upgrade_kit_imperial_silk": 8, "upgrade_kit_bloodtanned": 8, "upgrade_kit_ashen_steel": 8,
+        "upgrade_kit_stormoak": 8, "upgrade_kit_voidweave": 12, "upgrade_kit_manticore": 12,
+        "upgrade_kit_arcanite": 12, "upgrade_kit_voidwood": 12}
+CRAFT_TRADES = ("blacksmithing", "leatherworking", "tailoring", "alchemy", "engineering", "woodworking",
+                "jewelcrafting", "enchanting", "runecrafting", "cooking")
+
+
+def _pay():
+    gold = collections.defaultdict(list)
+    exp = collections.defaultdict(list)
+    for path in sorted((ROOT / "data/quests").glob("*.json")):
+        if path.name in (OUT.name, "quest_fights.json"):
+            continue
+        try:
+            qs = json.loads(path.read_text(encoding="utf-8")).get("quests", [])
+        except (ValueError, AttributeError):
+            continue
+        for q in qs:
+            if q.get("level_min") and q.get("reward_gold") and not q.get("repeatable"):
+                gold[q["level_min"]].append(q["reward_gold"])
+                exp[q["level_min"]].append(q.get("reward_exp", 0))
+    return int(statistics.median(gold[60] or gold[59])), int(statistics.median(exp[60] or exp[59]))
+
+
+def _encounter_index():
+    enc = json.loads((ROOT / "data/creatures/encounters.json").read_text(encoding="utf-8"))["zones"]
+    where = collections.defaultdict(set)          # zone key -> creatures
+    for zname, z in enc.items():
+        for s in z.get("subzones", {}).values():
+            for c in s.get("creatures", {}):
+                where[zone_key(zname)].add(c)
+        oz = z.get("open_zone")
+        if isinstance(oz, dict):
+            for c in oz.get("creatures", {}):
+                where[zone_key(zname)].add(c)
+    return where
+
+
+FIGHTS = ROOT / "data/quests/quest_fights.json"
+
+
+def zone_dailies(bad, gold, exp, fights):
+    quests, drops = [], {}
+    creatures = set(json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"])
+    where = _encounter_index()
+    names = {}
+    for zkey, z in C.ZONES.items():
+        names[zkey] = z["name"]
+        if len(z["sets"]) < 3:
+            bad.append(f"{zkey}: three sets at least (Kyle: about fifteen a zone)")
+        for si, st in enumerate(z["sets"]):
+            if len(st) != 5:
+                bad.append(f"{zkey} set {si}: a set is five dailies")
+            if sum(1 for d in st if d.get("group")) != 1:
+                bad.append(f"{zkey} set {si}: one group quest to a set")
+            # Kyle, 3 Dec 2026: "1 elite (rare), 2 kill quests, 1 gather (like...loot from body quests) and 1 other"
+            def _kind(d):
+                ts = {o["type"] for o in d["objectives"]}
+                return "elite" if d.get("group") else "gather" if "fetch" in ts else "kill" if ts == {"kill"} else "other"
+            mix = sorted(_kind(d) for d in st)
+            if mix != ["elite", "gather", "kill", "kill", "other"]:
+                bad.append(f"{zkey} set {si}: the set is {mix}, not one elite, two kills, one gather and one other")
+            for slot, d in enumerate(st):
+                w = f"{zkey}/{d['id']}"
+                bad += B._text_problems(f"{w} desc", d["desc"])
+                if len(B._sentences(d["desc"])) < 4:
+                    bad.append(f"{w}: a notice wants four sentences at least")
+                for k in ("accept", "done"):
+                    bad += B._text_problems(f"{w} {k}", d[k])
+                kills = [o for o in d["objectives"] if o["type"] == "kill"]
+                if kills and not d.get("group") and len(kills) < 4:
+                    bad.append(f"{w}: a kill notice covers four or five kinds (Kyle)")
+                objs = []
+                for o in d["objectives"]:
+                    o = dict(o)
+                    if not o.get("label"):
+                        bad.append(f"{w}: every objective carries a label")
+                    if o["type"] == "explore":
+                        zm, _pm = _world_once()
+                        t = B._tilemap(zm, o["target"])
+                        mid = B._sub_spot(t, o.pop("sub")) if t is not None else None
+                        if mid is None:
+                            bad.append(f"{w}: no such place in {o['target']}")
+                        else:
+                            o["target_x"], o["target_y"] = mid
+                        o["target"] = zone_key(o["target"])
+                    if o["type"] in ("kill", "kill_boss"):
+                        for t in [o["target"]] + o.get("alt_targets", []):
+                            if t not in creatures:
+                                bad.append(f"{w}: no creature {t}")
+                            elif t not in where.get(zone_key(o["zone"]), set()):
+                                bad.append(f"{w}: {t} doesn't live in {o['zone']}")
+                        o["zone"] = zone_key(o["zone"])
+                    objs.append(o)
+                f = d.get("fight")
+                if f:
+                    zm, _pm = _world_once()
+                    t = B._tilemap(zm, f["zone"])
+                    at = B._sub_spot(t, f["sub"]) if t is not None else None
+                    if at is None:
+                        bad.append(f"{w}: no spot for the fight in {f['sub']}")
+                    else:
+                        for wave in f["waves"]:
+                            for c in wave:
+                                if c not in creatures:
+                                    bad.append(f"{w}: fight wave has no creature {c}")
+                        for k in ("intro", "won", "where"):
+                            bad += B._text_problems(f"{w} fight {k}", f[k])
+                        for j, b in enumerate(f["between"]):
+                            bad += B._text_problems(f"{w} fight between {j}", b)
+                        if len(f["between"]) != len(f["waves"]) - 1:
+                            bad.append(f"{w}: one line between each pair of waves")
+                        fights[f["id"]] = {"zone": f["zone"], "at": list(at), "radius": 3, "level": f["level"],
+                                           "scales": False, "waves": f["waves"], "intro": f["intro"],
+                                           "between": f["between"], "won": f["won"], "objective": f["id"],
+                                           "where": f["where"], "callboard": True}
+                for iid, (nm, desc, sources) in d.get("items", {}).items():
+                    bad += B._text_problems(f"{w} item {iid}", desc)
+                    for c in sources:
+                        if c not in creatures:
+                            bad.append(f"{w}: {c} can't drop {iid}, it doesn't exist")
+                        drops.setdefault(c, []).append({"item_id": iid, "name": nm, "category": "quest",
+                                                        "description": desc, "chance": 0.75, "callboard": True})
+                first_zone = next((o.get("zone") or o.get("target") for o in objs
+                                   if o["type"] in ("kill", "kill_boss", "explore")), zkey)
+                kind = "group" if d.get("group") else "zone"
+                quests.append(dict(
+                    quest_id=d["id"], title=d["title"], giver_npc_id="callboard", turn_in_npc_id="callboard",
+                    zone=zone_key(first_zone), level_min=LEVEL, level_max=LEVEL, description=d["desc"],
+                    objectives=objs, accept_text=d["accept"], turn_in_text=d["done"], repeatable=True,
+                    reward_gold=int(gold * (0.8 if kind == "group" else 0.5)), reward_exp=0,
+                    callboard={"tab": "zone", "zone": zkey, "set": si, "slot": slot, "group": bool(d.get("group")),
+                               "marks": MARKS[kind]}))
+    return quests, drops, names
+
+
+def _craft_pools():
+    """Each crafting trade's trainer recipes, low (skill 25-125) and high (225 and up), as (rid, recipe, target)."""
+    from world.recipe_manager import _load_all_recipes
+    recipes = _load_all_recipes()
+    pools = {}
+    for trade in CRAFT_TRADES:
+        mine = []
+        for rid, (p, r) in sorted(recipes.items()):
+            out = r.get("output") or {}
+            kind = out.get("kind")
+            if p != trade or r.get("source", "trainer") != "trainer" or rid.startswith("_") or "kit" in rid:
+                continue
+            if kind in ("armor", "weapon", "fixed"):
+                target = "gear:" + ((out.get("item") or {}).get("name") or r.get("name"))
+            elif kind == "consumable" and out.get("consumable_id"):
+                target = "con:" + out["consumable_id"]
+            elif kind == "material" and out.get("material_id") and "upgrade" not in out["material_id"]:
+                target = "mat:" + out["material_id"]
+            else:
+                continue
+            mine.append((rid, r, target))
+        # one target, one recipe: two recipes making the same thing would make one order look like two
+        seen, uniq = set(), []
+        for row in mine:
+            if row[2] not in seen:
+                seen.add(row[2])
+                uniq.append(row)
+
+        def sk(row):
+            return int(row[1].get("skill_required", 0))
+        pools[trade] = {"low": [x for x in uniq if 25 <= sk(x) <= 125], "high": [x for x in uniq if sk(x) >= 225]}
+    return pools
+
+
+def _how_many(rng, recipe, band):
+    """Kyle, 3 Dec 2026: "1 turn in will be anywhere between 2 to 8"."""
+    gear = (recipe.get("output") or {}).get("kind") in ("armor", "weapon", "fixed")
+    if band == "low":
+        return rng.randint(4, 8) if gear else rng.randint(6, 8)
+    return rng.randint(2, 4) if gear else rng.randint(3, 6)
+
+
+def _item_name(recipe):
+    out = recipe.get("output") or {}
+    return (out.get("item") or {}).get("name") or recipe["name"]
+
+
+def _goods_line(rows):
+    """'6 Linen Tunic, 4 Heavy Mithril Gauntlet and 20 Thorium Ore'."""
+    bits = [f"{n} {name}" for name, n in rows]
+    return bits[0] if len(bits) == 1 else ", ".join(bits[:-1]) + " and " + bits[-1]
+
+
+FILL = ("Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so "
+        "keep the ones you're wearing out of it.")
+
+
+def craft_dailies(bad, gold, exp, pools):
+    """Every crafting trade: five low orders and five high, and a two-thing order in each band. Anyone can take any of
+    them (Kyle: "no crafting is hidden even if you don't own it"): an order is filled with the goods, made or bought."""
+    quests = []
+    rng = random.Random(1203)
+    gear_recipes = {}
+    for trade in CRAFT_TRADES:
+        low, high = pools[trade]["low"], pools[trade]["high"]
+        if len(low) < 7 or len(high) < 7:
+            bad.append(f"crafting: {trade} hasn't seven recipes in each band ({len(low)} low, {len(high)} high)")
+            continue
+        for rid, r, target in low + high:
+            if target.startswith("gear:"):
+                gear_recipes[target[5:]] = rid
+        # Kyle, 3 Dec 2026: "don't hold back with professions": five low orders and five high for every trade
+        for band, pool in (("low", low), ("high", high)):
+            picks = rng.sample(pool, 7)
+            for rid, r, target in picks[:5]:
+                count = _how_many(rng, r, band)
+                item = _item_name(r)
+                title_p, notice_p = rng.choice(C.CRAFT_NOTICES)
+                desc = notice_p.format(n=count, item=item, who=rng.choice(C.CRAFT_POSTERS[trade]))
+                bad += B._text_problems(f"craft {rid} desc", desc)
+                quests.append(dict(
+                    quest_id=f"cbc_{trade}_{rid}", title=title_p.format(item=item), giver_npc_id="callboard",
+                    turn_in_npc_id="callboard", zone="orgrimmar", level_min=LEVEL, level_max=LEVEL, description=desc,
+                    objectives=[{"type": "fetch", "target": target, "count": count,
+                                 "label": f"{item} ({trade.capitalize()})"}],
+                    accept_text=f"{FILL} The recipe takes {trade} at {r.get('skill_required', 0)}.",
+                    turn_in_text=rng.choice(C.CRAFT_DONE), repeatable=True, reward_gold=int(gold * 0.5),
+                    reward_exp=0,
+                    callboard={"tab": "craft", "trade": trade, "band": band, "marks": MARKS["craft"]}))
+            # and one order a band that wants two things made
+            parts = [(rid, r, target, _how_many(rng, r, band)) for rid, r, target in picks[5:7]]
+            title_p, notice_p = rng.choice(C.CRAFT_PAIR_NOTICES)
+            desc = notice_p.format(a=f"{parts[0][3]} {_item_name(parts[0][1])}",
+                                   b=f"{parts[1][3]} {_item_name(parts[1][1])}",
+                                   who=rng.choice(C.CRAFT_POSTERS[trade]))
+            bad += B._text_problems(f"craft pair {trade} {band} desc", desc)
+            quests.append(dict(
+                quest_id=f"cbc_{trade}_pair_{band}", title=title_p.format(short=_item_name(parts[0][1])),
+                giver_npc_id="callboard", turn_in_npc_id="callboard", zone="orgrimmar", level_min=LEVEL,
+                level_max=LEVEL, description=desc,
+                objectives=[{"type": "fetch", "target": t, "count": c,
+                             "label": f"{_item_name(r)} ({trade.capitalize()})"} for rid, r, t, c in parts],
+                accept_text=FILL, turn_in_text=rng.choice(C.CRAFT_DONE), repeatable=True,
+                reward_gold=int(gold * 0.8), reward_exp=0,
+                callboard={"tab": "craft", "trade": trade, "band": band, "pair": True, "marks": MARKS["pair"]}))
+    return quests, gear_recipes
+
+
+def _bundle(bad, rng, kind, qid, tab, rows, gold, exp, marks, trade=None):
+    """rows: [(target, count, name, trade)]."""
+    title_p, notice_p = rng.choice(C.BUNDLE_NOTICES[kind])
+    who = rng.choice(C.BUNDLE_POSTERS)
+    short = who
+    for lead in ("the ", "an ", "a "):
+        if short.startswith(lead):
+            short = short[len(lead):]
+    fields = dict(list=_goods_line([(n, c) for _t, c, n, _tr in rows]), who=who,
+                  who_short=short.split("'")[0].title(), trade=trade or "", Trade=(trade or "").capitalize())
+    desc = notice_p.format(**fields)
+    bad += B._text_problems(f"bundle {qid} desc", desc)
+    return dict(
+        quest_id=qid, title=title_p.format(**fields), giver_npc_id="callboard", turn_in_npc_id="callboard",
+        zone="orgrimmar", level_min=LEVEL, level_max=LEVEL, description=desc,
+        objectives=[{"type": "fetch", "target": t, "count": c, "label": f"{n} ({tr.capitalize()})"}
+                    for t, c, n, tr in rows],
+        accept_text=FILL + " A bundle goes in whole or not at all.", turn_in_text=rng.choice(C.BUNDLE_DONE),
+        repeatable=True, reward_gold=int(gold * 2.0), reward_exp=0,
+        callboard={"tab": tab, "bundle": kind, "band": "bundle", "trade": trade, "marks": marks})
+
+
+def bundles(bad, gold, exp, craft_pools, gather_pools):
+    """The big ones: Master Crafter (three high orders in one trade), Jack of All Trades (three trades in one bundle),
+    the Mixed Bundle (made and gathered together), Master Gatherer and the Provisioner's Bundle."""
+    rng = random.Random(1205)
+    out = []
+    trades = [t for t in CRAFT_TRADES if len(craft_pools[t]["high"]) >= 3]
+    for trade in trades:
+        rows = [(t, _how_many(rng, r, "high"), _item_name(r), trade) for _rid, r, t in
+                rng.sample(craft_pools[trade]["high"], 3)]
+        out.append(_bundle(bad, rng, "master_craft", f"cbb_master_{trade}", "craft", rows, gold, exp,
+                           MARKS["master_craft"], trade))
+    for i in range(8):
+        rows = []
+        for trade in rng.sample(trades, 3):
+            band = "high" if rng.random() < 0.6 else "low"
+            _rid, r, t = rng.choice(craft_pools[trade][band])
+            rows.append((t, _how_many(rng, r, band), _item_name(r), trade))
+        out.append(_bundle(bad, rng, "jack", f"cbb_jack_{i + 1}", "craft", rows, gold, exp, MARKS["jack"]))
+    gtrades = [t for t in GATHER_TRADES if gather_pools[t]["high"]]
+    for i in range(6):
+        rows = []
+        for trade in rng.sample(trades, 2):
+            _rid, r, t = rng.choice(craft_pools[trade]["high"])
+            rows.append((t, _how_many(rng, r, "high"), _item_name(r), trade))
+        for trade in rng.sample(gtrades, 2):
+            mid, name = rng.choice(gather_pools[trade]["high"])
+            rows.append(("mat:" + mid, GATHER_COUNTS[trade][1], name, trade))
+        out.append(_bundle(bad, rng, "mixed", f"cbb_mixed_{i + 1}", "craft", rows, gold, exp, MARKS["mixed"]))
+    for trade in gtrades:
+        pool = gather_pools[trade]["high"]
+        if len(pool) < 2:
+            continue
+        rows = [("mat:" + mid, GATHER_COUNTS[trade][1] + rng.randint(2, 8), name, trade)
+                for mid, name in rng.sample(pool, min(3, len(pool)))]
+        out.append(_bundle(bad, rng, "master_gather", f"cbb_gmaster_{trade}", "gather", rows, gold, exp,
+                           MARKS["master_gather"], trade))
+    for i in range(6):
+        rows = []
+        for trade in rng.sample(gtrades, min(4, len(gtrades))):
+            mid, name = rng.choice(gather_pools[trade]["high"])
+            rows.append(("mat:" + mid, GATHER_COUNTS[trade][1], name, trade))
+        out.append(_bundle(bad, rng, "provisioner", f"cbb_provisioner_{i + 1}", "gather", rows, gold, exp,
+                           MARKS["provisioner"]))
+    return out
+
+
+#: gathering orders: how many of a thing, by trade and band
+GATHER_COUNTS = {"mining": (20, 12), "herbalism": (20, 12), "woodcutting": (20, 12), "fishing": (15, 10),
+                 "skinning": (12, 10)}
+#: leathers off beasts (entities/skinning_drops.py), the classic backbone, which drops everywhere at those levels
+SKIN = {"low": ["leather_light", "leather_medium", "leather_heavy"], "high": ["leather_thick", "leather_rugged"]}
+
+
+GATHER_TRADES = ("mining", "herbalism", "skinning", "fishing", "woodcutting")
+
+
+def _gather_pools():
+    """Raw goods by gathering trade: low ones from the 1-35 zones and high ones from the 50-60 zones, each found in
+    at least two zones' node pools so nobody's sent to a single corner of the world. [(material_id, name)]."""
+    from world.zone_keys import zone_key as zk
+    mats = json.loads(MATS.read_text(encoding="utf-8"))["materials"]
+    pools = json.loads((ROOT / "data/gathering/node_pools.json").read_text(encoding="utf-8"))["zones"]
+    raw = json.loads((ROOT / "data/zones/zone_levels.json").read_text(encoding="utf-8"))["zones"]
+    levels = {zk(k): v for k, v in raw.items()}
+    from world.hidden_zones import is_hidden
+    hidden = {zk(n) for n in raw if is_hidden(n)}       # never send anyone to a hidden zone, even for ore
+    where = collections.defaultdict(lambda: {"low": set(), "high": set()})
+    for z, p in pools.items():
+        lv = levels.get(z)
+        if not lv or z in hidden:
+            continue
+        band = "low" if lv[1] <= 35 else ("high" if lv[0] >= 50 else None)
+        if band is None:
+            continue
+        for m in (p.get("table") or {}):
+            where[m][band].add(z)
+        for m in ((p.get("fishing") or {}).get("table") or {}):
+            where[m][band].add(z)
+    prefix = {"mining": "ore_", "herbalism": "herb_", "woodcutting": "wood_", "fishing": "fish_"}
+    out = {}
+    for trade in GATHER_TRADES:
+        out[trade] = {}
+        for band in ("low", "high"):
+            if trade == "skinning":
+                ids = SKIN[band]
+            else:
+                ids = sorted(m for m, w in where.items() if m.startswith(prefix[trade]) and m in mats
+                             and len(w[band]) >= 2 and not (band == "low" and w["high"]))
+            out[trade][band] = [(m, mats[m]["name"]) for m in ids if m in mats]
+    return out
+
+
+def gather_dailies(bad, gold, exp, pools):
+    rng = random.Random(1204)
+    quests = []
+    for trade in GATHER_TRADES:
+        for band in ("low", "high"):
+            pool = pools[trade][band]
+            if len(pool) < 2:
+                bad.append(f"gathering: {trade} {band} has only {len(pool)} goods found in two zones")
+                continue
+            base = GATHER_COUNTS[trade][0 if band == "low" else 1]
+            for mid, item in rng.sample(pool, min(4, len(pool))):
+                n = base + rng.choice((-2, 0, 0, 2, 4))
+                title_p, notice_p = rng.choice(C.GATHER_NOTICES)
+                desc = notice_p.format(n=n, item=item, who=rng.choice(C.GATHER_POSTERS[trade]))
+                bad += B._text_problems(f"gather {mid} desc", desc)
+                quests.append(dict(
+                    quest_id=f"cbg_{trade}_{mid}", title=title_p.format(item=item), giver_npc_id="callboard",
+                    turn_in_npc_id="callboard", zone="orgrimmar", level_min=LEVEL, level_max=LEVEL,
+                    description=desc,
+                    objectives=[{"type": "fetch", "target": "mat:" + mid, "count": n,
+                                 "label": f"{item} ({trade.capitalize()})"}],
+                    accept_text=("Gather them wherever they grow, swim or lie, or buy them, then hand the load in at "
+                                 "any board. The board takes them out of your bags when you do."),
+                    turn_in_text=rng.choice(C.GATHER_DONE), repeatable=True, reward_gold=int(gold * 0.5),
+                    reward_exp=0,
+                    callboard={"tab": "gather", "trade": trade, "band": band, "marks": MARKS["gather"]}))
+    return quests
+
+
+def dungeon_dailies(bad, gold, exp):
+    from world.atlas import build_catalogue
+    from world import heroic
+    quests = []
+    rng = random.Random(2026)
+    cre = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+    for run in build_catalogue():
+        if run.get("hidden") or not run.get("bosses") or not heroic.is_heroic_dungeon(run["run"]):
+            continue
+        boss = run["bosses"][-1]
+        if not (cre.get(boss) or {}).get("is_boss"):
+            continue
+        dname = run["run"]
+        title_p, notice_p, done_p = rng.choice(C.DUNGEON_NOTICES)
+        desc = notice_p.format(dungeon=dname, boss=boss)
+        bad += B._text_problems(f"dungeon {dname} desc", desc)
+        qid = "cbd_" + zone_key(dname)
+        quests.append(dict(
+            quest_id=qid, title=title_p.format(dungeon=dname), giver_npc_id="callboard", turn_in_npc_id="callboard",
+            zone=zone_key(dname), level_min=LEVEL, level_max=LEVEL, description=desc,
+            objectives=[{"type": "kill_boss", "target": boss, "count": 1, "heroic": True,
+                         "label": f"Defeat {boss} on a heroic run of {dname}"}],
+            accept_text=(f"Choose Heroic at the door of {dname}. Only a heroic run counts, and only {boss}, at the "
+                         f"end of it."),
+            turn_in_text=done_p.format(dungeon=dname, boss=boss), repeatable=True, reward_gold=int(gold * 1.5),
+            reward_exp=0, callboard={"tab": "dungeon", "dungeon": dname, "marks": MARKS["dungeon"]}))
+    if len(quests) < 4:
+        bad.append(f"dungeons: only {len(quests)} heroic dungeons found")
+    return quests
+
+
+_WORLD = []
+
+
+def _world_once():
+    if not _WORLD:
+        _WORLD.append(B._world())
+    return _WORLD[0]
+
+
+def boards(bad):
+    zm, pm = _world_once()
+    amb = json.loads(AMBIENT.read_text(encoding="utf-8"))
+    vendors = json.loads(VENDORS.read_text(encoding="utf-8"))["vendors"]
+    by_id = {r["npc_id"]: r for r in amb["npcs"]}
+    placed = []
+    for town, anchor in BOARD_TOWNS.items():
+        t = B._tilemap(zm, town)
+        if t is None:
+            bad.append(f"board: no town {town}")
+            continue
+        k = zone_key(town)
+        nid = "callboard_" + k
+        a = by_id.get(anchor) if anchor else None
+        x, y = (a["x"] + 3, a["y"] + 2) if a else (t.width // 2, t.height // 2)
+        occ = {(r["x"], r["y"]) for r in amb["npcs"] if zone_key(str(r.get("zone", ""))) == k and r["npc_id"] != nid}
+        occ |= {(v["x"], v["y"]) for v in vendors if zone_key(str(v.get("zone", ""))) == k}
+        portals = {(px, py) for (z, px, py) in pm._lookup if zone_key(z) == k}
+        if nid in by_id and B.free_tile(t, by_id[nid]["x"], by_id[nid]["y"], occ, portals):
+            spot = (by_id[nid]["x"], by_id[nid]["y"])
+        else:
+            spot = B._near_free(t, x, y, occ, portals)
+        if spot is None:
+            bad.append(f"board: no free tile in {town}")
+            continue
+        placed.append({"npc_id": nid, "name": "Callboard", "zone": k, "x": spot[0], "y": spot[1],
+                       "greeting": BOARD_GREETING, "prop": BOARD_PROP, "facing": "down", "is_callboard": True,
+                       "callboard": True})
+    qms = []
+    for town, (vid, name, race, gender, var, anchor, greet) in QUARTERMASTERS.items():
+        t = B._tilemap(zm, town)
+        k = zone_key(town)
+        a = by_id.get(anchor) if anchor else None
+        board = next((p for p in placed if p["zone"] == k), None)
+        x, y = (board["x"] + 2, board["y"]) if board else ((a["x"] + 5, a["y"]) if a else (t.width // 2, t.height // 2))
+        occ = {(r["x"], r["y"]) for r in amb["npcs"] if zone_key(str(r.get("zone", ""))) == k}
+        occ |= {(v["x"], v["y"]) for v in vendors if zone_key(str(v.get("zone", ""))) == k and v["vendor_id"] != vid}
+        occ |= {(p["x"], p["y"]) for p in placed if p["zone"] == k}
+        portals = {(px, py) for (z, px, py) in pm._lookup if zone_key(z) == k}
+        spot = B._near_free(t, x, y, occ, portals)
+        if spot is None:
+            bad.append(f"quartermaster: no free tile in {town}")
+            continue
+        bad += B._text_problems(f"{vid} greeting", greet)
+        qms.append((vid, name, race, gender, var, k, spot, greet))
+    return placed, qms, amb
+
+
+def shelf():
+    col = json.loads((ROOT / "data/collection/collectables.json").read_text(encoding="utf-8"))["collectables"]
+    sells, prices = [], {}
+
+    def marks_for(copper, lo=10, hi=400):
+        return max(lo, min(hi, int(round(copper / 20000 / 5.0)) * 5))
+    picks = [e for e in col if e["kind"] == "heirloom"]
+    picks += [e for e in col if e["kind"] == "mount" and not e.get("found_only") and not e.get("source")][:12]
+    picks += [e for e in col if e["kind"] == "form" and e.get("rarity") in ("rare", "epic")
+              and not e.get("found_only") and not e.get("source")][:16]
+    picks += [e for e in col if e["kind"] == "title" and not e.get("found_only") and not e.get("source")][:24]
+    picks += [e for e in col if e["kind"] in ("tome", "travel", "service")]
+    for e in picks:
+        sid = "collection:" + e["id"]
+        sells.append(sid)
+        prices[sid] = marks_for(e.get("price") or 0)
+    for kit, n in KITS.items():
+        sells.append(kit)
+        prices[kit] = n
+    return sells, prices
+
+
+def write_mark():
+    raw = MATS.read_text(encoding="utf-8")
+    if json.loads(raw)["materials"].get(MARK) == MARK_DEF:
+        return
+    if f'"{MARK}"' in raw:
+        raise SystemExit(f"{MARK} is in materials.json already but differs; edit it there")
+    block = json.dumps({MARK: MARK_DEF}, indent=2, ensure_ascii=False)[1:-1].strip("\n")
+    block = "\n".join("  " + line for line in block.splitlines())
+    anchor = '  "materials": {\n'
+    assert anchor in raw
+    MATS.write_text(raw.replace(anchor, anchor + block + ",\n", 1), encoding="utf-8")
+    json.loads(MATS.read_text(encoding="utf-8"))
+
+
+def write_icons():
+    """The mark's two pictures: the Frontier Mark's, struck in tin (a cool silver-blue) so the two never mix."""
+    from PIL import Image, ImageEnhance
+    for src, dst in (("assets/gathering_nodes/reagents/frontier_mark.png", f"assets/gathering_nodes/reagents/{MARK}.png"),
+                     ("assets/icons/ui/frontier_mark.png", f"assets/icons/ui/{MARK}.png")):
+        im = Image.open(ROOT / src).convert("RGBA")
+        r, g, b, a = im.split()
+        grey = Image.merge("RGB", (r, g, b)).convert("L")
+        tin = Image.merge("RGB", (grey.point(lambda v: int(v * 0.82)), grey.point(lambda v: int(v * 0.9)),
+                                  grey.point(lambda v: min(255, int(v * 1.08) + 8))))
+        tin = ImageEnhance.Contrast(tin).enhance(1.15)
+        out = Image.merge("RGBA", (*tin.split(), a))
+        out.save(ROOT / dst)
+
+
+def main():
+    check = "--check" in sys.argv
+    bad = []
+    gold, exp = _pay()
+    fights = {}
+    zq, drops, names = zone_dailies(bad, gold, exp, fights)
+    cpools, gpools = _craft_pools(), _gather_pools()
+    cq, gear_recipes = craft_dailies(bad, gold, exp, cpools)
+    gq = gather_dailies(bad, gold, exp, gpools)
+    bq = bundles(bad, gold, exp, cpools, gpools)
+    dq = dungeon_dailies(bad, gold, exp)
+    placed, qms, amb = boards(bad)
+    ids = collections.Counter(q["quest_id"] for q in zq + cq + gq + bq + dq)
+    bad += [f"{i}: the id is used twice" for i, n in ids.items() if n > 1]
+    if bad:
+        print(f"FAILED ({len(bad)}) - fix the dailies, not the check:")
+        for b in bad:
+            print("  -", b)
+        return 1
+    print(f"callboard: {len(zq)} zone dailies over {len(C.ZONES)} zones, {len(cq)} crafting, {len(gq)} gathering, {len(bq)} bundles, {len(dq)} dungeon, "
+          f"{len(placed)} boards, {len(qms)} quartermasters")
+    if check:
+        return 0
+    OUT.write_text(json.dumps({
+        "_about": "Callboard dailies (world/callboard.py). Built by tools/build_callboard.py from "
+                  "tools/callboard_content.py and the recipe books and the Atlas; edit those, not this.",
+        "zones": names, "gear_recipes": gear_recipes, "quests": zq + cq + gq + bq + dq}, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+    dd = json.loads(DROPS.read_text(encoding="utf-8"))
+    for c in list(dd["drops"]):
+        dd["drops"][c] = [x for x in dd["drops"][c] if not x.get("callboard")]
+        if not dd["drops"][c]:
+            del dd["drops"][c]
+    for c, rows in drops.items():
+        dd["drops"].setdefault(c, []).extend(rows)
+    DROPS.write_text(json.dumps(dd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    fd = json.loads(FIGHTS.read_text(encoding="utf-8"))
+    fd["fights"] = {k: v for k, v in fd["fights"].items() if not v.get("callboard")}
+    fd["fights"].update(fights)
+    FIGHTS.write_text(json.dumps(fd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    keep = [r for r in amb["npcs"] if not r.get("callboard")]
+    amb["npcs"] = keep + placed
+    AMBIENT.write_text(json.dumps(amb, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    vd = json.loads(VENDORS.read_text(encoding="utf-8"))
+    sells, prices = shelf()
+    vd["vendors"] = [v for v in vd["vendors"] if not v["vendor_id"].startswith("cbq_")]
+    for (vid, name, race, gender, var, k, spot, greet) in qms:
+        vd["vendors"].append(dict(
+            vendor_id=vid, name=name, zone=k, x=spot[0], y=spot[1], tile_sprite="npc", sells=sells,
+            buys_from_player=False, faction="neutral", gear_level=60, sells_gear=False, race=race, gender=gender,
+            appearance_variant=var, facing="down", greeting=greet,
+            barter={"currency": MARK, "name": "Callboard Marks", "icon": MARK, "default": 20, "prices": prices}))
+    VENDORS.write_text(json.dumps(vd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_mark()
+    write_icons()
+    print("written")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
