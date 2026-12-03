@@ -252,6 +252,7 @@ _ZONE_TOPIC_MODULES = (
     "black_strand",
     "tempest",
     "mulgore",
+    "specialisations",
 )
 
 for _mod_name in _ZONE_TOPIC_MODULES:
