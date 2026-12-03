@@ -1519,6 +1519,146 @@
       "objective": "rq_pasang_rim",
       "where": "the last pitch below the summit, and the ledge",
       "recruit": "pasang_primalist"
+    },
+    "rq_nico_morshan": {
+      "zone": "Northern Barrens",
+      "at": [
+        145,
+        65
+      ],
+      "radius": 3,
+      "level": 29,
+      "scales": true,
+      "waves": [
+        [
+          "Kolkar Raider",
+          "Kolkar Scoutrider"
+        ],
+        [
+          "Kolkar Warbrand",
+          "Kolkar Raider",
+          "Kolkar Drudge"
+        ],
+        [
+          "Kolkar Warbrand",
+          "Kolkar Scoutrider",
+          "Kolkar Raider"
+        ]
+      ],
+      "intro": "The centaurs have broken into the camp, and everybody who can run is running out. In the middle of it, behind an overturned wagon with six wounded grunts, a grey haired woman is swearing at all of them in Spanish. Nicolas goes in, toward it, the way he always did.",
+      "between": [
+        "Nicolas plants himself in front of the wagon, soaking up every spear thrown at it, and behind him the woman tells him he's late in words you've never heard.",
+        "The warbrands come round the wagon from both sides, and Nicolas and the woman move together without a word, her hands on a grunt's wound, his body between her and the centaurs."
+      ],
+      "won": "The camp's held. Gladys Huaman stands up from behind the wagon, wipes her hands on her apron, looks at Nicolas, and swears at him for a full minute. Then she takes his face in both her hands.",
+      "objective": "rq_nico_morshan",
+      "where": "the war camp at Mor'shan, behind the wounded's wagon",
+      "recruit": "nicolas_bloodmage"
+    },
+    "rq_iker_stromgarde": {
+      "zone": "Arathi West",
+      "at": [
+        39,
+        146
+      ],
+      "radius": 3,
+      "level": 32,
+      "scales": true,
+      "waves": [
+        [
+          "Syndicate Footpad",
+          "Syndicate Watchman"
+        ],
+        [
+          "Syndicate Shadowmage",
+          "Syndicate Prowler",
+          "Syndicate Footpad"
+        ],
+        [
+          "Syndicate Watchman",
+          "Syndicate Prowler",
+          "Syndicate Shadowmage"
+        ]
+      ],
+      "intro": "The road the children were seen on ends at the ruins of Stromgarde, and the Syndicate squat in them. Iker goes in shouting the children's school song, loud, in case any of them are inside and can hear it.",
+      "between": [
+        "Iker shouts every name on his list into the ruins between swings, one after another, the whole school, and nobody answers but the Syndicate.",
+        "The last of them come out of the old gatehouse, and Iker stands in front of you and shouts come on, come on, like he's on a touchline."
+      ],
+      "won": "The ruins are quiet. Iker walks through every room the Syndicate left, calling names, and then he stops in the middle of the courtyard and stands there, very quiet, which is the strangest thing you've ever seen him do.",
+      "objective": "rq_iker_stromgarde",
+      "where": "the ruins of Stromgarde",
+      "recruit": "iker_guardian"
+    },
+    "rq_mateo_windward": {
+      "zone": "Southern Thousand Needles",
+      "at": [
+        173,
+        104
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Galak Outrider",
+          "Galak Windcatcher"
+        ],
+        [
+          "Galak Khan's Chosen",
+          "Galak Outrider",
+          "Galak Outrider"
+        ],
+        [
+          "Galak Khan's Chosen",
+          "Galak Windcatcher",
+          "Galak Khan's Chosen"
+        ]
+      ],
+      "intro": "By midnight Mateo has found the lost caravan by the stars alone, wagons circled in a hollow on the Windward Road with the Galak riding round them, waiting for dawn. He switches off his red headlamp, says the moon's on our side, and calls it down.",
+      "between": [
+        "The windcatchers throw sand into the air to blind the drivers, and Mateo laughs, because he doesn't need to see the ground to know where he is.",
+        "The khan's chosen ride in last, and in the moonlight Mateo stands in front of the wagons with his arms up, the sky pouring down on the centaurs."
+      ],
+      "won": "The Galak break and ride for the hills. The wagons open, the drivers climb out shaking, and from the back of the last wagon a woman with two teenage girls climbs down and stops dead, looking at Mateo in the moonlight.",
+      "objective": "rq_mateo_windward",
+      "where": "the Windward Road, where the lost caravan's circled",
+      "recruit": "mateo_starcaller"
+    },
+    "rq_imelda_green_cut": {
+      "zone": "Northern Stranglethorn",
+      "at": [
+        92,
+        84
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Thornback Ape",
+          "Greenpelt Panther"
+        ],
+        [
+          "Coilvine Python",
+          "Thornback Ape",
+          "Vinecrest Raptor"
+        ],
+        [
+          "Thornback Ape",
+          "Thornback Ape",
+          "Greenpelt Panther"
+        ]
+      ],
+      "intro": "Imelda's mother is on the wagon behind you, wrapped in a shawl, complaining about the heat, and the Green Cut is the last stretch of jungle before the arena. Imelda goes ahead to clear it, bouncing on her toes like she's already in the ring.",
+      "between": [
+        "The apes come down out of the trees, and Imelda takes the first one with a combination she says is from the tyre shop gym in Navotas, and her fists come away glowing.",
+        "The jungle sends its biggest last, and Imelda tells you to watch her footwork, because her mother will be watching it tomorrow."
+      ],
+      "won": "The Cut's clear. Imelda's mother climbs down off the wagon at the arena gate, looks up at the great broken stone bowl of it, and says, in Tagalog, that it's very big and very dirty.",
+      "objective": "rq_imelda_green_cut",
+      "where": "the Green Cut, the last stretch before the arena",
+      "recruit": "imelda_primalist"
     }
   }
 }

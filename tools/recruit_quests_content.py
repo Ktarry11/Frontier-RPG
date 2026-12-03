@@ -5312,3 +5312,465 @@ RECRUITS["pasang_primalist"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# NICOLAS ARCE (Bloodmage 27, Splintertree Post). Goal: to find Gladys Huaman. A note pinned at a hub he hadn't checked:
+# Arce, Comas, ask for the woman who swears at the healers; a war camp where a healer like her is pinned down with the
+# wounded in an attack; in, toward what everyone else runs from. Ending (profile): it's Gladys, older and greyer and
+# swearing; three years, and then her hands on his face; they get the wounded out together; a crew again; he was always
+# the slow one. Happy.
+# =====================================================================================================================
+RECRUITS["nicolas_bloodmage"] = dict(
+    level=27,
+    ask=("Oe, pata, there's one hub east of here I've never checked, at Far Watch, because the road's bad. I'm going today. "
+         "Promise me something first: if I go down, don't drag me. Then come with me."),
+    after=("She says I was always the slow one, and she's right, causa, three years slow. We got every one of the wounded "
+           "out, the two of us, the way we used to on the bike. She'd left a note at every hub too. We just kept missing "
+           "each other's boards. A crew of two again, chevere."),
+    people=[
+        ("rq_gladys_huaman", "Gladys Huaman", "Northern Barrens", "Mor'shan Base Camp", None, "human", "female", 15,
+         "If you're bleeding, sit down and shut up. If you're not, hold this and shut up. The grunts call me the "
+         "newcomer who swears, and they're not wrong."),
+    ],
+    fights={
+        "rq_nico_morshan": dict(
+            zone="Northern Barrens", sub="Mor'shan Base Camp", level=29, scales=True,
+            waves=[["Kolkar Raider", "Kolkar Scoutrider"],
+                   ["Kolkar Warbrand", "Kolkar Raider", "Kolkar Drudge"],
+                   ["Kolkar Warbrand", "Kolkar Scoutrider", "Kolkar Raider"]],
+            intro=("The centaurs have broken into the camp, and everybody who can run is running out. In the middle of it, "
+                   "behind an overturned wagon with six wounded grunts, a grey haired woman is swearing at all of them in "
+                   "Spanish. Nicolas goes in, toward it, the way he always did."),
+            between=["Nicolas plants himself in front of the wagon, soaking up every spear thrown at it, and behind him the "
+                     "woman tells him he's late in words you've never heard.",
+                     "The warbrands come round the wagon from both sides, and Nicolas and the woman move together without a "
+                     "word, her hands on a grunt's wound, his body between her and the centaurs."],
+            won=("The camp's held. Gladys Huaman stands up from behind the wagon, wipes her hands on her apron, looks at Nicolas, "
+                 "and swears at him for a full minute. Then she takes his face in both her hands."),
+            where="the war camp at Mor'shan, behind the wounded's wagon"),
+    },
+    quests=[
+        dict(id="rq_nico_note", title="Ask for the Woman Who Swears", giver="farwatch_officer",
+             turn_in="farwatch_officer", zone="Northern Barrens",
+             desc=("Nicolas rode a motorbike ambulance through Lima's traffic for nine years, and for six of them his partner was "
+                   "Gladys Huaman, ten years older, a former nurse with a filthy mouth and the fastest hands he's ever seen. She "
+                   "trained him from nothing and swore at him every day, and he loved her like an older sister. When the worlds "
+                   "joined they were two streets apart, racing to the same call. He's checked every hub he's reached and keeps "
+                   "a list of the ones he hasn't. Far Watch Post is the last on his list, because the road east is bad. Outrider "
+                   "Kelsara keeps the board there."),
+             objectives=[{"type": "dialogue", "topics": ["the_board", "the_note", "the_camp"]}],
+             accept=("Another newcomer for the board. They come in, read it, go quiet, go out. Go on, read it, it's all there "
+                     "is."),
+             done=("Mor'shan, then, and quickly. If she's the one in the note, she's the healer they all talk about, and the "
+                   "centaurs hit that camp yesterday and they're still hitting it. The grunts who came back from there say she "
+                   "wouldn't leave the wounded. Your friend's already walking. He read the note and folded it and walked out "
+                   "the gate without saying thank you, which isn't like him."),
+             line=("Ask her about the board, pata. I'll read it. I've read a hundred boards. I'm very fast at it now."),
+             topics={
+                 "the_board": T(
+                     "What's on the board at Far Watch?",
+                     "Notes from newcomers for other newcomers, three years of them, pinned on top of each other. Names, towns, "
+                     "where they've gone. Most people who pin a note never come back to see if anybody answered it. I take the "
+                     "old ones down only when they fall off. There's one at the bottom your friend's been staring at."),
+                 "the_note": T(
+                     "What does the note say?",
+                     "It says Arce, Comas, ask for the woman who swears at the healers. That's all, in a hand that pressed so hard it "
+                     "tore the paper. It's been there two years, maybe more, faded, nearly gone. Your friend touched it like it "
+                     "might bite. Then he laughed, once, and said that's her, that's exactly her."),
+                 "the_camp": T(
+                     "Where's the woman who swears at the healers?",
+                     "There's only one healer in the north Barrens every grunt knows, and that's the newcomer woman at the "
+                     "Mor'shan war camp, grey hair, mouth like a sergeant, hands like lightning. The healers there say she shouts "
+                     "at them all day and they've never been better at their jobs. The centaurs hit Mor'shan yesterday. She's "
+                     "still in there with the wounded."),
+             }),
+        dict(id="rq_nico_morshan", title="Toward It", giver="farwatch_officer", turn_in="rq_gladys_huaman",
+             zone="Northern Barrens",
+             desc=("The centaurs hit the war camp at Mor'shan yesterday, and they're still hitting it. Everybody who can run is "
+                   "running out, and the healer every grunt in the north Barrens knows, the newcomer woman who swears, is pinned "
+                   "behind a wagon with the wounded and won't leave them. Nicolas and Gladys used to ride toward what everybody "
+                   "else was running away from. He's going in. Go with him."),
+             objectives=[{"type": "fight", "target": "rq_nico_morshan", "count": 1,
+                          "label": "Get to the wounded at Mor'shan with Nicolas"}],
+             accept=("Go on, then. And if she is who he thinks she is, tell her Far Watch could use her too."),
+             done=("Three years it's taken you, three years, you slow, beautiful idiot, and you walk in here like you're late for a shift. I "
+                   "pinned a note at every board between here and the sea, did you know that? Every single one. You were always the slow one, always, so come here. Now hold this grunt's leg and don't you dare faint, we've got six of them to get out "
+                   "and you're going to do it the way I taught you."),
+             line=("Toward it, pata, not away. That's the job. Stay behind me and I'll take what comes at us."),
+             topics={}),
+        dict(id="rq_nico_crew", title="A Crew of Two", giver="rq_gladys_huaman", turn_in="rq_gladys_huaman",
+             zone="Northern Barrens",
+             desc=("Gladys Huaman is alive, older and greyer and swearing at everyone, and she and Nicolas got all six wounded out "
+                   "of Mor'shan together, the way they used to work a crash on the Panamericana. Now the camp's quiet, and she's "
+                   "sitting on the wagon's tailboard with a cup of something strong, and Nicolas is sitting next to her not "
+                   "saying anything, which she's complaining about. Every few minutes she reaches over and straightens his collar without looking. He lets her, every time. Talk to Gladys."),
+             objectives=[{"type": "dialogue", "topics": ["the_landing", "the_notes", "the_crew"]}],
+             accept=("Sit down, sit. You're the one who brought him? Then you're the one I've got to thank, and I hate thanking "
+                     "people."),
+             done=("We're a crew again, he says, and he says it like I might say no. I've told him he'll have to get a new kit, "
+                   "because his is a disgrace. I told him he's going to be my partner till one of us dies, and that it'll "
+                   "probably be him, because he's slow. He laughed, the idiot. Look after him when I'm not there, will you? He "
+                   "always was the slow one. He was always the best one too, and I'll deny I said that."),
+             line=("I'm just going to sit next to her for a bit, pata. She'll complain, and I'll let her. I've missed it."),
+             topics={
+                 "the_landing": T(
+                     "Where did you land, Gladys?",
+                     "In the Barrens, on my knees, with a stranger's blood on my hands from the call we were both racing to. I "
+                     "never found out if that one lived. The orcs found me patching up one of theirs with my scarf a week later and "
+                     "took me home. I've been at Mor'shan ever since, shouting at their healers, and they've never once told me to "
+                     "stop."),
+                 "the_notes": T(
+                     "Did you leave notes for him?",
+                     "At every board I could reach, two years ago, the same note. Arce, Comas, ask for the woman who swears at the "
+                     "healers. I knew he'd understand it and nobody else would. Then I stopped, because I couldn't stand pinning "
+                     "another one. Turns out he was reading boards in the other direction the whole time."),
+                 "the_crew": T(
+                     "What happens to the two of you now?",
+                     "We ride together again, or walk, since there's no bike. Two people going toward whatever everybody else is "
+                     "running from, the way we did for six years. He'll want to bring his bloody magic into it, and I'll swear at "
+                     "him for it, and he'll do it anyway. That's how it works."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# IKER ETXEBERRIA (Guardian 30, Arathi West). Goal: to find his kids, and to build a fronton. Every list in reach for
+# ninety names he's written from memory; a sighting of Basque children on the Stromgarde road two years ago; the trail
+# cold at the ruins. Ending (profile): no answer, not one of the ninety, not Unai, not his mother; very quiet in the ruins;
+# then the fronton against a barn, pelota for the farmhands' kids; somebody's coaching his ninety, and he hopes that
+# somebody's loud. Still unknown.
+# =====================================================================================================================
+RECRUITS["iker_guardian"] = dict(
+    level=30,
+    ask=("Come on, come on, I've got ninety names in my pocket, every kid from my school, written from memory, and I'm "
+         "going through every list in reach today. Hammerfall, the Undercity, Astranaar, all of them. You keep score, "
+         "I'll read!"),
+    after=("The fronton's up against Ada's barn, stone by stone, and twelve farm kids are hitting a ball against it badly "
+           "and shouting. Somebody's coaching my ninety, somewhere. I hope they're loud. I hope they're louder than me, "
+           "come on!"),
+    people=[],
+    fights={
+        "rq_iker_stromgarde": dict(
+            zone="Arathi West", sub="Stromgarde Keep", level=32, scales=True,
+            waves=[["Syndicate Footpad", "Syndicate Watchman"],
+                   ["Syndicate Shadowmage", "Syndicate Prowler", "Syndicate Footpad"],
+                   ["Syndicate Watchman", "Syndicate Prowler", "Syndicate Shadowmage"]],
+            intro=("The road the children were seen on ends at the ruins of Stromgarde, and the Syndicate squat in them. Iker "
+                   "goes in shouting the children's school song, loud, in case any of them are inside and can hear it."),
+            between=["Iker shouts every name on his list into the ruins between swings, one after another, the whole school, "
+                     "and nobody answers but the Syndicate.",
+                     "The last of them come out of the old gatehouse, and Iker stands in front of you and shouts come on, "
+                     "come on, like he's on a touchline."],
+            won=("The ruins are quiet. Iker walks through every room the Syndicate left, calling names, and then he stops in "
+                 "the middle of the courtyard and stands there, very quiet, which is the strangest thing you've ever seen him "
+                 "do."),
+            where="the ruins of Stromgarde"),
+    },
+    quests=[
+        dict(id="rq_iker_lists", title="Ninety Names", giver="arathi_wall_warden", turn_in="arathi_wall_warden",
+             zone="Arathi West",
+             desc=("Iker coached pelota and taught games at a school in Lekeitio on the Basque coast, loud, relentless and loved, "
+                   "and the whole school was in session the day the worlds joined, all ninety kids. He landed alone in Arathi in the "
+                   "rain with his grandfather's black txapela on his head, and he doesn't know where any of them landed, or his "
+                   "partner Unai, or his mother. He's written all ninety names down from memory. Now he wants to go through every "
+                   "list in reach, properly, all at once: the war hall at Hammerfall, the Undercity's drawers, the cabinet at "
+                   "Astranaar. Warden Ada Rook has known him since he arrived, and she'll be waiting when you come back."),
+             objectives=[{"type": "explore", "target": "Hammerfall", "near_npc": "hmf_tf_hall_scribe", "radius": 5,
+                          "count": 1, "label": "Read the lists in Hammerfall's war hall with Iker"},
+                         {"type": "explore", "target": "Undercity", "near_npc": "rq_lists_quince", "radius": 5,
+                          "count": 1, "label": "Read Quince's drawers in the Undercity with Iker"},
+                         {"type": "explore", "target": "Astranaar", "near_npc": "as_tf_hall_scribe", "radius": 5,
+                          "count": 1, "label": "Read the cabinet at Astranaar with Iker"}],
+             accept=("Go on, the both of you, and keep him fed. He forgets to eat when he's got a list in his hands."),
+             done=("There was nothing, not one of the ninety, anywhere? I'm so sorry, Iker. Sit down, you're shaking. Listen to me, "
+                   "there's something I should have told you before and I didn't think it mattered. Two years ago, on the "
+                   "Stromgarde road, I saw a string of children walking with a couple of grown ones, singing in a tongue I didn't "
+                   "know, sharp and fast. They were heading for the ruins. I never saw them come back."),
+             line=("Hammerfall first, then the Undercity, then Astranaar, come on! You keep count, I'll read. If I go quiet, shout at me, come on."),
+             topics={}),
+        dict(id="rq_iker_stromgarde", title="The Stromgarde Road", giver="arathi_wall_warden",
+             turn_in="arathi_stromgarde_antiquarian", zone="Arathi West",
+             desc=("Two years ago Warden Ada Rook saw a string of children on the Stromgarde road with a couple of grown ones, "
+                   "singing in a sharp, fast language she didn't know, heading for the ruins. She never saw them come back. Iker "
+                   "is already on the road, singing his school's song as loud as he can, in case anybody who knows the words is "
+                   "near enough to hear it. The Syndicate squat in Stromgarde's ruins now. Go in with him and search them, and "
+                   "ask Antiquarian Vesh, who's been digging under Stromgarde for two years, whether she remembers any children."),
+             objectives=[{"type": "fight", "target": "rq_iker_stromgarde", "count": 1,
+                          "label": "Search the ruins of Stromgarde with Iker"}],
+             accept=("Go and look, and come back, the pair of you. I'll be at my gap."),
+             done=("Children, two years ago? No, and I've been here every day of those two years, digging under the inner keep. "
+                   "I'd have noticed children, they're very noisy and they touch everything. The Syndicate were here before me, "
+                   "and they don't keep children. If the little ones came this way, they went on past the ruins, or they went "
+                   "somewhere the road doesn't go. Your friend's standing in the courtyard and he hasn't moved for a long time."),
+             line=("They'd sing it back if they heard it. Every one of them knows it, I made them sing it every morning, so come on!"),
+             topics={}),
+        dict(id="rq_iker_fronton", title="Somebody Loud", giver="arathi_stromgarde_antiquarian",
+             turn_in="arathi_wall_warden", zone="Arathi West",
+             desc=("There's no answer. Not one of the ninety on any list, not Unai, not his mother, and the children on the "
+                   "Stromgarde road walked past the ruins and out of anybody's memory. Iker stood in the courtyard for a long time, "
+                   "silent, which nobody who knows him has ever seen. Then he turned round and started walking back to Arathi. "
+                   "He's asked Warden Ada Rook if she's got a barn with a good flat wall. Go back with him."),
+             objectives=[{"type": "explore", "target": "Arathi West", "near_npc": "arathi_wall_warden", "radius": 5,
+                          "count": 1, "label": "Walk back to Ada Rook's farm with Iker"}],
+             accept=("Go back with him, would you? I don't think he should walk that road quiet."),
+             done=("He built it against my barn, a fronton, he calls it, stone by stone, with the farmhands carrying. Took a week. "
+                   "Now there are twelve farm kids out there every evening hitting a ball against my barn with their hands, badly, "
+                   "and he's shouting at all of them, come on, come on, and they love him. He told me he's going to coach every "
+                   "kid he can reach. He said some of his ninety are out there being coached by somebody, and he hopes that "
+                   "somebody's loud. He keeps the list of names in his pocket."),
+             line=("Ada's got a barn. I'm going to need stone, and a lot of farmhands, and a ball. Come on, there's kids here "
+                   "who need coaching."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# MATEO ROJAS (Starcaller 31, Southern Thousand Needles). Goal: to finish the map, and to find his family. The finished
+# star map, copied for every caravan leader so they can cross by night the way the old navigators did; a caravan lost
+# in a storm, followed by his own stars; raiders in the dunes. Ending (profile): in the back of the caravan, Paula,
+# Antonia and Josefa, heading for Freewind because they'd heard of a mad Chilean who maps the sky, following his map
+# without knowing it was his; the goblin tower, and nobody's bored. Happy.
+# =====================================================================================================================
+RECRUITS["mateo_starcaller"] = dict(
+    level=31,
+    ask=("It's finished, the map of this sky, every star, every season. And it's not just a map, you see, it's a clock "
+         "and a compass. Caravans could cross the Needles at night by it, the way the old navigators did at home. Come "
+         "and help me give it away?"),
+    after=("Josefa says the stars here are actually quite good. Antonia says the tower's too cold and then stays up till "
+           "four in the morning. Paula says I'm still impossible. Look up, will you, tonight? There's a comet coming in "
+           "the east, and I'd like to show you."),
+    people=[
+        ("rq_paula_rojas", "Paula Rojas", "Freewind Post", 70, 92, "human", "female", 18,
+         "We came up the ramp on Bohl's caravan, my girls and I, and the tauren have been kind. I'm a nurse, if anybody "
+         "needs one. I always seem to end up being the one who's needed."),
+    ],
+    fights={
+        "rq_mateo_windward": dict(
+            zone="Southern Thousand Needles", sub="The Windward Road", level=33, scales=True,
+            waves=[["Galak Outrider", "Galak Windcatcher"],
+                   ["Galak Khan's Chosen", "Galak Outrider", "Galak Outrider"],
+                   ["Galak Khan's Chosen", "Galak Windcatcher", "Galak Khan's Chosen"]],
+            intro=("By midnight Mateo has found the lost caravan by the stars alone, wagons circled in a hollow on the Windward "
+                   "Road with the Galak riding round them, waiting for dawn. He switches off his red headlamp, says the moon's "
+                   "on our side, and calls it down."),
+            between=["The windcatchers throw sand into the air to blind the drivers, and Mateo laughs, because he doesn't need "
+                     "to see the ground to know where he is.",
+                     "The khan's chosen ride in last, and in the moonlight Mateo stands in front of the wagons with his arms "
+                     "up, the sky pouring down on the centaurs."],
+            won=("The Galak break and ride for the hills. The wagons open, the drivers climb out shaking, and from the back of "
+                 "the last wagon a woman with two teenage girls climbs down and stops dead, looking at Mateo in the moonlight."),
+            where="the Windward Road, where the lost caravan's circled"),
+    },
+    quests=[
+        dict(id="rq_mateo_map", title="A Map That Is Also a Clock", giver="fw_caravan_master",
+             turn_in="fw_caravan_master", zone="Freewind Post",
+             desc=("Mateo kept the instruments running at a mountaintop observatory above the Elqui valley in Chile for "
+                   "seventeen years. Technician, not astronomer, and he'll correct you. He went up the mountain every month, two "
+                   "weeks up and two down, while his wife Paula held everything together and his daughters Antonia and Josefa "
+                   "thought it was boring. He landed under the wrong stars and spent his first winter learning them from scratch. "
+                   "Now he's finished a map of this sky, and he's realised caravans could use it to cross the Needles at night. "
+                   "Caravan-Master Bohl runs four caravans a week up the Freewind ramp."),
+             objectives=[{"type": "dialogue", "topics": ["the_map", "the_caravans", "bohl"]}],
+             accept=("The star man. He's been talking at me about navigation for a week, and I've understood one word in "
+                     "five."),
+             done=("Fine, I'll give his copies to every caravan I send out, and they can try it on the night crossings. He's "
+                   "made twenty, by hand, in that red light of his. If it gets even one of my caravans in on time, I'll buy him a "
+                   "telescope, whatever a telescope is. He told me. I didn't follow it. He was very happy telling me, though."),
+             line=("You ask him what his drivers need, and I'll explain the rest. I'll try to explain only some of the rest. "
+                   "That's a promise."),
+             topics={
+                 "the_map": T(
+                     "What's Mateo's star map?",
+                     "A great sheet of every star in this sky, drawn by hand, with lines and circles and numbers, and the seasons "
+                     "marked round the edge. He says it's a calendar and a clock and a compass all at once. He held it up to the "
+                     "sky last night and showed me where the road to the Shimmering Flats lies by the stars. I've driven that road "
+                     "forty years and never once looked up."),
+                 "the_caravans": T(
+                     "Why would caravans use it?",
+                     "Because the day crossings are murder in the heat, and the night crossings get lost. My drivers follow the "
+                     "road, and when the road's buried by a sandstorm, they stop and wait and lose a day, or don't stop and lose a "
+                     "wagon. He says with his map a driver can cross the Needles in the dark and never lose the way. If he's right, "
+                     "it changes everything."),
+                 "bohl": T(
+                     "What do you make of Mateo?",
+                     "Harmless, my drivers said, when he first came, and the goblins on the flats let him climb their towers to "
+                     "look up all night. He talks more than anybody I've met, and every second thing is about the sky. Twice a "
+                     "year he walks into Freewind with two names folded in his pocket, reads the whole list at the hub, and walks back without saying a word. On the way out he talks about the stars. On the way back he doesn't."),
+             }),
+        dict(id="rq_mateo_windward", title="By His Own Stars", giver="fw_caravan_master", turn_in="rq_paula_rojas",
+             zone="Southern Thousand Needles",
+             desc=("One of Bohl's caravans took Mateo's map on a night crossing, and a sandstorm came down on the Windward Road, "
+                   "and the caravan never arrived. Bohl's drivers won't go out after it in the dark. Mateo will, navigating by "
+                   "his own stars, because he says if the map's good, it'll find the caravan, and if it isn't, he wants to know. "
+                   "The Galak centaurs ride the Windward Road at night. Go out with him."),
+             objectives=[{"type": "fight", "target": "rq_mateo_windward", "count": 1,
+                          "label": "Find the lost caravan on the Windward Road"}],
+             accept=("Bring my wagons home. Bring the star man home too. I've grown used to him."),
+             done=("It's you, Mateo Rojas, look at you, look at your hair, you look like you've been living on a mountain. We've "
+                   "been following a map, did you know that? A goblin trader sold me a copy of a star map in Ratchet, and said "
+                   "some mad Chilean on the Needles had drawn it, and I knew. I knew from the handwriting on the edge, you write your sevens like your father did. The girls didn't believe me, so come here and show them."),
+             line=("The storm's moved the road, but it hasn't moved the sky. That's the whole point. Follow me, and look up "
+                   "every so often."),
+             topics={}),
+        dict(id="rq_mateo_look_up", title="Look Up", giver="rq_paula_rojas", turn_in="rq_paula_rojas",
+             zone="Freewind Post",
+             desc=("Paula, Antonia and Josefa came through together, and they've been living at a camp in the Barrens, and when "
+                   "Paula heard about a mad Chilean on the Needles who maps the sky, she knew. They followed his own map across "
+                   "the desert without knowing the map was his. Now they're at Freewind, and the girls are taller than Mateo "
+                   "remembers, and they keep looking at him sideways like they're checking he's real. Josefa's holding his sleeve and pretending she isn't. Talk to Paula."),
+             objectives=[{"type": "dialogue", "topics": ["the_girls", "the_map", "the_mountain"]}],
+             accept=("Sit, please, you're his friend. He's been introducing you as the person who looked up. I don't know what "
+                     "that means, and I'm not going to ask."),
+             done=("He took them up the goblin tower last night, both of them, the way he always wanted to take them up the "
+                   "mountain, and made them look up. Josefa said the stars here are actually quite good. Antonia said the tower "
+                   "was too cold, and then she stayed up till four in the morning asking him the names of things. Neither of them was bored, not once. I stood at the bottom and listened to the three of them talking, and I cried, and I "
+                   "didn't let any of them see."),
+             line=("I'm going to be quiet now, for once. I'd like to listen to them talk. They've got such grown up voices."),
+             topics={
+                 "the_girls": T(
+                     "How are Antonia and Josefa?",
+                     "Seventeen and fifteen now, and taller than me, and furious with their father for taking three years, and so "
+                     "relieved they can't stop touching his sleeve. They used to say the mountain was boring, every month, when he "
+                     "went up. He used to agree with them, and go anyway. I think they've forgiven him for that, mostly."),
+                 "the_map": T(
+                     "How did you find his map?",
+                     "A goblin trader in Ratchet was selling copies of a star map for crossing the desert at night. I looked at it "
+                     "and knew the handwriting on the edge, the way he makes his sevens. The trader said some mad Chilean on the "
+                     "Needles drew it. We joined the first caravan going to Freewind and followed his stars across the dark, the "
+                     "girls holding the map, without either of them knowing their father drew it."),
+                 "the_mountain": T(
+                     "Is he going to keep looking at the sky?",
+                     "Of course he is, he's Mateo. He chose the sky over us for seventeen years, two weeks of every month, and I "
+                     "let him, because it made him happy and because I'm stubborn too. He says he's been thinking for three years "
+                     "about which one he really wanted. I told him he doesn't have to choose any more. We'll just all go up the "
+                     "tower together."),
+             }),
+    ],
+)
+
+# =====================================================================================================================
+# IMELDA SALONGA (Primalist 31, Freewind Post). Goal: a proper fight, and her mother in the crowd. The Gurbashi Arena
+# will host a bout under rules if somebody can find a fighter worth it; the road to Stranglethorn made safe for her
+# mother; ten rounds against an orc champion with a count and a timekeeper. Ending (profile): she wins in the ninth; her
+# mother shouts, the only time Imelda's ever heard her shout, wraps her hands and says it was never a phase; that winter
+# her mother dies in her sleep, having seen what she came to see; Imelda wraps her hands the way her mother did, too
+# loose, and won't fix it. Sad.
+# =====================================================================================================================
+RECRUITS["imelda_primalist"] = dict(
+    level=31,
+    ask=("Dorka says the Gurbashi Arena will run a real bout, rules, a count, a timekeeper, if somebody finds a fighter "
+         "worth it. Ay, I'm worth it. And 'Nay's coming to watch, the whole way to Stranglethorn. You're coming too, "
+         "sige?"),
+    after=("'Nay went in her sleep, at Freewind, in the winter. She was tired from the road, and she'd seen what she came "
+           "to see. I wrap my hands the way she wrapped them in the arena now, too loose. I'm not going to fix it, so don't "
+           "tell me to."),
+    people=[
+        ("rq_bout_keeper", "Bout-Keeper Rhaza", "Gurbashi Arena", 50, 50, "troll", "female", 6,
+         "Da arena runs on blood most nights. Once in a while, somebody wants a fight wit' rules in it, and I keep da "
+         "count. Dose are da good nights, mon."),
+    ],
+    fights={
+        "rq_imelda_green_cut": dict(
+            zone="Northern Stranglethorn", sub="The Green Cut", level=33, scales=True,
+            waves=[["Thornback Ape", "Greenpelt Panther"],
+                   ["Coilvine Python", "Thornback Ape", "Vinecrest Raptor"],
+                   ["Thornback Ape", "Thornback Ape", "Greenpelt Panther"]],
+            intro=("Imelda's mother is on the wagon behind you, wrapped in a shawl, complaining about the heat, and the Green "
+                   "Cut is the last stretch of jungle before the arena. Imelda goes ahead to clear it, bouncing on her toes "
+                   "like she's already in the ring."),
+            between=["The apes come down out of the trees, and Imelda takes the first one with a combination she says is "
+                     "from the tyre shop gym in Navotas, and her fists come away glowing.",
+                     "The jungle sends its biggest last, and Imelda tells you to watch her footwork, because her mother will "
+                     "be watching it tomorrow."],
+            won=("The Cut's clear. Imelda's mother climbs down off the wagon at the arena gate, looks up at the great broken "
+                 "stone bowl of it, and says, in Tagalog, that it's very big and very dirty."),
+            where="the Green Cut, the last stretch before the arena"),
+    },
+    quests=[
+        dict(id="rq_imelda_bout", title="A Fight With Rules", giver="fwp_tf_caravan_orc", turn_in="fwp_tf_caravan_orc",
+             zone="Freewind Post",
+             desc=("Imelda sold fish in the market at Navotas in the mornings and boxed in a gym above a tyre shop in the "
+                   "evenings, and her mother called it a phase for nineteen years. Her mother saw her fight once, early, and "
+                   "walked out after the first round. Here Imelda found her fists can heal, and two summers ago her mother "
+                   "turned up at Freewind on a goblin barge, having asked after her in four languages the whole way down the "
+                   "coast. She still calls it a phase. Imelda wants a proper fight, with rules and a count and somebody keeping "
+                   "time, and her mother in the crowd. Caravan Guard Dorka has heard something about the Gurbashi Arena."),
+             objectives=[{"type": "dialogue", "topics": ["the_arena", "the_champion", "her_mother"]}],
+             accept=("The fish woman with the healing fists. She's been hitting my practice post every morning for a year, and "
+                     "it's started to splinter."),
+             done=("Go and tell her yes, then, and tell the bout-keeper at the arena that Dorka of Freewind vouches for her. "
+                   "The road to Stranglethorn's long, and the last stretch through the jungle's the worst, so somebody had better "
+                   "go ahead of her mother's wagon. If she wins, I want to hear about every round. If she loses, I want to hear "
+                   "about it too."),
+             line=("You ask her, sige. I'll keep hitting the post. If I stop hitting it, I'll start hoping, and I don't like "
+                   "hoping."),
+             topics={
+                 "the_arena": T(
+                     "What's happening at the Gurbashi Arena?",
+                     "Most nights it's blood and money and no rules at all, whoever's left standing. But once a season the old "
+                     "bout-keeper there, Rhaza, runs a fight with rules in it, a count, a timekeeper, ten rounds, the way the old "
+                     "trolls used to fight before the arena went bad. She needs a fighter worth it. I told her about your friend. "
+                     "She laughed, and then she asked how far away Freewind is."),
+                 "the_champion": T(
+                     "Who would Imelda fight?",
+                     "Grukk Ironjaw, an orc out of Grom'gol, who's won every fight with rules for three seasons and broken the "
+                     "jaw of everybody he's beaten. Big, slow and very hard to knock down. Your friend's small and fast and hits "
+                     "like a falling rock. I'd pay to see it. Most of Stranglethorn would."),
+                 "her_mother": T(
+                     "Will her mother come?",
+                     "The little old lady at the Post who calls it a phase? She'll come, if your friend asks her right. "
+                     "She came halfway across this world on a barge to find her daughter, asking every goblin she met. A trip to "
+                     "Stranglethorn won't frighten her. It's what she'll see at the end of it that frightens her, I think."),
+             }),
+        dict(id="rq_imelda_green_cut", title="The Green Cut", giver="fwp_tf_caravan_orc", turn_in="rq_bout_keeper",
+             zone="Northern Stranglethorn",
+             desc=("Imelda's mother has agreed to come and watch, after a long silence and a longer argument in Tagalog. She's "
+                   "travelling by caravan wagon with a shawl over her head, complaining about the heat and the food and the "
+                   "boat. The road from Grom'gol to the Gurbashi Arena runs through the Green Cut, the worst stretch of jungle, "
+                   "and Imelda wants it cleared before the wagon gets there. Go ahead of the wagon with her and clear the Cut, "
+                   "then find the bout-keeper at the arena. Her mother has told her twice that the jungle's a sign."),
+             objectives=[{"type": "fight", "target": "rq_imelda_green_cut", "count": 1,
+                          "label": "Clear the Green Cut ahead of her mother's wagon"}],
+             accept=("Mind the apes in the Cut. They throw things, and they're very accurate."),
+             done=("Dorka's fighter, is it? Small, mon, very small, and Grukk's da size of a door. But I've seen your friend's "
+                   "hands, and dey glow when she hits, and I like dat. Ten rounds, a count, a timekeeper, rules. Tomorrow at "
+                   "noon. And da little lady in da shawl, she can sit in da front row, I'll keep it for her. She's already told me da arena's dirty, and she's right."),
+             line=("Clear it before 'Nay gets here, ay? I don't want her seeing a single monkey. She'll only say it's a sign."),
+             topics={}),
+        dict(id="rq_imelda_ten_rounds", title="It Was Never a Phase", giver="rq_bout_keeper",
+             turn_in="rq_bout_keeper", zone="Gurbashi Arena",
+             desc=("Ten rounds, with a count and a timekeeper, in the great broken stone bowl of the Gurbashi Arena, against "
+                   "Grukk Ironjaw, who's the size of a door and has broken the jaw of everybody he's beaten. The crowd's the "
+                   "loudest Stranglethorn's heard in years. Imelda's mother is in the front row in her shawl, with her hands "
+                   "folded in her lap, not looking at the ring until the bell. You're in Imelda's corner. When it's over, "
+                   "Bout-Keeper Rhaza will want a word."),
+             objectives=[{"type": "dialogue", "topics": ["the_fight", "the_ninth", "her_mother"]}],
+             accept=("Stand in her corner, and give her water between da rounds. Dat's all a corner's for, mon, water and "
+                     "lies."),
+             done=("Her mother stood up in da ninth round and shouted, in her own tongue, and da whole arena went quiet to hear "
+                   "it, and den your friend put Grukk down for da count. After, in da tunnel, da little old lady took her daughter's "
+                   "hands and wrapped dem for her, slow, too loose, and said something. Your friend told me later what it was. She "
+                   "said it was never a phase. Your friend cried harder dan Grukk did, and Grukk cried a lot. Best night dis arena's "
+                   "had in a hundred years."),
+             line=("Water between rounds, and nothing else. Don't tell me I'm winning. Don't tell me where 'Nay's looking."),
+             topics={
+                 "the_fight": T(
+                     "How did the fight go?",
+                     "Grukk had her down in da second and da fourth, and both times she got up before da count of six and laughed at "
+                     "him. She's quick, mon, very quick, and every time she hit him, her hands glowed, and some of his cuts closed "
+                     "up after, which confused him very badly. By da seventh he couldn't find her. By da eighth he was slowing. "
+                     "Da crowd stopped shouting for him in da eighth."),
+                 "the_ninth": T(
+                     "What happened in the ninth round?",
+                     "In da ninth her mother stood up. Da little lady in da shawl, who hadn't looked at da ring once till da fifth, "
+                     "stood up out of her seat and shouted, one word, over and over, and da whole arena turned round to look. Your "
+                     "friend heard it. I saw her hear it. Three punches after dat, Grukk went down, and he stayed down, and I counted "
+                     "him out."),
+                 "her_mother": T(
+                     "What did her mother say?",
+                     "In da tunnel, after, she wrapped her daughter's hands, which she'd never done in her life, slow and too loose, "
+                     "da way somebody does it who's only watched. Your friend let her. Den she said something quiet, and your "
+                     "friend's face went to pieces. I asked her later what it was. She said, 'Nay said it was never a phase."),
+             }),
+    ],
+)
