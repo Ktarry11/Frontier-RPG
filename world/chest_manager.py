@@ -84,6 +84,7 @@ class ChestManager:
         self._next_roll = {}   # {(zone_name, x, y): earliest time.time() it may roll again}
         self._loot_generator = None   # lazy - see _get_loot_generator
         self._creatures_data = None   # lazy - see _dungeon_level_for_zone
+        self.last_bonus = None        # a hidden cache's own pattern, beside its item (open_secret_cache)
 
     # ------------------------------------------------------------------
     # Lazy singletons - avoids a hard import-time dependency on
@@ -291,8 +292,19 @@ class ChestManager:
         self._looted.add(key)
         tilemap.set_tile(x, y, None, "interaction")
         from world.secrets import get_secrets
+        sec = get_secrets()
+        # a third or so of the caches also hold a pattern of their own (world/recipe_finds.py); the caller
+        # picks it up from last_bonus, since a chest hands back one item
+        self.last_bonus = None
+        s = sec._caches.get(key)
+        if s:
+            from world.recipe_finds import for_cache
+            rid = for_cache(s.get("id"))
+            if rid:
+                from world.recipe_manager import make_recipe_scroll
+                self.last_bonus = make_recipe_scroll(rid)
         with self._seeded(key):
-            return get_secrets().open_cache(tilemap.name, x, y, player_level)
+            return sec.open_cache(tilemap.name, x, y, player_level)
 
     @staticmethod
     def _now():
