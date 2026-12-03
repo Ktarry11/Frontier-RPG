@@ -1328,7 +1328,7 @@
         "level": 35,
         "specialised": "any"
       },
-      "reward_recipe": "lw_undercity_shade_vest",
+      "reward_recipe": "lw_rugged_leather_gloves",
       "reward_exp": 2500,
       "reward_gold": 8500,
       "unique_item_defs": []
@@ -1796,6 +1796,316 @@
       "reward_recipe": "ench_weapon_crusader",
       "reward_exp": 4500,
       "reward_gold": 18000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_alchemy_7",
+      "title": "A Flask for the Cleansers",
+      "giver_npc_id": "pt_emerald_sanctuary_herbs",
+      "turn_in_npc_id": "pt_emerald_sanctuary_herbs",
+      "zone": "emerald_sanctuary",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Felwood's poison runs through the soil, the water and the creatures that drink it, and Druid Talenwe Rootsong says the druids cleansing it are running out of strength before they run out of forest. A Flask of the Wilds keeps a druid on their feet through a whole day of cleansing. She can brew one a week, and she needs one a day. Brew a flask at your own still and bring it to her at Emerald Sanctuary. She'll take it straight to the druid who's been cleansing the same grove for a month.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "alch_x16r_flask_x16_wilds",
+          "count": 1,
+          "label": "Flask of the Wilds"
+        }
+      ],
+      "accept_text": "Use clean water, and I mean clean. Felwood's water will spoil the flask before you've corked it.",
+      "turn_in_text": "Clean and strong, and it smells of the forest the way it used to. The druid will drink it tonight and keep going. Here's a recipe from the sanctuary's own book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "alchemy",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "alch_x16r_vigor_60",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_blacksmithing_7",
+      "title": "A Helm for the Terrace Guard",
+      "giver_npc_id": "pt_au_forge",
+      "turn_in_npc_id": "pt_au_forge",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Aurelion's terrace guard stand at the edges of the city's floating terraces, where the wind tries to throw them off and the things below try to climb up. Forgewright Brannoc Dray says their helms are older than most of the guards. He wants an Elementium Helm from your anvil, the finest metal he knows how to work. If it's good enough, it'll go to the captain of the terrace guard, who's been wearing her grandmother's helm for twenty years. He's kept the forge hot all morning, waiting to see whether you'll turn up.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "bs300_elementium_head",
+          "count": 1,
+          "label": "Elementium Helm"
+        }
+      ],
+      "accept_text": "Elementium doesn't forgive a cold hammer. Keep the forge roaring and don't stop once you've started.",
+      "turn_in_text": "Hot work, and it shows. The captain will wear this one for the rest of her career. Take this pattern, it's one the city doesn't give out.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "blacksmithing",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_bl_plate_str_int_hybrid_waist_60",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_jewelcrafting_7",
+      "title": "A Ring for the Healer of the Vents",
+      "giver_npc_id": "pt_cinderwharf_forge",
+      "turn_in_npc_id": "pt_cinderwharf_forge",
+      "zone": "cinderwharf",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Cinderwharf's healer has pulled more miners out of the vents than anybody can count, and Forgemaster Ulfa Hammerdeep wants to give her something for it. A Skyglass Diamond Circle carries a healer's strength back to her when she's spent. Ulfa's hands are better with hammers than settings, she admits. She wants the ring made at your own bench, and she wants it to be the best thing on the island. The healer's shift ends at the next bell, and Ulfa wants the ring waiting when it does.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "jc_ring_thorium_spi_healer",
+          "count": 1,
+          "label": "Skyglass Diamond Circle"
+        }
+      ],
+      "accept_text": "Set the diamond high. A healer's ring should catch the light, so the wounded see it coming.",
+      "turn_in_text": "High and bright. The healer will try to refuse it, and the whole wharf will make her take it. Here's a design from the old dwarven books.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "jewelcrafting",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_je_plate_str_int_hybrid_trinket_60",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_leatherworking_7",
+      "title": "A Cloak for the Sky Scouts",
+      "giver_npc_id": "pt_au_hide",
+      "turn_in_npc_id": "pt_au_hide",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Aurelion's sky scouts glide between the floating islands on cloaks of drake hide, and Tanner Rusk Odell makes them. He says a scout's cloak is the only thing between them and a very long fall. He wants a Netherdrake Cloak from your bench, for a scout whose last cloak tore in a storm. A newcomer who saw them glide called it a wingsuit and asked where the parachute was. Rusk didn't know the word, and the scout didn't want to.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_le_netherdrake_back",
+          "count": 1,
+          "label": "Netherdrake Cloak"
+        }
+      ],
+      "accept_text": "Stitch the edges twice and stretch the hide tight. A loose cloak flaps, and a flapping cloak's a falling one.",
+      "turn_in_text": "Tight as a drum and twice stitched. The scout will glide on this tomorrow. Here's a pattern from the city's own book.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "leatherworking",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "m60_path_le_leather_str_physical_waist_60",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_tailoring_7",
+      "title": "Gloves for the Lens Keepers",
+      "giver_npc_id": "pt_au_cloth",
+      "turn_in_npc_id": "pt_au_cloth",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The lens keepers of Aurelion tend the great crystals that hold the city in the sky, and Weaver Sennet Clay dresses them. Their hands touch the crystals all day, and ordinary cloth scorches. Imperial Silk Gloves don't. She wants a pair sewn at your own needle, so she can see whether a stranger's work is fine enough for the crystals. The keepers are very particular, she says, and so are the crystals.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_ta_imperial_silk_hands",
+          "count": 1,
+          "label": "Imperial Silk Gloves"
+        }
+      ],
+      "accept_text": "Sew it fine and keep your thread clean. A speck of dust in the seam and the crystal'll know.",
+      "turn_in_text": "Fine and clean. The keepers will wear these to the lens tomorrow, and the crystal won't object. Here's a pattern of the city's for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "tailoring",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "p300_bolt_soulcloth",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_cooking_7",
+      "title": "Pies for the Long Shift",
+      "giver_npc_id": "pt_cinderwharf_hide",
+      "turn_in_npc_id": "pt_cinderwharf_hide",
+      "zone": "cinderwharf",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Cinderwharf's miners work a long shift in the deep tunnels, and Tanner Brog Ashpelt packs their meals. He says they want pie, because a pie survives a fall down a shaft better than anything else. A Grand Fisher's Pie fills a dwarf until supper. He wants a batch from your own fire for the deep crew, who start their shift at the next bell. The bell's not far off, and the deep crew don't wait for stragglers.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "cook_x16_pie_59",
+          "count": 3,
+          "label": "Grand Fisher's Pie"
+        }
+      ],
+      "accept_text": "Make the crust thick. A pie that breaks in a miner's pack is a pie that's wasted.",
+      "turn_in_text": "Thick crust and plenty of fish. The deep crew will eat well tonight. Take this recipe, it's the wharf's own.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "cooking",
+        "skill": 290,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "cook300_cooks_own_table",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_engineering_7",
+      "title": "Spectacles for the Crystal Readers",
+      "giver_npc_id": "pt_au_gems",
+      "turn_in_npc_id": "pt_au_gems",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Aurelion's crystal readers watch the lens that holds the city up, and Crystalwright Amma Fesk says their eyes are going faster than the crystal is. Arcanite-Lensed Spectacles let a reader see the faults in a crystal before they spread. She wants a pair from your bench, because her own grinder's been retuned for lift crystals. A newcomer reader told her they looked like something an optician would make. Amma has no idea what an optician is, but she's willing to be one.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "eng_x16_goggles_cloth_58",
+          "count": 1,
+          "label": "Arcanite-Lensed Spectacles"
+        }
+      ],
+      "accept_text": "Grind both lenses the same. A reader who sees double will miss a fault, and that's a fall.",
+      "turn_in_text": "Matched and clear. The readers will see every fault in the lens now. Here's a schematic of the city's.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "engineering",
+        "skill": 285,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "engi_x29r_barrier_60",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_woodworking_7",
+      "title": "A Wand of Stormoak",
+      "giver_npc_id": "pt_au_wood",
+      "turn_in_npc_id": "pt_au_wood",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Stormoak grows only on the islands that drift through Aurelion's storms, and Woodwright Garan Hesk says it remembers every lightning strike it's ever taken. The city's mages want wands of it. He wants a Stormoak Wand from your bench, carved without splitting the grain. Most carvers split it, he says, and the split wands crackle when they're held. He's got a stack of cracked ones in the corner to prove it.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "p300_wo_stormoak_wand",
+          "count": 1,
+          "label": "Stormoak Wand"
+        }
+      ],
+      "accept_text": "Carve with the storm grain, never across it. Stormoak cut across the grain doesn't forgive you.",
+      "turn_in_text": "No crackle, and the grain's whole. The mages will fight over it. Take this schematic, you've earned it.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "woodworking",
+        "skill": 280,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "wwx_stormoak_warpike",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_enchanting_7",
+      "title": "An Enchantment for the Terrace Captain",
+      "giver_npc_id": "pt_au_cloth",
+      "turn_in_npc_id": "pt_au_cloth",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The captain of Aurelion's terrace guard has a new helm coming, and Weaver Sennet Clay wants the rest of her armour to match it. She's asked for an Enchant Chest: Major Stats made at your own bench. It's the strongest general enchantment Sennet knows, and she wants to see a stranger manage it. The captain has stood at the terrace's edge longer than anyone, she says, and she deserves the best. The helm's due any day, and she'd like the enchantment ready before it arrives.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "ench_chest_major_stats",
+          "count": 1,
+          "label": "Enchant Chest: Major Stats"
+        }
+      ],
+      "accept_text": "Pour it slow. Major enchantments don't like to be hurried, and they'll sulk if you rush them.",
+      "turn_in_text": "Slow and steady, and the enchantment took. The captain will be the best-dressed guard in the sky. Here's a formula for you.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "enchanting",
+        "skill": 284,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "ench_bracer_major_wildheart",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "pq_runecrafting_5",
+      "title": "The Greater Rune of Fortune",
+      "giver_npc_id": "org_enchanter",
+      "turn_in_npc_id": "org_enchanter",
+      "zone": "orgrimmar",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Voren Glimmerhand keeps one rune behind his bench that he's never managed to draw right, and it's the Greater Rune of Fortune. He says it's a rune that wants to be drawn by somebody lucky, and he's never been lucky. He wants you to draw one at your own bench. If you can, he'll hang it on his wall and stop trying. If you can't, he'll be secretly pleased.",
+      "objectives": [
+        {
+          "type": "craft",
+          "target": "rc_rune_fortune_3",
+          "count": 1,
+          "label": "Greater Rune of Fortune"
+        }
+      ],
+      "accept_text": "Don't try too hard. Fortune runes come out crooked if you're trying.",
+      "turn_in_text": "It came out straight, and I hate you a little. It's going on the wall. Here's a formula I've been keeping for somebody luckier than me.",
+      "next_quest_id": null,
+      "requires_trade": {
+        "trade": "runecrafting",
+        "skill": 281,
+        "level": 58,
+        "specialised": "any"
+      },
+      "reward_recipe": "rc_capstone_detonation_3",
+      "reward_exp": 5500,
+      "reward_gold": 22000,
       "unique_item_defs": []
     }
   ]
