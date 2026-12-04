@@ -61,7 +61,36 @@ def _highest_available_rank(ability, level):
     return best
 
 
-def offers(character):
+#: TRAINERS TEACH UP TO THEIR LAND (Kyle, 3 Dec 2026: "trainer should never train skills over the level of the zone,
+#: capital cities are excluded in this (org/UC/Aurelion/Bootybay)"). A trainer's cap is the top level of the zone it
+#: stands in (data/zones/zone_levels.json); the capitals teach everything.
+CAPITALS = {"orgrimmar", "undercity", "aurelion", "booty_bay"}
+
+
+def zone_cap(zone):
+    """The highest level a trainer standing in this zone teaches, or None for no limit."""
+    from world.zone_keys import zone_key
+    key = zone_key(zone or "")
+    if not key or key in CAPITALS:
+        return None
+    try:
+        import json
+        from pathlib import Path
+        d = json.loads((Path(__file__).resolve().parent.parent / "data/zones/zone_levels.json").read_text(encoding="utf-8"))
+        levels = d.get("zones", d)
+    except (OSError, ValueError):
+        return None
+    for name, band in levels.items():
+        if zone_key(name) == key and isinstance(band, (list, tuple)) and len(band) == 2:
+            return int(band[1])
+    return None
+
+
+def _level(character, cap):
+    return character.level if cap is None else min(character.level, cap)
+
+
+def offers(character, cap=None):
     """What a trainer of this character's class can teach right now, cheapest-level first.
 
     -> list of dicts: ability, name, rank (the rank that would be learned), from_rank (currently trained, 0 = new),
@@ -75,7 +104,7 @@ def offers(character):
         if not getattr(ability, "trainable", False) or not getattr(ability, "spec_ok", True):
             continue        # another spec's spell is not on this trainer's list (combat/spec_kits.py)
         have = character.trained_ranks.get(ability.ability_id, 0)
-        top = _highest_available_rank(ability, character.level)
+        top = _highest_available_rank(ability, _level(character, cap))
         if top > have:
             out.append({
                 "ability": ability, "name": ability.name, "rank": top, "from_rank": have,
@@ -102,7 +131,7 @@ def offers(character):
     return out
 
 
-def upcoming(character, limit=6):
+def upcoming(character, limit=6, cap=None):
     """The next few things this character could train at a higher level (for the 'coming soon' rows)."""
     out = []
     if not getattr(character, "training_enabled", False):
@@ -111,7 +140,7 @@ def upcoming(character, limit=6):
         if not getattr(ability, "trainable", False) or not getattr(ability, "spec_ok", True):
             continue
         have = max(character.trained_ranks.get(ability.ability_id, 0),
-                   _highest_available_rank(ability, character.level))
+                   _highest_available_rank(ability, _level(character, cap)))
         if have < len(ability.ranks):
             nxt = ability.ranks[have]
             # The ability object rides along so the trainer screen can show its tooltip on
@@ -123,9 +152,9 @@ def upcoming(character, limit=6):
     return out[:limit]
 
 
-def train(character, party, ability_id):
+def train(character, party, ability_id, cap=None):
     """Buy the best currently-available rank of one ability. -> (ok, message)."""
-    for offer in offers(character):
+    for offer in offers(character, cap):
         if offer["ability"].ability_id == ability_id:
             break
     else:

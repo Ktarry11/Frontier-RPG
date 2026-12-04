@@ -148,6 +148,13 @@ class TravelServiceScreen(BaseScreen):
         from world.training_manager import class_for_trainer
         return class_for_trainer(self._npc_id())
 
+    def _train_cap(self):
+        """The highest level this trainer teaches: its zone's top level, none in a capital or from a book you carry."""
+        if getattr(self.npc, "portable_class", None):
+            return None
+        from world.training_manager import zone_cap
+        return zone_cap(getattr(self.npc, "zone", None))
+
     def _trainer_profession(self):
         if getattr(self.npc, "portable_professions", None):
             return self.npc.portable_professions[0]
@@ -209,7 +216,8 @@ class TravelServiceScreen(BaseScreen):
         # trainers it replaced refused anyone who was not their class; a universal one never does.
         if cls not in ("*", player.char_class):
             return []
-        offers = tm.offers(player)
+        cap = self._train_cap()
+        offers = tm.offers(player, cap)
         rows = []
         total = sum(o["cost"] for o in offers)
         if len(offers) > 1:
@@ -237,9 +245,12 @@ class TravelServiceScreen(BaseScreen):
             rows.append(dict(name=name, sub=sub, price=o["cost"], label="Learn", enabled=ok,
                              reason=None if ok else "Not enough gold", action="train",
                              arg=o["ability"].ability_id, tip=o["ability"]))
-        for u in tm.upcoming(player, limit=4):
+        for u in tm.upcoming(player, limit=4, cap=cap):
             what = u["name"] if u["rank"] == 1 else f"{u['name']}  (Rank {u['rank']})"
-            rows.append(dict(name=what, sub=f"Available at level {u['level_req']}", price=None, label="Locked",
+            beyond = cap is not None and u["level_req"] > cap and player.level >= u["level_req"]
+            sub = (f"Level {u['level_req']}: taught in harder lands or a capital, not here" if beyond
+                   else f"Available at level {u['level_req']}")
+            rows.append(dict(name=what, sub=sub, price=None, label="Locked",
                              enabled=False, action="none", arg=None, tip=u.get("ability")))
         return rows
 
@@ -263,12 +274,13 @@ class TravelServiceScreen(BaseScreen):
         if action in ("train", "train_all"):
             from world import training_manager as tm
             player = self.state_manager.player
+            cap = self._train_cap()
             if action == "train":
-                ok, msg = tm.train(player, party, arg)
+                ok, msg = tm.train(player, party, arg, cap)
                 return self._say(msg, GREEN if ok else RED)
             learned = 0
-            for o in tm.offers(player):
-                ok, _ = tm.train(player, party, o["ability"].ability_id)
+            for o in tm.offers(player, cap):
+                ok, _ = tm.train(player, party, o["ability"].ability_id, cap)
                 learned += bool(ok)
             return self._say(f"You learned {learned} new skill{'s' if learned != 1 else ''}." if learned
                              else "You can't afford anything.", GREEN if learned else RED)
@@ -417,6 +429,9 @@ class TravelServiceScreen(BaseScreen):
                 hint = f"I train {cls}s. Each skill is taught at the highest rank your level allows."
             else:
                 hint = f"I only train {cls}s. Find a {player.char_class} trainer."
+            cap = self._train_cap()
+            if cap is not None and player.level > cap and cls in ("*", player.char_class):
+                hint += f" Out here I teach up to level {cap}; a capital or a harder land teaches the rest."
 
         elif self.kind == "train_prof":
             from world import profession_manager as pm
