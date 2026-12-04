@@ -407,11 +407,21 @@ class CastScreen(BaseScreen):
         elif not self.picking_target:
             # A BUFF'S TOOLTIP (Kyle, 23 Nov 2026: "also let us hover over them to see remaining duration"): the same
             # box the combat screen and the Party screen's Buffs tab draw, with what it does and the time left.
+            on_icon = False
             for rect, effect, member in getattr(self, "_effect_hits", ()):
                 if rect.collidepoint(self.mouse_pos):
                     from ui.effect_tooltip import draw_effect_tooltip
                     draw_effect_tooltip(self.renderer, screen, effect, self.mouse_pos, holder=member)
+                    on_icon = True
                     break
+            # EVERYTHING ON THEM (Kyle, 3 Dec 2026: "should be able to hover over party members and see all buffs not
+            # the +1 or +4"): hovering the card anywhere else lists every buff and debuff, the panel combat uses.
+            if not on_icon:
+                for rect, member, effects in getattr(self, "_card_hits", ()):
+                    if rect.collidepoint(self.mouse_pos) and effects:
+                        from ui.effect_tooltip import draw_holder_effects_panel
+                        draw_holder_effects_panel(self.renderer, screen, member, effects, rect, side="right")
+                        break
 
     def _render_tooltip(self, screen, ability, pos):
         """Hover tooltip for an ability. ONE implementation, in ui/ability_tooltip.py -
@@ -425,6 +435,7 @@ class CastScreen(BaseScreen):
     def _render_roster(self, screen):
         self._roster_rects = []
         self._effect_hits = []
+        self._card_hits = []
         pygame.draw.rect(screen, (50, 50, 60),
                          (self.ROSTER_X, self.ROSTER_Y, self.ROSTER_WIDTH, self.ROSTER_HEIGHT), 2)
         self.renderer.draw_text(screen, "Party", (self.ROSTER_X + 10, self.HEADER_Y),
@@ -552,6 +563,7 @@ class CastScreen(BaseScreen):
                 self.renderer.draw_text(screen, "No active buffs", (text_x, buff_y),
                                         font_size=13, color=(90, 90, 95))
 
+            self._card_hits.append((rect, member, buffs))
             self._roster_rects.append((rect, lambda m=member: self._pick_caster(m)))
 
     def _render_tabs(self, screen, everything):

@@ -344,7 +344,7 @@ def _effect_summary(effect, holder):
     return ""
 
 
-def draw_holder_effects_panel(renderer, screen, holder, effects, anchor):
+def draw_holder_effects_panel(renderer, screen, holder, effects, anchor, side="above"):
     """EVERYTHING ON ONE PARTY MEMBER, for hovering their card in combat (Kyle, 26 Nov 2026: "diego was getting
     wrecked. I know he had a debuff on him but i couldnt see it because too many buffs"). Debuffs first under a red
     heading, then buffs, each with its icon, what it does now and the time left. Sits above `anchor` (the card)."""
@@ -378,10 +378,14 @@ def draw_holder_effects_panel(renderer, screen, holder, effects, anchor):
             widths.append(icon + 6 + font.size(text_of(r[0]))[0])
     box_w = min(max(widths) + PADDING * 2, SCREEN_WIDTH - 20)
     box_h = len(rows) * row_h + PADDING * 2
-    x = max(4, min(anchor.centerx - box_w // 2, SCREEN_WIDTH - box_w - 4))
-    y = anchor.top - box_h - 6
-    if y < 4:
-        y = min(anchor.bottom + 6, SCREEN_HEIGHT - box_h - 4)
+    if side == "right":                    # beside a card in a left-hand list (the Cast screen's party)
+        x = max(4, min(anchor.right + 8, SCREEN_WIDTH - box_w - 4))
+        y = max(4, min(anchor.top, SCREEN_HEIGHT - box_h - 4))
+    else:
+        x = max(4, min(anchor.centerx - box_w // 2, SCREEN_WIDTH - box_w - 4))
+        y = anchor.top - box_h - 6
+        if y < 4:
+            y = min(anchor.bottom + 6, SCREEN_HEIGHT - box_h - 4)
     border = (230, 80, 80) if harmful else (120, 120, 130)
     pygame.draw.rect(screen, (15, 15, 20), (x, y, box_w, box_h))
     pygame.draw.rect(screen, border, (x, y, box_w, box_h), 2)
