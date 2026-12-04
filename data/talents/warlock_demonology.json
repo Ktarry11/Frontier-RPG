@@ -156,37 +156,43 @@
     {
       "talent_id": "warlock_demonology_soul_link",
       "name": "Soul Link",
-      "description": "Your demon shares your pain - you take 10% less damage.",
-      "node_type": "passive",
+      "description": "Teaches Soul Link: you take 15% less damage.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "damage_taken_pct": -0.1
+        "unlock_ability": "warlock_soul_link"
       },
       "_source": "WotLK row 2, the signature Demonology talent: '20% of all damage you take is instead taken by your demon.' DEPARTURE - there is NO DAMAGE REDIRECTION and no threat transfer in this engine, confirmed by probe rather than assumed. What a player feels is that they take less, so it is straight mitigation at 10%. The real 'while your demon lives' clause is NOT enforced and is deliberately left out of the description too, because nothing reads a live pet count - stating it would be a lie in the tooltip. BARE damage_taken_pct is read RAW ON BOTH SIDES, so -0.10 is 10%; this is the key that was authored as 5.0 in Warrior Death Wish and meant 500%.",
       "connected_to": [
         "warlock_demonology_fel_synergy"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_soul_link."
       ]
     },
     {
       "talent_id": "warlock_demonology_fel_domination",
       "name": "Fel Domination",
-      "description": "Your demon arrives braced - 20% more armor.",
-      "node_type": "passive",
+      "description": "Teaches Fel Domination: your next summon is instant.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 4,
       "hex_y": -4,
       "effects": {
-        "pet_armor": 0.2
+        "unlock_ability": "warlock_fel_domination"
       },
       "_source": "WotLK row 2: 'Your next Imp, Voidwalker, Succubus, Felhunter or Felguard Summoning spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.' DEPARTURE - there is no next-cast-modifier mechanic at all (no cast counter, no streak, no accumulator). The first draft made it a shorter cooldown on all four summons AND ALL FOUR KEYS WERE DEAD - every warlock_summon_* ability has cooldown 0, so the node did NOTHING AT ALL. Caught by tools/qa_ability_scoped_fields.py, which exists because audit_talents checks unit conventions and probe --audit-all only checks the ability EXISTS; both passed this. Summoning here is free, instant and off cooldown, so the real talent has NO CONTENT TO PORT in any form. It is retargeted onto the demon itself. pet_armor rather than pet_damage deliberately: pet_damage already carries six talents and reaches +104% in this tree, and pet_armor carries one.",
       "connected_to": [
         "warlock_demonology_soul_link"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_fel_domination."
       ]
     },
     {
@@ -319,20 +325,22 @@
     {
       "talent_id": "warlock_demonology_demonic_empowerment",
       "name": "Demonic Empowerment",
-      "description": "Your demon hits 8% harder and has 8% more health.",
-      "node_type": "passive",
+      "description": "Teaches Demonic Empowerment: your demon hits harder and faster.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -4,
       "hex_y": 2,
       "effects": {
-        "pet_damage": 0.08,
-        "pet_health": 0.08
+        "unlock_ability": "warlock_demonic_empowerment"
       },
       "_source": "WotLK row 6: an ACTIVE ability granting your current demon a different buff depending on which demon it is - Imp gets haste, Voidwalker health, Succubus invisibility, Felguard a stun break. FOUR separate blockers: there is no warlock_demonic_empowerment ability to unlock, nothing branches on which pet is active, pet_haste is DEAD, and there is no stealth system. Reduced to a passive giving every demon the two things that do work. Sixth of six, and the most compromised node in the tree - it is a 1-point node doing a passive's job, which is honest about how little survived.",
       "connected_to": [
         "warlock_demonology_demonic_resilience"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_demonic_empowerment."
       ]
     },
     {
@@ -479,6 +487,22 @@
         "warlock_demonology_molten_core"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "warlock_demonology_summon_felguard",
+      "name": "Summon Felguard",
+      "description": "Teaches Summon Felguard: an axe-wielding demon.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "warlock_summon_felguard"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

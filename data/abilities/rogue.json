@@ -569,10 +569,8 @@
       "cooldown": 8,
       "effect_type": "buff",
       "duration": 3,
-      "stat_mods": {
-        "crit_chance_physical": 15
-      },
-      "description": "Step into the shadows, sharply increasing your Physical Critical Strike chance for a short time.",
+      "stat_mods": {},
+      "description": "For 3 turns your openers (Ambush, Cheap Shot, Garrote) come straight back off cooldown, so you can open again and again.",
       "ranks": [
         {
           "rank": 1,
@@ -598,10 +596,27 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Shadow Dance talent in the Subtlety tree. PLACEHOLDER (no stealth-window mechanic exists): real WOTLK Shadow Dance lets you use stealth-only abilities without being stealthed for 6 sec - here it grants a temporary Physical Crit buff instead.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Openers reset while it lasts (reset_cooldown); there is no stealth to step out of.",
       "_tuning": [
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 100,
+        "icd": 0,
+        "ability_filter": [
+          "rogue_ambush",
+          "rogue_cheap_shot",
+          "rogue_garrote"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "rogue_ambush",
+            "rogue_cheap_shot",
+            "rogue_garrote"
+          ]
+        }
+      }
     },
     {
       "ability_id": "rogue_slice_and_dice",
@@ -1036,9 +1051,9 @@
       "effect_type": "buff",
       "duration": 3,
       "stat_mods": {
-        "haste": 30
+        "haste": 20
       },
-      "description": "Your blades become a blur, greatly increasing your haste for 3 turns.",
+      "description": "For 3 turns your attacks are 20% faster and each hit also strikes a second enemy.",
       "ranks": [
         {
           "rank": 1,
@@ -1067,7 +1082,17 @@
       "_source": "Gated 5 Nov 2026. rogue_combat has carried a blade_flurry unlock_ability node all along while this ability was NOT requires_talent, so the ability was trainable by level and the talent point bought nothing - the same half-finished change found on the Druid forms. Blade Flurry is a real 3.3.5a Combat talent (row 2), so the gate is faithful.",
       "_tuning": [
         "28 Nov 2026: its talent opens at level 14 but rank 1 was 28; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "splash_damage": {
+          "pct": 1.0,
+          "max_targets": 1
+        }
+      },
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Hits a second target (splash_damage) as well as the haste."
     },
     {
       "ability_id": "rogue_kidney_shot",
@@ -1309,6 +1334,217 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "rogue_hunger_for_blood",
+      "name": "Hunger for Blood",
+      "resource_type": "energy",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_dealt_pct": 15
+      },
+      "description": "Enrage at the smell of blood: 15% more damage for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 15,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "rogue_riposte",
+      "name": "Riposte",
+      "resource_type": "energy",
+      "cooldown": 4,
+      "effect_type": "damage",
+      "duration": 2,
+      "stat_mods": {
+        "damage_dealt_pct": -20
+      },
+      "hit_debuff": false,
+      "description": "A counterstrike that disarms the target's rhythm: it deals 20% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 12,
+          "effect_value": 45
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 12,
+          "effect_value": 51
+        },
+        {
+          "rank": 3,
+          "level_req": 24,
+          "cost": 12,
+          "effect_value": 58
+        },
+        {
+          "rank": 4,
+          "level_req": 32,
+          "cost": 12,
+          "effect_value": 66
+        },
+        {
+          "rank": 5,
+          "level_req": 40,
+          "cost": 12,
+          "effect_value": 74
+        },
+        {
+          "rank": 6,
+          "level_req": 48,
+          "cost": 12,
+          "effect_value": 82
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 12,
+          "effect_value": 88
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper').  Trimmed after the parity sim (it lifted its spec well above the median)."
+    },
+    {
+      "ability_id": "rogue_ghostly_strike",
+      "name": "Ghostly Strike",
+      "resource_type": "energy",
+      "cooldown": 3,
+      "effect_type": "damage",
+      "duration": 0,
+      "self_buff": {
+        "turns": 2,
+        "mods": {
+          "dodge": 15
+        }
+      },
+      "description": "A strike that leaves you harder to hit: 15% more dodge for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 39,
+          "effect_value": 56
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 39,
+          "effect_value": 64
+        },
+        {
+          "rank": 3,
+          "level_req": 24,
+          "cost": 39,
+          "effect_value": 72
+        },
+        {
+          "rank": 4,
+          "level_req": 32,
+          "cost": 39,
+          "effect_value": 82
+        },
+        {
+          "rank": 5,
+          "level_req": 40,
+          "cost": 39,
+          "effect_value": 92
+        },
+        {
+          "rank": 6,
+          "level_req": 48,
+          "cost": 39,
+          "effect_value": 102
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 39,
+          "effect_value": 110
+        }
+      ],
+      "cast_speed": "short",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "rogue_premeditation",
+      "name": "Premeditation",
+      "resource_type": "energy",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 1,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "generates": {
+        "resource": "combo",
+        "amount": 40
+      },
+      "description": "Plan the kill: gain 2 combo points.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "rogue_shadowstep",
+      "name": "Shadowstep",
+      "resource_type": "energy",
+      "cooldown": 8,
+      "effect_type": "buff",
+      "duration": 1,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_dealt_pct": 20
+      },
+      "self_turn": true,
+      "description": "Step through the shadows: you act again at once, and your next strike deals 20% more.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

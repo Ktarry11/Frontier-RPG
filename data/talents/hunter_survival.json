@@ -490,6 +490,22 @@
       "connected_to": [
         "hunter_survival_black_arrow"
       ]
+    },
+    {
+      "talent_id": "hunter_survival_counterattack",
+      "name": "Counterattack",
+      "description": "Teaches Counterattack: strike back and pin the enemy for a turn.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "hunter_counterattack"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

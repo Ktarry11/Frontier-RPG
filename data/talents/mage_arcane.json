@@ -195,33 +195,23 @@
     {
       "talent_id": "mage_arcane_focus_magic",
       "name": "Focus Magic",
-      "description": "Your critical strikes grant 3% spell critical chance for 3 turns.",
-      "node_type": "passive",
+      "description": "Teaches Focus Magic: an ally gets 3% spell crit.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 6,
       "hex_y": -4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "mage_focus_magic"
+      },
       "_source": "WotLK row 1, NEW to our tree: 'Increases the target's chance to critically hit with spells by 3%. When the target critically hits, the caster gains 3% spell crit for 10 sec.' DEPARTURE on the source only - A TALENT EFFECT CAN NEVER REACH AN ALLY and no trigger reports an ally's crit, so it fires on the MAGE'S OWN crit. But the real talent's SHAPE is a proc, so it is built as one rather than flattened: the real 3% for the real 10 seconds (3 turns), self-sustaining off your own crits exactly as the real version self-sustains off the target's.",
       "connected_to": [
         "mage_arcane_arcane_concentration"
       ],
-      "proc": {
-        "trigger": "on_crit",
-        "chance": 100,
-        "icd": 0,
-        "apply_effect": {
-          "effect_id": "focus_magic",
-          "name": "Focus Magic",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "crit_chance_spell": 3
-          },
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches mage_focus_magic."
+      ]
     },
     {
       "talent_id": "mage_arcane_arcane_shielding",
@@ -543,6 +533,38 @@
       "_tuning": [
         "3 Dec 2026, Kyle: \"arcane barage should be a real spell\". The node now teaches it (mage_arcane_barrage) instead of +30% Arcane Explosion damage."
       ]
+    },
+    {
+      "talent_id": "mage_arcane_arcane_power",
+      "name": "Arcane Power",
+      "description": "Teaches Arcane Power: 20% more spell damage for 3 turns, at a mana price.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "mage_arcane_power"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
+    },
+    {
+      "talent_id": "mage_arcane_slow",
+      "name": "Slow",
+      "description": "Teaches Slow: the target acts 40% slower for 3 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "mage_slow"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

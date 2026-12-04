@@ -639,14 +639,14 @@
       "ability_id": "warlock_metamorphosis",
       "name": "Metamorphosis",
       "resource_type": "mana",
-      "cooldown": 8,
+      "cooldown": 10,
       "effect_type": "buff",
-      "duration": 3,
+      "duration": 4,
       "stat_mods": {
-        "attack_power": 60,
-        "armor": 50
+        "damage_dealt_pct": 20,
+        "damage_taken_pct": -0.3
       },
-      "description": "Take on a demonic shape, increasing your Attack Power and Armor for a short time.",
+      "description": "Become a demon for 4 turns: 20% more damage and 30% less damage taken.",
       "ranks": [
         {
           "rank": 1,
@@ -678,7 +678,7 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Metamorphosis talent in the Demonology tree. REQUIRES_FORM (not yet enforced - no forms system): real WOTLK Metamorphosis transforms you into a demon with a new ability set - placeholder grants a temporary Attack Power + Armor buff instead until forms exist.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). The real damage-and-armor transformation, as a timed buff.",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
@@ -692,7 +692,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Sets the target ablaze for a burst of Fire damage.",
+      "description": "Ignites the target. If your Immolate is burning on it, Conflagrate consumes it for 60% of the damage it had left.",
       "ranks": [
         {
           "rank": 1,
@@ -729,13 +729,19 @@
       "is_instant": true,
       "icon_id": null,
       "damage_school": "fire",
-      "_design_note": "Not learned from level alone - granted by the Conflagrate talent in the Destruction tree. Real WOTLK detonates your Immolate DoT for burst Fire damage - simplified here to a direct Fire-flavored damage hit since consuming another DoT for burst isn't a general mechanic yet.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Consumes Immolate (consumes_dot).",
       "cast_speed": "instant",
       "_tuning": [
         "15 Nov 2026: a quick cast (Kyle: \"Speed sets next turn\"), sized 0.65x for 0.85x the cost (tools/apply_cast_speeds.py)",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
         "28 Nov 2026: its talent opens at level 24 but rank 1 was 30; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "consumes_dot": {
+        "ids": [
+          "warlock_immolate"
+        ],
+        "pct": 0.6
+      }
     },
     {
       "ability_id": "warlock_chaos_bolt",
@@ -1183,6 +1189,176 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "warlock_haunt",
+      "name": "Haunt",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "duration": 3,
+      "damage_school": "shadow",
+      "target_mods": {
+        "damage_taken_pct": 0.1
+      },
+      "description": "A ghostly soul strikes the target for Shadow damage; it takes 10% more damage for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 84,
+          "effect_value": 111
+        },
+        {
+          "rank": 2,
+          "level_req": 48,
+          "cost": 93,
+          "effect_value": 122
+        },
+        {
+          "rank": 3,
+          "level_req": 56,
+          "cost": 102,
+          "effect_value": 132
+        }
+      ],
+      "cast_speed": "medium",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warlock_soul_link",
+      "name": "Soul Link",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 30,
+      "target_type": "self",
+      "buff_scope": "raid",
+      "stat_mods": {
+        "damage_taken_pct": -0.15
+      },
+      "description": "Bind your soul to your demon's: you take 15% less damage for 30 minutes.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warlock_fel_domination",
+      "name": "Fel Domination",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "enable_instant_cast",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Your next summon is instant.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warlock_demonic_empowerment",
+      "name": "Demonic Empowerment",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "pet_mods": {
+        "damage_dealt_pct": 30,
+        "haste": 20
+      },
+      "description": "Empowers your demon: 30% more damage and 20% haste for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warlock_summon_felguard",
+      "name": "Summon Felguard",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "summon_pet",
+      "duration": 0,
+      "target_type": "self",
+      "summon_pet_template": "felguard",
+      "description": "Summons a Felguard, an axe-wielding demon.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 25,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "long",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warlock_curse_of_exhaustion",
+      "name": "Curse of Exhaustion",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "debuff",
+      "duration": 4,
+      "buff_scope": "combat",
+      "stat_mods": {
+        "haste": -30
+      },
+      "description": "Curses the target, slowing its actions by 30% for 4 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 25,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

@@ -1992,3 +1992,60 @@ def offense_norm(template):
     hp_share = min(template.get("base_hp", 0) / HP_SHARE_DIVISOR, MAX_HP_SHARE)
     budget = PLAYER_BASELINE * PET_OFFENSE_SHARE / (0.5 + hp_share)
     return budget / best
+
+
+# ----------------------------------------------------------------------------------------------------------------------
+# THE CLASSIC TALENT SUMMONS (Kyle, 3 Dec 2026 talent audit: "We should ensure talents that should unlock things are
+# proper"). Feral Spirit's two spirit wolves, Water Elemental, Felguard and Force of Nature's treants, each cloned from
+# the nearest existing template and renamed into its own kit. Cast-summoned, so pet_type is the class's own slug.
+# ----------------------------------------------------------------------------------------------------------------------
+import copy as _copy
+
+
+def _talent_summon(base, display, pet_type, level_req, abilities, **over):
+    t = _copy.deepcopy(PET_TEMPLATES[base])
+    t.update(display_name=display, pet_type=pet_type, level_req=level_req, abilities=abilities, **over)
+    return t
+
+
+def _pa(aid, name, etype, ev, cost=0, cd=0, res="energy", school=None, **extra):
+    a = {"ability_id": aid, "name": name, "resource_type": res, "cooldown": cd, "effect_type": etype, "duration": 0,
+         "stat_mods": {}, "description": extra.pop("description", name + "."),
+         "ranks": [{"rank": 1, "level_req": 1, "cost": cost, "effect_value": ev}], "is_instant": True,
+         "icon_id": extra.pop("icon_id", "ability_melee")}
+    if school:
+        a["damage_school"] = school
+    a.update(extra)
+    return a
+
+
+_SPIRIT_WOLF = dict(base="wolf", display="Spirit Wolf", pet_type="shaman", level_req=40, abilities=[
+    _pa("pet_spirit_wolf_bite", "Spirit Bite", "damage", 48, cost=20,
+        description="The spirit wolf's bite, crackling with the shaman's storm.")],
+    base_hp=120, speed=1.3)
+PET_TEMPLATES["spirit_wolf"] = _talent_summon(**_SPIRIT_WOLF)
+PET_TEMPLATES["spirit_wolf_twin"] = _talent_summon(**_SPIRIT_WOLF)
+
+PET_TEMPLATES["water_elemental"] = _talent_summon(
+    "air_elemental", "Water Elemental", "mage", 40, [
+        _pa("pet_water_elemental_waterbolt", "Waterbolt", "spell_damage", 55, cost=15, res="mana", school="frost",
+            description="Hurls a bolt of water, dealing Frost damage.", icon_id="spell_frost_frostbolt"),
+        _pa("pet_water_elemental_freeze", "Freeze", "spell_damage", 30, cost=20, cd=4, res="mana", school="frost",
+            is_stun=True, description="Freezes the target in place for a turn.", icon_id="spell_frost_frostnova")],
+    base_resource=200, resource_type="mana")
+
+PET_TEMPLATES["felguard"] = _talent_summon(
+    "voidwalker", "Felguard", "warlock", 50, [
+        _pa("pet_felguard_strike", "Felstrike", "damage", 52, cost=0,
+            description="The Felguard's axe."),
+        _pa("pet_felguard_cleave", "Cleave", "damage", 36, cost=0, cd=2, target_type="enemy_aoe",
+            description="A sweeping axe blow that strikes several enemies.", icon_id="ability_warrior_cleave")],
+    base_hp=200, base_attack=26)
+
+_TREANT = dict(base="wolf", display="Treant", pet_type="druid", level_req=40, abilities=[
+    _pa("pet_treant_slam", "Bark Slam", "damage", 40, cost=20,
+        description="A treant's heavy wooden blow.")],
+    base_hp=110, speed=1.0)
+PET_TEMPLATES["treant"] = _talent_summon(**_TREANT)
+PET_TEMPLATES["treant_two"] = _talent_summon(**_TREANT)
+PET_TEMPLATES["treant_three"] = _talent_summon(**_TREANT)

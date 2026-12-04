@@ -127,19 +127,22 @@
     {
       "talent_id": "druid_feral_survival_instincts",
       "name": "Survival Instincts",
-      "description": "Increases your maximum health by 8%.",
-      "node_type": "passive",
+      "description": "Teaches Survival Instincts: 30% more maximum health for 3 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 2,
       "hex_y": -4,
       "effects": {
-        "max_health_pct": 0.08
+        "unlock_ability": "druid_survival_instincts"
       },
       "_source": "WotLK row 2: 'When activated, temporarily grants you 30% of your maximum health for 20 sec while in Bear, Cat or Dire Bear Form.' DEPARTURE - there is no druid_survival_instincts ability to unlock and no temporary-max-health mechanic, so the panic button becomes a permanent, much smaller cushion. max_health_pct is a FRACTION and was MEASURED (0.10 moved health 420->462), unlike stamina_pct which is POINTS - two health keys, opposite conventions.",
       "connected_to": [
         "druid_feral_feral_aggression"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches druid_survival_instincts."
       ]
     },
     {
@@ -580,6 +583,22 @@
       "connected_to": [
         "druid_feral_primal_gore"
       ]
+    },
+    {
+      "talent_id": "druid_feral_feral_charge",
+      "name": "Feral Charge",
+      "description": "Teaches Feral Charge: charge and pin an enemy for a turn.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "druid_feral_charge"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

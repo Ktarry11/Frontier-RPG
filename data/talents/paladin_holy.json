@@ -67,19 +67,22 @@
     {
       "talent_id": "paladin_holy_aura_mastery",
       "name": "Aura Mastery",
-      "description": "Reduces magic damage taken by 4%.",
-      "node_type": "passive",
+      "description": "Teaches Aura Mastery: the party takes 20% less magic damage for 2 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "magic_damage_taken_pct": -0.04
+        "unlock_ability": "paladin_aura_mastery"
       },
       "_source": "WotLK row 1: 'Causes your Concentration Aura to make all affected targets immune to Silence and Interrupt effects and improve the effect of all other auras by 100%. Lasts 6 sec.' DEPARTURE - there is no aura system, no silence and no interrupt key. What survives is magical protection for the paladin. Kept from the outgoing tree. magic_damage_taken_pct is a FRACTION as a talent effect and NEGATIVE reduces, which is the opposite sign to its meaning inside a status effect.",
       "connected_to": [
         "paladin_holy_spiritual_focus"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_aura_mastery."
       ]
     },
     {
@@ -201,19 +204,22 @@
     {
       "talent_id": "paladin_holy_divine_favor",
       "name": "Divine Favor",
-      "description": "Increases your spell critical strike chance by 5%.",
-      "node_type": "passive",
+      "description": "Teaches Divine Favor: your next heal is a critical strike.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "crit_chance_spell": 5.0
+        "unlock_ability": "paladin_divine_favor"
       },
       "_source": "WotLK row 2: 'When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.' DEPARTURE - there is no guaranteed-crit key and no ability to unlock, and nothing consumes a buff on use. Delivered as a flat crit chance. Kept from the outgoing tree. The real talent requires Illumination and is Holy Shock's prerequisite; connected_to keeps it upstream of Holy Shock below. crit_chance_spell is PERCENTAGE POINTS.",
       "connected_to": [
         "paladin_holy_divine_intellect"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_divine_favor."
       ]
     },
     {
@@ -418,19 +424,22 @@
     {
       "talent_id": "paladin_holy_divine_illumination",
       "name": "Divine Illumination",
-      "description": "Reduces the mana cost of all your abilities by 10%.",
-      "node_type": "passive",
+      "description": "Teaches Divine Illumination: your spells cost half for 3 turns.",
+      "node_type": "active",
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": 4,
       "effects": {
-        "all_ability_cost_pct": 0.1
+        "unlock_ability": "paladin_divine_illumination"
       },
       "_source": "WotLK row 5: 'Reduces the mana cost of all spells by 50% for 15 sec.' DEPARTURE - there is no ability to unlock and no way to grant a temporary global cost reduction from a talent. Delivered as a permanent but much smaller cut. MIND THE KEY: all_ability_cost_pct is a FRACTION as a talent effect where POSITIVE MEANS A REDUCTION, and it FLIPS to percentage POINTS inside a status effect - audit_talents has caught that flip being got wrong in this project before. The outgoing version was a proc.",
       "connected_to": [
         "paladin_holy_sacred_cleansing"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_divine_illumination."
       ]
     },
     {
@@ -527,24 +536,23 @@
     {
       "talent_id": "paladin_holy_beacon_of_light",
       "name": "Beacon of Light",
-      "description": "Your heals spill over, mending your neediest ally as well.",
-      "node_type": "passive",
+      "description": "Teaches Beacon of Light: every heal you land on another ally also heals your Beacon.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 6,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "paladin_beacon_of_light"
+      },
       "_source": "WotLK row 10, the capstone: 'The target becomes a Beacon of Light... Any heals you cast on party or raid members will also heal the Beacon for the same amount.' DEPARTURE - a talent cannot designate an ally as a target, and there is no heal-mirroring mechanic. smart_heal is the engine's real 'heal whoever needs it most' payload, so the capstone becomes a second, automatic heal on every cast - which is the real talent's EFFECT (one cast, two targets healed) reached from the other direction. icd 1 keeps it to once a turn. Kept as a proc from the outgoing tree.",
       "connected_to": [
         "paladin_holy_judgements_of_the_pure"
       ],
-      "proc": {
-        "trigger": "on_heal_cast",
-        "chance": 100,
-        "icd": 1,
-        "smart_heal": 80
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_beacon_of_light."
+      ]
     },
     {
       "talent_id": "paladin_holy_lights_fury",

@@ -227,25 +227,23 @@
     {
       "talent_id": "priest_shadow_vampiric_embrace",
       "name": "Vampiric Embrace",
-      "description": "Your Shadow damage heals you for a fifth of what it deals.",
-      "node_type": "passive",
+      "description": "Teaches Vampiric Embrace: your Shadow damage heals the neediest ally.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
       "hex_y": -2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "priest_vampiric_embrace"
+      },
       "_source": "WotLK row 2: 'Fills you with the embrace of Shadow energy, causing you to be healed for 15% and other party members to be healed for 3% of any Shadow spell damage you deal.' Built with leech_pct, which is one of only THREE payloads that read the triggering hit's amount (the others being bonus_pct and smart heals) - so this is one of the few talents in the project that can scale off damage dealt. The party clause is dropped: a talent effect can never reach an ally. 20% against the real 15% compensates for losing that half. It is Improved Vampiric Embrace's and Shadowform's prerequisite, both preserved. The outgoing version granted max_health_pct.",
       "connected_to": [
         "priest_shadow_improved_shadow_word_pain"
       ],
-      "proc": {
-        "trigger": "on_damage_cast",
-        "chance": 100,
-        "icd": 0,
-        "leech_pct": 0.2,
-        "school_filter": "shadow"
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_vampiric_embrace."
+      ]
     },
     {
       "talent_id": "priest_shadow_improved_vampiric_embrace",
@@ -500,19 +498,22 @@
     {
       "talent_id": "priest_shadow_dispersion",
       "name": "Dispersion",
-      "description": "While badly wounded, you disperse into Shadow, taking 25% less damage.",
-      "node_type": "passive",
+      "description": "Teaches Dispersion: restore mana and take 90% less damage for 2 turns.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 6,
       "effects": {
-        "low_health_damage_reduction_pct": 0.25
+        "unlock_ability": "priest_dispersion"
       },
       "_source": "WotLK row 10: 'You disperse into pure Shadow energy, reducing all damage taken by 90%. You are unable to attack or cast spells, but you regenerate 6% mana every second for 6 sec.' DEPARTURE - there is no ability to unlock and no way to forbid acting. Delivered as mitigation conditioned on being in trouble, which is when the real spell is used. low_health_damage_reduction_pct reads the ACTOR's own health and defaults to a 50% threshold, so low_health_threshold_pct is NOT authored. The real talent requires Vampiric Touch, reproduced. The outgoing version was a proc on Fade's duration.",
       "connected_to": [
         "priest_shadow_vampiric_touch"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_dispersion."
       ]
     },
     {

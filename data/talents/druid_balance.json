@@ -556,6 +556,22 @@
       "connected_to": [
         "druid_balance_earth_and_moon"
       ]
+    },
+    {
+      "talent_id": "druid_balance_force_of_nature",
+      "name": "Force of Nature",
+      "description": "Teaches Force of Nature: three treants fight for you for 4 turns.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "druid_force_of_nature"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

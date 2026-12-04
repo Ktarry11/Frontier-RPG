@@ -122,28 +122,23 @@
     {
       "talent_id": "rogue_combat_riposte",
       "name": "Riposte",
-      "description": "Parrying an attack lets you riposte, striking back immediately and awarding a combo point.",
-      "node_type": "passive",
+      "description": "Teaches Riposte: strike back; the target deals 20% less for 2 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": -4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "rogue_riposte"
+      },
       "_source": "WotLK row 2: 'A strike that becomes active after parrying an opponent's attack. This attack deals 150% weapon damage and slows their melee attack speed by 20% for 30 sec. Awards 1 combo point.' Built as the real reactive mechanic: on_parry is a real trigger, extra_attack is a BOOLEAN granting exactly one extra attack, and the combo point is real now. The attack-speed slow is dropped to keep the payload to what an avoidance trigger can carry - NOTE that on_parry reports an incoming amount of ZERO, so any bonus_pct or leech_pct payload here would be worth nothing. The real talent requires Deflection, which connected_to reproduces. The outgoing tree had no Riposte - its node of that talent_id was displaying as 'Evasion' and carrying Evasion's unlock.",
       "connected_to": [
         "rogue_combat_deflection"
       ],
-      "proc": {
-        "trigger": "on_parry",
-        "chance": 100,
-        "icd": 1,
-        "extra_attack": true,
-        "grant_resource": {
-          "resource": "combo",
-          "amount": 20
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches rogue_riposte."
+      ]
     },
     {
       "talent_id": "rogue_combat_close_quarters_combat",

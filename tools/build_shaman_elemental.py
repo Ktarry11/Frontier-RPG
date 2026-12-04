@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# STALE SINCE 3 Dec 2026: the classic talent audit patched this tree and its abilities directly
+# (tools/classic_talent_audit_dec03.py). Running this builder reverts it; re-run that script afterwards.
 """Rebuild Shaman Elemental from the real 3.3.5a tree.
 
     PYTHONPATH=. python3 tools/build_shaman_elemental.py

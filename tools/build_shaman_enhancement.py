@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# STALE SINCE 3 Dec 2026: the classic talent audit patched this tree and its abilities directly
+# (tools/classic_talent_audit_dec03.py). Running this builder reverts it; re-run that script afterwards.
 """Rebuild Shaman Enhancement as a real DUAL-ROLE tree: tank OR DPS.
 
     PYTHONPATH=. python3 tools/build_shaman_enhancement.py
