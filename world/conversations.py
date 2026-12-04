@@ -179,7 +179,13 @@ REPLY_TYPES = ("aftermath", "clear", "development", "relationship", "confrontati
 
 
 def reply_type(kind, sub):
-    return "clear" if (kind, sub) == ("aftermath", "first_clear") else kind
+    """Which reply set answers this talk. A win isn't a wipe, and owning up to wronging someone is a talk about that
+    person, not a complaint."""
+    if (kind, sub) == ("aftermath", "first_clear"):
+        return "clear"
+    if (kind, sub) == ("confrontation", "wrong"):
+        return "relationship"
+    return kind
 
 
 def player_options(kind, sub):
