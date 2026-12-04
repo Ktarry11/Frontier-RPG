@@ -383,6 +383,10 @@ def main():
         return 1
 
     OUT.write_text(json.dumps({"quests": qs}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # onto the game's one item curve, like every other item (the QA gate's rule; protected files are skipped)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     dd = json.loads(DROPS.read_text(encoding="utf-8"))
     drops = dd["drops"]
     for cre, iid, nm, desc, ch, starts in rows:
