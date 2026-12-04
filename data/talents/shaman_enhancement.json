@@ -94,7 +94,7 @@
     {
       "talent_id": "shaman_enhancement_elemental_weapons",
       "name": "Elemental Weapons",
-      "description": "Increases the damage of your Windfury Weapon and Flametongue Weapon by 10% per rank.",
+      "description": "Increases the effect of your weapon imbues by 13.3% per rank: Flametongue's fire and Spell Power, Windfury's and Frostbrand's strikes, Rockbiter and Earthliving.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -102,18 +102,20 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "ability_shaman_windfury_weapon_duration": 1,
-        "ability_shaman_flametongue_weapon_potency": 0.1
+        "imbue_potency": 0.133
       },
       "_source": "WotLK row 1: 'Increases the damage caused by your Windfury Weapon effect by 13%-40%, increases the spell damage on your Flametongue Weapon.' Both weapon imbues exist here as real abilities. The outgoing node had an EMPTY effects dict and no proc - it did nothing at all for 3 points.",
       "connected_to": [
         "shaman_enhancement_ancestral_knowledge"
+      ],
+      "_tuning": [
+        "3 Dec 2026, Kyle's shaman pass: \"elemental weapons should increase effect of weapons, including sp on flametongue\"."
       ]
     },
     {
       "talent_id": "shaman_enhancement_thundering_strikes",
       "name": "Thundering Strikes",
-      "description": "Increases your critical strike chance by 1% per rank.",
+      "description": "Increases your critical strike chance with attacks and spells by 1% per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 5,
@@ -121,11 +123,15 @@
       "hex_x": -1,
       "hex_y": -4,
       "effects": {
-        "crit_chance_physical": 1.0
+        "crit_chance_physical": 1.0,
+        "crit_chance_spell": 1.0
       },
       "_source": "WotLK row 1: 'Improves your chance to get a critical strike with all spells and attacks by 1%-5%.' Built verbatim and kept from the outgoing tree. It is Flurry's prerequisite in the real tree, preserved below.",
       "connected_to": [
         "shaman_enhancement_ancestral_knowledge"
+      ],
+      "_tuning": [
+        "3 Dec 2026, Kyle's shaman pass: \"thundering strikes should give all crit, including spell\"."
       ]
     },
     {

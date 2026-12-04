@@ -79,6 +79,7 @@ EXPECTED = {
     "shaman_searing_totem": "fire",
     "shaman_magma_totem": "fire",
     "shaman_frost_resistance_totem": "fire",
+    "shaman_totem_of_wrath": "fire",            # 3 Dec 2026, the Elemental talent's totem
     "shaman_mana_spring_totem": "water",
     "shaman_mana_tide_totem": "water",
     "shaman_fire_resistance_totem": "water",

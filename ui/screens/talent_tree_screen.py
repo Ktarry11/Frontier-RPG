@@ -660,14 +660,22 @@ class TalentTreeScreen:
         if (node.max_points or 1) < 2:
             return ""
         magnitudes = self._effect_magnitudes(node)
+        unit = "%"
         if len(magnitudes) != 1:
-            return ""
+            # A PROC TALENT HAS NO EFFECT NUMBER TO READ (Lightning Overload's 11% lives in its proc), so the sentence's
+            # own "N% ... per rank" is used when it quotes exactly one (Kyle, 3 Dec 2026: "should state max rank % for
+            # some of these").
+            import re as _re
+            found = _re.findall(r"(\d+(?:\.\d+)?)(%?)(?:\s+\w+){0,3}?\s+per rank", node.description or "")
+            if len(found) != 1:
+                return ""
+            magnitudes, unit = [float(found[0][0])], found[0][1]
 
         per_rank = magnitudes[0]
         at_max = per_rank * node.max_points
 
         def fmt(value):
-            return f"{value:g}%"
+            return f"{round(value, 1):g}{unit}"
 
         line = f"Per rank: {fmt(per_rank)}   At {node.max_points}/{node.max_points}: {fmt(at_max)}"
         if node.points_spent:

@@ -1868,6 +1868,8 @@ class Ability:
         caster, their potency talents. The same arithmetic the buff branch of use() does, so the tooltip and
         the buff can't disagree."""
         potency = self._talent(caster, f"ability_{self.ability_id}_potency") if caster is not None else 0.0
+        if caster is not None and self.exclusive_group == "shaman_imbue":
+            potency += self._talent(caster, "imbue_potency")       # Elemental Weapons (3 Dec 2026)
         scalar = self._stat_mod_scalar()
         # FLAT STATS ARE A SHARE OF WHAT A CHARACTER OF THE RANK'S LEVEL HAS (combat/support_formula.py, Kyle 16 Nov
         # 2026: support skills "not actually benefiting from ranking up and being obsolete"). The rank's own level
@@ -1966,6 +1968,28 @@ class Ability:
             run = getattr(self, "_repeat_run", 0)
             cost *= max(float(deal.get("floor", 20)) / 100.0, 1.0 - float(deal.get("pct", 0)) / 100.0 * run)
         return max(0, int(round(cost)))
+
+    #: proc numbers Elemental Weapons grows: a share of the swing, a flat hit or heal, a HoT's size
+    _IMBUE_KEYS = ("bonus_pct", "damage_flat", "heal_flat", "heal_total", "heal_power_coef", "grant_amount")
+
+    def _proc_with_imbue_potency(self, caster, proc):
+        """An imbue's proc grown by Elemental Weapons (imbue_potency, a fraction per talent point). Kyle, 3 Dec 2026:
+        "elemental weapons should increase effect of weapons, including sp on flametongue"."""
+        if not proc or caster is None or self.exclusive_group != "shaman_imbue":
+            return proc
+        k = self._talent(caster, "imbue_potency")
+        if not k:
+            return proc
+
+        def grow(d):
+            d = dict(d)
+            for key in self._IMBUE_KEYS:
+                if isinstance(d.get(key), (int, float)) and not isinstance(d.get(key), bool):
+                    d[key] = d[key] * (1.0 + k)
+            if isinstance(d.get("apply_effect"), dict):
+                d["apply_effect"] = grow(d["apply_effect"])
+            return d
+        return grow(proc)
 
     def _proc_with_heal_power(self, caster, proc):
         """A proc that heals for part of the CASTER's healing power carries it as a fixed bonus from the moment it's
@@ -5465,6 +5489,7 @@ class Ability:
                 _off = getattr(self, "_imbue_hand", None) == "off" and bool(self.exclusive_group)
                 _proc = self.active_proc
                 _proc = self._proc_with_heal_power(caster, _proc)
+                _proc = self._proc_with_imbue_potency(caster, _proc)
                 if _off and isinstance(_proc, dict):
                     _proc = dict(_proc, hand="off")
                 effect = StatusEffect(

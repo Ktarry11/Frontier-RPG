@@ -676,34 +676,38 @@
       "name": "Thunderstorm",
       "resource_type": "mana",
       "cooldown": 5,
-      "effect_type": "spell_damage",
+      "effect_type": "damage_and_restore_mana",
       "duration": 0,
       "stat_mods": {},
-      "description": "Calls down lightning, damaging all nearby enemies and restoring some of your Mana.",
+      "description": "Calls down lightning, damaging all nearby enemies and restoring 8 to 10% of your maximum Mana.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 34,
           "cost": 0,
-          "effect_value": 59
+          "effect_value": 59,
+          "mana_restore_pct": 8
         },
         {
           "rank": 2,
           "level_req": 42,
           "cost": 0,
-          "effect_value": 66
+          "effect_value": 66,
+          "mana_restore_pct": 8
         },
         {
           "rank": 3,
           "level_req": 50,
           "cost": 0,
-          "effect_value": 74
+          "effect_value": 74,
+          "mana_restore_pct": 9
         },
         {
           "rank": 4,
           "level_req": 58,
           "cost": 0,
-          "effect_value": 82
+          "effect_value": 82,
+          "mana_restore_pct": 10
         }
       ],
       "target_type": "enemy_aoe",
@@ -714,7 +718,8 @@
       "cast_speed": "medium",
       "_tuning": [
         "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
-        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "3 Dec 2026, Kyle: \"thunderstorm doesnt restore mana\". It was plain spell_damage; now damage_and_restore_mana, 8% of max Mana rising to 10% by rank (WotLK's 8%, its glyph's 10%)."
       ]
     },
     {
@@ -2450,6 +2455,47 @@
       "requires_form": [
         "earthen_guardian"
       ]
+    },
+    {
+      "ability_id": "shaman_totem_of_wrath",
+      "name": "Totem of Wrath",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 5,
+      "stat_mods": {
+        "spell_power": 20,
+        "crit_chance_spell": 2.0
+      },
+      "description": "Fire totem. Increases the Spell Power and spell critical strike chance of your party.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 60,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 72,
+          "effect_value": 130
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 84,
+          "effect_value": 160
+        }
+      ],
+      "target_type": "party",
+      "buff_scope": "raid",
+      "is_instant": true,
+      "icon_id": null,
+      "requires_talent": true,
+      "exclusive_group": "shaman_totem_fire",
+      "cast_speed": "instant",
+      "_design_note": "3 Dec 2026, Kyle: \"build a proper totem of wrath\". WotLK: a Fire totem raising the party's spell power and spell crit. Taught by the Totem of Wrath talent (Elemental tier 5); it was +60 Spell Power on the shaman alone."
     }
   ]
 }

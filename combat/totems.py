@@ -22,6 +22,7 @@ TOTEM_ELEMENTS = {
     # fire
     "shaman_searing_totem": "fire",
     "shaman_magma_totem": "fire",
+    "shaman_totem_of_wrath": "fire",
     "shaman_frost_resistance_totem": "fire",
     # water
     "shaman_mana_spring_totem": "water",
