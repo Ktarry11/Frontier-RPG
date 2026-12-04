@@ -490,43 +490,43 @@
       "name": "Frost Shock",
       "resource_type": "mana",
       "cooldown": 3,
-      "effect_type": "debuff",
+      "effect_type": "spell_damage",
       "duration": 3,
       "stat_mods": {
         "haste": -16,
         "attack_power": -25
       },
-      "description": "Chills the target, slowing and weakening it for 3 turns.",
+      "description": "Blasts the target with frost, dealing Frost damage and chilling it so it's slower and weaker for 3 turns.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 20,
           "cost": 32,
-          "effect_value": 28
+          "effect_value": 30
         },
         {
           "cost": 32,
           "rank": 2,
           "level_req": 30,
-          "effect_value": 46
+          "effect_value": 37
         },
         {
           "cost": 32,
           "rank": 3,
           "level_req": 40,
-          "effect_value": 64
+          "effect_value": 42
         },
         {
           "cost": 32,
           "rank": 4,
           "level_req": 50,
-          "effect_value": 82
+          "effect_value": 47
         },
         {
           "cost": 32,
           "rank": 5,
           "level_req": 58,
-          "effect_value": 100
+          "effect_value": 52
         }
       ],
       "icon_id": null,
@@ -534,8 +534,12 @@
       "cast_speed": "instant",
       "_tuning": [
         "15 Nov 2026: a quick cast (Kyle: \"Speed sets next turn\"), sized 0.65x for 0.85x the cost (tools/apply_cast_speeds.py)",
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
-      ]
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "3 Dec 2026, Kyle: \"frost shock should do some damage upon cast\". Now a Frost spell_damage hit at about 90% of Earth Shock's damage at the same level, keeping its slow and weaken as a 3-turn debuff on whatever it hits (hit_debuff)."
+      ],
+      "damage_school": "frost",
+      "hit_debuff": true,
+      "target_type": "enemy"
     },
     {
       "ability_id": "shaman_chain_lightning",
@@ -1698,11 +1702,12 @@
       "effect_type": "buff",
       "duration": 5,
       "stat_mods": {
-        "attack_power": 6
+        "attack_power": 6,
+        "frost_spell_power": 12
       },
       "damage_school": "frost",
       "exclusive_group": "shaman_imbue",
-      "description": "Imbue your weapon with biting cold: some of your melee hits add a heavy Frost strike and slow the target. The control imbue. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "description": "Imbue your weapon with biting cold: about a third of your melee hits add a heavy Frost strike and slow the target, and your Frost spells hit harder. The control imbue. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
       "ranks": [
         {
           "rank": 1,
@@ -1710,13 +1715,13 @@
           "cost": 0,
           "effect_value": 100,
           "proc": {
-            "bonus_pct": 0.4
+            "bonus_pct": 0.55
           }
         },
         {
           "cost": 0,
           "proc": {
-            "bonus_pct": 0.4
+            "bonus_pct": 0.65
           },
           "rank": 2,
           "level_req": 30,
@@ -1725,7 +1730,7 @@
         {
           "cost": 0,
           "proc": {
-            "bonus_pct": 0.4
+            "bonus_pct": 0.75
           },
           "rank": 3,
           "level_req": 40,
@@ -1734,7 +1739,7 @@
         {
           "cost": 0,
           "proc": {
-            "bonus_pct": 0.4
+            "bonus_pct": 0.85
           },
           "rank": 4,
           "level_req": 50,
@@ -1743,7 +1748,7 @@
         {
           "cost": 0,
           "proc": {
-            "bonus_pct": 0.4
+            "bonus_pct": 0.95
           },
           "rank": 5,
           "level_req": 58,
@@ -1757,7 +1762,7 @@
         "trigger": "on_weapon_swing",
         "chance": 35,
         "icd": 0,
-        "bonus_pct": 0.4,
+        "bonus_pct": 0.55,
         "apply_effect": {
           "effect_id": "frostbrand_slow",
           "name": "Frostbrand",
@@ -1773,7 +1778,8 @@
       "buff_scope": "raid",
       "_source": "  DESCRIPTION: removed stat-sheet figures per Kyle's standing rule, and real-world durations - \"Lasts 30 min\" means nothing in a turn-based game, and the real duration lives in this entry's own duration/buff_scope fields. Original: \"Imbue your weapon with biting cold: 35% of your melee hits add a heavy Frost strike and slow the target. The control imbue. Only one imbue can be active at a time.\"",
       "_tuning": [
-        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)"
+        "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
+        "3 Dec 2026, Kyle: \"frostbrand weapon sucks for shaman\". It averaged 0.14 of a swing (35% x 0.4) against Flametongue's 0.34 on every swing. The Frost strike now grows with rank to 0.95 of a swing at 58 (35% x 0.95 = 0.33 a swing on average, level with Flametongue), it keeps the slow, and it gives Frost spell power the way Flametongue gives spell power, so Frost Shock gains from it."
       ],
       "cast_speed": "medium"
     },
