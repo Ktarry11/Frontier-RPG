@@ -481,7 +481,7 @@ class QuestDialogScreen(BaseScreen):
         cards = self._board_cards()
         self.card_rects = []
         if not cards:
-            msg = ("Timewalking notices go up here once timewalking runs open." if self.board_tab == "timewalk"
+            msg = ("Nothing to timewalk on the board today. It turns over at the next market day." if self.board_tab == "timewalk"
                    else "Nothing pinned here today. The board turns over at the next market day.")
             self.renderer.draw_text(screen, msg, (inner.x + 6, inner.y + 6), color=theme.TEXT_DIM, font_size=15)
             return

@@ -395,6 +395,12 @@ class CreatureManager:
         # Create Monster using template + ability kit
         monster = Monster(creature_name, template_name, level, kit=ability_kit)
         monster._heroic = is_heroic          # elite on top of its own row (world/difficulty.factor)
+        # a timewalking run keeps the dungeon's own level, with a bump (world/timewalking.MONSTER_BUMP)
+        try:
+            from world import timewalking as _tw
+            monster._timewalk = (not is_heroic) and _tw.active() and creature_name not in creature_kinds()
+        except Exception:                    # noqa: BLE001
+            monster._timewalk = False
         # where it spawned, for the zone rows in data/balance/monster_difficulty.json ("zones", Deathknell's -15%)
         monster.spawn_zone = zone_name
 

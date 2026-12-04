@@ -12,7 +12,8 @@ Kyle's rules:
     always be just 1 either");
   * GATHERING: the same for raw goods (ore, herbs, leather, fish, wood), low and high, handed over at the board;
   * HEROICS: "complete heroic Scholomance": the last boss down on a heroic run; you take one of them;
-  * TIMEWALKING: the tab is there for timewalking runs (#164); it's empty until those exist;
+  * TIMEWALKING: the day's two or three timewalking runs (world/timewalking.py): a dungeon of level 52 or under, run
+    at its own level with the party scaled down to it; you take one;
   * a daily you've taken never vanishes from your journal when the board turns over, but while you hold it you can't
     take another one like it (the same zone and slot, another copy of the same order, another heroic daily);
   * pay is gold and Callboard Marks, no reputation. Marks buy levelling gear for alts, heirlooms, mounts and
@@ -125,6 +126,13 @@ def today(on_day=None):
             out.add(rng.choice(bundles))
     dungeon = [q["quest_id"] for q in _by("dungeon")]
     out.update(rng.sample(dungeon, min(DUNGEON_SHOWN, len(dungeon))))
+    # TIMEWALKING: the day's two or three runs (world/timewalking.todays), the same ones every door offers
+    try:
+        from world.timewalking import todays
+        runs = set(todays(d))
+        out.update(q["quest_id"] for q in _by("timewalk") if (q.get("callboard") or {}).get("dungeon") in runs)
+    except Exception:                                   # noqa: BLE001 - a board must open whatever the Atlas does
+        pass
     return out
 
 

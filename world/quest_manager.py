@@ -112,6 +112,7 @@ class QuestManager:
         # a callboard dungeon daily counts the last boss only on a heroic run (world/callboard.py)
         for o, od in zip(objectives, q_def["objectives"]):
             o.heroic = bool(od.get("heroic"))
+            o.timewalk = bool(od.get("timewalk"))     # and a timewalking daily, only on a timewalking run
         quest = Quest(
             quest_id=q_def["quest_id"],
             title=q_def["title"],
@@ -615,6 +616,10 @@ class QuestManager:
                     from world import heroic as _heroic
                     if not _heroic.active():
                         continue    # a callboard dungeon daily: only the heroic run counts
+                if getattr(objective, "timewalk", False):
+                    from world import timewalking as _tw
+                    if not _tw.active():
+                        continue    # a callboard timewalking daily: only the timewalking run counts
                 if objective.zone and not same_zone(objective.zone, zone):
                     continue
                 if objective.is_complete():
