@@ -84,6 +84,8 @@ def main():
     check((ROOT / "assets/icons/ui/frontier_mark.png").exists(), "the mark has no UI icon")
     m = HR.frontier_mark()
     check(m is not None and m.quantity == 1 and m.material_id == "frontier_mark", "frontier_mark() gave no mark")
+    check(HR.MARKS_PER_BOSS == 5 and HR.frontier_mark(HR.MARKS_PER_BOSS).quantity == 5,
+          "a heroic boss doesn't drop five marks (Kyle, 4 Dec 2026: one a head for a party of five)")
 
     # 2. the quartermasters and their shelf
     vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
@@ -203,7 +205,7 @@ def main():
 
     # 6. the hooks
     src = (ROOT / "combat/combat_engine.py").read_text(encoding="utf-8")
-    check("frontier_mark()" in src and "roll_heroic_only(enemy.name)" in src, "combat doesn't drop marks or roll the "
+    check("frontier_mark(MARKS_PER_BOSS)" in src and "roll_heroic_only(enemy.name)" in src, "combat doesn't drop marks or roll the "
                                                                               "heroic-only item")
     ms = (ROOT / "ui/screens/map_screen.py").read_text(encoding="utf-8")
     check('"frontier"' in ms and "frontier_mark.png" in ms, "the map has no glyph for the quartermasters")
