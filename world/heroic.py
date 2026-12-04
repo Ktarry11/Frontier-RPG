@@ -166,6 +166,11 @@ def rewards():
     return _REWARDS
 
 
+#: marks from every heroic boss (Kyle, 4 Dec 2026: "make 1 heroic boss drop 5 marks as well. Since we need to gear 5+
+#: people"): one a head for a full party, so the shelf's prices are what one person pays
+MARKS_PER_BOSS = 5
+
+
 def frontier_mark(count=1):
     """One Frontier Mark, as a material ready for Character.add_material, or None."""
     mid = rewards().get("mark")
