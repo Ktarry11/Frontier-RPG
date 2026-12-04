@@ -2635,6 +2635,10 @@ class StatusEffectMixin:
                             hp = 0
                         total = (apply_spec.get("heal_total") or 0) * _ws + hp * (apply_spec.get("heal_power_coef") or 0)
                         spec_kwargs["potency"] = max(1, int(total / max(1, apply_spec.get("duration") or 1)))
+                    elif apply_spec.get("effect_type") in ("dot", "hot") and apply_spec.get("potency"):
+                        # A PROC'S DoT OR HoT TICK IS ON THE WORLD CURVE TOO, like damage_flat and heal_flat above
+                        # (3 Dec 2026: Fire Engraving's Firebrand ticked for its level-1 17 a stack at 60)
+                        spec_kwargs["potency"] = max(1, int(round(apply_spec["potency"] * _ws)))
                     # A proc's apply_effect states its duration in TURNS
                     # ("increasing your haste by 15% for 2 turns"), so it is
                     # turn-based unless the author deliberately says

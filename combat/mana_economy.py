@@ -38,6 +38,22 @@ HPM = {0.25: 0.55, 0.5: 0.6, 0.75: 1.0, 1.0: 0.95}
 ANCHOR_SPEED = 0.75
 
 
+#: DAMAGE SPELLS PAY FOR THEIR SPEED (Kyle, 3 Dec 2026: "elemental shocks should cost more mana as they are instant";
+#: "Instant cast for 230 mana when i have 7500"). An instant takes a quarter of a turn, so it can be cast about three
+#: times as often as a medium one; priced like a cast spell, it was the cheapest damage in every kit. Applied in
+#: Ability.talented_cost to mana abilities aimed at an enemy (heals and buffs keep the heal ladder above).
+DAMAGE_SPEED_COST = {0.25: 1.8, 0.5: 1.3, 0.75: 1.0, 1.0: 1.0}
+
+
+def damage_speed_factor(ability):
+    if getattr(ability, "target_type", None) not in ("enemy", "enemy_aoe", "row"):
+        return 1.0
+    if getattr(ability, "effect_type", None) in ("heal", "hot", "buff", "debuff", "damage_and_heal"):
+        return 1.0
+    speed = getattr(ability, "cast_speed", None) or ANCHOR_SPEED
+    return DAMAGE_SPEED_COST[min(DAMAGE_SPEED_COST, key=lambda k: abs(k - speed))]
+
+
 def tighten(effect_type):
     return HEAL_TIGHTEN if effect_type in ("heal", "hot", "damage_and_heal") else DAMAGE_TIGHTEN
 
