@@ -3473,6 +3473,62 @@
         "now": "Without him, the keepers of Farbeacon say, they'd lose a skiff a month. He hasn't lost one yet.\n\nHe counts the skiffs in and out, and he checks the wind every morning."
       },
       "look": "Jordanian man, 34, neat and calm, dark wavy hair, a close black beard, olive-brown skin. Pale blue and white stormbringer robes with the wind tugging at them, and an aviation headset round his neck."
+    },
+    {
+      "recruit_id": "wade_barbarian",
+      "name": "Wade Lindgren",
+      "char_class": "Barbarian",
+      "spec": "barbarian_headhunting",
+      "level": 58,
+      "zone": "Winterspring North",
+      "x": 58,
+      "y": 108,
+      "row": "front",
+      "npc_color": "#9C7B55",
+      "backstory": "Wade guided big-game hunters out of Whitehorse for thirty winters, up into the Yukon after moose, sheep and the odd grizzly. He's laconic, practical and a bit old-fashioned, and he respects every animal he's ever taken. He keeps a trophy from each hunt, carved from bone, and he can tell you the story of every one. Winterspring feels like home with yetis, and the barbarians here understood him at once.",
+      "greeting": "Wind's from the north tonight. If you're heading out, wear more than that.",
+      "gear_theme": "melee_dps",
+      "home_town": null,
+      "home_x": null,
+      "home_y": null,
+      "home_note": null,
+      "gender": "male",
+      "appearance_variant": 10,
+      "background_sections": {
+        "before": "A log cabin on the edge of town, a truck with three hundred thousand miles on it and a sister in Dawson City who wrote him actual letters.\n\nHe spent his summers mending gear and his winters out on the land, and he liked it that way.",
+        "adjustment": "He came through on a hunt, so he had his rifle and a pack. The rifle ran out of bullets in a month, and the axe never runs out of anything.\n\nA clan took him on after he dressed a beast faster than any of them, and he's been carving their bone since.",
+        "forward": "He wants to take the biggest thing in Winterspring, cleanly, and carve it well.\n\nHe'd also like a cabin up here with a good stove, and nobody knocking at the door.",
+        "now": "In Winterspring, out on the snow, where the hunting's best and the company's quiet.\n\nHis Yukon hunting licence is still tied to his belt. He says it's because he's honest."
+      },
+      "look": "Canadian man, 40, big and rangy, long sandy-brown hair under a fur hat, a thick short beard, light blue eyes. Heavy furs and hides over mail, a two-handed axe on his shoulder, a necklace of carved bone and claw trophies, an orange laminated hunting licence tied to his belt."
+    },
+    {
+      "recruit_id": "ximena_primalist",
+      "name": "Ximena Huamán",
+      "char_class": "Primalist",
+      "spec": "primalist_mountain_king",
+      "level": 58,
+      "zone": "Winterspring South",
+      "x": 102,
+      "y": 90,
+      "row": "front",
+      "npc_color": "#7D8A96",
+      "backstory": "Ximena guided climbers in the Cordillera Blanca out of Huaraz, and she summited Huascarán eleven times. She's stubborn, fearless and steady, and she's blunt to the point of rudeness on a mountain, because politeness gets people killed up there. Off the mountain she's the warmest person in the room. The stone listens to her here, and she stands in front of people the way a mountain does.",
+      "greeting": "If you want to go up, you go up with me, roped in, and you do what I tell you. Then we'll be friends.",
+      "gear_theme": "tank",
+      "home_town": null,
+      "home_x": null,
+      "home_y": null,
+      "home_note": null,
+      "gender": "female",
+      "appearance_variant": 11,
+      "background_sections": {
+        "before": "A guiding company she ran with her cousin, a little house with a view of the peaks and a big Sunday lunch at her grandmother's.\n\nShe'd led two rescues on Huascarán and never talked about either of them.",
+        "adjustment": "She came through on a glacier, which was the one piece of luck she's had here.\n\nShe dug a snow hole, waited out the storm, and walked down into a world she didn't know with her rope still on her shoulder.",
+        "forward": "She wants to climb the highest peak in Winterspring, first, and name the route.\n\nShe also wants to teach people here to climb properly, roped and careful, so they stop falling off things.",
+        "now": "In Winterspring, at the foot of the high peaks, mending her rope and watching the weather.\n\nThe red carabiner on her belt is the one she's clipped to on every summit. She doesn't lend it to anyone."
+      },
+      "look": "Peruvian woman, 32, strong and athletic, long thick black hair in two braids, warm brown skin with sun-flushed cheeks, dark eyes. Heavy primalist plate studded with granite and ice crystal, a big stone-headed hammer, a stone shield, a red carabiner and a coil of rope on her belt."
     }
   ],
   "notes": "Recruitable companions - diverse classes, specs (FIXED), locations, and backgrounds. Each has distinctive NPC color for visibility. Backgrounds shortened to fit screen. Spec-locked recruitment identity. Recruits with \"placed\": false are fully authored (class, spec, background, art slot) but not yet standing anywhere in the world; \"suggested_zone\" is only a hint for when they are placed (several will go to the Eastern Kingdoms). A recruit's level matches the zone they are found in (Kyle, 2026-10-22), so nobody is a level 2 in a level 14 town."
