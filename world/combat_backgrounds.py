@@ -320,7 +320,16 @@ ZONE_BACKGROUND = {
     "The Ice Thistle Hills": "ws_ice_thistle",
     "The Ice Thistle Caves": "ws_ice_thistle_caves",  # East's cave, the yetis' (map goes in with the caves)
     "Frostwhisper Gorge": "ws_ice_thistle",
-    "Winterspring North": "ws_tundra_river",
+    "Winterspring North": "ws_tundra_river",      # the river running wide across the gravel
+    "The Frozen North": "ws_tundra_river",
+    "The Braided Flats": "ws_tundra_river",
+    "The Trapline": "ws_spruce_snowfield",
+    "Frostsaber Rock": "ws_high_glacier",
+    "The High Glacier": "ws_high_glacier",
+    "The Slumps": "ws_tundra_river",
+    "The Deeps' West Door": "ws_deep_dens",
+    "The Deeps' East Door": "ws_deep_dens",
+    "The Winterfall Deeps": "ws_deep_dens",       # the cave (map goes in with the caves); its glacier end gets ws_ice_cavern
     "Winterspring South": "ws_glacier_foot",
     "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves; the lair is for its last bosses
     "Darkwhisper Gorge": "dw_gorge",              # WS3: the demon gorge; the depths are for its last bosses

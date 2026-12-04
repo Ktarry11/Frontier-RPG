@@ -883,6 +883,7 @@ class PortalManager:
                 (20, 177): ("Timbermaw Tunnel", 146, 11),           # back down the passage: arrive (146,11)
                 (2, 40): ("Moonglade", 187, 40),                    # over the pass: arrive (187,40)
                 (197, 92): ("Everlook", 4, 60),                     # Everlook's west gate: arrive (4,60)
+                (176, 2): ("Winterspring North", 30, 174),          # the north way: arrive (30,174)
             },
             "Everlook": {
                 (1, 60): ("Winterspring West", 194, 92),            # out of the west gate: arrive (194,92)
@@ -890,6 +891,11 @@ class PortalManager:
             },
             "Winterspring East": {
                 (2, 92): ("Everlook", 155, 60),                     # Everlook's east gate: arrive (155,60)
+                (26, 2): ("Winterspring North", 170, 174),          # the north way: arrive (170,174)
+            },
+            "Winterspring North": {
+                (30, 177): ("Winterspring West", 176, 5),           # down to West's north way: arrive (176,5)
+                (170, 177): ("Winterspring East", 26, 5),           # down to East's north way: arrive (26,5)
             },
             # ===== THE WORLD TREE (docs/worldtree_brief.md, 19 Nov 2026): the island, by boat from either continent =====
             "Rootwater Isle": {
