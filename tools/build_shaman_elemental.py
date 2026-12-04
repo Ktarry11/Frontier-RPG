@@ -293,11 +293,11 @@ T.node("storm_earth_and_fire", "Storm, Earth and Fire",
 
 T.node("lightning_overload", "Lightning Overload",
        "Your Lightning Bolt and Chain Lightning have an 11% chance per rank "
-       "to strike again.",
+       "to strike again, doubled when the cast is a critical strike.",
        4, 3, 3,
        proc={"trigger": "on_damage_cast", "chance": 11, "icd": 0,
              "ability_filter": LIGHTNING,
-             "damage_flat": 90, "school": "nature"},
+             "damage_flat": 90, "school": "nature", "crit_chance_mult": 2},
        connected_to=["booming_echoes"],
        source="WotLK row 4, NEW to our tree: 'Gives your Lightning Bolt and "
               "Chain Lightning spells an 11%-33% chance to cast a second, "

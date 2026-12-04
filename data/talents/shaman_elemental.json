@@ -369,7 +369,7 @@
     {
       "talent_id": "shaman_elemental_lightning_overload",
       "name": "Lightning Overload",
-      "description": "Your Lightning Bolt and Chain Lightning have an 11% chance per rank to strike again.",
+      "description": "Your Lightning Bolt and Chain Lightning have an 11% chance per rank to strike again, doubled when the cast is a critical strike.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -390,7 +390,8 @@
           "shaman_chain_lightning"
         ],
         "damage_flat": 90,
-        "school": "nature"
+        "school": "nature",
+        "crit_chance_mult": 2
       }
     },
     {
