@@ -1,279 +1,304 @@
 {
- "voice": "facundo_chronomancer.voice.md",
- "arc": {
-  "shape": "let_go",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "Everyone, that fight ran like a watch dropped on a tiled floor. All the parts are still here, just not in order.",
-   "I've seen cheap market clocks keep better time than that attack, and they lose ten minutes a day."
-  ],
-  "g_fire_back": [
-   "Coming from someone who wound his own watch backwards, che. I watched, and said nothing.",
-   "Fair, that's fair. I'll put it with the other things you've been right about, which is a small drawer."
-  ],
-  "g_pile_on": [
-   "They were also four seconds late, by my count.",
-   "Que lindo, a perfect disaster, I'll remember every second of it."
-  ],
-  "g_peacemake": "Tranqui, both of you, despacito. You're forcing it, and anything forced breaks, so stop and listen to each other first.",
-  "g_take_side": "Sorry, che, I think {name} is right. I listened to both of you carefully, and theirs runs true.",
-  "g_left_out": "That's alright, carry on without me. I'll sit with the watch, it's good company.",
-  "g_include": "Sit here, by me, if you like. It's quiet, and I'll only take your pulse once.",
-  "g_bad_plan": "My plan is to take the whole place apart, piece by piece, and put it back together without the enemies in it. It will take about a year.",
-  "g_plan_yes": "Bueno, that's sound. I'll be just behind you, quietly.",
-  "g_plan_no": "No, che, that plan forces the mechanism. Something will snap, and it will be one of us.",
-  "g_hype": "Despacito, everyone, slow hands and steady breath. A good movement never hurries, and neither do we.",
-  "g_toast": "A short toast, on time. To all of you, late as ever, and to every heart here still beating true.",
-  "g_cheers": "Salud, everyone, and a small glass of Malbec for me, if there's such a thing on this world.",
-  "g_quiet_line": "Well, that one slipped a gear.",
-  "g_after_wipe": "Everyone lie still, please, and breathe slowly. Let me hear your hearts first, one at a time, and then we stand up.",
-  "g_crew": "You're my movement now, everyone, all the little parts that make it run. Take one out and nothing keeps time.",
-  "g_exasperated": "La puta, everyone, I said despacito, and you all charged in like it was a clock with a broken spring.",
-  "g_love_sharp": "You find the faulty part in a second, {name}, and you name it. That's a rare eye, que lindo.",
-  "g_love_kind": "You handle hurt people the way I handle an old watch, {name}, gently, and only where it's needed.",
-  "g_love_funny": "I laugh when you're around, {name}, quietly, on the inside, where it counts. Few people manage that.",
-  "g_love_brave": "Into the dark ahead of us, {name}, without a tremor in your hands. I notice hands.",
-  "g_love_steady": "Your pulse never changes, {name}, not even in the worst of it. I've checked, several times.",
-  "g_love_clever": "You understand how a thing works before you touch it, {name}. My trade spends years teaching that.",
-  "g_love_honest": "Not once have you called a thing fine when it wasn't, {name}. A true mechanism doesn't lie, and neither do you.",
-  "g_love_quiet": "An hour beside you in silence, {name}, is the best hour of my day.",
-  "g_love_fierce": "You keep going when everything says stop, {name}, like a mainspring that refuses to run down.",
-  "g_love_warm": "Sitting near you is like the shop at noon, {name}, every clock striking, a little out of time, all of them alive.",
-  "g_loved": [
-   "Gracias, that's kind. I'll keep it somewhere safe.",
-   "Que lindo, that's a very well made thing to say, gracias."
-  ],
-  "g_hate_sharp": "You say things too hard, {name}, like a man forcing a screw. It strips the thread.",
-  "g_hate_kind": "I'm alright, {name}, truly, I've counted my own pulse. Go and sit with someone who needs it.",
-  "g_hate_funny": "Not now with the jokes, please, {name}. Somebody's hurt, and I'm listening to their heart.",
-  "g_hate_brave": "You rush at everything, {name}, and rushing is how a mainspring snaps. Despacito, please, for all our sakes.",
-  "g_hate_steady": "Sometimes there isn't time to listen first, {name}, even for me. Move your hands.",
-  "g_hate_clever": "You explain time to me, {name}? I've held it in pieces on my bench for twenty years.",
-  "g_hate_honest": "Yes, I'm slow, {name}, I know. Slow is the only way anything gets fixed properly.",
-  "g_hate_quiet": "Say something, {name}, please. Silence is my habit, and I can't hear what's wrong in yours.",
-  "g_hate_fierce": "Speed isn't the point, {name}. The fastest watch in the shop is always the broken one.",
-  "g_hate_warm": "You're very loud, {name}, all the time, and I can't hear anything ticking when you're near.",
-  "g_respect": "You and I grind, {name}, and I won't pretend otherwise. But you guarded me while I worked, and I don't forget that.",
-  "g_call_out": "That one was yours, {name}, and I'm sorry to be the one to say it. You moved while I was holding the moment, and it slipped.",
-  "g_stung": "Bueno, I heard that. I'll go and wind the watch.",
-  "g_concede": "I argued with you, {name}, and I was wrong to. I took the problem apart three times, slowly, and your answer was the only one that ran.",
-  "g_nod": "Gracias, and the same to you. That's enough said.",
-  "g_callback_save": "The day you pulled me clear, {name}, I'd stopped to listen to something, as I do. You didn't stop, and that's why I'm here.",
-  "g_callback_clutch": "Only you and I, at the end of that fight, {name}, and neither of us hurried once. Everything ran true.",
-  "g_callback_callout": "After you corrected me, {name}, I cleaned every gear I own, until midnight. They're very clean now.",
-  "g_former_rivals": "At first I took you for someone who forces things, {name}. You're not, and I was wrong to think it.",
-  "g_changed": "I forgot to count the seconds today, everyone, for a whole hour. I don't remember the last time that happened.",
-  "g_unguarded": [
-   "Only the two of you, so I'll say it. I wind this watch at the same minute every morning, and I'm afraid of what happens the day I don't.",
-   "Between us, I count seconds all the time, in my head. I've been doing it for years, and I can't stop."
-  ],
-  "g_clipped": "Bueno, I'll be at the bench.",
-  "g_noticed_open": "That was a whole story, beautifully told, every part in its place. Que lindo, tell me another.",
-  "arg_ask": [
-   "{player}, take it apart slowly for us, please, and tell us which piece is wrong.",
-   "Let {player} hear us both out, che, and decide which one runs true."
-  ],
-  "arg_backed_me": "Gracias, {player}, you listened carefully.",
-  "arg_backed_them": "Bueno, {player}, I'll take my reasoning apart again tonight.",
-  "arg_stayed_out": "A wise choice, {player}. Never put your hand between two gears.",
-  "arg_always_their_side": "It's always them, {player}. I listen to everything, and that's what I hear.",
-  "arg_wallflower": "No one's choosing, so the choice falls to me, despacito, and then we go on.",
-  "arg_reject": "No, che, I'm sorry, {player}, not that one. That's forcing the mechanism, and forced things break.",
-  "arg_grumble": "Bueno, I'll leave it, though it still ticks wrong to me.",
-  "arg_settled": "Settled, and running true again, que lindo.",
-  "seen_listens": "You listen before you touch anything, {player}, the way a good watchmaker does. Very few people can.",
-  "seen_truth": "You name what's wrong, {player}, gently and without fuss. That's my whole trade in one habit.",
-  "seen_jokes": "In the bad moments you find something to smile at, {player}, and everyone's pulse comes down. I've measured it.",
-  "seen_stays_out": "You keep out of the shouting, {player}. Sensible, nothing gets fixed in a loud room.",
-  "seen_biased": "The good things all go to one person, {player}. I listen to everything, and that one ticks loudly.",
-  "seen_harsh": "You wind people too tight, {player}, past what they're built for, and a spring wound too tight snaps.",
-  "seed_right": "Your words after we'd all gone down, {player}, I didn't accept them. A week later the same thing happened, and you were right.",
-  "seed_remember": "What you told me sits on my bench, {player}, while I work. I haven't finished taking it apart.",
-  "seed_wrong": "I gave your method a week, {player}, and it didn't run. My own way again, then.",
-  "talk_aftermath_near_death": "{player}, sit with me a moment, please. That one nearly stopped my heart, and I'd like to listen to it a while.",
-  "talk_aftermath_wipe": "Every one of us on the ground, {player}. I keep turning it back in my head, a few seconds at a time, looking for the moment.",
-  "talk_aftermath_blame_self": "I was too slow for {name}, {player}. I had the moment in my hand, and it slipped.",
-  "talk_aftermath_first_clear": "All of us out, {player}, every heart still beating true. I could almost hum.",
-  "talk_development": "A question, {player}, if you'll allow it. I forgot to count the seconds for an hour today. Is that good, or is something wrong with me?",
-  "talk_relationship_hard_on": "I've been curt with {name}, {player}. At the bench I forget that other people need words, not just silence.",
-  "talk_relationship_likes_me": "Am I welcome with {name}, {player}, or only tolerated, the quiet man with the loupe?",
-  "talk_relationship_acting_off": "{name}'s pulse is too quick, {player}, all week. I've checked, without asking, and it worries me.",
-  "talk_relationship_respect_hate": "{name} and I won't ever be close, {player}. Still, in a fight, I'd want their steady hands near mine.",
-  "talk_confrontation_favour": "Something I've noticed, {player}, quietly. The best of everything goes to {name}, and the rest of us can see it.",
-  "talk_confrontation_dislike": "{name} and I don't fit, {player}, like two gears with the wrong teeth. Better you hear it from me, quietly.",
-  "talk_confrontation_risks": "You're forcing us too hard, {player}, too often. Something's going to snap, and I'd rather it wasn't one of us.",
-  "talk_confrontation_wrong": "I was unfair to {name}, {player}, and in front of others. Let me set it right.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I hear a great deal from the back, and you rarely ask about it.",
-  "talk_confrontation_decided": "My things are with {name} now, {player}. Gladly given, but I'd have liked to be asked.",
-  "talk_lands_aftermath": "Gracias, {player}, that steadies me.",
-  "talk_lands_development": "Maybe, che, maybe. Let me turn it over at the bench.",
-  "talk_lands_relationship": "That's fair, {player}. I'll find some words for them tomorrow.",
-  "talk_lands_confrontation": "Bueno, good, it runs true again.",
-  "talk_shrug_aftermath": "Maybe tomorrow will tick more evenly.",
-  "talk_shrug_development": "Possibly, {player}, possibly. Some springs wind slowly.",
-  "talk_shrug_relationship": "They may come round, {player}, eventually. People are slower than clocks.",
-  "talk_shrug_confrontation": "Bueno, as you see it, {player}. I'll keep listening.",
-  "talk_stings_aftermath": "That was unkind, {player}, tonight of all nights.",
-  "talk_stings_development": "So I'm only the quiet one with the watch to you. I understand that now.",
-  "talk_stings_relationship": "That's not fair, {player}, and I think you know it.",
-  "talk_stings_confrontation": "Then we're finished for tonight. I'll be at the bench.",
-  "talk_door_closed": "Enough for one night, {player}. The bench by the window, if you need me.",
-  "arc_cracks": "I wound the watch two minutes late this morning, {player}, and the world didn't end. I sat there waiting for it to.",
-  "arc_turn": "Every second, for years, I've counted, {player}, so I'd never miss one again. Lately I suspect the counting is the thing I'm missing.",
-  "arc_become": "I don't count any more, everyone, not out loud and not in my head. The watch still runs, and so do I.",
-  "arc_failed": "Forget I said it, {player}. The counting keeps me together, and I'll keep counting.",
-  "alt_turn": "I wound the watch three times this morning, {player}, to be sure. My hands wouldn't stop.",
-  "alt_become": "I keep the watch wound, {player}, and the seconds counted, every one. If I stop, something comes apart, and I can't say what.",
-  "g_roast_after": "Everyone, that was a dropped watch on a tiled floor again, and I'd still carry every piece of you home.",
-  "g_after_wipe_after": "Everyone lie still, breathe. I'm not counting, I'm just listening, and every heart here sounds fine.",
-  "g_toast_after": "To all of you, everyone, and to the hours I no longer count, salud.",
-  "g_crew_after": "You're my movement, everyone, and I've stopped counting the ticks. I just listen to you all run.",
-  "g_quiet_line_after": "Well, it'll run again, it always does.",
-  "g_loved_after": [
-   "Gracias, I hear it, and I don't need to count it.",
-   "Que lindo, thank you, that's well made."
-  ],
-  "g_roast_alt_after": "Everyone, that fight lost eleven seconds, I counted, I always count, and I can't make myself stop.",
-  "g_after_wipe_alt_after": "Everyone lie still, please, and let me count your hearts. One, two, three, all of them, again, to be sure.",
-  "g_toast_alt_after": "A toast, exactly on the minute. To all of you, and to the seconds, which I'm still counting.",
-  "g_crew_alt_after": "You're my movement, everyone, and I wind myself every morning to keep up with you. Some mornings it's very hard.",
-  "g_quiet_line_alt_after": "Well, that's another four seconds gone.",
-  "g_loved_alt_after": [
-   "Gracias, that's kind. Let me hold on to it, it steadies my hands.",
-   "Say it again tomorrow, please, at the same minute."
-  ],
-  "lately_lean": "Wound his watch late one morning, and sat waiting for something to go wrong.",
-  "lately_lean_alt": "Checks the watch more often than he did, sometimes three times running.",
-  "lately_set": "Lets whole minutes go by uncounted, and looks surprised at himself.",
-  "lately_set_alt": "Counts under his breath in a fight now.",
-  "lately_done": "Has stopped counting, and listens to people instead.",
-  "lately_done_alt": "Keeps every second counted, and his hands aren't steady any more.",
-  "lately_failed": "Counting again, every second, and says it holds him together."
- },
- "history": [
-  {
-   "id": "the_bench",
-   "stage": 0,
-   "open": "Twenty years at a bench by a window in Mendoza, {player}, between a bakery and a shoe repairer. A loupe in my eye and a hundred little parts that all have to agree.",
-   "options": [
-    {
-     "text": "What's the hardest part?",
-     "reply": "Not forcing it. Every movement tells you what's wrong if you listen long enough. Most people won't listen.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Can you fix anything?",
-     "reply": "Anything with a spring in it, che. People are harder, they don't come with a manual.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Sounds lonely.",
-     "reply": "Quiet, not lonely. The bakery sent bread through the door every morning, and the shoe man argued with me about football.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "facundo_chronomancer.voice.md",
+  "arc": {
+    "shape": "let_go",
+    "alt": "fray"
   },
-  {
-   "id": "the_noon_wall",
-   "stage": 1,
-   "open": "There was a wall of clocks in the shop, {player}, dozens of them. At noon they struck a few seconds apart, one after another, and I never once fixed it.",
-   "options": [
-    {
-     "text": "Why not?",
-     "reply": "Because it was beautiful, che. Every clock a little wrong, all of them alive. I'd have missed it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "That must have driven you mad.",
-     "reply": "Not once, che. The only clock that drove me mad was the one that was always right. Nobody trusts a perfect clock.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "At noon, every day. I still hear it, a few seconds apart, when it's quiet.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Everyone, that fight ran like a watch dropped on a tiled floor. All the parts are still here, just not in order.",
+      "I've seen cheap market clocks keep better time than that attack, and they lose ten minutes a day."
+    ],
+    "g_fire_back": [
+      "Coming from someone who wound his own watch backwards, che. I watched, and said nothing.",
+      "Fair, that's fair. I'll put it with the other things you've been right about, which is a small drawer."
+    ],
+    "g_pile_on": [
+      "They were also four seconds late, by my count.",
+      "Que lindo, a perfect disaster, I'll remember every second of it."
+    ],
+    "g_peacemake": "Tranqui, both of you, despacito. You're forcing it, and anything forced breaks, so stop and listen to each other first.",
+    "g_take_side": "Sorry, che, I think {name} is right. I listened to both of you carefully, and theirs runs true.",
+    "g_left_out": "That's alright, carry on without me. I'll sit with the watch, it's good company.",
+    "g_include": "Sit here, by me, if you like. It's quiet, and I'll only take your pulse once.",
+    "g_bad_plan": "My plan is to take the whole place apart, piece by piece, and put it back together without the enemies in it. It will take about a year.",
+    "g_plan_yes": "Bueno, that's sound. I'll be just behind you, quietly.",
+    "g_plan_no": "No, che, that plan forces the mechanism. Something will snap, and it will be one of us.",
+    "g_hype": "Despacito, everyone, slow hands and steady breath. A good movement never hurries, and neither do we.",
+    "g_toast": "A short toast, on time. To all of you, late as ever, and to every heart here still beating true.",
+    "g_cheers": "Salud, everyone, and a small glass of Malbec for me, if there's such a thing on this world.",
+    "g_quiet_line": "Well, that one slipped a gear.",
+    "g_after_wipe": "Everyone lie still, please, and breathe slowly. Let me hear your hearts first, one at a time, and then we stand up.",
+    "g_crew": "You're my movement now, everyone, all the little parts that make it run. Take one out and nothing keeps time.",
+    "g_exasperated": "La puta, everyone, I said despacito, and you all charged in like it was a clock with a broken spring.",
+    "g_love_sharp": "You find the faulty part in a second, {name}, and you name it. That's a rare eye, que lindo.",
+    "g_love_kind": "You handle hurt people the way I handle an old watch, {name}, gently, and only where it's needed.",
+    "g_love_funny": "I laugh when you're around, {name}, quietly, on the inside, where it counts. Few people manage that.",
+    "g_love_brave": "Into the dark ahead of us, {name}, without a tremor in your hands. I notice hands.",
+    "g_love_steady": "Your pulse never changes, {name}, not even in the worst of it. I've checked, several times.",
+    "g_love_clever": "You understand how a thing works before you touch it, {name}. My trade spends years teaching that.",
+    "g_love_honest": "Not once have you called a thing fine when it wasn't, {name}. A true mechanism doesn't lie, and neither do you.",
+    "g_love_quiet": "An hour beside you in silence, {name}, is the best hour of my day.",
+    "g_love_fierce": "You keep going when everything says stop, {name}, like a mainspring that refuses to run down.",
+    "g_love_warm": "Sitting near you is like the shop at noon, {name}, every clock striking, a little out of time, all of them alive.",
+    "g_loved": [
+      "Gracias, that's kind. I'll keep it somewhere safe.",
+      "Que lindo, that's a very well made thing to say, gracias."
+    ],
+    "g_hate_sharp": "You say things too hard, {name}, like a man forcing a screw. It strips the thread.",
+    "g_hate_kind": "I'm alright, {name}, truly, I've counted my own pulse. Go and sit with someone who needs it.",
+    "g_hate_funny": "Not now with the jokes, please, {name}. Somebody's hurt, and I'm listening to their heart.",
+    "g_hate_brave": "You rush at everything, {name}, and rushing is how a mainspring snaps. Despacito, please, for all our sakes.",
+    "g_hate_steady": "Sometimes there isn't time to listen first, {name}, even for me. Move your hands.",
+    "g_hate_clever": "You explain time to me, {name}? I've held it in pieces on my bench for twenty years.",
+    "g_hate_honest": "Yes, I'm slow, {name}, I know. Slow is the only way anything gets fixed properly.",
+    "g_hate_quiet": "Say something, {name}, please. Silence is my habit, and I can't hear what's wrong in yours.",
+    "g_hate_fierce": "Speed isn't the point, {name}. The fastest watch in the shop is always the broken one.",
+    "g_hate_warm": "You're very loud, {name}, all the time, and I can't hear anything ticking when you're near.",
+    "g_respect": "You and I grind, {name}, and I won't pretend otherwise. But you guarded me while I worked, and I don't forget that.",
+    "g_call_out": "That one was yours, {name}, and I'm sorry to be the one to say it. You moved while I was holding the moment, and it slipped.",
+    "g_stung": "Bueno, I heard that. I'll go and wind the watch.",
+    "g_concede": "I argued with you, {name}, and I was wrong to. I took the problem apart three times, slowly, and your answer was the only one that ran.",
+    "g_nod": "Gracias, and the same to you. That's enough said.",
+    "g_callback_save": "The day you pulled me clear, {name}, I'd stopped to listen to something, as I do. You didn't stop, and that's why I'm here.",
+    "g_callback_clutch": "Only you and I, at the end of that fight, {name}, and neither of us hurried once. Everything ran true.",
+    "g_callback_callout": "After you corrected me, {name}, I cleaned every gear I own, until midnight. They're very clean now.",
+    "g_former_rivals": "At first I took you for someone who forces things, {name}. You're not, and I was wrong to think it.",
+    "g_changed": "I forgot to count the seconds today, everyone, for a whole hour. I don't remember the last time that happened.",
+    "g_unguarded": [
+      "Only the two of you, so I'll say it. I wind this watch at the same minute every morning, and I'm afraid of what happens the day I don't.",
+      "Between us, I count seconds all the time, in my head. I've been doing it for years, and I can't stop."
+    ],
+    "g_clipped": "Bueno, I'll be at the bench.",
+    "g_noticed_open": "That was a whole story, beautifully told, every part in its place. Que lindo, tell me another.",
+    "arg_ask": [
+      "{player}, take it apart slowly for us, please, and tell us which piece is wrong.",
+      "Let {player} hear us both out, che, and decide which one runs true."
+    ],
+    "arg_backed_me": "Gracias, {player}, you listened carefully.",
+    "arg_backed_them": "Bueno, {player}, I'll take my reasoning apart again tonight.",
+    "arg_stayed_out": "A wise choice, {player}. Never put your hand between two gears.",
+    "arg_always_their_side": "It's always them, {player}. I listen to everything, and that's what I hear.",
+    "arg_wallflower": "No one's choosing, so the choice falls to me, despacito, and then we go on.",
+    "arg_reject": "No, che, I'm sorry, {player}, not that one. That's forcing the mechanism, and forced things break.",
+    "arg_grumble": "Bueno, I'll leave it, though it still ticks wrong to me.",
+    "arg_settled": "Settled, and running true again, que lindo.",
+    "seen_listens": "You listen before you touch anything, {player}, the way a good watchmaker does. Very few people can.",
+    "seen_truth": "You name what's wrong, {player}, gently and without fuss. That's my whole trade in one habit.",
+    "seen_jokes": "In the bad moments you find something to smile at, {player}, and everyone's pulse comes down. I've measured it.",
+    "seen_stays_out": "You keep out of the shouting, {player}. Sensible, nothing gets fixed in a loud room.",
+    "seen_biased": "The good things all go to one person, {player}. I listen to everything, and that one ticks loudly.",
+    "seen_harsh": "You wind people too tight, {player}, past what they're built for, and a spring wound too tight snaps.",
+    "seed_right": "Your words after we'd all gone down, {player}, I didn't accept them. A week later the same thing happened, and you were right.",
+    "seed_remember": "What you told me sits on my bench, {player}, while I work. I haven't finished taking it apart.",
+    "seed_wrong": "I gave your method a week, {player}, and it didn't run. My own way again, then.",
+    "talk_aftermath_near_death": "{player}, sit with me a moment, please. That one nearly stopped my heart, and I'd like to listen to it a while.",
+    "talk_aftermath_wipe": "Every one of us on the ground, {player}. I keep turning it back in my head, a few seconds at a time, looking for the moment.",
+    "talk_aftermath_blame_self": "I was too slow for {name}, {player}. I had the moment in my hand, and it slipped.",
+    "talk_aftermath_first_clear": "All of us out, {player}, every heart still beating true. I could almost hum.",
+    "talk_development": "A question, {player}, if you'll allow it. I forgot to count the seconds for an hour today. Is that good, or is something wrong with me?",
+    "talk_relationship_hard_on": "I've been curt with {name}, {player}. At the bench I forget that other people need words, not just silence.",
+    "talk_relationship_likes_me": "Am I welcome with {name}, {player}, or only tolerated, the quiet man with the loupe?",
+    "talk_relationship_acting_off": "{name}'s pulse is too quick, {player}, all week. I've checked, without asking, and it worries me.",
+    "talk_relationship_respect_hate": "{name} and I won't ever be close, {player}. Still, in a fight, I'd want their steady hands near mine.",
+    "talk_confrontation_favour": "Something I've noticed, {player}, quietly. The best of everything goes to {name}, and the rest of us can see it.",
+    "talk_confrontation_dislike": "{name} and I don't fit, {player}, like two gears with the wrong teeth. Better you hear it from me, quietly.",
+    "talk_confrontation_risks": "You're forcing us too hard, {player}, too often. Something's going to snap, and I'd rather it wasn't one of us.",
+    "talk_confrontation_wrong": "I was unfair to {name}, {player}, and in front of others. Let me set it right.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I hear a great deal from the back, and you rarely ask about it.",
+    "talk_confrontation_decided": "My things are with {name} now, {player}. Gladly given, but I'd have liked to be asked.",
+    "talk_lands_aftermath": "Gracias, {player}, that steadies me.",
+    "talk_lands_development": "Maybe, che, maybe. Let me turn it over at the bench.",
+    "talk_lands_relationship": "That's fair, {player}. I'll find some words for them tomorrow.",
+    "talk_lands_confrontation": "Bueno, good, it runs true again.",
+    "talk_shrug_aftermath": "Maybe tomorrow will tick more evenly.",
+    "talk_shrug_development": "Possibly, {player}, possibly. Some springs wind slowly.",
+    "talk_shrug_relationship": "They may come round, {player}, eventually. People are slower than clocks.",
+    "talk_shrug_confrontation": "Bueno, as you see it, {player}. I'll keep listening.",
+    "talk_stings_aftermath": "That was unkind, {player}, tonight of all nights.",
+    "talk_stings_development": "So I'm only the quiet one with the watch to you. I understand that now.",
+    "talk_stings_relationship": "That's not fair, {player}, and I think you know it.",
+    "talk_stings_confrontation": "Then we're finished for tonight. I'll be at the bench.",
+    "talk_door_closed": "Enough for one night, {player}. The bench by the window, if you need me.",
+    "arc_cracks": "I wound the watch two minutes late this morning, {player}, and the world didn't end. I sat there waiting for it to.",
+    "arc_turn": "Every second, for years, I've counted, {player}, so I'd never miss one again. Lately I suspect the counting is the thing I'm missing.",
+    "arc_become": "I don't count any more, everyone, not out loud and not in my head. The watch still runs, and so do I.",
+    "arc_failed": "Forget I said it, {player}. The counting keeps me together, and I'll keep counting.",
+    "alt_turn": "I wound the watch three times this morning, {player}, to be sure. My hands wouldn't stop.",
+    "alt_become": "I keep the watch wound, {player}, and the seconds counted, every one. If I stop, something comes apart, and I can't say what.",
+    "g_roast_after": "Everyone, that was a dropped watch on a tiled floor again, and I'd still carry every piece of you home.",
+    "g_after_wipe_after": "Everyone lie still, breathe. I'm not counting, I'm just listening, and every heart here sounds fine.",
+    "g_toast_after": "To all of you, everyone, and to the hours I no longer count, salud.",
+    "g_crew_after": "You're my movement, everyone, and I've stopped counting the ticks. I just listen to you all run.",
+    "g_quiet_line_after": "Well, it'll run again, it always does.",
+    "g_loved_after": [
+      "Gracias, I hear it, and I don't need to count it.",
+      "Que lindo, thank you, that's well made."
+    ],
+    "g_roast_alt_after": "Everyone, that fight lost eleven seconds, I counted, I always count, and I can't make myself stop.",
+    "g_after_wipe_alt_after": "Everyone lie still, please, and let me count your hearts. One, two, three, all of them, again, to be sure.",
+    "g_toast_alt_after": "A toast, exactly on the minute. To all of you, and to the seconds, which I'm still counting.",
+    "g_crew_alt_after": "You're my movement, everyone, and I wind myself every morning to keep up with you. Some mornings it's very hard.",
+    "g_quiet_line_alt_after": "Well, that's another four seconds gone.",
+    "g_loved_alt_after": [
+      "Gracias, that's kind. Let me hold on to it, it steadies my hands.",
+      "Say it again tomorrow, please, at the same minute."
+    ],
+    "lately_lean": "Wound his watch late one morning, and sat waiting for something to go wrong.",
+    "lately_lean_alt": "Checks the watch more often than he did, sometimes three times running.",
+    "lately_set": "Lets whole minutes go by uncounted, and looks surprised at himself.",
+    "lately_set_alt": "Counts under his breath in a fight now.",
+    "lately_done": "Has stopped counting, and listens to people instead.",
+    "lately_done_alt": "Keeps every second counted, and his hands aren't steady any more.",
+    "lately_failed": "Counting again, every second, and says it holds him together.",
+    "talk_re_aftermath_comfort": "Still ticking, all of us, {player}, and that's enough tonight.",
+    "talk_re_aftermath_tough": "Tranqui, {player}, despacito. A forced mechanism breaks twice.",
+    "talk_re_aftermath_joke": "Not now, please. The seconds are still loud in my ears.",
+    "talk_re_aftermath_honest": "I'll say it exactly. We lost three seconds at the second door, and everything after ran slow.",
+    "talk_re_aftermath_listen": "Gracias for sitting. Let me wind the watch, and we'll listen to it together for a while.",
+    "talk_re_clear_comfort": "I'll enjoy it quietly, che, with a glass of Malbec if anyone has one.",
+    "talk_re_clear_tough": "Despacito, che, one evening first. Tomorrow I'll set the watch again.",
+    "talk_re_clear_joke": "More to carry tomorrow, then. My hands are for small things, so somebody else takes it.",
+    "talk_re_clear_honest": "Kind, {player}, but a movement runs true because every part does.",
+    "talk_re_clear_listen": "The last room, when everything moved together and nobody rushed. Que lindo, like a movement running true.",
+    "talk_re_development_comfort": "That's a gentle word, {player}, like a spring let down slowly.",
+    "talk_re_development_tough": "Own it, so fast? Despacito, che, I'm a slow mechanism.",
+    "talk_re_development_joke": "The fire is warm and my hands need it for the fine work. That isn't new.",
+    "talk_re_development_honest": "It feels like the watch stopping and nothing terrible happening. I haven't counted a second in an hour.",
+    "talk_re_development_listen": "Gracias for the time. Said aloud, maybe I'm learning to stop counting, little by little.",
+    "talk_re_relationship_comfort": "Listen before touching, then, the way I would with a movement. {name} deserves that care.",
+    "talk_re_relationship_tough": "To {name}'s face, tomorrow? Despacito, che, but yes, I'll find some words.",
+    "talk_re_relationship_joke": "That's almost funny, {player}. {name} might laugh, if they're in the mood.",
+    "talk_re_relationship_honest": "You see {name} and me clearly, che, like through a loupe.",
+    "talk_re_relationship_listen": "{name} ticks at a different rhythm than me, and I can't quite hear it yet.",
+    "talk_re_confrontation_comfort": "Those were the words I needed, {player}, gracias.",
+    "talk_re_confrontation_tough": "That's your decision, che. The bench and something to wind are waiting for me.",
+    "talk_re_confrontation_joke": "Almost funny, {player}. Tranqui, I'm not angry.",
+    "talk_re_confrontation_honest": "Gracias, an honest answer, and a well made one.",
+    "talk_re_confrontation_listen": "My side is that fairness should run on time, che, the same tick for everyone."
   },
-  {
-   "id": "the_wager",
-   "stage": 2,
-   "open": "My wife, Rocio, teaches mathematics, {player}. We argued for fifteen years about whether a clock should run a little fast or a little slow. She said fast, so you're never late. I said slow, so you have more time.",
-   "options": [
+  "history": [
     {
-     "text": "Who was right?",
-     "reply": "She was, of course, but I never told her. She'd have been unbearable, and I'd have lost my favourite argument.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_bench",
+      "stage": 0,
+      "open": "Twenty years at a bench by a window in Mendoza, {player}, between a bakery and a shoe repairer. A loupe in my eye and a hundred little parts that all have to agree.",
+      "options": [
+        {
+          "text": "What's the hardest part?",
+          "reply": "Not forcing it. Every movement tells you what's wrong if you listen long enough. Most people won't listen.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Can you fix anything?",
+          "reply": "Anything with a spring in it, che. People are harder, they don't come with a manual.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Sounds lonely.",
+          "reply": "Quiet, not lonely. The bakery sent bread through the door every morning, and the shoe man argued with me about football.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Tell me about her.",
-     "reply": "Sharp, warm, and the only person who ever made me late, because I didn't want to leave the table, que linda.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_noon_wall",
+      "stage": 1,
+      "open": "There was a wall of clocks in the shop, {player}, dozens of them. At noon they struck a few seconds apart, one after another, and I never once fixed it.",
+      "options": [
+        {
+          "text": "Why not?",
+          "reply": "Because it was beautiful, che. Every clock a little wrong, all of them alive. I'd have missed it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "That must have driven you mad.",
+          "reply": "Not once, che. The only clock that drove me mad was the one that was always right. Nobody trusts a perfect clock.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "At noon, every day. I still hear it, a few seconds apart, when it's quiet.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll have that argument again.",
-     "reply": "Inshallah, as Yusuf says. I'm saving my best points for her.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_wager",
+      "stage": 2,
+      "open": "My wife, Rocio, teaches mathematics, {player}. We argued for fifteen years about whether a clock should run a little fast or a little slow. She said fast, so you're never late. I said slow, so you have more time.",
+      "options": [
+        {
+          "text": "Who was right?",
+          "reply": "She was, of course, but I never told her. She'd have been unbearable, and I'd have lost my favourite argument.",
+          "trust": 3,
+          "impression": "jokes"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "Sharp, warm, and the only person who ever made me late, because I didn't want to leave the table, que linda.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You'll have that argument again.",
+          "reply": "Inshallah, as Yusuf says. I'm saving my best points for her.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so here it is, {player}. My grandfather taught me the trade. He died while I was away at a watch fair in Buenos Aires. I wound his watch at the graveside, and I've wound it at the same minute every morning since.",
+      "options": [
+        {
+          "text": "You weren't there when it happened.",
+          "reply": "I wasn't, no. That's the part I count, I think, all the seconds I wasn't there for.",
+          "trust": 3
+        },
+        {
+          "text": "He'd be proud of you.",
+          "reply": "Perhaps he would. He'd tell me I'm winding it too tight. He was usually right about that.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and I, {player}. In my trade, that's the jewel at the heart of the movement, the one the whole thing turns on. That's you, for me.",
+      "options": [
+        {
+          "text": "I'll keep you running.",
+          "reply": "I know you will. And I'll keep yours, as carefully as anything I've ever held.",
+          "trust": 3
+        },
+        {
+          "text": "That's beautiful, Facundo.",
+          "reply": "Que lindo, isn't it. I've been saving that one for the right person.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I made it right, {player}, slowly, at the bench. It runs true now.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "So am I. A grudge is like grit in a movement, everything grinds.",
+          "trust": 2
+        },
+        {
+          "text": "Who spoke first?",
+          "reply": "Neither of us, for a long time. Then we both reached for the same tool.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so here it is, {player}. My grandfather taught me the trade. He died while I was away at a watch fair in Buenos Aires. I wound his watch at the graveside, and I've wound it at the same minute every morning since.",
-   "options": [
-    {
-     "text": "You weren't there when it happened.",
-     "reply": "I wasn't, no. That's the part I count, I think, all the seconds I wasn't there for.",
-     "trust": 3
-    },
-    {
-     "text": "He'd be proud of you.",
-     "reply": "Perhaps he would. He'd tell me I'm winding it too tight. He was usually right about that.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and I, {player}. In my trade, that's the jewel at the heart of the movement, the one the whole thing turns on. That's you, for me.",
-   "options": [
-    {
-     "text": "I'll keep you running.",
-     "reply": "I know you will. And I'll keep yours, as carefully as anything I've ever held.",
-     "trust": 3
-    },
-    {
-     "text": "That's beautiful, Facundo.",
-     "reply": "Que lindo, isn't it. I've been saving that one for the right person.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I made it right, {player}, slowly, at the bench. It runs true now.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "So am I. A grudge is like grit in a movement, everything grinds.",
-     "trust": 2
-    },
-    {
-     "text": "Who spoke first?",
-     "reply": "Neither of us, for a long time. Then we both reached for the same tool.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

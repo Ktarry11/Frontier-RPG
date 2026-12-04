@@ -1,279 +1,304 @@
 {
- "voice": "gianluca_guardian.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "Ragazzi, I'm rating that fight a three out of ten, and the three is for effort, because the technique was a disaster, like a student trying to work my machine.",
-   "Mamma mia, I've watched drunk engineering students fight over the last cornetto at seven in the morning with more coordination than that."
-  ],
-  "g_fire_back": [
-   "Says the man who drinks his coffee with milk after eleven. After eleven, ragazzi! I've seen it, I said nothing, I'm saying it now.",
-   "Ah, dai, a hit, a real hit, I'll give that a seven, and I never give sevens to insults."
-  ],
-  "g_pile_on": [
-   "And with a face like a Milanese at a funeral, ragazzi, I was there, I saw it.",
-   "Allora, everybody, I'm telling this one at the fire tonight, with all the voices."
-  ],
-  "g_peacemake": "Basta, basta, the two of you, here, on this log, by me. Thirty years behind a counter, I've stopped worse fights with a joke and a free grappa, so here's the joke, and the grappa's coming.",
-  "g_take_side": "Sorry, bello, but {name} has it, a solid eight out of ten on that argument. Yours was a five.",
-  "g_left_out": "No, no, go on without me, ragazzi, I'll just stand here talking to myself, it's how I practise.",
-  "g_include": "Ciao, bello, come, sit, sit by me, there's a seat by the fire and I'll tell you what everybody here drinks.",
-  "g_bad_plan": "Allora, my plan. I stand in front, I talk at them without stopping, and after twenty minutes they surrender from exhaustion. It works on customers.",
-  "g_plan_yes": "Dai, ragazzi, let's go, I'm in front and I'm talking!",
-  "g_plan_no": "No, no, no, bello, that's a two out of ten plan, and the two is generous. Look at it again.",
-  "g_hype": "Ragazzi, it's six in the morning and the doors are opening! Everybody behind me, I'm the counter, nothing gets past the counter!",
-  "g_toast": "To you, ragazzi, my regulars, every one of you, and to the day I pour you all a proper espresso, a ten, I promise.",
-  "g_cheers": "Salute, ragazzi, cin cin, and whoever made this drink, it's a four, but I love you.",
-  "g_quiet_line": "Well, that's a two out of ten.",
-  "g_after_wipe": "Allora, everybody, down, I know, it's a bad morning, the machine's broken and the milk's gone off. We get up, we clean up, we open the doors again.",
-  "g_crew": "My regulars, ragazzi, that's what you are, all of you. I know what you drink, I know when you're sad, and the counter's open for you, always.",
-  "g_exasperated": "Porca miseria, ragazzi, I told you to hold on, four times, I never stop saying things, and still nobody listened!",
-  "g_love_sharp": "You cut through nonsense like my best knife through mortadella, {name}, clean, thin, perfect, a nine out of ten.",
-  "g_love_kind": "You notice who's sad, {name}, before they know it themselves. That's a barman's gift, and you've got it.",
-  "g_love_funny": "You get me laughing so hard I stop talking, {name}, and nobody manages that. A ten, a solid ten.",
-  "g_love_brave": "Shoulder to shoulder at the front with me, {name}, a proper counter, the two of us. Nothing gets past.",
-  "g_love_steady": "Nothing ruffles you, {name}, nothing. You'd survive the Saturday lunch rush in Bologna, and that's a war.",
-  "g_love_clever": "You see three moves ahead, {name}, like a regular who orders before the queue moves. Brilliant, an eight.",
-  "g_love_honest": "You rated my cooking a four to my face, {name}, and you were right. I respect that enormously.",
-  "g_love_quiet": "You let me talk, {name}, for hours, and you just nod. You're the best customer I've ever had.",
-  "g_love_fierce": "You fight like a nonna defending the last tortellini, {name}, and that's the highest compliment in Bologna.",
-  "g_love_warm": "You walk into camp like the six o'clock crowd, {name}, warm, loud, and everybody's day gets better.",
-  "g_loved": [
-   "Ah, madonna, stop, stop, you're making a man of fifty two blush, and it's a terrible look, a three.",
-   "Grazie, bello, really, that's a ten, I'll put it on the wall of the bar I'll have one day."
-  ],
-  "g_hate_sharp": "Every word from you has a thorn, {name}, like a bad artichoke. Soften it, dai, nobody likes thorns with breakfast.",
-  "g_hate_kind": "I'm fine, {name}, I'm fine, a man my size doesn't need a blanket. Give it to somebody shivering.",
-  "g_hate_funny": "Not now with the jokes, {name}, porca miseria. That's my job, and the timing's wrong.",
-  "g_hate_brave": "You run in ahead of me, {name}, again, and I'm the shield, bello, that's literally my whole job.",
-  "g_hate_steady": "You stand so long deciding, {name}, the coffee goes cold. Cold coffee, bello. It's a crime.",
-  "g_hate_clever": "You lecture me about people, {name}? Thirty years behind a counter, I know people better than they know themselves.",
-  "g_hate_honest": "Yes, yes, I talk too much, {name}, everybody tells me, and I'm still talking, so evidently it didn't work.",
-  "g_hate_quiet": "A word, {name}, one word, please. Silence is the one thing I can't stand, it's like an empty bar.",
-  "g_hate_fierce": "This isn't a contest, {name}, it's a morning shift. Nobody wins a morning shift, you just survive it.",
-  "g_hate_warm": "You hug everybody, {name}, constantly, and I'm Italian, and even I think it's too much.",
-  "g_respect": "We'll never be friends, {name}, I'm sorry, you're a five out of ten as company. But in that fight you held the counter with me, and that's a nine.",
-  "g_call_out": "Bello, {name}, I have to say it, that one was yours. You stepped out from behind my shield, and the shield only works if you're behind it.",
-  "g_stung": "Ah, okay, okay, that one stung, a seven out of ten. I'll go and polish my tamper for a while.",
-  "g_concede": "Bello, {name}, you were right. I argued with myself for days, out loud, everybody heard, and you still won.",
-  "g_nod": "Grazie, bello, and you too, dai. That's enough, I'll start crying, and then I'll start talking.",
-  "g_callback_save": "That day you dragged me out by the belt, {name}, I was still talking when I went down. You said shut up and pulled, and I did both.",
-  "g_callback_clutch": "Only us two upright, {name}, me talking the whole time, you saying nothing. A perfect bar staff, ten out of ten.",
-  "g_callback_callout": "After you gave me that lecture, {name}, I rated every rock in camp out of ten, alone, till midnight. The rocks were mostly fours.",
-  "g_former_rivals": "When you arrived, {name}, I had you as a Milanese type, cold, efficient, no time for a chat. Bello, I was so wrong, you chat beautifully.",
-  "g_changed": "I stopped talking tonight, ragazzi, for nearly five minutes. I just listened. I don't know what's happening to me.",
-  "g_unguarded": [
-   "Just you two, so I'll say it quietly, which for me is hard. I describe the bar I want to everybody, every day, and I've done nothing about it for three years.",
-   "Between us, I talk all the time because silence frightens me. In silence I start thinking, and thinking is bad for business."
-  ],
-  "g_clipped": "Allora, fine, fine, the goblins appreciate me, I'll be with them.",
-  "g_noticed_open": "Madonna, a proper tale, with a start and a finish and feeling in the middle! An eight, bello, maybe a nine, so tell another.",
-  "arg_ask": [
-   "Allora, {player}, you decide, like a good regular, and rate it out of ten. Mine's a nine, theirs is a four, but you decide.",
-   "Ragazzi, let {player} judge, and whoever loses makes the coffee tomorrow, and it better be better than a four."
-  ],
-  "arg_backed_me": "Grazie, {player}, a ten, a perfect ten, the coffee's on me forever.",
-  "arg_backed_them": "Ah, okay, {player}, okay, a six for me, I accept, I'll sulk quietly, which for me means loudly.",
-  "arg_stayed_out": "Smart, {player}, very smart, an eight. A good barman never takes sides in front of the customers.",
-  "arg_always_their_side": "Always them, {player}, bello, always. I notice, I'm a barman, noticing is the whole job.",
-  "arg_wallflower": "Nobody wants to decide, ragazzi? Allora, I'll decide, and I'll explain why for an hour, and then we move on.",
-  "arg_reject": "No, {player}, absolutely not, that's a one out of ten, I've seen that plan end with the police at the door.",
-  "arg_grumble": "Va bene, I let it go, but I'll mention it again tomorrow, and the day after, I'm Italian.",
-  "arg_settled": "Allora, sorted, nobody's angry, everybody's friends, a nine out of ten argument, the best kind.",
-  "seen_listens": "People talk to you and you hear them right through to the last word, {player}, boring ones included. Bello, you'd make a wonderful barman.",
-  "seen_truth": "You give people the honest rating, {player}, no flattery. Most people say everything's a seven, and that's useless.",
-  "seen_jokes": "When it's terrible you find the joke, {player}, and the whole room breathes out. That's a barman's trick, and you do it better than me.",
-  "seen_stays_out": "You keep out of the shouting, {player}. Wise, an eight, I wish I could, but I talk.",
-  "seen_biased": "One person gets all the good things, {player}, round after round. In my bar we'd call that the owner's cousin, and everybody resents the cousin.",
-  "seen_harsh": "You come down on people like my father on a Monday morning, {player}, and half of them are sadder than you know.",
-  "seed_right": "What you told me after we lost, {player}, I hated it, I argued with it at the fire for two nights. The same thing came back a week later, and you were right, porca miseria.",
-  "seed_remember": "Your words keep coming back while I'm polishing my tamper, {player}, round and round. I haven't decided what they're worth yet, maybe a seven.",
-  "seed_wrong": "Your method, {player}, a whole week of it, and it rated a four out of ten. I'm back to mine.",
-  "talk_aftermath_near_death": "{player}, bello, sit with me a minute, I need to talk, more than usual, which is saying something. That one nearly closed the bar for good.",
-  "talk_aftermath_wipe": "Everybody down, {player}, all of us, like the morning the machine exploded. I keep replaying it, looking for where I stopped paying attention.",
-  "talk_aftermath_blame_self": "{name} got hit behind me, {player}, and I'm the counter, nothing's supposed to get past the counter. I was talking, and I missed it.",
-  "talk_aftermath_first_clear": "We did it, {player}, nobody lost, everybody on their feet! A ten, ragazzi, a ten, the first ten I've given in three years!",
-  "talk_development": "Allora, {player}, a strange question, and give me a straight answer, a rating. I listened tonight instead of talking. Is that growth, or a fever?",
-  "talk_relationship_hard_on": "I've been talking over {name}, {player}, constantly. I don't mean to, I just start and then I can't stop, and they get quieter.",
-  "talk_relationship_likes_me": "Does {name} actually enjoy me, {player}, or do they just tolerate the noise? I can read anybody except them.",
-  "talk_relationship_acting_off": "{name}'s not drinking their usual, {player}, three nights now. When a regular changes their order, something's wrong at home.",
-  "talk_relationship_respect_hate": "{name} and I would never share a table happily, {player}. But in a fight, I'd want them right behind my shield.",
-  "talk_confrontation_favour": "Bello, {player}, a small observation, from a barman. {name} gets served first, every time, and the other regulars are starting to mutter.",
-  "talk_confrontation_dislike": "{name} and I clash, {player}, like espresso and orange juice. Better I say it to you, here, than explode in the middle of a fight.",
-  "talk_confrontation_risks": "The bad streets, {player}, too often, too late at night. Even I'd close early on some of those.",
-  "talk_confrontation_wrong": "I rated {name} a four, {player}, publicly, with the whole fire listening. They're an eight, and I'd like to fix it.",
-  "talk_confrontation_trust": "Do you trust me, {player}, or just the shield? I read every room I'm in, and you never ask me what I see.",
-  "talk_confrontation_decided": "My kit's gone to {name}, {player}, and I heard it from a goblin, porca miseria. You ask, bello, and it's theirs, with a coffee.",
-  "talk_lands_aftermath": "Grazie, {player}, that's better, a seven, maybe an eight. I can breathe again.",
-  "talk_lands_development": "Maybe, bello, maybe, I'll chew on it, out loud, for a few days.",
-  "talk_lands_relationship": "Va bene, {player}, fair. I'll go to them and, madonna, I'll try to listen.",
-  "talk_lands_confrontation": "Allora, good, settled, a nine.",
-  "talk_shrug_aftermath": "Boh, we'll see, tomorrow's another morning shift.",
-  "talk_shrug_development": "Could be, {player}, could be. Coffee takes time to roast.",
-  "talk_shrug_relationship": "In their own time, {player}, or never. Some customers take years to order without looking at the menu.",
-  "talk_shrug_confrontation": "Your call, {player}. I'll be watching, from behind the counter.",
-  "talk_stings_aftermath": "Ah, {player}, that's a two out of ten thing to say tonight.",
-  "talk_stings_development": "So I'm only the talking shield to you. Va bene, I see.",
-  "talk_stings_relationship": "That's cold, {player}, like coffee left out overnight. We'll drop it.",
-  "talk_stings_confrontation": "Allora, finished, then, I'll be by the fire, talking to the goblins.",
-  "talk_door_closed": "Allora, closing time, {player}, even for me. Come back tomorrow, the counter opens at six.",
-  "arc_cracks": "I drew the bar tonight, {player}, on a piece of bark, with the counter and the door. I've described it for three years and I never once drew it.",
-  "arc_turn": "When the time's right, that was my line, {player}, then I'd build it. Lately I suspect the right time was three years ago, and I was frightened.",
-  "arc_become": "It has a door now, ragazzi, a real door, and a counter, and the goblins built me a machine. It opens at six, and you're all regulars.",
-  "arc_failed": "Forget the bar, {player}, it's just a dream I tell people. Dreamers talk, that's what we do.",
-  "alt_turn": "If I build the bar, {player}, it means I've stopped waiting for something. I can't build it. I can't stop describing it.",
-  "alt_become": "I still talk about the bar every day, {player}. I'll never build it. Building it would mean they're not coming.",
-  "g_roast_after": "Ragazzi, still a three out of ten, that fight, but you're my regulars, and my regulars can be terrible, it's allowed.",
-  "g_after_wipe_after": "Down, all of us, I know, a bad morning. We get up, we clean up, and we open the doors, because now there's a door to open.",
-  "g_toast_after": "To the bar, ragazzi, with a door, and to every one of you at the counter, a perfect ten.",
-  "g_crew_after": "You're the reason I built it, ragazzi. A bar's nothing without regulars, and you're the best I've had.",
-  "g_quiet_line_after": "Well, the doors still open at six.",
-  "g_loved_after": [
-   "Grazie, bello, really. A ten, and I don't give tens.",
-   "Ah, that's lovely. That goes on the wall, by the door, the real door."
-  ],
-  "g_roast_alt_after": "Ragazzi, a three out of ten, and in Bologna I'd have closed the bar early and gone home to sulk. Home, madonna, there's that word again.",
-  "g_after_wipe_alt_after": "Allora, everybody down, a bad morning. We get up, I describe the bar to you again, and we don't build it.",
-  "g_toast_alt_after": "To the bar I describe every day, ragazzi, a ten, and to the people I'm still waiting for.",
-  "g_crew_alt_after": "You're my regulars, ragazzi, and I'll never build you a door. Building it would mean I've stopped waiting.",
-  "g_quiet_line_alt_after": "Well, in Bologna it's six in the morning.",
-  "g_loved_alt_after": [
-   "Grazie, bello, a nine, a sad nine, but a nine.",
-   "Ah, bello, I'll keep that with the bar I never build."
-  ],
-  "lately_lean": "Drew his bar on a piece of bark the other night, door and all.",
-  "lately_lean_alt": "Describes the bar more and more, and never says where it would go.",
-  "lately_set": "Has been asking the goblins what an espresso machine costs.",
-  "lately_set_alt": "Tells the bar story every night, like a prayer he can't skip.",
-  "lately_done": "Has a real bar with a real door, and opens it at six sharp.",
-  "lately_done_alt": "Still describes the bar every day, and never builds it.",
-  "lately_failed": "Says the bar is just a dream he tells people."
- },
- "history": [
-  {
-   "id": "the_counter",
-   "stage": 0,
-   "open": "Thirty years, {player}, behind the counter of my parents' bar in Bologna, by the university. Open at six for the workers, close late for the ones avoiding going home. I knew what everybody drank.",
-   "options": [
-    {
-     "text": "What did people drink?",
-     "reply": "The professor, a macchiato, no sugar, he'd pretend to read the paper. The bus driver, a corretto, which he thought I didn't notice. A thousand of them, I remember them all.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Why the ones avoiding home?",
-     "reply": "Because a bar is a room where somebody knows your name and doesn't ask why you're there. The coffee's the excuse, bello.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Rate my posture.",
-     "reply": "A five, bello, a five. Shoulders back, you look like a Milanese waiting for a train.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "gianluca_guardian.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "homesick"
   },
-  {
-   "id": "the_tamper",
-   "stage": 1,
-   "open": "This tamper, {player}, I was holding it when it happened, six in the morning, tamping a shot. I have no coffee, no machine, nothing. But I still hold it every morning at six.",
-   "options": [
-    {
-     "text": "We'll find you coffee.",
-     "reply": "Dai, from your mouth to God's ears. I've tried twelve local substitutes, and the best was a four, and it was mostly bark.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "What was the last shot like?",
-     "reply": "Perfect, bello, I could feel it, a ten. I never got to taste it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Why still hold it?",
-     "reply": "Because six in the morning is when I'm useful. Without it I'm just a man by a fire, talking.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Ragazzi, I'm rating that fight a three out of ten, and the three is for effort, because the technique was a disaster, like a student trying to work my machine.",
+      "Mamma mia, I've watched drunk engineering students fight over the last cornetto at seven in the morning with more coordination than that."
+    ],
+    "g_fire_back": [
+      "Says the man who drinks his coffee with milk after eleven. After eleven, ragazzi! I've seen it, I said nothing, I'm saying it now.",
+      "Ah, dai, a hit, a real hit, I'll give that a seven, and I never give sevens to insults."
+    ],
+    "g_pile_on": [
+      "And with a face like a Milanese at a funeral, ragazzi, I was there, I saw it.",
+      "Allora, everybody, I'm telling this one at the fire tonight, with all the voices."
+    ],
+    "g_peacemake": "Basta, basta, the two of you, here, on this log, by me. Thirty years behind a counter, I've stopped worse fights with a joke and a free grappa, so here's the joke, and the grappa's coming.",
+    "g_take_side": "Sorry, bello, but {name} has it, a solid eight out of ten on that argument. Yours was a five.",
+    "g_left_out": "No, no, go on without me, ragazzi, I'll just stand here talking to myself, it's how I practise.",
+    "g_include": "Ciao, bello, come, sit, sit by me, there's a seat by the fire and I'll tell you what everybody here drinks.",
+    "g_bad_plan": "Allora, my plan. I stand in front, I talk at them without stopping, and after twenty minutes they surrender from exhaustion. It works on customers.",
+    "g_plan_yes": "Dai, ragazzi, let's go, I'm in front and I'm talking!",
+    "g_plan_no": "No, no, no, bello, that's a two out of ten plan, and the two is generous. Look at it again.",
+    "g_hype": "Ragazzi, it's six in the morning and the doors are opening! Everybody behind me, I'm the counter, nothing gets past the counter!",
+    "g_toast": "To you, ragazzi, my regulars, every one of you, and to the day I pour you all a proper espresso, a ten, I promise.",
+    "g_cheers": "Salute, ragazzi, cin cin, and whoever made this drink, it's a four, but I love you.",
+    "g_quiet_line": "Well, that's a two out of ten.",
+    "g_after_wipe": "Allora, everybody, down, I know, it's a bad morning, the machine's broken and the milk's gone off. We get up, we clean up, we open the doors again.",
+    "g_crew": "My regulars, ragazzi, that's what you are, all of you. I know what you drink, I know when you're sad, and the counter's open for you, always.",
+    "g_exasperated": "Porca miseria, ragazzi, I told you to hold on, four times, I never stop saying things, and still nobody listened!",
+    "g_love_sharp": "You cut through nonsense like my best knife through mortadella, {name}, clean, thin, perfect, a nine out of ten.",
+    "g_love_kind": "You notice who's sad, {name}, before they know it themselves. That's a barman's gift, and you've got it.",
+    "g_love_funny": "You get me laughing so hard I stop talking, {name}, and nobody manages that. A ten, a solid ten.",
+    "g_love_brave": "Shoulder to shoulder at the front with me, {name}, a proper counter, the two of us. Nothing gets past.",
+    "g_love_steady": "Nothing ruffles you, {name}, nothing. You'd survive the Saturday lunch rush in Bologna, and that's a war.",
+    "g_love_clever": "You see three moves ahead, {name}, like a regular who orders before the queue moves. Brilliant, an eight.",
+    "g_love_honest": "You rated my cooking a four to my face, {name}, and you were right. I respect that enormously.",
+    "g_love_quiet": "You let me talk, {name}, for hours, and you just nod. You're the best customer I've ever had.",
+    "g_love_fierce": "You fight like a nonna defending the last tortellini, {name}, and that's the highest compliment in Bologna.",
+    "g_love_warm": "You walk into camp like the six o'clock crowd, {name}, warm, loud, and everybody's day gets better.",
+    "g_loved": [
+      "Ah, madonna, stop, stop, you're making a man of fifty two blush, and it's a terrible look, a three.",
+      "Grazie, bello, really, that's a ten, I'll put it on the wall of the bar I'll have one day."
+    ],
+    "g_hate_sharp": "Every word from you has a thorn, {name}, like a bad artichoke. Soften it, dai, nobody likes thorns with breakfast.",
+    "g_hate_kind": "I'm fine, {name}, I'm fine, a man my size doesn't need a blanket. Give it to somebody shivering.",
+    "g_hate_funny": "Not now with the jokes, {name}, porca miseria. That's my job, and the timing's wrong.",
+    "g_hate_brave": "You run in ahead of me, {name}, again, and I'm the shield, bello, that's literally my whole job.",
+    "g_hate_steady": "You stand so long deciding, {name}, the coffee goes cold. Cold coffee, bello. It's a crime.",
+    "g_hate_clever": "You lecture me about people, {name}? Thirty years behind a counter, I know people better than they know themselves.",
+    "g_hate_honest": "Yes, yes, I talk too much, {name}, everybody tells me, and I'm still talking, so evidently it didn't work.",
+    "g_hate_quiet": "A word, {name}, one word, please. Silence is the one thing I can't stand, it's like an empty bar.",
+    "g_hate_fierce": "This isn't a contest, {name}, it's a morning shift. Nobody wins a morning shift, you just survive it.",
+    "g_hate_warm": "You hug everybody, {name}, constantly, and I'm Italian, and even I think it's too much.",
+    "g_respect": "We'll never be friends, {name}, I'm sorry, you're a five out of ten as company. But in that fight you held the counter with me, and that's a nine.",
+    "g_call_out": "Bello, {name}, I have to say it, that one was yours. You stepped out from behind my shield, and the shield only works if you're behind it.",
+    "g_stung": "Ah, okay, okay, that one stung, a seven out of ten. I'll go and polish my tamper for a while.",
+    "g_concede": "Bello, {name}, you were right. I argued with myself for days, out loud, everybody heard, and you still won.",
+    "g_nod": "Grazie, bello, and you too, dai. That's enough, I'll start crying, and then I'll start talking.",
+    "g_callback_save": "That day you dragged me out by the belt, {name}, I was still talking when I went down. You said shut up and pulled, and I did both.",
+    "g_callback_clutch": "Only us two upright, {name}, me talking the whole time, you saying nothing. A perfect bar staff, ten out of ten.",
+    "g_callback_callout": "After you gave me that lecture, {name}, I rated every rock in camp out of ten, alone, till midnight. The rocks were mostly fours.",
+    "g_former_rivals": "When you arrived, {name}, I had you as a Milanese type, cold, efficient, no time for a chat. Bello, I was so wrong, you chat beautifully.",
+    "g_changed": "I stopped talking tonight, ragazzi, for nearly five minutes. I just listened. I don't know what's happening to me.",
+    "g_unguarded": [
+      "Just you two, so I'll say it quietly, which for me is hard. I describe the bar I want to everybody, every day, and I've done nothing about it for three years.",
+      "Between us, I talk all the time because silence frightens me. In silence I start thinking, and thinking is bad for business."
+    ],
+    "g_clipped": "Allora, fine, fine, the goblins appreciate me, I'll be with them.",
+    "g_noticed_open": "Madonna, a proper tale, with a start and a finish and feeling in the middle! An eight, bello, maybe a nine, so tell another.",
+    "arg_ask": [
+      "Allora, {player}, you decide, like a good regular, and rate it out of ten. Mine's a nine, theirs is a four, but you decide.",
+      "Ragazzi, let {player} judge, and whoever loses makes the coffee tomorrow, and it better be better than a four."
+    ],
+    "arg_backed_me": "Grazie, {player}, a ten, a perfect ten, the coffee's on me forever.",
+    "arg_backed_them": "Ah, okay, {player}, okay, a six for me, I accept, I'll sulk quietly, which for me means loudly.",
+    "arg_stayed_out": "Smart, {player}, very smart, an eight. A good barman never takes sides in front of the customers.",
+    "arg_always_their_side": "Always them, {player}, bello, always. I notice, I'm a barman, noticing is the whole job.",
+    "arg_wallflower": "Nobody wants to decide, ragazzi? Allora, I'll decide, and I'll explain why for an hour, and then we move on.",
+    "arg_reject": "No, {player}, absolutely not, that's a one out of ten, I've seen that plan end with the police at the door.",
+    "arg_grumble": "Va bene, I let it go, but I'll mention it again tomorrow, and the day after, I'm Italian.",
+    "arg_settled": "Allora, sorted, nobody's angry, everybody's friends, a nine out of ten argument, the best kind.",
+    "seen_listens": "People talk to you and you hear them right through to the last word, {player}, boring ones included. Bello, you'd make a wonderful barman.",
+    "seen_truth": "You give people the honest rating, {player}, no flattery. Most people say everything's a seven, and that's useless.",
+    "seen_jokes": "When it's terrible you find the joke, {player}, and the whole room breathes out. That's a barman's trick, and you do it better than me.",
+    "seen_stays_out": "You keep out of the shouting, {player}. Wise, an eight, I wish I could, but I talk.",
+    "seen_biased": "One person gets all the good things, {player}, round after round. In my bar we'd call that the owner's cousin, and everybody resents the cousin.",
+    "seen_harsh": "You come down on people like my father on a Monday morning, {player}, and half of them are sadder than you know.",
+    "seed_right": "What you told me after we lost, {player}, I hated it, I argued with it at the fire for two nights. The same thing came back a week later, and you were right, porca miseria.",
+    "seed_remember": "Your words keep coming back while I'm polishing my tamper, {player}, round and round. I haven't decided what they're worth yet, maybe a seven.",
+    "seed_wrong": "Your method, {player}, a whole week of it, and it rated a four out of ten. I'm back to mine.",
+    "talk_aftermath_near_death": "{player}, bello, sit with me a minute, I need to talk, more than usual, which is saying something. That one nearly closed the bar for good.",
+    "talk_aftermath_wipe": "Everybody down, {player}, all of us, like the morning the machine exploded. I keep replaying it, looking for where I stopped paying attention.",
+    "talk_aftermath_blame_self": "{name} got hit behind me, {player}, and I'm the counter, nothing's supposed to get past the counter. I was talking, and I missed it.",
+    "talk_aftermath_first_clear": "We did it, {player}, nobody lost, everybody on their feet! A ten, ragazzi, a ten, the first ten I've given in three years!",
+    "talk_development": "Allora, {player}, a strange question, and give me a straight answer, a rating. I listened tonight instead of talking. Is that growth, or a fever?",
+    "talk_relationship_hard_on": "I've been talking over {name}, {player}, constantly. I don't mean to, I just start and then I can't stop, and they get quieter.",
+    "talk_relationship_likes_me": "Does {name} actually enjoy me, {player}, or do they just tolerate the noise? I can read anybody except them.",
+    "talk_relationship_acting_off": "{name}'s not drinking their usual, {player}, three nights now. When a regular changes their order, something's wrong at home.",
+    "talk_relationship_respect_hate": "{name} and I would never share a table happily, {player}. But in a fight, I'd want them right behind my shield.",
+    "talk_confrontation_favour": "Bello, {player}, a small observation, from a barman. {name} gets served first, every time, and the other regulars are starting to mutter.",
+    "talk_confrontation_dislike": "{name} and I clash, {player}, like espresso and orange juice. Better I say it to you, here, than explode in the middle of a fight.",
+    "talk_confrontation_risks": "The bad streets, {player}, too often, too late at night. Even I'd close early on some of those.",
+    "talk_confrontation_wrong": "I rated {name} a four, {player}, publicly, with the whole fire listening. They're an eight, and I'd like to fix it.",
+    "talk_confrontation_trust": "Do you trust me, {player}, or just the shield? I read every room I'm in, and you never ask me what I see.",
+    "talk_confrontation_decided": "My kit's gone to {name}, {player}, and I heard it from a goblin, porca miseria. You ask, bello, and it's theirs, with a coffee.",
+    "talk_lands_aftermath": "Grazie, {player}, that's better, a seven, maybe an eight. I can breathe again.",
+    "talk_lands_development": "Maybe, bello, maybe, I'll chew on it, out loud, for a few days.",
+    "talk_lands_relationship": "Va bene, {player}, fair. I'll go to them and, madonna, I'll try to listen.",
+    "talk_lands_confrontation": "Allora, good, settled, a nine.",
+    "talk_shrug_aftermath": "Boh, we'll see, tomorrow's another morning shift.",
+    "talk_shrug_development": "Could be, {player}, could be. Coffee takes time to roast.",
+    "talk_shrug_relationship": "In their own time, {player}, or never. Some customers take years to order without looking at the menu.",
+    "talk_shrug_confrontation": "Your call, {player}. I'll be watching, from behind the counter.",
+    "talk_stings_aftermath": "Ah, {player}, that's a two out of ten thing to say tonight.",
+    "talk_stings_development": "So I'm only the talking shield to you. Va bene, I see.",
+    "talk_stings_relationship": "That's cold, {player}, like coffee left out overnight. We'll drop it.",
+    "talk_stings_confrontation": "Allora, finished, then, I'll be by the fire, talking to the goblins.",
+    "talk_door_closed": "Allora, closing time, {player}, even for me. Come back tomorrow, the counter opens at six.",
+    "arc_cracks": "I drew the bar tonight, {player}, on a piece of bark, with the counter and the door. I've described it for three years and I never once drew it.",
+    "arc_turn": "When the time's right, that was my line, {player}, then I'd build it. Lately I suspect the right time was three years ago, and I was frightened.",
+    "arc_become": "It has a door now, ragazzi, a real door, and a counter, and the goblins built me a machine. It opens at six, and you're all regulars.",
+    "arc_failed": "Forget the bar, {player}, it's just a dream I tell people. Dreamers talk, that's what we do.",
+    "alt_turn": "If I build the bar, {player}, it means I've stopped waiting for something. I can't build it. I can't stop describing it.",
+    "alt_become": "I still talk about the bar every day, {player}. I'll never build it. Building it would mean they're not coming.",
+    "g_roast_after": "Ragazzi, still a three out of ten, that fight, but you're my regulars, and my regulars can be terrible, it's allowed.",
+    "g_after_wipe_after": "Down, all of us, I know, a bad morning. We get up, we clean up, and we open the doors, because now there's a door to open.",
+    "g_toast_after": "To the bar, ragazzi, with a door, and to every one of you at the counter, a perfect ten.",
+    "g_crew_after": "You're the reason I built it, ragazzi. A bar's nothing without regulars, and you're the best I've had.",
+    "g_quiet_line_after": "Well, the doors still open at six.",
+    "g_loved_after": [
+      "Grazie, bello, really. A ten, and I don't give tens.",
+      "Ah, that's lovely. That goes on the wall, by the door, the real door."
+    ],
+    "g_roast_alt_after": "Ragazzi, a three out of ten, and in Bologna I'd have closed the bar early and gone home to sulk. Home, madonna, there's that word again.",
+    "g_after_wipe_alt_after": "Allora, everybody down, a bad morning. We get up, I describe the bar to you again, and we don't build it.",
+    "g_toast_alt_after": "To the bar I describe every day, ragazzi, a ten, and to the people I'm still waiting for.",
+    "g_crew_alt_after": "You're my regulars, ragazzi, and I'll never build you a door. Building it would mean I've stopped waiting.",
+    "g_quiet_line_alt_after": "Well, in Bologna it's six in the morning.",
+    "g_loved_alt_after": [
+      "Grazie, bello, a nine, a sad nine, but a nine.",
+      "Ah, bello, I'll keep that with the bar I never build."
+    ],
+    "lately_lean": "Drew his bar on a piece of bark the other night, door and all.",
+    "lately_lean_alt": "Describes the bar more and more, and never says where it would go.",
+    "lately_set": "Has been asking the goblins what an espresso machine costs.",
+    "lately_set_alt": "Tells the bar story every night, like a prayer he can't skip.",
+    "lately_done": "Has a real bar with a real door, and opens it at six sharp.",
+    "lately_done_alt": "Still describes the bar every day, and never builds it.",
+    "lately_failed": "Says the bar is just a dream he tells people.",
+    "talk_re_aftermath_comfort": "Grazie, ragazzi, a seven out of ten for comfort, and I'm a hard marker.",
+    "talk_re_aftermath_tough": "Madonna, {player}, so hard? Let a man drink his coffee before the sermon, dai.",
+    "talk_re_aftermath_joke": "Ha, porca miseria, that's a nine out of ten joke! Okay, I'm laughing, mamma mia.",
+    "talk_re_aftermath_honest": "Allora, here's how it looked to me. Everybody rushed in like the six o'clock crowd, and nobody waited their turn.",
+    "talk_re_aftermath_listen": "Grazie for sitting, ciao bello. Let me talk, which I do anyway, and maybe it settles.",
+    "talk_re_clear_comfort": "Oh, I'll enjoy it, ragazzi, I'll enjoy it at everybody! Ten out of ten, first ten in years.",
+    "talk_re_clear_tough": "Che palle, the lecture already? Let me have one night before you rate tomorrow.",
+    "talk_re_clear_joke": "Tomorrow again, two bags, and I bring the espresso if anybody finds me beans!",
+    "talk_re_clear_honest": "Mamma mia, a nine out of ten compliment, grazie! Now I'm emotional.",
+    "talk_re_clear_listen": "That moment at the end, ragazzi, when everybody's posture was perfect. Ten out of ten.",
+    "talk_re_development_comfort": "Grazie, ciao bello, that's a sweet thing to say. Lighter, maybe, si.",
+    "talk_re_development_tough": "Own it, dai, just like that? Madonna, you're harder than my old boss.",
+    "talk_re_development_joke": "Ha, the fire's the best seat, it's a rule, everybody knows! Fair, fair, I'm still me.",
+    "talk_re_development_honest": "Allora, like finally building the bar instead of describing it. Terrifying, ragazzi, really.",
+    "talk_re_development_listen": "Grazie for listening, which nobody does. Maybe I build things now, not only talk.",
+    "talk_re_relationship_comfort": "Grazie, ciao bello. Gentle with {name}, a seven out of ten effort at least.",
+    "talk_re_relationship_tough": "Madonna, straight to {name}, so quick? Va bene, I'll try to listen.",
+    "talk_re_relationship_joke": "Ha, porca miseria, that's good! {name} would laugh, I'd give it an eight.",
+    "talk_re_relationship_honest": "Allora, si, you see {name} and me right. Boh, what can I say.",
+    "talk_re_relationship_listen": "{name} is like a regular who never orders, ragazzi, I can't read what they want.",
+    "talk_re_confrontation_comfort": "Grazie, ragazzi, that's a solid eight out of ten answer.",
+    "talk_re_confrontation_tough": "Va bene, your call, {player}. A four out of ten from me, but I'll live.",
+    "talk_re_confrontation_joke": "Ha, madonna santa, you got me laughing! Okay, it's over, dai.",
+    "talk_re_confrontation_honest": "Allora, that's straight, and straight gets a high score from me.",
+    "talk_re_confrontation_listen": "My side is simple, ragazzi. At my bar, everybody waits the same, even the Milanese."
   },
-  {
-   "id": "the_milan_list",
-   "stage": 2,
-   "open": "I have two sons, {player}, Luca and Davide, both in Milan, which I took personally. They rang every Sunday. I walk to the hubs and I read the Milan list twice.",
-   "options": [
+  "history": [
     {
-     "text": "You'll find them.",
-     "reply": "Inshallah, as my Moroccan regular used to say. I read it twice because the first time my eyes are too fast.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_counter",
+      "stage": 0,
+      "open": "Thirty years, {player}, behind the counter of my parents' bar in Bologna, by the university. Open at six for the workers, close late for the ones avoiding going home. I knew what everybody drank.",
+      "options": [
+        {
+          "text": "What did people drink?",
+          "reply": "The professor, a macchiato, no sugar, he'd pretend to read the paper. The bus driver, a corretto, which he thought I didn't notice. A thousand of them, I remember them all.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Why the ones avoiding home?",
+          "reply": "Because a bar is a room where somebody knows your name and doesn't ask why you're there. The coffee's the excuse, bello.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Rate my posture.",
+          "reply": "A five, bello, a five. Shoulders back, you look like a Milanese waiting for a train.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about them.",
-     "reply": "Luca's an architect, very serious, a seven. Davide's a cook, and he cooks Milanese food, which I forgive him for, mostly, a nine.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_tamper",
+      "stage": 1,
+      "open": "This tamper, {player}, I was holding it when it happened, six in the morning, tamping a shot. I have no coffee, no machine, nothing. But I still hold it every morning at six.",
+      "options": [
+        {
+          "text": "We'll find you coffee.",
+          "reply": "Dai, from your mouth to God's ears. I've tried twelve local substitutes, and the best was a four, and it was mostly bark.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "What was the last shot like?",
+          "reply": "Perfect, bello, I could feel it, a ten. I never got to taste it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Why still hold it?",
+          "reply": "Because six in the morning is when I'm useful. Without it I'm just a man by a fire, talking.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "That must be hard.",
-     "reply": "Sundays are the hardest, bello. The phone used to ring at noon, and now I just stand there at noon.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_milan_list",
+      "stage": 2,
+      "open": "I have two sons, {player}, Luca and Davide, both in Milan, which I took personally. They rang every Sunday. I walk to the hubs and I read the Milan list twice.",
+      "options": [
+        {
+          "text": "You'll find them.",
+          "reply": "Inshallah, as my Moroccan regular used to say. I read it twice because the first time my eyes are too fast.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "Tell me about them.",
+          "reply": "Luca's an architect, very serious, a seven. Davide's a cook, and he cooks Milanese food, which I forgive him for, mostly, a nine.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "That must be hard.",
+          "reply": "Sundays are the hardest, bello. The phone used to ring at noon, and now I just stand there at noon.",
+          "trust": 3,
+          "impression": "truth"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so, the truth, {player}, and I'll try to say it without talking too much. Ornella, my wife. She ran the kitchen and the money and most of me. I lean on her, I always have.",
+      "options": [
+        {
+          "text": "She sounds wonderful.",
+          "reply": "She's a ten, bello, the only ten I've ever met. She'd rate me a six, and she'd be right.",
+          "trust": 3
+        },
+        {
+          "text": "Is that why you haven't built the bar?",
+          "reply": "Madonna, you see too much. That's exactly it. If I build it, it means I've stopped waiting for her to walk in.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, {player}, allora, there's nothing bigger. In my bar that's the stool at the end of the counter, the one nobody else sits on, and a coffee before you've asked.",
+      "options": [
+        {
+          "text": "I'll take the stool.",
+          "reply": "It's yours, forever, bello. I'll throw out anybody who sits on it, even a Milanese, especially a Milanese.",
+          "trust": 3
+        },
+        {
+          "text": "And I'll rate the coffee.",
+          "reply": "Truthfully, please, no sevens out of politeness. A real rating, from the stool.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I are good again, {player}, over a terrible coffee, a three. But it worked, and that's an eight.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "Me too, bello. A grudge in a bar empties the room.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised first?",
+          "reply": "Me, obviously, I was already talking, so the apology just came out with everything else.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so, the truth, {player}, and I'll try to say it without talking too much. Ornella, my wife. She ran the kitchen and the money and most of me. I lean on her, I always have.",
-   "options": [
-    {
-     "text": "She sounds wonderful.",
-     "reply": "She's a ten, bello, the only ten I've ever met. She'd rate me a six, and she'd be right.",
-     "trust": 3
-    },
-    {
-     "text": "Is that why you haven't built the bar?",
-     "reply": "Madonna, you see too much. That's exactly it. If I build it, it means I've stopped waiting for her to walk in.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, {player}, allora, there's nothing bigger. In my bar that's the stool at the end of the counter, the one nobody else sits on, and a coffee before you've asked.",
-   "options": [
-    {
-     "text": "I'll take the stool.",
-     "reply": "It's yours, forever, bello. I'll throw out anybody who sits on it, even a Milanese, especially a Milanese.",
-     "trust": 3
-    },
-    {
-     "text": "And I'll rate the coffee.",
-     "reply": "Truthfully, please, no sevens out of politeness. A real rating, from the stool.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I are good again, {player}, over a terrible coffee, a three. But it worked, and that's an eight.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "Me too, bello. A grudge in a bar empties the room.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised first?",
-     "reply": "Me, obviously, I was already talking, so the apology just came out with everything else.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
