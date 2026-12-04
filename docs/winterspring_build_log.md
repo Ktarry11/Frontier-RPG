@@ -34,3 +34,9 @@ face-first into every wall, and not obvious either.
 - Map: `tools/handbuilt_everlook.py`, 160x120, gates west (to Winterspring West) and east (to Winterspring East, not built yet). Nine districts: Boomtown Square, the Exchange, Trade Row, Skyward, the Hearth, the Works, Sourdough Row and the two gates. Dressed with Kyle's EV1 and EV2 sheets (24 distinct homes, bank, auction house, counting house, inn, gates, zeppelin tower, barracks, water tower) plus the goblin kit. Nothing skipped, everything reachable.
 - People and faction: `tools/build_everlook.py`. 39 people and the inn's mailbox, inn and flight services, the flight node, class trainer and seven profession trainers, MerchantTusk as banker, and the auctioneer on the linked goblin book (`world/market/market.py`).
 - Everlook rep (new faction, leader Mayor Grizzle Frostcog): friendly supply (Frostcog Furnace Tonic), honored neck and a leatherworking pattern, revered six blues and a blacksmithing pattern, exalted three epics and two recipes (tailoring, engineering). Quest rep 225 per quest. Dungeon rep goes in with Mazthoril and Darkwhisper Gorge.
+
+## Winterspring East (4 Dec 2026)
+
+- `tools/handbuilt_winterspring_east.py`, 200x180, 56-58. In from Everlook's east gate on the west edge (2,92); the north and south ways up the west side (26,2) and (26,177); the Ice Thistle Caves door at (170,140). Owl Wing Thicket (north), Winterfall Village (north-east, the Timbermaw kit turned), the Muskeg (middle, kettle ponds), the Ice Thistle Hills (south-east) and Frostwhisper Gorge with the Watchers' camp (south).
+- Four people placed for build_winterspring_people.py: Burr Ashpelt (Timbermaw scout), Maelis Featherveil (the owls' druid), June Tetlichi (Fort McPherson, the muskeg), Watcher Ryn Coldvigil.
+- Verified: 24k walkable tiles, every portal, NPC and chest reachable, nothing skipped. Backgrounds wired per subzone.

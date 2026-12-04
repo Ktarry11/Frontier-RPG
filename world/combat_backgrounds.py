@@ -311,7 +311,15 @@ ZONE_BACKGROUND = {
     "Frostfire Hot Springs": "ws_hot_springs",
     "The Frostfire Grotto": "ws_frostfire_grotto",  # West's cave, under the springs
     "Winterfall Hollow": "ws_winterfall_village", # the rot reaching West
-    "Winterspring East": "ws_ice_thistle",        # East's maps aren't built: the subzones get theirs with them
+    "Winterspring East": "ws_ice_thistle",        # the wind-scoured hills
+    "The Frozen Reach": "ws_ice_thistle",
+    "Owl Wing Thicket": "ws_owl_wing",            # the oldest spruce and the owls' roost
+    "Winterfall Village": "ws_winterfall_village",  # the furbolgs' village going black
+    "The Winterfall Creek": "ws_winterfall_village",
+    "The Muskeg": "ws_spruce_snowfield",          # black spruce and frozen kettle ponds
+    "The Ice Thistle Hills": "ws_ice_thistle",
+    "The Ice Thistle Caves": "ws_ice_thistle_caves",  # East's cave, the yetis' (map goes in with the caves)
+    "Frostwhisper Gorge": "ws_ice_thistle",
     "Winterspring North": "ws_tundra_river",
     "Winterspring South": "ws_glacier_foot",
     "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves; the lair is for its last bosses
