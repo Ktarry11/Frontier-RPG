@@ -380,7 +380,7 @@ T.node("spell_power", "Spell Power",
 T.node("arcane_barrage", "Arcane Barrage",
        "Increases the damage of your Arcane Explosion by 30%.",
        6, 0, 1,
-       effects={"ability_mage_arcane_explosion_damage": 0.30},
+       node_type="active", effects={"unlock_ability": "mage_arcane_barrage"},   # 3 Dec 2026: a real spell
        connected_to=["missile_barrage"],
        source="WotLK row 10, the capstone: 'Launches several missiles at "
               "the enemy target, causing 386 to 470 Arcane damage.' "

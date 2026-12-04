@@ -526,19 +526,22 @@
     {
       "talent_id": "mage_arcane_arcane_barrage",
       "name": "Arcane Barrage",
-      "description": "Increases the damage of your Arcane Explosion by 30%.",
-      "node_type": "passive",
+      "description": "Teaches Arcane Barrage, an instant arcane nuke that spends your Arcane Blast charges for 25% more damage each.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "ability_mage_arcane_explosion_damage": 0.3
+        "unlock_ability": "mage_arcane_barrage"
       },
       "_source": "WotLK row 10, the capstone: 'Launches several missiles at the enemy target, causing 386 to 470 Arcane damage.' DEPARTURE - there is no mage_arcane_barrage ability to unlock. The capstone instead makes the tree's one real Arcane nuke hit considerably harder, which is the nearest honest reading. This is the thinnest capstone in the Mage and is marked as such: the real talent is a new spell, and a damage bonus is not a new spell.",
       "connected_to": [
         "mage_arcane_missile_barrage"
+      ],
+      "_tuning": [
+        "3 Dec 2026, Kyle: \"arcane barage should be a real spell\". The node now teaches it (mage_arcane_barrage) instead of +30% Arcane Explosion damage."
       ]
     }
   ]
