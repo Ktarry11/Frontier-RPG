@@ -90,14 +90,15 @@ class CombatScreen(BaseScreen):
     #: know where the hotbar starts in order to not push the combat log underneath it, and two
     #: copies of "where the hotbar is" is exactly the kind of split that rots the moment one of
     #: them changes.
-    HOTBAR_BUTTON_SIZE = 80
+    #: 58, from 80, to fit a third row (Ctrl+1-0, 3 Dec 2026) in about the room two took
+    HOTBAR_BUTTON_SIZE = 58
     HOTBAR_SPACING = HOTBAR_BUTTON_SIZE + 5
     HOTBAR_X_START = 40
 
     @classmethod
     def _hotbar_top(cls):
         """Topmost pixel the hotbar occupies - the ceiling everything above it has to live under."""
-        return SCREEN_HEIGHT - cls.HOTBAR_BUTTON_SIZE - 40 - cls.HOTBAR_SPACING
+        return SCREEN_HEIGHT - cls.HOTBAR_BUTTON_SIZE - 40 - 2 * cls.HOTBAR_SPACING
 
     def _init_hotbar_positions(self):
         """Calculate hotbar button positions (2 rows of 10, larger buttons),
@@ -133,15 +134,24 @@ class CombatScreen(BaseScreen):
             )
             self.hotbar_positions.append(rect)
 
+        # Row 3 (top): Ctrl+1-0
+        hotbar_y3 = hotbar_y2 - HOTBAR_SPACING
+        for i in range(10):
+            self.hotbar_positions.append(pygame.Rect(HOTBAR_X_START + (i * HOTBAR_SPACING), hotbar_y3,
+                                                     HOTBAR_BUTTON_SIZE, HOTBAR_BUTTON_SIZE))
+
         # Extra (click-only) slots. Sit in the gap between the last hotbar
         # column (right edge ~885) and the stance buttons (left edge
         # ~1100) - real available width there is ~215px, room for 2
         # columns of 80px buttons with a small gap either side.
         EXTRA_X_START = HOTBAR_X_START + 10 * HOTBAR_SPACING + 20
         self.extra_slot_positions = []
+        # ALL EIGHT (Kyle, 3 Dec 2026, of the skills screen's second row of extras: "i never understood the second row
+        # here, its not in combat?"). Combat drew 2 x 2 of the 8; with 58px buttons all 8 fit, 2 rows of 4, the
+        # same shape as the skills screen.
         for row in range(2):
-            y = hotbar_y1 if row == 0 else hotbar_y2
-            for col in range(2):
+            y = hotbar_y2 if row == 0 else hotbar_y1      # top row first, as the skills screen lays them out
+            for col in range(4):
                 rect = pygame.Rect(
                     EXTRA_X_START + col * HOTBAR_SPACING,
                     y,
@@ -685,7 +695,8 @@ class CombatScreen(BaseScreen):
                 self._do_action(self.ACTION_KEYS[event.key])
                 return
 
-            slot_index = self._key_to_hotbar_slot(event.key, shift_held=(event.mod & pygame.KMOD_SHIFT))
+            slot_index = self._key_to_hotbar_slot(event.key, shift_held=(event.mod & pygame.KMOD_SHIFT),
+                                                  ctrl_held=(event.mod & pygame.KMOD_CTRL))
             if slot_index is not None:
                 if not self._acting_member():
                     self.message_log.append("It's not your party's turn!")
@@ -744,7 +755,7 @@ class CombatScreen(BaseScreen):
             return actor
         return None
 
-    def _key_to_hotbar_slot(self, key, shift_held):
+    def _key_to_hotbar_slot(self, key, shift_held, ctrl_held=False):
         """
         Map a pygame key (number row 1-9,0) to a hotbar slot index (0-19).
         Returns None if the key isn't a hotbar shortcut.
@@ -757,6 +768,8 @@ class CombatScreen(BaseScreen):
             return None
 
         row_index = number_keys.index(key)  # 0-9, where "0" key is index 9
+        if ctrl_held:
+            return row_index + 20
         return row_index + 10 if shift_held else row_index
 
     def _hotbar_slot_to_key_label(self, slot_index):
@@ -764,6 +777,8 @@ class CombatScreen(BaseScreen):
         e.g. slot 0 -> '1', slot 9 -> '0', slot 10 -> 'Shift+1', slot 19 -> 'Shift+0'."""
         row_index = slot_index % 10
         key_char = str(row_index + 1) if row_index < 9 else "0"
+        if slot_index >= 20:
+            return f"Ctrl+{key_char}"
         if slot_index >= 10:
             return f"Shift+{key_char}"
         return key_char
@@ -771,10 +786,12 @@ class CombatScreen(BaseScreen):
     def _use_hotbar_slot(self, hotbar_slot):
         """Attempt to use a hotbar slot. Consumables fire immediately; abilities
         enter targeting mode."""
-        if hotbar_slot < 0 or hotbar_slot >= 20:
+        if hotbar_slot < 0 or hotbar_slot >= len(self.hotbar_positions):
             return
-        
+
         actor = self._acting_member() or self.state_manager.player
+        if hotbar_slot >= len(getattr(actor, "hotbar", None) or []):
+            return
         hotbar_content = actor.hotbar[hotbar_slot]
         
         if not hotbar_content:
@@ -1212,6 +1229,18 @@ class CombatScreen(BaseScreen):
             return font.get_ascent() - font.get_descent()
 
         step = glyph_h(font_n if size == "normal" else font_s)
+        # THE 58px BUTTON (3 Dec 2026, three hotbar rows): two name lines, a cost line and the hotkey
+        # no longer stack. Room above the hotkey is what's left; the name gives way first (one small
+        # line), then the cost line goes (it's on hover anyway). Icons cover most slots; this is the
+        # labelled-box fallback for anything with no art.
+        floor = rect.bottom - pad - (glyph_h(font_s) if hotkey else 0)
+        room = floor - y
+        sub_h = glyph_h(font_s) if sub else 0
+        if len(lines) * step + sub_h > room and len(lines) > 1:
+            size, step = "small", glyph_h(font_s)
+            lines = [name]                     # one line, cut with ".." below if it has to be
+        if sub and len(lines) * step + sub_h > room:
+            sub = None
         for line in lines:
             out.append((self.renderer.truncate(line, inner, size=size), (rect.x + pad, y), size))
             y += step
@@ -2142,7 +2171,7 @@ class CombatScreen(BaseScreen):
         # Hotbar buttons
         from entities.consumable import Consumable
         for i, rect in enumerate(self.hotbar_positions):
-            hotbar_content = player.hotbar[i]
+            hotbar_content = player.hotbar[i] if i < len(player.hotbar) else None
             
             if hotbar_content:
                 # Check if it's a Consumable or ability

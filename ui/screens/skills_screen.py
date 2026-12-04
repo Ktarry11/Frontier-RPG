@@ -105,7 +105,7 @@ class SkillsScreen(BaseScreen):
         self.SLOT_HEIGHT = 50  # Taller to show icons
         self.VISIBLE_ABILITIES = 11
         self.ABILITY_ICON_SIZE = 36
-        self.HOTBAR_ICON_SIZE = 64
+        self.HOTBAR_ICON_SIZE = 56
 
     def set_subject(self, character, return_state=None):
         """Point the screen at a character (party screen uses this)."""
@@ -334,12 +334,12 @@ class SkillsScreen(BaseScreen):
     #: string into data/spellbook_tabs_coa.json.
     CLASS_TAB = "class"
 
-    SLOT_PX = 64
-    COL_PITCH = 70
+    SLOT_PX = 56
+    COL_PITCH = 62
     #: Tightened from 95. At 95 the two hotbar rows and the extra-slots block
     #: spanned 440px to hold 256px of slots, which is most of where the wasted
     #: space came from.
-    ROW_PITCH = 86
+    ROW_PITCH = 78                   # 3 Dec 2026: three keybound rows now (Ctrl+1-0)
     ROW0_TOP = 46          # first slot row, relative to HOTBAR_PANEL_Y
     LABEL_GAP = 18         # label sits this far above its row of slots
     EXTRA_GAP = 26         # between the keybound grid and the extra slots
@@ -365,10 +365,10 @@ class SkillsScreen(BaseScreen):
         no keybind (see Character.extra_slots)."""
         rects = []
         base_y = (self.HOTBAR_PANEL_Y + self.ROW0_TOP
-                  + 2 * self.ROW_PITCH + self.EXTRA_GAP)
+                  + 3 * self.ROW_PITCH + self.EXTRA_GAP)
         for i in range(8):
-            row = i // 4
-            col = i % 4
+            # one row of eight under the three keybound rows (3 Dec 2026), the same eight combat shows
+            row, col = 0, i
             slot_x = self.HOTBAR_PANEL_X + 20 + col * self.COL_PITCH
             slot_y = base_y + row * self.ROW_PITCH
             rects.append(pygame.Rect(slot_x, slot_y, self.SLOT_PX, self.SLOT_PX))
@@ -419,7 +419,7 @@ class SkillsScreen(BaseScreen):
 
             # Then the hotbar slots - real Ability lookup by id, skipping
             # Consumable entries (no get_tooltip_lines to show).
-            for i in range(20):
+            for i in range(min(30, len(player.hotbar))):
                 slot_rect = self._hotbar_slot_rect(i)
                 if slot_rect.collidepoint(mouse_x, mouse_y):
                     content = player.hotbar[i]
@@ -490,7 +490,7 @@ class SkillsScreen(BaseScreen):
                         return
             
             # Click hotbar slot
-            for i in range(20):
+            for i in range(min(30, len(player.hotbar))):
                 slot_rect = self._hotbar_slot_rect(i)
                 
                 if slot_rect.collidepoint(mouse_x, mouse_y):
@@ -822,7 +822,7 @@ class SkillsScreen(BaseScreen):
                          (self.HOTBAR_PANEL_X, self.HOTBAR_PANEL_Y,
                           self.HOTBAR_PANEL_WIDTH, self.HOTBAR_PANEL_HEIGHT), 2)
         self.renderer.draw_text(
-            screen, "Hotbar  -  keys 1-0, Shift+1-0",
+            screen, "Hotbar  -  keys 1-0, Shift+1-0, Ctrl+1-0",
             (self.HOTBAR_PANEL_X + 10, self.HOTBAR_PANEL_Y - 24),
             color=(200, 200, 100))
         self.renderer.draw_text(
@@ -833,9 +833,13 @@ class SkillsScreen(BaseScreen):
             screen, "Row 2 (Press Shift+1-0):",
             (self.HOTBAR_PANEL_X + 20, self._hotbar_label_y(1)),
             color=(150, 150, 150))
+        self.renderer.draw_text(
+            screen, "Row 3 (Press Ctrl+1-0):",
+            (self.HOTBAR_PANEL_X + 20, self._hotbar_label_y(2)),
+            color=(150, 150, 150))
 
         # Render hotbar slots with icons
-        for i in range(20):
+        for i in range(min(30, len(player.hotbar))):
             slot_rect = self._hotbar_slot_rect(i)
             slot_x, slot_y = slot_rect.x, slot_rect.y
 
