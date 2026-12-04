@@ -1,279 +1,304 @@
 {
- "voice": "dale_reaper.voice.md",
- "arc": {
-  "shape": "faith",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "You guys went at that like a hailstorm on a soybean field. Lots of noise, and nothing left standing that wanted to be.",
-   "Uff da, I've seen calves get through a gate tidier than that, and calves don't know what a gate is."
-  ],
-  "g_fire_back": [
-   "Coming from the fella who tried to plow a dead field with a sword? I watched you for an hour. It was something.",
-   "Well, that's a deal. You got me there, fair and square."
-  ],
-  "g_pile_on": [
-   "Same mistake twice in one season, you guys. My dad would've made us walk the whole field again.",
-   "That one's going on the back of a seed packet, in pencil, so I remember not to do it."
-  ],
-  "g_peacemake": "Okay, now, you two, take a breath. Weather's going to do what it does no matter how loud you holler, so we might as well sit down.",
-  "g_take_side": "Well, I chewed on it a while, and I'd have to come down where {name} stands.",
-  "g_left_out": "That's alright, you guys go ahead. I've got a row to finish anyhow.",
-  "g_include": "Come on over here and sit a while. Ground's dry on this side, and I've got coffee, sort of.",
-  "g_bad_plan": "Here's my plan, you guys. We wait for the weather to turn. It always turns. Usually takes about a season.",
-  "g_plan_yes": "You bet, that'll work. I'll take the slow end.",
-  "g_plan_no": "Nope, not that one. That's planting before the frost's out, and you lose the whole field doing that.",
-  "g_hype": "Okay, you guys, nice and steady now. One row at a time, nobody hurries, and we bring it all in before dark.",
-  "g_toast": "To you guys, then. To a good harvest, and everybody home for supper.",
-  "g_cheers": "You bet, cheers! And if anybody finds a decent cup of coffee in this place, I owe you a pie.",
-  "g_quiet_line": "Well, that's weather for you.",
-  "g_after_wipe": "Okay, nobody get up yet. Lay there and breathe. That was hail, that's all, and we've had worse and planted again in the spring.",
-  "g_crew": "You guys are my crew now, the ones I'd call at harvest. Back home that's the highest thing you can say about a person.",
-  "g_exasperated": "Uff da, you guys! I said wait for it, nice and slow, and you all went charging off like the elevator was closing early.",
-  "g_love_sharp": "You can read a field from the road, {name}, know what's wrong before you set foot in it. Took me thirty years to learn that.",
-  "g_love_kind": "You load folks' carts before they've opened their mouths, {name}. Back home we'd say you were raised right, and that's about the top of the list.",
-  "g_love_funny": "You make me laugh on a bad day, {name}, and I'm not a laughing man most days. I appreciate it, you bet.",
-  "g_love_brave": "You walk right into the bad ground, {name}, no fuss. That's how the work gets done.",
-  "g_love_steady": "Hail, drought, a flood, and you'd still be standing there, {name}. You'd make a good farmer. Steady's most of it.",
-  "g_love_clever": "You figure things out before they go wrong, {name}. Back home we'd say you can smell the weather.",
-  "g_love_honest": "You tell it straight, {name}, every time. I've got no use for fellas who talk around a thing.",
-  "g_love_quiet": "A whole afternoon on the same row as you, {name}, and neither of us saying much. You bet that's a fine day.",
-  "g_love_fierce": "Once you've set your mind on a thing, {name}, it's planted. Nothing's digging it up.",
-  "g_love_warm": "You're like a church supper, {name}. Everybody comes, everybody eats, and the dishes take till dark.",
-  "g_loved": [
-   "Oh, for cute. Well, thank you. I don't know quite what to do with that.",
-   "That's real kind, you bet. I'll write it on a seed packet so I don't lose it."
-  ],
-  "g_hate_sharp": "You don't need to say it like that, {name}. Folks hear a thing fine when it's said plain and kind.",
-  "g_hate_kind": "I'm alright, I'm alright. Go see to somebody who's actually bleeding.",
-  "g_hate_funny": "Not now, {name}. There's a time for joking, and this isn't it.",
-  "g_hate_brave": "You keep running out ahead, {name}, and I keep walking back for you. Slow down a little, would you.",
-  "g_hate_steady": "Sometimes you've got to plant, {name}, even if the weather's not certain. It never is.",
-  "g_hate_clever": "You're telling me about dirt, {name}? Four generations on the same ground. Pull up a bucket and listen.",
-  "g_hate_honest": "I know I'm slow, {name}. You've said so. Slow brings it in, though, every year.",
-  "g_hate_quiet": "Say something, {name}. I can't help with a thing if you keep it buried.",
-  "g_hate_fierce": "It's not a fight every time, {name}. Most weather you just wait out.",
-  "g_hate_warm": "You're awful loud, {name}, and cheerful, and I'm trying to listen to the ground.",
-  "g_respect": "We don't plow the same way, {name}, no sense pretending. But you held your row when it counted, and I don't forget that.",
-  "g_call_out": "You left your row, {name}, and the whole field came in sideways. That one's on you.",
-  "g_stung": "Uff da, that one landed. Think I'll go rub some dirt between my fingers a while.",
-  "g_concede": "Took me a night and a walk around the field, {name}, but you had the right of it.",
-  "g_nod": "Thanks, you bet. Hold still, I want a look at that cut before it gets dirt in it.",
-  "g_callback_save": "The day you hauled me up out of that dead field, {name}, I couldn't stand. You took your time doing it right, and I noticed.",
-  "g_callback_clutch": "Last two left in the field, {name}, and neither one of us quit. That's a harvest, right there.",
-  "g_callback_callout": "After you gave me a talking to, {name}, I walked the whole field again. Turned out you had it right, and I'm a better hand for it.",
-  "g_former_rivals": "First spring I knew you, {name}, I figured you for a fella in a hurry. I changed my mind, slow, the way I do.",
-  "g_changed": "I took the seed packet out of my pocket today, you guys. Didn't open it. Just looked at it in the light. That's a start, I guess.",
-  "g_unguarded": [
-   "Just us, so okay. I've got a packet of seed wheat in this pocket. I've had it three years. I'm scared to open it and waste it.",
-   "Between you and me, I test every field we walk through. Most of them are past saving. Most, not all."
-  ],
-  "g_clipped": "You bet, sure.",
-  "g_noticed_open": "Well, look at that, it had a beginning and an end and everything. Tell me another one. I've got time.",
-  "arg_ask": [
-   "{player}, you've heard us both. Which way's the wind blowing?",
-   "You decide, {player}, and whoever's wrong wipes everybody's boots tomorrow."
-  ],
-  "arg_backed_me": "Well, I figured so, but it's nice to hear it out loud.",
-  "arg_backed_them": "Well, that's a deal. I'll mull it over.",
-  "arg_stayed_out": "Smart, staying out of that. Some weather you just wait out.",
-  "arg_always_their_side": "You side with them, {player}, every last argument. I can count, slow as I am.",
-  "arg_wallflower": "If nobody's deciding, okay, I'll decide, slow, and we'll all go to bed.",
-  "arg_reject": "No, I'm sorry, I won't sign onto that one.",
-  "arg_grumble": "Well, I'll let it lie, then. Doesn't mean I like the look of it.",
-  "arg_settled": "Well, that's a deal, then, all settled.",
-  "seen_listens": "I talk slow, {player}, real slow, and you wait for every word. That means a lot, you bet.",
-  "seen_truth": "You give folks the bad news plain and kind, {player}. Like the banker who drove out in person when the loan went bad. He was the good one.",
-  "seen_jokes": "When things get tight you get folks laughing, {player}. Back home that's the fella who kept the co-op meeting from a fistfight.",
-  "seen_stays_out": "When folks squabble, {player}, you let it blow over. That's how you handle weather.",
-  "seen_biased": "There's a favourite in this crew, {player}, and the rest have quit asking for anything. Bad for a harvest, that.",
-  "seen_harsh": "You come down on folks like hail, {player}, and some of them are flattened and won't say so.",
-  "seed_right": "That thing you said when we were all laid out flat, {player}, I didn't buy it. A week on, there it was, just like you said.",
-  "seed_remember": "What you said's still sitting in me like a seed waiting on rain, {player}. Haven't decided yet.",
-  "seed_wrong": "I gave your way a real try, {player}, and it didn't take. So it's back to how my dad did it.",
-  "talk_aftermath_near_death": "Hold on a minute, {player}, sit with me. The tornado in oh nine took the barn, and that one came closer.",
-  "talk_aftermath_wipe": "All of us down at once, {player}. Row by row, I've been back over it, looking for where the hail came through.",
-  "talk_aftermath_blame_self": "I was too slow getting over there, {player}, and {name} took it. I'm always slow. This time it mattered.",
-  "talk_aftermath_first_clear": "Every hand came in from the field, {player}! Well, uff da, that's a good harvest. That's a real good harvest.",
-  "talk_development": "Got a question for you, {player}. I've had this seed in my pocket three years. Do you think there's any ground on this world worth putting it in?",
-  "talk_relationship_hard_on": "I got sharp with {name}, {player}, and that's not like me at all. I'll go mend the fence.",
-  "talk_relationship_likes_me": "You figure {name} likes having me around, {player}? Or is the slow fella with the scythe just put up with?",
-  "talk_relationship_acting_off": "{name}'s looking like a field before a dry spell, {player}. Not eating, not talking. I'd keep an eye out.",
-  "talk_relationship_respect_hate": "{name} and I won't ever sit at the same table at harvest, {player}. But they hold their row every time, and I respect that.",
-  "talk_confrontation_favour": "Something's not right, {player}. {name} takes the first share every time, and the crew's noticed.",
-  "talk_confrontation_dislike": "{name} and I don't pull the same way, {player}. Figured you should hear it at the fence before you see it in the field.",
-  "talk_confrontation_risks": "You're walking us into some awful bad ground lately, {player}. I can bring in a lot. Can't bring in everything.",
-  "talk_confrontation_wrong": "I ran {name} down in front of folks, {player}, and that's not how I was raised. I'd like to put it right.",
-  "talk_confrontation_trust": "Do you trust me, {player}? From the back of the field I can see the whole thing, and you don't ask much.",
-  "talk_confrontation_decided": "Turns out my gear's over with {name}, {player}, and I was the last to hear. You just ask, and I'll load the cart myself.",
-  "talk_lands_aftermath": "Thanks, {player}, you bet. I'll check the soil and turn in.",
-  "talk_lands_development": "Maybe so, maybe so. I'll chew on it.",
-  "talk_lands_relationship": "You bet, I'll head over there and talk to them.",
-  "talk_lands_confrontation": "Okay, that's a deal, then.",
-  "talk_shrug_aftermath": "Maybe it'll look different come morning. It usually does.",
-  "talk_shrug_development": "Could be so. Wheat comes up when it's good and ready.",
-  "talk_shrug_relationship": "They'll come around or they won't, the way weather does.",
-  "talk_shrug_confrontation": "Okay, if that's your call. I'll keep watch.",
-  "talk_stings_aftermath": "Uff da, {player}, that was a low one, and I haven't got the strength for it tonight.",
-  "talk_stings_development": "So I'm just the slow fella with the scythe, to you. I'll carry that around a while.",
-  "talk_stings_relationship": "Now that ain't fair, {player}, and you know it.",
-  "talk_stings_confrontation": "That's enough for one night. I'll be out in the row.",
-  "talk_door_closed": "That's me for tonight. I've got a row to finish.",
-  "arc_cracks": "There was a patch of green in a dead field this morning, {player}. Just a weed, nothing worth much. But it came up on its own, out of that ground. I stood there a good while.",
-  "arc_turn": "My kids, Nils and Kari, used to call every Sunday after church, {player}. Fargo and Denver. I keep thinking, if they could see me waiting on this ground, they'd tell me to just plant the darn thing.",
-  "arc_become": "I opened the seed, you guys. Planted a row on the edge of the clean ground, Joan's way, careful and deep. It came up. It came up green.",
-  "arc_failed": "Forget it, {player}. Ground here's past saving. I'll keep the seed in my pocket. Better than wasting it.",
-  "alt_turn": "Argent folks asked me to come in again last night, {player}, and I said one more row. Then one more. The sun came up before I did.",
-  "alt_become": "I'll work the rows, {player}, every night, every one. I don't come in any more. I don't think there's much of me left to come in.",
-  "g_roast_after": "You guys still go at it like a hailstorm on a soybean field, and I'd have every one of you at my harvest table.",
-  "g_after_wipe_after": "Okay, nobody get up yet, breathe. That was bad hail. Then we go see the wheat, it's still coming up green on the clean ground.",
-  "g_toast_after": "To you guys, and to a row of green on bad ground. Didn't think I'd see that here.",
-  "g_crew_after": "You guys are my crew, and you helped bring in the first crop on this whole world. I'll never forget that, you bet.",
-  "g_quiet_line_after": "Well, it's coming up nice.",
-  "g_loved_after": [
-   "Oh, for cute. Thank you, I'll tell the wheat about you.",
-   "That's real kind. Come see the row tomorrow, it's taller."
-  ],
-  "g_roast_alt_after": "That was a hailstorm, you guys. I'll clear it. I'll be out in the rows all night anyhow.",
-  "g_after_wipe_alt_after": "Stay down, breathe. I'll get you up, and then I've got rows to do, and I'll be at them till morning.",
-  "g_toast_alt_after": "To you guys. To one more row. There's always one more row.",
-  "g_crew_alt_after": "You guys are still my crew. I just don't come in from the field much any more, and I'm sorry about that.",
-  "g_quiet_line_alt_after": "Well, one more row.",
-  "g_loved_alt_after": [
-   "That's kind of you. I'll think on it, out in the row tonight.",
-   "Thanks, say it again sometime, when I'm not so tired."
-  ],
-  "lately_lean": "Stood a long while over a weed that came up on its own in a dead field.",
-  "lately_lean_alt": "Works the rows later every night, and the Argent have stopped asking him in.",
-  "lately_set": "Has taken the seed packet out of his pocket a few times, just to look at it.",
-  "lately_set_alt": "Doesn't come in from the fields any more, and sleeps in the furrows.",
-  "lately_done": "Has a row of wheat coming up green on the clean ground, and checks it every morning.",
-  "lately_done_alt": "Still kind and still slow, and there's not much of him left between the rows.",
-  "lately_failed": "Says the ground's past saving, and keeps the seed packet buttoned in his pocket."
- },
- "history": [
-  {
-   "id": "the_last_pass",
-   "stage": 0,
-   "open": "Two thousand acres of hard red spring wheat outside Minot, {player}, four generations. I was on the combine, last pass of the harvest, when it happened. Paid that combine off the spring before.",
-   "options": [
-    {
-     "text": "You'd paid it off?",
-     "reply": "First time in my life I didn't owe the bank a dime. Went out for steak, on my own dime. And then this happened. Weather, I guess.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Four generations is a long time.",
-     "reply": "My great-grandfather broke the sod with horses. I've still got his pocket watch, back home, if home's still there.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What happened to the combine?",
-     "reply": "Probably sitting in the field with the engine running, and somebody's going to have a real confusing morning.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "dale_reaper.voice.md",
+  "arc": {
+    "shape": "faith",
+    "alt": "burnout"
   },
-  {
-   "id": "seed_packet",
-   "stage": 1,
-   "open": "This pocket's got a packet of seed wheat in it, {player}. I came through with it. Three years, and I haven't opened it.",
-   "options": [
-    {
-     "text": "Why not?",
-     "reply": "Because once it's in the ground, that's it. If the ground's bad, it's gone. So far it's safer in my pocket.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "You'll know the right ground.",
-     "reply": "Hope so, I test every field we cross. Write it on the back of seed packets, in pencil. Someday one of them'll be right.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "What kind of wheat?",
-     "reply": "Hard red spring. Good for bread. Folks back home made the best bread in the county out of it.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "You guys went at that like a hailstorm on a soybean field. Lots of noise, and nothing left standing that wanted to be.",
+      "Uff da, I've seen calves get through a gate tidier than that, and calves don't know what a gate is."
+    ],
+    "g_fire_back": [
+      "Coming from the fella who tried to plow a dead field with a sword? I watched you for an hour. It was something.",
+      "Well, that's a deal. You got me there, fair and square."
+    ],
+    "g_pile_on": [
+      "Same mistake twice in one season, you guys. My dad would've made us walk the whole field again.",
+      "That one's going on the back of a seed packet, in pencil, so I remember not to do it."
+    ],
+    "g_peacemake": "Okay, now, you two, take a breath. Weather's going to do what it does no matter how loud you holler, so we might as well sit down.",
+    "g_take_side": "Well, I chewed on it a while, and I'd have to come down where {name} stands.",
+    "g_left_out": "That's alright, you guys go ahead. I've got a row to finish anyhow.",
+    "g_include": "Come on over here and sit a while. Ground's dry on this side, and I've got coffee, sort of.",
+    "g_bad_plan": "Here's my plan, you guys. We wait for the weather to turn. It always turns. Usually takes about a season.",
+    "g_plan_yes": "You bet, that'll work. I'll take the slow end.",
+    "g_plan_no": "Nope, not that one. That's planting before the frost's out, and you lose the whole field doing that.",
+    "g_hype": "Okay, you guys, nice and steady now. One row at a time, nobody hurries, and we bring it all in before dark.",
+    "g_toast": "To you guys, then. To a good harvest, and everybody home for supper.",
+    "g_cheers": "You bet, cheers! And if anybody finds a decent cup of coffee in this place, I owe you a pie.",
+    "g_quiet_line": "Well, that's weather for you.",
+    "g_after_wipe": "Okay, nobody get up yet. Lay there and breathe. That was hail, that's all, and we've had worse and planted again in the spring.",
+    "g_crew": "You guys are my crew now, the ones I'd call at harvest. Back home that's the highest thing you can say about a person.",
+    "g_exasperated": "Uff da, you guys! I said wait for it, nice and slow, and you all went charging off like the elevator was closing early.",
+    "g_love_sharp": "You can read a field from the road, {name}, know what's wrong before you set foot in it. Took me thirty years to learn that.",
+    "g_love_kind": "You load folks' carts before they've opened their mouths, {name}. Back home we'd say you were raised right, and that's about the top of the list.",
+    "g_love_funny": "You make me laugh on a bad day, {name}, and I'm not a laughing man most days. I appreciate it, you bet.",
+    "g_love_brave": "You walk right into the bad ground, {name}, no fuss. That's how the work gets done.",
+    "g_love_steady": "Hail, drought, a flood, and you'd still be standing there, {name}. You'd make a good farmer. Steady's most of it.",
+    "g_love_clever": "You figure things out before they go wrong, {name}. Back home we'd say you can smell the weather.",
+    "g_love_honest": "You tell it straight, {name}, every time. I've got no use for fellas who talk around a thing.",
+    "g_love_quiet": "A whole afternoon on the same row as you, {name}, and neither of us saying much. You bet that's a fine day.",
+    "g_love_fierce": "Once you've set your mind on a thing, {name}, it's planted. Nothing's digging it up.",
+    "g_love_warm": "You're like a church supper, {name}. Everybody comes, everybody eats, and the dishes take till dark.",
+    "g_loved": [
+      "Oh, for cute. Well, thank you. I don't know quite what to do with that.",
+      "That's real kind, you bet. I'll write it on a seed packet so I don't lose it."
+    ],
+    "g_hate_sharp": "You don't need to say it like that, {name}. Folks hear a thing fine when it's said plain and kind.",
+    "g_hate_kind": "I'm alright, I'm alright. Go see to somebody who's actually bleeding.",
+    "g_hate_funny": "Not now, {name}. There's a time for joking, and this isn't it.",
+    "g_hate_brave": "You keep running out ahead, {name}, and I keep walking back for you. Slow down a little, would you.",
+    "g_hate_steady": "Sometimes you've got to plant, {name}, even if the weather's not certain. It never is.",
+    "g_hate_clever": "You're telling me about dirt, {name}? Four generations on the same ground. Pull up a bucket and listen.",
+    "g_hate_honest": "I know I'm slow, {name}. You've said so. Slow brings it in, though, every year.",
+    "g_hate_quiet": "Say something, {name}. I can't help with a thing if you keep it buried.",
+    "g_hate_fierce": "It's not a fight every time, {name}. Most weather you just wait out.",
+    "g_hate_warm": "You're awful loud, {name}, and cheerful, and I'm trying to listen to the ground.",
+    "g_respect": "We don't plow the same way, {name}, no sense pretending. But you held your row when it counted, and I don't forget that.",
+    "g_call_out": "You left your row, {name}, and the whole field came in sideways. That one's on you.",
+    "g_stung": "Uff da, that one landed. Think I'll go rub some dirt between my fingers a while.",
+    "g_concede": "Took me a night and a walk around the field, {name}, but you had the right of it.",
+    "g_nod": "Thanks, you bet. Hold still, I want a look at that cut before it gets dirt in it.",
+    "g_callback_save": "The day you hauled me up out of that dead field, {name}, I couldn't stand. You took your time doing it right, and I noticed.",
+    "g_callback_clutch": "Last two left in the field, {name}, and neither one of us quit. That's a harvest, right there.",
+    "g_callback_callout": "After you gave me a talking to, {name}, I walked the whole field again. Turned out you had it right, and I'm a better hand for it.",
+    "g_former_rivals": "First spring I knew you, {name}, I figured you for a fella in a hurry. I changed my mind, slow, the way I do.",
+    "g_changed": "I took the seed packet out of my pocket today, you guys. Didn't open it. Just looked at it in the light. That's a start, I guess.",
+    "g_unguarded": [
+      "Just us, so okay. I've got a packet of seed wheat in this pocket. I've had it three years. I'm scared to open it and waste it.",
+      "Between you and me, I test every field we walk through. Most of them are past saving. Most, not all."
+    ],
+    "g_clipped": "You bet, sure.",
+    "g_noticed_open": "Well, look at that, it had a beginning and an end and everything. Tell me another one. I've got time.",
+    "arg_ask": [
+      "{player}, you've heard us both. Which way's the wind blowing?",
+      "You decide, {player}, and whoever's wrong wipes everybody's boots tomorrow."
+    ],
+    "arg_backed_me": "Well, I figured so, but it's nice to hear it out loud.",
+    "arg_backed_them": "Well, that's a deal. I'll mull it over.",
+    "arg_stayed_out": "Smart, staying out of that. Some weather you just wait out.",
+    "arg_always_their_side": "You side with them, {player}, every last argument. I can count, slow as I am.",
+    "arg_wallflower": "If nobody's deciding, okay, I'll decide, slow, and we'll all go to bed.",
+    "arg_reject": "No, I'm sorry, I won't sign onto that one.",
+    "arg_grumble": "Well, I'll let it lie, then. Doesn't mean I like the look of it.",
+    "arg_settled": "Well, that's a deal, then, all settled.",
+    "seen_listens": "I talk slow, {player}, real slow, and you wait for every word. That means a lot, you bet.",
+    "seen_truth": "You give folks the bad news plain and kind, {player}. Like the banker who drove out in person when the loan went bad. He was the good one.",
+    "seen_jokes": "When things get tight you get folks laughing, {player}. Back home that's the fella who kept the co-op meeting from a fistfight.",
+    "seen_stays_out": "When folks squabble, {player}, you let it blow over. That's how you handle weather.",
+    "seen_biased": "There's a favourite in this crew, {player}, and the rest have quit asking for anything. Bad for a harvest, that.",
+    "seen_harsh": "You come down on folks like hail, {player}, and some of them are flattened and won't say so.",
+    "seed_right": "That thing you said when we were all laid out flat, {player}, I didn't buy it. A week on, there it was, just like you said.",
+    "seed_remember": "What you said's still sitting in me like a seed waiting on rain, {player}. Haven't decided yet.",
+    "seed_wrong": "I gave your way a real try, {player}, and it didn't take. So it's back to how my dad did it.",
+    "talk_aftermath_near_death": "Hold on a minute, {player}, sit with me. The tornado in oh nine took the barn, and that one came closer.",
+    "talk_aftermath_wipe": "All of us down at once, {player}. Row by row, I've been back over it, looking for where the hail came through.",
+    "talk_aftermath_blame_self": "I was too slow getting over there, {player}, and {name} took it. I'm always slow. This time it mattered.",
+    "talk_aftermath_first_clear": "Every hand came in from the field, {player}! Well, uff da, that's a good harvest. That's a real good harvest.",
+    "talk_development": "Got a question for you, {player}. I've had this seed in my pocket three years. Do you think there's any ground on this world worth putting it in?",
+    "talk_relationship_hard_on": "I got sharp with {name}, {player}, and that's not like me at all. I'll go mend the fence.",
+    "talk_relationship_likes_me": "You figure {name} likes having me around, {player}? Or is the slow fella with the scythe just put up with?",
+    "talk_relationship_acting_off": "{name}'s looking like a field before a dry spell, {player}. Not eating, not talking. I'd keep an eye out.",
+    "talk_relationship_respect_hate": "{name} and I won't ever sit at the same table at harvest, {player}. But they hold their row every time, and I respect that.",
+    "talk_confrontation_favour": "Something's not right, {player}. {name} takes the first share every time, and the crew's noticed.",
+    "talk_confrontation_dislike": "{name} and I don't pull the same way, {player}. Figured you should hear it at the fence before you see it in the field.",
+    "talk_confrontation_risks": "You're walking us into some awful bad ground lately, {player}. I can bring in a lot. Can't bring in everything.",
+    "talk_confrontation_wrong": "I ran {name} down in front of folks, {player}, and that's not how I was raised. I'd like to put it right.",
+    "talk_confrontation_trust": "Do you trust me, {player}? From the back of the field I can see the whole thing, and you don't ask much.",
+    "talk_confrontation_decided": "Turns out my gear's over with {name}, {player}, and I was the last to hear. You just ask, and I'll load the cart myself.",
+    "talk_lands_aftermath": "Thanks, {player}, you bet. I'll check the soil and turn in.",
+    "talk_lands_development": "Maybe so, maybe so. I'll chew on it.",
+    "talk_lands_relationship": "You bet, I'll head over there and talk to them.",
+    "talk_lands_confrontation": "Okay, that's a deal, then.",
+    "talk_shrug_aftermath": "Maybe it'll look different come morning. It usually does.",
+    "talk_shrug_development": "Could be so. Wheat comes up when it's good and ready.",
+    "talk_shrug_relationship": "They'll come around or they won't, the way weather does.",
+    "talk_shrug_confrontation": "Okay, if that's your call. I'll keep watch.",
+    "talk_stings_aftermath": "Uff da, {player}, that was a low one, and I haven't got the strength for it tonight.",
+    "talk_stings_development": "So I'm just the slow fella with the scythe, to you. I'll carry that around a while.",
+    "talk_stings_relationship": "Now that ain't fair, {player}, and you know it.",
+    "talk_stings_confrontation": "That's enough for one night. I'll be out in the row.",
+    "talk_door_closed": "That's me for tonight. I've got a row to finish.",
+    "arc_cracks": "There was a patch of green in a dead field this morning, {player}. Just a weed, nothing worth much. But it came up on its own, out of that ground. I stood there a good while.",
+    "arc_turn": "My kids, Nils and Kari, used to call every Sunday after church, {player}. Fargo and Denver. I keep thinking, if they could see me waiting on this ground, they'd tell me to just plant the darn thing.",
+    "arc_become": "I opened the seed, you guys. Planted a row on the edge of the clean ground, Joan's way, careful and deep. It came up. It came up green.",
+    "arc_failed": "Forget it, {player}. Ground here's past saving. I'll keep the seed in my pocket. Better than wasting it.",
+    "alt_turn": "Argent folks asked me to come in again last night, {player}, and I said one more row. Then one more. The sun came up before I did.",
+    "alt_become": "I'll work the rows, {player}, every night, every one. I don't come in any more. I don't think there's much of me left to come in.",
+    "g_roast_after": "You guys still go at it like a hailstorm on a soybean field, and I'd have every one of you at my harvest table.",
+    "g_after_wipe_after": "Okay, nobody get up yet, breathe. That was bad hail. Then we go see the wheat, it's still coming up green on the clean ground.",
+    "g_toast_after": "To you guys, and to a row of green on bad ground. Didn't think I'd see that here.",
+    "g_crew_after": "You guys are my crew, and you helped bring in the first crop on this whole world. I'll never forget that, you bet.",
+    "g_quiet_line_after": "Well, it's coming up nice.",
+    "g_loved_after": [
+      "Oh, for cute. Thank you, I'll tell the wheat about you.",
+      "That's real kind. Come see the row tomorrow, it's taller."
+    ],
+    "g_roast_alt_after": "That was a hailstorm, you guys. I'll clear it. I'll be out in the rows all night anyhow.",
+    "g_after_wipe_alt_after": "Stay down, breathe. I'll get you up, and then I've got rows to do, and I'll be at them till morning.",
+    "g_toast_alt_after": "To you guys. To one more row. There's always one more row.",
+    "g_crew_alt_after": "You guys are still my crew. I just don't come in from the field much any more, and I'm sorry about that.",
+    "g_quiet_line_alt_after": "Well, one more row.",
+    "g_loved_alt_after": [
+      "That's kind of you. I'll think on it, out in the row tonight.",
+      "Thanks, say it again sometime, when I'm not so tired."
+    ],
+    "lately_lean": "Stood a long while over a weed that came up on its own in a dead field.",
+    "lately_lean_alt": "Works the rows later every night, and the Argent have stopped asking him in.",
+    "lately_set": "Has taken the seed packet out of his pocket a few times, just to look at it.",
+    "lately_set_alt": "Doesn't come in from the fields any more, and sleeps in the furrows.",
+    "lately_done": "Has a row of wheat coming up green on the clean ground, and checks it every morning.",
+    "lately_done_alt": "Still kind and still slow, and there's not much of him left between the rows.",
+    "lately_failed": "Says the ground's past saving, and keeps the seed packet buttoned in his pocket.",
+    "talk_re_aftermath_comfort": "Well, thanks, {player}. Still standing is something, you bet.",
+    "talk_re_aftermath_tough": "Uff da, that's a hard word tonight. A man needs a minute after hail, before he talks about replanting.",
+    "talk_re_aftermath_joke": "Oh, not tonight, {player}. That one's not funny yet, give it a season.",
+    "talk_re_aftermath_honest": "Well, here's how it looked to me. We went in like a storm front, all at once, and nobody waited on the weather.",
+    "talk_re_aftermath_listen": "Thanks for sitting a spell. Not much to say, just rubbing the dirt off my hands, you know.",
+    "talk_re_clear_comfort": "Well, you bet I will. Hotdish for everybody, if I can find tater tots on this world.",
+    "talk_re_clear_tough": "Oh, for cute, a lecture already. Let a farmer enjoy one good harvest before the next drought.",
+    "talk_re_clear_joke": "Bigger bag, sure, that's a deal. I'll write it on a seed packet so I don't forget.",
+    "talk_re_clear_honest": "Well, thanks, {player}, but it was all of you guys. I just walked slow.",
+    "talk_re_clear_listen": "Bringing everybody back out in one piece, like the last pass of harvest with the combine running sweet.",
+    "talk_re_development_comfort": "Well, thanks, {player}. Lighter, you say, that's a nice thing to hear.",
+    "talk_re_development_tough": "Own it, huh. Uff da, a fella doesn't change that fast, you know.",
+    "talk_re_development_joke": "Well, the fire's warm and I'm from Minot. Forty below makes a man sit close.",
+    "talk_re_development_honest": "Kind of like first rain on dry dirt, I guess. You don't believe it till you smell it.",
+    "talk_re_development_listen": "Thanks for letting me ramble. Maybe the ground here isn't past saving, after all.",
+    "talk_re_relationship_comfort": "Well, thanks, {player}. Slow and steady with {name}, then.",
+    "talk_re_relationship_tough": "Straight over there, huh? Uff da, you don't waste words, but okay, {name} and I will have a visit.",
+    "talk_re_relationship_joke": "Oh, that's a good one. {name} would get a kick out of that, you bet.",
+    "talk_re_relationship_honest": "Well, you've got {name} and me about right, I'd say.",
+    "talk_re_relationship_listen": "Thanks for asking. {name} kind of reminds me of a dry spell, everything's fine until it isn't.",
+    "talk_re_confrontation_comfort": "Well, thanks, {player}. That does me good to hear.",
+    "talk_re_confrontation_tough": "Your call, then, I guess. I'll be out in the row a while.",
+    "talk_re_confrontation_joke": "Oh, for cute, you got me grinning. Okay, I'm not mad.",
+    "talk_re_confrontation_honest": "Well, that's honest, and that's a deal, {player}.",
+    "talk_re_confrontation_listen": "Thanks for hearing me out. My side is that everybody gets the same share of the harvest."
   },
-  {
-   "id": "nils_and_kari",
-   "stage": 2,
-   "open": "We've got two kids, Nils and Kari, {player}. Fargo and Denver, both grown. They called every Sunday after church, without fail. Sundays are long out here.",
-   "options": [
+  "history": [
     {
-     "text": "Tell me about them.",
-     "reply": "Nils is an engineer, careful, like me. Kari teaches second grade and talks more than the whole family put together. Good kids, both of them.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_last_pass",
+      "stage": 0,
+      "open": "Two thousand acres of hard red spring wheat outside Minot, {player}, four generations. I was on the combine, last pass of the harvest, when it happened. Paid that combine off the spring before.",
+      "options": [
+        {
+          "text": "You'd paid it off?",
+          "reply": "First time in my life I didn't owe the bank a dime. Went out for steak, on my own dime. And then this happened. Weather, I guess.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Four generations is a long time.",
+          "reply": "My great-grandfather broke the sod with horses. I've still got his pocket watch, back home, if home's still there.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What happened to the combine?",
+          "reply": "Probably sitting in the field with the engine running, and somebody's going to have a real confusing morning.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "You'll hear from them again.",
-     "reply": "Brekke's not a common name, {player}. Any list I see, I run my finger down it twice.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "seed_packet",
+      "stage": 1,
+      "open": "This pocket's got a packet of seed wheat in it, {player}. I came through with it. Three years, and I haven't opened it.",
+      "options": [
+        {
+          "text": "Why not?",
+          "reply": "Because once it's in the ground, that's it. If the ground's bad, it's gone. So far it's safer in my pocket.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "You'll know the right ground.",
+          "reply": "Hope so, I test every field we cross. Write it on the back of seed packets, in pencil. Someday one of them'll be right.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "What kind of wheat?",
+          "reply": "Hard red spring. Good for bread. Folks back home made the best bread in the county out of it.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Did they want the farm?",
-     "reply": "Neither one, and I didn't blame them. You don't wish four generations of hail on your kids.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "nils_and_kari",
+      "stage": 2,
+      "open": "We've got two kids, Nils and Kari, {player}. Fargo and Denver, both grown. They called every Sunday after church, without fail. Sundays are long out here.",
+      "options": [
+        {
+          "text": "Tell me about them.",
+          "reply": "Nils is an engineer, careful, like me. Kari teaches second grade and talks more than the whole family put together. Good kids, both of them.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You'll hear from them again.",
+          "reply": "Brekke's not a common name, {player}. Any list I see, I run my finger down it twice.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "Did they want the farm?",
+          "reply": "Neither one, and I didn't blame them. You don't wish four generations of hail on your kids.",
+          "trust": 3,
+          "impression": "truth"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "Friends get the hard ones, {player}, so here's mine. My wife, Joan. Known her since confirmation class. She ran the county co-op twenty years and knew everybody's business and kept every bit of it to herself. I'm scared she's alone, and nobody's looking after her the way she looked after everybody.",
+      "options": [
+        {
+          "text": "She sounds like she can look after herself.",
+          "reply": "Oh, you bet. She'd be running a co-op here by now. That's how I picture it, anyhow.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me how you met.",
+          "reply": "Confirmation class, she sat behind me and kicked my chair for a year. I married her to make it stop. It didn't work.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "We're sworn, then. Where I come from, that means I'd come help with your harvest, any year, no matter the weather at my place.",
+      "options": [
+        {
+          "text": "And I'd come to yours.",
+          "reply": "Well, that's a deal. Bring a thermos, it gets cold on the combine.",
+          "trust": 3
+        },
+        {
+          "text": "Even in a hailstorm?",
+          "reply": "Especially in a hailstorm. That's when you find out who your neighbours are.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I got it sorted, {player}. Talked it out over a cup.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "Me too, bad blood in a crew's worse than a dry spell.",
+          "trust": 2
+        },
+        {
+          "text": "Who gave in?",
+          "reply": "Me, probably, I'm too slow to stay mad long.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "Friends get the hard ones, {player}, so here's mine. My wife, Joan. Known her since confirmation class. She ran the county co-op twenty years and knew everybody's business and kept every bit of it to herself. I'm scared she's alone, and nobody's looking after her the way she looked after everybody.",
-   "options": [
-    {
-     "text": "She sounds like she can look after herself.",
-     "reply": "Oh, you bet. She'd be running a co-op here by now. That's how I picture it, anyhow.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me how you met.",
-     "reply": "Confirmation class, she sat behind me and kicked my chair for a year. I married her to make it stop. It didn't work.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "We're sworn, then. Where I come from, that means I'd come help with your harvest, any year, no matter the weather at my place.",
-   "options": [
-    {
-     "text": "And I'd come to yours.",
-     "reply": "Well, that's a deal. Bring a thermos, it gets cold on the combine.",
-     "trust": 3
-    },
-    {
-     "text": "Even in a hailstorm?",
-     "reply": "Especially in a hailstorm. That's when you find out who your neighbours are.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I got it sorted, {player}. Talked it out over a cup.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "Me too, bad blood in a crew's worse than a dry spell.",
-     "trust": 2
-    },
-    {
-     "text": "Who gave in?",
-     "reply": "Me, probably, I'm too slow to stay mad long.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

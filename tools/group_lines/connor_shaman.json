@@ -1,279 +1,304 @@
 {
- "voice": "connor_shaman.voice.md",
- "arc": {
-  "shape": "humbled",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "Lads, I've seen seals flopping onto the pier at Kilronan with more grace than the lot of ye managed today.",
-   "Jaysus, that was like watching four eejits try to land a currach in a gale, and the gale winning."
-  ],
-  "g_fire_back": [
-   "Says the fella who fell off a log that wasn't moving. Sure look, I was there, I helped you up.",
-   "Ah, a big wave from a small boat, so. I've been rolled by worse and come up singing."
-  ],
-  "g_pile_on": [
-   "Sure the second go was in the rain, lads, for style, and it was worse.",
-   "Oh, that's going in a song now, God love them, verse one and the chorus."
-  ],
-  "g_peacemake": "Ah, would ye leave it, the pair of ye. A squall blows over in ten minutes, and so will this, so let it.",
-  "g_take_side": "Sorry, a chara, but {name}'s on the right tack there. I'd sail with that.",
-  "g_left_out": "Grand so, go on without me. I'll talk to the wind, it always answers.",
-  "g_include": "Come here, sit in out of it, there's room by the fire and nobody's posh about it.",
-  "g_bad_plan": "Right so, here's my plan. We walk straight into the worst of it, singing, and the weather's so confused it lets us through.",
-  "g_plan_yes": "Grand, let's go, there's a fine breeze for it!",
-  "g_plan_no": "No, lads, feck that. That's the kind of sky my father would've kept the boat in for.",
-  "g_hype": "Up ye get, lads, it's a grand day for it! Wind at our backs, rain in our faces, and nobody turns round.",
-  "g_toast": "To the lot of ye, and to a fine day, and to every one of us back in port, slainte!",
-  "g_cheers": "Slainte, lads, and if anybody's got a proper pint, I'll marry them.",
-  "g_quiet_line": "Ah well, that's the weather for you.",
-  "g_after_wipe": "Down we all went, so, like a boat that's turned turtle. Hold on, catch your breath, and we right her together.",
-  "g_crew": "Ye're my crew now, lads, every one of ye. My father always said a boat's only as good as the hands in her.",
-  "g_exasperated": "Jaysus, lads, there was a squall coming for an hour, I shouted it twice, and ye all just stood in it!",
-  "g_love_sharp": "You've a tongue on you like a north wind, {name}, and you never waste it. I'd want you on the pier when the posh lads come.",
-  "g_love_kind": "You mind people the way my mother minded us, {name}, a jumper and a cup of tea before they've asked.",
-  "g_love_funny": "You'd make a stone wall laugh, {name}, and there's nothing but stone walls on Inis Mor.",
-  "g_love_brave": "You'd go out in any weather, {name}, so you would. That's a fisherman's heart.",
-  "g_love_steady": "Nothing knocks you, {name}, not a gale, not a fool. You'd be grand at the tiller in a big sea.",
-  "g_love_clever": "You read a fight like I read the sky, {name}, before it's even started. Not many can.",
-  "g_love_honest": "You'd tell a man his boat's leaking before he's in it, {name}. Saved more lives than you know, that.",
-  "g_love_quiet": "You'd sit out a storm with me and not say a word, {name}. Bran was the same, God love him.",
-  "g_love_fierce": "You fight like the Atlantic in January, {name}, and I mean that as the highest compliment going.",
-  "g_love_warm": "You're a Friday in the pub with a fiddle going, {name}, so you are. Everybody's warmer when you walk in.",
-  "g_loved": [
-   "Ah, go way out of that, you'll have me blushing under the salt.",
-   "Sure look, that's lovely, a chara, I'll sing you a verse for it, badly."
-  ],
-  "g_hate_sharp": "That tongue of yours could take the paint off a trawler, {name}. Point it at something that deserves it.",
-  "g_hate_kind": "I'm grand, {name}, honest to God, I've been wetter. Stop fussing, I'm not a lamb.",
-  "g_hate_funny": "Not now with the jokes, {name}, there's weather coming, and I'm listening to it.",
-  "g_hate_brave": "You'd go out in any sea, {name}, and that's not brave, that's an eejit with a boat.",
-  "g_hate_steady": "You'd wait for a perfect tide, {name}, till the lobsters died of old age. Go, would you.",
-  "g_hate_clever": "You're explaining the sky to me, {name}? I was reading it in my father's boat at four years old, a chara.",
-  "g_hate_honest": "Aye, I'm soaked, {name}, I know, thanks. Some things don't need announcing in a storm.",
-  "g_hate_quiet": "Give us a word, {name}, one, even a grunt. A silent crew is a crew that's frightened.",
-  "g_hate_fierce": "Ease off, {name}, you'll swamp us all trying to win. It's a crew, not a regatta.",
-  "g_hate_warm": "You've a grand big heart, {name}, but you're giving orders like a man who'd never pull an oar.",
-  "g_respect": "There's no love lost with us, {name}, and there won't be, but you stood like a mooring post in a gale. Credit where it's due.",
-  "g_call_out": "That was on you, {name}, a chara, and I'll say it plain. You went before the wave broke, and I'd called it.",
-  "g_stung": "Fair enough, that's a cold wave. I'll be on the edge, getting some air.",
-  "g_concede": "About last week, {name}, I've had a think, out in the wind, the way I do. You were right, and I was an eejit.",
-  "g_nod": "Ah, thanks, and right back at you. We'll leave it at that, so.",
-  "g_callback_save": "Mind the day you pulled me out, {name}, when I was laughing at that storm right up until it had me. Never laughed at one since, well, not as loud.",
-  "g_callback_clutch": "The two of us upright that day, {name}, nobody else, and me singing the whole way through. Not a word of complaint from you, God love you.",
-  "g_callback_callout": "When you gave out to me that time, {name}, I stood out on the edge in the rain till midnight. Grand rain, it was, cleared my head.",
-  "g_former_rivals": "When we started, {name}, I'd you down as a posh sort, giving orders. Sure you pull the heaviest oar of anyone.",
-  "g_changed": "I turned back from a storm today, lads, because it looked wrong, me of all people. My father wouldn't believe it.",
-  "g_unguarded": [
-   "Only the two of ye, so listen. I've never once been frightened of weather, and lately I wonder should I have been.",
-   "Just the three of us here, so. The laughing's half for the crew, if I'm laughing nobody else panics, and that's how my father did it."
-  ],
-  "g_clipped": "Grand, grand, I'll go and watch the weather.",
-  "g_noticed_open": "Jaysus, a whole yarn, start to finish, with a twist at the end! Go on, again, I'll pour.",
-  "arg_ask": [
-   "Settle it, {player}, would you, before the weather turns. Read it like a sky and you'll see it's me.",
-   "Let {player} call it, lads, fair winds either way, and the loser buys the first pint."
-  ],
-  "arg_backed_me": "Ha, good on you, {player}, I knew you'd read it right.",
-  "arg_backed_them": "Ah, fair winds, {player}, I'll take it. Not every tide comes in your way.",
-  "arg_stayed_out": "Wise man, {player}, stay out of the squall. You'll see the whole thing better from the pier.",
-  "arg_always_their_side": "Them again, {player}, God love you, like a compass that only points one way. I'm noticing it.",
-  "arg_wallflower": "Nobody's calling it, so I'll call it, and I'm calling it my way, and we'll sail on.",
-  "arg_reject": "No, {player}, feck no, not that one. I've watched boats go out on a plan like that, and not all of them came back.",
-  "arg_grumble": "Grand so, I'll leave it be. I'll be singing about it later, though, so ye know.",
-  "arg_settled": "Calm water, lads, the squall's passed, and nobody's overboard. That's a good day on any boat.",
-  "seen_listens": "You hear people out to the end, {player}, even the ones who go on like a ferry announcement. That's patience, that is.",
-  "seen_truth": "Fair forecast every time with you, {player}, no posh about it at all.",
-  "seen_jokes": "When it's blowing a gale you'll find the funny side, {player}, and the whole crew laughs. Same as my father, God love him.",
-  "seen_stays_out": "Not a toe in the squalls from you, {player}. Grand instinct, that, you'd make a fisherman.",
-  "seen_biased": "One person gets the best of the catch, {player}, haul after haul. On a boat that starts a fight, so it does.",
-  "seen_harsh": "You give out to people something terrible, {player}. A crew that's shouted at stops listening, and then it's trouble.",
-  "seed_right": "Your words to me when we'd all gone under, {player}, I hated every one. The sea proved you right twice after.",
-  "seed_remember": "Your words come back to me out on the edge, {player}, when the wind's up. Haven't made my mind up yet.",
-  "seed_wrong": "I gave your way a fair go, {player}, I did. The weather turned on me, so I'm back to my own.",
-  "talk_aftermath_near_death": "{player}, a chara, sit down here a minute. That one nearly took me, and I didn't see it coming, and I always see it coming.",
-  "talk_aftermath_wipe": "The whole crew went under, {player}. I keep looking for the cloud I should have read.",
-  "talk_aftermath_blame_self": "{name} got hit because I was laughing, {player}. Laughing at it, the way I do, instead of watching it.",
-  "talk_aftermath_first_clear": "Every one of us home, {player}, not a soul overboard! Jaysus, I could sing, and I will, badly!",
-  "talk_development": "Something odd, {player}, and tell me straight. I turned back from a storm the other day. Is that sense, or am I getting old?",
-  "talk_relationship_hard_on": "I've been laughing at {name}, {player}, when I should've been listening. They don't like it, and why would they.",
-  "talk_relationship_likes_me": "Is {name} fond of me at all, {player}, or am I just the eejit who's always wet?",
-  "talk_relationship_acting_off": "{name}'s gone grey on me, {player}, like a sky before rain. Something's coming, and they won't say what.",
-  "talk_relationship_respect_hate": "{name} and myself will never be pals, {player}. Still, in a blow, I'd want them at the oars.",
-  "talk_confrontation_favour": "A word, {player}, no harm meant. The best of the catch goes to {name}, haul after haul, and the crew's noticing.",
-  "talk_confrontation_dislike": "{name} and myself are like two currents, {player}, always pulling against each other. Better you hear it from me.",
-  "talk_confrontation_risks": "You're taking us out in weather, {player}, that I'd not take a boat out in. And I'd take a boat out in anything.",
-  "talk_confrontation_wrong": "I had {name} all wrong, {player}, and I said so where people could hear. I'll put it right.",
-  "talk_confrontation_trust": "Would you trust my read on the sky, {player}? I'm never wrong, and you never ask me.",
-  "talk_confrontation_decided": "Gave my kit to {name}, I hear, {player}. Ask a man first, a chara, and he'll hand it over himself.",
-  "talk_lands_aftermath": "Thanks, {player}, a chara. The wind's dropped a bit now.",
-  "talk_lands_development": "Maybe so, maybe so. I'll ask the wind about it.",
-  "talk_lands_relationship": "Fair play, {player}, I'll go and make it right with them.",
-  "talk_lands_confrontation": "Grand, so, that's calm water now.",
-  "talk_shrug_aftermath": "Sure look, we'll see what tomorrow's sky says.",
-  "talk_shrug_development": "Could be, {player}. Tides turn slow.",
-  "talk_shrug_relationship": "They might come round, {player}, or they mightn't. People are like weather, you can't hurry them.",
-  "talk_shrug_confrontation": "Grand, as you like, {player}. I'll keep a weather eye out for us both.",
-  "talk_stings_aftermath": "Ah, {player}, that's a cold wave on a cold night.",
-  "talk_stings_development": "So I'm just the wet eejit on the edge to you. Grand, so, message received.",
-  "talk_stings_relationship": "Ouch, {player}, that's a rough sea. I'll let it blow over.",
-  "talk_stings_confrontation": "Grand, we're finished, then. I'll be on the edge, in the rain.",
-  "talk_door_closed": "That's me done for tonight, {player}. I'll be out on the windward edge if you want me.",
-  "arc_cracks": "There was a storm today, {player}, and for one second, before I laughed, I felt something cold in my belly. Never felt that before.",
-  "arc_turn": "Never frightened of weather, that was always my boast, {player}. Lately I wonder was that the whole problem.",
-  "arc_become": "I was frightened out there today, lads, properly, and I brought every one of ye home. My father would say that's the job.",
-  "arc_failed": "Ah, forget it, {player}. Weather's weather, and I'll laugh at it the way I always have.",
-  "alt_turn": "Somebody got hurt because I laughed, {player}. I can't stop thinking about it, and I can't stop laughing, either.",
-  "alt_become": "I still laugh at every storm, {player}. But it's a thin laugh now, and the crew can hear it.",
-  "g_roast_after": "Lads, that was worse than seals on a pier, and sure I'd still sail with every one of ye.",
-  "g_after_wipe_after": "Turned turtle, the lot of us, but we'll right her. I'm frightened, so I'm watching, and we'll all come home.",
-  "g_toast_after": "To a respectful crew, lads, frightened when it counts, and every one of us home.",
-  "g_crew_after": "Ye're the reason I turn back now, lads. I'd laugh at any storm, but I'll not laugh at losing ye.",
-  "g_quiet_line_after": "Well, respect the weather, so.",
-  "g_loved_after": [
-   "Ah, thanks, a chara. I'll take that, and I'll mean it.",
-   "That's lovely, so it is. You'll get a verse for that."
-  ],
-  "g_roast_alt_after": "Lads, that was a shambles, and I laughed at the storm again, and somebody paid for it again. Thin laugh, that.",
-  "g_after_wipe_alt_after": "Down we all went, so. Up ye get, slowly. I'm still laughing at the weather, lads, only it's not as loud.",
-  "g_toast_alt_after": "Slainte, lads, to the weather, and to the ones it cost. I'm not sure I'm laughing any more.",
-  "g_crew_alt_after": "Ye're my crew, lads, and I'd sail into anything for ye. I'm just not sure ye should sail with me.",
-  "g_quiet_line_alt_after": "Well, the wind's up again.",
-  "g_loved_alt_after": [
-   "Ah, thanks, a chara. I'll try to believe it.",
-   "That's kind, so it is. Shout it over the wind, would you."
-  ],
-  "lately_lean": "Went quiet for a second in the last storm, before he laughed.",
-  "lately_lean_alt": "Laughs at the weather a bit too loudly, and someone's always paying for it.",
-  "lately_set": "Has started turning the boat back when the sky looks wrong.",
-  "lately_set_alt": "Still laughs at storms, then checks who's hurt and goes grey.",
-  "lately_done": "Respects the weather now, and brings every one of the lads home.",
-  "lately_done_alt": "The laugh's still there in every storm, worn thin as old rope.",
-  "lately_failed": "Laughing at every storm again, as if nothing ever happened."
- },
- "history": [
-  {
-   "id": "the_pots",
-   "stage": 0,
-   "open": "Lobster fishing off Inis Mor since I was fourteen, {player}. My father built the boat, and Bran sat in the bow every day, nose into the wind.",
-   "options": [
-    {
-     "text": "What's Inis Mor like?",
-     "reply": "Stone walls and wind and not a tree on the whole island. Grand, so it is, the finest place in the world.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Who's Bran?",
-     "reply": "The best dog that ever sailed, a black and white thing with one ear up. Barked at every seal and lost every argument.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Sounds hard work.",
-     "reply": "It is, so, and I loved every wet minute. My hands haven't been warm since 2005.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "connor_shaman.voice.md",
+  "arc": {
+    "shape": "humbled",
+    "alt": "fray"
   },
-  {
-   "id": "the_jumper",
-   "stage": 1,
-   "open": "My mother knitted every jumper I ever owned, {player}. This is the last of them, and it's had a hard few years.",
-   "options": [
-    {
-     "text": "I'll help you mend it.",
-     "reply": "God love you, a chara, would you really? She'd be scandalised at the state of it.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "She's small and fierce and sure the weather's a personal insult. She'd stand at the door till our boat came in, every day.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "It's seen better days.",
-     "reply": "It has, and so have I, and we're both still grand. That's the Aran way.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Lads, I've seen seals flopping onto the pier at Kilronan with more grace than the lot of ye managed today.",
+      "Jaysus, that was like watching four eejits try to land a currach in a gale, and the gale winning."
+    ],
+    "g_fire_back": [
+      "Says the fella who fell off a log that wasn't moving. Sure look, I was there, I helped you up.",
+      "Ah, a big wave from a small boat, so. I've been rolled by worse and come up singing."
+    ],
+    "g_pile_on": [
+      "Sure the second go was in the rain, lads, for style, and it was worse.",
+      "Oh, that's going in a song now, God love them, verse one and the chorus."
+    ],
+    "g_peacemake": "Ah, would ye leave it, the pair of ye. A squall blows over in ten minutes, and so will this, so let it.",
+    "g_take_side": "Sorry, a chara, but {name}'s on the right tack there. I'd sail with that.",
+    "g_left_out": "Grand so, go on without me. I'll talk to the wind, it always answers.",
+    "g_include": "Come here, sit in out of it, there's room by the fire and nobody's posh about it.",
+    "g_bad_plan": "Right so, here's my plan. We walk straight into the worst of it, singing, and the weather's so confused it lets us through.",
+    "g_plan_yes": "Grand, let's go, there's a fine breeze for it!",
+    "g_plan_no": "No, lads, feck that. That's the kind of sky my father would've kept the boat in for.",
+    "g_hype": "Up ye get, lads, it's a grand day for it! Wind at our backs, rain in our faces, and nobody turns round.",
+    "g_toast": "To the lot of ye, and to a fine day, and to every one of us back in port, slainte!",
+    "g_cheers": "Slainte, lads, and if anybody's got a proper pint, I'll marry them.",
+    "g_quiet_line": "Ah well, that's the weather for you.",
+    "g_after_wipe": "Down we all went, so, like a boat that's turned turtle. Hold on, catch your breath, and we right her together.",
+    "g_crew": "Ye're my crew now, lads, every one of ye. My father always said a boat's only as good as the hands in her.",
+    "g_exasperated": "Jaysus, lads, there was a squall coming for an hour, I shouted it twice, and ye all just stood in it!",
+    "g_love_sharp": "You've a tongue on you like a north wind, {name}, and you never waste it. I'd want you on the pier when the posh lads come.",
+    "g_love_kind": "You mind people the way my mother minded us, {name}, a jumper and a cup of tea before they've asked.",
+    "g_love_funny": "You'd make a stone wall laugh, {name}, and there's nothing but stone walls on Inis Mor.",
+    "g_love_brave": "You'd go out in any weather, {name}, so you would. That's a fisherman's heart.",
+    "g_love_steady": "Nothing knocks you, {name}, not a gale, not a fool. You'd be grand at the tiller in a big sea.",
+    "g_love_clever": "You read a fight like I read the sky, {name}, before it's even started. Not many can.",
+    "g_love_honest": "You'd tell a man his boat's leaking before he's in it, {name}. Saved more lives than you know, that.",
+    "g_love_quiet": "You'd sit out a storm with me and not say a word, {name}. Bran was the same, God love him.",
+    "g_love_fierce": "You fight like the Atlantic in January, {name}, and I mean that as the highest compliment going.",
+    "g_love_warm": "You're a Friday in the pub with a fiddle going, {name}, so you are. Everybody's warmer when you walk in.",
+    "g_loved": [
+      "Ah, go way out of that, you'll have me blushing under the salt.",
+      "Sure look, that's lovely, a chara, I'll sing you a verse for it, badly."
+    ],
+    "g_hate_sharp": "That tongue of yours could take the paint off a trawler, {name}. Point it at something that deserves it.",
+    "g_hate_kind": "I'm grand, {name}, honest to God, I've been wetter. Stop fussing, I'm not a lamb.",
+    "g_hate_funny": "Not now with the jokes, {name}, there's weather coming, and I'm listening to it.",
+    "g_hate_brave": "You'd go out in any sea, {name}, and that's not brave, that's an eejit with a boat.",
+    "g_hate_steady": "You'd wait for a perfect tide, {name}, till the lobsters died of old age. Go, would you.",
+    "g_hate_clever": "You're explaining the sky to me, {name}? I was reading it in my father's boat at four years old, a chara.",
+    "g_hate_honest": "Aye, I'm soaked, {name}, I know, thanks. Some things don't need announcing in a storm.",
+    "g_hate_quiet": "Give us a word, {name}, one, even a grunt. A silent crew is a crew that's frightened.",
+    "g_hate_fierce": "Ease off, {name}, you'll swamp us all trying to win. It's a crew, not a regatta.",
+    "g_hate_warm": "You've a grand big heart, {name}, but you're giving orders like a man who'd never pull an oar.",
+    "g_respect": "There's no love lost with us, {name}, and there won't be, but you stood like a mooring post in a gale. Credit where it's due.",
+    "g_call_out": "That was on you, {name}, a chara, and I'll say it plain. You went before the wave broke, and I'd called it.",
+    "g_stung": "Fair enough, that's a cold wave. I'll be on the edge, getting some air.",
+    "g_concede": "About last week, {name}, I've had a think, out in the wind, the way I do. You were right, and I was an eejit.",
+    "g_nod": "Ah, thanks, and right back at you. We'll leave it at that, so.",
+    "g_callback_save": "Mind the day you pulled me out, {name}, when I was laughing at that storm right up until it had me. Never laughed at one since, well, not as loud.",
+    "g_callback_clutch": "The two of us upright that day, {name}, nobody else, and me singing the whole way through. Not a word of complaint from you, God love you.",
+    "g_callback_callout": "When you gave out to me that time, {name}, I stood out on the edge in the rain till midnight. Grand rain, it was, cleared my head.",
+    "g_former_rivals": "When we started, {name}, I'd you down as a posh sort, giving orders. Sure you pull the heaviest oar of anyone.",
+    "g_changed": "I turned back from a storm today, lads, because it looked wrong, me of all people. My father wouldn't believe it.",
+    "g_unguarded": [
+      "Only the two of ye, so listen. I've never once been frightened of weather, and lately I wonder should I have been.",
+      "Just the three of us here, so. The laughing's half for the crew, if I'm laughing nobody else panics, and that's how my father did it."
+    ],
+    "g_clipped": "Grand, grand, I'll go and watch the weather.",
+    "g_noticed_open": "Jaysus, a whole yarn, start to finish, with a twist at the end! Go on, again, I'll pour.",
+    "arg_ask": [
+      "Settle it, {player}, would you, before the weather turns. Read it like a sky and you'll see it's me.",
+      "Let {player} call it, lads, fair winds either way, and the loser buys the first pint."
+    ],
+    "arg_backed_me": "Ha, good on you, {player}, I knew you'd read it right.",
+    "arg_backed_them": "Ah, fair winds, {player}, I'll take it. Not every tide comes in your way.",
+    "arg_stayed_out": "Wise man, {player}, stay out of the squall. You'll see the whole thing better from the pier.",
+    "arg_always_their_side": "Them again, {player}, God love you, like a compass that only points one way. I'm noticing it.",
+    "arg_wallflower": "Nobody's calling it, so I'll call it, and I'm calling it my way, and we'll sail on.",
+    "arg_reject": "No, {player}, feck no, not that one. I've watched boats go out on a plan like that, and not all of them came back.",
+    "arg_grumble": "Grand so, I'll leave it be. I'll be singing about it later, though, so ye know.",
+    "arg_settled": "Calm water, lads, the squall's passed, and nobody's overboard. That's a good day on any boat.",
+    "seen_listens": "You hear people out to the end, {player}, even the ones who go on like a ferry announcement. That's patience, that is.",
+    "seen_truth": "Fair forecast every time with you, {player}, no posh about it at all.",
+    "seen_jokes": "When it's blowing a gale you'll find the funny side, {player}, and the whole crew laughs. Same as my father, God love him.",
+    "seen_stays_out": "Not a toe in the squalls from you, {player}. Grand instinct, that, you'd make a fisherman.",
+    "seen_biased": "One person gets the best of the catch, {player}, haul after haul. On a boat that starts a fight, so it does.",
+    "seen_harsh": "You give out to people something terrible, {player}. A crew that's shouted at stops listening, and then it's trouble.",
+    "seed_right": "Your words to me when we'd all gone under, {player}, I hated every one. The sea proved you right twice after.",
+    "seed_remember": "Your words come back to me out on the edge, {player}, when the wind's up. Haven't made my mind up yet.",
+    "seed_wrong": "I gave your way a fair go, {player}, I did. The weather turned on me, so I'm back to my own.",
+    "talk_aftermath_near_death": "{player}, a chara, sit down here a minute. That one nearly took me, and I didn't see it coming, and I always see it coming.",
+    "talk_aftermath_wipe": "The whole crew went under, {player}. I keep looking for the cloud I should have read.",
+    "talk_aftermath_blame_self": "{name} got hit because I was laughing, {player}. Laughing at it, the way I do, instead of watching it.",
+    "talk_aftermath_first_clear": "Every one of us home, {player}, not a soul overboard! Jaysus, I could sing, and I will, badly!",
+    "talk_development": "Something odd, {player}, and tell me straight. I turned back from a storm the other day. Is that sense, or am I getting old?",
+    "talk_relationship_hard_on": "I've been laughing at {name}, {player}, when I should've been listening. They don't like it, and why would they.",
+    "talk_relationship_likes_me": "Is {name} fond of me at all, {player}, or am I just the eejit who's always wet?",
+    "talk_relationship_acting_off": "{name}'s gone grey on me, {player}, like a sky before rain. Something's coming, and they won't say what.",
+    "talk_relationship_respect_hate": "{name} and myself will never be pals, {player}. Still, in a blow, I'd want them at the oars.",
+    "talk_confrontation_favour": "A word, {player}, no harm meant. The best of the catch goes to {name}, haul after haul, and the crew's noticing.",
+    "talk_confrontation_dislike": "{name} and myself are like two currents, {player}, always pulling against each other. Better you hear it from me.",
+    "talk_confrontation_risks": "You're taking us out in weather, {player}, that I'd not take a boat out in. And I'd take a boat out in anything.",
+    "talk_confrontation_wrong": "I had {name} all wrong, {player}, and I said so where people could hear. I'll put it right.",
+    "talk_confrontation_trust": "Would you trust my read on the sky, {player}? I'm never wrong, and you never ask me.",
+    "talk_confrontation_decided": "Gave my kit to {name}, I hear, {player}. Ask a man first, a chara, and he'll hand it over himself.",
+    "talk_lands_aftermath": "Thanks, {player}, a chara. The wind's dropped a bit now.",
+    "talk_lands_development": "Maybe so, maybe so. I'll ask the wind about it.",
+    "talk_lands_relationship": "Fair play, {player}, I'll go and make it right with them.",
+    "talk_lands_confrontation": "Grand, so, that's calm water now.",
+    "talk_shrug_aftermath": "Sure look, we'll see what tomorrow's sky says.",
+    "talk_shrug_development": "Could be, {player}. Tides turn slow.",
+    "talk_shrug_relationship": "They might come round, {player}, or they mightn't. People are like weather, you can't hurry them.",
+    "talk_shrug_confrontation": "Grand, as you like, {player}. I'll keep a weather eye out for us both.",
+    "talk_stings_aftermath": "Ah, {player}, that's a cold wave on a cold night.",
+    "talk_stings_development": "So I'm just the wet eejit on the edge to you. Grand, so, message received.",
+    "talk_stings_relationship": "Ouch, {player}, that's a rough sea. I'll let it blow over.",
+    "talk_stings_confrontation": "Grand, we're finished, then. I'll be on the edge, in the rain.",
+    "talk_door_closed": "That's me done for tonight, {player}. I'll be out on the windward edge if you want me.",
+    "arc_cracks": "There was a storm today, {player}, and for one second, before I laughed, I felt something cold in my belly. Never felt that before.",
+    "arc_turn": "Never frightened of weather, that was always my boast, {player}. Lately I wonder was that the whole problem.",
+    "arc_become": "I was frightened out there today, lads, properly, and I brought every one of ye home. My father would say that's the job.",
+    "arc_failed": "Ah, forget it, {player}. Weather's weather, and I'll laugh at it the way I always have.",
+    "alt_turn": "Somebody got hurt because I laughed, {player}. I can't stop thinking about it, and I can't stop laughing, either.",
+    "alt_become": "I still laugh at every storm, {player}. But it's a thin laugh now, and the crew can hear it.",
+    "g_roast_after": "Lads, that was worse than seals on a pier, and sure I'd still sail with every one of ye.",
+    "g_after_wipe_after": "Turned turtle, the lot of us, but we'll right her. I'm frightened, so I'm watching, and we'll all come home.",
+    "g_toast_after": "To a respectful crew, lads, frightened when it counts, and every one of us home.",
+    "g_crew_after": "Ye're the reason I turn back now, lads. I'd laugh at any storm, but I'll not laugh at losing ye.",
+    "g_quiet_line_after": "Well, respect the weather, so.",
+    "g_loved_after": [
+      "Ah, thanks, a chara. I'll take that, and I'll mean it.",
+      "That's lovely, so it is. You'll get a verse for that."
+    ],
+    "g_roast_alt_after": "Lads, that was a shambles, and I laughed at the storm again, and somebody paid for it again. Thin laugh, that.",
+    "g_after_wipe_alt_after": "Down we all went, so. Up ye get, slowly. I'm still laughing at the weather, lads, only it's not as loud.",
+    "g_toast_alt_after": "Slainte, lads, to the weather, and to the ones it cost. I'm not sure I'm laughing any more.",
+    "g_crew_alt_after": "Ye're my crew, lads, and I'd sail into anything for ye. I'm just not sure ye should sail with me.",
+    "g_quiet_line_alt_after": "Well, the wind's up again.",
+    "g_loved_alt_after": [
+      "Ah, thanks, a chara. I'll try to believe it.",
+      "That's kind, so it is. Shout it over the wind, would you."
+    ],
+    "lately_lean": "Went quiet for a second in the last storm, before he laughed.",
+    "lately_lean_alt": "Laughs at the weather a bit too loudly, and someone's always paying for it.",
+    "lately_set": "Has started turning the boat back when the sky looks wrong.",
+    "lately_set_alt": "Still laughs at storms, then checks who's hurt and goes grey.",
+    "lately_done": "Respects the weather now, and brings every one of the lads home.",
+    "lately_done_alt": "The laugh's still there in every storm, worn thin as old rope.",
+    "lately_failed": "Laughing at every storm again, as if nothing ever happened.",
+    "talk_re_aftermath_comfort": "Ah, thanks, a chara, sure that helps. We're all still afloat, and that's the main thing.",
+    "talk_re_aftermath_tough": "Right so, the lecture already? Give a man a minute to wring out his jumper first.",
+    "talk_re_aftermath_joke": "Ha, Jaysus, you're a terror! Sure, if I'm laughing I'm not drowning.",
+    "talk_re_aftermath_honest": "Right, so here's how I saw it. The squall came in the second room and I never read the sky for it.",
+    "talk_re_aftermath_listen": "Thanks, a chara, sit there so. Let me just sniff the air a while and settle.",
+    "talk_re_clear_comfort": "Grand, I will, so! I'm going to sing about it, badly, in two languages.",
+    "talk_re_clear_tough": "Ah, give over, a chara. One fine evening before the next gale, sure where's the harm?",
+    "talk_re_clear_joke": "Right so, bigger bag, and I'll bring the fiddle! Same time tomorrow, lads.",
+    "talk_re_clear_honest": "Ah, go way out of that. Sure I only shouted the weather, the lot of ye did the work.",
+    "talk_re_clear_listen": "Coming out with the wind soft and every one of ye grinning. Like rounding the head in a flat calm.",
+    "talk_re_development_comfort": "Ah, thanks, a chara, that's a kind word. Maybe the sea's teaching me a few manners.",
+    "talk_re_development_tough": "Own it, is it? Easy said, a chara, when you're not the one learning respect at my age.",
+    "talk_re_development_joke": "Ha, the fire's the only dry spot on this whole world, sure who could blame me!",
+    "talk_re_development_honest": "Like the first time I turned the boat back for a sky, I suppose. Felt like losing, and it was the right call.",
+    "talk_re_development_listen": "Thanks for the ear, a chara. Thinking on it, the weather's not a game anymore, and that's new for me.",
+    "talk_re_relationship_comfort": "Ah, thanks, that lifts me. Gentle as a flat sea with {name} from now on, so.",
+    "talk_re_relationship_tough": "Straight to {name}, is it? Fair enough, though you could've said it softer, a chara.",
+    "talk_re_relationship_joke": "Ha, you're a divil! Sure {name}'d split their sides at that, God love them.",
+    "talk_re_relationship_honest": "Right so, that's {name} and me in one go. Can't argue with a good forecast.",
+    "talk_re_relationship_listen": "Thanks for asking, a chara. {name} goes quiet the way the sea does before something comes in.",
+    "talk_re_confrontation_comfort": "Ah, thanks, a chara. That's the right thing to say, and I'll take it.",
+    "talk_re_confrontation_tough": "Right so, your call, and that's that. I'll be out on the edge a while, in the rain.",
+    "talk_re_confrontation_joke": "Ha, you eejit, you got me laughing! Sure how can I stay cross now?",
+    "talk_re_confrontation_honest": "Fair play, that's straight, and I respect straight.",
+    "talk_re_confrontation_listen": "Thanks for hearing me out. My side is just that a crew's a crew, lads, nobody gets the dry seat every time."
   },
-  {
-   "id": "the_sky",
-   "stage": 2,
-   "open": "My father had me reading the sky in the boat at four years old, {player}. And he taught me never to be frightened of it. I'm starting to wonder was that the right lesson.",
-   "options": [
+  "history": [
     {
-     "text": "Why are you wondering?",
-     "reply": "The storms here are bigger, so. And a fella who's never afraid doesn't turn back when he should.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_pots",
+      "stage": 0,
+      "open": "Lobster fishing off Inis Mor since I was fourteen, {player}. My father built the boat, and Bran sat in the bow every day, nose into the wind.",
+      "options": [
+        {
+          "text": "What's Inis Mor like?",
+          "reply": "Stone walls and wind and not a tree on the whole island. Grand, so it is, the finest place in the world.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Who's Bran?",
+          "reply": "The best dog that ever sailed, a black and white thing with one ear up. Barked at every seal and lost every argument.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Sounds hard work.",
+          "reply": "It is, so, and I loved every wet minute. My hands haven't been warm since 2005.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Fear keeps people alive.",
-     "reply": "It does, so. My father knew that too, I think, he just never told me.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_jumper",
+      "stage": 1,
+      "open": "My mother knitted every jumper I ever owned, {player}. This is the last of them, and it's had a hard few years.",
+      "options": [
+        {
+          "text": "I'll help you mend it.",
+          "reply": "God love you, a chara, would you really? She'd be scandalised at the state of it.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "She's small and fierce and sure the weather's a personal insult. She'd stand at the door till our boat came in, every day.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "It's seen better days.",
+          "reply": "It has, and so have I, and we're both still grand. That's the Aran way.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "I'll be frightened with you.",
-     "reply": "Ah, would you? That's a grand offer, a chara. Two frightened men in a boat is a crew.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_sky",
+      "stage": 2,
+      "open": "My father had me reading the sky in the boat at four years old, {player}. And he taught me never to be frightened of it. I'm starting to wonder was that the right lesson.",
+      "options": [
+        {
+          "text": "Why are you wondering?",
+          "reply": "The storms here are bigger, so. And a fella who's never afraid doesn't turn back when he should.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Fear keeps people alive.",
+          "reply": "It does, so. My father knew that too, I think, he just never told me.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "I'll be frightened with you.",
+          "reply": "Ah, would you? That's a grand offer, a chara. Two frightened men in a boat is a crew.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so here's one I've told nobody, {player}. In 2017 a squall came over and I laughed at it, and a young lad on my boat went over the side because he trusted me. I got him back, by a hair.",
+      "options": [
+        {
+          "text": "You got him back.",
+          "reply": "I did, God be thanked. But he trusted me, and I laughed, and I've never forgotten his face in the water.",
+          "trust": 3
+        },
+        {
+          "text": "That's why you want to learn fear.",
+          "reply": "That's it exactly, a chara. You've the measure of me now.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, {player}, you and me. On Inis Mor that'd mean a place in my boat any day, any weather, and a seat at my mother's table.",
+      "options": [
+        {
+          "text": "I'll take the boat.",
+          "reply": "Good man, and you'll take the table too, she'd not hear of anything else.",
+          "trust": 3
+        },
+        {
+          "text": "Any weather?",
+          "reply": "Any weather at all, and now I'll be frightened for the both of us, so you'll be safe.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and myself had it out, {player}, on the windward edge, in the rain. We're grand now.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "So am I. A crew with a row in it is a boat with a leak.",
+          "trust": 2
+        },
+        {
+          "text": "In the rain?",
+          "reply": "Where else would you settle a thing? Clears the air, a good soaking.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so here's one I've told nobody, {player}. In 2017 a squall came over and I laughed at it, and a young lad on my boat went over the side because he trusted me. I got him back, by a hair.",
-   "options": [
-    {
-     "text": "You got him back.",
-     "reply": "I did, God be thanked. But he trusted me, and I laughed, and I've never forgotten his face in the water.",
-     "trust": 3
-    },
-    {
-     "text": "That's why you want to learn fear.",
-     "reply": "That's it exactly, a chara. You've the measure of me now.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, {player}, you and me. On Inis Mor that'd mean a place in my boat any day, any weather, and a seat at my mother's table.",
-   "options": [
-    {
-     "text": "I'll take the boat.",
-     "reply": "Good man, and you'll take the table too, she'd not hear of anything else.",
-     "trust": 3
-    },
-    {
-     "text": "Any weather?",
-     "reply": "Any weather at all, and now I'll be frightened for the both of us, so you'll be safe.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and myself had it out, {player}, on the windward edge, in the rain. We're grand now.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "So am I. A crew with a row in it is a boat with a leak.",
-     "trust": 2
-    },
-    {
-     "text": "In the rain?",
-     "reply": "Where else would you settle a thing? Clears the air, a good soaking.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

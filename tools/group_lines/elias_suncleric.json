@@ -1,279 +1,304 @@
 {
- "voice": "elias_suncleric.voice.md",
- "arc": {
-  "shape": "voice",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "Mis panas, I've seen bikes with no brakes come down the hill on Avenida Duarte in better shape than we just did.",
-   "That was four bikes in pieces and nobody knows whose bolts are whose, hermano. My cousin would've cried."
-  ],
-  "g_fire_back": [
-   "This from the guy who tried to fix his shield with a rock. I saw it, mi pana. The shield saw it too.",
-   "Ha, que lo que, you got under the guard on that one. I'll take it."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, mis panas. In the workshop we'd write it on the wall in grease so nobody forgets.",
-   "Cono, I'm going to be telling Junior about that one for years, if I ever see him."
-  ],
-  "g_peacemake": "Tranquilo, tranquilo, both of you. Put the tools down a minute. Nobody ever fixed anything by throwing the wrench.",
-  "g_take_side": "Sorry, hermano, but {name}'s engine runs better on this one. I listened properly, I promise.",
-  "g_left_out": "Go on, mis panas, I'll be at the bench. Something's always loose.",
-  "g_include": "Come stand behind me, hermano, it's the safest spot on the field. I'm sorry I'm in the way of the view.",
-  "g_bad_plan": "My plan, mis panas: I stand in front, everybody hits me, I say sorry for being in the way, and they get confused and leave.",
-  "g_plan_yes": "Tranquilo, that'll run. I've got the front.",
-  "g_plan_no": "No, hermano, that plan's a chain with no tension. It's coming off the first hill.",
-  "g_hype": "Okay, mis panas, everybody behind me, nice and calm. I've got this side. Take your time, no rush.",
-  "g_toast": "To mis panas, every one of you, and to a day where everybody's engine kept running.",
-  "g_cheers": "Salud, mis panas! And if anybody finds a cold Presidente on this world, I'll fix anything you want, free.",
-  "g_quiet_line": "Well, that one needs a new part.",
-  "g_after_wipe": "Everybody stay where you fell, breathe, I've got you. Nothing's broken that won't fix. Then we tune up and ride.",
-  "g_crew": "You're my workshop now, mis panas, the people I'd share a tin roof with. Back home that's family.",
-  "g_exasperated": "Diache, mis panas! I said wait behind me, I said it nicely, and you all went past me like motoconchos at a red light.",
-  "g_love_sharp": "You hear what's wrong before anybody else, {name}, like a bad chain from across the street. That's a gift.",
-  "g_love_kind": "You patch people up and never make a show of it, {name}. Junior would have put you on the payroll.",
-  "g_love_funny": "You crack a joke when the ride's going badly, {name}, and then it goes better. I've never worked out the mechanism.",
-  "g_love_brave": "You stand next to me at the front, {name}, when you don't have to. Sorry, that's my spot, but thank you.",
-  "g_love_steady": "Your hands are steady in the bad stuff, {name}. I'd let you work on my bike, and I don't let anybody.",
-  "g_love_clever": "You can tell what's wrong with an engine by looking at the oil, {name}. Most people have to take the whole thing apart.",
-  "g_love_honest": "You tell me what's broken, {name}, including when the broken thing is me. I need that.",
-  "g_love_quiet": "An afternoon working next to you without saying anything, {name}, is like the workshop when the radio's finally off.",
-  "g_love_fierce": "Once you've got hold of something, {name}, it stays held. You'd make a good clamp, hermano, I mean that kindly.",
-  "g_love_warm": "You're like a Saturday on the Malecon, {name}, music everywhere and everybody out.",
-  "g_loved": [
-   "Ay, hermano, stop, I'll drop the mirror.",
-   "That's kind, mi pana. Into the toolbox it goes, the good drawer."
-  ],
-  "g_hate_sharp": "Easy, easy, {name}. A bike can hear it's broken without you kicking it.",
-  "g_hate_kind": "I'm fine, hermano, it's a dent. Go look after somebody who's actually leaking.",
-  "g_hate_funny": "Not now, {name}, I'm holding the line. Tell me after, I'll laugh twice.",
-  "g_hate_brave": "You keep running out in front of me, {name}. That's my job, hermano. Let me do my job.",
-  "g_hate_steady": "Sometimes you've just got to start the engine, {name}, even if it's not perfect.",
-  "g_hate_clever": "Are you explaining tolerances to me, {name}? Twelve years under bikes, hermano. Sit, I'll show you.",
-  "g_hate_honest": "Yeah, I know, {name}, I apologise too much. You've said it. Sorry, there, I did it again.",
-  "g_hate_quiet": "Talk to me, {name}, dime. I can't fix what you won't tell me is broken.",
-  "g_hate_fierce": "Not everything needs hitting, {name}. Sometimes it's just loose, and you tighten it.",
-  "g_hate_warm": "All that noise, {name}, all that sunshine, and I can't hear the engine.",
-  "g_respect": "You and me don't run smooth together, {name}, no sense hiding it. But you held my flank when I was taking everything, and I won't forget that.",
-  "g_call_out": "That one was yours, {name}, sorry. You came out from behind me, and I couldn't cover you there.",
-  "g_stung": "Ay, that one got in. I'll go take something apart.",
-  "g_concede": "Your call was the right one, {name}, and I argued it. I slept on it, and you had it, hermano.",
-  "g_nod": "Gracias, mi pana, and you too. Now hold still, let me check you in the mirror.",
-  "g_callback_save": "The day you pulled me back, {name}, I'd been taking hits for everybody and my legs were gone. You held on the whole way. I owe you a whole bike.",
-  "g_callback_clutch": "Just you and me still upright, {name}, and nobody lost their head. That's a sweet engine, that.",
-  "g_callback_callout": "After you gave it to me straight, {name}, I took the whole thing apart in my head and put it back right, gracias.",
-  "g_former_rivals": "Back at the start, {name}, I'd decided you'd never wait for anybody. I've rebuilt that opinion since.",
-  "g_changed": "I let somebody see the shelter drawing today, mis panas. Four walls and a stove. I'm still shaking a little, look.",
-  "g_unguarded": [
-   "Just us, so okay. People say I coped well, and everybody agrees. I think I just haven't got to it yet. It's still sitting somewhere, waiting.",
-   "Between us, I've drawn a shelter for the crossing down the coast, where people get caught in storms. I haven't shown anybody, because they'll ask who it's for."
-  ],
-  "g_clipped": "Tranquilo, sure, hermano.",
-  "g_noticed_open": "Que lo que, that story ran the whole road without stalling once! Another, mi pana, I'll fix something while you talk.",
-  "arg_ask": [
-   "{player}, hermano, you've heard both of us. Tell us whose engine's running right.",
-   "Let {player} sort it, mis panas, and whoever loses cleans the tools."
-  ],
-  "arg_backed_me": "Gracias, hermano, I thought so.",
-  "arg_backed_them": "Tranquilo, fair enough. I'll take another look.",
-  "arg_stayed_out": "Smart, staying out from under that one.",
-  "arg_always_their_side": "It's their side every time with you, {player}. I've got a mirror, mi pana, I see things.",
-  "arg_wallflower": "Nobody wants to pick? Then I'll pick, and I'm sorry in advance.",
-  "arg_reject": "Sorry, hermano, I can't sign off on that one.",
-  "arg_grumble": "Okay, it stays on the bench, but it's still making a funny noise.",
-  "arg_settled": "Fixed, mis panas, and nothing left over, good work.",
-  "seen_listens": "You wait while a man finds his words, {player}, even when he stalls three times. That's how you find the real fault.",
-  "seen_truth": "Hard news from you comes gently, {player}. A man hears his engine's done, and in the same breath you're helping him find another.",
-  "seen_jokes": "When it's tense, {player}, you get people laughing, and everybody loosens up. Junior used to do that in the workshop.",
-  "seen_stays_out": "You stay out of the fights, {player}. Sensible of you, hermano.",
-  "seen_biased": "Your best parts keep going to the same bike, {player}, and the rest of the workshop's quit asking. That's how a shop falls apart.",
-  "seen_harsh": "You go at some people like a wrench on a stuck bolt, {player}, and a few of them are stripped now.",
-  "seed_right": "When we were all flat on the ground you told me a thing, {player}, and I didn't want it. A week later it was exactly right.",
-  "seed_remember": "What you told me's still idling in the back of my head, {player}. I haven't put it in gear yet.",
-  "seed_wrong": "I tried it your way, hermano, really. It didn't fit, so I'm back to my own tools.",
-  "talk_aftermath_near_death": "Stay a second, {player}. That was too close. I was in front, and it still got past me.",
-  "talk_aftermath_wipe": "The whole crew on the ground, {player}, and I was the one in front. Like a bike that won't start, I keep checking every part I might have missed.",
-  "talk_aftermath_blame_self": "I'm supposed to be in front of everybody, {player}. I was in the wrong spot, and {name} paid for it.",
-  "talk_aftermath_first_clear": "We all rode out, {player}, the whole crew! Cono, that's a sweet engine. That's a real sweet engine.",
-  "talk_development": "Can I ask you something, hermano? I've drawn a shelter. Everybody's going to ask who it's for. What do I tell them?",
-  "talk_relationship_hard_on": "I bit {name}'s head off today, {player}, which isn't like me. I'll go tighten that back up.",
-  "talk_relationship_likes_me": "Is it me {name} likes, hermano, or just the safe spot behind me?",
-  "talk_relationship_acting_off": "Keep an eye on {name}, hermano. Quiet, not eating, running rough, something's loose.",
-  "talk_relationship_respect_hate": "{name} and me won't ever share a workbench, {player}. But when it counts, they're right there, and I respect that.",
-  "talk_confrontation_favour": "Hermano, a word. The good parts all go to {name}, and the rest of the workshop's watching.",
-  "talk_confrontation_dislike": "{name} and I don't idle well together, {player}. Better it comes from me at the bench than backfires in a fight.",
-  "talk_confrontation_risks": "Rough road after rough road, {player}. Up front I can soak up plenty, not all of it.",
-  "talk_confrontation_wrong": "I said something unfair about {name} where everybody could hear, {player}. Let me put it right where everybody can hear.",
-  "talk_confrontation_trust": "Do you trust me, hermano? I check on all of you in the mirror, every fight, and nobody ever asks what I see.",
-  "talk_confrontation_decided": "Somebody wheeled my gear across to {name}, {player}, and I found out at the bench. Ask, hermano, I'd have done it myself.",
-  "talk_lands_aftermath": "Gracias, {player}, that loosens something. I'll fix something small and sleep.",
-  "talk_lands_development": "Maybe so, hermano. I'll turn it around at the bench.",
-  "talk_lands_relationship": "Tranquilo, you've got it. Tonight I talk to them.",
-  "talk_lands_confrontation": "Tranquilo, then, it's sorted.",
-  "talk_shrug_aftermath": "Maybe it'll run better in the morning.",
-  "talk_shrug_development": "Could be, some repairs take a while.",
-  "talk_shrug_relationship": "Some engines warm up slow, and theirs might.",
-  "talk_shrug_confrontation": "Okay, your call. It stays in the mirror.",
-  "talk_stings_aftermath": "That wasn't kind, hermano, not tonight.",
-  "talk_stings_development": "So I'm just the guy standing in front, to you. That one I'll carry.",
-  "talk_stings_relationship": "Diache, {player}, that's not fair, and you know it.",
-  "talk_stings_confrontation": "That's me finished for the night. You know where the bench is.",
-  "talk_door_closed": "That's me for tonight, mi pana. I'll be at the workbench.",
-  "arc_cracks": "I let somebody see the shelter drawing today, {player}. Just four walls and a stove on a scrap of paper. I was shaking the whole time, and I couldn't tell you why.",
-  "arc_turn": "My grandmother used to say I'd fix everybody's bike before I'd fix my own life, {player}. She took me to church every Sunday. I kept going after she couldn't ask, because I liked the singing, and because then I didn't have to think.",
-  "arc_become": "The shelter's for Yamila, mis panas. For when she comes down the coast. I had a ring in the workshop drawer. I'm saying it out loud now. That's the first time.",
-  "arc_failed": "Forget the drawing, {player}. It's just a drawing. I'll get to it, later.",
-  "alt_turn": "Something snapped in me today, {player}, and I can't find which part. I shouted at a goblin over a bolt. Me, who's been calm for three years, and it all came out over a bolt.",
-  "alt_become": "I'm still in front, {player}, still taking it for everybody. But the calm's gone thin, hermano, like a chain stretched past tolerance, and it snaps at the wrong things.",
-  "g_roast_after": "Mis panas, still the worst riders on any road in Santo Domingo, and I'd build a shelter for every one of you.",
-  "g_after_wipe_after": "Everybody down, breathe, I've got you. Then we go, and I'll tell you on the way about the shelter. I talk about it now.",
-  "g_toast_after": "To mis panas, and to saying things out loud, which beats any repair I ever did for difficulty.",
-  "g_crew_after": "You're my workshop, mis panas, and you know everything now. That's new for a man who keeps things in the toolbox.",
-  "g_quiet_line_after": "Well, out loud, then.",
-  "g_loved_after": [
-   "Gracias, hermano, I'm saying thank you out loud, look at me.",
-   "That's kind, mi pana. I'll tell Yamila about you, when she comes."
-  ],
-  "g_roast_alt_after": "Mis panas, that was a mess, and I've got no calm left for it. Cono, sorry, cono anyway.",
-  "g_after_wipe_alt_after": "Everybody down, stay down. I've got you. I've always got you. I just don't know who's got me.",
-  "g_toast_alt_after": "To mis panas. To getting to it, someday.",
-  "g_crew_alt_after": "You're still my workshop, mis panas. I'm just running rough, and I'm sorry you have to hear the noise.",
-  "g_quiet_line_alt_after": "Well, something's loose.",
-  "g_loved_alt_after": [
-   "Gracias, hermano, I needed that, maybe more than I'm letting on.",
-   "That's kind, hermano. Say it again when I've stopped shaking."
-  ],
-  "lately_lean": "Showed somebody a drawing of a shelter the other day, and his hands shook.",
-  "lately_lean_alt": "Snapped at a goblin over a bolt, which nobody's ever seen him do.",
-  "lately_set": "Talks about the shelter on the coast out loud now, and almost says who it's for.",
-  "lately_set_alt": "Still calm in front of everybody, and short with anyone who asks how he's doing.",
-  "lately_done": "Says out loud who the shelter's for, and has started building it.",
-  "lately_done_alt": "Still stands in front of everyone, and the calm has worn thin at the edges.",
-  "lately_failed": "Has put the drawing away, and says he'll get to it later."
- },
- "history": [
-  {
-   "id": "the_tin_roof",
-   "stage": 0,
-   "open": "Twelve years I fixed motorbikes in Santo Domingo, {player}, with my cousin Junior. A tin roof, four bikes in pieces at any time, and one radio we argued over every single day.",
-   "options": [
-    {
-     "text": "Who won the radio?",
-     "reply": "Junior, always, he'd play merengue at full volume and I'd hum bachata over it. Nobody won, really.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "Every day, hermano. The smell of oil, the rain on the roof, a bike running sweet after you've had it in pieces all week.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "And now you fix people.",
-     "reply": "Same job, mi pana. Find what's loose, tighten it, get them back on the road.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "elias_suncleric.voice.md",
+  "arc": {
+    "shape": "voice",
+    "alt": "fray"
   },
-  {
-   "id": "the_light_and_the_cart",
-   "stage": 1,
-   "open": "The Light showed up in my second year, {player}, while I was fixing a cart. Nothing happened, no sign, no voice. It was just there, like a new tool on the bench.",
-   "options": [
-    {
-     "text": "You don't think it means something?",
-     "reply": "Maybe it does. I'm a mechanic, hermano. I learn its tolerances, and I don't make a show of it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "A cart, of all things.",
-     "reply": "A wheel off a goblin's cart. I've thought about that a lot. I think the Light likes people who fix things.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "What can it take?",
-     "reply": "It can take more than I figured, and less than people think. I learn a little more of it every day.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Mis panas, I've seen bikes with no brakes come down the hill on Avenida Duarte in better shape than we just did.",
+      "That was four bikes in pieces and nobody knows whose bolts are whose, hermano. My cousin would've cried."
+    ],
+    "g_fire_back": [
+      "This from the guy who tried to fix his shield with a rock. I saw it, mi pana. The shield saw it too.",
+      "Ha, que lo que, you got under the guard on that one. I'll take it."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, mis panas. In the workshop we'd write it on the wall in grease so nobody forgets.",
+      "Cono, I'm going to be telling Junior about that one for years, if I ever see him."
+    ],
+    "g_peacemake": "Tranquilo, tranquilo, both of you. Put the tools down a minute. Nobody ever fixed anything by throwing the wrench.",
+    "g_take_side": "Sorry, hermano, but {name}'s engine runs better on this one. I listened properly, I promise.",
+    "g_left_out": "Go on, mis panas, I'll be at the bench. Something's always loose.",
+    "g_include": "Come stand behind me, hermano, it's the safest spot on the field. I'm sorry I'm in the way of the view.",
+    "g_bad_plan": "My plan, mis panas: I stand in front, everybody hits me, I say sorry for being in the way, and they get confused and leave.",
+    "g_plan_yes": "Tranquilo, that'll run. I've got the front.",
+    "g_plan_no": "No, hermano, that plan's a chain with no tension. It's coming off the first hill.",
+    "g_hype": "Okay, mis panas, everybody behind me, nice and calm. I've got this side. Take your time, no rush.",
+    "g_toast": "To mis panas, every one of you, and to a day where everybody's engine kept running.",
+    "g_cheers": "Salud, mis panas! And if anybody finds a cold Presidente on this world, I'll fix anything you want, free.",
+    "g_quiet_line": "Well, that one needs a new part.",
+    "g_after_wipe": "Everybody stay where you fell, breathe, I've got you. Nothing's broken that won't fix. Then we tune up and ride.",
+    "g_crew": "You're my workshop now, mis panas, the people I'd share a tin roof with. Back home that's family.",
+    "g_exasperated": "Diache, mis panas! I said wait behind me, I said it nicely, and you all went past me like motoconchos at a red light.",
+    "g_love_sharp": "You hear what's wrong before anybody else, {name}, like a bad chain from across the street. That's a gift.",
+    "g_love_kind": "You patch people up and never make a show of it, {name}. Junior would have put you on the payroll.",
+    "g_love_funny": "You crack a joke when the ride's going badly, {name}, and then it goes better. I've never worked out the mechanism.",
+    "g_love_brave": "You stand next to me at the front, {name}, when you don't have to. Sorry, that's my spot, but thank you.",
+    "g_love_steady": "Your hands are steady in the bad stuff, {name}. I'd let you work on my bike, and I don't let anybody.",
+    "g_love_clever": "You can tell what's wrong with an engine by looking at the oil, {name}. Most people have to take the whole thing apart.",
+    "g_love_honest": "You tell me what's broken, {name}, including when the broken thing is me. I need that.",
+    "g_love_quiet": "An afternoon working next to you without saying anything, {name}, is like the workshop when the radio's finally off.",
+    "g_love_fierce": "Once you've got hold of something, {name}, it stays held. You'd make a good clamp, hermano, I mean that kindly.",
+    "g_love_warm": "You're like a Saturday on the Malecon, {name}, music everywhere and everybody out.",
+    "g_loved": [
+      "Ay, hermano, stop, I'll drop the mirror.",
+      "That's kind, mi pana. Into the toolbox it goes, the good drawer."
+    ],
+    "g_hate_sharp": "Easy, easy, {name}. A bike can hear it's broken without you kicking it.",
+    "g_hate_kind": "I'm fine, hermano, it's a dent. Go look after somebody who's actually leaking.",
+    "g_hate_funny": "Not now, {name}, I'm holding the line. Tell me after, I'll laugh twice.",
+    "g_hate_brave": "You keep running out in front of me, {name}. That's my job, hermano. Let me do my job.",
+    "g_hate_steady": "Sometimes you've just got to start the engine, {name}, even if it's not perfect.",
+    "g_hate_clever": "Are you explaining tolerances to me, {name}? Twelve years under bikes, hermano. Sit, I'll show you.",
+    "g_hate_honest": "Yeah, I know, {name}, I apologise too much. You've said it. Sorry, there, I did it again.",
+    "g_hate_quiet": "Talk to me, {name}, dime. I can't fix what you won't tell me is broken.",
+    "g_hate_fierce": "Not everything needs hitting, {name}. Sometimes it's just loose, and you tighten it.",
+    "g_hate_warm": "All that noise, {name}, all that sunshine, and I can't hear the engine.",
+    "g_respect": "You and me don't run smooth together, {name}, no sense hiding it. But you held my flank when I was taking everything, and I won't forget that.",
+    "g_call_out": "That one was yours, {name}, sorry. You came out from behind me, and I couldn't cover you there.",
+    "g_stung": "Ay, that one got in. I'll go take something apart.",
+    "g_concede": "Your call was the right one, {name}, and I argued it. I slept on it, and you had it, hermano.",
+    "g_nod": "Gracias, mi pana, and you too. Now hold still, let me check you in the mirror.",
+    "g_callback_save": "The day you pulled me back, {name}, I'd been taking hits for everybody and my legs were gone. You held on the whole way. I owe you a whole bike.",
+    "g_callback_clutch": "Just you and me still upright, {name}, and nobody lost their head. That's a sweet engine, that.",
+    "g_callback_callout": "After you gave it to me straight, {name}, I took the whole thing apart in my head and put it back right, gracias.",
+    "g_former_rivals": "Back at the start, {name}, I'd decided you'd never wait for anybody. I've rebuilt that opinion since.",
+    "g_changed": "I let somebody see the shelter drawing today, mis panas. Four walls and a stove. I'm still shaking a little, look.",
+    "g_unguarded": [
+      "Just us, so okay. People say I coped well, and everybody agrees. I think I just haven't got to it yet. It's still sitting somewhere, waiting.",
+      "Between us, I've drawn a shelter for the crossing down the coast, where people get caught in storms. I haven't shown anybody, because they'll ask who it's for."
+    ],
+    "g_clipped": "Tranquilo, sure, hermano.",
+    "g_noticed_open": "Que lo que, that story ran the whole road without stalling once! Another, mi pana, I'll fix something while you talk.",
+    "arg_ask": [
+      "{player}, hermano, you've heard both of us. Tell us whose engine's running right.",
+      "Let {player} sort it, mis panas, and whoever loses cleans the tools."
+    ],
+    "arg_backed_me": "Gracias, hermano, I thought so.",
+    "arg_backed_them": "Tranquilo, fair enough. I'll take another look.",
+    "arg_stayed_out": "Smart, staying out from under that one.",
+    "arg_always_their_side": "It's their side every time with you, {player}. I've got a mirror, mi pana, I see things.",
+    "arg_wallflower": "Nobody wants to pick? Then I'll pick, and I'm sorry in advance.",
+    "arg_reject": "Sorry, hermano, I can't sign off on that one.",
+    "arg_grumble": "Okay, it stays on the bench, but it's still making a funny noise.",
+    "arg_settled": "Fixed, mis panas, and nothing left over, good work.",
+    "seen_listens": "You wait while a man finds his words, {player}, even when he stalls three times. That's how you find the real fault.",
+    "seen_truth": "Hard news from you comes gently, {player}. A man hears his engine's done, and in the same breath you're helping him find another.",
+    "seen_jokes": "When it's tense, {player}, you get people laughing, and everybody loosens up. Junior used to do that in the workshop.",
+    "seen_stays_out": "You stay out of the fights, {player}. Sensible of you, hermano.",
+    "seen_biased": "Your best parts keep going to the same bike, {player}, and the rest of the workshop's quit asking. That's how a shop falls apart.",
+    "seen_harsh": "You go at some people like a wrench on a stuck bolt, {player}, and a few of them are stripped now.",
+    "seed_right": "When we were all flat on the ground you told me a thing, {player}, and I didn't want it. A week later it was exactly right.",
+    "seed_remember": "What you told me's still idling in the back of my head, {player}. I haven't put it in gear yet.",
+    "seed_wrong": "I tried it your way, hermano, really. It didn't fit, so I'm back to my own tools.",
+    "talk_aftermath_near_death": "Stay a second, {player}. That was too close. I was in front, and it still got past me.",
+    "talk_aftermath_wipe": "The whole crew on the ground, {player}, and I was the one in front. Like a bike that won't start, I keep checking every part I might have missed.",
+    "talk_aftermath_blame_self": "I'm supposed to be in front of everybody, {player}. I was in the wrong spot, and {name} paid for it.",
+    "talk_aftermath_first_clear": "We all rode out, {player}, the whole crew! Cono, that's a sweet engine. That's a real sweet engine.",
+    "talk_development": "Can I ask you something, hermano? I've drawn a shelter. Everybody's going to ask who it's for. What do I tell them?",
+    "talk_relationship_hard_on": "I bit {name}'s head off today, {player}, which isn't like me. I'll go tighten that back up.",
+    "talk_relationship_likes_me": "Is it me {name} likes, hermano, or just the safe spot behind me?",
+    "talk_relationship_acting_off": "Keep an eye on {name}, hermano. Quiet, not eating, running rough, something's loose.",
+    "talk_relationship_respect_hate": "{name} and me won't ever share a workbench, {player}. But when it counts, they're right there, and I respect that.",
+    "talk_confrontation_favour": "Hermano, a word. The good parts all go to {name}, and the rest of the workshop's watching.",
+    "talk_confrontation_dislike": "{name} and I don't idle well together, {player}. Better it comes from me at the bench than backfires in a fight.",
+    "talk_confrontation_risks": "Rough road after rough road, {player}. Up front I can soak up plenty, not all of it.",
+    "talk_confrontation_wrong": "I said something unfair about {name} where everybody could hear, {player}. Let me put it right where everybody can hear.",
+    "talk_confrontation_trust": "Do you trust me, hermano? I check on all of you in the mirror, every fight, and nobody ever asks what I see.",
+    "talk_confrontation_decided": "Somebody wheeled my gear across to {name}, {player}, and I found out at the bench. Ask, hermano, I'd have done it myself.",
+    "talk_lands_aftermath": "Gracias, {player}, that loosens something. I'll fix something small and sleep.",
+    "talk_lands_development": "Maybe so, hermano. I'll turn it around at the bench.",
+    "talk_lands_relationship": "Tranquilo, you've got it. Tonight I talk to them.",
+    "talk_lands_confrontation": "Tranquilo, then, it's sorted.",
+    "talk_shrug_aftermath": "Maybe it'll run better in the morning.",
+    "talk_shrug_development": "Could be, some repairs take a while.",
+    "talk_shrug_relationship": "Some engines warm up slow, and theirs might.",
+    "talk_shrug_confrontation": "Okay, your call. It stays in the mirror.",
+    "talk_stings_aftermath": "That wasn't kind, hermano, not tonight.",
+    "talk_stings_development": "So I'm just the guy standing in front, to you. That one I'll carry.",
+    "talk_stings_relationship": "Diache, {player}, that's not fair, and you know it.",
+    "talk_stings_confrontation": "That's me finished for the night. You know where the bench is.",
+    "talk_door_closed": "That's me for tonight, mi pana. I'll be at the workbench.",
+    "arc_cracks": "I let somebody see the shelter drawing today, {player}. Just four walls and a stove on a scrap of paper. I was shaking the whole time, and I couldn't tell you why.",
+    "arc_turn": "My grandmother used to say I'd fix everybody's bike before I'd fix my own life, {player}. She took me to church every Sunday. I kept going after she couldn't ask, because I liked the singing, and because then I didn't have to think.",
+    "arc_become": "The shelter's for Yamila, mis panas. For when she comes down the coast. I had a ring in the workshop drawer. I'm saying it out loud now. That's the first time.",
+    "arc_failed": "Forget the drawing, {player}. It's just a drawing. I'll get to it, later.",
+    "alt_turn": "Something snapped in me today, {player}, and I can't find which part. I shouted at a goblin over a bolt. Me, who's been calm for three years, and it all came out over a bolt.",
+    "alt_become": "I'm still in front, {player}, still taking it for everybody. But the calm's gone thin, hermano, like a chain stretched past tolerance, and it snaps at the wrong things.",
+    "g_roast_after": "Mis panas, still the worst riders on any road in Santo Domingo, and I'd build a shelter for every one of you.",
+    "g_after_wipe_after": "Everybody down, breathe, I've got you. Then we go, and I'll tell you on the way about the shelter. I talk about it now.",
+    "g_toast_after": "To mis panas, and to saying things out loud, which beats any repair I ever did for difficulty.",
+    "g_crew_after": "You're my workshop, mis panas, and you know everything now. That's new for a man who keeps things in the toolbox.",
+    "g_quiet_line_after": "Well, out loud, then.",
+    "g_loved_after": [
+      "Gracias, hermano, I'm saying thank you out loud, look at me.",
+      "That's kind, mi pana. I'll tell Yamila about you, when she comes."
+    ],
+    "g_roast_alt_after": "Mis panas, that was a mess, and I've got no calm left for it. Cono, sorry, cono anyway.",
+    "g_after_wipe_alt_after": "Everybody down, stay down. I've got you. I've always got you. I just don't know who's got me.",
+    "g_toast_alt_after": "To mis panas. To getting to it, someday.",
+    "g_crew_alt_after": "You're still my workshop, mis panas. I'm just running rough, and I'm sorry you have to hear the noise.",
+    "g_quiet_line_alt_after": "Well, something's loose.",
+    "g_loved_alt_after": [
+      "Gracias, hermano, I needed that, maybe more than I'm letting on.",
+      "That's kind, hermano. Say it again when I've stopped shaking."
+    ],
+    "lately_lean": "Showed somebody a drawing of a shelter the other day, and his hands shook.",
+    "lately_lean_alt": "Snapped at a goblin over a bolt, which nobody's ever seen him do.",
+    "lately_set": "Talks about the shelter on the coast out loud now, and almost says who it's for.",
+    "lately_set_alt": "Still calm in front of everybody, and short with anyone who asks how he's doing.",
+    "lately_done": "Says out loud who the shelter's for, and has started building it.",
+    "lately_done_alt": "Still stands in front of everyone, and the calm has worn thin at the edges.",
+    "lately_failed": "Has put the drawing away, and says he'll get to it later.",
+    "talk_re_aftermath_comfort": "Gracias, hermano, that helps, really. Still running, all of us, like an old bike after a bad road.",
+    "talk_re_aftermath_tough": "Tranquilo, hermano, give me a minute before the lecture. My hands are still tight.",
+    "talk_re_aftermath_joke": "Not tonight, mi pana, please. I was in front, and it isn't funny to me yet.",
+    "talk_re_aftermath_honest": "Okay, here it is, plainly. I was in front, and I took the corner too fast at the second room.",
+    "talk_re_aftermath_listen": "Nothing to add yet, hermano. Let me check everybody with the mirror once more.",
+    "talk_re_clear_comfort": "Gracias, mi pana, I will, with some bachata if anybody hums.",
+    "talk_re_clear_tough": "Tranquilo, hermano, one night of rest before the next repair, please.",
+    "talk_re_clear_joke": "The bag is not the point, hermano. Everybody running sweet, that's the point.",
+    "talk_re_clear_honest": "Gracias, hermano, but it was the whole crew, like a bike, every part matters.",
+    "talk_re_clear_listen": "When we came round the last corner and everybody was still there, purring like a tuned engine.",
+    "talk_re_development_comfort": "Gracias, hermano, that means a lot from you. Lighter, yes, I think so.",
+    "talk_re_development_tough": "Own it, so quick? I'm sorry, hermano, I'm still adjusting the tolerances.",
+    "talk_re_development_joke": "Please, hermano, it was a real question. Even if I'm in the way.",
+    "talk_re_development_honest": "Like a chain that was stretched too far and finally got adjusted. It runs different now.",
+    "talk_re_development_listen": "Gracias for the time. Maybe I'm getting to the thing I've been putting off, poco a poco.",
+    "talk_re_relationship_comfort": "Gracias, hermano, I needed that. With {name}, I'll be gentle, like a careful repair.",
+    "talk_re_relationship_tough": "Straight to {name}, eh? You're hard tonight, hermano, but okay, tonight I talk to them.",
+    "talk_re_relationship_joke": "Please, not about {name}, hermano. I asked you seriously.",
+    "talk_re_relationship_honest": "Si, you see {name} and me right, hermano. Thank you for saying it.",
+    "talk_re_relationship_listen": "{name} and I just run at different speeds, hermano, that's all there is.",
+    "talk_re_confrontation_comfort": "Gracias, hermano, I needed that.",
+    "talk_re_confrontation_tough": "Okay, your call, hermano. The bench and me need a while together.",
+    "talk_re_confrontation_joke": "Please, hermano, not now. I'm sorry, I'll be at the bench.",
+    "talk_re_confrontation_honest": "Gracias, that's honest, and honest I respect, mi pana.",
+    "talk_re_confrontation_listen": "My side is simple, hermano. Every bike in the shop gets the same care."
   },
-  {
-   "id": "abuela",
-   "stage": 2,
-   "open": "My grandmother raised me on church, {player}. Every Sunday, crowded house, a dozen cousins, sancocho after. I kept going when she couldn't ask any more, because I liked the singing.",
-   "options": [
+  "history": [
     {
-     "text": "Was she strict?",
-     "reply": "Strict and sweet at once, hermano. She'd hit you with the spoon and then give you the biggest bowl.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_tin_roof",
+      "stage": 0,
+      "open": "Twelve years I fixed motorbikes in Santo Domingo, {player}, with my cousin Junior. A tin roof, four bikes in pieces at any time, and one radio we argued over every single day.",
+      "options": [
+        {
+          "text": "Who won the radio?",
+          "reply": "Junior, always, he'd play merengue at full volume and I'd hum bachata over it. Nobody won, really.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "Every day, hermano. The smell of oil, the rain on the roof, a bike running sweet after you've had it in pieces all week.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "And now you fix people.",
+          "reply": "Same job, mi pana. Find what's loose, tighten it, get them back on the road.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll find your family.",
-     "reply": "I haven't really looked, {player}. Looking means getting to it. I know that's bad. I'm saying it to you, at least.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_light_and_the_cart",
+      "stage": 1,
+      "open": "The Light showed up in my second year, {player}, while I was fixing a cart. Nothing happened, no sign, no voice. It was just there, like a new tool on the bench.",
+      "options": [
+        {
+          "text": "You don't think it means something?",
+          "reply": "Maybe it does. I'm a mechanic, hermano. I learn its tolerances, and I don't make a show of it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "A cart, of all things.",
+          "reply": "A wheel off a goblin's cart. I've thought about that a lot. I think the Light likes people who fix things.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "What can it take?",
+          "reply": "It can take more than I figured, and less than people think. I learn a little more of it every day.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "What did she want for you?",
-     "reply": "To be happy and go to church. I did one of those every week. She'd say the other one's on me.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "abuela",
+      "stage": 2,
+      "open": "My grandmother raised me on church, {player}. Every Sunday, crowded house, a dozen cousins, sancocho after. I kept going when she couldn't ask any more, because I liked the singing.",
+      "options": [
+        {
+          "text": "Was she strict?",
+          "reply": "Strict and sweet at once, hermano. She'd hit you with the spoon and then give you the biggest bowl.",
+          "trust": 3,
+          "impression": "jokes"
+        },
+        {
+          "text": "You'll find your family.",
+          "reply": "I haven't really looked, {player}. Looking means getting to it. I know that's bad. I'm saying it to you, at least.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "What did she want for you?",
+          "reply": "To be happy and go to church. I did one of those every week. She'd say the other one's on me.",
+          "trust": 3,
+          "impression": "listens"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "We're friends, so here it is, {player}. There's a woman, Yamila. Two years together. I never told my mother, for reasons that seemed important and seem stupid now. I had a ring in the workshop drawer. I was going to ask.",
+      "options": [
+        {
+          "text": "You'll still ask.",
+          "reply": "Maybe, if I ever get to it. Thank you for saying it like it's possible.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "A hairdresser, laughs like a motorbike starting, and she argued with Junior about the radio and won. One night, with a Presidente, I'll tell you everything.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, hermano, in the workshop that means you get the first look at every bike, and I fix yours before anybody's, free, forever.",
+      "options": [
+        {
+          "text": "Then I'll take the front sometimes.",
+          "reply": "No, hermano, the front's mine. But you can stand right behind me. That's the best spot.",
+          "trust": 3
+        },
+        {
+          "text": "And I'll ask who the shelter's for.",
+          "reply": "Ha, you already did. That's why you're sworn.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I fixed it, {player}. Took the whole thing apart and put it back.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "Me too, a rattle like that, you've got to fix it before it gets worse.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised?",
+          "reply": "Me, I always apologise. They did too, though, which was nice.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "We're friends, so here it is, {player}. There's a woman, Yamila. Two years together. I never told my mother, for reasons that seemed important and seem stupid now. I had a ring in the workshop drawer. I was going to ask.",
-   "options": [
-    {
-     "text": "You'll still ask.",
-     "reply": "Maybe, if I ever get to it. Thank you for saying it like it's possible.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "A hairdresser, laughs like a motorbike starting, and she argued with Junior about the radio and won. One night, with a Presidente, I'll tell you everything.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, hermano, in the workshop that means you get the first look at every bike, and I fix yours before anybody's, free, forever.",
-   "options": [
-    {
-     "text": "Then I'll take the front sometimes.",
-     "reply": "No, hermano, the front's mine. But you can stand right behind me. That's the best spot.",
-     "trust": 3
-    },
-    {
-     "text": "And I'll ask who the shelter's for.",
-     "reply": "Ha, you already did. That's why you're sworn.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I fixed it, {player}. Took the whole thing apart and put it back.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "Me too, a rattle like that, you've got to fix it before it gets worse.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised?",
-     "reply": "Me, I always apologise. They did too, though, which was nice.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
