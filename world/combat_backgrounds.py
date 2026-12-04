@@ -292,6 +292,7 @@ ZONE_BACKGROUND = {
     "The Drowned Palace": "dark_dungeon",         # Azshara's palace, half in the sea
     "The Drowned Palace: The Queen's Vault": "dark_dungeon",
     # --- Deadwind Pass (docs/deadwind_brief.md; its own art, sheet H3, 18 Nov 2026) -----------------------
+    "Everlook": "frozen_ruins",
     "Winterspring West": "frozen_ruins",           # the snowfields (no Winterspring set drawn: the frozen ruins fit)
     "Deadwind West": "deadwind_west",             # the dead forest and the Widows' Wood
     "Deadwind East": "deadwind_east",             # the stopped gorge and the rupture

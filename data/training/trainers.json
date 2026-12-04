@@ -32,7 +32,8 @@
     "ct_lowstair": "*",
     "cr_trainer": "*",
     "sc_trainer": "*",
-    "ad_trainer": "*"
+    "ad_trainer": "*",
+    "ct_everlook": "*"
   },
   "profession_trainers": {
     "pt_vot_forge": [
@@ -673,6 +674,33 @@
     "pt_et_cook": [
       "cooking",
       "fishing"
+    ],
+    "pt_ev_works": [
+      "mining",
+      "blacksmithing"
+    ],
+    "pt_ev_engineering": [
+      "engineering"
+    ],
+    "pt_ev_herbs": [
+      "herbalism",
+      "alchemy"
+    ],
+    "pt_ev_hide": [
+      "skinning",
+      "leatherworking"
+    ],
+    "pt_ev_cloth": [
+      "tailoring",
+      "enchanting"
+    ],
+    "pt_ev_fish": [
+      "cooking",
+      "fishing"
+    ],
+    "pt_ev_wood": [
+      "woodcutting",
+      "woodworking"
     ]
   }
 }

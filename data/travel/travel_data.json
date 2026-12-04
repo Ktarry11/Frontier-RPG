@@ -667,6 +667,16 @@
         150
       ],
       "continent": "caelora"
+    },
+    "everlook": {
+      "name": "Everlook",
+      "zone": "Everlook",
+      "master": "ev_flightmaster",
+      "pos": [
+        60,
+        -130
+      ],
+      "continent": "kalimdor"
     }
   },
   "flight_cost": {
@@ -1083,6 +1093,15 @@
     "ls_stablemaster": [
       "mounts",
       "riding"
+    ],
+    "ev_innkeeper": [
+      "inn"
+    ],
+    "ev_flightmaster": [
+      "flight"
+    ],
+    "ev_auctioneer": [
+      "auction"
     ]
   }
 }

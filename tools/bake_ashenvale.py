@@ -1367,6 +1367,19 @@ WINTERSPRING_SHEET.update({
     "av_corrupt_ground": (AV / "corrupted_ground.png", 0.2, (285, 0.30, 0.95), None),
     "av_satyr_earth":    _cl("cl_snow_trampled"),
 })
+#: Everlook (tools/handbuilt_everlook.py): the same snow, with trodden streets, a stone square and goblin planking
+EVERLOOK_SHEET = dict(WINTERSPRING_SHEET)
+EVERLOOK_SHEET.update({
+    "av_road_centre":    _cl("cl_causeway_stones"),
+    "av_road_edge":      _cl("cl_snow_trampled"),
+    "av_plaza_stone":    (T / "goblin_shared" / "scrap_metal_plaza.png", 0.5, None, None),
+    "av_elven_paving":   _cl("cl_causeway_stones"),
+    "av_mossy_cobble":   (T / "goblin_shared" / "oil_stained_dock.png", 0.5, None, None),
+    "av_satyr_earth":    _cl("cl_snow_trampled"),
+    "av_needle_mulch":   _asp("asp_snow_packed"),
+    "av_root_earth":     _cl("cl_snow_trampled"),
+    "av_fern_floor":     _asp("asp_snow_packed"),
+})
 WPL_SHEET = _plague_sheet(east=False)
 EPL_SHEET = _plague_sheet(east=True)
 ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
@@ -1380,7 +1393,7 @@ ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET
                "feralas_feathermoon": FERALAS_FEATHERMOON_SHEET, "timbermaw_hold": TIMBERMAW_HOLD_SHEET,
                "azshara_central": AZSHARA_CENTRAL_SHEET, "azshara_east": AZSHARA_EAST_SHEET,
                "deadwind_west": DEADWIND_SHEET, "deadwind_east": DEADWIND_EAST_SHEET, "ariden_watch": ARIDEN_SHEET,
-               "winterspring_west": WINTERSPRING_SHEET, "winterspring_east": WINTERSPRING_SHEET,
+               "winterspring_west": WINTERSPRING_SHEET, "everlook": EVERLOOK_SHEET, "winterspring_east": WINTERSPRING_SHEET,
                "winterspring_north": WINTERSPRING_SHEET, "winterspring_south": WINTERSPRING_SHEET,
                "moonglade": MOONGLADE_SHEET, "worldtree_rootwater_isle": ROOTWATER_SHEET,
                "worldtree_lower_boughs": LOWER_BOUGHS_SHEET,
