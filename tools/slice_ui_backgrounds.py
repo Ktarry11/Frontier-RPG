@@ -21,6 +21,11 @@ SHEETS = {
     "ui_shop_backgrounds.png": ("shop_orc", "shop_forsaken", "shop_tribal", "shop_goblin", "shop_dwarf",
                                 "shop_aetherian"),
     "ui_craft_backgrounds.png": ("craft_forge", "craft_loom", "craft_still", "craft_arcane", "wilds", "tavern"),
+    "ui_shop_backgrounds_2.png": ("shop_druid", "shop_furbolg", "shop_troll", "shop_argent", "shop_liquidator",
+                                  "shop_wreck"),
+    "ui_talk_backgrounds.png": ("talk_campfire", "talk_rain", "talk_ship", "talk_rooftop", "inn_room", "spirit_rest"),
+    "ui_class_backgrounds.png": ("class_martial", "class_arcane", "class_nature", "class_shadow", "class_holy",
+                                 "class_elements"),
 }
 TRIM = 6
 

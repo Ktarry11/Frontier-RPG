@@ -168,7 +168,14 @@ PARTICLES = {
 #: how far the nearest layer sways, in pixels, and how slowly
 SWAY_PX = 10
 SWAY_PERIOD = 18.0
+#: Kyle, 3 Dec 2026: "im liking the cycle on the title screen, crossfade every 10 seconds or so". Each scene holds
+#: for CYCLE_SECONDS, then the next fades in over FADE_SECONDS. The next one is loaded early, while the current one
+#: is just sitting there, so the fade never waits on the disk.
+CYCLE_SECONDS = 10.0
+FADE_SECONDS = 1.6
+PRELOAD_AT = 2.0
 _LAST = [None]
+_VALLEY_CACHE = []
 
 
 def available_scenes(root=None):
@@ -183,8 +190,23 @@ def available_scenes(root=None):
     return out
 
 
+def _prepare_scene(root, key):
+    """Read and scale one scene's layers. No display calls, so it can run on a worker thread."""
+    pad = SWAY_PX * 2 + 4
+    size = (SCREEN_WIDTH + pad, SCREEN_HEIGHT + pad)
+    out = []
+    for filename, depth in zip(SCENE_LAYERS, SCENE_DEPTH):
+        try:
+            raw = pygame.image.load(os.path.join(root, key, filename))
+        except (pygame.error, FileNotFoundError):
+            continue
+        out.append((pygame.transform.smoothscale(raw, size), depth, filename == SCENE_LAYERS[0]))
+    return out
+
+
 class ParallaxBackdrop:
-    """The title backdrop: one of the rotating scenes, a new one each time the title comes up.
+    """The title backdrop: one of the rotating scenes. With cycle=True (the title menu) it crossfades to another
+    every CYCLE_SECONDS; without, it holds one scene.
 
     The Valley of Trials is pinned, with drifting embers (Kyle, 5 Nov 2026). Every other scene is four painted layers
     with a slow sway by depth and something drifting over it.
@@ -193,16 +215,24 @@ class ParallaxBackdrop:
     and the menu still works.
     """
 
-    def __init__(self, root=None, scene=None):
+    def __init__(self, root=None, scene=None, cycle=False, prepared=None):
         self.root = root or TITLE_DIR
+        self.cycle = cycle
+        self.shown_for = 0.0      # seconds the current scene has been up
+        self._next = None         # the scene fading in next (another ParallaxBackdrop, never cycling itself)
+        self._fade_surf = None
         self.layers = []          # [(surface, drift_x, drift_y, depth), ...]
         self.particles = []
         self.particle_kind = None
         self.elapsed = 0.0
         self.scene = None
-        self.reroll(scene)
+        self._loading = None      # [key, prepared layers or None] while a worker reads the next scene
+        if cycle and not _VALLEY_CACHE and "valley_of_trials" in available_scenes(self.root):
+            # build the Valley's keyed layers now, while the game is starting anyway, so the fade to it never stalls
+            self._load_valley()
+        self.reroll(scene, prepared)
 
-    def reroll(self, scene=None):
+    def reroll(self, scene=None, prepared=None):
         """Pick a scene (not the one shown last time, when there's a choice) and load it."""
         import random
         choices = available_scenes(self.root)
@@ -211,13 +241,20 @@ class ParallaxBackdrop:
             scene = random.choice(pool) if pool else "valley_of_trials"
         _LAST[0] = scene
         self.scene = scene
+        self.shown_for = 0.0
+        self._next = None
+        self._loading = None
         self.layers, self.particles, self.particle_kind = [], [], None
         if scene == "valley_of_trials":
             self._load_valley()
         else:
-            self._load_scene(scene)
+            self._load_scene(scene, prepared)
 
     def _load_valley(self):
+        # keyed once and kept: the keying is the slow part, and the title comes back to this scene often
+        if _VALLEY_CACHE:
+            self.layers = list(_VALLEY_CACHE)
+            return
         for filename, dx, dy in LAYERS:
             path = os.path.join(self.root, filename)
             if not os.path.exists(path):
@@ -239,21 +276,15 @@ class ParallaxBackdrop:
             # pixels cropped off every edge.
             surf = pygame.transform.smoothscale(surf, (SCREEN_WIDTH, SCREEN_HEIGHT))
             self.layers.append((surf, dx, dy, 0.0))
+        _VALLEY_CACHE[:] = self.layers
 
-    def _load_scene(self, key):
+    def _load_scene(self, key, prepared=None):
         import random
-        pad = SWAY_PX * 2 + 4
-        size = (SCREEN_WIDTH + pad, SCREEN_HEIGHT + pad)
-        for filename, depth in zip(SCENE_LAYERS, SCENE_DEPTH):
-            path = os.path.join(self.root, key, filename)
-            try:
-                raw = pygame.image.load(path)
-            except (pygame.error, FileNotFoundError):
-                continue
-            surf = raw.convert() if filename == SCENE_LAYERS[0] else raw.convert_alpha()
-            if filename != SCENE_LAYERS[0] and _is_magenta_backed(surf):
-                surf = _key_magenta(raw)
-            self.layers.append((pygame.transform.smoothscale(surf, size), 0.0, 0.0, depth))
+        for surf, depth, sky in (prepared if prepared is not None else _prepare_scene(self.root, key)):
+            surf = surf.convert() if sky else surf.convert_alpha()
+            if not sky and _is_magenta_backed(surf):
+                surf = _key_magenta(surf)
+            self.layers.append((surf, 0.0, 0.0, depth))
         kind = dict(SCENES).get(key)
         if kind in PARTICLES:
             self.particle_kind = kind
@@ -267,13 +298,72 @@ class ParallaxBackdrop:
     def loaded(self):
         return bool(self.layers)
 
+    def _pick_next(self):
+        import random
+        pool = [c for c in available_scenes(self.root) if c != self.scene]
+        return random.choice(pool) if pool else None
+
+    def _start_loading(self, key):
+        """Read the next scene on a worker thread (the Valley of Trials is cheap enough to build when it's due)."""
+        job = [key, None]
+        self._loading = job
+        if key == "valley_of_trials":
+            job[1] = []
+            return
+        import threading
+
+        def work():
+            try:
+                job[1] = _prepare_scene(self.root, key)
+            except Exception:
+                job[1] = []
+        threading.Thread(target=work, daemon=True).start()
+
+    def _adopt(self, other):
+        """Take over the faded-in scene's state, so the swap is invisible."""
+        self.scene, self.layers = other.scene, other.layers
+        self.particles, self.particle_kind, self.elapsed = other.particles, other.particle_kind, other.elapsed
+        _LAST[0] = self.scene
+        self.shown_for = 0.0
+        self._next = None
+
     def update(self, dt):
+        if self.cycle:
+            self.shown_for += dt
+            if self._next is None and self._loading is None and self.shown_for >= PRELOAD_AT:
+                key = self._pick_next()
+                if key:
+                    self._start_loading(key)
+            if self._loading is not None and self._loading[1] is not None:
+                key, prepared = self._loading
+                self._loading = None
+                self._next = ParallaxBackdrop(self.root, scene=key, prepared=prepared or None)
+                _LAST[0] = self.scene
+            if self._next is not None and self.shown_for >= CYCLE_SECONDS:
+                self._next.update(dt)
+                if self.shown_for >= CYCLE_SECONDS + FADE_SECONDS:
+                    self._adopt(self._next)
+        self._advance(dt)
+
+    def _advance(self, dt):
         self.elapsed += dt
         for p in self.particles:
             p[0] = (p[0] + p[2] * dt) % SCREEN_WIDTH
             p[1] = (p[1] + p[3] * dt) % SCREEN_HEIGHT
 
     def draw(self, screen):
+        self._draw_scene(screen)
+        nxt = self._next
+        if self.cycle and nxt is not None and self.shown_for > CYCLE_SECONDS:
+            t = min(1.0, (self.shown_for - CYCLE_SECONDS) / FADE_SECONDS)
+            t = t * t * (3 - 2 * t)
+            if self._fade_surf is None or self._fade_surf.get_size() != screen.get_size():
+                self._fade_surf = pygame.Surface(screen.get_size()).convert()
+            nxt._draw_scene(self._fade_surf)
+            self._fade_surf.set_alpha(int(255 * t))
+            screen.blit(self._fade_surf, (0, 0))
+
+    def _draw_scene(self, screen):
         import math
         if not self.layers:
             screen.fill((42, 22, 48))
