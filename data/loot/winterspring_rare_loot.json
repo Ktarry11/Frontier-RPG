@@ -1,0 +1,846 @@
+{
+  "_notes": "Winterspring's open-world rares (55-60). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_winterspring_openworld.py.",
+  "Old Spruceback": [
+    {
+      "name": "Spruceback Hide Vest",
+      "slot": "chest",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 196,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_spruceback_hide_vest"
+    },
+    {
+      "name": "Barrens Bearclaw Gauntlets",
+      "slot": "hands",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 327,
+      "stat_template": "str_physical",
+      "item_id": "wsw_barrens_bearclaw_gauntlets"
+    },
+    {
+      "name": "Sap-Stained Sash",
+      "slot": "waist",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_sap_stained_sash"
+    },
+    {
+      "name": "Old Bear's Tooth",
+      "slot": "neck",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsw_old_bears_tooth"
+    }
+  ],
+  "Archmage Vaelthas": [
+    {
+      "name": "Vaelthas's Frozen Cowl",
+      "slot": "head",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "spell_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "int_caster",
+      "item_id": "wsw_vaelthass_frozen_cowl"
+    },
+    {
+      "name": "Kel'Theril Spellstaff",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 44
+      },
+      "secondary_stats": {
+        "spell_power": 54,
+        "crit_chance_spell": 14
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 77,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "wsw_keltheril_spellstaff"
+    },
+    {
+      "name": "Lakeshore Warden's Girdle",
+      "slot": "waist",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 327,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsw_lakeshore_wardens_girdle"
+    },
+    {
+      "name": "Highborne Ice-Mail Leggings",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 315,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_highborne_ice_mail_leggings"
+    }
+  ],
+  "The Frostfire Matriarch": [
+    {
+      "name": "Chimaera-Scale Spaulders",
+      "slot": "shoulder",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 266,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_chimaera_scale_spaulders"
+    },
+    {
+      "name": "Steam-Cured Leggings",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "agility": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 196,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsw_steam_cured_leggings"
+    },
+    {
+      "name": "Twin-Fang Ripper",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_twin_fang_ripper"
+    },
+    {
+      "name": "Hotspring Silk Gloves",
+      "slot": "hands",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_hotspring_silk_gloves"
+    }
+  ],
+  "Old Moonfeather": [
+    {
+      "name": "Moonfeather Mantle",
+      "slot": "shoulder",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 33
+      },
+      "armor_type": "leather",
+      "armor_value": 169,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_moonfeather_mantle"
+    },
+    {
+      "name": "Owl Wing Wraps",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 69,
+      "stat_template": "int_caster",
+      "item_id": "wsw_owl_wing_wraps"
+    },
+    {
+      "name": "Talon of the Thicket",
+      "slot": "ranged",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_talon_of_the_thicket"
+    },
+    {
+      "name": "Night-Eye Ring",
+      "slot": "ring",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsw_night_eye_ring"
+    }
+  ],
+  "Ursol'tak the Rotted": [
+    {
+      "name": "Ursol'tak's Rot-Club",
+      "slot": "main_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 143,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "wsw_ursoltaks_rot_club"
+    },
+    {
+      "name": "Rotted Totem Shield",
+      "slot": "off_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 28
+      },
+      "armor_value": 622,
+      "block_value": 72,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsw_rotted_totem_shield"
+    },
+    {
+      "name": "Village Elder's Treads",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 221,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_village_elders_treads"
+    },
+    {
+      "name": "Winterfall Furhood",
+      "slot": "head",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 169,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_winterfall_furhood"
+    }
+  ],
+  "Ragecrag the Frostmaul": [
+    {
+      "name": "Frostmaul Knuckle Ring",
+      "slot": "ring",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "wsw_frostmaul_knuckle_ring"
+    },
+    {
+      "name": "Avalanche-Plate Girdle",
+      "slot": "waist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 332,
+      "stat_template": "str_physical",
+      "item_id": "wsw_avalanche_plate_girdle"
+    },
+    {
+      "name": "Ice Thistle Woven Boots",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 69,
+      "stat_template": "int_caster",
+      "item_id": "wsw_ice_thistle_woven_boots"
+    },
+    {
+      "name": "Giant's Gravel Bracers",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 221,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_giants_gravel_bracers"
+    }
+  ],
+  "Pale Queen Ishaara": [
+    {
+      "name": "Pale Queen's Pelt",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "wsw_pale_queens_pelt"
+    },
+    {
+      "name": "Frostsaber Fang Blade",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 109,
+      "weapon_damage_max": 147,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_frostsaber_fang_blade"
+    },
+    {
+      "name": "Rockshelf Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 87,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_rockshelf_mantle"
+    },
+    {
+      "name": "Saber-Stalker Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 143,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsw_saber_stalker_boots"
+    }
+  ],
+  "Scarback": [
+    {
+      "name": "Scarback's Torn Hide",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 203,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_scarbacks_torn_hide"
+    },
+    {
+      "name": "River-Crossing Waders",
+      "slot": "legs",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 488,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsw_river_crossing_waders"
+    },
+    {
+      "name": "Grizzly-Claw Gauntlets",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 225,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_grizzly_claw_gauntlets"
+    },
+    {
+      "name": "Gravel-Bar Pendant",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsw_gravel_bar_pendant"
+    }
+  ],
+  "The Thawed Matriarch": [
+    {
+      "name": "Tusk of the Long Sleep",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 29
+      },
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "wsw_tusk_of_the_long_sleep"
+    },
+    {
+      "name": "Permafrost Robe",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_type": "cloth",
+      "armor_value": 103,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_permafrost_robe"
+    },
+    {
+      "name": "Mammoth-Wool Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "spell_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 103,
+      "stat_template": "int_caster",
+      "item_id": "wsw_mammoth_wool_leggings"
+    },
+    {
+      "name": "Matriarch's Ivory Band",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wsw_matriarchs_ivory_band"
+    }
+  ],
+  "Azurescale": [
+    {
+      "name": "Azurescale Hauberk",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 330,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsw_azurescale_hauberk"
+    },
+    {
+      "name": "Leyward Drake-Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 87,
+      "stat_template": "int_caster",
+      "item_id": "wsw_leyward_drake_mantle"
+    },
+    {
+      "name": "Mazthoril Spellblade",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 109,
+      "weapon_damage_max": 147,
+      "attack_speed": 2.4,
+      "stat_template": "int_caster",
+      "item_id": "wsw_mazthoril_spellblade"
+    },
+    {
+      "name": "Dragon-Watcher's Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 143,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_dragon_watchers_boots"
+    }
+  ],
+  "Vathrax the Gatebreaker": [
+    {
+      "name": "Gatebreaker's Greataxe",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "wsw_gatebreakers_greataxe"
+    },
+    {
+      "name": "Fel-Scorched Legplates",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 496,
+      "stat_template": "str_physical",
+      "item_id": "wsw_fel_scorched_legplates"
+    },
+    {
+      "name": "Darkwhisper Ward Sash",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 71,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_darkwhisper_ward_sash"
+    },
+    {
+      "name": "Gorge-Watcher's Hood",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 279,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_gorge_watchers_hood"
+    }
+  ],
+  "Old Meltmaw": [
+    {
+      "name": "Meltmaw's Shaggy Mantle",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 413,
+      "stat_template": "str_physical",
+      "item_id": "wsw_meltmaws_shaggy_mantle"
+    },
+    {
+      "name": "Icefall Walker's Boots",
+      "slot": "feet",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 225,
+      "stat_template": "spi_healer",
+      "item_id": "wsw_icefall_walkers_boots"
+    },
+    {
+      "name": "Glacier-Foot Cord",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 17,
+        "agility": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 140,
+      "stat_template": "agi_physical",
+      "item_id": "wsw_glacier_foot_cord"
+    },
+    {
+      "name": "Meltwater Crystal",
+      "slot": "neck",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsw_meltwater_crystal"
+    }
+  ]
+}
