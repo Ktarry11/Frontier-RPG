@@ -151,8 +151,11 @@ def check_scenes(data, bad):
             bad.append(f"ensemble id '{eid}' is used twice (topics and ensembles share ids)")
         seen.add(eid)
         cast = en.get("cast") or []
-        if not 2 <= len(cast) <= 4:
-            bad.append(f"ensemble {eid}: cast must be 2 to 4 recruits (the player makes 3 to 5)")
+        # the five's small chats (Kyle, 3 Dec 2026: "chats of 2, 3, 4 or all 5 when we are all together") may be one
+        # of them and the player alone; every other scene is a group
+        lo = 1 if en.get("series") == "the_five_chat" else 2
+        if not lo <= len(cast) <= 4:
+            bad.append(f"ensemble {eid}: cast must be {lo} to 4 recruits (the player makes {lo + 1} to 5)")
         if not 1 <= len(en.get("lines") or []) <= 7:
             bad.append(f"ensemble {eid}: a group scene runs 1 to 7 lines (qa_relationships holds it there)")
         for rid in cast:
