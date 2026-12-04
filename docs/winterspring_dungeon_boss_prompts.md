@@ -1,6 +1,6 @@
 # Winterspring's dungeons: the bosses, and their sprite sheet (WD1)
 
-**Status (4 Dec 2026): bosses designed; the sheet is waiting on Kyle.** For `docs/winterspring_brief.md`.
+**Status (4 Dec 2026): WD1 delivered and sliced to `assets/creatures/wd_*`; Icemaw and Snowmaw wear theirs now, the dungeon bosses get theirs when the dungeons go in.** For `docs/winterspring_brief.md`.
 
 Kyle, 4 Dec 2026: "58-60 and 60 - both with heroics too", then "likely some sprites for the dungeon bosses". Both
 dungeons are in Winterspring South. Each is two maps, like the Drowned Palace and the Exclusion Zone, and each map's
