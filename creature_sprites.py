@@ -37,6 +37,10 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 #: gave one fewer syndicate rogue, boar and skeleton archer than asked, and one extra felhound
 #: and two extra spore caps. Asking for a count does not get you that count.
 SHEETS = {
+    # ---- Winterspring's dungeon bosses and two cave bosses (docs/winterspring_dungeon_boss_prompts.md, WD1, 4 Dec 2026)
+    'winterspring_wd1': ['wd_frostwarden_ylthas', 'wd_shardmother', 'wd_arcanist_neltheria', 'wd_hoardkeeper_rimescale',
+                         'wd_azurmaw', 'wd_gatewarden_zhaarok', 'wd_the_whisperer', 'wd_grothak', 'wd_bound_watcher',
+                         'wd_lord_ixarath', 'wd_high_chieftain_snowmaw', 'wd_matriarch_icemaw'],
     # ---- The Fallen Bluff, the Thunder Bluff raid (docs/mulgore_raid_boss_prompt.md). Delivered 18 Nov 2026, saved only
     # in a session's ignored building_sheets folder and lost; Kyle re-sent them 30 Nov 2026 and they're sliced here.
     'fallen_bluff_a': ['fb_lift_warden', 'fb_mother_of_hooks', 'fb_totem_of_mouths', 'fb_butcher_of_the_bluff',
@@ -370,7 +374,7 @@ _RULES = [
     (r"^ice\ thistle\ matron$", "yeti_1"),
     (r"^rimecave\ bear$", "ps_cave_bear"),
     (r"^thistle\ cave\ prowler$", "ps_dire_wolf"),
-    (r"^matriarch\ icemaw$", "fe_rage_scar_yeti"),
+    (r"^matriarch\ icemaw$", "wd_matriarch_icemaw"),
     (r"^old\ shatterhide$", "yeti_2"),
     (r"^winterfall\ denkeeper$", "az_rot_furbolg"),
     (r"^winterfall\ rotcaller$", "az_rot_shaman"),
@@ -381,7 +385,7 @@ _RULES = [
     (r"^the\ thaw\-mother$", "ps_cave_bear"),
     (r"^grumbar\ the\ rot\-speaker$", "fw_deadwood_shaman"),
     (r"^rimecaller\ vosh$", "az_rot_shaman"),
-    (r"^high\ chieftain\ snowmaw$", "az_rot_furbolg"),
+    (r"^high\ chieftain\ snowmaw$", "wd_high_chieftain_snowmaw"),
     # AZSHARA'S CAVES (tools/build_azshara_caves_content.py): exact names, each to Kyle's Azshara creature sheet.
     # Haldarr borrows Felwood's satyr lord and Hetaera a sea serpent until they have their own art.
     (r"^haldarr\ cursed$", "az_satyr_cursed"),
