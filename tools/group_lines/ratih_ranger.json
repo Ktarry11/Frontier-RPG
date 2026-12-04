@@ -1,279 +1,304 @@
 {
- "voice": "ratih_ranger.voice.md",
- "arc": {
-  "shape": "belonging",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "So loud, all of you. A poacher two valleys over heard that fight and moved camp.",
-   "Three of you walked straight over the snare I pointed at. Three, I counted."
-  ],
-  "g_fire_back": [
-   "Says the one who stepped on a dry branch at dawn and woke every bird on the Flats.",
-   "Hm, good one. I'll allow it, quietly."
-  ],
-  "g_pile_on": [
-   "Twice now, the same thing. In the forest, twice means somebody wasn't looking.",
-   "Look at the ground before you put your foot on it. A child in my village knew that at four."
-  ],
-  "g_peacemake": "Sudah, both of you. Sit, quiet for a moment, like on patrol. Then one speaks, then the other, slowly.",
-  "g_take_side": "Two reports, {name} described the tracks. The other described a guess. {name} is right.",
-  "g_left_out": "Go, I'll walk the edge of camp, somebody should.",
-  "g_include": "Sit here, if you like. Don't talk, watch the salt. In a while you'll see the thing that's wrong.",
-  "g_bad_plan": "My plan: we lie flat on the salt for six hours, and they walk past. Very boring, works.",
-  "g_plan_yes": "Good, quiet, low, everyone has a place. I'll take the high ground and watch.",
-  "g_plan_no": "No, that plan makes noise, and noise brings everything on the Flats to us.",
-  "g_hype": "Quiet, everyone, walk where I walk. If I stop, you stop, ayo.",
-  "g_toast": "To all of you. Nobody stepped in a snare today, which is a first.",
-  "g_cheers": "Cheers, everyone, proper rendang, here, and I'd walk anyone's route for a month.",
-  "g_quiet_line": "Nothing wrong on the salt tonight.",
-  "g_after_wipe": "Stay down, all of you. Don't move, I'll check the ground around us first. Then we leave by my footprints, exactly.",
-  "g_crew": "You're a patrol now, everyone. A proper one. I've never had a proper one.",
-  "g_exasperated": "Hati-hati, I said! Be careful, not one of you looked down!",
-  "g_love_sharp": "The snare, {name}, you found it first. Fifteen years on patrol, and you beat me, good eyes.",
-  "g_love_kind": "You let the trapped creature go before you thought of yourself, {name}, good.",
-  "g_love_funny": "A laugh out of me on patrol, {name}. Never happens, again, later, quietly.",
-  "g_love_brave": "It charged and you stood still, {name}. Runners make noise, you didn't.",
-  "g_love_steady": "You walk without a sound, {name}. Very rare, I'd put you on my route.",
-  "g_love_clever": "You read those tracks backwards and found the cache, {name}. That took me years.",
-  "g_love_honest": "You told me I was too alone, {name}, to my face. Hm, nobody says that, terima kasih.",
-  "g_love_quiet": "Watching the Flats beside you at dawn, {name}, no words. That is a good morning.",
-  "g_love_fierce": "The trapper raised his hand to the young one and you were on him before I'd drawn, {name}, good.",
-  "g_love_warm": "Like the house in Riau when the rain came, {name}. Everyone came inside to you.",
-  "g_loved": [
-   "Hm, don't, I'll have to walk away now.",
-   "Terima kasih, I'll keep it, on my sleeve, with the plate."
-  ],
-  "g_hate_sharp": "Quieter, {name}, shouting scares the birds, and then the Flats go deaf.",
-  "g_hate_kind": "Scratch, thorns in Riau did worse. See to the hurt ones.",
-  "g_hate_funny": "Shh, {name}, I'm listening.",
-  "g_hate_brave": "Charging again, {name}, loud, over every track I needed to read.",
-  "g_hate_steady": "Move, {name}, standing still too long, you become the wrong thing on the ground.",
-  "g_hate_clever": "Snares, {name}, fifteen years taking them up.",
-  "g_hate_honest": "Heard, once is plenty, {name}.",
-  "g_hate_quiet": "Even I need one word from you sometimes, {name}.",
-  "g_hate_fierce": "Still, {name}, angry hunters miss.",
-  "g_hate_warm": "Later, {name}, eyes on the ground.",
-  "g_respect": "We are not easy together, {name}. That's allowed, but today you walked where I walked, every step, and I noticed.",
-  "g_call_out": "Yours, {name}, where I said not to step, you stepped, and it found us.",
-  "g_stung": "Fair, my eyes were on the horizon, not my feet.",
-  "g_concede": "I walked it again in my head, {name}. You saw it right, I didn't.",
-  "g_nod": "You too, stay still, I'll look.",
-  "g_callback_save": "When the salt gave way under me, {name}, you caught my sleeve. The one with the plate. I keep touching it now.",
-  "g_callback_clutch": "The two of us on the rise at the end, {name}, with them coming from every side, and we didn't move, good patrol.",
-  "g_callback_callout": "You said I walk alone so nobody can leave me behind, {name}. Silence from me for a day. Then I walked with you.",
-  "g_former_rivals": "I thought you were loud, {name}. Careless, you're not. I was reading you wrong.",
-  "g_changed": "The tauren captain put my name on the roster today, everyone. Rostered, briefed, I stood in the line with the others, hands empty, not knowing what to do with them.",
-  "g_unguarded": [
-   "Between us, here people thank me. On Earth nobody ever did. I find it very hard, and I can't explain it.",
-   "The plate on my sleeve came off a river marker after a flood. I sewed it on that night. It's been there fifteen years."
-  ],
-  "g_clipped": "Hm, as you want.",
-  "g_noticed_open": "I talked a lot. Unusual, patrol is quiet, usually.",
-  "arg_ask": [
-   "{player}, two readings of the same ground, which one?",
-   "Choose, {player}, quickly. The light's going."
-  ],
-  "arg_backed_me": "Terima kasih, {player}. I was sure, but a second set of eyes is good.",
-  "arg_backed_them": "Hm, I'll walk it again tomorrow.",
-  "arg_stayed_out": "Good, two trackers on one footprint, stay clear.",
-  "arg_always_their_side": "Them, each time, {player}. I'll walk alone, then. I'm used to it.",
-  "arg_wallflower": "No one chooses? Then the ground decides. It always does.",
-  "arg_reject": "No, somebody gets hurt that way.",
-  "arg_grumble": "Hm, fine, still right.",
-  "arg_settled": "Done, quiet now, please.",
-  "seen_listens": "Silences you let run, {player}, until the real thing comes. On patrol, the wrong thing hides in the silence.",
-  "seen_truth": "Bad ground, you name it plainly, {player}. Good, no pretending.",
-  "seen_jokes": "A joke from you at the edge of every bad place, {player}, and the patrol breathes. I can't, I say be quiet.",
-  "seen_stays_out": "Small quarrels dry up near you, {player}, puddles on the salt, wise.",
-  "seen_biased": "One name walks point every time with you, {player}. The patrol sees.",
-  "seen_harsh": "Hard words, {player}, too hard. Scared people stop looking at the ground.",
-  "seed_right": "Sign one report with my name, you told me, {player}. Full name, I did. The captain read it twice.",
-  "seed_remember": "Part of a line, you said, {player}. I think about it on the salt every morning.",
-  "seed_wrong": "Walking without my route, your idea, {player}. I missed a cache. Back to the route.",
-  "talk_aftermath_near_death": "One moment, {player}. For a breath I couldn't hear the birds. I always hear the birds.",
-  "talk_aftermath_wipe": "Down, every one of us, {player}. I walk it back in my head, step by step, looking for the wrong thing I missed.",
-  "talk_aftermath_blame_self": "My eyes were on the far tracks, {player}. {name} was hit from the near side.",
-  "talk_aftermath_first_clear": "No one hurt, {player}. Not one, quiet the whole way, good patrol.",
-  "talk_development": "Something to ask, {player}. Lately I walk with the tauren patrol, not alone. Good, or soft?",
-  "talk_relationship_hard_on": "Sharp words from me to {name} on the salt, {player}. Not deserved, I'll say so.",
-  "talk_relationship_likes_me": "Truthfully, {player}, glad of me, is {name}? Or only of the routes I know?",
-  "talk_relationship_acting_off": "Watch {name}, {player}. Walking heavy, eyes down, something's wrong.",
-  "talk_relationship_respect_hate": "Never close, {name} and I, {player}. They walk quiet, though. I respect that.",
-  "talk_confrontation_favour": "{name} on point, outing after outing, {player}. Not for me. The patrol sees.",
-  "talk_confrontation_dislike": "{name} and I walk differently, {player}. Loud and quiet. You should know.",
-  "talk_confrontation_risks": "Every camp, we walk in without checking, {player}. One day the snare is ours.",
-  "talk_confrontation_wrong": "At the fire my words about {name} were unkind, {player}, everyone hearing. I'll take them back the same way.",
-  "talk_confrontation_trust": "My warnings, {player}. Do you trust them? I say stop, and you walk on.",
-  "talk_confrontation_decided": "A tauren told me the bow was for {name}, {player}. You should have. On patrol, you tell the patrol.",
-  "talk_lands_aftermath": "Terima kasih, {player}. It helps, the edge of camp, then sleep.",
-  "talk_lands_development": "Hm, maybe, maybe soft is allowed.",
-  "talk_lands_relationship": "Yes, at dawn I'll find them.",
-  "talk_lands_confrontation": "Fair, done, then.",
-  "talk_shrug_aftermath": "Dawn will show it better.",
-  "talk_shrug_development": "Maybe, we'll see on the salt.",
-  "talk_shrug_relationship": "In time, perhaps, or not.",
-  "talk_shrug_confrontation": "Hm, as you want. My eyes are open.",
-  "talk_stings_aftermath": "Not tonight, {player}. That was unkind.",
-  "talk_stings_development": "Only the woman who walks alone, hm, yes.",
-  "talk_stings_relationship": "Low, {player}, very low.",
-  "talk_stings_confrontation": "Sudah, enough, I'm walking the edge.",
-  "talk_door_closed": "Not now, something's moving on the salt.",
-  "arc_cracks": "A young tauren walked beside me today, {player}, and when I stopped, she stopped. Without being told. I let her stay.",
-  "arc_turn": "Fifteen years I walked alone because nobody else cared, {player}. Here they care. I keep walking alone anyway, out of habit. Maybe a line has room for me.",
-  "arc_become": "I'm on the Freewind roster now, everyone. Rostered, briefed, I teach three young tauren to walk quiet. They thank me. I still turn away, but I come back.",
-  "arc_failed": "I'll walk my route, {player}. Alone, that's how I've always walked it.",
-  "alt_turn": "Twice I asked to join their guard, {player}. Twice they were polite. I walk alone again, every day, and I can feel it wearing at me, like salt on leather.",
-  "alt_become": "Still walking the Flats, everyone. Alone, I'm shorter with people now. I don't mean to be. The salt gets into everything.",
-  "g_roast_after": "So loud, all of you, and I'm fond of you anyway. My tauren would have heard you coming. Sit, I'll explain.",
-  "g_after_wipe_after": "Stay down, don't move. I'll check the ground. Then out together, in a line. That's how we do it now.",
-  "g_toast_after": "To all of you, and to the Freewind roster, which has my name on it.",
-  "g_crew_after": "You're my patrol, everyone, my first, and now I have two. I belong to both.",
-  "g_quiet_line_after": "Nothing wrong on the salt, and my patrol's watching it too.",
-  "g_loved_after": [
-   "Hm, don't, I'll have to tell my tauren, and they'll tease me.",
-   "Terima kasih, that one stays, on my sleeve."
-  ],
-  "g_roast_alt_after": "Loud, careless, again. Never mind, I'll fix it.",
-  "g_after_wipe_alt_after": "Stay down, I'll check the ground. I always check the ground.",
-  "g_toast_alt_after": "To all of you. Another day on the salt.",
-  "g_crew_alt_after": "You're a patrol, everyone. I'll walk with you. Afterwards I walk alone.",
-  "g_quiet_line_alt_after": "Quiet, always quiet.",
-  "g_loved_alt_after": [
-   "Hm, thank you.",
-   "Terima kasih, sorry, I'm tired of people tonight."
-  ],
-  "lately_lean": "Has been seen walking her route with a young tauren beside her.",
-  "lately_lean_alt": "Walks the Flats alone from dawn to dark, most days now.",
-  "lately_set": "Turns up to the Freewind guard's briefings, and stays for them.",
-  "lately_set_alt": "Has grown short with people at the fire.",
-  "lately_done": "Is on the Freewind roster, and teaches three young tauren to walk quiet.",
-  "lately_done_alt": "Still quiet and watchful, and harder to reach.",
-  "lately_failed": "Walks her route alone, and calls it the only way she knows."
- },
- "history": [
-  {
-   "id": "the_patrol",
-   "stage": 0,
-   "open": "Fifteen years a forest ranger in Riau, {player}. Long walks, poachers, loggers, and a rifle I rarely carried, mostly alone.",
-   "options": [
-    {
-     "text": "Alone?",
-     "reply": "The only one in the province who cared. The government paid for the uniforms and not much else.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What were you looking for?",
-     "reply": "The one wrong thing. A snare, a cut path. A silence where the birds should be.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did you catch many?",
-     "reply": "Some, the rest I scared off by being there, that counts.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "ratih_ranger.voice.md",
+  "arc": {
+    "shape": "belonging",
+    "alt": "fray"
   },
-  {
-   "id": "riau",
-   "stage": 1,
-   "open": "I grew up at the edge of the forest in Riau, {player}. My father tapped rubber trees. I followed him into the trees every morning.",
-   "options": [
-    {
-     "text": "What was it like?",
-     "reply": "Wet, green, loud with birds. Then the logging came, and it got quieter every year.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "The birds, every morning I listen for them here.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did your father mind you following?",
-     "reply": "He gave me a knife at six and told me to be useful, I was.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "So loud, all of you. A poacher two valleys over heard that fight and moved camp.",
+      "Three of you walked straight over the snare I pointed at. Three, I counted."
+    ],
+    "g_fire_back": [
+      "Says the one who stepped on a dry branch at dawn and woke every bird on the Flats.",
+      "Hm, good one. I'll allow it, quietly."
+    ],
+    "g_pile_on": [
+      "Twice now, the same thing. In the forest, twice means somebody wasn't looking.",
+      "Look at the ground before you put your foot on it. A child in my village knew that at four."
+    ],
+    "g_peacemake": "Sudah, both of you. Sit, quiet for a moment, like on patrol. Then one speaks, then the other, slowly.",
+    "g_take_side": "Two reports, {name} described the tracks. The other described a guess. {name} is right.",
+    "g_left_out": "Go, I'll walk the edge of camp, somebody should.",
+    "g_include": "Sit here, if you like. Don't talk, watch the salt. In a while you'll see the thing that's wrong.",
+    "g_bad_plan": "My plan: we lie flat on the salt for six hours, and they walk past. Very boring, works.",
+    "g_plan_yes": "Good, quiet, low, everyone has a place. I'll take the high ground and watch.",
+    "g_plan_no": "No, that plan makes noise, and noise brings everything on the Flats to us.",
+    "g_hype": "Quiet, everyone, walk where I walk. If I stop, you stop, ayo.",
+    "g_toast": "To all of you. Nobody stepped in a snare today, which is a first.",
+    "g_cheers": "Cheers, everyone, proper rendang, here, and I'd walk anyone's route for a month.",
+    "g_quiet_line": "Nothing wrong on the salt tonight.",
+    "g_after_wipe": "Stay down, all of you. Don't move, I'll check the ground around us first. Then we leave by my footprints, exactly.",
+    "g_crew": "You're a patrol now, everyone. A proper one. I've never had a proper one.",
+    "g_exasperated": "Hati-hati, I said! Be careful, not one of you looked down!",
+    "g_love_sharp": "The snare, {name}, you found it first. Fifteen years on patrol, and you beat me, good eyes.",
+    "g_love_kind": "You let the trapped creature go before you thought of yourself, {name}, good.",
+    "g_love_funny": "A laugh out of me on patrol, {name}. Never happens, again, later, quietly.",
+    "g_love_brave": "It charged and you stood still, {name}. Runners make noise, you didn't.",
+    "g_love_steady": "You walk without a sound, {name}. Very rare, I'd put you on my route.",
+    "g_love_clever": "You read those tracks backwards and found the cache, {name}. That took me years.",
+    "g_love_honest": "You told me I was too alone, {name}, to my face. Hm, nobody says that, terima kasih.",
+    "g_love_quiet": "Watching the Flats beside you at dawn, {name}, no words. That is a good morning.",
+    "g_love_fierce": "The trapper raised his hand to the young one and you were on him before I'd drawn, {name}, good.",
+    "g_love_warm": "Like the house in Riau when the rain came, {name}. Everyone came inside to you.",
+    "g_loved": [
+      "Hm, don't, I'll have to walk away now.",
+      "Terima kasih, I'll keep it, on my sleeve, with the plate."
+    ],
+    "g_hate_sharp": "Quieter, {name}, shouting scares the birds, and then the Flats go deaf.",
+    "g_hate_kind": "Scratch, thorns in Riau did worse. See to the hurt ones.",
+    "g_hate_funny": "Shh, {name}, I'm listening.",
+    "g_hate_brave": "Charging again, {name}, loud, over every track I needed to read.",
+    "g_hate_steady": "Move, {name}, standing still too long, you become the wrong thing on the ground.",
+    "g_hate_clever": "Snares, {name}, fifteen years taking them up.",
+    "g_hate_honest": "Heard, once is plenty, {name}.",
+    "g_hate_quiet": "Even I need one word from you sometimes, {name}.",
+    "g_hate_fierce": "Still, {name}, angry hunters miss.",
+    "g_hate_warm": "Later, {name}, eyes on the ground.",
+    "g_respect": "We are not easy together, {name}. That's allowed, but today you walked where I walked, every step, and I noticed.",
+    "g_call_out": "Yours, {name}, where I said not to step, you stepped, and it found us.",
+    "g_stung": "Fair, my eyes were on the horizon, not my feet.",
+    "g_concede": "I walked it again in my head, {name}. You saw it right, I didn't.",
+    "g_nod": "You too, stay still, I'll look.",
+    "g_callback_save": "When the salt gave way under me, {name}, you caught my sleeve. The one with the plate. I keep touching it now.",
+    "g_callback_clutch": "The two of us on the rise at the end, {name}, with them coming from every side, and we didn't move, good patrol.",
+    "g_callback_callout": "You said I walk alone so nobody can leave me behind, {name}. Silence from me for a day. Then I walked with you.",
+    "g_former_rivals": "I thought you were loud, {name}. Careless, you're not. I was reading you wrong.",
+    "g_changed": "The tauren captain put my name on the roster today, everyone. Rostered, briefed, I stood in the line with the others, hands empty, not knowing what to do with them.",
+    "g_unguarded": [
+      "Between us, here people thank me. On Earth nobody ever did. I find it very hard, and I can't explain it.",
+      "The plate on my sleeve came off a river marker after a flood. I sewed it on that night. It's been there fifteen years."
+    ],
+    "g_clipped": "Hm, as you want.",
+    "g_noticed_open": "I talked a lot. Unusual, patrol is quiet, usually.",
+    "arg_ask": [
+      "{player}, two readings of the same ground, which one?",
+      "Choose, {player}, quickly. The light's going."
+    ],
+    "arg_backed_me": "Terima kasih, {player}. I was sure, but a second set of eyes is good.",
+    "arg_backed_them": "Hm, I'll walk it again tomorrow.",
+    "arg_stayed_out": "Good, two trackers on one footprint, stay clear.",
+    "arg_always_their_side": "Them, each time, {player}. I'll walk alone, then. I'm used to it.",
+    "arg_wallflower": "No one chooses? Then the ground decides. It always does.",
+    "arg_reject": "No, somebody gets hurt that way.",
+    "arg_grumble": "Hm, fine, still right.",
+    "arg_settled": "Done, quiet now, please.",
+    "seen_listens": "Silences you let run, {player}, until the real thing comes. On patrol, the wrong thing hides in the silence.",
+    "seen_truth": "Bad ground, you name it plainly, {player}. Good, no pretending.",
+    "seen_jokes": "A joke from you at the edge of every bad place, {player}, and the patrol breathes. I can't, I say be quiet.",
+    "seen_stays_out": "Small quarrels dry up near you, {player}, puddles on the salt, wise.",
+    "seen_biased": "One name walks point every time with you, {player}. The patrol sees.",
+    "seen_harsh": "Hard words, {player}, too hard. Scared people stop looking at the ground.",
+    "seed_right": "Sign one report with my name, you told me, {player}. Full name, I did. The captain read it twice.",
+    "seed_remember": "Part of a line, you said, {player}. I think about it on the salt every morning.",
+    "seed_wrong": "Walking without my route, your idea, {player}. I missed a cache. Back to the route.",
+    "talk_aftermath_near_death": "One moment, {player}. For a breath I couldn't hear the birds. I always hear the birds.",
+    "talk_aftermath_wipe": "Down, every one of us, {player}. I walk it back in my head, step by step, looking for the wrong thing I missed.",
+    "talk_aftermath_blame_self": "My eyes were on the far tracks, {player}. {name} was hit from the near side.",
+    "talk_aftermath_first_clear": "No one hurt, {player}. Not one, quiet the whole way, good patrol.",
+    "talk_development": "Something to ask, {player}. Lately I walk with the tauren patrol, not alone. Good, or soft?",
+    "talk_relationship_hard_on": "Sharp words from me to {name} on the salt, {player}. Not deserved, I'll say so.",
+    "talk_relationship_likes_me": "Truthfully, {player}, glad of me, is {name}? Or only of the routes I know?",
+    "talk_relationship_acting_off": "Watch {name}, {player}. Walking heavy, eyes down, something's wrong.",
+    "talk_relationship_respect_hate": "Never close, {name} and I, {player}. They walk quiet, though. I respect that.",
+    "talk_confrontation_favour": "{name} on point, outing after outing, {player}. Not for me. The patrol sees.",
+    "talk_confrontation_dislike": "{name} and I walk differently, {player}. Loud and quiet. You should know.",
+    "talk_confrontation_risks": "Every camp, we walk in without checking, {player}. One day the snare is ours.",
+    "talk_confrontation_wrong": "At the fire my words about {name} were unkind, {player}, everyone hearing. I'll take them back the same way.",
+    "talk_confrontation_trust": "My warnings, {player}. Do you trust them? I say stop, and you walk on.",
+    "talk_confrontation_decided": "A tauren told me the bow was for {name}, {player}. You should have. On patrol, you tell the patrol.",
+    "talk_lands_aftermath": "Terima kasih, {player}. It helps, the edge of camp, then sleep.",
+    "talk_lands_development": "Hm, maybe, maybe soft is allowed.",
+    "talk_lands_relationship": "Yes, at dawn I'll find them.",
+    "talk_lands_confrontation": "Fair, done, then.",
+    "talk_shrug_aftermath": "Dawn will show it better.",
+    "talk_shrug_development": "Maybe, we'll see on the salt.",
+    "talk_shrug_relationship": "In time, perhaps, or not.",
+    "talk_shrug_confrontation": "Hm, as you want. My eyes are open.",
+    "talk_stings_aftermath": "Not tonight, {player}. That was unkind.",
+    "talk_stings_development": "Only the woman who walks alone, hm, yes.",
+    "talk_stings_relationship": "Low, {player}, very low.",
+    "talk_stings_confrontation": "Sudah, enough, I'm walking the edge.",
+    "talk_door_closed": "Not now, something's moving on the salt.",
+    "arc_cracks": "A young tauren walked beside me today, {player}, and when I stopped, she stopped. Without being told. I let her stay.",
+    "arc_turn": "Fifteen years I walked alone because nobody else cared, {player}. Here they care. I keep walking alone anyway, out of habit. Maybe a line has room for me.",
+    "arc_become": "I'm on the Freewind roster now, everyone. Rostered, briefed, I teach three young tauren to walk quiet. They thank me. I still turn away, but I come back.",
+    "arc_failed": "I'll walk my route, {player}. Alone, that's how I've always walked it.",
+    "alt_turn": "Twice I asked to join their guard, {player}. Twice they were polite. I walk alone again, every day, and I can feel it wearing at me, like salt on leather.",
+    "alt_become": "Still walking the Flats, everyone. Alone, I'm shorter with people now. I don't mean to be. The salt gets into everything.",
+    "g_roast_after": "So loud, all of you, and I'm fond of you anyway. My tauren would have heard you coming. Sit, I'll explain.",
+    "g_after_wipe_after": "Stay down, don't move. I'll check the ground. Then out together, in a line. That's how we do it now.",
+    "g_toast_after": "To all of you, and to the Freewind roster, which has my name on it.",
+    "g_crew_after": "You're my patrol, everyone, my first, and now I have two. I belong to both.",
+    "g_quiet_line_after": "Nothing wrong on the salt, and my patrol's watching it too.",
+    "g_loved_after": [
+      "Hm, don't, I'll have to tell my tauren, and they'll tease me.",
+      "Terima kasih, that one stays, on my sleeve."
+    ],
+    "g_roast_alt_after": "Loud, careless, again. Never mind, I'll fix it.",
+    "g_after_wipe_alt_after": "Stay down, I'll check the ground. I always check the ground.",
+    "g_toast_alt_after": "To all of you. Another day on the salt.",
+    "g_crew_alt_after": "You're a patrol, everyone. I'll walk with you. Afterwards I walk alone.",
+    "g_quiet_line_alt_after": "Quiet, always quiet.",
+    "g_loved_alt_after": [
+      "Hm, thank you.",
+      "Terima kasih, sorry, I'm tired of people tonight."
+    ],
+    "lately_lean": "Has been seen walking her route with a young tauren beside her.",
+    "lately_lean_alt": "Walks the Flats alone from dawn to dark, most days now.",
+    "lately_set": "Turns up to the Freewind guard's briefings, and stays for them.",
+    "lately_set_alt": "Has grown short with people at the fire.",
+    "lately_done": "Is on the Freewind roster, and teaches three young tauren to walk quiet.",
+    "lately_done_alt": "Still quiet and watchful, and harder to reach.",
+    "lately_failed": "Walks her route alone, and calls it the only way she knows.",
+    "talk_re_aftermath_comfort": "Terima kasih, {player}. All of us still here, that helps.",
+    "talk_re_aftermath_tough": "Yes, that's right. We walk it again, and we find the wrong thing.",
+    "talk_re_aftermath_joke": "Not now, please, quiet.",
+    "talk_re_aftermath_honest": "Step by step. At the second room, the birds went silent, and I didn't stop us.",
+    "talk_re_aftermath_listen": "Terima kasih for sitting. Quiet together is good.",
+    "talk_re_clear_comfort": "Yes, I will, quietly.",
+    "talk_re_clear_tough": "Yes, that's true. Tomorrow's patrol is different.",
+    "talk_re_clear_joke": "More loot, ayo, I'll carry it.",
+    "talk_re_clear_honest": "Terima kasih, but everyone walked the route together.",
+    "talk_re_clear_listen": "No one hurt, quiet the whole way. That was a good patrol.",
+    "talk_re_development_comfort": "Terima kasih, {player}, that's kind.",
+    "talk_re_development_tough": "Yes, own it. I'm on the roster now.",
+    "talk_re_development_joke": "The fire is quiet and warm. Not a change, just sensible.",
+    "talk_re_development_honest": "Like being part of the line, not the woman alone at the edge.",
+    "talk_re_development_listen": "Terima kasih for the time. Maybe I belong to this patrol now.",
+    "talk_re_relationship_comfort": "Terima kasih for that. Careful with {name}, hati-hati.",
+    "talk_re_relationship_tough": "Yes, at dawn I'll find {name}.",
+    "talk_re_relationship_joke": "Bit funny, that. {name} might smile.",
+    "talk_re_relationship_honest": "That's {name} and me, yes, you see it.",
+    "talk_re_relationship_listen": "{name} walks off the path when nobody's looking, and I follow the tracks.",
+    "talk_re_confrontation_comfort": "Terima kasih, {player}.",
+    "talk_re_confrontation_tough": "Sudah, enough, I'm walking the edge.",
+    "talk_re_confrontation_joke": "A little funny, sudah.",
+    "talk_re_confrontation_honest": "Terima kasih, that's honest.",
+    "talk_re_confrontation_listen": "My view is everyone on patrol gets the same briefing, quiet, please."
   },
-  {
-   "id": "dewi",
-   "stage": 2,
-   "open": "My sister Dewi married and moved to Medan, {player}. Her son Arif draws me pictures. I promised to visit that summer. I put it off for one more patrol.",
-   "options": [
+  "history": [
     {
-     "text": "You'll see them again.",
-     "reply": "Maybe, if I do, I won't put it off. Not one day.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_patrol",
+      "stage": 0,
+      "open": "Fifteen years a forest ranger in Riau, {player}. Long walks, poachers, loggers, and a rifle I rarely carried, mostly alone.",
+      "options": [
+        {
+          "text": "Alone?",
+          "reply": "The only one in the province who cared. The government paid for the uniforms and not much else.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What were you looking for?",
+          "reply": "The one wrong thing. A snare, a cut path. A silence where the birds should be.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you catch many?",
+          "reply": "Some, the rest I scared off by being there, that counts.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about Arif.",
-     "reply": "Eight, draws tigers with too many legs. He sent me one every month. I kept them all in my tent.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "riau",
+      "stage": 1,
+      "open": "I grew up at the edge of the forest in Riau, {player}. My father tapped rubber trees. I followed him into the trees every morning.",
+      "options": [
+        {
+          "text": "What was it like?",
+          "reply": "Wet, green, loud with birds. Then the logging came, and it got quieter every year.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "The birds, every morning I listen for them here.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did your father mind you following?",
+          "reply": "He gave me a knife at six and told me to be useful, I was.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "One more patrol?",
-     "reply": "Always one more. That's the story of my life.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "dewi",
+      "stage": 2,
+      "open": "My sister Dewi married and moved to Medan, {player}. Her son Arif draws me pictures. I promised to visit that summer. I put it off for one more patrol.",
+      "options": [
+        {
+          "text": "You'll see them again.",
+          "reply": "Maybe, if I do, I won't put it off. Not one day.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about Arif.",
+          "reply": "Eight, draws tigers with too many legs. He sent me one every month. I kept them all in my tent.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "One more patrol?",
+          "reply": "Always one more. That's the story of my life.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "Something I keep to myself, {player}. I've always been alone. I told myself I liked it. Mostly I did. But I'm afraid I'll always be the woman alone in the wild, and that it's my own fault.",
+      "options": [
+        {
+          "text": "You're not alone now.",
+          "reply": "No, not now. That's new, I'm still learning it.",
+          "trust": 3
+        },
+        {
+          "text": "Why your fault?",
+          "reply": "Because every time someone came close, I went on patrol.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, on patrol, that means you walk where I walk, and I'll always see the wrong thing before it sees you.",
+      "options": [
+        {
+          "text": "And I'll always walk quiet.",
+          "reply": "Hm, good, that's the best promise anyone's made me.",
+          "trust": 3
+        },
+        {
+          "text": "Always?",
+          "reply": "Always, every step.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I walked the edge of camp together, {player}, and talked, it's settled.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Yes, leave a quarrel and it's a snare you forget is there.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us. A little each.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "Something I keep to myself, {player}. I've always been alone. I told myself I liked it. Mostly I did. But I'm afraid I'll always be the woman alone in the wild, and that it's my own fault.",
-   "options": [
-    {
-     "text": "You're not alone now.",
-     "reply": "No, not now. That's new, I'm still learning it.",
-     "trust": 3
-    },
-    {
-     "text": "Why your fault?",
-     "reply": "Because every time someone came close, I went on patrol.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, on patrol, that means you walk where I walk, and I'll always see the wrong thing before it sees you.",
-   "options": [
-    {
-     "text": "And I'll always walk quiet.",
-     "reply": "Hm, good, that's the best promise anyone's made me.",
-     "trust": 3
-    },
-    {
-     "text": "Always?",
-     "reply": "Always, every step.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I walked the edge of camp together, {player}, and talked, it's settled.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Yes, leave a quarrel and it's a snare you forget is there.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us. A little each.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
