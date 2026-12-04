@@ -906,9 +906,14 @@
       "effect_type": "buff",
       "duration": 5,
       "stat_mods": {
-        "magic_resistance": 10
+        "fire_resistance": 10,
+        "frost_resistance": 10,
+        "arcane_resistance": 10,
+        "nature_resistance": 10,
+        "shadow_resistance": 10,
+        "casting_regen_pct": 0.16
       },
-      "description": "Increases Magic Resistance for a while.",
+      "description": "Wraps you in warding magic: raises your resistance to Fire, Frost, Arcane, Nature and Shadow, and lets more of your Spirit's mana regeneration keep working while you cast.",
       "ranks": [
         {
           "rank": 1,
@@ -940,7 +945,8 @@
       "icon_id": null,
       "buff_scope": "combat",
       "_tuning": [
-        "16 Nov 2026, support pass: resistance runs 0-60 points here, 1.25% each, capped at 75% (Character.RESIST_MAX), and this buff's top rank gave 74 on its own (Kyle: \"lmao over 700 magic resistance\"). Now 18 at the top rank, about 22% reduction."
+        "16 Nov 2026, support pass: resistance runs 0-60 points here, 1.25% each, capped at 75% (Character.RESIST_MAX), and this buff's top rank gave 74 on its own (Kyle: \"lmao over 700 magic resistance\"). Now 18 at the top rank, about 22% reduction.",
+        "3 Dec 2026, Kyle: \"mage armor is still magic resist, which isnt right. we dont have magic resist now, theyre actual elementals\". Now the five spell schools' resistances (18 each at the top rank, as the old one stat was) plus WoW's casting regen: casting_regen_pct 0.16 x the rank scalar, about 30% more Spirit regen while casting at the top rank (Character.spirit_regen_fraction)."
       ],
       "cast_speed": "medium"
     },
