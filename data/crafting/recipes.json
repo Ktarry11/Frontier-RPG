@@ -41311,7 +41311,8 @@
           "skill_required": 111,
           "inputs": {
             "cook_flour": 2,
-            "cook_fruit": 2
+            "cook_fruit": 2,
+            "egg_speckled": 1
           },
           "output": {
             "kind": "consumable",
@@ -41373,7 +41374,8 @@
           "inputs": {
             "cook_flour": 2,
             "cook_fruit": 2,
-            "cook_honey": 2
+            "cook_honey": 2,
+            "egg_giant": 1
           },
           "output": {
             "kind": "consumable",
@@ -41719,7 +41721,8 @@
           "skill_required": 179,
           "inputs": {
             "cook_roots": 2,
-            "cook_cheese": 2
+            "cook_cheese": 2,
+            "egg_speckled": 1
           },
           "output": {
             "kind": "consumable",
@@ -43772,7 +43775,8 @@
           "name": "Hearthside Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_stranglekelp": 1
           },
           "skill_required": 90,
           "skill_range": [
@@ -43791,7 +43795,8 @@
           "name": "Riverbank Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_kingsblood": 1
           },
           "skill_required": 125,
           "skill_range": [
@@ -43810,7 +43815,8 @@
           "name": "Frontier Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_fadeleaf": 1
           },
           "skill_required": 160,
           "skill_range": [
@@ -43829,7 +43835,8 @@
           "name": "Highland Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_khadgar": 1
           },
           "skill_required": 195,
           "skill_range": [
@@ -43848,7 +43855,8 @@
           "name": "Old Country Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_sungrass": 1
           },
           "skill_required": 230,
           "skill_range": [
@@ -43867,7 +43875,8 @@
           "name": "Wildland Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_golden_sansam": 1
           },
           "skill_required": 260,
           "skill_range": [
@@ -43886,7 +43895,8 @@
           "name": "Grand Cider",
           "inputs": {
             "cook_fruit": 2,
-            "cook_water": 1
+            "cook_water": 1,
+            "herb_icecap": 1
           },
           "skill_required": 290,
           "skill_range": [
@@ -43943,7 +43953,8 @@
           "name": "Hearthside Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_stranglekelp": 1
           },
           "skill_required": 90,
           "skill_range": [
@@ -43962,7 +43973,8 @@
           "name": "Riverbank Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_kingsblood": 1
           },
           "skill_required": 125,
           "skill_range": [
@@ -43981,7 +43993,8 @@
           "name": "Frontier Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_fadeleaf": 1
           },
           "skill_required": 160,
           "skill_range": [
@@ -44000,7 +44013,8 @@
           "name": "Highland Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_khadgar": 1
           },
           "skill_required": 195,
           "skill_range": [
@@ -44019,7 +44033,8 @@
           "name": "Old Country Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_sungrass": 1
           },
           "skill_required": 230,
           "skill_range": [
@@ -44038,7 +44053,8 @@
           "name": "Wildland Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_golden_sansam": 1
           },
           "skill_required": 260,
           "skill_range": [
@@ -44057,7 +44073,8 @@
           "name": "Grand Mead",
           "inputs": {
             "cook_honey": 2,
-            "cook_ale": 1
+            "cook_ale": 1,
+            "herb_icecap": 1
           },
           "skill_required": 290,
           "skill_range": [
@@ -44114,7 +44131,8 @@
           "name": "Hearthside Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_stranglekelp": 1
           },
           "skill_required": 90,
           "skill_range": [
@@ -44133,7 +44151,8 @@
           "name": "Riverbank Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_kingsblood": 1
           },
           "skill_required": 125,
           "skill_range": [
@@ -44152,7 +44171,8 @@
           "name": "Frontier Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_fadeleaf": 1
           },
           "skill_required": 160,
           "skill_range": [
@@ -44171,7 +44191,8 @@
           "name": "Highland Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_khadgar": 1
           },
           "skill_required": 195,
           "skill_range": [
@@ -44190,7 +44211,8 @@
           "name": "Old Country Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_sungrass": 1
           },
           "skill_required": 230,
           "skill_range": [
@@ -44209,7 +44231,8 @@
           "name": "Wildland Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_golden_sansam": 1
           },
           "skill_required": 260,
           "skill_range": [
@@ -44228,7 +44251,8 @@
           "name": "Grand Spiced Wine",
           "inputs": {
             "cook_fruit": 2,
-            "cook_spice": 1
+            "cook_spice": 1,
+            "herb_icecap": 1
           },
           "skill_required": 290,
           "skill_range": [

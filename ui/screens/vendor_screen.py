@@ -701,6 +701,14 @@ class VendorScreen(BaseScreen):
             if event.key == pygame.K_s:
                 self._sell_item()
                 return
+            # SPACE BUYS what's picked on the vendor's side, at the quantity shown (Kyle, 3 Dec 2026: "when buying,
+            # should be able to hit space to confirm purchase"). Enter does the same.
+            if event.key in (pygame.K_SPACE, pygame.K_RETURN, pygame.K_KP_ENTER) and self.selected_vendor_item is not None:
+                if self.buy_filter == "buyback":
+                    self._buy_back()
+                else:
+                    self._buy_item()
+                return
             # Quantity from the keyboard: + and - (main row or numpad).
             if event.key in (pygame.K_PLUS, pygame.K_EQUALS, pygame.K_KP_PLUS):
                 self._set_buy_qty(self.buy_qty + 1)

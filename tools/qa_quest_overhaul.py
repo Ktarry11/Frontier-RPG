@@ -195,6 +195,12 @@ def main():
     # No drip stats on hand-authored gear (Kyle, 30 Nov 2026; tools/drip_stats.py).
     from qa_drip_stats import findings as drip_findings
     bad += drip_findings()
+    # Cooking past skill 75 needs something gathered (Kyle, 3 Dec 2026; tools/qa_cooking_vendor_gate.py).
+    from qa_cooking_vendor_gate import findings as cooking_gate_findings
+    bad += cooking_gate_findings()
+    # Potions, elixirs and flasks cost what they're worth (Kyle, 3 Dec 2026; tools/qa_vendor_potion_prices.py).
+    from qa_vendor_potion_prices import findings as potion_price_findings
+    bad += potion_price_findings()
     # The Valley of Trials arrival lines stay in the Valley (Kyle, 30 Nov 2026; tools/qa_reward_flavor.py).
     from qa_reward_flavor import findings as flavor_findings
     bad += flavor_findings()
