@@ -1,5 +1,7 @@
 {
-  "arc": {"anchor": true},
+  "arc": {
+    "anchor": true
+  },
   "lines": {
     "g_roast": [
       "Children, children, I have seen octopus with more sense in their eight arms than all of you have between you.",
@@ -119,46 +121,154 @@
     "talk_lands_confrontation": "That is fair, my friend, fair. I am still a little sore, but it will pass with the evening.",
     "talk_shrug_confrontation": "I hear you, {player}. I will think on it with my feet in the water.",
     "talk_stings_confrontation": "So, that is how it is. Then at least the old man knows where he sits now.",
-    "talk_door_closed": "No more of this tonight, my friend. I will be on the beach if you need the light."
+    "talk_door_closed": "No more of this tonight, my friend. I will be on the beach if you need the light.",
+    "talk_re_aftermath_comfort": "Ela, thank you, re, that helps. We're all still above the water.",
+    "talk_re_aftermath_tough": "Panagia mou, so hard? Let the old man catch his breath first, children.",
+    "talk_re_aftermath_joke": "Ha, re, that's good! Okay, the old man is laughing.",
+    "talk_re_aftermath_honest": "In the water I always knew which way was up. At the second room, I didn't, and I'm sorry.",
+    "talk_re_aftermath_listen": "Thank you for sitting, re. Come, a blanket, and we'll talk slowly.",
+    "talk_re_clear_comfort": "Ela, I will, children! A long lunch in the sun, if this world has sun.",
+    "talk_re_clear_tough": "Panagia mou, lunch first, children, and the next swim after.",
+    "talk_re_clear_joke": "Ha, loot, and a couplet to go with it, re!",
+    "talk_re_clear_honest": "Thank you, re, but everybody swam together.",
+    "talk_re_clear_listen": "Everybody coming up out of the water at the end, breathing. I want to dance, children.",
+    "talk_re_development_comfort": "Thank you, re, that's kind.",
+    "talk_re_development_tough": "Ela, so quickly? An old man changes slowly, like the tide.",
+    "talk_re_development_joke": "Ha, the sea is cold and the fire is warm, re! A sensible old man sits close.",
+    "talk_re_development_honest": "Like the sea calming after a storm, re. Same sea, softer.",
+    "talk_re_development_listen": "Thank you for the time, re. The old man is still learning, children.",
+    "talk_re_relationship_comfort": "Thank you, re. Gently with {name}, with a blanket.",
+    "talk_re_relationship_tough": "Ela, so quick? You are right, I will go to {name} with a plate of food.",
+    "talk_re_relationship_joke": "Ha, re, that's good! I'll save it for {name} at lunch.",
+    "talk_re_relationship_honest": "Ela, that's {name} and me, true.",
+    "talk_re_relationship_listen": "{name} swims alone, children, past where I can reach, and won't come back to the boat.",
+    "talk_re_confrontation_comfort": "Thank you, re, that's kind.",
+    "talk_re_confrontation_tough": "So, that is how it is. Then the old man knows where he sits now.",
+    "talk_re_confrontation_joke": "Ha, re, you got me! The old man surrenders.",
+    "talk_re_confrontation_honest": "Thank you, re, that's honest.",
+    "talk_re_confrontation_listen": "My view is nobody shivers alone, children, the blankets go round."
   },
   "history": [
-    {"id": "shore", "stage": 0,
-     "open": "Every soul the sea gives up on this shore, {player}, I am there to pull them out. I was there for the first one, before the elves even had tents.",
-     "options": [
-       {"text": "Who was the first?", "reply": "An elf girl, not breathing. I did what we do on the harbour, and while I did it, light came into my hands. She breathed, and I sang her a couplet about it.", "trust": 3, "impression": "listens"},
-       {"text": "Why you, do you think?", "reply": "Because I was already in the water, re. God does not choose the best man, He chooses the one who is wet already.", "trust": 2, "impression": "truth"},
-       {"text": "Did you sing for me when I came out?", "reply": "Of course I did, little one, a very good one, about your terrible hair. I will sing it at your wedding.", "trust": 2, "impression": "jokes"}
-     ]},
-    {"id": "eleni", "stage": 1,
-     "open": "Eleni and the girls, Maria and Katerina, are in Chania. Every night I talk to them on the beach, out loud. I do not care who hears.",
-     "options": [
-       {"text": "What do you tell them?", "reply": "Everything, my friend. Who came out of the water, what I ate, what foolish thing the young ones did. Tonight I will tell them about you.", "trust": 3, "impression": "listens"},
-       {"text": "Do you think they hear?", "reply": "The sea carries everything somewhere, re. Maybe not to Chania, but somewhere. That is enough for an old man.", "trust": 2},
-       {"text": "Tell them I said hello.", "reply": "I will, and Eleni will ask if you are eating properly, and I will lie for you.", "trust": 2, "impression": "jokes"}
-     ]},
-    {"id": "faith", "stage": 2,
-     "open": "People ask me how I still believe, here, in this strange place. As if the Light in my hands should make me doubt the saint on my wall.",
-     "options": [
-       {"text": "Does it?", "reply": "No, re, never. A fisherman always knew there was something under the water he could not see. Now I can see a little more of it, that is all.", "trust": 3, "impression": "listens"},
-       {"text": "Maybe the Light is the saint.", "reply": "Maybe, my friend, maybe. I do not need to know which is which. I just need it to come when the child is not breathing.", "trust": 2, "impression": "truth"},
-       {"text": "I don't know how you do it.", "reply": "You do not need to know. Sit with me some evening, and watch the sea, and maybe you will feel it a little.", "trust": 2, "impression": "protective"}
-     ]}
+    {
+      "id": "shore",
+      "stage": 0,
+      "open": "Every soul the sea gives up on this shore, {player}, I am there to pull them out. I was there for the first one, before the elves even had tents.",
+      "options": [
+        {
+          "text": "Who was the first?",
+          "reply": "An elf girl, not breathing. I did what we do on the harbour, and while I did it, light came into my hands. She breathed, and I sang her a couplet about it.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Why you, do you think?",
+          "reply": "Because I was already in the water, re. God does not choose the best man, He chooses the one who is wet already.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Did you sing for me when I came out?",
+          "reply": "Of course I did, little one, a very good one, about your terrible hair. I will sing it at your wedding.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
+    },
+    {
+      "id": "eleni",
+      "stage": 1,
+      "open": "Eleni and the girls, Maria and Katerina, are in Chania. Every night I talk to them on the beach, out loud. I do not care who hears.",
+      "options": [
+        {
+          "text": "What do you tell them?",
+          "reply": "Everything, my friend. Who came out of the water, what I ate, what foolish thing the young ones did. Tonight I will tell them about you.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Do you think they hear?",
+          "reply": "The sea carries everything somewhere, re. Maybe not to Chania, but somewhere. That is enough for an old man.",
+          "trust": 2
+        },
+        {
+          "text": "Tell them I said hello.",
+          "reply": "I will, and Eleni will ask if you are eating properly, and I will lie for you.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
+    },
+    {
+      "id": "faith",
+      "stage": 2,
+      "open": "People ask me how I still believe, here, in this strange place. As if the Light in my hands should make me doubt the saint on my wall.",
+      "options": [
+        {
+          "text": "Does it?",
+          "reply": "No, re, never. A fisherman always knew there was something under the water he could not see. Now I can see a little more of it, that is all.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Maybe the Light is the saint.",
+          "reply": "Maybe, my friend, maybe. I do not need to know which is which. I just need it to come when the child is not breathing.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "I don't know how you do it.",
+          "reply": "You do not need to know. Sit with me some evening, and watch the sea, and maybe you will feel it a little.",
+          "trust": 2,
+          "impression": "protective"
+        }
+      ]
+    }
   ],
   "milestones": {
-    "friend": {"open": "You are family now, {player}, and in Crete that means you eat at my table forever, and I worry about you forever.",
+    "friend": {
+      "open": "You are family now, {player}, and in Crete that means you eat at my table forever, and I worry about you forever.",
       "options": [
-        {"text": "I'll take both.", "reply": "Good, because you were going to get both anyway. Sit, eat, let me worry.", "trust": 2},
-        {"text": "Even when I'm far away?", "reply": "Especially then, re. Distance is when an old man worries the most.", "trust": 3}
-      ]},
-    "sworn": {"open": "This is for you, my friend. A little icon of Saint Nicholas, patron of sailors. He kept me on the water forty years. Now he keeps you.",
+        {
+          "text": "I'll take both.",
+          "reply": "Good, because you were going to get both anyway. Sit, eat, let me worry.",
+          "trust": 2
+        },
+        {
+          "text": "Even when I'm far away?",
+          "reply": "Especially then, re. Distance is when an old man worries the most.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "This is for you, my friend. A little icon of Saint Nicholas, patron of sailors. He kept me on the water forty years. Now he keeps you.",
       "options": [
-        {"text": "I can't take your saint.", "reply": "You are not taking him, I am sending him with you. He has been on the beach long enough, he wants to travel.", "trust": 3},
-        {"text": "Thank you, Yiannis.", "reply": "Keep him in your pocket, near your heart, and when the water gets rough, talk to him. He listens better than me.", "trust": 3}
-      ]},
-    "reconciled": {"open": "{name} and I broke bread together, {player}, and talked like men. I think the storm has passed between us, and I wanted you to know.",
+        {
+          "text": "I can't take your saint.",
+          "reply": "You are not taking him, I am sending him with you. He has been on the beach long enough, he wants to travel.",
+          "trust": 3
+        },
+        {
+          "text": "Thank you, Yiannis.",
+          "reply": "Keep him in your pocket, near your heart, and when the water gets rough, talk to him. He listens better than me.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I broke bread together, {player}, and talked like men. I think the storm has passed between us, and I wanted you to know.",
       "options": [
-        {"text": "Bread fixes most things.", "reply": "Bread and time and an old man who finally keeps his mouth closed long enough to listen.", "trust": 2},
-        {"text": "I'm glad, Yiannis.", "reply": "So am I, re. The sea is too big to share it with an enemy.", "trust": 2}
-      ]}
+        {
+          "text": "Bread fixes most things.",
+          "reply": "Bread and time and an old man who finally keeps his mouth closed long enough to listen.",
+          "trust": 2
+        },
+        {
+          "text": "I'm glad, Yiannis.",
+          "reply": "So am I, re. The sea is too big to share it with an enemy.",
+          "trust": 2
+        }
+      ]
+    }
   }
 }
