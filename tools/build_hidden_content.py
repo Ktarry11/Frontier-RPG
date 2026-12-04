@@ -3969,7 +3969,7 @@ def winterspring_quests():
         # ------------------------------------------------------------------ The Hollow Fangs
         Q("hz_fangs_cats", "The Cats Who Stayed", "hz_fangs_ysolde", hf, _HF[0],
           [{"type": "kill", "target": "Spectral Frostsaber", "count": 8}, {"type": "kill", "target": "Barrow Wisp", "count": 6}],
-          "Ysolde Moonvale. My order keeps the old graves of Winterspring, and I've come to keep this one, because "
+          "I'm Ysolde Moonvale. My order keeps the old graves of Winterspring, and I've come to keep this one, because "
           "nobody has for a very long time. The riders were buried here with their frostsabers, and the cats never "
           "settled. Their ghosts walk the fangs, and the barrow wisps lead travellers in among them. I'd like them to "
           "rest, and I can't do it alone.",
@@ -3983,11 +3983,11 @@ def winterspring_quests():
         Q("hz_fangs_tokens", "Names in Silver", "hz_fangs_ysolde", hf, _HF[0] + 1,
           [{"type": "fetch", "target": "riders_token", "count": 6}],
           "Every rider carried a silver token with their cat stamped on it, so that the living would know who they "
-          "were. The shades still carry theirs. If I have the tokens, I can say the riders' names at the barrows, "
+          "were. The shades still carry theirs. If I've got the tokens, I can say the riders' names at the barrows, "
           "and a name said aloud is a strong thing. Bring me six, and I'll start with those. Be gentle with them if "
           "you can, though I know you probably can't.",
           "The rider shades patrol the spine along the top, and some of them wander down into the fangs.",
-          "Six names. I knew two of them from the old songs.\n\nThere's one name that isn't here, and it's the one "
+          "That's six names. I knew two of them from the old songs.\n\nThere's one name that isn't here, and it's the one "
           "that matters. Their captain still holds the barrow on the spine.",
           R(_HF[0] + 1, ("Silver Token Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
             ("Saber-Rider's Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
@@ -4010,11 +4010,11 @@ def winterspring_quests():
           elite=True),
         Q("hz_fangs_shirra", "First of the Sabers", "hz_fangs_ysolde", hf, _HF[1],
           [{"type": "kill", "target": "Shirra, First of the Sabers", "count": 1}],
-          "There's one more, and she's the oldest of all. Shirra was the first frostsaber who ever let someone ride "
+          "There's one more, and I've left her for last on purpose. Shirra was the first frostsaber who ever let someone ride "
           "her, and the riders buried her at the end of the westmost fang, alone, because no cat would share a "
           "barrow with her. She's still out there, and she's still the queen. Every cat in these valleys comes when "
           "she calls. Let her go, and they'll go with her.",
-          "Her barrow is at the very end of the westmost fang.",
+          "Walk in quietly, because she'll hear you long before you ever see her.",
           "I heard her go. It sounded like every cat in Winterspring purring at once.\n\nThank you. I'll stay a while "
           "and keep the graves, now that they can be kept.",
           R(_HF[1], ("Queen's-Fang Dagger", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
@@ -4024,7 +4024,7 @@ def winterspring_quests():
         # ------------------------------------------------------------------ The Ten Thousand Smokes
         Q("hz_smokes_vents", "Reading the Vents", "hz_smokes_hal", ts, _TS[0],
           [{"type": "fetch", "target": "vent_sulphur", "count": 6}],
-          "Hal Olsen. I studied this valley for thirty years from an office in Anchorage, and now I'm standing in it. "
+          "I'm Hal Olsen. I studied this valley for thirty years from an office in Anchorage, and now I'm standing in it. "
           "It's smoking again, the way it did in 1912, and that shouldn't be possible. The fumarole spirits are what "
           "the vents have turned into here, and the sulphur they shed tells me how hot the ground is underneath. "
           "Bring me six samples, and I'll know how worried to be.",
@@ -4038,12 +4038,12 @@ def winterspring_quests():
         Q("hz_smokes_dome", "Novarupta", "hz_smokes_hal", ts, _TS[1],
           [{"type": "kill", "target": "The Novarupta Dome", "count": 1},
            {"type": "kill", "target": "Pumice Golem", "count": 6}],
-          "Novarupta is the dome where the ground opened, and here it's opened again, except this time it got up and "
+          "I've watched Novarupta from the ridge, and it frightened me. It's the dome where the ground opened, and here it's opened again, except this time it got up and "
           "walked. The pumice golems are what it throws off as it cools. If it erupts properly, this valley fills "
           "with ash all over again, and anyone in it goes under. Put it back to sleep. Take friends, and don't stand "
           "downwind.",
           "The dome stands inside its ring of black lava in the fork between the gorges.",
-          "It's cooling. The readings are dropping by the hour, and I've never been so glad to watch a number go "
+          "It's cooling, and fast. The readings are dropping by the hour, and I've never been so glad to watch a number go "
           "down.\n\nThere's still the flow, though, and the flow's worse.",
           R(_TS[1], ("Novarupta Maul", "main_hand", "of the Vanquisher", None, "mace_2h", "Two-Handed Mace (Str/Crit)"),
             ("Volcanologist's Coat", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
@@ -4054,7 +4054,7 @@ def winterspring_quests():
           [{"type": "kill", "target": "The Ash-Flow", "count": 1}],
           "In 1912 a glowing avalanche of ash came down this valley at a hundred miles an hour and buried it, and "
           "here that avalanche never stopped moving. It's out in the fumarole fields, circling, and it's getting "
-          "bigger every time it passes the dome. I named it the Ash-Flow, because I'm a scientist and not a poet. "
+          "bigger every time it passes the dome. I named it the Ash-Flow, because I'm a scientist and not a poet. I've measured it twice, and both times I ran. "
           "Break it up before it decides to come this way.",
           "It circles through the fumarole fields, west of the dome.",
           "That's the whole valley settled, for the first time since it came through.\n\nYou know, I always said I'd "
@@ -4070,8 +4070,8 @@ def winterspring_quests():
           "best spot on the falls for longer than I've been here. The others keep trying to take it, and the fights "
           "spill onto the path. Thin out the challengers a little, so I can go and watch in peace. Leave the old "
           "one be, unless he starts it.",
-          "The bears fish at the falls at the far south-east end of the valley.",
-          "That's better. He's still there, sitting in his spot, looking very pleased with himself.\n\nI could watch "
+          "Mind the old one. He doesn't like being looked at while he eats.",
+          "That's much better. He's still there, sitting in his spot, looking very pleased with himself.\n\nI could watch "
           "him all day, and I probably will.",
           R(_TS[1], ("Salmon-Runner's Boots", "feet", "of the Hunt", "mail", None, "Mail Boots (Agi/Int/AP)"),
             ("Riverbank Cloak", "back", "of the Monkey", None, None, "Cloak (Agi/Sta)"),
@@ -4079,11 +4079,11 @@ def winterspring_quests():
         # ------------------------------------------------------------------ The Singing Ice
         Q("hz_singing_notes", "Notes Out of Tune", "hz_singing_pete", si, _SI[0],
           [{"type": "fetch", "target": "frozen_note", "count": 6}],
-          "Pete Larsen. I played fiddle in the dance halls in Dawson City for forty years, so I know a sour note when "
+          "I'm Pete Larsen. I played fiddle in the dance halls in Dawson City for forty years, so I know a sour note when "
           "I hear one. The ice blades in the north basin all sing together, and somewhere in the choir there are "
           "voices singing flat. It's the wraiths. Every one of them carries a note that doesn't belong, and I'd like "
           "them back, so I can find out whose they are.",
-          "The wraiths drift among the ice blades in the north basin.",
+          "Bring a scarf. The wind up there goes right through you.",
           "Listen to that. Six notes, and every one of them flat by the same amount.\n\nSomebody's tuning this choir "
           "on purpose, and it isn't the wind.",
           R(_SI[0], ("Dance-Hall Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
@@ -4097,8 +4097,8 @@ def winterspring_quests():
           "follows every move it makes. I've watched it for three nights. When it brings its hands down, the whole "
           "basin sings loud enough to crack stone, and the wraiths come out of the ice to sing with it. I'd like the "
           "concert to end. Take friends, and cover your ears.",
-          "The Conductor stands at the top of the north basin, past the rows of ice blades.",
-          "Silence. Real silence, for the first time since I got here.\n\nIt was a lovely piece, I'll give it that. "
+          "If you hear it start to sing, go toward it, not away.",
+          "That's silence, real silence, for the first time since I got here.\n\nIt was a lovely piece, I'll give it that. "
           "I just didn't want to hear it forever.",
           R(_SI[1], ("Encore Greatsword", "main_hand", "of the Vanquisher", None, "sword_2h", "Two-Handed Sword (Str/Crit)"),
             ("Concert Coat", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
