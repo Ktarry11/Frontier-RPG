@@ -26184,6 +26184,213 @@
         "health": 1.6,
         "damage": 4.86
       }
+    },
+    "Winterfall Steam-Rager": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "winterfall_steam_rager"
+    },
+    "Winterfall Hotspring Shaman": {
+      "template": "humanoid_caster",
+      "level_range": [
+        55,
+        57
+      ],
+      "is_boss": false,
+      "ability_kit": "winterfall_hotspring_shaman"
+    },
+    "Scaldwater Elemental": {
+      "template": "elemental_caster",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "scaldwater_elemental"
+    },
+    "Steamwing Bat": {
+      "template": "beast_fast",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "steamwing_bat"
+    },
+    "Ragepaw the Steam-Mad": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "ragepaw_the_steam_mad",
+      "boss_multiplier": 2.5
+    },
+    "The Scalding Spring": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "the_scalding_spring",
+      "boss_multiplier": 2.3
+    },
+    "Ice Thistle Yeti": {
+      "template": "beast_large",
+      "level_range": [
+        56,
+        57
+      ],
+      "is_boss": false,
+      "ability_kit": "ice_thistle_yeti"
+    },
+    "Ice Thistle Matron": {
+      "template": "beast_large",
+      "level_range": [
+        57,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "ice_thistle_matron"
+    },
+    "Rimecave Bear": {
+      "template": "beast_large",
+      "level_range": [
+        56,
+        57
+      ],
+      "is_boss": false,
+      "ability_kit": "rimecave_bear"
+    },
+    "Thistle Cave Prowler": {
+      "template": "beast_fast",
+      "level_range": [
+        56,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "thistle_cave_prowler"
+    },
+    "Matriarch Icemaw": {
+      "template": "beast_large",
+      "level_range": [
+        58,
+        58
+      ],
+      "is_boss": true,
+      "ability_kit": "matriarch_icemaw",
+      "boss_multiplier": 2.5
+    },
+    "Old Shatterhide": {
+      "template": "beast_large",
+      "level_range": [
+        58,
+        58
+      ],
+      "is_boss": true,
+      "ability_kit": "old_shatterhide",
+      "boss_multiplier": 2.3
+    },
+    "Winterfall Denkeeper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        58,
+        59
+      ],
+      "is_boss": false,
+      "ability_kit": "winterfall_denkeeper"
+    },
+    "Winterfall Rotcaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        58,
+        59
+      ],
+      "is_boss": false,
+      "ability_kit": "winterfall_rotcaller"
+    },
+    "Winterfall Pathfinder": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        58,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "winterfall_pathfinder"
+    },
+    "Rot-Gnawed Den Bear": {
+      "template": "beast_large",
+      "level_range": [
+        58,
+        59
+      ],
+      "is_boss": false,
+      "ability_kit": "rot_gnawed_den_bear"
+    },
+    "Glacier-Born Elemental": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        59,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "glacier_born_elemental"
+    },
+    "Den-Warden Ursok": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "den_warden_ursok",
+      "boss_multiplier": 2.3
+    },
+    "The Thaw-Mother": {
+      "template": "beast_large",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "the_thaw_mother",
+      "boss_multiplier": 2.3
+    },
+    "Grumbar the Rot-Speaker": {
+      "template": "humanoid_caster",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "grumbar_the_rot_speaker",
+      "boss_multiplier": 2.5
+    },
+    "Rimecaller Vosh": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rimecaller_vosh",
+      "boss_multiplier": 2.5
+    },
+    "High Chieftain Snowmaw": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "high_chieftain_snowmaw",
+      "boss_multiplier": 2.5
     }
   }
 }
