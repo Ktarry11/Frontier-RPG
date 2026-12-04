@@ -520,35 +520,23 @@
     {
       "talent_id": "warlock_affliction_haunt",
       "name": "Haunt",
-      "description": "Your Shadow Bolt leaves the target taking 10% more damage for 3 turns.",
-      "node_type": "passive",
+      "description": "Teaches Haunt: Shadow damage, and the target takes 10% more for 3 turns.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 6,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "warlock_haunt"
+      },
       "_source": "WotLK row 10, the capstone: 'You send a ghostly soul into the target, dealing Shadow damage and increasing all damage done by your Shadow spells to the target by 20%.' DEPARTURE - there is no warlock_haunt ability to unlock. The debuff half IS buildable and is the half that matters, so it rides Shadow Bolt with icd 2 to keep it a cooldown rather than permanent. 10% rather than 20% because it is now free. It stacks with Shadow Embrace, which is the real interaction.",
       "connected_to": [
         "warlock_affliction_everlasting_affliction"
       ],
-      "proc": {
-        "trigger": "on_damage_cast",
-        "chance": 100,
-        "icd": 2,
-        "ability_filter": [
-          "warlock_shadow_bolt"
-        ],
-        "apply_effect": {
-          "effect_id": "haunt",
-          "name": "Haunt",
-          "effect_type": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "damage_taken_pct": 0.1
-          }
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warlock_haunt."
+      ]
     },
     {
       "talent_id": "warlock_affliction_withering_agony",
@@ -567,6 +555,22 @@
         "warlock_affliction_malediction"
       ],
       "_source": "Authored 6 Nov. Kyle: 'all caster classes should have a 5 point talent that increases their spell crit damage by 100%.' Mirrors priest_shadow's Shadow Power and shaman_elemental's Elemental Fury, both of which are WoW-accurate at 5 x 20%. Placed on tier 4 beside the existing tier-4 block; connected_to is cosmetic (it draws the edge), spending is gated by tier_requirements."
+    },
+    {
+      "talent_id": "warlock_affliction_curse_of_exhaustion",
+      "name": "Curse of Exhaustion",
+      "description": "Teaches Curse of Exhaustion: the target acts 30% slower for 4 turns.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "warlock_curse_of_exhaustion"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

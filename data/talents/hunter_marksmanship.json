@@ -221,20 +221,22 @@
     {
       "talent_id": "hunter_marksmanship_readiness",
       "name": "Readiness",
-      "description": "Reduces the cooldown of your Aimed Shot and Multi-Shot by 1 turn per rank.",
-      "node_type": "passive",
+      "description": "Teaches Readiness: reset all your other cooldowns.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": -2,
       "effects": {
-        "ability_hunter_aimed_shot_cooldown": 1,
-        "ability_hunter_multi_shot_cooldown": 1
+        "unlock_ability": "hunter_readiness"
       },
       "_source": "WotLK row 2: 'When activated, this ability immediately finishes the cooldown on your other Hunter abilities.' DEPARTURE - there is no hunter_readiness ability to unlock. Delivered as a standing cooldown reduction on the tree's two cooldown shots. Kept from the outgoing tree. It is Trueshot Aura's prerequisite, preserved below.",
       "connected_to": [
         "hunter_marksmanship_improved_hunters_mark"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches hunter_readiness."
       ]
     },
     {
@@ -347,19 +349,22 @@
     {
       "talent_id": "hunter_marksmanship_trueshot_aura",
       "name": "Trueshot Aura",
-      "description": "Increases your attack power by 10%.",
-      "node_type": "passive",
+      "description": "Teaches Trueshot Aura: raises your party's Attack Power.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "attack_power_pct": 10.0
+        "unlock_ability": "hunter_trueshot_aura"
       },
       "_source": "WotLK row 4: 'Increases the attack power of party and raid members within 100 yards by 10%.' DEPARTURE - A TALENT EFFECT CAN NEVER REACH AN ALLY. The real 10% applies to the hunter alone. The real talent requires Readiness, which connected_to reproduces. attack_power_pct is PERCENTAGE POINTS. The outgoing version granted FLAT attack_power.",
       "connected_to": [
         "hunter_marksmanship_readiness"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches hunter_trueshot_aura."
       ]
     },
     {
@@ -505,6 +510,54 @@
       "connected_to": [
         "hunter_marksmanship_marked_for_death"
       ]
+    },
+    {
+      "talent_id": "hunter_marksmanship_aimed_shot",
+      "name": "Aimed Shot",
+      "description": "Teaches Aimed Shot: a slow, heavy shot.",
+      "node_type": "active",
+      "tier": 0,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -6,
+      "effects": {
+        "unlock_ability": "hunter_aimed_shot"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
+    },
+    {
+      "talent_id": "hunter_marksmanship_silencing_shot",
+      "name": "Silencing Shot",
+      "description": "Teaches Silencing Shot: silence the target for a turn.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "hunter_silencing_shot"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
+    },
+    {
+      "talent_id": "hunter_marksmanship_scatter_shot",
+      "name": "Scatter Shot",
+      "description": "Teaches Scatter Shot: disorient the target for a turn.",
+      "node_type": "active",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "unlock_ability": "hunter_scatter_shot"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

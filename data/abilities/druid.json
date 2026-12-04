@@ -828,11 +828,11 @@
       "resource_type": "mana",
       "cooldown": 6,
       "effect_type": "buff",
-      "duration": 2,
+      "duration": 3,
       "stat_mods": {
-        "attack_power": 40
+        "all_ability_cost_pct": 0.5
       },
-      "description": "Give in to feral rage, sharply increasing your Attack Power for a short time.",
+      "description": "For 3 turns your abilities cost half, and Mangle has no cooldown and hits two more enemies.",
       "ranks": [
         {
           "rank": 1,
@@ -864,11 +864,28 @@
       "is_instant": true,
       "icon_id": null,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Berserk talent in the Feral tree. PLACEHOLDER: real WOTLK Berserk makes Mangle hit 3 targets with no cooldown and halves Cat Form Energy costs for 15 sec - this engine has no forms/bleed-amplification system yet, so this is a temporary Attack Power buff instead until that exists.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Half cost, Mangle uncapped and cleaving.",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "ability_filter": [
+          "druid_mangle"
+        ],
+        "reset_cooldown": {
+          "abilities": [
+            "druid_mangle"
+          ]
+        },
+        "splash_damage": {
+          "pct": 1.0,
+          "max_targets": 2
+        }
+      }
     },
     {
       "ability_id": "druid_claw",
@@ -1718,6 +1735,88 @@
         "bear",
         "dire_bear"
       ]
+    },
+    {
+      "ability_id": "druid_survival_instincts",
+      "name": "Survival Instincts",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "max_health_pct": 0.3
+      },
+      "description": "Your maximum health rises by 30% for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "druid_force_of_nature",
+      "name": "Force of Nature",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "summon_pet",
+      "duration": 0,
+      "target_type": "self",
+      "summon_pet_template": "treant",
+      "extra_summons": [
+        "treant_two",
+        "treant_three"
+      ],
+      "pet_lifespan": 4,
+      "description": "Summons three treants to fight for you for 4 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 70,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "medium",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "druid_feral_charge",
+      "name": "Feral Charge",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 1,
+      "is_stun": true,
+      "buff_scope": "combat",
+      "description": "Charge an enemy, immobilising it for a turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

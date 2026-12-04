@@ -83,20 +83,22 @@
     {
       "talent_id": "warrior_protection_last_stand",
       "name": "Last Stand",
-      "description": "Increases your maximum health by 10% and reduces the cooldown of your Shield Wall by 2 turns.",
-      "node_type": "passive",
+      "description": "Teaches Last Stand: your maximum health rises by 30% for 3 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -5,
       "hex_y": -4,
       "effects": {
-        "max_health_pct": 0.1,
-        "ability_warrior_shield_wall_cooldown": 2
+        "unlock_ability": "warrior_last_stand"
       },
       "_source": "WotLK row 1: 'When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.' DEPARTURE - there is no warrior_last_stand ability to unlock and no mechanism for temporary health that is then removed. Delivered as a permanent but much smaller health increase plus faster access to the tree's real emergency button. max_health_pct is a FRACTION read at character.py:1411 - verified live. Kept from the outgoing tree, raised from 0.08 to 0.10.",
       "connected_to": [
         "warrior_protection_improved_bloodrage"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warrior_last_stand."
       ]
     },
     {
@@ -324,19 +326,22 @@
     {
       "talent_id": "warrior_protection_vigilance",
       "name": "Vigilance",
-      "description": "Increases your threat generation by 10%.",
-      "node_type": "passive",
+      "description": "Teaches Vigilance: one ally you watch over takes 3% less damage.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -2,
       "hex_y": 2,
       "effects": {
-        "threat_generation_pct": 0.1
+        "unlock_ability": "warrior_vigilance"
       },
       "_source": "WotLK row 4, NEW to our tree: 'Focus your protective gaze on a group or raid target, reducing their damage taken by 3% and transfers 10% of the threat they cause to you.' DEPARTURE - A TALENT EFFECT CAN NEVER REACH AN ALLY, and there is no threat transfer or damage redirection of any kind. What survives is the part that affects the warrior: taking on more threat. The real talent requires Concussion Blow, which connected_to reproduces.",
       "connected_to": [
         "warrior_protection_concussion_blow"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warrior_vigilance."
       ]
     },
     {

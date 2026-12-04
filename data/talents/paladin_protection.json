@@ -66,19 +66,22 @@
     {
       "talent_id": "paladin_protection_divine_sacrifice",
       "name": "Divine Sacrifice",
-      "description": "Reduces all damage you take by 3%.",
-      "node_type": "passive",
+      "description": "Teaches Divine Sacrifice: the party takes 15% less damage for 2 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "damage_taken_pct": -0.03
+        "unlock_ability": "paladin_divine_sacrifice"
       },
       "_source": "WotLK row 1, NEW to our tree: '30% of all damage taken by party members within 30 yards is redirected to the Paladin.' DEPARTURE - there is NO damage redirection in this engine, and a talent effect can never reach an ally. The talent's purpose is that the paladin absorbs what would have hurt the party; delivered as the paladin taking less itself. It is Divine Guardian's prerequisite, preserved below.",
       "connected_to": [
         "paladin_protection_divinity"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_divine_sacrifice."
       ]
     },
     {
@@ -192,21 +195,22 @@
     {
       "talent_id": "paladin_protection_blessing_of_sanctuary",
       "name": "Blessing of Sanctuary",
-      "description": "Increases your Strength and Stamina by 10% and reduces all damage you take by 3%.",
-      "node_type": "passive",
+      "description": "Teaches Blessing of Sanctuary: 10% Strength and Stamina and 3% less damage taken on one ally.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "strength_pct": 10.0,
-        "stamina_pct": 10.0,
-        "damage_taken_pct": -0.03
+        "unlock_ability": "paladin_blessing_of_sanctuary"
       },
       "_source": "WotLK row 2: 'Places a Blessing on the friendly target, reducing damage taken from all sources by 3% for 10 min and increasing strength and stamina by 10%.' DEPARTURE - a talent cannot place a blessing on anyone, so all three real numbers apply to the paladin. Kept from the outgoing tree, which had flat stamina and block instead of the real percentages.",
       "connected_to": [
         "paladin_protection_anticipation"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_blessing_of_sanctuary."
       ]
     },
     {
@@ -341,27 +345,23 @@
     {
       "talent_id": "paladin_protection_holy_shield",
       "name": "Holy Shield",
-      "description": "Increases your block chance by 10%, and each block sears your attacker with Holy light.",
-      "node_type": "passive",
+      "description": "Teaches Holy Shield: +30% block for 4 turns; blocks burn the attacker.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "block": 10.0
+        "unlock_ability": "paladin_holy_shield"
       },
       "_source": "WotLK row 4: 'Increases chance to block by 30% for 10 sec and deals 79 Holy damage for each attack blocked while active. Each block expends a charge. 8 charges.' DEPARTURE - there is no paladin_holy_shield ability to unlock and no charge system, so it is a permanent but much smaller block bonus plus the real Holy damage on block. CRUCIAL: on an avoidance trigger such as on_block the incoming amount is ZERO, so bonus_pct or leech_pct would return nothing - damage_flat is the right payload. proc['school'] only TYPES a damage_flat payload; it is not a trigger-side filter. The real talent requires Blessing of Sanctuary and is Avenger's Shield's prerequisite, both preserved.",
       "connected_to": [
         "paladin_protection_blessing_of_sanctuary"
       ],
-      "proc": {
-        "trigger": "on_block",
-        "chance": 100,
-        "icd": 0,
-        "damage_flat": 35,
-        "school": "holy"
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_holy_shield."
+      ]
     },
     {
       "talent_id": "paladin_protection_ardent_defender",
@@ -512,19 +512,22 @@
     {
       "talent_id": "paladin_protection_hammer_of_the_righteous",
       "name": "Hammer of the Righteous",
-      "description": "Increases the damage of your Crusader Strike by 20%.",
-      "node_type": "passive",
+      "description": "Teaches Hammer of the Righteous: a Holy strike on up to 3 enemies.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 6,
       "effects": {
-        "ability_paladin_crusader_strike_damage": 0.2
+        "unlock_ability": "paladin_hammer_of_the_righteous"
       },
       "_source": "WotLK row 10, the capstone: 'Hammer the current target and up to 2 additional nearby targets, causing 4 times your main hand damage per second as Holy damage.' DEPARTURE - there is no paladin_hammer_of_the_righteous ability to unlock and nothing modifies an ability's target count. Crusader Strike is the paladin's equivalent instant strike, so the capstone makes that hit considerably harder instead. Kept from the outgoing tree, which had it at 8% per rank over 3 ranks.",
       "connected_to": [
         "paladin_protection_shield_of_the_templar"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches paladin_hammer_of_the_righteous."
       ]
     },
     {

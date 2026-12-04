@@ -103,20 +103,22 @@
     {
       "talent_id": "priest_discipline_inner_focus",
       "name": "Inner Focus",
-      "description": "Reduces the cost of your abilities by 5% and increases your spell critical chance by 3%.",
-      "node_type": "passive",
+      "description": "Teaches Inner Focus: your next spell is nearly free and more likely to crit.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": -4,
       "effects": {
-        "all_ability_cost_pct": 0.05,
-        "crit_chance_spell": 3.0
+        "unlock_ability": "priest_inner_focus"
       },
       "_source": "WotLK row 1: 'When activated, reduces the mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a damage or healing spell.' DEPARTURE - there is no ability to unlock, and nothing consumes a buff on use, so 'your next spell' cannot be expressed. Delivered as a permanent but far smaller version of both clauses. all_ability_cost_pct is a FRACTION where POSITIVE IS A REDUCTION. The outgoing version was a proc with an empty effects dict. It is Aspiration's cooldown target in the real tree.",
       "connected_to": [
         "priest_discipline_twin_disciplines"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_inner_focus."
       ]
     },
     {
@@ -363,20 +365,22 @@
     {
       "talent_id": "priest_discipline_power_infusion",
       "name": "Power Infusion",
-      "description": "Increases your haste by 5% and reduces your ability costs by 5%.",
-      "node_type": "passive",
+      "description": "Teaches Power Infusion: an ally gets 20% haste and cheaper spells.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "haste": 5.0,
-        "all_ability_cost_pct": 0.05
+        "unlock_ability": "priest_power_infusion"
       },
       "_source": "WotLK row 4: 'Infuses the target with power, increasing spell casting speed by 20% and reducing the mana cost of all spells by 20%. Lasts 15 sec.' DEPARTURE - there is no ability to unlock and a talent effect can never reach an ally, so both real clauses apply to the priest permanently at a quarter of the magnitude. The real talent requires Mental Strength, which connected_to reproduces. The outgoing version was a proc with an empty effects dict.",
       "connected_to": [
         "priest_discipline_mental_strength"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_power_infusion."
       ]
     },
     {
@@ -475,19 +479,22 @@
     {
       "talent_id": "priest_discipline_pain_suppression",
       "name": "Pain Suppression",
-      "description": "While below half health, reduces all damage you take by 20%.",
-      "node_type": "passive",
+      "description": "Teaches Pain Suppression: an ally takes 40% less damage for 2 turns.",
+      "node_type": "active",
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "low_health_damage_reduction_pct": 0.2
+        "unlock_ability": "priest_pain_suppression"
       },
       "_source": "WotLK row 5: 'Instantly reduces a friendly target's threat by 5%, reduces all damage taken by 40% and increases resistance to Dispel mechanics.' DEPARTURE - no ability to unlock, and a talent effect can never reach an ally, so the protection is the priest's own and conditional on being in trouble, which is when the real spell is cast. low_health_damage_reduction_pct reads the ACTOR's health and defaults to a 50% threshold - low_health_threshold_pct is NOT authored, where the outgoing version did author it.",
       "connected_to": [
         "priest_discipline_power_infusion"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_pain_suppression."
       ]
     },
     {

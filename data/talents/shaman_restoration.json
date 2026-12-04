@@ -120,20 +120,22 @@
     {
       "talent_id": "shaman_restoration_tidal_force",
       "name": "Tidal Force",
-      "description": "Increases the critical chance of your Healing Wave and Riptide by 15%.",
-      "node_type": "passive",
+      "description": "Teaches Tidal Force: 40% more heal crit for 2 turns.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": -4,
       "effects": {
-        "ability_shaman_healing_wave_crit": 15.0,
-        "ability_shaman_riptide_healing": 0.15
+        "unlock_ability": "shaman_tidal_force"
       },
       "_source": "WotLK row 1: 'Increases the critical effect chance of your Healing Wave, Lesser Healing Wave and Chain Heal by 60%. Each critical heal reduces the bonus by 20%.' DEPARTURE - there is no ability to unlock and nothing decrements a buff on use, so the real talent's spend-down cannot be modelled. Delivered as a permanent but far smaller crit bonus on the two real heals. ability_<id>_crit is PERCENTAGE POINTS.",
       "connected_to": [
         "shaman_restoration_totemic_focus"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches shaman_tidal_force."
       ]
     },
     {
@@ -428,7 +430,7 @@
     {
       "talent_id": "shaman_restoration_improved_earth_shield",
       "name": "Improved Earth Shield",
-      "description": "Increases the healing of your Earth Shield by 10% per rank.",
+      "description": "Reduces the cooldown of your Earth Shield by 1 turn per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,

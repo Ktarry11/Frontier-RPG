@@ -1346,6 +1346,237 @@
         "damage_per_stack": 0.25
       },
       "_design_note": "3 Dec 2026, Kyle: \"arcane barage should be a real spell\". WotLK's capstone: an instant arcane nuke on a short cooldown. Here it also spends Arcane Blast's charges (+25% damage each), so the Arcane rotation is build with Blast, spend with Barrage. Taught by the Arcane Barrage talent (tier 6)."
+    },
+    {
+      "ability_id": "mage_focus_magic",
+      "name": "Focus Magic",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 30,
+      "target_type": "ally",
+      "buff_scope": "raid",
+      "unique_target": true,
+      "stat_mods": {
+        "crit_chance_spell": 3
+      },
+      "description": "Focus one ally's magic: 3% more spell critical strike chance for 30 minutes. One ally at a time.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_living_bomb",
+      "name": "Living Bomb",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_dot",
+      "duration": 4,
+      "damage_school": "fire",
+      "description": "The target becomes a Living Bomb, burning for Fire damage over 4 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 62,
+          "effect_value": 149
+        },
+        {
+          "rank": 2,
+          "level_req": 43,
+          "cost": 70,
+          "effect_value": 170
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 78,
+          "effect_value": 191
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 84,
+          "effect_value": 205
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_deep_freeze",
+      "name": "Deep Freeze",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "spell_damage",
+      "duration": 1,
+      "is_stun": true,
+      "damage_school": "frost",
+      "description": "Freezes the target solid: Frost damage and a 1 turn stun.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 39,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
+          "level_req": 40,
+          "cost": 44,
+          "effect_value": 111
+        },
+        {
+          "rank": 3,
+          "level_req": 48,
+          "cost": 50,
+          "effect_value": 123
+        },
+        {
+          "rank": 4,
+          "level_req": 56,
+          "cost": 54,
+          "effect_value": 135
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_arcane_power",
+      "name": "Arcane Power",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_dealt_pct": 20,
+        "all_ability_cost_pct": -0.3
+      },
+      "description": "Your spells deal 20% more damage and cost 30% more mana for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_slow",
+      "name": "Slow",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "debuff",
+      "duration": 3,
+      "buff_scope": "combat",
+      "stat_mods": {
+        "haste": -40
+      },
+      "description": "Slows the target's actions by 40% for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 25,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_dragons_breath",
+      "name": "Dragon's Breath",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "spell_damage",
+      "duration": 1,
+      "target_type": "enemy_aoe",
+      "is_stun": true,
+      "damage_school": "fire",
+      "description": "Breathes fire on the enemies in front of you, dealing Fire damage and disorienting them for a turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 74,
+          "effect_value": 71
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 91,
+          "effect_value": 88
+        },
+        {
+          "rank": 3,
+          "level_req": 56,
+          "cost": 110,
+          "effect_value": 107
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "mage_summon_water_elemental",
+      "name": "Summon Water Elemental",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "summon_pet",
+      "duration": 0,
+      "target_type": "self",
+      "summon_pet_template": "water_elemental",
+      "pet_lifespan": 6,
+      "description": "Summons a Water Elemental to fight for you for 6 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 80,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "medium",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

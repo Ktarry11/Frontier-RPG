@@ -329,7 +329,7 @@
     {
       "talent_id": "shaman_elemental_elemental_oath",
       "name": "Elemental Oath",
-      "description": "Raises the spell critical strike chance of everyone in your party by 2.5% per rank, in every fight.",
+      "description": "Raises the spell critical strike chance of everyone in your party by 3% per rank, in every fight.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -337,7 +337,7 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "party_aura_crit_chance_spell": 2.5
+        "party_aura_crit_chance_spell": 3
       },
       "_source": "WotLK row 4, NEW to our tree: 'While Clearcasting from Elemental Focus is active, you deal 5%/10% more spell damage. In addition, party and raid members gain 5% spell critical chance.' DEPARTURE on both clauses - nothing reads whether the ACTOR carries a specific buff as a condition on a damage modifier, and a talent effect can never reach an ally. Delivered unconditionally at the real 10%. The real talent requires Elemental Mastery, reproduced. spell_damage is a FRACTION.",
       "connected_to": [

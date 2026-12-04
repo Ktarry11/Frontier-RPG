@@ -727,12 +727,10 @@
       "name": "Feral Spirit",
       "resource_type": "mana",
       "cooldown": 8,
-      "effect_type": "buff",
-      "duration": 3,
-      "stat_mods": {
-        "attack_power": 50
-      },
-      "description": "Calls on the spirit wolves, sharply increasing your Attack Power for a short time.",
+      "effect_type": "summon_pet",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Summons two spirit wolves to fight beside you for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -763,12 +761,16 @@
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Feral Spirit talent in the Enhancement tree. PLACEHOLDER: real WOTLK Feral Spirit summons two wolves that fight alongside you and heal you - this engine has no pet/summon system yet, so this is a temporary Attack Power buff instead until that exists.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Summons two spirit wolves (temporary pets).",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "summon_pet_template": "spirit_wolf",
+      "extra_summons": [
+        "spirit_wolf_twin"
+      ],
+      "pet_lifespan": 4
     },
     {
       "ability_id": "shaman_natures_swiftness",
@@ -2496,6 +2498,81 @@
       "exclusive_group": "shaman_totem_fire",
       "cast_speed": "instant",
       "_design_note": "3 Dec 2026, Kyle: \"build a proper totem of wrath\". WotLK: a Fire totem raising the party's spell power and spell crit. Taught by the Totem of Wrath talent (Elemental tier 5); it was +60 Spell Power on the shaman alone."
+    },
+    {
+      "ability_id": "shaman_tidal_force",
+      "name": "Tidal Force",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "crit_chance_spell": 40
+      },
+      "description": "Your heals are 40% more likely to crit for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "shaman_lava_lash",
+      "name": "Lava Lash",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "duration": 0,
+      "damage_school": "fire",
+      "description": "Charges your off-hand weapon with lava and strikes, dealing Fire damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 30,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 36,
+          "cost": 34,
+          "effect_value": 85
+        },
+        {
+          "rank": 3,
+          "level_req": 44,
+          "cost": 38,
+          "effect_value": 96
+        },
+        {
+          "rank": 4,
+          "level_req": 52,
+          "cost": 43,
+          "effect_value": 107
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 46,
+          "effect_value": 114
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper').  Trimmed after the parity sim (it lifted its spec well above the median)."
     }
   ]
 }
