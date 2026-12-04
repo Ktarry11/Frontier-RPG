@@ -112,6 +112,10 @@ def _main_hand_average_damage(equipment):
     return (low + high) / 2.0
 
 
+
+#: the keybound hotbar: 1-0, Shift+1-0, Ctrl+1-0
+HOTBAR_SLOTS = 30
+
 class Character(StatusEffectMixin):
     """Complete character with stats, abilities, and resources."""
     
@@ -426,7 +430,8 @@ class Character(StatusEffectMixin):
         
         # Abilities
         self.ability_book = get_class_abilities(char_class)
-        self.hotbar = [None] * 20  # 20 hotbar slots (2 rows of 10) - player fills these with abilities or consumables (Phase 6)
+        # 30 slots, 3 rows of 10: 1-0, Shift+1-0, Ctrl+1-0 (Kyle, 3 Dec 2026: "we need to have 3 rows of abilities now")
+        self.hotbar = [None] * HOTBAR_SLOTS
         # Every ability_id _autofill_hotbar has EVER placed on the bar,
         # regardless of whether it's still there now. Autofill checks
         # this instead of "is it currently slotted" - otherwise removing
@@ -4770,7 +4775,9 @@ class Character(StatusEffectMixin):
         char.secondary_resources = dict(data.get("secondary_resources", {}))
         char.current_rage = data.get("current_rage", 0)
         char.current_energy = data.get("current_energy", 100)
-        char.hotbar = data.get("hotbar", [None] * 20)
+        char.hotbar = data.get("hotbar", [None] * HOTBAR_SLOTS)
+        if len(char.hotbar) < HOTBAR_SLOTS:          # a save from the two-row days gets an empty third row
+            char.hotbar = list(char.hotbar) + [None] * (HOTBAR_SLOTS - len(char.hotbar))
         from combat.totems import clean_loadout
         char.totem_loadout = clean_loadout(data.get("totem_loadout"))
         # Asher Coleman's ability_book must be rebuilt from his fixed kit
@@ -5160,7 +5167,7 @@ class Character(StatusEffectMixin):
 
     def slot_ability(self, hotbar_slot, ability_id):
         """Slot an ability into the hotbar (0-19). Returns True if successful."""
-        if 0 <= hotbar_slot < 20:
+        if 0 <= hotbar_slot < HOTBAR_SLOTS:
             ability = self.ability_book.get_ability(ability_id)
             if ability:
                 self.hotbar[hotbar_slot] = ability_id
@@ -5176,7 +5183,7 @@ class Character(StatusEffectMixin):
     
     def unslot_ability(self, hotbar_slot):
         """Remove ability from hotbar slot."""
-        if 0 <= hotbar_slot < 20:
+        if 0 <= hotbar_slot < HOTBAR_SLOTS:
             self.hotbar[hotbar_slot] = None
 
     def slot_extra_ability(self, extra_slot, ability_id):
