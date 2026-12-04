@@ -774,7 +774,7 @@
       "stat_mods": {
         "hit_chance_spell": -60
       },
-      "description": "Silences the target's mind, heavily reducing their spell hit chance for 1 turn.",
+      "description": "Silences the target's mind for a turn: it breaks any spell it is gathering and its own spells rarely land.",
       "ranks": [
         {
           "rank": 1,
@@ -800,7 +800,7 @@
       "icon_id": null,
       "is_stun": true,
       "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Silence talent in the Shadow tree. PLACEHOLDER: real WOTLK Silence prevents spellcasting entirely for 3 sec - this engine has no cast-interrupt mechanic, so this instead heavily reduces the target's spell hit chance for 1 turn.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A silence interrupts a wind-up (combat/windup.py), so this is the real job now.",
       "_tuning": [
         "28 Nov 2026: its talent opens at level 14 but rank 1 was 30; ranks added from 14 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
       ]
@@ -1229,6 +1229,243 @@
         "17 Nov 2026: every class brings a long party buff, mana buffs give mp5 (tools/build_long_party_buffs.py)"
       ],
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "priest_inner_focus",
+      "name": "Inner Focus",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 1,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "all_ability_cost_pct": 1.0,
+        "crit_chance_spell": 25
+      },
+      "description": "Your next spell costs almost nothing and has 25% more critical strike chance.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_power_infusion",
+      "name": "Power Infusion",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "haste": 20,
+        "all_ability_cost_pct": 0.2
+      },
+      "description": "Infuses an ally with power: 20% haste and 20% cheaper spells for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_pain_suppression",
+      "name": "Pain Suppression",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_taken_pct": -0.4
+      },
+      "description": "An ally takes 40% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_desperate_prayer",
+      "name": "Desperate Prayer",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "heal",
+      "duration": 0,
+      "target_type": "self",
+      "description": "A desperate plea that instantly heals you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 101
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 117
+        },
+        {
+          "rank": 3,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 130
+        },
+        {
+          "rank": 4,
+          "level_req": 38,
+          "cost": 0,
+          "effect_value": 141
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 0,
+          "effect_value": 155
+        },
+        {
+          "rank": 6,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 170
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 181
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_guardian_spirit",
+      "name": "Guardian Spirit",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "healing_taken_pct": 40,
+        "damage_taken_pct": -0.1
+      },
+      "description": "A guardian watches over an ally: 40% more healing received and 10% less damage taken for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_vampiric_embrace",
+      "name": "Vampiric Embrace",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 30,
+      "target_type": "self",
+      "buff_scope": "raid",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "leech_pct": {
+          "pct": 0.15,
+          "smart": true
+        },
+        "school_filter": "shadow"
+      },
+      "description": "For 30 minutes, 15% of your Shadow damage heals your most wounded ally.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "priest_dispersion",
+      "name": "Dispersion",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "target_type": "self",
+      "self_buff": {
+        "turns": 2,
+        "mods": {
+          "damage_taken_pct": -0.9
+        }
+      },
+      "description": "Disperse into shadow: restore 18% of your mana and take 90% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 0,
+          "mana_restore_pct": 18
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

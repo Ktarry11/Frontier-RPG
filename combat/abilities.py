@@ -3686,6 +3686,10 @@ class Ability:
     dot_heals_party_pct = 0.0          # each tick of this DoT heals the caster's party this share of it (Graham)
     applies_dot_turns = 0              # how long applies_dot_pct's lingering burn lasts (default 1)
     party_rider = None                 # {"turns", "mods", "riposte_uses"}: a buff on every ally after the cast
+    #: THE CLASSIC TALENT SPELLS (Kyle, 3 Dec 2026 audit: "We should ensure talents that should unlock things are
+    #: proper. I'm seeing a lot of placeholders.")
+    consumes_dot = None                # {"ids": [...], "pct"}: eats one of these DoTs on the target for pct of what was left (Conflagrate)
+    refresh_dot = None                 # {"ids": [...], "burst_pct"}: renews one of these DoTs and deals burst_pct of its total now (Chimera Shot)
     #: Caster and target trade rows for the rest of the fight (Dan Okafor, "Shift Change").
     swaps_rows = False
     #: A dispel that deals what was LEFT of the effect it removed to whoever put it there
@@ -3693,6 +3697,68 @@ class Ability:
     returns_dispelled_damage = False
     #: A "pet"-targeted ability that reaches every pet in the party, not only the caster's.
     party_pets = False
+
+    #: a heal also lands on whoever carries one of these from the healer (Beacon of Light)
+    BEACON_EFFECTS = ("paladin_beacon_of_light",)
+
+    def _classic_talent_riders(self, caster, party, message, single, target=None):
+        """Conflagrate eating Immolate, Chimera Shot renewing Serpent Sting, and Beacon of Light (3 Dec 2026)."""
+        def remaining(e):
+            return int((getattr(e, "potency", 0) or 0) * max(0, getattr(e, "duration", 0) or 0)
+                       * max(1, getattr(e, "stacks", 1) or 1))
+
+        def hit(foe, amount, school):
+            if amount <= 0 or foe is None or not foe.is_alive():
+                return 0
+            before = foe.current_health
+            foe.take_damage(int(amount), school or "physical", attacker_level=getattr(caster, "level", None),
+                            attacker=caster)
+            return max(0, before - foe.current_health)
+
+        hostile = single is not None and getattr(single, "is_monster", False) and single.is_alive()
+        if self.consumes_dot and hostile:
+            ids = self.consumes_dot.get("ids") or []
+            eff = next((e for e in single._effects() if getattr(e, "effect_id", None) in ids), None)
+            if eff is not None:
+                bonus = int(remaining(eff) * float(self.consumes_dot.get("pct", 0.6)))
+                single._effects().remove(eff)
+                if hasattr(single, "_on_status_effects_changed"):
+                    single._on_status_effects_changed()
+                dealt = hit(single, bonus, getattr(eff, "damage_school", None))
+                if dealt:
+                    message = f"{message} It consumes {eff.name} for {dealt} more."
+        if self.refresh_dot and hostile:
+            ids = self.refresh_dot.get("ids") or []
+            eff = next((e for e in single._effects() if getattr(e, "effect_id", None) in ids), None)
+            if eff is not None:
+                full = int(getattr(eff, "max_duration", 0) or getattr(eff, "initial_duration", 0) or eff.duration)
+                total = int((getattr(eff, "potency", 0) or 0) * max(1, full) * max(1, getattr(eff, "stacks", 1) or 1))
+                eff.duration = max(eff.duration, full)
+                dealt = hit(single, int(total * float(self.refresh_dot.get("burst_pct", 0.4))),
+                            getattr(eff, "damage_school", None))
+                message = f"{message} {eff.name} is renewed" + (f" and bites for {dealt}." if dealt else ".")
+        # BEACON OF LIGHT: every heal this caster lands also heals the ally carrying their Beacon, for the same amount
+        # a heal event carries no recipient (it's None), so the ones healed are this cast's own targets
+        amount = sum(ev[1] for ev in (getattr(self, "_last_threat_events", None) or [])
+                     if len(ev) >= 3 and not ev[2] and ev[1])
+        if amount and party is not None and self.effect_type in ("heal", "hot"):
+            if isinstance(target, (list, tuple)):
+                healed_now = list(target)
+            elif self.target_type == "self":
+                healed_now = [caster]
+            else:
+                healed_now = [target]
+            got = {id(r) for r in healed_now if r is not None}
+            for m in [m for m in (getattr(party, "members", party) or []) if m is not None and m.is_alive()]:
+                if id(m) in got or not hasattr(m, "_effects"):
+                    continue
+                if any(getattr(e, "effect_id", None) in self.BEACON_EFFECTS
+                       and getattr(e, "source_name", None) == getattr(caster, "name", None) for e in m._effects()):
+                    before = m.current_health
+                    m.heal(int(amount))
+                    if m.current_health > before:
+                        message = f"{message} The Beacon heals {m.name} for {m.current_health - before}."
+        return message
 
     def _send_back(self, removed, engine, caster):
         """The damage a removed effect still had to deal, dealt to the enemy that applied it.
@@ -3957,6 +4023,7 @@ class Ability:
                 if spec.get("riposte_uses"):
                     eff.riposte_uses, eff.riposte_pct = int(spec["riposte_uses"]), 0.0
                 m.apply_status_effect(eff)
+        message = self._classic_talent_riders(caster, party, message, single, target)
         # EVERY HIT HEALS THE PARTY (Wave 4, Bruno's flurry): a share of all this cast dealt.
         if self.heals_party_pct_of_damage:
             dealt = sum(ev[1] for ev in (getattr(self, "_last_threat_events", None) or [])
@@ -5623,7 +5690,8 @@ class Ability:
             # ONE AT A TIME (Kyle, 3 Dec 2026: Earth Shield "only works on one character, not all"): a new cast takes
             # this caster's copy off anyone else first.
             if self.unique_target:
-                for other in list(party or []) + [caster]:
+                # a Party or a plain list of members (the cast screen hands in the Party itself)
+                for other in list(getattr(party, "members", party) or []) + [caster]:
                     if other in recipients or not hasattr(other, "_effects"):
                         continue
                     for e in list(other._effects()):
@@ -6208,6 +6276,12 @@ class Ability:
             if not success:
                 self._refund_failed_cast(caster, cost=cost)
                 return result
+            # MORE THAN ONE (Feral Spirit's two wolves, Force of Nature's treants, 3 Dec 2026): each extra template is
+            # summoned for the same time beside the first
+            for extra in (getattr(self, "extra_summons", None) or []):
+                ok2, more = caster.summon_pet(extra, temporary=bool(self.pet_lifespan))
+                if ok2 and self.pet_lifespan:
+                    more._lifespan = int(self.pet_lifespan)
             if self.pet_lifespan:
                 # LAID TO REST AFTERWARDS (Wave 4, Stelios): the engine ends it after this many of its turns
                 result._lifespan = int(self.pet_lifespan)
@@ -6711,7 +6785,8 @@ def _ability_from_data(entry):
         ability.pet_lifespan = int(entry["duration"])
     if entry.get("requires_fallen_enemy"):
         ability.requires_fallen_enemy = True
-    for key in ("enemy_mods", "cleanses", "target_mods", "riposte", "self_buff", "creature_bonus"):
+    for key in ("enemy_mods", "cleanses", "target_mods", "riposte", "self_buff", "creature_bonus", "consumes_dot",
+                "refresh_dot"):
         if isinstance(entry.get(key), dict):
             setattr(ability, key, dict(entry[key]))
     for key in ("always_crits", "grants_turn", "health_buys_mana", "swaps_rows", "returns_dispelled_damage", "party_pets", "self_turn"):
@@ -6762,6 +6837,7 @@ def _ability_from_data(entry):
     # CAST SPEED (Kyle, 15 Nov 2026: "Speed sets next turn"): quick / normal / slow, or a number of turns
     ability.cast_speed = cast_speed_value(entry.get("cast_speed"))
     ability.rune_element = entry.get("rune_element")      # the element of rune this builder makes, if fixed
+    ability.extra_summons = list(entry.get("extra_summons") or [])     # more creatures from one summon
     # A SPECIAL THAT STRIKES WITH BOTH WEAPONS (Stormstrike, Mutilate, Wildclaw...); every other special is the
     # main hand's (15 Nov 2026)
     ability.strikes_both_weapons = bool(entry.get("strikes_both_weapons"))

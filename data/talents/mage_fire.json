@@ -466,20 +466,39 @@
     {
       "talent_id": "mage_fire_living_bomb",
       "name": "Living Bomb",
-      "description": "Increases the damage of your Living Flame by 40%.",
-      "node_type": "passive",
+      "description": "Teaches Living Bomb: a strong Fire burn over 4 turns.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 0,
       "hex_y": 6,
       "effects": {
-        "ability_mage_living_flame_damage": 0.4
+        "unlock_ability": "mage_living_bomb"
       },
       "_source": "WotLK row 10, the capstone: 'The target becomes a Living Bomb, taking 612 Fire damage over 12 sec. After 12 sec or when the spell is dispelled, the target explodes.' DEPARTURE - there is no mage_living_bomb ability to unlock, and no trigger on an effect EXPIRING for the explosion. mage_living_flame is this kit's equivalent burn spell, so the capstone makes it hit considerably harder. The delayed-explosion mechanic is the single most distinctive thing lost in the Mage rebuild and is recorded as such.",
       "connected_to": [
         "mage_fire_hot_streak"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches mage_living_bomb."
       ]
+    },
+    {
+      "talent_id": "mage_fire_dragon_s_breath",
+      "name": "Dragon's Breath",
+      "description": "Teaches Dragon's Breath: a cone of fire that disorients.",
+      "node_type": "active",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "unlock_ability": "mage_dragons_breath"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

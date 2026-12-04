@@ -141,37 +141,23 @@
     {
       "talent_id": "rogue_subtlety_ghostly_strike",
       "name": "Ghostly Strike",
-      "description": "Your Backstab and Sinister Strike leave you harder to hit, increasing dodge by 15% for 2 turns.",
-      "node_type": "passive",
+      "description": "Teaches Ghostly Strike: a strike that raises your dodge by 15%.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 3,
       "hex_y": -4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "rogue_ghostly_strike"
+      },
       "_source": "WotLK row 2, NEW to our tree: 'A strike that deals 125% weapon damage (180% if a dagger is equipped) and increases your chance to dodge by 15% for 7 sec. Awards 1 combo point.' DEPARTURE - there is no rogue_ghostly_strike ability to unlock, and the engine has no weapon-type key for the dagger clause. Delivered as a RIDER on the two builders it would have replaced, keeping the part that is actually distinctive: the real 15% dodge for a real 7 seconds (2 turns). icd 3 stops it being permanently up.",
       "connected_to": [
         "rogue_subtlety_opportunity"
       ],
-      "proc": {
-        "trigger": "on_damage_cast",
-        "chance": 100,
-        "icd": 3,
-        "ability_filter": [
-          "rogue_backstab",
-          "rogue_sinister_strike"
-        ],
-        "apply_effect": {
-          "effect_id": "ghostly_strike",
-          "name": "Ghostly Strike",
-          "effect_type": "buff",
-          "duration": 2,
-          "stat_mods": {
-            "dodge": 15
-          },
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches rogue_ghostly_strike."
+      ]
     },
     {
       "talent_id": "rogue_subtlety_camouflage",
@@ -433,30 +419,23 @@
     {
       "talent_id": "rogue_subtlety_premeditation",
       "name": "Premeditation",
-      "description": "You surface from Vanish with 2 combo points.",
-      "node_type": "passive",
+      "description": "Teaches Premeditation: gain 2 combo points.",
+      "node_type": "active",
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "rogue_premeditation"
+      },
       "_source": "WotLK row 6: 'When used, adds 2 combo points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.' DEPARTURE - there is no rogue_premeditation ability to unlock, so the 2 combo points are delivered off Vanish, which is what the real talent is FOR: it exists so a rogue re-opening from stealth does not start from zero. 40 is 2 points on the 20-per-point scale. The 20-second expiry is dropped - nothing expires a resource. The real talent requires Preparation; connected_to keeps it downstream of Master of Subtlety instead, because Preparation sits on a different column here. The outgoing version was a WORKING proc - Ambush restoring 30 Energy at 100% - which is what Premeditation has to become when there are no combo points to add. Replaced with the real thing, not a fix.",
       "connected_to": [
         "rogue_subtlety_master_of_subtlety"
       ],
-      "proc": {
-        "trigger": "on_cast",
-        "chance": 100,
-        "icd": 0,
-        "ability_filter": [
-          "rogue_vanish"
-        ],
-        "grant_resource": {
-          "resource": "combo",
-          "amount": 40
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches rogue_premeditation."
+      ]
     },
     {
       "talent_id": "rogue_subtlety_sinister_calling",
@@ -558,37 +537,23 @@
     {
       "talent_id": "rogue_subtlety_shadowstep",
       "name": "Shadowstep",
-      "description": "Sprinting wreathes you in shadow, increasing the damage of your next strikes by 20% and halving your threat for 1 turn.",
-      "node_type": "passive",
+      "description": "Teaches Shadowstep: act again at once with 20% more damage.",
+      "node_type": "active",
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "rogue_shadowstep"
+      },
       "_source": "WotLK row 8: 'Attempts to step through the shadows and reappear behind your enemy and increases movement speed by 70% for 3 sec. The damage of your next ability is increased by 20% and the threat caused is reduced by 50%. Lasts 10 sec.' DEPARTURE - no rogue_shadowstep ability and no positioning in this engine. Delivered off Sprint, the only ability here that means 'close the distance'. The two numbers that matter are the real ones: +20% damage and -50% threat. 'Next ability' is a 1-turn buff, since nothing consumes a buff on use. The outgoing version was +25% Ambush damage and a 20-energy cost cut.\nNOTE THE MIXED UNITS INSIDE THIS ONE stat_mods DICT, which audit_talents caught here: all_damage is a FRACTION (0.20 = 20%) while threat_generation_pct is PERCENTAGE POINTS (-50.0 = -50%). Authored as -0.50 it was a 0.5% threat cut that looked entirely correct. There is no rule that infers this from the key name - the only reliable check is audit_talents.",
       "connected_to": [
         "rogue_subtlety_sinister_calling"
       ],
-      "proc": {
-        "trigger": "on_cast",
-        "chance": 100,
-        "icd": 0,
-        "ability_filter": [
-          "rogue_sprint"
-        ],
-        "apply_effect": {
-          "effect_id": "shadowstep",
-          "name": "Shadowstep",
-          "effect_type": "buff",
-          "duration": 1,
-          "stat_mods": {
-            "damage_dealt_pct": 20.0,
-            "threat_generation_pct": -50.0
-          },
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches rogue_shadowstep."
+      ]
     },
     {
       "talent_id": "rogue_subtlety_slaughter_from_the_shadows",

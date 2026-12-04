@@ -589,37 +589,23 @@
     {
       "talent_id": "rogue_assassination_hunger_for_blood",
       "name": "Hunger For Blood",
-      "description": "Applying a bleed enrages you, increasing all your damage by 5% for 3 turns.",
-      "node_type": "passive",
+      "description": "Teaches Hunger For Blood: 15% more damage for 3 turns.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 6,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "rogue_hunger_for_blood"
+      },
       "_source": "WotLK row 10, the capstone: 'Enrages you, increasing all damage caused by 5%. Requires a bleed effect to be active on the target. Lasts 1 min.' DEPARTURE on the gate - nothing reads a debuff on the target, so 'requires a bleed' cannot be checked. Instead the two bleeds themselves grant it, which satisfies the same condition from the other direction: you cannot have it without having applied a bleed. The real 5% is kept; 1 minute becomes 3 turns, the standard bucket for a maintained window.",
       "connected_to": [
         "rogue_assassination_cut_to_the_chase"
       ],
-      "proc": {
-        "trigger": "on_cast",
-        "chance": 100,
-        "icd": 0,
-        "ability_filter": [
-          "rogue_rupture",
-          "rogue_garrote"
-        ],
-        "apply_effect": {
-          "effect_id": "hunger_for_blood",
-          "name": "Hunger For Blood",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "damage_dealt_pct": 5.0
-          },
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches rogue_hunger_for_blood."
+      ]
     }
   ]
 }

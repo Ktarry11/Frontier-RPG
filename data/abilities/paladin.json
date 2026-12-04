@@ -516,9 +516,11 @@
       "resource_type": "mana",
       "cooldown": 3,
       "effect_type": "damage",
-      "duration": 0,
-      "stat_mods": {},
-      "description": "Hurls a holy shield at the target, dealing Holy damage.",
+      "duration": 2,
+      "stat_mods": {
+        "haste": -30
+      },
+      "description": "Hurls a holy shield that strikes up to 3 enemies, dealing Holy damage and dazing them.",
       "ranks": [
         {
           "rank": 1,
@@ -548,11 +550,14 @@
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Avenger's Shield talent in the Protection tree. Hurls a holy shield at the target, dealing damage. Real WOTLK also jumps to nearby enemies - simplified to single-target since no chaining-attack mechanic exists.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Bounces to 3 targets (max_targets) and dazes.",
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
         "28 Nov 2026: its talent opens at level 29 but rank 1 was 40; ranks added from 29 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "target_type": "enemy_aoe",
+      "max_targets": 3,
+      "damage_school": "holy"
     },
     {
       "ability_id": "paladin_divine_storm",
@@ -562,7 +567,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals damage to all nearby enemies.",
+      "description": "Strikes all nearby enemies, and heals your party for a quarter of the damage dealt.",
       "ranks": [
         {
           "rank": 1,
@@ -593,11 +598,12 @@
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Divine Storm talent in the Retribution tree. An instant weapon attack against all nearby enemies. Real WOTLK also heals your party for a share of the damage dealt - not modeled here since damage+party-heal combos aren't supported yet.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). The party heal is heals_party_pct_of_damage.",
       "_tuning": [
         "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "heals_party_pct_of_damage": 0.25
     },
     {
       "ability_id": "paladin_repentance",
@@ -784,13 +790,9 @@
       "effect_type": "buff",
       "duration": 5,
       "stat_mods": {
-        "strength": 3,
-        "agility": 3,
-        "intellect": 3,
-        "stamina": 3,
-        "spirit": 3
+        "all_stats_pct": 10
       },
-      "description": "Blesses one ally with the might of kings, increasing all their primary stats. Each Paladin can keep one blessing on a person; a new one replaces it.",
+      "description": "Blesses one ally with the might of kings, increasing all their primary stats by 10%. Each Paladin can keep one blessing on a person; a new one replaces it.",
       "ranks": [
         {
           "rank": 1,
@@ -834,7 +836,8 @@
       "cast_speed": "medium",
       "exclusive_group": "paladin_blessing",
       "exclusive_per_caster": true,
-      "requires_talent": true
+      "requires_talent": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was +3 to each stat; Kings is 10%."
     },
     {
       "ability_id": "paladin_exorcism",
@@ -1324,6 +1327,243 @@
         "paladin_protection"
       ],
       "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
+    },
+    {
+      "ability_id": "paladin_divine_favor",
+      "name": "Divine Favor",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "buff",
+      "duration": 1,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "crit_chance_spell": 100
+      },
+      "description": "Your next heal is a guaranteed critical strike.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 30,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_divine_illumination",
+      "name": "Divine Illumination",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "all_ability_cost_pct": 0.5
+      },
+      "description": "Your spells cost half as much mana for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 35,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_aura_mastery",
+      "name": "Aura Mastery",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "party",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "magic_damage_taken_pct": -20
+      },
+      "description": "Your aura swells: the party takes 20% less magic damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_beacon_of_light",
+      "name": "Beacon of Light",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 10,
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "unique_target": true,
+      "description": "Marks one ally with a Beacon: every heal you land on anyone else also heals them for the same amount, for 10 turns. One Beacon at a time.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 60,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_holy_shield",
+      "name": "Holy Shield",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 4,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "block": 30
+      },
+      "proc": {
+        "trigger": "on_block",
+        "chance": 100,
+        "icd": 0,
+        "damage_flat": 35,
+        "school": "holy"
+      },
+      "description": "Raises your block chance by 30% for 4 turns, and each block sears the attacker with Holy light.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 40,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_hammer_of_the_righteous",
+      "name": "Hammer of the Righteous",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "damage",
+      "duration": 0,
+      "target_type": "enemy_aoe",
+      "max_targets": 3,
+      "damage_school": "holy",
+      "cast_speed": "medium",
+      "description": "Strikes your target and up to two enemies beside it with Holy power.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 70,
+          "effect_value": 105
+        },
+        {
+          "rank": 2,
+          "level_req": 48,
+          "cost": 78,
+          "effect_value": 118
+        },
+        {
+          "rank": 3,
+          "level_req": 56,
+          "cost": 85,
+          "effect_value": 130
+        }
+      ],
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_blessing_of_sanctuary",
+      "name": "Blessing of Sanctuary",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 5,
+      "target_type": "ally",
+      "buff_scope": "raid",
+      "exclusive_group": "paladin_blessing",
+      "exclusive_per_caster": true,
+      "stat_mods": {
+        "strength_pct": 10,
+        "stamina_pct": 10,
+        "damage_taken_pct": -0.03
+      },
+      "description": "Blesses one ally: 10% more Strength and Stamina, and 3% less damage taken. Each Paladin can keep one blessing on a person; a new one replaces it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 20,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "paladin_divine_sacrifice",
+      "name": "Divine Sacrifice",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "party",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_taken_pct": -0.15
+      },
+      "description": "You shoulder part of every blow: the party takes 15% less damage for 2 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }

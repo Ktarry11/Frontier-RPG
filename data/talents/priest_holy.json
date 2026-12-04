@@ -63,29 +63,21 @@
     {
       "talent_id": "priest_holy_desperate_prayer",
       "name": "Desperate Prayer",
-      "description": "Being struck hard mends you, healing over 2 turns.",
-      "node_type": "passive",
+      "description": "Teaches Desperate Prayer: an instant heal on yourself.",
+      "node_type": "active",
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -6,
       "hex_y": -4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "priest_desperate_prayer"
+      },
       "_source": "WotLK row 1: 'Instantly heals the caster for 263 to 325.' DEPARTURE - there is no priest_desperate_prayer ability to unlock. Delivered as a reactive self-heal with icd 4, which keeps it a cooldown rather than constant healing. A proc-applied hot states PER-TURN healing as `potency`. The outgoing version granted max_health_pct, which is not this talent.",
       "connected_to": [],
-      "proc": {
-        "trigger": "on_damage_taken",
-        "chance": 100,
-        "icd": 4,
-        "apply_effect": {
-          "effect_id": "desperate_prayer",
-          "name": "Desperate Prayer",
-          "effect_type": "hot",
-          "duration": 2,
-          "potency": 60,
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_desperate_prayer."
+      ]
     },
     {
       "talent_id": "priest_holy_spell_warding",
@@ -539,20 +531,22 @@
     {
       "talent_id": "priest_holy_guardian_spirit",
       "name": "Guardian Spirit",
-      "description": "A guardian watches over you, greatly increasing healing you receive while badly wounded.",
-      "node_type": "passive",
+      "description": "Teaches Guardian Spirit: an ally receives 40% more healing for 3 turns.",
+      "node_type": "active",
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 6,
       "effects": {
-        "low_health_healing_pct": 0.2,
-        "low_health_damage_reduction_pct": 0.1
+        "unlock_ability": "priest_guardian_spirit"
       },
       "_source": "WotLK row 10, the capstone: 'Calls upon a guardian spirit to watch over the friendly target. The spirit increases the healing received by the target by 40%... and will sacrifice itself to prevent the target from dying.' DEPARTURE - no ability to unlock, a talent effect can never reach an ally, and there is no death-prevention hook. Delivered as both real clauses applied to the priest and conditioned on being badly hurt, which is when the real spell is cast. Both keys share low_health_threshold_pct's default, which is why it is not authored. The outgoing version was a proc with an empty effects dict.",
       "connected_to": [
         "priest_holy_test_of_faith"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches priest_guardian_spirit."
       ]
     },
     {

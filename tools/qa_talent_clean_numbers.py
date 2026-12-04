@@ -35,7 +35,9 @@ os.chdir(ROOT)
 import clean_talent_numbers as C  # noqa: E402
 
 #: Descriptions whose percentages match none of their effects. Lower it as they are fixed.
-UNTRUE_CEILING = 2
+#: 3 since 3 Dec 2026: Cryobolt (mage_frost) teaches the Cryotherapy stance and quotes the STANCE's numbers (30% softer,
+#: 90% dearer), which live on the form, not on the talent's effects - true, just not checkable from here.
+UNTRUE_CEILING = 3
 
 
 def main():

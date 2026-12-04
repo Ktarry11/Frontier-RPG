@@ -253,20 +253,22 @@
     {
       "talent_id": "warrior_arms_sweeping_strikes",
       "name": "Sweeping Strikes",
-      "description": "Increases the damage of your Whirlwind and Cleave by 20%.",
-      "node_type": "passive",
+      "description": "Teaches Sweeping Strikes: your next hits also strike a second enemy.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": -2,
       "effects": {
-        "ability_warrior_whirlwind_damage": 0.2,
-        "ability_warrior_cleave_damage": 0.2
+        "unlock_ability": "warrior_sweeping_strikes"
       },
       "_source": "WotLK row 2: 'Your next 5 melee attacks strike an additional nearby opponent.' DEPARTURE - nothing in this engine modifies how many targets an ability hits. max_targets caps an existing AoE rather than widening a single-target hit, and there is no attack-counter to spend down. Delivered as damage on the two abilities that ALREADY hit multiple targets, which is the nearest honest reading. Kept from the outgoing tree, which reached the same conclusion. The real talent is Mortal Strike's prerequisite, preserved below.",
       "connected_to": [
         "warrior_arms_iron_will"
+      ],
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warrior_sweeping_strikes."
       ]
     },
     {

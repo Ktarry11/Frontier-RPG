@@ -247,37 +247,23 @@
     {
       "talent_id": "warrior_fury_death_wish",
       "name": "Death Wish",
-      "description": "Your Berserker Rage now also increases your physical damage by 20% while increasing damage taken by 5%.",
-      "node_type": "passive",
+      "description": "Teaches Death Wish: deal 20% more damage, and take 5% more, for 3 turns.",
+      "node_type": "active",
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": -2,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "warrior_death_wish"
+      },
       "_source": "WotLK row 2, NEW to our tree: 'When activated you become enraged, increasing your physical damage by 20% but increasing all damage taken by 5%. Lasts 30 sec.' DEPARTURE - there is no warrior_death_wish ability to unlock, so it rides Berserker Rage, the ability it most resembles. Both real numbers are kept. MIND THE UNITS: physical_damage is a FRACTION (0.20) while damage_taken_pct inside a status stat_mods is PERCENTAGE POINTS (5.0) - mixed conventions in one dict, which audit_talents is the only reliable check for. It is also Bloodthirst's prerequisite in the real tree, preserved below.",
       "connected_to": [
         "warrior_fury_unbridled_wrath"
       ],
-      "proc": {
-        "trigger": "on_cast",
-        "chance": 100,
-        "icd": 0,
-        "ability_filter": [
-          "warrior_berserker_rage"
-        ],
-        "apply_effect": {
-          "effect_id": "death_wish",
-          "name": "Death Wish",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "damage_dealt_pct": 20.0,
-            "damage_taken_pct": 0.05
-          },
-          "on_target": false
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches warrior_death_wish."
+      ]
     },
     {
       "talent_id": "warrior_fury_enrage",

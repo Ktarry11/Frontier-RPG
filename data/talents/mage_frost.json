@@ -504,30 +504,23 @@
     {
       "talent_id": "mage_frost_deep_freeze",
       "name": "Deep Freeze",
-      "description": "Your Frost spells have a 5% chance per rank to stun the target.",
-      "node_type": "passive",
+      "description": "Teaches Deep Freeze: Frost damage and a stun.",
+      "node_type": "active",
       "tier": 5,
-      "max_points": 3,
+      "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 1,
       "hex_y": 4,
-      "effects": {},
+      "effects": {
+        "unlock_ability": "mage_deep_freeze"
+      },
       "_source": "WotLK row 10 in the real tree, moved here: 'Stuns the target for 5 sec. Only usable on Frozen targets.' DEPARTURE - there is no mage_deep_freeze ability to unlock, and 'only usable on Frozen targets' cannot be checked. Delivered as a chance to stun off any Frost cast, with icd 2 so it is not permanent control. It sits at tier 5 rather than 6 because the capstone row belongs to the Cryotherapist's Frostfall. The outgoing node had an EMPTY effects dict.",
       "connected_to": [
         "mage_frost_fingers_of_frost"
       ],
-      "proc": {
-        "trigger": "on_damage_cast",
-        "chance": 5,
-        "icd": 2,
-        "apply_effect": {
-          "effect_id": "deep_freeze",
-          "name": "Deep Freeze",
-          "effect_type": "debuff",
-          "duration": 2,
-          "is_stun": true
-        }
-      }
+      "_tuning": [
+        "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Was a passive standing in for the spell; now teaches mage_deep_freeze."
+      ]
     },
     {
       "talent_id": "mage_cryotherapist_cryobolt",
@@ -769,6 +762,22 @@
       "connected_to": [
         "mage_frost_ice_shards"
       ]
+    },
+    {
+      "talent_id": "mage_frost_summon_water_elemental",
+      "name": "Summon Water Elemental",
+      "description": "Teaches Summon Water Elemental: a Water Elemental for 6 turns.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "mage_summon_water_elemental"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

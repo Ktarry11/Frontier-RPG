@@ -94,7 +94,7 @@
     {
       "talent_id": "shaman_enhancement_elemental_weapons",
       "name": "Elemental Weapons",
-      "description": "Increases the effect of your weapon imbues by 13.3% per rank: Flametongue's fire and Spell Power, Windfury's and Frostbrand's strikes, Rockbiter and Earthliving.",
+      "description": "Increases the effect of your weapon imbues by 13% per rank: Flametongue's fire and Spell Power, Windfury's and Frostbrand's strikes, Rockbiter and Earthliving.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -102,7 +102,7 @@
       "hex_x": -3,
       "hex_y": -4,
       "effects": {
-        "imbue_potency": 0.133
+        "imbue_potency": 0.13
       },
       "_source": "WotLK row 1: 'Increases the damage caused by your Windfury Weapon effect by 13%-40%, increases the spell damage on your Flametongue Weapon.' Both weapon imbues exist here as real abilities. The outgoing node had an EMPTY effects dict and no proc - it did nothing at all for 3 points.",
       "connected_to": [
@@ -632,6 +632,22 @@
       },
       "icon_id": "shaman_earth_shock",
       "_source": "2 Dec 2026, Kyle: 'lets give shaman a talent that lets earth shock hit 3 targets when they have earthen guardian up (It helps them to tank easier)'"
+    },
+    {
+      "talent_id": "shaman_enhancement_lava_lash",
+      "name": "Lava Lash",
+      "description": "Teaches Lava Lash: an off-hand strike for Fire damage.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "shaman_lava_lash"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

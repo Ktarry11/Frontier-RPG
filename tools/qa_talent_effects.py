@@ -101,6 +101,8 @@ def main():
             continue
         if f'"{k}"' in blob or f"'{k}'" in blob:
             continue
+        if k.startswith("party_aura_"):         # CombatEngine._party_auras reads any party_aura_<stat> (3 Dec 2026)
+            continue
         (known if k in KNOWN_UNIMPLEMENTED else findings).append((k, n, examples[k]))
 
     print(f"  {len(keys)} talent effect keys checked "

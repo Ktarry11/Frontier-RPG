@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# STALE SINCE 3 Dec 2026: the classic talent audit patched this tree and its abilities directly
+# (tools/classic_talent_audit_dec03.py). Running this builder reverts it; re-run that script afterwards.
 """Shaman weapon imbues + Windfury Totem: one imbue at a time, each with its own job, all with real rank progression.
 
 Before (Kyle, 2026-10-24): Rockbiter / Flametongue / Windfury Weapon were one rank each and could ALL be up at once, so

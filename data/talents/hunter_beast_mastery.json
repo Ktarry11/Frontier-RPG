@@ -428,6 +428,38 @@
       "connected_to": [
         "hunter_beast_mastery_kindred_spirits"
       ]
+    },
+    {
+      "talent_id": "hunter_beast_mastery_bestial_wrath",
+      "name": "Bestial Wrath",
+      "description": "Teaches Bestial Wrath: your pet deals 50% more for 3 turns.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "hunter_bestial_wrath"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
+    },
+    {
+      "talent_id": "hunter_beast_mastery_intimidation",
+      "name": "Intimidation",
+      "description": "Teaches Intimidation: your pet stuns the target for a turn.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 0,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "hunter_intimidation"
+      },
+      "connected_to": [],
+      "_source": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). A WoW talent spell this tree never had."
     }
   ]
 }

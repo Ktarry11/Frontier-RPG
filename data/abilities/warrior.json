@@ -521,9 +521,11 @@
       "resource_type": "rage",
       "cooldown": 0,
       "effect_type": "damage",
-      "duration": 0,
-      "stat_mods": {},
-      "description": "A punishing blow that deals heavy weapon damage.",
+      "duration": 4,
+      "stat_mods": {
+        "armor": -60
+      },
+      "description": "Strikes the target and sunders its armor, lowering it for 4 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -553,14 +555,15 @@
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Devastate talent in the Protection tree. Deals damage to the target. Real WOTLK Devastate also applies a stacking Armor-reduction debuff (Sunder Armor) - not modeled here since combining a damage hit with a persistent debuff in one ability isn't supported yet, so this is damage-only.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Devastate applies the sunder as a rider now.",
       "_tuning": [
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
         "21 Nov 2026: a quick cast for the turn timeline (tools/build_cast_speeds.py), sized 0.65x for 0.85x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): instant is now 0.25 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
         "23 Nov 2026: a short cast, not instant, re-sized from the instant size to the short one (Kyle: \"We should not have damage skills that are low mana with no cooldown being instant\"; tools/build_cast_speeds.py no_spam_instants)"
       ],
-      "cast_speed": "short"
+      "cast_speed": "short",
+      "hit_debuff": true
     },
     {
       "ability_id": "warrior_concussion_blow",
@@ -625,9 +628,9 @@
       "resource_type": "rage",
       "cooldown": 5,
       "effect_type": "damage",
-      "duration": 0,
+      "duration": 1,
       "stat_mods": {},
-      "description": "A wave of force deals damage to all enemies in front of you.",
+      "description": "A wave of force deals damage to all enemies in front of you and stuns them for a turn.",
       "ranks": [
         {
           "rank": 1,
@@ -658,11 +661,12 @@
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "_design_note": "Not learned from level alone - granted by the Shockwave talent in the Protection tree. Deals damage to all enemies in front of you. Real WOTLK Shockwave also stuns for 4 sec - no stun mechanic exists yet, so this is damage-only.",
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). Stuns now; is_stun on a damage spell is live.",
       "_tuning": [
         "28 Nov 2026 (Kyle: 'proper spell ranks for heals / attacks / buffs for that sense of growth'): a capstone learned at 45-50 had one rank and stood still to 60; a rank at 58 on the authored line.",
         "28 Nov 2026: its talent opens at level 34 but rank 1 was 50; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "is_stun": true
     },
     {
       "ability_id": "warrior_bloodthirst",
@@ -1323,6 +1327,123 @@
         "warrior_protection"
       ],
       "_source": "29 Nov 2026, tools/add_tank_taunts.py: every tank spec gets a taunt (sim_endgame found nine without one, and sticky aggro gave a tank no way to take a boss back)."
+    },
+    {
+      "ability_id": "warrior_sweeping_strikes",
+      "name": "Sweeping Strikes",
+      "resource_type": "rage",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "description": "For 3 turns, each of your melee hits also strikes a second nearby enemy.",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 100,
+        "icd": 0,
+        "splash_damage": {
+          "pct": 1.0,
+          "max_targets": 1
+        }
+      },
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 20,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warrior_death_wish",
+      "name": "Death Wish",
+      "resource_type": "rage",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_dealt_pct": 20,
+        "damage_taken_pct": 0.05
+      },
+      "description": "Enrage: you deal 20% more damage and take 5% more for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 10,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warrior_last_stand",
+      "name": "Last Stand",
+      "resource_type": "rage",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "max_health_pct": 0.3
+      },
+      "description": "Raises your maximum health by 30% for 3 turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
+    },
+    {
+      "ability_id": "warrior_vigilance",
+      "name": "Vigilance",
+      "resource_type": "rage",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 30,
+      "target_type": "ally",
+      "buff_scope": "raid",
+      "unique_target": true,
+      "stat_mods": {
+        "damage_taken_pct": -0.03
+      },
+      "description": "Watch over one ally: they take 3% less damage. One ally at a time.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "icon_id": null,
+      "requires_talent": true,
+      "is_instant": true,
+      "_design_note": "3 Dec 2026 classic talent audit (Kyle: 'ensure talents that should unlock things are proper'). "
     }
   ]
 }
