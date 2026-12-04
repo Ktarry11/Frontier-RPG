@@ -3,6 +3,8 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Azurmaw, Eldest of Mazthoril": "hb_heart_of_the_frozen_clutch",
+    "Lord Ixarath, Breaker of Seals": "hb_chains_of_the_breaker",
     "Exarch Lucan Thessaly": "hb_halo_of_floating_shards",
     "Echo of the Queen": "hb_tear_of_zin_azshari",
     "Baron Rivendare": "hb_deathcharger_spurs",
@@ -6785,6 +6787,53 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "hb_heart_of_the_frozen_clutch": {
+      "name": "Heart of the Frozen Clutch",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 30
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "A chip of the ice round Azurmaw's eggs. Something inside it still moves now and then.",
+      "identity": "caster",
+      "icon_id": "gear_epic_neck_3",
+      "heroic_only": "Azurmaw, Eldest of Mazthoril",
+      "bound": true
+    },
+    "hb_chains_of_the_breaker": {
+      "name": "Chains of the Breaker",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "armor_value": 359,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "The seal-chains Ixarath wore round his wrists, forged into a girdle. They're heavier than they look.",
+      "identity": "strength",
+      "icon_id": "gear_epic_waist_plate_1",
+      "heroic_only": "Lord Ixarath, Breaker of Seals",
+      "bound": true
+    },
     "hb_halo_of_floating_shards": {
       "name": "Halo of Floating Shards",
       "slot": "head",
@@ -7793,7 +7842,7 @@
       "sell_price": 12567,
       "flavor_text": "A length of Veyl's anchor chain the Underjaw swallowed, cut down to a belt.",
       "identity": "agility",
-      "icon_id": "gear_inv_belt_33",
+      "icon_id": "gear_inv_belt_18",
       "heroic_only": "The Underjaw",
       "bound": true
     },

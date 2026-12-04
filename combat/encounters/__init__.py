@@ -50,6 +50,7 @@ def _load():
     from combat.encounters import scarlet_monastery, batch3_south, batch3_north  # noqa: F401  (batch 3)
     from combat.encounters import batch4  # noqa: F401  (batch 4: built from patterns.py)
     from combat.encounters import batch5  # noqa: F401  (batch 5: level 57-60, several mechanics a boss)
+    from combat.encounters import winterspring  # noqa: F401  (Mazthoril and Darkwhisper Gorge, 58-60)
 
 
 def scripted(name):
