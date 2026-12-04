@@ -2536,6 +2536,15 @@ class Character(StatusEffectMixin):
             for suffix, name, p in _rune_procs(self):
                 wanted[f"{ITEM_PROC_PREFIX}{suffix}"] = (name, p)
 
+        # GEAR SET BONUSES THAT DO SOMETHING (world/gear_sets.active_procs): the same bridge, so they fire and
+        # scale like a trinket's
+        try:
+            from world.gear_sets import active_procs as _set_procs
+            for key, name, p in _set_procs(self):
+                wanted[f"{ITEM_PROC_PREFIX}{key}"] = (name, p)
+        except Exception:                                      # noqa: BLE001
+            pass
+
         effects = self._effects()
         current = {e.effect_id: e for e in effects
                    if str(getattr(e, "effect_id", "")).startswith(ITEM_PROC_PREFIX)}
