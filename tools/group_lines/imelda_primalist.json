@@ -1,279 +1,304 @@
 {
- "voice": "imelda_primalist.voice.md",
- "arc": {
-  "shape": "thaw",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Naku, you lot. Three of you swung at once and nobody had their guard up. A first-day amateur keeps her chin down better.",
-   "That wasn't fighting, team. That was hitting. There's a difference, and you just showed it."
-  ],
-  "g_fire_back": [
-   "Says the one who punched a door yesterday and lost. The door won on points.",
-   "Ha, sige, that one landed. I'll give you the round."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, team. In the gym the second time, you're skipping rope until dinner.",
-   "Write it on your wraps: guard up, then throw. Every child in Navotas knows it."
-  ],
-  "g_peacemake": "Break, both of you, to your corners. Sit, water, breathe. Then one at a time, what happened. No hitting after the bell.",
-  "g_take_side": "Both heard, {name} gave me the fight as it went. The other gave me the fight they wanted. {name} takes it.",
-  "g_left_out": "Go, I'm fine. I'll wrap my hands.",
-  "g_include": "Sit, hands, I'll show you a proper wrap. Nobody ever does it tight enough.",
-  "g_bad_plan": "My plan: I go in, I hit it, everybody gets better. That's the whole plan. It usually works.",
-  "g_plan_yes": "Sige, good plan. Everybody knows their corner. I'll be in the middle.",
-  "g_plan_no": "No, chins out, all of us. Knocked down in round one.",
-  "g_hype": "Listen, team, guard up, chin down, stay on your feet. When I hit something, you get better, so stay close, bell's ringing.",
-  "g_toast": "To you lot. Everyone still standing at the final bell. That's a win.",
-  "g_cheers": "Cheers, team, somebody finds grilled bangus up here, I'll fight anyone they like.",
-  "g_quiet_line": "Everyone's standing, good.",
-  "g_after_wipe": "Stay down, take the count. Not up before eight. Then slow, home, and I'll fix everyone on the way.",
-  "g_crew": "You lot are my corner now, team. I've never had a proper corner.",
-  "g_exasperated": "Naku, team, guard up, three times I said it! Every chin in the room was out!",
-  "g_love_sharp": "You saw it coming first, {name}. Nineteen years in the ring, and you beat me, good eyes.",
-  "g_love_kind": "You picked the scared one off the floor, {name}, before checking yourself, good corner.",
-  "g_love_funny": "That joke got me between rounds, {name}. I nearly lost my wraps laughing.",
-  "g_love_brave": "You stood your ground and took the hit, {name}. No backing up. That's a fighter.",
-  "g_love_steady": "When it's bad your feet stay planted, {name}. Good stance, I'd train you.",
-  "g_love_clever": "You read its pattern by the second round, {name}. Takes most people the whole fight.",
-  "g_love_honest": "You told me my guard was dropping, {name}, to my face. It was, nobody tells me, good.",
-  "g_love_quiet": "Sitting with you, not talking, wrapping hands, {name}. Best part of my day.",
-  "g_love_fierce": "When it went for the young one, {name}, you were in there first, that's heart.",
-  "g_love_warm": "You're like the market at dawn in Navotas, {name}. Busy, loud, and everyone's fed.",
-  "g_loved": [
-   "Ay, stop, now I have to wrap my hands again, just to look busy.",
-   "Salamat, I'll keep that, in my corner."
-  ],
-  "g_hate_sharp": "Ease off, {name}. Shout at a fighter between rounds and she stops listening.",
-  "g_hate_kind": "Graze, sparring partners did worse. Help somebody who's hurt.",
-  "g_hate_funny": "Not now, {name}. Round's still going.",
-  "g_hate_brave": "You keep charging in with your guard down, {name}. One day you'll catch one you can't get up from.",
-  "g_hate_steady": "Throw it, {name}. Waiting forever loses on points.",
-  "g_hate_clever": "I know what a guard is, {name}, nineteen years.",
-  "g_hate_honest": "Heard you, {name}. No need for the replay.",
-  "g_hate_quiet": "Talk to your corner, {name}. A silent fighter can't be helped.",
-  "g_hate_fierce": "Calm, {name}, angry fighters swing wide.",
-  "g_hate_warm": "Later, {name}, my hands are wrapped.",
-  "g_respect": "We clash, {name}, and every gym has a pair like us. But you didn't back up today when it hit hard, and I respect that.",
-  "g_call_out": "That was yours, {name}. Guard down, and it got through.",
-  "g_stung": "Fair, I was watching the other fighter, not the ring.",
-  "g_concede": "Round by round I replayed it, {name}. You had it, and I had it wrong.",
-  "g_nod": "You too, now give me your hands, let me see.",
-  "g_callback_save": "On the ropes I was, {name}, and you grabbed my collar and got me clear. I owe you a fight.",
-  "g_callback_clutch": "At the end it was you and me, back to back, everything coming, {name}, and we didn't go down, good fight.",
-  "g_callback_callout": "You told me I hit things so I don't have to talk, {name}. I was angry for a day. Then I talked. You were right.",
-  "g_former_rivals": "First I thought you were a dirty fighter, {name}. You're not, you fight clean, sorry.",
-  "g_changed": "I told the team about the gym above the tyre shop today, everyone. Properly, the whole story. Then I laughed. I don't usually tell stories.",
-  "g_unguarded": [
-   "Between us, I can't explain how my healing works. I hit things, and people get better. I can't explain it in my own language either.",
-   "My mother lives with me at Freewind. She calls the boxing a phase. Nineteen years, still a phase. I'll make her see it one day."
-  ],
-  "g_clipped": "Sige, your call.",
-  "g_noticed_open": "Naku, so much talking. Normally I only talk between rounds.",
-  "arg_ask": [
-   "{player}, you're the referee. Who won the round?",
-   "Your call, {player}. We'll both shake hands after."
-  ],
-  "arg_backed_me": "Salamat, {player}, knew it, but the referee saying it is better.",
-  "arg_backed_them": "Sige, fair, I'll watch the tape in my head.",
-  "arg_stayed_out": "Smart, never step into somebody else's fight.",
-  "arg_always_their_side": "Their corner wins, {player}. Nobody bets on me.",
-  "arg_wallflower": "Nobody wants to referee? Then it's a draw, and we fight again tomorrow.",
-  "arg_reject": "No, that's dirty, and I don't fight dirty.",
-  "arg_grumble": "Fine, left, still right.",
-  "arg_settled": "Good, done, let's eat.",
-  "seen_listens": "Like a good trainer between rounds, you let everyone finish, {player}, rare thing.",
-  "seen_truth": "When people are losing, you say it straight, {player}, and then how to win, good corner.",
-  "seen_jokes": "Before every hard fight there's a joke from you, {player}, and the shoulders loosen. Good for the guard.",
-  "seen_stays_out": "Little scraps you let run out, {player}, like a ref letting them clinch, smart.",
-  "seen_biased": "One name first every time with you, {player}. Fighters always see who's the favourite.",
-  "seen_harsh": "Too hard, {player}. Shout at a fighter and her guard drops.",
-  "seed_right": "You told me to let the team heal themselves one fight, {player}, while I watched. Hated it, they managed.",
-  "seed_remember": "Let them in your corner, you said, {player}. Stuck in my head like the gym radio.",
-  "seed_wrong": "Your way, {player}, not hitting anything and just healing, I tried it. Didn't work, my way's the only way I've got.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. I was down for a count, and I didn't like the count.",
-  "talk_aftermath_wipe": "All of us on the canvas, {player}. Round by round in my head, I'm looking for where we dropped our guard.",
-  "talk_aftermath_blame_self": "I fought the wrong one, {player}. {name} got hit while I looked away.",
-  "talk_aftermath_first_clear": "Nobody down, {player}, not one! Clean fight, full distance, ha!",
-  "talk_development": "Question, {player}, lately I talk to the team more, between fights. Good, or going soft?",
-  "talk_relationship_hard_on": "I snapped at {name} after the fight, {player}. Not their fault. I'll fix it.",
-  "talk_relationship_likes_me": "Straight, {player}, is it me {name} wants, or my healing?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. They're dropping their guard, and not in fights.",
-  "talk_relationship_respect_hate": "Friends with {name}? No, {player}, still, they don't back up, and I respect that.",
-  "talk_confrontation_favour": "Always {name} in your corner first, {player}. Not for me. The team notices.",
-  "talk_confrontation_dislike": "{name} and me are two southpaws, {player}. We keep clashing. You should know.",
-  "talk_confrontation_risks": "We keep going in with our guard down, {player}. One day somebody doesn't get up.",
-  "talk_confrontation_wrong": "At supper I said bad things about {name}, {player}, all of you there. I'll take them back with all of you there.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say guard up, and you drop it.",
-  "talk_confrontation_decided": "A tauren had to tell me who got the gloves, {player}. {name}, you tell the fighter first.",
-  "talk_lands_aftermath": "Salamat, {player}, helps. I'll eat, then sleep.",
-  "talk_lands_development": "Maybe, maybe soft's allowed.",
-  "talk_lands_relationship": "Sige, I'll find them in the morning.",
-  "talk_lands_confrontation": "Fair, that's done, then.",
-  "talk_shrug_aftermath": "Maybe tomorrow it looks different.",
-  "talk_shrug_development": "Maybe, we'll see.",
-  "talk_shrug_relationship": "Maybe, maybe the bell rings first.",
-  "talk_shrug_confrontation": "If you say, I'm watching.",
-  "talk_stings_aftermath": "Low, {player}, not tonight.",
-  "talk_stings_development": "So I'm just the one who hits things, sige.",
-  "talk_stings_relationship": "That was a low blow, {player}.",
-  "talk_stings_confrontation": "Fine, bell's rung, I'm done.",
-  "talk_door_closed": "Not now, I'm wrapping my hands.",
-  "arc_cracks": "One of the team sat with me after the fight today, {player}, and wrapped my hands for me. Too loose, I left it, and I can't tell you why.",
-  "arc_turn": "I've always been my own corner, {player}. Nobody ever wrapped my hands tight enough, so I did it myself. Maybe I can let somebody else hold the water. Maybe they don't have to do it perfect.",
-  "arc_become": "The team wraps my hands before a fight sometimes now, everyone. Too loose, every time. I let them. I talk more. Naku, I even tell stories.",
-  "arc_failed": "I'll keep my own corner, {player}. It's what I know.",
-  "alt_turn": "Every day there's more hurt coming up the lifts, {player}, and I hit things and they heal, and I hit things again. My knuckles don't close properly in the mornings now. I keep going anyway.",
-  "alt_become": "I still fight every day, everyone. Every hurt one, I heal. My hands are bad. I wrap them tighter. There's always another round.",
-  "g_roast_after": "Naku, you lot, guard down again, and I love you anyway. Sit, I'll show you properly, and you can wrap my hands after.",
-  "g_after_wipe_after": "Stay down, take the count. Then slow home. You'll wrap my hands tonight, badly, and I'll let you.",
-  "g_toast_after": "To you lot, my corner, every one standing at the bell.",
-  "g_crew_after": "You're my corner, team. My real corner. I've never had one.",
-  "g_quiet_line_after": "Everyone's standing, and somebody wrapped my hands.",
-  "g_loved_after": [
-   "Ay, stop, I'll tell 'nay. She'll say it's a phase.",
-   "Salamat, keeping that, in my corner, with you lot."
-  ],
-  "g_roast_alt_after": "Bad, team, doesn't matter. I'll hit something, you'll get better.",
-  "g_after_wipe_alt_after": "Stay down, I'll fix you. I always fix you.",
-  "g_toast_alt_after": "To you lot. Another round done.",
-  "g_crew_alt_after": "You're my team. I'll keep fighting for you. That's what I've got.",
-  "g_quiet_line_alt_after": "Next round, then.",
-  "g_loved_alt_after": [
-   "Salamat, that's kind.",
-   "Thanks, sorry, my hands hurt."
-  ],
-  "lately_lean": "Lets someone else wrap her hands sometimes, too loose, and leaves them.",
-  "lately_lean_alt": "Heals every injured traveller at Freewind, all day.",
-  "lately_set": "Tells stories at the fire, which she never used to.",
-  "lately_set_alt": "Rubs her knuckles in the mornings, and wraps them tighter.",
-  "lately_done": "Lets the team wrap her hands before fights, and tells stories at the fire.",
-  "lately_done_alt": "Still blunt and dry, and her hands are getting worse.",
-  "lately_failed": "Keeps her own corner, and says that's all she knows."
- },
- "history": [
-  {
-   "id": "the_gym",
-   "stage": 0,
-   "open": "Nineteen years of amateur boxing, {player}, ten fights a year, in a gym above a tyre shop in Navotas. Won more than I lost. Never made money. Didn't want to.",
-   "options": [
-    {
-     "text": "Why boxing?",
-     "reply": "At seventeen I walked in and asked. The owner laughed. Then he let me stay.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What do you love about it?",
-     "reply": "The rules, the count. Somebody keeping time, everything fair.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Ever break anything?",
-     "reply": "My nose, twice. A tooth, the owner's mirror, once. He was angry.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "imelda_primalist.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "burnout"
   },
-  {
-   "id": "navotas",
-   "stage": 1,
-   "open": "I sold fish on a quay in Navotas from five in the morning, {player}. Same six streets my whole life. My mother sold beside me.",
-   "options": [
-    {
-     "text": "Every morning?",
-     "reply": "Every morning, rain or not. Fish doesn't wait.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "The noise, the market. The smell, no.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Tell me about your mother.",
-     "reply": "'Nay, tough, stubborn, sold fish for forty years. She lives with me at Freewind now. Still calls the boxing a phase.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Naku, you lot. Three of you swung at once and nobody had their guard up. A first-day amateur keeps her chin down better.",
+      "That wasn't fighting, team. That was hitting. There's a difference, and you just showed it."
+    ],
+    "g_fire_back": [
+      "Says the one who punched a door yesterday and lost. The door won on points.",
+      "Ha, sige, that one landed. I'll give you the round."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, team. In the gym the second time, you're skipping rope until dinner.",
+      "Write it on your wraps: guard up, then throw. Every child in Navotas knows it."
+    ],
+    "g_peacemake": "Break, both of you, to your corners. Sit, water, breathe. Then one at a time, what happened. No hitting after the bell.",
+    "g_take_side": "Both heard, {name} gave me the fight as it went. The other gave me the fight they wanted. {name} takes it.",
+    "g_left_out": "Go, I'm fine. I'll wrap my hands.",
+    "g_include": "Sit, hands, I'll show you a proper wrap. Nobody ever does it tight enough.",
+    "g_bad_plan": "My plan: I go in, I hit it, everybody gets better. That's the whole plan. It usually works.",
+    "g_plan_yes": "Sige, good plan. Everybody knows their corner. I'll be in the middle.",
+    "g_plan_no": "No, chins out, all of us. Knocked down in round one.",
+    "g_hype": "Listen, team, guard up, chin down, stay on your feet. When I hit something, you get better, so stay close, bell's ringing.",
+    "g_toast": "To you lot. Everyone still standing at the final bell. That's a win.",
+    "g_cheers": "Cheers, team, somebody finds grilled bangus up here, I'll fight anyone they like.",
+    "g_quiet_line": "Everyone's standing, good.",
+    "g_after_wipe": "Stay down, take the count. Not up before eight. Then slow, home, and I'll fix everyone on the way.",
+    "g_crew": "You lot are my corner now, team. I've never had a proper corner.",
+    "g_exasperated": "Naku, team, guard up, three times I said it! Every chin in the room was out!",
+    "g_love_sharp": "You saw it coming first, {name}. Nineteen years in the ring, and you beat me, good eyes.",
+    "g_love_kind": "You picked the scared one off the floor, {name}, before checking yourself, good corner.",
+    "g_love_funny": "That joke got me between rounds, {name}. I nearly lost my wraps laughing.",
+    "g_love_brave": "You stood your ground and took the hit, {name}. No backing up. That's a fighter.",
+    "g_love_steady": "When it's bad your feet stay planted, {name}. Good stance, I'd train you.",
+    "g_love_clever": "You read its pattern by the second round, {name}. Takes most people the whole fight.",
+    "g_love_honest": "You told me my guard was dropping, {name}, to my face. It was, nobody tells me, good.",
+    "g_love_quiet": "Sitting with you, not talking, wrapping hands, {name}. Best part of my day.",
+    "g_love_fierce": "When it went for the young one, {name}, you were in there first, that's heart.",
+    "g_love_warm": "You're like the market at dawn in Navotas, {name}. Busy, loud, and everyone's fed.",
+    "g_loved": [
+      "Ay, stop, now I have to wrap my hands again, just to look busy.",
+      "Salamat, I'll keep that, in my corner."
+    ],
+    "g_hate_sharp": "Ease off, {name}. Shout at a fighter between rounds and she stops listening.",
+    "g_hate_kind": "Graze, sparring partners did worse. Help somebody who's hurt.",
+    "g_hate_funny": "Not now, {name}. Round's still going.",
+    "g_hate_brave": "You keep charging in with your guard down, {name}. One day you'll catch one you can't get up from.",
+    "g_hate_steady": "Throw it, {name}. Waiting forever loses on points.",
+    "g_hate_clever": "I know what a guard is, {name}, nineteen years.",
+    "g_hate_honest": "Heard you, {name}. No need for the replay.",
+    "g_hate_quiet": "Talk to your corner, {name}. A silent fighter can't be helped.",
+    "g_hate_fierce": "Calm, {name}, angry fighters swing wide.",
+    "g_hate_warm": "Later, {name}, my hands are wrapped.",
+    "g_respect": "We clash, {name}, and every gym has a pair like us. But you didn't back up today when it hit hard, and I respect that.",
+    "g_call_out": "That was yours, {name}. Guard down, and it got through.",
+    "g_stung": "Fair, I was watching the other fighter, not the ring.",
+    "g_concede": "Round by round I replayed it, {name}. You had it, and I had it wrong.",
+    "g_nod": "You too, now give me your hands, let me see.",
+    "g_callback_save": "On the ropes I was, {name}, and you grabbed my collar and got me clear. I owe you a fight.",
+    "g_callback_clutch": "At the end it was you and me, back to back, everything coming, {name}, and we didn't go down, good fight.",
+    "g_callback_callout": "You told me I hit things so I don't have to talk, {name}. I was angry for a day. Then I talked. You were right.",
+    "g_former_rivals": "First I thought you were a dirty fighter, {name}. You're not, you fight clean, sorry.",
+    "g_changed": "I told the team about the gym above the tyre shop today, everyone. Properly, the whole story. Then I laughed. I don't usually tell stories.",
+    "g_unguarded": [
+      "Between us, I can't explain how my healing works. I hit things, and people get better. I can't explain it in my own language either.",
+      "My mother lives with me at Freewind. She calls the boxing a phase. Nineteen years, still a phase. I'll make her see it one day."
+    ],
+    "g_clipped": "Sige, your call.",
+    "g_noticed_open": "Naku, so much talking. Normally I only talk between rounds.",
+    "arg_ask": [
+      "{player}, you're the referee. Who won the round?",
+      "Your call, {player}. We'll both shake hands after."
+    ],
+    "arg_backed_me": "Salamat, {player}, knew it, but the referee saying it is better.",
+    "arg_backed_them": "Sige, fair, I'll watch the tape in my head.",
+    "arg_stayed_out": "Smart, never step into somebody else's fight.",
+    "arg_always_their_side": "Their corner wins, {player}. Nobody bets on me.",
+    "arg_wallflower": "Nobody wants to referee? Then it's a draw, and we fight again tomorrow.",
+    "arg_reject": "No, that's dirty, and I don't fight dirty.",
+    "arg_grumble": "Fine, left, still right.",
+    "arg_settled": "Good, done, let's eat.",
+    "seen_listens": "Like a good trainer between rounds, you let everyone finish, {player}, rare thing.",
+    "seen_truth": "When people are losing, you say it straight, {player}, and then how to win, good corner.",
+    "seen_jokes": "Before every hard fight there's a joke from you, {player}, and the shoulders loosen. Good for the guard.",
+    "seen_stays_out": "Little scraps you let run out, {player}, like a ref letting them clinch, smart.",
+    "seen_biased": "One name first every time with you, {player}. Fighters always see who's the favourite.",
+    "seen_harsh": "Too hard, {player}. Shout at a fighter and her guard drops.",
+    "seed_right": "You told me to let the team heal themselves one fight, {player}, while I watched. Hated it, they managed.",
+    "seed_remember": "Let them in your corner, you said, {player}. Stuck in my head like the gym radio.",
+    "seed_wrong": "Your way, {player}, not hitting anything and just healing, I tried it. Didn't work, my way's the only way I've got.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. I was down for a count, and I didn't like the count.",
+    "talk_aftermath_wipe": "All of us on the canvas, {player}. Round by round in my head, I'm looking for where we dropped our guard.",
+    "talk_aftermath_blame_self": "I fought the wrong one, {player}. {name} got hit while I looked away.",
+    "talk_aftermath_first_clear": "Nobody down, {player}, not one! Clean fight, full distance, ha!",
+    "talk_development": "Question, {player}, lately I talk to the team more, between fights. Good, or going soft?",
+    "talk_relationship_hard_on": "I snapped at {name} after the fight, {player}. Not their fault. I'll fix it.",
+    "talk_relationship_likes_me": "Straight, {player}, is it me {name} wants, or my healing?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. They're dropping their guard, and not in fights.",
+    "talk_relationship_respect_hate": "Friends with {name}? No, {player}, still, they don't back up, and I respect that.",
+    "talk_confrontation_favour": "Always {name} in your corner first, {player}. Not for me. The team notices.",
+    "talk_confrontation_dislike": "{name} and me are two southpaws, {player}. We keep clashing. You should know.",
+    "talk_confrontation_risks": "We keep going in with our guard down, {player}. One day somebody doesn't get up.",
+    "talk_confrontation_wrong": "At supper I said bad things about {name}, {player}, all of you there. I'll take them back with all of you there.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say guard up, and you drop it.",
+    "talk_confrontation_decided": "A tauren had to tell me who got the gloves, {player}. {name}, you tell the fighter first.",
+    "talk_lands_aftermath": "Salamat, {player}, helps. I'll eat, then sleep.",
+    "talk_lands_development": "Maybe, maybe soft's allowed.",
+    "talk_lands_relationship": "Sige, I'll find them in the morning.",
+    "talk_lands_confrontation": "Fair, that's done, then.",
+    "talk_shrug_aftermath": "Maybe tomorrow it looks different.",
+    "talk_shrug_development": "Maybe, we'll see.",
+    "talk_shrug_relationship": "Maybe, maybe the bell rings first.",
+    "talk_shrug_confrontation": "If you say, I'm watching.",
+    "talk_stings_aftermath": "Low, {player}, not tonight.",
+    "talk_stings_development": "So I'm just the one who hits things, sige.",
+    "talk_stings_relationship": "That was a low blow, {player}.",
+    "talk_stings_confrontation": "Fine, bell's rung, I'm done.",
+    "talk_door_closed": "Not now, I'm wrapping my hands.",
+    "arc_cracks": "One of the team sat with me after the fight today, {player}, and wrapped my hands for me. Too loose, I left it, and I can't tell you why.",
+    "arc_turn": "I've always been my own corner, {player}. Nobody ever wrapped my hands tight enough, so I did it myself. Maybe I can let somebody else hold the water. Maybe they don't have to do it perfect.",
+    "arc_become": "The team wraps my hands before a fight sometimes now, everyone. Too loose, every time. I let them. I talk more. Naku, I even tell stories.",
+    "arc_failed": "I'll keep my own corner, {player}. It's what I know.",
+    "alt_turn": "Every day there's more hurt coming up the lifts, {player}, and I hit things and they heal, and I hit things again. My knuckles don't close properly in the mornings now. I keep going anyway.",
+    "alt_become": "I still fight every day, everyone. Every hurt one, I heal. My hands are bad. I wrap them tighter. There's always another round.",
+    "g_roast_after": "Naku, you lot, guard down again, and I love you anyway. Sit, I'll show you properly, and you can wrap my hands after.",
+    "g_after_wipe_after": "Stay down, take the count. Then slow home. You'll wrap my hands tonight, badly, and I'll let you.",
+    "g_toast_after": "To you lot, my corner, every one standing at the bell.",
+    "g_crew_after": "You're my corner, team. My real corner. I've never had one.",
+    "g_quiet_line_after": "Everyone's standing, and somebody wrapped my hands.",
+    "g_loved_after": [
+      "Ay, stop, I'll tell 'nay. She'll say it's a phase.",
+      "Salamat, keeping that, in my corner, with you lot."
+    ],
+    "g_roast_alt_after": "Bad, team, doesn't matter. I'll hit something, you'll get better.",
+    "g_after_wipe_alt_after": "Stay down, I'll fix you. I always fix you.",
+    "g_toast_alt_after": "To you lot. Another round done.",
+    "g_crew_alt_after": "You're my team. I'll keep fighting for you. That's what I've got.",
+    "g_quiet_line_alt_after": "Next round, then.",
+    "g_loved_alt_after": [
+      "Salamat, that's kind.",
+      "Thanks, sorry, my hands hurt."
+    ],
+    "lately_lean": "Lets someone else wrap her hands sometimes, too loose, and leaves them.",
+    "lately_lean_alt": "Heals every injured traveller at Freewind, all day.",
+    "lately_set": "Tells stories at the fire, which she never used to.",
+    "lately_set_alt": "Rubs her knuckles in the mornings, and wraps them tighter.",
+    "lately_done": "Lets the team wrap her hands before fights, and tells stories at the fire.",
+    "lately_done_alt": "Still blunt and dry, and her hands are getting worse.",
+    "lately_failed": "Keeps her own corner, and says that's all she knows.",
+    "talk_re_aftermath_comfort": "Salamat, {player}, we're all still standing at the bell.",
+    "talk_re_aftermath_tough": "Sige, that's right. We fix the guard and go back in.",
+    "talk_re_aftermath_joke": "Naku, not now, {player}. Still ringing in my ears.",
+    "talk_re_aftermath_honest": "Round by round, then. We dropped our guard in the second room, and I didn't call it.",
+    "talk_re_aftermath_listen": "Salamat for sitting. Let me wrap my hands, and we'll talk.",
+    "talk_re_clear_comfort": "Sige, I will. Grilled bangus and rice, if anyone has it.",
+    "talk_re_clear_tough": "Sige, that's true. One win doesn't make the next fight easy.",
+    "talk_re_clear_joke": "More loot, sige, I'll carry it in my corner.",
+    "talk_re_clear_honest": "Salamat, but the whole team went the distance.",
+    "talk_re_clear_listen": "Nobody down, full distance, clean fight. Ha, that's the moment.",
+    "talk_re_development_comfort": "Salamat, {player}, that's kind.",
+    "talk_re_development_tough": "Sige, own it. I stop listening for the bell.",
+    "talk_re_development_joke": "Ha, I wrap my hands by the fire, it's routine.",
+    "talk_re_development_honest": "Like letting the team stand in my corner. New, but good.",
+    "talk_re_development_listen": "Salamat for the time. Maybe I've got a corner now, sige.",
+    "talk_re_relationship_comfort": "Salamat for that, {player}. Patient with {name}, then.",
+    "talk_re_relationship_tough": "Sige, in the morning {name} and I square it, straight.",
+    "talk_re_relationship_joke": "Ha, that's good! Saving it for {name} between rounds.",
+    "talk_re_relationship_honest": "Sige, that's {name} and me, true.",
+    "talk_re_relationship_listen": "{name} keeps their guard up even at the fire, and I know why people do that.",
+    "talk_re_confrontation_comfort": "Salamat, {player}, that's fair.",
+    "talk_re_confrontation_tough": "Fine, bell's rung, I'm done.",
+    "talk_re_confrontation_joke": "Ha, you got me, naku!",
+    "talk_re_confrontation_honest": "Salamat, that's honest, clean shot.",
+    "talk_re_confrontation_listen": "My view is everybody fights clean and gets the same corner, team."
   },
-  {
-   "id": "my_father",
-   "stage": 2,
-   "open": "My father was a fisherman, {player}. He drowned when I was six. After that it was me and 'nay on the quay.",
-   "options": [
+  "history": [
     {
-     "text": "I'm sorry.",
-     "reply": "Long time ago. I remember his hands, mostly. Big, always cut from the nets.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_gym",
+      "stage": 0,
+      "open": "Nineteen years of amateur boxing, {player}, ten fights a year, in a gym above a tyre shop in Navotas. Won more than I lost. Never made money. Didn't want to.",
+      "options": [
+        {
+          "text": "Why boxing?",
+          "reply": "At seventeen I walked in and asked. The owner laughed. Then he let me stay.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What do you love about it?",
+          "reply": "The rules, the count. Somebody keeping time, everything fair.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Ever break anything?",
+          "reply": "My nose, twice. A tooth, the owner's mirror, once. He was angry.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Do you remember him?",
-     "reply": "He sang on the boat. Badly, he taught me to throw a punch before I could swim.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "navotas",
+      "stage": 1,
+      "open": "I sold fish on a quay in Navotas from five in the morning, {player}. Same six streets my whole life. My mother sold beside me.",
+      "options": [
+        {
+          "text": "Every morning?",
+          "reply": "Every morning, rain or not. Fish doesn't wait.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "The noise, the market. The smell, no.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Tell me about your mother.",
+          "reply": "'Nay, tough, stubborn, sold fish for forty years. She lives with me at Freewind now. Still calls the boxing a phase.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "He taught you to punch?",
-     "reply": "Ha, yes, for the boys at school, very useful.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "my_father",
+      "stage": 2,
+      "open": "My father was a fisherman, {player}. He drowned when I was six. After that it was me and 'nay on the quay.",
+      "options": [
+        {
+          "text": "I'm sorry.",
+          "reply": "Long time ago. I remember his hands, mostly. Big, always cut from the nets.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Do you remember him?",
+          "reply": "He sang on the boat. Badly, he taught me to throw a punch before I could swim.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "He taught you to punch?",
+          "reply": "Ha, yes, for the boys at school, very useful.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "'Nay came to one fight, {player}. One, in nineteen years. I lost it. Second round, I looked at her in the crowd and dropped my guard. Nobody knows that but you.",
+      "options": [
+        {
+          "text": "You'll fight in front of her again.",
+          "reply": "Maybe, one day. Properly, with rules.",
+          "trust": 3
+        },
+        {
+          "text": "What did she say after?",
+          "reply": "Nothing, she made me rice. That was all. I think she was frightened.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, in the ring that means you're my corner for life. I'll fight for you any round, any time.",
+      "options": [
+        {
+          "text": "And I'll always keep my guard up.",
+          "reply": "Ha, best thing anyone's ever told a fighter.",
+          "trust": 3
+        },
+        {
+          "text": "Any round?",
+          "reply": "Any round, every round. Until the bell.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and me shook hands after, {player}, like after a bout, done.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Yes, no grudges after the bell.",
+          "trust": 2
+        },
+        {
+          "text": "Who won?",
+          "reply": "Draw, both of us, a bit wrong.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "'Nay came to one fight, {player}. One, in nineteen years. I lost it. Second round, I looked at her in the crowd and dropped my guard. Nobody knows that but you.",
-   "options": [
-    {
-     "text": "You'll fight in front of her again.",
-     "reply": "Maybe, one day. Properly, with rules.",
-     "trust": 3
-    },
-    {
-     "text": "What did she say after?",
-     "reply": "Nothing, she made me rice. That was all. I think she was frightened.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, in the ring that means you're my corner for life. I'll fight for you any round, any time.",
-   "options": [
-    {
-     "text": "And I'll always keep my guard up.",
-     "reply": "Ha, best thing anyone's ever told a fighter.",
-     "trust": 3
-    },
-    {
-     "text": "Any round?",
-     "reply": "Any round, every round. Until the bell.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and me shook hands after, {player}, like after a bout, done.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Yes, no grudges after the bell.",
-     "trust": 2
-    },
-    {
-     "text": "Who won?",
-     "reply": "Draw, both of us, a bit wrong.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
