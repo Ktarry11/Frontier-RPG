@@ -26,6 +26,8 @@ SHEETS = {
     "ui_talk_backgrounds.png": ("talk_campfire", "talk_rain", "talk_ship", "talk_rooftop", "inn_room", "spirit_rest"),
     "ui_class_backgrounds.png": ("class_martial", "class_arcane", "class_nature", "class_shadow", "class_holy",
                                  "class_elements"),
+    "ui_class_backgrounds_2.png": ("class_fel", "class_blood", "class_stars", "class_fire", "class_lodge",
+                                   "class_hex"),
 }
 TRIM = 6
 
