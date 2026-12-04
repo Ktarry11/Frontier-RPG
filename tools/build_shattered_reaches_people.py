@@ -130,7 +130,7 @@ VENDORS = {
 
 SERVICES = {"ah_innkeeper": ["inn"], "ah_skiffmaster": ["flight"]}
 FLIGHT_NODE = ("anchorhold", {"name": "Anchorhold", "zone": "Anchorhold", "master": "ah_skiffmaster",
-                              "pos": [-26, 110], "continent": "eastern_kingdoms"})
+                              "pos": [-26, 110], "continent": "caelora"})
 
 #: the quest people, for the quest builder
 GIVERS = ["sr_rescue_post", "sr_quarter_crew", "sr_pylon_wright", "sr_stormwatch", "sr_tether_keeper", "ah_odile",

@@ -117,7 +117,7 @@ VENDORS = {
 
 SERVICES = {"lw_innkeeper": ["inn"], "lw_skiffmaster": ["flight"]}
 FLIGHT_NODE = ("loftwood", {"name": "Loftwood", "zone": "Loftwood", "master": "lw_skiffmaster",
-                            "pos": [-24, 122], "continent": "eastern_kingdoms"})
+                            "pos": [-24, 122], "continent": "caelora"})
 
 #: the quest people, for the quest builder
 GIVERS = ["gc_branch_pruner", "gc_wilds_hunter", "gc_bloomwarden", "gc_defector", "gc_root_watcher", "lw_sylvane",

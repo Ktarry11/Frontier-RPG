@@ -120,7 +120,7 @@ VENDORS = {
 
 SERVICES = {"ad_innkeeper": ["inn"], "ad_skiffmaster": ["flight"]}
 FLIGHT_NODE = ("ardenhall", {"name": "Ardenhall", "zone": "Ardenhall", "master": "ad_skiffmaster",
-                             "pos": [-20, 150], "continent": "eastern_kingdoms"})
+                             "pos": [-20, 150], "continent": "caelora"})
 
 MAPS = (AD, CL)
 

@@ -74,7 +74,7 @@ VENDORS = {
 
 SERVICES = {"cr_innkeeper": ["inn"], "cr_skiffmaster": ["flight"]}
 FLIGHT_NODE = ("farbeacon", {"name": "Farbeacon", "zone": "The Coffer Ring", "master": "cr_skiffmaster",
-                             "pos": [-16, 140], "continent": "eastern_kingdoms"})
+                             "pos": [-16, 140], "continent": "caelora"})
 
 #: the quest people, for the quest builder
 GIVERS = ["cr_lampkeeper", "cr_signaller", "cr_mender", "cr_skiffmaster", "cr_innkeeper", "cr_bridge_warden",

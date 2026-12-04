@@ -95,6 +95,9 @@ AMBIENT = {
                       "Four hundred students and every one of them hungry. There are fish in the old reflecting pools "
                       "if you can catch them. I'll teach you to catch them and cook them.",
                       {"trains_profession": ["cooking", "fishing"]}),
+    "ls_stablemaster": (LS, "Stablemaster Wren Ashby", "aetherian", F, 11, "right",
+                        "The college keeps a few beasts for the surveyors, and there's always one spare. Learn to sit "
+                        "a saddle on the terraces first, because the stairs are a poor place to fall off.", {}),
     "ls_skiffmaster": (LS, "Skiffmaster Della Corran", "aetherian", F, 10, "left",
                        "The skiffs leave from the observatory's dock, back to Loftwood and wherever else is safe. The "
                        "view over the terraces on the way out is the best in the Lenswold.", {}),
@@ -110,9 +113,9 @@ VENDORS = {
                   "carry down from the slope, if it isn't still ticking."),
 }
 
-SERVICES = {"ls_innkeeper": ["inn"], "ls_skiffmaster": ["flight"]}
+SERVICES = {"ls_innkeeper": ["inn"], "ls_skiffmaster": ["flight"], "ls_stablemaster": ["mounts", "riding"]}
 FLIGHT_NODE = ("lowstair", {"name": "Lowstair", "zone": "Lowstair", "master": "ls_skiffmaster",
-                            "pos": [-24, 134], "continent": "eastern_kingdoms"})
+                            "pos": [-24, 134], "continent": "caelora"})
 
 #: the quest people, for the quest builder
 GIVERS = ["lz_landing_porter", "lz_gardener", "lz_specimen_keeper", "lz_platform_reader", "lz_warden_deserter",

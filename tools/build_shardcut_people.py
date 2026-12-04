@@ -122,7 +122,7 @@ VENDORS = {
 
 SERVICES = {"sc_innkeeper": ["inn"], "sc_skiffmaster": ["flight"]}
 FLIGHT_NODE = ("low_hoist", {"name": "Low Hoist", "zone": "Low Hoist", "master": "sc_skiffmaster",
-                             "pos": [-34, 128], "continent": "eastern_kingdoms"})
+                             "pos": [-34, 128], "continent": "caelora"})
 
 #: the quest people, for the quest builder
 HUB_GIVERS = ["sc_quarrymaster", "sc_foreman", "sc_liftmaster", "sc_seam_reader", "sc_turncoat", "sc_assayer",

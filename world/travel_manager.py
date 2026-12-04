@@ -331,7 +331,8 @@ class TravelManager:
     @classmethod
     def can_fly_between(cls, from_node, to_node):
         """Flight networks are per-continent: Kalimdor and Eastern Kingdoms never connect
-        (the Orgrimmar <-> Undercity zeppelin is the only way across)."""
+        (the Orgrimmar <-> Undercity zeppelin is the only way across), and Caelora's skiffs fly only
+        in the sky (Kyle, 3 Dec 2026: "Caelora shouldnt connect to Eastern kingdom with flights")."""
         return from_node is not None and cls.continent_of(from_node) == cls.continent_of(to_node)
 
     @staticmethod

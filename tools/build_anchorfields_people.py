@@ -30,7 +30,7 @@ M, F = "male", "female"
 SERVICES = {"af_skiffmaster": ["flight"], "kl_innkeeper": ["inn"]}
 FLIGHT_NODES = [
     ("anchorfields", {"name": "Keelstone", "zone": KL.NAME, "master": "af_skiffmaster", "pos": [-16, 124],
-                      "continent": "eastern_kingdoms"}),
+                      "continent": "caelora"}),
 ]
 
 FOOD = ["meal_saltback_roast", "hunters_brace_platter", "drink_deepwell_cordial", "cook_flour", "cook_spice",

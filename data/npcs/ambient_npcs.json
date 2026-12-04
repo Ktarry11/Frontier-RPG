@@ -12370,19 +12370,19 @@
       "x": 98,
       "y": 30,
       "greeting": "The Treehouse Inn sways when the wind's up, so hold the rail on the stairs. There's a bed if you want one, and I'll mark you as one of mine.",
-      "gender": "male",
+      "gender": "female",
       "race": "aetherian",
       "appearance_variant": 16,
       "facing": "down"
     },
     {
       "npc_id": "lw_skiffmaster",
-      "name": "Skiffmaster Toren Valdis",
+      "name": "Skiffmaster Talia Brook",
       "zone": "loftwood",
       "x": 16,
       "y": 18,
       "greeting": "The skiffs fly from the Sunmother's top bough, back to Anchorhold and wherever else is safe. Hold on when we clear the canopy, the wind up there's something else.",
-      "gender": "male",
+      "gender": "female",
       "race": "aetherian",
       "appearance_variant": 10,
       "facing": "left"
@@ -13269,7 +13269,7 @@
       "race": "aetherian",
       "appearance_variant": 0,
       "is_mailbox": true,
-      "prop": "assets/buildings/ae_mail_pylon.png",
+      "prop": "assets/tiles/market/props/mailbox_orc_b.png",
       "greeting": "The Treehouse Inn's mailbox, hung on a bough. The letters come up on the lift with the bread.",
       "gender": "male"
     },
@@ -34848,6 +34848,67 @@
       "facing": "down",
       "is_callboard": true,
       "callboard": true
+    },
+    {
+      "npc_id": "lens_innkeeper",
+      "name": "Keeper Saevan Orrel",
+      "zone": "lenswatch",
+      "x": 38,
+      "y": 36,
+      "greeting": "The House built this guesthouse for visitors from the ground, and you're the first ones who've actually slept in it. The beds are soft, the food is strange, and the wind can't get in. If you want to come back here quickly, I'll mark your hearthstone.",
+      "gender": "male",
+      "race": "aetherian",
+      "appearance_variant": 2,
+      "facing": "down"
+    },
+    {
+      "npc_id": "lens_skiffmaster",
+      "name": "Skiffmaster Toren Valdis",
+      "zone": "lenswatch",
+      "x": 104,
+      "y": 18,
+      "greeting": "The skiffs fly down to the troll city and back. They'll go further once the council lets us, but for now the sky past the shelf belongs to the Ascendancy's patrols.",
+      "gender": "male",
+      "race": "aetherian",
+      "appearance_variant": 4,
+      "facing": "left"
+    },
+    {
+      "npc_id": "mailbox_lens_innkeeper",
+      "name": "Mailbox",
+      "zone": "lenswatch",
+      "x": 41,
+      "y": 37,
+      "facing": "down",
+      "race": "aetherian",
+      "appearance_variant": 0,
+      "is_mailbox": true,
+      "prop": "assets/buildings/ae_mail_pylon.png",
+      "greeting": "The survey's mail pylon by the guesthouse. Keeper Saevan Orrel sorts what comes up the tree and what goes down it."
+    },
+    {
+      "npc_id": "au_stablemaster",
+      "name": "Stablemaster Teodan Marr",
+      "zone": "aurelion",
+      "x": 102,
+      "y": 223,
+      "greeting": "Ground folk keep asking why a city in the sky keeps a stable. The rings are wide and the bridges are long, and nobody walks them twice if they can ride. I'll teach you, and sell you something with four legs that won't mind the height.",
+      "gender": "male",
+      "race": "aetherian",
+      "appearance_variant": 12,
+      "facing": "down"
+    },
+    {
+      "npc_id": "ls_stablemaster",
+      "name": "Stablemaster Wren Ashby",
+      "zone": "lowstair",
+      "x": 9,
+      "y": 30,
+      "greeting": "The college keeps a few beasts for the surveyors, and there's always one spare. Learn to sit a saddle on the terraces first, because the stairs are a poor place to fall off.",
+      "gender": "female",
+      "race": "aetherian",
+      "appearance_variant": 11,
+      "facing": "right"
     }
   ]
 }

@@ -279,6 +279,7 @@ NPC_POSITIONS = {
     "au_banker":           (150, 215),
     "au_auctioneer":       (147, 226),
     "au_flight_master":    (106, 224),
+    "au_stablemaster":     (102, 223),    # riding and mounts (Kyle, 3 Dec 2026: "Aurelion needs a mount / riding trainer")
     "au_provisioner":      (118, 208),
     "au_trader":           (141, 207),
     "au_smith":            (158, 199),

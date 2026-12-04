@@ -158,12 +158,12 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 #: Lenswatch's people (tools/build_sunward_crown_people.py writes their records)
 NPC_POSITIONS = {
     "lw_gangway_guard":  (14, 43),     # the survey guard at the gangway
-    "lw_innkeeper":      (38, 36),     # the Guesthouse's keeper
-    "lw_skiffmaster":    (104, 18),    # the flight path: the skiffs to the Great Settlement and on
+    "lens_innkeeper":      (38, 36),     # the Guesthouse's keeper
+    "lens_skiffmaster":    (104, 18),    # the flight path: the skiffs to the Great Settlement and on
     "lw_surveyor":       (64, 44),     # the survey's leader, in the court
     "lw_lensmaster":     (54, 40),     # the keeper of the great lens
     "lw_warden":         (48, 52),     # the Aetherian who keeps the survey's guests from Earth
-    "lw_provisioner":    (24, 52),     # food and drink at the Landing
+    "lens_provisioner":    (24, 52),     # food and drink at the Landing
     "lw_supplier":       (70, 54),     # the survey's stores: reagents, ammunition, salvage bought
     "lw_smith":          (78, 44),     # a crystalsmith who repairs
     "lw_archivist":      (64, 86),     # the Lens Hall's archivist
