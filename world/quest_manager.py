@@ -514,7 +514,7 @@ class QuestManager:
             from world import callboard as _cb
             n = _cb.on_turned_in(self, quest, player)
             if n:
-                self.marks_message = f"You received {n} Callboard Mark{'s' if n != 1 else ''}."
+                self.marks_message = f"You received {n} Waymark{'s' if n != 1 else ''}."
         if getattr(quest, "recruit", None):
             from world import recruit_quests as RQ
             RQ.advance(quest)

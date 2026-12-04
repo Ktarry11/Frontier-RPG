@@ -985,7 +985,7 @@ class QuestJournalScreen(BaseScreen):
             bits.append(coins(quest.reward_gold))
         marks = (getattr(quest, "callboard", None) or {}).get("marks")
         if marks:
-            bits.append(f"{marks} Callboard Marks")
+            bits.append(f"{marks} Waymarks")
         line = "     ".join(bits)
         self.renderer.draw_text(screen, line, (x, y))
         y += 34

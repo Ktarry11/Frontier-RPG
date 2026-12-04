@@ -42,10 +42,13 @@ VENDORS = ROOT / "data/npcs/vendors.json"
 MATS = ROOT / "data/gathering/materials.json"
 LEVEL = 60
 MARK = "callboard_mark"
-MARK_DEF = {"name": "Callboard Mark", "material_type": "reagent", "profession": "trade_goods", "tier": "endgame",
-            "description": ("A stamped tin token, warm from a quartermaster's hands, paid out at every callboard for "
-                            "a day's work done. The Callboard Quartermasters in Orgrimmar, the Undercity and Aurelion "
-                            "trade for nothing else."),
+#: THE WAYMARK (Kyle, 3 Dec 2026: "We also need to name the marks related to Frontier. We currently have frontier marks
+#: from heroics, so we need a better name" - he chose Waymark). The id stays callboard_mark, so saves keep their marks.
+MARK_DEF = {"name": "Waymark", "material_type": "reagent", "profession": "trade_goods", "tier": "endgame",
+            "description": ("A stamped tin trail-marker, warm from a quartermaster's hands, paid out at every callboard "
+                            "for a day's work done along the frontier's roads. The Callboard Quartermasters in "
+                            "Orgrimmar, the Undercity and Aurelion trade for nothing else, and nothing bought with "
+                            "Waymarks can be sold on or sent."),
             "stack_limit": 1000, "vendor_price": 0, "sell_price": 0, "icon_id": MARK}
 #: marks a daily pays
 MARKS = {"zone": 2, "group": 5, "craft": 3, "pair": 5, "gather": 3, "dungeon": 6,
@@ -95,14 +98,14 @@ BOARD_GREETING = ("The callboard: notices pinned three deep, from every town tha
                   "on the front, and every board in the world shows the same.")
 QUARTERMASTERS = {
     "Orgrimmar": ("cbq_orgrimmar", "Callboard Quartermaster Hrazka", "orc", "female", 4, "org_innkeeper",
-                  "Marks for work done, and I'll trade them for anything on this shelf. Gear for your young ones, a "
-                  "mount for yourself, a title if you're vain. Nothing that'd win a war, mind."),
+                  "Waymarks for work done, and I'll trade them for anything on this shelf. Gear for your young ones, "
+                  "patterns for your trade, a mount for yourself. Nothing that'd win a war, mind."),
     "Undercity": ("cbq_undercity", "Callboard Quartermaster Edwin Marrowby", "forsaken", "male", 2, None,
-                  "The Dark Lady's clerks count the marks, and I hand out what they buy. It's heirlooms, mostly, "
-                  "because the dead have a lot of nephews."),
+                  "The Dark Lady's clerks count the Waymarks, and I hand out what they buy. Heirlooms and patterns, "
+                  "mostly, because the dead have a lot of nephews and a lot of spare time."),
     "Aurelion": ("cbq_aurelion", "Callboard Quartermaster Ilvane Sorrow", "aetherian", "female", 5, "au_innkeeper",
-                 "The houses pay for the board's work in marks, and the marks buy from me. Collectors' things, "
-                 "mostly, and kits for the workshops."),
+                 "The houses pay for the board's work in Waymarks, and the Waymarks buy from me. Collectors' things, "
+                 "patterns, and kits for the workshops."),
 }
 #: what the quartermasters sell besides the Collection: the 58 and 62 band kits research and rework spend
 KITS = {"upgrade_kit_imperial_silk": 8, "upgrade_kit_bloodtanned": 8, "upgrade_kit_ashen_steel": 8,
@@ -610,12 +613,58 @@ def boards(bad):
     return placed, qms, amb
 
 
+#: THE PACE (Kyle, 3 Dec 2026: "It should take time to buy things, logically"; he chose: a heirloom piece in about two or
+#: three days of dailies, a Codex in about a week, the best mounts in one to two weeks). A player working three or
+#: four zones' boards earns about 120 Waymarks a day; the Collection's own gold price sets the order within a kind.
+PACE = {"heirloom": 3.5, "mount": 4.0, "form": 3.0, "title": 3.0, "tome": 3.0, "travel": 3.0, "service": 3.0}
+KIT_PACE = 2.5
+MOUNT_FLOOR = 250
+#: the shelf's tabs (vendor_screen: a tabbed shelf, each thing's tab from tab_by_id)
+TABS = [["heirlooms", "Heirlooms"], ["recipes", "Recipes"], ["mounts", "Mounts & Pets"], ["looks", "Looks & Titles"],
+        ["travel", "Travel & Tomes"], ["recruits", "Recruits"], ["workshop", "Workshop"]]
+TAB_OF_KIND = {"heirloom": "heirlooms", "mount": "mounts", "form": "looks", "title": "looks", "tome": "travel",
+               "travel": "travel", "service": "travel"}
+#: the Waymark goods (world/waymark_goods.py) and what they cost
+GOODS = {"shared_feast": ("recruits", 40), "bundle_of_letters": ("recruits", 120),
+         "story_by_the_fire": ("recruits", 30), "craftsman_codex_waymark": ("workshop", 500)}
+
+
+def _recipe_price(skill):
+    """Waymarks for a pattern by the skill it wants: a day of dailies for a mid one, about three for the top."""
+    return 60 if skill < 200 else 120 if skill < 250 else 200 if skill < 300 else 300
+
+
+def waymark_recipes():
+    """THE RECIPES (Kyle: "it'll be mostly crafting recipes"): every pattern that drops from a rare creature, skill 100
+    and up, never epic. Not the exclusive finds or the caches' patterns (world/recipe_finds: found, never bought),
+    nor secret sellers', reputation, specialisation, heroic or Pathfinder patterns. A copy bought here is bound
+    (Item.waymark_bound); the creature's own copy still trades."""
+    from world.recipe_manager import _load_all_recipes
+    finds = json.loads((ROOT / "data/professions/recipe_finds.json").read_text(encoding="utf-8"))
+    keep_out = set(finds.get("exclusive", [])) | set(finds.get("caches", {}).values())
+    out = []
+    for rid, (prof, r) in sorted(_load_all_recipes().items()):
+        if r.get("source") != "drop" or rid in keep_out:
+            continue
+        if rid.startswith(("secret_", "rep_", "spc_", "heroic_", "path_")):
+            continue
+        skill = r.get("skill_required") or 0
+        outp = r.get("output") if isinstance(r.get("output"), dict) else {}
+        if skill < 100 or outp.get("rarity") == "epic":
+            continue
+        out.append((rid, _recipe_price(skill)))
+    return out
+
+
 def shelf():
     col = json.loads((ROOT / "data/collection/collectables.json").read_text(encoding="utf-8"))["collectables"]
-    sells, prices = [], {}
+    sells, prices, tabs = [], {}, {}
 
-    def marks_for(copper, lo=10, hi=400):
-        return max(lo, min(hi, int(round(copper / 20000 / 5.0)) * 5))
+    def marks_for(copper, kind):
+        base = max(10, min(400, int(round(copper / 20000 / 5.0)) * 5))
+        n = int(round(base * PACE.get(kind, 3.0) / 5.0)) * 5
+        # a mount is never pocket change, even a recoloured wolf: about two days for the cheapest
+        return max(n, MOUNT_FLOOR) if kind == "mount" else n
     picks = [e for e in col if e["kind"] == "heirloom"]
     picks += [e for e in col if e["kind"] == "mount" and not e.get("found_only") and not e.get("source")][:12]
     picks += [e for e in col if e["kind"] == "form" and e.get("rarity") in ("rare", "epic")
@@ -625,11 +674,21 @@ def shelf():
     for e in picks:
         sid = "collection:" + e["id"]
         sells.append(sid)
-        prices[sid] = marks_for(e.get("price") or 0)
+        prices[sid] = marks_for(e.get("price") or 0, e["kind"])
+        tabs[sid] = TAB_OF_KIND.get(e["kind"], "mounts")
+    for rid, n in waymark_recipes():
+        sells.append(rid)
+        prices[rid] = n
+        tabs[rid] = "recipes"
+    for gid, (tab, n) in GOODS.items():
+        sells.append(gid)
+        prices[gid] = n
+        tabs[gid] = tab
     for kit, n in KITS.items():
         sells.append(kit)
-        prices[kit] = n
-    return sells, prices
+        prices[kit] = int(round(n * KIT_PACE))
+        tabs[kit] = "workshop"
+    return sells, prices, tabs
 
 
 def write_mark():
@@ -637,7 +696,17 @@ def write_mark():
     if json.loads(raw)["materials"].get(MARK) == MARK_DEF:
         return
     if f'"{MARK}"' in raw:
-        raise SystemExit(f"{MARK} is in materials.json already but differs; edit it there")
+        # renamed or reworded (the Waymark, 3 Dec 2026): replace the entry where it stands
+        old = json.loads(raw)["materials"][MARK]
+        old_block = json.dumps({MARK: old}, indent=2, ensure_ascii=False)[1:-1].strip("\n")
+        new_block = json.dumps({MARK: MARK_DEF}, indent=2, ensure_ascii=False)[1:-1].strip("\n")
+        old_block = "\n".join("  " + line for line in old_block.splitlines())
+        new_block = "\n".join("  " + line for line in new_block.splitlines())
+        if old_block not in raw:
+            raise SystemExit(f"{MARK} is in materials.json in an unexpected shape; edit it there")
+        MATS.write_text(raw.replace(old_block, new_block, 1), encoding="utf-8")
+        json.loads(MATS.read_text(encoding="utf-8"))
+        return
     block = json.dumps({MARK: MARK_DEF}, indent=2, ensure_ascii=False)[1:-1].strip("\n")
     block = "\n".join("  " + line for line in block.splitlines())
     anchor = '  "materials": {\n'
@@ -704,14 +773,15 @@ def main():
     amb["npcs"] = keep + placed
     AMBIENT.write_text(json.dumps(amb, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     vd = json.loads(VENDORS.read_text(encoding="utf-8"))
-    sells, prices = shelf()
+    sells, prices, tab_by_id = shelf()
     vd["vendors"] = [v for v in vd["vendors"] if not v["vendor_id"].startswith("cbq_")]
     for (vid, name, race, gender, var, k, spot, greet) in qms:
         vd["vendors"].append(dict(
             vendor_id=vid, name=name, zone=k, x=spot[0], y=spot[1], tile_sprite="npc", sells=sells,
             buys_from_player=False, faction="neutral", gear_level=60, sells_gear=False, race=race, gender=gender,
             appearance_variant=var, facing="down", greeting=greet,
-            barter={"currency": MARK, "name": "Callboard Marks", "icon": MARK, "default": 20, "prices": prices}))
+            tabs=TABS, tab_by_id=tab_by_id,
+            barter={"currency": MARK, "name": "Waymarks", "icon": MARK, "default": 20, "prices": prices}))
     VENDORS.write_text(json.dumps(vd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_mark()
     write_icons()
