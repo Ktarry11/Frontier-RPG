@@ -16,12 +16,16 @@ answers on 4 Dec 2026. Everything under "Proposed" is a draft layout for him to 
 - **The ground is mostly snow and boreal forest, with some variety.** This zone is the exception to the
   sparing-snow rule, but not one flat white sheet: frozen lakes, dark spruce, hot springs, and rock and tundra
   showing through.
+- **Everlook has its own new reputation** (Kyle: "Everlook is new rep"), with its own leader on the faction panel.
 - **Everlook is intact and booming.** It's Steamwheedle goblins cashing in on new land and new customers, and blaming
   the newcomers for everything. It's the only town in the four zones, so it's massive.
 - **Classic pieces coming back:** Mazthoril and Darkwhisper Gorge, both as **5-player dungeons**. The Winterfall
   furbolgs, built on the **Timbermaw Hold** faction that already exists (the Timbermaw want their cousins back).
   The **Hyjal border** as a raid hook for later.
 - **Layout follows WoW's map closely.**
+- **The threats are separate** (Kyle): the Winterfall corruption, the blue dragonflight at Mazthoril and the demons in
+  Darkwhisper Gorge have nothing to do with each other.
+- **Use the art we have before adding more** (Kyle): new sheets only for what nothing in the game can stand in for.
 - **Recruits:** Wade Lindgren (Whitehorse, Barbarian Headhunting) and Ximena Huamán (Huaraz, Primalist Mountain King
   tank). No more. Both were brought down to 58 by the recruit level cap (`tools/qa_recruit_placement.py`), and
   `tools/build_sheet5_recruits.py --write` places them once the maps exist.
@@ -76,6 +80,11 @@ northern cave have 2 entrances to one large cave system". So:
   under Frostsaber Rock. It's shaped into sections, not one open space.
 - **South: no caves.** It has the two dungeons.
 
+## Art
+
+The art audit (what existing art covers, and the short list of real gaps) is in `docs/winterspring_art_audit.md`. Kyle, 4 Dec 2026: "48 tiles and up to 30 props. 9 max for set pieces.
+We did less for Mulgore as it's a raid zone, WS isn't". The creatures come once the roster is agreed.
+
 ## Scale
 
 About 30 quests a zone, so around 120, with roughly 30% Earth tension, leaning high at this level. One chain leaves
@@ -86,8 +95,5 @@ chests, gathering at the 55-60 tier (no new materials), and secrets that a playe
 
 1. Whether North hangs off West (as drawn) and South off East, or the other way round.
 2. The two dungeons' bands: Mazthoril 58-60 and Darkwhisper Gorge 60, or both 60 with heroics.
-3. Who runs Everlook's reputation: the existing goblin faction (Ratchet/Steamwheedle) or Everlook's own.
-4. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
+3. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
    since she's a mountain woman from the Andes far from home in the cold).
-5. The region's story: what has the Winterfall corruption, the blue dragonflight and the demons in the gorge to do
-   with each other, if anything. Proposed: three separate threats, so each zone has its own.
