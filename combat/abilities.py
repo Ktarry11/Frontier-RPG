@@ -1847,6 +1847,22 @@ class Ability:
             return "Requires Mortal Form (cast from a curse, you return to Mortal Form)"
         return "Requires " + (", ".join(names[:-1]) + " or " + names[-1] if len(names) > 1 else names[0])
 
+    def _rider_mods(self):
+        """hit_debuff's stats: the authored mods sized at this rank's level as a debuff would be."""
+        from combat import support_formula as _sf
+        try:
+            level = self.current_rank.get("level_req", 1) or 1
+        except Exception:                                   # noqa: BLE001
+            level = 1
+        sized = _sf.sized_mods("debuff", "enemy", "combat", self.stat_mods or {}, level) or {}
+        out = {}
+        for k, v in (self.stat_mods or {}).items():
+            s = sized.get(k, v)
+            if abs(s) < abs(v):
+                s = v
+            out[k] = s if k.endswith("_pct") else int(s)
+        return out
+
     def scaled_stat_mods(self, caster=None):
         """The stat mods this rank actually applies: the authored mods times the rank's scalar and, with a
         caster, their potency talents. The same arithmetic the buff branch of use() does, so the tooltip and
@@ -3479,6 +3495,7 @@ class Ability:
     restore_max_frac = 0.0             # a party restore skips anyone above this share
     unique_target = False              # one copy per caster: a new cast moves it (Earth Shield)
     ranged_roll_mult = 1.0             # the Wand ability doubles its wand's own roll (Kyle, 3 Dec 2026)
+    hit_debuff = False                 # size a damage spell's stat rider by rank level, as a debuff's (Frost Shock)
     dispel_each = False                # one effect per listed dispel school (Blight Antidote: a curse and a poison)
     heals_dispelled_damage = False     # a removed poison heals for what it would have dealt
     damage_per_dispel = False          # each buff stripped from an enemy hurts it
@@ -4029,6 +4046,9 @@ class Ability:
         mods = {k: v for k, v in (self.stat_mods or {}).items() if k != "taunt"}
         if not mods:
             return
+        if self.hit_debuff:
+            # sized at the rank's level like a plain debuff's (Frost Shock, 3 Dec 2026), not the flat authored few
+            mods = {k: v for k, v in self._rider_mods().items() if k != "taunt"}
         is_damage = self.effect_type in self._RIDER_DAMAGE_TYPES
         if self.effect_type == "dispel" and self.target_type in ("enemy", "enemy_aoe", "all_enemies"):
             # A strip that also weakens ("removes two buffs and reduces its armour by 30%"):
@@ -6532,6 +6552,7 @@ def _ability_from_data(entry):
     # one copy per caster at a time (Earth Shield): casting it on someone takes it off whoever had it
     ability.unique_target = bool(entry.get("unique_target"))
     ability.dispel_each = bool(entry.get("dispel_each"))
+    ability.hit_debuff = bool(entry.get("hit_debuff"))
     ability.ranged_roll_mult = float(entry.get("ranged_roll_mult", 1.0))
     for key in ("overheal_shared", "restore_buff_each", "auto_lowest_ally", "cleanses_each_tick",
                 "sure_target", "second_try_lands", "refuses_ally_buffs", "turn_on_kill",
