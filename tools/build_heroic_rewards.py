@@ -386,7 +386,8 @@ FERAL_GUARD = ({"stamina": 0.3, "agility": 0.3, "defense_rating": 0.2, "dodge_ra
 
 
 
-#: JEWELLERY SETS (Kyle, 4 Dec 2026: "set (bonuses) for rings / necklace"): a neck and two rings each, one set for
+#: JEWELLERY SETS (Kyle, 4 Dec 2026: "set (bonuses) for rings / necklace"; then "another 8-12 unique sets ... options
+#: for other casters, healers, tank style, and melee and ranged"): a neck and two rings each, one set for
 #: each role, two pieces for a stat and all three for something that happens (world/gear_sets.py runs them)
 JEWEL_SETS = {
     "fq_starcrossed": {
@@ -438,6 +439,81 @@ JEWEL_SETS = {
                                                     "stat_mods": {"armor_pct": 10}, "on_target": False},
                                    "describe": "When you're struck, you have a chance to hold the oath, raising "
                                                "your armour by 10% for 3 turns."}}}},
+    "fq_stillwater": {
+        "name": 'The Lens of Stillwater', "ident": "arcane_crit",
+        "pieces": [('Stillwater Pendant', 'neck', 'A drop of water that never fell, held still in crystal.'), ('Stillwater Loop', 'ring', 'Look through it and the world bends a little.'), ('Stillwater Band', 'ring', 'Clear as a frozen lake, and just as cold.')],
+        "bonuses": {"2": {"stats": {'arcane_spell_power': 45}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 20, 'icd': 4, 'splash_damage': {'pct': 0.4, 'school': 'arcane', 'max_targets': 2}, 'describe': 'Your critical strikes have a chance to refract through the lens, striking up to two other enemies for 40% as much arcane damage.'}}}},
+    "fq_hollow_chorus": {
+        "name": 'The Hollow Chorus', "ident": "void",
+        "pieces": [('Hollow Chorus Choker', 'neck', "You can hear singing when it's quiet. Nobody else can."), ('Hollow Chorus Ring', 'ring', 'One voice of the choir. It wants the others back.'), ('Hollow Chorus Band', 'ring', 'The quietest voice, and the hungriest.')],
+        "bonuses": {"2": {"stats": {'shadow_spell_power': 45}}, "3": {"proc": {'trigger': 'on_damage_cast', 'chance': 10, 'icd': 2, 'ticks_only': True, 'leech_pct': 0.5, 'describe': 'Each tick of your damage over time has a chance to drain half of it back to you as health.'}}}},
+    "fq_cinderborn": {
+        "name": 'The Cinderborn Oath', "ident": "fire",
+        "pieces": [('Cinderborn Torc', 'neck', "Forged in a fire that's still burning somewhere under the mountain."), ('Cinderborn Ring', 'ring', "Too hot to hold for long, and you won't want to."), ('Cinderborn Seal', 'ring', 'Pressed into molten rock by someone who swore never to let it cool.')],
+        "bonuses": {"2": {"stats": {'fire_spell_power': 45}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 30, 'icd': 4, 'school_filter': 'fire', 'apply_effect': {'effect_id': 'fq_cinderburn', 'name': 'Cinderburn', 'effect_type': 'dot', 'duration': 3, 'potency': 20, 'damage_school': 'fire', 'power_coef': 0.5, 'on_target': True}, 'describe': 'Your fire critical strikes have a chance to set the target smouldering, burning it over 3 turns. Grows with your spell power.'}}}},
+    "fq_thunderhead": {
+        "name": 'The Thunderhead Accord', "ident": "storm",
+        "pieces": [('Thunderhead Amulet', 'neck', 'A bead of storm-glass that flickers before the weather turns.'), ('Thunderhead Ring', 'ring', 'It tingles when you point at something.'), ('Thunderhead Band', 'ring', 'Copper and iron twisted together, so the lightning has somewhere to go.')],
+        "bonuses": {"2": {"stats": {'nature_spell_power': 45}}, "3": {"proc": {'trigger': 'on_damage_cast', 'chance': 10, 'icd': 4, 'damage_flat': 80, 'school': 'nature', 'describe': 'Your damaging spells have a chance to call down a lightning strike on the target for 80 nature damage.'}}}},
+    "fq_verdant": {
+        "name": 'The Verdant Ring', "ident": "healer",
+        "pieces": [('Verdant Chain', 'neck', 'A chain of living vine. It blooms when someone near you is healing.'), ('Verdant Ring', 'ring', 'A green ring that smells of rain on leaves.'), ('Verdant Band', 'ring', 'It grows a little every spring. Nobody knows where it gets the gold.')],
+        "bonuses": {"2": {"stats": {'healing_power': 45}}, "3": {"proc": {'trigger': 'on_heal_cast', 'chance': 10, 'icd': 2, 'ticks_only': True, 'grant_resource': {'resource': 'mana', 'pct_max': 0.02}, 'describe': 'Each tick of your heals over time has a chance to return 2% of your mana.'}}}},
+    "fq_tidecaller": {
+        "name": "The Tidecaller's Promise", "ident": "tide_healer",
+        "pieces": [("Tidecaller's Shell", 'neck', 'Hold it to your ear and you hear the sea, and something calling back.'), ("Tidecaller's Ring", 'ring', 'Mother-of-pearl, cool and always a little wet.'), ("Tidecaller's Loop", 'ring', "Worn by a shaman who promised the sea she'd send everyone home.")],
+        "bonuses": {"2": {"stats": {'healing_power': 30, 'mp5': 6}}, "3": {"proc": {'trigger': 'on_heal_cast', 'chance': 12, 'icd': 3, 'splash_heal': {'pct': 0.3, 'max_targets': 2}, 'describe': 'Your heals have a chance to wash over up to two other allies for 30% as much.'}}}},
+    "fq_lightbearer": {
+        "name": "The Lightbearer's Vow", "ident": "plate_healer",
+        "pieces": [("Lightbearer's Medallion", 'neck', 'A gold sun, worn smooth by a thumb that rubbed it before every prayer.'), ("Lightbearer's Ring", 'ring', 'It glows faintly in the dark, enough to read by.'), ("Lightbearer's Signet", 'ring', 'The seal of an order that swore to carry the light into every dark place.')],
+        "bonuses": {"2": {"stats": {'healing_power': 45}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 25, 'icd': 4, 'smart_heal_pct': 50, 'describe': 'Your critical heals and strikes have a chance to send half as much healing to your most wounded ally.'}}}},
+    "fq_shieldwall": {
+        "name": 'The Shieldwall Covenant', "ident": "shield_tank",
+        "pieces": [('Shieldwall Gorget', 'neck', 'Plate links taken from the shoulders of a line that never broke.'), ('Shieldwall Ring', 'ring', 'A band of beaten steel, scarred where a blade caught it.'), ('Shieldwall Signet', 'ring', 'Every member of the wall wore one, and every one of them held.')],
+        "bonuses": {"2": {"stats": {'block_value': 30, 'stamina': 15}}, "3": {"proc": {'trigger': 'on_block', 'chance': 20, 'icd': 3, 'damage_flat': 60, 'describe': 'When you block, you have a chance to slam the attacker with your shield for 60 damage.'}}}},
+    "fq_thickhide": {
+        "name": 'The Thickhide Clan', "ident": "feral_guard",
+        "pieces": [('Thickhide Fang-Cord', 'neck', 'Teeth from every bear the clan ever raised, strung on a thong of their hide.'), ('Thickhide Claw Ring', 'ring', "One great claw, bent round. It's still sharp."), ('Thickhide Bone Band', 'ring', "Carved from an old bear's bone, polished by a lifetime of paws.")],
+        "bonuses": {"2": {"stats": {'dodge_rating': 15, 'agility': 15}}, "3": {"proc": {'trigger': 'on_dodge', 'chance': 30, 'icd': 3, 'heal_flat': 50, 'describe': 'When you dodge, you have a chance to shake it off and heal for 50.'}}}},
+    "fq_ironjaw": {
+        "name": 'The Ironjaw Brotherhood', "ident": "strength_crit",
+        "pieces": [('Ironjaw Chain', 'neck', 'A heavy chain that once held a gate. It still holds.'), ('Ironjaw Knuckle-Ring', 'ring', 'Made for a fist, and better for hitting than for wearing.'), ('Ironjaw Seal', 'ring', "The brotherhood only had one rule, and it's cut into the face of this ring.")],
+        "bonuses": {"2": {"stats": {'strength': 20}}, "3": {"proc": {'trigger': 'on_weapon_swing', 'chance': 12, 'icd': 3, 'apply_effect': {'effect_id': 'fq_deep_wound', 'name': 'Deep Wound', 'effect_type': 'dot', 'duration': 3, 'potency': 20, 'damage_school': 'physical', 'power_coef': 0.3, 'on_target': True}, 'describe': 'Your attacks have a chance to open a deep wound, making the target bleed over 3 turns. Grows with your attack power.'}}}},
+    "fq_longwatch": {
+        "name": 'The Longwatch Company', "ident": "hunter_crit",
+        "pieces": [('Longwatch Whistle-Cord', 'neck', 'The signal whistle of a company that watched the border for a hundred years.'), ('Longwatch Ring', 'ring', 'A thumb-ring, grooved by ten thousand bowstrings.'), ('Longwatch Signet', 'ring', "The company's mark, a single open eye.")],
+        "bonuses": {"2": {"stats": {'attack_power': 50}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 15, 'icd': 4, 'extra_attack': True, 'describe': 'Your critical strikes have a chance to let you loose a second shot at once.'}}}},
+    "fq_dawnward": {
+        "name": 'The Dawnward Compact', "ident": "crusader",
+        "pieces": [('Dawnward Pendant', 'neck', 'A sunburst on a chain, warm as the first light over a hill.'), ('Dawnward Ring', 'ring', 'Silver, with a little gold sun set in it.'), ('Dawnward Seal', 'ring', 'The seal of a pact between those who fight and those who mend.')],
+        "bonuses": {"2": {"stats": {'attack_power': 30, 'healing_power': 30}}, "3": {"proc": {'trigger': 'on_damage_cast', 'chance': 12, 'icd': 3, 'smart_heal_pct': 30, 'describe': 'Your attacks have a chance to heal your most wounded ally for 30% of the damage they deal.'}}}},
+    # pets (Kyle, 4 Dec 2026: "Maybe a pet one too?"): one for the beast-masters, one for the summoners
+    "fq_beastbond": {
+        "name": "The Beastbond Pact", "ident": "hunter",
+        "pieces": [("Beastbond Totem-Cord", "neck", "A cord braided with fur from every animal that's ever "
+                                                    "followed you home."),
+                   ("Beastbond Ring", "ring", "Your pet sniffs at it, then settles, as if it's been told something."),
+                   ("Beastbond Band", "ring", "A ring of carved horn. Animals don't startle near it.")],
+        "bonuses": {"2": {"stats": {"attack_power": 50}},
+                    "3": {"proc": {"trigger": "on_cast", "chance": 12, "icd": 4,
+                                   "apply_effect": {"effect_id": "fq_beastbond", "name": "Beastbond",
+                                                    "effect_type": "buff", "duration": 4,
+                                                    "stat_mods": {"damage_dealt_pct": 20}, "on_pets": True},
+                                   "describe": "Your abilities have a chance to bind you to your pets, raising "
+                                               "the damage they deal by 20% for 4 turns."}}}},
+    "fq_binders_covenant": {
+        "name": "The Binder's Covenant", "ident": "caster",
+        "pieces": [("Binder's Phylactery-Chain", "neck", "A tiny bone cage on a chain. Something inside agreed "
+                                                         "to serve."),
+                   ("Binder's Ring", "ring", "Inscribed with the terms of a pact. The small print is very small."),
+                   ("Binder's Seal", "ring", "The seal that closes every binding. It's never been broken.")],
+        "bonuses": {"2": {"stats": {"spell_power": 30}},
+                    "3": {"proc": {"trigger": "on_cast", "chance": 12, "icd": 4,
+                                   "apply_effect": {"effect_id": "fq_binders_covenant", "name": "Covenant Bound",
+                                                    "effect_type": "buff", "duration": 4,
+                                                    "stat_mods": {"damage_dealt_pct": 20}, "on_pets": True},
+                                   "describe": "Your spells have a chance to call on the covenant, raising the "
+                                               "damage your summoned servants deal by 20% for 4 turns."}}}},
 }
 
 #: CLOAKS THAT DO SOMETHING (Kyle, 4 Dec 2026: "let's get some unique cloaks")
@@ -696,14 +772,30 @@ def own_epic_icons(items):
     picture copied to its own gear_epic_fq_<name>.png and points there."""
     import re
     import shutil
+    import hashlib
     gear = ROOT / "assets/icons/gear"
+    used = set()
+
+    def _hash(p):
+        return hashlib.md5(p.read_bytes()).hexdigest()
+
     for iid, d in items.items():
         if d.get("rarity") != "epic" or not d.get("frontier_line"):
             continue
         src = gear / "source_fq" / f"fq_{TRINKET_ART[d['name']]}.png" if d["name"] in TRINKET_ART else \
             gear / f"{d['icon_id']}.png"
         own = "gear_epic_fq_" + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
+        # a ring or neck whose picture another Frontier piece already wears takes the next unused one from the
+        # jewellery pool fetched on 4 Dec 2026 (assets/icons/gear/source_fq/jewel_*.png): twenty jewellery sets
+        # ran the crafting palette dry
+        if src.exists() and d["slot"] in ("ring", "neck") and _hash(src) in used:
+            kind = "necklace" if d["slot"] == "neck" else "ring"
+            spare = next((p for p in sorted((gear / "source_fq").glob(f"jewel_inv_jewelry_{kind}*.png"))
+                          if _hash(p) not in used), None)
+            if spare is not None:
+                src = spare
         if src.exists():
+            used.add(_hash(src))
             shutil.copyfile(src, gear / f"{own}.png")
             d["icon_id"] = own
 
@@ -731,7 +823,9 @@ def keep_off_epics(items):
 def loot_spread(rows):
     """The quartermasters' shelf and the heroic-only items together lean on no armour type, weapon or stat mix."""
     from tools.build_return_voyage_content import loot_audit
-    return loot_audit([(n, s, k, t if k == "weapon" or t else None, m) for (n, s, k, t, m) in rows])
+    # jewellery, cloaks and trinkets have no armour type: they are counted for their stat mix, never as armour
+    return loot_audit([(n, s, "jewel" if (k == "armor" and not t) else k, t if k == "weapon" or t else None, m)
+                       for (n, s, k, t, m) in rows])
 
 
 #: capital -> (vendor id, name, race, gender, variant, facing, x, y, greeting)
