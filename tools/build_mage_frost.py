@@ -454,18 +454,21 @@ _HB = ("KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost "
        "abilities.py:1661. ")
 
 T.node("mage_cryotherapist_cryobolt", "Cryobolt",
-       "Your Frostbolt also heals your neediest ally for part of the damage "
-       "it deals.",
-       0, CRYO_X - 1, 1, raw_id=True,
-       effects={"cryo_convert_frostbolt": 1},
+       "Teaches Cryotherapy, a stance in which your Frostbolt also heals your "
+       "neediest ally for part of the damage it deals, but hits 30% softer "
+       "and costs 90% more Mana.",
+       0, CRYO_X - 1, 1, raw_id=True, node_type="active",
+       effects={"cryo_convert_frostbolt": 1, "unlock_ability": "mage_cryotherapy_stance"},
        raw_links=["mage_cryotherapist_spirit_frost"],
        icon_id="mage_cryotherapist_cryobolt",
        source=_HB + "This is the entry point of the healing branch and the "
-                    "reason the Cryotherapist works at all.")
+                    "reason the Cryotherapist works at all. 3 Dec 2026 (Kyle): it "
+                    "teaches the Cryotherapy stance, and the heal only works in it, "
+                    "for 30% less damage and 90% more Mana (combat/forms.py).")
 
 T.node("mage_cryotherapist_cryolance", "Cryolance",
-       "Your Ice Lance also heals your neediest ally for part of the damage "
-       "it deals.",
+       "In Cryotherapy, your Ice Lance also heals your neediest ally for part "
+       "of the damage it deals.",
        0, CRYO_X + 1, 1, raw_id=True,
        effects={"cryo_convert_ice_lance": 1},
        raw_links=["mage_cryotherapist_spirit_frost"],

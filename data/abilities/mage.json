@@ -1218,6 +1218,31 @@
       "_tuning": [
         "16 Nov 2026, support pass: added so this healer can cleanse a party member (tools/add_missing_cleanses.py)"
       ]
+    },
+    {
+      "ability_id": "mage_cryotherapy_stance",
+      "name": "Cryotherapy",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "shapeshift",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Take the Cryotherapist's stance: your Frostbolt (and Ice Lance, with Cryolance) heals your neediest ally, but deals 30% less damage and costs 90% more Mana. Cast it again to leave it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "target_type": "self",
+      "requires_talent": true,
+      "is_instant": true,
+      "icon_id": "mage_cryotherapist_cryobolt",
+      "shapeshift_form": "cryotherapy",
+      "cast_speed": "instant",
+      "_design_note": "3 Dec 2026, Kyle: a T0 stance for the Cryotherapist so healing with Frostbolt is a tradeoff. Taught by the Cryobolt talent (Frost tree, tier 0)."
     }
   ]
 }
