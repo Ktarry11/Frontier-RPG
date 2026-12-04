@@ -483,9 +483,12 @@ class ProfessionsScreen(BaseScreen):
             self.tab_rects[key] = rect
             active = self.active_tab == key
             color = COLOR_GOLD if active else (150, 150, 155)
-            self.renderer.draw_rect(screen, rect, (48, 42, 30) if active else (32, 32, 37))
-            self.renderer.draw_rect(screen, rect, COLOR_GOLD if active else (70, 70, 76), fill=False)
-            self.renderer.draw_text(screen, label, (rect.x + 9, rect.y + 6), color=color)
+            hover = rect.collidepoint(pygame.mouse.get_pos())
+            self._soft(screen, rect, (62, 52, 30) if active else ((40, 40, 48) if hover else (20, 20, 26)),
+                       alpha=235 if active else 170, border=COLOR_GOLD if active else None, radius=8)
+            if active:
+                pygame.draw.rect(screen, COLOR_GOLD, (rect.x + 3, rect.y + 6, 3, rect.h - 12), border_radius=2)
+            self.renderer.draw_text(screen, label, (rect.x + 13, rect.y + 6), color=color)
             prof = CRAFT_TABS.get(key, (None,))[0] if key in CRAFT_TABS else (
                 "mining" if key == "smelting" else None)
             if prof and player.knows_profession(prof):
@@ -612,19 +615,23 @@ class ProfessionsScreen(BaseScreen):
 
             rect = pygame.Rect(PANEL_X, y, PANEL_WIDTH, row_h - 8)
             can_craft = self.smelting_manager.can_craft(player, output_id)
-            border_color = (140, 220, 160) if (can_craft and at_forge) else (100, 100, 100)
-            self.renderer.draw_rect(screen, rect, (30, 30, 35))
-            self.renderer.draw_rect(screen, rect, border_color, fill=False)
+            hover = rect.collidepoint(pygame.mouse.get_pos())
+            self._soft(screen, rect, (44, 42, 52) if hover else (18, 18, 24), alpha=215 if hover else 175,
+                       border=(110, 190, 130) if (hover and can_craft and at_forge) else None, radius=10)
+            pygame.draw.rect(screen, (140, 220, 160) if (can_craft and at_forge) else (70, 70, 76),
+                             (rect.x + 4, rect.y + 8, 3, rect.h - 16), border_radius=2)
 
             icon_drawn = False
             if mat_def and mat_def.get("icon_id"):
                 folder = MATERIAL_TYPE_FOLDERS.get(mat_def["material_type"], mat_def["material_type"])
                 sprite = get_icon_sprite(f"assets/gathering_nodes/{folder}/{mat_def['icon_id']}.png", 40)
                 if sprite is not None:
-                    screen.blit(sprite, (rect.x + 8, rect.y + 8))
+                    tile = pygame.Rect(rect.x + 12, rect.y + 3, 42, 42)
+                    self._soft(screen, tile, (8, 8, 12), alpha=150, radius=8)
+                    screen.blit(sprite, sprite.get_rect(center=tile.center))
                     icon_drawn = True
 
-            text_x = rect.x + (56 if icon_drawn else 12)
+            text_x = rect.x + (64 if icon_drawn else 18)
             input_parts = []
             for input_id, qty in recipe["inputs"].items():
                 input_def = self.gathering_manager.get_material_def(input_id)
@@ -644,6 +651,24 @@ class ProfessionsScreen(BaseScreen):
     def _draw_smelt_message(self, screen):
         if self.smelt_message:
             self.renderer.draw_text(screen, self.smelt_message, (PANEL_X, SCREEN_HEIGHT - 60), color=self.smelt_message_color)
+
+    # ---- SOFTER PANELS (Kyle, 3 Dec 2026: "can we have a nicer crafting UI by chance? less blocky?") ----
+    @staticmethod
+    def _soft(screen, rect, fill, alpha=200, border=None, radius=9, width=1):
+        """A rounded, slightly see-through panel so the station painting shows through, with an optional thin rim."""
+        surf = pygame.Surface(rect.size, pygame.SRCALPHA)
+        pygame.draw.rect(surf, (*fill[:3], alpha), surf.get_rect(), border_radius=radius)
+        if border is not None:
+            pygame.draw.rect(surf, (*border[:3], 255), surf.get_rect(), width=width, border_radius=radius)
+        screen.blit(surf, rect.topleft)
+
+    def _pill(self, screen, rect, text, on, colour=None):
+        self._soft(screen, rect, (70, 58, 32) if on else (24, 24, 30), alpha=235 if on else 190,
+                   border=COLOR_GOLD if on else (58, 58, 66), radius=rect.h // 2)
+        font = self.renderer._get_font("small")
+        tw, th = font.size(text)
+        self.renderer.draw_text(screen, text, (rect.centerx - tw // 2, rect.centery - th // 2), size="small",
+                                color=colour or (COLOR_GOLD if on else (175, 175, 182)))
 
     def _craft_recipes(self, profession):
         if profession in self.own_managers:
@@ -700,7 +725,7 @@ class ProfessionsScreen(BaseScreen):
 
     def _render_craft_tab(self, screen):
         """One scrolling recipe list for Blacksmithing / Alchemy / Tailoring / Woodworking / the Sawmill. Every recipe is
-        listed (locked ones greyed with the skill they need) so the player can see what they are working toward."""
+        listed that the character has LEARNED (3 Dec 2026); the trainer shows what comes next."""
         player = self.state_manager.player
         profession, label, station = CRAFT_TABS[self.active_tab]
         self.craft_recipe_rects = []
@@ -746,7 +771,16 @@ class ProfessionsScreen(BaseScreen):
                                         (PANEL_X, y), color=(170, 170, 180))
             y += 30
 
-        recipes = self._craft_recipes(profession)
+        # ONLY WHAT YOU KNOW (Kyle, 3 Dec 2026: "we should not be able to see unlearnt crafting things bro.
+        # unless its by a trainer"). The trainer's window is where the next recipes are shown; a pattern
+        # still to be found stays a surprise.
+        recipes = [(rid, r) for rid, r in self._craft_recipes(profession) if player.knows_recipe(rid)]
+        if not recipes:
+            _who = profession.title()
+            self.renderer.draw_text(screen, f"You don't know any {label} recipes yet. A {_who} trainer will "
+                                    f"teach you your first ones.", (PANEL_X, y + 6), color=(200, 180, 140))
+            self._draw_craft_message(screen)
+            return
 
         # ---- SUB-TABS (Kyle, 14 Nov: "rather than going through ALL tailoring, i might just want
         # bags"): one per kind of thing this trade makes, from what each recipe makes, with "All"
@@ -767,10 +801,7 @@ class ProfessionsScreen(BaseScreen):
                 sx, sy = PANEL_X, sy + 28
             rect = pygame.Rect(sx, sy, w, 24)
             on = (lab == chosen) or (lab == "__craftable__" and self.only_craftable)
-            self.renderer.draw_rect(screen, rect, (52, 46, 30) if on else (30, 30, 35))
-            self.renderer.draw_rect(screen, rect, COLOR_GOLD if on else (75, 75, 80), fill=False)
-            self.renderer.draw_text(screen, text, (rect.x + 9, rect.y + 4), size="small",
-                                    color=COLOR_GOLD if on else (170, 170, 175))
+            self._pill(screen, rect, text, on)
             self.subtab_rects.append((lab, rect))
             sx += w + 6
         self.renderer.draw_text(screen, "Click to craft one. Shift-click for five. Ctrl-click for as many as you can.",
@@ -786,7 +817,7 @@ class ProfessionsScreen(BaseScreen):
         if not recipes:
             self.renderer.draw_text(screen, "Nothing here you can make right now." if self.only_craftable
                                     else "Nothing in this tab.", (PANEL_X, y + 6), color=(150, 150, 155))
-        row_h = 52
+        row_h = 54
         visible = max(1, (SCREEN_HEIGHT - 80 - y) // row_h)
         self.craft_scroll = max(0, min(self.craft_scroll, max(0, len(recipes) - visible)))
         if len(recipes) > visible:
@@ -812,9 +843,12 @@ class ProfessionsScreen(BaseScreen):
             else:
                 can_craft = self.crafting_manager.can_craft(player, profession, recipe_id)
                 name = self.crafting_manager.output_name(recipe)
-            border = (140, 220, 160) if can_craft else ((100, 100, 100) if unlocked else (60, 60, 65))
-            self.renderer.draw_rect(screen, rect, (30, 30, 35) if unlocked else (22, 22, 26))
-            self.renderer.draw_rect(screen, rect, border, fill=False)
+            hover = rect.collidepoint(pygame.mouse.get_pos())
+            self._soft(screen, rect, (44, 42, 52) if hover else (18, 18, 24), alpha=215 if hover else 175,
+                       border=(110, 190, 130) if (hover and can_craft) else None, radius=10)
+            # the difficulty colour as a slim bar on the left edge, where the hard border used to be
+            pygame.draw.rect(screen, self._difficulty_color(skill, recipe) if unlocked else (70, 70, 76),
+                             (rect.x + 4, rect.y + 8, 3, rect.h - 16), border_radius=2)
 
             out = recipe.get("output", {})
             sprite = self._material_icon(out.get("material_id")) if out.get("kind") == "material" else None
@@ -862,8 +896,10 @@ class ProfessionsScreen(BaseScreen):
                 made, effect = self._consumable_preview(out.get("consumable_id"))
                 sprite = made or sprite
             if sprite is not None:
-                screen.blit(sprite, (rect.x + 6, rect.y + 2))
-            text_x = rect.x + (54 if sprite is not None else 12)
+                tile = pygame.Rect(rect.x + 12, rect.y + 3, 42, 42)
+                self._soft(screen, tile, (8, 8, 12), alpha=150, radius=8)
+                screen.blit(sprite, sprite.get_rect(center=tile.center))
+            text_x = rect.x + (64 if sprite is not None else 18)
             if effect:
                 # enchanting's names run long ("Enchant 2H Weapon: Superior Spell Power"), so its
                 # effect column starts further right
@@ -893,14 +929,13 @@ class ProfessionsScreen(BaseScreen):
                 self.renderer.draw_text(screen, text, (px, rect.y + 25), size="small", color=colour)
                 px += small.size(text)[0] + 16
             input_rows.append((pygame.Rect(text_x, rect.y + 22, max(40, px - text_x), 20), recipe))
-            if unlocked and not player.knows_recipe(recipe_id):
-                # the skill is there, the recipe is not: a trainer teaches it, or it is a pattern to find
-                label = "Visit trainer" if recipe.get("source", "trainer") == "trainer" else "Not learned"
-                self.renderer.draw_text(screen, label, (rect.right - 140, rect.y + 12), color=(200, 170, 110))
-            elif unlocked:
-                self.renderer.draw_text(screen, f"Skill {req}", (rect.right - 110, rect.y + 12), color=self._difficulty_color(skill, recipe))
+            if unlocked:
+                tag, tag_col = (("Ready", (140, 220, 160)) if can_craft else
+                                (f"Skill {req}", self._difficulty_color(skill, recipe)))
             else:
-                self.renderer.draw_text(screen, f"Requires {req}", (rect.right - 130, rect.y + 12), color=(200, 110, 110))
+                tag, tag_col = f"Needs {req}", (210, 120, 115)
+            tw = small.size(tag)[0] + 22
+            self._pill(screen, pygame.Rect(rect.right - tw - 14, rect.centery - 12, tw, 24), tag, False, colour=tag_col)
             self.craft_recipe_rects.append((recipe_id, rect))
             y += row_h
 
