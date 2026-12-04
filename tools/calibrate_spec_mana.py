@@ -24,6 +24,9 @@ sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "tools")); os.chdir
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy"); os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 LEVELS = [10, 20, 30, 40, 50, 60]
+#: turns of a damage spec's rotation from a full bar. 14 until 3 Dec 2026; Kyle: "i dont know if a caster can run
+#: out? The classic trade off for wow is spell casters usually do more damage, but they can oom"
+DAMAGE_TARGET = 9
 SAMPLES = 2
 OUT = ROOT / "data/balance/mana_costs.json"
 
@@ -82,7 +85,7 @@ def main():
     specs = doc.setdefault("specs", {})
     for spec, (role, row) in data.items():
         kind = "heal" if role == "healer" else "damage"
-        target = (10 if spec == "shaman_restoration" else 12) if kind == "heal" else 14
+        target = (10 if spec == "shaman_restoration" else 12) if kind == "heal" else DAMAGE_TARGET
         old = dict((lv, f) for lv, f in (specs.get(spec, {}).get(kind) or []))
         pts = []
         for lv in LEVELS:
@@ -93,7 +96,7 @@ def main():
         if pts:
             specs.setdefault(spec, {})[kind] = pts
     doc["_specs_about"] = ("Per-spec mana cost factor by level, on top of the class rows: tools/calibrate_spec_mana.py, "
-                           "read by combat/mana_economy.spec_factor. Damage specs run dry in ~14 turns of their "
+                           "read by combat/mana_economy.spec_factor. Damage specs run dry in ~9 turns of their "
                            "rotation, healers in ~12 casts of their main heal (Restoration Shaman 10).")
     OUT.write_text(json.dumps(doc, indent=1), encoding="utf-8")
     print(f"\nwrote {OUT.relative_to(ROOT)}")

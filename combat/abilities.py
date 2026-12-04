@@ -1429,6 +1429,10 @@ class Ability:
             if _pp.get("charges"):
                 bits += f". {_pp['charges']} charges"
             lines.append(bits + ".")
+        elif _pp and self.effect_type in ("buff", "debuff"):
+            _ptxt = self.proc_summary(caster)
+            if _ptxt:
+                lines.append(_ptxt)
         if self.effect_type in ("buff", "debuff") and self.stat_mods:
             # WHAT THIS RANK GIVES, not what was written down. The authored mods are scaled by the rank
             # (effect_value) and by potency talents when cast, so Flametongue Rank 8 printed "+12 Spell Power"
@@ -1982,6 +1986,9 @@ class Ability:
         if getattr(getattr(self, "resource_type", None), "value", None) == "mana" and caster is not None:
             from combat.mana_economy import spec_factor
             cost *= spec_factor(caster, self.effect_type)
+        if getattr(getattr(self, "resource_type", None), "value", None) == "mana":
+            from combat.mana_economy import damage_speed_factor
+            cost *= damage_speed_factor(self)
         # repeat_discount: cheaper for each cast in a row (Jun-seo, Osvaldo), down to a floor.
         deal = self.repeat_discount
         if deal and getattr(caster, "_last_ability_id", None) == self.ability_id:
@@ -2020,6 +2027,88 @@ class Ability:
         out["heal_bonus"] = int(_heal_power(caster) * float(proc["heal_power_coef"])
                                 * self._damage_multiplier(caster, "healing"))
         return out
+
+    _PROC_WHEN = {
+        "on_cast": "when you cast", "on_damage_cast": "when you deal damage",
+        "on_weapon_swing": "on each weapon swing", "on_heal_cast": "when you heal",
+        "on_damage_or_heal_cast": "when you deal damage or heal", "on_crit": "on a critical strike",
+        "on_damage_taken": "when struck", "on_kill": "on a killing blow", "on_dodge": "on a dodge",
+        "on_parry": "on a parry", "on_avoid": "when you avoid an attack", "on_block": "on a block",
+    }
+
+    def proc_summary(self, caster):
+        """THE NUMBERS BEHIND A PROC (Kyle, 3 Dec 2026: "we should always have numbers on these skills"): its chance,
+        what sets it off, and what it does, sized the way it fires (world curve at the caster's level)."""
+        proc = self._proc_with_imbue_potency(caster, self.active_proc)
+        if not isinstance(proc, dict):
+            return ""
+        try:
+            from combat.world_curve import world_scale
+            ws = world_scale(getattr(caster, "level", 1) if caster is not None else 1)
+        except Exception:                                      # noqa: BLE001
+            ws = 1.0
+        chance = proc.get("chance", 100)
+        when = self._PROC_WHEN.get(proc.get("trigger"), "when it triggers")
+        head = (f"{int(chance)}% chance {when}" if chance < 100 else when[0].upper() + when[1:])
+        if proc.get("crit_chance_mult"):
+            head += f" (x{proc['crit_chance_mult']:g} on a crit)"
+        bits = []
+        if proc.get("damage_flat"):
+            school = (proc.get("school") or "").capitalize()
+            bits.append(f"deals {int(round(proc['damage_flat'] * ws))} {school} damage".replace("  ", " "))
+        if proc.get("bonus_pct"):
+            bits.append(f"adds {int(round(proc['bonus_pct'] * 100))}% of the hit as extra damage")
+        if proc.get("extra_attack"):
+            bits.append("grants an extra attack")
+        gr = proc.get("grant_resource")
+        if isinstance(gr, dict) and gr.get("amount"):
+            bits.append(f"restores {gr['amount']} {str(gr.get('resource', '')).capitalize()}")
+        if proc.get("leech_pct"):
+            lp = proc["leech_pct"]
+            pct = lp.get("pct", 0) if isinstance(lp, dict) else lp
+            bits.append(f"heals for {int(round(pct * 100))}% of the damage")
+        for key, what, who in (("splash_heal", "healing", "allies"), ("splash_damage", "damage", "enemies")):
+            sp = proc.get(key)
+            if sp:
+                sp = sp if isinstance(sp, dict) else {"pct": sp}
+                bits.append(f"splashes {int(round(sp.get('pct', 0) * 100))}% of the {what} to up to "
+                            f"{sp.get('max_targets', 3)} other {who}")
+        if proc.get("smart_heal"):
+            bits.append(f"heals the most wounded ally for {int(round(proc['smart_heal'] * ws))}")
+        spec = proc.get("apply_effect")
+        for e in ([] if not spec else spec if isinstance(spec, list) else [spec]):
+            name = e.get("name") or "an effect"
+            dur = e.get("duration")
+            tail = f" for {dur} turns" if dur else ""
+            et = e.get("effect_type")
+            if et in ("dot", "hot") and (e.get("potency") or e.get("heal_total")):
+                if e.get("heal_total") or e.get("heal_power_coef"):
+                    total = (e.get("heal_total") or 0) * ws
+                    if caster is not None and e.get("heal_power_coef"):
+                        total += _heal_power(caster) * e["heal_power_coef"]
+                    each = int(total / max(1, dur or 1))
+                else:
+                    each = int(round(e["potency"] * ws))
+                verb = "damage" if et == "dot" else "healing"
+                school = (e.get("damage_school") or "").capitalize()
+                txt = f"{name}: {each} {school + ' ' if et == 'dot' and school else ''}{verb} a turn{tail}"
+                if (e.get("max_stacks") or 1) > 1:
+                    txt += f", stacking up to {e['max_stacks']} times"
+                bits.append(txt)
+            elif e.get("stat_mods"):
+                mods = ", ".join(self._stat_mod_text(k, v) for k, v in e["stat_mods"].items())
+                txt = f"{name}: {mods}{tail}"
+                if (e.get("max_stacks") or 1) > 1:
+                    txt += f", stacking up to {e['max_stacks']} times"
+                bits.append(txt)
+            else:
+                bits.append(f"applies {name}{tail}")
+        if not bits:
+            return ""
+        out = head + ": " + "; ".join(bits)
+        if proc.get("icd"):
+            out += " (once a turn at most)" if proc["icd"] == 1 else f" (at most once every {proc['icd']} turns)"
+        return out + "."
 
     def proc_heal_each(self, caster):
         """What one firing of this ability's heal_flat proc heals for, for the tooltip."""
