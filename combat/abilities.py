@@ -1393,14 +1393,16 @@ class Ability:
                          if self.effect_type in self.ROLLED_EFFECT_TYPES else self.effect_value)
                 lines.append(f"Base damage: {shown}")
         elif self.effect_type in ("dot", "spell_dot"):
-            lines.append(f"Base damage: {self.effect_value} over {self.duration} turns")
+            _d, _v = self._ticked(caster)
+            lines.append(f"Base damage: {_v} over {_d} turns")
         elif self.effect_type == "heal":
             lines.append(f"Base healing: {self._range_text(self.effect_value)}")
         elif self.effect_type == "hot":
+            _d, _v = self._ticked(caster)
             if self.heal_value:
-                lines.append(f"Base healing: {self.heal_value} now, plus {self.effect_value} over {self.duration} turns")
+                lines.append(f"Base healing: {self.heal_value} now, plus {_v} over {_d} turns")
             else:
-                lines.append(f"Base healing: {self.effect_value} over {self.duration} turns")
+                lines.append(f"Base healing: {_v} over {_d} turns")
         elif self.effect_type == "damage_and_heal":
             # both halves roll (the strike in _apply_effect, the heal in _apply_smart_heal), so both show it
             lines.append(f"Base damage: {self._range_text(self.effect_value)}  |  "
@@ -1415,6 +1417,18 @@ class Ability:
             est = self.estimate_line(caster)
             if est:
                 lines.append(est)
+        # A PROC THAT HEALS SAYS FOR HOW MUCH (Kyle, 3 Dec 2026: "Earth shield should state what it heals for and it
+        # has charges"): the heal at this caster's level and healing power, its charges and how often it can fire.
+        _pp = self.active_proc if isinstance(self.active_proc, dict) else None
+        if _pp and _pp.get("heal_flat") and self.effect_type == "buff":
+            each = self.proc_heal_each(caster) if caster is not None else _pp["heal_flat"]
+            when = {"on_damage_taken": "whenever they take damage"}.get(_pp.get("trigger"), "when it triggers")
+            bits = f"Heals for about {each} {when}"
+            if _pp.get("icd") == 1:
+                bits += ", once a turn"
+            if _pp.get("charges"):
+                bits += f". {_pp['charges']} charges"
+            lines.append(bits + ".")
         if self.effect_type in ("buff", "debuff") and self.stat_mods:
             # WHAT THIS RANK GIVES, not what was written down. The authored mods are scaled by the rank
             # (effect_value) and by potency talents when cast, so Flametongue Rank 8 printed "+12 Spell Power"
@@ -1442,7 +1456,7 @@ class Ability:
         # "stuns", "lasts 3 turns", "requires defensive form" are not. The test is whether the
         # ability is aimed anywhere other than its effect_type's default and whether it has
         # anything extra to say - see _shape_line.
-        shape = self._shape_line()
+        shape = self._shape_line(caster)
         shielded = (self.absorb or self.absorb_pct_max_health) and caster is not None \
             and hasattr(caster, "attack_power")      # "Absorbs about N ... for N turns" already says it all
         if shape and not shielded and not self._shape_is_obvious() and not self._shape_said_by_description(shape):
@@ -1593,7 +1607,7 @@ class Ability:
                 school = self._resolve_damage_school(caster) or "magic"
                 if et == "spell_damage":
                     v = (self.effect_value + caster.get_effective_spell_power(school) * _scaling_coef(self, "sp", caster)
-                         + self._avg_weapon(caster, use_ranged=True))
+                         + self._avg_weapon(caster, use_ranged=True) * self.ranged_roll_mult)
                 else:
                     v = self.effect_value + _spell_power(caster) * _scaling_coef(self, "sp", caster)
                 v *= self._damage_multiplier(caster, "spell") * aoe
@@ -1693,7 +1707,7 @@ class Ability:
         default = self.DEFAULT_TARGET_TYPE.get(self.effect_type)
         return default is not None and self.target_type == default
 
-    def _shape_line(self):
+    def _shape_line(self, caster=None):
         """One sentence describing the ability's shape, built from its own fields.
 
         VERB FIRST. The first version named the subject first ("Yourself is strengthened",
@@ -1748,7 +1762,15 @@ class Ability:
             from combat.status_effects import BUFF_DURATION_SECONDS
             extras.append(f"lasts {BUFF_DURATION_SECONDS // 60} minutes")
         elif self.duration and self.effect_type in ("buff", "debuff", "dot", "spell_dot", "hot"):
-            extras.append(f"lasts {self.duration} turn{'s' if self.duration != 1 else ''}")
+            # the talented length, the same one the cast and the estimate use (Kyle, 3 Dec 2026: Accelerated
+            # Recovery said "over 5 turns" and "over 8 turns" in one tooltip)
+            _d = self.talented_duration(caster) if caster is not None else self.duration
+            if isinstance(self.proc, dict) and self.proc.get("charges"):
+                extras.append("lasts until its charges are spent")
+            elif _d < 1000:
+                extras.append(f"lasts {_d} turn{'s' if _d != 1 else ''}")
+        if getattr(self, "unique_target", False):
+            extras.append("one ally at a time")
         if self.is_stun:
             extras.append("stuns")
         if self.absorb or self.absorb_pct_max_health:
@@ -1928,6 +1950,34 @@ class Ability:
             run = getattr(self, "_repeat_run", 0)
             cost *= max(float(deal.get("floor", 20)) / 100.0, 1.0 - float(deal.get("pct", 0)) / 100.0 * run)
         return max(0, int(round(cost)))
+
+    def _proc_with_heal_power(self, caster, proc):
+        """A proc that heals for part of the CASTER's healing power carries it as a fixed bonus from the moment it's
+        cast (heal_power_coef -> heal_bonus), since the carrier who fires it later isn't the one who cast it."""
+        if not isinstance(proc, dict) or not proc.get("heal_power_coef") or caster is None:
+            return proc
+        out = dict(proc)
+        out["heal_bonus"] = int(_heal_power(caster) * float(proc["heal_power_coef"])
+                                * self._damage_multiplier(caster, "healing"))
+        return out
+
+    def proc_heal_each(self, caster):
+        """What one firing of this ability's heal_flat proc heals for, for the tooltip."""
+        proc = self._proc_with_heal_power(caster, self.active_proc) or {}
+        base = proc.get("heal_flat") or 0
+        try:
+            from combat.world_curve import world_scale
+            base = int(round(base * world_scale(getattr(caster, "level", 1))))
+        except Exception:                                      # noqa: BLE001
+            pass
+        return base + int(proc.get("heal_bonus") or 0)
+
+    def _ticked(self, caster):
+        """(turns, base total) for a DoT or HoT as THIS caster casts it: a talent that lengthens it adds ticks of the
+        same size, so the base total grows with the turns (the cast does the same)."""
+        base = self.duration or 1
+        turns = self.talented_duration(caster) if caster is not None else base
+        return turns, int(self.effect_value / max(1, base)) * turns if turns != base else self.effect_value
 
     def talented_duration(self, caster):
         """Effect duration in turns after talent extensions.
@@ -3267,6 +3317,7 @@ class Ability:
                 evt_target = recipient if is_damage else caster
                 proc_msgs += caster.fire_proc_trigger(
                     trigger, {"amount": evt_amount, "target": evt_target,
+                              "healed": None if is_damage else (recipient or target),
                               "ability_id": self.ability_id}, engine=engine)
 
                 # ON_WEAPON_SWING: fired ONLY when this specific cast was
@@ -3426,6 +3477,9 @@ class Ability:
     auto_weakest_enemy = False         # lands on whichever enemy is closest to dying
     requires_fallen_ally = False       # usable only once an ally is down
     restore_max_frac = 0.0             # a party restore skips anyone above this share
+    unique_target = False              # one copy per caster: a new cast moves it (Earth Shield)
+    ranged_roll_mult = 1.0             # the Wand ability doubles its wand's own roll (Kyle, 3 Dec 2026)
+    dispel_each = False                # one effect per listed dispel school (Blight Antidote: a curse and a poison)
     heals_dispelled_damage = False     # a removed poison heals for what it would have dealt
     damage_per_dispel = False          # each buff stripped from an enemy hurts it
     #: After the cast, every living ally is healed for this share of their own maximum health
@@ -4847,6 +4901,7 @@ class Ability:
                 # adds a small ranged-weapon component for casters with a
                 # Wand equipped in the Ranged slot.
                 wand_dmg = caster.get_weapon_damage_roll(use_ranged=True) if hasattr(caster, "get_weapon_damage_roll") else 0
+                wand_dmg = int(wand_dmg * self.ranged_roll_mult)
                 spell_damage_school = self._resolve_damage_school(caster) or "magic"
                 sp_coef = _scaling_coef(self, "sp", caster)
                 base_damage = self._roll_variance(
@@ -5357,6 +5412,15 @@ class Ability:
                 else:           # nothing out there casts: brace for the blows instead
                     mods["physical_damage_taken_pct"] = -10
             recipients = self._recipients(caster, target)
+            # ONE AT A TIME (Kyle, 3 Dec 2026: Earth Shield "only works on one character, not all"): a new cast takes
+            # this caster's copy off anyone else first.
+            if self.unique_target:
+                for other in list(party or []) + [caster]:
+                    if other in recipients or not hasattr(other, "_effects"):
+                        continue
+                    for e in list(other._effects()):
+                        if e.effect_id == self.ability_id and e.source_name == caster.name:
+                            other._discard_effect(e)
             # "raid" buffs (Fortitude, Mark of the Wild, ...) run on the
             # 30-min real-time clock and survive between fights; "combat"
             # buffs (Icy Veins-style cooldowns) are turn-based via `duration`
@@ -5380,6 +5444,7 @@ class Ability:
                 # hand holds one, and its proc answers only the off hand's own swings (fire_proc_trigger's "hand").
                 _off = getattr(self, "_imbue_hand", None) == "off" and bool(self.exclusive_group)
                 _proc = self.active_proc
+                _proc = self._proc_with_heal_power(caster, _proc)
                 if _off and isinstance(_proc, dict):
                     _proc = dict(_proc, hand="off")
                 effect = StatusEffect(
@@ -5749,9 +5814,18 @@ class Ability:
             for recipient in recipients:
                 if not hasattr(recipient, "dispel_effect"):
                     continue
-                for _ in range(self.dispel_count):
-                    removed = recipient.dispel_effect(self.dispel_type)
+                # ONE OF EACH (Kyle, 3 Dec 2026: "blight antidote can do 1 curse 1 poison"): dispel_each takes one
+                # effect per listed school instead of dispel_count of any of them.
+                _passes = ([[t] for t in self.dispel_type]
+                           if getattr(self, "dispel_each", False) and isinstance(self.dispel_type, (list, tuple))
+                           else [self.dispel_type] * self.dispel_count)
+                for _school in _passes:
+                    if isinstance(_school, list):
+                        _school = _school[0]
+                    removed = recipient.dispel_effect(_school)
                     if removed is None:
+                        if getattr(self, "dispel_each", False):
+                            continue
                         break
                     removed_names.append(removed.name)
                     sent_back += self._send_back(removed, engine, caster)
@@ -5963,7 +6037,8 @@ class Ability:
                 for ally in self._recipients(caster, target if target is not None else party):
                     if not hasattr(ally, "gain_resource") or not ally.is_alive():
                         continue
-                    pool = getattr(ally, "resource_type", "mana")
+                    # a named pool restores that pool only (Mana Tide fills mana, never a warrior's rage)
+                    pool = self.restore_resource_type or getattr(ally, "resource_type", "mana")
                     top = ally.get_resource_max(pool) or 0
                     if not top:
                         continue
@@ -6454,6 +6529,10 @@ def _ability_from_data(entry):
             setattr(ability, key, float(entry[key]))
     if entry.get("restore_max_frac"):
         ability.restore_max_frac = float(entry["restore_max_frac"])
+    # one copy per caster at a time (Earth Shield): casting it on someone takes it off whoever had it
+    ability.unique_target = bool(entry.get("unique_target"))
+    ability.dispel_each = bool(entry.get("dispel_each"))
+    ability.ranged_roll_mult = float(entry.get("ranged_roll_mult", 1.0))
     for key in ("overheal_shared", "restore_buff_each", "auto_lowest_ally", "cleanses_each_tick",
                 "sure_target", "second_try_lands", "refuses_ally_buffs", "turn_on_kill",
                 "absorb_refreshes", "auto_weakest_enemy", "requires_fallen_ally",

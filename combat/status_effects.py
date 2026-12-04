@@ -559,6 +559,9 @@ class StatusEffect:
         self.dispel_type = dispel_type
         self.exclusive_group = exclusive_group
         self.proc = proc or None
+        #: CHARGES (Kyle, 3 Dec 2026: Earth Shield "has charges, not 30min buff"): a proc with "charges" spends one
+        #: each time it fires, and the effect is gone when they run out. None means no charges, as before.
+        self.charges = int(proc["charges"]) if isinstance(proc, dict) and proc.get("charges") else None
         self.is_stun = is_stun
         self.max_stacks = max(1, int(max_stacks))
         # Starts at 1 (a freshly-applied effect is already "one stack"),
@@ -694,6 +697,7 @@ class StatusEffect:
             # it's the exact same two-line shape as the fields just added.
             "is_stun": self.is_stun,
             "absorb": self.absorb,
+            "charges": getattr(self, "charges", None),
         }
 
     @staticmethod
@@ -713,6 +717,8 @@ class StatusEffect:
         )
         eff.max_duration = data.get("max_duration", eff.duration)
         eff.stacks = data.get("stacks", 1)
+        if data.get("charges") is not None:
+            eff.charges = data["charges"]
         return eff
 
     def __repr__(self):
@@ -2297,7 +2303,8 @@ class StatusEffectMixin:
             _ws = _world_scale(getattr(self, "level", 1))
             heal_flat = proc.get("heal_flat")
             if heal_flat:
-                heal_flat = int(round(heal_flat * _ws))
+                # plus the caster's healing power, baked in when it was cast (Ability._proc_with_heal_power)
+                heal_flat = int(round(heal_flat * _ws)) + int(proc.get("heal_bonus") or 0)
             if heal_flat and hasattr(self, "heal"):
                 self.heal(heal_flat)
                 messages.append(f"{effect.name} heals {self.name} for {heal_flat}!")
@@ -2601,9 +2608,23 @@ class StatusEffectMixin:
                                (apply_spec if isinstance(apply_spec, list)
                                 else [apply_spec])):
                 recipient = target if (apply_spec.get("on_target", True) and target is not None) else self
+                # on_healed: the ally the triggering heal landed on (Earthliving), not the healer.
+                if apply_spec.get("on_healed") and context.get("healed") is not None:
+                    recipient = context.get("healed")
                 if hasattr(recipient, "apply_status_effect"):
                     spec_kwargs = {k: v for k, v in apply_spec.items()
-                                   if k not in ("on_target", "absorb_pct_max_health")}
+                                   if k not in ("on_target", "on_healed", "absorb_pct_max_health", "heal_total",
+                                                "heal_power_coef")}
+                    # A HoT SIZED BY THE CARRIER'S HEALING (Earthliving Weapon, 3 Dec 2026): heal_total (world-scaled
+                    # at the carrier's level) plus heal_power_coef of their healing power, spread over its turns.
+                    if apply_spec.get("heal_total") or apply_spec.get("heal_power_coef"):
+                        try:
+                            from combat.abilities import _heal_power
+                            hp = _heal_power(self)
+                        except Exception:                      # noqa: BLE001
+                            hp = 0
+                        total = (apply_spec.get("heal_total") or 0) * _ws + hp * (apply_spec.get("heal_power_coef") or 0)
+                        spec_kwargs["potency"] = max(1, int(total / max(1, apply_spec.get("duration") or 1)))
                     # A proc's apply_effect states its duration in TURNS
                     # ("increasing your haste by 15% for 2 turns"), so it is
                     # turn-based unless the author deliberately says
@@ -2696,6 +2717,13 @@ class StatusEffectMixin:
                 icd = proc.get("icd", 0)
                 if icd > 0:
                     effect.proc_icd_remaining = icd
+                if getattr(effect, "charges", None) is not None:
+                    effect.charges -= 1
+                    if effect.charges <= 0:
+                        self._discard_effect(effect)
+                        messages.append(f"{effect.name} fades from {getattr(self, 'name', 'them')}.")
+                    else:
+                        messages.append(f"{effect.name}: {effect.charges} charge{'s' if effect.charges != 1 else ''} left.")
 
         return messages
 

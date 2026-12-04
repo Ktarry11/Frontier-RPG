@@ -792,37 +792,42 @@
       "effect_type": "hot",
       "duration": 4,
       "stat_mods": {},
-      "description": "Heals the target immediately and again over time.",
+      "description": "Heals the target at once, then again over the next turns.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 34,
           "cost": 82,
-          "effect_value": 312
+          "effect_value": 187,
+          "heal_value": 234
         },
         {
           "rank": 2,
           "level_req": 40,
           "cost": 90,
-          "effect_value": 343
+          "effect_value": 206,
+          "heal_value": 257
         },
         {
           "rank": 3,
           "level_req": 46,
           "cost": 98,
-          "effect_value": 376
+          "effect_value": 226,
+          "heal_value": 282
         },
         {
           "rank": 4,
           "level_req": 52,
           "cost": 107,
-          "effect_value": 408
+          "effect_value": 245,
+          "heal_value": 306
         },
         {
           "rank": 5,
           "level_req": 58,
           "cost": 115,
-          "effect_value": 439
+          "effect_value": 263,
+          "heal_value": 329
         }
       ],
       "target_type": "ally",
@@ -832,7 +837,8 @@
       "_tuning": [
         "15 Nov 2026, class pass: every rank x0.71 - it sat at 2.24x of what an ability of its level, cooldown, AoE share, cast speed and role should be (tools/fix_strong_outliers.py)",
         "15 Nov 2026, class pass: a top rank at 58 added - its last rank came at 52, leaving it standing still while the world grows ~30% (Classic's main buttons rank at 56-60). tools/add_top_ranks.py",
-        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 34 but rank 1 was 40; ranks added from 34 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "3 Dec 2026, Kyle: \"we need to fix riptide so it does a heal then a hot\". Each rank's old total is split into an up-front heal (0.75x) and a HoT (0.6x over its turns), so it lands at once like the real spell, on a 2-turn cooldown."
       ],
       "cast_speed": "medium"
     },
@@ -841,56 +847,59 @@
       "name": "Mana Tide Totem",
       "resource_type": "mana",
       "cooldown": 8,
-      "effect_type": "buff",
-      "duration": 3,
-      "stat_mods": {
-        "spirit": 4
-      },
-      "description": "Water totem. Calls the tides to restore your focus, increasing your party's Spirit for a short time.",
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Water totem. The tide rises through your party, restoring a share of every ally's maximum Mana at once.",
       "ranks": [
         {
           "rank": 1,
           "level_req": 24,
           "cost": 0,
-          "effect_value": 81
+          "effect_value": 81,
+          "mana_restore_pct": 16
         },
         {
           "rank": 2,
           "level_req": 32,
           "cost": 0,
-          "effect_value": 94
+          "effect_value": 94,
+          "mana_restore_pct": 18
         },
         {
           "rank": 3,
           "level_req": 36,
           "cost": 0,
-          "effect_value": 100
+          "effect_value": 100,
+          "mana_restore_pct": 20
         },
         {
           "cost": 0,
           "rank": 4,
           "level_req": 46,
-          "effect_value": 100
+          "effect_value": 100,
+          "mana_restore_pct": 22
         },
         {
           "cost": 0,
           "rank": 5,
           "level_req": 56,
-          "effect_value": 100
+          "effect_value": 100,
+          "mana_restore_pct": 24
         }
       ],
       "target_type": "party",
       "requires_talent": true,
       "is_instant": true,
       "icon_id": null,
-      "buff_scope": "combat",
-      "_design_note": "Not learned from level alone - granted by the Mana Tide Totem talent in the Restoration tree. PLACEHOLDER: real WOTLK Mana Tide Totem is a party-wide mana-regeneration totem - this engine has no totem-placement system yet, so this is a temporary self-only Spirit buff instead until that exists.",
+      "_design_note": "3 Dec 2026, Kyle: \"mana tide totem is TRASH...+14 spirit for 3 turns? WTF\". Now what the real totem is for: a party-wide Mana refill (16% to 24% of each ally's maximum by rank; the real one gave 24% over 12 seconds), mana users only. The old placeholder was a Spirit buff from before totems could restore anything.",
       "exclusive_group": "shaman_totem_water",
       "_source": "Element slot 'water' added 6 Nov 2026 as exclusive_group 'shaman_totem_water', giving the real one-totem-per-element rule. Enforcement is per-target (status_effects.py:717), so it holds against same-element totems that land on the same side - see tools/fix_shaman_totems.py for the two documented leaks. was target_type 'self', which made a Restoration shaman's signature mana cooldown refill only its own bar. The real 3.3.5a spell restores mana 'to group members within 30 yards' - quoted from Spell.dbc via data/reference/wotlk/shaman.json.",
       "_tuning": [
         "16 Nov 2026, support pass: a rank every 10 levels to 58 (tools/regrade_buff_ranks.py); its flat stats are sized from each rank's level (combat/support_formula.py)",
         "28 Nov 2026: its talent opens at level 24 but rank 1 was 36; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
-      ]
+      ],
+      "restore_resource_type": "mana"
     },
     {
       "ability_id": "shaman_earth_shield",
@@ -900,7 +909,7 @@
       "effect_type": "buff",
       "duration": 999999,
       "stat_mods": {},
-      "description": "Shields the target with earth, healing them whenever they take damage.",
+      "description": "Shields one ally with earth. Each time they take damage it heals them, once a turn, until its charges are spent. Only one ally can hold your Earth Shield at a time.",
       "ranks": [
         {
           "rank": 1,
@@ -933,12 +942,15 @@
       "proc": {
         "trigger": "on_damage_taken",
         "chance": 100,
-        "icd": 2,
-        "heal_flat": 300
+        "icd": 1,
+        "heal_flat": 300,
+        "heal_power_coef": 0.29,
+        "charges": 6
       },
-      "_design_note": "Not learned from level alone - granted by the Earth Shield talent in the Restoration tree. Real proc: heals the target for a flat amount whenever they take damage. Simplification note: real WOTLK Earth Shield has 6 CHARGES (consumed one per heal, expires when depleted) rather than a duration or ICD - this engine's proc schema doesn't have a charge-count concept yet, so this is approximated as an ICD-gated proc with an effectively permanent duration instead. A real charge system would be a genuinely separate feature.",
-      "buff_scope": "raid",
-      "cast_speed": "medium"
+      "_design_note": "3 Dec 2026, Kyle: \"Earth shield should state what it heals for and it has charges, not 30min buff - also only works on one character, not all\". Now 6 charges (one spent per heal, gone when they run out, kept between fights until then), one shielded ally per shaman (a new cast moves it), and each heal is the flat amount at the shaman's level plus 29% of their healing power, shown in the tooltip.",
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "unique_target": true
     },
     {
       "ability_id": "shaman_cleanse_spirit",
@@ -1510,6 +1522,173 @@
       "exclusive_group": "shaman_imbue",
       "buff_scope": "raid",
       "cast_speed": "medium"
+    },
+    {
+      "ability_id": "shaman_earthliving_weapon",
+      "name": "Earthliving Weapon",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 5,
+      "stat_mods": {},
+      "description": "Imbue your weapon with the element of Earth. Your Riptide, Healing Wave and Chain Heal have a 20% chance to set Earthliving on the ally they heal, healing them again over the next 3 turns. One imbue per weapon: with a weapon in each hand, you choose which hand it goes on.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 70,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 95,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "level_req": 36,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 120,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 4,
+          "level_req": 42,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 145,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 5,
+          "level_req": 48,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 170,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 6,
+          "level_req": 54,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 195,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        },
+        {
+          "rank": 7,
+          "level_req": 60,
+          "cost": 0,
+          "effect_value": 100,
+          "proc": {
+            "apply_effect": {
+              "effect_id": "shaman_earthliving",
+              "name": "Earthliving",
+              "effect_type": "hot",
+              "duration": 3,
+              "heal_total": 220,
+              "heal_power_coef": 1.0,
+              "source_name": "",
+              "on_healed": true
+            }
+          }
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "icon_id": null,
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 20,
+        "icd": 0,
+        "ability_filter": [
+          "shaman_riptide",
+          "shaman_healing_wave",
+          "shaman_chain_heal"
+        ],
+        "apply_effect": {
+          "effect_id": "shaman_earthliving",
+          "name": "Earthliving",
+          "effect_type": "hot",
+          "duration": 3,
+          "heal_total": 70,
+          "heal_power_coef": 1.0,
+          "source_name": "",
+          "on_healed": true
+        }
+      },
+      "damage_school": "nature",
+      "exclusive_group": "shaman_imbue",
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "requires_talent": true,
+      "_design_note": "3 Dec 2026, Kyle: \"Resto shamans also need earth living weapon\" (WotLK: Riptide, Healing Wave and Chain Heal have a 20% chance to put a 6-second HoT worth 138.9% of healing power on the target). Here: 20% off those three heals, a 3-turn HoT of a flat amount at the shaman's level plus their full healing power, taught by the Earthliving Weapon talent in Restoration (tier 3)."
     },
     {
       "ability_id": "shaman_frostbrand_weapon",

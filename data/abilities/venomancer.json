@@ -1035,7 +1035,7 @@
       "effect_type": "dispel",
       "duration": 0,
       "stat_mods": {},
-      "description": "Cull 2 curse effects from an ally.",
+      "description": "Draws one curse and one poison out of an ally.",
       "_source": "Referenced in earlier extraction ('pulling 2 curse effects from them') - Vizier-locked dispel.",
       "target_type": "ally",
       "ranks": [
@@ -1047,9 +1047,14 @@
         }
       ],
       "icon_id": null,
-      "dispel_type": "curse",
-      "dispel_count": 2,
-      "cast_speed": "medium"
+      "dispel_type": [
+        "curse",
+        "poison"
+      ],
+      "dispel_count": 1,
+      "cast_speed": "medium",
+      "dispel_each": true,
+      "_tuning": "3 Dec 2026, Kyle: \"blight antidote can do 1 curse 1 poison\". Was 2 curses."
     },
     {
       "ability_id": "venomancer_carapace_crash",
