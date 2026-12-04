@@ -68,6 +68,10 @@ def main():
             p.known_professions.append(t)
     scr = PS.ProfessionsScreen(SM(p))
     scr.set_subject(p)
+    # the window lists only learned recipes (3 Dec 2026), so this character has learned them all
+    for t in TRADES:
+        if t in PS.CRAFT_TABS:
+            p.known_recipes.update(rid for rid, _r in scr._craft_recipes(PS.CRAFT_TABS[t][0]))
     surf = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
     pygame.mouse.get_pos = lambda: (2, 2)
 

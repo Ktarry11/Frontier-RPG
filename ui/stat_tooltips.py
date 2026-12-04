@@ -189,8 +189,16 @@ def stat_tooltip(member, stat_id):
         return [("Health per turn", "title"), ("Health that comes back every turn, in a fight or out of one.",
                                                "body")]
     if stat_id == "spell_penetration":
-        return [(f"Spell penetration {int(round(_pct(member, 'spell_penetration')))}", "title"),
-                ("Ignores that much of a target's resistance to your spells.", "body")]
+        cap = getattr(member, "SPELL_PEN_USEFUL_MAX", 30)
+        per = getattr(member, "SPELL_PEN_PER_RESIST", 2)
+        raw = _pct(member, "spell_penetration_raw") or _pct(member, "spell_penetration")
+        lines = [(f"Spell penetration {int(round(min(raw, cap)))} / {cap} cap", "title"),
+                 (f"Each point ignores {per} of a target's resistance to your spells.", "body"),
+                 (f"{cap} cancels the strongest resistance in the game. Below level 60 no "
+                  f"creature resists more than {cap * per // 2}, so {cap // 2} is enough there.", "dim")]
+        if raw > cap + 1e-9:
+            lines.append((f"{raw - cap:.0f} over the cap does nothing.", "body"))
+        return lines
     if stat_id in ("hit_rating", "spell_hit_rating"):
         spell = stat_id == "spell_hit_rating"
         have = getattr(member, "spell_hit_rating_total" if spell else "hit_rating_total", 0.0) or 0.0

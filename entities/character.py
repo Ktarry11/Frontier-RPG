@@ -1835,7 +1835,10 @@ class Character(StatusEffectMixin):
         # Agi/Int - they're gear-only stats.
         self.mp5 = bonuses.get("mp5", 0)
         self.hp5 = bonuses.get("hp5", 0)
-        self.spell_penetration = bonuses.get("spell_penetration", 0)
+        # CAPPED (Kyle, 3 Dec 2026: "we should have spell pen cap so people dont go over"). 30 cancels the
+        # worst resistance in the game, so anything past it is kept only to show how far over the gear is.
+        self.spell_penetration_raw = bonuses.get("spell_penetration", 0)
+        self.spell_penetration = min(self.spell_penetration_raw, self.SPELL_PEN_USEFUL_MAX)
         self.fire_spell_power = bonuses.get("fire_spell_power", 0)
         self.frost_spell_power = bonuses.get("frost_spell_power", 0)
         self.arcane_spell_power = bonuses.get("arcane_spell_power", 0)
@@ -4574,7 +4577,7 @@ class Character(StatusEffectMixin):
                 # armour tops out near 36%.
                 "armor_penetration": (
                     f"{(getattr(self, 'armor_penetration_pct', 0.0) or 0.0) * 100:.0f}%"),
-                "spell_penetration": self._cap_text(getattr(self, "spell_penetration", 0) or 0,
+                "spell_penetration": self._cap_text(getattr(self, "spell_penetration_raw", 0) or 0,
                                                     self.SPELL_PEN_USEFUL_MAX, ""),
             },
             "defense": {

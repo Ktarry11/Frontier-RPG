@@ -33,6 +33,8 @@ def main():
         player.known_professions = [prof]
         player.profession_skills = {prof: 300}
         player.profession_tiers = {prof: 3}
+        if prof in CRAFT_TABS:      # the window lists only learned recipes (3 Dec 2026)
+            player.known_recipes = {rid for rid, _r in scr._craft_recipes(CRAFT_TABS[prof][0])}
         keys = [k for k, _ in scr._tab_list()]
         if prof not in keys:
             bad.append(f"{prof}: learned, and there is no tab for it")
