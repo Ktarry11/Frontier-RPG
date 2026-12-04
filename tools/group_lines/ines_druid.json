@@ -1,279 +1,304 @@
 {
- "voice": "ines_druid.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "Ay, everyone, you trampled through that glade like goats in a vegetable patch. The seedlings will be talking about it for weeks.",
-   "Three of you pulled the same root at once, carino, and the whole tree came down on us. Gardening is slower than that."
-  ],
-  "g_fire_back": [
-   "Says the one who watered a plastic flower in Lowstair for a week. I watched you, mi vida, and kept my mouth shut.",
-   "Vale, that one was good, I'll let it grow on me. Mama would have laughed for days."
-  ],
-  "g_pile_on": [
-   "Same mistake again, everyone. Even weeds learn which way the sun is after the second spring.",
-   "If you'd been my apprentices in Seville, the head gardener would have had you sweeping leaves until Easter."
-  ],
-  "g_peacemake": "Ya, both of you, stop. Sit down here on the moss, a sip of water each, and tell me slowly what went wrong. Nothing heals if you keep pulling at it.",
-  "g_take_side": "Both of you heard, and {name} is right, carino. Lo siento, but that's what I saw.",
-  "g_left_out": "Go on, go on, I'm happy here. These ferns want talking to, and they never interrupt.",
-  "g_include": "Come and sit with me in the dirt, there's room. I'm repotting, and you can hold the little ones. They like warm hands.",
-  "g_bad_plan": "My plan: I grow a very tall hedge, and we wait behind it for them to get bored. It works on neighbours in Triana.",
-  "g_plan_yes": "Si, si, everything in its place like a well kept bed. I'll stay at the back and keep you all green.",
-  "g_plan_no": "Ay, no, carino, that plan's got no roots. The first strong wind and it blows over, with all of us in it.",
-  "g_hype": "Everyone, listen to me. Stay close enough that I can reach you, mind your step in the roots, and if you're hurt, tell me straight away, vamos.",
-  "g_toast": "To all of you, then, my little garden, every one of you still standing and green. That's my favourite harvest.",
-  "g_cheers": "Salud, everyone, if somebody finds a proper orange up here, a sweet one, I'll grow them a whole tree.",
-  "g_quiet_line": "Everyone's growing nicely tonight.",
-  "g_after_wipe": "Lie still, all of you, and let the moss hold you a moment. Breathe slowly, and then, gently, home the way we came, and I'll mend each of you as we go.",
-  "g_crew": "You're my garden now, everyone, every one of you. I'd plant you an orange tree each, if you'd stay to watch it grow.",
-  "g_exasperated": "Everyone, por favor, I said the roots were alive! I said it twice, in Spanish and English, and you all stood right on them!",
-  "g_love_sharp": "That rot in the branch, {name}, you found it first. My whole life looking at trees, and you beat me.",
-  "g_love_kind": "You carried that frightened keeper out on your back, {name}, and spoke to her the whole way. That's a gardener's heart.",
-  "g_love_funny": "You made me laugh so hard I dropped my seeds, {name}. Now there'll be beans growing out of the path.",
-  "g_love_brave": "When the Gnawers came you stood in front of me, {name}, unasked. I won't forget it.",
-  "g_love_steady": "An old olive tree, that's you, {name}. Storms come, you stay, and everyone wants your shade.",
-  "g_love_clever": "You understood why the glade was dying before the keepers did, {name}. Ay, I'd have you in my courtyard any day.",
-  "g_love_honest": "You told me straight that I was working too hard, {name}. My mother does that. I listened to you, and I never listen to her.",
-  "g_love_quiet": "An evening sitting beside you, {name}, with the leaves moving and nobody talking, is like being home in the courtyard.",
-  "g_love_fierce": "When that beast went for the seedlings, {name}, you were there like a thorn hedge. Thank you, carino.",
-  "g_love_warm": "You're like April in Seville, {name}, all orange blossom and sun. Everyone's happier when you're near.",
-  "g_loved": [
-   "Ay, stop, now I'm going pink like a geranium.",
-   "Que bonito, gracias. I'll keep that like a seed in my apron."
-  ],
-  "g_hate_sharp": "Gently, {name}, please. Speak to a frightened person like that, and they close up like a flower at night.",
-  "g_hate_kind": "A thorn scratch, carino, nothing. Roses have done much worse to me. The others need you more.",
-  "g_hate_funny": "Not now, {name}, the roots are listening. Jokes later, under the trees.",
-  "g_hate_brave": "Always into the thickest part of the forest, {name}, and always me untangling you afterwards.",
-  "g_hate_steady": "Sometimes you have to cut, {name}. Waiting doesn't stop a branch from falling.",
-  "g_hate_clever": "The poisonous mushrooms, {name}, I know them all. I'm the gardener here.",
-  "g_hate_honest": "I heard, {name}, carino. The whole forest doesn't need to.",
-  "g_hate_quiet": "Tell me something, {name}, please. Even the ferns tell me more than you do.",
-  "g_hate_fierce": "Calma, {name}, you don't prune a tree in a temper, you'll cut too deep.",
-  "g_hate_warm": "Not now, {name}, my hands are full of soil. After, I promise.",
-  "g_respect": "We grow in different directions, you and me, {name}, and that's all right. But you protected the seedlings today, and I'll tell the whole Canopy.",
-  "g_call_out": "That was yours, carino, I'm sorry. You stepped right on the root I told you about, and it woke the whole tree.",
-  "g_stung": "Ay, that's fair, I deserved it. I was looking at the leaves and not at the danger.",
-  "g_concede": "I slept on it, {name}, and you had it right. My mistake, and everybody will hear me say so.",
-  "g_nod": "Y tu, carino. Now keep still, something green is going on that.",
-  "g_callback_save": "When the roots dragged me down in the undergrowth, {name}, you pulled me free by my apron strings. I've kept the apron, torn.",
-  "g_callback_clutch": "At the end it was you and me holding the line, {name}, while I mended everyone behind us. I think about it every spring.",
-  "g_callback_callout": "You said I look after everyone so nobody has to look after me, {name}. I sulked like a wilted lettuce. Then I saw it was true.",
-  "g_former_rivals": "In my head you were a weed, {name}, I'm sorry. You turned out to be something that flowers.",
-  "g_changed": "The keepers asked me to sit at their table today, everyone, the real table, under the old tree. I sat there with soil on my hands and nobody minded.",
-  "g_unguarded": [
-   "Between us, I talk to the plants because they're the only ones who never tell me I'm too much. I'm a lot, I know.",
-   "My grandmother left me her pots when I was twelve, every one of them, and a geranium that was older than my mother. It's still in Triana, I hope, on the windowsill."
-  ],
-  "g_clipped": "Vale, as you wish, carino.",
-  "g_noticed_open": "Ay, I've been talking about myself for ages, haven't I. Usually I only do that to the tomatoes.",
-  "arg_ask": [
-   "{player}, you heard us both, carino, who's right?",
-   "Settle it for us, {player}, please, before we both go prickly."
-  ],
-  "arg_backed_me": "Gracias, {player}, I was sure, but it's nice to have someone else say it.",
-  "arg_backed_them": "Vale, vale, it needs turning over. Maybe I planted it in the wrong place.",
-  "arg_stayed_out": "Very wise, keeping clear. Two gardeners and one hose, ay, a battlefield.",
-  "arg_always_their_side": "Their side, always theirs, {player}. I'm the plant in the corner nobody waters.",
-  "arg_wallflower": "No gardener willing to choose? Then the garden decides, and the garden always takes forever.",
-  "arg_reject": "Lo siento, but no. It would hurt something that can't fight back.",
-  "arg_grumble": "Vale, I'll leave it. But I'll be muttering at the tomatoes about it.",
-  "arg_settled": "Good, that's settled, then. Who wants something to eat?",
-  "seen_listens": "People get to say everything with you, {player}, like soil allowed to drain properly. Good gardeners do that.",
-  "seen_truth": "You say what's wrong plainly, {player}, and kindly, the way a gardener treats a sick tree.",
-  "seen_jokes": "Before the bad places you get everyone laughing, {player}, like sunshine before a frost, and everyone opens up a little.",
-  "seen_stays_out": "Little arguments you let settle, {player}, like soil after rain, very wise.",
-  "seen_biased": "Some always get the sun first with you, {player}, and the rest feel the shade.",
-  "seen_harsh": "Far too hard, {player}. People wilt under that, they don't grow.",
-  "seed_right": "You told me to let somebody look after me for once, {player}. I hated it. Then I slept until dawn, and woke up green.",
-  "seed_remember": "Let things grow at their own pace, you said, {player}. I've planted that, and I'm watering it every day.",
-  "seed_wrong": "Your way, {player}, cutting the undergrowth right back, I tried it. It came back angry. Coaxing it is, from now on.",
-  "talk_aftermath_near_death": "Give me a moment, {player}. For a second there I couldn't feel the ground, and I always feel the ground.",
-  "talk_aftermath_wipe": "All of us on the floor, {player}, and in my head I'm digging through it like a dead flower bed, looking for where the rot started.",
-  "talk_aftermath_blame_self": "I was healing the wrong person, {player}, I didn't see. {name} needed me, and I wasn't there.",
-  "talk_aftermath_first_clear": "Nobody hurt, {player}, nobody! Everyone green and growing! Come here, I'm putting a flower behind your ear.",
-  "talk_development": "A question, {player}, carino. Lately the Canopy feels like home, almost. Is that all right, or am I forgetting Seville?",
-  "talk_relationship_hard_on": "I was prickly with {name} in the glade, {player}, over nothing. I'll make it up to them.",
-  "talk_relationship_likes_me": "Tell me true, {player}. With {name}, am I a friend, or just the woman with the green poultice?",
-  "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. They're drooping, like a plant that's stopped drinking.",
-  "talk_relationship_respect_hate": "We'll never be close, {name} and I, {player}. All the same, they protected the seedlings today, and that matters.",
-  "talk_confrontation_favour": "{name} gets the sun before anyone, {player}. Not jealous, carino, but the others are noticing.",
-  "talk_confrontation_dislike": "{name} and I don't grow well together, {player}, like mint and everything else. Hear it from me first.",
-  "talk_confrontation_risks": "We keep rushing into the thick of it, {player}, without looking. I can mend a lot, but I can't regrow a person.",
-  "talk_confrontation_wrong": "At the fire my tongue was sharp with {name}'s name in it, {player}, and everyone heard. Everyone will hear me mend it too.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I tell you the ground's bad, and you walk on it anyway.",
-  "talk_confrontation_decided": "A keeper mentioned {name}'s new staff, {player}, before you did. That hurt a little.",
-  "talk_lands_aftermath": "Gracias, {player}, mil gracias. Tonight I sleep in the garden, and see how it looks at dawn.",
-  "talk_lands_development": "Ay, perhaps, perhaps a tree can have roots in two places.",
-  "talk_lands_relationship": "Si, you're right. Tomorrow they get something that's flowering, and an apology.",
-  "talk_lands_confrontation": "Vale, that's fair. It's settled, then.",
-  "talk_shrug_aftermath": "Maybe the dawn will show it differently.",
-  "talk_shrug_development": "Maybe, maybe not. These things take a season.",
-  "talk_shrug_relationship": "They'll come round. Most things do, with a little water.",
-  "talk_shrug_confrontation": "As you like, carino. I'll keep watching it grow.",
-  "talk_stings_aftermath": "Ay, {player}, not tonight. That was cruel.",
-  "talk_stings_development": "So I'm just the gardener. Vale, I'll remember that.",
-  "talk_stings_relationship": "That was mean, {player}, mean, and you know it.",
-  "talk_stings_confrontation": "Basta, that's all for tonight. I'm going to my garden.",
-  "talk_door_closed": "Not now, carino, sorry. I've got my hands in the soil.",
-  "arc_cracks": "A keeper's little girl brought me a flower today, {player}, one she'd grown herself, from a seed I gave her. She said I was part of the Canopy now. I had to go and stand behind a tree.",
-  "arc_turn": "I've been keeping one foot in Seville, {player}, as if I'm only visiting. The Canopy's been growing round me all this time, and somewhere along the way I grew back. I'm allowed to love two places.",
-  "arc_become": "The Bloomwardens have given me a plot by the old tree, everyone, my own, for always. I'll still go home when I can. But this is home too, and I've stopped apologising for it.",
-  "arc_failed": "I'll keep the garden, {player}. It's what I know, and it doesn't ask for more.",
-  "alt_turn": "The forest is growing faster again, {player}, and the Pruners say it started with me. I lie awake and count the new shoots. I can't stop, and I can't mend it, and I can't stop trying.",
-  "alt_become": "I still tend the garden, everyone, every hour of the day. I don't sing to the plants now. I'm too busy cutting them back before they take everything.",
-  "g_roast_after": "Ay, everyone, you trampled the whole glade again, and I love every one of you anyway. Sit down, I'll make you something.",
-  "g_after_wipe_after": "Lie still, all of you, and let the moss hold you. Breathe, we go back gently, and I'll mend you as we go. We're home, more or less.",
-  "g_toast_after": "To all of you, my little garden, and to the Canopy, home too now, I've decided.",
-  "g_crew_after": "You're my garden, everyone, and the Canopy's my courtyard now. I'd plant every one of you an orange tree by the old one.",
-  "g_quiet_line_after": "Everyone's growing nicely, and so am I.",
-  "g_loved_after": [
-   "Ay, stop, I'm going pink! My mother's getting a letter about you.",
-   "Que bonito, gracias. That one's going in the best bed, by the old tree."
-  ],
-  "g_roast_alt_after": "Careless, everyone, never mind, whatever you broke, I'll cut back.",
-  "g_after_wipe_alt_after": "Stay down, carino. Everyone gets up in the end, I see to it.",
-  "g_toast_alt_after": "To all of you. Everyone's still alive.",
-  "g_crew_alt_after": "You're my garden, everyone. I'll keep you all from growing wild.",
-  "g_quiet_line_alt_after": "It's growing again, I can hear it.",
-  "g_loved_alt_after": [
-   "Gracias, that's kind.",
-   "Mm, thank you, carino. Sorry, I'm tired."
-  ],
-  "lately_lean": "Has been seen eating at the keepers' table under the old tree.",
-  "lately_lean_alt": "Counts the new shoots in the garden at night.",
-  "lately_set": "Calls the Canopy home, sometimes, and doesn't correct herself.",
-  "lately_set_alt": "Doesn't sing to the plants while she works any more.",
-  "lately_done": "Has her own plot by the old tree, and says home can be two places.",
-  "lately_done_alt": "Still warm and gentle, and always cutting something back.",
-  "lately_failed": "Keeps the garden, and says it doesn't ask for more."
- },
- "history": [
-  {
-   "id": "the_courtyard",
-   "stage": 0,
-   "open": "For five years I looked after the orange trees in the cathedral courtyard in Seville, {player}. The oldest in the city. I knew every one by its bark.",
-   "options": [
-    {
-     "text": "By its bark?",
-     "reply": "Every tree's bark is different, like a face. One of them had a scar shaped like a heart, from a lorry in 1970.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did the tourists bother you?",
-     "reply": "They wanted photos with me, all the time. I said yes, as long as they didn't pick the oranges.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Why trees?",
-     "reply": "Because they're patient with you, and they don't mind if you talk to them, people mind.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "ines_druid.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "fray"
   },
-  {
-   "id": "triana",
-   "stage": 1,
-   "open": "I grew up in Triana, {player}, across the river. My grandmother kept a courtyard full of pots, and when I was twelve she gave them all to me.",
-   "options": [
-    {
-     "text": "All of them?",
-     "reply": "Every one, and a geranium older than my mother. I cried for a week, and then I watered them.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Were you good at it?",
-     "reply": "I killed three in the first month. Then I learned to listen, and I haven't killed one since.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did your family think?",
-     "reply": "My brothers think I'm mad. My mother thinks I'm mad, and she's proud of it.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Ay, everyone, you trampled through that glade like goats in a vegetable patch. The seedlings will be talking about it for weeks.",
+      "Three of you pulled the same root at once, carino, and the whole tree came down on us. Gardening is slower than that."
+    ],
+    "g_fire_back": [
+      "Says the one who watered a plastic flower in Lowstair for a week. I watched you, mi vida, and kept my mouth shut.",
+      "Vale, that one was good, I'll let it grow on me. Mama would have laughed for days."
+    ],
+    "g_pile_on": [
+      "Same mistake again, everyone. Even weeds learn which way the sun is after the second spring.",
+      "If you'd been my apprentices in Seville, the head gardener would have had you sweeping leaves until Easter."
+    ],
+    "g_peacemake": "Ya, both of you, stop. Sit down here on the moss, a sip of water each, and tell me slowly what went wrong. Nothing heals if you keep pulling at it.",
+    "g_take_side": "Both of you heard, and {name} is right, carino. Lo siento, but that's what I saw.",
+    "g_left_out": "Go on, go on, I'm happy here. These ferns want talking to, and they never interrupt.",
+    "g_include": "Come and sit with me in the dirt, there's room. I'm repotting, and you can hold the little ones. They like warm hands.",
+    "g_bad_plan": "My plan: I grow a very tall hedge, and we wait behind it for them to get bored. It works on neighbours in Triana.",
+    "g_plan_yes": "Si, si, everything in its place like a well kept bed. I'll stay at the back and keep you all green.",
+    "g_plan_no": "Ay, no, carino, that plan's got no roots. The first strong wind and it blows over, with all of us in it.",
+    "g_hype": "Everyone, listen to me. Stay close enough that I can reach you, mind your step in the roots, and if you're hurt, tell me straight away, vamos.",
+    "g_toast": "To all of you, then, my little garden, every one of you still standing and green. That's my favourite harvest.",
+    "g_cheers": "Salud, everyone, if somebody finds a proper orange up here, a sweet one, I'll grow them a whole tree.",
+    "g_quiet_line": "Everyone's growing nicely tonight.",
+    "g_after_wipe": "Lie still, all of you, and let the moss hold you a moment. Breathe slowly, and then, gently, home the way we came, and I'll mend each of you as we go.",
+    "g_crew": "You're my garden now, everyone, every one of you. I'd plant you an orange tree each, if you'd stay to watch it grow.",
+    "g_exasperated": "Everyone, por favor, I said the roots were alive! I said it twice, in Spanish and English, and you all stood right on them!",
+    "g_love_sharp": "That rot in the branch, {name}, you found it first. My whole life looking at trees, and you beat me.",
+    "g_love_kind": "You carried that frightened keeper out on your back, {name}, and spoke to her the whole way. That's a gardener's heart.",
+    "g_love_funny": "You made me laugh so hard I dropped my seeds, {name}. Now there'll be beans growing out of the path.",
+    "g_love_brave": "When the Gnawers came you stood in front of me, {name}, unasked. I won't forget it.",
+    "g_love_steady": "An old olive tree, that's you, {name}. Storms come, you stay, and everyone wants your shade.",
+    "g_love_clever": "You understood why the glade was dying before the keepers did, {name}. Ay, I'd have you in my courtyard any day.",
+    "g_love_honest": "You told me straight that I was working too hard, {name}. My mother does that. I listened to you, and I never listen to her.",
+    "g_love_quiet": "An evening sitting beside you, {name}, with the leaves moving and nobody talking, is like being home in the courtyard.",
+    "g_love_fierce": "When that beast went for the seedlings, {name}, you were there like a thorn hedge. Thank you, carino.",
+    "g_love_warm": "You're like April in Seville, {name}, all orange blossom and sun. Everyone's happier when you're near.",
+    "g_loved": [
+      "Ay, stop, now I'm going pink like a geranium.",
+      "Que bonito, gracias. I'll keep that like a seed in my apron."
+    ],
+    "g_hate_sharp": "Gently, {name}, please. Speak to a frightened person like that, and they close up like a flower at night.",
+    "g_hate_kind": "A thorn scratch, carino, nothing. Roses have done much worse to me. The others need you more.",
+    "g_hate_funny": "Not now, {name}, the roots are listening. Jokes later, under the trees.",
+    "g_hate_brave": "Always into the thickest part of the forest, {name}, and always me untangling you afterwards.",
+    "g_hate_steady": "Sometimes you have to cut, {name}. Waiting doesn't stop a branch from falling.",
+    "g_hate_clever": "The poisonous mushrooms, {name}, I know them all. I'm the gardener here.",
+    "g_hate_honest": "I heard, {name}, carino. The whole forest doesn't need to.",
+    "g_hate_quiet": "Tell me something, {name}, please. Even the ferns tell me more than you do.",
+    "g_hate_fierce": "Calma, {name}, you don't prune a tree in a temper, you'll cut too deep.",
+    "g_hate_warm": "Not now, {name}, my hands are full of soil. After, I promise.",
+    "g_respect": "We grow in different directions, you and me, {name}, and that's all right. But you protected the seedlings today, and I'll tell the whole Canopy.",
+    "g_call_out": "That was yours, carino, I'm sorry. You stepped right on the root I told you about, and it woke the whole tree.",
+    "g_stung": "Ay, that's fair, I deserved it. I was looking at the leaves and not at the danger.",
+    "g_concede": "I slept on it, {name}, and you had it right. My mistake, and everybody will hear me say so.",
+    "g_nod": "Y tu, carino. Now keep still, something green is going on that.",
+    "g_callback_save": "When the roots dragged me down in the undergrowth, {name}, you pulled me free by my apron strings. I've kept the apron, torn.",
+    "g_callback_clutch": "At the end it was you and me holding the line, {name}, while I mended everyone behind us. I think about it every spring.",
+    "g_callback_callout": "You said I look after everyone so nobody has to look after me, {name}. I sulked like a wilted lettuce. Then I saw it was true.",
+    "g_former_rivals": "In my head you were a weed, {name}, I'm sorry. You turned out to be something that flowers.",
+    "g_changed": "The keepers asked me to sit at their table today, everyone, the real table, under the old tree. I sat there with soil on my hands and nobody minded.",
+    "g_unguarded": [
+      "Between us, I talk to the plants because they're the only ones who never tell me I'm too much. I'm a lot, I know.",
+      "My grandmother left me her pots when I was twelve, every one of them, and a geranium that was older than my mother. It's still in Triana, I hope, on the windowsill."
+    ],
+    "g_clipped": "Vale, as you wish, carino.",
+    "g_noticed_open": "Ay, I've been talking about myself for ages, haven't I. Usually I only do that to the tomatoes.",
+    "arg_ask": [
+      "{player}, you heard us both, carino, who's right?",
+      "Settle it for us, {player}, please, before we both go prickly."
+    ],
+    "arg_backed_me": "Gracias, {player}, I was sure, but it's nice to have someone else say it.",
+    "arg_backed_them": "Vale, vale, it needs turning over. Maybe I planted it in the wrong place.",
+    "arg_stayed_out": "Very wise, keeping clear. Two gardeners and one hose, ay, a battlefield.",
+    "arg_always_their_side": "Their side, always theirs, {player}. I'm the plant in the corner nobody waters.",
+    "arg_wallflower": "No gardener willing to choose? Then the garden decides, and the garden always takes forever.",
+    "arg_reject": "Lo siento, but no. It would hurt something that can't fight back.",
+    "arg_grumble": "Vale, I'll leave it. But I'll be muttering at the tomatoes about it.",
+    "arg_settled": "Good, that's settled, then. Who wants something to eat?",
+    "seen_listens": "People get to say everything with you, {player}, like soil allowed to drain properly. Good gardeners do that.",
+    "seen_truth": "You say what's wrong plainly, {player}, and kindly, the way a gardener treats a sick tree.",
+    "seen_jokes": "Before the bad places you get everyone laughing, {player}, like sunshine before a frost, and everyone opens up a little.",
+    "seen_stays_out": "Little arguments you let settle, {player}, like soil after rain, very wise.",
+    "seen_biased": "Some always get the sun first with you, {player}, and the rest feel the shade.",
+    "seen_harsh": "Far too hard, {player}. People wilt under that, they don't grow.",
+    "seed_right": "You told me to let somebody look after me for once, {player}. I hated it. Then I slept until dawn, and woke up green.",
+    "seed_remember": "Let things grow at their own pace, you said, {player}. I've planted that, and I'm watering it every day.",
+    "seed_wrong": "Your way, {player}, cutting the undergrowth right back, I tried it. It came back angry. Coaxing it is, from now on.",
+    "talk_aftermath_near_death": "Give me a moment, {player}. For a second there I couldn't feel the ground, and I always feel the ground.",
+    "talk_aftermath_wipe": "All of us on the floor, {player}, and in my head I'm digging through it like a dead flower bed, looking for where the rot started.",
+    "talk_aftermath_blame_self": "I was healing the wrong person, {player}, I didn't see. {name} needed me, and I wasn't there.",
+    "talk_aftermath_first_clear": "Nobody hurt, {player}, nobody! Everyone green and growing! Come here, I'm putting a flower behind your ear.",
+    "talk_development": "A question, {player}, carino. Lately the Canopy feels like home, almost. Is that all right, or am I forgetting Seville?",
+    "talk_relationship_hard_on": "I was prickly with {name} in the glade, {player}, over nothing. I'll make it up to them.",
+    "talk_relationship_likes_me": "Tell me true, {player}. With {name}, am I a friend, or just the woman with the green poultice?",
+    "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. They're drooping, like a plant that's stopped drinking.",
+    "talk_relationship_respect_hate": "We'll never be close, {name} and I, {player}. All the same, they protected the seedlings today, and that matters.",
+    "talk_confrontation_favour": "{name} gets the sun before anyone, {player}. Not jealous, carino, but the others are noticing.",
+    "talk_confrontation_dislike": "{name} and I don't grow well together, {player}, like mint and everything else. Hear it from me first.",
+    "talk_confrontation_risks": "We keep rushing into the thick of it, {player}, without looking. I can mend a lot, but I can't regrow a person.",
+    "talk_confrontation_wrong": "At the fire my tongue was sharp with {name}'s name in it, {player}, and everyone heard. Everyone will hear me mend it too.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I tell you the ground's bad, and you walk on it anyway.",
+    "talk_confrontation_decided": "A keeper mentioned {name}'s new staff, {player}, before you did. That hurt a little.",
+    "talk_lands_aftermath": "Gracias, {player}, mil gracias. Tonight I sleep in the garden, and see how it looks at dawn.",
+    "talk_lands_development": "Ay, perhaps, perhaps a tree can have roots in two places.",
+    "talk_lands_relationship": "Si, you're right. Tomorrow they get something that's flowering, and an apology.",
+    "talk_lands_confrontation": "Vale, that's fair. It's settled, then.",
+    "talk_shrug_aftermath": "Maybe the dawn will show it differently.",
+    "talk_shrug_development": "Maybe, maybe not. These things take a season.",
+    "talk_shrug_relationship": "They'll come round. Most things do, with a little water.",
+    "talk_shrug_confrontation": "As you like, carino. I'll keep watching it grow.",
+    "talk_stings_aftermath": "Ay, {player}, not tonight. That was cruel.",
+    "talk_stings_development": "So I'm just the gardener. Vale, I'll remember that.",
+    "talk_stings_relationship": "That was mean, {player}, mean, and you know it.",
+    "talk_stings_confrontation": "Basta, that's all for tonight. I'm going to my garden.",
+    "talk_door_closed": "Not now, carino, sorry. I've got my hands in the soil.",
+    "arc_cracks": "A keeper's little girl brought me a flower today, {player}, one she'd grown herself, from a seed I gave her. She said I was part of the Canopy now. I had to go and stand behind a tree.",
+    "arc_turn": "I've been keeping one foot in Seville, {player}, as if I'm only visiting. The Canopy's been growing round me all this time, and somewhere along the way I grew back. I'm allowed to love two places.",
+    "arc_become": "The Bloomwardens have given me a plot by the old tree, everyone, my own, for always. I'll still go home when I can. But this is home too, and I've stopped apologising for it.",
+    "arc_failed": "I'll keep the garden, {player}. It's what I know, and it doesn't ask for more.",
+    "alt_turn": "The forest is growing faster again, {player}, and the Pruners say it started with me. I lie awake and count the new shoots. I can't stop, and I can't mend it, and I can't stop trying.",
+    "alt_become": "I still tend the garden, everyone, every hour of the day. I don't sing to the plants now. I'm too busy cutting them back before they take everything.",
+    "g_roast_after": "Ay, everyone, you trampled the whole glade again, and I love every one of you anyway. Sit down, I'll make you something.",
+    "g_after_wipe_after": "Lie still, all of you, and let the moss hold you. Breathe, we go back gently, and I'll mend you as we go. We're home, more or less.",
+    "g_toast_after": "To all of you, my little garden, and to the Canopy, home too now, I've decided.",
+    "g_crew_after": "You're my garden, everyone, and the Canopy's my courtyard now. I'd plant every one of you an orange tree by the old one.",
+    "g_quiet_line_after": "Everyone's growing nicely, and so am I.",
+    "g_loved_after": [
+      "Ay, stop, I'm going pink! My mother's getting a letter about you.",
+      "Que bonito, gracias. That one's going in the best bed, by the old tree."
+    ],
+    "g_roast_alt_after": "Careless, everyone, never mind, whatever you broke, I'll cut back.",
+    "g_after_wipe_alt_after": "Stay down, carino. Everyone gets up in the end, I see to it.",
+    "g_toast_alt_after": "To all of you. Everyone's still alive.",
+    "g_crew_alt_after": "You're my garden, everyone. I'll keep you all from growing wild.",
+    "g_quiet_line_alt_after": "It's growing again, I can hear it.",
+    "g_loved_alt_after": [
+      "Gracias, that's kind.",
+      "Mm, thank you, carino. Sorry, I'm tired."
+    ],
+    "lately_lean": "Has been seen eating at the keepers' table under the old tree.",
+    "lately_lean_alt": "Counts the new shoots in the garden at night.",
+    "lately_set": "Calls the Canopy home, sometimes, and doesn't correct herself.",
+    "lately_set_alt": "Doesn't sing to the plants while she works any more.",
+    "lately_done": "Has her own plot by the old tree, and says home can be two places.",
+    "lately_done_alt": "Still warm and gentle, and always cutting something back.",
+    "lately_failed": "Keeps the garden, and says it doesn't ask for more.",
+    "talk_re_aftermath_comfort": "Gracias, carino, that helps. Roots and all, nobody's missing.",
+    "talk_re_aftermath_tough": "Ay, por favor, so hard? Even a pruned tree needs a day to recover.",
+    "talk_re_aftermath_joke": "Ay, Dios mio, not now, carino.",
+    "talk_re_aftermath_honest": "Mira, it was the second room. We cut too deep, too fast, and I didn't stop us.",
+    "talk_re_aftermath_listen": "Nothing yet, carino. Let me kneel in the soil a minute.",
+    "talk_re_clear_comfort": "Que bonito, I will! A flower for everyone, starting with you.",
+    "talk_re_clear_tough": "Ay, one evening first, carino, then the next pruning.",
+    "talk_re_clear_joke": "Carino, forget the loot. Everyone green and growing, that's what matters.",
+    "talk_re_clear_honest": "Gracias, carino, but the whole garden grew together.",
+    "talk_re_clear_listen": "Nobody hurt, everyone green and growing. Come here, a flower behind your ear.",
+    "talk_re_development_comfort": "Gracias, carino, that's lovely.",
+    "talk_re_development_tough": "Ay, just like that? Seedlings take time, carino.",
+    "talk_re_development_joke": "Carino, that was a real question, por favor.",
+    "talk_re_development_honest": "Like loving a second garden without betraying the first. Strange, and lovely.",
+    "talk_re_development_listen": "Gracias for listening, carino. Maybe I'm allowed to love both homes.",
+    "talk_re_relationship_comfort": "Gracias for that, carino. Kind with {name}, as with a young cutting.",
+    "talk_re_relationship_tough": "Ay, so quick? Vale, tomorrow {name} gets something that's flowering.",
+    "talk_re_relationship_joke": "Ay, Dios mio, not about {name}, carino.",
+    "talk_re_relationship_honest": "Vale, you see {name} and me right.",
+    "talk_re_relationship_listen": "{name} is like a plant someone forgot to water, carino, and won't let me near.",
+    "talk_re_confrontation_comfort": "Gracias, carino, that's sweet.",
+    "talk_re_confrontation_tough": "Basta, your call. The garden is where I'll be.",
+    "talk_re_confrontation_joke": "Ay, not now, carino, por favor.",
+    "talk_re_confrontation_honest": "Gracias, that's honest, carino.",
+    "talk_re_confrontation_listen": "My view is every plant in the garden gets water, carino, not just the pretty ones."
   },
-  {
-   "id": "the_surge",
-   "stage": 2,
-   "open": "Everything I plant up here grows overnight, {player}, too big, too fast. And the whole forest is growing faster than anyone remembers. Some nights I'm frightened it started the day I arrived.",
-   "options": [
+  "history": [
     {
-     "text": "It's not your fault.",
-     "reply": "I want to believe you. I water that thought every morning, and some days it grows.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_courtyard",
+      "stage": 0,
+      "open": "For five years I looked after the orange trees in the cathedral courtyard in Seville, {player}. The oldest in the city. I knew every one by its bark.",
+      "options": [
+        {
+          "text": "By its bark?",
+          "reply": "Every tree's bark is different, like a face. One of them had a scar shaped like a heart, from a lorry in 1970.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did the tourists bother you?",
+          "reply": "They wanted photos with me, all the time. I said yes, as long as they didn't pick the oranges.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Why trees?",
+          "reply": "Because they're patient with you, and they don't mind if you talk to them, people mind.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Tell me what you've seen.",
-     "reply": "Vines across a path that was clear at dusk. A sapling I planted taller than the house by the morning. And the Pruners watching me.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "triana",
+      "stage": 1,
+      "open": "I grew up in Triana, {player}, across the river. My grandmother kept a courtyard full of pots, and when I was twelve she gave them all to me.",
+      "options": [
+        {
+          "text": "All of them?",
+          "reply": "Every one, and a geranium older than my mother. I cried for a week, and then I watered them.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Were you good at it?",
+          "reply": "I killed three in the first month. Then I learned to listen, and I haven't killed one since.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did your family think?",
+          "reply": "My brothers think I'm mad. My mother thinks I'm mad, and she's proud of it.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Maybe the forest just likes you.",
-     "reply": "Ay, maybe, that would be the nicest problem anyone's ever had.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_surge",
+      "stage": 2,
+      "open": "Everything I plant up here grows overnight, {player}, too big, too fast. And the whole forest is growing faster than anyone remembers. Some nights I'm frightened it started the day I arrived.",
+      "options": [
+        {
+          "text": "It's not your fault.",
+          "reply": "I want to believe you. I water that thought every morning, and some days it grows.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me what you've seen.",
+          "reply": "Vines across a path that was clear at dusk. A sapling I planted taller than the house by the morning. And the Pruners watching me.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Maybe the forest just likes you.",
+          "reply": "Ay, maybe, that would be the nicest problem anyone's ever had.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "I'll tell you a secret, {player}. I've got one seed left, from the oldest tree in the cathedral courtyard. I've been too frightened to plant it, in case it grows wild like everything else.",
+      "options": [
+        {
+          "text": "Plant it, I'll guard it.",
+          "reply": "Ay, carino, now the tears are coming. Si, we'll plant it together.",
+          "trust": 3
+        },
+        {
+          "text": "What if it does grow wild?",
+          "reply": "Then I'll prune it with my own hands. But I'd like you there when I find out.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. For a gardener, that means I'll always keep you green, whatever it costs, and I'll plant you something in every place we've been.",
+      "options": [
+        {
+          "text": "And I'll always water it.",
+          "reply": "Que bonito, in all the sky, nothing kinder has reached me.",
+          "trust": 3
+        },
+        {
+          "text": "Every place?",
+          "reply": "Every one, carino. You'll leave a trail of orange trees across the sky.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat in the garden and talked it out, {player}. It's healing nicely now.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a grudge is like bindweed, it chokes everything if you leave it.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a little. Like most things in a garden, it takes two to make a mess.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "I'll tell you a secret, {player}. I've got one seed left, from the oldest tree in the cathedral courtyard. I've been too frightened to plant it, in case it grows wild like everything else.",
-   "options": [
-    {
-     "text": "Plant it, I'll guard it.",
-     "reply": "Ay, carino, now the tears are coming. Si, we'll plant it together.",
-     "trust": 3
-    },
-    {
-     "text": "What if it does grow wild?",
-     "reply": "Then I'll prune it with my own hands. But I'd like you there when I find out.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me. For a gardener, that means I'll always keep you green, whatever it costs, and I'll plant you something in every place we've been.",
-   "options": [
-    {
-     "text": "And I'll always water it.",
-     "reply": "Que bonito, in all the sky, nothing kinder has reached me.",
-     "trust": 3
-    },
-    {
-     "text": "Every place?",
-     "reply": "Every one, carino. You'll leave a trail of orange trees across the sky.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat in the garden and talked it out, {player}. It's healing nicely now.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a grudge is like bindweed, it chokes everything if you leave it.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a little. Like most things in a garden, it takes two to make a mess.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
