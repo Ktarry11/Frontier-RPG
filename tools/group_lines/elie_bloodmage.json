@@ -1,279 +1,304 @@
 {
- "voice": "elie_bloodmage.voice.md",
- "arc": {
-  "shape": "rise",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Les amis, I've had patients faint at the sight of a cotton ball who kept their nerve better than this lot did today.",
-   "That fight looked like my first week at the clinic, everybody poking in the wrong place and apologising."
-  ],
-  "g_fire_back": [
-   "This from the one who fainted when I took his blood pressure. Not the blood, ya habibi, the blood pressure.",
-   "Ah, maalesh, fair, I'll allow it. Make a fist for me while you're feeling clever."
-  ],
-  "g_pile_on": [
-   "And they did it with their eyes closed, which I told them not to, doucement.",
-   "Voila, there it is, the story of the week, I'll tell it on Sunday."
-  ],
-  "g_peacemake": "Doucement, the two of you, breathe in, breathe out, nearly done. Nobody's arguing well while their pulse is like that.",
-  "g_take_side": "Sorry, but I'm with {name} on this. I checked, gently, and their reasoning holds.",
-  "g_left_out": "It's alright, carry on, les amis. The kit needs company too.",
-  "g_include": "Come, sit with me, there's room. I'll just check your colour, it's a habit, I promise it doesn't hurt.",
-  "g_bad_plan": "My plan is to tell them it's just a small scratch, and while they're relaxing, we hit them.",
-  "g_plan_yes": "Yalla, gently, let's go. I'll be right behind you with the kit.",
-  "g_plan_no": "No, I'm sorry, that's going to end with me patching up everyone. Let's find another way.",
-  "g_hype": "Steady, les amis, steady breaths, steady hands. I'll keep everybody's colour good, you just keep moving.",
-  "g_toast": "To everyone with a good colour tonight, les amis, which is all of you, so sante!",
-  "g_cheers": "Sante, and a glass of water for everybody first, please, then the wine.",
-  "g_quiet_line": "Well, that's one for the bandages.",
-  "g_after_wipe": "Everyone stay still for me, please, small breaths, nearly done. I'm coming round to each of you, one at a time.",
-  "g_crew": "You're my Sunday table now, les amis, all twenty of you, or however many we are. I'd cook for every one.",
-  "g_exasperated": "Les amis, please, I asked you to wait while I worked, and every single one of you moved.",
-  "g_love_sharp": "You see exactly where the problem is, {name}, and you say it kindly. That's a good healer's eye.",
-  "g_love_kind": "You calm frightened people without trying, {name}. Half my job is that, and you just do it.",
-  "g_love_funny": "You make the nervous ones laugh, {name}, and then it's done before they notice. You'd be wonderful at the clinic.",
-  "g_love_brave": "You walk into the dark first, {name}, and you never flinch. I sleep easier knowing that.",
-  "g_love_steady": "Not a tremble in you, {name}, even in the worst of it. I'd trust you with the tourniquet.",
-  "g_love_clever": "You see a thing once and you have it, {name}. Medical school would have loved you.",
-  "g_love_honest": "The truth, from you, {name}, even when it pinches. A healer can't work without it.",
-  "g_love_quiet": "You sit with people in silence, {name}, and it helps them more than any words, which is a rare gift.",
-  "g_love_fierce": "Nobody's ever a lost cause to you, {name}, not one. A healer worth the name is made of that.",
-  "g_love_warm": "You're like my mother's Sunday table, {name}, too much food, too many people, and everybody welcome.",
-  "g_loved": [
-   "Merci, that's very kind of you. I'll take it, gently.",
-   "Oh, ya habibi, you've gone and made me blush, and now my colour's wrong."
-  ],
-  "g_hate_sharp": "You can say the same thing without the blade, {name}. People heal faster when you're gentle.",
-  "g_hate_kind": "I'm fine, {name}, really, I'm the healer. Your fussing belongs with whoever's bleeding.",
-  "g_hate_funny": "Not now with the jokes, {name}, please, they're frightened. Jokes are for after.",
-  "g_hate_brave": "You rush in, {name}, again and again, and I'm the one who sews you back together.",
-  "g_hate_steady": "Sometimes you have to move, {name}, even if you're not sure. A vein doesn't wait for you to be certain.",
-  "g_hate_clever": "You explain blood to me, {name}? Ten years, a thousand arms, so please, let me work.",
-  "g_hate_honest": "Yes, I'm too gentle, {name}, I've heard. Gentle is why they asked for me.",
-  "g_hate_quiet": "Talk to me, {name}, please. I can't tell what's wrong if you won't say.",
-  "g_hate_fierce": "It's not a race, {name}. The ones who hurry the needle always miss the vein.",
-  "g_hate_warm": "You crowd the patients, {name}, very kindly, but they need room to breathe. Give them some air.",
-  "g_respect": "We won't ever be friends, {name}, I'm sorry. But you kept them off me while I worked, and that saved a life.",
-  "g_call_out": "Sorry, {name}, but that one was yours. You moved while I was working, and that's how a needle slips.",
-  "g_stung": "Ah, okay, that stung, like a missed vein, maalesh. I'll be sorting the kit.",
-  "g_concede": "I argued with you, {name}, and I shouldn't have. I turned it over carefully, and you were right.",
-  "g_nod": "Merci, and the same to you. Enough said, doucement.",
-  "g_callback_save": "When you hauled me clear, {name}, I was still holding someone's arm. You carried us both, and I never thanked you properly.",
-  "g_callback_clutch": "Only you and me upright, {name}, everyone else down, and you kept them off while I worked. We brought everybody back.",
-  "g_callback_callout": "After your scolding, {name}, I reorganised the whole kit, twice. It's never been tidier.",
-  "g_former_rivals": "At first I had you as one of the rough ones, {name}, quick hands and no care. I was wrong, and I'm glad.",
-  "g_changed": "I disagreed with a healer today, les amis, loudly, with everyone watching. I've never done that in my life.",
-  "g_unguarded": [
-   "Just you two, so. The first time I felt someone's blood move under my hand, I finished the job before I let myself be frightened.",
-   "Between us, I'm afraid of becoming the kind of bloodmage who hurts. It would be so easy."
-  ],
-  "g_clipped": "Okay, maalesh, never mind.",
-  "g_noticed_open": "Oh, a proper story, with a start and a finish, beautiful. Another one, please, while I check your arm.",
-  "arg_ask": [
-   "{player}, gently, which of us has it? Take a breath first.",
-   "Let {player} decide, and whoever loses holds the tourniquet tomorrow."
-  ],
-  "arg_backed_me": "Merci, {player}, truly. I wasn't sure, and now I am.",
-  "arg_backed_them": "Alright, {player}, maalesh. I'll mull it over quietly.",
-  "arg_stayed_out": "Good, {player}, keep clear. Raised voices raise pulses.",
-  "arg_always_their_side": "It's always them, {player}. I notice, it's my job to notice small things.",
-  "arg_wallflower": "Nobody's deciding, so, doucement, I'll decide, and then we move on.",
-  "arg_reject": "No, I'm sorry, {player}, not that one. I'll be patching up the result for a week.",
-  "arg_grumble": "Okay, I let it go, but it's going in the kit notes.",
-  "arg_settled": "Voila, settled, everybody's pulse is normal, and nobody needs me, which is perfect.",
-  "seen_listens": "You let the nervous ones ramble right to the end, {player}. That's very kind.",
-  "seen_truth": "Hard news, softly, that's how you give it, {player}. The hardest thing in medicine, and you just do it.",
-  "seen_jokes": "In the bad moments you get the nervous ones laughing, {player}, and it's over before they notice. That's my trick, and you're better at it.",
-  "seen_stays_out": "You stay out of the shouting, {player}. Wise, it's bad for everyone's pulse.",
-  "seen_biased": "The best of it goes to one person, {player}, week in, week out. In a clinic that's how the others stop trusting you.",
-  "seen_harsh": "You press people harder than they can always take, {player}, and some are hurting under the skin.",
-  "seed_right": "What you said when we'd all fallen, {player}, I wasn't ready for it. The same thing came round, and you were right.",
-  "seed_remember": "Your words sit with me while I'm cleaning the kit, {player}. No verdict from me yet.",
-  "seed_wrong": "Your method, {player}, I gave it a fair go. It didn't feel right in my hands, so it's my own way again.",
-  "talk_aftermath_near_death": "{player}, sit with me a moment, please. That one nearly got me, and I'm the one who's supposed to stay standing.",
-  "talk_aftermath_wipe": "Everyone went down, {player}, and nobody was left to heal. I keep looking for the moment I should have moved.",
-  "talk_aftermath_blame_self": "{name} needed me and I was elsewhere, {player}. I chose someone else, and they paid for it.",
-  "talk_aftermath_first_clear": "Everyone out, {player}, everyone with a good colour! Oh, I could cry, voila, I'm crying.",
-  "talk_development": "A question, {player}, if you'll let me. I told a healer they were wrong today, and I didn't apologise. Is that me growing up, or getting hard?",
-  "talk_relationship_hard_on": "I've been curt with {name}, {player}. Tired, I forget to be gentle, and gentle is all I've got.",
-  "talk_relationship_likes_me": "Am I a friend to {name}, {player}, or only the one who takes their blood?",
-  "talk_relationship_acting_off": "{name}'s colour is wrong, {player}, all week. Pale, tired, something under the skin.",
-  "talk_relationship_respect_hate": "{name} and I will never be friends, {player}. But in a bad fight, they've never once left me unguarded.",
-  "talk_confrontation_favour": "Gently, {player}, a small thing. The best of everything lands with {name}, and the others have noticed.",
-  "talk_confrontation_dislike": "{name} and I don't get on, {player}. Softly from me now is kinder than loudly in a fight.",
-  "talk_confrontation_risks": "Too much danger, {player}, too often. One day somebody will be hurt in a way I can't fix.",
-  "talk_confrontation_wrong": "I was unfair to {name}, {player}, and everyone heard me. Let me put it right.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I'm always at the back, and you never ask what I've seen there.",
-  "talk_confrontation_decided": "My things are with {name} now, {player}. Gladly given, if anyone had asked me first.",
-  "talk_lands_aftermath": "Merci, {player}, that helps. My colour's better already.",
-  "talk_lands_development": "Maybe, yes, maybe. Let me sit with it, gently.",
-  "talk_lands_relationship": "Fair, {player}, fair. A quiet word with them tomorrow, doucement.",
-  "talk_lands_confrontation": "Good, voila, it's settled.",
-  "talk_shrug_aftermath": "Maalesh, we'll see how tomorrow looks.",
-  "talk_shrug_development": "Possibly, {player}, possibly. Healing takes time.",
-  "talk_shrug_relationship": "In time, {player}, perhaps. Some patients need a while to trust the needle.",
-  "talk_shrug_confrontation": "Alright, if that's your view, {player}. Everyone's colour stays my business regardless.",
-  "talk_stings_aftermath": "That wasn't kind, {player}, not tonight.",
-  "talk_stings_development": "So I'm only the healer at the back to you. I'll remember that.",
-  "talk_stings_relationship": "That's unfair, {player}, and I think you know it.",
-  "talk_stings_confrontation": "Then we're done for tonight. I'll be with the kit.",
-  "talk_door_closed": "I'm tired now, {player}, doucement. I'll be in the upper halls, checking on everyone.",
-  "arc_cracks": "I trained a healer today, {player}, and she was rough, and I corrected her without apologising. I didn't know I could.",
-  "arc_turn": "I was always the gentle one, {player}, the one the nervous people asked for. Lately I'm also the one who knows what he's doing.",
-  "arc_become": "I'm a healer, les amis, not a phlebotomist who dreams. I know what I'm doing, and I say so.",
-  "arc_failed": "Never mind, {player}. I'm the gentle one at the back, and that's enough.",
-  "alt_turn": "When I heal, {player}, I can feel how easy it would be to do the other thing. I've started wondering what it's like.",
-  "alt_become": "I still heal, {player}. But I've hurt people too, with the same hands, and I don't feel as bad as I should.",
-  "g_roast_after": "Les amis, you still fight like my first week at the clinic, and I'd still heal every one of you first.",
-  "g_after_wipe_after": "Everyone stay still, I know what I'm doing. One at a time, and everyone gets up.",
-  "g_toast_after": "To the healers, les amis, all of us, and to everyone still breathing, sante!",
-  "g_crew_after": "You're my table, les amis, and I'm a healer at it, not just the boy with the needle.",
-  "g_quiet_line_after": "Well, I'll fix it, I know how.",
-  "g_loved_after": [
-   "Merci, really, I used to hand those back like a borrowed pen. This one I keep.",
-   "Oh, that's lovely. I'll keep that one close."
-  ],
-  "g_roast_alt_after": "Les amis, that was messy, and I fixed it, the fast way. Don't ask me which way that was.",
-  "g_after_wipe_alt_after": "Stay still for me, all of you, small breaths. I'll pull you up the fast way now. It's a little rough, sorry.",
-  "g_toast_alt_after": "To the blood, les amis. It does what I tell it now, and that's worth a drink.",
-  "g_crew_alt_after": "You're still my table, les amis. I just hear your heartbeats now, all of them, all the time.",
-  "g_quiet_line_alt_after": "Well, I'll take what I need.",
-  "g_loved_alt_after": [
-   "Merci, that's sweet of you. I'll take it gently, the way I used to.",
-   "Kind of you, really. I'll try to remember how it used to feel."
-  ],
-  "lately_lean": "Corrected a trainee healer this week, and didn't apologise first.",
-  "lately_lean_alt": "Heals quickly now, and looks at his hands for a while afterwards.",
-  "lately_set": "Gives orders in a fight now, gently, and people follow them.",
-  "lately_set_alt": "Lingers over the wounded a moment longer than the healing needs.",
-  "lately_done": "Runs the healing like a man who knows exactly what he's doing.",
-  "lately_done_alt": "Still gentle at the bedside, and quick, and a little too calm about blood.",
-  "lately_failed": "Back at the rear, gentle and apologetic, letting others decide."
- },
- "history": [
-  {
-   "id": "the_clinic",
-   "stage": 0,
-   "open": "Ten years drawing blood at a clinic in Achrafieh, {player}. The nervous ones always asked for me. Small scratch, make a fist, nearly done, and it was over before they noticed.",
-   "options": [
-    {
-     "text": "What was your trick?",
-     "reply": "A small joke, right at the moment the needle goes in. They laugh, and it's done, without fail.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Make a fist for me.",
-     "reply": "Ha, good, look at that vein, beautiful. You'd be a very easy patient.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Did you like the work?",
-     "reply": "I loved it. It's the first time anyone trusts you with something frightening, and you get to make it small.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "elie_bloodmage.voice.md",
+  "arc": {
+    "shape": "rise",
+    "alt": "slide"
   },
-  {
-   "id": "the_corniche",
-   "stage": 1,
-   "open": "Every evening in Beirut, {player}, I rode my old motorbike along the Corniche by the sea. It ran on spare parts and faith. I miss the sea more than anything.",
-   "options": [
-    {
-     "text": "We'll find you a sea.",
-     "reply": "Inshallah, someday, yes. I'm starting to forget what it sounds like, and that frightens me.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "Tell me about the motorbike.",
-     "reply": "Red, once, now mostly rust. It broke down every week, and I fixed it every week, and we loved each other.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "What does the sea sound like?",
-     "reply": "Like breathing, slow, in and out, all night. I used to fall asleep to it.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Les amis, I've had patients faint at the sight of a cotton ball who kept their nerve better than this lot did today.",
+      "That fight looked like my first week at the clinic, everybody poking in the wrong place and apologising."
+    ],
+    "g_fire_back": [
+      "This from the one who fainted when I took his blood pressure. Not the blood, ya habibi, the blood pressure.",
+      "Ah, maalesh, fair, I'll allow it. Make a fist for me while you're feeling clever."
+    ],
+    "g_pile_on": [
+      "And they did it with their eyes closed, which I told them not to, doucement.",
+      "Voila, there it is, the story of the week, I'll tell it on Sunday."
+    ],
+    "g_peacemake": "Doucement, the two of you, breathe in, breathe out, nearly done. Nobody's arguing well while their pulse is like that.",
+    "g_take_side": "Sorry, but I'm with {name} on this. I checked, gently, and their reasoning holds.",
+    "g_left_out": "It's alright, carry on, les amis. The kit needs company too.",
+    "g_include": "Come, sit with me, there's room. I'll just check your colour, it's a habit, I promise it doesn't hurt.",
+    "g_bad_plan": "My plan is to tell them it's just a small scratch, and while they're relaxing, we hit them.",
+    "g_plan_yes": "Yalla, gently, let's go. I'll be right behind you with the kit.",
+    "g_plan_no": "No, I'm sorry, that's going to end with me patching up everyone. Let's find another way.",
+    "g_hype": "Steady, les amis, steady breaths, steady hands. I'll keep everybody's colour good, you just keep moving.",
+    "g_toast": "To everyone with a good colour tonight, les amis, which is all of you, so sante!",
+    "g_cheers": "Sante, and a glass of water for everybody first, please, then the wine.",
+    "g_quiet_line": "Well, that's one for the bandages.",
+    "g_after_wipe": "Everyone stay still for me, please, small breaths, nearly done. I'm coming round to each of you, one at a time.",
+    "g_crew": "You're my Sunday table now, les amis, all twenty of you, or however many we are. I'd cook for every one.",
+    "g_exasperated": "Les amis, please, I asked you to wait while I worked, and every single one of you moved.",
+    "g_love_sharp": "You see exactly where the problem is, {name}, and you say it kindly. That's a good healer's eye.",
+    "g_love_kind": "You calm frightened people without trying, {name}. Half my job is that, and you just do it.",
+    "g_love_funny": "You make the nervous ones laugh, {name}, and then it's done before they notice. You'd be wonderful at the clinic.",
+    "g_love_brave": "You walk into the dark first, {name}, and you never flinch. I sleep easier knowing that.",
+    "g_love_steady": "Not a tremble in you, {name}, even in the worst of it. I'd trust you with the tourniquet.",
+    "g_love_clever": "You see a thing once and you have it, {name}. Medical school would have loved you.",
+    "g_love_honest": "The truth, from you, {name}, even when it pinches. A healer can't work without it.",
+    "g_love_quiet": "You sit with people in silence, {name}, and it helps them more than any words, which is a rare gift.",
+    "g_love_fierce": "Nobody's ever a lost cause to you, {name}, not one. A healer worth the name is made of that.",
+    "g_love_warm": "You're like my mother's Sunday table, {name}, too much food, too many people, and everybody welcome.",
+    "g_loved": [
+      "Merci, that's very kind of you. I'll take it, gently.",
+      "Oh, ya habibi, you've gone and made me blush, and now my colour's wrong."
+    ],
+    "g_hate_sharp": "You can say the same thing without the blade, {name}. People heal faster when you're gentle.",
+    "g_hate_kind": "I'm fine, {name}, really, I'm the healer. Your fussing belongs with whoever's bleeding.",
+    "g_hate_funny": "Not now with the jokes, {name}, please, they're frightened. Jokes are for after.",
+    "g_hate_brave": "You rush in, {name}, again and again, and I'm the one who sews you back together.",
+    "g_hate_steady": "Sometimes you have to move, {name}, even if you're not sure. A vein doesn't wait for you to be certain.",
+    "g_hate_clever": "You explain blood to me, {name}? Ten years, a thousand arms, so please, let me work.",
+    "g_hate_honest": "Yes, I'm too gentle, {name}, I've heard. Gentle is why they asked for me.",
+    "g_hate_quiet": "Talk to me, {name}, please. I can't tell what's wrong if you won't say.",
+    "g_hate_fierce": "It's not a race, {name}. The ones who hurry the needle always miss the vein.",
+    "g_hate_warm": "You crowd the patients, {name}, very kindly, but they need room to breathe. Give them some air.",
+    "g_respect": "We won't ever be friends, {name}, I'm sorry. But you kept them off me while I worked, and that saved a life.",
+    "g_call_out": "Sorry, {name}, but that one was yours. You moved while I was working, and that's how a needle slips.",
+    "g_stung": "Ah, okay, that stung, like a missed vein, maalesh. I'll be sorting the kit.",
+    "g_concede": "I argued with you, {name}, and I shouldn't have. I turned it over carefully, and you were right.",
+    "g_nod": "Merci, and the same to you. Enough said, doucement.",
+    "g_callback_save": "When you hauled me clear, {name}, I was still holding someone's arm. You carried us both, and I never thanked you properly.",
+    "g_callback_clutch": "Only you and me upright, {name}, everyone else down, and you kept them off while I worked. We brought everybody back.",
+    "g_callback_callout": "After your scolding, {name}, I reorganised the whole kit, twice. It's never been tidier.",
+    "g_former_rivals": "At first I had you as one of the rough ones, {name}, quick hands and no care. I was wrong, and I'm glad.",
+    "g_changed": "I disagreed with a healer today, les amis, loudly, with everyone watching. I've never done that in my life.",
+    "g_unguarded": [
+      "Just you two, so. The first time I felt someone's blood move under my hand, I finished the job before I let myself be frightened.",
+      "Between us, I'm afraid of becoming the kind of bloodmage who hurts. It would be so easy."
+    ],
+    "g_clipped": "Okay, maalesh, never mind.",
+    "g_noticed_open": "Oh, a proper story, with a start and a finish, beautiful. Another one, please, while I check your arm.",
+    "arg_ask": [
+      "{player}, gently, which of us has it? Take a breath first.",
+      "Let {player} decide, and whoever loses holds the tourniquet tomorrow."
+    ],
+    "arg_backed_me": "Merci, {player}, truly. I wasn't sure, and now I am.",
+    "arg_backed_them": "Alright, {player}, maalesh. I'll mull it over quietly.",
+    "arg_stayed_out": "Good, {player}, keep clear. Raised voices raise pulses.",
+    "arg_always_their_side": "It's always them, {player}. I notice, it's my job to notice small things.",
+    "arg_wallflower": "Nobody's deciding, so, doucement, I'll decide, and then we move on.",
+    "arg_reject": "No, I'm sorry, {player}, not that one. I'll be patching up the result for a week.",
+    "arg_grumble": "Okay, I let it go, but it's going in the kit notes.",
+    "arg_settled": "Voila, settled, everybody's pulse is normal, and nobody needs me, which is perfect.",
+    "seen_listens": "You let the nervous ones ramble right to the end, {player}. That's very kind.",
+    "seen_truth": "Hard news, softly, that's how you give it, {player}. The hardest thing in medicine, and you just do it.",
+    "seen_jokes": "In the bad moments you get the nervous ones laughing, {player}, and it's over before they notice. That's my trick, and you're better at it.",
+    "seen_stays_out": "You stay out of the shouting, {player}. Wise, it's bad for everyone's pulse.",
+    "seen_biased": "The best of it goes to one person, {player}, week in, week out. In a clinic that's how the others stop trusting you.",
+    "seen_harsh": "You press people harder than they can always take, {player}, and some are hurting under the skin.",
+    "seed_right": "What you said when we'd all fallen, {player}, I wasn't ready for it. The same thing came round, and you were right.",
+    "seed_remember": "Your words sit with me while I'm cleaning the kit, {player}. No verdict from me yet.",
+    "seed_wrong": "Your method, {player}, I gave it a fair go. It didn't feel right in my hands, so it's my own way again.",
+    "talk_aftermath_near_death": "{player}, sit with me a moment, please. That one nearly got me, and I'm the one who's supposed to stay standing.",
+    "talk_aftermath_wipe": "Everyone went down, {player}, and nobody was left to heal. I keep looking for the moment I should have moved.",
+    "talk_aftermath_blame_self": "{name} needed me and I was elsewhere, {player}. I chose someone else, and they paid for it.",
+    "talk_aftermath_first_clear": "Everyone out, {player}, everyone with a good colour! Oh, I could cry, voila, I'm crying.",
+    "talk_development": "A question, {player}, if you'll let me. I told a healer they were wrong today, and I didn't apologise. Is that me growing up, or getting hard?",
+    "talk_relationship_hard_on": "I've been curt with {name}, {player}. Tired, I forget to be gentle, and gentle is all I've got.",
+    "talk_relationship_likes_me": "Am I a friend to {name}, {player}, or only the one who takes their blood?",
+    "talk_relationship_acting_off": "{name}'s colour is wrong, {player}, all week. Pale, tired, something under the skin.",
+    "talk_relationship_respect_hate": "{name} and I will never be friends, {player}. But in a bad fight, they've never once left me unguarded.",
+    "talk_confrontation_favour": "Gently, {player}, a small thing. The best of everything lands with {name}, and the others have noticed.",
+    "talk_confrontation_dislike": "{name} and I don't get on, {player}. Softly from me now is kinder than loudly in a fight.",
+    "talk_confrontation_risks": "Too much danger, {player}, too often. One day somebody will be hurt in a way I can't fix.",
+    "talk_confrontation_wrong": "I was unfair to {name}, {player}, and everyone heard me. Let me put it right.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I'm always at the back, and you never ask what I've seen there.",
+    "talk_confrontation_decided": "My things are with {name} now, {player}. Gladly given, if anyone had asked me first.",
+    "talk_lands_aftermath": "Merci, {player}, that helps. My colour's better already.",
+    "talk_lands_development": "Maybe, yes, maybe. Let me sit with it, gently.",
+    "talk_lands_relationship": "Fair, {player}, fair. A quiet word with them tomorrow, doucement.",
+    "talk_lands_confrontation": "Good, voila, it's settled.",
+    "talk_shrug_aftermath": "Maalesh, we'll see how tomorrow looks.",
+    "talk_shrug_development": "Possibly, {player}, possibly. Healing takes time.",
+    "talk_shrug_relationship": "In time, {player}, perhaps. Some patients need a while to trust the needle.",
+    "talk_shrug_confrontation": "Alright, if that's your view, {player}. Everyone's colour stays my business regardless.",
+    "talk_stings_aftermath": "That wasn't kind, {player}, not tonight.",
+    "talk_stings_development": "So I'm only the healer at the back to you. I'll remember that.",
+    "talk_stings_relationship": "That's unfair, {player}, and I think you know it.",
+    "talk_stings_confrontation": "Then we're done for tonight. I'll be with the kit.",
+    "talk_door_closed": "I'm tired now, {player}, doucement. I'll be in the upper halls, checking on everyone.",
+    "arc_cracks": "I trained a healer today, {player}, and she was rough, and I corrected her without apologising. I didn't know I could.",
+    "arc_turn": "I was always the gentle one, {player}, the one the nervous people asked for. Lately I'm also the one who knows what he's doing.",
+    "arc_become": "I'm a healer, les amis, not a phlebotomist who dreams. I know what I'm doing, and I say so.",
+    "arc_failed": "Never mind, {player}. I'm the gentle one at the back, and that's enough.",
+    "alt_turn": "When I heal, {player}, I can feel how easy it would be to do the other thing. I've started wondering what it's like.",
+    "alt_become": "I still heal, {player}. But I've hurt people too, with the same hands, and I don't feel as bad as I should.",
+    "g_roast_after": "Les amis, you still fight like my first week at the clinic, and I'd still heal every one of you first.",
+    "g_after_wipe_after": "Everyone stay still, I know what I'm doing. One at a time, and everyone gets up.",
+    "g_toast_after": "To the healers, les amis, all of us, and to everyone still breathing, sante!",
+    "g_crew_after": "You're my table, les amis, and I'm a healer at it, not just the boy with the needle.",
+    "g_quiet_line_after": "Well, I'll fix it, I know how.",
+    "g_loved_after": [
+      "Merci, really, I used to hand those back like a borrowed pen. This one I keep.",
+      "Oh, that's lovely. I'll keep that one close."
+    ],
+    "g_roast_alt_after": "Les amis, that was messy, and I fixed it, the fast way. Don't ask me which way that was.",
+    "g_after_wipe_alt_after": "Stay still for me, all of you, small breaths. I'll pull you up the fast way now. It's a little rough, sorry.",
+    "g_toast_alt_after": "To the blood, les amis. It does what I tell it now, and that's worth a drink.",
+    "g_crew_alt_after": "You're still my table, les amis. I just hear your heartbeats now, all of them, all the time.",
+    "g_quiet_line_alt_after": "Well, I'll take what I need.",
+    "g_loved_alt_after": [
+      "Merci, that's sweet of you. I'll take it gently, the way I used to.",
+      "Kind of you, really. I'll try to remember how it used to feel."
+    ],
+    "lately_lean": "Corrected a trainee healer this week, and didn't apologise first.",
+    "lately_lean_alt": "Heals quickly now, and looks at his hands for a while afterwards.",
+    "lately_set": "Gives orders in a fight now, gently, and people follow them.",
+    "lately_set_alt": "Lingers over the wounded a moment longer than the healing needs.",
+    "lately_done": "Runs the healing like a man who knows exactly what he's doing.",
+    "lately_done_alt": "Still gentle at the bedside, and quick, and a little too calm about blood.",
+    "lately_failed": "Back at the rear, gentle and apologetic, letting others decide.",
+    "talk_re_aftermath_comfort": "Merci, {player}, that helps, voila. Everyone still has colour, and that's what matters.",
+    "talk_re_aftermath_tough": "Doucement, {player}, doucement. Let me catch my breath before the lessons.",
+    "talk_re_aftermath_joke": "Ha, small scratch, eh? Okay, that made me smile, merci.",
+    "talk_re_aftermath_honest": "I'll tell you, yes. I should have moved at the second room, and I waited too long.",
+    "talk_re_aftermath_listen": "Nothing to tell yet, ya habibi. Give me your arm, let me check you, and we'll talk.",
+    "talk_re_clear_comfort": "Merci, I will, les amis! Maybe a little arak, if anybody has it.",
+    "talk_re_clear_tough": "Doucement, {player}, let us have tonight before the lessons start again.",
+    "talk_re_clear_joke": "Ha, a bigger bag, and I'll bring the needle kit, just in case.",
+    "talk_re_clear_honest": "Merci, {player}, but everyone did their part. Like a good clinic.",
+    "talk_re_clear_listen": "When everyone came out and I didn't have to find a single vein. Voila, perfect day.",
+    "talk_re_development_comfort": "Merci, {player}, that's kind of you. Lighter, yes, maybe.",
+    "talk_re_development_tough": "Own it, just like that? Doucement, {player}, I'm still learning.",
+    "talk_re_development_joke": "Ha, the fire's warm, and I miss the sea. Let me have this.",
+    "talk_re_development_honest": "Like finding the vein on the first try, after years of missing. Small, but sure.",
+    "talk_re_development_listen": "Merci for the time. Maybe I'm more sure of myself as a healer now, voila.",
+    "talk_re_relationship_comfort": "Merci, {player}, that helps. With {name}, doucement, then.",
+    "talk_re_relationship_tough": "Straight to {name}, eh? Doucement, but okay, a quiet word tomorrow.",
+    "talk_re_relationship_joke": "Ha, that's funny, {player}! {name} would smile at that, I think.",
+    "talk_re_relationship_honest": "You see {name} and me clearly, {player}, and it's fair.",
+    "talk_re_relationship_listen": "{name} and I are two patients who don't like the same needle, voila.",
+    "talk_re_confrontation_comfort": "Merci, {player}, that's what I needed, voila.",
+    "talk_re_confrontation_tough": "Your decision, then, and I accept it. The kit needs sorting anyway, doucement.",
+    "talk_re_confrontation_joke": "Ha, okay, you got me, {player}. Maalesh, it's forgotten.",
+    "talk_re_confrontation_honest": "Merci, that's honest, and I appreciate it.",
+    "talk_re_confrontation_listen": "My side is simple, les amis. Nobody in my clinic waits longer because of who they are."
   },
-  {
-   "id": "the_table",
-   "stage": 2,
-   "open": "My father died when I was nine, {player}. My mother raised the three of us on a seamstress's wage, and every Sunday she cooked for twenty. I think that's where the gentleness comes from.",
-   "options": [
+  "history": [
     {
-     "text": "She sounds remarkable.",
-     "reply": "She is, completely. A tiny woman, feeding twenty people with nothing, and nobody ever left hungry.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_clinic",
+      "stage": 0,
+      "open": "Ten years drawing blood at a clinic in Achrafieh, {player}. The nervous ones always asked for me. Small scratch, make a fist, nearly done, and it was over before they noticed.",
+      "options": [
+        {
+          "text": "What was your trick?",
+          "reply": "A small joke, right at the moment the needle goes in. They laugh, and it's done, without fail.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Make a fist for me.",
+          "reply": "Ha, good, look at that vein, beautiful. You'd be a very easy patient.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Did you like the work?",
+          "reply": "I loved it. It's the first time anyone trusts you with something frightening, and you get to make it small.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Do you remember your father?",
-     "reply": "Only a little now. His laugh, and his hands, and that he was gentle too. Maybe that's where it really comes from.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_corniche",
+      "stage": 1,
+      "open": "Every evening in Beirut, {player}, I rode my old motorbike along the Corniche by the sea. It ran on spare parts and faith. I miss the sea more than anything.",
+      "options": [
+        {
+          "text": "We'll find you a sea.",
+          "reply": "Inshallah, someday, yes. I'm starting to forget what it sounds like, and that frightens me.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "Tell me about the motorbike.",
+          "reply": "Red, once, now mostly rust. It broke down every week, and I fixed it every week, and we loved each other.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "What does the sea sound like?",
+          "reply": "Like breathing, slow, in and out, all night. I used to fall asleep to it.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll cook for twenty one day.",
-     "reply": "I'd love that, truly. A Sunday table, here, as long as it needs to be.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_table",
+      "stage": 2,
+      "open": "My father died when I was nine, {player}. My mother raised the three of us on a seamstress's wage, and every Sunday she cooked for twenty. I think that's where the gentleness comes from.",
+      "options": [
+        {
+          "text": "She sounds remarkable.",
+          "reply": "She is, completely. A tiny woman, feeding twenty people with nothing, and nobody ever left hungry.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Do you remember your father?",
+          "reply": "Only a little now. His laugh, and his hands, and that he was gentle too. Maybe that's where it really comes from.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "You'll cook for twenty one day.",
+          "reply": "I'd love that, truly. A Sunday table, here, as long as it needs to be.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so here it is, {player}. I was saving for medical school in Montpellier for six years. Every time I got close, something happened. I never quite had enough.",
+      "options": [
+        {
+          "text": "You're a healer now anyway.",
+          "reply": "I know, and that's the strangest part. The dream came true, just not the way I planned.",
+          "trust": 3
+        },
+        {
+          "text": "Six years is a long time.",
+          "reply": "Six long years, yes. I'm afraid I'll always be saving for something I never get. You make me less afraid of that.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, {player}, that's a beautiful thing. At my mother's table, it would mean the seat next to her, the one she saves for whoever needs feeding most.",
+      "options": [
+        {
+          "text": "I'll take the seat.",
+          "reply": "Good, and you'll eat everything, she'd insist. I insist too.",
+          "trust": 3
+        },
+        {
+          "text": "And I'll take you to the sea.",
+          "reply": "Oh, would you? Then it's a promise between us, and I'll remind you, gently.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I talked it through, {player}, over tea, very calmly. It's better now.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "So am I, very. Bad feeling is like a bruise, it hurts every time you touch it.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised first?",
+          "reply": "Both of us, at once, and then we laughed, and that was that.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so here it is, {player}. I was saving for medical school in Montpellier for six years. Every time I got close, something happened. I never quite had enough.",
-   "options": [
-    {
-     "text": "You're a healer now anyway.",
-     "reply": "I know, and that's the strangest part. The dream came true, just not the way I planned.",
-     "trust": 3
-    },
-    {
-     "text": "Six years is a long time.",
-     "reply": "Six long years, yes. I'm afraid I'll always be saving for something I never get. You make me less afraid of that.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, {player}, that's a beautiful thing. At my mother's table, it would mean the seat next to her, the one she saves for whoever needs feeding most.",
-   "options": [
-    {
-     "text": "I'll take the seat.",
-     "reply": "Good, and you'll eat everything, she'd insist. I insist too.",
-     "trust": 3
-    },
-    {
-     "text": "And I'll take you to the sea.",
-     "reply": "Oh, would you? Then it's a promise between us, and I'll remind you, gently.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I talked it through, {player}, over tea, very calmly. It's better now.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "So am I, very. Bad feeling is like a bruise, it hurts every time you touch it.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised first?",
-     "reply": "Both of us, at once, and then we laughed, and that was that.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
