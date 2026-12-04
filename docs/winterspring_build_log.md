@@ -73,3 +73,7 @@ face-first into every wall, and not obvious either.
 
 - `tools/build_winterspring_people.py`: the 16 people out in the four zones (Timbermaw at the post and the Deeps' door, Starfall's sentinel and druid, Sabine at the springs, the owls' druid, June Tetlichi of Fort McPherson on the muskeg, the Watchers at Frostwhisper and Darkwhisper, Mattie Kaye at the Trapline, Eske Halvard at the glacier, Tomas Quispe at the Glacier Foot, Vael Frostquill at Mazthoril, Aeris Greenwarden at the Hyjal border).
 - Wade Lindgren at the Trapline (58,108) and Ximena Huaman at the Glacier Foot (102,90), pinned in `tools/build_sheet5_recruits.py`. The builder is stale for the other recruits (their prose has moved on), so only these two records and kits were merged into the data; the rest was left alone.
+
+## Secrets (4 Dec 2026)
+
+- `tools/build_winterspring_secrets.py`: 14 hidden caches (three on each open map, two in Everlook). Taken only where the way in sits by something that draws the eye (a path that ends, a shore, a lone landmark), deepest first. Placed blind; counts only.
