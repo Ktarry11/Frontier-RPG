@@ -284,7 +284,7 @@ CONSUMABLE = ("elixirs", {
     "description": ("A goblin tonic that tastes like hot pennies and keeps you warm for hours. +25 Stamina for 30 "
                     "minutes. Guardian elixir: one at a time."),
     "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 52,
-    "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 0, "sell_price": 90, "buff_category": "guardian",
+    "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 9000, "sell_price": 90, "buff_category": "guardian",
     "stat_bonuses": {"stamina": 25},
 })
 HONORED_SUPPLIES = ["flask_mending"]
@@ -480,6 +480,11 @@ def main():
     for path, d in docs.items():
         path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_market()
+    # the authored numbers go through the game's one item curve, like every other item (tools/curve_pass.py skips the
+    # protected files on its own)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   stdout=subprocess.DEVNULL)
     print(f"Everlook: {made} created, {moved} moved ({len(VENDORS) + len(AMBIENT)} people and a mailbox); the "
           f"faction with 7 blues, 3 epics, 2 recipes, 2 patterns and a supply")
     return 0
