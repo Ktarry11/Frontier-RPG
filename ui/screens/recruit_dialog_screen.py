@@ -203,7 +203,7 @@ class RecruitDialogScreen(BaseScreen):
         self.joined = True
 
     def render(self, screen):
-        _bd.fill(screen, "tavern", (10, 10, 15))
+        _bd.fill(screen, _bd.talk_for(self), (10, 10, 15))
 
         self.renderer.draw_text(screen, self.recruit.name, (40, 30), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(

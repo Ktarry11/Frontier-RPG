@@ -9,7 +9,10 @@ claude/ui_background_prompts.md.
 Keys: cb_world, cb_craft, cb_gather, cb_heroic, cb_timewalk, cb_quartermaster (the callboard); menu_desk,
 menu_armoury, menu_shop, menu_workshop, menu_archive, menu_camp (the menus); shop_orc, shop_forsaken, shop_tribal,
 shop_goblin, shop_dwarf, shop_aetherian (vendors by town); craft_forge, craft_loom, craft_still, craft_arcane, wilds,
-tavern.
+tavern; shop_druid, shop_furbolg, shop_troll, shop_argent, shop_liquidator, shop_wreck (more town shops); talk_campfire,
+talk_rain, talk_ship, talk_rooftop (recruit talks, in rotation with the tavern), inn_room, spirit_rest (waiting on
+screens of their own); class_martial, class_arcane, class_nature, class_shadow, class_holy, class_elements (talents by
+class family, and the totem screen).
 """
 import os
 
@@ -28,6 +31,12 @@ FALLBACK = {
     "craft_arcane": "menu_workshop", "wilds": "menu_camp", "tavern": "menu_desk",
     "cb_craft": "cb_world", "cb_gather": "cb_world", "cb_heroic": "cb_world", "cb_timewalk": "cb_world",
     "cb_quartermaster": "menu_shop",
+    "shop_druid": "menu_shop", "shop_furbolg": "shop_tribal", "shop_troll": "shop_tribal", "shop_argent": "menu_shop",
+    "shop_liquidator": "shop_forsaken", "shop_wreck": "shop_aetherian",
+    "talk_campfire": "tavern", "talk_rain": "tavern", "talk_ship": "tavern", "talk_rooftop": "tavern",
+    "inn_room": "tavern", "spirit_rest": "menu_camp",
+    "class_martial": "menu_armoury", "class_arcane": "menu_armoury", "class_nature": "menu_armoury",
+    "class_shadow": "menu_armoury", "class_holy": "menu_armoury", "class_elements": "wilds",
 }
 #: which trade's station each profession stands at
 TRADE_STATION = {
@@ -41,16 +50,26 @@ TRADE_STATION = {
 #: which shop a vendor's town uses, by the town's zone key
 TOWN_SHOP = {
     "shop_orc": ("orgrimmar", "razor_hill", "crossroads", "valley_of_trials", "durotar", "camp_taurajo",
-                 "southern_barrens", "northern_barrens", "central_barrens", "splintertree_post"),
-    "shop_forsaken": ("undercity", "brill", "sepulcher", "bulwark", "aridens_watch", "tarren_mill", "deathknell",
-                      "western_plaguelands_south", "silverpine_north", "silverpine_south"),
-    "shop_tribal": ("thunder_bluff", "freewind_post", "echo_isles", "sen_jin_village", "timbermaw_hold",
-                    "mulgore", "camp_mojache", "grom_gol"),
+                 "southern_barrens", "northern_barrens", "central_barrens", "splintertree_post", "hammerfall",
+                 "sun_rock_retreat", "zeppelin_tower"),
+    "shop_forsaken": ("undercity", "brill", "sepulcher", "bulwark", "tarren_mill", "deathknell",
+                      "western_plaguelands_south", "silverpine_north", "silverpine_south", "undercity_zeppelin_tower",
+                      "western_hillsbrad", "fenris_isle"),
+    "shop_tribal": ("thunder_bluff", "freewind_post", "mulgore", "camp_mojache", "southern_thousand_needles",
+                    "eclipsed_taurajo"),
     "shop_goblin": ("booty_bay", "ratchet", "talrendis_landing", "steamwheedle_port", "gadgetzan", "glittervein",
-                    "tempest_shallows"),
+                    "tempest_shallows", "shimmering_flats", "northern_tanaris"),
     "shop_dwarf": ("onyxhollow", "cinderwharf", "ashclaim_landing", "black_strand"),
-    "shop_aetherian": ("aurelion", "halcyon_rest", "keelstone", "lastlight", "lenswatch", "dawnspear_wreck",
+    "shop_aetherian": ("aurelion", "halcyon_rest", "keelstone", "lastlight", "lenswatch",
                        "celestial_expanse", "anchorfields", "fading_firmament"),
+    "shop_druid": ("moonglade", "emerald_sanctuary", "morlos_aren", "talonbranch_glade", "amberleaf_glade",
+                   "world-root_hollow", "feathermoon_stronghold", "astranaar", "ashenvale_east", "north_felwood"),
+    "shop_furbolg": ("timbermaw_hold", "timbermaw_tunnel"),
+    "shop_troll": ("echo_isles", "sen_jin_village", "sen_jin", "grom_gol", "gromgol", "northern_stranglethorn",
+                   "central_stranglethorn"),
+    "shop_argent": ("lights_hope_chapel", "lights_hope", "pale_watch"),
+    "shop_liquidator": ("aridens_watch",),
+    "shop_wreck": ("dawnspear_wreck",),
 }
 _ZONE_SHOP = {z: k for k, zs in TOWN_SHOP.items() for z in zs}
 _CACHE = {}
@@ -59,6 +78,45 @@ _CACHE = {}
 def shop_for(zone_key):
     """The vendor background for a town."""
     return _ZONE_SHOP.get(zone_key or "", "menu_shop")
+
+
+#: talents by the class's family (the shaman's own shrine doubles as the totem screen)
+CLASS_FAMILY = {
+    "class_martial": ("warrior", "rogue", "hunter", "barbarian", "guardian", "ranger", "witch_hunter", "tinker"),
+    "class_arcane": ("mage", "chronomancer", "runemaster", "starcaller", "pyromancer"),
+    "class_nature": ("druid", "primalist", "venomancer", "witch_doctor"),
+    "class_shadow": ("warlock", "necromancer", "bloodmage", "cultist", "felsworn", "reaper", "knight_of_xoroth"),
+    "class_holy": ("paladin", "priest", "templar", "sun_cleric"),
+    "class_elements": ("shaman", "stormbringer"),
+}
+_CLASS_BG = {c: k for k, cs in CLASS_FAMILY.items() for c in cs}
+#: recruit talks move about, so a heart-to-heart isn't always at the same table
+TALK_SCENES = ("tavern", "talk_campfire", "talk_rain", "talk_ship", "talk_rooftop")
+_LAST_TALK = [None]
+
+
+def class_bg(char_class):
+    from core.class_names import class_key
+    return _CLASS_BG.get(class_key(char_class), "menu_armoury")
+
+
+def talk_scene():
+    """A place for a talk: any of TALK_SCENES but the one used last time."""
+    import random
+    pool = [k for k in TALK_SCENES if k != _LAST_TALK[0]]
+    _LAST_TALK[0] = random.choice(pool)
+    return _LAST_TALK[0]
+
+
+def talk_for(owner):
+    """The talk scene for a screen: a fresh pick each time it's opened (a gap in drawing means it was away), held
+    while it stays up."""
+    now = pygame.time.get_ticks()
+    last = getattr(owner, "_talk_drawn", None)
+    if last is None or now - last > 1500 or not getattr(owner, "_talk_bg", None):
+        owner._talk_bg = talk_scene()
+    owner._talk_drawn = now
+    return owner._talk_bg
 
 
 def _painting(key):

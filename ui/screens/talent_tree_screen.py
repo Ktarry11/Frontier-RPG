@@ -434,7 +434,7 @@ class TalentTreeScreen:
             return
         
         # Draw background
-        _bd.fill(surface, "menu_armoury", self.color_bg)
+        _bd.fill(surface, _bd.class_bg(getattr(self.character, "char_class", "")), self.color_bg)
 
         # Recompute layout if it has not been fitted for this tree yet
         # (e.g. the tree was set directly rather than via set_current_tree).

@@ -252,7 +252,7 @@ class BondTestScreen(BaseScreen):
     # ------------------------------------------------------------ drawing
     def render(self, screen):
         from world.bond_manager import STAGE_NAMES, THRESHOLDS, STAGES
-        _bd.fill(screen, "tavern", (12, 12, 18))
+        _bd.fill(screen, _bd.talk_for(self), (12, 12, 18))
         self.rects = []
         bm = self._bm()
         self.renderer.draw_text(screen, "Friendship Test", (30, 24), size="large", color=COLOR_GOLD)
