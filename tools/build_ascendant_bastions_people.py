@@ -37,7 +37,7 @@ M, F = "male", "female"
 SERVICES = {"ab_skiffmaster": ["flight"], "dw_steward": ["inn"]}
 FLIGHT_NODES = [
     ("ascendant_bastions", {"name": "Dawnspear Wreck", "zone": DW.NAME, "master": "ab_skiffmaster", "pos": [-12, 112],
-                            "continent": "eastern_kingdoms"}),
+                            "continent": "caelora"}),
 ]
 
 FOOD = ["meal_saltback_roast", "hunters_brace_platter", "drink_deepwell_cordial", "cook_flour", "cook_spice",

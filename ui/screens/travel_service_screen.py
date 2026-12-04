@@ -319,7 +319,9 @@ class TravelServiceScreen(BaseScreen):
         if node is None or node_id not in travel.known_nodes:
             return self._say("You haven't discovered that flight path.", RED)
         if not travel.can_fly_between(here, node_id):
-            return self._say("There is no flight path across the sea.", RED)
+            return self._say("There is no flight path across the sea." if travel.continent_of(here) != "caelora"
+                             and travel.continent_of(node_id) != "caelora"
+                             else "The skiffs don't fly between the sky and the ground.", RED)
         cost = travel.flight_cost(here, node_id) if here else 0
         hours = travel.flight_hours(here, node_id) if here else 0.0
         if self._copper() < cost:
@@ -375,8 +377,11 @@ class TravelServiceScreen(BaseScreen):
     def render(self, screen):
         _bd.fill(screen, "menu_camp", (10, 10, 15))
         title = self.TITLES.get(self.kind, "Travel")
-        if self.kind == "flight" and get_travel_manager().continent_of(self._current_node()) == "eastern_kingdoms":
+        _cont = get_travel_manager().continent_of(self._current_node()) if self.kind == "flight" else None
+        if _cont == "eastern_kingdoms":
             title = "Forsaken Bat Handler"
+        elif _cont == "caelora":
+            title = "Skiffmaster"
         self.renderer.draw_text(screen, getattr(self.npc, "name", title), (40, 24), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(screen, title, (40, 62), color=GREY)
         self.renderer.draw_text(screen, f"Your gold: {format_copper(self._copper())}", (SCREEN_WIDTH - 340, 30),

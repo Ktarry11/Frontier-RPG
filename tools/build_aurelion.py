@@ -28,9 +28,10 @@ from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
 
-SERVICES = {"au_innkeeper": ["inn"], "au_flight_master": ["flight"], "au_auctioneer": ["auction"]}
+SERVICES = {"au_innkeeper": ["inn"], "au_flight_master": ["flight"], "au_auctioneer": ["auction"],
+            "au_stablemaster": ["mounts", "riding"]}
 FLIGHT_NODE = ("aurelion", {"name": "Aurelion", "zone": AU.NAME, "master": "au_flight_master", "pos": [-20, 120],
-                            "continent": "eastern_kingdoms"})
+                            "continent": "caelora"})
 CLASS_TRAINER = "ct_aurelion"
 TRAINERS = {
     "pt_au_forge": ["mining", "blacksmithing"],
@@ -82,6 +83,10 @@ AMBIENT = {
     "au_auctioneer": ("Auctioneer Mira Dorne", "aetherian", F, 6, "down",
                       "The Exchange has set the price of crystal for a thousand years. Put your goods on the block and "
                       "the whole Horde can bid from the ground. The council takes its share, as it always has."),
+    "au_stablemaster": ("Stablemaster Teodan Marr", "aetherian", M, 12, "down",
+                        "Ground folk keep asking why a city in the sky keeps a stable. The rings are wide and the "
+                        "bridges are long, and nobody walks them twice if they can ride. I'll teach you, and sell you "
+                        "something with four legs that won't mind the height."),
     "au_flight_master": ("Skiffmaster Elian Vos", "aetherian", M, 8, "down",
                          "The skiffs fly from the Bridgefoot to every island the city still trades with, and down the "
                          "tree to the ground. They're the oldest service in Aurelion, older than the Exchange."),

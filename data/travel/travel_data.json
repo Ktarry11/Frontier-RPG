@@ -114,7 +114,9 @@
       "price": 6300,
       "vendors": [
         "taurajo_beast_trainer",
-        "tarren_mill_stablemaster"
+        "tarren_mill_stablemaster",
+        "au_stablemaster",
+        "ls_stablemaster"
       ],
       "blurb": "Flat, wide-footed and unbothered by heat. It will cross a salt pan at noon without comment."
     },
@@ -135,7 +137,9 @@
       "price": 32000,
       "vendors": [
         "org_mount_vendor",
-        "tarren_mill_stablemaster"
+        "tarren_mill_stablemaster",
+        "au_stablemaster",
+        "ls_stablemaster"
       ],
       "blurb": "A great cat with old script cut into its hide, lit from underneath. Nobody will say who cut it."
     },
@@ -156,7 +160,9 @@
       "price": 155000,
       "vendors": [
         "gromgol_beast_handler",
-        "org_mount_vendor"
+        "org_mount_vendor",
+        "au_stablemaster",
+        "ls_stablemaster"
       ],
       "blurb": "A long-legged lizard grown through with Glittervein crystal. It hums faintly when it runs."
     }
@@ -505,12 +511,12 @@
     "lenswatch": {
       "name": "Lenswatch",
       "zone": "Lenswatch",
-      "master": "lw_skiffmaster",
+      "master": "lens_skiffmaster",
       "pos": [
         -30,
         140
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "celestial_expanse": {
       "name": "Halcyon Rest",
@@ -520,7 +526,7 @@
         -24,
         132
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "anchorfields": {
       "name": "Keelstone",
@@ -530,7 +536,7 @@
         -16,
         124
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "aurelion": {
       "name": "Aurelion",
@@ -540,7 +546,7 @@
         -20,
         120
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "ascendant_bastions": {
       "name": "Dawnspear Wreck",
@@ -550,7 +556,7 @@
         -12,
         112
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "fading_firmament": {
       "name": "Lastlight",
@@ -560,7 +566,7 @@
         -6,
         104
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "firstlight_spire": {
       "name": "Firstlight Spire",
@@ -610,7 +616,7 @@
         -26,
         110
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "loftwood": {
       "name": "Loftwood",
@@ -620,7 +626,7 @@
         -24,
         122
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "lowstair": {
       "name": "Lowstair",
@@ -630,7 +636,7 @@
         -24,
         134
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "farbeacon": {
       "name": "Farbeacon",
@@ -640,7 +646,7 @@
         -16,
         140
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "low_hoist": {
       "name": "Low Hoist",
@@ -650,7 +656,7 @@
         -34,
         128
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     },
     "ardenhall": {
       "name": "Ardenhall",
@@ -660,7 +666,7 @@
         -20,
         150
       ],
-      "continent": "eastern_kingdoms"
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1063,6 +1069,20 @@
     ],
     "et_innkeeper": [
       "inn"
+    ],
+    "lens_innkeeper": [
+      "inn"
+    ],
+    "lens_skiffmaster": [
+      "flight"
+    ],
+    "au_stablemaster": [
+      "mounts",
+      "riding"
+    ],
+    "ls_stablemaster": [
+      "mounts",
+      "riding"
     ]
   }
 }

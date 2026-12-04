@@ -34,7 +34,7 @@ M, F = "male", "female"
 SERVICES = {"ff_skiffmaster": ["flight"], "ll_innkeeper": ["inn"]}
 FLIGHT_NODES = [
     ("fading_firmament", {"name": "Lastlight", "zone": LL.NAME, "master": "ff_skiffmaster", "pos": [-6, 104],
-                          "continent": "eastern_kingdoms"}),
+                          "continent": "caelora"}),
 ]
 
 FOOD = ["meal_ember_glazed_ribs", "high_table_feast", "drink_starfall_wine", "cook_flour", "cook_spice",

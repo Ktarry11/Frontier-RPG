@@ -33,7 +33,7 @@ M, F = "male", "female"
 SERVICES = {"ce_skiffmaster": ["flight"], "hr_innkeeper": ["inn"]}
 FLIGHT_NODES = [
     ("celestial_expanse", {"name": "Halcyon Rest", "zone": HR.NAME, "master": "ce_skiffmaster", "pos": [-24, 132],
-                           "continent": "eastern_kingdoms"}),
+                           "continent": "caelora"}),
 ]
 
 FOOD = ["meal_saltback_roast", "hunters_brace_platter", "drink_deepwell_cordial", "cook_flour", "cook_spice",

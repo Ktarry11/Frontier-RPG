@@ -147,7 +147,10 @@ def dress(zone, L):
     U = dict(where=UDP)
     E = dict(where=EKP)
     for (sprite, cx, by, ht) in BUILDINGS:
-        if not P(sprite, cx, by, ht, solid="core", where=BLD, near_ok=True):
+        # THE GATE IS WALKED THROUGH (Kyle, 3 Dec 2026: "giant prop thats in the way when entering fourth
+        # peg"). Its solid core sat across Peg Street right where the Sands put you down.
+        solid = False if "town_gate" in sprite else "core"
+        if not P(sprite, cx, by, ht, solid=solid, where=BLD, near_ok=True):
             raise AssertionError(f"{zone.name}: {sprite} at ({cx},{by}) refused: {L.skipped[-1]}")
     # ---- THE PEG ITSELF, in the middle of the square, with the tripod still on it
     P("sn_anchor_post", 48, 35, 3, near_ok=True, **N)
