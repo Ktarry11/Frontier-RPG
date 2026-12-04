@@ -876,6 +876,12 @@ class PortalManager:
                 (90, 196): ("North Felwood", 94, 9),                # arrive (94,7), at the foot of the tunnel
                 (177, 152): ("Timbermaw Hold", 4, 110),             # the East Passage: arrive (4,108), in the Hold
                 (12, 34): ("Moonglade", 156, 167),                  # the Moonglade passage: arrive (156,165)
+                (146, 8): ("Winterspring West", 20, 174),           # the Winterspring passage: arrive (20,174)
+            },
+            # ===== WINTERSPRING (docs/winterspring_brief.md, 4 Dec 2026): four zones round Everlook =====
+            "Winterspring West": {
+                (20, 177): ("Timbermaw Tunnel", 146, 11),           # back down the passage: arrive (146,11)
+                (2, 40): ("Moonglade", 187, 40),                    # over the pass: arrive (187,40)
             },
             # ===== THE WORLD TREE (docs/worldtree_brief.md, 19 Nov 2026): the island, by boat from either continent =====
             "Rootwater Isle": {
@@ -1045,6 +1051,7 @@ class PortalManager:
             "Moonglade": {
                 # The druids' valley (tools/handbuilt_moonglade.py, 18 Nov 2026): one way in, up from the tunnel.
                 (156, 169): ("Timbermaw Tunnel", 12, 38),           # arrive (12,36), at the top of the passage
+                (190, 40): ("Winterspring West", 5, 40),            # the pass, open since 4 Dec 2026: arrive (5,40)
             },
             "Southshore": {
                 # Its own map since 17 Nov 2026 (tools/handbuilt_southshore.py); the gate on the trunk road.

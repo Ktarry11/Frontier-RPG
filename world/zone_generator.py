@@ -5728,6 +5728,7 @@ def _build_all_zones():
     from tools import handbuilt_dawnhaven_dawnrest as ddhr
     from tools import handbuilt_firstlight_spire as dfls
     from tools import handbuilt_deadwind_west as ddww
+    from tools import handbuilt_winterspring_west as dwsw
     from tools import handbuilt_deadwind_east as ddwe
     from tools import handbuilt_ariden_watch as daw_watch
     from tools import handbuilt_moonglade as dmg
@@ -5957,6 +5958,8 @@ def _build_all_zones():
         "Deadwind West": ddww.generate_deadwind_west(),         # tools/handbuilt_deadwind_west.py, 55-57
         "Deadwind East": ddwe.generate_deadwind_east(),         # tools/handbuilt_deadwind_east.py, 56-58
         "Ariden's Watch": daw_watch.generate_ariden_watch(),    # the liquidators' camp, its own map
+        # ===== WINTERSPRING (55-60, docs/winterspring_brief.md, 4 Dec 2026): four zones round one huge Everlook
+        "Winterspring West": dwsw.generate_winterspring_west(),  # tools/handbuilt_winterspring_west.py, 55-57
         # ===== MOONGLADE (docs/moonglade_brief.md, 18 Nov 2026): a town and hub round Lake Elune'ara, no monsters
         "Moonglade": dmg.generate_moonglade(),                  # tools/handbuilt_moonglade.py, up the Moonglade passage
         # ===== THE WORLD TREE (42-60, docs/worldtree_brief.md, 19 Nov 2026): the island first =====

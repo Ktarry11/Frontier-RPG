@@ -47,8 +47,8 @@ REGION = "Kalimdor - Moonglade"
 W, H = 200, 170
 BAKED_DIR = "assets/tiles/moonglade/baked"
 SHEET = "moonglade"
-PORTALS = {(156, 169): "Timbermaw Tunnel"}
-ARRIVALS = [(156, 165)]
+PORTALS = {(156, 169): "Timbermaw Tunnel", (190, 40): "Winterspring West"}
+ARRIVALS = [(156, 165), (187, 40)]
 START = (156, 158)
 #: the three dungeons' doors (later): where each one's portal will stand
 DOORS = {"barrows": (30, 150), "arch": (100, 21), "island": (100, 90)}
@@ -68,8 +68,8 @@ ROADS = {
     "in":       ([(156, 170), (156, 154), (150, 136), (146, 122)], 3.2),
     # Nighthaven's street, north to south behind the shore
     "main":     ([(162, 44), (172, 56), (174, 72), (172, 92), (170, 112), (162, 132), (154, 148)], 3.0),
-    # the old pass to Winterspring, shut
-    "pass":     ([(172, 56), (180, 46), (186, 40)], 2.4),
+    # the old pass to Winterspring, open again since 4 Dec 2026
+    "pass":     ([(172, 56), (180, 46), (186, 40), (191, 40)], 2.4),
     # the pier walk
     "pier":     ([(166, 88), (151, 88)], 2.4),
     # the Shrine of Remulos, the Dreaming Arch, the Barrow Dens
@@ -232,9 +232,10 @@ def dress(L):
     B("mg_barrow_door", 30, 150, 12, allow_overlap=True)
     A("mg_warden_post", 44, 142, 6)
     A("mg_moonstone", 14, 148, 5)
-    # ---------------------------------------------------------------- the Winterspring pass, shut
-    A("mg_rock_outcrop", 190, 40, 6, solid=True, road_ok=True, allow_overlap=True)
-    A("mg_shore_boulders", 186, 36, 4, solid=True, road_ok=True, allow_overlap=True)
+    # ---------------------------------------------------------------- the Winterspring pass, open (4 Dec 2026): the
+    # rockfall's pushed to the sides of the road, the snow coming through
+    A("mg_rock_outcrop", 192, 32, 6, solid=True, allow_overlap=True)
+    A("mg_shore_boulders", 184, 32, 4, solid=True, allow_overlap=True)
     # ---------------------------------------------------------------- the glade: trees, flowers, stones
     for (name, x, y, h) in [
             ("mg_ancient_oak", 66, 30, 13), ("mg_violet_tree", 132, 30, 12), ("mg_willow", 54, 70, 11),
