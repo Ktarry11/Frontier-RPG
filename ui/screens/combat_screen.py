@@ -1376,6 +1376,10 @@ class CombatScreen(BaseScreen):
         label = secondary.value.replace("_", " ").title()
         color = self.SECONDARY_RESOURCE_COLORS.get(secondary.value, (180, 180, 180))
         self.renderer.draw_text(screen, f"{label}:", (x, y))
+        if secondary.value == "runes":
+            from ui.rune_pips import draw_rune_pips
+            draw_rune_pips(screen, player, pygame.Rect(x + 60, y, 180, 18))
+            return 35
         self.renderer.draw_health_bar(screen, (x + 60, y), current, maximum,
                                       width=180, height=18, bar_color=color)
         return 35
@@ -1941,6 +1945,14 @@ class CombatScreen(BaseScreen):
                         r = pygame.Rect(tx + k * (pip_w + 4), ty + 13, pip_w, 12)
                         pygame.draw.rect(screen, color if k < pts else (40, 34, 30), r)
                         pygame.draw.rect(screen, (90, 80, 70), r, 1)
+                    ty += 29
+                    return
+                if getattr(rtype, "value", rtype) == "runes":
+                    # FOUR PIPS IN THEIR ELEMENTS' COLOURS, oldest first (combat/rune_elements.py, 3 Dec 2026)
+                    from ui.rune_pips import draw_rune_pips
+                    self.renderer.draw_text(screen, f"Runes {int(current)}/{int(maximum)}", (tx, ty),
+                                            font_size=11, color=color)
+                    draw_rune_pips(screen, member, pygame.Rect(tx, ty + 13, bar_w, 12))
                     ty += 29
                     return
                 self.renderer.draw_text(screen, label, (tx, ty), font_size=11, color=color)

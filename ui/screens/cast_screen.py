@@ -511,6 +511,11 @@ class CastScreen(BaseScreen):
                     continue
                 colour = colours.get(rtype) or CombatScreen.SECONDARY_RESOURCE_COLORS.get(
                     getattr(rtype, "value", rtype), (180, 180, 180))
+                if getattr(rtype, "value", rtype) == "runes":
+                    from ui.rune_pips import draw_rune_pips
+                    draw_rune_pips(screen, member, pygame.Rect(bar_x, res_y, bar_w, 12))
+                    res_y += 14
+                    continue
                 pct = max(0.0, min(1.0, cur / mx))
                 pygame.draw.rect(screen, (20, 20, 24), (bar_x, res_y, bar_w, 12))
                 pygame.draw.rect(screen, colour, (bar_x, res_y, int(bar_w * pct), 12))

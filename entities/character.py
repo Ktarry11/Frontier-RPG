@@ -3048,6 +3048,9 @@ class Character(StatusEffectMixin):
             setattr(self, self._RESOURCE_ATTRS[key][0], amount)
         else:
             self.secondary_resources[key] = amount
+            if key == "runes":                     # each rune has an element (combat/rune_elements.py)
+                from combat.rune_elements import sync
+                sync(self, amount)
         return amount
 
     def gain_resource(self, resource_type, amount):
