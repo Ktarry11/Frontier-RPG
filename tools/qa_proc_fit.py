@@ -63,12 +63,13 @@ def check(stats, proc):
             return "a spell damage proc on an item without caster stats"
         if "healing_power" in gives:
             return "a spell damage proc that hands out healing power"
-    elif trig in ("on_weapon_swing", "on_kill") and not proc.get("ability_filter"):
+    elif trig == "on_weapon_swing" and not proc.get("ability_filter"):
         if "healing_power" in has or not has & PHYS:
             return "a weapon proc on an item without physical stats"
         if gives & ({"healing_power"} | SPELL):
             return "a weapon proc that hands out spell or healing power"
-    # on_crit fires for spell crits too, and on_cast for anything: only what they hand out is checked.
+    # on_crit fires for spell crits too, on_kill for a spell's killing blow (Last Light of a Dying Star, 4 Dec 2026),
+    # and on_cast for anything: only what they hand out is checked.
     g = gives_check(stats, gives)
     if g:
         return "a proc that " + g

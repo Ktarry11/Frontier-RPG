@@ -92,6 +92,77 @@ class EffectType:
     DEBUFF = "debuff"    # temporary stat modifier on enemy
 
 
+def _effect_is_worn(effect):
+    """Only a proc the wearer carries on gear (an item or its enchantment) takes their power: a talent's or an
+    ability's proc was sized with its own coefficients, and adding power on top would count it twice."""
+    return str(getattr(effect, "effect_id", "")).startswith(ITEM_PROC_PREFIX)
+
+
+_FIGHTER_TRIGGERS = ("on_weapon_swing", "on_damage_taken", "on_block", "on_dodge", "on_parry", "on_avoid")
+
+
+#: how much of the wearer's power a proc takes when it doesn't say (Kyle, 4 Dec 2026). Spells take 1.5 of spell power
+#: and specials 0.5 of attack power (combat/ability_scaling.py), so a proc's share is set against those: about a
+#: quarter of a spell's, a third of a special's, a third of a heal's. A tank's self-heal takes max health, since a
+#: tank has no healing power to speak of.
+PROC_COEF = {"spell": 0.4, "attack": 0.15, "healing": 0.4, "health": 0.03}
+
+
+def proc_power(carrier, proc, heal=False):
+    """THE POWER IN A PROC (Kyle, 4 Dec 2026: "Do trinkets or procs scale with spell power?" ... "236 arcane on ilvl
+    69 is basically the same shit wow fell into"). A flat proc only grew with level, so the better your gear the
+    smaller a trinket's hit looked next to your spells. A proc now adds part of the wearer's own power, read the
+    moment it fires:
+      power      which power: "spell" (that school's spell power), "attack" (melee or ranged, the higher),
+                 "healing", "health" (max health, for a tank's self-heal) or "best" (spell or attack, whichever
+                 the wearer has more of, for gadgets anyone can wear). Unsaid: a physical hit takes attack power,
+                 any other school spell power, and a heal healing power.
+      power_coef the share of it (damage); heal_power_coef for a heal. Unsaid: PROC_COEF for that power.
+    A proc with "power": "none" stays flat."""
+    try:
+        kind = proc.get("power")
+        if kind == "none":
+            return 0
+        school = proc.get("school") or "physical"
+        if not kind:
+            trig = proc.get("trigger")
+            if heal:
+                # a heal off a swing, a hit taken or a block is a fighter's, sized off their health (Crusader,
+                # Battlemaster, a tank's charm); off a heal cast, the healer's healing power
+                kind = "health" if trig in _FIGHTER_TRIGGERS else "healing"
+            else:
+                # a swing's proc follows the arm, whatever element it burns with (Fiery Weapon, a dragonling)
+                kind = "attack" if (school == "physical" or trig == "on_weapon_swing") else "spell"
+        coef = proc.get("heal_power_coef") if heal else proc.get("power_coef")
+        coef = float(PROC_COEF.get(kind, 0.4) if coef is None and kind != "best" else (coef or 0.4))
+
+        def ap():
+            return max(getattr(carrier, "attack_power", 0) or 0, getattr(carrier, "ranged_attack_power", 0) or 0)
+
+        def sp():
+            fn = getattr(carrier, "get_effective_spell_power", None)
+            if fn and school != "physical":
+                return fn(school) or 0
+            return getattr(carrier, "combat_spell_power", None) or getattr(carrier, "spell_power", 0) or 0
+
+        if kind == "attack":
+            v = ap()
+        elif kind == "spell":
+            v = sp()
+        elif kind == "healing":
+            v = getattr(carrier, "combat_healing_power", None)
+            v = v if v is not None else (getattr(carrier, "healing_power", 0) or 0)
+        elif kind == "health":
+            v = getattr(carrier, "health", 0) or 0
+        elif kind == "best":                     # spell power is worth about three points of attack power
+            return int(round(max(coef * sp(), PROC_COEF["attack"] * ap())))
+        else:
+            return 0
+        return int(round(coef * v))
+    except Exception:                                          # noqa: BLE001
+        return 0
+
+
 class ProcTrigger:
     """Real event names a StatusEffect's `proc` dict can react to.
 
@@ -2315,6 +2386,9 @@ class StatusEffectMixin:
             if heal_flat:
                 # plus the caster's healing power, baked in when it was cast (Ability._proc_with_heal_power)
                 heal_flat = int(round(heal_flat * _ws)) + int(proc.get("heal_bonus") or 0)
+                # ...or, for a proc the carrier wears (a trinket), read live off the carrier (proc_power below)
+                if "heal_bonus" not in proc and _effect_is_worn(effect):
+                    heal_flat += proc_power(self, proc, heal=True)
             if heal_flat and hasattr(self, "heal"):
                 self.heal(heal_flat)
                 messages.append(f"{effect.name} heals {self.name} for {heal_flat}!")
@@ -2342,7 +2416,7 @@ class StatusEffectMixin:
             # exactly like the other retaliation payloads.
             damage_flat = proc.get("damage_flat")
             if damage_flat:
-                damage_flat = int(round(damage_flat * _ws))
+                damage_flat = int(round(damage_flat * _ws)) + (proc_power(self, proc) if _effect_is_worn(effect) else 0)
             if damage_flat and target is not None and hasattr(target, "take_damage"):
                 school = proc.get("school", effect.damage_school or "physical")
                 target.take_damage(int(damage_flat), school)
@@ -2624,7 +2698,7 @@ class StatusEffectMixin:
                 if hasattr(recipient, "apply_status_effect"):
                     spec_kwargs = {k: v for k, v in apply_spec.items()
                                    if k not in ("on_target", "on_healed", "absorb_pct_max_health", "heal_total",
-                                                "heal_power_coef")}
+                                                "heal_power_coef", "power_coef", "power")}
                     # A HoT SIZED BY THE CARRIER'S HEALING (Earthliving Weapon, 3 Dec 2026): heal_total (world-scaled
                     # at the carrier's level) plus heal_power_coef of their healing power, spread over its turns.
                     if apply_spec.get("heal_total") or apply_spec.get("heal_power_coef"):
@@ -2639,6 +2713,13 @@ class StatusEffectMixin:
                         # A PROC'S DoT OR HoT TICK IS ON THE WORLD CURVE TOO, like damage_flat and heal_flat above
                         # (3 Dec 2026: Fire Engraving's Firebrand ticked for its level-1 17 a stack at 60)
                         spec_kwargs["potency"] = max(1, int(round(apply_spec["potency"] * _ws)))
+                        # a worn DoT takes the wearer's power too, spread over its turns (proc_power, 4 Dec 2026)
+                        if apply_spec.get("effect_type") == "dot" and _effect_is_worn(effect) \
+                                and apply_spec.get("power_coef"):
+                            share = proc_power(self, {"school": apply_spec.get("damage_school") or "physical",
+                                                      "power": apply_spec.get("power"),
+                                                      "power_coef": apply_spec["power_coef"]})
+                            spec_kwargs["potency"] += int(share / max(1, apply_spec.get("duration") or 1))
                     # A proc's apply_effect states its duration in TURNS
                     # ("increasing your haste by 15% for 2 turns"), so it is
                     # turn-based unless the author deliberately says

@@ -87,7 +87,8 @@ def check_rule_and_validity(trinkets):
     with_proc = 0
     for f, d in trinkets:
         proc = d.get("proc")
-        if (d.get("required_level") or 0) >= 50 and not proc:
+        # an on-use counts as doing something (Item.use: the Warhorn, the Phial)
+        if (d.get("required_level") or 0) >= 50 and not proc and not d.get("use"):
             fail(f"{d['name']} ({f}) is required level {d.get('required_level')} and a bare "
                  f"stat stick - trinkets at 50+ must do something")
         if not proc:
