@@ -358,8 +358,16 @@ ZONE_BACKGROUND = {
     "The Frostsaber Run": "ws_ice_thistle",
     "The Mazthoril Slopes": "ws_high_glacier",    # outside the caves: the dungeon gets mz_ice_halls
     "The Darkwhisper Approach": "dw_gorge",       # the open gorge up to the door is the WS3 gorge picture
-    "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves; the lair is for its last bosses
-    "Darkwhisper Gorge": "dw_gorge",              # WS3: the demon gorge; the depths are for its last bosses
+    "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves, the first floor
+    "The Frozen Gate": "mz_ice_halls", "The Warden's Hall": "mz_ice_halls", "The Crystal Gallery": "mz_ice_halls",
+    "The Shard Nursery": "mz_ice_halls", "The Rime Walk": "mz_ice_halls", "Neltheria's Study": "mz_ice_halls",
+    "Mazthoril: The Deep Lair": "mz_lair",        # the lair, the hoard and the clutch
+    "The Melt Steps": "mz_lair", "The Hoard": "mz_lair", "The Clutch Cavern": "mz_lair",
+    "Darkwhisper Gorge": "dw_gorge",              # WS3: the gorge, the first floor
+    "The Broken Seal": "dw_gorge", "The Whispering Narrows": "dw_gorge", "The Whisperer's Hollow": "dw_gorge",
+    "The Fel-Lit Ledge": "dw_gorge", "The Pit": "dw_gorge",
+    "Darkwhisper Gorge: The Rift": "dw_depths",   # the rift
+    "The Rift's Edge": "dw_depths", "The Watcher's Chains": "dw_depths", "The Breach": "dw_depths",
     "Deadwind West": "deadwind_west",             # the dead forest and the Widows' Wood
     "Deadwind East": "deadwind_east",             # the stopped gorge and the rupture
     "Ariden's Watch": "aridens_watch",            # the liquidators' camp, in the dead forest

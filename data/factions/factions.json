@@ -4079,6 +4079,103 @@
           "TBC-style shelf (tools/build_everlook.py, 4 Dec 2026): friendly Everlook's supply, honored a neck piece and a pattern, revered six ilvl 67 blues and a pattern, exalted three ilvl 73 epics and two recipes."
         ],
         "quests": {}
+      },
+      "dungeon_rep": {
+        "_comment": "A boss kill in Mazthoril or Darkwhisper Gorge pays 75.",
+        "per_boss": 75,
+        "dungeons": [
+          "Mazthoril",
+          "Mazthoril: The Deep Lair",
+          "Darkwhisper Gorge",
+          "Darkwhisper Gorge: The Rift"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "The Winterfall in the open: 10 a kill to Honored. Mazthoril's and Darkwhisper's trash: 10 a kill to Revered, since the dungeons are the road past Honored."
+        ],
+        "creatures": {
+          "Winterfall Runner": [
+            10,
+            "honored"
+          ],
+          "Winterfall Mystic": [
+            10,
+            "honored"
+          ],
+          "Winterfall Ravager": [
+            10,
+            "honored"
+          ],
+          "Winterfall Ursa": [
+            10,
+            "honored"
+          ],
+          "Winterfall Shaman": [
+            10,
+            "honored"
+          ],
+          "Winterfall Den Watcher": [
+            10,
+            "honored"
+          ],
+          "Winterfall Doorguard": [
+            10,
+            "honored"
+          ],
+          "Winterfall Rot-Tender": [
+            10,
+            "honored"
+          ],
+          "Mazthoril Frostguard": [
+            10,
+            "revered"
+          ],
+          "Azure Spellweaver": [
+            10,
+            "revered"
+          ],
+          "Mazthoril Crystal Guardian": [
+            10,
+            "revered"
+          ],
+          "Rime Elemental": [
+            10,
+            "revered"
+          ],
+          "Clutch Whelp": [
+            10,
+            "revered"
+          ],
+          "Hoard Drake": [
+            10,
+            "revered"
+          ],
+          "Seal-Breaker Felguard": [
+            10,
+            "revered"
+          ],
+          "Whispering Eredar": [
+            10,
+            "revered"
+          ],
+          "Rift Imp": [
+            10,
+            "revered"
+          ],
+          "Pit Felhound": [
+            10,
+            "revered"
+          ],
+          "Rift Doomguard": [
+            10,
+            "revered"
+          ],
+          "Fallen Watcher": [
+            10,
+            "revered"
+          ]
+        }
       }
     }
   }

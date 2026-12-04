@@ -14,8 +14,8 @@ script. The people out in the four zones are written by tools/build_winterspring
 
 THE SHELF is TBC-style like every other faction (tools/build_faction_rewards.author_unique() and the crafted gear's
 author(), neither of those scripts re-run): friendly a supply of Everlook's own, honored a neck piece and a pattern,
-revered six ilvl 67 blues and a pattern, exalted three ilvl 73 epics and two recipes. Everlook's quests pay it, and
-Mazthoril's and Darkwhisper Gorge's bosses will (the road to exalted), when those dungeons go in.
+revered six ilvl 67 blues and a pattern, exalted three ilvl 73 epics and two recipes. Everlook's quests pay it, the
+Winterfall pay it to Honored, and Mazthoril's and Darkwhisper Gorge's bosses and trash pay it on to exalted.
 """
 import json
 import sys
@@ -232,7 +232,18 @@ FACTION = {
     ],
     "quest_rep": {"_comment": "Per quest, paid by giver (tools/build_winterspring_quests.py).",
                   "default": 225, "boss": 250, "capstones": {}, "zones": []},
+    # the road to exalted runs through Winterspring's two dungeons (tools/build_winterspring_dungeons_content.py),
+    # like the Liquidators' through the Exclusion Zone: 75 a boss, and the dungeons' trash 10 a kill to Revered
+    "dungeon_rep": {"_comment": "A boss kill in Mazthoril or Darkwhisper Gorge pays 75.", "per_boss": 75,
+                    "dungeons": ["Mazthoril", "Mazthoril: The Deep Lair", "Darkwhisper Gorge",
+                                 "Darkwhisper Gorge: The Rift"]},
 }
+#: the Winterfall in the open (10 a kill to Honored) and the dungeons' trash (10 a kill to Revered)
+KILL_REP_HONORED = ["Winterfall Runner", "Winterfall Mystic", "Winterfall Ravager", "Winterfall Ursa",
+                    "Winterfall Shaman", "Winterfall Den Watcher", "Winterfall Doorguard", "Winterfall Rot-Tender"]
+KILL_REP_REVERED = ["Mazthoril Frostguard", "Azure Spellweaver", "Mazthoril Crystal Guardian", "Rime Elemental",
+                    "Clutch Whelp", "Hoard Drake", "Seal-Breaker Felguard", "Whispering Eredar", "Rift Imp",
+                    "Pit Felhound", "Rift Doomguard", "Fallen Watcher"]
 
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
 HONORED = [("ev_shareholders_medallion", "Everlook Shareholder's Medallion", "neck", "armor", None, "agility", 40,
@@ -427,10 +438,14 @@ def shelves(bad):
 def write_faction(fd):
     rec = fd["factions"].get(FID, {})
     keep_rewards = rec.get("rewards")
-    keep = {k: rec[k] for k in ("kill_rep", "dungeon_rep") if k in rec}
+    keep = {}
     keep_also = (rec.get("quest_rep") or {}).get("also")
     rec.update(json.loads(json.dumps(FACTION)))
     rec.update(keep)
+    rec["kill_rep"] = {
+        "_comment": ["The Winterfall in the open: 10 a kill to Honored. Mazthoril's and Darkwhisper's trash: 10 a "
+                     "kill to Revered, since the dungeons are the road past Honored."],
+        "creatures": {**{n: [10, "honored"] for n in KILL_REP_HONORED}, **{n: [10, "revered"] for n in KILL_REP_REVERED}}}
     if keep_also:
         rec["quest_rep"]["also"] = keep_also
     rw = keep_rewards or {}
