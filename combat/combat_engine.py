@@ -17,6 +17,10 @@ class CombatAction(Enum):
     FLEE = "flee"
 
 
+#: what a party aura is called on the buff bar, by the stat it carries (CombatEngine._party_auras)
+AURA_NAMES = {"crit_chance_spell": "Elemental Oath"}
+
+
 class CombatEngine:
     """Combat system with abilities and resources."""
     
@@ -142,6 +146,7 @@ class CombatEngine:
             _ally._damage_tally = 0
             _ally._next_cast_sure = False
             _ally._fight_party = self.party.members     # the fallen included
+        self._party_auras()
         self._sworn_openings()
         #: Abilities paid for and not yet landed: see queue_delayed.
         self._delayed = []
@@ -1231,6 +1236,30 @@ class CombatEngine:
         self.current_actor = None
         return True, f"{name} flees from combat!"
     
+    def _party_auras(self):
+        """A TALENT THAT REACHES THE PARTY (3 Dec 2026, Elemental Oath). A talent effect can't touch an ally on its own,
+        so any key "party_aura_<stat>" a member carries becomes a fight-long buff of that stat on every ally, the
+        member's own included, named for its source. Two members with the same aura don't stack (one copy each)."""
+        from combat.status_effects import StatusEffect, EffectType
+        for src in self.allies:
+            if not hasattr(src, "get_talent_effects"):
+                continue
+            try:
+                effects = src.get_talent_effects()
+            except Exception:                                   # noqa: BLE001
+                continue
+            mods = {k[len("party_aura_"):]: v for k, v in effects.items()
+                    if k.startswith("party_aura_") and isinstance(v, (int, float)) and v}
+            if not mods:
+                continue
+            label = " and ".join(AURA_NAMES.get(k, "Party Aura") for k in sorted(mods))
+            for ally in self.allies:
+                if hasattr(ally, "apply_status_effect") and ally.is_alive():
+                    # 99 turns, not a "permanent" length: a fight's buffs come off at its end (clear_combat_effects)
+                    ally.apply_status_effect(StatusEffect(
+                        "party_aura_" + "_".join(sorted(mods)), label, EffectType.BUFF, 99,
+                        stat_mods=dict(mods), source_name=getattr(src, "name", ""), real_time_seconds=None))
+
     def _sworn_openings(self):
         """A Sworn passive that steadies the whole party as a fight opens (Wave 4, Orlando):
         its "_opening" block, {"turns": n, "mods": {...}}, goes on every living ally."""

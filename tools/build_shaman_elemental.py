@@ -263,7 +263,7 @@ T.node("elemental_mastery", "Elemental Mastery",
 
 T.node("elemental_oath", "Elemental Oath",
        "Increases your spell damage by 5% per rank.",
-       4, -1, 2, effects={"spell_damage": 0.05},
+       4, -1, 2, effects={"party_aura_crit_chance_spell": 2.5},   # 3 Dec 2026: the party's spell crit
        connected_to=["elemental_mastery"],
        source="WotLK row 4, NEW to our tree: 'While Clearcasting from "
               "Elemental Focus is active, you deal 5%/10% more spell "
@@ -327,7 +327,7 @@ T.node("astral_shift", "Astral Shift",
 
 T.node("totem_of_wrath", "Totem of Wrath",
        "Increases your spell power by 60.",
-       5, -1, 1, effects={"spell_power": 60},
+       5, -1, 1, node_type="active", effects={"unlock_ability": "shaman_totem_of_wrath"},   # 3 Dec 2026
        connected_to=["elemental_oath"],
        source="WotLK row 5: 'Summons a Totem of Wrath with 5 health at the "
               "feet of the caster. The totem increases spell power by 100 "

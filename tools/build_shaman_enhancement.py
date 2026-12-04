@@ -144,8 +144,7 @@ T.node("elemental_weapons", "Elemental Weapons",
        "Increases the damage of your Windfury Weapon and Flametongue Weapon "
        "by 10% per rank.",
        1, -3, 3,
-       effects={"ability_shaman_windfury_weapon_duration": 1,
-                "ability_shaman_flametongue_weapon_potency": 0.10},
+       effects={"imbue_potency": 0.133},
        connected_to=["ancestral_knowledge"],
        source="WotLK row 1: 'Increases the damage caused by your Windfury "
               "Weapon effect by 13%-40%, increases the spell damage on your "
@@ -155,7 +154,7 @@ T.node("elemental_weapons", "Elemental Weapons",
 
 T.node("thundering_strikes", "Thundering Strikes",
        "Increases your critical strike chance by 1% per rank.",
-       1, -1, 5, effects={"crit_chance_physical": 1.0},
+       1, -1, 5, effects={"crit_chance_physical": 1.0, "crit_chance_spell": 1.0},   # 3 Dec 2026: all crit
        connected_to=["ancestral_knowledge"],
        source="WotLK row 1: 'Improves your chance to get a critical strike "
               "with all spells and attacks by 1%-5%.' Built verbatim and "
