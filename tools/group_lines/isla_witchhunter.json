@@ -1,279 +1,304 @@
 {
- "voice": "isla_witchhunter.voice.md",
- "arc": {
-  "shape": "humbled",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "For pity's sake, all of you, that was a waste of shots. Twenty bolts, and three of them hit.",
-   "If that had been a stalk, every deer on the hill would be in the next glen by now, laughing."
-  ],
-  "g_fire_back": [
-   "Says the one who sneezed in the middle of my shot this morning. I hit it anyway. I'll not forget.",
-   "Aye, fair, that one hit."
-  ],
-  "g_pile_on": [
-   "Twice now, on the range, twice means you go back to the start and breathe properly.",
-   "Breathe out, then shoot. Not the other way. A wee lad on his first stalk knows that."
-  ],
-  "g_peacemake": "Stop, the pair of you. Sit, breathe, you first, then you, and the other keeps quiet, slowly now.",
-  "g_take_side": "Both of you, heard. {name} told me where the shot went. The other told me where they wished it went, {name}.",
-  "g_left_out": "Away you go. I'll keep watch. I'm better alone on the hill.",
-  "g_include": "Sit if you like. Watch the horizon. Don't talk, you'll see it before long.",
-  "g_bad_plan": "My plan: I lie still on the ridge for four hours, and then I take one shot. Very dull, never fails.",
-  "g_plan_yes": "Good, quiet, patient, everyone with a clear line. High ground's mine.",
-  "g_plan_no": "No, everybody standing in my line of fire. I'll not shoot through a friend.",
-  "g_hype": "Breathe, all of you. Stay out of my line. When I loose, you go, not before.",
-  "g_toast": "To all of you, then. Nobody hurt, nothing wasted. A good day on the hill.",
-  "g_cheers": "Slainte, everyone, a proper dram, here, and I'd stand anyone's watch for a week.",
-  "g_quiet_line": "Clean day, nothing wasted.",
-  "g_after_wipe": "Don't move, breathe slow. I'll get to each of you. Then back by our own tracks, slowly, with me watching.",
-  "g_crew": "You're a good company, all of you. I'd stalk the hill with any of you. That's a lot, from me.",
-  "g_exasperated": "Ya numpty, all of you! I said hold! Nobody held, that was a waste of everything!",
-  "g_love_sharp": "It lifted its head, {name}, and you saw first. Twenty years on the hill, and you beat me, keen eyes.",
-  "g_love_kind": "Quietly, unasked, you went back for the hurt one, {name}. A good heart.",
-  "g_love_funny": "That joke was terrible, {name}. I laughed anyway. I've a weakness for terrible.",
-  "g_love_brave": "It came at you and you stayed still, {name}. Slow heart, not everyone can.",
-  "g_love_steady": "Your breath never changes, {name}, even at the worst. I'd put you on the range.",
-  "g_love_clever": "The ground, {name}, read before I'd finished looking, rare.",
-  "g_love_honest": "You told me I never let anyone cover me, {name}. I don't, thank you for saying so.",
-  "g_love_quiet": "All evening beside you, not a word, {name}. Dawn in the glen, that is.",
-  "g_love_fierce": "It went for the young one and you were on it before my bolt was, {name}. Fast and clean.",
-  "g_love_warm": "You're like a fire in the cottage after a long day on the hill, {name}, everyone stays.",
-  "g_loved": [
-   "Och, don't, now I'll need a long look at the horizon.",
-   "Aye, thank you, kindly said."
-  ],
-  "g_hate_sharp": "Quieter, {name}, noise in the hills tells everything where you are.",
-  "g_hate_kind": "Scratch, the hill's done worse. There's real hurt over there.",
-  "g_hate_funny": "Not now, {name}, breathing.",
-  "g_hate_brave": "Charging in my line again, {name}, and me holding my shot again.",
-  "g_hate_steady": "Move, {name}, too still, too long, and you miss it.",
-  "g_hate_clever": "Wind, {name}, I know it.",
-  "g_hate_honest": "Heard, once, {name}.",
-  "g_hate_quiet": "Speak, {name}, a closed face tells me nothing.",
-  "g_hate_fierce": "Breathe, {name}, angry shots go wide.",
-  "g_hate_warm": "Later, {name}, I'm watching.",
-  "g_respect": "Close we're not, {name}, and that suits me. But you held your line today and didn't waste a thing. I respect that.",
-  "g_call_out": "Yours, {name}, into my line you walked, and I had to hold.",
-  "g_stung": "Fair, I was watching the horizon, not the ground.",
-  "g_concede": "Back over it I went. {name} had the right of it, not me.",
-  "g_nod": "And you, breathe. Show me where.",
-  "g_callback_save": "That ghoul would've had me, {name}, if you hadn't dragged me back by the strap. The one with the buckle. I check it every morning.",
-  "g_callback_clutch": "The ridge at the end, {name}. You, me, everything coming, and not one shot wasted, clean.",
-  "g_callback_callout": "I never let anyone cover me so I'd never owe them, you said, {name}. I wouldn't look at you till dark. Then I let you cover me.",
-  "g_former_rivals": "Thought you careless, {name}. Wrong, you keep a different rhythm, that's all, sorry.",
-  "g_changed": "I let one of the Order cover me today, everyone. Properly, never once watched my own back. I'd no idea I could.",
-  "g_unguarded": [
-   "Between us, I stayed well clear of the Crusade. I watched what they did in the first month. I never want to be anywhere near it.",
-   "This buckle came off my biathlon rifle sling. I've never thought about replacing it. I don't think I could."
-  ],
-  "g_clipped": "Aye, if you like.",
-  "g_noticed_open": "I've talked a lot. That's not like me.",
-  "arg_ask": [
-   "Two of us, {player}, two shots, which hits?",
-   "Decide, {player}, slowly, breathe first."
-  ],
-  "arg_backed_me": "Thank you, {player}, aye.",
-  "arg_backed_them": "Fair, I'll think on it.",
-  "arg_stayed_out": "Wise, you don't stand between two shots.",
-  "arg_always_their_side": "Them again, {player}. Off to the hill, then, on my own.",
-  "arg_wallflower": "Nobody decides, then we wait. The right moment always comes.",
-  "arg_reject": "No, that's a waste, and someone pays for it.",
-  "arg_grumble": "Fine, shelved, still right.",
-  "arg_settled": "Good, quiet now.",
-  "seen_listens": "The slow ones get all the time they need with you, {player}. Like waiting for the stag to turn.",
-  "seen_truth": "You don't dress bad news up, {player}. No waste in it. I like that.",
-  "seen_jokes": "Bad places, and you've a laugh ready, {player}, and folk breathe easier. A good gift, that.",
-  "seen_stays_out": "Small quarrels blow over with you, {player}, weather on the hill, wise.",
-  "seen_biased": "The same name first with you every time, {player}, people notice.",
-  "seen_harsh": "Harsh, {player}, frightened folk rush their shot.",
-  "seed_right": "Let someone else cover you, you said, {player}. Done, they didn't miss. It's stayed with me.",
-  "seed_remember": "Not all of it on your own shoulders, you said, {player}. That one sits in me like a slow breath.",
-  "seed_wrong": "Your way, {player}, shooting faster. I wasted six bolts. Back to breathing.",
-  "talk_aftermath_near_death": "Give me a moment, {player}. For a second my breath went, and I couldn't get it back.",
-  "talk_aftermath_wipe": "Down, all of us, {player}. Shot by shot I'm going back, hunting the wasted one.",
-  "talk_aftermath_blame_self": "I was on the horizon, {player}, and {name} was right beside me.",
-  "talk_aftermath_first_clear": "Nobody hurt, {player}, nothing wasted. That's a perfect stalk.",
-  "talk_development": "Something on my mind, {player}. Lately the Order covers me, and I let them. Wise, or careless?",
-  "talk_relationship_hard_on": "Short with {name}, I was, {player}, and they'd done nothing to earn it. That gets mended.",
-  "talk_relationship_likes_me": "Tell me true, {player}. Is it me {name} rates, or the aim?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. Their breathing's off, something's wrong.",
-  "talk_relationship_respect_hate": "Friends, {name} and I? No, {player}, not a shot wasted, though. That earns something.",
-  "talk_confrontation_favour": "{name} leads every time, {player}. Not for me, folk notice.",
-  "talk_confrontation_dislike": "{name} and I sit badly together, {player}. Worth your knowing.",
-  "talk_confrontation_risks": "Never any patience in a fight, {player}. One day it costs us.",
-  "talk_confrontation_wrong": "Sharp words about {name} at the fire, mine, {player}. Taken back in front of the same folk.",
-  "talk_confrontation_decided": "A new crossbow for {name}, and one of the Order told me, {player}. I'd rather it came from you.",
-  "talk_lands_aftermath": "Thank you, {player}. Aye, that helps.",
-  "talk_lands_development": "Hm, allowed, maybe, maybe.",
-  "talk_lands_relationship": "Aye, tomorrow, then.",
-  "talk_lands_confrontation": "Fair, that's it put to bed.",
-  "talk_shrug_aftermath": "It'll look different at dawn.",
-  "talk_shrug_development": "Maybe, we'll see.",
-  "talk_shrug_relationship": "Folk come round when they're ready. Or they'll not.",
-  "talk_shrug_confrontation": "Your call, my eyes are on it.",
-  "talk_stings_aftermath": "Not tonight, {player}.",
-  "talk_stings_development": "Only the shot, then, aye.",
-  "talk_stings_relationship": "That was low, {player}.",
-  "talk_stings_confrontation": "Fine, I'm away to the wall.",
-  "talk_door_closed": "Not now, something's moving on the road.",
-  "arc_cracks": "One of the Order took a shot I'd lined up today, {player}, because I was slow. I was angry for a minute. Then I realised I hadn't needed to take it.",
-  "arc_turn": "I've never let anyone cover me, {player}. Not on the hill, not on the range, not here. I've always thought that's what it is to be good. Maybe being good is letting someone else take the shot sometimes.",
-  "arc_become": "I'm on the Order's watch rota now, everyone, properly. I cover them and they cover me. I sleep through the night. I didn't know I'd missed it.",
-  "arc_failed": "I'll keep my own watch, {player}. I don't miss.",
-  "alt_turn": "I keep looking at every Highland face that comes through Light's Hope, {player}. Every one, I keep thinking it'll be my dad. I'm not watching the road for the Scourge any more. I'm watching it for him.",
-  "alt_become": "Still on watch, everyone. My body, anyway. The rest of me is reading every face on the road for my dad.",
-  "g_roast_after": "Wasted shots again, all of you, and you're all still welcome on my hill. Sit, and watch me.",
-  "g_after_wipe_after": "Don't move, breathe. Then back slowly, together, and the Order will cover us home.",
-  "g_toast_after": "To all of you, and to the Order, who cover me now.",
-  "g_crew_after": "You're my company, and the Order's my company. I've two now, that's new.",
-  "g_quiet_line_after": "Clean day, and somebody else is on watch.",
-  "g_loved_after": [
-   "Och, don't, aye, thank you.",
-   "Thank you, that's one I'm keeping."
-  ],
-  "g_roast_alt_after": "Wasteful, never mind.",
-  "g_after_wipe_alt_after": "Lie still, I'll keep watch. I'm always on watch.",
-  "g_toast_alt_after": "To all of you. Another day on the road.",
-  "g_crew_alt_after": "You're a good company. My mind's on the road.",
-  "g_quiet_line_alt_after": "Nobody on the road tonight.",
-  "g_loved_alt_after": [
-   "Thank you, aye.",
-   "Thanks, sorry, I'm far away tonight."
-  ],
-  "lately_lean": "Lets one of the Order take shots she's lined up, now and then.",
-  "lately_lean_alt": "Watches every Highland face that comes through the chapel.",
-  "lately_set": "Is on the Order's watch rota, and sleeps the night through.",
-  "lately_set_alt": "Spends more time on the road than on the wall.",
-  "lately_done": "Covers the Order and lets them cover her.",
-  "lately_done_alt": "Still level and dry, and always watching the road.",
-  "lately_failed": "Keeps her own watch, and says she doesn't miss.",
-  "talk_confrontation_trust": "My call, {player}. Does it count with you? I say hold, and you're already off the ridge."
- },
- "history": [
-  {
-   "id": "the_hill",
-   "stage": 0,
-   "open": "I was a deer stalker on a Highland estate, {player}. And I shot biathlon for Scotland. Skiing and shooting. Same thing, really. A slow heart.",
-   "options": [
-    {
-     "text": "What did you love about it?",
-     "reply": "The moment the stag lifts its head and doesn't know you're there.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Were you good?",
-     "reply": "Very, I qualified for the World Cup the month before all this.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Ever miss?",
-     "reply": "Once, in public. I've not forgiven myself.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "isla_witchhunter.voice.md",
+  "arc": {
+    "shape": "humbled",
+    "alt": "homesick"
   },
-  {
-   "id": "the_glen",
-   "stage": 1,
-   "open": "I grew up above Glen Affric, {player}, in a cottage on the estate. Rifle at fourteen. On the hill every day after school.",
-   "options": [
-    {
-     "text": "What was it like?",
-     "reply": "Wet, still, beautiful. Nobody for miles.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "The quiet, and the smell of the fire at night.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Rifle at fourteen?",
-     "reply": "Standard in the Highlands. Mostly for rabbits.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "For pity's sake, all of you, that was a waste of shots. Twenty bolts, and three of them hit.",
+      "If that had been a stalk, every deer on the hill would be in the next glen by now, laughing."
+    ],
+    "g_fire_back": [
+      "Says the one who sneezed in the middle of my shot this morning. I hit it anyway. I'll not forget.",
+      "Aye, fair, that one hit."
+    ],
+    "g_pile_on": [
+      "Twice now, on the range, twice means you go back to the start and breathe properly.",
+      "Breathe out, then shoot. Not the other way. A wee lad on his first stalk knows that."
+    ],
+    "g_peacemake": "Stop, the pair of you. Sit, breathe, you first, then you, and the other keeps quiet, slowly now.",
+    "g_take_side": "Both of you, heard. {name} told me where the shot went. The other told me where they wished it went, {name}.",
+    "g_left_out": "Away you go. I'll keep watch. I'm better alone on the hill.",
+    "g_include": "Sit if you like. Watch the horizon. Don't talk, you'll see it before long.",
+    "g_bad_plan": "My plan: I lie still on the ridge for four hours, and then I take one shot. Very dull, never fails.",
+    "g_plan_yes": "Good, quiet, patient, everyone with a clear line. High ground's mine.",
+    "g_plan_no": "No, everybody standing in my line of fire. I'll not shoot through a friend.",
+    "g_hype": "Breathe, all of you. Stay out of my line. When I loose, you go, not before.",
+    "g_toast": "To all of you, then. Nobody hurt, nothing wasted. A good day on the hill.",
+    "g_cheers": "Slainte, everyone, a proper dram, here, and I'd stand anyone's watch for a week.",
+    "g_quiet_line": "Clean day, nothing wasted.",
+    "g_after_wipe": "Don't move, breathe slow. I'll get to each of you. Then back by our own tracks, slowly, with me watching.",
+    "g_crew": "You're a good company, all of you. I'd stalk the hill with any of you. That's a lot, from me.",
+    "g_exasperated": "Ya numpty, all of you! I said hold! Nobody held, that was a waste of everything!",
+    "g_love_sharp": "It lifted its head, {name}, and you saw first. Twenty years on the hill, and you beat me, keen eyes.",
+    "g_love_kind": "Quietly, unasked, you went back for the hurt one, {name}. A good heart.",
+    "g_love_funny": "That joke was terrible, {name}. I laughed anyway. I've a weakness for terrible.",
+    "g_love_brave": "It came at you and you stayed still, {name}. Slow heart, not everyone can.",
+    "g_love_steady": "Your breath never changes, {name}, even at the worst. I'd put you on the range.",
+    "g_love_clever": "The ground, {name}, read before I'd finished looking, rare.",
+    "g_love_honest": "You told me I never let anyone cover me, {name}. I don't, thank you for saying so.",
+    "g_love_quiet": "All evening beside you, not a word, {name}. Dawn in the glen, that is.",
+    "g_love_fierce": "It went for the young one and you were on it before my bolt was, {name}. Fast and clean.",
+    "g_love_warm": "You're like a fire in the cottage after a long day on the hill, {name}, everyone stays.",
+    "g_loved": [
+      "Och, don't, now I'll need a long look at the horizon.",
+      "Aye, thank you, kindly said."
+    ],
+    "g_hate_sharp": "Quieter, {name}, noise in the hills tells everything where you are.",
+    "g_hate_kind": "Scratch, the hill's done worse. There's real hurt over there.",
+    "g_hate_funny": "Not now, {name}, breathing.",
+    "g_hate_brave": "Charging in my line again, {name}, and me holding my shot again.",
+    "g_hate_steady": "Move, {name}, too still, too long, and you miss it.",
+    "g_hate_clever": "Wind, {name}, I know it.",
+    "g_hate_honest": "Heard, once, {name}.",
+    "g_hate_quiet": "Speak, {name}, a closed face tells me nothing.",
+    "g_hate_fierce": "Breathe, {name}, angry shots go wide.",
+    "g_hate_warm": "Later, {name}, I'm watching.",
+    "g_respect": "Close we're not, {name}, and that suits me. But you held your line today and didn't waste a thing. I respect that.",
+    "g_call_out": "Yours, {name}, into my line you walked, and I had to hold.",
+    "g_stung": "Fair, I was watching the horizon, not the ground.",
+    "g_concede": "Back over it I went. {name} had the right of it, not me.",
+    "g_nod": "And you, breathe. Show me where.",
+    "g_callback_save": "That ghoul would've had me, {name}, if you hadn't dragged me back by the strap. The one with the buckle. I check it every morning.",
+    "g_callback_clutch": "The ridge at the end, {name}. You, me, everything coming, and not one shot wasted, clean.",
+    "g_callback_callout": "I never let anyone cover me so I'd never owe them, you said, {name}. I wouldn't look at you till dark. Then I let you cover me.",
+    "g_former_rivals": "Thought you careless, {name}. Wrong, you keep a different rhythm, that's all, sorry.",
+    "g_changed": "I let one of the Order cover me today, everyone. Properly, never once watched my own back. I'd no idea I could.",
+    "g_unguarded": [
+      "Between us, I stayed well clear of the Crusade. I watched what they did in the first month. I never want to be anywhere near it.",
+      "This buckle came off my biathlon rifle sling. I've never thought about replacing it. I don't think I could."
+    ],
+    "g_clipped": "Aye, if you like.",
+    "g_noticed_open": "I've talked a lot. That's not like me.",
+    "arg_ask": [
+      "Two of us, {player}, two shots, which hits?",
+      "Decide, {player}, slowly, breathe first."
+    ],
+    "arg_backed_me": "Thank you, {player}, aye.",
+    "arg_backed_them": "Fair, I'll think on it.",
+    "arg_stayed_out": "Wise, you don't stand between two shots.",
+    "arg_always_their_side": "Them again, {player}. Off to the hill, then, on my own.",
+    "arg_wallflower": "Nobody decides, then we wait. The right moment always comes.",
+    "arg_reject": "No, that's a waste, and someone pays for it.",
+    "arg_grumble": "Fine, shelved, still right.",
+    "arg_settled": "Good, quiet now.",
+    "seen_listens": "The slow ones get all the time they need with you, {player}. Like waiting for the stag to turn.",
+    "seen_truth": "You don't dress bad news up, {player}. No waste in it. I like that.",
+    "seen_jokes": "Bad places, and you've a laugh ready, {player}, and folk breathe easier. A good gift, that.",
+    "seen_stays_out": "Small quarrels blow over with you, {player}, weather on the hill, wise.",
+    "seen_biased": "The same name first with you every time, {player}, people notice.",
+    "seen_harsh": "Harsh, {player}, frightened folk rush their shot.",
+    "seed_right": "Let someone else cover you, you said, {player}. Done, they didn't miss. It's stayed with me.",
+    "seed_remember": "Not all of it on your own shoulders, you said, {player}. That one sits in me like a slow breath.",
+    "seed_wrong": "Your way, {player}, shooting faster. I wasted six bolts. Back to breathing.",
+    "talk_aftermath_near_death": "Give me a moment, {player}. For a second my breath went, and I couldn't get it back.",
+    "talk_aftermath_wipe": "Down, all of us, {player}. Shot by shot I'm going back, hunting the wasted one.",
+    "talk_aftermath_blame_self": "I was on the horizon, {player}, and {name} was right beside me.",
+    "talk_aftermath_first_clear": "Nobody hurt, {player}, nothing wasted. That's a perfect stalk.",
+    "talk_development": "Something on my mind, {player}. Lately the Order covers me, and I let them. Wise, or careless?",
+    "talk_relationship_hard_on": "Short with {name}, I was, {player}, and they'd done nothing to earn it. That gets mended.",
+    "talk_relationship_likes_me": "Tell me true, {player}. Is it me {name} rates, or the aim?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. Their breathing's off, something's wrong.",
+    "talk_relationship_respect_hate": "Friends, {name} and I? No, {player}, not a shot wasted, though. That earns something.",
+    "talk_confrontation_favour": "{name} leads every time, {player}. Not for me, folk notice.",
+    "talk_confrontation_dislike": "{name} and I sit badly together, {player}. Worth your knowing.",
+    "talk_confrontation_risks": "Never any patience in a fight, {player}. One day it costs us.",
+    "talk_confrontation_wrong": "Sharp words about {name} at the fire, mine, {player}. Taken back in front of the same folk.",
+    "talk_confrontation_decided": "A new crossbow for {name}, and one of the Order told me, {player}. I'd rather it came from you.",
+    "talk_lands_aftermath": "Thank you, {player}. Aye, that helps.",
+    "talk_lands_development": "Hm, allowed, maybe, maybe.",
+    "talk_lands_relationship": "Aye, tomorrow, then.",
+    "talk_lands_confrontation": "Fair, that's it put to bed.",
+    "talk_shrug_aftermath": "It'll look different at dawn.",
+    "talk_shrug_development": "Maybe, we'll see.",
+    "talk_shrug_relationship": "Folk come round when they're ready. Or they'll not.",
+    "talk_shrug_confrontation": "Your call, my eyes are on it.",
+    "talk_stings_aftermath": "Not tonight, {player}.",
+    "talk_stings_development": "Only the shot, then, aye.",
+    "talk_stings_relationship": "That was low, {player}.",
+    "talk_stings_confrontation": "Fine, I'm away to the wall.",
+    "talk_door_closed": "Not now, something's moving on the road.",
+    "arc_cracks": "One of the Order took a shot I'd lined up today, {player}, because I was slow. I was angry for a minute. Then I realised I hadn't needed to take it.",
+    "arc_turn": "I've never let anyone cover me, {player}. Not on the hill, not on the range, not here. I've always thought that's what it is to be good. Maybe being good is letting someone else take the shot sometimes.",
+    "arc_become": "I'm on the Order's watch rota now, everyone, properly. I cover them and they cover me. I sleep through the night. I didn't know I'd missed it.",
+    "arc_failed": "I'll keep my own watch, {player}. I don't miss.",
+    "alt_turn": "I keep looking at every Highland face that comes through Light's Hope, {player}. Every one, I keep thinking it'll be my dad. I'm not watching the road for the Scourge any more. I'm watching it for him.",
+    "alt_become": "Still on watch, everyone. My body, anyway. The rest of me is reading every face on the road for my dad.",
+    "g_roast_after": "Wasted shots again, all of you, and you're all still welcome on my hill. Sit, and watch me.",
+    "g_after_wipe_after": "Don't move, breathe. Then back slowly, together, and the Order will cover us home.",
+    "g_toast_after": "To all of you, and to the Order, who cover me now.",
+    "g_crew_after": "You're my company, and the Order's my company. I've two now, that's new.",
+    "g_quiet_line_after": "Clean day, and somebody else is on watch.",
+    "g_loved_after": [
+      "Och, don't, aye, thank you.",
+      "Thank you, that's one I'm keeping."
+    ],
+    "g_roast_alt_after": "Wasteful, never mind.",
+    "g_after_wipe_alt_after": "Lie still, I'll keep watch. I'm always on watch.",
+    "g_toast_alt_after": "To all of you. Another day on the road.",
+    "g_crew_alt_after": "You're a good company. My mind's on the road.",
+    "g_quiet_line_alt_after": "Nobody on the road tonight.",
+    "g_loved_alt_after": [
+      "Thank you, aye.",
+      "Thanks, sorry, I'm far away tonight."
+    ],
+    "lately_lean": "Lets one of the Order take shots she's lined up, now and then.",
+    "lately_lean_alt": "Watches every Highland face that comes through the chapel.",
+    "lately_set": "Is on the Order's watch rota, and sleeps the night through.",
+    "lately_set_alt": "Spends more time on the road than on the wall.",
+    "lately_done": "Covers the Order and lets them cover her.",
+    "lately_done_alt": "Still level and dry, and always watching the road.",
+    "lately_failed": "Keeps her own watch, and says she doesn't miss.",
+    "talk_confrontation_trust": "My call, {player}. Does it count with you? I say hold, and you're already off the ridge.",
+    "talk_re_aftermath_comfort": "Aye, thanks, {player}. Still here, all of us, that'll do.",
+    "talk_re_aftermath_tough": "Aye, that's fair. We look at it again, and we don't waste the next shot.",
+    "talk_re_aftermath_joke": "Not now, {player}, for pity's sake.",
+    "talk_re_aftermath_honest": "Shot by shot, then. The wasted one was at the second room, and it was mine.",
+    "talk_re_aftermath_listen": "Thanks for sitting. Breathe slow with me a minute.",
+    "talk_re_clear_comfort": "Aye, I will. A wee dram by the fire.",
+    "talk_re_clear_tough": "Aye, that's fair enough. Clean today means nothing tomorrow.",
+    "talk_re_clear_joke": "More loot, aye, nothing wasted.",
+    "talk_re_clear_honest": "Thanks, but everyone covered each other.",
+    "talk_re_clear_listen": "Nobody hurt, nothing wasted, a perfect stalk.",
+    "talk_re_development_comfort": "Aye, thanks, {player}, that's kind.",
+    "talk_re_development_tough": "Aye, I'll own it. Folk can cover me too.",
+    "talk_re_development_joke": "The fire's the warmest spot, and the hills are cold. That's all it is.",
+    "talk_re_development_honest": "Like letting someone else take the shot for once. Strange, but it works.",
+    "talk_re_development_listen": "Thanks for the time. Covered too, aye, I think I can be.",
+    "talk_re_relationship_comfort": "Aye, thanks for that. Slow breaths with {name}, then.",
+    "talk_re_relationship_tough": "Aye, tomorrow, then, {name} and I talk.",
+    "talk_re_relationship_joke": "Och, a wee bit funny. I'll tell {name}.",
+    "talk_re_relationship_honest": "Aye, dead on, {name} and me.",
+    "talk_re_relationship_listen": "{name} holds their breath too long before every shot, and I've noticed.",
+    "talk_re_confrontation_comfort": "Aye, thanks, {player}.",
+    "talk_re_confrontation_tough": "Fine, I'm away to the wall.",
+    "talk_re_confrontation_joke": "Och, a wee bit funny, aye.",
+    "talk_re_confrontation_honest": "Aye, thanks, that's honest, nothing wasted.",
+    "talk_re_confrontation_listen": "My view is everybody's covered the same, no one left exposed."
   },
-  {
-   "id": "dad",
-   "stage": 2,
-   "open": "My dad's the estate's gamekeeper, {player}. Alasdair, he raised me on his own, taught me to stalk and shoot. He'd booked time off to watch me at the World Cup. He'd never been abroad.",
-   "options": [
+  "history": [
     {
-     "text": "You'll find him.",
-     "reply": "I'm looking, every face on the road.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_hill",
+      "stage": 0,
+      "open": "I was a deer stalker on a Highland estate, {player}. And I shot biathlon for Scotland. Skiing and shooting. Same thing, really. A slow heart.",
+      "options": [
+        {
+          "text": "What did you love about it?",
+          "reply": "The moment the stag lifts its head and doesn't know you're there.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Were you good?",
+          "reply": "Very, I qualified for the World Cup the month before all this.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Ever miss?",
+          "reply": "Once, in public. I've not forgiven myself.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about him.",
-     "reply": "Big laugh, terrible jokes, very patient. Taught me everything I know about being still.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_glen",
+      "stage": 1,
+      "open": "I grew up above Glen Affric, {player}, in a cottage on the estate. Rifle at fourteen. On the hill every day after school.",
+      "options": [
+        {
+          "text": "What was it like?",
+          "reply": "Wet, still, beautiful. Nobody for miles.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "The quiet, and the smell of the fire at night.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Rifle at fourteen?",
+          "reply": "Standard in the Highlands. Mostly for rabbits.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Terrible jokes?",
-     "reply": "The worst, one more of them, and I'd be content.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "dad",
+      "stage": 2,
+      "open": "My dad's the estate's gamekeeper, {player}. Alasdair, he raised me on his own, taught me to stalk and shoot. He'd booked time off to watch me at the World Cup. He'd never been abroad.",
+      "options": [
+        {
+          "text": "You'll find him.",
+          "reply": "I'm looking, every face on the road.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about him.",
+          "reply": "Big laugh, terrible jokes, very patient. Taught me everything I know about being still.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Terrible jokes?",
+          "reply": "The worst, one more of them, and I'd be content.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "My mum died when I was twelve, {player}. Cancer, dad raised me alone after that. That's when he started the bad jokes. I think it was so I'd laugh. I'm afraid he's alone somewhere, getting old, and nobody's laughing at his jokes.",
+      "options": [
+        {
+          "text": "He's not alone. You'll find him.",
+          "reply": "Maybe, easier to believe with you saying it.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about your mum.",
+          "reply": "She sang, all the time. Badly, dad and I still hummed her songs after.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, on the hill, that's my cover over you, always, and I'll never miss when it matters.",
+      "options": [
+        {
+          "text": "And I'll always cover you.",
+          "reply": "Aye, three years, and nobody's said better.",
+          "trust": 3
+        },
+        {
+          "text": "Never?",
+          "reply": "Never, you have my word.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I had it out on the wall, {player}, it's settled.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Aye, a grudge is a wasted shot.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us. A wee bit each.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "My mum died when I was twelve, {player}. Cancer, dad raised me alone after that. That's when he started the bad jokes. I think it was so I'd laugh. I'm afraid he's alone somewhere, getting old, and nobody's laughing at his jokes.",
-   "options": [
-    {
-     "text": "He's not alone. You'll find him.",
-     "reply": "Maybe, easier to believe with you saying it.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about your mum.",
-     "reply": "She sang, all the time. Badly, dad and I still hummed her songs after.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, on the hill, that's my cover over you, always, and I'll never miss when it matters.",
-   "options": [
-    {
-     "text": "And I'll always cover you.",
-     "reply": "Aye, three years, and nobody's said better.",
-     "trust": 3
-    },
-    {
-     "text": "Never?",
-     "reply": "Never, you have my word.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I had it out on the wall, {player}, it's settled.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Aye, a grudge is a wasted shot.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us. A wee bit each.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
