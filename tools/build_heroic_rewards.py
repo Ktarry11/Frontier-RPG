@@ -50,7 +50,29 @@ MARK_DEF = {
     "sell_price": 0,
     "icon_id": MARK,
 }
-HEROIC_ILVL, HORIZON_ILVL = 66, 68
+HEROIC_ILVL = 66
+#: THE SHELF'S TWO LINES (Kyle, 4 Dec 2026: "We do need to expand out frontier mark shop. It's beyond trash right now.
+#: We can just sell heroics in there sorted by tabs"; "I mean literally buying heroic items. Like any dungeon drop. As
+#: they are dropped. Sorted by slot / armor. Ensure that this makes sense"; "We will have an option for heroic, then
+#: one for frontier (some more expensive ilvl 69 purples) which are custom").
+#:   HEROIC    every boss drop of every heroic dungeon, exactly as it drops on a heroic run (world/atlas.drop_item:
+#:             the authored piece rebuilt at item level 66), and each dungeon's heroic-only item. Never a hidden
+#:             level's boss (those stay hidden), never a named epic or a set token (they're their own systems).
+#:   FRONTIER  the quartermasters' own pieces, the old Pathfinder and Horizon looks, now item level 69 epics: above
+#:             Exalted rep and T1 (68), under Cairne (71). Dearer, as they should be.
+FRONTIER_ILVL = 69
+#: marks by slot. A heroic run pays one per boss (three or four a dungeon, each dungeon once a market day), so a heroic
+#: piece is a run or a few, and a Frontier epic is most of a week's heroics
+#: (Kyle, 4 Dec 2026: "Price according to slot bro. 2H is 1H and OH. Chest more than boots etc. Logic") - the big
+#: pieces cost most, then shoulders, gloves and boots, then belt and the small slots; a two-hander is exactly a
+#: one-hander plus an off-hand. Frontier is two and a half times Heroic, the same ladder.
+HEROIC_PRICE = {"chest": 25, "legs": 25, "head": 25, "shoulder": 20, "hands": 18, "feet": 18, "waist": 15,
+                "wrist": 12, "neck": 15, "back": 15, "ring": 15, "trinket": 22, "ranged": 18,
+                "main_hand": 30, "off_hand": 20}
+HEROIC_PRICE["two_hand"] = HEROIC_PRICE["main_hand"] + HEROIC_PRICE["off_hand"]
+FRONTIER_PRICE = {k: int(round(v * 2.5)) for k, v in HEROIC_PRICE.items()}
+TWO_HANDED = {"staff", "sword_2h", "axe_2h", "mace_2h", "polearm"}
+LINES = [["heroic", "Heroic"], ["frontier", "Frontier"]]
 HEROIC_ONLY_CHANCE = 0.2
 
 #: stat template -> the crafting identity that writes it (tools/build_crafted_gear.IDENTITIES)
@@ -69,68 +91,195 @@ NOUN = {("cloth", "head"): "Hood", ("cloth", "shoulder"): "Mantle", ("cloth", "c
         ("plate", "hands"): "Gauntlets", ("plate", "waist"): "Waistguard", ("plate", "legs"): "Legplates",
         ("plate", "feet"): "Sabatons", ("plate", "wrist"): "Vambraces"}
 SLOTS = ("head", "shoulder", "chest", "hands", "waist", "legs", "feet", "wrist")
-#: the Pathfinder line's stat mix, slot by slot, for each armour type; the Horizon piece in a slot takes the other one
-PATH_MIX = {
-    "cloth": {"head": "int_caster", "shoulder": "spi_healer", "chest": "int_caster", "hands": "int_caster",
-              "waist": "spi_healer", "legs": "spi_healer", "feet": "int_caster", "wrist": "spi_healer"},
-    "leather": {"head": "agi_physical", "shoulder": "agi_int_hybrid", "chest": "agi_physical",
-                "hands": "agi_int_hybrid", "waist": "agi_int_hybrid", "legs": "agi_physical", "feet": "agi_physical",
-                "wrist": "agi_int_hybrid"},
-    "mail": {"head": "agi_physical", "shoulder": "spi_healer", "chest": "agi_physical", "hands": "agi_physical",
-             "waist": "agi_int_hybrid", "legs": "spi_healer", "feet": "spi_healer", "wrist": "agi_int_hybrid"},
-    "plate": {"head": "str_physical", "shoulder": "str_int_hybrid", "chest": "str_physical", "hands": "str_physical",
-              "waist": "str_int_hybrid", "legs": "str_physical", "feet": "str_int_hybrid", "wrist": "str_int_hybrid"},
+#: THE FRONTIER LINE (Kyle, 4 Dec 2026: "Show me the frontier gear? ... It must be varied and appealing. Unique
+#: trinkets are always great, or cloaks or rings/necklace"; "Give epics better names"; "These should not be dropable.
+#: Only bought"). Item level 69 epics sold by the quartermasters and nowhere else: no loot table, shelf or chest
+#: holds one (tools/qa_heroic_rewards.py checks). Three sets in each armour type (two in cloth), a full eight pieces
+#: each, then named cloaks, necks, rings, trinkets that do something, and a weapon for every hand.
+#: set word -> (armour type, crafting identity, flavour)
+SETS = {
+    "Starwake": ("cloth", "caster_crit", "Silk woven on a loom that only runs under a clear night sky. The thread "
+                                         "keeps a little of the starlight it was spun in."),
+    "Hearthlight": ("cloth", "high_healer", "Cut for the healers who keep a camp alive through the long nights, "
+                                            "and warm the way a kitchen fire is warm."),
+    "Duskrunner": ("leather", "rogue_crit", "Oiled black hide that doesn't creak, made for people who'd rather "
+                                            "nobody heard them coming."),
+    "Wildreach": ("leather", "wildheart", "Hide from the far plains, stitched with charms that the wind seems to "
+                                          "like."),
+    "Briarguard": ("leather", "bear", "Layered hide over a lining of ironwood bark. It's turned claws bigger than "
+                                     "any you'll meet."),
+    "Trailwarden": ("mail", "hunter", "Close-linked mail that turns a blade and still lets you draw a bow all day."),
+    "Rainsong": ("mail", "tide_healer", "Every ring was quenched in rainwater. When it's wet, you can hear it "
+                                        "hum."),
+    "Stormcaller": ("mail", "storm", "Copper threaded through the links, so the lightning knows where it's "
+                                     "welcome."),
+    "Ironvow": ("plate", "strength_crit", "Heavy plate stamped with an oath nobody who wears it has broken yet."),
+    "Sunhallow": ("plate", "plate_healer", "Gilded plate that holds the morning light longer than it should."),
+    "Stonewall": ("plate", "tank", "Plate built to stand in a dungeon's doorway and not move, however much comes "
+                                   "through it."),
 }
-OTHER = {"int_caster": "spi_healer", "spi_healer": "int_caster", "agi_physical": "agi_int_hybrid",
-         "agi_int_hybrid": "agi_physical", "str_physical": "str_int_hybrid", "str_int_hybrid": "str_physical"}
-#: the mail Horizon pieces go to the hunter-and-shaman mix rather than the healer's twice
-MAIL_OTHER = {"agi_physical": "spi_healer", "spi_healer": "agi_int_hybrid"}
-SET_WORD = {("path", "cloth"): "Pathweaver", ("path", "leather"): "Pathstalker", ("path", "mail"): "Pathwarden",
-            ("path", "plate"): "Pathbreaker", ("horizon", "cloth"): "Horizonweave",
-            ("horizon", "leather"): "Horizonhide", ("horizon", "mail"): "Horizonlink",
-            ("horizon", "plate"): "Horizonplate"}
-FLAVOUR = {
-    ("path", "cloth"): "Cut for the casters who go first into the dark places and come back out of them.",
-    ("path", "leather"): "Oiled hide that doesn't creak, made for people who'd rather not be heard coming.",
-    ("path", "mail"): "Close-linked mail that turns a blade and still lets you draw a bow.",
-    ("path", "plate"): "Plate built to stand in a dungeon's doorway and not move.",
-    ("horizon", "cloth"): "The quartermasters keep this silk for the few who've cleared the hardest halls more than once.",
-    ("horizon", "leather"): "Hide from beasts nobody hunts twice, cured for months before a quartermaster will sell it.",
-    ("horizon", "mail"): "Every ring is drawn and closed by hand. A quartermaster won't say how long a shirt takes.",
-    ("horizon", "plate"): "Plate a quartermaster only sells to someone they've seen come back from a heroic.",
-}
-#: (line, item name, slot, kind, weapon or None, stat template, price in marks)
-ACCESSORIES = [
-    ("path", "Pathfinder's Pendant", "neck", "armor", None, "int_caster", 15),
-    ("path", "Pathfinder's Choker", "neck", "armor", None, "str_physical", 15),
-    ("path", "Pathfinder's Band", "ring", "armor", None, "agi_physical", 15),
-    ("path", "Pathfinder's Loop", "ring", "armor", None, "spi_healer", 15),
-    ("path", "Pathfinder's Cloak", "back", "armor", None, "agi_physical", 15),
-    ("path", "Pathfinder's Shawl", "back", "armor", None, "int_caster", 15),
-    ("path", "Pathfinder's Staff", "main_hand", "weapon", "staff", "int_caster", 45),
-    ("path", "Pathfinder's Greatsword", "main_hand", "weapon", "sword_2h", "str_physical", 45),
-    ("path", "Pathfinder's Dirk", "main_hand", "weapon", "dagger", "agi_physical", 30),
-    ("path", "Pathfinder's Mace", "main_hand", "weapon", "mace_1h", "spi_healer", 30),
-    ("path", "Pathfinder's Shield", "off_hand", "weapon", "shield", "str_physical", 20),
-    ("path", "Pathfinder's Journal", "off_hand", "weapon", "tome", "int_caster", 20),
-    ("path", "Pathfinder's Longbow", "ranged", "weapon", "bow", "agi_physical", 20),
-    ("path", "Pathfinder's Wand", "ranged", "weapon", "wand", "int_caster", 20),
-    ("horizon", "Horizon Pendant", "neck", "armor", None, "spi_healer", 30),
-    ("horizon", "Horizon Signet", "ring", "armor", None, "str_int_hybrid", 30),
-    ("horizon", "Horizon Band", "ring", "armor", None, "int_caster", 30),
-    ("horizon", "Horizon Cloak", "back", "armor", None, "str_physical", 30),
-    ("horizon", "Horizon Glaive", "main_hand", "weapon", "polearm", "str_physical", 75),
-    ("horizon", "Horizon Blade", "main_hand", "weapon", "sword_1h", "agi_physical", 50),
-    ("horizon", "Horizon Staff", "main_hand", "weapon", "staff", "spi_healer", 75),
-    ("horizon", "Horizon Bulwark", "off_hand", "weapon", "shield", "str_int_hybrid", 35),
-    ("horizon", "Horizon Rifle", "ranged", "weapon", "gun", "agi_physical", 35),
+#: the named pieces: (name, slot, kind, armour or weapon type or None, crafting identity, flavour, proc or use)
+PROC_AP = {"trigger": "on_crit", "chance": 15, "icd": 4,
+           "apply_effect": {"effect_id": "fq_ember_first_camp", "name": "First Camp's Fire", "effect_type": "buff",
+                            "duration": 3, "stat_mods": {"attack_power": 58}, "on_target": False},
+           "describe": "Your critical strikes have a chance to grant 58 attack power for 3 turns."}
+UNIQUE = [
+    # ---- trinkets: every one of them does something, and the thing it does suits its stats
+    ("Lodestar of the Far Road", "trinket", "armor", None, "caster",
+     "A compass needle sealed in glass that points at whatever you're about to burn.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 10, "icd": 4,
+               "apply_effect": {"effect_id": "fq_lodestar", "name": "True North", "effect_type": "buff",
+                                "duration": 3, "stat_mods": {"spell_power": 40}, "on_target": False},
+               "describe": "Your damaging spells have a chance to grant 40 spell power for 3 turns."})),
+    ("Hourglass of the Long March", "trinket", "armor", None, "haste_caster",
+     "The sand inside runs uphill when you turn it over. Nobody at the quartermaster's will say why.",
+     ("use", {"is_instant": True, "cooldown": 10, "effect_type": "buff", "duration": 3,
+              "stat_mods": {"spell_power": 55}, "name": "Borrowed Time",
+              "describe": "Use: gain 55 spell power for 3 turns. A free action, every 10 turns."})),
+    ("Ember of the First Camp", "trinket", "armor", None, "agility",
+     "A coal from the first fire anyone lit out here. It's never gone cold.", ("proc", PROC_AP)),
+    ("Stormglass Shard", "trinket", "armor", None, "hunter_crit",
+     "A splinter of glass fused by lightning. It crackles when you swing.",
+     ("proc", {"trigger": "on_weapon_swing", "chance": 12, "icd": 3, "damage_flat": 50, "school": "nature",
+               "describe": "Your attacks have a chance to strike the target with lightning for 50 nature damage."})),
+    ("Trailblazer's Warhorn", "trinket", "armor", None, "strength",
+     "One long blast and everyone behind you remembers why they came.",
+     ("use", {"is_instant": True, "cooldown": 10, "effect_type": "buff", "duration": 3,
+              "stat_mods": {"strength": 34}, "name": "Sound the Advance",
+              "describe": "Use: gain 34 strength for 3 turns. A free action, every 10 turns."})),
+    ("Lantern of the Lamplighter", "trinket", "armor", None, "high_healer",
+     "The lamplighters walked the roads at dusk so nobody got lost. This was the last lamp they carried.",
+     ("proc", {"trigger": "on_heal_cast", "chance": 10, "icd": 4,
+               "apply_effect": {"effect_id": "fq_lamplighter", "name": "Lamplight", "effect_type": "buff",
+                                "duration": 3, "stat_mods": {"healing_power": 65}, "on_target": False},
+               "describe": "Your healing spells have a chance to grant 65 healing power for 3 turns."})),
+    ("Wellspring Phial", "trinket", "armor", None, "spirit_healer",
+     "Water from a spring nobody's found twice. A sip goes a very long way.",
+     ("use", {"is_instant": True, "cooldown": 12, "effect_type": "restore_resource",
+              "restore_resource_type": "mana", "name": "Drink Deep",
+              "ranks": [{"rank": 1, "level_req": 1, "cost": 0, "effect_value": 0, "mana_restore_pct": 12}],
+              "describe": "Use: restore 12% of your mana. A free action, every 12 turns."})),
+    ("Seed of the Mending Grove", "trinket", "armor", None, "tide_healer",
+     "It sprouts a little whenever you heal someone, then shrinks back when nobody's looking.",
+     ("proc", {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "splash_heal": {"pct": 0.25, "max_targets": 3},
+               "describe": "Your heals have a chance to also heal up to three other allies for a quarter as "
+                           "much."})),
+    ("Cairnstone Aegis", "trinket", "armor", None, "tank",
+     "A stone from a cairn on the old border, carved with every name it guarded.",
+     ("proc", {"trigger": "on_damage_taken", "chance": 10, "icd": 5,
+               "apply_effect": {"effect_id": "fq_cairnstone", "name": "Cairn's Ward", "effect_type": "buff",
+                                "duration": 3, "absorb_pct_max_health": 0.07, "stat_mods": {}, "on_target": False},
+               "describe": "When you're struck, you have a chance to raise a ward that absorbs 7% of your "
+                           "health."})),
+    ("Oathkeeper's Sigil", "trinket", "armor", None, "crusader",
+     "Pressed into wax by a paladin who walked out here alone and came back with a company.",
+     ("use", {"is_instant": True, "cooldown": 10, "effect_type": "buff", "duration": 3,
+              "stat_mods": {"attack_power": 50, "healing_power": 40}, "name": "Keep the Oath",
+              "describe": "Use: gain 50 attack power and 40 healing power for 3 turns. A free action, every 10 "
+                          "turns."})),
+    # ---- cloaks
+    ("Cloak of Falling Stars", "back", "armor", None, "caster_crit",
+     "Dark blue wool stitched with silver. Now and then one of the stitches falls.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 6, "icd": 5, "damage_flat": 90, "school": "arcane",
+               "describe": "Your damaging spells have a chance to call down a falling star on the target for 90 "
+                           "arcane damage."})),
+    ("Mantle of the Long Night", "back", "armor", None, "rogue_crit",
+     "The colour of the sky an hour before dawn, which is when the people who wore it did their work.", None),
+    ("Drape of the Quiet Shore", "back", "armor", None, "healer",
+     "Sea-grey linen that smells of salt for years. It calms whoever's lying under it.", None),
+    ("Banner of the Last Outpost", "back", "armor", None, "strength_hit",
+     "Cut down from the flagpole of an outpost that held. The stitching's been mended a dozen times.", None),
+    ("Pelt of the Pale Stalker", "back", "armor", None, "tank_any",
+     "A white cat's pelt from the high steppe. It's still warm, and it's always a little too heavy.", None),
+    ("Windrider's Shawl", "back", "armor", None, "hunter",
+     "Light as a feather and cut to stay out of the bowstring's way.", None),
+    # ---- necks
+    ("Locket of the Starwell", "neck", "armor", None, "arcane_crit",
+     "There's a tiny night sky inside, and it isn't the one above you.", None),
+    ("Choker of the Ashen Pass", "neck", "armor", None, "strength_crit",
+     "Black iron links taken off a gate that burned. They still smell of smoke.", None),
+    ("Pendant of the Wayside Shrine", "neck", "armor", None, "spirit_healer",
+     "Travellers used to leave these at roadside shrines. This one was left for you.", None),
+    ("Fang of the Alpha", "neck", "armor", None, "assassin",
+     "One tooth on a leather cord. The rest of the pack keeps its distance from whoever wears it.", None),
+    ("Torc of the Unbowed", "neck", "armor", None, "tank",
+     "A heavy bronze torc. It's said nobody who wore it ever knelt to anyone.",
+     ("proc", {"trigger": "on_block", "chance": 20, "icd": 4, "heal_flat": 60,
+               "describe": "When you block, you have a chance to heal for 60."})),
+    # ---- rings
+    ("Band of the Endless Road", "ring", "armor", None, "traveller",
+     "Worn smooth on the inside by a hand that never stopped walking.", None),
+    ("Signet of the Seventh Gate", "ring", "armor", None, "precise_caster",
+     "Six gates fell before the seventh held. This was its warden's ring.", None),
+    ("Ember-Glass Loop", "ring", "armor", None, "fire",
+     "A band of red glass with a slow fire moving inside it.", None),
+    ("Knot of Wild Thorns", "ring", "armor", None, "wildheart",
+     "Living briar, twisted into a ring. It doesn't prick the person it likes.", None),
+    ("Ironbark Seal", "ring", "armor", None, "shield_tank",
+     "Ironwood polished harder than steel, with a seal cut into its face.", None),
+    ("Tidebound Pearl", "ring", "armor", None, "plate_healer",
+     "A grey pearl set in silver. It's always cool, and it's always a little damp.", None),
+    ("Gravel-Oath Band", "ring", "armor", None, "strength_hit",
+     "Two scouts swore an oath on a handful of gravel and pressed it into this band.", None),
+    ("Ring of Hollow Shadows", "ring", "armor", None, "void",
+     "Black stone that drinks the light around it. Your hand looks a little thinner when you wear it.", None),
+    # ---- weapons, one for every hand
+    ("Starfall Spire", "main_hand", "weapon", "staff", "caster_crit",
+     "A staff of black wood topped with a stone that fell out of the sky still burning.", None),
+    ("Wellspring Crook", "main_hand", "weapon", "staff", "high_healer",
+     "A shepherd's crook cut from a willow that grew over a spring. It's never dry to the touch.", None),
+    ("Breaker of the Last Wall", "main_hand", "weapon", "sword_2h", "strength_crit",
+     "Forged to open a wall that wouldn't fall. It fell.", None),
+    ("Ridgecleaver", "main_hand", "weapon", "axe_2h", "strength",
+     "An axe heavy enough that the smith who made it needed help lifting it off the anvil.", None),
+    ("Skyline Halberd", "main_hand", "weapon", "polearm", "strength_hit",
+     "Long enough to reach the horizon, or near enough. The blade's edge never seems to dull.", None),
+    ("Mountainfall Maul", "main_hand", "weapon", "mace_2h", "bruiser",
+     "Its head is a single stone that rolled down a mountain and didn't stop until someone caught it.", None),
+    ("Duskfang Saber", "main_hand", "weapon", "sword_1h", "rogue_crit",
+     "A curved blade that catches the last light of the day and keeps it.", None),
+    ("Trailcutter Hatchet", "main_hand", "weapon", "axe_1h", "agility",
+     "Built to clear a path through anything, and it's not fussy about what.", None),
+    ("Sceptre of the Lantern-Bearer", "main_hand", "weapon", "mace_1h", "healer",
+     "A light burns in the cage at its head. It's never needed oil.", None),
+    ("Emberglass Kris", "main_hand", "weapon", "dagger", "fire",
+     "A wavy blade of red glass. It hisses in the rain.", None),
+    ("Whisper of the Pass", "main_hand", "weapon", "dagger", "assassin",
+     "A thin dagger made for one quick word in the dark.", None),
+    ("Talons of the Steppe", "main_hand", "weapon", "fist_weapon", "rogue_crit",
+     "Three hooked blades on a leather grip, after the hawks that hunt the high steppe.", None),
+    ("Wall of the Far Gate", "off_hand", "weapon", "shield", "shield_tank",
+     "The last gate on the old border was a shield like this one, and nothing got past it.", None),
+    ("Sunward Aegis", "off_hand", "weapon", "shield", "crusader",
+     "A gilded shield with a sunburst on its face. It's warm even in the snow.", None),
+    ("Atlas of Unmapped Stars", "off_hand", "weapon", "tome", "arcane",
+     "Every page is a chart of sky nobody's sailed under yet.", None),
+    ("Book of Roadside Prayers", "off_hand", "weapon", "tome", "spirit_healer",
+     "Prayers written by travellers in every hand and language, and every one of them was answered.", None),
+    ("Longshot of the Open Plains", "ranged", "weapon", "bow", "hunter_crit",
+     "A plainsman's bow, long enough to reach the next hill.", None),
+    ("Thunderstride Rifle", "ranged", "weapon", "gun", "hunter_precise",
+     "A dwarf-made rifle with a voice you'll hear across a valley.", None),
+    ("Ironwind Arbalest", "ranged", "weapon", "crossbow", "agility",
+     "A steel-limbed crossbow that takes a winch to draw and a mountain to stop.", None),
+    ("Cinder Rod of the Wastes", "ranged", "weapon", "wand", "fire",
+     "A blackened rod that spits sparks whenever it's pointed at something.", None),
+    ("Dewlight Wand", "ranged", "weapon", "wand", "healer",
+     "A slim wand of pale wood. A bead of dew always clings to its tip.", None),
 ]
-ACC_FLAVOUR = {"path": "Sold by the Frontier Quartermasters for Frontier Marks, and to nobody who hasn't earned them.",
-               "horizon": "The best a Frontier Quartermaster keeps, and only for the most Frontier Marks."}
-PRICE = {("path", "head"): 25, ("path", "chest"): 25, ("path", "legs"): 25, ("path", "shoulder"): 18,
-         ("path", "hands"): 18, ("path", "feet"): 18, ("path", "waist"): 15, ("path", "wrist"): 15,
-         ("horizon", "head"): 45, ("horizon", "chest"): 45, ("horizon", "legs"): 45, ("horizon", "shoulder"): 35}
-HORIZON_SLOTS = ("head", "shoulder", "chest", "legs")
+
+
+def stock_rows():
+    """[(id, name, slot, kind, type, identity, flavour, effect)] in shelf order: the sets, then the named pieces."""
+    rows = []
+    for word, (armour, ident, flav) in SETS.items():
+        for slot in SLOTS:
+            name = f"{word} {NOUN[(armour, slot)]}"
+            rows.append((name, slot, "armor", armour, ident, flav, None))
+    rows += UNIQUE
+    return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
+            for r in rows for n in [r[0]]]
+
 
 #: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat template, flavour, icon or None)
 HEROIC_ONLY = {
@@ -251,39 +400,25 @@ HEROIC_ONLY = {
 }
 
 
-def stock_rows():
-    """[(id, line, name, slot, kind, type, template, price, flavour)] in shelf order."""
-    rows = []
-    for line in ("path", "horizon"):
-        for armour in ("cloth", "leather", "mail", "plate"):
-            word = SET_WORD[(line, armour)]
-            for slot in (SLOTS if line == "path" else HORIZON_SLOTS):
-                mix = PATH_MIX[armour][slot]
-                if line == "horizon":
-                    mix = (MAIL_OTHER.get(mix, OTHER[mix]) if armour == "mail" else OTHER[mix])
-                name = f"{word} {NOUN[(armour, slot)]}"
-                rows.append(("fq_" + name.lower().replace(" ", "_").replace("'", ""), line, name, slot, "armor",
-                             armour, mix, PRICE[(line, slot)], FLAVOUR[(line, armour)]))
-    for (line, name, slot, kind, typ, mix, price) in ACCESSORIES:
-        rows.append(("fq_" + name.lower().replace(" ", "_").replace("'", ""), line, name, slot, kind, typ, mix, price,
-                     ACC_FLAVOUR[line]))
-    return rows
-
-
 def build_items():
     import build_crafted_gear as C
     from crafted_icon_palette import Picker
     from build_faction_rewards import author_unique
     C.PICKER = Picker()
     items, bad, audit = {}, [], []
-    for (iid, line, name, slot, kind, typ, mix, price, flav) in stock_rows():
-        ilvl = HEROIC_ILVL if line == "path" else HORIZON_ILVL
-        d, b = author_unique(iid, name, slot, kind, typ, IDENT[mix], ilvl, "rare", flav, 0)
+    for (iid, name, slot, kind, typ, ident, flav, effect) in stock_rows():
+        # every Frontier piece: item level 69, epic, bought and never dropped (Kyle, 4 Dec 2026)
+        d, b = author_unique(iid, name, slot, kind, typ, ident, FRONTIER_ILVL, "epic", flav, 0)
         d.pop("price", None)
-        d.update(frontier_line=line, frontier_price=price, bound=True)
+        d.pop("proc", None)
+        d.pop("use", None)
+        if effect:
+            d[effect[0]] = json.loads(json.dumps(effect[1]))
+        key = "two_hand" if typ in TWO_HANDED else slot
+        d.update(frontier_line="frontier", frontier_price=FRONTIER_PRICE[key], bound=True, never_drops=True)
         items[iid] = d
         bad += b
-        audit.append((name, slot, kind, typ, mix))
+        audit.append((name, slot, kind, typ, C.IDENTITIES[ident][1]))
     for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
         d, b = author_unique(iid, name, slot, kind, typ, IDENT[mix], HEROIC_ILVL, "rare", flav, 0)
         d.pop("price", None)
@@ -294,7 +429,36 @@ def build_items():
         bad += b
         audit.append((name, slot, kind, typ, mix))
     keep_off_epics(items)
+    own_epic_icons(items)
     return items, bad, audit
+
+
+#: the trinkets' own pictures (wow.zamimg.com, fetched 4 Dec 2026 into assets/icons/gear/source_fq/), so a lantern
+#: looks like a lantern
+TRINKET_ART = {"Lodestar of the Far Road": "inv_misc_pocketwatch_01", "Hourglass of the Long March":
+               "inv_misc_pocketwatch_02", "Ember of the First Camp": "inv_misc_orb_05", "Stormglass Shard":
+               "inv_misc_gem_crystal_01", "Trailblazer's Warhorn": "inv_misc_horn_03", "Lantern of the Lamplighter":
+               "inv_misc_lantern_01", "Wellspring Phial": "inv_potion_83", "Seed of the Mending Grove":
+               "inv_misc_herb_06", "Cairnstone Aegis": "inv_misc_rune_01", "Oathkeeper's Sigil":
+               "spell_holy_sealofsacrifice"}
+
+
+def own_epic_icons(items):
+    """An epic only honours a gear_epic_ icon (gear_icons.resolve_icon): a gear_inv_ id on one is thrown away for the
+    epic pool's four stand-ins, and six Frontier cloaks wore the same picture. So every Frontier epic gets its chosen
+    picture copied to its own gear_epic_fq_<name>.png and points there."""
+    import re
+    import shutil
+    gear = ROOT / "assets/icons/gear"
+    for iid, d in items.items():
+        if d.get("rarity") != "epic" or not d.get("frontier_line"):
+            continue
+        src = gear / "source_fq" / f"fq_{TRINKET_ART[d['name']]}.png" if d["name"] in TRINKET_ART else \
+            gear / f"{d['icon_id']}.png"
+        own = "gear_epic_fq_" + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
+        if src.exists():
+            shutil.copyfile(src, gear / f"{own}.png")
+            d["icon_id"] = own
 
 
 def keep_off_epics(items):
@@ -304,8 +468,12 @@ def keep_off_epics(items):
     from crafted_icon_palette import pool
     epic = {r[7] for r in ET.WORLD + ET.DUNGEON}
     mine = {d.get("icon_id") for d in items.values()}
+    seen = set()
     for iid, d in items.items():
-        if d.get("icon_id") not in epic:
+        # a Frontier epic owns its picture too, so two of them never share one (4 Dec 2026)
+        clash = d.get("icon_id") in epic or (d.get("rarity") == "epic" and d.get("icon_id") in seen)
+        seen.add(d.get("icon_id"))
+        if not clash:
             continue
         free = [c for c in pool(d["slot"], d.get("armor_type"), d.get("weapon_type")) if c not in epic | mine]
         if free:
@@ -335,12 +503,42 @@ TABS = [["cloth", "Cloth"], ["leather", "Leather"], ["mail", "Mail"], ["plate", 
         ["main_hand", "Main Hand"], ["off_hand", "Off Hand"], ["ranged", "Ranged"]]
 
 
+def heroic_shelf(items):
+    """The Heroic line: [(sells id, price)] - every drop of every heroic dungeon's bosses as heroicdrop:<boss>|<name>
+    (world/vendor_stock resolves it through world/atlas.drop_item, so it's always the piece as it drops), then each
+    dungeon's heroic-only item. Hidden levels are left out, and so is anything that isn't a plain piece of gear."""
+    sys.path.insert(0, str(ROOT))
+    from world.atlas import catalogue
+    from entities.boss_loot import _load_boss_loot_tables, shares_hoard
+    tables = _load_boss_loot_tables()
+    out, seen = [], set()
+    for run in catalogue():
+        if run.get("hidden"):
+            continue
+        for boss in run["bosses"]:
+            if shares_hoard(boss):
+                continue
+            for d in tables.get(boss) or []:
+                if d.get("rarity") == "epic" or not d.get("slot") or d.get("name") in seen:
+                    continue
+                seen.add(d["name"])
+                key = "two_hand" if d.get("weapon_type") in TWO_HANDED or d.get("slot") == "two_hand" else d["slot"]
+                out.append((f"heroicdrop:{boss}|{d['name']}", HEROIC_PRICE.get(key, 20)))
+    for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
+        key = "two_hand" if typ in TWO_HANDED else slot
+        out.append((f"unique:{iid}", HEROIC_PRICE.get(key, 20) + 10))     # the one-in-five piece costs a little more
+    return out
+
+
 def write_vendors(items):
     from world.zone_keys import zone_key
     raw = VENDORS.read_text(encoding="utf-8")
     vd = json.loads(raw)
-    sells = [f"unique:{iid}" for iid, d in items.items() if d.get("frontier_line")]
-    prices = {f"unique:{iid}": d["frontier_price"] for iid, d in items.items() if d.get("frontier_line")}
+    heroic = heroic_shelf(items)
+    frontier = [(f"unique:{iid}", d["frontier_price"]) for iid, d in items.items() if d.get("frontier_line")]
+    sells = [sid for sid, _p in heroic + frontier]
+    prices = dict(heroic + frontier)
+    line_by_id = {**{sid: "heroic" for sid, _p in heroic}, **{sid: "frontier" for sid, _p in frontier}}
     by_id = {v["vendor_id"]: v for v in vd["vendors"]}
     for city, (vid, name, race, gender, var, facing, x, y, greet) in QUARTERMASTERS.items():
         rec = dict(vendor_id=vid, name=name, zone=zone_key(city), x=x, y=y, tile_sprite="npc", sells=sells,
@@ -348,7 +546,7 @@ def write_vendors(items):
                    gender=gender, appearance_variant=var, facing=facing, greeting=greet,
                    barter={"currency": MARK, "name": "Frontier Marks", "icon": "frontier_mark", "default": 20,
                            "prices": prices},
-                   tabs=TABS, shelf="frontier")
+                   tabs=TABS, shelf="frontier", lines=LINES, line_by_id=line_by_id)
         if vid in by_id:
             by_id[vid].clear()
             by_id[vid].update(rec)
@@ -382,7 +580,9 @@ def check(items):
     names = Counter(d["name"] for d in items.values())
     bad += [f"{n} is named twice" for n, c in names.items() if c > 1]
     existing = set()
-    for p in list((ROOT / "data/loot").glob("*.json")) + [ROOT / "data/items/faction_rewards.json"]:
+    # every data file, not just the loot tables: a Frontier name that's also a crafted piece (Dawnsworn, 4 Dec 2026)
+    # would be a second copy of the item that a player could make or win
+    for p in [q for q in (ROOT / "data").rglob("*.json") if q.name not in ("heroic_rewards.json", "vendors.json")]:
         txt = p.read_text(encoding="utf-8")
         for n in names:
             if f'"name": "{n}"' in txt:
@@ -413,7 +613,7 @@ def main():
         "items": items}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_vendors(items)
     lines = Counter(d.get("frontier_line") or "heroic_only" for d in items.values())
-    print(f"{len(items)} items: {lines['path']} Pathfinder (66), {lines['horizon']} Horizon (68), "
+    print(f"{len(items)} items: {lines['frontier']} Frontier epics ({FRONTIER_ILVL}), "
           f"{lines['heroic_only']} heroic-only; {len(QUARTERMASTERS)} quartermasters")
     return 0
 
