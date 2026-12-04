@@ -33,6 +33,7 @@ from ui.screens.testing_screen import TestingScreen
 from ui.screens.travel_service_screen import TravelServiceScreen
 from ui.screens.cutscene_screen import CutsceneScreen
 from ui.screens.barber_screen import BarberScreen
+from ui.screens.spirit_rest_screen import SpiritRestScreen
 from config import save_slot_filename
 
 
@@ -118,6 +119,7 @@ class GameStateManager:
             GameState.TESTING: TestingScreen(self),
             GameState.TRAVEL: TravelServiceScreen(self),
             GameState.CUTSCENE: CutsceneScreen(self),
+            GameState.SPIRIT_REST: SpiritRestScreen(self),
             GameState.BARBER: BarberScreen(self),         # a new face when the old look is gone     # world/cutscenes.py
             # VendorScreen is created dynamically when entering vendor state
         }
@@ -196,7 +198,8 @@ class GameStateManager:
         zm = self._live_zone_manager()
         where = zm.send_to_respawn() if zm else "safety"
         total = sum(n for _m, n in lost)
-        self.last_wipe = {"where": where, "xp_lost": total,
+        self.last_wipe = {"where": where, "xp_lost": total, "pct": int(party.WIPE_XP_LOSS * 100),
+                          "members": [(getattr(m, "name", "?"), n) for m, n in lost],
                           "lines": [f"The party was wiped out and wakes at {where}.",
                                     f"Everyone lost {int(party.WIPE_XP_LOSS * 100)}% of their "
                                     f"experience ({total} in all)."]}
@@ -206,10 +209,8 @@ class GameStateManager:
         from world.zone_classification import is_dungeon
         here = getattr(getattr(zm, "current_zone", None), "name", "") if zm else ""
         get_bond_manager().on_wipe(party, at_dungeon_door=bool(here and is_dungeon(here)))
-        overworld = self.states.get(GameState.OVERWORLD)
-        if overworld is not None and hasattr(overworld, "_notify"):
-            overworld._notify(f"Wiped out. -{int(party.WIPE_XP_LOSS * 100)}% experience. "
-                              f"You wake at {where}.", (240, 140, 140), duration=7.0)
+        # the combat screen goes to the spirit healer's screen (ui/screens/spirit_rest_screen.py) with these
+        # numbers, so there's no overworld toast saying the same thing a second time
         return self.last_wipe["lines"]
 
     def _live_zone_manager(self):

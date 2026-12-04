@@ -10,8 +10,8 @@ Keys: cb_world, cb_craft, cb_gather, cb_heroic, cb_timewalk, cb_quartermaster (t
 menu_armoury, menu_shop, menu_workshop, menu_archive, menu_camp (the menus); shop_orc, shop_forsaken, shop_tribal,
 shop_goblin, shop_dwarf, shop_aetherian (vendors by town); craft_forge, craft_loom, craft_still, craft_arcane, wilds,
 tavern; shop_druid, shop_furbolg, shop_troll, shop_argent, shop_liquidator, shop_wreck (more town shops); talk_campfire,
-talk_rain, talk_ship, talk_rooftop (recruit talks, in rotation with the tavern), inn_room, spirit_rest (waiting on
-screens of their own); class_martial, class_arcane, class_nature, class_shadow, class_holy, class_elements (talents by
+talk_rain, talk_ship, talk_rooftop (recruit talks, in rotation with the tavern), inn_room (waiting on a screen of
+its own), spirit_rest (the wipe screen); class_martial, class_arcane, class_nature, class_shadow, class_holy, class_elements (talents by
 class family, and the totem screen).
 """
 import os
@@ -37,6 +37,8 @@ FALLBACK = {
     "inn_room": "tavern", "spirit_rest": "menu_camp",
     "class_martial": "menu_armoury", "class_arcane": "menu_armoury", "class_nature": "menu_armoury",
     "class_shadow": "menu_armoury", "class_holy": "menu_armoury", "class_elements": "wilds",
+    "class_fel": "class_shadow", "class_blood": "class_shadow", "class_stars": "class_arcane",
+    "class_fire": "class_arcane", "class_lodge": "class_martial", "class_hex": "class_nature",
 }
 #: which trade's station each profession stands at
 TRADE_STATION = {
@@ -82,12 +84,19 @@ def shop_for(zone_key):
 
 #: talents by the class's family (the shaman's own shrine doubles as the totem screen)
 CLASS_FAMILY = {
-    "class_martial": ("warrior", "rogue", "hunter", "barbarian", "guardian", "ranger", "witch_hunter", "tinker"),
-    "class_arcane": ("mage", "chronomancer", "runemaster", "starcaller", "pyromancer"),
-    "class_nature": ("druid", "primalist", "venomancer", "witch_doctor"),
-    "class_shadow": ("warlock", "necromancer", "bloodmage", "cultist", "felsworn", "reaper", "knight_of_xoroth"),
+    "class_martial": ("warrior", "rogue", "guardian", "witch_hunter", "tinker"),
+    "class_arcane": ("mage", "runemaster"),
+    "class_nature": ("druid", "primalist"),
+    "class_shadow": ("necromancer", "cultist", "reaper"),
     "class_holy": ("paladin", "priest", "templar", "sun_cleric"),
     "class_elements": ("shaman", "stormbringer"),
+    # image 9 (claude/ui_background_prompts_2.md): each falls back to its old family until its painting is in
+    "class_fel": ("warlock", "felsworn", "knight_of_xoroth"),
+    "class_blood": ("bloodmage",),
+    "class_stars": ("chronomancer", "starcaller"),
+    "class_fire": ("pyromancer",),
+    "class_lodge": ("hunter", "ranger", "barbarian"),
+    "class_hex": ("witch_doctor", "venomancer"),
 }
 _CLASS_BG = {c: k for k, cs in CLASS_FAMILY.items() for c in cs}
 #: recruit talks move about, so a heart-to-heart isn't always at the same table
@@ -145,6 +154,25 @@ def _painting(key):
             return _CACHE[key]
         key = FALLBACK.get(key)
     return None
+
+
+_RAW = {}
+
+
+def picture(key):
+    """`key`'s painting at screen size with no veil, for a screen where the painting IS the screen. None if missing."""
+    if key not in _RAW:
+        surf = None
+        for ext in (".jpg", ".png"):
+            p = os.path.join(DIR, key + ext)
+            if os.path.exists(p):
+                try:
+                    surf = pygame.transform.smoothscale(pygame.image.load(p).convert(), (SCREEN_WIDTH, SCREEN_HEIGHT))
+                except Exception:                       # noqa: BLE001
+                    surf = None
+                break
+        _RAW[key] = surf
+    return _RAW[key]
 
 
 def fill(screen, key, colour=(10, 10, 15)):
