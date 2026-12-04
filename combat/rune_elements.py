@@ -16,7 +16,7 @@ keeps `rune_elements`, oldest first, the same length as the count. Character.set
 WHICH ELEMENT A BUILDER MAKES, first match wins:
   1. the spec's own element (Glyphic: arcane, whatever it builds with);
   2. the ability's own `rune_element` (Fire Blade, Frost Blade, Smolder);
-  3. the Weapon Engraving the caster has up (Fire, Ice -> frost, Air -> nature), for Runeblade and every builder
+  3. the Weapon Engraving the caster has up (Fire, Ice -> frost, Air -> nature, Arcane), for Runeblade and every builder
      with no element of its own;
   4. otherwise the next in FIRE -> FROST -> NATURE, so an unengraved Runemaster still banks a spread.
 
@@ -25,7 +25,7 @@ with. A builder written as "attunement" (Primordial Blast, Elemental Burst, Runi
 the rune it just made.
 """
 CYCLE = ("fire", "frost", "nature")
-ENGRAVING_ELEMENT = {"fire": "fire", "ice": "frost", "air": "nature"}
+ENGRAVING_ELEMENT = {"fire": "fire", "ice": "frost", "air": "nature", "arcane": "arcane"}
 COLOURS = {"fire": (235, 110, 50), "frost": (110, 190, 245), "nature": (120, 215, 120), "arcane": (190, 120, 240)}
 LABELS = {"fire": "Fire", "frost": "Frost", "nature": "Air", "arcane": "Arcane"}
 
@@ -85,7 +85,8 @@ def sync(caster, new_amount):
     els = list(getattr(caster, "rune_elements", None) or [])
     new_amount = int(new_amount)
     if new_amount > len(els):
-        el = getattr(caster, "_next_rune_element", None) or own_element(caster)
+        # a rune from a talent or proc (no builder named one) takes the spec's or the Engraving's element too
+        el = getattr(caster, "_next_rune_element", None) or own_element(caster) or engraving_element(caster)
         while len(els) < new_amount:
             if not el:
                 step = getattr(caster, "_rune_cycle_step", 0)
