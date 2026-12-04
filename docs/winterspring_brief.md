@@ -97,7 +97,9 @@ About 30 quests a zone, so around 120, with roughly 30% Earth tension, leaning h
 the region (to Moonglade, Felwood or Azshara). Each zone gets the usual drop-started quests, rares in subzone tables,
 chests, gathering at the 55-60 tier (no new materials), and secrets that a player can read from the map.
 
-## Still open
+## Approved (Kyle, 4 Dec 2026: "Yup, that works for both")
 
-1. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
-   since she's a mountain woman from the Andes far from home in the cold).
+- Wade stands at a trapper's camp in North, and Ximena at the foot of the glacier in South.
+- "Same as always": Everlook gets a reputation vendor, and its reputation is tied to the dungeons (Mazthoril and
+  Darkwhisper bosses pay Everlook reputation, the way the Liquidators are paid in Deadwind). Proper quests, and any art
+  that's needed.

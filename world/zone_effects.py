@@ -220,6 +220,13 @@ EMBERS = {          # the Ashen Reach: volcanic, ash in the air and fire under e
     "glows": {"strength": 0.8},
     "light": {"layer": "light_ember_underglow", "strength": 0.22, "breathe": 0.15},
 }
+WINTERSPRING = {    # Winterspring: winter sun on deep snow, light snow drifting, the aurora now and then (4 Dec 2026)
+    "shade": {"layer": "shade_storm_gloom", "strength": 0.08},
+    "weather": [{"layer": "wx_snow_light", "strength": 0.28, "floor": 0.1, "tile": 14, "speed": (-8, 30)}],
+    "glows": {"strength": 0.8},
+    "events": [{"layer": "sky_aurora", "every": (60, 140), "dur": 9.0, "strength": 0.4}],
+    "light": {"layer": "light_winter_sun", "strength": 0.2, "breathe": 0.12},
+}
 MOONGLADE = {       # Moonglade: always twilight, fireflies, moonlight, and a shooting star now and then
     "shade": {"layer": "shade_night", "strength": 0.22},
     "weather": [{"layer": "atm_fireflies", "strength": 0.4, "floor": 0.15, "tile": 16, "speed": (-2, -1)}],
@@ -249,6 +256,8 @@ for _p, _maps, _towns in (
     (PLAGUE, ("Western Plaguelands South", "Western Plaguelands North", "Eastern Plaguelands West",
               "Eastern Plaguelands East"), ("The Bulwark", "The Pale Watch", "Light's Hope Chapel")),
     (DEADWIND, ("Deadwind West",), ("Ariden's Watch",)),
+    (WINTERSPRING, ("Winterspring West", "Winterspring East", "Winterspring North", "Winterspring South"),
+     ("Everlook",)),
     (DEADWIND_RUPTURE, ("Deadwind East",), ()),
     (FEL, ("North Felwood", "South Felwood"), ("Emerald Sanctuary", "Timbermaw Tunnel")),
     (HIGHWOOD, ("Stonetalon West",), ("Sun Rock Retreat",)),

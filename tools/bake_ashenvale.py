@@ -1318,6 +1318,55 @@ MULGORE_SHEET.update({
     "av_corrupt_ground": _mu("mu_den_mud"),
     "av_satyr_earth":    _mu("mu_thorn_mud"),
 })
+#: WINTERSPRING (docs/winterspring_brief.md, 4 Dec 2026): the Yukon on deep snow, painted from the winter art the game
+#: already has (Kyle: "Use what we have before adding more art"): the Long Winter's cold_lands sheet for the snow,
+#: glacier and frozen water, Aspen's materials for the spruce floor, creeks and rock, Caelora's frost moss.
+_CL = T / "cold_lands" / "ground"
+_ASP = T / "aspen" / "materials"
+
+
+def _cl(name, off=0.5, rec=None, extra=None):
+    return (_CL / f"{name}.png", off, rec, extra)
+
+
+def _asp(name, off=0.5, rec=None, extra=None):
+    return (_ASP / f"{name}.png", off, rec, extra)
+
+
+WINTERSPRING_SHEET = dict(DEADWIND_SHEET)
+WINTERSPRING_SHEET.update({
+    "av_forest_floor":   _cl("cl_snow_wind"),
+    "av_forest_grass":   _asp("asp_snow_packed"),
+    "av_fern_floor":     _cl("cl_snow_steppe"),
+    "av_root_earth":     _cl("cl_lichen_rock_snow"),
+    "av_needle_mulch":   _asp("asp_needle_dark"),
+    "av_bluebell":       (T / "caelora" / "ground" / "cs_frost_moss.png", 0.5, None, None),
+    "av_road_centre":    _cl("cl_snow_trampled"),
+    "av_road_edge":      _asp("asp_snow_patch"),
+    "av_elven_paving":   _cl("cl_elven_paving"),
+    "av_mossy_cobble":   _cl("cl_elven_paving_broken"),
+    "av_plaza_stone":    _cl("cl_elven_paving"),
+    "av_rocky_ground":   _cl("cl_scree_snow"),
+    "av_stream_bed":     _asp("asp_creek_gravel"),
+    "av_lake_mud":       _cl("cl_mud_bank"),
+    "av_lake_shallow":   _cl("cl_river_ice"),
+    "av_lake_deep":      _cl("cl_icehole_water"),
+    "av_moon_water":     _mg("mg_moonwell_water"),
+    "av_moon_deep":      _mg("mg_lake_moonstone"),
+    "av_moon_rim":       _mg("mg_pale_stone"),
+    "av_cliff_a":        _cl("cl_stone_frost"),
+    "av_cliff_b":        (T / "azshara" / "ground" / "az_snow_rock.png", 0.5, None, None),
+    "av_canopy":         _asp("asp_needle_dark", 0.35, None, "canopy"),
+    "av_beach":          _cl("cl_moraine"),
+    "av_wet_sand":       _cl("cl_wet_sand"),
+    "av_sea_shallow":    _cl("cl_river_ice"),
+    "av_sea_deep":       _cl("cl_icehole_water"),
+    "av_scorched":       _asp("asp_ash_patch"),
+    "av_burned_forest":  _asp("asp_char_ground"),
+    "av_fel_earth":      (AV / "corrupted_ground.png", 0.5, None, None),
+    "av_corrupt_ground": (AV / "corrupted_ground.png", 0.2, (285, 0.30, 0.95), None),
+    "av_satyr_earth":    _cl("cl_snow_trampled"),
+})
 WPL_SHEET = _plague_sheet(east=False)
 EPL_SHEET = _plague_sheet(east=True)
 ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
@@ -1331,6 +1380,8 @@ ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET
                "feralas_feathermoon": FERALAS_FEATHERMOON_SHEET, "timbermaw_hold": TIMBERMAW_HOLD_SHEET,
                "azshara_central": AZSHARA_CENTRAL_SHEET, "azshara_east": AZSHARA_EAST_SHEET,
                "deadwind_west": DEADWIND_SHEET, "deadwind_east": DEADWIND_EAST_SHEET, "ariden_watch": ARIDEN_SHEET,
+               "winterspring_west": WINTERSPRING_SHEET, "winterspring_east": WINTERSPRING_SHEET,
+               "winterspring_north": WINTERSPRING_SHEET, "winterspring_south": WINTERSPRING_SHEET,
                "moonglade": MOONGLADE_SHEET, "worldtree_rootwater_isle": ROOTWATER_SHEET,
                "worldtree_lower_boughs": LOWER_BOUGHS_SHEET,
                "worldtree_middle_boughs": MIDDLE_BOUGHS_SHEET,
@@ -1899,7 +1950,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("feralas_", "worldtree_", "caelora_", "mulgore_")):
+    elif zone.startswith(("feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -1957,7 +2008,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
