@@ -203,7 +203,11 @@ def roll_sockets(item, total_budget, rng=random):
         item.sockets.insert(0, {"color": "meta", "gem": None})
     gb = gem_budget(item.item_level)
     # PAID FROM STATS: every stat comes down by the share of the budget the sockets took
-    keep = max(0.3, 1.0 - n * gb / total_budget)
+    # Charged on the same rule as hand-made gear (charge_sockets: 0.6 of a gem per socket, never under 0.8 of the
+    # stats, 0.85 for an epic), so a rolled piece and an authored one of the same level are the same size (3 Dec 2026:
+    # a whole gem per socket, floored at 0.3, left rolled epics at about 0.8 of their line).
+    floor = 0.85 if item.rarity in ("epic", "legendary") else AUTHORED_KEEP_FLOOR
+    keep = max(floor, 1.0 - n * gb * AUTHORED_COST / total_budget)
     from entities.item import whole
     for group in (item.primary_stats, item.secondary_stats):
         for k, v in list(group.items()):

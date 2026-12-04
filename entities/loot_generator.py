@@ -96,6 +96,26 @@ RATING_FLOOR = 5
 #: and up, which nobody can ever wear (Kyle, 16 Nov 2026: "i do see some lvl 61 items?").
 MAX_REQUIRED_LEVEL = 60
 
+
+def _on_curve(item):
+    """Put a rolled piece on its item level's line before its sockets are charged.
+
+    Kyle, 3 Dec 2026, at an ilvl 34 epic staff with +3 Spell Power and +4 Healing Power: "wtf is this trash lmao". The
+    generator splits a budget by the suffix it rolled, and the game's curve (entities/item_budget) prices stats
+    differently, so rolled gear landed at about 0.77 of its line on average and as low as a tenth. The same uniform
+    scale the curve pass and heroic loot use (fit_to_curve) keeps the stat mix and fixes the size."""
+    try:
+        from entities.item_budget import fit_to_curve
+        d = {"item_level": item.item_level, "rarity": item.rarity, "slot": item.slot,
+             "weapon_type": getattr(item, "weapon_type", None), "armor_type": getattr(item, "armor_type", None),
+             "stat_template": getattr(item, "stat_template", None),
+             "primary_stats": dict(item.primary_stats or {}), "secondary_stats": dict(item.secondary_stats or {})}
+        if fit_to_curve(d, target=1.0):
+            item.primary_stats, item.secondary_stats = d["primary_stats"], d["secondary_stats"]
+    except Exception:                                   # noqa: BLE001 - a roll must never fail over its size
+        pass
+    return item
+
 class LootGenerator:
     """Generates procedural Item instances from ilvl/rarity/slot inputs."""
 
@@ -372,7 +392,7 @@ class LootGenerator:
         # SOCKETS (world/jewelcrafting.py): gear from level 30 may come with some, paid for out
         # of the stats just rolled.
         from world.jewelcrafting import roll_sockets
-        return roll_sockets(Item(
+        return roll_sockets(_on_curve(Item(
             item_id=item_id,
             name=name,
             slot=slot,
@@ -394,7 +414,7 @@ class LootGenerator:
             # for any real slot - gear_icons.py has full coverage - but
             # never crash generation over missing icon art either way).
             icon_id=pick_armor_icon(slot, effective_armor_type, rarity=rarity),
-        ), total_budget)
+        )), total_budget)
 
     def generate_weapon(self, slot, weapon_type, stat_template, item_level, rarity,
                         strict=False, school=None):
@@ -565,7 +585,7 @@ class LootGenerator:
         item_id = f"{slot}_{weapon_type}_{stat_template}_{item_level}_{rarity}_{uuid.uuid4().hex[:6]}"
 
         from world.jewelcrafting import roll_sockets
-        return roll_sockets(Item(
+        return roll_sockets(_on_curve(Item(
             item_id=item_id,
             name=name,
             slot=slot,
@@ -585,7 +605,7 @@ class LootGenerator:
             sell_price=max(1, int(item_level * rarity_data["stat_budget_multiplier"] * 1.5)),
             flavor_text="",
             icon_id=pick_weapon_icon(weapon_type, rarity=rarity),
-        ), total_budget)
+        )), total_budget)
 
     def generate_loot_for_creature(self, creature_level, char_class=None, drop_chance=0.35, player_level=None):
         """
