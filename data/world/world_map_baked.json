@@ -33,6 +33,13 @@
        "continent": "kalimdor"
       },
       {
+       "to": "Winterspring West",
+       "x": 94,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Tunnel"
+      },
+      {
        "to": "West Azshara",
        "x": 94,
        "y": 4,
@@ -232,6 +239,13 @@
       },
       {
        "to": "North Felwood",
+       "x": 62,
+       "y": 4,
+       "continent": "kalimdor",
+       "via": "Timbermaw Hold"
+      },
+      {
+       "to": "Winterspring West",
        "x": 62,
        "y": 4,
        "continent": "kalimdor",
@@ -1228,6 +1242,181 @@
        "to": "The Abyssal Sands",
        "x": 6,
        "y": 96,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Winterspring North": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      58,
+      60
+     ],
+     "thumb": "winterspring_north.png",
+     "ways": [
+      {
+       "to": "The Winterfall Deeps",
+       "x": 44,
+       "y": 148,
+       "kind": "cave"
+      },
+      {
+       "to": "The Winterfall Deeps",
+       "x": 156,
+       "y": 148,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Winterspring West",
+       "x": 30,
+       "y": 177,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring East",
+       "x": 170,
+       "y": 177,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Winterspring West": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      55,
+      57
+     ],
+     "thumb": "winterspring_west.png",
+     "ways": [
+      {
+       "to": "Moonglade",
+       "x": 2,
+       "y": 40,
+       "kind": "town"
+      },
+      {
+       "to": "Timbermaw Tunnel",
+       "x": 20,
+       "y": 177,
+       "kind": "town"
+      },
+      {
+       "to": "The Frostfire Grotto",
+       "x": 130,
+       "y": 152,
+       "kind": "cave"
+      },
+      {
+       "to": "Everlook",
+       "x": 197,
+       "y": 92,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Winterspring North",
+       "x": 176,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring South",
+       "x": 176,
+       "y": 177,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "North Felwood",
+       "x": 2,
+       "y": 40,
+       "continent": "kalimdor",
+       "via": "Moonglade"
+      },
+      {
+       "to": "West Azshara",
+       "x": 2,
+       "y": 40,
+       "continent": "kalimdor",
+       "via": "Moonglade"
+      },
+      {
+       "to": "Winterspring East",
+       "x": 197,
+       "y": 92,
+       "continent": "kalimdor",
+       "via": "Everlook"
+      }
+     ]
+    },
+    "Winterspring East": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      56,
+      58
+     ],
+     "thumb": "winterspring_east.png",
+     "ways": [
+      {
+       "to": "Everlook",
+       "x": 2,
+       "y": 92,
+       "kind": "town"
+      },
+      {
+       "to": "The Ice Thistle Caves",
+       "x": 170,
+       "y": 140,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Winterspring North",
+       "x": 26,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring South",
+       "x": 26,
+       "y": 177,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring West",
+       "x": 2,
+       "y": 92,
+       "continent": "kalimdor",
+       "via": "Everlook"
+      }
+     ]
+    },
+    "Winterspring South": {
+     "w": 200,
+     "h": 180,
+     "levels": [
+      58,
+      60
+     ],
+     "thumb": "winterspring_south.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Winterspring West",
+       "x": 30,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Winterspring East",
+       "x": 170,
+       "y": 2,
        "continent": "kalimdor"
       }
      ]
@@ -4128,6 +4317,36 @@
    "y": 128,
    "continent": "eastern_kingdoms"
   },
+  "Everlook": {
+   "zone": "Winterspring East",
+   "x": 2,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "The Ice Thistle Caves": {
+   "zone": "Winterspring East",
+   "x": 170,
+   "y": 140,
+   "continent": "kalimdor"
+  },
+  "The Winterfall Deeps": {
+   "zone": "Winterspring North",
+   "x": 44,
+   "y": 148,
+   "continent": "kalimdor"
+  },
+  "Moonglade": {
+   "zone": "Winterspring West",
+   "x": 2,
+   "y": 40,
+   "continent": "kalimdor"
+  },
+  "The Frostfire Grotto": {
+   "zone": "Winterspring West",
+   "x": 130,
+   "y": 152,
+   "continent": "kalimdor"
+  },
   "The Cistern": {
    "zone": "Glittervein",
    "x": 86,
@@ -4186,12 +4405,6 @@
    "zone": "Stonetalon West",
    "x": 96,
    "y": 70,
-   "continent": "kalimdor"
-  },
-  "Moonglade": {
-   "zone": "North Felwood",
-   "x": 94,
-   "y": 4,
    "continent": "kalimdor"
   },
   "The Hearthdeep": {
