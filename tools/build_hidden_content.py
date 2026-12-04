@@ -22,6 +22,7 @@ strength for the creature's level (KIT_CURVE, measured off the game's own kits) 
 multiplier does the rest, so the two stay separate and either can be tuned alone.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -4158,6 +4159,11 @@ def main():
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()
+    # onto the game's one item curve, like every other item (the QA gate's rule; tools/curve_pass.py skips the
+    # protected files on its own). Winterspring's hidden bosses went in under it on 4 Dec 2026 and QA refused.
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     print(f"{len(registry)} hidden zones, {len(creatures)} creatures, {sum(len(v) for k, v in loot.items() if not k.startswith('_'))} boss items")
 
 
