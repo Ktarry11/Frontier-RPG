@@ -26,16 +26,26 @@ Kyle, 4 Dec 2026: "Use what we have before adding more art". This is what existi
 | Weather | Snow, blizzard and the aurora event already exist (`docs/environment_effects_art_prompts.md`) |
 | Recruits | Wade and Ximena both have a portrait and a sprite |
 
-## Real gaps
+## Already proven in the game
 
-1. **Snowy boreal trees and shrubs.** Plenty of bare conifers exist, but the only snow-laden tree is
-   `ps_snow_pines` (plus one frozen dead tree), and bare green pines standing in deep snow will look wrong across four
-   snow zones. One prop sheet, about 20-24: spruce, fir, birch, willow, krummholz, deadfall, stumps and bushes, all
-   under snow.
-2. **A few ground tiles.** About 16-24 tiles, not a full 48: hot spring water and its mineral rim, snow drifted over
-   the needle floor, frozen muskeg, braided river ice in channels, deep powder.
-3. **Owlkin** for Owl Wing Thicket: none exist. Either reuse the giant owls already drawn
-   (`st_canopy_owl`, `ps_fen_owl`), with the thicket becoming an owl roost, or one small creature sheet. Kyle's call.
+The frozen zones that exist already dress snow country entirely from this art, so Winterspring can too:
 
-Not needed: frostsabers (not picked, so Frostsaber Rock keeps its name only), snow roofs for Everlook (the goblin set
-works as it is), and anything for the dungeon interiors until they're built.
+- **The Long Winter** (Western Plaguelands North, `tools/handbuilt_skull_zones.py`): a snow steppe, a frozen river and
+  a glacier wall, all `cold_lands` ground with `ps_snow_pines`, `ps_glacier_seracs`, `ps_snow_boulder`,
+  `ps_frozen_waterfall`, `ps_frozen_dead_tree`, `ps_ice_boulder_frozen` and the aspen krummholz and bent pines.
+- **The Weeping Ice and the Frostward Descent** (the way down to the Underdark): ice floors, ice walls, frozen water,
+  snow pack and ice stalagmites from `underdark`. That's the three caves and Mazthoril's halls.
+- **The alpine high country** (Aspen Wilderness and Rocky Pass): the conifers, krummholz, talus, creeks, packed snow
+  and pond ice.
+
+## Gaps
+
+**None for the land, the caves, the town or the two dungeons.** Winterspring gets built from what's above, the way the
+Long Winter was. (Kyle, 4 Dec 2026: "we have a lot of winter tiles ... look at Alpine, look at the decent to the
+underdark, hell - there are entire frozen frontier zones in plaguelands".)
+
+The one open point is the **owlkin** of Owl Wing Thicket. None are drawn. Either the thicket becomes a roost of the
+giant owls already drawn (`st_canopy_owl`, `ps_fen_owl`), or owlkin get drawn later. That's Kyle's call.
+
+Not needed: frostsabers (not picked, so Frostsaber Rock keeps only its name), snow roofs for Everlook, and anything for
+the dungeon interiors beyond the ice cave set.
