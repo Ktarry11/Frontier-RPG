@@ -612,6 +612,11 @@ def main():
         "heroic_only": {boss: row[0] for boss, row in HEROIC_ONLY.items()},
         "items": items}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_vendors(items)
+    # the authored numbers go through the game's one item curve, as every other item has (tools/curve_pass.py): a
+    # rebuild without it put 151 pieces off the line and qa_push refused (4 Dec 2026)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     lines = Counter(d.get("frontier_line") or "heroic_only" for d in items.values())
     print(f"{len(items)} items: {lines['frontier']} Frontier epics ({FRONTIER_ILVL}), "
           f"{lines['heroic_only']} heroic-only; {len(QUARTERMASTERS)} quartermasters")
