@@ -177,6 +177,71 @@ UNIQUE = [
               "stat_mods": {"attack_power": 50, "healing_power": 40}, "name": "Keep the Oath",
               "describe": "Use: gain 50 attack power and 40 healing power for 3 turns. A free action, every 10 "
                           "turns."})),
+    # ---- the stranger ones (Kyle, 4 Dec 2026: "Let's get some more creative ones bro"): each one changes how you
+    # play a little rather than adding a number, and every amount in them grows with the wearer's power
+    ("Grave-Bell of the Old Mile", "trinket", "armor", None, "void",
+     "It rang for every traveller buried along the old mile. Now it rings when you hurt something, and somebody "
+     "else gets better.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 15, "icd": 3, "school_filter": "shadow",
+               "leech_pct": {"pct": 0.3, "smart": True},
+               "describe": "Your shadow damage has a chance to send 30% of it to heal your most wounded ally."})),
+    ("Thundercloud in a Bottle", "trinket", "armor", None, "storm",
+     "A little grey storm sulks inside the glass. Uncork it and it isn't little anymore.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 12, "icd": 4,
+               "splash_damage": {"pct": 0.5, "school": "nature", "max_targets": 3},
+               "describe": "Your damaging spells have a chance to arc to up to three other enemies for half as "
+                           "much as nature damage."})),
+    ("Moth-Lantern of the Gloaming", "trinket", "armor", None, "fire",
+     "The moths inside never burn up. They just wait to be let out.",
+     ("proc", {"trigger": "on_crit", "chance": 25, "icd": 4, "school_filter": "fire",
+               "apply_effect": {"effect_id": "fq_mothfire", "name": "Moth-Fire", "effect_type": "dot",
+                                "duration": 4, "potency": 20, "damage_school": "fire", "power_coef": 0.6,
+                                "on_target": True},
+               "describe": "Your fire critical strikes have a chance to loose a swarm of burning moths on the "
+                           "target, burning it over 4 turns. Grows with your spell power."})),
+    ("Duelist's Knot", "trinket", "armor", None, "rogue_crit",
+     "A sword-knot from a duelling school that only taught one lesson: let them miss, then answer.",
+     ("proc", {"trigger": "on_avoid", "chance": 35, "icd": 3, "extra_attack": True,
+               "describe": "When you dodge or parry, you have a chance to strike back at once with a free "
+                           "attack."})),
+    ("Toll-Penny of the High Road", "trinket", "armor", None, "assassin",
+     "The bridge-trolls took a penny from everyone who crossed. This is the one they took back.",
+     ("proc", {"trigger": "on_weapon_swing", "chance": 15, "icd": 3, "leech_pct": 0.35,
+               "describe": "Your attacks have a chance to heal you for 35% of the damage they deal."})),
+    ("Shepherd's Pipe", "trinket", "armor", None, "high_healer",
+     "Its note carries a long way, and whoever hears it stands a little straighter.",
+     ("proc", {"trigger": "on_heal_cast", "chance": 12, "icd": 3,
+               "apply_effect": {"effect_id": "fq_shepherds_toll", "name": "Shepherd's Toll", "effect_type": "hot",
+                                "duration": 4, "heal_total": 80, "heal_power_coef": 0.5, "on_healed": True,
+                                "on_target": False},
+               "describe": "Your heals have a chance to leave the Shepherd's Toll on the ally you healed, healing "
+                           "them again over 4 turns. Grows with your healing power."})),
+    ("Last Light of a Dying Star", "trinket", "armor", None, "caster_crit",
+     "A splinter of a star that went out. It drinks in whatever it watches die.",
+     ("proc", {"trigger": "on_kill", "chance": 100, "icd": 2,
+               "grant_resource": {"resource": "mana", "pct_max": 0.08},
+               "describe": "When an enemy dies to your attack, you drink in its last light and restore 8% of your "
+                           "mana."})),
+    ("Rimeheart of the Frozen Warden", "trinket", "armor", None, "shield_tank",
+     "A heart of blue ice cut from a warden who stood at a gate for a hundred winters.",
+     ("proc", {"trigger": "on_damage_taken", "chance": 12, "icd": 4,
+               "shield_pct": {"pct": 0.6, "name": "Rime Shell", "duration": 3},
+               "describe": "When you're struck, you have a chance to freeze over, absorbing damage equal to 60% of "
+                           "the blow you just took."})),
+    ("Crow-Caller's Feather", "trinket", "armor", None, "hunter_crit",
+     "Hold it up and the crows come. They're not fussy about which enemy they pick at.",
+     ("proc", {"trigger": "on_crit", "chance": 20, "icd": 4,
+               "splash_damage": {"pct": 0.35, "school": "physical", "max_targets": 2},
+               "describe": "Your critical strikes have a chance to send crows at up to two other enemies, tearing "
+                           "them for 35% as much."})),
+    ("Rallying Pennant of the Vanguard", "trinket", "armor", None, "strength_crit",
+     "Tied to the spear of whoever led the charge. Nobody ever wanted to be the one who untied it.",
+     ("proc", {"trigger": "on_kill", "chance": 100, "icd": 4, "heal_flat": 60, "power": "health",
+               "heal_power_coef": 0.05,
+               "apply_effect": {"effect_id": "fq_rally", "name": "Rally", "effect_type": "buff", "duration": 3,
+                                "stat_mods": {"attack_power": 90}, "on_target": False},
+               "describe": "When you land a killing blow, you rally: heal for 60 and gain 90 attack power for 3 "
+                           "turns."})),
     # ---- cloaks
     ("Cloak of Falling Stars", "back", "armor", None, "caster_crit",
      "Dark blue wool stitched with silver. Now and then one of the stitches falls.",
@@ -440,7 +505,13 @@ TRINKET_ART = {"Lodestar of the Far Road": "inv_misc_pocketwatch_01", "Hourglass
                "inv_misc_gem_crystal_01", "Trailblazer's Warhorn": "inv_misc_horn_03", "Lantern of the Lamplighter":
                "inv_misc_lantern_01", "Wellspring Phial": "inv_potion_83", "Seed of the Mending Grove":
                "inv_misc_herb_06", "Cairnstone Aegis": "inv_misc_rune_01", "Oathkeeper's Sigil":
-               "spell_holy_sealofsacrifice"}
+               "spell_holy_sealofsacrifice", "Grave-Bell of the Old Mile": "inv_misc_bell_01",
+               "Thundercloud in a Bottle": "inv_potion_44", "Moth-Lantern of the Gloaming":
+               "inv_potion_130", "Duelist's Knot": "inv_misc_bandana_03", "Toll-Penny of the High Road":
+               "inv_misc_coin_01", "Shepherd's Pipe": "inv_misc_horn_04", "Last Light of a Dying Star":
+               "spell_arcane_starfire", "Rimeheart of the Frozen Warden": "spell_frost_frozencore",
+               "Crow-Caller's Feather": "inv_feather_05", "Rallying Pennant of the Vanguard":
+               "inv_banner_02"}
 
 
 def own_epic_icons(items):

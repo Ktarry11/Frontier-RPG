@@ -2716,6 +2716,385 @@
       "bound": true,
       "never_drops": true
     },
+    "fq_grave_bell_of_the_old_mile": {
+      "name": "Grave-Bell of the Old Mile",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "It rang for every traveller buried along the old mile. Now it rings when you hurt something, and somebody else gets better.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_grave_bell_of_the_old_mile",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 15,
+        "icd": 3,
+        "school_filter": "shadow",
+        "leech_pct": {
+          "pct": 0.3,
+          "smart": true
+        },
+        "describe": "Your shadow damage has a chance to send 30% of it to heal your most wounded ally."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_thundercloud_in_a_bottle": {
+      "name": "Thundercloud in a Bottle",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "nature_spell_power": 48,
+        "haste": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "A little grey storm sulks inside the glass. Uncork it and it isn't little anymore.",
+      "identity": "storm",
+      "icon_id": "gear_epic_fq_thundercloud_in_a_bottle",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 4,
+        "splash_damage": {
+          "pct": 0.5,
+          "school": "nature",
+          "max_targets": 3
+        },
+        "describe": "Your damaging spells have a chance to arc to up to three other enemies for half as much as nature damage."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_moth_lantern_of_the_gloaming": {
+      "name": "Moth-Lantern of the Gloaming",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "The moths inside never burn up. They just wait to be let out.",
+      "identity": "fire",
+      "icon_id": "gear_epic_fq_moth_lantern_of_the_gloaming",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 25,
+        "icd": 4,
+        "school_filter": "fire",
+        "apply_effect": {
+          "effect_id": "fq_mothfire",
+          "name": "Moth-Fire",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 20,
+          "damage_school": "fire",
+          "power_coef": 0.6,
+          "on_target": true
+        },
+        "describe": "Your fire critical strikes have a chance to loose a swarm of burning moths on the target, burning it over 4 turns. Grows with your spell power."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_duelists_knot": {
+      "name": "Duelist's Knot",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "A sword-knot from a duelling school that only taught one lesson: let them miss, then answer.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_fq_duelist_s_knot",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 35,
+        "icd": 3,
+        "extra_attack": true,
+        "describe": "When you dodge or parry, you have a chance to strike back at once with a free attack."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_toll_penny_of_the_high_road": {
+      "name": "Toll-Penny of the High Road",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "hit_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "The bridge-trolls took a penny from everyone who crossed. This is the one they took back.",
+      "identity": "assassin",
+      "icon_id": "gear_epic_fq_toll_penny_of_the_high_road",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 3,
+        "leech_pct": 0.35,
+        "describe": "Your attacks have a chance to heal you for 35% of the damage they deal."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_shepherds_pipe": {
+      "name": "Shepherd's Pipe",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Its note carries a long way, and whoever hears it stands a little straighter.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_fq_shepherd_s_pipe",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "fq_shepherds_toll",
+          "name": "Shepherd's Toll",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 80,
+          "heal_power_coef": 0.5,
+          "on_healed": true,
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to leave the Shepherd's Toll on the ally you healed, healing them again over 4 turns. Grows with your healing power."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_last_light_of_a_dying_star": {
+      "name": "Last Light of a Dying Star",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "A splinter of a star that went out. It drinks in whatever it watches die.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_fq_last_light_of_a_dying_star",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.08
+        },
+        "describe": "When an enemy dies to your attack, you drink in its last light and restore 8% of your mana."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_rimeheart_of_the_frozen_warden": {
+      "name": "Rimeheart of the Frozen Warden",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 20,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "block_value": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "A heart of blue ice cut from a warden who stood at a gate for a hundred winters.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_rimeheart_of_the_frozen_warden",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 4,
+        "shield_pct": {
+          "pct": 0.6,
+          "name": "Rime Shell",
+          "duration": 3
+        },
+        "describe": "When you're struck, you have a chance to freeze over, absorbing damage equal to 60% of the blow you just took."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_crow_callers_feather": {
+      "name": "Crow-Caller's Feather",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Hold it up and the crows come. They're not fussy about which enemy they pick at.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_fq_crow_caller_s_feather",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "physical",
+          "max_targets": 2
+        },
+        "describe": "Your critical strikes have a chance to send crows at up to two other enemies, tearing them for 35% as much."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_rallying_pennant_of_the_vanguard": {
+      "name": "Rallying Pennant of the Vanguard",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Tied to the spear of whoever led the charge. Nobody ever wanted to be the one who untied it.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_fq_rallying_pennant_of_the_vanguard",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 4,
+        "heal_flat": 60,
+        "power": "health",
+        "heal_power_coef": 0.05,
+        "apply_effect": {
+          "effect_id": "fq_rally",
+          "name": "Rally",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 90
+          },
+          "on_target": false
+        },
+        "describe": "When you land a killing blow, you rally: heal for 60 and gain 90 attack power for 3 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
     "fq_cloak_of_falling_stars": {
       "name": "Cloak of Falling Stars",
       "slot": "back",

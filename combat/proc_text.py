@@ -9,7 +9,7 @@ import re
 _FLAT_KEYS = ("damage_flat", "heal_flat")
 
 
-def describe(proc, level=None):
+def describe(proc, level=None, wearer=None):
     """The line as the player reads it: the real flat numbers at their level, the chance as a percentage and the
     internal cooldown (Kyle, 30 Nov 2026: "We also need percentages in the description on the trinket and an internal
     cooldown within them"). Read off the proc itself, so the text can never disagree with what it does."""
@@ -26,9 +26,27 @@ def describe(proc, level=None):
             base = proc.get(key)
             if isinstance(base, (int, float)) and base > 0:
                 real = int(round(base * ws))
+                # and the wearer's own power, when the proc takes some (status_effects.proc_power, 4 Dec 2026)
+                if wearer is not None:
+                    from combat.status_effects import proc_power
+                    real += proc_power(wearer, proc, heal=(key == "heal_flat"))
                 if real != int(base):
                     # a number that ends the sentence ("heal for 220.") scales too: only a decimal or a % stops it
                     text = re.sub(rf"(?<![\d.]){int(base)}(?!\d|%|\.\d)", str(real), text, count=1)
+    if (proc.get("damage_flat") or proc.get("heal_flat")) and proc.get("power") != "none":
+        trig = proc.get("trigger")
+        if proc.get("power"):
+            kind = proc["power"]
+        elif proc.get("damage_flat"):
+            kind = "attack" if ((proc.get("school") or "physical") == "physical" or trig == "on_weapon_swing") \
+                else "spell"
+        else:
+            from combat.status_effects import _FIGHTER_TRIGGERS
+            kind = "health" if trig in _FIGHTER_TRIGGERS else "healing"
+        what = {"spell": "spell power", "attack": "attack power", "healing": "healing power",
+                "health": "maximum health", "best": "spell or attack power"}.get(kind, "power")
+        if "grows with" not in text.lower():
+            text = text.rstrip() + f" Grows with your {what}."
     return with_odds(text, proc)
 
 
