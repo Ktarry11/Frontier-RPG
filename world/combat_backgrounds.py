@@ -37,7 +37,12 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 # the Caelora route (docs/caelora_canopy_art_prompts.md, CB1 and CB2, Kyle's art 28 Nov 2026)
                 "cb_gilded_canopy", "cb_felling_camp", "cb_strangled_sanctuary", "cb_rootward", "cb_glimmerpools", "cb_rootmothers_hollow",
                 "cb_loftwood", "cb_severed_vein", "cb_white_expanse", "cb_cistern_grotto", "cb_shattered_reaches", "cb_anchorhold",
-                "cb_stormreach", "cb_pylon_fields", "cb_boneshelf", "cb_hanging_deep")
+                "cb_stormreach", "cb_pylon_fields", "cb_boneshelf", "cb_hanging_deep",
+                # Winterspring (docs/winterspring_background_prompts.md, WS1 and WS2, Kyle's art 4 Dec 2026)
+                "ws_spruce_snowfield", "ws_starfall", "ws_kel_theril", "ws_hot_springs", "ws_frostfire_grotto",
+                "ws_winterfall_village", "ws_ice_thistle", "ws_owl_wing", "ws_ice_thistle_caves", "ws_high_glacier",
+                "ws_tundra_river", "ws_deep_dens", "ws_ice_cavern", "ws_glacier_foot", "ws_hyjal_border", "ev_streets",
+                "mz_ice_halls", "mz_lair", "dw_gorge", "dw_depths")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -292,8 +297,25 @@ ZONE_BACKGROUND = {
     "The Drowned Palace": "dark_dungeon",         # Azshara's palace, half in the sea
     "The Drowned Palace: The Queen's Vault": "dark_dungeon",
     # --- Deadwind Pass (docs/deadwind_brief.md; its own art, sheet H3, 18 Nov 2026) -----------------------
-    "Everlook": "frozen_ruins",
-    "Winterspring West": "frozen_ruins",           # the snowfields (no Winterspring set drawn: the frozen ruins fit)
+    # --- Winterspring (docs/winterspring_background_prompts.md, sheets WS1 and WS2, Kyle's art 4 Dec 2026) --------
+    "Everlook": "ev_streets",                     # the boomtown street, the zeppelin tower and the aurora
+    "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
+    "The Snowfields": "ws_spruce_snowfield",
+    "The Spruce Barrens": "ws_spruce_snowfield",
+    "Timbermaw Post": "ws_spruce_snowfield",
+    "Moonglade Pass": "ws_spruce_snowfield",
+    "The Everlook Road": "ws_spruce_snowfield",
+    "Starfall Village": "ws_starfall",            # the druids' lodges and the moonwell
+    "Lake Kel'Theril": "ws_kel_theril",           # the frozen lake and the highborne ruins
+    "The Ruins of Kel'Theril": "ws_kel_theril",
+    "Frostfire Hot Springs": "ws_hot_springs",
+    "The Frostfire Grotto": "ws_frostfire_grotto",  # West's cave, under the springs
+    "Winterfall Hollow": "ws_winterfall_village", # the rot reaching West
+    "Winterspring East": "ws_ice_thistle",        # East's maps aren't built: the subzones get theirs with them
+    "Winterspring North": "ws_tundra_river",
+    "Winterspring South": "ws_glacier_foot",
+    "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves; the lair is for its last bosses
+    "Darkwhisper Gorge": "dw_gorge",              # WS3: the demon gorge; the depths are for its last bosses
     "Deadwind West": "deadwind_west",             # the dead forest and the Widows' Wood
     "Deadwind East": "deadwind_east",             # the stopped gorge and the rupture
     "Ariden's Watch": "aridens_watch",            # the liquidators' camp, in the dead forest
