@@ -43,28 +43,99 @@ ROCK = re.compile(r"rock|boulder|spire|stone|stack|stalag|crystal|rubble|slag|ca
 
 _feet = {}
 
+# THE FOOTPRINTS ARE KEPT ON DISK (Kyle, 4 Dec 2026: "Can you check initial frontier load time please?"). Reading and
+# scaling some 3,500 prop pictures to find where each one meets the floor was a third of the whole launch, every
+# launch, for answers that only change when a picture does. Each footprint is stored against its file's size and
+# modified time, so a repainted prop is measured again and nothing else is.
+_DISK = None
+_DISK_DIRTY = [False]
+_DISK_PATH = None
+
+
+def _disk():
+    global _DISK, _DISK_PATH
+    if _DISK is None:
+        import os
+        import pickle
+        import zlib
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        _DISK_PATH = os.path.join(root, ".cache", "prop_feet_v1.pkl.z")
+        try:
+            with open(_DISK_PATH, "rb") as f:
+                _DISK = pickle.loads(zlib.decompress(f.read()))
+        except Exception:                                   # none yet, or unreadable: measure afresh
+            _DISK = {}
+    return _DISK
+
+
+def save_footprints():
+    """Write the footprints measured this launch, if any are new (world/zone_manager.py calls it once)."""
+    if not _DISK_DIRTY[0] or _DISK is None:
+        return
+    import os
+    import pickle
+    import zlib
+    try:
+        os.makedirs(os.path.dirname(_DISK_PATH), exist_ok=True)
+        tmp = _DISK_PATH + ".tmp"
+        with open(tmp, "wb") as f:
+            f.write(zlib.compress(pickle.dumps(_DISK, protocol=5), 1))
+        os.replace(tmp, _DISK_PATH)
+        _DISK_DIRTY[0] = False
+    except Exception:
+        pass                                                # the next launch measures again; nothing breaks
+
 
 def _name(lm):
     return str(lm["sprite_key"]).split("/")[-1]
+
+
+def _stamp(path):
+    import os
+    try:
+        st = os.stat(path)
+        return st.st_size, st.st_mtime_ns
+    except OSError:
+        return None
+
+
+def _measure(path, w, h):
+    """(band rows as bytes, band height, solid pixels in the whole sprite) or None."""
+    img = pygame.image.load(path)
+    img = pygame.transform.scale(img, (w, h))
+    if not img.get_masks()[3]:
+        return None
+    whole = pygame.mask.from_surface(img, 128)
+    band = max(8, int(h * BASE))
+    band = min(band, h)
+    sub = whole.to_surface(setcolor=(255, 255, 255, 255), unsetcolor=(0, 0, 0, 0)).subsurface((0, h - band, w, band))
+    return pygame.image.tobytes(sub, "RGBA"), band, whole.count()
 
 
 def footprint(lm):
     """(mask of the sprite's bottom band at 16px a tile, solid pixels in the whole sprite)."""
     key = (lm["sprite_key"], lm["width_tiles"], lm["height_tiles"])
     if key not in _feet:
-        try:
-            img = pygame.image.load(lm["sprite_key"])
-            img = pygame.transform.scale(img, (lm["width_tiles"] * 16, lm["height_tiles"] * 16))
-            if not img.get_masks()[3]:
-                raise ValueError("no alpha")
-            whole = pygame.mask.from_surface(img, 128)
-            w, h = whole.get_size()
-            band = max(8, int(h * BASE))
-            strip = pygame.mask.Mask((w, h))
-            strip.draw(pygame.mask.Mask((w, band), fill=True), (0, h - band))
-            _feet[key] = (whole.overlap_mask(strip, (0, 0)), whole.count())
-        except (pygame.error, FileNotFoundError, OSError, ValueError):
+        w, h = lm["width_tiles"] * 16, lm["height_tiles"] * 16
+        stamp = _stamp(lm["sprite_key"])
+        disk = _disk()
+        rec = disk.get(key)
+        if rec is None or rec[0] != stamp:
+            try:
+                rec = (stamp, _measure(lm["sprite_key"], w, h))
+            except (pygame.error, FileNotFoundError, OSError, ValueError):
+                rec = (stamp, None)
+            disk[key] = rec
+            _DISK_DIRTY[0] = True
+        got = rec[1]
+        if got is None:
             _feet[key] = (None, 0)
+        else:
+            raw, band, count = got
+            strip = pygame.mask.from_surface(pygame.image.frombytes(raw, (w, band), "RGBA"), 128)
+            m = pygame.mask.Mask((w, h))
+            m.draw(strip, (0, h - band))
+            _feet[key] = (m, count)
     return _feet[key]
 
 
