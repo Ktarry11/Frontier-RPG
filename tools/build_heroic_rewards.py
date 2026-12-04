@@ -9,7 +9,7 @@ armor slot and type and weapon slot. We will have heroic sales and maybe some mo
 the vendor is well organized and sleek and sexy. Make the more expensive blues higher ilvl"; "Don't call them badge of
 honor. We are Frontier RPG"; "So quartermaster to sell will be in capital cities only. Org, UC, and Auerlion".
 
-THE MARK. Every boss killed on a heroic run drops one Frontier Mark (combat/combat_engine.py). It's a material, so it
+THE MARK. Every boss killed on a heroic run drops five Frontier Marks, one a head for a party (world/heroic.MARKS_PER_BOSS). It's a material, so it
 stacks in the bag and the quartermasters barter for it (world/vendor_manager: a vendor's `barter`).
 
 THE QUARTERMASTERS, one in each capital: Orgrimmar, the Undercity and Aurelion. Their shelf is tabbed by armour type
