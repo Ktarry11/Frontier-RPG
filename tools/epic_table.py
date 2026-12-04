@@ -797,9 +797,9 @@ DUNGEON = [
     ("Helm of the Last Watch", "head", "armor", "mail", 63, "agi_int_hybrid",
      "Worn by the Watcher who held the seal from the inside, and found at Ixarath's feet when he fell.",
      "gear_epic_head_mail_1", "Lord Ixarath, Breaker of Seals"),
-    ("Libram of the Broken Seal", "ranged", "weapon", "libram", 63, "spi_healer",
-     "The Watchers' own record of the seal, every ward they ever wrote into it, and the last page left blank.",
-     "gear_epic_libram_1", "Lord Ixarath, Breaker of Seals"),
+    ("Shroud of the Broken Seal", "back", "armor", "accessory", 63, "spi_healer",
+     "Woven by the Watchers from the seal's own warding cloth, and found torn at Ixarath's feet.",
+     "gear_epic_back_mail_1", "Lord Ixarath, Breaker of Seals"),
     # ---- the Exclusion Zone (The Wound's Heart, 60)
     ("Lead-Lined Mantle", "shoulder", "armor", "cloth", 63, "int_caster",
      "Cut from the lead blankets the liquidators hang over the crater's lip, and lined with Widows' Wood silk.",
