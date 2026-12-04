@@ -95,3 +95,11 @@ face-first into every wall, and not obvious either.
 - Two named epics each for Azurmaw and Ixarath (`tools/epic_table.py`; a libram was swapped for a cloak, since a relic epic with no proc is a stat stick); the epic builder's drift on ten older epics was put back, only the four new ones went in.
 - Encounter scripts (`combat/encounters/winterspring.py`): Hoarfrost for Mazthoril, the Whispers for Darkwhisper, and a script for all ten bosses.
 - Atlas lore for both dungeons and all ten bosses. Everlook rep: 75 a boss in either dungeon, their trash 10 to Revered, the open-world Winterfall 10 to Honored.
+
+## The quests (4 Dec 2026)
+
+- 120 quests (`tools/winterspring_quests*.py`, built by `tools/build_winterspring_quests.py` into `data/quests/winterspring.json`); the plan is `docs/winterspring_quest_plan.md`. 84 given in Everlook (70%), four drop-started, nobody giving more than four.
+- Three threads kept apart: the Winterfall rot (Ruuk's cord to Hruk, the hollow, Ghala's spirits, Burr's uncle, Dr. Mercier's sample, Orrin's two doors, the bark letter, then Grumbar, Vosh and Snowmaw in the Deeps), Mazthoril (Eske's glacier, Vael's watch, the eggshell, Ilana's four bosses) and Darkwhisper (Ryn's wraiths, Ise at the mouth, the ward-stone, Shaela's four bosses). Every cave and dungeon boss has a quest, given in Everlook.
+- Every subzone gets visited; Wicket's four surveys walk all four maps. The transplants (Silas, Rosalie, Bud, Karin, Dr. Mercier, Sabine, June, Mattie, Eske, Tomas) carry the Earth side, and the postmaster's letters go out to four of them. One quest leaves the region: the Highborne locket to Rabine Saturna in Moonglade.
+- Reputation: Everlook 97, Timbermaw Hold 14, the Cenarion Circle 9. Rewards hand-authored for every spec (fewest any spec gets: 42).
+- Held to the writing standard (Winterspring is on the story-done list in `tools/audit_quest_voice.py`: 0 findings), first person throughout, 59 of 589 description sentences open with "I". No explore point within 16 tiles of either hidden door.
