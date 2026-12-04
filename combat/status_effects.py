@@ -2288,6 +2288,10 @@ class StatusEffectMixin:
                 continue
 
             chance = proc.get("chance", 100)
+            # crit_chance_mult: the chance is multiplied when the triggering cast crit (Lightning Overload, Kyle
+            # 3 Dec 2026: "doubles overload chance on crits too")
+            if is_crit and proc.get("crit_chance_mult"):
+                chance = chance * float(proc["crit_chance_mult"])
             if chance < 100:
                 import random
                 if random.uniform(0, 100) > chance:
