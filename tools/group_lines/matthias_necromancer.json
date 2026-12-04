@@ -1,279 +1,304 @@
 {
- "voice": "matthias_necromancer.voice.md",
- "arc": {
-  "shape": "voice",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Forgive me, everyone, but three of you nearly fractured a clavicle on the same doorframe. I'd love to see the X-rays.",
-   "That was very brave, everyone, and anatomically quite foolish. The human knee bends one way only, and you tested both."
-  ],
-  "g_fire_back": [
-   "Says the one who tripped over a femur and apologised to it. Admittedly, that was rather sweet.",
-   "Ach, a fair hit. Katrin says the same thing, usually while she's laughing at me."
-  ],
-  "g_pile_on": [
-   "Twice now, everyone. In a skeleton we'd call that a pattern of injury, and we'd ask what the person did for a living.",
-   "If I'm ever asked to reconstruct this party from bones alone, I'll know exactly who walked into the trap first."
-  ],
-  "g_peacemake": "Please, both of you, a moment. Sit, breathe, and let each speak to the end of a sentence. Even the dead get that courtesy from me.",
-  "g_take_side": "Both accounts heard, and {name} described what actually happened, bone by bone. I'm afraid I agree with them.",
-  "g_left_out": "Go on ahead, please. There's a small skeleton by the door, and it deserves some company.",
-  "g_include": "Come, sit with me, there's room. I'm only cleaning a vertebra, and it's surprisingly calming once you get used to it.",
-  "g_bad_plan": "A plan, then: I ask the dead politely to stand between us and them. If they decline, we run, and I apologise to everyone.",
-  "g_plan_yes": "Yes, thank you, that's a careful plan. Everybody has a place, and nobody has to break anything.",
-  "g_plan_no": "Bitte, no, that plan puts someone's ribs between a wall and a hammer, and ribs always lose.",
-  "g_hype": "Everyone, steady now, please. Mind your footing, keep your elbows in, and remember the dead here are on our side if we ask nicely.",
-  "g_toast": "To all of you, then, and to the dead under our feet, who lent us their help tonight and asked nothing back.",
-  "g_cheers": "Prost, everyone, prost. If there's a decent coffee anywhere on these islands, I'll trade a skull for it.",
-  "g_quiet_line": "Everyone's bones are where they should be.",
-  "g_after_wipe": "Lie still a moment, please, all of you. Feel for anything that moves when it shouldn't. Then we'll go back slowly, and nobody rushes a broken ankle.",
-  "g_crew": "You've become my colleagues, everyone, which is the highest word I have. I'd give any of you a key to the museum.",
-  "g_exasperated": "Everyone, please, not one of you looked down! There were bones on the floor in every room, and bones on the floor mean something walked in and didn't walk out!",
-  "g_love_sharp": "You noticed the healed fracture in that wall carving, {name}. Nobody notices those. I was very moved.",
-  "g_love_kind": "You covered the dead with your coat before you'd even sat down, {name}. That's a decency I don't see often.",
-  "g_love_funny": "You made me laugh in a crypt, {name}, which my mother would call very improper. Please do it again.",
-  "g_love_brave": "You stood in front of me when they came, {name}, and I never asked you to. My wrists are still trembling.",
-  "g_love_steady": "Not a tremor in those hands, {name}. I'd trust you to help me lift a skull, which is no small compliment.",
-  "g_love_clever": "You understood the old burial carvings before I'd explained them, {name}. I've given lectures to people who never did.",
-  "g_love_honest": "You told me plainly when I was being too cautious, {name}. Katrin does that. I'm grateful for it.",
-  "g_love_quiet": "An evening beside you, {name}, with the lamps low and nobody talking, is the nearest thing to the museum before it opens.",
-  "g_love_fierce": "When that scavenger kicked the grave, {name}, you were across the room before I'd stood up. Thank you for that.",
-  "g_love_warm": "You're like a rainy Sunday with Bach on, {name}. Everyone's calmer when you're near.",
-  "g_loved": [
-   "Ach, that's very kind. Now I've nowhere to look, so I'll clean my glasses.",
-   "Thank you, truly. I'll keep that somewhere safe, like a small bone in a velvet box."
-  ],
-  "g_hate_sharp": "Please, {name}, a little gentler. A frightened person holds a bone badly, and then it breaks.",
-  "g_hate_kind": "It's a bruise over the ulna, nothing more. Go and see to the others, please.",
-  "g_hate_funny": "Not here, {name}, if you don't mind. We're standing on someone's grandmother.",
-  "g_hate_brave": "You keep charging in, {name}, and I keep counting your ribs afterwards. I'd rather count them unbroken.",
-  "g_hate_steady": "Sometimes we must simply move, {name}. A bone left too long in the wrong place sets badly.",
-  "g_hate_clever": "That bone, {name}, is a talus, and I've known it since I was twelve.",
-  "g_hate_honest": "Heard, {name}, twice already. A third time won't change the anatomy.",
-  "g_hate_quiet": "A word, {name}, bitte, any word. Even the dead tell me more than you do.",
-  "g_hate_fierce": "Gently, {name}, please. Not everything needs breaking to be understood.",
-  "g_hate_warm": "Not just now, {name}, thank you. I'm listening to whether they're asleep.",
-  "g_respect": "We sit uneasily together, {name}, and pretending otherwise would be dishonest. But you treated the dead with care today, and that's what I measure people by.",
-  "g_call_out": "That was your mistake, {name}, and I say it gently. You stepped on the grave marker, and that woke them.",
-  "g_stung": "Yes, that's fair, and I deserved it. I was looking at the bones and not at the room.",
-  "g_concede": "I've thought about it carefully, {name}, and you were right and I was wrong. Thank you for being patient while I caught up.",
-  "g_nod": "And you, danke. Now keep your arm still and show me that wrist.",
-  "g_callback_save": "On that crumbling stair, {name}, you caught my coat as the edge went. The coat's mended now, and I kept the tear in the lining.",
-  "g_callback_clutch": "At the end it was the two of us and the dead we'd asked for help, {name}, standing together, and we held. I think about it on quiet mornings.",
-  "g_callback_callout": "You told me I hid behind the dead because the living frightened me, {name}. I sulked for a day. Then I noticed I was hiding behind a skeleton.",
-  "g_former_rivals": "My first impression of you, {name}, was badly assembled, like a skeleton with two left feet. I've rebuilt it, properly.",
-  "g_changed": "I raised my voice today, everyone, in front of a magister, to say a living man's name mattered more than his records. Afterwards my knees refused to hold me, and I sat on the steps.",
-  "g_unguarded": [
-   "Between ourselves, I'm much braver with the dead than with the living. The dead never interrupt, and they never look disappointed.",
-   "On rainy Sundays my mother played Bach downstairs for nobody, with the studio door open. I'd lie on the floor above and listen through the boards. What I'd give to hear it again."
-  ],
-  "g_clipped": "Of course, as you wish, thank you.",
-  "g_noticed_open": "Ach, I've talked a great deal, haven't I. Usually I keep that for the bones, who are very patient listeners.",
-  "arg_ask": [
-   "{player}, both cases are before you now. Would you decide, please?",
-   "Perhaps {player} could settle it, gently, before we two become stubborn as old vertebrae."
-  ],
-  "arg_backed_me": "Thank you, {player}. I was fairly sure, but a second opinion is always a comfort.",
-  "arg_backed_them": "Ach, very well, I'll look again. Perhaps I was studying the wrong bone.",
-  "arg_stayed_out": "Sensibly done, keeping clear. Two stubborn men and a skull is no place for a bystander.",
-  "arg_always_their_side": "Their way each time, {player}. I've begun to count, which is a museum habit, and an unwelcome one here.",
-  "arg_wallflower": "Nobody would like to decide? Then I'll ask the dead, who are always very fair.",
-  "arg_reject": "Forgive me, but I can't agree to that. It disturbs someone who's earned their rest.",
-  "arg_grumble": "Very well, the matter can rest, though I'll brood on it while I polish my glasses.",
-  "arg_settled": "Good, thank you both, it's settled. Shall we have some coffee?",
-  "seen_listens": "Every sentence you let run to its last word, {player}. You'd make an excellent museum guide.",
-  "seen_truth": "What's broken and how it'll heal, you say it plainly, {player}. In my work there's no greater kindness.",
-  "seen_jokes": "Before the frightening rooms you always find a small joke, {player}, and everyone's shoulders come down. I've been studying how you do it.",
-  "seen_stays_out": "Small quarrels you let be, {player}, and they heal by themselves, mostly, like a clean fracture.",
-  "seen_biased": "One name, first, every time, {player}, and the rest of us feel it in our bones.",
-  "seen_harsh": "You were very hard on that mistake, {player}. A frightened hand drops things, and then the mistakes come faster.",
-  "seed_right": "You told me to speak to the magister myself, {player}, not through a letter. My hands shook the whole time, and he listened.",
-  "seed_remember": "The living matter too, you told me, {player}. It's written at the front of my notebook now, and I read it most mornings.",
-  "seed_wrong": "I tried doing it your way, {player}, commanding them instead of asking. They obeyed, and it felt dreadful. I'll go back to asking.",
-  "talk_aftermath_near_death": "One moment, {player}, bitte. For a second there I thought someone would be laying me out on a table.",
-  "talk_aftermath_wipe": "We all fell, {player}. I've been going over it, bone by bone, and I can't find where the break started.",
-  "talk_aftermath_blame_self": "I was looking at the bones, {player}, when I should have been watching the room. {name} was hurt because of it.",
-  "talk_aftermath_first_clear": "Every one of us is whole, {player}, every bone where it should be! Forgive me, I'm going to hum something.",
-  "talk_development": "May I ask your opinion, {player}? Lately I speak up when the living are treated badly. Is that brave, or simply impolite?",
-  "talk_relationship_hard_on": "I was unkind to {name} by the graves, {player}, over how they held a skull. It wasn't worth it, and I'll say so.",
-  "talk_relationship_likes_me": "Please be honest, {player}. Does {name} care for me, or only for the coffee I make in the mornings?",
-  "talk_relationship_acting_off": "Would you watch {name} for me, {player}? They're favouring one side, and they haven't said a word about it.",
-  "talk_relationship_respect_hate": "Friendship with {name} isn't coming, {player}. Still, they laid the dead out properly today, and that matters to me.",
-  "talk_confrontation_favour": "It's always {name} you choose first, {player}. I don't mind for myself, but the others are watching.",
-  "talk_confrontation_dislike": "{name} and I make an uneasy pair, {player}. I'd sooner you heard it from me before it shows.",
-  "talk_confrontation_risks": "Into the crypts again with nobody looking first, {player}. The dead can only forgive so much.",
-  "talk_confrontation_wrong": "At supper I spoke unkindly about {name}, {player}, with the whole table listening. The apology will be just as public.",
-  "talk_confrontation_trust": "Do you trust what I tell you about the dead, {player}? I say they're restless, and you walk straight in.",
-  "talk_confrontation_decided": "You gave the bone charm to {name}, {player}, and I heard it from a stranger. I'd have liked to be asked.",
-  "talk_lands_aftermath": "Thank you, {player}, that helps a great deal. I'll sleep, and look again in the morning.",
-  "talk_lands_development": "Perhaps, yes, perhaps a quiet man is allowed to be loud sometimes.",
-  "talk_lands_relationship": "Yes, you're right. I'll make them coffee tomorrow, and apologise over it.",
-  "talk_lands_confrontation": "That's fair, thank you. It's settled, then.",
-  "talk_shrug_aftermath": "Perhaps it'll make more sense with coffee in the morning.",
-  "talk_shrug_development": "Perhaps, perhaps not. It can sit with me while I work.",
-  "talk_shrug_relationship": "They'll come round, I expect. Most things settle in time.",
-  "talk_shrug_confrontation": "As you say, then. I'll watch how it goes.",
-  "talk_stings_aftermath": "Unkind, {player}, and on such a night.",
-  "talk_stings_development": "So I'm merely the fellow who talks to bones. Thank you, I'll remember that.",
-  "talk_stings_relationship": "That was beneath you, {player}, and I think you know it.",
-  "talk_stings_confrontation": "Very well, that's enough for me tonight, I'll be with the bones.",
-  "talk_door_closed": "Not now, please, forgive me. I'm in the middle of something that can't be rushed.",
-  "arc_cracks": "A scholar called an Earthborn child a specimen today, {player}, in front of her. I heard myself say no, out loud, in a voice I didn't know I had. Everybody turned round. So did I.",
-  "arc_turn": "The dead have always had me to speak for them, {player}. I've decided the living deserve the same, even when they're rude, even when the magisters would rather not listen. My hands still shake, and I'm doing it anyway.",
-  "arc_become": "I sit on the archive council now, everyone, at the end of the table, and I speak at every meeting, quite quietly. They've started waiting for me to finish. Katrin will never believe it.",
-  "arc_failed": "I'll stay with the bones, {player}. They don't mind a quiet man, and the living never quite listened.",
-  "alt_turn": "The dead on the east island stood up today before I'd finished asking, {player}. It was so much quicker. I keep telling myself it's the same thing. It isn't, and I know it isn't.",
-  "alt_become": "They rise when I lift a hand now, everyone. It's much quicker. Out of habit I still say please, but no longer wait for an answer.",
-  "g_roast_after": "Everyone, that was anatomically appalling, and I'll say so at the next council meeting, with diagrams.",
-  "g_after_wipe_after": "Lie still, please, all of you, and feel for anything broken. Then we go back slowly. I'll speak for anyone who can't walk, and I'll be heard.",
-  "g_toast_after": "To all of you, and to the living, whom I've finally decided are worth arguing for.",
-  "g_crew_after": "You're my colleagues, everyone, and my friends, and I'd stand up in any council in Aurelion for any of you.",
-  "g_quiet_line_after": "Everyone whole, and everyone heard.",
-  "g_loved_after": [
-   "Ach, thank you. I'll write that to Katrin tonight, she'll be very smug.",
-   "That's very kind, truly. I'll keep it with the good bones."
-  ],
-  "g_roast_alt_after": "Untidy, everyone, very untidy. Next fight I'll simply raise what's under the floor and spare us the bother.",
-  "g_after_wipe_alt_after": "Stay down, all of you. I'll have them carry us out. They don't mind.",
-  "g_toast_alt_after": "To all of you, and to the dead, who did as they were told.",
-  "g_crew_alt_after": "You're my colleagues, everyone. The dead are simply staff now.",
-  "g_quiet_line_alt_after": "They'll do whatever's needed.",
-  "g_loved_alt_after": [
-   "Mm, kind of you. I'll file it with the others.",
-   "Mm, thank you, yes, later, perhaps."
-  ],
-  "lately_lean": "Has been heard correcting a magister, very quietly, in public.",
-  "lately_lean_alt": "Spends less time asking before the dead rise.",
-  "lately_set": "Speaks up for the living at every council, and his hands still shake.",
-  "lately_set_alt": "Lifts a hand where he used to say please.",
-  "lately_done": "Has a seat at the archive council, and they wait for him to finish.",
-  "lately_done_alt": "Still polite and precise, and no longer waits for the dead to answer.",
-  "lately_failed": "Keeps to the bones, and says the living never quite listened."
- },
- "history": [
-  {
-   "id": "the_museum",
-   "stage": 0,
-   "open": "For eleven years I rebuilt skeletons at the natural history museum in Leipzig, {player}. Mostly animals, sometimes people, and once a horse that had been put together backwards in 1912.",
-   "options": [
-    {
-     "text": "Backwards?",
-     "reply": "The head was the right way round, but almost nothing else was. It took me a year, and I loved every day of it.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Why bones?",
-     "reply": "A skeleton tells you how someone walked, what they ate, what broke and what healed. It's the most honest story a body tells.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did you love about it?",
-     "reply": "The mornings before the doors opened, when it was only me and the bones and a cup of coffee.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "voice": "matthias_necromancer.voice.md",
+  "arc": {
+    "shape": "voice",
+    "alt": "slide"
   },
-  {
-   "id": "katrin",
-   "stage": 1,
-   "open": "My partner Katrin is a radiographer, {player}. We met over an X-ray of a fossil, and we argued about the fossil for an hour, and then she asked me to dinner.",
-   "options": [
-    {
-     "text": "Who won the argument?",
-     "reply": "She won, about the fossil and about dinner both.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you think she's here?",
-     "reply": "I don't know. I write to her every night anyway, in a little book, so she'll have it when I find her.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "Clever, brisk, very kind, and she laughs at me constantly. Eleven years, and she still makes me nervous in a good way.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Forgive me, everyone, but three of you nearly fractured a clavicle on the same doorframe. I'd love to see the X-rays.",
+      "That was very brave, everyone, and anatomically quite foolish. The human knee bends one way only, and you tested both."
+    ],
+    "g_fire_back": [
+      "Says the one who tripped over a femur and apologised to it. Admittedly, that was rather sweet.",
+      "Ach, a fair hit. Katrin says the same thing, usually while she's laughing at me."
+    ],
+    "g_pile_on": [
+      "Twice now, everyone. In a skeleton we'd call that a pattern of injury, and we'd ask what the person did for a living.",
+      "If I'm ever asked to reconstruct this party from bones alone, I'll know exactly who walked into the trap first."
+    ],
+    "g_peacemake": "Please, both of you, a moment. Sit, breathe, and let each speak to the end of a sentence. Even the dead get that courtesy from me.",
+    "g_take_side": "Both accounts heard, and {name} described what actually happened, bone by bone. I'm afraid I agree with them.",
+    "g_left_out": "Go on ahead, please. There's a small skeleton by the door, and it deserves some company.",
+    "g_include": "Come, sit with me, there's room. I'm only cleaning a vertebra, and it's surprisingly calming once you get used to it.",
+    "g_bad_plan": "A plan, then: I ask the dead politely to stand between us and them. If they decline, we run, and I apologise to everyone.",
+    "g_plan_yes": "Yes, thank you, that's a careful plan. Everybody has a place, and nobody has to break anything.",
+    "g_plan_no": "Bitte, no, that plan puts someone's ribs between a wall and a hammer, and ribs always lose.",
+    "g_hype": "Everyone, steady now, please. Mind your footing, keep your elbows in, and remember the dead here are on our side if we ask nicely.",
+    "g_toast": "To all of you, then, and to the dead under our feet, who lent us their help tonight and asked nothing back.",
+    "g_cheers": "Prost, everyone, prost. If there's a decent coffee anywhere on these islands, I'll trade a skull for it.",
+    "g_quiet_line": "Everyone's bones are where they should be.",
+    "g_after_wipe": "Lie still a moment, please, all of you. Feel for anything that moves when it shouldn't. Then we'll go back slowly, and nobody rushes a broken ankle.",
+    "g_crew": "You've become my colleagues, everyone, which is the highest word I have. I'd give any of you a key to the museum.",
+    "g_exasperated": "Everyone, please, not one of you looked down! There were bones on the floor in every room, and bones on the floor mean something walked in and didn't walk out!",
+    "g_love_sharp": "You noticed the healed fracture in that wall carving, {name}. Nobody notices those. I was very moved.",
+    "g_love_kind": "You covered the dead with your coat before you'd even sat down, {name}. That's a decency I don't see often.",
+    "g_love_funny": "You made me laugh in a crypt, {name}, which my mother would call very improper. Please do it again.",
+    "g_love_brave": "You stood in front of me when they came, {name}, and I never asked you to. My wrists are still trembling.",
+    "g_love_steady": "Not a tremor in those hands, {name}. I'd trust you to help me lift a skull, which is no small compliment.",
+    "g_love_clever": "You understood the old burial carvings before I'd explained them, {name}. I've given lectures to people who never did.",
+    "g_love_honest": "You told me plainly when I was being too cautious, {name}. Katrin does that. I'm grateful for it.",
+    "g_love_quiet": "An evening beside you, {name}, with the lamps low and nobody talking, is the nearest thing to the museum before it opens.",
+    "g_love_fierce": "When that scavenger kicked the grave, {name}, you were across the room before I'd stood up. Thank you for that.",
+    "g_love_warm": "You're like a rainy Sunday with Bach on, {name}. Everyone's calmer when you're near.",
+    "g_loved": [
+      "Ach, that's very kind. Now I've nowhere to look, so I'll clean my glasses.",
+      "Thank you, truly. I'll keep that somewhere safe, like a small bone in a velvet box."
+    ],
+    "g_hate_sharp": "Please, {name}, a little gentler. A frightened person holds a bone badly, and then it breaks.",
+    "g_hate_kind": "It's a bruise over the ulna, nothing more. Go and see to the others, please.",
+    "g_hate_funny": "Not here, {name}, if you don't mind. We're standing on someone's grandmother.",
+    "g_hate_brave": "You keep charging in, {name}, and I keep counting your ribs afterwards. I'd rather count them unbroken.",
+    "g_hate_steady": "Sometimes we must simply move, {name}. A bone left too long in the wrong place sets badly.",
+    "g_hate_clever": "That bone, {name}, is a talus, and I've known it since I was twelve.",
+    "g_hate_honest": "Heard, {name}, twice already. A third time won't change the anatomy.",
+    "g_hate_quiet": "A word, {name}, bitte, any word. Even the dead tell me more than you do.",
+    "g_hate_fierce": "Gently, {name}, please. Not everything needs breaking to be understood.",
+    "g_hate_warm": "Not just now, {name}, thank you. I'm listening to whether they're asleep.",
+    "g_respect": "We sit uneasily together, {name}, and pretending otherwise would be dishonest. But you treated the dead with care today, and that's what I measure people by.",
+    "g_call_out": "That was your mistake, {name}, and I say it gently. You stepped on the grave marker, and that woke them.",
+    "g_stung": "Yes, that's fair, and I deserved it. I was looking at the bones and not at the room.",
+    "g_concede": "I've thought about it carefully, {name}, and you were right and I was wrong. Thank you for being patient while I caught up.",
+    "g_nod": "And you, danke. Now keep your arm still and show me that wrist.",
+    "g_callback_save": "On that crumbling stair, {name}, you caught my coat as the edge went. The coat's mended now, and I kept the tear in the lining.",
+    "g_callback_clutch": "At the end it was the two of us and the dead we'd asked for help, {name}, standing together, and we held. I think about it on quiet mornings.",
+    "g_callback_callout": "You told me I hid behind the dead because the living frightened me, {name}. I sulked for a day. Then I noticed I was hiding behind a skeleton.",
+    "g_former_rivals": "My first impression of you, {name}, was badly assembled, like a skeleton with two left feet. I've rebuilt it, properly.",
+    "g_changed": "I raised my voice today, everyone, in front of a magister, to say a living man's name mattered more than his records. Afterwards my knees refused to hold me, and I sat on the steps.",
+    "g_unguarded": [
+      "Between ourselves, I'm much braver with the dead than with the living. The dead never interrupt, and they never look disappointed.",
+      "On rainy Sundays my mother played Bach downstairs for nobody, with the studio door open. I'd lie on the floor above and listen through the boards. What I'd give to hear it again."
+    ],
+    "g_clipped": "Of course, as you wish, thank you.",
+    "g_noticed_open": "Ach, I've talked a great deal, haven't I. Usually I keep that for the bones, who are very patient listeners.",
+    "arg_ask": [
+      "{player}, both cases are before you now. Would you decide, please?",
+      "Perhaps {player} could settle it, gently, before we two become stubborn as old vertebrae."
+    ],
+    "arg_backed_me": "Thank you, {player}. I was fairly sure, but a second opinion is always a comfort.",
+    "arg_backed_them": "Ach, very well, I'll look again. Perhaps I was studying the wrong bone.",
+    "arg_stayed_out": "Sensibly done, keeping clear. Two stubborn men and a skull is no place for a bystander.",
+    "arg_always_their_side": "Their way each time, {player}. I've begun to count, which is a museum habit, and an unwelcome one here.",
+    "arg_wallflower": "Nobody would like to decide? Then I'll ask the dead, who are always very fair.",
+    "arg_reject": "Forgive me, but I can't agree to that. It disturbs someone who's earned their rest.",
+    "arg_grumble": "Very well, the matter can rest, though I'll brood on it while I polish my glasses.",
+    "arg_settled": "Good, thank you both, it's settled. Shall we have some coffee?",
+    "seen_listens": "Every sentence you let run to its last word, {player}. You'd make an excellent museum guide.",
+    "seen_truth": "What's broken and how it'll heal, you say it plainly, {player}. In my work there's no greater kindness.",
+    "seen_jokes": "Before the frightening rooms you always find a small joke, {player}, and everyone's shoulders come down. I've been studying how you do it.",
+    "seen_stays_out": "Small quarrels you let be, {player}, and they heal by themselves, mostly, like a clean fracture.",
+    "seen_biased": "One name, first, every time, {player}, and the rest of us feel it in our bones.",
+    "seen_harsh": "You were very hard on that mistake, {player}. A frightened hand drops things, and then the mistakes come faster.",
+    "seed_right": "You told me to speak to the magister myself, {player}, not through a letter. My hands shook the whole time, and he listened.",
+    "seed_remember": "The living matter too, you told me, {player}. It's written at the front of my notebook now, and I read it most mornings.",
+    "seed_wrong": "I tried doing it your way, {player}, commanding them instead of asking. They obeyed, and it felt dreadful. I'll go back to asking.",
+    "talk_aftermath_near_death": "One moment, {player}, bitte. For a second there I thought someone would be laying me out on a table.",
+    "talk_aftermath_wipe": "We all fell, {player}. I've been going over it, bone by bone, and I can't find where the break started.",
+    "talk_aftermath_blame_self": "I was looking at the bones, {player}, when I should have been watching the room. {name} was hurt because of it.",
+    "talk_aftermath_first_clear": "Every one of us is whole, {player}, every bone where it should be! Forgive me, I'm going to hum something.",
+    "talk_development": "May I ask your opinion, {player}? Lately I speak up when the living are treated badly. Is that brave, or simply impolite?",
+    "talk_relationship_hard_on": "I was unkind to {name} by the graves, {player}, over how they held a skull. It wasn't worth it, and I'll say so.",
+    "talk_relationship_likes_me": "Please be honest, {player}. Does {name} care for me, or only for the coffee I make in the mornings?",
+    "talk_relationship_acting_off": "Would you watch {name} for me, {player}? They're favouring one side, and they haven't said a word about it.",
+    "talk_relationship_respect_hate": "Friendship with {name} isn't coming, {player}. Still, they laid the dead out properly today, and that matters to me.",
+    "talk_confrontation_favour": "It's always {name} you choose first, {player}. I don't mind for myself, but the others are watching.",
+    "talk_confrontation_dislike": "{name} and I make an uneasy pair, {player}. I'd sooner you heard it from me before it shows.",
+    "talk_confrontation_risks": "Into the crypts again with nobody looking first, {player}. The dead can only forgive so much.",
+    "talk_confrontation_wrong": "At supper I spoke unkindly about {name}, {player}, with the whole table listening. The apology will be just as public.",
+    "talk_confrontation_trust": "Do you trust what I tell you about the dead, {player}? I say they're restless, and you walk straight in.",
+    "talk_confrontation_decided": "You gave the bone charm to {name}, {player}, and I heard it from a stranger. I'd have liked to be asked.",
+    "talk_lands_aftermath": "Thank you, {player}, that helps a great deal. I'll sleep, and look again in the morning.",
+    "talk_lands_development": "Perhaps, yes, perhaps a quiet man is allowed to be loud sometimes.",
+    "talk_lands_relationship": "Yes, you're right. I'll make them coffee tomorrow, and apologise over it.",
+    "talk_lands_confrontation": "That's fair, thank you. It's settled, then.",
+    "talk_shrug_aftermath": "Perhaps it'll make more sense with coffee in the morning.",
+    "talk_shrug_development": "Perhaps, perhaps not. It can sit with me while I work.",
+    "talk_shrug_relationship": "They'll come round, I expect. Most things settle in time.",
+    "talk_shrug_confrontation": "As you say, then. I'll watch how it goes.",
+    "talk_stings_aftermath": "Unkind, {player}, and on such a night.",
+    "talk_stings_development": "So I'm merely the fellow who talks to bones. Thank you, I'll remember that.",
+    "talk_stings_relationship": "That was beneath you, {player}, and I think you know it.",
+    "talk_stings_confrontation": "Very well, that's enough for me tonight, I'll be with the bones.",
+    "talk_door_closed": "Not now, please, forgive me. I'm in the middle of something that can't be rushed.",
+    "arc_cracks": "A scholar called an Earthborn child a specimen today, {player}, in front of her. I heard myself say no, out loud, in a voice I didn't know I had. Everybody turned round. So did I.",
+    "arc_turn": "The dead have always had me to speak for them, {player}. I've decided the living deserve the same, even when they're rude, even when the magisters would rather not listen. My hands still shake, and I'm doing it anyway.",
+    "arc_become": "I sit on the archive council now, everyone, at the end of the table, and I speak at every meeting, quite quietly. They've started waiting for me to finish. Katrin will never believe it.",
+    "arc_failed": "I'll stay with the bones, {player}. They don't mind a quiet man, and the living never quite listened.",
+    "alt_turn": "The dead on the east island stood up today before I'd finished asking, {player}. It was so much quicker. I keep telling myself it's the same thing. It isn't, and I know it isn't.",
+    "alt_become": "They rise when I lift a hand now, everyone. It's much quicker. Out of habit I still say please, but no longer wait for an answer.",
+    "g_roast_after": "Everyone, that was anatomically appalling, and I'll say so at the next council meeting, with diagrams.",
+    "g_after_wipe_after": "Lie still, please, all of you, and feel for anything broken. Then we go back slowly. I'll speak for anyone who can't walk, and I'll be heard.",
+    "g_toast_after": "To all of you, and to the living, whom I've finally decided are worth arguing for.",
+    "g_crew_after": "You're my colleagues, everyone, and my friends, and I'd stand up in any council in Aurelion for any of you.",
+    "g_quiet_line_after": "Everyone whole, and everyone heard.",
+    "g_loved_after": [
+      "Ach, thank you. I'll write that to Katrin tonight, she'll be very smug.",
+      "That's very kind, truly. I'll keep it with the good bones."
+    ],
+    "g_roast_alt_after": "Untidy, everyone, very untidy. Next fight I'll simply raise what's under the floor and spare us the bother.",
+    "g_after_wipe_alt_after": "Stay down, all of you. I'll have them carry us out. They don't mind.",
+    "g_toast_alt_after": "To all of you, and to the dead, who did as they were told.",
+    "g_crew_alt_after": "You're my colleagues, everyone. The dead are simply staff now.",
+    "g_quiet_line_alt_after": "They'll do whatever's needed.",
+    "g_loved_alt_after": [
+      "Mm, kind of you. I'll file it with the others.",
+      "Mm, thank you, yes, later, perhaps."
+    ],
+    "lately_lean": "Has been heard correcting a magister, very quietly, in public.",
+    "lately_lean_alt": "Spends less time asking before the dead rise.",
+    "lately_set": "Speaks up for the living at every council, and his hands still shake.",
+    "lately_set_alt": "Lifts a hand where he used to say please.",
+    "lately_done": "Has a seat at the archive council, and they wait for him to finish.",
+    "lately_done_alt": "Still polite and precise, and no longer waits for the dead to answer.",
+    "lately_failed": "Keeps to the bones, and says the living never quite listened.",
+    "talk_re_aftermath_comfort": "Danke, {player}, that helps. Everyone's bones are still where they should be.",
+    "talk_re_aftermath_tough": "Ja, we'll correct it, though perhaps after some coffee and a little Bach.",
+    "talk_re_aftermath_joke": "Ach, please, not now. That isn't funny to me yet.",
+    "talk_re_aftermath_honest": "I can tell you precisely. At the second room the weight shifted to the left foot, and none of us noticed.",
+    "talk_re_aftermath_listen": "Danke for staying. Let me clean my glasses first, it helps me think.",
+    "talk_re_clear_comfort": "Ja, bitte, I will, with a slice of cake if anyone has one.",
+    "talk_re_clear_tough": "That's fair, the next one may be harder. Still, tonight is tonight.",
+    "talk_re_clear_joke": "A larger bag, ja, though I'll ask the bones before I fill it.",
+    "talk_re_clear_honest": "Danke, {player}, but a skeleton stands because every bone does its part.",
+    "talk_re_clear_listen": "Every femur and clavicle walking out intact. Forgive me, I'm still humming.",
+    "talk_re_development_comfort": "Danke, {player}, kindly put.",
+    "talk_re_development_tough": "Own it, you say. Perhaps, though I'm a slow sort of man.",
+    "talk_re_development_joke": "The fire is warm, and my fingers are cold from the bones. That's anatomy, not change.",
+    "talk_re_development_honest": "Like a fracture that has healed, and you can only see it on the X-ray. Different, but strong.",
+    "talk_re_development_listen": "Danke for the time. Perhaps I'm speaking up for the living now, not only the dead.",
+    "talk_re_relationship_comfort": "Danke for that, {player}. Gentle with {name}, as with old bones.",
+    "talk_re_relationship_tough": "Yes, you're right. Coffee for {name} tomorrow, and an apology over it.",
+    "talk_re_relationship_joke": "That's rather funny, {player}, in a quiet way. I'll repeat it to {name} at breakfast.",
+    "talk_re_relationship_honest": "Quite exactly so, {name} and I, ja.",
+    "talk_re_relationship_listen": "{name} walks as though something old still hurts, and I don't like to ask.",
+    "talk_re_confrontation_comfort": "Danke, {player}, it's sufficient.",
+    "talk_re_confrontation_tough": "Very well, your decision. I'll be with the bones.",
+    "talk_re_confrontation_joke": "That's quietly funny, {player}. Ach, very well.",
+    "talk_re_confrontation_honest": "Danke, an honest answer, and kindly said.",
+    "talk_re_confrontation_listen": "My view is simply that everyone deserves to be asked first, {player}, the living and the dead."
   },
-  {
-   "id": "the_question",
-   "stage": 2,
-   "open": "I've wanted to ask Katrin to marry me for about five years, {player}. I always meant to, and there was always another skeleton first.",
-   "options": [
+  "history": [
     {
-     "text": "Ask her when you find her.",
-     "reply": "Yes, I will. I've decided, I've written it in the book, so now I have to.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_museum",
+      "stage": 0,
+      "open": "For eleven years I rebuilt skeletons at the natural history museum in Leipzig, {player}. Mostly animals, sometimes people, and once a horse that had been put together backwards in 1912.",
+      "options": [
+        {
+          "text": "Backwards?",
+          "reply": "The head was the right way round, but almost nothing else was. It took me a year, and I loved every day of it.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Why bones?",
+          "reply": "A skeleton tells you how someone walked, what they ate, what broke and what healed. It's the most honest story a body tells.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did you love about it?",
+          "reply": "The mornings before the doors opened, when it was only me and the bones and a cup of coffee.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Why didn't you?",
-     "reply": "Because I'm a coward about the living, mostly. The dead never say no.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "katrin",
+      "stage": 1,
+      "open": "My partner Katrin is a radiographer, {player}. We met over an X-ray of a fossil, and we argued about the fossil for an hour, and then she asked me to dinner.",
+      "options": [
+        {
+          "text": "Who won the argument?",
+          "reply": "She won, about the fossil and about dinner both.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you think she's here?",
+          "reply": "I don't know. I write to her every night anyway, in a little book, so she'll have it when I find her.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "Clever, brisk, very kind, and she laughs at me constantly. Eleven years, and she still makes me nervous in a good way.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Five years?",
-     "reply": "Five years, three months, and a few days. I'm precise even about my failings.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_question",
+      "stage": 2,
+      "open": "I've wanted to ask Katrin to marry me for about five years, {player}. I always meant to, and there was always another skeleton first.",
+      "options": [
+        {
+          "text": "Ask her when you find her.",
+          "reply": "Yes, I will. I've decided, I've written it in the book, so now I have to.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Why didn't you?",
+          "reply": "Because I'm a coward about the living, mostly. The dead never say no.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Five years?",
+          "reply": "Five years, three months, and a few days. I'm precise even about my failings.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "I'd like to tell you something, {player}. My father died very suddenly when I was twelve, and at the funeral everyone talked about him as if he'd never been a person, only a word on a stone. I promised myself I'd always learn the names.",
+      "options": [
+        {
+          "text": "That's why you name them.",
+          "reply": "Yes, I think it is. I've never said that out loud before. Thank you for hearing it.",
+          "trust": 3
+        },
+        {
+          "text": "What was he like?",
+          "reply": "Loud, funny, terrible at the piano, and he called me professor when I was six. There's more, for another evening.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. To me that means asking your permission, always, and speaking up for you wherever we are.",
+      "options": [
+        {
+          "text": "And I'll always speak up for you.",
+          "reply": "Ach, now you've made me clean my glasses, thank you.",
+          "trust": 3
+        },
+        {
+          "text": "Always ask?",
+          "reply": "Always, yes, of all my rules that one's never been broken.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat together over coffee, {player}, and went through it slowly, until we understood each other.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Yes, it is. A quarrel left alone sets badly, like a bone.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "We both were, a little, in different places. That's usually how it is.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "I'd like to tell you something, {player}. My father died very suddenly when I was twelve, and at the funeral everyone talked about him as if he'd never been a person, only a word on a stone. I promised myself I'd always learn the names.",
-   "options": [
-    {
-     "text": "That's why you name them.",
-     "reply": "Yes, I think it is. I've never said that out loud before. Thank you for hearing it.",
-     "trust": 3
-    },
-    {
-     "text": "What was he like?",
-     "reply": "Loud, funny, terrible at the piano, and he called me professor when I was six. There's more, for another evening.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me. To me that means asking your permission, always, and speaking up for you wherever we are.",
-   "options": [
-    {
-     "text": "And I'll always speak up for you.",
-     "reply": "Ach, now you've made me clean my glasses, thank you.",
-     "trust": 3
-    },
-    {
-     "text": "Always ask?",
-     "reply": "Always, yes, of all my rules that one's never been broken.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat together over coffee, {player}, and went through it slowly, until we understood each other.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Yes, it is. A quarrel left alone sets badly, like a bone.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "We both were, a little, in different places. That's usually how it is.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

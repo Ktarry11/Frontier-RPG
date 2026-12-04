@@ -1,279 +1,304 @@
 {
- "voice": "mauricio_reaper.voice.md",
- "arc": {
-  "shape": "let_go",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "My honoured guests, I've arranged forty funerals more smoothly than that fight, and in those the guest of honour wasn't moving at all.",
-   "Ay, that was a procession where every car took a different road to the cemetery. Lovely flowers, though."
-  ],
-  "g_fire_back": [
-   "Spoken like a man whose collar has been crooked all week. I've been straightening it in my head every morning.",
-   "Ni modo, a fair hit. I'll accept it graciously, the way I accept a complaint about the catering."
-  ],
-  "g_pile_on": [
-   "And twice, my honoured guests, the second time with feeling.",
-   "Ay, I'll be describing that one at supper, with a little diagram."
-  ],
-  "g_peacemake": "Please, both of you, sit down, here, and here. Nobody has ever said anything worth keeping at that volume, and I've heard every kind of shouting over a coffin.",
-  "g_take_side": "Forgive me, mi amigo, but {name} has the better of this. I listened very carefully, as I always do.",
-  "g_left_out": "Please, carry on, I'll see to the fire. A host is always a little apart from the party.",
-  "g_include": "Come, sit, I've kept a place for you, by the warm side. Let me straighten that collar first.",
-  "g_bad_plan": "My plan is simple, honoured guests. I walk up, I introduce myself, and I ask them very politely to lie down. It's worked before.",
-  "g_plan_yes": "A sus ordenes, then, let us proceed, calmly.",
-  "g_plan_no": "Ay, no, mi amigo. That plan ends in a service, and I'd rather not be arranging one of yours.",
-  "g_hype": "Calmly now, my honoured guests, and with dignity. We walk in as if we're expected, and we leave the room tidier than we found it.",
-  "g_toast": "To my honoured guests, every one of you at the table tonight, and to the empty chairs we keep for the ones we'll find.",
-  "g_cheers": "Salud, and a small tequila for me, the good kind from the valley, if anyone has been hiding some.",
-  "g_quiet_line": "Well, ni modo, nothing to be done.",
-  "g_after_wipe": "Lie still, all of you, please, and let me see to you one at a time. The dead have asked to wait, and they're very patient with me.",
-  "g_crew": "You're my family now, honoured guests, the ones I'd seat in the front row. I don't give that seat to just anybody.",
-  "g_exasperated": "Ay, Dios, my honoured guests, I arranged it all, every place, every step, and you all walked in the wrong door.",
-  "g_love_sharp": "You find the right words at exactly the right moment, {name}, the way a good eulogy should. That's an art.",
-  "g_love_kind": "You sit down beside the grieving before anyone asks you to, {name}. Most people stand at the back and look at their shoes.",
-  "g_love_funny": "You can get a laugh at a wake, {name}, and that's the hardest audience there is. I'm in awe.",
-  "g_love_brave": "You walk toward the thing everyone else backs away from, {name}. In my trade, that's the work.",
-  "g_love_steady": "Nothing rattles you, {name}, not even the dead, and I'd know. You'd make a fine director.",
-  "g_love_clever": "You see how everything fits together before anyone else, {name}, like arranging a service. A beautiful mind.",
-  "g_love_honest": "You've never once softened a thing just to make me comfortable, {name}. Honesty is the best flower on any altar.",
-  "g_love_quiet": "You know when to say nothing, {name}, which is the hardest thing a mourner can learn. You learned it already.",
-  "g_love_fierce": "You fight for every last one of us, {name}, as if nobody's allowed to leave early. I appreciate that, professionally.",
-  "g_love_warm": "You're a marigold on a grey day, {name}, the brightest thing in the room. Everybody turns toward you.",
-  "g_loved": [
-   "Ay, mi amigo, you're too kind. Here, let me fix your collar, it's the least I can do.",
-   "That's very gracious of you, and I accept it with thanks. Sit, please, there's food."
-  ],
-  "g_hate_sharp": "There's a cruelty in how you say things, {name}, and it's beneath you. Words should be arranged, not thrown.",
-  "g_hate_kind": "I'm quite well, {name}, truly. Save your kindness for the ones who are bleeding.",
-  "g_hate_funny": "Not now, {name}, please, there's someone hurt. Jokes belong at the wake, not the bedside.",
-  "g_hate_brave": "You rush at everything, {name}, as if there's a prize for arriving first at the cemetery.",
-  "g_hate_steady": "Sometimes one must move before one is ready, {name}. Even a funeral starts on time.",
-  "g_hate_clever": "You explain death to me, {name}? Ay, mi amigo, I've buried half of Guadalajara.",
-  "g_hate_honest": "Yes, I talk at length, {name}, so I'm told. A good host never runs out of conversation.",
-  "g_hate_quiet": "Say something, {name}, please, anything at all. Silence at a table means somebody's unhappy.",
-  "g_hate_fierce": "Haste wins nothing, {name}. The road you're racing down ends in a quiet room.",
-  "g_hate_warm": "You crowd everybody, {name}, very warmly, but even a mourner needs a little room to breathe.",
-  "g_respect": "You and I don't care for each other, {name}, and I won't pretend we do. But you guarded my back while I worked, and I'm grateful.",
-  "g_call_out": "Forgive me, {name}, but that one was yours. You stepped out of line before I'd shown everyone to their places.",
-  "g_stung": "Ay, that stung a little, I'll admit. I'll go and tend the fire for a while.",
-  "g_concede": "You had the right of it, {name}, and I argued at length, as I do. I've thought it over, and I was mistaken.",
-  "g_nod": "Thank you, mi amigo, and the same to you. Now, have you eaten?",
-  "g_callback_save": "The day you pulled me clear, {name}, I was in the middle of a sentence. You didn't let me finish it, and I'm alive because of it.",
-  "g_callback_clutch": "Everyone down but you and me, {name}, and I kept asking the dead to wait. They did, for you.",
-  "g_callback_callout": "After you took me to task, {name}, I rearranged every bedroll in camp, beautifully. Nobody thanked me, but they slept well.",
-  "g_former_rivals": "I first took you for a cynic, {name}, and I have very little patience for cynics. Happily, I was wrong.",
-  "g_changed": "I cried a little at the fire tonight, my honoured guests, for nobody in particular. That has never happened to me.",
-  "g_unguarded": [
-   "Only you two, so I'll confess it. I'm very good at other people's grief, and hopeless at my own.",
-   "Between us, I keep asking the dead to wait a while, and they always do. I've started wondering what they're waiting for."
-  ],
-  "g_clipped": "Ni modo, I'll see to the fire.",
-  "g_noticed_open": "Ay, a whole story, beautifully arranged, every part in its place. Sit, please, tell me another.",
-  "arg_ask": [
-   "{player}, mi amigo, you decide, graciously, and we'll all abide by it.",
-   "Let {player} settle it, my honoured guests, and whoever loses sets the table tomorrow."
-  ],
-  "arg_backed_me": "Thank you, {player}, a gracious decision.",
-  "arg_backed_them": "Ni modo, {player}, I accept, and I'll reconsider it quietly.",
-  "arg_stayed_out": "Very wise, {player}. A good guest never takes sides at the reading of the will.",
-  "arg_always_their_side": "Them, every time, {player}, mi amigo. A host notices who gets seated first.",
-  "arg_wallflower": "Nobody will decide? Then allow me, gently, and we'll move on to dessert.",
-  "arg_reject": "Ay, no, {player}, forgive me, not that one. I know where it ends, and I arranged the flowers.",
-  "arg_grumble": "Very well, I'll set it aside, as one sets aside a difficult relative.",
-  "arg_settled": "Settled, and everyone still at the table. That's a successful gathering.",
-  "seen_listens": "You let people say their whole piece, {player}, rambling and all. That's what the grieving need most.",
-  "seen_truth": "The truth, kindly, without dressing it up, that's what you give people, {player}. In my trade that's rarer than marigolds in winter.",
-  "seen_jokes": "In the darkest hour you find the joke, {player}, and the room breathes. I've done that at a hundred wakes.",
-  "seen_stays_out": "You stay clear of everyone's quarrels, {player}. Very gracious of you.",
-  "seen_biased": "One guest always gets seated first, {player}, at every gathering. A host notices, and so do the other guests.",
-  "seen_harsh": "You come down on your companions like a widow on a careless florist, {player}, and some are grieving quietly, out of sight.",
-  "seed_right": "Your words the night we were all beaten, {player}, I didn't care to hear. A week later it happened again, and you were right.",
-  "seed_remember": "I keep what you said on a shelf, {player}, like a card from a service. I take it down now and then.",
-  "seed_wrong": "Your way, {player}, a faithful week of it. It didn't suit me, so it's my own again.",
-  "talk_aftermath_near_death": "Sit with me a moment, {player}, please. I've seen a great deal of death, and that was the closest it's come to me.",
-  "talk_aftermath_wipe": "Everyone on the floor, {player}, like a service where the whole family fainted. I keep looking for the moment I lost the room.",
-  "talk_aftermath_blame_self": "I should have had {name} to their seat sooner, {player}. I was arranging everyone else, and they paid for it.",
-  "talk_aftermath_first_clear": "Every one of us, {player}, out and breathing! Ay, I could weep, and I'm a professional.",
-  "talk_development": "A delicate matter, {player}, and I'd value your honesty. I cried at the fire tonight, for nobody in particular. Is that grief, or merely fatigue?",
-  "talk_relationship_hard_on": "I've been rather overbearing with {name}, {player}. A host can forget that some guests want to be left alone.",
-  "talk_relationship_likes_me": "Does {name} enjoy my company, {player}, or merely tolerate the man who keeps straightening their collar?",
-  "talk_relationship_acting_off": "{name} has the look of someone at the back of a service, {player}. Grief, or something like it, and they won't say.",
-  "talk_relationship_respect_hate": "{name} and I will never share a table happily, {player}. But in a bad hour, they've always stood by me.",
-  "talk_confrontation_favour": "A host's observation, {player}, very gently. {name} is always seated first, and the other guests are beginning to notice.",
-  "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. Better to tell you quietly here than make a scene at the table.",
-  "talk_confrontation_risks": "You lead us into very dark rooms, {player}, rather often. Even I prefer to choose my funerals.",
-  "talk_confrontation_wrong": "I was unjust to {name}, {player}, at the table, with everyone listening. Allow me to correct it.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I see everyone at this fire clearly, and you rarely ask what I see.",
-  "talk_confrontation_decided": "Somebody passed my things to {name}, {player}, and I was the last to hear. I'd have offered them myself, gladly, with a bow.",
-  "talk_lands_aftermath": "That's a great comfort, {player}, thank you. Let me get you something to eat.",
-  "talk_lands_development": "Perhaps, mi amigo, perhaps. I'll consider it by the fire.",
-  "talk_lands_relationship": "Quite right, {player}. I'll sit with them and simply listen, for once.",
-  "talk_lands_confrontation": "Good, settled, graciously.",
-  "talk_shrug_aftermath": "Ni modo, tomorrow will look different.",
-  "talk_shrug_development": "Perhaps so, {player}. Some griefs take years to arrive.",
-  "talk_shrug_relationship": "They may warm to me, {player}, or they may not. Some guests take a whole evening.",
-  "talk_shrug_confrontation": "As you wish, {player}. My eye stays on the table.",
-  "talk_stings_aftermath": "That was unkind, {player}, and tonight of all nights.",
-  "talk_stings_development": "So I'm only the man in the good suit to you. I'll remember it.",
-  "talk_stings_relationship": "That's beneath you, {player}. Let's say no more about it.",
-  "talk_stings_confrontation": "Then this evening is over, I think. I'll be by the fire.",
-  "talk_door_closed": "That's the evening over, {player}, graciously. I'll be by the fire if you need me.",
-  "arc_cracks": "Somebody asked me today who I grieve for, {player}, and for the first time in twenty years I had no polite answer.",
-  "arc_turn": "I've arranged a thousand goodbyes for other people, {player}. I'm beginning to see I never arranged one for myself.",
-  "arc_become": "I've grieved, my honoured guests, properly, at last, as a son and not a director. It was messy, and it was right.",
-  "arc_failed": "Forget I mentioned it, {player}. I'm the director, and the director doesn't weep.",
-  "alt_turn": "Everyone brings me their grief, {player}, and I carry it beautifully. I'm starting to buckle under it.",
-  "alt_become": "I still see to everyone's grief, {player}, every day, and I do it well. There's simply nothing left over for mine.",
-  "g_roast_after": "My honoured guests, still the worst procession I've ever arranged, and I'd seat every one of you in the front row.",
-  "g_after_wipe_after": "Lie still, all of you, please. I'll see to you, and then I'll let myself sit down and breathe, which is new.",
-  "g_toast_after": "To my honoured guests, and to the ones we've lost, mine included, at last, salud.",
-  "g_crew_after": "You're my family, honoured guests, and you've seen me weep. That's a seat I've never given anyone before.",
-  "g_quiet_line_after": "Well, ni modo, we grieve, and then we eat.",
-  "g_loved_after": [
-   "Ay, mi amigo, thank you, and I'll let myself feel that one.",
-   "That's lovely, truly. I'm keeping it, the way I keep a good flower."
-  ],
-  "g_roast_alt_after": "My honoured guests, that was a disaster, beautifully executed. I'll tidy it, as always, and then tidy myself.",
-  "g_after_wipe_alt_after": "Lie still, please, all of you. I'll see to everyone, I always do, and somehow there's never anyone left to see to me.",
-  "g_toast_alt_after": "To my honoured guests, and to every grief I've carried for you. It's an honour, it truly is, and it's very heavy.",
-  "g_crew_alt_after": "You're my family, honoured guests, and I'll carry anything for you. I just can't seem to set any of it down.",
-  "g_quiet_line_alt_after": "Well, ni modo, one more to carry.",
-  "g_loved_alt_after": [
-   "Ay, mi amigo, that's kind. I'll put it with the others, on the very top.",
-   "That's gracious, thank you. I'm a little too tired tonight to feel it properly."
-  ],
-  "lately_lean": "Had no polite answer when somebody asked who he grieves for.",
-  "lately_lean_alt": "Carries everybody's grief beautifully, and has started to stoop.",
-  "lately_set": "Sits a little apart some evenings, not working, just sitting.",
-  "lately_set_alt": "Sees to every sorrow in camp, and goes to bed very late.",
-  "lately_done": "Has grieved his own at last, and lets himself sit down after.",
-  "lately_done_alt": "Tends everyone's grief perfectly, with nothing left for his own.",
-  "lately_failed": "The director again, composed, and never weeps."
- },
- "history": [
-  {
-   "id": "the_blue_tiles",
-   "stage": 0,
-   "open": "My family has buried Guadalajara for three generations, {player}, from a funeral home with blue tiles on the front. I washed the hearse myself every morning, twenty two years.",
-   "options": [
-    {
-     "text": "Doesn't it get grim?",
-     "reply": "Never, mi amigo. A goodbye done properly is one of the most beautiful things a person can give. I gave it for a living.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Why wash the hearse yourself?",
-     "reply": "Because the family sees it first. If the car's clean, they know somebody cared before they've met me.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Are you ever scared of the dead?",
-     "reply": "Ay, no, they're the best guests I've ever had. They never complain about the seating.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "mauricio_reaper.voice.md",
+  "arc": {
+    "shape": "let_go",
+    "alt": "burnout"
   },
-  {
-   "id": "the_marigolds",
-   "stage": 1,
-   "open": "Every Day of the Dead I built the biggest altar in the barrio, {player}, with marigolds from the door all the way to the street. People came from three neighbourhoods to see it.",
-   "options": [
-    {
-     "text": "What goes on an altar?",
-     "reply": "Photographs, candles, sugar skulls, the favourite food of the one you're remembering, and marigolds, so they can find their way home.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "We should build one here.",
-     "reply": "Ay, mi amigo, that's my dearest wish. I've asked the gardeners for anything orange enough.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "Sounds beautiful.",
-     "reply": "It was, and it smelled like honey and smoke for a week. I miss that smell terribly.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "My honoured guests, I've arranged forty funerals more smoothly than that fight, and in those the guest of honour wasn't moving at all.",
+      "Ay, that was a procession where every car took a different road to the cemetery. Lovely flowers, though."
+    ],
+    "g_fire_back": [
+      "Spoken like a man whose collar has been crooked all week. I've been straightening it in my head every morning.",
+      "Ni modo, a fair hit. I'll accept it graciously, the way I accept a complaint about the catering."
+    ],
+    "g_pile_on": [
+      "And twice, my honoured guests, the second time with feeling.",
+      "Ay, I'll be describing that one at supper, with a little diagram."
+    ],
+    "g_peacemake": "Please, both of you, sit down, here, and here. Nobody has ever said anything worth keeping at that volume, and I've heard every kind of shouting over a coffin.",
+    "g_take_side": "Forgive me, mi amigo, but {name} has the better of this. I listened very carefully, as I always do.",
+    "g_left_out": "Please, carry on, I'll see to the fire. A host is always a little apart from the party.",
+    "g_include": "Come, sit, I've kept a place for you, by the warm side. Let me straighten that collar first.",
+    "g_bad_plan": "My plan is simple, honoured guests. I walk up, I introduce myself, and I ask them very politely to lie down. It's worked before.",
+    "g_plan_yes": "A sus ordenes, then, let us proceed, calmly.",
+    "g_plan_no": "Ay, no, mi amigo. That plan ends in a service, and I'd rather not be arranging one of yours.",
+    "g_hype": "Calmly now, my honoured guests, and with dignity. We walk in as if we're expected, and we leave the room tidier than we found it.",
+    "g_toast": "To my honoured guests, every one of you at the table tonight, and to the empty chairs we keep for the ones we'll find.",
+    "g_cheers": "Salud, and a small tequila for me, the good kind from the valley, if anyone has been hiding some.",
+    "g_quiet_line": "Well, ni modo, nothing to be done.",
+    "g_after_wipe": "Lie still, all of you, please, and let me see to you one at a time. The dead have asked to wait, and they're very patient with me.",
+    "g_crew": "You're my family now, honoured guests, the ones I'd seat in the front row. I don't give that seat to just anybody.",
+    "g_exasperated": "Ay, Dios, my honoured guests, I arranged it all, every place, every step, and you all walked in the wrong door.",
+    "g_love_sharp": "You find the right words at exactly the right moment, {name}, the way a good eulogy should. That's an art.",
+    "g_love_kind": "You sit down beside the grieving before anyone asks you to, {name}. Most people stand at the back and look at their shoes.",
+    "g_love_funny": "You can get a laugh at a wake, {name}, and that's the hardest audience there is. I'm in awe.",
+    "g_love_brave": "You walk toward the thing everyone else backs away from, {name}. In my trade, that's the work.",
+    "g_love_steady": "Nothing rattles you, {name}, not even the dead, and I'd know. You'd make a fine director.",
+    "g_love_clever": "You see how everything fits together before anyone else, {name}, like arranging a service. A beautiful mind.",
+    "g_love_honest": "You've never once softened a thing just to make me comfortable, {name}. Honesty is the best flower on any altar.",
+    "g_love_quiet": "You know when to say nothing, {name}, which is the hardest thing a mourner can learn. You learned it already.",
+    "g_love_fierce": "You fight for every last one of us, {name}, as if nobody's allowed to leave early. I appreciate that, professionally.",
+    "g_love_warm": "You're a marigold on a grey day, {name}, the brightest thing in the room. Everybody turns toward you.",
+    "g_loved": [
+      "Ay, mi amigo, you're too kind. Here, let me fix your collar, it's the least I can do.",
+      "That's very gracious of you, and I accept it with thanks. Sit, please, there's food."
+    ],
+    "g_hate_sharp": "There's a cruelty in how you say things, {name}, and it's beneath you. Words should be arranged, not thrown.",
+    "g_hate_kind": "I'm quite well, {name}, truly. Save your kindness for the ones who are bleeding.",
+    "g_hate_funny": "Not now, {name}, please, there's someone hurt. Jokes belong at the wake, not the bedside.",
+    "g_hate_brave": "You rush at everything, {name}, as if there's a prize for arriving first at the cemetery.",
+    "g_hate_steady": "Sometimes one must move before one is ready, {name}. Even a funeral starts on time.",
+    "g_hate_clever": "You explain death to me, {name}? Ay, mi amigo, I've buried half of Guadalajara.",
+    "g_hate_honest": "Yes, I talk at length, {name}, so I'm told. A good host never runs out of conversation.",
+    "g_hate_quiet": "Say something, {name}, please, anything at all. Silence at a table means somebody's unhappy.",
+    "g_hate_fierce": "Haste wins nothing, {name}. The road you're racing down ends in a quiet room.",
+    "g_hate_warm": "You crowd everybody, {name}, very warmly, but even a mourner needs a little room to breathe.",
+    "g_respect": "You and I don't care for each other, {name}, and I won't pretend we do. But you guarded my back while I worked, and I'm grateful.",
+    "g_call_out": "Forgive me, {name}, but that one was yours. You stepped out of line before I'd shown everyone to their places.",
+    "g_stung": "Ay, that stung a little, I'll admit. I'll go and tend the fire for a while.",
+    "g_concede": "You had the right of it, {name}, and I argued at length, as I do. I've thought it over, and I was mistaken.",
+    "g_nod": "Thank you, mi amigo, and the same to you. Now, have you eaten?",
+    "g_callback_save": "The day you pulled me clear, {name}, I was in the middle of a sentence. You didn't let me finish it, and I'm alive because of it.",
+    "g_callback_clutch": "Everyone down but you and me, {name}, and I kept asking the dead to wait. They did, for you.",
+    "g_callback_callout": "After you took me to task, {name}, I rearranged every bedroll in camp, beautifully. Nobody thanked me, but they slept well.",
+    "g_former_rivals": "I first took you for a cynic, {name}, and I have very little patience for cynics. Happily, I was wrong.",
+    "g_changed": "I cried a little at the fire tonight, my honoured guests, for nobody in particular. That has never happened to me.",
+    "g_unguarded": [
+      "Only you two, so I'll confess it. I'm very good at other people's grief, and hopeless at my own.",
+      "Between us, I keep asking the dead to wait a while, and they always do. I've started wondering what they're waiting for."
+    ],
+    "g_clipped": "Ni modo, I'll see to the fire.",
+    "g_noticed_open": "Ay, a whole story, beautifully arranged, every part in its place. Sit, please, tell me another.",
+    "arg_ask": [
+      "{player}, mi amigo, you decide, graciously, and we'll all abide by it.",
+      "Let {player} settle it, my honoured guests, and whoever loses sets the table tomorrow."
+    ],
+    "arg_backed_me": "Thank you, {player}, a gracious decision.",
+    "arg_backed_them": "Ni modo, {player}, I accept, and I'll reconsider it quietly.",
+    "arg_stayed_out": "Very wise, {player}. A good guest never takes sides at the reading of the will.",
+    "arg_always_their_side": "Them, every time, {player}, mi amigo. A host notices who gets seated first.",
+    "arg_wallflower": "Nobody will decide? Then allow me, gently, and we'll move on to dessert.",
+    "arg_reject": "Ay, no, {player}, forgive me, not that one. I know where it ends, and I arranged the flowers.",
+    "arg_grumble": "Very well, I'll set it aside, as one sets aside a difficult relative.",
+    "arg_settled": "Settled, and everyone still at the table. That's a successful gathering.",
+    "seen_listens": "You let people say their whole piece, {player}, rambling and all. That's what the grieving need most.",
+    "seen_truth": "The truth, kindly, without dressing it up, that's what you give people, {player}. In my trade that's rarer than marigolds in winter.",
+    "seen_jokes": "In the darkest hour you find the joke, {player}, and the room breathes. I've done that at a hundred wakes.",
+    "seen_stays_out": "You stay clear of everyone's quarrels, {player}. Very gracious of you.",
+    "seen_biased": "One guest always gets seated first, {player}, at every gathering. A host notices, and so do the other guests.",
+    "seen_harsh": "You come down on your companions like a widow on a careless florist, {player}, and some are grieving quietly, out of sight.",
+    "seed_right": "Your words the night we were all beaten, {player}, I didn't care to hear. A week later it happened again, and you were right.",
+    "seed_remember": "I keep what you said on a shelf, {player}, like a card from a service. I take it down now and then.",
+    "seed_wrong": "Your way, {player}, a faithful week of it. It didn't suit me, so it's my own again.",
+    "talk_aftermath_near_death": "Sit with me a moment, {player}, please. I've seen a great deal of death, and that was the closest it's come to me.",
+    "talk_aftermath_wipe": "Everyone on the floor, {player}, like a service where the whole family fainted. I keep looking for the moment I lost the room.",
+    "talk_aftermath_blame_self": "I should have had {name} to their seat sooner, {player}. I was arranging everyone else, and they paid for it.",
+    "talk_aftermath_first_clear": "Every one of us, {player}, out and breathing! Ay, I could weep, and I'm a professional.",
+    "talk_development": "A delicate matter, {player}, and I'd value your honesty. I cried at the fire tonight, for nobody in particular. Is that grief, or merely fatigue?",
+    "talk_relationship_hard_on": "I've been rather overbearing with {name}, {player}. A host can forget that some guests want to be left alone.",
+    "talk_relationship_likes_me": "Does {name} enjoy my company, {player}, or merely tolerate the man who keeps straightening their collar?",
+    "talk_relationship_acting_off": "{name} has the look of someone at the back of a service, {player}. Grief, or something like it, and they won't say.",
+    "talk_relationship_respect_hate": "{name} and I will never share a table happily, {player}. But in a bad hour, they've always stood by me.",
+    "talk_confrontation_favour": "A host's observation, {player}, very gently. {name} is always seated first, and the other guests are beginning to notice.",
+    "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. Better to tell you quietly here than make a scene at the table.",
+    "talk_confrontation_risks": "You lead us into very dark rooms, {player}, rather often. Even I prefer to choose my funerals.",
+    "talk_confrontation_wrong": "I was unjust to {name}, {player}, at the table, with everyone listening. Allow me to correct it.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I see everyone at this fire clearly, and you rarely ask what I see.",
+    "talk_confrontation_decided": "Somebody passed my things to {name}, {player}, and I was the last to hear. I'd have offered them myself, gladly, with a bow.",
+    "talk_lands_aftermath": "That's a great comfort, {player}, thank you. Let me get you something to eat.",
+    "talk_lands_development": "Perhaps, mi amigo, perhaps. I'll consider it by the fire.",
+    "talk_lands_relationship": "Quite right, {player}. I'll sit with them and simply listen, for once.",
+    "talk_lands_confrontation": "Good, settled, graciously.",
+    "talk_shrug_aftermath": "Ni modo, tomorrow will look different.",
+    "talk_shrug_development": "Perhaps so, {player}. Some griefs take years to arrive.",
+    "talk_shrug_relationship": "They may warm to me, {player}, or they may not. Some guests take a whole evening.",
+    "talk_shrug_confrontation": "As you wish, {player}. My eye stays on the table.",
+    "talk_stings_aftermath": "That was unkind, {player}, and tonight of all nights.",
+    "talk_stings_development": "So I'm only the man in the good suit to you. I'll remember it.",
+    "talk_stings_relationship": "That's beneath you, {player}. Let's say no more about it.",
+    "talk_stings_confrontation": "Then this evening is over, I think. I'll be by the fire.",
+    "talk_door_closed": "That's the evening over, {player}, graciously. I'll be by the fire if you need me.",
+    "arc_cracks": "Somebody asked me today who I grieve for, {player}, and for the first time in twenty years I had no polite answer.",
+    "arc_turn": "I've arranged a thousand goodbyes for other people, {player}. I'm beginning to see I never arranged one for myself.",
+    "arc_become": "I've grieved, my honoured guests, properly, at last, as a son and not a director. It was messy, and it was right.",
+    "arc_failed": "Forget I mentioned it, {player}. I'm the director, and the director doesn't weep.",
+    "alt_turn": "Everyone brings me their grief, {player}, and I carry it beautifully. I'm starting to buckle under it.",
+    "alt_become": "I still see to everyone's grief, {player}, every day, and I do it well. There's simply nothing left over for mine.",
+    "g_roast_after": "My honoured guests, still the worst procession I've ever arranged, and I'd seat every one of you in the front row.",
+    "g_after_wipe_after": "Lie still, all of you, please. I'll see to you, and then I'll let myself sit down and breathe, which is new.",
+    "g_toast_after": "To my honoured guests, and to the ones we've lost, mine included, at last, salud.",
+    "g_crew_after": "You're my family, honoured guests, and you've seen me weep. That's a seat I've never given anyone before.",
+    "g_quiet_line_after": "Well, ni modo, we grieve, and then we eat.",
+    "g_loved_after": [
+      "Ay, mi amigo, thank you, and I'll let myself feel that one.",
+      "That's lovely, truly. I'm keeping it, the way I keep a good flower."
+    ],
+    "g_roast_alt_after": "My honoured guests, that was a disaster, beautifully executed. I'll tidy it, as always, and then tidy myself.",
+    "g_after_wipe_alt_after": "Lie still, please, all of you. I'll see to everyone, I always do, and somehow there's never anyone left to see to me.",
+    "g_toast_alt_after": "To my honoured guests, and to every grief I've carried for you. It's an honour, it truly is, and it's very heavy.",
+    "g_crew_alt_after": "You're my family, honoured guests, and I'll carry anything for you. I just can't seem to set any of it down.",
+    "g_quiet_line_alt_after": "Well, ni modo, one more to carry.",
+    "g_loved_alt_after": [
+      "Ay, mi amigo, that's kind. I'll put it with the others, on the very top.",
+      "That's gracious, thank you. I'm a little too tired tonight to feel it properly."
+    ],
+    "lately_lean": "Had no polite answer when somebody asked who he grieves for.",
+    "lately_lean_alt": "Carries everybody's grief beautifully, and has started to stoop.",
+    "lately_set": "Sits a little apart some evenings, not working, just sitting.",
+    "lately_set_alt": "Sees to every sorrow in camp, and goes to bed very late.",
+    "lately_done": "Has grieved his own at last, and lets himself sit down after.",
+    "lately_done_alt": "Tends everyone's grief perfectly, with nothing left for his own.",
+    "lately_failed": "The director again, composed, and never weeps.",
+    "talk_re_aftermath_comfort": "Ay, thank you, mi amigo. Every guest is still at the table, and that's what I ask.",
+    "talk_re_aftermath_tough": "Ay, Dios, so hard tonight? Even a goodbye needs a moment before the next service.",
+    "talk_re_aftermath_joke": "Not tonight, mi amigo, please. Grief needs its seat first.",
+    "talk_re_aftermath_honest": "From where I stood, we lost the room at the second door, like a family that panics at the graveside.",
+    "talk_re_aftermath_listen": "Thank you for sitting, mi amigo. Let me set your place at the fire, and we'll talk.",
+    "talk_re_clear_comfort": "Ay, I will, mi amigo! Birria for everyone, if anybody can find a goat.",
+    "talk_re_clear_tough": "Ay, Dios, one evening of celebration, please, before the next service.",
+    "talk_re_clear_joke": "A bigger bag, mi amigo, and I'll carry it like a casket, with dignity.",
+    "talk_re_clear_honest": "Thank you, mi amigo, but every guest played their part beautifully.",
+    "talk_re_clear_listen": "Every guest leaving the service unaided, my honoured guests. Nobody stays behind.",
+    "talk_re_development_comfort": "Thank you, mi amigo, that's very kind.",
+    "talk_re_development_tough": "Own it, so quickly? Ay, Dios, a director needs time to arrange things.",
+    "talk_re_development_joke": "Ay, the fire is where I set the places, mi amigo. Somebody must do it.",
+    "talk_re_development_honest": "Like grieving as a son, finally, instead of a director. Strange, and lighter.",
+    "talk_re_development_listen": "Thank you for listening. Perhaps I'm letting go of something, ni modo.",
+    "talk_re_relationship_comfort": "Thank you, mi amigo. With {name}, I'll be gentle, as with any family.",
+    "talk_re_relationship_tough": "Ay, straight to {name}, so soon? Very well, I'll sit with them and simply listen.",
+    "talk_re_relationship_joke": "Ay, that's funny, mi amigo. {name} would smile.",
+    "talk_re_relationship_honest": "Ni modo, that's {name} and me, you see it.",
+    "talk_re_relationship_listen": "{name} sits like a family that hasn't decided who'll speak first.",
+    "talk_re_confrontation_comfort": "Thank you, mi amigo. That's gracious of you.",
+    "talk_re_confrontation_tough": "Ay, Dios, your decision. Then this evening is over, I think.",
+    "talk_re_confrontation_joke": "Ay, that's funny, mi amigo, perfectly timed.",
+    "talk_re_confrontation_honest": "Ay, an honest answer, and properly said.",
+    "talk_re_confrontation_listen": "My view is that every guest at the table is served the same, mi amigo."
   },
-  {
-   "id": "the_voice",
-   "stage": 2,
-   "open": "My wife Lupita sang at our services, {player}, and families chose us for her voice. We have three daughters, Paloma, Carmen and Lucero, and not one of them would touch the business, which pleases me.",
-   "options": [
+  "history": [
     {
-     "text": "Why glad?",
-     "reply": "Because they should choose their own lives, and the dead can wait for someone else. They tease me about it constantly, which I adore.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_blue_tiles",
+      "stage": 0,
+      "open": "My family has buried Guadalajara for three generations, {player}, from a funeral home with blue tiles on the front. I washed the hearse myself every morning, twenty two years.",
+      "options": [
+        {
+          "text": "Doesn't it get grim?",
+          "reply": "Never, mi amigo. A goodbye done properly is one of the most beautiful things a person can give. I gave it for a living.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Why wash the hearse yourself?",
+          "reply": "Because the family sees it first. If the car's clean, they know somebody cared before they've met me.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Are you ever scared of the dead?",
+          "reply": "Ay, no, they're the best guests I've ever had. They never complain about the seating.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about Lupita's voice.",
-     "reply": "Low and warm, like a cello. When she sang, even the funeral home's cat came in to listen.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_marigolds",
+      "stage": 1,
+      "open": "Every Day of the Dead I built the biggest altar in the barrio, {player}, with marigolds from the door all the way to the street. People came from three neighbourhoods to see it.",
+      "options": [
+        {
+          "text": "What goes on an altar?",
+          "reply": "Photographs, candles, sugar skulls, the favourite food of the one you're remembering, and marigolds, so they can find their way home.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "We should build one here.",
+          "reply": "Ay, mi amigo, that's my dearest wish. I've asked the gardeners for anything orange enough.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "Sounds beautiful.",
+          "reply": "It was, and it smelled like honey and smoke for a week. I miss that smell terribly.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll hear her again.",
-     "reply": "Inshallah, as our friend Yusuf says. I'll ask her to sing at our first real dinner.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_voice",
+      "stage": 2,
+      "open": "My wife Lupita sang at our services, {player}, and families chose us for her voice. We have three daughters, Paloma, Carmen and Lucero, and not one of them would touch the business, which pleases me.",
+      "options": [
+        {
+          "text": "Why glad?",
+          "reply": "Because they should choose their own lives, and the dead can wait for someone else. They tease me about it constantly, which I adore.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Tell me about Lupita's voice.",
+          "reply": "Low and warm, like a cello. When she sang, even the funeral home's cat came in to listen.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "You'll hear her again.",
+          "reply": "Inshallah, as our friend Yusuf says. I'll ask her to sing at our first real dinner.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so I'll tell you the one thing I don't say, {player}. When my father died, I ran his funeral myself, every detail, perfectly. And I never once stopped to grieve him. I was too busy being good at it.",
+      "options": [
+        {
+          "text": "You can still grieve him.",
+          "reply": "Twenty years late, mi amigo? Ay, I'd like to believe you. Perhaps I will.",
+          "trust": 3
+        },
+        {
+          "text": "He got a perfect funeral.",
+          "reply": "He did, yes. He got a director. I think he'd have liked a son a little more.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "You're sworn to me now, {player}, and in my family that means a place at every table and a photograph on every altar, for as long as there are marigolds.",
+      "options": [
+        {
+          "text": "Not on the altar just yet.",
+          "reply": "Ay, of course not, mi amigo, that's a very long way off. But your place is reserved, front and centre.",
+          "trust": 3
+        },
+        {
+          "text": "Thank you, Mauricio.",
+          "reply": "The honour is entirely mine. Now sit, and let me straighten that collar properly.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I shared a plate this evening, {player}, and made our peace over it. A very civilised end.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "As am I. A grudge at the table spoils every course.",
+          "trust": 2
+        },
+        {
+          "text": "Who served first?",
+          "reply": "I did, naturally, I'm the host. But they passed the bread, and that was the apology.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so I'll tell you the one thing I don't say, {player}. When my father died, I ran his funeral myself, every detail, perfectly. And I never once stopped to grieve him. I was too busy being good at it.",
-   "options": [
-    {
-     "text": "You can still grieve him.",
-     "reply": "Twenty years late, mi amigo? Ay, I'd like to believe you. Perhaps I will.",
-     "trust": 3
-    },
-    {
-     "text": "He got a perfect funeral.",
-     "reply": "He did, yes. He got a director. I think he'd have liked a son a little more.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "You're sworn to me now, {player}, and in my family that means a place at every table and a photograph on every altar, for as long as there are marigolds.",
-   "options": [
-    {
-     "text": "Not on the altar just yet.",
-     "reply": "Ay, of course not, mi amigo, that's a very long way off. But your place is reserved, front and centre.",
-     "trust": 3
-    },
-    {
-     "text": "Thank you, Mauricio.",
-     "reply": "The honour is entirely mine. Now sit, and let me straighten that collar properly.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I shared a plate this evening, {player}, and made our peace over it. A very civilised end.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "As am I. A grudge at the table spoils every course.",
-     "trust": 2
-    },
-    {
-     "text": "Who served first?",
-     "reply": "I did, naturally, I'm the host. But they passed the bread, and that was the apology.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
