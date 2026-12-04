@@ -3378,7 +3378,8 @@ class Ability:
                 proc_msgs += caster.fire_proc_trigger(
                     trigger, {"amount": evt_amount, "target": evt_target,
                               "healed": None if is_damage else (recipient or target),
-                              "ability_id": self.ability_id}, engine=engine)
+                              "ability_id": self.ability_id,
+                              "is_crit": bool(getattr(self, "_last_crit", False))}, engine=engine)
 
                 # ON_WEAPON_SWING: fired ONLY when this specific cast was
                 # the caster's own basic attack ("<class_prefix>_attack",
