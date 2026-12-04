@@ -886,6 +886,10 @@ class PortalManager:
             },
             "Everlook": {
                 (1, 60): ("Winterspring West", 194, 92),            # out of the west gate: arrive (194,92)
+                (158, 60): ("Winterspring East", 5, 92),            # out of the east gate: arrive (5,92)
+            },
+            "Winterspring East": {
+                (2, 92): ("Everlook", 155, 60),                     # Everlook's east gate: arrive (155,60)
             },
             # ===== THE WORLD TREE (docs/worldtree_brief.md, 19 Nov 2026): the island, by boat from either continent =====
             "Rootwater Isle": {
