@@ -1,6 +1,6 @@
 # Winterspring: combat backgrounds and the Everlook faction image
 
-**Status (4 Dec 2026): prompts written, waiting on Kyle.** For `docs/winterspring_brief.md`.
+**Status (4 Dec 2026): all three sheets and the faction image delivered and sliced** (`tools/slice_bg_grid.py`; flat folders `assets/backgrounds/<name>/`, registered in `world/combat_backgrounds.py`). The unbuilt zones, caves and dungeon rooms get their subzone entries as their maps go in. For `docs/winterspring_brief.md`.
 
 Kyle, 4 Dec 2026: "Also need backgrounds, and a faction image too. And likely some sprites for the dungeon bosses."
 
