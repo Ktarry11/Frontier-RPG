@@ -103,3 +103,14 @@ face-first into every wall, and not obvious either.
 - Every subzone gets visited; Wicket's four surveys walk all four maps. The transplants (Silas, Rosalie, Bud, Karin, Dr. Mercier, Sabine, June, Mattie, Eske, Tomas) carry the Earth side, and the postmaster's letters go out to four of them. One quest leaves the region: the Highborne locket to Rabine Saturna in Moonglade.
 - Reputation: Everlook 97, Timbermaw Hold 14, the Cenarion Circle 9. Rewards hand-authored for every spec (fewest any spec gets: 42).
 - Held to the writing standard (Winterspring is on the story-done list in `tools/audit_quest_voice.py`: 0 findings), first person throughout, 59 of 589 description sentences open with "I". No explore point within 16 tiles of either hidden door.
+
+## Callboard (4 Dec 2026)
+
+- Fifteen dailies a map, sixty in all (`tools/callboard_zones_f.py`), three sets of five on each map: the map's three rares as the group notices, two kill notices over four kinds each, one loot-from-body notice and one "go and look" run. Posted by Everlook's people and the ones out in the zones, in the voices they already have; nothing points at hidden content.
+- Everlook gets its own board (goblin style, beside the inn). Mazthoril and Darkwhisper Gorge were already on the Heroics tab through the atlas catalogue.
+- The twelve new loot items share the existing callboard icons.
+
+## Wrap-up check (4 Dec 2026)
+
+- All four maps and Everlook: every arrival, NPC and chest reachable from the way in; both hidden doors walkable and reachable. `tools/verify_portals.py`: every Winterspring, Everlook, cave and dungeon portal OK (the failures it lists are older, elsewhere).
+- Quests: 0 voice findings; rewards on the item curve. QA gate green on every push.

@@ -59,7 +59,7 @@ BOARD_TOWNS = {
     "Orgrimmar": "org_innkeeper", "Undercity": None, "Aurelion": "au_innkeeper", "Moonglade": "mg_innkeeper",
     "The Pale Watch": "wpln_pf_innkeeper", "Talrendis Landing": "tl_innkeeper", "Timbermaw Hold": "th_innkeeper",
     "Ariden's Watch": "dw_innkeeper", "Cinderwharf": "cw_innkeeper", "Light's Hope Chapel": "epl_lh_innkeeper",
-    "Lastlight": "ll_innkeeper",
+    "Lastlight": "ll_innkeeper", "Everlook": "ev_innkeeper",
     # Kyle, 3 Dec 2026: "we can have the callboard in some spots so we can keep variety....same notice, yes":
     # the 50-54 hubs get one too
     "The Bulwark": "wpl_bulwark_innkeeper", "Onyxhollow": "oh_innkeeper", "Halcyon Rest": "hr_innkeeper",
@@ -70,7 +70,7 @@ BOARD_TOWNS = {
 BOARD_ART = {
     "Orgrimmar": "orc", "Undercity": "forsaken", "Aurelion": "aetherian", "Moonglade": "druid",
     "The Pale Watch": "frontier", "Talrendis Landing": "goblin", "Timbermaw Hold": "furbolg",
-    "Ariden's Watch": "liquidator", "Cinderwharf": "dwarf", "Light's Hope Chapel": "argent", "Lastlight": "lastlight",
+    "Ariden's Watch": "liquidator", "Cinderwharf": "dwarf", "Light's Hope Chapel": "argent", "Lastlight": "lastlight", "Everlook": "goblin",
     "The Bulwark": "forsaken", "Onyxhollow": "dwarf", "Halcyon Rest": "aetherian", "Keelstone": "warden",
     "Dawnspear Wreck": "wreck",
 }
@@ -88,6 +88,7 @@ BOARD_LOCAL = {
     "Cinderwharf": "Ash settles on the notices as fast as anyone brushes it off.",
     "Light's Hope Chapel": "A chaplain has blessed the board, and pinned a note saying so.",
     "Lastlight": "A lamp hangs over it so the night shift can read the notices too.",
+    "Everlook": "A goblin has stapled a price list for snow shovels to the corner, and the price goes up daily.",
     "The Bulwark": "Someone's scratched a tally of the Bulwark's dead down one post, and kept it going.",
     "Onyxhollow": "The frame's iron, bolted to the rock, and the pins are old nails.",
     "Halcyon Rest": "A skiff's broken oar has been nailed across the top to hold the roof on.",
@@ -166,6 +167,11 @@ ITEM_ICONS = {
     "cb_nf_letters": "cipher_letter", "cb_nf_horn": "jadefire_horn", "cb_ab_drone_core": "drone_core",
     "cb_dw_glowsac": "lead_jar", "cb_de_shard": "time_shard", "cb_de_lace": "phantom_lace", "cb_de_scale": "scale_pale",
     "cb_ff_seed": "living_seed", "cb_ff_orders": "brass_tube",
+    # Winterspring (tools/callboard_zones_f.py): the shared set, recoloured where it's shared
+    "cb_wsw_pelt": "hide_grey", "cb_wsw_ward": "highborne_silver", "cb_wsw_fetish": "bone_charm",
+    "cb_wse_rot": "sealed_jar_plague", "cb_wse_hide": "hide", "cb_wse_light": "wisp_jar",
+    "cb_wsn_fur": "hide_russet", "cb_wsn_relic": "cut_crystal", "cb_wsn_sap": "lead_jar",
+    "cb_wss_ichor": "vial_green", "cb_wss_scale": "scale_blue", "cb_wss_seed": "living_seed",
 }
 
 
