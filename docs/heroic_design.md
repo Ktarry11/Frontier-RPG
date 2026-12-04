@@ -24,15 +24,15 @@ dungeon and badges for a vendor.
 | Frontier Quartermasters: the Pathfinder line | 66 |
 | Frontier Quartermasters: the Horizon line | 68 (blue) |
 | Heroic trash and side chests | 63 |
-| **Heroics of the skull zones** | **68** (not built yet) |
-| **Heroics of the frontier zones** | **69** (not built yet) |
+| **Heroics of the skull zones and hidden levels** | **68** (built 4 Dec 2026) |
+| **Heroics of the frontier zones** | **69** (built 4 Dec 2026) |
 | Exalted rep (a few slots per armour type; 250-350g) | 68 |
 | T1, the Fallen Bluff | 68 (full sets) |
 | Cairne Unmade | 71 |
 
 Kyle: "Heroics are 66 (skull zones and frontier zones can be 68 and 69 heroics...so different)". The numbers live in
-`world/heroic.py` (`ITEM_LEVEL`, `TRASH_ITEM_LEVEL`, `SPECIAL_ITEM_LEVEL`). The skull and frontier heroics aren't
-built yet. Until they are, the hidden places stay as they are and are never heroic.
+`world/heroic.py` (`ITEM_LEVEL`, `TRASH_ITEM_LEVEL`, `SPECIAL_ITEM_LEVEL`). The hidden places' heroics are at the
+end of this doc.
 
 ## Stage 1: the core (built 18 Nov 2026)
 
@@ -119,7 +119,6 @@ from heroic bosses.
 
 ## Later
 
-- The skull zone (68) and frontier zone (69) heroics.
 - Tuning the elite multipliers once heroics have been played.
 
 
