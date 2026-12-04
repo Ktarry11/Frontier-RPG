@@ -16844,6 +16844,58 @@
             "kind": "material",
             "material_id": "upgrade_kit_windwool"
           }
+        },
+        "rep_ev_frostweave_overcoat": {
+          "name": "Frostweave Overcoat",
+          "inputs": {
+            "bolt_voidweave": 16,
+            "thread_silken": 2
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "voidweave",
+            "identity": "spirit_healer",
+            "flavor": "Vix Silkspindle's pattern, woven so tight the wind gives up. She only teaches it to friends of the town.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Frostweave Overcoat",
+              "slot": "chest",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 28,
+                "intellect": 28
+              },
+              "secondary_stats": {
+                "healing_power": 74
+              },
+              "armor_value": 164,
+              "required_level": 60,
+              "sell_price": 42167,
+              "flavor_text": "Vix Silkspindle's pattern, woven so tight the wind gives up. She only teaches it to friends of the town.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_wow_chest_cloth_10"
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "everlook",
+          "_rare_ingredients_todo": true
         }
       }
     },
@@ -40737,6 +40789,63 @@
             "kind": "material",
             "material_id": "upgrade_kit_voidglass"
           }
+        },
+        "rep_ev_sourdough_sharpshooter": {
+          "name": "Sourdough Sharpshooter",
+          "inputs": {
+            "bar_elementium": 10,
+            "bar_arcanite": 4,
+            "part_gear_assembly": 4
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "elementium",
+            "identity": "hunter",
+            "flavor": "Bud Halvorsen's old rifle, rebuilt by Professor Fizzlebang. It still shoots straight, and so does Bud.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Sourdough Sharpshooter",
+              "slot": "ranged",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 17,
+                "intellect": 14
+              },
+              "secondary_stats": {
+                "attack_power": 51
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "Bud Halvorsen's old rifle, rebuilt by Professor Fizzlebang. It still shoots straight, and so does Bud.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_gun_uploaded_01",
+              "weapon_damage_min": 129,
+              "weapon_damage_max": 174,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "everlook",
+          "_rare_ingredients_todo": true
         }
       }
     },

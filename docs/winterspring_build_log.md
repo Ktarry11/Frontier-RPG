@@ -28,3 +28,9 @@ face-first into every wall, and not obvious either.
 - Still to come on this map: creatures and encounters, gathering (55-60 tiers only), secrets, its people, the cave.
 - World map placement waits until all four maps exist (Felwood sits at the top of the Kalimdor map; Winterspring
   needs room north-east of it).
+
+## Everlook (4 Dec 2026)
+
+- Map: `tools/handbuilt_everlook.py`, 160x120, gates west (to Winterspring West) and east (to Winterspring East, not built yet). Nine districts: Boomtown Square, the Exchange, Trade Row, Skyward, the Hearth, the Works, Sourdough Row and the two gates. Dressed with Kyle's EV1 and EV2 sheets (24 distinct homes, bank, auction house, counting house, inn, gates, zeppelin tower, barracks, water tower) plus the goblin kit. Nothing skipped, everything reachable.
+- People and faction: `tools/build_everlook.py`. 39 people and the inn's mailbox, inn and flight services, the flight node, class trainer and seven profession trainers, MerchantTusk as banker, and the auctioneer on the linked goblin book (`world/market/market.py`).
+- Everlook rep (new faction, leader Mayor Grizzle Frostcog): friendly supply (Frostcog Furnace Tonic), honored neck and a leatherworking pattern, revered six blues and a blacksmithing pattern, exalted three epics and two recipes (tailoring, engineering). Quest rep 225 per quest. Dungeon rep goes in with Mazthoril and Darkwhisper Gorge.

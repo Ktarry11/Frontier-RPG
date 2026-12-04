@@ -957,6 +957,16 @@ def caelora_slice_names(key):
     return re.findall(r"`(cs_[a-z0-9_]+)`", text[j:k])
 
 
+#: EVERLOOK (docs/everlook_art_prompts.md, Kyle's EV1 and EV2, 4 Dec 2026): 24 homes, and the town's 9 big buildings
+_set("everlook_ev1", 6, 4, "assets/buildings", """
+    ev_home_iron_cottage ev_home_overhang ev_home_dome_hut ev_home_cog_shack ev_home_log_cabin ev_home_boiler
+    ev_home_townhouse ev_home_porch ev_home_tall_crooked ev_home_porthole ev_home_greenhouse ev_home_workshop
+    ev_home_stacked_flats ev_home_round_tower ev_home_stilts ev_home_row_of_four ev_home_half_built ev_home_leaning
+    ev_home_trader_dome ev_home_balcony ev_home_fur_trader ev_home_engineer ev_home_boarding ev_home_baron_mansion""")
+_set("everlook_ev2", 3, 3, "assets/buildings", """
+    ev_bank ev_auction_house ev_counting_house ev_inn ev_west_gate ev_east_gate ev_zeppelin_tower ev_barracks
+    ev_water_tower""")
+
 for _k, _c, _r, _o in [("CS3", 6, 5, "assets/tiles/caelora/props"), ("CS4", 6, 5, "assets/tiles/caelora/props"),
                        ("CS5", 6, 5, "assets/tiles/caelora/props"), ("CS6", 6, 5, "assets/tiles/caelora/props"),
                        ("CS7", 6, 5, "assets/tiles/caelora/props"), ("CS8", 4, 6, "assets/buildings"),

@@ -19729,6 +19729,59 @@
         "kind": "material",
         "material_id": "upgrade_kit_sylvanite"
       }
+    },
+    "rep_ev_riveted_iron_sabatons": {
+      "name": "Riveted Iron Sabatons",
+      "inputs": {
+        "bar_elementium": 12,
+        "flux_strong": 2,
+        "whetstone": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "elementium",
+        "identity": "tank",
+        "flavor": "The Everlook Guard's boots, riveted the goblin way and heavy enough not to slide on the ice.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Riveted Iron Sabatons",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 18
+          },
+          "armor_value": 359,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "The Everlook Guard's boots, riveted the goblin way and heavy enough not to slide on the ice.",
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "everlook",
+      "_rare_ingredients_todo": true
     }
   }
 }

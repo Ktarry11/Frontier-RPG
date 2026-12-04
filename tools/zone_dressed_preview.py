@@ -32,6 +32,7 @@ TILE_PX = 32
 ZONES = {
     "eclipsed_taurajo": "tools.handbuilt_eclipsed_taurajo",
     "winterspring_west": "tools.handbuilt_winterspring_west",
+    "everlook": "tools.handbuilt_everlook",
     "camp_taurajo": "tools.handbuilt_camp_taurajo",
     "white_expanse": "tools.handbuilt_caelora_white_expanse",
     "shattered_reaches": "tools.handbuilt_caelora_shattered_reaches",

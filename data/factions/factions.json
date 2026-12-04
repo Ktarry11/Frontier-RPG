@@ -4018,6 +4018,68 @@
       },
       "lore_revered": "The scholar houses don't only disagree about why the sky is dying. They disagree about whether they're allowed to say what the oldest records show. First Speaker Aldren Sorvaine has read them, and he tells the people the council trusts most that Caelora wasn't always the Aetherians' alone. Something happened, a long time ago, and the houses have kept the details locked away ever since.",
       "lore_exalted": "The council knows the sky started dying faster when the worlds came together, and the oldest houses believe it isn't a coincidence. Aldren Sorvaine has said it aloud only to the few the council trusts above all others: whatever changed the world below also reached up into the sky, and the Aetherians can't stop it alone. That's why Aurelion opened its gates. It isn't generosity. It's the first time in their history the Aetherians have needed anyone."
+    },
+    "everlook": {
+      "name": "Everlook",
+      "description": "The Steamwheedle goblins' boomtown in Winterspring, and everyone who's come to it: traders, trappers, transplants and the Everlook Guard.",
+      "home_zone": "everlook",
+      "home_name": "Everlook, in Winterspring",
+      "leader": {
+        "title": "Mayor",
+        "name": "Grizzle Frostcog",
+        "npc_id": "ev_grizzle",
+        "location": "The Mayor's counting house, the Exchange",
+        "line": "Everlook doesn't take sides. It takes payment. Do right by the town and the town does right by you, and the furs, the ore and the dragons' leftovers make us all rich together."
+      },
+      "_lore_note": "Kyle, 4 Dec 2026: 'Everlook is new rep'; Everlook is 'intact, booming'.",
+      "lore": [
+        "Everlook was a Steamwheedle trading post at the top of the world, selling furs and ore to anyone who'd make the climb. Then the Integration dropped a whole new country into Winterspring, spruce forest and rivers and all, and the post became a boomtown overnight.",
+        "Mayor Grizzle Frostcog runs it from the counting house. He'll tell anyone who listens that the newcomers ruined the weather, and then he'll sell them a coat.",
+        "Transplants live here too, on Sourdough Row: trappers, mushers and prospectors from the Yukon and Alaska, who found the cold here familiar and the goblins strange.",
+        "Everlook has three troubles at its gates: the Winterfall furbolgs gone mad in the east, the blue dragonflight's caves at Mazthoril, and something stirring in Darkwhisper Gorge. None of them have anything to do with each other, and the Mayor finds that very inconvenient."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/build_winterspring_quests.py).",
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": []
+      },
+      "rewards": {
+        "vendor_stock": {
+          "ev_qm": {
+            "friendly": [
+              "ev_furnace_tonic"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:ev_shareholders_medallion",
+              "rep_ev_trappers_fur_bracers"
+            ],
+            "revered": [
+              "unique:ev_toll_clerks_robe",
+              "unique:ev_snowdrift_treads",
+              "unique:ev_furtraders_parka",
+              "unique:ev_sled_racers_goggles",
+              "unique:ev_boilermans_gauntlets",
+              "unique:ev_ironbelly_girdle",
+              "rep_ev_riveted_iron_sabatons"
+            ],
+            "exalted": [
+              "unique:ev_frostcog_boomstick",
+              "unique:ev_mayors_gavel",
+              "unique:ev_avalanche_cleaver",
+              "rep_ev_frostweave_overcoat",
+              "rep_ev_sourdough_sharpshooter"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_everlook.py, 4 Dec 2026): friendly Everlook's supply, honored a neck piece and a pattern, revered six ilvl 67 blues and a pattern, exalted three ilvl 73 epics and two recipes."
+        ],
+        "quests": {}
+      }
     }
   }
 }
