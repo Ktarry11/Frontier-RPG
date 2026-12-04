@@ -1,279 +1,304 @@
 {
- "voice": "vuk_knight.voice.md",
- "arc": {
-  "shape": "rise",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "You animals fought like my uncle's regulars after midnight, jebote, all elbows and no aim.",
-   "That was the worst thing I've seen since a tourist put ketchup on my beans. Ajde, again, properly."
-  ],
-  "g_fire_back": [
-   "Says the one who burned water last night, bre, actual water, I watched it happen.",
-   "Talk again when you can cook an egg without crying, then I'll listen."
-  ],
-  "g_pile_on": [
-   "Yes, and I'll be telling that one at the card table for a year.",
-   "Majku mu, I saw it, I'd pay good money to see it twice."
-  ],
-  "g_peacemake": "Enough, both of you, sit and eat. Nobody fights on an empty stomach at my fire, it's bad for the beans.",
-  "g_take_side": "Sorry, but {name} is right, and I don't say that about anybody who can't cook.",
-  "g_left_out": "Fine, eat without me, the pot and I will manage. The pot likes me.",
-  "g_include": "You, sit, here, bowl, eat. Nobody eats alone at my fire, I don't care who you are.",
-  "g_bad_plan": "Simple, we cook something so good they come out to smell it, then we hit them with the pan.",
-  "g_plan_yes": "Ajde, let's go, but everybody eats first, I'm not carrying hungry people.",
-  "g_plan_no": "No, jebiga, no, that's how people end up in the soup, and not the good soup.",
-  "g_hype": "Eat, everybody, finish the bowl, then we go and break heads. Ajde, ajde, move your feet!",
-  "g_toast": "Ziveli, you animals, to full bowls, to empty plates, and to nobody dying before dessert.",
-  "g_cheers": "Ziveli, and if anybody leaves food in that bowl I will know.",
-  "g_quiet_line": "Well, that needs more salt.",
-  "g_after_wipe": "Jebote, everybody flat. Up, slowly, eat something, then we talk about who was stupid.",
-  "g_crew": "You're my regulars now, you animals, all of you. That means you eat here every night and you complain every night.",
-  "g_exasperated": "U picku materinu, I've seen drunks at closing with better coordination than this!",
-  "g_love_sharp": "Your tongue's sharper than my good knife, {name}, and you never waste it. I like that, don't tell anybody.",
-  "g_love_kind": "You feed people without making a speech about it, {name}. That's the only kind of kind I trust.",
-  "g_love_funny": "You make me laugh with my mouth full, {name}, and I nearly choke every time, jebiga, stop it.",
-  "g_love_brave": "You stand in front, {name}, where I'm supposed to stand. You do it better, which annoys me.",
-  "g_love_steady": "You never rush, {name}, like good beans. Three hours, low fire, and you're exactly right.",
-  "g_love_clever": "You know things, {name}, real things, not tourist things. I'd let you near my spices.",
-  "g_love_honest": "You told me my bread was dry, {name}, to my face. Nobody does that, and it was dry.",
-  "g_love_quiet": "You eat everything and keep your mouth shut, {name}. Best review a cook can get, and I'm not a cook.",
-  "g_love_fierce": "You never stop, {name}, never, like my uncle on a Saturday night. He'd have liked you.",
-  "g_love_warm": "You turn a cold camp into the kafana at nine o'clock, {name}, full and loud and nobody leaving.",
-  "g_loved": [
-   "Shut up and eat, bre, before I change my mind about feeding you.",
-   "Jebote, stop, I'm not good at this. Fine, thank you, now eat."
-  ],
-  "g_hate_sharp": "Vinegar, {name}, all of it, and not the good kind, the cheap stuff tourists buy.",
-  "g_hate_kind": "Stop fussing, {name}, I'm fine, I've been stabbed by better people than whatever that was.",
-  "g_hate_funny": "Not everything's a joke, {name}, majku mu. Somebody's bleeding into my pot.",
-  "g_hate_brave": "You run in before the food's ready, {name}, and now look, cold beans and a bandage.",
-  "g_hate_steady": "You take so long deciding, {name}, the bread goes stale on the table. Move, bre, move!",
-  "g_hate_clever": "You explain my own recipes to me, {name}, like I didn't grow up in a kitchen. Jebiga, sit down.",
-  "g_hate_honest": "I know my beans are a bit salty, {name}, I don't need it announced to the whole mountain.",
-  "g_hate_quiet": "Say something, {name}, even an insult, even a bad one. You're like eating with a fence post.",
-  "g_hate_fierce": "It's not a race, {name}, it's dinner. Chew, you animal, chew.",
-  "g_hate_warm": "You talk through the whole meal, {name}, every bite. Let a man eat in peace once.",
-  "g_respect": "I don't like you, {name}, I never will, but you held them while I got up. You get a second helping.",
-  "g_call_out": "Oi, {name}, that was you, and you know it. You ran off and I had to cover you with an axe I can't use.",
-  "g_stung": "Jebiga, fine, I heard you. Onions need chopping, lots of them, until I calm down.",
-  "g_concede": "That business last week, {name}, you had it right. Seven days I've been chewing it, and you had it right.",
-  "g_nod": "Yeah, yeah, you too, now eat your food.",
-  "g_callback_save": "That time you dragged me up off the floor, {name}, I still owe you a pot of beans, the good ones.",
-  "g_callback_clutch": "Just us two left standing that day, {name}, and I was thinking about dinner the whole time. We won anyway.",
-  "g_callback_callout": "That time you put me right, {name}? Six hours I cooked, and nobody was allowed a single bite.",
-  "g_former_rivals": "When I met you, {name}, I wanted to throw your soup in the river. Now I make you seconds, majku mu.",
-  "g_changed": "Look at me, you animals, I fed everybody tonight and didn't insult a single one. Something's wrong with me.",
-  "g_unguarded": [
-   "Only you two, so listen. I set out a second bowl every night, and one day I'll tell you who for.",
-   "Between us, I'm a terrible fighter and a very good cook, and I hate that it's that way round."
-  ],
-  "g_clipped": "Fine, eat, don't eat, whatever.",
-  "g_noticed_open": "Jebote, you talk! A whole story, beginning to end, like a proper regular. More, and here, more beans.",
-  "arg_ask": [
-   "{player}, ajde, come and tell this idiot who's right before I put salt in their tea.",
-   "{player} decides, and the loser washes the pot, which is disgusting, so think hard."
-  ],
-  "arg_backed_me": "Good, {player}, finally somebody with taste. You get the crust tonight.",
-  "arg_backed_them": "Jebiga, fine, {player}. You still eat, I'm not petty, just disappointed.",
-  "arg_stayed_out": "Clever, {player}, keep your spoon out of soup that isn't yours.",
-  "arg_always_their_side": "Always them, {player}, always, bre. Maybe you'd like to eat at their table instead.",
-  "arg_wallflower": "Nobody's deciding, so I decide, my way, and everybody eats. Finished, sit down.",
-  "arg_reject": "No, {player}, sorry, no, that's how food gets burned and people get dead.",
-  "arg_grumble": "I let it go, but I'm still angry about it in the beans.",
-  "arg_settled": "There, settled, nobody died, and the pot's still warm. Eat, all of you.",
-  "seen_listens": "Even the ones who talk with their mouths full get to finish with you, {player}. That's real patience.",
-  "seen_truth": "Straight to people's faces, {player}, like telling a man his soup needs salt. I respect that.",
-  "seen_jokes": "When it's bad you make jokes, {player}, and they laugh with their mouths full. Good for digestion.",
-  "seen_stays_out": "You keep your spoon out of every argument, {player}. Smart, my uncle did the same at the card table.",
-  "seen_biased": "Same one gets the best piece every single meal, {player}. I serve the food, I notice who gets the meat.",
-  "seen_harsh": "You go at people like an overcooked steak, {player}, tough all the way through, and some of them are still raw.",
-  "seed_right": "What you told me that rotten night, {player}, I wanted to throw a pan at you. Then it happened again, and you had it right.",
-  "seed_remember": "What you said that night comes back when I stir the pot, {player}. No verdict, it just comes back.",
-  "seed_wrong": "Your way, {player}, I really tried it. It came out burnt, so back to my way.",
-  "talk_aftermath_near_death": "Sit, {player}, eat with me. That one nearly put me in the ground, and I'm not done cooking.",
-  "talk_aftermath_wipe": "All of us flat, {player}, every one. In the kafana when a night went that bad I'd lock up and sit in the dark.",
-  "talk_aftermath_blame_self": "{name} went down because I wasn't standing where I should, {player}. That's my place, and I left it.",
-  "talk_aftermath_first_clear": "We did it, {player}, front to back, nobody dead! Tonight I cook something special, and everybody eats twice.",
-  "talk_development": "Here's a question, {player}. I stood in front of everybody today, on purpose, and it felt right. What's wrong with me?",
-  "talk_relationship_hard_on": "I've been a bastard to {name}, {player}, more than usual. They didn't deserve it, and I know it.",
-  "talk_relationship_likes_me": "Does {name} even like me, {player}? They eat my food, but they never come back for seconds.",
-  "talk_relationship_acting_off": "{name} isn't eating, {player}. Everybody eats at my fire, so something's very wrong with them.",
-  "talk_relationship_respect_hate": "{name} turns my stomach, {player}, majku mu, truly. But they stood in front of me when I fell.",
-  "talk_confrontation_favour": "Straight question, {player}. Why does {name} always get the best piece? I serve the food, I notice.",
-  "talk_confrontation_dislike": "{name} and I don't sit at the same table, {player}. Better you hear it from me than from the pot.",
-  "talk_confrontation_risks": "You're taking us too deep, too fast, {player}. I hold the line, and the line is getting thin.",
-  "talk_confrontation_wrong": "I got {name} backwards, {player}, and said it loud. Now I'd like to say the other thing loud.",
-  "talk_confrontation_trust": "Do you trust me, {player}? You keep me at the back like the cook, and I'm not a cook.",
-  "talk_confrontation_decided": "{name} is wearing my kit, {player}, and I had to find out by looking. Ask, bre, and you'd get it with a bowl of beans.",
-  "talk_lands_aftermath": "Good, {player}, that helps. Now eat something, you look terrible.",
-  "talk_lands_development": "Hm, maybe, maybe. The beans can think about it with me.",
-  "talk_lands_relationship": "Ajde, you're right, {player}. A bowl for them and a sorry, more or less.",
-  "talk_lands_confrontation": "Good, done, sorted. Now we eat.",
-  "talk_shrug_aftermath": "Maybe, who knows. Eat, and we'll see tomorrow.",
-  "talk_shrug_development": "Could be, like a stew, it takes time.",
-  "talk_shrug_relationship": "Could be, {player}. Some people take a long time to come back for seconds.",
-  "talk_shrug_confrontation": "Fine, if that's what you say, {player}. I'm watching it, though.",
-  "talk_stings_aftermath": "Jebiga, {player}, that's a cold bowl to hand a man tonight.",
-  "talk_stings_development": "So I'm just the cook to you, eh? Fine, now I know what I am.",
-  "talk_stings_relationship": "That's harsh, {player}, even from me, and I'm harsh.",
-  "talk_stings_confrontation": "Fine, we're done, eat on your own tonight.",
-  "talk_door_closed": "Enough talking, {player}, go and eat something.",
-  "arc_cracks": "I stood in front of the healer today, {player}, without thinking, axe up. I'm bad with the axe, but I stood there.",
-  "arc_turn": "I've spent my life saying I'm no good at the things that matter, {player}. Maybe I'm just good at different things that matter.",
-  "arc_become": "I still insult your cooking, you animals, all of it. But nobody gets past me to you, ever, and that's a promise.",
-  "arc_failed": "Forget it, {player}, I'm a cook with an axe, nothing more. Let somebody else stand in front.",
-  "alt_turn": "There's a bottle in the last camp's stores, {player}, rakija. It's on my mind more than food, and I know where that road goes.",
-  "alt_become": "I'm drinking again, {player}, a little, just at night. I know whose son I am, and I'm doing it anyway.",
-  "g_roast_after": "You animals fought like a kitchen on a Friday with no chef today. I'd still stand in front of every one of you.",
-  "g_after_wipe_after": "Everybody up, slowly, behind me. Nobody gets to you while I'm standing, so eat, and breathe.",
-  "g_toast_after": "Ziveli, you animals, to the ones I stand in front of. That's all of you, unfortunately.",
-  "g_crew_after": "You're not regulars, you're mine, you animals. Anybody touches you, they deal with me and the pan.",
-  "g_quiet_line_after": "Well, I've got you, that's what matters.",
-  "g_loved_after": [
-   "Fine, fine, thank you, I'm learning. Now eat your food.",
-   "Jebote, okay, I'll take it, I'll even keep it. Don't push your luck."
-  ],
-  "g_roast_alt_after": "You animals fought like drunks, jebote, and I'd know, wouldn't I. Eat something, all of you.",
-  "g_after_wipe_alt_after": "Everybody down, majku mu. Get up, eat, and don't look at what I'm drinking.",
-  "g_toast_alt_after": "Ziveli, you animals, and yes, it's rakija in my cup. Don't say anything, bre, eat.",
-  "g_crew_alt_after": "You're my regulars, you animals, still. I'm my father's son now, at night, and you should know that.",
-  "g_quiet_line_alt_after": "Well, pour me one, then.",
-  "g_loved_alt_after": [
-   "Jebiga, that's kind. I don't deserve it this week, but thank you.",
-   "Hvala, bre, really. Say it in the morning too, when I'm sober."
-  ],
-  "lately_lean": "Stepped in front of the healer in the last fight, axe up, without thinking.",
-  "lately_lean_alt": "Has been eyeing the stores where the drink is kept.",
-  "lately_set": "Stands in front by habit now, and grumbles about it.",
-  "lately_set_alt": "Drinks a little at night, and doesn't want anyone to see.",
-  "lately_done": "Insults everyone's cooking, and nobody gets past him to them.",
-  "lately_done_alt": "Drinks at night, and knows whose son he is.",
-  "lately_failed": "Calls himself a cook with an axe, and lets others stand in front."
- },
- "history": [
-  {
-   "id": "the_kafana",
-   "stage": 0,
-   "open": "My uncle Dragan left me a kafana in Novi Sad, {player}. A kitchen, a card table, and forty regulars who came for the beans and stayed because they had nowhere else.",
-   "options": [
-    {
-     "text": "What made the beans so good?",
-     "reply": "Three hours, low fire, smoked ribs, and no tourist ever touching the pot. That's the whole secret, and now you know it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "So you're a cook.",
-     "reply": "I'm not a cook, bre. I ran a kafana. There's a difference, and if you can't see it you can wash the pot.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss the regulars?",
-     "reply": "Every night at closing. Old Mika and his complaining, the card game, the shouting. Here I've got you animals instead.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "vuk_knight.voice.md",
+  "arc": {
+    "shape": "rise",
+    "alt": "slide"
   },
-  {
-   "id": "uncle_dragan",
-   "stage": 1,
-   "open": "My father drank and left, {player}. My uncle raised me in that kitchen, peeling potatoes before I could see over the counter. Everything I know I learned standing next to him.",
-   "options": [
-    {
-     "text": "He sounds like a good man.",
-     "reply": "He was a rude old bastard and the best man I ever knew. He'd have hated this place and fed everybody in it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "And your father?",
-     "reply": "Gone, and I don't talk about him much. I stopped drinking so I'd never be him. That's all of it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Did he teach you to insult people?",
-     "reply": "Ha, he taught me everything, insults first. He said a man who can't take an insult can't take a compliment either.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "You animals fought like my uncle's regulars after midnight, jebote, all elbows and no aim.",
+      "That was the worst thing I've seen since a tourist put ketchup on my beans. Ajde, again, properly."
+    ],
+    "g_fire_back": [
+      "Says the one who burned water last night, bre, actual water, I watched it happen.",
+      "Talk again when you can cook an egg without crying, then I'll listen."
+    ],
+    "g_pile_on": [
+      "Yes, and I'll be telling that one at the card table for a year.",
+      "Majku mu, I saw it, I'd pay good money to see it twice."
+    ],
+    "g_peacemake": "Enough, both of you, sit and eat. Nobody fights on an empty stomach at my fire, it's bad for the beans.",
+    "g_take_side": "Sorry, but {name} is right, and I don't say that about anybody who can't cook.",
+    "g_left_out": "Fine, eat without me, the pot and I will manage. The pot likes me.",
+    "g_include": "You, sit, here, bowl, eat. Nobody eats alone at my fire, I don't care who you are.",
+    "g_bad_plan": "Simple, we cook something so good they come out to smell it, then we hit them with the pan.",
+    "g_plan_yes": "Ajde, let's go, but everybody eats first, I'm not carrying hungry people.",
+    "g_plan_no": "No, jebiga, no, that's how people end up in the soup, and not the good soup.",
+    "g_hype": "Eat, everybody, finish the bowl, then we go and break heads. Ajde, ajde, move your feet!",
+    "g_toast": "Ziveli, you animals, to full bowls, to empty plates, and to nobody dying before dessert.",
+    "g_cheers": "Ziveli, and if anybody leaves food in that bowl I will know.",
+    "g_quiet_line": "Well, that needs more salt.",
+    "g_after_wipe": "Jebote, everybody flat. Up, slowly, eat something, then we talk about who was stupid.",
+    "g_crew": "You're my regulars now, you animals, all of you. That means you eat here every night and you complain every night.",
+    "g_exasperated": "U picku materinu, I've seen drunks at closing with better coordination than this!",
+    "g_love_sharp": "Your tongue's sharper than my good knife, {name}, and you never waste it. I like that, don't tell anybody.",
+    "g_love_kind": "You feed people without making a speech about it, {name}. That's the only kind of kind I trust.",
+    "g_love_funny": "You make me laugh with my mouth full, {name}, and I nearly choke every time, jebiga, stop it.",
+    "g_love_brave": "You stand in front, {name}, where I'm supposed to stand. You do it better, which annoys me.",
+    "g_love_steady": "You never rush, {name}, like good beans. Three hours, low fire, and you're exactly right.",
+    "g_love_clever": "You know things, {name}, real things, not tourist things. I'd let you near my spices.",
+    "g_love_honest": "You told me my bread was dry, {name}, to my face. Nobody does that, and it was dry.",
+    "g_love_quiet": "You eat everything and keep your mouth shut, {name}. Best review a cook can get, and I'm not a cook.",
+    "g_love_fierce": "You never stop, {name}, never, like my uncle on a Saturday night. He'd have liked you.",
+    "g_love_warm": "You turn a cold camp into the kafana at nine o'clock, {name}, full and loud and nobody leaving.",
+    "g_loved": [
+      "Shut up and eat, bre, before I change my mind about feeding you.",
+      "Jebote, stop, I'm not good at this. Fine, thank you, now eat."
+    ],
+    "g_hate_sharp": "Vinegar, {name}, all of it, and not the good kind, the cheap stuff tourists buy.",
+    "g_hate_kind": "Stop fussing, {name}, I'm fine, I've been stabbed by better people than whatever that was.",
+    "g_hate_funny": "Not everything's a joke, {name}, majku mu. Somebody's bleeding into my pot.",
+    "g_hate_brave": "You run in before the food's ready, {name}, and now look, cold beans and a bandage.",
+    "g_hate_steady": "You take so long deciding, {name}, the bread goes stale on the table. Move, bre, move!",
+    "g_hate_clever": "You explain my own recipes to me, {name}, like I didn't grow up in a kitchen. Jebiga, sit down.",
+    "g_hate_honest": "I know my beans are a bit salty, {name}, I don't need it announced to the whole mountain.",
+    "g_hate_quiet": "Say something, {name}, even an insult, even a bad one. You're like eating with a fence post.",
+    "g_hate_fierce": "It's not a race, {name}, it's dinner. Chew, you animal, chew.",
+    "g_hate_warm": "You talk through the whole meal, {name}, every bite. Let a man eat in peace once.",
+    "g_respect": "I don't like you, {name}, I never will, but you held them while I got up. You get a second helping.",
+    "g_call_out": "Oi, {name}, that was you, and you know it. You ran off and I had to cover you with an axe I can't use.",
+    "g_stung": "Jebiga, fine, I heard you. Onions need chopping, lots of them, until I calm down.",
+    "g_concede": "That business last week, {name}, you had it right. Seven days I've been chewing it, and you had it right.",
+    "g_nod": "Yeah, yeah, you too, now eat your food.",
+    "g_callback_save": "That time you dragged me up off the floor, {name}, I still owe you a pot of beans, the good ones.",
+    "g_callback_clutch": "Just us two left standing that day, {name}, and I was thinking about dinner the whole time. We won anyway.",
+    "g_callback_callout": "That time you put me right, {name}? Six hours I cooked, and nobody was allowed a single bite.",
+    "g_former_rivals": "When I met you, {name}, I wanted to throw your soup in the river. Now I make you seconds, majku mu.",
+    "g_changed": "Look at me, you animals, I fed everybody tonight and didn't insult a single one. Something's wrong with me.",
+    "g_unguarded": [
+      "Only you two, so listen. I set out a second bowl every night, and one day I'll tell you who for.",
+      "Between us, I'm a terrible fighter and a very good cook, and I hate that it's that way round."
+    ],
+    "g_clipped": "Fine, eat, don't eat, whatever.",
+    "g_noticed_open": "Jebote, you talk! A whole story, beginning to end, like a proper regular. More, and here, more beans.",
+    "arg_ask": [
+      "{player}, ajde, come and tell this idiot who's right before I put salt in their tea.",
+      "{player} decides, and the loser washes the pot, which is disgusting, so think hard."
+    ],
+    "arg_backed_me": "Good, {player}, finally somebody with taste. You get the crust tonight.",
+    "arg_backed_them": "Jebiga, fine, {player}. You still eat, I'm not petty, just disappointed.",
+    "arg_stayed_out": "Clever, {player}, keep your spoon out of soup that isn't yours.",
+    "arg_always_their_side": "Always them, {player}, always, bre. Maybe you'd like to eat at their table instead.",
+    "arg_wallflower": "Nobody's deciding, so I decide, my way, and everybody eats. Finished, sit down.",
+    "arg_reject": "No, {player}, sorry, no, that's how food gets burned and people get dead.",
+    "arg_grumble": "I let it go, but I'm still angry about it in the beans.",
+    "arg_settled": "There, settled, nobody died, and the pot's still warm. Eat, all of you.",
+    "seen_listens": "Even the ones who talk with their mouths full get to finish with you, {player}. That's real patience.",
+    "seen_truth": "Straight to people's faces, {player}, like telling a man his soup needs salt. I respect that.",
+    "seen_jokes": "When it's bad you make jokes, {player}, and they laugh with their mouths full. Good for digestion.",
+    "seen_stays_out": "You keep your spoon out of every argument, {player}. Smart, my uncle did the same at the card table.",
+    "seen_biased": "Same one gets the best piece every single meal, {player}. I serve the food, I notice who gets the meat.",
+    "seen_harsh": "You go at people like an overcooked steak, {player}, tough all the way through, and some of them are still raw.",
+    "seed_right": "What you told me that rotten night, {player}, I wanted to throw a pan at you. Then it happened again, and you had it right.",
+    "seed_remember": "What you said that night comes back when I stir the pot, {player}. No verdict, it just comes back.",
+    "seed_wrong": "Your way, {player}, I really tried it. It came out burnt, so back to my way.",
+    "talk_aftermath_near_death": "Sit, {player}, eat with me. That one nearly put me in the ground, and I'm not done cooking.",
+    "talk_aftermath_wipe": "All of us flat, {player}, every one. In the kafana when a night went that bad I'd lock up and sit in the dark.",
+    "talk_aftermath_blame_self": "{name} went down because I wasn't standing where I should, {player}. That's my place, and I left it.",
+    "talk_aftermath_first_clear": "We did it, {player}, front to back, nobody dead! Tonight I cook something special, and everybody eats twice.",
+    "talk_development": "Here's a question, {player}. I stood in front of everybody today, on purpose, and it felt right. What's wrong with me?",
+    "talk_relationship_hard_on": "I've been a bastard to {name}, {player}, more than usual. They didn't deserve it, and I know it.",
+    "talk_relationship_likes_me": "Does {name} even like me, {player}? They eat my food, but they never come back for seconds.",
+    "talk_relationship_acting_off": "{name} isn't eating, {player}. Everybody eats at my fire, so something's very wrong with them.",
+    "talk_relationship_respect_hate": "{name} turns my stomach, {player}, majku mu, truly. But they stood in front of me when I fell.",
+    "talk_confrontation_favour": "Straight question, {player}. Why does {name} always get the best piece? I serve the food, I notice.",
+    "talk_confrontation_dislike": "{name} and I don't sit at the same table, {player}. Better you hear it from me than from the pot.",
+    "talk_confrontation_risks": "You're taking us too deep, too fast, {player}. I hold the line, and the line is getting thin.",
+    "talk_confrontation_wrong": "I got {name} backwards, {player}, and said it loud. Now I'd like to say the other thing loud.",
+    "talk_confrontation_trust": "Do you trust me, {player}? You keep me at the back like the cook, and I'm not a cook.",
+    "talk_confrontation_decided": "{name} is wearing my kit, {player}, and I had to find out by looking. Ask, bre, and you'd get it with a bowl of beans.",
+    "talk_lands_aftermath": "Good, {player}, that helps. Now eat something, you look terrible.",
+    "talk_lands_development": "Hm, maybe, maybe. The beans can think about it with me.",
+    "talk_lands_relationship": "Ajde, you're right, {player}. A bowl for them and a sorry, more or less.",
+    "talk_lands_confrontation": "Good, done, sorted. Now we eat.",
+    "talk_shrug_aftermath": "Maybe, who knows. Eat, and we'll see tomorrow.",
+    "talk_shrug_development": "Could be, like a stew, it takes time.",
+    "talk_shrug_relationship": "Could be, {player}. Some people take a long time to come back for seconds.",
+    "talk_shrug_confrontation": "Fine, if that's what you say, {player}. I'm watching it, though.",
+    "talk_stings_aftermath": "Jebiga, {player}, that's a cold bowl to hand a man tonight.",
+    "talk_stings_development": "So I'm just the cook to you, eh? Fine, now I know what I am.",
+    "talk_stings_relationship": "That's harsh, {player}, even from me, and I'm harsh.",
+    "talk_stings_confrontation": "Fine, we're done, eat on your own tonight.",
+    "talk_door_closed": "Enough talking, {player}, go and eat something.",
+    "arc_cracks": "I stood in front of the healer today, {player}, without thinking, axe up. I'm bad with the axe, but I stood there.",
+    "arc_turn": "I've spent my life saying I'm no good at the things that matter, {player}. Maybe I'm just good at different things that matter.",
+    "arc_become": "I still insult your cooking, you animals, all of it. But nobody gets past me to you, ever, and that's a promise.",
+    "arc_failed": "Forget it, {player}, I'm a cook with an axe, nothing more. Let somebody else stand in front.",
+    "alt_turn": "There's a bottle in the last camp's stores, {player}, rakija. It's on my mind more than food, and I know where that road goes.",
+    "alt_become": "I'm drinking again, {player}, a little, just at night. I know whose son I am, and I'm doing it anyway.",
+    "g_roast_after": "You animals fought like a kitchen on a Friday with no chef today. I'd still stand in front of every one of you.",
+    "g_after_wipe_after": "Everybody up, slowly, behind me. Nobody gets to you while I'm standing, so eat, and breathe.",
+    "g_toast_after": "Ziveli, you animals, to the ones I stand in front of. That's all of you, unfortunately.",
+    "g_crew_after": "You're not regulars, you're mine, you animals. Anybody touches you, they deal with me and the pan.",
+    "g_quiet_line_after": "Well, I've got you, that's what matters.",
+    "g_loved_after": [
+      "Fine, fine, thank you, I'm learning. Now eat your food.",
+      "Jebote, okay, I'll take it, I'll even keep it. Don't push your luck."
+    ],
+    "g_roast_alt_after": "You animals fought like drunks, jebote, and I'd know, wouldn't I. Eat something, all of you.",
+    "g_after_wipe_alt_after": "Everybody down, majku mu. Get up, eat, and don't look at what I'm drinking.",
+    "g_toast_alt_after": "Ziveli, you animals, and yes, it's rakija in my cup. Don't say anything, bre, eat.",
+    "g_crew_alt_after": "You're my regulars, you animals, still. I'm my father's son now, at night, and you should know that.",
+    "g_quiet_line_alt_after": "Well, pour me one, then.",
+    "g_loved_alt_after": [
+      "Jebiga, that's kind. I don't deserve it this week, but thank you.",
+      "Hvala, bre, really. Say it in the morning too, when I'm sober."
+    ],
+    "lately_lean": "Stepped in front of the healer in the last fight, axe up, without thinking.",
+    "lately_lean_alt": "Has been eyeing the stores where the drink is kept.",
+    "lately_set": "Stands in front by habit now, and grumbles about it.",
+    "lately_set_alt": "Drinks a little at night, and doesn't want anyone to see.",
+    "lately_done": "Insults everyone's cooking, and nobody gets past him to them.",
+    "lately_done_alt": "Drinks at night, and knows whose son he is.",
+    "lately_failed": "Calls himself a cook with an axe, and lets others stand in front.",
+    "talk_re_aftermath_comfort": "Yeah, yeah, nice words, bre. We still got flattened, eat something.",
+    "talk_re_aftermath_tough": "Ajde, that's right! We fix it, and nobody skips dinner first.",
+    "talk_re_aftermath_joke": "Ha, jebote, that's good! Fine, I'm laughing, so eat.",
+    "talk_re_aftermath_honest": "Straight, then, bre. The second room was a bad hand, and I played it anyway, majku mu.",
+    "talk_re_aftermath_listen": "Nothing to say, you animals. Sit, eat, shut up a while.",
+    "talk_re_clear_comfort": "Fine, enjoying it, once everybody's eaten twice.",
+    "talk_re_clear_tough": "Ajde, you're right, bre. Tomorrow the beans burn again.",
+    "talk_re_clear_joke": "Ha, loot, and none of it's food, so what's the point, bre!",
+    "talk_re_clear_honest": "Jebiga, it was the whole table, not me. Now eat something.",
+    "talk_re_clear_listen": "Everybody alive at the end, every animal. Tonight they eat twice.",
+    "talk_re_development_comfort": "Fine, thanks, bre, whatever.",
+    "talk_re_development_tough": "Ajde, own it! Standing in front, that's me now.",
+    "talk_re_development_joke": "Ha, the pot's on the fire, bre, so that's my spot!",
+    "talk_re_development_honest": "Like a kafana with forty regulars again. Loud, and mine.",
+    "talk_re_development_listen": "Thanks for the time, bre. Maybe I'm the one in front now, and that's fine.",
+    "talk_re_relationship_comfort": "Yeah, fine, thanks, bre. Go easy on {name}, I hear you.",
+    "talk_re_relationship_tough": "Ajde, you're right. A bowl for {name} and a sorry, more or less.",
+    "talk_re_relationship_joke": "Ha, jebote, good one! {name} gets that with the beans.",
+    "talk_re_relationship_honest": "Yeah, that's {name} and me, bre, no lie.",
+    "talk_re_relationship_listen": "{name} skips meals, bre, and nobody skips meals at my table.",
+    "talk_re_confrontation_comfort": "Fine, thanks, bre. Now eat something, you look terrible.",
+    "talk_re_confrontation_tough": "Fine, we're done, eat on your own tonight.",
+    "talk_re_confrontation_joke": "Ha, jebote, you got me! Fine, sit down.",
+    "talk_re_confrontation_honest": "Yeah, that's honest, bre, I'll take it.",
+    "talk_re_confrontation_listen": "My view is everybody at the table eats the same, you animals, no favourites."
   },
-  {
-   "id": "the_domino",
-   "stage": 2,
-   "open": "You've seen me put this domino on the table, {player}, the double six. I'm not explaining it yet. I just wanted you to know it matters, so nobody touches it.",
-   "options": [
+  "history": [
     {
-     "text": "Nobody will touch it.",
-     "reply": "Good, that's settled. You make sure of it, I'll make sure you eat, and that's a fair deal.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_kafana",
+      "stage": 0,
+      "open": "My uncle Dragan left me a kafana in Novi Sad, {player}. A kitchen, a card table, and forty regulars who came for the beans and stayed because they had nowhere else.",
+      "options": [
+        {
+          "text": "What made the beans so good?",
+          "reply": "Three hours, low fire, smoked ribs, and no tourist ever touching the pot. That's the whole secret, and now you know it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "So you're a cook.",
+          "reply": "I'm not a cook, bre. I ran a kafana. There's a difference, and if you can't see it you can wash the pot.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss the regulars?",
+          "reply": "Every night at closing. Old Mika and his complaining, the card game, the shouting. Here I've got you animals instead.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "When you're ready.",
-     "reply": "Not yet, bre. But you'll be the first, I think, and that's more than anybody else gets.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "uncle_dragan",
+      "stage": 1,
+      "open": "My father drank and left, {player}. My uncle raised me in that kitchen, peeling potatoes before I could see over the counter. Everything I know I learned standing next to him.",
+      "options": [
+        {
+          "text": "He sounds like a good man.",
+          "reply": "He was a rude old bastard and the best man I ever knew. He'd have hated this place and fed everybody in it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "And your father?",
+          "reply": "Gone, and I don't talk about him much. I stopped drinking so I'd never be him. That's all of it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Did he teach you to insult people?",
+          "reply": "Ha, he taught me everything, insults first. He said a man who can't take an insult can't take a compliment either.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "It's from the kafana?",
-     "reply": "From the card table, yes, the old set. The rest of it's somewhere else, with someone else. That's enough for now.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_domino",
+      "stage": 2,
+      "open": "You've seen me put this domino on the table, {player}, the double six. I'm not explaining it yet. I just wanted you to know it matters, so nobody touches it.",
+      "options": [
+        {
+          "text": "Nobody will touch it.",
+          "reply": "Good, that's settled. You make sure of it, I'll make sure you eat, and that's a fair deal.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "When you're ready.",
+          "reply": "Not yet, bre. But you'll be the first, I think, and that's more than anybody else gets.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "It's from the kafana?",
+          "reply": "From the card table, yes, the old set. The rest of it's somewhere else, with someone else. That's enough for now.",
+          "trust": 3,
+          "impression": "truth"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "Friends now, so listen, I'll say this one time only. The second bowl is for my daughter, Mila. She was nine. It wasn't my week, so she was with her mother, across the city.",
+      "options": [
+        {
+          "text": "You'll fill that bowl one day.",
+          "reply": "Every night I set it out, {player}, and every night it stays empty. But I keep setting it, and I'm not stopping.",
+          "trust": 3
+        },
+        {
+          "text": "The double six is hers?",
+          "reply": "We played dominoes at the card table on my weeks. She always wanted the double six. I never let her have it, and now I carry it.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "You're sworn now, {player}. In my kafana that means you never pay, you always get the crust, and if anybody touches you, they get the pan.",
+      "options": [
+        {
+          "text": "And I'll always come back for seconds.",
+          "reply": "You'd better, bre, or I'll come and find you with the pot. Ajde, sit, eat.",
+          "trust": 3
+        },
+        {
+          "text": "Thank you, Vuk.",
+          "reply": "Don't thank me, eat. That's how you say thank you in Novi Sad, with an empty bowl.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sorted it, {player}. I fed them, they ate it, nobody threw anything. That's how we do it.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "Me too, but don't tell them I said so. They'll get ideas about seconds.",
+          "trust": 2
+        },
+        {
+          "text": "No apology?",
+          "reply": "The beans were the apology, {player}. Good beans say sorry better than any speech.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "Friends now, so listen, I'll say this one time only. The second bowl is for my daughter, Mila. She was nine. It wasn't my week, so she was with her mother, across the city.",
-   "options": [
-    {
-     "text": "You'll fill that bowl one day.",
-     "reply": "Every night I set it out, {player}, and every night it stays empty. But I keep setting it, and I'm not stopping.",
-     "trust": 3
-    },
-    {
-     "text": "The double six is hers?",
-     "reply": "We played dominoes at the card table on my weeks. She always wanted the double six. I never let her have it, and now I carry it.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "You're sworn now, {player}. In my kafana that means you never pay, you always get the crust, and if anybody touches you, they get the pan.",
-   "options": [
-    {
-     "text": "And I'll always come back for seconds.",
-     "reply": "You'd better, bre, or I'll come and find you with the pot. Ajde, sit, eat.",
-     "trust": 3
-    },
-    {
-     "text": "Thank you, Vuk.",
-     "reply": "Don't thank me, eat. That's how you say thank you in Novi Sad, with an empty bowl.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sorted it, {player}. I fed them, they ate it, nobody threw anything. That's how we do it.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "Me too, but don't tell them I said so. They'll get ideas about seconds.",
-     "trust": 2
-    },
-    {
-     "text": "No apology?",
-     "reply": "The beans were the apology, {player}. Good beans say sorry better than any speech.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
