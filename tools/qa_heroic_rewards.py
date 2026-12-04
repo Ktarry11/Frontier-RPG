@@ -212,6 +212,18 @@ def main():
     ms = (ROOT / "ui/screens/map_screen.py").read_text(encoding="utf-8")
     check('"frontier"' in ms and "frontier_mark.png" in ms, "the map has no glyph for the quartermasters")
 
+    # 7. no two read the same (Kyle, 4 Dec 2026: "then make sure things are different bro"): among the Frontier line,
+    #    the dungeons' heroic-only items and the hidden places' epics, two pieces for the same slot and type never
+    #    carry the same stats unless one of them has a proc that sets it apart
+    seen = {}
+    for iid, d in items.items():
+        if d.get("proc"):
+            continue
+        key = json.dumps([d.get("slot"), d.get("weapon_type"), d.get("armor_type"), d.get("primary_stats"),
+                          d.get("secondary_stats")], sort_keys=True)
+        check(key not in seen, f"{d.get('name')} has the same stats as {seen.get(key)}")
+        seen.setdefault(key, d.get("name"))
+
     print(f"{len(fq)} Frontier Quartermasters; {len(fr)} Frontier epics (69); "
           f"{len(only)} heroic-only items for {len(finals)} dungeons")
     if FAILS:
