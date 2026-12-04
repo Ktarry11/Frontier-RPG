@@ -39,33 +39,36 @@ answers on 4 Dec 2026. Everything under "Proposed" is a draft layout for him to 
   of Winterspring West.
 - Felwood's quests already promise the tunnel "goes all the way to Winterspring".
 
-## Proposed layout (WoW's map, cut into four)
+## Layout (Kyle, 4 Dec 2026: four zones in a ring round Everlook)
+
+"So we can have a path from the eastern part of WS west and the western part of WS east into the north and the
+south... East and West both have a way into Everlook, But East and West both have a way into north and south."
 
 ```
-                 WINTERSPRING NORTH (58-60)
-          Frostsaber Rock, the high glacier,
-          the Winterfall dens (where the rot starts)
-                    |                 (off West's north edge)
- Moonglade pass     |
-     \              |
-  WINTERSPRING WEST (55-57) ==[W gate] EVERLOOK [E gate]== WINTERSPRING EAST (56-58)
-  Timbermaw Tunnel arrival (SW)                             Winterfall Village, Ice Thistle Hills,
-  Lake Kel'Theril and the ruins on it                       Owl Wing Thicket, Frostwhisper Gorge
-  Starfall Village (a small night elf camp)                           |
-  Frostfire Hot Springs, Timbermaw Post                               | (off East's south edge)
-                                                         WINTERSPRING SOUTH (58-60)
-                                                   Mazthoril (dungeon), Darkwhisper Gorge
-                                                   (dungeon, far south), the Hyjal border (sealed)
+                    WINTERSPRING NORTH (58-60)
+            Frostsaber Rock, the high glacier, the Winterfall dens
+              /                                     \
+     (path from West's east side)        (path from East's west side)
+            /                                         \
+ WINTERSPRING WEST (55-57) ==[W gate]== EVERLOOK ==[E gate]== WINTERSPRING EAST (56-58)
+ Timbermaw Tunnel arrival (SW)                                Winterfall Village, Ice Thistle Hills,
+ Moonglade pass (NW), Lake Kel'Theril,                        Owl Wing Thicket, Frostwhisper Gorge
+ Starfall Village, Frostfire Hot Springs, Timbermaw Post
+            \                                         /
+     (path from West's east side)        (path from East's west side)
+              \                                     /
+                    WINTERSPRING SOUTH (58-60)
+       Mazthoril (dungeon), Darkwhisper Gorge (dungeon, far south), the Hyjal border (sealed)
 ```
 
-- **West** is the arrival: the tunnel, the Timbermaw Post (the Hold's foothold here, their faction), Lake
-  Kel'Theril frozen over, and the first sight of Winterfall furbolgs gone bad.
-- **East** is Winterfall country: their village, the owlkin of Owl Wing Thicket, the hills.
-- **North** is the hard climb: the glacier crown, Frostsaber Rock, and the deep dens where the Winterfall rot started.
-- **South** holds both dungeon doors and the sealed Hyjal border on its west edge.
-- **Everlook** has two gates, east and west. Inn, flight master, merged trainers, bank and auction house, and a lot of
-  goblins with opinions. About 70% of the four zones' quests start here, no giver carries more than four, and dungeon
-  quests are given in town.
+- **Everlook sits in the middle**, with a gate west into Winterspring West and a gate east into Winterspring East.
+  It has no door to North or South.
+- **North and South sit above and below Everlook.** Each has two ways in: one from the eastern side of West, one from
+  the western side of East. That makes a ring, so a player can go West, North, East, South and back to West without
+  passing through town, and Everlook is never far from anywhere.
+- **The North cave system's two entrances** can sit near the two paths in, so the cave doubles as a shortcut under the
+  glacier.
+- Everything else (the subzones, the caves, the dungeon doors) stays where it was in the first draft.
 
 ## Caves (Kyle, 4 Dec 2026)
 
@@ -93,7 +96,6 @@ chests, gathering at the 55-60 tier (no new materials), and secrets that a playe
 
 ## Still open
 
-1. Whether North hangs off West (as drawn) and South off East, or the other way round.
-2. The two dungeons' bands: Mazthoril 58-60 and Darkwhisper Gorge 60, or both 60 with heroics.
-3. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
+1. The two dungeons' bands: Mazthoril 58-60 and Darkwhisper Gorge 60, or both 60 with heroics.
+2. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
    since she's a mountain woman from the Andes far from home in the cold).
