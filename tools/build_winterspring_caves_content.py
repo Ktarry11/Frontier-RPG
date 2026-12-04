@@ -358,6 +358,9 @@ def main():
     LOOT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     import subprocess
     subprocess.run([sys.executable, str(ROOT / "tools/whole_number_gear.py")], check=True, stdout=subprocess.DEVNULL)
+    # and onto the game's one item curve, like every other item (the QA gate's rule; protected files are skipped)
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**__import__("os").environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     print(f"{len(ROSTER)} creatures ({len(BOSSES)} bosses) in {len(WC.CAVES)} caves; "
           f"{sum(len(v) for v in loot.values())} boss items ({moved} put on the item curve)")
     return 0
