@@ -100,7 +100,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Attunement damage to the target.",
+      "description": "Strikes the target in the element of the rune it makes.",
       "_source": "Confirmed screenshot: Lvl 2, '27 Elemental Damage.' Core ranged spell option, extended to 8 ranks.",
       "ranks": [
         {
@@ -424,7 +424,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Attunement damage to the target. Generates 1 Runes.",
+      "description": "Strikes the target in the element of the rune it makes.",
       "_source": "Confirmed screenshot: Lvl 6, '31 Elemental Damage.' Glyphic's real generator per the handoff doc ('Elemental Burst - Elemental damage + generates a Glyph').",
       "ranks": [
         {
@@ -726,6 +726,51 @@
       "cast_speed": "medium"
     },
     {
+      "ability_id": "runemaster_weapon_engraving_arcane",
+      "name": "Weapon Engraving: Arcane",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 30,
+      "stat_mods": {},
+      "description": "Engrave an arcane rune onto your weapon, granting Arcane Engraving: your builders make Arcane runes, and your direct damage has a chance to deal Arcane damage and build Arcane Resonance, raising your critical strike chance. Only one Engraving active.",
+      "_source": "3 Dec 2026, Kyle: 'Need arcane rune option' (asked: a fourth Weapon Engraving). Runes take the Engraving's element (combat/rune_elements.py), so this is how a Riftblade or Engravement Runemaster banks Arcane runes; Glyphic's are Arcane already. Built on the same proc shape as Ice Engraving: one roll lands a flat Arcane hit and a short stacking buff.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 2,
+          "effect_value": 100
+        }
+      ],
+      "icon_id": null,
+      "exclusive_group": "runemaster_weapon_engraving",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 30,
+        "icd": 0,
+        "damage_flat": 16,
+        "school": "arcane",
+        "apply_effect": [
+          {
+            "effect_id": "runemaster_arcane_resonance",
+            "name": "Arcane Resonance",
+            "effect_type": "buff",
+            "duration": 3,
+            "max_stacks": 5,
+            "stat_mods": {
+              "crit_chance_spell": 1,
+              "crit_chance_physical": 1
+            },
+            "on_target": false,
+            "real_time_seconds": null
+          }
+        ]
+      },
+      "cast_speed": "medium"
+    },
+    {
       "ability_id": "runemaster_frigid_blast",
       "name": "Frigid Blast",
       "resource_type": "runes",
@@ -850,7 +895,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Attunement damage to the target.",
+      "description": "Blasts the target with the runes it spends.",
       "_source": "Confirmed screenshot: Glyphic-locked, Lvl 20, '153 Elemental Damage.' The spec's real spender - consumes Glyph stacks per the handoff doc.",
       "ranks": [
         {
