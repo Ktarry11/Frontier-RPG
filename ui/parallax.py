@@ -165,8 +165,10 @@ PARTICLES = {
     "spores": ((200, 230, 110), 70, (1, 3), ((-5, 5), (-12, -4)), 170),
     "leaves": ((205, 90, 40), 45, (2, 4), ((10, 26), (10, 24)), 220),
 }
-#: how far the nearest layer sways, in pixels, and how slowly
-SWAY_PX = 10
+#: Kyle, 4 Dec 2026: "the screens are a shaky mess... keep all layers stationary and just move motes of
+#: dust/dirt/fire". The layers used to sway by depth, each stepping a whole pixel at its own moment, so the
+#: painting juddered apart at its seams. Every layer is pinned again; only the particles and embers move.
+SWAY_PX = 0
 SWAY_PERIOD = 18.0
 #: Kyle, 3 Dec 2026: "im liking the cycle on the title screen, crossfade every 10 seconds or so". Each scene holds
 #: for CYCLE_SECONDS, then the next fades in over FADE_SECONDS. The next one is loaded early, while the current one
@@ -369,13 +371,10 @@ class ParallaxBackdrop:
             screen.fill((42, 22, 48))
             return
 
-        sway = math.sin(self.elapsed * 2 * math.pi / SWAY_PERIOD)
         for surf, dx, dy, depth in self.layers:
-            if surf.get_width() != SCREEN_WIDTH:
-                # a layered scene: centred, swaying by depth
-                ox = -(surf.get_width() - SCREEN_WIDTH) // 2 + int(round(sway * SWAY_PX * depth))
-                oy = -(surf.get_height() - SCREEN_HEIGHT) // 2 + int(round(sway * SWAY_PX * depth * 0.3))
-                screen.blit(surf, (ox, oy))
+            if surf.get_width() != SCREEN_WIDTH or surf.get_height() != SCREEN_HEIGHT:
+                # a layered scene: centred and pinned (see SWAY_PX)
+                screen.blit(surf, (-(surf.get_width() - SCREEN_WIDTH) // 2, -(surf.get_height() - SCREEN_HEIGHT) // 2))
                 continue
             if dx == 0.0 and dy == 0.0:
                 screen.blit(surf, (0, 0))
