@@ -251,6 +251,12 @@ def factor(monster, what):
             f *= float((row.get("boss") or row).get(what, 1.0)) * heroic_norm(getattr(monster, "name", None), what)
         else:
             f *= float(row.get(what, 1.0))
+        # THE HIDDEN PLACES' HEROICS (Kyle, 4 Dec 2026: "Level 60, elite, on top" of their own hidden rows): one more
+        # factor per kind of place, so a skull zone's heroic sits a step above a dungeon's (68) and a frontier's
+        # above that (69) instead of wherever their old rows land at level 60 (tools/sim in docs/heroic_design.md)
+        hk = (table().get("heroic_hidden") or {}).get(kind_of(monster))
+        if hk:
+            f *= float(hk.get(what, 1.0))
     # THE 10-25 BAND (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps
     # it"): every creature in it, on top of its row, easing back to 1x between to_level and fade_to.
     band = table().get("level_band") or {}

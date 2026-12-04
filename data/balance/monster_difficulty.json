@@ -303,5 +303,24 @@
       "window": 2,
       "_why": "The heroic wind-up's gentle cousin (combat/windup.py), on normal dungeon bosses from 45: every four turns, power x T(L) set damage to each of the party, growing with the dungeon's level."
     }
+  },
+  "heroic_hidden": {
+    "_why": "Kyle, 4 Dec 2026: every hidden place gets a heroic, 'Level 60, elite, on top' of its own hidden row. These multiply on top of both, per kind, so a skull zone or hidden level's heroic (item level 68) sits a step above a dungeon's (66) and a frontier's (69) a step above that. Tuned with a party of five against every place's last boss (docs/heroic_design.md).",
+    "skull_zone": {
+      "health": 2.2,
+      "damage": 2.0
+    },
+    "frontier_open": {
+      "health": 2.3,
+      "damage": 2.0
+    },
+    "hidden_layer": {
+      "health": 1.0,
+      "damage": 0.9
+    },
+    "frontier_deep": {
+      "health": 1.15,
+      "damage": 1.0
+    }
   }
 }

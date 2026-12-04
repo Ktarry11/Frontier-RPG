@@ -749,6 +749,18 @@ def build_items():
         items[iid] = d
         bad += b
         audit.append((name, slot, kind, typ, mix))
+    # THE HIDDEN PLACES' HEROICS (Kyle, 4 Dec 2026: "A heroic-only epic per place"): an epic from each one's last boss,
+    # at its heroic level, 68 or 69 (tools/hidden_heroic_only.py, world/heroic.SPECIAL_ITEM_LEVEL). Kept off the
+    # shelves and out of the spread check: they're secrets.
+    from hidden_heroic_only import HIDDEN_HEROIC_ONLY
+    from world.heroic import SPECIAL_ITEM_LEVEL
+    for boss, (iid, name, slot, kind, typ, mix, flav, place) in HIDDEN_HEROIC_ONLY.items():
+        d, b = author_unique(iid, name, slot, kind, typ, IDENT[mix], SPECIAL_ITEM_LEVEL[place], "epic", flav, 0)
+        d.pop("price", None)
+        d.update(heroic_only=boss, hidden_heroic=True, bound=True, never_on_shelf=True)
+        d["required_level"] = 60
+        items[iid] = d
+        bad += b
     keep_off_epics(items)
     own_epic_icons(items)
     return items, bad, audit
@@ -786,11 +798,11 @@ def own_epic_icons(items):
         return hashlib.md5(p.read_bytes()).hexdigest()
 
     for iid, d in items.items():
-        if d.get("rarity") != "epic" or not d.get("frontier_line"):
+        if d.get("rarity") != "epic" or not (d.get("frontier_line") or d.get("hidden_heroic")):
             continue
         src = gear / "source_fq" / f"fq_{TRINKET_ART[d['name']]}.png" if d["name"] in TRINKET_ART else \
             gear / f"{d['icon_id']}.png"
-        own = "gear_epic_fq_" + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
+        own = ("gear_epic_hh_" if d.get("hidden_heroic") else "gear_epic_fq_") + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
         # a ring or neck whose picture another Frontier piece already wears takes the next unused one from the
         # jewellery pool fetched on 4 Dec 2026 (assets/icons/gear/source_fq/jewel_*.png): twenty jewellery sets
         # ran the crafting palette dry
@@ -921,7 +933,8 @@ def write_mark():
 def check(items):
     bad = []
     cr = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
-    for boss in HEROIC_ONLY:
+    from hidden_heroic_only import HIDDEN_HEROIC_ONLY
+    for boss in list(HEROIC_ONLY) + list(HIDDEN_HEROIC_ONLY):
         if boss not in cr:
             bad.append(f"{boss} isn't a creature")
     names = Counter(d["name"] for d in items.values())
@@ -956,7 +969,8 @@ def main():
         "_doc": "Heroic stage 2 (tools/build_heroic_rewards.py): the Frontier Quartermasters' gear (sold as "
                 "unique:<id> for Frontier Marks) and each dungeon's heroic-only item (heroic_only: its last boss).",
         "mark": MARK, "heroic_only_chance": HEROIC_ONLY_CHANCE,
-        "heroic_only": {boss: row[0] for boss, row in HEROIC_ONLY.items()},
+        "heroic_only": {**{boss: row[0] for boss, row in HEROIC_ONLY.items()},
+                        **{boss: row[0] for boss, row in __import__("hidden_heroic_only").HIDDEN_HEROIC_ONLY.items()}},
         "sets": jewel_set_defs(),
         "items": items}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_vendors(items)

@@ -121,3 +121,26 @@ from heroic bosses.
 
 - The skull zone (68) and frontier zone (69) heroics.
 - Tuning the elite multipliers once heroics have been played.
+
+
+## The hidden places' heroics (built 4 Dec 2026)
+
+Kyle, 4 Dec 2026, picking from the options: every hidden place gets one ("All 39"), "Ask at the secret door", "Level
+60, elite, on top", and for loot "Normal drops rebuilt at 68/69, Frontier Marks per boss, A heroic-only epic per place,
+Top-tier materials". Counts only here: the places are secrets.
+
+- **Which:** all 39: 24 skull zones and 7 hidden levels at item level 68, 8 frontier zones at 69
+  (`world/heroic.SPECIAL_ITEM_LEVEL`, `item_level_for`, `trash_item_level_for`: trash and side chests three under).
+- **The door:** a level 60 walking through a hidden place's secret door is asked Normal or Heroic, once per market day
+  per place. A hidden place is its own run: it counts only inside that place and ends walking out of it. A dungeon's
+  heroic run that you found a hidden level from waits (`TravelManager.heroic_outer`) and picks up again when you step
+  back into that dungeon; answering Normal at the hidden door doesn't end it.
+- **Monsters:** level 60 and elite, on top of the place's own hidden row, then one factor per kind of place
+  (`data/balance/monster_difficulty.json` "heroic_hidden"). Tuned against every place's last boss with the standard
+  party (two fights each): heroic gear fully stocked (h66_full) wins about 65-70% in a skull zone or hidden level and
+  about 50% in a frontier; T1 gear about 90% and about 80%.
+- **Loot:** the place's normal drops rebuilt at 68 or 69 (worn at 60), Frontier Marks from every boss, the top-tier
+  materials and Master patterns like any heroic boss, and one heroic-only epic per place from its last boss, one in
+  five (`tools/hidden_heroic_only.py`, built into `data/items/heroic_rewards.json` by `tools/build_heroic_rewards.py`).
+  The 39 epics each have their own picture, are never on a shelf or the auction house, and none is a trinket or relic.
+- **QA:** `tools/qa_hidden_heroics.py`, in the gate.

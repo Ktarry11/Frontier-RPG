@@ -68,6 +68,7 @@ class TravelManager:
         # heroic dungeons (world/heroic.py): the run in progress (the dungeon entered from outside) and the market
         # day each heroic was last entered, for the once-a-day lockout
         self.heroic_run = None
+        self.heroic_outer = None        # a dungeon's heroic run waiting outside a hidden place's (world/heroic.py)
         self.heroic_locks = {}
         # timewalking (world/timewalking.py): the run in progress and the market day each run was last entered
         self.timewalk_run = None
@@ -378,6 +379,7 @@ class TravelManager:
             "form_looks": dict(self.form_looks),
             "heroic_run": self.heroic_run,
             "heroic_locks": dict(self.heroic_locks),
+            "heroic_outer": getattr(self, "heroic_outer", None),
             "timewalk_run": getattr(self, "timewalk_run", None),
             "timewalk_locks": dict(getattr(self, "timewalk_locks", {}) or {}),
             "active_title": self.active_title,
@@ -424,6 +426,7 @@ class TravelManager:
         self.heroic_run = data.get("heroic_run") if isinstance(data.get("heroic_run"), str) else None
         self.heroic_locks = {k: int(v) for k, v in (data.get("heroic_locks") or {}).items()
                              if isinstance(v, (int, float))}
+        self.heroic_outer = data.get("heroic_outer") if isinstance(data.get("heroic_outer"), str) else None
         self.timewalk_run = data.get("timewalk_run") if isinstance(data.get("timewalk_run"), str) else None
         self.timewalk_locks = {k: int(v) for k, v in (data.get("timewalk_locks") or {}).items()
                                if isinstance(v, (int, float))}

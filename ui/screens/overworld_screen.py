@@ -2224,6 +2224,9 @@ class OverworldScreen(BaseScreen):
             self._notify(msg, (150, 200, 240) if ok else (240, 140, 140))
             if not ok:
                 return
+        elif heroic.hidden_place(dest[0]):
+            # a hidden place's door answered Normal: a dungeon's heroic run waits outside for you (world/heroic.py)
+            heroic.enter_hidden_normally(tm)
         else:
             heroic.leave(tm)
             timewalking.leave(party, tm)
@@ -2256,7 +2259,8 @@ class OverworldScreen(BaseScreen):
         locked = heroic.locked_today(zone, heroic.market_clock(self.state_manager.get_party()),
                                      self._travel_manager())
         line = ("You've run its heroic today. It opens again at the next market day." if locked else
-                f"Heroic: everything is level 60 and elite, and drops item level {heroic.ITEM_LEVEL}. Once a day.")
+                f"Heroic: everything is level 60 and elite, and drops item level {heroic.item_level_for(zone)}. "
+                f"Once a day.")
         self.renderer.draw_text(screen, line, (box.x + 24, box.y + 64), color=(210, 210, 210))
         self.heroic_door_rects = []
         normal = pygame.Rect(box.x + 24, box.y + 120, 240, 44)
