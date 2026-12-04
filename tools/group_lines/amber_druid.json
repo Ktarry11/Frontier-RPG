@@ -1,279 +1,304 @@
 {
- "voice": "amber_druid.voice.md",
- "arc": {
-  "shape": "thaw",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Well, folks, that was the kind of job I'd have had to redo three times for the grant inspectors. And they never came back.",
-   "Every one of you went in like you had a deadline on Tuesday. Nothing out here runs on Tuesdays."
-  ],
-  "g_fire_back": [
-   "Says the one who tried to plant a seed upside down yesterday. I watched, kept quiet, and I'm saying it now.",
-   "Huh, good one. Give it a season and I might laugh."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, folks. On a wetland we'd call that an invasive habit. Takes nine years to pull out.",
-   "Carve it on a fence post: look at the ground, then step. My student learned that in a week."
-  ],
-  "g_peacemake": "All right, both of you, sit. On the ground, I don't care. Wait a minute, breathe, and then slow, what happened. Nobody fixes anything in a hurry.",
-  "g_take_side": "Both heard, {name} looked at what was actually there. The other one saw what they wanted to. I'm with {name}.",
-  "g_left_out": "Go on, folks. There's a patch of sedge over there I want to look at anyway.",
-  "g_include": "Sit down, there's room in the dirt. I'm sorting seeds, and you can help. It's dull work, and that's the point.",
-  "g_bad_plan": "My plan: we plant a hedge round them and wait five years. They'll get bored. I've got the patience, have you?",
-  "g_plan_yes": "That's sensible, slow and correct, everyone knows what they're doing. I'll be at the back watching the ground.",
-  "g_plan_no": "No, that plan's a shortcut, and shortcuts out here grow back as weeds.",
-  "g_hype": "Wait, look down first, take it slow, and don't rush what you can't take back. When it comes, then you move.",
-  "g_toast": "To all of you, folks, no injuries and no shortcuts. That doesn't happen often.",
-  "g_cheers": "Cheers, everyone, bring me a bowl of clam chowder up here and I'll name a basin after you.",
-  "g_quiet_line": "Ground's quiet tonight.",
-  "g_after_wipe": "Lie still, folks, and wait. Feel the ground under you. Then slowly home, the way we came, and nobody hurries a bad ankle.",
-  "g_crew": "You're good company, folks, which surprises me more than anyone. I was fine on my own. I'm finer with you lot.",
-  "g_exasperated": "Damn it, folks, I said wait! One word, four letters, and not one of you managed it!",
-  "g_love_sharp": "That rot in the root, {name}, you spotted it first. Twenty-three years in the mud and you beat me.",
-  "g_love_kind": "You waited for the slow one at every step, {name}, and never made a thing of it. Not many people do.",
-  "g_love_funny": "You made me laugh, {name}, and I don't laugh easy. Keep it quiet.",
-  "g_love_brave": "You held still when it charged, {name}, and held your ground. That's patience, under pressure. Hard to find.",
-  "g_love_steady": "Everyone else rushes and you don't, {name}. I'd give you a basin to look after.",
-  "g_love_clever": "You understood why the oasis was dying before the druids did, {name}. Took me two years.",
-  "g_love_honest": "You told me I was being a stubborn old woman, {name}. I was, nobody says that to my face, thanks.",
-  "g_love_quiet": "A whole silent morning beside you, {name}, watching the mist come off the water. About my favourite thing.",
-  "g_love_fierce": "It went for the reeds, {name}, and you were in front of them before I'd stood up, thank you.",
-  "g_love_warm": "You're like a wood stove on a wet morning in Astoria, {name}. Everybody wants to be near you.",
-  "g_loved": [
-   "Well, huh, I've no idea what to do with that, so I'll look at this plant.",
-   "Kind of you. Kept, like a good seed."
-  ],
-  "g_hate_sharp": "Ease off, {name}. Shout at frightened people and they bolt, like birds off a pond.",
-  "g_hate_kind": "Scratch, blackberry vines did worse. Go help whoever's actually hurt.",
-  "g_hate_funny": "Hush, {name}, the ground's telling me something.",
-  "g_hate_brave": "Charging in again, {name}, and again I'm the one cleaning up after.",
-  "g_hate_steady": "Sometimes you have to plant it, {name}. Waiting forever isn't patience, it's just waiting.",
-  "g_hate_clever": "Sedge, {name}, I've planted about a million of them.",
-  "g_hate_honest": "Heard you, {name}. Once is plenty.",
-  "g_hate_quiet": "Speak up, {name}. Even the sedge tells me more than you do.",
-  "g_hate_fierce": "Calm down, {name}. Things done angry get done badly.",
-  "g_hate_warm": "Not now, {name}. My hands are muddy.",
-  "g_respect": "No love lost here, {name}, and I'm too old to pretend. But you waited today when waiting was hard, and that's the thing I care about.",
-  "g_call_out": "That was yours, {name}. You rushed it, and it went bad.",
-  "g_stung": "Fair, I was looking at the plants and not the trouble.",
-  "g_concede": "I thought about it overnight, {name}, and you were right. I was wrong. Doesn't happen often, but it happens.",
-  "g_nod": "And you, now sit still and let me look at that leg.",
-  "g_callback_save": "When the rot dragged me under, {name}, you yanked me out by my waders. Twenty years I've had those waders. Now they've got a story.",
-  "g_callback_clutch": "At the end it was you and me in the mud, {name}, the whole lot of it coming at us, and we held. I'd do a basin with you any day.",
-  "g_callback_callout": "You said I call it peace so I don't have to call it lonely, {name}. I didn't talk to you for a day. Then I had to admit it, damn it.",
-  "g_former_rivals": "Back then I pegged you for someone who wants results by Tuesday, {name}. You've got more patience than me, sorry.",
-  "g_changed": "I asked my student to stay for supper tonight, everyone. Just to talk. I've never asked anybody to stay, she stayed.",
-  "g_unguarded": [
-   "Between us, my peace is good, but some nights I wonder if it's just being used to being alone. I don't like the question, so I don't ask it often.",
-   "I spent twenty-three years on three-year grants for thirty-year jobs. I never once finished a basin. Up here I finally might."
-  ],
-  "g_clipped": "Fine, your call.",
-  "g_noticed_open": "Huh, about a year's worth of talking, all in one sitting.",
-  "arg_ask": [
-   "Two readings of the ground, {player}. Which one's right?",
-   "Your call, {player}. Nobody here's in a hurry."
-  ],
-  "arg_backed_me": "Thanks, {player}, I knew, but hearing it from you helps.",
-  "arg_backed_them": "Fair, I'll look again in the morning.",
-  "arg_stayed_out": "Sensible, keeping clear of two people arguing about a plant.",
-  "arg_always_their_side": "Them, again, {player}. Third time, I'm the weed nobody wanted.",
-  "arg_wallflower": "No takers, then we wait a season and see who was right. That usually works.",
-  "arg_reject": "No, that's a shortcut, and shortcuts kill things.",
-  "arg_grumble": "Fine, it's left. Give it a season, though, and you'll see.",
-  "arg_settled": "Good, settled, somebody put the coffee on.",
-  "seen_listens": "People get all the way to the end with you, {player}. Most folks are already answering. That's patience, and it's rare.",
-  "seen_truth": "Bad news, you say it plain, {player}, no panic. Only way to run a restoration site.",
-  "seen_jokes": "Before every bad patch there's a laugh from you, {player}. I can't do that. I just tell people to wait.",
-  "seen_stays_out": "Little rows settle around you, {player}, like silt after a flood, smart.",
-  "seen_biased": "One name always gets first pick with you, {player}, and the second-best plot always notices.",
-  "seen_harsh": "Too hard, {player}. Scare people and they rush, and rushing breaks things.",
-  "seed_right": "You told me to ask somebody to stay for supper, {player}. I thought it was silly. She stayed, and it wasn't silly at all.",
-  "seed_remember": "Company's allowed, you said, {player}. Planted it, give it a season.",
-  "seed_wrong": "Your way, {player}, speeding the growth up just this once, I tried it. Came back weak. Back to slow.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. Just then the ground went out from under me, and it never does.",
-  "talk_aftermath_wipe": "Flat in the mud, all of us, {player}. Like a failed basin, I keep digging through it for where the rot started.",
-  "talk_aftermath_blame_self": "I was looking at the plants, {player}, not the trouble. {name} paid for it.",
-  "talk_aftermath_first_clear": "Nobody hurt, {player}, not one scratch! And nobody rushed. Huh, look at us.",
-  "talk_development": "A question for you, {player}. Lately I like having people around. Is that good, or am I going soft?",
-  "talk_relationship_hard_on": "At the oasis I was sharp as a thorn with {name}, {player}. They'll get an apology.",
-  "talk_relationship_likes_me": "Plain question, {player}. With {name}, is it me, or just the calm I give off?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. They're wilting, like a plant that's stopped drinking.",
-  "talk_relationship_respect_hate": "{name} and I won't be friends, {player}. But they waited when it mattered, and I respect that.",
-  "talk_confrontation_favour": "{name} gets picked ahead of everyone, {player}. Doesn't bother me. Bothers the others.",
-  "talk_confrontation_dislike": "{name} and I don't grow well together, {player}. Figured you should know.",
-  "talk_confrontation_risks": "We keep rushing in, {player}. One day it'll be something we can't take back.",
-  "talk_confrontation_wrong": "I ran {name} down at the fire, {player}, with everybody there. They'll hear me fix it with everybody there.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say wait, and you go.",
-  "talk_confrontation_decided": "A tauren had to tell me who got the new staff, {player}. It was {name}. Next time, tell the old woman first.",
-  "talk_lands_aftermath": "Thanks, {player}, it helps. Sleep on it, look again at dawn.",
-  "talk_lands_development": "Huh, could be. Company might be allowed.",
-  "talk_lands_relationship": "Fair, come dawn, I'll go see them.",
-  "talk_lands_confrontation": "Fair enough, settled.",
-  "talk_shrug_aftermath": "Dawn might show it different.",
-  "talk_shrug_development": "Maybe, give it a season.",
-  "talk_shrug_relationship": "They'll come round. Most things do, with time.",
-  "talk_shrug_confrontation": "Your call, then. I'll be watching.",
-  "talk_stings_aftermath": "Not tonight, {player}, that stung.",
-  "talk_stings_development": "So I'm just the old woman in the mud, fine.",
-  "talk_stings_relationship": "Uncalled for, {player}.",
-  "talk_stings_confrontation": "Fine, done for tonight.",
-  "talk_door_closed": "Not now, I'm in the middle of something slow.",
-  "arc_cracks": "My student brought me coffee this morning before I'd asked, {player}, and sat with me while the mist came off the water. I didn't send her off. I liked it. That surprised me.",
-  "arc_turn": "I told myself the peace was enough, {player}, two dogs and a truck and nobody needing me. It was good. But I think part of it was just being used to being alone. I'm allowed to want company. That's a new thought for an old woman.",
-  "arc_become": "My student eats supper with me most nights now, everyone, and a couple of the tauren elders come by on Sundays. I talk more than I used to. I still say wait. But I say it to people.",
-  "arc_failed": "I'll keep the oasis, {player}, on my own. I was fine on my own before.",
-  "alt_turn": "The rot's spreading faster than I can clear it, {player}. It's the grants all over again. I used the growth today, fast, to hold it back. I know better. I did it anyway.",
-  "alt_become": "I'm still at the oasis, everyone, dawn till dark. I don't wait any more. There isn't time. I force the growth now, and I know what that costs, and I do it anyway.",
-  "g_roast_after": "Well, folks, that was a mess, and I like every one of you anyway. Come for supper, I'll explain where you went wrong.",
-  "g_after_wipe_after": "Lie still, folks, and wait. Feel the ground. Then slowly home, together. I've got a pot on at the oasis, and there's room for everyone.",
-  "g_toast_after": "To all of you, folks, nobody rushed, and to company, which I've decided I like.",
-  "g_crew_after": "You're good company, folks, and it doesn't surprise me any more. Come by the oasis anytime. I mean that.",
-  "g_quiet_line_after": "Ground's quiet, and I'm not alone.",
-  "g_loved_after": [
-   "Huh, that's kind. Stay for supper.",
-   "Well, thank you. I'll tell my student. She'll be insufferable."
-  ],
-  "g_roast_alt_after": "That was bad, folks. No time to fix it properly. I'll force something to grow over it.",
-  "g_after_wipe_alt_after": "Get up, no time to wait, move.",
-  "g_toast_alt_after": "To all of you. We held the rot back another day.",
-  "g_crew_alt_after": "You're good company, folks. I don't have time for company much now.",
-  "g_quiet_line_alt_after": "No time for quiet.",
-  "g_loved_alt_after": [
-   "Thanks, I'm busy, sorry.",
-   "That's kind, I've got to get back."
-  ],
-  "lately_lean": "Has been seen having coffee with her student at dawn, chatting.",
-  "lately_lean_alt": "Has been using fast growth at the oasis, which she always said she wouldn't.",
-  "lately_set": "Asks people to stay for supper, and means it.",
-  "lately_set_alt": "Doesn't say wait any more.",
-  "lately_done": "Has company at the oasis most nights, and talks more than she used to.",
-  "lately_done_alt": "Still plain and gruff, and always in a hurry now.",
-  "lately_failed": "Keeps the oasis alone, and says she was fine alone before."
- },
- "history": [
-  {
-   "id": "the_wetland",
-   "stage": 0,
-   "open": "Twenty-three years restoring wetland on the Oregon coast, {player}. Three-year grants for thirty-year jobs. I never once got to finish a basin.",
-   "options": [
-    {
-     "text": "That sounds frustrating.",
-     "reply": "It was, every three years the money ran out and somebody else started again. I'm used to it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did you love about it?",
-     "reply": "The mornings, low tide, mist, and the first sedge coming up where nothing grew before.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Thirty years?",
-     "reply": "Some of them are fifty-year jobs. Nobody tells the grant committee that.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "amber_druid.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "burnout"
   },
-  {
-   "id": "astoria",
-   "stage": 1,
-   "open": "I grew up in Astoria, {player}, where the Columbia meets the Pacific. My dad ran a charter boat, my mom taught school. I spent my whole childhood in waders.",
-   "options": [
-    {
-     "text": "Do you miss the coast?",
-     "reply": "Every day, up here it's the driest place I've ever been. Funny joke, the universe has.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What was your dad like?",
-     "reply": "Quiet, patient, a terrible cook, and he could smell weather coming a day out.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Waders as a kid?",
-     "reply": "I had three pairs by the time I was ten. My mother despaired.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Well, folks, that was the kind of job I'd have had to redo three times for the grant inspectors. And they never came back.",
+      "Every one of you went in like you had a deadline on Tuesday. Nothing out here runs on Tuesdays."
+    ],
+    "g_fire_back": [
+      "Says the one who tried to plant a seed upside down yesterday. I watched, kept quiet, and I'm saying it now.",
+      "Huh, good one. Give it a season and I might laugh."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, folks. On a wetland we'd call that an invasive habit. Takes nine years to pull out.",
+      "Carve it on a fence post: look at the ground, then step. My student learned that in a week."
+    ],
+    "g_peacemake": "All right, both of you, sit. On the ground, I don't care. Wait a minute, breathe, and then slow, what happened. Nobody fixes anything in a hurry.",
+    "g_take_side": "Both heard, {name} looked at what was actually there. The other one saw what they wanted to. I'm with {name}.",
+    "g_left_out": "Go on, folks. There's a patch of sedge over there I want to look at anyway.",
+    "g_include": "Sit down, there's room in the dirt. I'm sorting seeds, and you can help. It's dull work, and that's the point.",
+    "g_bad_plan": "My plan: we plant a hedge round them and wait five years. They'll get bored. I've got the patience, have you?",
+    "g_plan_yes": "That's sensible, slow and correct, everyone knows what they're doing. I'll be at the back watching the ground.",
+    "g_plan_no": "No, that plan's a shortcut, and shortcuts out here grow back as weeds.",
+    "g_hype": "Wait, look down first, take it slow, and don't rush what you can't take back. When it comes, then you move.",
+    "g_toast": "To all of you, folks, no injuries and no shortcuts. That doesn't happen often.",
+    "g_cheers": "Cheers, everyone, bring me a bowl of clam chowder up here and I'll name a basin after you.",
+    "g_quiet_line": "Ground's quiet tonight.",
+    "g_after_wipe": "Lie still, folks, and wait. Feel the ground under you. Then slowly home, the way we came, and nobody hurries a bad ankle.",
+    "g_crew": "You're good company, folks, which surprises me more than anyone. I was fine on my own. I'm finer with you lot.",
+    "g_exasperated": "Damn it, folks, I said wait! One word, four letters, and not one of you managed it!",
+    "g_love_sharp": "That rot in the root, {name}, you spotted it first. Twenty-three years in the mud and you beat me.",
+    "g_love_kind": "You waited for the slow one at every step, {name}, and never made a thing of it. Not many people do.",
+    "g_love_funny": "You made me laugh, {name}, and I don't laugh easy. Keep it quiet.",
+    "g_love_brave": "You held still when it charged, {name}, and held your ground. That's patience, under pressure. Hard to find.",
+    "g_love_steady": "Everyone else rushes and you don't, {name}. I'd give you a basin to look after.",
+    "g_love_clever": "You understood why the oasis was dying before the druids did, {name}. Took me two years.",
+    "g_love_honest": "You told me I was being a stubborn old woman, {name}. I was, nobody says that to my face, thanks.",
+    "g_love_quiet": "A whole silent morning beside you, {name}, watching the mist come off the water. About my favourite thing.",
+    "g_love_fierce": "It went for the reeds, {name}, and you were in front of them before I'd stood up, thank you.",
+    "g_love_warm": "You're like a wood stove on a wet morning in Astoria, {name}. Everybody wants to be near you.",
+    "g_loved": [
+      "Well, huh, I've no idea what to do with that, so I'll look at this plant.",
+      "Kind of you. Kept, like a good seed."
+    ],
+    "g_hate_sharp": "Ease off, {name}. Shout at frightened people and they bolt, like birds off a pond.",
+    "g_hate_kind": "Scratch, blackberry vines did worse. Go help whoever's actually hurt.",
+    "g_hate_funny": "Hush, {name}, the ground's telling me something.",
+    "g_hate_brave": "Charging in again, {name}, and again I'm the one cleaning up after.",
+    "g_hate_steady": "Sometimes you have to plant it, {name}. Waiting forever isn't patience, it's just waiting.",
+    "g_hate_clever": "Sedge, {name}, I've planted about a million of them.",
+    "g_hate_honest": "Heard you, {name}. Once is plenty.",
+    "g_hate_quiet": "Speak up, {name}. Even the sedge tells me more than you do.",
+    "g_hate_fierce": "Calm down, {name}. Things done angry get done badly.",
+    "g_hate_warm": "Not now, {name}. My hands are muddy.",
+    "g_respect": "No love lost here, {name}, and I'm too old to pretend. But you waited today when waiting was hard, and that's the thing I care about.",
+    "g_call_out": "That was yours, {name}. You rushed it, and it went bad.",
+    "g_stung": "Fair, I was looking at the plants and not the trouble.",
+    "g_concede": "I thought about it overnight, {name}, and you were right. I was wrong. Doesn't happen often, but it happens.",
+    "g_nod": "And you, now sit still and let me look at that leg.",
+    "g_callback_save": "When the rot dragged me under, {name}, you yanked me out by my waders. Twenty years I've had those waders. Now they've got a story.",
+    "g_callback_clutch": "At the end it was you and me in the mud, {name}, the whole lot of it coming at us, and we held. I'd do a basin with you any day.",
+    "g_callback_callout": "You said I call it peace so I don't have to call it lonely, {name}. I didn't talk to you for a day. Then I had to admit it, damn it.",
+    "g_former_rivals": "Back then I pegged you for someone who wants results by Tuesday, {name}. You've got more patience than me, sorry.",
+    "g_changed": "I asked my student to stay for supper tonight, everyone. Just to talk. I've never asked anybody to stay, she stayed.",
+    "g_unguarded": [
+      "Between us, my peace is good, but some nights I wonder if it's just being used to being alone. I don't like the question, so I don't ask it often.",
+      "I spent twenty-three years on three-year grants for thirty-year jobs. I never once finished a basin. Up here I finally might."
+    ],
+    "g_clipped": "Fine, your call.",
+    "g_noticed_open": "Huh, about a year's worth of talking, all in one sitting.",
+    "arg_ask": [
+      "Two readings of the ground, {player}. Which one's right?",
+      "Your call, {player}. Nobody here's in a hurry."
+    ],
+    "arg_backed_me": "Thanks, {player}, I knew, but hearing it from you helps.",
+    "arg_backed_them": "Fair, I'll look again in the morning.",
+    "arg_stayed_out": "Sensible, keeping clear of two people arguing about a plant.",
+    "arg_always_their_side": "Them, again, {player}. Third time, I'm the weed nobody wanted.",
+    "arg_wallflower": "No takers, then we wait a season and see who was right. That usually works.",
+    "arg_reject": "No, that's a shortcut, and shortcuts kill things.",
+    "arg_grumble": "Fine, it's left. Give it a season, though, and you'll see.",
+    "arg_settled": "Good, settled, somebody put the coffee on.",
+    "seen_listens": "People get all the way to the end with you, {player}. Most folks are already answering. That's patience, and it's rare.",
+    "seen_truth": "Bad news, you say it plain, {player}, no panic. Only way to run a restoration site.",
+    "seen_jokes": "Before every bad patch there's a laugh from you, {player}. I can't do that. I just tell people to wait.",
+    "seen_stays_out": "Little rows settle around you, {player}, like silt after a flood, smart.",
+    "seen_biased": "One name always gets first pick with you, {player}, and the second-best plot always notices.",
+    "seen_harsh": "Too hard, {player}. Scare people and they rush, and rushing breaks things.",
+    "seed_right": "You told me to ask somebody to stay for supper, {player}. I thought it was silly. She stayed, and it wasn't silly at all.",
+    "seed_remember": "Company's allowed, you said, {player}. Planted it, give it a season.",
+    "seed_wrong": "Your way, {player}, speeding the growth up just this once, I tried it. Came back weak. Back to slow.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. Just then the ground went out from under me, and it never does.",
+    "talk_aftermath_wipe": "Flat in the mud, all of us, {player}. Like a failed basin, I keep digging through it for where the rot started.",
+    "talk_aftermath_blame_self": "I was looking at the plants, {player}, not the trouble. {name} paid for it.",
+    "talk_aftermath_first_clear": "Nobody hurt, {player}, not one scratch! And nobody rushed. Huh, look at us.",
+    "talk_development": "A question for you, {player}. Lately I like having people around. Is that good, or am I going soft?",
+    "talk_relationship_hard_on": "At the oasis I was sharp as a thorn with {name}, {player}. They'll get an apology.",
+    "talk_relationship_likes_me": "Plain question, {player}. With {name}, is it me, or just the calm I give off?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. They're wilting, like a plant that's stopped drinking.",
+    "talk_relationship_respect_hate": "{name} and I won't be friends, {player}. But they waited when it mattered, and I respect that.",
+    "talk_confrontation_favour": "{name} gets picked ahead of everyone, {player}. Doesn't bother me. Bothers the others.",
+    "talk_confrontation_dislike": "{name} and I don't grow well together, {player}. Figured you should know.",
+    "talk_confrontation_risks": "We keep rushing in, {player}. One day it'll be something we can't take back.",
+    "talk_confrontation_wrong": "I ran {name} down at the fire, {player}, with everybody there. They'll hear me fix it with everybody there.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say wait, and you go.",
+    "talk_confrontation_decided": "A tauren had to tell me who got the new staff, {player}. It was {name}. Next time, tell the old woman first.",
+    "talk_lands_aftermath": "Thanks, {player}, it helps. Sleep on it, look again at dawn.",
+    "talk_lands_development": "Huh, could be. Company might be allowed.",
+    "talk_lands_relationship": "Fair, come dawn, I'll go see them.",
+    "talk_lands_confrontation": "Fair enough, settled.",
+    "talk_shrug_aftermath": "Dawn might show it different.",
+    "talk_shrug_development": "Maybe, give it a season.",
+    "talk_shrug_relationship": "They'll come round. Most things do, with time.",
+    "talk_shrug_confrontation": "Your call, then. I'll be watching.",
+    "talk_stings_aftermath": "Not tonight, {player}, that stung.",
+    "talk_stings_development": "So I'm just the old woman in the mud, fine.",
+    "talk_stings_relationship": "Uncalled for, {player}.",
+    "talk_stings_confrontation": "Fine, done for tonight.",
+    "talk_door_closed": "Not now, I'm in the middle of something slow.",
+    "arc_cracks": "My student brought me coffee this morning before I'd asked, {player}, and sat with me while the mist came off the water. I didn't send her off. I liked it. That surprised me.",
+    "arc_turn": "I told myself the peace was enough, {player}, two dogs and a truck and nobody needing me. It was good. But I think part of it was just being used to being alone. I'm allowed to want company. That's a new thought for an old woman.",
+    "arc_become": "My student eats supper with me most nights now, everyone, and a couple of the tauren elders come by on Sundays. I talk more than I used to. I still say wait. But I say it to people.",
+    "arc_failed": "I'll keep the oasis, {player}, on my own. I was fine on my own before.",
+    "alt_turn": "The rot's spreading faster than I can clear it, {player}. It's the grants all over again. I used the growth today, fast, to hold it back. I know better. I did it anyway.",
+    "alt_become": "I'm still at the oasis, everyone, dawn till dark. I don't wait any more. There isn't time. I force the growth now, and I know what that costs, and I do it anyway.",
+    "g_roast_after": "Well, folks, that was a mess, and I like every one of you anyway. Come for supper, I'll explain where you went wrong.",
+    "g_after_wipe_after": "Lie still, folks, and wait. Feel the ground. Then slowly home, together. I've got a pot on at the oasis, and there's room for everyone.",
+    "g_toast_after": "To all of you, folks, nobody rushed, and to company, which I've decided I like.",
+    "g_crew_after": "You're good company, folks, and it doesn't surprise me any more. Come by the oasis anytime. I mean that.",
+    "g_quiet_line_after": "Ground's quiet, and I'm not alone.",
+    "g_loved_after": [
+      "Huh, that's kind. Stay for supper.",
+      "Well, thank you. I'll tell my student. She'll be insufferable."
+    ],
+    "g_roast_alt_after": "That was bad, folks. No time to fix it properly. I'll force something to grow over it.",
+    "g_after_wipe_alt_after": "Get up, no time to wait, move.",
+    "g_toast_alt_after": "To all of you. We held the rot back another day.",
+    "g_crew_alt_after": "You're good company, folks. I don't have time for company much now.",
+    "g_quiet_line_alt_after": "No time for quiet.",
+    "g_loved_alt_after": [
+      "Thanks, I'm busy, sorry.",
+      "That's kind, I've got to get back."
+    ],
+    "lately_lean": "Has been seen having coffee with her student at dawn, chatting.",
+    "lately_lean_alt": "Has been using fast growth at the oasis, which she always said she wouldn't.",
+    "lately_set": "Asks people to stay for supper, and means it.",
+    "lately_set_alt": "Doesn't say wait any more.",
+    "lately_done": "Has company at the oasis most nights, and talks more than she used to.",
+    "lately_done_alt": "Still plain and gruff, and always in a hurry now.",
+    "lately_failed": "Keeps the oasis alone, and says she was fine alone before.",
+    "talk_re_aftermath_comfort": "Well, thanks, {player}. Still here is a place to start from, I guess.",
+    "talk_re_aftermath_tough": "Yeah, that's fair. We fix it, we go again, and nobody rushes it this time.",
+    "talk_re_aftermath_joke": "Wait till morning on that one. Right now it isn't funny yet.",
+    "talk_re_aftermath_honest": "Huh, okay, I'll tell you. The rot started when we split up near the door, and I let it happen.",
+    "talk_re_aftermath_listen": "Thanks for sitting. Don't need to say much, I just didn't want to be out here alone.",
+    "talk_re_clear_comfort": "Yeah, I will, thanks. Just sitting here for once, with nobody rushing anywhere.",
+    "talk_re_clear_tough": "Fair enough, point taken. Clean once doesn't make it a five year solution.",
+    "talk_re_clear_joke": "Huh, a bigger bag, sure. You carry it, I'll bring the jerky.",
+    "talk_re_clear_honest": "Well, huh, okay. I'll take that, thanks, and I won't make a thing of it.",
+    "talk_re_clear_listen": "The walk back, everybody slow and muddy and happy. That's the part I'll keep.",
+    "talk_re_development_comfort": "Thanks for that, {player}. Lighter's a good word for it, actually, better than mine.",
+    "talk_re_development_tough": "Okay, yeah, I'll own it. No more asking permission for liking people around.",
+    "talk_re_development_joke": "Ha, rude, but fair, I do hog the fire. Doesn't answer the question, though.",
+    "talk_re_development_honest": "Huh, like a basin after the first wet season, I guess. Messy, soft, starting to work.",
+    "talk_re_development_listen": "Thanks for letting me think out loud. Guess I'm just happier, and that's allowed, apparently.",
+    "talk_re_relationship_comfort": "That's kind, {player}. Time I can do, I work in seasons anyway.",
+    "talk_re_relationship_tough": "Yeah, okay, makes sense. Come dawn, I'll track down {name} myself.",
+    "talk_re_relationship_joke": "Huh, snacks, sure, why not. Maybe {name} will crack a smile.",
+    "talk_re_relationship_honest": "Both stubborn, yeah, that's {name} and me, and annoyingly accurate.",
+    "talk_re_relationship_listen": "Thanks for asking. With {name} it's more a feeling than anything I can point at, give it a season.",
+    "talk_re_confrontation_comfort": "Thanks for explaining, I mean that. Goes further than you'd think.",
+    "talk_re_confrontation_tough": "Okay, your call, and I'll live with it. Straight answer, at least.",
+    "talk_re_confrontation_joke": "Huh, I'm not storming anywhere, it's too cold. You're lucky you're funny.",
+    "talk_re_confrontation_honest": "Fair, thanks for owning it. That's what I wanted to hear.",
+    "talk_re_confrontation_listen": "Thanks for hearing me out. My side's just that it feels uneven, folks notice that."
   },
-  {
-   "id": "doug",
-   "stage": 2,
-   "open": "Sixteen years I was married to Doug, {player}. A forester, he wanted to move inland, I wouldn't leave the coast. We split without much drama in 2016. Lived alone with two dogs after, and liked it.",
-   "options": [
+  "history": [
     {
-     "text": "Do you miss him?",
-     "reply": "Sometimes, not enough to have moved inland. That's probably the whole answer.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_wetland",
+      "stage": 0,
+      "open": "Twenty-three years restoring wetland on the Oregon coast, {player}. Three-year grants for thirty-year jobs. I never once got to finish a basin.",
+      "options": [
+        {
+          "text": "That sounds frustrating.",
+          "reply": "It was, every three years the money ran out and somebody else started again. I'm used to it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did you love about it?",
+          "reply": "The mornings, low tide, mist, and the first sedge coming up where nothing grew before.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Thirty years?",
+          "reply": "Some of them are fifty-year jobs. Nobody tells the grant committee that.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "And the dogs?",
-     "reply": "Bramble and Fern. Good dogs, I hope somebody's feeding them.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "astoria",
+      "stage": 1,
+      "open": "I grew up in Astoria, {player}, where the Columbia meets the Pacific. My dad ran a charter boat, my mom taught school. I spent my whole childhood in waders.",
+      "options": [
+        {
+          "text": "Do you miss the coast?",
+          "reply": "Every day, up here it's the driest place I've ever been. Funny joke, the universe has.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What was your dad like?",
+          "reply": "Quiet, patient, a terrible cook, and he could smell weather coming a day out.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Waders as a kid?",
+          "reply": "I had three pairs by the time I was ten. My mother despaired.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "A forester and a wetland ecologist?",
-     "reply": "We argued about water tables at dinner for sixteen years. It was the best part.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "doug",
+      "stage": 2,
+      "open": "Sixteen years I was married to Doug, {player}. A forester, he wanted to move inland, I wouldn't leave the coast. We split without much drama in 2016. Lived alone with two dogs after, and liked it.",
+      "options": [
+        {
+          "text": "Do you miss him?",
+          "reply": "Sometimes, not enough to have moved inland. That's probably the whole answer.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "And the dogs?",
+          "reply": "Bramble and Fern. Good dogs, I hope somebody's feeding them.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "A forester and a wetland ecologist?",
+          "reply": "We argued about water tables at dinner for sixteen years. It was the best part.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "I've got a little sister, {player}. Beth, in Portland. Ten years younger. Loud, funny, terrible with money, and she called me every Sunday whether I wanted it or not. I haven't found her. I think about her more than I let on.",
+      "options": [
+        {
+          "text": "You'll find her.",
+          "reply": "Maybe, I'll give it a season, and then another one.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "She thinks I'm a hermit. She's right, she'd love that I've got friends now. She'd never let me hear the end of it.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, out here that means I'll wait for you, however many seasons, and I'll never let you take a shortcut that'd hurt you.",
+      "options": [
+        {
+          "text": "And I'll always wait for you.",
+          "reply": "Huh, well, that's about the nicest thing anyone's said to me.",
+          "trust": 3
+        },
+        {
+          "text": "However long?",
+          "reply": "However long, I'm good at long.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat at the oasis until it was all said, {player}. Slow, it's settled.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, grudges are invasive. Easier to pull them early.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a bit. Most things that go bad have two causes.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "I've got a little sister, {player}. Beth, in Portland. Ten years younger. Loud, funny, terrible with money, and she called me every Sunday whether I wanted it or not. I haven't found her. I think about her more than I let on.",
-   "options": [
-    {
-     "text": "You'll find her.",
-     "reply": "Maybe, I'll give it a season, and then another one.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "She thinks I'm a hermit. She's right, she'd love that I've got friends now. She'd never let me hear the end of it.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, out here that means I'll wait for you, however many seasons, and I'll never let you take a shortcut that'd hurt you.",
-   "options": [
-    {
-     "text": "And I'll always wait for you.",
-     "reply": "Huh, well, that's about the nicest thing anyone's said to me.",
-     "trust": 3
-    },
-    {
-     "text": "However long?",
-     "reply": "However long, I'm good at long.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat at the oasis until it was all said, {player}. Slow, it's settled.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, grudges are invasive. Easier to pull them early.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a bit. Most things that go bad have two causes.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

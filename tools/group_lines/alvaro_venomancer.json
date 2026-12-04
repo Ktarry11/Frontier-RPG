@@ -1,279 +1,304 @@
 {
- "voice": "alvaro_venomancer.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "Colmena, I once watched a whole hive try to move house in a thunderstorm, and they did it more calmly than we just did that.",
-   "That was a lot of swatting, colmena. You swat at a wasp, the wasp tells all her sisters, and then it's a whole afternoon."
-  ],
-  "g_fire_back": [
-   "Says the fella who ran from a dragonfly yesterday. I saw it, mijo. It was looking for a reed, not for you.",
-   "Aja, that one stung, and fairly. I'll stand still and let it pass."
-  ],
-  "g_pile_on": [
-   "Twice the same, colmena. My grandfather would say even the drones learn faster, and the drones don't learn anything.",
-   "Ave Maria, I'll be telling the bees about that one tomorrow morning, and they'll laugh at all of us."
-  ],
-  "g_peacemake": "Tranquilo, both of you, stand still a moment. Nobody ever calmed a hive by shouting at it, and you two are buzzing louder than any hive.",
-  "g_take_side": "The honey's with {name} this time, mijo. I tasted both arguments, slowly.",
-  "g_left_out": "Go on without me, colmena, I'll sit with the reeds a while. They're good company, the reeds.",
-  "g_include": "Come and stand here by me, mijo, very still, and watch the wasps go by. It's better than it sounds, I promise.",
-  "g_bad_plan": "My plan, colmena: we all stand very still for an afternoon, until they decide we're trees and go home.",
-  "g_plan_yes": "Tranquilo, that'll do nicely. I'll walk in slow behind you.",
-  "g_plan_no": "No, mijo, that plan is a hand in the hive without the smoke. Something's going to sting.",
-  "g_hype": "Slow now, colmena, slow and still. Nobody swats, nobody runs, and we all walk back out together.",
-  "g_toast": "To my colmena, every one, and to a quiet morning with good news to tell, salud, slowly.",
-  "g_cheers": "Salud, colmena, and one day there'll be honey in this cup, real honey, you'll see.",
-  "g_quiet_line": "Well, the bees will hear about that.",
-  "g_after_wipe": "Everybody stay still, very still, like in the hives. Breathe slow, nobody gets up fast, and the hurt settles, I promise you.",
-  "g_crew": "You're my colmena now, all of you. Eighty hives I kept on that hillside, and not one hive ever carried me home like you do.",
-  "g_exasperated": "Ave Maria, colmena, I said stand still! I said it softly, I said it twice, and off you went like a swarm with a cracked box.",
-  "g_love_sharp": "You notice the one wasp that's angry before the others do, {name}. That's a gift, mijo, a beekeeper's gift.",
-  "g_love_kind": "You never swat at anything, {name}, not even people who deserve it. My grandfather would have trusted you with the hives.",
-  "g_love_funny": "You make me laugh in the middle of a swarm, {name}, and when I laugh I stay still. That's useful, mijo.",
-  "g_love_brave": "You walk toward the buzzing when everyone runs, {name}. Slowly, I hope. But you walk toward it.",
-  "g_love_steady": "You don't panic, {name}, not ever. In my hives a calm keeper beats a good queen.",
-  "g_love_clever": "You look at a hive and see where the queen is, {name}, without lifting a frame. I needed ten years for that.",
-  "g_love_honest": "When my story's gone too long, {name}, you say so. Somebody has to, and the bees won't.",
-  "g_love_quiet": "An evening sitting by you with nothing said, {name}, is like the first hour of light on a hillside.",
-  "g_love_fierce": "Once you decide to protect something, {name}, you're like a guard bee at the entrance. Nothing gets past.",
-  "g_love_warm": "You're like the coast road on a Sunday, {name}, windows down, music up, and everybody waving.",
-  "g_loved": [
-   "Aja, mijo, gracias. I'm going a little red, and red makes the wasps curious.",
-   "That's kind of you, really. I'll tell the bees about you tomorrow, they like good news."
-  ],
-  "g_hate_sharp": "Gently, {name}, you don't have to sting to be heard. Bees die when they sting, did you know that?",
-  "g_hate_kind": "I'm fine, mijo, it's one sting, I've had thousands. Go and look after somebody who's bleeding.",
-  "g_hate_funny": "A swarm's coming, {name}, so save it, por favor. Laugh with me later, twice as long.",
-  "g_hate_brave": "You keep running at things, {name}, and running is how you get stung. Walk slowly, mijo.",
-  "g_hate_steady": "Sometimes you have to open the hive, {name}, even if the weather's not perfect. The honey doesn't wait.",
-  "g_hate_clever": "Are you explaining wasps to me, {name}? Twenty years in the hives, mijo. Sit, I'll tell you a better story.",
-  "g_hate_honest": "Aja, I know, {name}, my stories are long. You've said, this one's nearly back to the point, I promise.",
-  "g_hate_quiet": "Point to the sting, {name}, por favor. A beekeeper can't pull out what he can't see.",
-  "g_hate_fierce": "Not everything is a fight, {name}. Most things, you stand still and they fly away.",
-  "g_hate_warm": "So loud, {name}, so much noise, and I can't hear what the swarm is doing.",
-  "g_respect": "You and I buzz at different pitches, {name}, I know it. But in the swarm you stood beside me and never swatted once, and a beekeeper remembers that.",
-  "g_call_out": "You ran, {name}, mijo, and a running man pulls the whole swarm after him onto the rest of us. That one's yours.",
-  "g_stung": "Ay, that went in under the skin. I'll take it out to the reeds.",
-  "g_concede": "The reeds and I talked it over all night, {name}, and we both came round to you. I argued like a man with a sting in his thumb.",
-  "g_nod": "Gracias, mijo, and you. Now hold still, there's a stinger in your arm and it's still pumping.",
-  "g_callback_save": "The day you carried me out of the reeds, {name}, I had forty stings and no legs. You walked slow the whole way, the beekeeper's way, and I noticed.",
-  "g_callback_clutch": "At the end it was you and me in the middle of the swarm, {name}, and neither of us moved a finger. The wasps got bored and left. I tell the bees that one often.",
-  "g_callback_callout": "You scolded me once, {name}, and I walked the isle all night and told it to the wasps. They took your side. So do I, now.",
-  "g_former_rivals": "In the beginning, {name}, I had you marked as a swatter. Wrong, mijo, very wrong, and I've told the bees so.",
-  "g_changed": "I found a little hive of sap-bees today, colmena, gentle ones, and I told them the news. First time on this world. It felt like home, a little.",
-  "g_unguarded": [
-   "Only the two of us, so here it is. My grandfather's rule was tell the bees the news every morning, or they leave. I didn't tell mine, the last morning.",
-   "Between us, the big wasps are tearing apart a gentle hive on the isle. Every evening I sit beside it. I can't save it. I sit anyway."
-  ],
-  "g_clipped": "Aja, tranquilo, mijo.",
-  "g_noticed_open": "Ave Maria, it went out and it came all the way back, like a good forager! Tell another, I'm in no hurry.",
-  "arg_ask": [
-   "{player}, mijo, taste both and tell us whose honey's sweeter.",
-   "Let {player} decide, colmena, and whoever loses smokes the hive tomorrow."
-  ],
-  "arg_backed_me": "Gracias, mijo, I thought so, but slowly.",
-  "arg_backed_them": "Aja, fair enough, I'll take it to the reeds and think.",
-  "arg_stayed_out": "Wise of you, staying out of the swarm.",
-  "arg_always_their_side": "You give their side the honey every single time, {player}. Patient men count.",
-  "arg_wallflower": "If nobody will choose, I'll choose, slowly, and then we all sleep.",
-  "arg_reject": "No, mijo, that's a hand in the hive without smoke, and I won't put mine in.",
-  "arg_grumble": "Tranquilo, I'll leave it, but the bees are going to hear my side tomorrow.",
-  "arg_settled": "Settled, and nobody stung. That's a good evening, colmena.",
-  "seen_listens": "My stories wander off down every side road, {player}, and you wait for every one to come home. That's a beekeeper's patience.",
-  "seen_truth": "When it's bad news, {player}, you say it slow and soft, the way you'd tell the bees somebody died.",
-  "seen_jokes": "When the whole colmena is buzzing, {player}, you make it laugh, and it settles. I've seen smoke do less.",
-  "seen_stays_out": "When two people start swarming, {player}, you step back and stand still. That's exactly right, mijo.",
-  "seen_biased": "One bee keeps getting your sweetest comb, {player}, and the rest of the hive has stopped coming home to you.",
-  "seen_harsh": "You sting people, {player}, and you walk on before the swelling comes up. I stay and watch it come up.",
-  "seed_right": "That thing you told me when we were all lying in the reeds, {player}, I pushed it away. It came true, like weather you can smell coming.",
-  "seed_remember": "Your words sit with me by the sap-bees in the evenings, {player}. The bees haven't decided either.",
-  "seed_wrong": "I gave your way a whole season, mijo. It didn't suit me, so I'm back to standing still.",
-  "talk_aftermath_near_death": "Stay here a moment with me, {player}, very still. That one came closer than any swarm I've ever opened.",
-  "talk_aftermath_wipe": "The whole colmena on the ground, {player}. Slowly, in my head, I go through it again, the way I'd look for where the swarm got in.",
-  "talk_aftermath_blame_self": "Slow is my whole way, {player}, and today slow meant {name} got hurt before I got there.",
-  "talk_aftermath_first_clear": "Not one sting on anybody, {player}, the whole colmena walking home! Ave Maria, I want to tell every bee on this world.",
-  "talk_development": "A question, mijo, {player}. I've started telling the sap-bees the news in the mornings. Is that me making a home, or forgetting the old one?",
-  "talk_relationship_hard_on": "The wasps were bad and I let it out on {name}, {player}. That's not how a beekeeper behaves. I'll make it right, slowly.",
-  "talk_relationship_likes_me": "Tell me, mijo, {player}. When {name} sits by me, is it for my company, or for the long stories that put them to sleep?",
-  "talk_relationship_acting_off": "{name}'s gone very still, {player}, the wrong kind of still, the kind a hive goes before it swarms. Watch them for me.",
-  "talk_relationship_respect_hate": "{name} and I won't ever sit on the same porch, {player}. But in a swarm they stand beside me and never swat, and that's a lot.",
-  "talk_confrontation_favour": "Mijo, {player}, the sweetest comb never seems to reach anyone but {name}, and the rest of the hive is watching.",
-  "talk_confrontation_dislike": "{name} and I don't settle in the same box, {player}. Better you get it from me, here by the reeds, than from a fight.",
-  "talk_confrontation_risks": "Big swarm after big swarm, {player}. I can calm a lot of wings. Not all of them.",
-  "talk_confrontation_wrong": "I said something sour about {name} with the colmena listening, {player}. I'd like to take it back, out loud, the same way.",
-  "talk_confrontation_trust": "Do you trust the slow man, {player}? Standing still, I see a great deal, and nobody ever asks what.",
-  "talk_confrontation_decided": "The bees heard before I did, {player}, that {name} has my kit now. Ask, mijo, and it would have gone over with honey on top.",
-  "talk_lands_aftermath": "Gracias, {player}, that settles me, like smoke on a hive. I'll sit with the reeds and sleep.",
-  "talk_lands_development": "Maybe, mijo, maybe. I'll tell the bees in the morning and see what they think.",
-  "talk_lands_relationship": "Aja, you have it. I'll walk over slowly and sit beside them.",
-  "talk_lands_confrontation": "Aja, good, settled, then.",
-  "talk_shrug_aftermath": "The morning usually feels different, mijo, so let's see what it brings.",
-  "talk_shrug_development": "A hive takes years to settle, mijo. So might I.",
-  "talk_shrug_relationship": "Bees forgive slowly, and so do people, so we'll see.",
-  "talk_shrug_confrontation": "Tranquilo, as you like. One eye open, then.",
-  "talk_stings_aftermath": "That stung, {player}, and there was no honey with it.",
-  "talk_stings_development": "So I'm only the slow man with the bees, to you. I'll carry that to the reeds.",
-  "talk_stings_relationship": "Ave Maria, {player}, that's unfair, and I think you know it.",
-  "talk_stings_confrontation": "Enough for one evening. The reeds are waiting for me.",
-  "talk_door_closed": "That's me for tonight, mijo. I'll be sitting with the sap-bees, if you need me.",
-  "arc_cracks": "I found a hive of sap-bees today, {player}, gentle ones the wasps haven't found, and I told them the news before I thought about it. Out loud, like at home.",
-  "arc_turn": "My wife Marisela used to sell our honey off the back of the pickup, {player}, on the coast road. I keep picturing her selling honey here, from these bees. That's a strange thing to picture.",
-  "arc_become": "I'm keeping hives here, colmena, a whole row of them along the reeds, and I tell them the news every morning. My uncle would have liked this hillside. I told the bees about him, finally.",
-  "arc_failed": "Forget it, {player}. These aren't my bees, and this isn't my hillside. I'm just passing through the reeds.",
-  "alt_turn": "Every morning I wake up and wonder if my old hives are still there, {player}, or if they left because nobody told them. I can hear them some nights.",
-  "alt_become": "I'll keep the swarms off the climbers, {player}, every season they climb. But in my head I'm still walking the fence at home, telling the old hives I'm sorry I'm late.",
-  "g_roast_after": "Colmena, still the worst swatting on any hillside, and I'd keep every one of you in my best hive.",
-  "g_after_wipe_after": "Everybody stay still, breathe slow. Then the slow walk back to the hives on the isle, and there'll be honey soon.",
-  "g_toast_after": "To my colmena, and to the hives along the reeds, and to good news every morning, salud, slowly.",
-  "g_crew_after": "You're my colmena, and the bees know all your names now. I told them every one of you, mijo.",
-  "g_quiet_line_after": "Well, the hives are humming tonight.",
-  "g_loved_after": [
-   "Gracias, mijo, that goes straight to the bees in the morning, good news first.",
-   "Aja, that's lovely. When there's honey, the first comb is yours."
-  ],
-  "g_roast_alt_after": "Colmena, that was a lot of swatting, and in Cartagena we'd have laughed it off on the porch. I miss that porch.",
-  "g_after_wipe_alt_after": "Everybody stay still, breathe slow. We get up, and I'll walk you home, and think about the fence along the hills while I do.",
-  "g_toast_alt_after": "To my colmena, salud, and to eighty hives on a hillside so far from here. I hope they waited.",
-  "g_crew_alt_after": "You're my colmena here, and I'm grateful, mijo. But my hands still reach for a smoker on a fence in Bolivar.",
-  "g_quiet_line_alt_after": "Well, it's first light on the hills at home, about now.",
-  "g_loved_alt_after": [
-   "Gracias, mijo, I'll tell the old bees, wherever they are.",
-   "That's kind of you. It's what they'd say on the coast road, back then."
-  ],
-  "lately_lean": "Tells the gentle sap-bees on the isle the news every morning, out loud.",
-  "lately_lean_alt": "Stands at the edge of the reeds at dawn, looking east for a long time.",
-  "lately_set": "Talks about a row of hives along the reeds as if he's already built them.",
-  "lately_set_alt": "Hums an old vallenato to the wasps and doesn't finish the stories about home.",
-  "lately_done": "Keeps a row of hives on the isle, and tells them the news every morning.",
-  "lately_done_alt": "Still the calmest man in any swarm, and half of him is on a hillside above Cartagena.",
-  "lately_failed": "Says these aren't his bees, and doesn't sit by the sap-bees any more."
- },
- "history": [
-  {
-   "id": "eighty_hives",
-   "stage": 0,
-   "open": "Eighty hives along the fence on the farm above Cartagena, {player}, for twenty years. My grandfather taught me the bees, and the first rule: you stand still.",
-   "options": [
-    {
-     "text": "Why stand still?",
-     "reply": "Because the bees decide if you're a threat by how you move, mijo. Stand still and you're a tree. Run and you're a bear. Nobody likes a bear.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did you get stung much?",
-     "reply": "Thousands of times, aja. After the first thousand you stop counting, and after the second you stop noticing.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "That's a good rule for here too.",
-     "reply": "It's the only rule I needed, mijo. The wasps here are bigger, that's all. The rule's the same.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "alvaro_venomancer.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "homesick"
   },
-  {
-   "id": "telling_the_bees",
-   "stage": 1,
-   "open": "My grandfather said you tell the bees the news every morning, {player}, births, deaths, weddings, all of it. If you don't, they think you've forgotten them, and they leave.",
-   "options": [
-    {
-     "text": "Do you believe that?",
-     "reply": "I believed it enough to tell them every single morning for twenty years, mijo. That's believing it, I think.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did you tell them?",
-     "reply": "Everything, rain coming, a cousin's baby, the price of coffee. They're very good listeners, better than most people.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Tell me the news, then.",
-     "reply": "Ave Maria, a beekeeper's job! Fine, today the wasps were angry and you were patient. That's the news.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Colmena, I once watched a whole hive try to move house in a thunderstorm, and they did it more calmly than we just did that.",
+      "That was a lot of swatting, colmena. You swat at a wasp, the wasp tells all her sisters, and then it's a whole afternoon."
+    ],
+    "g_fire_back": [
+      "Says the fella who ran from a dragonfly yesterday. I saw it, mijo. It was looking for a reed, not for you.",
+      "Aja, that one stung, and fairly. I'll stand still and let it pass."
+    ],
+    "g_pile_on": [
+      "Twice the same, colmena. My grandfather would say even the drones learn faster, and the drones don't learn anything.",
+      "Ave Maria, I'll be telling the bees about that one tomorrow morning, and they'll laugh at all of us."
+    ],
+    "g_peacemake": "Tranquilo, both of you, stand still a moment. Nobody ever calmed a hive by shouting at it, and you two are buzzing louder than any hive.",
+    "g_take_side": "The honey's with {name} this time, mijo. I tasted both arguments, slowly.",
+    "g_left_out": "Go on without me, colmena, I'll sit with the reeds a while. They're good company, the reeds.",
+    "g_include": "Come and stand here by me, mijo, very still, and watch the wasps go by. It's better than it sounds, I promise.",
+    "g_bad_plan": "My plan, colmena: we all stand very still for an afternoon, until they decide we're trees and go home.",
+    "g_plan_yes": "Tranquilo, that'll do nicely. I'll walk in slow behind you.",
+    "g_plan_no": "No, mijo, that plan is a hand in the hive without the smoke. Something's going to sting.",
+    "g_hype": "Slow now, colmena, slow and still. Nobody swats, nobody runs, and we all walk back out together.",
+    "g_toast": "To my colmena, every one, and to a quiet morning with good news to tell, salud, slowly.",
+    "g_cheers": "Salud, colmena, and one day there'll be honey in this cup, real honey, you'll see.",
+    "g_quiet_line": "Well, the bees will hear about that.",
+    "g_after_wipe": "Everybody stay still, very still, like in the hives. Breathe slow, nobody gets up fast, and the hurt settles, I promise you.",
+    "g_crew": "You're my colmena now, all of you. Eighty hives I kept on that hillside, and not one hive ever carried me home like you do.",
+    "g_exasperated": "Ave Maria, colmena, I said stand still! I said it softly, I said it twice, and off you went like a swarm with a cracked box.",
+    "g_love_sharp": "You notice the one wasp that's angry before the others do, {name}. That's a gift, mijo, a beekeeper's gift.",
+    "g_love_kind": "You never swat at anything, {name}, not even people who deserve it. My grandfather would have trusted you with the hives.",
+    "g_love_funny": "You make me laugh in the middle of a swarm, {name}, and when I laugh I stay still. That's useful, mijo.",
+    "g_love_brave": "You walk toward the buzzing when everyone runs, {name}. Slowly, I hope. But you walk toward it.",
+    "g_love_steady": "You don't panic, {name}, not ever. In my hives a calm keeper beats a good queen.",
+    "g_love_clever": "You look at a hive and see where the queen is, {name}, without lifting a frame. I needed ten years for that.",
+    "g_love_honest": "When my story's gone too long, {name}, you say so. Somebody has to, and the bees won't.",
+    "g_love_quiet": "An evening sitting by you with nothing said, {name}, is like the first hour of light on a hillside.",
+    "g_love_fierce": "Once you decide to protect something, {name}, you're like a guard bee at the entrance. Nothing gets past.",
+    "g_love_warm": "You're like the coast road on a Sunday, {name}, windows down, music up, and everybody waving.",
+    "g_loved": [
+      "Aja, mijo, gracias. I'm going a little red, and red makes the wasps curious.",
+      "That's kind of you, really. I'll tell the bees about you tomorrow, they like good news."
+    ],
+    "g_hate_sharp": "Gently, {name}, you don't have to sting to be heard. Bees die when they sting, did you know that?",
+    "g_hate_kind": "I'm fine, mijo, it's one sting, I've had thousands. Go and look after somebody who's bleeding.",
+    "g_hate_funny": "A swarm's coming, {name}, so save it, por favor. Laugh with me later, twice as long.",
+    "g_hate_brave": "You keep running at things, {name}, and running is how you get stung. Walk slowly, mijo.",
+    "g_hate_steady": "Sometimes you have to open the hive, {name}, even if the weather's not perfect. The honey doesn't wait.",
+    "g_hate_clever": "Are you explaining wasps to me, {name}? Twenty years in the hives, mijo. Sit, I'll tell you a better story.",
+    "g_hate_honest": "Aja, I know, {name}, my stories are long. You've said, this one's nearly back to the point, I promise.",
+    "g_hate_quiet": "Point to the sting, {name}, por favor. A beekeeper can't pull out what he can't see.",
+    "g_hate_fierce": "Not everything is a fight, {name}. Most things, you stand still and they fly away.",
+    "g_hate_warm": "So loud, {name}, so much noise, and I can't hear what the swarm is doing.",
+    "g_respect": "You and I buzz at different pitches, {name}, I know it. But in the swarm you stood beside me and never swatted once, and a beekeeper remembers that.",
+    "g_call_out": "You ran, {name}, mijo, and a running man pulls the whole swarm after him onto the rest of us. That one's yours.",
+    "g_stung": "Ay, that went in under the skin. I'll take it out to the reeds.",
+    "g_concede": "The reeds and I talked it over all night, {name}, and we both came round to you. I argued like a man with a sting in his thumb.",
+    "g_nod": "Gracias, mijo, and you. Now hold still, there's a stinger in your arm and it's still pumping.",
+    "g_callback_save": "The day you carried me out of the reeds, {name}, I had forty stings and no legs. You walked slow the whole way, the beekeeper's way, and I noticed.",
+    "g_callback_clutch": "At the end it was you and me in the middle of the swarm, {name}, and neither of us moved a finger. The wasps got bored and left. I tell the bees that one often.",
+    "g_callback_callout": "You scolded me once, {name}, and I walked the isle all night and told it to the wasps. They took your side. So do I, now.",
+    "g_former_rivals": "In the beginning, {name}, I had you marked as a swatter. Wrong, mijo, very wrong, and I've told the bees so.",
+    "g_changed": "I found a little hive of sap-bees today, colmena, gentle ones, and I told them the news. First time on this world. It felt like home, a little.",
+    "g_unguarded": [
+      "Only the two of us, so here it is. My grandfather's rule was tell the bees the news every morning, or they leave. I didn't tell mine, the last morning.",
+      "Between us, the big wasps are tearing apart a gentle hive on the isle. Every evening I sit beside it. I can't save it. I sit anyway."
+    ],
+    "g_clipped": "Aja, tranquilo, mijo.",
+    "g_noticed_open": "Ave Maria, it went out and it came all the way back, like a good forager! Tell another, I'm in no hurry.",
+    "arg_ask": [
+      "{player}, mijo, taste both and tell us whose honey's sweeter.",
+      "Let {player} decide, colmena, and whoever loses smokes the hive tomorrow."
+    ],
+    "arg_backed_me": "Gracias, mijo, I thought so, but slowly.",
+    "arg_backed_them": "Aja, fair enough, I'll take it to the reeds and think.",
+    "arg_stayed_out": "Wise of you, staying out of the swarm.",
+    "arg_always_their_side": "You give their side the honey every single time, {player}. Patient men count.",
+    "arg_wallflower": "If nobody will choose, I'll choose, slowly, and then we all sleep.",
+    "arg_reject": "No, mijo, that's a hand in the hive without smoke, and I won't put mine in.",
+    "arg_grumble": "Tranquilo, I'll leave it, but the bees are going to hear my side tomorrow.",
+    "arg_settled": "Settled, and nobody stung. That's a good evening, colmena.",
+    "seen_listens": "My stories wander off down every side road, {player}, and you wait for every one to come home. That's a beekeeper's patience.",
+    "seen_truth": "When it's bad news, {player}, you say it slow and soft, the way you'd tell the bees somebody died.",
+    "seen_jokes": "When the whole colmena is buzzing, {player}, you make it laugh, and it settles. I've seen smoke do less.",
+    "seen_stays_out": "When two people start swarming, {player}, you step back and stand still. That's exactly right, mijo.",
+    "seen_biased": "One bee keeps getting your sweetest comb, {player}, and the rest of the hive has stopped coming home to you.",
+    "seen_harsh": "You sting people, {player}, and you walk on before the swelling comes up. I stay and watch it come up.",
+    "seed_right": "That thing you told me when we were all lying in the reeds, {player}, I pushed it away. It came true, like weather you can smell coming.",
+    "seed_remember": "Your words sit with me by the sap-bees in the evenings, {player}. The bees haven't decided either.",
+    "seed_wrong": "I gave your way a whole season, mijo. It didn't suit me, so I'm back to standing still.",
+    "talk_aftermath_near_death": "Stay here a moment with me, {player}, very still. That one came closer than any swarm I've ever opened.",
+    "talk_aftermath_wipe": "The whole colmena on the ground, {player}. Slowly, in my head, I go through it again, the way I'd look for where the swarm got in.",
+    "talk_aftermath_blame_self": "Slow is my whole way, {player}, and today slow meant {name} got hurt before I got there.",
+    "talk_aftermath_first_clear": "Not one sting on anybody, {player}, the whole colmena walking home! Ave Maria, I want to tell every bee on this world.",
+    "talk_development": "A question, mijo, {player}. I've started telling the sap-bees the news in the mornings. Is that me making a home, or forgetting the old one?",
+    "talk_relationship_hard_on": "The wasps were bad and I let it out on {name}, {player}. That's not how a beekeeper behaves. I'll make it right, slowly.",
+    "talk_relationship_likes_me": "Tell me, mijo, {player}. When {name} sits by me, is it for my company, or for the long stories that put them to sleep?",
+    "talk_relationship_acting_off": "{name}'s gone very still, {player}, the wrong kind of still, the kind a hive goes before it swarms. Watch them for me.",
+    "talk_relationship_respect_hate": "{name} and I won't ever sit on the same porch, {player}. But in a swarm they stand beside me and never swat, and that's a lot.",
+    "talk_confrontation_favour": "Mijo, {player}, the sweetest comb never seems to reach anyone but {name}, and the rest of the hive is watching.",
+    "talk_confrontation_dislike": "{name} and I don't settle in the same box, {player}. Better you get it from me, here by the reeds, than from a fight.",
+    "talk_confrontation_risks": "Big swarm after big swarm, {player}. I can calm a lot of wings. Not all of them.",
+    "talk_confrontation_wrong": "I said something sour about {name} with the colmena listening, {player}. I'd like to take it back, out loud, the same way.",
+    "talk_confrontation_trust": "Do you trust the slow man, {player}? Standing still, I see a great deal, and nobody ever asks what.",
+    "talk_confrontation_decided": "The bees heard before I did, {player}, that {name} has my kit now. Ask, mijo, and it would have gone over with honey on top.",
+    "talk_lands_aftermath": "Gracias, {player}, that settles me, like smoke on a hive. I'll sit with the reeds and sleep.",
+    "talk_lands_development": "Maybe, mijo, maybe. I'll tell the bees in the morning and see what they think.",
+    "talk_lands_relationship": "Aja, you have it. I'll walk over slowly and sit beside them.",
+    "talk_lands_confrontation": "Aja, good, settled, then.",
+    "talk_shrug_aftermath": "The morning usually feels different, mijo, so let's see what it brings.",
+    "talk_shrug_development": "A hive takes years to settle, mijo. So might I.",
+    "talk_shrug_relationship": "Bees forgive slowly, and so do people, so we'll see.",
+    "talk_shrug_confrontation": "Tranquilo, as you like. One eye open, then.",
+    "talk_stings_aftermath": "That stung, {player}, and there was no honey with it.",
+    "talk_stings_development": "So I'm only the slow man with the bees, to you. I'll carry that to the reeds.",
+    "talk_stings_relationship": "Ave Maria, {player}, that's unfair, and I think you know it.",
+    "talk_stings_confrontation": "Enough for one evening. The reeds are waiting for me.",
+    "talk_door_closed": "That's me for tonight, mijo. I'll be sitting with the sap-bees, if you need me.",
+    "arc_cracks": "I found a hive of sap-bees today, {player}, gentle ones the wasps haven't found, and I told them the news before I thought about it. Out loud, like at home.",
+    "arc_turn": "My wife Marisela used to sell our honey off the back of the pickup, {player}, on the coast road. I keep picturing her selling honey here, from these bees. That's a strange thing to picture.",
+    "arc_become": "I'm keeping hives here, colmena, a whole row of them along the reeds, and I tell them the news every morning. My uncle would have liked this hillside. I told the bees about him, finally.",
+    "arc_failed": "Forget it, {player}. These aren't my bees, and this isn't my hillside. I'm just passing through the reeds.",
+    "alt_turn": "Every morning I wake up and wonder if my old hives are still there, {player}, or if they left because nobody told them. I can hear them some nights.",
+    "alt_become": "I'll keep the swarms off the climbers, {player}, every season they climb. But in my head I'm still walking the fence at home, telling the old hives I'm sorry I'm late.",
+    "g_roast_after": "Colmena, still the worst swatting on any hillside, and I'd keep every one of you in my best hive.",
+    "g_after_wipe_after": "Everybody stay still, breathe slow. Then the slow walk back to the hives on the isle, and there'll be honey soon.",
+    "g_toast_after": "To my colmena, and to the hives along the reeds, and to good news every morning, salud, slowly.",
+    "g_crew_after": "You're my colmena, and the bees know all your names now. I told them every one of you, mijo.",
+    "g_quiet_line_after": "Well, the hives are humming tonight.",
+    "g_loved_after": [
+      "Gracias, mijo, that goes straight to the bees in the morning, good news first.",
+      "Aja, that's lovely. When there's honey, the first comb is yours."
+    ],
+    "g_roast_alt_after": "Colmena, that was a lot of swatting, and in Cartagena we'd have laughed it off on the porch. I miss that porch.",
+    "g_after_wipe_alt_after": "Everybody stay still, breathe slow. We get up, and I'll walk you home, and think about the fence along the hills while I do.",
+    "g_toast_alt_after": "To my colmena, salud, and to eighty hives on a hillside so far from here. I hope they waited.",
+    "g_crew_alt_after": "You're my colmena here, and I'm grateful, mijo. But my hands still reach for a smoker on a fence in Bolivar.",
+    "g_quiet_line_alt_after": "Well, it's first light on the hills at home, about now.",
+    "g_loved_alt_after": [
+      "Gracias, mijo, I'll tell the old bees, wherever they are.",
+      "That's kind of you. It's what they'd say on the coast road, back then."
+    ],
+    "lately_lean": "Tells the gentle sap-bees on the isle the news every morning, out loud.",
+    "lately_lean_alt": "Stands at the edge of the reeds at dawn, looking east for a long time.",
+    "lately_set": "Talks about a row of hives along the reeds as if he's already built them.",
+    "lately_set_alt": "Hums an old vallenato to the wasps and doesn't finish the stories about home.",
+    "lately_done": "Keeps a row of hives on the isle, and tells them the news every morning.",
+    "lately_done_alt": "Still the calmest man in any swarm, and half of him is on a hillside above Cartagena.",
+    "lately_failed": "Says these aren't his bees, and doesn't sit by the sap-bees any more.",
+    "talk_re_aftermath_comfort": "Gracias, mijo, tranquilo, that helps. An old hive stands after a hard winter, and so do we.",
+    "talk_re_aftermath_tough": "Ay, so hard tonight, {player}? The bees taught me that shouting only makes more stings.",
+    "talk_re_aftermath_joke": "Not tonight, mijo, please. The whole colmena is still buzzing in my chest.",
+    "talk_re_aftermath_honest": "Aja, slowly then. The swarm turned when we pushed into the second room, and I felt it first in my hands.",
+    "talk_re_aftermath_listen": "Gracias for sitting, mijo. We take it bit by bit, the way you look for where the swarm got in.",
+    "talk_re_clear_comfort": "Eso, mijo, eso! Tonight I enjoy it, and tomorrow morning I tell the sap-bees every word.",
+    "talk_re_clear_tough": "Ave Maria, let an old man have one sweet evening, {player}, before the sermon.",
+    "talk_re_clear_joke": "No, no, the bag is not the point, mijo. Everybody walking home, that's the honey.",
+    "talk_re_clear_honest": "Ay, no, mijo, the whole colmena did it together. But gracias, it warms me to hear.",
+    "talk_re_clear_listen": "When we came out into the sweet air and everybody was humming. That's my moment, mijo, like a full frame of comb.",
+    "talk_re_development_comfort": "A good change, you think? Gracias for that, mijo, then maybe the new hive is taking.",
+    "talk_re_development_tough": "Own it, just like that? Ay, {player}, the bees don't hurry, and neither do I.",
+    "talk_re_development_joke": "That's my spot by right of age, mijo! But I asked you something real, and you joked.",
+    "talk_re_development_honest": "From the inside, it's like the smoke on a hive. Everything goes calm and nobody can say where it came from.",
+    "talk_re_development_listen": "Gracias for the time, mijo. Telling the bees the news here, aja, that sounds like a man making a home.",
+    "talk_re_relationship_comfort": "Tranquilo, you're right, mijo. Every swarm settles if you give it quiet and time.",
+    "talk_re_relationship_tough": "Ay, to their face, so quickly? You're hard tonight, mijo, though maybe {name} needs it.",
+    "talk_re_relationship_joke": "No snacks for this one, mijo. {name} and I are not a fiesta, {player}.",
+    "talk_re_relationship_honest": "Two queens in one hive, si, that's {name} and me. Gracias for saying it straight.",
+    "talk_re_relationship_listen": "Aja, I'll tell you. With {name}, it's like a hive that won't take a new frame, no matter how slow you go.",
+    "talk_re_confrontation_comfort": "Gracias, mijo, tranquilo, I hear you. That's all an old man wanted.",
+    "talk_re_confrontation_tough": "That's your answer, then. Ay, it's a hard one, {player}, and I'll take it to the reeds.",
+    "talk_re_confrontation_joke": "Not funny tonight, mijo. The wasps can keep me company tonight.",
+    "talk_re_confrontation_honest": "Gracias for that, {player}. Honest words, I can carry those home like honey.",
+    "talk_re_confrontation_listen": "Gracias for hearing it, mijo. My side is simple, I want to be asked, not told."
   },
-  {
-   "id": "marisela",
-   "stage": 2,
-   "open": "My wife Marisela sold our honey off the back of the pickup on the coast road, {player}. She sold it far better than I ever kept it. The pickup had no second gear, and neither of us ever fixed it.",
-   "options": [
+  "history": [
     {
-     "text": "Why not fix it?",
-     "reply": "Because then she'd drive faster, mijo, and she already drove like the honey was on fire. First and third was safer for everybody.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "eighty_hives",
+      "stage": 0,
+      "open": "Eighty hives along the fence on the farm above Cartagena, {player}, for twenty years. My grandfather taught me the bees, and the first rule: you stand still.",
+      "options": [
+        {
+          "text": "Why stand still?",
+          "reply": "Because the bees decide if you're a threat by how you move, mijo. Stand still and you're a tree. Run and you're a bear. Nobody likes a bear.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you get stung much?",
+          "reply": "Thousands of times, aja. After the first thousand you stop counting, and after the second you stop noticing.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "That's a good rule for here too.",
+          "reply": "It's the only rule I needed, mijo. The wasps here are bigger, that's all. The rule's the same.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll find her.",
-     "reply": "Every new climber who comes up the tree, {player}, I ask about a woman selling honey. If there's a market on this world, she's running it.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "telling_the_bees",
+      "stage": 1,
+      "open": "My grandfather said you tell the bees the news every morning, {player}, births, deaths, weddings, all of it. If you don't, they think you've forgotten them, and they leave.",
+      "options": [
+        {
+          "text": "Do you believe that?",
+          "reply": "I believed it enough to tell them every single morning for twenty years, mijo. That's believing it, I think.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did you tell them?",
+          "reply": "Everything, rain coming, a cousin's baby, the price of coffee. They're very good listeners, better than most people.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Tell me the news, then.",
+          "reply": "Ave Maria, a beekeeper's job! Fine, today the wasps were angry and you were patient. That's the news.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "What's she like?",
-     "reply": "Quick, loud, laughs at me every day, and she can sell a jar to a man who's allergic. I'm the slow one, it works.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "marisela",
+      "stage": 2,
+      "open": "My wife Marisela sold our honey off the back of the pickup on the coast road, {player}. She sold it far better than I ever kept it. The pickup had no second gear, and neither of us ever fixed it.",
+      "options": [
+        {
+          "text": "Why not fix it?",
+          "reply": "Because then she'd drive faster, mijo, and she already drove like the honey was on fire. First and third was safer for everybody.",
+          "trust": 3,
+          "impression": "jokes"
+        },
+        {
+          "text": "You'll find her.",
+          "reply": "Every new climber who comes up the tree, {player}, I ask about a woman selling honey. If there's a market on this world, she's running it.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "What's she like?",
+          "reply": "Quick, loud, laughs at me every day, and she can sell a jar to a man who's allergic. I'm the slow one, it works.",
+          "trust": 3,
+          "impression": "listens"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "This is hard news, {player}, and friends get it before the bees. My uncle died the week before I came through. Eighty hives on his farm, and I never told them. The last morning, I was standing in the hives with the smoker, and I still hadn't told them.",
+      "options": [
+        {
+          "text": "You can tell them now.",
+          "reply": "Aja, maybe that's what I need. Tell some bees, any bees, and let them carry it.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about him.",
+          "reply": "Loud, generous, terrible at cards, and he loved those hives more than his own house. Another evening, with honey, I'll tell you all of it.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, mijo, you and me. In my family that means you get told the news first, before the bees, every morning.",
+      "options": [
+        {
+          "text": "Then tell me something.",
+          "reply": "The news is, I'm glad you're here. That's it, the bees will be jealous.",
+          "trust": 3
+        },
+        {
+          "text": "I'll stand still with you.",
+          "reply": "Then nothing on this world will sting either of us, mijo. I'm almost sure of it.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat in the reeds until the wasps went to bed, {player}, and we settled it.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a bad feeling in a hive spreads fast, mijo.",
+          "trust": 2
+        },
+        {
+          "text": "Who gave way?",
+          "reply": "Me, slowly, then them, quicker. That's usually how it goes.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "This is hard news, {player}, and friends get it before the bees. My uncle died the week before I came through. Eighty hives on his farm, and I never told them. The last morning, I was standing in the hives with the smoker, and I still hadn't told them.",
-   "options": [
-    {
-     "text": "You can tell them now.",
-     "reply": "Aja, maybe that's what I need. Tell some bees, any bees, and let them carry it.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about him.",
-     "reply": "Loud, generous, terrible at cards, and he loved those hives more than his own house. Another evening, with honey, I'll tell you all of it.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, mijo, you and me. In my family that means you get told the news first, before the bees, every morning.",
-   "options": [
-    {
-     "text": "Then tell me something.",
-     "reply": "The news is, I'm glad you're here. That's it, the bees will be jealous.",
-     "trust": 3
-    },
-    {
-     "text": "I'll stand still with you.",
-     "reply": "Then nothing on this world will sting either of us, mijo. I'm almost sure of it.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat in the reeds until the wasps went to bed, {player}, and we settled it.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a bad feeling in a hive spreads fast, mijo.",
-     "trust": 2
-    },
-    {
-     "text": "Who gave way?",
-     "reply": "Me, slowly, then them, quicker. That's usually how it goes.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
