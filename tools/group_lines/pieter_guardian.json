@@ -1,279 +1,304 @@
 {
- "voice": "pieter_guardian.voice.md",
- "arc": {
-  "shape": "thaw",
-  "alt": "fray"
- },
- "lines": {
-  "g_roast": [
-   "Manne, twenty eight years on the docks, and I never filed a near miss report as long as that fight.",
-   "Jislaaik, that was a crane lift with no banksman, everyone waving and nobody watching the load."
-  ],
-  "g_fire_back": [
-   "Lovely, coming from a man who climbed a ladder holding a sword in each hand. I wrote it down, boet, I've got the form.",
-   "Ja, fair, that one got through. I'll note it under hazards I didn't see coming."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, manne. On the dock that's not an accident, that's a procedure.",
-   "That's going on the clipboard, under things I'll be saying at every briefing for a year."
-  ],
-  "g_peacemake": "Right, both of you, step back from the edge. Nobody's ever settled anything sensible two inches from a drop.",
-  "g_take_side": "Sorry, boet, but {name}'s got the right of it. I checked it twice.",
-  "g_left_out": "Carry on, manne. I'll stand over here and check the perimeter, like always.",
-  "g_include": "Come stand by me, boet. Nothing's falling on you here, I've checked.",
-  "g_bad_plan": "My plan, manne, is an exclusion zone. They read the sign, they go home, and on the dock that worked about half the time.",
-  "g_plan_yes": "Ja, that's sound. Straps tight, then we go.",
-  "g_plan_no": "Nee, not that one. There's no second point of contact in it, and I'm not signing it.",
-  "g_hype": "Right, manne, straps checked, positions known, nobody heroic. I take the hits, you do the clever bits, and we go on my count.",
-  "g_toast": "To you lot, manne, every one of you still on your feet. That's the only number I care about tonight.",
-  "g_cheers": "Gesondheid, manne, all of you. And somebody find me a rusk for the coffee in the morning.",
-  "g_quiet_line": "Well, that's another one for the report.",
-  "g_after_wipe": "Everybody stay down, don't move till I've counted. One, two, three, all here. Now check yourselves, then check the one next to you.",
-  "g_crew": "You're my shift now, manne. The ones I count at the end of every day, and I'd count you twice.",
-  "g_exasperated": "Jirre, manne, I said wait for the call! I said it slowly, I said it twice, and you all went in like it was knocking off time.",
-  "g_love_sharp": "You see the loose strap before it goes, {name}. I'd have made you a safety officer in a week.",
-  "g_love_kind": "You check on the quiet ones first, {name}. I was ten years on the dock before I learned to do that.",
-  "g_love_funny": "You make me laugh on a bad shift, {name}, and that's harder than it sounds. I'm told I'm a tough audience.",
-  "g_love_brave": "You'd stand in front if I wasn't there, {name}. Please don't, but I see it.",
-  "g_love_steady": "Never in a hurry, {name}. Men in a hurry are what I spent my life writing reports about.",
-  "g_love_clever": "You read a plan like a load chart, {name}. You see where it's going to tip before anybody's lifted it.",
-  "g_love_honest": "You tell me straight, {name}, every time. Twenty eight years of men swearing the harness was on, and you've never once fibbed to me.",
-  "g_love_quiet": "A whole shift beside you, {name}, nothing happening and nobody talking. Lekker, the best kind of shift.",
-  "g_love_fierce": "Once you've decided to hold something, {name}, you hold it. I'd clip a harness to you.",
-  "g_love_warm": "You're like a braai on a Sunday, {name}, everybody drifts toward you and nobody wants to leave.",
-  "g_loved": [
-   "Ja, well, thank you. Now go check your straps before I get sentimental.",
-   "Eish, that's kind, boet. I'll put it on the clipboard, under good things, a very short list."
-  ],
-  "g_hate_sharp": "You don't have to cut people that hard, {name}. A calm warning gets heard too, I promise you.",
-  "g_hate_kind": "I'm fine, boet, it's a bruise. A crane hook did worse to me in ninety seven. Go fuss over someone bleeding.",
-  "g_hate_funny": "Not now, {name}. Jokes after the lift, never during.",
-  "g_hate_brave": "You keep running in ahead of me, {name}. I'm the one wearing the armour, boet, so let the armour go first.",
-  "g_hate_steady": "Sometimes you go on a good enough plan, {name}. Standing still under a load gets people hurt too.",
-  "g_hate_clever": "You're explaining risk to me, {name}? Twenty eight years on the docks, boet, so sit down and listen for once.",
-  "g_hate_honest": "Ja, I know I'm tedious, {name}, you've said. Tedious is how everybody goes home.",
-  "g_hate_quiet": "Say something, {name}. A loose strap nobody reports is how small things turn into funerals.",
-  "g_hate_fierce": "It's not a race, {name}. Nobody ever got a medal for being first under the load.",
-  "g_hate_warm": "All that cheer, {name}, and I can't hear the rope creaking.",
-  "g_respect": "You and me don't see eye to eye, {name}, never have. But you held your position when I needed it held, and I write that down.",
-  "g_call_out": "That one's on you, {name}. You stepped out of position and I had to move to cover it.",
-  "g_stung": "Ja, that one landed. I'll go check the perimeter.",
-  "g_concede": "Your call was the right one, {name}, and I argued it. I went over it last night, and I was wrong.",
-  "g_nod": "Dankie, boet, and you. Now let me see your buckle.",
-  "g_callback_save": "The day you pulled me up, {name}, I'd gone down under a hit meant for someone else. You got him and me out together. I keep that number too.",
-  "g_callback_clutch": "Two left upright at the end, {name}, you and me, and nobody did anything stupid. That's textbook, boet.",
-  "g_callback_callout": "After you had a go at me, {name}, I rewrote the whole briefing. It's better now, and that stays between us.",
-  "g_former_rivals": "First day on the road, {name}, I filed you under men in a hurry. I've revised the report.",
-  "g_changed": "I let somebody check my straps today, manne. Twenty eight years, nobody's checked mine. Felt strange, and quite nice.",
-  "g_unguarded": [
-   "Just us, so ja. Every night I count you lot, and every night I'm waiting for the number to come up short.",
-   "Between us, I've submitted my rules to the foreman four seasons running, boet. He's never read past the first page."
-  ],
-  "g_clipped": "Ja, fine, noted.",
-  "g_noticed_open": "Lekker, a proper story with a start and an end. Go on, tell another, I'm listening.",
-  "arg_ask": [
-   "{player}, you've heard both sides. Make the call, and we'll both sign it.",
-   "Let {player} decide, manne, and whoever's wrong does the gear checks tomorrow."
-  ],
-  "arg_backed_me": "Dankie, boet, I thought so, and now it's in writing.",
-  "arg_backed_them": "Ja, fair enough. I'll revise my position.",
-  "arg_stayed_out": "That's sensible, that is. Never stand between two men arguing about a rule.",
-  "arg_always_their_side": "You've picked their side every single argument, {player}. I keep a log of these things, you know.",
-  "arg_wallflower": "Nobody's choosing, then? Fine, I'll choose, safely, and you'll all thank me in ten years.",
-  "arg_reject": "Nee, sorry, I'm not signing that one.",
-  "arg_grumble": "Fine, I'll leave it, but it's going in my notes.",
-  "arg_settled": "Sorted, nobody shouting, nobody hurt, lekker.",
-  "seen_listens": "You hear a man out to the end, {player}. It's the only way to catch the warning nobody shouts.",
-  "seen_truth": "You tell people the bad news plainly, {player}, before it's too late. That's the most underrated skill there is.",
-  "seen_jokes": "You get frightened people laughing, {player}, and they stop rushing. Twenty eight years, and I never could.",
-  "seen_stays_out": "You keep clear of the rows, {player}, like a man keeps clear of a swinging load.",
-  "seen_biased": "You favour one of them, {player}, whenever the loot's split, and the rest have stopped asking. On a dock that's when people stop reporting things.",
-  "seen_harsh": "You're harder on people than you know, {player}, and a few are carrying it like a bad load.",
-  "seed_right": "After the wipe you told me something, {player}, and I filed it under wrong. A week later it was right, to the letter.",
-  "seed_remember": "What you told me comes round on every night check, {player}. I'm still turning it over.",
-  "seed_wrong": "I tried it your way, boet, properly. It didn't hold, so it's my own procedure again.",
-  "talk_aftermath_near_death": "A minute, {player}. That one came close. Closer than I let things come, as a rule.",
-  "talk_aftermath_wipe": "The whole party down, {player}, every last one of us. I keep writing the incident report in my head, and I can't find the line where I'd have stopped it.",
-  "talk_aftermath_blame_self": "I wasn't in front of {name} when it came, {player}. I was out of position. That's my job, and I didn't do it.",
-  "talk_aftermath_first_clear": "Everybody home, {player}, the whole lot, and I counted twice. Lekker, that's the job done right.",
-  "talk_development": "A question, {player}. Somebody thanked me today for checking their straps, and I didn't say sign here. I said pleasure. What's that about, then?",
-  "talk_relationship_hard_on": "I barked at {name} today, {player}, tired mostly, and it came out like a reprimand.",
-  "talk_relationship_likes_me": "Be straight with me, {player}. Is {name} actually fond of me, or is it the clipboard they tolerate?",
-  "talk_relationship_acting_off": "Watch {name} for me, boet. Quiet, slow in the mornings, not eating, and something's come loose.",
-  "talk_relationship_respect_hate": "{name} and me will never braai together, {player}. But in a fight they're always exactly where they said they'd be.",
-  "talk_confrontation_favour": "A word, {player}. {name} is always first in the queue for gear, and the rest are noticing. A team that notices stops reporting.",
-  "talk_confrontation_dislike": "There's friction between {name} and me, {player}. I'm reporting it now, quietly, before it becomes an incident.",
-  "talk_confrontation_risks": "Too many bad pulls lately, {player}, one after another. I can take a lot of hits, boet, not all of them.",
-  "talk_confrontation_wrong": "I spoke badly of {name}, {player}, where people could hear. Let me put it right.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I stand in front and see everything coming, and you hardly ever ask.",
-  "talk_confrontation_decided": "My kit's gone over to {name}, {player}, and I was the last to hear. Ask first, and I'd have done the paperwork myself.",
-  "talk_lands_aftermath": "Ja, dankie, that helps a lot. I'll do the night check and sleep.",
-  "talk_lands_development": "Maybe so, ja. I'll sleep on it after the night check.",
-  "talk_lands_relationship": "You're right, boet. I'll find them, no clipboard, and we'll talk.",
-  "talk_lands_confrontation": "Good, then that's signed.",
-  "talk_shrug_aftermath": "Could look different on the morning check.",
-  "talk_shrug_development": "Could be, ja. These things take a few seasons.",
-  "talk_shrug_relationship": "Give them a season or two, boet. People settle, mostly.",
-  "talk_shrug_confrontation": "Fine, if you say so. I'll watch it from the front.",
-  "talk_stings_aftermath": "That was a cheap shot, {player}, tonight of all nights.",
-  "talk_stings_development": "So I'm just the tedious one with the clipboard to you. Ja, that's noted.",
-  "talk_stings_relationship": "That's unfair, and you know it.",
-  "talk_stings_confrontation": "Right, that's the end of the shift. I'll be on the perimeter.",
-  "talk_door_closed": "That's me done for tonight, boet. You'll find me checking the perimeter.",
-  "arc_cracks": "Somebody thanked me for checking their straps today, {player}, and I said pleasure, and I meant it. Usually I just say sign here.",
-  "arc_turn": "I tell everyone it's arithmetic, why I stand in front, {player}. A precaution costs less. It's not arithmetic. I just can't stand watching people I like get hurt, so there, it's said, don't make it a thing.",
-  "arc_become": "It was never arithmetic, manne. I stand in front because it's you lot behind me, and that's the only reason I've ever needed.",
-  "arc_failed": "Forget I said it, {player}. It's arithmetic, that's all. A precaution costs less. Don't read anything into it.",
-  "alt_turn": "Third time this week somebody's walked under a load I warned them about, {player}, and today I shouted, properly, the way my father never did. Twenty eight years and I never shouted at a man like that.",
-  "alt_become": "I still check everyone's straps, {player}, every morning. I just don't ask nicely any more, and I'm not sorry for it.",
-  "g_roast_after": "Manne, still the worst near miss report I've ever filed, and I'll take the hits for every one of you for the rest of my life.",
-  "g_after_wipe_after": "Everybody down, stay put while I count, and ja, all here, every one. You've no idea how much that number matters to me, and I'm telling you now.",
-  "g_toast_after": "To you lot, manne, not the arithmetic, you. Gesondheid to every one of you.",
-  "g_crew_after": "You're my shift, manne, and I'll put it in writing. I stand in front because I'm fond of you, and that's the rule now.",
-  "g_quiet_line_after": "Well, everybody's home, and that's enough.",
-  "g_loved_after": [
-   "Dankie, boet, I'll take that, and this time it doesn't go on the clipboard.",
-   "Ja, that's lovely. I'm fond of you too, there, it's said, check your straps."
-  ],
-  "g_roast_alt_after": "Manne, that was a disgrace, and I said so before we started, and nobody listened, as usual. Check your straps, now, all of you.",
-  "g_after_wipe_alt_after": "Down, all of you, and stay down till I say. I warned you. I'll count, and then we'll talk about it, and you won't like it.",
-  "g_toast_alt_after": "To you lot, manne, still breathing, no thanks to most of you. Gesondheid anyway, I suppose.",
-  "g_crew_alt_after": "You're still my shift, manne, and I'll still stand in front. I've just run out of patience for the ones who won't listen.",
-  "g_quiet_line_alt_after": "Well, I did say.",
-  "g_loved_alt_after": [
-   "Ja, dankie, now prove it, and check your straps without being told.",
-   "That's kind, boet. Kinder than I've been lately, I know."
-  ],
-  "lately_lean": "Said pleasure the other day when someone thanked him, and looked surprised at himself.",
-  "lately_lean_alt": "Has started raising his voice at the morning gear check.",
-  "lately_set": "Lets the gruffness slip now and then, around the party.",
-  "lately_set_alt": "Snaps at anyone who steps out of position, and doesn't apologise.",
-  "lately_done": "Still checks everyone's straps, and admits it's because he's fond of them.",
-  "lately_done_alt": "Still stands in front of everyone, and has run out of patience for the ones who don't listen.",
-  "lately_failed": "Insists it's only arithmetic, and won't hear another word."
- },
- "history": [
-  {
-   "id": "the_tedious_man",
-   "stage": 0,
-   "open": "Twenty eight years in port safety in Rotterdam, {player}. Harnesses, exclusion zones, and the unglamorous business of nobody dying today. They called me the most tedious man on the dock.",
-   "options": [
-    {
-     "text": "Did they mind?",
-     "reply": "Some of them hated me, ja. Some of them are alive because of me and never knew it. I didn't mind either way.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "That's a good job.",
-     "reply": "It's the best job, boet. Nothing happens, all shift, and that's the win. Nobody throws you a parade for it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Most tedious? Prove it.",
-     "reply": "I once gave a forty minute briefing on ladders, the full forty. Two men fell asleep, and neither of them ever fell off a ladder.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "pieter_guardian.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "fray"
   },
-  {
-   "id": "the_groundsman_knife",
-   "stage": 1,
-   "open": "This knife was my father's, {player}. He was a safety officer at the mines outside Pretoria, and I went into the same line of work. I've carried it every day since.",
-   "options": [
-    {
-     "text": "What was he like?",
-     "reply": "Quiet and thorough. He walked every shaft himself before the shift went down, every morning, thirty years. I thought it was boring. Now I know it was love.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "He'd be proud.",
-     "reply": "He'd tell me my knots are lazy. Then he'd check them himself, twice, and say nothing. That was his proud.",
-     "trust": 2,
-     "impression": "protective"
-    },
-    {
-     "text": "A knife for a safety man?",
-     "reply": "For cutting a man out of a tangled line, boet. Best safety tool there is, if you keep it sharp.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Manne, twenty eight years on the docks, and I never filed a near miss report as long as that fight.",
+      "Jislaaik, that was a crane lift with no banksman, everyone waving and nobody watching the load."
+    ],
+    "g_fire_back": [
+      "Lovely, coming from a man who climbed a ladder holding a sword in each hand. I wrote it down, boet, I've got the form.",
+      "Ja, fair, that one got through. I'll note it under hazards I didn't see coming."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, manne. On the dock that's not an accident, that's a procedure.",
+      "That's going on the clipboard, under things I'll be saying at every briefing for a year."
+    ],
+    "g_peacemake": "Right, both of you, step back from the edge. Nobody's ever settled anything sensible two inches from a drop.",
+    "g_take_side": "Sorry, boet, but {name}'s got the right of it. I checked it twice.",
+    "g_left_out": "Carry on, manne. I'll stand over here and check the perimeter, like always.",
+    "g_include": "Come stand by me, boet. Nothing's falling on you here, I've checked.",
+    "g_bad_plan": "My plan, manne, is an exclusion zone. They read the sign, they go home, and on the dock that worked about half the time.",
+    "g_plan_yes": "Ja, that's sound. Straps tight, then we go.",
+    "g_plan_no": "Nee, not that one. There's no second point of contact in it, and I'm not signing it.",
+    "g_hype": "Right, manne, straps checked, positions known, nobody heroic. I take the hits, you do the clever bits, and we go on my count.",
+    "g_toast": "To you lot, manne, every one of you still on your feet. That's the only number I care about tonight.",
+    "g_cheers": "Gesondheid, manne, all of you. And somebody find me a rusk for the coffee in the morning.",
+    "g_quiet_line": "Well, that's another one for the report.",
+    "g_after_wipe": "Everybody stay down, don't move till I've counted. One, two, three, all here. Now check yourselves, then check the one next to you.",
+    "g_crew": "You're my shift now, manne. The ones I count at the end of every day, and I'd count you twice.",
+    "g_exasperated": "Jirre, manne, I said wait for the call! I said it slowly, I said it twice, and you all went in like it was knocking off time.",
+    "g_love_sharp": "You see the loose strap before it goes, {name}. I'd have made you a safety officer in a week.",
+    "g_love_kind": "You check on the quiet ones first, {name}. I was ten years on the dock before I learned to do that.",
+    "g_love_funny": "You make me laugh on a bad shift, {name}, and that's harder than it sounds. I'm told I'm a tough audience.",
+    "g_love_brave": "You'd stand in front if I wasn't there, {name}. Please don't, but I see it.",
+    "g_love_steady": "Never in a hurry, {name}. Men in a hurry are what I spent my life writing reports about.",
+    "g_love_clever": "You read a plan like a load chart, {name}. You see where it's going to tip before anybody's lifted it.",
+    "g_love_honest": "You tell me straight, {name}, every time. Twenty eight years of men swearing the harness was on, and you've never once fibbed to me.",
+    "g_love_quiet": "A whole shift beside you, {name}, nothing happening and nobody talking. Lekker, the best kind of shift.",
+    "g_love_fierce": "Once you've decided to hold something, {name}, you hold it. I'd clip a harness to you.",
+    "g_love_warm": "You're like a braai on a Sunday, {name}, everybody drifts toward you and nobody wants to leave.",
+    "g_loved": [
+      "Ja, well, thank you. Now go check your straps before I get sentimental.",
+      "Eish, that's kind, boet. I'll put it on the clipboard, under good things, a very short list."
+    ],
+    "g_hate_sharp": "You don't have to cut people that hard, {name}. A calm warning gets heard too, I promise you.",
+    "g_hate_kind": "I'm fine, boet, it's a bruise. A crane hook did worse to me in ninety seven. Go fuss over someone bleeding.",
+    "g_hate_funny": "Not now, {name}. Jokes after the lift, never during.",
+    "g_hate_brave": "You keep running in ahead of me, {name}. I'm the one wearing the armour, boet, so let the armour go first.",
+    "g_hate_steady": "Sometimes you go on a good enough plan, {name}. Standing still under a load gets people hurt too.",
+    "g_hate_clever": "You're explaining risk to me, {name}? Twenty eight years on the docks, boet, so sit down and listen for once.",
+    "g_hate_honest": "Ja, I know I'm tedious, {name}, you've said. Tedious is how everybody goes home.",
+    "g_hate_quiet": "Say something, {name}. A loose strap nobody reports is how small things turn into funerals.",
+    "g_hate_fierce": "It's not a race, {name}. Nobody ever got a medal for being first under the load.",
+    "g_hate_warm": "All that cheer, {name}, and I can't hear the rope creaking.",
+    "g_respect": "You and me don't see eye to eye, {name}, never have. But you held your position when I needed it held, and I write that down.",
+    "g_call_out": "That one's on you, {name}. You stepped out of position and I had to move to cover it.",
+    "g_stung": "Ja, that one landed. I'll go check the perimeter.",
+    "g_concede": "Your call was the right one, {name}, and I argued it. I went over it last night, and I was wrong.",
+    "g_nod": "Dankie, boet, and you. Now let me see your buckle.",
+    "g_callback_save": "The day you pulled me up, {name}, I'd gone down under a hit meant for someone else. You got him and me out together. I keep that number too.",
+    "g_callback_clutch": "Two left upright at the end, {name}, you and me, and nobody did anything stupid. That's textbook, boet.",
+    "g_callback_callout": "After you had a go at me, {name}, I rewrote the whole briefing. It's better now, and that stays between us.",
+    "g_former_rivals": "First day on the road, {name}, I filed you under men in a hurry. I've revised the report.",
+    "g_changed": "I let somebody check my straps today, manne. Twenty eight years, nobody's checked mine. Felt strange, and quite nice.",
+    "g_unguarded": [
+      "Just us, so ja. Every night I count you lot, and every night I'm waiting for the number to come up short.",
+      "Between us, I've submitted my rules to the foreman four seasons running, boet. He's never read past the first page."
+    ],
+    "g_clipped": "Ja, fine, noted.",
+    "g_noticed_open": "Lekker, a proper story with a start and an end. Go on, tell another, I'm listening.",
+    "arg_ask": [
+      "{player}, you've heard both sides. Make the call, and we'll both sign it.",
+      "Let {player} decide, manne, and whoever's wrong does the gear checks tomorrow."
+    ],
+    "arg_backed_me": "Dankie, boet, I thought so, and now it's in writing.",
+    "arg_backed_them": "Ja, fair enough. I'll revise my position.",
+    "arg_stayed_out": "That's sensible, that is. Never stand between two men arguing about a rule.",
+    "arg_always_their_side": "You've picked their side every single argument, {player}. I keep a log of these things, you know.",
+    "arg_wallflower": "Nobody's choosing, then? Fine, I'll choose, safely, and you'll all thank me in ten years.",
+    "arg_reject": "Nee, sorry, I'm not signing that one.",
+    "arg_grumble": "Fine, I'll leave it, but it's going in my notes.",
+    "arg_settled": "Sorted, nobody shouting, nobody hurt, lekker.",
+    "seen_listens": "You hear a man out to the end, {player}. It's the only way to catch the warning nobody shouts.",
+    "seen_truth": "You tell people the bad news plainly, {player}, before it's too late. That's the most underrated skill there is.",
+    "seen_jokes": "You get frightened people laughing, {player}, and they stop rushing. Twenty eight years, and I never could.",
+    "seen_stays_out": "You keep clear of the rows, {player}, like a man keeps clear of a swinging load.",
+    "seen_biased": "You favour one of them, {player}, whenever the loot's split, and the rest have stopped asking. On a dock that's when people stop reporting things.",
+    "seen_harsh": "You're harder on people than you know, {player}, and a few are carrying it like a bad load.",
+    "seed_right": "After the wipe you told me something, {player}, and I filed it under wrong. A week later it was right, to the letter.",
+    "seed_remember": "What you told me comes round on every night check, {player}. I'm still turning it over.",
+    "seed_wrong": "I tried it your way, boet, properly. It didn't hold, so it's my own procedure again.",
+    "talk_aftermath_near_death": "A minute, {player}. That one came close. Closer than I let things come, as a rule.",
+    "talk_aftermath_wipe": "The whole party down, {player}, every last one of us. I keep writing the incident report in my head, and I can't find the line where I'd have stopped it.",
+    "talk_aftermath_blame_self": "I wasn't in front of {name} when it came, {player}. I was out of position. That's my job, and I didn't do it.",
+    "talk_aftermath_first_clear": "Everybody home, {player}, the whole lot, and I counted twice. Lekker, that's the job done right.",
+    "talk_development": "A question, {player}. Somebody thanked me today for checking their straps, and I didn't say sign here. I said pleasure. What's that about, then?",
+    "talk_relationship_hard_on": "I barked at {name} today, {player}, tired mostly, and it came out like a reprimand.",
+    "talk_relationship_likes_me": "Be straight with me, {player}. Is {name} actually fond of me, or is it the clipboard they tolerate?",
+    "talk_relationship_acting_off": "Watch {name} for me, boet. Quiet, slow in the mornings, not eating, and something's come loose.",
+    "talk_relationship_respect_hate": "{name} and me will never braai together, {player}. But in a fight they're always exactly where they said they'd be.",
+    "talk_confrontation_favour": "A word, {player}. {name} is always first in the queue for gear, and the rest are noticing. A team that notices stops reporting.",
+    "talk_confrontation_dislike": "There's friction between {name} and me, {player}. I'm reporting it now, quietly, before it becomes an incident.",
+    "talk_confrontation_risks": "Too many bad pulls lately, {player}, one after another. I can take a lot of hits, boet, not all of them.",
+    "talk_confrontation_wrong": "I spoke badly of {name}, {player}, where people could hear. Let me put it right.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I stand in front and see everything coming, and you hardly ever ask.",
+    "talk_confrontation_decided": "My kit's gone over to {name}, {player}, and I was the last to hear. Ask first, and I'd have done the paperwork myself.",
+    "talk_lands_aftermath": "Ja, dankie, that helps a lot. I'll do the night check and sleep.",
+    "talk_lands_development": "Maybe so, ja. I'll sleep on it after the night check.",
+    "talk_lands_relationship": "You're right, boet. I'll find them, no clipboard, and we'll talk.",
+    "talk_lands_confrontation": "Good, then that's signed.",
+    "talk_shrug_aftermath": "Could look different on the morning check.",
+    "talk_shrug_development": "Could be, ja. These things take a few seasons.",
+    "talk_shrug_relationship": "Give them a season or two, boet. People settle, mostly.",
+    "talk_shrug_confrontation": "Fine, if you say so. I'll watch it from the front.",
+    "talk_stings_aftermath": "That was a cheap shot, {player}, tonight of all nights.",
+    "talk_stings_development": "So I'm just the tedious one with the clipboard to you. Ja, that's noted.",
+    "talk_stings_relationship": "That's unfair, and you know it.",
+    "talk_stings_confrontation": "Right, that's the end of the shift. I'll be on the perimeter.",
+    "talk_door_closed": "That's me done for tonight, boet. You'll find me checking the perimeter.",
+    "arc_cracks": "Somebody thanked me for checking their straps today, {player}, and I said pleasure, and I meant it. Usually I just say sign here.",
+    "arc_turn": "I tell everyone it's arithmetic, why I stand in front, {player}. A precaution costs less. It's not arithmetic. I just can't stand watching people I like get hurt, so there, it's said, don't make it a thing.",
+    "arc_become": "It was never arithmetic, manne. I stand in front because it's you lot behind me, and that's the only reason I've ever needed.",
+    "arc_failed": "Forget I said it, {player}. It's arithmetic, that's all. A precaution costs less. Don't read anything into it.",
+    "alt_turn": "Third time this week somebody's walked under a load I warned them about, {player}, and today I shouted, properly, the way my father never did. Twenty eight years and I never shouted at a man like that.",
+    "alt_become": "I still check everyone's straps, {player}, every morning. I just don't ask nicely any more, and I'm not sorry for it.",
+    "g_roast_after": "Manne, still the worst near miss report I've ever filed, and I'll take the hits for every one of you for the rest of my life.",
+    "g_after_wipe_after": "Everybody down, stay put while I count, and ja, all here, every one. You've no idea how much that number matters to me, and I'm telling you now.",
+    "g_toast_after": "To you lot, manne, not the arithmetic, you. Gesondheid to every one of you.",
+    "g_crew_after": "You're my shift, manne, and I'll put it in writing. I stand in front because I'm fond of you, and that's the rule now.",
+    "g_quiet_line_after": "Well, everybody's home, and that's enough.",
+    "g_loved_after": [
+      "Dankie, boet, I'll take that, and this time it doesn't go on the clipboard.",
+      "Ja, that's lovely. I'm fond of you too, there, it's said, check your straps."
+    ],
+    "g_roast_alt_after": "Manne, that was a disgrace, and I said so before we started, and nobody listened, as usual. Check your straps, now, all of you.",
+    "g_after_wipe_alt_after": "Down, all of you, and stay down till I say. I warned you. I'll count, and then we'll talk about it, and you won't like it.",
+    "g_toast_alt_after": "To you lot, manne, still breathing, no thanks to most of you. Gesondheid anyway, I suppose.",
+    "g_crew_alt_after": "You're still my shift, manne, and I'll still stand in front. I've just run out of patience for the ones who won't listen.",
+    "g_quiet_line_alt_after": "Well, I did say.",
+    "g_loved_alt_after": [
+      "Ja, dankie, now prove it, and check your straps without being told.",
+      "That's kind, boet. Kinder than I've been lately, I know."
+    ],
+    "lately_lean": "Said pleasure the other day when someone thanked him, and looked surprised at himself.",
+    "lately_lean_alt": "Has started raising his voice at the morning gear check.",
+    "lately_set": "Lets the gruffness slip now and then, around the party.",
+    "lately_set_alt": "Snaps at anyone who steps out of position, and doesn't apologise.",
+    "lately_done": "Still checks everyone's straps, and admits it's because he's fond of them.",
+    "lately_done_alt": "Still stands in front of everyone, and has run out of patience for the ones who don't listen.",
+    "lately_failed": "Insists it's only arithmetic, and won't hear another word.",
+    "talk_re_aftermath_comfort": "Ja, ta, but standing isn't the measure. Nobody should have fallen.",
+    "talk_re_aftermath_tough": "Ja, that's the rule. We write it up, fix it, and follow the procedure next time.",
+    "talk_re_aftermath_joke": "Jirre, not now, boet. Not funny near a drop.",
+    "talk_re_aftermath_honest": "Ja, the report goes like this. We skipped the two points of contact at the second room, and the rest followed.",
+    "talk_re_aftermath_listen": "Not much to add, boet. I'll check your straps while you sit.",
+    "talk_re_clear_comfort": "Ja, enjoying it, once I've counted everyone again.",
+    "talk_re_clear_tough": "Ja, lekker, exactly. One clean shift doesn't mean the next one is safe.",
+    "talk_re_clear_joke": "More loot means more weight, boet. I'll check the straps on it.",
+    "talk_re_clear_honest": "Ja, ta, but the whole crew followed procedure, not just me.",
+    "talk_re_clear_listen": "Everybody home, the whole lot, and I counted twice. That's the job done right, manne.",
+    "talk_re_development_comfort": "Ja, maybe so. I'll make a note.",
+    "talk_re_development_tough": "Ja, own it. Fair, I'll stop pretending it's arithmetic.",
+    "talk_re_development_joke": "The fire's the safest spot in camp, boet. That's a risk assessment, not a change.",
+    "talk_re_development_honest": "Like saying out loud that I care, and nobody laughing. Odd, boet, very odd.",
+    "talk_re_development_listen": "Ta for the time. Maybe I stand in front because I care, and I can say it now.",
+    "talk_re_relationship_comfort": "Ja, ta for that. Careful with {name}, then, two points of contact.",
+    "talk_re_relationship_tough": "You're right, boet. I'll find {name}, no clipboard, and we'll talk.",
+    "talk_re_relationship_joke": "That's almost funny, boet, I'll allow it.",
+    "talk_re_relationship_honest": "Ja, measured right, {name} and me.",
+    "talk_re_relationship_listen": "{name} takes shortcuts near the drop, boet, and I can't stop watching it.",
+    "talk_re_confrontation_comfort": "Ja, ta, that'll do.",
+    "talk_re_confrontation_tough": "Right, your call. That's the end of the shift.",
+    "talk_re_confrontation_joke": "That's almost funny. Ja, fine, I'll allow it.",
+    "talk_re_confrontation_honest": "Ja, that's honest, and I can work with it.",
+    "talk_re_confrontation_listen": "My view is that the rules apply to everyone, manne, no exceptions."
   },
-  {
-   "id": "anneke",
-   "stage": 2,
-   "open": "At twenty three I met a Dutch nurse on a working holiday in Pretoria, {player}, Anneke, and I followed her back to Rotterdam and never left. Two daughters, Lotte and Sanne, both grown.",
-   "options": [
+  "history": [
     {
-     "text": "You followed her across the world.",
-     "reply": "Ja, and it was the only time in my life I didn't do a risk assessment first. Best decision I ever made.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_tedious_man",
+      "stage": 0,
+      "open": "Twenty eight years in port safety in Rotterdam, {player}. Harnesses, exclusion zones, and the unglamorous business of nobody dying today. They called me the most tedious man on the dock.",
+      "options": [
+        {
+          "text": "Did they mind?",
+          "reply": "Some of them hated me, ja. Some of them are alive because of me and never knew it. I didn't mind either way.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "That's a good job.",
+          "reply": "It's the best job, boet. Nothing happens, all shift, and that's the win. Nobody throws you a parade for it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Most tedious? Prove it.",
+          "reply": "I once gave a forty minute briefing on ladders, the full forty. Two men fell asleep, and neither of them ever fell off a ladder.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "You'll find them.",
-     "reply": "Every list the Gadgetzan board puts up, boet, I read twice. I'd know Anneke's handwriting anywhere, and the girls shout louder than anyone.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_groundsman_knife",
+      "stage": 1,
+      "open": "This knife was my father's, {player}. He was a safety officer at the mines outside Pretoria, and I went into the same line of work. I've carried it every day since.",
+      "options": [
+        {
+          "text": "What was he like?",
+          "reply": "Quiet and thorough. He walked every shaft himself before the shift went down, every morning, thirty years. I thought it was boring. Now I know it was love.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "He'd be proud.",
+          "reply": "He'd tell me my knots are lazy. Then he'd check them himself, twice, and say nothing. That was his proud.",
+          "trust": 2,
+          "impression": "protective"
+        },
+        {
+          "text": "A knife for a safety man?",
+          "reply": "For cutting a man out of a tangled line, boet. Best safety tool there is, if you keep it sharp.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "What are the girls like?",
-     "reply": "Loud, stubborn, and they shout at the rugby louder than me. They learned it from me, which Anneke has never forgiven.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "anneke",
+      "stage": 2,
+      "open": "At twenty three I met a Dutch nurse on a working holiday in Pretoria, {player}, Anneke, and I followed her back to Rotterdam and never left. Two daughters, Lotte and Sanne, both grown.",
+      "options": [
+        {
+          "text": "You followed her across the world.",
+          "reply": "Ja, and it was the only time in my life I didn't do a risk assessment first. Best decision I ever made.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You'll find them.",
+          "reply": "Every list the Gadgetzan board puts up, boet, I read twice. I'd know Anneke's handwriting anywhere, and the girls shout louder than anyone.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "What are the girls like?",
+          "reply": "Loud, stubborn, and they shout at the rugby louder than me. They learned it from me, which Anneke has never forgiven.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "We're friends, so I'll say it, boet. I keep a number. Men I pulled out. I don't say the other number, the ones I didn't. There are some. I remember every name.",
+      "options": [
+        {
+          "text": "You did what you could.",
+          "reply": "Ja, I did, mostly. It's the mostly that keeps me on the night checks.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me one name.",
+          "reply": "Maybe one night, by the fire, not now. But thank you for asking, because nobody does.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. On the dock that means I check your harness last, after everyone else, so I take the longest over it.",
+      "options": [
+        {
+          "text": "I'll check yours.",
+          "reply": "Nobody's checked mine in twenty eight years. Ja, all right, go on, then.",
+          "trust": 3
+        },
+        {
+          "text": "I'll always wear the harness.",
+          "reply": "That's all I ever wanted from anyone, boet. You've no idea.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I have squared it, {player}. Signed and filed.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Ja, it's done. Bad feeling on a team is a hazard like any other.",
+          "trust": 2
+        },
+        {
+          "text": "Who gave in first?",
+          "reply": "Me, I'm stubborn, not stupid.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "We're friends, so I'll say it, boet. I keep a number. Men I pulled out. I don't say the other number, the ones I didn't. There are some. I remember every name.",
-   "options": [
-    {
-     "text": "You did what you could.",
-     "reply": "Ja, I did, mostly. It's the mostly that keeps me on the night checks.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me one name.",
-     "reply": "Maybe one night, by the fire, not now. But thank you for asking, because nobody does.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me. On the dock that means I check your harness last, after everyone else, so I take the longest over it.",
-   "options": [
-    {
-     "text": "I'll check yours.",
-     "reply": "Nobody's checked mine in twenty eight years. Ja, all right, go on, then.",
-     "trust": 3
-    },
-    {
-     "text": "I'll always wear the harness.",
-     "reply": "That's all I ever wanted from anyone, boet. You've no idea.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I have squared it, {player}. Signed and filed.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Ja, it's done. Bad feeling on a team is a hazard like any other.",
-     "trust": 2
-    },
-    {
-     "text": "Who gave in first?",
-     "reply": "Me, I'm stubborn, not stupid.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }

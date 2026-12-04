@@ -1,279 +1,304 @@
 {
- "voice": "rafael_tinker.voice.md",
- "arc": {
-  "shape": "rise",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "Bah, everyone, that was a crash! Three pilots on one line, nobody braking, and the drone went straight into the wall.",
-   "Tche, if that fight was a race, we'd have been disqualified on the first lap for flying into each other."
-  ],
-  "g_fire_back": [
-   "Says the one who tried to oil a construct with soup. I saw it, I've got a witness, and the construct's still sulking.",
-   "Okay, okay, that was good, beleza! I'll get you back at the next pit stop."
-  ],
-  "g_pile_on": [
-   "Same crash twice, everyone! Even my worst drone learned after the second wall.",
-   "Somebody write it on the workbench: check the route first, fly it second, tche!"
-  ],
-  "g_peacemake": "Ei, ei, both of you, power down. Sit, drink something, and tell me one at a time where the fault is. Every machine can be fixed if you stop hitting it.",
-  "g_take_side": "I listened to both, and {name} has it, tche. Sorry, but those are the specs.",
-  "g_left_out": "Go on, I'm fine. There's a broken construct over there that wants talking to.",
-  "g_include": "Sit down, come on, I'll show you how a gearbox works! It's very relaxing, and only a little bit greasy.",
-  "g_bad_plan": "My plan: I build a drone, the drone flies in, the drone explodes. Wait, the drone's me. Okay, maybe a different plan.",
-  "g_plan_yes": "Beleza, that's a proper race plan! Everyone has a line, nobody crosses, and I'll fly the drone over the top.",
-  "g_plan_no": "Bah, no, tche, that plan's got a loose wire right in the middle. It shorts out the moment we switch it on.",
-  "g_hype": "Okay, team, engines on! Stay on your line, watch the corners, and if the drone goes past your ear, don't swat it, vamos!",
-  "g_toast": "To all of you, the finest pit crew in two worlds, and the worst at reading manuals.",
-  "g_cheers": "Saude, everyone, saude! Bring me a proper chimarrao up here and you get a drone of your own.",
-  "g_quiet_line": "All systems running, everyone.",
-  "g_after_wipe": "Okay, okay, everyone still running? Nobody move too fast. We debrief like a race team, slowly, and then home on the route we came by.",
-  "g_crew": "You lot are my pit crew now, everyone. I'd let any of you touch my best drone, and I've never let anyone touch it.",
-  "g_exasperated": "Everyone, please, I said don't pull the lever! There was a sign! I drew the sign!",
-  "g_love_sharp": "That loose bolt, {name}, you found it first! That never happens. From now on you're chief engineer.",
-  "g_love_kind": "You carried that scholar's books when she dropped them, {name}, unasked, and that's lovely.",
-  "g_love_funny": "That joke was so bad I dropped my screwdriver, {name}. Brilliant, never stop.",
-  "g_love_brave": "You flew straight at it when the rest of us braked, {name}! Stupid, completely stupid, and amazing.",
-  "g_love_steady": "Steady hands, {name}, steady at the worst moment. I'd let you solder anything.",
-  "g_love_clever": "You worked out how that construct moved before I'd opened it, {name}. Bah, I'm jealous.",
-  "g_love_honest": "You told me straight I was showing off, {name}. I was, my little sister does that every week.",
-  "g_love_quiet": "Sitting at the workbench with you, {name}, both of us silent, is the best part of my day.",
-  "g_love_fierce": "That thing went for my drone, {name}, and you got in the way. Valeu, tche, she's my baby.",
-  "g_love_warm": "You're like a churrasco on a Sunday in Porto Alegre, {name}. Everyone's happy when you're around.",
-  "g_loved": [
-   "Bah, stop, my face is going red! Don't look at me, look at the drone.",
-   "Valeu, tche, that's really kind. That goes in my toolbox."
-  ],
-  "g_hate_sharp": "Calma, {name}, calma. You shout at a nervous pilot, they crash.",
-  "g_hate_kind": "A scratch, a propeller did worse once. Somebody's really hurt over there, help them.",
-  "g_hate_funny": "Not now, {name}, I've got a wire in my teeth.",
-  "g_hate_brave": "You keep flying in with no guard, {name}, and I keep fixing what's left of you.",
-  "g_hate_steady": "Sometimes you just switch it on, {name}! Staring at it won't make it work.",
-  "g_hate_clever": "Gearboxes, {name}, since I was six I've been taking them apart.",
-  "g_hate_honest": "Heard it once, {name}. No need to broadcast it on every channel.",
-  "g_hate_quiet": "Say something, {name}, por favor. I can't fix a fault nobody reports.",
-  "g_hate_fierce": "Calm down, {name}. You hit a machine when you're angry, it stays broken.",
-  "g_hate_warm": "After, {name}, I promise. Right now I'm holding a spring.",
-  "g_respect": "We run on different fuel, {name}, no problem. But you kept the team flying today when it was bad, and I respect that.",
-  "g_call_out": "That one was yours, {name}. You pulled the lever after I said not to.",
-  "g_stung": "Okay, fair, I deserved that one. I was watching the drone and not the room.",
-  "g_concede": "I took it apart in my head, {name}, and you had it. My mistake, out loud, and my sister would pay to hear it.",
-  "g_nod": "Valeu, tche, now give me that hand, and don't wiggle.",
-  "g_callback_save": "When that construct had me pinned, {name}, you yanked me out by my belt. I lost a spanner and kept my head, good trade.",
-  "g_callback_clutch": "At the end it was you and me holding the line, {name}, the drone flying circles over us, and we made it. Best race I've ever run.",
-  "g_callback_callout": "You said I build things so nobody notices I'm frightened, {name}. I was angry until the next morning. Then I put the screwdriver down, and you were right.",
-  "g_former_rivals": "In my head you were somebody who'd kick a broken machine, {name}. You fix them better than I do, desculpa.",
-  "g_changed": "A scholar asked me to explain how I fixed the lift today, everyone, in front of the whole college. They took notes. Notes, on me!",
-  "g_unguarded": [
-   "Between us, every drone I ever built crashed. Every single one. I rebuilt them all, because what else are you going to do?",
-   "My little sister Bia thinks she's the clever one. She's probably right. I'd never tell her, though, not in a million years."
-  ],
-  "g_clipped": "Okay, fine, your call.",
-  "g_noticed_open": "Bah, I've been talking without a screwdriver in my hand for ten minutes. That's a record.",
-  "arg_ask": [
-   "Two sets of specs, {player}, and you've seen both. Which one's right?",
-   "Settle it, {player}, por favor, before we both start sulking like broken drones."
-  ],
-  "arg_backed_me": "Valeu, {player}, I knew it, and now the team boss says so too.",
-  "arg_backed_them": "Okay, okay, fair. Back to the drawing board, then.",
-  "arg_stayed_out": "Smart, keeping clear. Two tinkers and one spanner is a war zone.",
-  "arg_always_their_side": "Their specs win once more, {player}? I'm just the spare parts box.",
-  "arg_wallflower": "No referee, fine, we flip a gear. Heads I'm right, tails I'm also right.",
-  "arg_reject": "No, sorry, tche, I won't do that. It'll blow up, and not in the fun way.",
-  "arg_grumble": "Fine, dropped, I'll grumble about it in Portuguese.",
-  "arg_settled": "Beleza, it's settled, who's hungry?",
-  "seen_listens": "I explain everything, {player}, every bolt, and you still let me finish, that's rare.",
-  "seen_truth": "When something's broken you say so straight, {player}, and nobody feels stupid. Good engineers do that.",
-  "seen_jokes": "Every nasty ruin, you joke first, {player}, and everyone breathes. That's usually my job. You're better at it.",
-  "seen_stays_out": "Little squabbles you leave to cool, {player}, like an engine after a race.",
-  "seen_biased": "One name always on the starting grid first with you, {player}. The rest of the team notices, believe me.",
-  "seen_harsh": "That was really hard, {player}. People with shaky hands make worse mistakes.",
-  "seed_right": "You told me to show the scholars my work, {player}, properly, not hide it in the attic. I did, they want me to teach a class.",
-  "seed_remember": "Trust my own hands, you told me, {player}. It's stuck on my workbench now.",
-  "seed_wrong": "Your way, {player}, waiting for the scholars to approve the repair, I tried it. A week of waiting, and the lift fell. From now on I just fix things.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. That was close. For a second I thought I'd crashed for real.",
-  "talk_aftermath_wipe": "The whole team down, {player}. I keep replaying it like a crash video, and I can't find the fault.",
-  "talk_aftermath_blame_self": "I was flying the drone, {player}, not watching. That hit on {name} should have been mine.",
-  "talk_aftermath_first_clear": "Clean lap, {player}, nobody hurt, nothing broken! Hug incoming, grease and all.",
-  "talk_development": "Can I run something past you, {player}? Lately the scholars ask me how things work. Is that real, or are they being polite?",
-  "talk_relationship_hard_on": "I snapped at {name} at the workbench, {player}, over a spring. It wasn't worth it. I'll tell them.",
-  "talk_relationship_likes_me": "Straight up, {player}. Is {name} my friend, or a customer for free repairs?",
-  "talk_relationship_acting_off": "Keep an eye on {name}, {player}. Quiet, like an engine about to stall.",
-  "talk_relationship_respect_hate": "{name} and me will never be mates, {player}. But they kept the team flying, and I respect that.",
-  "talk_confrontation_favour": "{name} always starts on pole with you, {player}. Not jealous, tche. The team's noticed.",
-  "talk_confrontation_dislike": "{name} and me run on different voltages, {player}. Warning you now, before something shorts.",
-  "talk_confrontation_risks": "We keep flying in without checking the route, {player}. I can fix a lot, but not people.",
-  "talk_confrontation_wrong": "I said something nasty about {name} at the fire, {player}, with everybody there. I'll fix it with everybody there.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say don't pull the lever, and you pull the lever.",
-  "talk_confrontation_decided": "A scholar mentioned the new gauntlet belongs to {name} now, {player}. You tell the tinker first, tche.",
-  "talk_lands_aftermath": "Valeu, {player}, it helps. Sleep now, at the workbench probably.",
-  "talk_lands_development": "Bah, maybe, maybe I'm actually good at this.",
-  "talk_lands_relationship": "You're right, tche. Off I go, right now, to find them.",
-  "talk_lands_confrontation": "Okay, fair, that's fixed, then.",
-  "talk_shrug_aftermath": "Maybe it'll make sense in the morning.",
-  "talk_shrug_development": "Maybe, maybe not, tche. Time will tell.",
-  "talk_shrug_relationship": "They'll come round. People usually do, tche.",
-  "talk_shrug_confrontation": "Your call, tche. My eyes stay on it.",
-  "talk_stings_aftermath": "Bah, {player}, not tonight. That was low.",
-  "talk_stings_development": "So I'm just the guy with the screwdriver, okay.",
-  "talk_stings_relationship": "Low blow, {player}, and you know it.",
-  "talk_stings_confrontation": "Pronto, done for the night. Find me in the attic.",
-  "talk_door_closed": "Not now, sorry, tche. I've got a construct in pieces on the floor.",
-  "arc_cracks": "A young scholar asked me today how I'd fixed the stair lift, {player}, and wrote down every word. Nobody's ever written down anything I said. My hands didn't know where to go.",
-  "arc_turn": "I've always felt like the boy from the phone stall, {player}, pretending to be an engineer. But I've fixed things up here the scholars said couldn't be fixed. Maybe I'm not pretending. Maybe I'm just good.",
-  "arc_become": "They've put my name over a workshop door in Lowstair, everyone, a real one, in brass! Bia would die. I've got three apprentices, and they all call me mestre, mestre!",
-  "arc_failed": "I'll keep fixing things in the attic, {player}. Fixing is the thing I'm sure of.",
-  "alt_turn": "I keep building things to send home, {player}. A drone that flies forever, a radio that reaches anywhere. None of them reach Porto Alegre. I keep building them anyway.",
-  "alt_become": "I'm still in the attic, everyone, every night, building the next thing that might reach home. I don't really go out much. There's always one more part to try.",
-  "g_roast_after": "Bah, everyone, that was a crash, and you all ignored the mestre! Sit down, debrief, now.",
-  "g_after_wipe_after": "Okay, everyone still running? Slowly now, we debrief, we fix it, and we fly again. I've got apprentices who do this better than you.",
-  "g_toast_after": "To all of you, my pit crew, and to my workshop, with my name over the door in brass.",
-  "g_crew_after": "You're my pit crew, everyone, and you get a key to the workshop. The apprentices don't even get a key.",
-  "g_quiet_line_after": "All systems running, and the workshop's open tomorrow.",
-  "g_loved_after": [
-   "Bah, stop it! I'm telling the apprentices you said that.",
-   "Valeu, tche, that goes on the workshop wall."
-  ],
-  "g_roast_alt_after": "Bad, everyone, really bad. Never mind, tonight I'll build something better.",
-  "g_after_wipe_alt_after": "Okay, up, slowly. I'll fix it later. I'm always fixing something.",
-  "g_toast_alt_after": "To all of you. And to the radio, which nearly worked yesterday.",
-  "g_crew_alt_after": "You're my pit crew, everyone. Come up to the attic sometime, I'm building something that might reach home.",
-  "g_quiet_line_alt_after": "Still not reaching.",
-  "g_loved_alt_after": [
-   "Valeu, that's kind.",
-   "Thanks, tche, sorry, I'm thinking about an antenna."
-  ],
-  "lately_lean": "Has been seen explaining his repairs to the young scholars, slowly.",
-  "lately_lean_alt": "Spends his nights in the attic building something to reach home.",
-  "lately_set": "The scholars ask him how things work, and he answers.",
-  "lately_set_alt": "Talks about Porto Alegre more and more.",
-  "lately_done": "Has a workshop with his name over the door, and apprentices who call him mestre.",
-  "lately_done_alt": "Still quick and cheerful, and always one part away from reaching home.",
-  "lately_failed": "Keeps fixing things in the attic, and says it's what he's good at."
- },
- "history": [
-  {
-   "id": "the_stall",
-   "stage": 0,
-   "open": "Eight years I fixed phones in a stall by the bus station in Porto Alegre, {player}. Cracked screens, dead batteries, phones dropped in the sea.",
-   "options": [
-    {
-     "text": "In the sea?",
-     "reply": "Once a man dropped his in a feijoada. Beans everywhere, I fixed it. It smelled like bacon forever.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Did you like it?",
-     "reply": "I loved it. Somebody walks in sad, and they walk out with their whole life working again.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What else did you build?",
-     "reply": "Racing drones, at night, in my mother's garage. I won a regional cup with one made of scrap.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "voice": "rafael_tinker.voice.md",
+  "arc": {
+    "shape": "rise",
+    "alt": "homesick"
   },
-  {
-   "id": "the_drones",
-   "stage": 1,
-   "open": "Every drone I ever built crashed, {player}, all of them, and I rebuilt each one faster.",
-   "options": [
-    {
-     "text": "Why keep going?",
-     "reply": "Because the crash tells you what was wrong. You can't learn that from a drone that never flies.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What was your best one?",
-     "reply": "A little green one called Chimarrao. She won the cup and crashed into the trophy table.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss racing?",
-     "reply": "Every day, the whine at full throttle, the goggles on, the whole world flying at you.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Bah, everyone, that was a crash! Three pilots on one line, nobody braking, and the drone went straight into the wall.",
+      "Tche, if that fight was a race, we'd have been disqualified on the first lap for flying into each other."
+    ],
+    "g_fire_back": [
+      "Says the one who tried to oil a construct with soup. I saw it, I've got a witness, and the construct's still sulking.",
+      "Okay, okay, that was good, beleza! I'll get you back at the next pit stop."
+    ],
+    "g_pile_on": [
+      "Same crash twice, everyone! Even my worst drone learned after the second wall.",
+      "Somebody write it on the workbench: check the route first, fly it second, tche!"
+    ],
+    "g_peacemake": "Ei, ei, both of you, power down. Sit, drink something, and tell me one at a time where the fault is. Every machine can be fixed if you stop hitting it.",
+    "g_take_side": "I listened to both, and {name} has it, tche. Sorry, but those are the specs.",
+    "g_left_out": "Go on, I'm fine. There's a broken construct over there that wants talking to.",
+    "g_include": "Sit down, come on, I'll show you how a gearbox works! It's very relaxing, and only a little bit greasy.",
+    "g_bad_plan": "My plan: I build a drone, the drone flies in, the drone explodes. Wait, the drone's me. Okay, maybe a different plan.",
+    "g_plan_yes": "Beleza, that's a proper race plan! Everyone has a line, nobody crosses, and I'll fly the drone over the top.",
+    "g_plan_no": "Bah, no, tche, that plan's got a loose wire right in the middle. It shorts out the moment we switch it on.",
+    "g_hype": "Okay, team, engines on! Stay on your line, watch the corners, and if the drone goes past your ear, don't swat it, vamos!",
+    "g_toast": "To all of you, the finest pit crew in two worlds, and the worst at reading manuals.",
+    "g_cheers": "Saude, everyone, saude! Bring me a proper chimarrao up here and you get a drone of your own.",
+    "g_quiet_line": "All systems running, everyone.",
+    "g_after_wipe": "Okay, okay, everyone still running? Nobody move too fast. We debrief like a race team, slowly, and then home on the route we came by.",
+    "g_crew": "You lot are my pit crew now, everyone. I'd let any of you touch my best drone, and I've never let anyone touch it.",
+    "g_exasperated": "Everyone, please, I said don't pull the lever! There was a sign! I drew the sign!",
+    "g_love_sharp": "That loose bolt, {name}, you found it first! That never happens. From now on you're chief engineer.",
+    "g_love_kind": "You carried that scholar's books when she dropped them, {name}, unasked, and that's lovely.",
+    "g_love_funny": "That joke was so bad I dropped my screwdriver, {name}. Brilliant, never stop.",
+    "g_love_brave": "You flew straight at it when the rest of us braked, {name}! Stupid, completely stupid, and amazing.",
+    "g_love_steady": "Steady hands, {name}, steady at the worst moment. I'd let you solder anything.",
+    "g_love_clever": "You worked out how that construct moved before I'd opened it, {name}. Bah, I'm jealous.",
+    "g_love_honest": "You told me straight I was showing off, {name}. I was, my little sister does that every week.",
+    "g_love_quiet": "Sitting at the workbench with you, {name}, both of us silent, is the best part of my day.",
+    "g_love_fierce": "That thing went for my drone, {name}, and you got in the way. Valeu, tche, she's my baby.",
+    "g_love_warm": "You're like a churrasco on a Sunday in Porto Alegre, {name}. Everyone's happy when you're around.",
+    "g_loved": [
+      "Bah, stop, my face is going red! Don't look at me, look at the drone.",
+      "Valeu, tche, that's really kind. That goes in my toolbox."
+    ],
+    "g_hate_sharp": "Calma, {name}, calma. You shout at a nervous pilot, they crash.",
+    "g_hate_kind": "A scratch, a propeller did worse once. Somebody's really hurt over there, help them.",
+    "g_hate_funny": "Not now, {name}, I've got a wire in my teeth.",
+    "g_hate_brave": "You keep flying in with no guard, {name}, and I keep fixing what's left of you.",
+    "g_hate_steady": "Sometimes you just switch it on, {name}! Staring at it won't make it work.",
+    "g_hate_clever": "Gearboxes, {name}, since I was six I've been taking them apart.",
+    "g_hate_honest": "Heard it once, {name}. No need to broadcast it on every channel.",
+    "g_hate_quiet": "Say something, {name}, por favor. I can't fix a fault nobody reports.",
+    "g_hate_fierce": "Calm down, {name}. You hit a machine when you're angry, it stays broken.",
+    "g_hate_warm": "After, {name}, I promise. Right now I'm holding a spring.",
+    "g_respect": "We run on different fuel, {name}, no problem. But you kept the team flying today when it was bad, and I respect that.",
+    "g_call_out": "That one was yours, {name}. You pulled the lever after I said not to.",
+    "g_stung": "Okay, fair, I deserved that one. I was watching the drone and not the room.",
+    "g_concede": "I took it apart in my head, {name}, and you had it. My mistake, out loud, and my sister would pay to hear it.",
+    "g_nod": "Valeu, tche, now give me that hand, and don't wiggle.",
+    "g_callback_save": "When that construct had me pinned, {name}, you yanked me out by my belt. I lost a spanner and kept my head, good trade.",
+    "g_callback_clutch": "At the end it was you and me holding the line, {name}, the drone flying circles over us, and we made it. Best race I've ever run.",
+    "g_callback_callout": "You said I build things so nobody notices I'm frightened, {name}. I was angry until the next morning. Then I put the screwdriver down, and you were right.",
+    "g_former_rivals": "In my head you were somebody who'd kick a broken machine, {name}. You fix them better than I do, desculpa.",
+    "g_changed": "A scholar asked me to explain how I fixed the lift today, everyone, in front of the whole college. They took notes. Notes, on me!",
+    "g_unguarded": [
+      "Between us, every drone I ever built crashed. Every single one. I rebuilt them all, because what else are you going to do?",
+      "My little sister Bia thinks she's the clever one. She's probably right. I'd never tell her, though, not in a million years."
+    ],
+    "g_clipped": "Okay, fine, your call.",
+    "g_noticed_open": "Bah, I've been talking without a screwdriver in my hand for ten minutes. That's a record.",
+    "arg_ask": [
+      "Two sets of specs, {player}, and you've seen both. Which one's right?",
+      "Settle it, {player}, por favor, before we both start sulking like broken drones."
+    ],
+    "arg_backed_me": "Valeu, {player}, I knew it, and now the team boss says so too.",
+    "arg_backed_them": "Okay, okay, fair. Back to the drawing board, then.",
+    "arg_stayed_out": "Smart, keeping clear. Two tinkers and one spanner is a war zone.",
+    "arg_always_their_side": "Their specs win once more, {player}? I'm just the spare parts box.",
+    "arg_wallflower": "No referee, fine, we flip a gear. Heads I'm right, tails I'm also right.",
+    "arg_reject": "No, sorry, tche, I won't do that. It'll blow up, and not in the fun way.",
+    "arg_grumble": "Fine, dropped, I'll grumble about it in Portuguese.",
+    "arg_settled": "Beleza, it's settled, who's hungry?",
+    "seen_listens": "I explain everything, {player}, every bolt, and you still let me finish, that's rare.",
+    "seen_truth": "When something's broken you say so straight, {player}, and nobody feels stupid. Good engineers do that.",
+    "seen_jokes": "Every nasty ruin, you joke first, {player}, and everyone breathes. That's usually my job. You're better at it.",
+    "seen_stays_out": "Little squabbles you leave to cool, {player}, like an engine after a race.",
+    "seen_biased": "One name always on the starting grid first with you, {player}. The rest of the team notices, believe me.",
+    "seen_harsh": "That was really hard, {player}. People with shaky hands make worse mistakes.",
+    "seed_right": "You told me to show the scholars my work, {player}, properly, not hide it in the attic. I did, they want me to teach a class.",
+    "seed_remember": "Trust my own hands, you told me, {player}. It's stuck on my workbench now.",
+    "seed_wrong": "Your way, {player}, waiting for the scholars to approve the repair, I tried it. A week of waiting, and the lift fell. From now on I just fix things.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. That was close. For a second I thought I'd crashed for real.",
+    "talk_aftermath_wipe": "The whole team down, {player}. I keep replaying it like a crash video, and I can't find the fault.",
+    "talk_aftermath_blame_self": "I was flying the drone, {player}, not watching. That hit on {name} should have been mine.",
+    "talk_aftermath_first_clear": "Clean lap, {player}, nobody hurt, nothing broken! Hug incoming, grease and all.",
+    "talk_development": "Can I run something past you, {player}? Lately the scholars ask me how things work. Is that real, or are they being polite?",
+    "talk_relationship_hard_on": "I snapped at {name} at the workbench, {player}, over a spring. It wasn't worth it. I'll tell them.",
+    "talk_relationship_likes_me": "Straight up, {player}. Is {name} my friend, or a customer for free repairs?",
+    "talk_relationship_acting_off": "Keep an eye on {name}, {player}. Quiet, like an engine about to stall.",
+    "talk_relationship_respect_hate": "{name} and me will never be mates, {player}. But they kept the team flying, and I respect that.",
+    "talk_confrontation_favour": "{name} always starts on pole with you, {player}. Not jealous, tche. The team's noticed.",
+    "talk_confrontation_dislike": "{name} and me run on different voltages, {player}. Warning you now, before something shorts.",
+    "talk_confrontation_risks": "We keep flying in without checking the route, {player}. I can fix a lot, but not people.",
+    "talk_confrontation_wrong": "I said something nasty about {name} at the fire, {player}, with everybody there. I'll fix it with everybody there.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say don't pull the lever, and you pull the lever.",
+    "talk_confrontation_decided": "A scholar mentioned the new gauntlet belongs to {name} now, {player}. You tell the tinker first, tche.",
+    "talk_lands_aftermath": "Valeu, {player}, it helps. Sleep now, at the workbench probably.",
+    "talk_lands_development": "Bah, maybe, maybe I'm actually good at this.",
+    "talk_lands_relationship": "You're right, tche. Off I go, right now, to find them.",
+    "talk_lands_confrontation": "Okay, fair, that's fixed, then.",
+    "talk_shrug_aftermath": "Maybe it'll make sense in the morning.",
+    "talk_shrug_development": "Maybe, maybe not, tche. Time will tell.",
+    "talk_shrug_relationship": "They'll come round. People usually do, tche.",
+    "talk_shrug_confrontation": "Your call, tche. My eyes stay on it.",
+    "talk_stings_aftermath": "Bah, {player}, not tonight. That was low.",
+    "talk_stings_development": "So I'm just the guy with the screwdriver, okay.",
+    "talk_stings_relationship": "Low blow, {player}, and you know it.",
+    "talk_stings_confrontation": "Pronto, done for the night. Find me in the attic.",
+    "talk_door_closed": "Not now, sorry, tche. I've got a construct in pieces on the floor.",
+    "arc_cracks": "A young scholar asked me today how I'd fixed the stair lift, {player}, and wrote down every word. Nobody's ever written down anything I said. My hands didn't know where to go.",
+    "arc_turn": "I've always felt like the boy from the phone stall, {player}, pretending to be an engineer. But I've fixed things up here the scholars said couldn't be fixed. Maybe I'm not pretending. Maybe I'm just good.",
+    "arc_become": "They've put my name over a workshop door in Lowstair, everyone, a real one, in brass! Bia would die. I've got three apprentices, and they all call me mestre, mestre!",
+    "arc_failed": "I'll keep fixing things in the attic, {player}. Fixing is the thing I'm sure of.",
+    "alt_turn": "I keep building things to send home, {player}. A drone that flies forever, a radio that reaches anywhere. None of them reach Porto Alegre. I keep building them anyway.",
+    "alt_become": "I'm still in the attic, everyone, every night, building the next thing that might reach home. I don't really go out much. There's always one more part to try.",
+    "g_roast_after": "Bah, everyone, that was a crash, and you all ignored the mestre! Sit down, debrief, now.",
+    "g_after_wipe_after": "Okay, everyone still running? Slowly now, we debrief, we fix it, and we fly again. I've got apprentices who do this better than you.",
+    "g_toast_after": "To all of you, my pit crew, and to my workshop, with my name over the door in brass.",
+    "g_crew_after": "You're my pit crew, everyone, and you get a key to the workshop. The apprentices don't even get a key.",
+    "g_quiet_line_after": "All systems running, and the workshop's open tomorrow.",
+    "g_loved_after": [
+      "Bah, stop it! I'm telling the apprentices you said that.",
+      "Valeu, tche, that goes on the workshop wall."
+    ],
+    "g_roast_alt_after": "Bad, everyone, really bad. Never mind, tonight I'll build something better.",
+    "g_after_wipe_alt_after": "Okay, up, slowly. I'll fix it later. I'm always fixing something.",
+    "g_toast_alt_after": "To all of you. And to the radio, which nearly worked yesterday.",
+    "g_crew_alt_after": "You're my pit crew, everyone. Come up to the attic sometime, I'm building something that might reach home.",
+    "g_quiet_line_alt_after": "Still not reaching.",
+    "g_loved_alt_after": [
+      "Valeu, that's kind.",
+      "Thanks, tche, sorry, I'm thinking about an antenna."
+    ],
+    "lately_lean": "Has been seen explaining his repairs to the young scholars, slowly.",
+    "lately_lean_alt": "Spends his nights in the attic building something to reach home.",
+    "lately_set": "The scholars ask him how things work, and he answers.",
+    "lately_set_alt": "Talks about Porto Alegre more and more.",
+    "lately_done": "Has a workshop with his name over the door, and apprentices who call him mestre.",
+    "lately_done_alt": "Still quick and cheerful, and always one part away from reaching home.",
+    "lately_failed": "Keeps fixing things in the attic, and says it's what he's good at.",
+    "talk_re_aftermath_comfort": "Valeu, tche, that helps! Everybody's still running, even if the props are bent.",
+    "talk_re_aftermath_tough": "Bah, you're right, pit crew! We rebuild faster and race again.",
+    "talk_re_aftermath_joke": "Ha, porra, that's good, tche! Okay, I'm laughing, crash and all.",
+    "talk_re_aftermath_honest": "I'll tell you, team. We all hit the second room at full throttle, and nobody checked the props first.",
+    "talk_re_aftermath_listen": "Valeu for sitting, tche. Let me take something apart, and we'll talk.",
+    "talk_re_clear_comfort": "Bah, I will! Churrasco for the whole pit crew, if anybody finds a grill.",
+    "talk_re_clear_tough": "Bah, you're right, tche! One clean lap doesn't win the cup.",
+    "talk_re_clear_joke": "Ha, extra loot, so I'll build a little drone to carry it!",
+    "talk_re_clear_honest": "Bah, tche, you're kind, but the whole pit crew did it.",
+    "talk_re_clear_listen": "That last turn, full speed, nobody crashing. Best lap of my life, tche!",
+    "talk_re_development_comfort": "Valeu, tche, what a thing to hear.",
+    "talk_re_development_tough": "Bah, you're right, own it! The phone stall boy is a mestre now.",
+    "talk_re_development_joke": "Ha, my solder heats up fastest by the fire, tche, I need the spot!",
+    "talk_re_development_honest": "Like a drone that finally flies straight after a hundred crashes. Beleza, tche, beleza.",
+    "talk_re_development_listen": "Valeu for the time. The mestre now, and not just the kid with the screwdriver.",
+    "talk_re_relationship_comfort": "Valeu for that, tche. I'll handle {name} like a brand new prop.",
+    "talk_re_relationship_tough": "You're right, tche. Off I go, right now, to find {name}.",
+    "talk_re_relationship_joke": "Ha, bah, that's good! I'm racing to tell {name} that one.",
+    "talk_re_relationship_honest": "Bah, that's {name} and me, you saw it clean.",
+    "talk_re_relationship_listen": "{name} keeps crashing the same way, tche, and won't let me look at the wiring.",
+    "talk_re_confrontation_comfort": "Valeu, tche, that's good to fix.",
+    "talk_re_confrontation_tough": "Bah, your call, pit boss. I'll be in the attic.",
+    "talk_re_confrontation_joke": "Ha, porra, you got me, tche!",
+    "talk_re_confrontation_honest": "Valeu, tche, that's honest, beleza.",
+    "talk_re_confrontation_listen": "My view is the whole pit crew gets credit, tche, not just the driver."
   },
-  {
-   "id": "vo_zuleica",
-   "stage": 2,
-   "open": "My grandmother raised me while my mother worked, {player}. Dona Zuleica, she used to leave a plate of feijoada covered on the stove for me, when I came home late from racing.",
-   "options": [
+  "history": [
     {
-     "text": "She sounds lovely.",
-     "reply": "She was everything. She called me her little engineer before I knew what an engineer was.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_stall",
+      "stage": 0,
+      "open": "Eight years I fixed phones in a stall by the bus station in Porto Alegre, {player}. Cracked screens, dead batteries, phones dropped in the sea.",
+      "options": [
+        {
+          "text": "In the sea?",
+          "reply": "Once a man dropped his in a feijoada. Beans everywhere, I fixed it. It smelled like bacon forever.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Did you like it?",
+          "reply": "I loved it. Somebody walks in sad, and they walk out with their whole life working again.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What else did you build?",
+          "reply": "Racing drones, at night, in my mother's garage. I won a regional cup with one made of scrap.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Do you think she's waiting?",
-     "reply": "I told her I'd be home for dinner the night the light came. I think about that plate a lot.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_drones",
+      "stage": 1,
+      "open": "Every drone I ever built crashed, {player}, all of them, and I rebuilt each one faster.",
+      "options": [
+        {
+          "text": "Why keep going?",
+          "reply": "Because the crash tells you what was wrong. You can't learn that from a drone that never flies.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What was your best one?",
+          "reply": "A little green one called Chimarrao. She won the cup and crashed into the trophy table.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss racing?",
+          "reply": "Every day, the whine at full throttle, the goggles on, the whole world flying at you.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Did she like the drones?",
-     "reply": "She hated them. She said they sounded like angry mosquitoes. She came to every race anyway.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "vo_zuleica",
+      "stage": 2,
+      "open": "My grandmother raised me while my mother worked, {player}. Dona Zuleica, she used to leave a plate of feijoada covered on the stove for me, when I came home late from racing.",
+      "options": [
+        {
+          "text": "She sounds lovely.",
+          "reply": "She was everything. She called me her little engineer before I knew what an engineer was.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Do you think she's waiting?",
+          "reply": "I told her I'd be home for dinner the night the light came. I think about that plate a lot.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Did she like the drones?",
+          "reply": "She hated them. She said they sounded like angry mosquitoes. She came to every race anyway.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "I never finished university, {player}. I was halfway through engineering when my family needed the money, so I left. I've felt like a fake ever since, every time somebody calls me an engineer.",
+      "options": [
+        {
+          "text": "You're not a fake.",
+          "reply": "Valeu, coming from you, I might even believe it.",
+          "trust": 3
+        },
+        {
+          "text": "Would you go back?",
+          "reply": "Maybe, but up here I've fixed things the scholars couldn't, and the paper matters less every day.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, tche. For a tinker that means you get a key to everything I build, and I'll fix anything of yours, any time, for free, forever.",
+      "options": [
+        {
+          "text": "And I'll always read the manual.",
+          "reply": "Bah, now you're just lying to make me happy. I love it.",
+          "trust": 3
+        },
+        {
+          "text": "Anything?",
+          "reply": "Anything, tche, armour, drones, broken hearts. Okay, maybe not hearts.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and me talked it through at the workbench, {player}. It's fixed now.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a grudge is like a loose wire, it shorts everything eventually.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a bit. Like most faults, there were two loose wires.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "I never finished university, {player}. I was halfway through engineering when my family needed the money, so I left. I've felt like a fake ever since, every time somebody calls me an engineer.",
-   "options": [
-    {
-     "text": "You're not a fake.",
-     "reply": "Valeu, coming from you, I might even believe it.",
-     "trust": 3
-    },
-    {
-     "text": "Would you go back?",
-     "reply": "Maybe, but up here I've fixed things the scholars couldn't, and the paper matters less every day.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, tche. For a tinker that means you get a key to everything I build, and I'll fix anything of yours, any time, for free, forever.",
-   "options": [
-    {
-     "text": "And I'll always read the manual.",
-     "reply": "Bah, now you're just lying to make me happy. I love it.",
-     "trust": 3
-    },
-    {
-     "text": "Anything?",
-     "reply": "Anything, tche, armour, drones, broken hearts. Okay, maybe not hearts.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and me talked it through at the workbench, {player}. It's fixed now.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a grudge is like a loose wire, it shorts everything eventually.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a bit. Like most faults, there were two loose wires.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
