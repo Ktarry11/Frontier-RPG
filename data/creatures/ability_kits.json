@@ -118538,6 +118538,759 @@
         "absorb": 468,
         "authored_mechanic": "shield"
       }
+    ],
+    "hidden_spectral_frostsaber": [
+      {
+        "name": "Ghost Claw",
+        "kind": "damage",
+        "amount": 222,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pounce From Nowhere",
+        "kind": "damage",
+        "amount": 333,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cold Breath",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_barrow_rider_shade": [
+      {
+        "name": "Rider's Glaive",
+        "kind": "damage",
+        "amount": 222,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Charge Down the Fang",
+        "kind": "damage",
+        "amount": 333,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Old Discipline",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_barrow_wisp": [
+      {
+        "name": "Grave Light",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Barrow Chill",
+        "kind": "dot",
+        "amount": 87,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Lead Astray",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -14,
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_snowbound_revenant": [
+      {
+        "name": "Ice Fist",
+        "kind": "damage",
+        "amount": 222,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Snowed Under",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "armor": -30
+        }
+      },
+      {
+        "name": "Packed Hard",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_shirra_first_of_the_sabers": [
+      {
+        "name": "First Claws",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Snow",
+        "kind": "damage",
+        "amount": 764,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Opened to the Cold",
+        "kind": "dot",
+        "amount": 221,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Eyes Like Frost",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26
+        }
+      },
+      {
+        "name": "The Pride Answers",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_ridercaptain_aelthir": [
+      {
+        "name": "Captain's Glaive",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ride Them Down",
+        "kind": "damage",
+        "amount": 523,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Every Rider at Once",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Line Holds",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      },
+      {
+        "name": "Last Charge",
+        "kind": "damage",
+        "amount": 844,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_katmai_brown_bear": [
+      {
+        "name": "Maul",
+        "kind": "damage",
+        "amount": 242,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swipe",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Autumn Fat",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_smoke_wraith": [
+      {
+        "name": "Choking Ash",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Ash in the Lungs",
+        "kind": "dot",
+        "amount": 104,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Smoke-Blind",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_fumarole_spirit": [
+      {
+        "name": "Scald",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Vent",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Sulphur Burn",
+        "kind": "dot",
+        "amount": 90,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      }
+    ],
+    "hidden_pumice_golem": [
+      {
+        "name": "Light Fist",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crumble",
+        "kind": "damage",
+        "amount": 322,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Glass-Hard Skin",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_smokegrey_wolf": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hamstring",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Pack Howl",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 26
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_old_foureighty": [
+      {
+        "name": "Paw the Size of a Shield",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sits on You",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Whole Falls",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "A Whole Summer of Salmon",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      },
+      {
+        "name": "Another Fish",
+        "kind": "heal",
+        "amount": 820,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_the_novarupta_dome": [
+      {
+        "name": "Lava Fist",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Ground Opens",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Pumice Rain",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Eruption",
+        "kind": "damage",
+        "amount": 533,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Cooling Crust",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "Nineteen-Twelve",
+        "kind": "damage",
+        "amount": 902,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_the_ashflow": [
+      {
+        "name": "Glowing Avalanche",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Burying Heat",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Buried Alive",
+        "kind": "dot",
+        "amount": 246,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 4
+      },
+      {
+        "name": "Can't Breathe",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "The Valley Fills",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_choir_wraith": [
+      {
+        "name": "Cold Note",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Harmony",
+        "kind": "damage",
+        "amount": 322,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Hold the Note",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_iceblade_sentinel": [
+      {
+        "name": "Blade-Edge",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shatter",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ringing Ice",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_rime_owl": [
+      {
+        "name": "Talon",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Silent Stoop",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hoot in the Still",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16
+        }
+      }
+    ],
+    "hidden_hoarfrost_wolf": [
+      {
+        "name": "Frost Bite",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hamstring",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Winter Howl",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 26
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_conductor": [
+      {
+        "name": "Baton",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Fortissimo",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Out of Tune",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -24,
+          "agility": -24
+        }
+      },
+      {
+        "name": "The Long Note",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Finale",
+        "kind": "damage",
+        "amount": 861,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_the_glaciers_hymn": [
+      {
+        "name": "Grinding Chord",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Every Voice at Once",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Frostbite",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "A Mile of Ice",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Hymn Ends",
+        "kind": "damage",
+        "amount": 902,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

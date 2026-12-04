@@ -39,7 +39,8 @@ in subzone tables at weight 0, one item from four, item level = the rare's level
 
 GATHERING is the 50s tier and nothing above it (Kyle: "this isnt a pure 60 zone so no end-game frontier nodes";
 tools/qa_gathering_legality.py holds it): icecap first, as Winterspring always had it, then dreamfoil, golden sansam,
-thorium and the frost woods.
+thorium and the frost woods. West (55-57) can't reach icecap yet
+(tools/retable_gathering_nodes.py), so it grows blindweed there instead.
 """
 import json
 import sys
@@ -352,8 +353,8 @@ POOLS = {
 
 #: gathering: the 50s tier only (not pure 60: no post-game material, tools/qa_gathering_legality.py), icecap first
 NODES = {
-    "winterspring_west": {"slots": 24, "active_percent": 0.42, "table": {
-        "herb_icecap": 4, "herb_dreamfoil": 3, "herb_golden_sansam": 2,
+    "winterspring_west": {"slots": 24, "active_percent": 0.42, "table": {      # icecap is past 55-57's reach
+        "herb_dreamfoil": 3, "herb_golden_sansam": 2, "herb_blindweed": 4,
         "ore_thorium": 4, "ore_truesilver": 2, "ore_ashen_steel": 2,
         "wood_frostheart_tree": 4, "wood_starleaf_tree": 2}},
     "winterspring_east": {"slots": 24, "active_percent": 0.42, "table": {

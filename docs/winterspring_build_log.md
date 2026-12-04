@@ -77,3 +77,9 @@ face-first into every wall, and not obvious either.
 ## Secrets (4 Dec 2026)
 
 - `tools/build_winterspring_secrets.py`: 14 hidden caches (three on each open map, two in Everlook). Taken only where the way in sits by something that draws the eye (a path that ends, a shore, a lone landmark), deepest first. Placed blind; counts only.
+
+## Hidden maps (4 Dec 2026)
+
+- Kyle: "maybe have 2 skull zones and 1 frontier zone in all of WS". Two skull maps and one frontier behind one of them (`tools/handbuilt_skull_zones.py`, `tools/build_hidden_content.py`, baked by `tools/bake_skull_zones.py`): THE COMB, THE HOURGLASS and THE BRANCHED GORGE. Each has a giver, three or four quests (elite for the bosses) and two or three bosses. Doors placed blind; where they are is never written down here.
+- The shapes, beside every hidden map already in the game: `docs/hidden_shapes_dec04.png` (names only).
+- Gathering: West's pool lost icecap to the level retable (55-57 can't reach it); `tools/build_winterspring_openworld.py` now says blindweed there so the two agree.
