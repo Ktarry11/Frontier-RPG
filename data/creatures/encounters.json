@@ -9584,6 +9584,162 @@
           }
         }
       }
+    },
+    "The Hollow Fangs": {
+      "open_zone": {
+        "name": "The Hollow Fangs",
+        "creatures": {
+          "Spectral Frostsaber": 2,
+          "Barrow Wisp": 2
+        }
+      },
+      "subzones": {
+        "The Spine": {
+          "name": "The Spine",
+          "creatures": {
+            "Barrow Rider Shade": 3,
+            "Spectral Frostsaber": 2
+          }
+        },
+        "The Westmost Fang": {
+          "name": "The Westmost Fang",
+          "creatures": {
+            "Spectral Frostsaber": 3,
+            "Snowbound Revenant": 1,
+            "Shirra, First of the Sabers": 0
+          }
+        },
+        "The Long Fang": {
+          "name": "The Long Fang",
+          "creatures": {
+            "Barrow Wisp": 3,
+            "Barrow Rider Shade": 2
+          }
+        },
+        "The Middle Fang": {
+          "name": "The Middle Fang",
+          "creatures": {
+            "Barrow Wisp": 2,
+            "Spectral Frostsaber": 2
+          }
+        },
+        "The Broken Fang": {
+          "name": "The Broken Fang",
+          "creatures": {
+            "Snowbound Revenant": 3,
+            "Barrow Wisp": 1
+          }
+        },
+        "The Eastmost Fang": {
+          "name": "The Eastmost Fang",
+          "creatures": {
+            "Snowbound Revenant": 2,
+            "Barrow Rider Shade": 2
+          }
+        },
+        "The Rider's Barrow": {
+          "name": "The Rider's Barrow",
+          "creatures": {
+            "Barrow Rider Shade": 3,
+            "Rider-Captain Aelthir": 0
+          }
+        }
+      }
+    },
+    "The Ten Thousand Smokes": {
+      "open_zone": {
+        "name": "The Ten Thousand Smokes",
+        "creatures": {
+          "Smoke Wraith": 2,
+          "Smoke-Grey Wolf": 2,
+          "Pumice Golem": 1
+        }
+      },
+      "subzones": {
+        "The Lethe Gorges": {
+          "name": "The Lethe Gorges",
+          "creatures": {
+            "Fumarole Spirit": 2,
+            "Smoke-Grey Wolf": 3
+          }
+        },
+        "Novarupta": {
+          "name": "Novarupta",
+          "creatures": {
+            "Pumice Golem": 3,
+            "Fumarole Spirit": 2,
+            "The Novarupta Dome": 0
+          }
+        },
+        "The Fumarole Fields": {
+          "name": "The Fumarole Fields",
+          "creatures": {
+            "Fumarole Spirit": 3,
+            "Smoke Wraith": 2,
+            "The Ash-Flow": 0
+          }
+        },
+        "Baked Mountain": {
+          "name": "Baked Mountain",
+          "creatures": {
+            "Pumice Golem": 2,
+            "Smoke-Grey Wolf": 2
+          }
+        },
+        "The Falls": {
+          "name": "The Falls",
+          "creatures": {
+            "Katmai Brown Bear": 4,
+            "Old Four-Eighty": 0
+          }
+        }
+      }
+    },
+    "The Singing Ice": {
+      "open_zone": {
+        "name": "The Singing Ice",
+        "creatures": {
+          "Hoarfrost Wolf": 2,
+          "Rime Owl": 2
+        }
+      },
+      "subzones": {
+        "The Choir": {
+          "name": "The Choir",
+          "creatures": {
+            "Choir Wraith": 3,
+            "Ice-Blade Sentinel": 2
+          }
+        },
+        "The Neck": {
+          "name": "The Neck",
+          "creatures": {
+            "Hoarfrost Wolf": 3
+          }
+        },
+        "The Still Wood": {
+          "name": "The Still Wood",
+          "creatures": {
+            "Rime Owl": 3,
+            "Hoarfrost Wolf": 2
+          }
+        },
+        "The Unthawed Lake": {
+          "name": "The Unthawed Lake",
+          "creatures": {
+            "Ice-Blade Sentinel": 2,
+            "Choir Wraith": 1,
+            "The Glacier's Hymn": 0
+          }
+        },
+        "The Conductor's Stand": {
+          "name": "The Conductor's Stand",
+          "creatures": {
+            "Choir Wraith": 3,
+            "The Conductor": 0
+          }
+        }
+      }
     }
   }
 }

@@ -58,6 +58,8 @@ ROADS = {
     "glacier":   ([(152, 136), (158, 116), (164, 96), (156, 72), (146, 52), (136, 36)], 2.8),
     # across the flats from the trapline to the slumps
     "flats":     ([(56, 100), (78, 96), (100, 94), (124, 92), (146, 92), (164, 96)], 2.4),
+    # an old track north off the flats toward the glacier's moraine, that stops at a lone block of ice
+    "moraine":   ([(124, 92), (118, 78), (110, 68), (107, 63)], 1.8),
     # the short spurs to the Deeps' doors
     "deeps_w":   ([(36, 150), (44, 148)], 2.2),
     "deeps_e":   ([(164, 150), (156, 148)], 2.2),
@@ -96,6 +98,9 @@ WOODS = [
     (24, 160, 6, 6, 0, 0.9), (178, 162, 6, 6, 0, 2.2),
 ]
 BELTS = []
+#: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear of trees, with its cover in front
+HIDDEN_DOOR = (104, 55)
+
 CLEARINGS = [
     (30, 168, 7, 8), (170, 168, 7, 8),          # the two ways in
     (44, 150, 7, 5), (156, 150, 7, 5),          # the Deeps' doors
@@ -103,6 +108,7 @@ CLEARINGS = [
     (44, 40, 9, 8),                             # the top of Frostsaber Rock
     (134, 34, 11, 7),                           # the glacier's foot
     (166, 90, 9, 8),                            # the slumps
+    (HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
 ]
 BLUEBELL_PATCHES = [(100, 100, 12, 6), (70, 108, 6, 4), (130, 100, 7, 4)]
 #: the rot coming up out of the Deeps' two doors
@@ -249,6 +255,7 @@ def dress(L):
     C = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=CE, **kw)         # noqa: E731
     B = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=BLD, **kw)        # noqa: E731
 
+    P_("ps_glacier_seracs", HIDDEN_DOOR[0], HIDDEN_DOOR[1] + 3, 7, solid="core", nudge=0)
     # ---- the two ways in
     C("ent_gate_snowpine", 30, 172, 7, solid=False, road_ok=True)
     C("ent_gate_snowpine", 170, 172, 7, solid=False, road_ok=True)

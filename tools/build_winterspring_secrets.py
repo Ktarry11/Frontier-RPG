@@ -96,6 +96,8 @@ def build():
         if len(hinted) < want:
             bad.append(f"{zone}: only {len(hinted)} readable spots for {want} caches")
         npcs = set(getattr(mod, "NPC_POSITIONS", {}).values())
+        if getattr(mod, "HIDDEN_DOOR", None):          # a hidden way in stands alone: nothing else near it
+            npcs.add(tuple(mod.HIDDEN_DOOR))
         taken = []
         for c in [(c, 40) for c in hinted] + [(c, 25) for c in hinted]:     # spread wide, then a little closer
             c, gap = c
@@ -104,7 +106,7 @@ def build():
             spot = tuple(c["spot"])
             if any(abs(spot[0] - t[0]) + abs(spot[1] - t[1]) < gap for t in taken):
                 continue
-            if any(abs(spot[0] - q[0]) <= 4 and abs(spot[1] - q[1]) <= 4 for q in npcs):
+            if any(abs(spot[0] - q[0]) <= 12 and abs(spot[1] - q[1]) <= 12 for q in npcs):
                 continue
             sid = reuse.pop(0) if reuse else f"cache_{(n := n + 1):03d}"
             k = c["kind"]

@@ -2612,14 +2612,14 @@
       "slots": 24,
       "active_percent": 0.42,
       "table": {
-        "herb_icecap": 4,
         "herb_dreamfoil": 3,
         "herb_golden_sansam": 2,
         "ore_thorium": 4,
         "ore_truesilver": 2,
         "ore_ashen_steel": 2,
         "wood_frostheart_tree": 4,
-        "wood_starleaf_tree": 2
+        "wood_starleaf_tree": 2,
+        "herb_blindweed": 4
       },
       "fishing": {
         "slots": 6,
@@ -2701,6 +2701,74 @@
           "fish_redgill": 2,
           "fish_winter_squid": 2,
           "fish_sunscale_salmon": 1
+        }
+      }
+    },
+    "hollow_fangs": {
+      "slots": 36,
+      "active_percent": 0.6699999999999999,
+      "table": {
+        "herb_icecap": 4,
+        "herb_dreamfoil": 3,
+        "herb_golden_sansam": 2,
+        "ore_thorium": 4,
+        "ore_truesilver": 2,
+        "ore_ashen_steel": 2,
+        "wood_frostheart_tree": 4,
+        "wood_starleaf_tree": 2
+      },
+      "fishing": {
+        "slots": 9,
+        "active_percent": 0.6,
+        "table": {
+          "fish_nightfin_snapper": 3,
+          "fish_redgill": 2,
+          "fish_winter_squid": 2,
+          "fish_sunscale_salmon": 1
+        }
+      }
+    },
+    "ten_thousand_smokes": {
+      "slots": 36,
+      "active_percent": 0.6699999999999999,
+      "table": {
+        "herb_icecap": 4,
+        "herb_dreamfoil": 3,
+        "herb_golden_sansam": 2,
+        "ore_thorium": 4,
+        "ore_truesilver": 2,
+        "ore_ashen_steel": 2,
+        "wood_frostheart_tree": 4,
+        "wood_starleaf_tree": 2
+      },
+      "fishing": {
+        "slots": 9,
+        "active_percent": 0.6,
+        "table": {
+          "fish_nightfin_snapper": 5,
+          "fish_winter_squid": 2,
+          "fish_sunscale_salmon": 1
+        }
+      }
+    },
+    "singing_ice": {
+      "slots": 36,
+      "active_percent": 0.6699999999999999,
+      "table": {
+        "herb_icecap": 5,
+        "herb_dreamfoil": 2,
+        "herb_black_lotus": 1,
+        "ore_thorium": 3,
+        "ore_ashen_steel": 3,
+        "ore_elementium": 1,
+        "wood_frostheart_tree": 4
+      },
+      "fishing": {
+        "slots": 9,
+        "active_percent": 0.6,
+        "table": {
+          "fish_sunscale_salmon": 6,
+          "fish_winter_squid": 2
         }
       }
     }
