@@ -43,9 +43,10 @@ DEADWIND, MOONGLADE, WINTERSPRING = "Ariden's Watch", "Moonglade", "Winterspring
 #: apothecaries' sample racks
 PINNED = {"taras_witchhunter": (34, 17), "wes_warrior": (89, 31), "mariana_priest": (21, 41),
           "neil_felsworn": (38, 55),
-          # Moonglade's two (tools/handbuilt_moonglade.py RECRUITS, 18 Nov 2026): Valentina on the north shore under
-          # the open sky, Faris in the reed beds below the Wakened's settlement
-          "valentina_starcaller": (84, 44), "faris_shaman": (44, 112)}
+          # Moonglade's (tools/handbuilt_moonglade.py RECRUITS, 18 Nov 2026): Valentina on the north shore under the open sky
+          "valentina_starcaller": (84, 44),
+          # Faris moved to the Stagnant Oasis's south shore at 18 (Kyle, 3 Dec 2026: "18 is good in stagnant oasis")
+          "faris_shaman": (204, 178)}
 
 #: id -> (name, spec, class, level, zone, gender, colour, row)
 ROSTER = {
@@ -56,7 +57,7 @@ ROSTER = {
     "neil_felsworn":        ("Neil Hartley", "felsworn_infernal", "Felsworn", 58, DEADWIND, "male", "#4FA83A", "back"),
     "cristobal_knight":     ("Cristóbal Muñoz", "knight_of_xoroth_hellfire", "Knight of Xoroth", 19, "Camp Taurajo", "male", "#C2401C", "front"),
     "valentina_starcaller": ("Valentina Soto", "starcaller_warden", "Starcaller", 58, MOONGLADE, "female", "#7F9BD6", "front"),
-    "faris_shaman":         ("Faris Al-Tamimi", "shaman_restoration", "Shaman", 58, MOONGLADE, "male", "#3C8DAD", "back"),
+    "faris_shaman":         ("Faris Al-Tamimi", "shaman_restoration", "Shaman", 18, "Northern Barrens", "male", "#3C8DAD", "back"),
     "iker_guardian":        ("Iker Etxeberria", "guardian_inspiration", "Guardian", 30, "Arathi West", "male", "#C8102E", "front"),
     "wade_barbarian":       ("Wade Lindgren", "barbarian_headhunting", "Barbarian", 58, WINTERSPRING, "male", "#9C7B55", "front"),
     "ximena_primalist":     ("Ximena Huamán", "primalist_mountain_king", "Primalist", 58, WINTERSPRING, "female", "#7D8A96", "front"),

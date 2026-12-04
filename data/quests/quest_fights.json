@@ -61,6 +61,216 @@
       "objective": "mq_hold_the_wall",
       "where": "the west gate of Eclipsed Taurajo"
     },
+    "wc_kolkar_landing": {
+      "zone": "Northern Barrens",
+      "at": [
+        232,
+        223
+      ],
+      "radius": 3,
+      "level": 15,
+      "scales": false,
+      "waves": [
+        [
+          "Southsea Brigand",
+          "Southsea Brigand"
+        ],
+        [
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ],
+        [
+          "Kolkar Raider",
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ]
+      ],
+      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
+      "between": [
+        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
+        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
+      ],
+      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
+      "objective": "wc_kolkar_landing",
+      "where": "the Southsea landing on the Merchant Coast",
+      "chain": "who_paid_the_kolkar"
+    },
+    "wc_porter_hall": {
+      "zone": "Arathi Central",
+      "at": [
+        42,
+        43
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ]
+      ],
+      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
+      "between": [
+        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
+        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
+      ],
+      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
+      "objective": "wc_porter_hall",
+      "where": "the crates in the lee of Boulderfist Hall",
+      "chain": "porter_forty_one"
+    },
+    "wc_crown_tithe": {
+      "zone": "The Coffer Ring",
+      "at": [
+        108,
+        161
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": false,
+      "waves": [
+        [
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ],
+        [
+          "Tithe Yard Legionary",
+          "Yard Gravity Binder"
+        ],
+        [
+          "Tithe Yard Inquisitor",
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ]
+      ],
+      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
+      "between": [
+        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
+        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
+      ],
+      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
+      "objective": "wc_crown_tithe",
+      "where": "the tally-master's desk in the Tithe Yards",
+      "chain": "crown_and_lance"
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        30,
+        153
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        43,
+        23
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        152,
+        94
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
     "rq_kesten_sorting_house": {
       "zone": "Eastern Tirisfal",
       "at": [
@@ -3358,38 +3568,38 @@
       "where": "the first camp's graves at Deadman's Crossing",
       "recruit": "wes_warrior"
     },
-    "rq_faris_falls": {
-      "zone": "North Felwood",
+    "rq_faris_spring": {
+      "zone": "Central Barrens",
       "at": [
-        105,
-        116
+        82,
+        193
       ],
       "radius": 3,
-      "level": 59,
+      "level": 19,
       "scales": true,
       "waves": [
         [
-          "Seepage Ooze",
-          "Seepage Ooze"
+          "Deviate Ooze",
+          "Deviate Adder"
         ],
         [
-          "Fel-Rotted Bear",
-          "Plaguefang Wolf"
+          "Fang Initiate",
+          "Deviate Python"
         ],
         [
-          "Seepage Ooze",
-          "Fel-Rotted Bear",
-          "Seepage Ooze"
+          "Deviate Ooze",
+          "Druid of the Fang",
+          "Deviate Adder"
         ]
       ],
-      "intro": "The stream runs down out of Felwood clean enough until Bloodvenom Falls, where it comes over the rocks green and thick. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a sick friend where it hurts. The ooze in the pool hears him too.",
+      "intro": "The water comes up out of the rock under the Wailing bluff, below Lushwater, and it comes up grey and thick and smelling of rot. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a sick friend where it hurts. The things living in the spring hear him too.",
       "between": [
         "Faris keeps you standing with the water itself, cool and steady, and he never stops talking to the spring, not once.",
-        "A rotted bear comes down the bank. Faris says, gently, that the water first, and the rest after, and calls the stream up around it."
+        "A robed figure comes out of the cave mouth with a snake at its heels. Faris says, gently, that the water comes first, and the rest after, and calls the spring up around it."
       ],
-      "won": "The falls are quiet. Faris walks into the pool up to his knees and stands there, talking, turning his grandfather's beads, for a long time. Slowly the water around him clears, and then the whole pool, and then the falls run clean down toward Moonglade.",
-      "objective": "rq_faris_falls",
-      "where": "the source at Bloodvenom Falls",
+      "won": "The spring is quiet. Faris walks into it up to his knees and stands there, talking, turning his grandfather's beads, for a long time. Slowly the water around him clears, and then the whole spring, and then the channel runs clean down toward Lushwater and on under the ground to every oasis in the Barrens.",
+      "objective": "rq_faris_spring",
+      "where": "the spring under the Wailing bluff",
       "recruit": "faris_shaman"
     },
     "rq_marisol_road": {
@@ -4612,216 +4822,6 @@
       "objective": "rq_tariq_weights",
       "where": "the rubble of the Golem Fields",
       "recruit": "tariq_bloodmage"
-    },
-    "wc_kolkar_landing": {
-      "zone": "Northern Barrens",
-      "at": [
-        232,
-        223
-      ],
-      "radius": 3,
-      "level": 15,
-      "scales": false,
-      "waves": [
-        [
-          "Southsea Brigand",
-          "Southsea Brigand"
-        ],
-        [
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ],
-        [
-          "Kolkar Raider",
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ]
-      ],
-      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
-      "between": [
-        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
-        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
-      ],
-      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
-      "objective": "wc_kolkar_landing",
-      "where": "the Southsea landing on the Merchant Coast",
-      "chain": "who_paid_the_kolkar"
-    },
-    "wc_porter_hall": {
-      "zone": "Arathi Central",
-      "at": [
-        42,
-        43
-      ],
-      "radius": 3,
-      "level": 36,
-      "scales": false,
-      "waves": [
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ]
-      ],
-      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
-      "between": [
-        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
-        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
-      ],
-      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
-      "objective": "wc_porter_hall",
-      "where": "the crates in the lee of Boulderfist Hall",
-      "chain": "porter_forty_one"
-    },
-    "wc_crown_tithe": {
-      "zone": "The Coffer Ring",
-      "at": [
-        108,
-        161
-      ],
-      "radius": 3,
-      "level": 20,
-      "scales": false,
-      "waves": [
-        [
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ],
-        [
-          "Tithe Yard Legionary",
-          "Yard Gravity Binder"
-        ],
-        [
-          "Tithe Yard Inquisitor",
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ]
-      ],
-      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
-      "between": [
-        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
-        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
-      ],
-      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
-      "objective": "wc_crown_tithe",
-      "where": "the tally-master's desk in the Tithe Yards",
-      "chain": "crown_and_lance"
-    },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        30,
-        153
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        43,
-        23
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        152,
-        94
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
     }
   }
 }
