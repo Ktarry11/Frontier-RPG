@@ -54,3 +54,11 @@ face-first into every wall, and not obvious either.
 - The outdoor subzones aren't named "Mazthoril" or "Darkwhisper Gorge", so they never share a name with the dungeon maps.
 - Four people placed: Tomas Quispe (guide, Huaraz, came with Ximena), Apprentice Vael Frostquill (Magister Coldspark's watcher), Watcher Ise Nightfrost, Aeris Greenwarden (the Hyjal druid).
 - The ring is closed: West, North, East and South all connect without passing through Everlook.
+
+## The three caves (4 Dec 2026)
+
+- `tools/handbuilt_winterspring_caves.py`, baked by `tools/bake_winterspring_caves.py`, content by `tools/build_winterspring_caves_content.py`.
+- The Frostfire Grotto (West, 55-57): THE FAN. Five steaming basins on an arc below the vent, spokes up to it. Ragepaw the Steam-Mad; the Scalding Spring (optional).
+- The Ice Thistle Caves (East, 56-58): THE PAW. Heel, pad, four toes, a claw pocket off each. Matriarch Icemaw; Old Shatterhide (optional).
+- The Winterfall Deeps (North, 58-60): THE ARCH, two doors. Den tunnels up each side with burrows, the Rot Hollow where they meet, the Throat, the Ice Cavern. Five bosses (Kyle: "make it have a few boss spawns"): Den-Warden Ursok and the Thaw-Mother (optional, either side), Grumbar the Rot-Speaker, Rimecaller Vosh, High Chieftain Snowmaw.
+- 22 creatures on the game's own sprites, 36 boss items. Backgrounds per room.
