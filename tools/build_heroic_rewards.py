@@ -519,6 +519,11 @@ HEROIC_ONLY = {
 def build_items():
     import build_crafted_gear as C
     C.IDENTITIES.setdefault("feral_guard", FERAL_GUARD)
+    # A Frontier shield keeps the stats it was written with: the crafting table turns any non-healer shield into a
+    # tank's, and the caster and tinker shields came out Stamina and block (Kyle, 4 Dec 2026: "Caster dps (crit
+    # based) Healer, tanks, agi shield (tinkerer lol)")
+    _wid = C.weapon_identity
+    C.weapon_identity = lambda wt, ident: ident if wt == "shield" else _wid(wt, ident)
     from crafted_icon_palette import Picker
     from build_faction_rewards import author_unique
     C.PICKER = Picker()
