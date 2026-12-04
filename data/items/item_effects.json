@@ -91,7 +91,8 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 90,
-        "describe": "When you are hit, you have a chance to heal for 90."
+        "describe": "When you are hit, you have a chance to heal for 90.",
+        "power": "health"
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -545,7 +546,8 @@
           "druid_mangle"
         ],
         "heal_flat": 105,
-        "describe": "Maul and Mangle have a chance to heal you for 105."
+        "describe": "Maul and Mangle have a chance to heal you for 105.",
+        "power": "health"
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -963,7 +965,8 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 120,
-        "describe": "When you are hit, you have a chance to heal for 120."
+        "describe": "When you are hit, you have a chance to heal for 120.",
+        "power": "health"
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -1125,7 +1128,8 @@
           "templar_sacred_swing"
         ],
         "heal_flat": 145,
-        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to heal you for 145."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to heal you for 145.",
+        "power": "health"
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1397,7 +1401,8 @@
         "chance": 100,
         "icd": 2,
         "heal_flat": 200,
-        "describe": "Killing an enemy heals you for 200."
+        "describe": "Killing an enemy heals you for 200.",
+        "power": "health"
       },
       "slot": "trinket",
       "kind": "kill_heal"
@@ -1582,7 +1587,8 @@
           "druid_mangle"
         ],
         "heal_flat": 165,
-        "describe": "Maul and Mangle have a chance to heal you for 165."
+        "describe": "Maul and Mangle have a chance to heal you for 165.",
+        "power": "health"
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1620,7 +1626,8 @@
           "templar_holy_cleave"
         ],
         "heal_flat": 165,
-        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to heal you for 165."
+        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to heal you for 165.",
+        "power": "health"
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1736,7 +1743,8 @@
           "templar_sacred_swing"
         ],
         "damage_flat": 128,
-        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 128 extra damage."
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 128 extra damage.",
+        "power": "health"
       },
       "slot": "ranged",
       "kind": "relic_dmg"

@@ -1783,7 +1783,7 @@ class InventoryScreen(BaseScreen):
             from combat.proc_text import describe as _proc_text
             _subj = self._get_subject()
             for wrapped in self.renderer.wrap_text(
-                    f"Equip: {_proc_text(proc, getattr(_subj, 'level', None))}", 300 - 20):
+                    f"Equip: {_proc_text(proc, getattr(_subj, 'level', None), _subj)}", 300 - 20):
                 green_lines.add(len(lines))
                 lines.append(wrapped)
         # AN ON-USE: what the button does (its own text already opens with "Use:").
