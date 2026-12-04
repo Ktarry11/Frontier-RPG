@@ -1,279 +1,304 @@
 {
- "voice": "joaquin_suncleric.voice.md",
- "arc": {
-  "shape": "redemption",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Pibes, I taught fifteen year olds for fourteen years, and none of my classes ever ignored the lesson quite that thoroughly.",
-   "That was a group project, pibes, where everyone did a different assignment and nobody read the brief."
-  ],
-  "g_fire_back": [
-   "Coming from the one who drank my mate without asking and then complained it was bitter? It's supposed to be bitter, che.",
-   "Dale, that was a good one. Full marks, I'll write it on the board."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, pibes. In my classroom that meant we'd do the whole lesson again, slowly.",
-   "I'm writing that one down. Not in the notebook, the other one. The funny one."
-  ],
-  "g_peacemake": "Che, both of you, a moment. One at a time, and the other one listens to the end before answering. It works on teenagers. It'll work on you.",
-  "g_take_side": "I think {name} has the stronger case. I listened to both, the way I'd mark two essays.",
-  "g_left_out": "Go ahead, pibes. I'll carry the packs, somebody should.",
-  "g_include": "Come and sit with me a while. I have mate, and I'm a better listener than I am a talker.",
-  "g_bad_plan": "My plan, pibes, is we give them homework. A great deal of homework. By the time they've finished, we'll be long gone.",
-  "g_plan_yes": "Dale, that works. I'll hold the back.",
-  "g_plan_no": "No, che, that plan skips the hard part of the lesson. Something always comes back for the hard part.",
-  "g_hype": "Steady, pibes, steady. Everybody knows their part. Listen to each other, and nobody gets left at the back.",
-  "g_toast": "To you, pibes, my most difficult class and my best. Salud to every one of you.",
-  "g_cheers": "Salud, pibes, and if anybody finds a decent yerba on this world, I'll grade all your homework generously.",
-  "g_quiet_line": "Well, that's a lesson.",
-  "g_after_wipe": "Everyone stay where you are a moment and breathe. I'm coming to each of you, and nobody gets left at the back.",
-  "g_crew": "You're my class now, pibes. The difficult ones. I was always best with the difficult ones.",
-  "g_exasperated": "Che, pibes, I said wait! Twice and slowly I said it, and you all ran out like the bell had gone.",
-  "g_love_sharp": "You ask the right question before anyone else thinks of it, {name}. I'd have put you at the front of the class.",
-  "g_love_kind": "You listen to the quiet ones, {name}, the ones nobody else hears. That's the whole of teaching, and you've never taught.",
-  "g_love_funny": "You get me laughing when I'm grading myself too hard, {name}. That's a kindness, and you probably don't know it.",
-  "g_love_brave": "You go into the hard places first, {name}, and never turn it into a speech. I admire that.",
-  "g_love_steady": "You don't panic, {name}, not ever. I'd want you in the room on exam day.",
-  "g_love_clever": "You understand why a thing happened, {name}, not only what. That's history, che. Most people stop at what.",
-  "g_love_honest": "You tell me the truth, {name}, including the unflattering parts, especially those. Please keep doing it.",
-  "g_love_quiet": "An evening with you and nobody saying anything, {name}, is like the classroom after the last bell, peaceful.",
-  "g_love_fierce": "Once you decide to protect someone, {name}, nothing moves you. The world needs more of that.",
-  "g_love_warm": "You're like a Sunday asado in Rosario, {name}, everybody arrives late and nobody leaves.",
-  "g_loved": [
-   "Dale, that's kind. I don't quite know where to put it.",
-   "Gracias, che, I'll keep that carefully."
-  ],
-  "g_hate_sharp": "You can be right without being cruel, {name}. I learned that late. Please learn it earlier than I did.",
-  "g_hate_kind": "I'm fine, che, really. Look after someone who's actually hurt.",
-  "g_hate_funny": "Hold that one, {name}, somebody's frightened. Afterwards I'll laugh, I promise.",
-  "g_hate_brave": "You keep running ahead, {name}, and leaving people at the back. Somebody always ends up at the back.",
-  "g_hate_steady": "Sometimes you have to act before you're certain, {name}. Waiting is also a decision, and it has consequences too.",
-  "g_hate_clever": "You're explaining how people behave to me, {name}? Fourteen years of fifteen year olds, che, sit down.",
-  "g_hate_honest": "Yes, {name}, I'm hard on myself. You've told me. It's not a habit I can grade away.",
-  "g_hate_quiet": "Talk to me, {name}. A good listener still needs something to listen to.",
-  "g_hate_fierce": "Not everything is a battle, {name}. Most things are a conversation that hasn't happened yet.",
-  "g_hate_warm": "All that cheer, {name}, and someone at the back is trying to say something.",
-  "g_respect": "You and I would never pass each other's exams, {name}. But you carried the wounded with me when it counted, and that matters more.",
-  "g_call_out": "You left the line, {name}, and someone at the back paid for it. That one's yours.",
-  "g_stung": "Yes, that landed. I'll go and walk for a while.",
-  "g_concede": "Your argument was better, {name}, and I fought it. I thought it over last night, and you were right.",
-  "g_nod": "Gracias, and you. Now, let me take that pack, you're limping.",
-  "g_callback_save": "The day you carried me out, {name}, I'd told everyone to leave me. You didn't listen. Thank you for not listening.",
-  "g_callback_clutch": "When it came down to the two of us, {name}, neither one ran. I come back to that often.",
-  "g_callback_callout": "After you said what you said, {name}, I walked the wall at the Bulwark until morning. You were right, I'm grateful.",
-  "g_former_rivals": "At the start, {name}, I'd decided you didn't care about anyone. I marked that essay badly wrong.",
-  "g_changed": "I found a name in my notebook today, pibes, in a town we passed through. I said what I had to say. She didn't hit me, that's new.",
-  "g_unguarded": [
-   "It's only us, so here's something. There's a notebook in my coat of people I owe an apology to. I've found four. Two hit me. They were right to.",
-   "Between us, I adjusted too well, that first winter. That's the whole problem, and it's all I'll say."
-  ],
-  "g_clipped": "Dale, of course.",
-  "g_noticed_open": "That had a thesis, a body and a conclusion, che! Another, please, I'm a very good audience.",
-  "arg_ask": [
-   "{player}, you've listened to both of us. What do you think? Take your time.",
-   "Let {player} decide, pibes, and whoever's wrong carries the packs tomorrow."
-  ],
-  "arg_backed_me": "Gracias, I thought so, but I'm glad to hear someone else think it.",
-  "arg_backed_them": "Dale, that's fair, I'll reconsider.",
-  "arg_stayed_out": "Wise, never mark two students' work at the same time.",
-  "arg_always_their_side": "You always take their side, {player}. I notice, teachers notice favourites.",
-  "arg_wallflower": "Nobody will decide? Then I will, fairly, and you can all complain about the grade later.",
-  "arg_reject": "No, I'm sorry. My signature doesn't go on that one.",
-  "arg_grumble": "Alright, I'll drop it. I still think my essay had the better conclusion.",
-  "arg_settled": "Settled, and nobody sent out of the room. That's a good class.",
-  "seen_listens": "You let people reach the end of what they mean, {player}. The difficult kids never got that from anybody.",
-  "seen_truth": "You tell people hard things gently, {player}, and you stay while they hear it. That's rarer than courage.",
-  "seen_jokes": "When the room's frightened, {player}, you find the joke. The best teachers I worked with could do that on exam day.",
-  "seen_stays_out": "When two of them start, {player}, you stay at your desk. That's sensible, che.",
-  "seen_biased": "One student always gets your first answer, {player}, and the other hands have quietly gone down.",
-  "seen_harsh": "You mark people harshly, {player}, and some of them are taking the report card home and not showing anyone.",
-  "seed_right": "When we were all lying in the dirt you said something to me, {player}, and I didn't accept it. A week later it was exactly right.",
-  "seed_remember": "What you told me is still sitting at the back of the room, {player}, like a question from the last row I haven't answered yet.",
-  "seed_wrong": "I gave your method a term, honestly. It didn't work for me, so I'm back to my own lesson plan.",
-  "talk_aftermath_near_death": "Stay a moment with me, {player}. That was close. I'd like to sit down before I pretend I'm fine.",
-  "talk_aftermath_wipe": "The whole class down, {player}. Like a lesson that failed, I keep looking for the moment I lost the room.",
-  "talk_aftermath_blame_self": "I was at the back and too slow, {player}, and it was {name} who paid. That's mine to carry.",
-  "talk_aftermath_first_clear": "Everyone came back, {player}, every one of us! Che, that's the best day I've had on this world.",
-  "talk_development": "A question, {player}, and an honest one. Is an apology worth anything if the person is never going to forgive you?",
-  "talk_relationship_hard_on": "I was curt with {name} for no good reason, {player}, and they deserve to hear me say so.",
-  "talk_relationship_likes_me": "Is {name} fond of me, {player}? Or is the quiet one at the back simply tolerated?",
-  "talk_relationship_acting_off": "{name} is sitting at the back of the room, {player}, quiet and not eating. Fourteen years of teenagers taught me that look, so watch them.",
-  "talk_relationship_respect_hate": "{name} and I will never pass a mate gourd between us, {player}. But they carry the wounded without being asked, and I respect that.",
-  "talk_confrontation_favour": "Che, a word, {player}. The first choice always lands with {name}, and the rest of the class has stopped raising their hands.",
-  "talk_confrontation_dislike": "{name} and I disagree about almost everything, {player}. You should hear it from me, now, before you see it in a fight.",
-  "talk_confrontation_risks": "Dark place after dark place, {player}. I can heal a great deal. There's a limit, and we keep testing it.",
-  "talk_confrontation_wrong": "I spoke badly of {name} with the whole class listening, {player}. Let me make it right with the whole class listening.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I'd understand if the answer was complicated.",
-  "talk_confrontation_decided": "{name} has my gear now, {player}, and I learned it secondhand. Ask, che, and I'd have carried it over myself.",
-  "talk_lands_aftermath": "Gracias, {player}, truly. I'll make mate and try to sleep.",
-  "talk_lands_development": "Maybe so, che. I'll sit with it on the wall tonight.",
-  "talk_lands_relationship": "Dale, you're right. Tonight we'll talk.",
-  "talk_lands_confrontation": "Dale, settled, then.",
-  "talk_shrug_aftermath": "Maybe it'll look different in the morning.",
-  "talk_shrug_development": "Perhaps, some lessons take years.",
-  "talk_shrug_relationship": "People do come round, slowly, some of the time.",
-  "talk_shrug_confrontation": "Alright, if you're sure. I'll watch from the back.",
-  "talk_stings_aftermath": "That was cruel, {player}, and tonight of all nights.",
-  "talk_stings_development": "So I'm just the man with the notebook to you. Alright, I'll remember.",
-  "talk_stings_relationship": "That's unjust, {player}, and I think you know it.",
-  "talk_stings_confrontation": "I think that's the bell. I'll be on the wall.",
-  "talk_door_closed": "That's me for tonight. I'll be on the wall at the Bulwark, if you need me.",
-  "arc_cracks": "A man in the last town accepted nothing I said, {player}, and he was right not to. I apologised anyway, to his face. There are more names, and I'll find them.",
-  "arc_turn": "I keep a notebook of names, {player}, people I owe an apology to, face to face. I've found four. Two hit me, and they were right to. I don't want forgiving. I want to have said it to the right people.",
-  "arc_become": "I've said it to everyone on the list I can find, pibes. Some forgave me, most didn't, and that's correct. I carry the rest, the ones I can't find, without asking anyone to help. That has to be enough.",
-  "arc_failed": "Forget the notebook, {player}. Nobody wants an apology from me. I'll just do the work and keep my head down.",
-  "alt_turn": "They asked me to sit with someone they'd caught today, {player}. Help him talk, they said, you're a good listener. The yes came out before I'd thought, and I know exactly why that's a bad sign.",
-  "alt_become": "The Order sends for me when they catch someone now, {player}. I'm good at it. The reasons are always good. I've stopped being certain the reasons were ever the point.",
-  "g_roast_after": "Pibes, still the most difficult class I've ever taught, and I'd teach every one of you again, homework and all.",
-  "g_after_wipe_after": "Stay down, breathe, I'm coming to each of you. Nobody gets left at the back. I've learned that one properly now.",
-  "g_toast_after": "To you, pibes, and to saying the right thing to the right people, late or not, salud.",
-  "g_crew_after": "You're my class, pibes, and you all know what I carry now. You stayed anyway. That's more than I asked for.",
-  "g_quiet_line_after": "Well, one more name said.",
-  "g_loved_after": [
-   "Gracias, boludo, I'll keep that, and I won't argue with it.",
-   "Dale, that's kind. I'm learning to just say thank you."
-  ],
-  "g_roast_alt_after": "Pibes, that was a mess. I'll talk to whoever's left standing on their side. I'm good at that now.",
-  "g_after_wipe_alt_after": "Stay down, breathe. I'm coming, and if any of them are still breathing, the Order will want me to have a word.",
-  "g_toast_alt_after": "To you, pibes. To good reasons. There are always good reasons.",
-  "g_crew_alt_after": "You're still my class, pibes. I just spend my evenings somewhere else now, listening, and I'm not proud of it.",
-  "g_quiet_line_alt_after": "Well, he'll talk eventually.",
-  "g_loved_alt_after": [
-   "Gracias, che, I needed that tonight.",
-   "That's kind of you. Remind me of it when the Order sends for me."
-  ],
-  "lately_lean": "Said sorry to someone in town the other day, and came back quiet but steadier.",
-  "lately_lean_alt": "Has been spending evenings with the Order's officers, and won't say what about.",
-  "lately_set": "Writes in his notebook of names most nights, and crosses one off now and then.",
-  "lately_set_alt": "Spends his evenings below the Order's keep, listening, and comes back very quiet.",
-  "lately_done": "Has said what he had to say to everyone he could find, and carries the rest himself.",
-  "lately_done_alt": "Still gentle and still listening, and the Order sends for him often now.",
-  "lately_failed": "Has put the notebook away, and says nobody wants an apology from him."
- },
- "history": [
-  {
-   "id": "the_difficult_kids",
-   "stage": 0,
-   "open": "Fourteen years I taught history to fifteen year olds in Rosario, {player}. I was best with the difficult ones. I listened to them, which was apparently a radical idea.",
-   "options": [
-    {
-     "text": "What did they need?",
-     "reply": "Someone who'd let them finish a sentence. That's most of it, che. Most adults never let them finish.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did they learn any history?",
-     "reply": "Some, they learned more about listening, which I think is better. Don't tell the ministry.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "And here you heal.",
-     "reply": "With the same hands, yes. I think that's fitting. I'll tell you why one day, maybe.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "joaquin_suncleric.voice.md",
+  "arc": {
+    "shape": "redemption",
+    "alt": "slide"
   },
-  {
-   "id": "the_novel",
-   "stage": 1,
-   "open": "I've been writing a novel for twelve years, {player}. A history teacher's novel, very serious, and very unfinished.",
-   "options": [
-    {
-     "text": "What's it about?",
-     "reply": "It used to be about a railway strike in 1917. Now I think I'll have to write it about something else.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Why unfinished?",
-     "reply": "Because finishing it means somebody reads it. Fourteen years of marking essays makes you frightened of being marked.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Read me some.",
-     "reply": "Maybe one evening, with mate. You'll be very bored, and you'll be kind about it. I can tell.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Pibes, I taught fifteen year olds for fourteen years, and none of my classes ever ignored the lesson quite that thoroughly.",
+      "That was a group project, pibes, where everyone did a different assignment and nobody read the brief."
+    ],
+    "g_fire_back": [
+      "Coming from the one who drank my mate without asking and then complained it was bitter? It's supposed to be bitter, che.",
+      "Dale, that was a good one. Full marks, I'll write it on the board."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, pibes. In my classroom that meant we'd do the whole lesson again, slowly.",
+      "I'm writing that one down. Not in the notebook, the other one. The funny one."
+    ],
+    "g_peacemake": "Che, both of you, a moment. One at a time, and the other one listens to the end before answering. It works on teenagers. It'll work on you.",
+    "g_take_side": "I think {name} has the stronger case. I listened to both, the way I'd mark two essays.",
+    "g_left_out": "Go ahead, pibes. I'll carry the packs, somebody should.",
+    "g_include": "Come and sit with me a while. I have mate, and I'm a better listener than I am a talker.",
+    "g_bad_plan": "My plan, pibes, is we give them homework. A great deal of homework. By the time they've finished, we'll be long gone.",
+    "g_plan_yes": "Dale, that works. I'll hold the back.",
+    "g_plan_no": "No, che, that plan skips the hard part of the lesson. Something always comes back for the hard part.",
+    "g_hype": "Steady, pibes, steady. Everybody knows their part. Listen to each other, and nobody gets left at the back.",
+    "g_toast": "To you, pibes, my most difficult class and my best. Salud to every one of you.",
+    "g_cheers": "Salud, pibes, and if anybody finds a decent yerba on this world, I'll grade all your homework generously.",
+    "g_quiet_line": "Well, that's a lesson.",
+    "g_after_wipe": "Everyone stay where you are a moment and breathe. I'm coming to each of you, and nobody gets left at the back.",
+    "g_crew": "You're my class now, pibes. The difficult ones. I was always best with the difficult ones.",
+    "g_exasperated": "Che, pibes, I said wait! Twice and slowly I said it, and you all ran out like the bell had gone.",
+    "g_love_sharp": "You ask the right question before anyone else thinks of it, {name}. I'd have put you at the front of the class.",
+    "g_love_kind": "You listen to the quiet ones, {name}, the ones nobody else hears. That's the whole of teaching, and you've never taught.",
+    "g_love_funny": "You get me laughing when I'm grading myself too hard, {name}. That's a kindness, and you probably don't know it.",
+    "g_love_brave": "You go into the hard places first, {name}, and never turn it into a speech. I admire that.",
+    "g_love_steady": "You don't panic, {name}, not ever. I'd want you in the room on exam day.",
+    "g_love_clever": "You understand why a thing happened, {name}, not only what. That's history, che. Most people stop at what.",
+    "g_love_honest": "You tell me the truth, {name}, including the unflattering parts, especially those. Please keep doing it.",
+    "g_love_quiet": "An evening with you and nobody saying anything, {name}, is like the classroom after the last bell, peaceful.",
+    "g_love_fierce": "Once you decide to protect someone, {name}, nothing moves you. The world needs more of that.",
+    "g_love_warm": "You're like a Sunday asado in Rosario, {name}, everybody arrives late and nobody leaves.",
+    "g_loved": [
+      "Dale, that's kind. I don't quite know where to put it.",
+      "Gracias, che, I'll keep that carefully."
+    ],
+    "g_hate_sharp": "You can be right without being cruel, {name}. I learned that late. Please learn it earlier than I did.",
+    "g_hate_kind": "I'm fine, che, really. Look after someone who's actually hurt.",
+    "g_hate_funny": "Hold that one, {name}, somebody's frightened. Afterwards I'll laugh, I promise.",
+    "g_hate_brave": "You keep running ahead, {name}, and leaving people at the back. Somebody always ends up at the back.",
+    "g_hate_steady": "Sometimes you have to act before you're certain, {name}. Waiting is also a decision, and it has consequences too.",
+    "g_hate_clever": "You're explaining how people behave to me, {name}? Fourteen years of fifteen year olds, che, sit down.",
+    "g_hate_honest": "Yes, {name}, I'm hard on myself. You've told me. It's not a habit I can grade away.",
+    "g_hate_quiet": "Talk to me, {name}. A good listener still needs something to listen to.",
+    "g_hate_fierce": "Not everything is a battle, {name}. Most things are a conversation that hasn't happened yet.",
+    "g_hate_warm": "All that cheer, {name}, and someone at the back is trying to say something.",
+    "g_respect": "You and I would never pass each other's exams, {name}. But you carried the wounded with me when it counted, and that matters more.",
+    "g_call_out": "You left the line, {name}, and someone at the back paid for it. That one's yours.",
+    "g_stung": "Yes, that landed. I'll go and walk for a while.",
+    "g_concede": "Your argument was better, {name}, and I fought it. I thought it over last night, and you were right.",
+    "g_nod": "Gracias, and you. Now, let me take that pack, you're limping.",
+    "g_callback_save": "The day you carried me out, {name}, I'd told everyone to leave me. You didn't listen. Thank you for not listening.",
+    "g_callback_clutch": "When it came down to the two of us, {name}, neither one ran. I come back to that often.",
+    "g_callback_callout": "After you said what you said, {name}, I walked the wall at the Bulwark until morning. You were right, I'm grateful.",
+    "g_former_rivals": "At the start, {name}, I'd decided you didn't care about anyone. I marked that essay badly wrong.",
+    "g_changed": "I found a name in my notebook today, pibes, in a town we passed through. I said what I had to say. She didn't hit me, that's new.",
+    "g_unguarded": [
+      "It's only us, so here's something. There's a notebook in my coat of people I owe an apology to. I've found four. Two hit me. They were right to.",
+      "Between us, I adjusted too well, that first winter. That's the whole problem, and it's all I'll say."
+    ],
+    "g_clipped": "Dale, of course.",
+    "g_noticed_open": "That had a thesis, a body and a conclusion, che! Another, please, I'm a very good audience.",
+    "arg_ask": [
+      "{player}, you've listened to both of us. What do you think? Take your time.",
+      "Let {player} decide, pibes, and whoever's wrong carries the packs tomorrow."
+    ],
+    "arg_backed_me": "Gracias, I thought so, but I'm glad to hear someone else think it.",
+    "arg_backed_them": "Dale, that's fair, I'll reconsider.",
+    "arg_stayed_out": "Wise, never mark two students' work at the same time.",
+    "arg_always_their_side": "You always take their side, {player}. I notice, teachers notice favourites.",
+    "arg_wallflower": "Nobody will decide? Then I will, fairly, and you can all complain about the grade later.",
+    "arg_reject": "No, I'm sorry. My signature doesn't go on that one.",
+    "arg_grumble": "Alright, I'll drop it. I still think my essay had the better conclusion.",
+    "arg_settled": "Settled, and nobody sent out of the room. That's a good class.",
+    "seen_listens": "You let people reach the end of what they mean, {player}. The difficult kids never got that from anybody.",
+    "seen_truth": "You tell people hard things gently, {player}, and you stay while they hear it. That's rarer than courage.",
+    "seen_jokes": "When the room's frightened, {player}, you find the joke. The best teachers I worked with could do that on exam day.",
+    "seen_stays_out": "When two of them start, {player}, you stay at your desk. That's sensible, che.",
+    "seen_biased": "One student always gets your first answer, {player}, and the other hands have quietly gone down.",
+    "seen_harsh": "You mark people harshly, {player}, and some of them are taking the report card home and not showing anyone.",
+    "seed_right": "When we were all lying in the dirt you said something to me, {player}, and I didn't accept it. A week later it was exactly right.",
+    "seed_remember": "What you told me is still sitting at the back of the room, {player}, like a question from the last row I haven't answered yet.",
+    "seed_wrong": "I gave your method a term, honestly. It didn't work for me, so I'm back to my own lesson plan.",
+    "talk_aftermath_near_death": "Stay a moment with me, {player}. That was close. I'd like to sit down before I pretend I'm fine.",
+    "talk_aftermath_wipe": "The whole class down, {player}. Like a lesson that failed, I keep looking for the moment I lost the room.",
+    "talk_aftermath_blame_self": "I was at the back and too slow, {player}, and it was {name} who paid. That's mine to carry.",
+    "talk_aftermath_first_clear": "Everyone came back, {player}, every one of us! Che, that's the best day I've had on this world.",
+    "talk_development": "A question, {player}, and an honest one. Is an apology worth anything if the person is never going to forgive you?",
+    "talk_relationship_hard_on": "I was curt with {name} for no good reason, {player}, and they deserve to hear me say so.",
+    "talk_relationship_likes_me": "Is {name} fond of me, {player}? Or is the quiet one at the back simply tolerated?",
+    "talk_relationship_acting_off": "{name} is sitting at the back of the room, {player}, quiet and not eating. Fourteen years of teenagers taught me that look, so watch them.",
+    "talk_relationship_respect_hate": "{name} and I will never pass a mate gourd between us, {player}. But they carry the wounded without being asked, and I respect that.",
+    "talk_confrontation_favour": "Che, a word, {player}. The first choice always lands with {name}, and the rest of the class has stopped raising their hands.",
+    "talk_confrontation_dislike": "{name} and I disagree about almost everything, {player}. You should hear it from me, now, before you see it in a fight.",
+    "talk_confrontation_risks": "Dark place after dark place, {player}. I can heal a great deal. There's a limit, and we keep testing it.",
+    "talk_confrontation_wrong": "I spoke badly of {name} with the whole class listening, {player}. Let me make it right with the whole class listening.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I'd understand if the answer was complicated.",
+    "talk_confrontation_decided": "{name} has my gear now, {player}, and I learned it secondhand. Ask, che, and I'd have carried it over myself.",
+    "talk_lands_aftermath": "Gracias, {player}, truly. I'll make mate and try to sleep.",
+    "talk_lands_development": "Maybe so, che. I'll sit with it on the wall tonight.",
+    "talk_lands_relationship": "Dale, you're right. Tonight we'll talk.",
+    "talk_lands_confrontation": "Dale, settled, then.",
+    "talk_shrug_aftermath": "Maybe it'll look different in the morning.",
+    "talk_shrug_development": "Perhaps, some lessons take years.",
+    "talk_shrug_relationship": "People do come round, slowly, some of the time.",
+    "talk_shrug_confrontation": "Alright, if you're sure. I'll watch from the back.",
+    "talk_stings_aftermath": "That was cruel, {player}, and tonight of all nights.",
+    "talk_stings_development": "So I'm just the man with the notebook to you. Alright, I'll remember.",
+    "talk_stings_relationship": "That's unjust, {player}, and I think you know it.",
+    "talk_stings_confrontation": "I think that's the bell. I'll be on the wall.",
+    "talk_door_closed": "That's me for tonight. I'll be on the wall at the Bulwark, if you need me.",
+    "arc_cracks": "A man in the last town accepted nothing I said, {player}, and he was right not to. I apologised anyway, to his face. There are more names, and I'll find them.",
+    "arc_turn": "I keep a notebook of names, {player}, people I owe an apology to, face to face. I've found four. Two hit me, and they were right to. I don't want forgiving. I want to have said it to the right people.",
+    "arc_become": "I've said it to everyone on the list I can find, pibes. Some forgave me, most didn't, and that's correct. I carry the rest, the ones I can't find, without asking anyone to help. That has to be enough.",
+    "arc_failed": "Forget the notebook, {player}. Nobody wants an apology from me. I'll just do the work and keep my head down.",
+    "alt_turn": "They asked me to sit with someone they'd caught today, {player}. Help him talk, they said, you're a good listener. The yes came out before I'd thought, and I know exactly why that's a bad sign.",
+    "alt_become": "The Order sends for me when they catch someone now, {player}. I'm good at it. The reasons are always good. I've stopped being certain the reasons were ever the point.",
+    "g_roast_after": "Pibes, still the most difficult class I've ever taught, and I'd teach every one of you again, homework and all.",
+    "g_after_wipe_after": "Stay down, breathe, I'm coming to each of you. Nobody gets left at the back. I've learned that one properly now.",
+    "g_toast_after": "To you, pibes, and to saying the right thing to the right people, late or not, salud.",
+    "g_crew_after": "You're my class, pibes, and you all know what I carry now. You stayed anyway. That's more than I asked for.",
+    "g_quiet_line_after": "Well, one more name said.",
+    "g_loved_after": [
+      "Gracias, boludo, I'll keep that, and I won't argue with it.",
+      "Dale, that's kind. I'm learning to just say thank you."
+    ],
+    "g_roast_alt_after": "Pibes, that was a mess. I'll talk to whoever's left standing on their side. I'm good at that now.",
+    "g_after_wipe_alt_after": "Stay down, breathe. I'm coming, and if any of them are still breathing, the Order will want me to have a word.",
+    "g_toast_alt_after": "To you, pibes. To good reasons. There are always good reasons.",
+    "g_crew_alt_after": "You're still my class, pibes. I just spend my evenings somewhere else now, listening, and I'm not proud of it.",
+    "g_quiet_line_alt_after": "Well, he'll talk eventually.",
+    "g_loved_alt_after": [
+      "Gracias, che, I needed that tonight.",
+      "That's kind of you. Remind me of it when the Order sends for me."
+    ],
+    "lately_lean": "Said sorry to someone in town the other day, and came back quiet but steadier.",
+    "lately_lean_alt": "Has been spending evenings with the Order's officers, and won't say what about.",
+    "lately_set": "Writes in his notebook of names most nights, and crosses one off now and then.",
+    "lately_set_alt": "Spends his evenings below the Order's keep, listening, and comes back very quiet.",
+    "lately_done": "Has said what he had to say to everyone he could find, and carries the rest himself.",
+    "lately_done_alt": "Still gentle and still listening, and the Order sends for him often now.",
+    "lately_failed": "Has put the notebook away, and says nobody wants an apology from him.",
+    "talk_re_aftermath_comfort": "Gracias, che, we're still here, and a bad lesson doesn't always leave that.",
+    "talk_re_aftermath_tough": "Dale, you're probably right, but give me a minute before the homework.",
+    "talk_re_aftermath_joke": "Not tonight, che, please. I'm still looking for the moment I lost the room.",
+    "talk_re_aftermath_honest": "Plainly, then, che. We lost the room in the second hall, and the signs were there.",
+    "talk_re_aftermath_listen": "Gracias for staying. Sit, have some mate, and we'll take it a step at a time.",
+    "talk_re_clear_comfort": "Gracias, che, I will, with mate and a bit of quiet.",
+    "talk_re_clear_tough": "Dale, but let a teacher enjoy one good lesson before the next one.",
+    "talk_re_clear_joke": "The bag isn't the lesson, che. Everybody walking out, that's the lesson.",
+    "talk_re_clear_honest": "Gracias, che, but the whole class did the work.",
+    "talk_re_clear_listen": "When everyone walked out and nobody needed carrying. Like the last bell on a good day, pibes.",
+    "talk_re_development_comfort": "Gracias, che, it's kind. Lighter, maybe, though I'm not sure I've earned it.",
+    "talk_re_development_tough": "Own it, so quickly? Some things aren't mine to own, che.",
+    "talk_re_development_joke": "Che, that was a real question, and you made it a joke.",
+    "talk_re_development_honest": "Like a page in the notebook finally crossed off. Small, but it counts.",
+    "talk_re_development_listen": "Gracias for listening. Maybe I'm carrying what I can, and putting down what isn't mine.",
+    "talk_re_relationship_comfort": "Gracias, che, that helps. Patient with {name}, like with a difficult student.",
+    "talk_re_relationship_tough": "Dale, you're right. Tonight I'll speak to {name}, even if it's hard.",
+    "talk_re_relationship_joke": "Che, not about {name}, please. This one matters.",
+    "talk_re_relationship_honest": "You see {name} and me clearly, che, and I can't argue.",
+    "talk_re_relationship_listen": "{name} sits at the back of the class, che, and I can't tell if they're listening or hurting.",
+    "talk_re_confrontation_comfort": "Gracias, che, that helps.",
+    "talk_re_confrontation_tough": "Dale, your decision. I'll be on the wall.",
+    "talk_re_confrontation_joke": "Not now, che, please. I'll be on the wall.",
+    "talk_re_confrontation_honest": "Gracias, that's straight, and I respect it.",
+    "talk_re_confrontation_listen": "My side is that every pibe in the class deserves the same chance, che."
   },
-  {
-   "id": "laura",
-   "stage": 2,
-   "open": "I was married once, {player}, to Laura, a teacher. She wanted to move to Buenos Aires. I wouldn't leave my students. We divorced without children, and kindly.",
-   "options": [
+  "history": [
     {
-     "text": "Do you regret it?",
-     "reply": "Not the students. Sometimes the kindness. We were very polite about the whole thing, and I think we should have shouted once.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_difficult_kids",
+      "stage": 0,
+      "open": "Fourteen years I taught history to fifteen year olds in Rosario, {player}. I was best with the difficult ones. I listened to them, which was apparently a radical idea.",
+      "options": [
+        {
+          "text": "What did they need?",
+          "reply": "Someone who'd let them finish a sentence. That's most of it, che. Most adults never let them finish.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did they learn any history?",
+          "reply": "Some, they learned more about listening, which I think is better. Don't tell the ministry.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "And here you heal.",
+          "reply": "With the same hands, yes. I think that's fitting. I'll tell you why one day, maybe.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Do you look for her?",
-     "reply": "I check the lists. I hope she's teaching somewhere with a good school and no difficult kids. She'd tell me that's the wrong thing to hope.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_novel",
+      "stage": 1,
+      "open": "I've been writing a novel for twelve years, {player}. A history teacher's novel, very serious, and very unfinished.",
+      "options": [
+        {
+          "text": "What's it about?",
+          "reply": "It used to be about a railway strike in 1917. Now I think I'll have to write it about something else.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Why unfinished?",
+          "reply": "Because finishing it means somebody reads it. Fourteen years of marking essays makes you frightened of being marked.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Read me some.",
+          "reply": "Maybe one evening, with mate. You'll be very bored, and you'll be kind about it. I can tell.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "You chose your students.",
-     "reply": "I did, fifteen year olds over a wife. My mother still hasn't forgiven me.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "laura",
+      "stage": 2,
+      "open": "I was married once, {player}, to Laura, a teacher. She wanted to move to Buenos Aires. I wouldn't leave my students. We divorced without children, and kindly.",
+      "options": [
+        {
+          "text": "Do you regret it?",
+          "reply": "Not the students. Sometimes the kindness. We were very polite about the whole thing, and I think we should have shouted once.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Do you look for her?",
+          "reply": "I check the lists. I hope she's teaching somewhere with a good school and no difficult kids. She'd tell me that's the wrong thing to hope.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You chose your students.",
+          "reply": "I did, fifteen year olds over a wife. My mother still hasn't forgiven me.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "We're friends, so you should know, {player}. My first winter here, I worked for people who held prisoners. They made me the one who asked the questions, because I was patient and I listened. I told myself it saved lives. I was breaking people. That's what the notebook is.",
+      "options": [
+        {
+          "text": "Thank you for telling me.",
+          "reply": "Thank you for staying, which is harder. Most people want to forgive me on someone else's behalf. You didn't, gracias.",
+          "trust": 3
+        },
+        {
+          "text": "You walked away.",
+          "reply": "I did, late, and not soon enough. I'll be sorry for the rest of my life, and I'd rather that than forget.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, che, you and me. I don't make many promises any more, because I know what they cost. This one I'll keep: whatever you're carrying, I'll take half.",
+      "options": [
+        {
+          "text": "And yours?",
+          "reply": "Mine's mine, boludo. But you can walk beside me while I carry it, that's enough.",
+          "trust": 3
+        },
+        {
+          "text": "I'll hold you to it.",
+          "reply": "Please do, I'm a teacher. I respect anyone who checks the homework.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat down and went through it line by line, {player}. It's all settled now.",
+      "options": [
+        {
+          "text": "Good.",
+          "reply": "Yes, a class that isn't speaking to itself learns nothing.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised?",
+          "reply": "Me, I'm very practised at it.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "We're friends, so you should know, {player}. My first winter here, I worked for people who held prisoners. They made me the one who asked the questions, because I was patient and I listened. I told myself it saved lives. I was breaking people. That's what the notebook is.",
-   "options": [
-    {
-     "text": "Thank you for telling me.",
-     "reply": "Thank you for staying, which is harder. Most people want to forgive me on someone else's behalf. You didn't, gracias.",
-     "trust": 3
-    },
-    {
-     "text": "You walked away.",
-     "reply": "I did, late, and not soon enough. I'll be sorry for the rest of my life, and I'd rather that than forget.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, che, you and me. I don't make many promises any more, because I know what they cost. This one I'll keep: whatever you're carrying, I'll take half.",
-   "options": [
-    {
-     "text": "And yours?",
-     "reply": "Mine's mine, boludo. But you can walk beside me while I carry it, that's enough.",
-     "trust": 3
-    },
-    {
-     "text": "I'll hold you to it.",
-     "reply": "Please do, I'm a teacher. I respect anyone who checks the homework.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat down and went through it line by line, {player}. It's all settled now.",
-   "options": [
-    {
-     "text": "Good.",
-     "reply": "Yes, a class that isn't speaking to itself learns nothing.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised?",
-     "reply": "Me, I'm very practised at it.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
