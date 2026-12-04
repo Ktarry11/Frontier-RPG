@@ -193,6 +193,11 @@ def role_scores(t):
 #: rest. Romance never happens anywhere else: these four admire only each other, and nobody else is written into it.
 FIVE_CHANCE = {"outing": 0.35, "rest": 0.6}
 FIVE_GAP = 4                         # outings between two of their scenes, so it unfolds rather than rushes
+#: THEIR SMALL CHATS (Kyle, 3 Dec 2026: "chats of 2, 3, 4 or all 5 when we are all together"): the "the_five_chat"
+#: series, any order, each once, still only with all four in the party. A chat names the story scene it follows
+#: ("after") and waits on the bond of the ones who speak in it. Between two story scenes, a chat is half the odds.
+FIVE_CHAT_GAP = 2
+FIVE_CHAT_SHARE = 0.5
 
 
 class GroupDynamics:
@@ -1046,25 +1051,39 @@ class GroupDynamics:
         return self._five_cast
 
     def _the_five(self, ids, when):
-        """The next scene of the five's story, if all four are here and it's time for it."""
+        """The next scene of the five's story, or one of their small chats, if all four are here and it's time."""
         five = self.five_cast()
-        if not five or not set(five) <= set(ids) or self.outings - self.five_last < FIVE_GAP:
+        if not five or not set(five) <= set(ids):
+            return False
+        gap = self.outings - self.five_last
+        if gap < FIVE_CHAT_GAP:
             return False
         if random.random() >= FIVE_CHANCE.get(when, 0.3):
             return False
-        series = sorted((e for e in self.ensembles if e.get("series") == "the_five"), key=lambda e: e.get("order", 0))
-        nxt = next((e for e in series if e["id"] not in self.ensembles_heard), None)
-        if nxt is None:
-            return False
-        if nxt.get("when") == "rest" and when != "rest":
-            return False
-        need = int(nxt.get("min_bond", 0) or 0)
-        if any(self._bond_stage(r) < need for r in five):
-            return False
-        if not self._play_ensemble(nxt, ids):
+        story = None
+        if gap >= FIVE_GAP:
+            series = sorted((e for e in self.ensembles if e.get("series") == "the_five"), key=lambda e: e.get("order", 0))
+            nxt = next((e for e in series if e["id"] not in self.ensembles_heard), None)
+            if nxt is not None and self._five_ready(nxt, five, when):
+                story = nxt
+        chats = [e for e in self.ensembles if e.get("series") == "the_five_chat"
+                 and e["id"] not in self.ensembles_heard and self._five_ready(e, e["cast"], when)]
+        pick = story
+        if chats and (story is None or random.random() < FIVE_CHAT_SHARE):
+            pick = random.choice(chats)
+        if pick is None or not self._play_ensemble(pick, ids):
             return False
         self.five_last = self.outings
         return True
+
+    def _five_ready(self, e, who, when):
+        """A five's scene may play now: its time of day, the story scene it follows, and everyone's bond in it."""
+        if e.get("when") == "rest" and when != "rest":
+            return False
+        if e.get("after") and e["after"] not in self.ensembles_heard:
+            return False
+        need = int(e.get("min_bond", 0) or 0)
+        return not any(self._bond_stage(r) < need for r in who)
 
     def _play_ensemble(self, e, ids):
         rows = []
