@@ -885,6 +885,7 @@ class PortalManager:
                 (197, 92): ("Everlook", 4, 60),                     # Everlook's west gate: arrive (4,60)
                 (176, 2): ("Winterspring North", 30, 174),          # the north way: arrive (30,174)
                 (176, 177): ("Winterspring South", 30, 5),          # the south way: arrive (30,5)
+                (130, 152): ("The Frostfire Grotto", 50, 85),       # down under the springs: arrive (50,85)
             },
             "Everlook": {
                 (1, 60): ("Winterspring West", 194, 92),            # out of the west gate: arrive (194,92)
@@ -894,10 +895,20 @@ class PortalManager:
                 (2, 92): ("Everlook", 155, 60),                     # Everlook's east gate: arrive (155,60)
                 (26, 2): ("Winterspring North", 170, 174),          # the north way: arrive (170,174)
                 (26, 177): ("Winterspring South", 170, 5),          # the south way: arrive (170,5)
+                (170, 140): ("The Ice Thistle Caves", 50, 91),      # into the yetis' cave: arrive (50,91)
             },
             "Winterspring North": {
                 (30, 177): ("Winterspring West", 176, 5),           # down to West's north way: arrive (176,5)
                 (170, 177): ("Winterspring East", 26, 5),           # down to East's north way: arrive (26,5)
+                (44, 148): ("The Winterfall Deeps", 22, 107),       # the Deeps' west door: arrive (22,107)
+                (156, 148): ("The Winterfall Deeps", 138, 107),     # the Deeps' east door: arrive (138,107)
+            },
+            # Winterspring's caves (tools/handbuilt_winterspring_caves.py)
+            "The Frostfire Grotto": {(50, 87): ("Winterspring West", 130, 155)},
+            "The Ice Thistle Caves": {(50, 93): ("Winterspring East", 170, 143)},
+            "The Winterfall Deeps": {
+                (22, 109): ("Winterspring North", 44, 151),         # out the west door
+                (138, 109): ("Winterspring North", 156, 151),       # out the east door: one cave, two doors
             },
             "Winterspring South": {
                 (30, 2): ("Winterspring West", 176, 174),           # up to West's south way: arrive (176,174)

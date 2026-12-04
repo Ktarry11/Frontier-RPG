@@ -329,7 +329,27 @@ ZONE_BACKGROUND = {
     "The Slumps": "ws_tundra_river",
     "The Deeps' West Door": "ws_deep_dens",
     "The Deeps' East Door": "ws_deep_dens",
-    "The Winterfall Deeps": "ws_deep_dens",       # the cave (map goes in with the caves); its glacier end gets ws_ice_cavern
+    "The Winterfall Deeps": "ws_deep_dens",       # North's two-door cave: the dens, and ice from the Throat on
+    "The West Dens": "ws_deep_dens",
+    "The East Dens": "ws_deep_dens",
+    "The Warden's Burrow": "ws_deep_dens",
+    "The Thaw-Mother's Den": "ws_deep_dens",
+    "The Rot Hollow": "ws_deep_dens",
+    "The Throat": "ws_ice_cavern",
+    "The Ice Cavern": "ws_ice_cavern",
+    # the Frostfire Grotto's rooms (the cave itself is mapped above) and the Ice Thistle Caves'
+    "The Vent": "ws_frostfire_grotto",
+    "The Spokes": "ws_frostfire_grotto",
+    "The Western Basins": "ws_frostfire_grotto",
+    "The Middle Basin": "ws_frostfire_grotto",
+    "The Eastern Basins": "ws_frostfire_grotto",
+    "The Scalding Basin": "ws_frostfire_grotto",
+    "The Heel": "ws_ice_thistle_caves",
+    "The Pad": "ws_ice_thistle_caves",
+    "The Toes": "ws_ice_thistle_caves",
+    "Icemaw's Den": "ws_ice_thistle_caves",
+    "Shatterhide's Toe": "ws_ice_thistle_caves",
+    "The Claws": "ws_ice_thistle_caves",
     "Winterspring South": "ws_glacier_foot",      # the icefall, the moraine and the meltwater lake
     "The Southern Snows": "ws_glacier_foot",
     "The Moraine": "ws_glacier_foot",

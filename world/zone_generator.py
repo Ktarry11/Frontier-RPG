@@ -6260,6 +6260,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_crownlands_caves as caclc   # the Crownlands' two caves
     zones[caclc.GROTTOES] = caclc.generate_grottoes()
     zones[caclc.VAULTS] = caclc.generate_vaults()
+    from tools import handbuilt_winterspring_caves as wscaves   # Winterspring's three caves
+    for _cave in wscaves.CAVES:
+        zones[_cave] = wscaves.generate(_cave)
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
