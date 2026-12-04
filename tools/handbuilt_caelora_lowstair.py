@@ -132,6 +132,7 @@ NPC_POSITIONS = {
     "pt_low_herbs":       (56, 26),    # herbalism and alchemy, the physic garden
     # the Observatory Terrace
     "ls_skiffmaster":     (10, 26),    # the flight point, the skiff dock off the observatory
+    "ls_stablemaster":    (9, 30),     # riding and mounts (Kyle, 3 Dec 2026)
     "ls_astronomer":      (24, 22),    # the college astronomer
     "ls_physician":       (12, 64),    # the college physician, the infirmary
     "ls_librarian":       (24, 70),    # the reading room

@@ -34,10 +34,10 @@ from world.zone_keys import zone_key  # noqa: E402
 M, F = "male", "female"
 MAPS = {"crown": SC, "lens": LW, "spear": SH}
 
-SERVICES = {"lw_innkeeper": ["inn"], "lw_skiffmaster": ["flight"]}
+SERVICES = {"lens_innkeeper": ["inn"], "lens_skiffmaster": ["flight"]}
 FLIGHT_NODES = [
-    ("lenswatch", {"name": "Lenswatch", "zone": LW.NAME, "master": "lw_skiffmaster", "pos": [-30, 140],
-                   "continent": "eastern_kingdoms"}),
+    ("lenswatch", {"name": "Lenswatch", "zone": LW.NAME, "master": "lens_skiffmaster", "pos": [-30, 140],
+                   "continent": "caelora"}),
 ]
 
 FOOD = ["meal_saltback_roast", "hunters_brace_platter", "drink_deepwell_cordial", "cook_flour", "cook_spice",
@@ -58,7 +58,7 @@ VENDORS = {
                         "I ran a cafe in Porto, and now I make soap, candles and something close to coffee out of "
                         "what the scholars throw away. They think I'm a genius. I trade it all for whatever I can't "
                         "make myself."),
-    "lw_provisioner": ("lens", "Provisioner Bryn Aster", "aetherian", M, 1, "right", 49, False, FOOD,
+    "lens_provisioner": ("lens", "Provisioner Bryn Aster", "aetherian", M, 1, "right", 49, False, FOOD,
                        "The survey eats well, because the House believes a hungry scholar makes mistakes. You're a "
                        "guest of the House, so the bread's free. Everything else, I'm afraid, costs the same as it "
                        "does for us."),
@@ -148,11 +148,11 @@ AMBIENT = {
     "lw_gangway_guard": ("lens", "Survey Guard Orrin Talvas", "aetherian", M, 4, "right",
                          "Welcome to Lenswatch. Keep your weapons sheathed on the stone, and please don't touch the "
                          "lens. The surveyor will want to meet you, because he wants to meet everyone who comes up."),
-    "lw_innkeeper": ("lens", "Keeper Aurel Quan", "aetherian", M, 2, "down",
+    "lens_innkeeper": ("lens", "Keeper Saevan Orrel", "aetherian", M, 2, "down",
                      "The House built this guesthouse for visitors from the ground, and you're the first ones who've "
                      "actually slept in it. The beds are soft, the food is strange, and the wind can't get in. If you "
                      "want to come back here quickly, I'll mark your hearthstone."),
-    "lw_skiffmaster": ("lens", "Skiffmaster Toren Valdis", "aetherian", M, 4, "left",
+    "lens_skiffmaster": ("lens", "Skiffmaster Toren Valdis", "aetherian", M, 4, "left",
                        "The skiffs fly down to the troll city and back. They'll go further once the council lets us, "
                        "but for now the sky past the shelf belongs to the Ascendancy's patrols."),
     "lw_surveyor": ("lens", "Surveyor-Captain Ilvaro Destren", "aetherian", M, 1, "down",
@@ -252,13 +252,13 @@ def main():
             ad["npcs"].append(rec)
             made += 1
     # Lenswatch's guesthouse keeps the mail, like every inn (qa_auction_house: a mailbox by every inn)
-    box = next((r for r in ad["npcs"] if r["npc_id"] == "mailbox_lw_innkeeper"), None)
+    box = next((r for r in ad["npcs"] if r["npc_id"] == "mailbox_lens_innkeeper"), None)
     if box is None:
-        box = {"npc_id": "mailbox_lw_innkeeper"}
+        box = {"npc_id": "mailbox_lens_innkeeper"}
         ad["npcs"].append(box)
     box.update(name="Mailbox", zone="lenswatch", x=41, y=37, facing="down", race="aetherian", appearance_variant=0,
                is_mailbox=True, prop="assets/buildings/ae_mail_pylon.png",
-               greeting="The survey's mail pylon by the guesthouse. Keeper Aurel Quan sorts what comes up the tree "
+               greeting="The survey's mail pylon by the guesthouse. Keeper Saevan Orrel sorts what comes up the tree "
                         "and what goes down it.")
     save("data/npcs/vendors.json", vd)
     save("data/npcs/ambient_npcs.json", ad)
