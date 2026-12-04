@@ -354,6 +354,14 @@ class TravelServiceScreen(BaseScreen):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             self.state_manager.transition_to(GameState.OVERWORLD)
             return
+        if self.kind == "flight" and getattr(self, "_flight_map", None) is not None:
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and self.close_button.collidepoint(event.pos):
+                self.state_manager.transition_to(GameState.OVERWORLD)
+                return
+            pick = self._flight_map.handle_event(event, get_travel_manager(), self._current_node())
+            if pick:
+                self._fly(pick)
+            return
         if event.type == pygame.MOUSEWHEEL:
             self.scroll = max(0, self.scroll - event.y)
             return
@@ -434,6 +442,17 @@ class TravelServiceScreen(BaseScreen):
             hint = (f"Riding skill: {travel.riding_skill(travel.riding_rank)['name']}" if travel.riding_rank
                     else "You need to learn riding first (level 20, any riding trainer).")
         self.renderer.draw_text(screen, hint, (40, 92), color=GREY)
+
+        # THE FLIGHT MAP (Kyle, 3 Dec 2026: "need a better flight path style rather than scrolling")
+        if self.kind == "flight":
+            if getattr(self, "_flight_map", None) is None:
+                from ui.flight_map import FlightMap
+                self._flight_map = FlightMap(self.renderer)
+            self._flight_map.render(screen, travel, self._current_node(), self._copper(), _hours_text, format_copper)
+            if self.message:
+                self.renderer.draw_text(screen, self.message, (40, SCREEN_HEIGHT - 70), color=self.message_color)
+            self.renderer.draw_button(screen, self.close_button, "Close")
+            return
 
         self._row_buttons = []
         hover_rows = []          # (panel rect, the thing to describe) for the tooltip pass below
